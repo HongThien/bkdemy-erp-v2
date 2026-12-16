@@ -84775,3 +84775,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Đo:** lần đầu 1,5–2,3 s / bài — thủ phạm là trigger lệnh `_trg_btyeu_dong_bo_dang_ban_do` trên sổ đổi dạng (~0,5 s mỗi lệnh ghi, quét cả bo_tro_yeu_dang). Bổ trợ Hình đã bỏ ⇒ trigger dùng bảng chuyển tiếp, lô toàn dòng Hình thì bỏ qua ⇒ 8 ms. Đại vẫn ~0,5 s/lệnh như cũ (nợ cũ, chưa đụng).
 - **Kiểm:** thử trong transaction rollback bằng danh tính admin + nhân sự thường (bị chặn) + bài từ "chưa phân dạng" ra bài thật; trên app dev: nút, bảng chọn, ô lọc; qua REST: hai lệnh chặn có chủ đích trả đúng lỗi. Không chuyển bài thật nào.
 - **check:kien-truc:** 2 mục ✗ không do việc này (`src/_xem_bt.tsx` nháp chưa commit của phiên khác +8 "Toán"; K1 +3 hàm nội bộ — hàm tôi thay giữ ACL cũ).
+
+## 2026-12-16 (tối) — Hình 9 HK2: đề xuất mô hình bản 2, đọc hết kho (Thùy "Kho đề của mình đủ rồi… dùng kho của mình có sẵn là được")
+- **Sai bản 1:** chỉ đọc 69 câu hình DB + 47 bài trên mạng (19 khảo sát) — bỏ sót kho toanmath trên máy `E:/BK ACADEMY/Tài liệu tham khảo/K9` (≈70 thi thử, CKII, đề cương GKII/CKII, đề chính thức). Bản tóm tắt cũ còn ghi nhầm "thư mục CKII đã mất". Thi thử = khảo sát, đếm chung.
+- **Làm:** 4 trạm Sonnet trích bài hình toàn kho máy → 313 bài chứng minh → bỏ bài chép nguyên chữ còn 217 (`nguon-kho-may.json`, mã k#). Bài giống nhau ở HAI đề khác nhau vẫn giữ cả hai (tần suất thật). `dung.mjs` thêm bảng `DOI`: w# trên mạng mà kho máy có CÙNG ĐỀ ⇒ trỏ k#; k# là đề DB ⇒ g# (21 + 3 cặp, xác định bằng n-gram ≥ 0,45 + cùng trường/lần).
+- **Kết quả:** 6 mô hình · 24 bài toán · 156 câu · 309/309 nguồn dùng hết. Thêm B6 điểm chính giữa cung · C5 dây tiếp điểm qua điểm cố định · D2 ba tiếp tuyến (nối MH.129) · F2 đường tròn đường kính cạnh AB; đề vào 10 HN 2026 rơi vào B2. Câu mới tự viết đã thử toạ độ (`kiem-toa-do-7.py`, 0 SAI). Vá dữ liệu bằng `va-k*.py` (giữ để truy).
+- **Bộ đề 9 (E:/…/New folder (2)/Bộ đề 9):** Thùy đổi lệnh — KHÔNG nhập kho, chỉ kiểm trùng + tham khảo. Kiểm kê: 104 đề duy nhất (`bk-kho-lam-viec/de-thi/_bo-de-9/de-duy-nhat.json`); so trùng với kho ở `khop-kho.json` (trạm riêng).
+- Không ghi DB.

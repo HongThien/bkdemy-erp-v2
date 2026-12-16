@@ -1,0 +1,554 @@
+[
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — Ban Mai School, Hà Nội (mã đề 001)",
+  "ma": "HHC018864",
+  "loai": "tu_luan",
+  "dang": "HH00140",
+  "nd": "Cho đường tròn $(O)$ có dây cung $AB$ cố định ($AB$ không phải là đường kính). Kẻ đường kính $IK$ vuông góc với $AB$ tại $N$ sao cho điểm $I$ thuộc cung lớn $AB$. Lấy điểm $M$ bất kỳ trên cung lớn $AB$ ($M$ khác $A$, $B$, $I$), kẻ $MK$ cắt $AB$ tại $D$. Hai đường thẳng $IM$ và $AB$ cắt nhau tại $C$.\na) Chứng minh tứ giác $INDM$ là tứ giác nội tiếp.\nb) Chứng minh $IM\\cdot IC=IN\\cdot IK$.\nc) Gọi $E$ là giao điểm của hai đường thẳng $ID$ và $CK$. Chứng minh $E$ thuộc đường tròn $(O)$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $IK\\perp AB$ tại $N$ (gt)\n\nvà $D\\in AB$, $D\\ne N$ (vì $M\\ne I$)\n\nnên $IN\\perp ND$.\n\nDo đó $\\widehat{IND}=90^\\circ$.\n\nSuy ra $\\triangle IND$ vuông tại $N$.\n\n[[so-do:n2]]\n\nVì $M\\in(O)$ đường kính $IK$ (gt)\n\nnên $\\widehat{IMK}=90^\\circ$ (góc nội tiếp chắn nửa đường tròn).\n\nVì $D\\in MK$ và $D\\ne M$ (vì $M\\notin AB$)\n\nnên $IM\\perp MD$.\n\nDo đó $\\widehat{IMD}=90^\\circ$.\n\nSuy ra $\\triangle IMD$ vuông tại $M$.\n\n[[so-do:n3]]\n\nGọi $J$ là trung điểm của $ID$.\n\nXét $\\triangle IND$ vuông tại $N$ (cmt)\n\ncó $NJ$ là đường trung tuyến ứng với cạnh huyền $ID$\n\nnên $JN="
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Ba Đình (quận Ba Đình, Hà Nội)",
+  "ma": "HHC018865",
+  "loai": "tu_luan",
+  "dang": "HH00140",
+  "nd": "Cho tam giác $ABC$ nhọn nội tiếp đường tròn $(O;R)$. Hai đường cao $AD$, $BE$ của $\\triangle ABC$ cắt nhau tại $H$.\na) Chứng minh $A$, $E$, $D$, $B$ cùng thuộc một đường tròn.\nb) Kẻ đường kính $AK$ của $(O)$. Chứng minh $\\triangle ADB\\backsim\\triangle ACK$ và $AB\\cdot AC=2AD\\cdot R$.\nc) Gọi $F$ là hình chiếu của điểm $B$ trên $AK$, $M$ là trung điểm của $BC$. Chứng minh $BOFM$ là tứ giác nội tiếp, từ đó suy ra ba điểm $E$, $F$, $M$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $I$ là trung điểm của $AB$.\n\nVì $AD$ là đường cao nên $AD\\perp BC$, suy ra $\\triangle ADB$ vuông tại $D$ (gt).\n\nVì $BE$ là đường cao nên $BE\\perp AC$, suy ra $\\triangle AEB$ vuông tại $E$ (gt).\n\nTrong $\\triangle ADB$ vuông tại $D$ có $DI$ là đường trung tuyến ứng với cạnh huyền $AB$.\n\nNên $ID=\\dfrac{AB}{2}=IA=IB$ (định lí trung tuyến ứng với cạnh huyền).\n\nTrong $\\triangle AEB$ vuông tại $E$ có $EI$ là đường trung tuyến ứng với cạnh huyền $AB$.\n\nNên $IE=\\dfrac{AB}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nSuy ra $IA=IB=ID=IE=\\dfrac{AB}{2}$.\n\nVậy"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Cổ Đông (Sơn Tây, Hà Nội)",
+  "ma": "HHC019955",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "a) Tính diện tích mặt bàn hình tròn có đường kính $140\\ \\text{cm}$.\nb) Người ta dùng một tấm khăn vải hình tròn có đường kính $180\\ \\text{cm}$ để trải lên một mặt bàn hình tròn đường kính $140\\ \\text{cm}$. Tính diện tích phần vải rủ xuống mép bàn?\n(Lấy $\\pi=3{,}14$)",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích hình tròn tính theo bán kính; phần vải rủ xuống là phần của khăn nằm ngoài mặt bàn, tức hiệu diện tích hai hình tròn đồng tâm.\n\n**Bước 1.** Đổi hai đường kính đã cho thành hai bán kính.\n\n**Bước 2.** Ý a: áp dụng công thức diện tích hình tròn với $\\pi=3{,}14$.\n\n**Bước 3.** Ý b: tính diện tích của cả tấm khăn bằng cùng công thức.\n\n**Bước 4.** Ý b: lấy diện tích khăn trừ diện tích mặt bàn để được phần vải rủ xuống.\n\n**Phần 2. Trình bày**\n\na) Bán kính mặt bàn là $140:2=70$ (cm).\n\nDiện tích mặt bàn là $S_1=\\pi\\cdot70^2=3{,}14\\cdot4900=15386$ ($\\text{cm"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Cổ Đông (Sơn Tây, Hà Nội)",
+  "ma": "HHC019956",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ có ba góc nhọn nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ của tam giác cắt nhau tại $H$. Gọi $I$ là điểm đối xứng của $A$ qua $O$ và $M$ là trung điểm của $BC$.\na) Chứng minh tứ giác $BCEF$ nội tiếp.\nb) Chứng minh tứ giác $BHCI$ là hình bình hành và $AH=2\\cdot MO$.\nc) Gọi $N$ là trung điểm của $EF$. Chứng minh: $R=\\dfrac{AM\\cdot OM}{AN}$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $BE$, $CF$ là các đường cao của $\\triangle ABC$ (gt)\n\nnên $BE\\perp AC$ và $CF\\perp AB$.\n\nSuy ra $\\widehat{BEC}=90^\\circ$ và $\\widehat{BFC}=90^\\circ$.\n\n[[so-do:n2]]\n\nXét $\\triangle BEC$ vuông tại $E$ (cmt)\n\ncó $EM$ là đường trung tuyến ứng với cạnh huyền $BC$\n\nnên $ME=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle BFC$ vuông tại $F$ (cmt)\n\ncó $FM$ là đường trung tuyến ứng với cạnh huyền $BC$\n\nnên $MF=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nMà $MB=MC=\\dfrac{BC}{2}$ (định nghĩa trung điểm).\n\nSuy ra $MB=MC=ME=M"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Lê Ngọc Hân, Hà Nội",
+  "ma": "HHC018868",
+  "loai": "tu_luan",
+  "dang": "HH00140",
+  "nd": "Cho tam giác nhọn $ABC$ ($AB>AC$) nội tiếp đường tròn $(O)$. Gọi $M$ là trung điểm của $BC$. Hai điểm $E$ và $F$ lần lượt là chân đường vuông góc kẻ từ $M$ đến $AB$, $AC$.\n\na) Chứng minh tứ giác $AEMF$ là tứ giác nội tiếp.\nb) Đường thẳng $AM$ cắt đường tròn $(O)$ tại điểm thứ hai là $K$. Chứng minh: $\\widehat{KBC}=\\widehat{MEF}$ và $BC\\cdot ME=EF\\cdot BK$.\nc) Đường thẳng $AO$ cắt $BC$ tại $D$. Gọi $S$ là trung điểm của $EF$. Chứng minh $AD\\parallel SM$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $I$ là trung điểm của $AM$.\n\nVì $ME\\perp AB$ (gt) nên $\\widehat{AEM}=90^\\circ$.\n\nXét $\\triangle AEM$ vuông tại $E$ có $EI$ là trung tuyến ứng với cạnh huyền $AM$.\n\nDo đó $IE=\\dfrac{AM}{2}=IA=IM$ (định lí trung tuyến ứng với cạnh huyền). (1)\n\nVì $MF\\perp AC$ (gt) nên $\\widehat{AFM}=90^\\circ$.\n\nXét $\\triangle AFM$ vuông tại $F$ có $FI$ là trung tuyến ứng với cạnh huyền $AM$.\n\nDo đó $IF=\\dfrac{AM}{2}=IA=IM$ (định lí trung tuyến ứng với cạnh huyền). (2)\n\nTừ (1) và (2) suy ra $IA=IE=IM=IF=\\dfrac{AM}{2}$.\n\nVậy bốn điểm $A$, $E$, $M$, $F$ cùng thuộc đường "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Mai Dịch (quận Cầu Giấy, Hà Nội)",
+  "ma": "HHC018869",
+  "loai": "tra_loi_ngan",
+  "dang": "HH00140",
+  "nd": "Một chiếc quạt giấy khi xòe ra có dạng nửa hình tròn bán kính $2{,}2$ dm. Tính diện tích phần giấy của chiếc quạt, biết rằng khi gấp lại, phần giấy có chiều dài khoảng $1{,}6$ dm (làm tròn kết quả đến hàng phần trăm của $\\text{dm}^2$).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần giấy là nửa hình vành khuyên, nên diện tích bằng một nửa hiệu diện tích hai hình tròn cùng tâm.\n\n**Bước 1.** Xác định hai nửa đường tròn cùng tâm giới hạn phần giấy: bán kính ngoài đã cho, bán kính trong bằng bán kính ngoài trừ chiều dài phần giấy.\n\n**Bước 2.** Viết diện tích phần giấy bằng một nửa hiệu diện tích hai hình tròn theo công thức vành khuyên.\n\n**Bước 3.** Thay số, tính hiệu hai bình phương trước rồi nhân với $\\pi$, giữ nguyên $\\pi$ tới bước cuối.\n\n**Bước 4.** Làm tròn kết quả một lần ở cuối đến hàng phần trăm theo yêu cầu của đề.\n\n**Chú ý:*"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Mai Dịch (quận Cầu Giấy, Hà Nội)",
+  "ma": "HHC018870",
+  "loai": "tu_luan",
+  "dang": "HH00140",
+  "nd": "Cho nửa đường tròn $(O)$ đường kính $AB$. Trên nửa đường tròn $(O)$ lấy điểm $C$ (khác $A$ và $B$). Trên cung $CB$ của nửa đường tròn $(O)$ lấy điểm $D$ ($D$ khác $C$ và $B$). Kẻ $CH\\perp AB$ tại $H$; $CK\\perp AD$ tại $K$. Gọi $I$ là giao điểm của hai đoạn thẳng $AD$ và $CH$.\na) Chứng minh $AHKC$ là tứ giác nội tiếp.\nb) Chứng minh $\\widehat{KCH}=\\widehat{DCB}$ và $AI\\cdot AD=AH\\cdot AB$.\nc) Tia $CK$ cắt đoạn thẳng $HD$ tại điểm $P$. Chứng minh rằng $IP\\parallel CD$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $CH\\perp AB$ tại $H$ nên $\\widehat{AHC}=90^\\circ$. (gt)\n\nVì $CK\\perp AD$ tại $K$ và $K\\in AD$ nên $\\widehat{AKC}=90^\\circ$. (gt)\n\nGọi $T$ là trung điểm của $AC$.\n\nXét $\\triangle AHC$ vuông tại $H$ có $HT$ là đường trung tuyến ứng với cạnh huyền $AC$\n\nnên $HT=\\dfrac{AC}{2}$. (định lí trung tuyến ứng với cạnh huyền)\n\nXét $\\triangle AKC$ vuông tại $K$ có $KT$ là đường trung tuyến ứng với cạnh huyền $AC$\n\nnên $KT=\\dfrac{AC}{2}$. (định lí trung tuyến ứng với cạnh huyền)\n\nMà $TA=TC=\\dfrac{AC}{2}$ (định nghĩa trung điểm)\n\nnên $TA=TC=TH=TK$.\n\nVậy bốn điểm $A"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Nghĩa Tân (quận Cầu Giấy, Hà Nội)",
+  "ma": "HHC019957",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một chiếc bàn ăn có mặt bàn hình bầu dục được tạo bởi một mặt hình chữ nhật có chiều rộng $1{,}2\\ \\text{m}$ và chiều dài $2\\ \\text{m}$ ghép với hai đầu là hai nửa hình tròn đường kính $1{,}2\\ \\text{m}$. Tính diện tích mặt bàn của chiếc bàn ăn đó (lấy $\\pi\\approx3{,}14$).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia mặt bàn thành hình chữ nhật và hai nửa hình tròn ghép ở hai đầu rồi cộng diện tích các phần.\n\n**Bước 1.** Đọc trên hình các kích thước: chiều dài, chiều rộng của hình chữ nhật và đường kính của nửa hình tròn.\n\n**Bước 2.** Tính diện tích hình chữ nhật bằng chiều dài nhân chiều rộng.\n\n**Bước 3.** Ghép hai nửa hình tròn bằng nhau thành một hình tròn rồi tính diện tích theo bán kính.\n\n**Bước 4.** Cộng hai diện tích và thay $\\pi\\approx3{,}14$ ở bước cuối để làm tròn một lần.\n\n**Chú ý:** bán kính bằng một nửa đường kính; đơn vị diện tích là mét vuông.\n\n**Phầ"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Nghĩa Tân (quận Cầu Giấy, Hà Nội)",
+  "ma": "HHC019958",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho nửa đường tròn tâm $O$, đường kính $AB$. Lấy điểm $C$ thuộc nửa đường tròn sao cho $AC>CB$. Hai tiếp tuyến tại $A$ và $C$ của nửa đường tròn $(O)$ cắt nhau tại $M$. Gọi $H$ là giao điểm của $MO$ và $AC$.\na) Chứng minh bốn điểm $M$, $A$, $O$, $C$ cùng thuộc một đường tròn.\nb) Chứng minh $\\triangle OAH\\backsim\\triangle OMA$ và $OB^2=OH\\cdot OM$.\nc) Gọi $E$ là giao điểm của đoạn thẳng $MB$ và nửa đường tròn $(O)$. Đường thẳng $AE$ cắt $MO$ tại $F$. Gọi $K$ là hình chiếu vuông góc của $F$ trên $AB$. Chứng minh $\\widehat{AHK}=\\widehat{AFK}$ và $HK\\perp HB$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $I$ là trung điểm của $MO$.\n\nVì $MA$ là tiếp tuyến của $(O)$ tại $A$\n\nnên $MA\\perp OA$ (tiếp tuyến vuông góc với bán kính),\n\nsuy ra $\\triangle MAO$ vuông tại $A$.\n\nVì $MC$ là tiếp tuyến của $(O)$ tại $C$\n\nnên $MC\\perp OC$ (tiếp tuyến vuông góc với bán kính),\n\nsuy ra $\\triangle MCO$ vuông tại $C$.\n\nXét $\\triangle MAO$ vuông tại $A$ có $IA$ là trung tuyến\n\nnên $IA=\\dfrac{MO}{2}=IM=IO$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle MCO$ vuông tại $C$ có $IC$ là trung tuyến\n\nnên $IC=\\dfrac{MO}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nDo"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Nghĩa Tân (quận Cầu Giấy, Hà Nội)",
+  "ma": "HHC019959",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác $ABC$ vuông tại $A$ có $\\widehat{B}=60^\\circ$ và $AB=3\\ \\text{cm}$. Lấy một điểm $F$ tuỳ ý trên cạnh $AB$ sao cho $BF>1\\ \\text{cm}$. Vẽ một phần đường tròn tâm $B$, bán kính $BF$ cắt $BC$ tại $D$. Tiếp tục, vẽ một phần đường tròn tâm $C$, bán kính $CD$ cắt cạnh $AC$ tại $E$. Phần tô đậm là phần của tam giác $ABC$ nằm ngoài hai hình quạt tròn $BFD$ và $CED$. Tìm vị trí điểm $F$ trên $AB$ để diện tích phần tô đậm là lớn nhất.",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần tô đậm bằng tam giác $ABC$ trừ hai hình quạt, mà diện tích tam giác không đổi nên cần tìm giá trị nhỏ nhất của tổng diện tích hai hình quạt theo một ẩn.\n\n**Bước 1.** Tính các cạnh còn lại của tam giác $ABC$ bằng tỉ số lượng giác rồi tính diện tích tam giác, đó là số không đổi.\n\n**Bước 2.** Đặt $BF=x$, biểu diễn bán kính và số đo góc ở tâm của hai hình quạt theo $x$ rồi nêu điều kiện của $x$.\n\n**Bước 3.** Viết diện tích phần tô đậm bằng diện tích tam giác trừ tổng diện tích hai hình quạt.\n\n**Bước 4.** Đưa tổng diện tích hai hình quạt về dạng một bình ph"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Ngọc Lâm (quận Long Biên, Hà Nội) (T901)",
+  "ma": "HHC019960",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Dùng một mảnh vải hình tròn để phủ lên một chiếc bàn tròn có diện tích $1849\\pi\\ \\text{cm}^2$ sao cho khăn rủ xuống khỏi mép bàn $20\\ \\text{cm}$ (không tính phần viền mép khăn). Tính diện tích phần rủ xuống khỏi mép bàn.",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần khăn rủ xuống khỏi mép bàn là một vành khuyên giữa hai đường tròn cùng tâm, nên cần biết bán kính mặt bàn và bán kính mảnh vải.\n\n**Bước 1.** Dùng công thức diện tích hình tròn để tìm bán kính mặt bàn từ diện tích đã cho.\n\n**Bước 2.** Cộng thêm phần khăn rủ xuống để có bán kính của mảnh vải, vì mảnh vải và mặt bàn cùng tâm.\n\n**Bước 3.** Tính diện tích vành khuyên bằng hiệu diện tích hai hình tròn, đưa về hiệu hai bình phương để tính gọn.\n\n**Bước 4.** Giữ kết quả chính xác theo $\\pi$ rồi làm tròn một lần ở cuối.\n\n**Chú ý:** phải lấy hiệu diện tích hai hì"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Ngọc Lâm (quận Long Biên, Hà Nội) (T901)",
+  "ma": "HHC019961",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$, dây $MN$ ($MN<2R$). Trên tia đối của tia $MN$ lấy điểm $A$. Từ $A$ kẻ tiếp tuyến $AB$, $AC$ tới đường tròn $(O)$ ($B$, $C$ là tiếp điểm) sao cho $B$ thuộc cung $MN$ nhỏ. Gọi $H$ là giao điểm của $BC$ và $AO$.\na) Chứng minh tứ giác $ABOC$ nội tiếp.\nb) Chứng minh $OH\\cdot OA=R^2$.\nc) Gọi $E$ là giao điểm của $BC$ và $MN$. Chứng minh $\\dfrac{1}{AM}+\\dfrac{1}{AN}=\\dfrac{2}{AE}$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $AB$, $AC$ là tiếp tuyến của $(O)$ tại $B$, $C$ (gt)\n\nnên $AB\\perp OB$ và $AC\\perp OC$\n\n(tiếp tuyến vuông góc với bán kính tại tiếp điểm).\n\nSuy ra $\\triangle ABO$ vuông tại $B$ và $\\triangle ACO$ vuông tại $C$.\n\nGọi $I$ là trung điểm của $AO$.\n\nTrong $\\triangle ABO$ vuông tại $B$\n\ncó $BI$ là đường trung tuyến ứng với cạnh huyền $AO$\n\nnên $IB=\\dfrac{AO}{2}=IA=IO$\n\n(định lí trung tuyến ứng với cạnh huyền).\n\nTrong $\\triangle ACO$ vuông tại $C$\n\ncó $CI$ là đường trung tuyến ứng với cạnh huyền $AO$\n\nnên $IC=\\dfrac{AO}{2}$\n\n(định lí trung tuyến ứng với cạn"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Ngọc Lâm (quận Long Biên, Hà Nội) (T902)",
+  "ma": "HHC020691",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Dùng một mảnh vải hình tròn để phủ lên một chiếc bàn tròn có diện tích $1600\\pi\\ (\\text{cm}^2)$ sao cho khăn rủ xuống khỏi mép bàn $30\\ \\text{cm}$ (không tính phần viền mép khăn). Tính diện tích phần rủ xuống khỏi mép bàn.",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần khăn rủ xuống nằm giữa hai đường tròn đồng tâm là mép bàn và mép khăn, tức là hình vành khuyên, có diện tích bằng diện tích hình tròn lớn trừ diện tích hình tròn nhỏ.\n\n**Bước 1.** Dùng diện tích mặt bàn đã cho để tìm bán kính của mặt bàn.\n\n**Bước 2.** Cộng độ dài phần khăn rủ xuống vào bán kính mặt bàn để được bán kính của mảnh vải.\n\n**Bước 3.** Nhận ra phần rủ xuống là hình vành khuyên rồi viết diện tích bằng hiệu diện tích hai hình tròn.\n\n**Bước 4.** Thay hai bán kính vào công thức, giữ nguyên $\\pi$ đến cuối rồi mới tính giá trị gần đúng.\n\n**Chú ý:**"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Ngọc Lâm (quận Long Biên, Hà Nội) (T902)",
+  "ma": "HHC020692",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$, dây $PQ$ ($PQ<2R$). Trên tia đối của tia $PQ$ lấy điểm $M$. Từ $M$ kẻ tiếp tuyến $MB$, $MC$ tới đường tròn $(O)$ ($B$, $C$ là tiếp điểm) sao cho $B$ thuộc cung $PQ$ nhỏ. Gọi $H$ là giao điểm của $MO$ và $BC$.\na) Chứng minh tứ giác $MBOC$ nội tiếp.\nb) Chứng minh $OH\\cdot OM=R^2$.\nc) Gọi $E$ là giao điểm của $BC$ và $PQ$. Chứng minh $\\dfrac{1}{MP}+\\dfrac{1}{MQ}=\\dfrac{2}{ME}$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $MB$, $MC$ là tiếp tuyến của $(O)$ tại $B$, $C$ (gt)\n\nnên $MB\\perp OB$ và $MC\\perp OC$ (tiếp tuyến vuông góc với bán kính tại tiếp điểm).\n\nSuy ra $\\widehat{MBO}=90^\\circ$ và $\\widehat{MCO}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $I$ là trung điểm của $MO$.\n\nXét $\\triangle MBO$ vuông tại $B$ (cmt)\n\ncó $BI$ là đường trung tuyến ứng với cạnh huyền $MO$\n\nnên $IB=\\dfrac{MO}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle MCO$ vuông tại $C$ (cmt)\n\ncó $CI$ là đường trung tuyến ứng với cạnh huyền $MO$\n\nnên $IC=\\dfrac{MO}{2}$ (định lí trung tuyến ứng với "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Nguyễn Du (quận Hoàn Kiếm, Hà Nội)",
+  "ma": "HHC019962",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác $ABC$ có ba góc nhọn nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ của tam giác $ABC$ cắt nhau tại $H$.\na) Chứng minh bốn điểm $A$, $B$, $D$, $E$ cùng thuộc một đường tròn.\nb) Đường thẳng $AO$ cắt đường tròn $(O;R)$ tại điểm $K$ ($K$ khác $A$). Gọi $I$ là giao điểm của hai đường thẳng $HK$ và $BC$. Chứng minh $DB\\cdot DC=DH\\cdot DA$ và $I$ là trung điểm của đoạn thẳng $BC$.\nc) Tính $\\dfrac{AH}{AD}+\\dfrac{BH}{BE}+\\dfrac{CH}{CF}$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $M$ là trung điểm của $AB$.\n\nXét $\\triangle AEB$ có $BE\\perp AC$ tại $E$ (gt)\n\nnên $\\widehat{AEB}=90^\\circ$.\n\nSuy ra $\\triangle AEB$ vuông tại $E$\n\ncó $EM$ là đường trung tuyến ứng với cạnh huyền $AB$\n\nnên $ME=\\dfrac{AB}{2}$ (định lí trung tuyến ứng với cạnh huyền). (1)\n\n[[so-do:n2]]\n\nXét $\\triangle ADB$ có $AD\\perp BC$ tại $D$ (gt)\n\nnên $\\widehat{ADB}=90^\\circ$.\n\nSuy ra $\\triangle ADB$ vuông tại $D$\n\ncó $DM$ là đường trung tuyến ứng với cạnh huyền $AB$\n\nnên $MD=\\dfrac{AB}{2}$ (định lí trung tuyến ứng với cạnh huyền). (2)\n\n[[so-do:n3]]\n\nMà $MA=MB=\\d"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Nhật Tân (quận Tây Hồ, Hà Nội)",
+  "ma": "HHC019943",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Nhà bạn Hà có một cái bàn ăn bằng gỗ hình tròn đường kính $80\\ \\text{cm}$.\na) Tính diện tích gỗ để làm được cái mặt bàn trên.\nb) Bố bạn Hà muốn mở rộng chiếc bàn trên bằng cách lắp thêm trục xoay thông minh (mỗi lần xoay diện tích mặt bàn mở rộng thêm được $25\\%$ so với ban đầu). Tính giá tiền mà bố bạn Hà phải chuẩn bị để làm được chiếc bàn như trên. Biết rằng giá của chiếc bàn đó được tính theo giá của số mét vuông mặt bàn và mỗi $1\\ \\text{m}^2$ bàn có giá 2 500 000 đồng.\n(Làm tròn kết quả đến chữ số hàng phần trăm, lấy $\\pi\\approx3{,}14$.)",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích mặt bàn tròn tính theo bán kính, đổi sang mét vuông rồi tăng thêm $25\\%$ và nhân với giá của một mét vuông.\n\n**Bước 1.** Ý a: đổi đường kính thành bán kính và đổi sang mét để diện tích ra đơn vị mét vuông.\n\n**Bước 2.** Ý a: thay bán kính và $\\pi\\approx3{,}14$ vào công thức diện tích hình tròn rồi làm tròn theo yêu cầu của đề.\n\n**Bước 3.** Ý b: tính diện tích sau khi mở rộng bằng diện tích ban đầu cộng thêm $25\\%$ của nó, lấy từ giá trị chưa làm tròn.\n\n**Bước 4.** Ý b: nhân diện tích mới tính bằng mét vuông với giá của một mét vuông để ra số tiền c"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Nhật Tân (quận Tây Hồ, Hà Nội)",
+  "ma": "HHC019944",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ có ba góc nhọn ($AB<AC$) nội tiếp đường tròn $(O;R)$, các đường cao $AD$, $BE$, $CF$. Đường thẳng $EF$ cắt đường thẳng $BC$ tại điểm $M$. Gọi $I$ là trung điểm của đoạn thẳng $BC$.\na) Chứng minh bốn điểm $B$, $F$, $E$, $C$ cùng thuộc một đường tròn.\nb) Chứng minh $MF\\cdot ME=MB\\cdot MC$ và $\\widehat{FEI}=\\widehat{BAC}$.\nc) Đường thẳng qua $A$ song song với đường thẳng $BC$ cắt $(O;R)$ tại $G$ ($G$ khác $A$), tia $GD$ cắt $(O;R)$ tại $H$ ($H$ khác $G$), tia $MH$ cắt $(O;R)$ tại $K$ ($K$ khác $H$). Chứng minh $A$, $I$, $K$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $BE$, $CF$ là các đường cao của $\\triangle ABC$ (gt)\n\nnên $BE\\perp AC$ và $CF\\perp AB$.\n\nSuy ra $\\widehat{BFC}=90^\\circ$ và $\\widehat{BEC}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $I$ là trung điểm của $BC$ (gt).\n\nXét $\\triangle BFC$ vuông tại $F$ (cmt)\n\ncó $FI$ là đường trung tuyến ứng với cạnh huyền\n\nnên $IF=\\dfrac{BC}{2}=IB=IC$ (định lí trung tuyến ứng với cạnh huyền). (1)\n\nXét $\\triangle BEC$ vuông tại $E$ (cmt)\n\ncó $EI$ là đường trung tuyến ứng với cạnh huyền\n\nnên $IE=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền). (2)\n\nTừ (1) và (2) suy ra $IB=IC"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Phan Đình Giót (quận Thanh Xuân, Hà Nội)",
+  "ma": "HHC011372",
+  "loai": "tu_luan",
+  "dang": "HH00107",
+  "nd": "Hình quạt tô màu đỏ ở hình vẽ bên dưới có bán kính bằng $2\\ \\text{dm}$ và góc ở tâm bằng $150^\\circ$.\na) Tính diện tích của hình quạt đó.\nb) Tính chiều dài cung tương ứng với hình quạt tròn đó.",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích hình quạt và độ dài cung đều tỉ lệ với số đo góc ở tâm so với một vòng đầy, nên chỉ cần bán kính và số đo góc ở tâm.\n\n**Bước 1.** Gọi tên tâm và hai đầu cung rồi ghi lại bán kính và số đo góc ở tâm mà đề cho.\n\n**Bước 2.** Ý a: dùng công thức diện tích hình quạt tròn theo bán kính và số đo góc ở tâm, rồi thay số.\n\n**Bước 3.** Ý b: dùng công thức độ dài cung tròn theo bán kính và số đo góc ở tâm, rồi thay số.\n\n**Bước 4.** Rút gọn phân số rồi làm tròn từng kết quả theo mặc định một chữ số thập phân.\n\n**Phần 2. Trình bày**\n\nGọi $O$ là tâm, $A$, $B$ là"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Phan Đình Giót (quận Thanh Xuân, Hà Nội)",
+  "ma": "HHC019963",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O)$. Hai đường cao $BE$ và $CF$ của tam giác $ABC$ cắt nhau tại điểm $H$. Gọi $K$ là trung điểm $BC$.\na) Chứng minh tứ giác $BFEC$ nội tiếp.\nb) Chứng minh đường thẳng $OA$ vuông góc với đường thẳng $EF$.\nc) Đường phân giác góc $FHB$ cắt $AB$ và $AC$ lần lượt tại $M$ và $N$. Gọi $I$ là trung điểm của $MN$, $J$ là trung điểm của $AH$. Chứng minh tứ giác $AFHI$ nội tiếp và ba điểm $I$, $J$, $K$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $BE$ là đường cao của $\\triangle ABC$ nên $BE\\perp AC$ (gt).\n\nSuy ra $\\widehat{BEC}=90^\\circ$.\n\nVì $CF$ là đường cao của $\\triangle ABC$ nên $CF\\perp AB$ (gt).\n\nSuy ra $\\widehat{BFC}=90^\\circ$.\n\n[[so-do:n2]]\n\nVì $K$ là trung điểm của $BC$ nên $KB=KC=\\dfrac{BC}{2}$ (gt).\n\nXét $\\triangle BEC$ vuông tại $E$ có $EK$ là đường trung tuyến ứng với cạnh huyền $BC$\n\nnên $KE=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền). (1)\n\nXét $\\triangle BFC$ vuông tại $F$ có $FK$ là đường trung tuyến ứng với cạnh huyền $BC$\n\nnên $KF=\\dfrac{BC}{2}$ (định lí trung "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Phúc Đồng (Long Biên, Hà Nội) (mã đề 901, 902)",
+  "ma": "HHC019964",
+  "loai": "tra_loi_ngan",
+  "dang": "HH00190",
+  "nd": "Cho vòng quay mặt trời gồm tám cabin cách đều nhau như hình vẽ. Hỏi để cabin $A$ di chuyển đến vị trí cao nhất, vòng quay phải quay thuận chiều kim đồng hồ quanh tâm bao nhiêu độ?",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tám cabin cách đều nhau trên đường tròn nên hai cabin liền kề tạo góc ở tâm bằng một phần tám của góc đầy.\n\n**Bước 1.** Tính góc ở tâm giữa hai cabin liền kề bằng cách chia góc đầy cho số cabin.\n\n**Bước 2.** Đếm theo chiều kim đồng hồ từ cabin $A$ đến vị trí cao nhất xem phải đi qua bao nhiêu khoảng giữa các cabin.\n\n**Bước 3.** Nhân số khoảng đó với góc giữa hai cabin liền kề để được góc quay cần tìm.\n\n**Chú ý:** chỉ đếm số khoảng giữa các cabin, không đếm số cabin.\n\n**Phần 2. Trình bày**\n\nTám cabin cách đều nhau trên đường tròn tâm $O$ nên góc ở tâm giữa h"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Phúc Đồng (Long Biên, Hà Nội) (mã đề 901, 902)",
+  "ma": "HHC019965",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O)$ và dây cung $BC$ cố định không đi qua $O$. Lấy điểm $A$ di động trên cung lớn $BC$ sao cho $AB<AC$ và $\\triangle ABC$ nhọn. Các đường cao $BE$, $CF$ của $\\triangle ABC$ cắt nhau tại $H$. Gọi $K$ là giao điểm của $EF$ và $BC$.\na) Chứng minh bốn điểm $B$, $C$, $E$, $F$ cùng thuộc một đường tròn.\nb) Chứng minh $KB\\cdot KC=KE\\cdot KF$.\nc) Gọi $M$ là giao điểm của $AK$ với đường tròn $(O)$ ($M$ khác $A$). Chứng minh $KE\\cdot KF=KA\\cdot KM$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $BE\\perp AC$ tại $E$ (gt)\n\nnên $\\widehat{BEC}=90^\\circ$.\n\nVì $CF\\perp AB$ tại $F$ (gt)\n\nnên $\\widehat{BFC}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $I$ là trung điểm của $BC$.\n\nXét $\\triangle BEC$ vuông tại $E$ (cmt)\n\ncó $EI$ là đường trung tuyến ứng với cạnh huyền $BC$\n\nnên $IE=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle BFC$ vuông tại $F$ (cmt)\n\ncó $FI$ là đường trung tuyến ứng với cạnh huyền $BC$\n\nnên $IF=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nMà $IB=IC=\\dfrac{BC}{2}$ (định nghĩa trung điểm).\n\nSuy ra $IB=IC=IE="
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Phúc Đồng (Long Biên, Hà Nội) (mã đề 901, 902)",
+  "ma": "HHC019966",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Khi quan sát la bàn (Hình a), bác An thấy con tàu mà bác điều khiển đang đi thẳng và di chuyển về hướng Bắc. Hỏi bác phải thực hiện phép quay nào trên bánh lái (Hình b) để con tàu rẽ sang hướng Tây?",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bốn hướng trên la bàn cách đều nhau nên hai hướng liền kề lệch nhau một phần tư vòng tròn; góc đó đổi ra số tay nắm bằng cách chia cho góc giữa hai tay nắm liền kề.\n\n**Bước 1.** Xác định chiều rẽ từ hướng Bắc sang hướng Tây trên la bàn là chiều thuận hay ngược chiều kim đồng hồ.\n\n**Bước 2.** Tính góc giữa hai hướng liền kề của la bàn bằng cách chia góc đầy cho số hướng.\n\n**Bước 3.** Tính góc giữa hai tay nắm liền kề của bánh lái từ số tay nắm cách đều.\n\n**Bước 4.** Đổi góc cần quay ra số tay nắm và kết luận phép quay của bánh lái.\n\n**Chú ý:** nhìn la bàn vớ"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Phúc Đồng (Long Biên, Hà Nội) (mã đề 901, 902)",
+  "ma": "HHC019967",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài $(O)$, từ $M$ vẽ các tiếp tuyến $MA$, $MB$ tới $(O)$ ($A$, $B$ là tiếp điểm). Qua $M$ vẽ đường thẳng $d$ bất kì sao cho $d$ cắt $(O)$ tại hai điểm phân biệt $D$ và $E$ ($D$ thuộc cung nhỏ $AB$).\na) Chứng minh bốn điểm $A$, $O$, $B$, $M$ cùng thuộc một đường tròn.\nb) Vẽ dây $AC$ song song $d$, gọi $I$ và $K$ lần lượt là giao điểm của $d$ với $AB$ và $BC$. Chứng minh $\\triangle IAD\\backsim\\triangle IEB$.\nc) Chứng minh $\\dfrac{ID}{IM}=\\dfrac{IK}{IE}$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $MA$ là tiếp tuyến của $(O)$ tại $A$ (gt)\n\nnên $MA\\perp OA$, tức là $\\widehat{OAM}=90^\\circ$.\n\nVì $MB$ là tiếp tuyến của $(O)$ tại $B$ (gt)\n\nnên $MB\\perp OB$, tức là $\\widehat{OBM}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $J$ là trung điểm của $OM$.\n\nXét $\\triangle OAM$ vuông tại $A$ (cmt)\n\ncó $AJ$ là đường trung tuyến ứng với cạnh huyền $OM$\n\nnên $JA=\\dfrac{OM}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle OBM$ vuông tại $B$ (cmt)\n\ncó $BJ$ là đường trung tuyến ứng với cạnh huyền $OM$\n\nnên $JB=\\dfrac{OM}{2}$ (định lí trung tuyến ứng với cạnh huy"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Phúc Lợi (quận Long Biên) (901)",
+  "ma": "HHC018871",
+  "loai": "tu_luan",
+  "dang": "HH00140",
+  "nd": "Chuyển động của Mặt Trăng quanh Trái Đất theo một quỹ đạo là gần giống đường tròn với tốc độ không đổi. Giả thiết quỹ đạo này là đường tròn với bán kính khoảng 385 nghìn kilômét. Thời gian Mặt Trăng quay một vòng quanh Trái Đất khoảng $27{,}3$ ngày.\na) Tính quãng đường đi được của Mặt Trăng sau một ngày (làm tròn kết quả đến hàng nghìn của kilômét).\nb) Tính tốc độ của Mặt Trăng (làm tròn kết quả đến hàng đơn vị của mét trên giây).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quỹ đạo là đường tròn bán kính $R$, trong một vòng Mặt Trăng đi hết chu vi đường tròn đó; vì tốc độ không đổi nên quãng đường mỗi ngày bằng chu vi chia cho số ngày.\n\n**Bước 1.** Tính độ dài quỹ đạo, tức chu vi đường tròn, từ bán kính $R=385000$ km đã cho.\n\n**Bước 2.** Chia chu vi cho thời gian một vòng để được quãng đường đi trong một ngày, rồi làm tròn đến hàng nghìn kilômét theo yêu cầu.\n\n**Bước 3.** Đổi thời gian một vòng từ ngày ra giây và đổi quãng đường từ kilômét ra mét để tính tốc độ theo mét trên giây.\n\n**Bước 4.** Chia chu vi (đã đổi ra mét) cho t"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Phúc Lợi (quận Long Biên) (901)",
+  "ma": "HHC018872",
+  "loai": "tu_luan",
+  "dang": "HH00140",
+  "nd": "Cho đường tròn $(O;R)$ và dây cung $BC$ không đi qua tâm $O$. Trên cung lớn $BC$ lấy điểm $A$ sao cho $AB<AC$ và tam giác $ABC$ nhọn. Kẻ $BE$ vuông góc với $AC$ tại $E$, $CF$ vuông góc với $AB$ tại $F$, $BE$ cắt $CF$ tại $H$.\na) Chứng minh bốn điểm $B$, $F$, $E$, $C$ cùng thuộc một đường tròn.\nb) Tia $BE$ và tia $CF$ cắt đường tròn $(O)$ lần lượt tại $P$, $Q$. Chứng minh $\\triangle HEF\\backsim\\triangle HCB$ và $EF\\parallel PQ$.\nc) Chứng minh $\\dfrac{PQ}{AH}<2$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $\\triangle ABC$ nhọn (gt)\n\nnên $E$, $F$ nằm trên các cạnh $AC$, $AB$.\n\n$H$ nằm giữa $B$ và $E$, giữa $C$ và $F$.\n\nGọi $I$ là trung điểm của $BC$.\n\nVì $CF\\perp AB$ tại $F$ nên $\\widehat{BFC}=90^\\circ$ (gt).\n\nXét $\\triangle BFC$ vuông tại $F$ có $FI$ là trung tuyến ứng với cạnh huyền\n\nnên $FI=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền). (1)\n\nVì $BE\\perp AC$ tại $E$ nên $\\widehat{BEC}=90^\\circ$ (gt).\n\nXét $\\triangle BEC$ vuông tại $E$ có $EI$ là trung tuyến ứng với cạnh huyền\n\nnên $EI=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền). "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Trưng Vương (Hoàn Kiếm, Hà Nội)",
+  "ma": "HHC019927",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho nửa đường tròn $(O;R)$, đường kính $AB$ và điểm $M$ là trung điểm của đoạn $OA$. Đường thẳng qua $M$ và vuông góc với $AB$, cắt nửa đường tròn $(O)$ tại $C$. Lấy điểm $I$ bất kì thuộc đoạn $MC$ ($I$ khác $M$, $C$). Tia $AI$ cắt nửa đường tròn $(O)$ tại điểm thứ hai $D$.\na) Chứng minh bốn điểm $B$, $D$, $I$, $M$ cùng thuộc một đường tròn.\nb) Tia $MC$ cắt tia $BD$ tại $K$. Chứng minh tam giác $AMI$ đồng dạng với tam giác $KMB$ và $MI\\cdot MK=\\dfrac{3R^2}{4}$.\nc) Chứng minh tâm đường tròn ngoại tiếp tam giác $AIK$ luôn nằm trên một đường thẳng cố định khi điểm $I$ thay đổi trên đoạn $MC$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $D$ thuộc nửa đường tròn đường kính $AB$ (gt)\n\nnên $\\widehat{ADB}=90^\\circ$ (góc nội tiếp chắn nửa đường tròn).\n\nVì $I$ thuộc đoạn $MC$, $I\\ne C$ nên $I$ nằm trong $(O)$,\n\nsuy ra $I$ nằm giữa $A$ và $D$.\n\nDo đó $\\widehat{BDI}=\\widehat{BDA}=90^\\circ$.\n\n[[so-do:n2]]\n\nVì $IM\\perp AB$ tại $M$ (gt)\n\nvà $B\\in AB$, $B\\ne M$\n\nnên $\\widehat{IMB}=90^\\circ$.\n\n[[so-do:n3]]\n\nGọi $E$ là trung điểm của $BI$.\n\nXét $\\triangle BDI$ vuông tại $D$ (cmt)\n\ncó $DE$ là đường trung tuyến ứng với cạnh huyền $BI$\n\nnên $DE=\\dfrac{BI}{2}=EB=EI$ (định lí trung tuyến ứng với cạnh "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024–2025 — THCS Cầu Giấy (quận Cầu Giấy)",
+  "ma": "HHC019940",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O;R)$. Kẻ các đường cao $AD$, $BE$ của tam giác $ABC$. Kẻ đường kính $AK$ của đường tròn tâm $O$. Gọi $F$ là hình chiếu của điểm $B$ trên $AK$.\na) Chứng minh năm điểm $A$, $B$, $D$, $E$, $F$ cùng nằm trên một đường tròn.\nb) Chứng minh $AB\\cdot AC=AK\\cdot AD$ và $DF\\parallel BE$.\nc) Gọi $M$ là trung điểm của $BC$. Chứng minh ba điểm $E$, $F$, $M$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $AD$ là đường cao của $\\triangle ABC$ (gt)\n\nnên $AD\\perp BC$, suy ra $\\widehat{ADB}=90^\\circ$.\n\nVì $BE$ là đường cao của $\\triangle ABC$ (gt)\n\nnên $BE\\perp AC$, suy ra $\\widehat{AEB}=90^\\circ$.\n\nVì $F$ là hình chiếu của $B$ trên $AK$ (gt)\n\nnên $BF\\perp AK$, suy ra $\\widehat{AFB}=90^\\circ$.\n\n[[so-do:n2]]\n\nVì $B\\ne A$, $B\\ne K$ cùng thuộc $(O)$ nên $B\\notin AK$ và $AB\\not\\perp AK$.\n\nDo đó $F\\ne A$ và $F\\ne B$.\n\nGọi $I$ là trung điểm của $AB$.\n\nXét $\\triangle ABD$ vuông tại $D$ có $DI$ là đường trung tuyến ứng với cạnh huyền $AB$\n\nnên $DI=\\dfrac{AB}{2}$"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024–2025 — THCS Chương Dương (Hoàn Kiếm)",
+  "ma": "HHC018866",
+  "loai": "tu_luan",
+  "dang": "HH00140",
+  "nd": "Một gia đình xây một bồn cây hình tròn có bán kính $OA$ là $15\\ \\text{m}$. Phần quạt tròn $AOB$ (phần tô màu) với $\\widehat{AOB}=120^\\circ$ được dùng để trồng hoa. Phần còn lại của đường tròn (phần không tô màu) dùng để lát gạch.\na) Chủ nhà làm hàng rào xung quanh phần trồng hoa (cung tròn $AB$, hai bán kính $OA$, $OB$), tính chiều dài hàng rào.\nb) Tính diện tích phần lát gạch.\n(Biết $\\pi\\approx3{,}14$).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần trồng hoa là hình quạt $120^\\circ$ nên hàng rào gồm độ dài cung $AB$ cộng hai bán kính, còn phần lát gạch bằng diện tích hình tròn trừ diện tích hình quạt.\n\n**Bước 1.** Ý a: tính độ dài cung tròn $AB$ bằng công thức $l=\\dfrac{\\pi Rn}{180}$ với bán kính $15\\ \\text{m}$ và số đo cung $120^\\circ$.\n\n**Bước 2.** Cộng độ dài cung với hai bán kính $OA$, $OB$ để được chiều dài hàng rào, giữ $\\pi$ đến bước cuối rồi mới thay $\\pi\\approx3{,}14$.\n\n**Bước 3.** Ý b: tính diện tích cả hình tròn bằng $\\pi R^2$ và diện tích hình quạt $AOB$ bằng $\\dfrac{\\pi R^2n}{360}$.\n"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024–2025 — THCS Chương Dương (Hoàn Kiếm)",
+  "ma": "HHC018867",
+  "loai": "tu_luan",
+  "dang": "HH00140",
+  "nd": "Cho tam giác nhọn $ABC$ nội tiếp đường tròn $(O)$. Vẽ các đường cao $AD$, $BE$, $CF$ của $\\triangle ABC$ ($D\\in BC$, $E\\in AC$, $F\\in AB$), $H$ là trực tâm của $\\triangle ABC$. Gọi $AQ$ là đường kính của đường tròn $(O)$.\na) Chứng minh tứ giác $BCEF$ nội tiếp.\nb) Chứng minh $\\widehat{BAD}=\\widehat{QAC}$ và $AE\\cdot AQ=AB\\cdot AH$.\nc) Gọi $P$ là giao điểm của $EF$ và $AD$. $AQ$ cắt $BC$ tại $I$. Chứng minh $PI\\parallel HQ$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $M$ là trung điểm của $BC$.\n\nVì $BE\\perp AC$ (gt) nên $\\widehat{BEC}=90^\\circ$.\n\nXét $\\triangle BEC$ vuông tại $E$ có $EM$ là đường trung tuyến ứng với cạnh huyền $BC$.\n\nNên $EM=\\dfrac{BC}{2}=MB=MC$. (1)\n\nVì $CF\\perp AB$ (gt) nên $\\widehat{BFC}=90^\\circ$.\n\nXét $\\triangle BFC$ vuông tại $F$ có $FM$ là đường trung tuyến ứng với cạnh huyền $BC$.\n\nNên $FM=\\dfrac{BC}{2}=MB=MC$. (2)\n\nTừ (1) và (2) suy ra $MB=MC=ME=MF=\\dfrac{BC}{2}$.\n\nDo đó bốn điểm $B$, $C$, $E$, $F$ cùng thuộc đường tròn tâm $M$, bán kính $\\dfrac{BC}{2}$.\n\nVậy tứ giác $BCEF$ nội tiếp.\n\nb"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024–2025 — THCS Nguyễn Bỉnh Khiêm (Long Biên, Hà Nội) (Đề số 1)",
+  "ma": "HHC019941",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một chiếc xe đạp có đường kính bánh xe là $550\\ \\text{mm}$.\na) Tính chu vi của một bánh xe (khi bơm căng) của chiếc xe đạp đó.\nb) Biết rằng khi giò đĩa quay một vòng thì bánh xe đạp quay được khoảng $3{,}7$ vòng. Hỏi chiếc xe đạp di chuyển được quãng đường dài bao nhiêu mét sau khi người đi xe đạp $10$ vòng liên tục? (Cho $\\pi\\approx3{,}14$, làm tròn kết quả đến hàng đơn vị)",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bánh xe là hình tròn nên chu vi tính bằng công thức độ dài đường tròn; quãng đường xe đi bằng số vòng bánh xe quay nhân với chu vi một bánh xe.\n\n**Bước 1.** Ý a: đọc đường kính của bánh xe, viết công thức chu vi theo đường kính rồi thay giá trị $\\pi$ mà đề cho.\n\n**Bước 2.** Ý b: tính số vòng bánh xe quay được khi giò đĩa quay $10$ vòng, dựa vào số vòng bánh xe quay trong một vòng giò đĩa.\n\n**Bước 3.** Ý b: nhân số vòng bánh xe với chu vi ở ý a để được quãng đường, rồi đổi đơn vị từ milimét sang mét.\n\n**Bước 4.** Làm tròn kết quả đến hàng đơn vị theo yêu cầu"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024–2025 — THCS Nguyễn Bỉnh Khiêm (Long Biên, Hà Nội) (Đề số 1)",
+  "ma": "HHC019942",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$ và dây $BC$ cố định không đi qua tâm. Gọi $A$ là một điểm bất kì trên cung lớn $BC$ sao cho tam giác $ABC$ nhọn ($AB<AC$). Kẻ các đường cao $AD$, $BE$ của tam giác $ABC$.\na) Chứng minh: Bốn điểm $A$, $E$, $D$, $B$ cùng nằm trên một đường tròn.\nb) Kẻ đường kính $AK$ của đường tròn tâm $O$. Chứng minh rằng: $AB\\cdot AC=AK\\cdot AD$.\nc) Gọi $F$ là hình chiếu của điểm $B$ trên $AK$. Chứng minh: $DF\\perp AC$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $AD$ là đường cao của $\\triangle ABC$ (gt)\n\nnên $AD\\perp BC$.\n\nMà $D\\in BC$ nên $\\widehat{ADB}=90^\\circ$.\n\nVì $BE$ là đường cao của $\\triangle ABC$ (gt)\n\nnên $BE\\perp AC$.\n\nMà $E\\in AC$ nên $\\widehat{AEB}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $I$ là trung điểm của $AB$.\n\nXét $\\triangle ADB$ vuông tại $D$\n\ncó $DI$ là đường trung tuyến ứng với cạnh huyền $AB$\n\nnên $DI=\\dfrac{AB}{2}=IA=IB$. (1)\n\nXét $\\triangle AEB$ vuông tại $E$\n\ncó $EI$ là đường trung tuyến ứng với cạnh huyền $AB$\n\nnên $EI=\\dfrac{AB}{2}$. (2)\n\nTừ (1) và (2) suy ra $IA=IB=ID=IE=\\dfrac{AB}{2}$.\n"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024–2025 — THCS Thanh Mỹ (Sơn Tây, Hà Nội)",
+  "ma": "HHC019945",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một bánh pizza có dạng hình tròn với đường kính $30\\ \\text{cm}$. Một đầu bếp cắt một miếng bánh pizza hình quạt $OAB$ với góc ở tâm $\\widehat{AOB}=45^\\circ$.\na) Tính độ dài cung tròn của miếng pizza.\nb) Tính diện tích của miếng pizza.",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** miếng pizza là hình quạt có bán kính bằng một nửa đường kính và góc ở tâm đã cho, nên chỉ cần thay số vào công thức độ dài cung và diện tích quạt.\n\n**Bước 1.** Tính bán kính của chiếc bánh từ đường kính, đó cũng là bán kính của hình quạt $OAB$.\n\n**Bước 2.** Ý a: dùng công thức độ dài cung $l=\\dfrac{\\pi Rn}{180}$ với bán kính vừa tìm và số đo góc ở tâm.\n\n**Bước 3.** Ý b: dùng công thức diện tích hình quạt $S=\\dfrac{\\pi R^2n}{360}$ với cùng bán kính và góc ở tâm.\n\n**Bước 4.** Giữ nguyên số $\\pi$ đến bước cuối, rồi làm tròn một lần ở kết quả cuối cùng của mỗi "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024–2025 — THCS Thanh Mỹ (Sơn Tây, Hà Nội)",
+  "ma": "HHC019946",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$, đường kính $AB$ vuông góc với dây $CD$ tại điểm $I$ ($I$ nằm giữa $A$ và $O$). Lấy điểm $E$ bất kì trên cung nhỏ $BC$ ($E$ khác $B$ và $C$). $AE$ cắt $CD$ tại $K$.\na) Chứng minh bốn điểm $K$, $E$, $B$, $I$ cùng thuộc một đường tròn.\nb) Chứng minh $AK\\cdot AE=AI\\cdot AB$.\nc) Gọi $P$ là giao điểm của tia $BE$ và tia $DC$, $Q$ là giao điểm của $AP$ và $BK$. Chứng minh $IK$ là phân giác của góc $EIQ$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $E$ thuộc đường tròn $(O)$ đường kính $AB$ (gt)\n\nnên $\\widehat{AEB}=90^\\circ$ (góc nội tiếp chắn nửa đường tròn).\n\nVì $I$ nằm giữa $A$ và $B$ (gt)\n\nnên $A$, $B$ nằm khác phía đối với đường thẳng $CD$.\n\nVì $E$ thuộc cung nhỏ $BC$ (gt)\n\nnên $E$ và $B$ nằm cùng phía đối với đường thẳng $CD$.\n\nSuy ra $A$, $E$ nằm khác phía đối với $CD$\n\nnên giao điểm $K$ của $AE$ và $CD$ nằm giữa $A$ và $E$.\n\nDo đó tia $EK$ trùng tia $EA$, suy ra $\\widehat{KEB}=\\widehat{AEB}=90^\\circ$.\n\n[[so-do:n2]]\n\nVì $AE$ chỉ cắt $AB$ tại $A$ và $A$ khác $I$\n\nnên $K$ khác $I$.\n\nMà $AB"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — Ban Mai School (Hà Nội) (001)",
+  "ma": "HHC019928",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ nhọn nội tiếp đường tròn $(O;R)$. Hai đường cao $AD$, $BE$ của $\\triangle ABC$ cắt nhau tại $H$.\na) Chứng minh tứ giác $ECDH$ nội tiếp đường tròn.\nb) Kẻ đường kính $AK$ của $(O)$. Chứng minh $AB\\cdot AC=AD\\cdot AK$.\nc) Chứng minh $\\widehat{ABO}=\\widehat{DAC}$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $BE$ là đường cao của $\\triangle ABC$ nên $BE\\perp AC$ tại $E$. (gt)\n\nSuy ra $\\widehat{HEC}=90^\\circ$.\n\nGọi $I$ là trung điểm của $HC$.\n\nXét $\\triangle HEC$ vuông tại $E$ có $EI$ là đường trung tuyến ứng với cạnh huyền $HC$\n\nnên $IE=\\dfrac{HC}{2}=IH=IC$. (định lí trung tuyến ứng với cạnh huyền)\n\n[[so-do:n2]]\n\nVì $AD$ là đường cao của $\\triangle ABC$ nên $AD\\perp BC$ tại $D$. (gt)\n\nSuy ra $\\widehat{HDC}=90^\\circ$.\n\nXét $\\triangle HDC$ vuông tại $D$ có $DI$ là đường trung tuyến ứng với cạnh huyền $HC$\n\nnên $ID=\\dfrac{HC}{2}=IH=IC$. (định lí trung tuyến"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Ba Đình (phường Ngọc Hà, Hà Nội)",
+  "ma": "HHC019968",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn tâm $O$, dây $BC$ cố định không đi qua $O$. Trên cung lớn $BC$ lấy điểm $A$ sao cho $AB<AC$ và tam giác $ABC$ nhọn. Kẻ đường kính $AK$, $CE$ vuông góc với $AK$ tại $E$, $AD$ vuông góc với $BC$ tại $D$, $M$ là trung điểm của $BC$.\na) Chứng minh tứ giác $ADEC$ nội tiếp đường tròn.\nb) Chứng minh $\\triangle ADB\\backsim\\triangle ACK$ và $\\widehat{BAD}=\\widehat{EDC}$.\nc) Chứng minh tam giác $DME$ cân.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $I$ là trung điểm của $AC$.\n\nVì $AD\\perp BC$ (gt) nên $\\triangle ADC$ vuông tại $D$.\n\nTrong $\\triangle ADC$ vuông tại $D$ có $DI$ là đường trung tuyến ứng với cạnh huyền $AC$.\n\nNên $ID=\\dfrac{AC}{2}=IA=IC$ (định lí trung tuyến ứng với cạnh huyền).\n\nVì $CE\\perp AK$ (gt) nên $\\triangle AEC$ vuông tại $E$.\n\nTrong $\\triangle AEC$ vuông tại $E$ có $EI$ là đường trung tuyến ứng với cạnh huyền $AC$.\n\nNên $IE=\\dfrac{AC}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nSuy ra $IA=IC=ID=IE=\\dfrac{AC}{2}$.\n\nVậy bốn điểm $A$, $D$, $E$, $C$ cùng thuộc đường tròn t"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Cầu Diễn, Hà Nội",
+  "ma": "HHC019969",
+  "loai": "tra_loi_ngan",
+  "dang": "HH00190",
+  "nd": "Người ta xây một cái giếng nước, miệng giếng hình vành khuyên có bán kính vòng tròn ngoài là $1$ m, bán kính vòng tròn trong là $0{,}6$ m. Tính diện tích thành giếng (làm tròn kết quả đến chữ số thập phân thứ hai, biết $\\pi\\approx3{,}14$).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thành giếng là hình vành khuyên nên diện tích bằng diện tích hình tròn lớn trừ diện tích hình tròn nhỏ.\n\n**Bước 1.** Xác định hai bán kính của vành khuyên từ dữ kiện đề cho.\n\n**Bước 2.** Viết công thức diện tích vành khuyên theo hiệu hai bình phương bán kính.\n\n**Bước 3.** Thay số, tính hiệu bình phương trước rồi nhân với $\\pi\\approx3{,}14$ theo đề.\n\n**Bước 4.** Làm tròn một lần ở cuối đến chữ số thập phân thứ hai và ghi đơn vị.\n\n**Chú ý:** đơn vị diện tích là mét vuông; không làm tròn giữa chừng.\n\n**Phần 2. Trình bày**\n\nThành giếng là hình vành khuyên có bá"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Cầu Diễn, Hà Nội",
+  "ma": "HHC019970",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ nhọn, $AB<AC$, nội tiếp đường tròn $(O;R)$. Hai đường cao $AD$, $BE$ của $\\triangle ABC$ cắt nhau tại $H$.\na) Chứng minh tứ giác $AEDB$ nội tiếp.\nb) Kẻ đường kính $AK$ của đường tròn $(O)$. Chứng minh $\\triangle ADB\\backsim\\triangle ACK$ và $AB\\cdot AC=2AD\\cdot R$.\nc) Gọi $F$ là hình chiếu của điểm $B$ trên $AK$, $M$ là trung điểm của $BC$. Chứng minh $DF\\parallel CK$, từ đó suy ra ba điểm $E$, $F$, $M$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $BE$ là đường cao của $\\triangle ABC$ (gt)\n\nnên $BE\\perp AC$ tại $E$, do đó $\\widehat{AEB}=90^\\circ$.\n\nVì $AD$ là đường cao của $\\triangle ABC$ (gt)\n\nnên $AD\\perp BC$ tại $D$, do đó $\\widehat{ADB}=90^\\circ$.\n\nSuy ra $\\triangle AEB$ vuông tại $E$ và $\\triangle ADB$ vuông tại $D$.\n\n[[so-do:n2]]\n\nGọi $I$ là trung điểm của $AB$.\n\nXét $\\triangle AEB$ vuông tại $E$ (cmt)\n\ncó $EI$ là đường trung tuyến ứng với cạnh huyền $AB$\n\nnên $IE=\\dfrac{AB}{2}$ (định lí trung tuyến ứng với cạnh huyền). (1)\n\nXét $\\triangle ADB$ vuông tại $D$ (cmt)\n\ncó $DI$ là đường trung"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Đức Giang, Hà Nội",
+  "ma": "HHC019971",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $(O)$ đường kính $AB$, gọi $I$ là trung điểm của $OA$, dây $CD$ vuông góc với $AB$ tại $I$. Lấy điểm $K$ tuỳ ý trên cung $BC$ nhỏ ($K$ khác $B$, $C$), $AK$ cắt $CD$ tại $H$.\na) Chứng minh tứ giác $BIHK$ là tứ giác nội tiếp.\nb) Chứng minh $AH\\cdot AK=R^2$ (với $R$ là bán kính của $(O)$).\nc) Kẻ $DN$ vuông góc với $CB$ tại $N$, $DM$ vuông góc với $AC$ tại $M$. Chứng minh các đường thẳng $MN$, $AB$, $CD$ đồng quy.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $CD\\perp AB$ tại $I$ (gt)\n\nvà $H\\in CD$, $H\\ne I$ (vì $K\\ne B$)\n\nnên $\\widehat{BIH}=90^\\circ$.\n\n[[so-do:n2]]\n\nVì $K\\in(O)$ có $AB$ là đường kính (gt)\n\nnên $\\widehat{AKB}=90^\\circ$ (góc nội tiếp chắn nửa đường tròn).\n\nMà $H\\in AK$, $H\\ne K$ (vì $K\\ne C$)\n\nnên $\\widehat{BKH}=90^\\circ$.\n\n[[so-do:n3]]\n\nGọi $J$ là trung điểm của $BH$.\n\nXét $\\triangle BIH$ vuông tại $I$ (cmt)\n\ncó $IJ$ là đường trung tuyến ứng với cạnh huyền $BH$\n\nnên $JI=\\dfrac{BH}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle BKH$ vuông tại $K$ (cmt)\n\ncó $KJ$ là đường trun"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Kiêu Kỵ (xã Gia Lâm, Hà Nội) (đề số 1)",
+  "ma": "HHC019973",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một chiếc bánh pizza có dạng hình tròn với đường kính $30\\ \\text{cm}$. Một đầu bếp cắt một miếng bánh pizza hình quạt với góc ở tâm $44^\\circ$ (như hình vẽ). Tính diện tích của miếng bánh pizza. (Lấy $\\pi\\approx3{,}14$)",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Miếng bánh là một hình quạt tròn nên dùng công thức diện tích hình quạt, với bán kính bằng nửa đường kính của chiếc bánh.\n\n**Bước 1.** Tính bán kính của chiếc bánh từ đường kính mà đề đã cho.\n\n**Bước 2.** Xác định miếng bánh là hình quạt tròn có góc ở tâm $44^\\circ$ và bán kính vừa tìm.\n\n**Bước 3.** Viết công thức diện tích hình quạt tròn rồi thay bán kính và số đo góc ở tâm vào.\n\n**Bước 4.** Rút gọn phân số trước khi nhân với $\\pi$, giữ nguyên $\\pi$ đến bước cuối rồi làm tròn một lần theo yêu cầu của đề.\n\n**Chú ý:** Công thức diện tích quạt tròn chia cho $"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Kiêu Kỵ (xã Gia Lâm, Hà Nội) (đề số 1)",
+  "ma": "HHC019974",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác nhọn $ABC$ nội tiếp đường tròn $(O)$ ($AB<AC$). Vẽ các đường cao $AM$, $BN$, $CP$ của $\\triangle ABC$ ($M\\in BC$, $N\\in AC$, $P\\in AB$), $H$ là trực tâm của $\\triangle ABC$. Gọi $AQ$ là đường kính của đường tròn $(O)$.\na) Chứng minh tứ giác $BCNP$ nội tiếp.\nb) Chứng minh $\\triangle BAM\\backsim\\triangle QAC$ và $AN\\cdot AQ=AB\\cdot AH$.\nc) Gọi $E$ là giao điểm của $NP$ và $AM$. $AQ$ cắt $BC$ tại $I$. Chứng minh $EI\\parallel HQ$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $BN$ là đường cao của $\\triangle ABC$ nên $BN\\perp AC$ (gt).\n\nSuy ra $\\widehat{BNC}=90^\\circ$.\n\nVì $CP$ là đường cao của $\\triangle ABC$ nên $CP\\perp AB$ (gt).\n\nSuy ra $\\widehat{BPC}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $K$ là trung điểm của $BC$.\n\nXét $\\triangle BNC$ vuông tại $N$ có $NK$ là đường trung tuyến ứng với cạnh huyền $BC$.\n\nDo đó $KN=\\dfrac{BC}{2}=KB=KC$ (định lí trung tuyến ứng với cạnh huyền). (1)\n\nXét $\\triangle BPC$ vuông tại $P$ có $PK$ là đường trung tuyến ứng với cạnh huyền $BC$.\n\nDo đó $KP=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Lê Hồng Phong (phường Hà Đông, Hà Nội)",
+  "ma": "HHC019975",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một chiếc quạt giấy khi xòe ra có dạng nửa hình tròn bán kính $2{,}2$ dm (như hình 5.18 bên dưới). Tính diện tích giấy để làm chiếc quạt đó. Biết rằng quạt được dán 2 mặt, phần mép dán không đáng kể và khi gấp quạt lại, phần giấy có chiều dài là $1{,}6$ dm (Lấy $\\pi\\approx3{,}14$ và làm tròn kết quả đến hàng phần trăm của $\\text{dm}^2$).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần giấy của một mặt quạt là nửa hình vành khuyên, hiệu của hai nửa hình tròn đồng tâm; quạt dán hai mặt nên diện tích giấy gấp đôi diện tích một mặt.\n\n**Bước 1.** Từ bề rộng phần giấy $1{,}6$ dm và bán kính quạt $2{,}2$ dm, tính bán kính của phần không có giấy gần tâm.\n\n**Bước 2.** Viết diện tích một mặt giấy là hiệu diện tích hai nửa hình tròn đồng tâm, tức là một nửa diện tích vành khuyên.\n\n**Bước 3.** Nhân đôi để được diện tích giấy của hai mặt, thay $\\pi\\approx3{,}14$ rồi làm tròn một lần ở bước cuối theo yêu cầu của đề.\n\n**Chú ý:** bề rộng $1{,}6$ dm"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Lê Hồng Phong (phường Hà Đông, Hà Nội)",
+  "ma": "HHC019976",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ có ba góc nhọn, nội tiếp đường tròn $(O)$, kẻ đường cao $BE$ của $\\triangle ABC$. Gọi $H$ và $K$ lần lượt là chân các đường vuông góc kẻ từ $E$ đến $AB$ và $BC$.\na) Chứng minh: Tứ giác $BHEK$ là tứ giác nội tiếp.\nb) Chứng minh: $BH\\cdot BA=BE^2$ và $\\triangle BAC\\backsim\\triangle BKH$.\nc) Kẻ đường cao $CF$ của $\\triangle ABC$ ($F\\in AB$) và $I$ là trung điểm của $EF$. Chứng minh: Ba điểm $H$, $I$, $K$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $EH\\perp AB$ (gt) nên $\\widehat{BHE}=90^\\circ$.\n\nVì $EK\\perp BC$ (gt) nên $\\widehat{BKE}=90^\\circ$.\n\nGọi $J$ là trung điểm của $BE$.\n\nTrong $\\triangle BHE$ vuông tại $H$ có $HJ$ là đường trung tuyến ứng với cạnh huyền $BE$.\n\nNên $JH=\\dfrac{BE}{2}=JB=JE$ (định lí trung tuyến ứng với cạnh huyền).\n\nTrong $\\triangle BKE$ vuông tại $K$ có $KJ$ là đường trung tuyến ứng với cạnh huyền $BE$.\n\nNên $JK=\\dfrac{BE}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nSuy ra $JB=JE=JH=JK=\\dfrac{BE}{2}$.\n\nVậy bốn điểm $B$, $H$, $E$, $K$ cùng thuộc đường tròn tâm $J$, đư"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Lê Ngọc Hân (phường Hai Bà Trưng, Hà Nội)",
+  "ma": "HHC019932",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $(O)$ và có các đường cao $AD$, $BE$, $CF$ cắt nhau tại trực tâm $H$.\na) Chứng minh bốn điểm $A$, $F$, $D$, $C$ cùng thuộc một đường tròn.\nb) Gọi $M$ là trung điểm của đoạn thẳng $BC$, $K$ là giao điểm của hai đường thẳng $BC$ và $EF$. Chứng minh $FB$ là tia phân giác của góc $DFK$ và $KD\\cdot KM=KE\\cdot KF$.\nc) Chứng minh $MF$ là tiếp tuyến của đường tròn ngoại tiếp tam giác $KDF$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $I$ là trung điểm của $AC$.\nVì $CF\\perp AB$ nên $\\widehat{AFC}=90^\\circ$ (gt).\nXét $\\triangle AFC$ vuông tại $F$ có $FI$ là đường trung tuyến ứng với cạnh huyền $AC$\nnên $IF=\\dfrac{AC}{2}=IA=IC$ (định lí trung tuyến ứng với cạnh huyền).\nVì $AD\\perp BC$ nên $\\widehat{ADC}=90^\\circ$ (gt).\nXét $\\triangle ADC$ vuông tại $D$ có $DI$ là đường trung tuyến ứng với cạnh huyền $AC$\nnên $ID=\\dfrac{AC}{2}$ (định lí trung tuyến ứng với cạnh huyền).\nSuy ra $IA=IC=IF=ID=\\dfrac{AC}{2}$.\nVậy bốn điểm $A$, $F$, $D$, $C$ cùng thuộc đường tròn tâm $I$, bán kính $\\dfrac"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Mai Dịch (phường Từ Liêm, Hà Nội)",
+  "ma": "HHC019933",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Bạn Nam đi học từ nhà đến trường bằng chiếc xe đạp có đường kính bánh xe là $700\\ \\text{mm}$. Biết rằng hai bánh xe bằng nhau.\na) Tính chu vi của một bánh xe.\nb) Hỏi quãng đường từ nhà Nam tới trường dài bao nhiêu $\\text{km}$, biết rằng mỗi bánh xe đạp quay được $1005$ vòng (giả sử Nam đạp xe chạy thẳng từ nhà tới trường trên $1$ đường thẳng và kết quả làm tròn đến chữ số thập phân thứ nhất).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi vòng quay, xe đi được quãng đường đúng bằng chu vi bánh xe, nên quãng đường bằng chu vi nhân với số vòng quay.\n\n**Bước 1.** Ý a: dùng công thức chu vi đường tròn theo đường kính để tính chu vi một bánh xe.\n\n**Bước 2.** Ý b: lấy chu vi bánh xe nhân với số vòng quay để được quãng đường tính theo milimét.\n\n**Bước 3.** Ý b: đổi quãng đường từ milimét sang kilômét rồi làm tròn đến chữ số thập phân thứ nhất.\n\n**Chú ý:** giữ nguyên $\\pi$ đến bước cuối và chỉ làm tròn một lần ở kết quả cuối cùng.\n\n**Phần 2. Trình bày**\n\na) Chu vi của một bánh xe là:\n\n$C=\\pi d=\\"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Mai Dịch (phường Từ Liêm, Hà Nội)",
+  "ma": "HHC019934",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ nhọn nội tiếp đường tròn $(O)$. Lấy điểm $P$ bất kỳ trên cung nhỏ $\\overset{\\frown}{AC}$ của đường tròn $(O)$. Gọi $D$ và $E$ theo thứ tự là chân đường vuông góc kẻ từ điểm $P$ đến các đường thẳng $AC$ và $BC$ ($P$ khác $A$, $C$ và $E$ khác $C$).\na) Chứng minh tứ giác $PDEC$ nội tiếp.\nb) Chứng minh $\\widehat{DPE}=\\widehat{APB}$ và $PD\\cdot AB=PA\\cdot DE$.\nc) Gọi $I$ và $F$ theo thứ tự là trung điểm của đoạn thẳng $AB$ và $DE$. Chứng minh $PF\\perp IF$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $\\widehat{PCA}$ là góc nội tiếp chắn cung nhỏ $PA$\n\nmà cung nhỏ $PA$ nằm trong cung nhỏ $AC$ ($\\triangle ABC$ nhọn)\n\nnên $\\widehat{PCA}<90^\\circ$, do đó $PC$ không vuông góc với $AC$.\n\nMà $PD\\perp AC$ tại $D$ (gt)\n\nnên $D\\ne C$ và $\\widehat{PDC}=90^\\circ$.\n\nSuy ra $\\triangle PDC$ vuông tại $D$.\n\n[[so-do:n2]]\n\nVì $PE\\perp BC$ tại $E$ (gt) và $E\\ne C$\n\nnên $\\widehat{PEC}=90^\\circ$.\n\nSuy ra $\\triangle PEC$ vuông tại $E$.\n\n[[so-do:n3]]\n\nGọi $M$ là trung điểm của $PC$.\n\nXét $\\triangle PDC$ vuông tại $D$ (cmt)\n\ncó $DM$ là đường trung tuyến ứng với cạnh huy"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Mỹ Đình 2 (phường Từ Liêm, Hà Nội)",
+  "ma": "HHC019947",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Bạn Lan muốn làm một chiếc quạt giấy mà khi mở rộng hết cỡ thì số đo góc chỗ tay cầm là $120^\\circ$, chiều dài mỗi nan tre tính từ chỗ gắn đinh nẹp (để cố định các nan tre lại) đến rìa ngoài quạt là $25$ cm, khoảng cách từ rìa giấy bên trong đến đinh nẹp là $4$ cm (chỗ tay cầm, không bọc giấy). Tính diện tích giấy để làm quạt (giấy dán cả hai mặt), (tính theo đơn vị cm, làm tròn kết quả với độ chính xác $0{,}05$).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần giấy của một mặt quạt là hình quạt tròn lớn trừ hình quạt tròn nhỏ ở chỗ tay cầm, cùng tâm và cùng góc ở tâm; giấy dán hai mặt nên diện tích nhân đôi.\n\n**Bước 1.** Nhận ra tâm hai hình quạt là đinh nẹp, bán kính lớn là chiều dài nan tre, bán kính nhỏ là khoảng cách chỗ tay cầm.\n\n**Bước 2.** Tính diện tích hình quạt tròn lớn bằng công thức hình quạt với góc ở tâm đã cho.\n\n**Bước 3.** Tính diện tích hình quạt tròn nhỏ ở chỗ tay cầm không bọc giấy rồi lấy hiệu hai diện tích.\n\n**Bước 4.** Nhân đôi diện tích một mặt vì giấy dán cả hai mặt, giữ nguyên số $\\p"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Mỹ Đình 2 (phường Từ Liêm, Hà Nội)",
+  "ma": "HHC019948",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ vuông tại $A$. Gọi $O$ là trung điểm của cạnh $AC$. Đường tròn tâm $O$ đường kính $AC$ cắt cạnh $BC$ tại $D$ ($D$ khác $C$). Kẻ $AE$ vuông góc với $OB$ tại $E$.\na) Chứng minh bốn điểm $A$, $B$, $D$, $E$ cùng thuộc một đường tròn.\nb) Tiếp tuyến tại $C$ của đường tròn $(O)$ cắt tia $AD$ và tia $AE$ lần lượt ở $H$ và $K$. Chứng minh $\\widehat{EAD}=\\widehat{EBD}$ và $\\triangle AHK\\backsim\\triangle BCO$.\nc) Chứng minh $K$ là trung điểm của đoạn thẳng $HC$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $D$ thuộc đường tròn $(O)$ đường kính $AC$ (gt)\n\nnên $\\widehat{ADC}=90^\\circ$ (góc nội tiếp chắn nửa đường tròn).\n\nMà $D$ nằm giữa $B$ và $C$ (gt)\n\nnên $\\widehat{ADB}+\\widehat{ADC}=180^\\circ$ (hai góc kề bù).\n\nDo đó $\\widehat{ADB}=90^\\circ$.\n\n[[so-do:n2]]\n\nXét $\\triangle ABO$ vuông tại $A$ (gt)\n\ncó $\\widehat{ABO}+\\widehat{AOB}=90^\\circ$ (tổng ba góc của tam giác).\n\nSuy ra $\\widehat{ABO}<90^\\circ$ nên $E$ khác $B$.\n\nMà $AE\\perp OB$ tại $E$ (gt)\n\nnên $\\widehat{AEB}=90^\\circ$.\n\n[[so-do:n3]]\n\nGọi $I$ là trung điểm của $AB$.\n\nXét $\\triangle ADB$ vuông tại"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nghĩa Tân (phường Nghĩa Đô, Hà Nội)",
+  "ma": "HHC019972",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$ và một điểm $S$ nằm ngoài đường tròn sao cho $SO<2R$. Từ điểm $S$, vẽ hai tiếp tuyến $SA$ và $SB$ với đường tròn $(O)$ ($A$, $B$ là các tiếp điểm). Vẽ đường kính $BD$ của đường tròn $(O)$. Gọi $E$ và $J$ lần lượt là giao điểm của đoạn thẳng $SD$ với đường tròn $(O)$ và $AB$.\na) Chứng minh $SAOB$ là tứ giác nội tiếp.\nb) Gọi $T$ là trung điểm của $EB$. Đường thẳng $OT$ cắt $AB$ tại điểm $Q$. Chứng minh $OT\\parallel ED$ và $Q$ là trung điểm của $JB$.\nc) Qua $J$ vẽ đường thẳng vuông góc với $ED$ cắt $BD$ tại điểm $M$. Gọi $I$ là giao điểm của $EB$ và $SO$. Chứng minh $I$, $Q$, $M$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $K$ là trung điểm của $SO$.\n\nVì $SA$ là tiếp tuyến của $(O)$ tại $A$\n\nnên $SA\\perp OA$ (tiếp tuyến vuông góc với bán kính),\n\nsuy ra $\\triangle SAO$ vuông tại $A$.\n\nVì $SB$ là tiếp tuyến của $(O)$ tại $B$\n\nnên $SB\\perp OB$ (tiếp tuyến vuông góc với bán kính),\n\nsuy ra $\\triangle SBO$ vuông tại $B$.\n\nXét $\\triangle SAO$ vuông tại $A$ có $KA$ là trung tuyến\n\nnên $KA=\\dfrac{SO}{2}=KS=KO$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle SBO$ vuông tại $B$ có $KB$ là trung tuyến\n\nnên $KB=\\dfrac{SO}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nDo"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nguyễn Trường Tộ (Hà Nội)",
+  "ma": "HHC019977",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác $ABC$ vuông tại $A$ ($AB>AC$). Trên cạnh $AC$ lấy điểm $M$ (khác $A$ và $C$). Đường tròn đường kính $MC$ cắt $BC$ tại $E$ và cắt đường thẳng $BM$ tại $D$ ($E$ khác $C$; $D$ khác $M$).\na) Chứng minh tứ giác $ABCD$ nội tiếp.\nb) Chứng minh $\\triangle BDE\\backsim\\triangle BCM$ và $\\widehat{ABD}=\\widehat{MED}$.\nc) Đường thẳng $AD$ cắt đường tròn đường kính $MC$ tại $N$ ($N$ khác $D$). Đường thẳng $MD$ cắt $CN$ tại $K$, $MN$ cắt $CD$ tại $H$. Chứng minh $KH$ song song với $NE$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $D$ thuộc đường tròn đường kính $MC$ (gt)\n\nnên $\\widehat{MDC}=90^\\circ$ (góc nội tiếp chắn nửa đường tròn).\n\nMà $B$, $M$, $D$ thẳng hàng (gt)\n\nnên $\\widehat{BDC}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $I$ là trung điểm của $BC$.\n\nXét $\\triangle ABC$ vuông tại $A$ (gt)\n\ncó $AI$ là đường trung tuyến ứng với cạnh huyền $BC$\n\nnên $IA=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle BDC$ vuông tại $D$ (cmt)\n\ncó $DI$ là đường trung tuyến ứng với cạnh huyền $BC$\n\nnên $ID=\\dfrac{BC}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nMà $IB=IC=\\dfr"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nhật Tân (phường Tây Hồ, Hà Nội)",
+  "ma": "HHC019951",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một chiếc bàn hình tròn được ghép bởi hai nửa hình tròn có đường kính $AB=1{,}2\\ \\text{m}$ (lấy $\\pi\\approx3{,}14$ và kết quả làm tròn đến chữ số thập phân thứ hai).\na) Tính diện tích mặt bàn.\nb) Người ta muốn nới rộng mặt bàn bằng cách ghép thêm vào giữa một hình chữ nhật có một kích thước là $AB$ (như hình vẽ). Hỏi kích thước còn lại của hình chữ nhật là bao nhiêu để diện tích mặt bàn tăng gấp ba lần sau khi nới?",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mặt bàn ban đầu là hình tròn có bán kính bằng nửa đường kính; mặt bàn sau khi nới gồm hình tròn đó và hình chữ nhật ở giữa.\n\n**Bước 1.** Ý a: tính bán kính từ đường kính rồi áp dụng công thức diện tích hình tròn.\n\n**Bước 2.** Ý a: thay $\\pi\\approx3{,}14$ rồi làm tròn kết quả đến chữ số thập phân thứ hai theo yêu cầu của đề.\n\n**Bước 3.** Ý b: gọi kích thước còn lại của hình chữ nhật là ẩn và viết diện tích hình chữ nhật theo ẩn đó.\n\n**Bước 4.** Ý b: lập phương trình diện tích sau khi nới bằng ba lần diện tích ban đầu rồi giải phương trình bậc nhất.\n\n**Chú ý:"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nhật Tân (phường Tây Hồ, Hà Nội)",
+  "ma": "HHC019952",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ nhọn có $AB<AC$, nội tiếp đường tròn $(O)$. Các đường cao $AD$, $BE$ cắt nhau tại $H$.\na) Chứng minh: tứ giác $ABDE$ nội tiếp.\nb) Kẻ $OM$ vuông góc với $BC$ tại $M$. Đường thẳng $OM$ cắt $AB$, $AC$ theo thứ tự tại $P$, $Q$. Gọi $N$ là trung điểm của $PQ$. Chứng minh: $\\widehat{APQ}=\\widehat{BED}$ và $AP\\cdot CM=PN\\cdot HC$.\nc) Gọi $I$ là giao điểm của tia $MH$ với đường tròn $(O)$. Chứng minh ba điểm $I$, $A$, $N$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $AD$, $BE$ là các đường cao của $\\triangle ABC$ (gt)\n\nnên $AD\\perp BC$ tại $D$ và $BE\\perp AC$ tại $E$.\n\nDo đó $\\widehat{ADB}=90^\\circ$ và $\\widehat{AEB}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $K$ là trung điểm của $AB$.\n\nXét $\\triangle ADB$ vuông tại $D$ (cmt)\n\ncó $DK$ là đường trung tuyến ứng với cạnh huyền $AB$\n\nnên $KD=\\dfrac{AB}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nXét $\\triangle AEB$ vuông tại $E$ (cmt)\n\ncó $EK$ là đường trung tuyến ứng với cạnh huyền $AB$\n\nnên $KE=\\dfrac{AB}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nMà $KA=KB=\\dfrac{AB}{"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Tây Mỗ 3 (phường Tây Mỗ, Hà Nội)",
+  "ma": "HHC019953",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác $MNE$ nhọn ($MN<ME$) nội tiếp đường tròn $(O)$, các đường cao $MA$, $NQ$, $EF$ cắt nhau tại $H$. Lấy $B$ là trung điểm của $NE$. Kẻ $MD$ là đường kính của $(O)$.\na) Chứng minh tứ giác $NEQF$ là tứ giác nội tiếp.\nb) Chứng minh $NDEH$ là hình bình hành và $MH=2OB$.\nc) Chứng minh $QH$ là phân giác của $\\widehat{FQA}$ và $\\widehat{FBN}=\\widehat{FQA}$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nXét $\\triangle NFE$ có $EF\\perp MN$ tại $F$ (gt)\n\nnên $\\widehat{NFE}=90^\\circ$.\n\nSuy ra $\\triangle NFE$ vuông tại $F$\n\ncó $FB$ là đường trung tuyến ứng với cạnh huyền $NE$ ($B$ là trung điểm $NE$)\n\nnên $BF=\\dfrac{NE}{2}$ (định lí trung tuyến ứng với cạnh huyền). (1)\n\n[[so-do:n2]]\n\nXét $\\triangle NQE$ có $NQ\\perp ME$ tại $Q$ (gt)\n\nnên $\\widehat{NQE}=90^\\circ$.\n\nSuy ra $\\triangle NQE$ vuông tại $Q$\n\ncó $QB$ là đường trung tuyến ứng với cạnh huyền $NE$\n\nnên $BQ=\\dfrac{NE}{2}$ (định lí trung tuyến ứng với cạnh huyền). (2)\n\n[[so-do:n3]]\n\nMà $BN=BE=\\dfrac{NE}"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Trưng Vương (phường Cửa Nam), Hà Nội",
+  "ma": "HHC019937",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Từ một điểm $S$ nằm ngoài đường tròn $(O)$, kẻ hai tiếp tuyến $SA$, $SB$ với đường tròn $(O)$ ($A$, $B$ là hai tiếp điểm). Hai đường thẳng $SO$ và $AB$ cắt nhau tại $H$.\na) Chứng minh tứ giác $SAOB$ là tứ giác nội tiếp.\nb) Gọi $C$ là một điểm thuộc cung nhỏ $AB$ của đường tròn $(O)$. Tia $SC$ cắt đường tròn $(O)$ tại điểm $D$ khác $C$. Lấy $M$ là chân đường vuông góc kẻ từ $O$ xuống $CD$. Chứng minh: $SH\\cdot SO=SA^2=SC\\cdot SD$.\nc) Đường tròn ngoại tiếp $\\triangle AMC$ cắt đường thẳng $AB$ tại điểm $K$ khác $A$. Chứng minh đường thẳng $DK$ đi qua trung điểm của $SB$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $SA$ là tiếp tuyến của $(O)$ tại $A$ (gt)\n\nnên $SA\\perp OA$, tức là $\\widehat{SAO}=90^\\circ$.\n\nVì $SB$ là tiếp tuyến của $(O)$ tại $B$ (gt)\n\nnên $SB\\perp OB$, tức là $\\widehat{SBO}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $I$ là trung điểm của $SO$.\n\nXét $\\triangle SAO$ vuông tại $A$ (cmt) có $AI$ là đường trung tuyến ứng với cạnh huyền\n\nnên $IA=\\dfrac{SO}{2}=IS=IO$. (1)\n\nXét $\\triangle SBO$ vuông tại $B$ (cmt) có $BI$ là đường trung tuyến ứng với cạnh huyền\n\nnên $IB=\\dfrac{SO}{2}$. (2)\n\nTừ (1) và (2) suy ra $IS=IA=IO=IB=\\dfrac{SO}{2}$.\n\nVậy bốn điểm $S$, $A$, "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THPT chuyên Hà Nội – Amsterdam, Hà Nội",
+  "ma": "HHC019954",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác nhọn $ABC$ ($AB<AC$), nội tiếp đường tròn $(O)$. Ba đường cao $AD$, $BE$, $CF$ của tam giác $ABC$ đồng quy tại $H$. Gọi $M$ là trung điểm cạnh $BC$.\na) Chứng minh tứ giác $AEHF$ là tứ giác nội tiếp.\nb) Đường tròn ngoại tiếp tứ giác $AEHF$ cắt đường tròn $(O)$ tại điểm thứ hai là $G$ khác $A$ và cắt đường thẳng $BG$ tại $T$ khác $G$. Chứng minh $AE\\cdot AC=AH\\cdot AD$ và tính số đo góc $AGM$.\nc) Chứng minh ba điểm $T$, $F$, $D$ là ba điểm thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $I$ là trung điểm của $AH$.\n\nVì $BE\\perp AC$ (gt) nên $\\widehat{AEH}=90^\\circ$.\n\nVì $CF\\perp AB$ (gt) nên $\\widehat{AFH}=90^\\circ$.\n\nTrong $\\triangle AEH$ vuông tại $E$ có $EI$ là đường trung tuyến ứng với cạnh huyền $AH$.\n\nNên $IE=\\dfrac{AH}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nTrong $\\triangle AFH$ vuông tại $F$ có $FI$ là đường trung tuyến ứng với cạnh huyền $AH$.\n\nNên $IF=\\dfrac{AH}{2}$ (định lí trung tuyến ứng với cạnh huyền).\n\nSuy ra $IA=IH=IE=IF=\\dfrac{AH}{2}$.\n\nVậy bốn điểm $A$, $E$, $H$, $F$ cùng thuộc đường tròn $(I)$ đường kính "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Chương Dương (Hồng Hà, Hà Nội)",
+  "ma": "HHC019929",
+  "loai": "tra_loi_ngan",
+  "dang": "HH00190",
+  "nd": "Người ta muốn xây dựng cổng một ngôi nhà có dạng đường tròn ngoại tiếp một hình chữ nhật. Nếu muốn cửa ra vào là hình chữ nhật $ABCD$ có $AB=2\\ \\text{m}$ và $BC=1{,}2\\ \\text{m}$ thì diện tích của hình tròn đó bằng bao nhiêu mét vuông? (Cho $\\pi\\approx3{,}14$ và kết quả làm tròn đến chữ số thập phân thứ hai, coi độ dày của gỗ không đáng kể).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hình chữ nhật nội tiếp đường tròn thì tâm là giao điểm hai đường chéo, bán kính bằng nửa đường chéo; tính đường chéo bằng định lí Pythagore rồi tính diện tích hình tròn.\n\n**Bước 1.** Chứng minh giao điểm hai đường chéo cách đều bốn đỉnh để biết đó là tâm đường tròn và bán kính bằng nửa đường chéo.\n\n**Bước 2.** Tính độ dài đường chéo $AC$ bằng định lí Pythagore trong tam giác vuông $ABC$.\n\n**Bước 3.** Suy ra bán kính, giữ nguyên giá trị $R^2$ rồi tính diện tích hình tròn bằng công thức $S=\\pi R^2$ với $\\pi\\approx3{,}14$.\n\n**Bước 4.** Làm tròn một lần ở bước "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Chương Dương (Hồng Hà, Hà Nội)",
+  "ma": "HHC019930",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O)$. Các tiếp tuyến của đường tròn $(O)$ tại $B$, $C$ cắt nhau tại $D$.\na) Chứng minh tứ giác $OBDC$ nội tiếp.\nb) Qua $D$ vẽ đường thẳng song song với $AB$, cắt đường tròn $(O)$ tại $E$ và $F$ ($E$ nằm giữa $D$ và $F$). Gọi $I$ là trung điểm của $EF$. Chứng minh $\\widehat{DOC}=\\widehat{DIC}$, từ đó chứng minh $\\widehat{BAC}=\\widehat{DIC}$.\nc) Chứng minh $A$, $I$, $C$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $BD$ là tiếp tuyến của $(O)$ tại $B$ nên $OB\\perp BD$.\n\nSuy ra $\\widehat{OBD}=90^\\circ$.\n\nVì $CD$ là tiếp tuyến của $(O)$ tại $C$ nên $OC\\perp CD$.\n\nSuy ra $\\widehat{OCD}=90^\\circ$.\n\nGọi $N$ là trung điểm của $OD$.\n\nXét $\\triangle OBD$ vuông tại $B$ có $BN$ là đường trung tuyến ứng với cạnh huyền $OD$.\n\nNên $NB=\\dfrac{OD}{2}=NO=ND$. (1)\n\nXét $\\triangle OCD$ vuông tại $C$ có $CN$ là đường trung tuyến ứng với cạnh huyền $OD$.\n\nNên $NC=\\dfrac{OD}{2}=NO=ND$. (2)\n\nTừ (1) và (2) suy ra $NO=NB=NC=ND=\\dfrac{OD}{2}$.\n\nDo đó bốn điểm $O$, $B$, $D$, $C$ cùng th"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Chương Dương (Hồng Hà, Hà Nội)",
+  "ma": "HHC019931",
+  "loai": "tra_loi_ngan",
+  "dang": "HH00190",
+  "nd": "Bản vẽ quy hoạch một khu dân cư được bao quanh bởi ba con đường lập thành một tam giác $ABC$ với $AB=1800\\ \\text{m}$, $AC=2400\\ \\text{m}$ và $BC=3000\\ \\text{m}$. Chủ đầu tư muốn xây dựng một trung tâm thương mại bên trong khu dân cư cách đều cả ba con đường. Hỏi khi đó trung tâm thương mại sẽ cách mỗi con đường một khoảng bằng bao nhiêu mét?",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kiểm tra tam giác vuông bằng định lí Pythagore đảo để tính diện tích, rồi chia tam giác thành ba tam giác nhỏ có chung đỉnh là vị trí trung tâm thương mại và có chiều cao cùng bằng khoảng cách cần tìm.\n\n**Bước 1.** Dùng định lí Pythagore đảo để biết tam giác $ABC$ vuông ở đỉnh nào, rồi tính diện tích tam giác.\n\n**Bước 2.** Gọi khoảng cách từ trung tâm thương mại $I$ đến ba con đường là $r$ và kẻ ba đoạn vuông góc từ $I$ xuống ba cạnh.\n\n**Bước 3.** Nối $I$ với ba đỉnh để chia tam giác $ABC$ thành ba tam giác nhỏ, viết diện tích mỗi tam giác theo $r$ và cạnh "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Nam Từ Liêm (Hà Nội)",
+  "ma": "HHC019949",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một gia đình xây một bồn cây hình tròn có bán kính $OA$ là $15\\ \\text{m}$. Phần quạt tròn $AOB$ với $\\widehat{AOB}=120^\\circ$ được dùng để trồng hoa (phần tô màu trên hình). Phần còn lại của hình tròn (phần không tô màu) dùng để lát gạch.\na) Chủ nhà làm hàng rào xung quanh phần trồng hoa (bao gồm cung tròn $AB$ và hai bán kính $OA$, $OB$). Tính chiều dài hàng rào.\nb) Tính diện tích phần lát gạch.\n(Lấy $\\pi\\approx3{,}14$, các kết quả làm tròn đến hàng phần mười.)",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phần trồng hoa là hình quạt $120^\\circ$ nên hàng rào gồm độ dài cung $AB$ cộng hai bán kính, còn phần lát gạch bằng diện tích hình tròn trừ diện tích hình quạt.\n\n**Bước 1.** Ý a: tính độ dài cung tròn $AB$ bằng công thức $l=\\dfrac{\\pi Rn}{180}$ với bán kính $15\\ \\text{m}$ và số đo cung $120^\\circ$.\n\n**Bước 2.** Cộng độ dài cung với hai bán kính $OA$, $OB$ để có chiều dài hàng rào, giữ $\\pi$ đến bước cuối rồi mới thay $\\pi\\approx3{,}14$.\n\n**Bước 3.** Ý b: tính diện tích cả hình tròn bằng $\\pi R^2$ và diện tích hình quạt $AOB$ bằng $\\dfrac{\\pi R^2n}{360}$.\n\n*"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Nam Từ Liêm (Hà Nội)",
+  "ma": "HHC019950",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn tâm $(O)$ và một điểm $A$ nằm ngoài đường tròn. Từ điểm $A$ kẻ tiếp tuyến $AB$ với đường tròn $(O)$ ($B$ là tiếp điểm) và kẻ đường kính $BC$. Trên đoạn thẳng $CO$ lấy điểm $I$ ($I$ khác $O$, $I$ khác $C$). Đường thẳng $IA$ cắt $(O)$ tại hai điểm $D$ và $E$ ($D$ nằm giữa $A$ và $E$). Gọi $H$ là trung điểm của đoạn thẳng $DE$.\na) Chứng minh tứ giác $ABOH$ là tứ giác nội tiếp.\nb) Từ điểm $E$ kẻ đường thẳng song song với $AO$ và cắt $BC$ tại điểm $K$. Chứng minh $IB\\cdot IK=IH\\cdot IE$.\nc) Tia $CD$ cắt $AO$ tại điểm $P$, tia $EO$ cắt $BP$ tại điểm $F$. Chứng minh $\\triangle EHB\\backsim\\triangle COP$ và điểm $F$ nằm trên đường tròn $(O)$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $AB$ là tiếp tuyến của $(O)$ tại $B$ (gt)\n\nnên $AB\\perp OB$ (tính chất của tiếp tuyến).\n\nSuy ra $\\widehat{ABO}=90^\\circ$.\n\nVì $AB\\perp BC$ tại $B$ nên $A$ không thuộc đường thẳng $BC$.\n\nMà $I\\in BC$, $I\\ne O$ (gt) nên đường thẳng $AI$ không đi qua $O$.\n\nDo đó $O\\notin DE$.\n\nXét $\\triangle ODE$ có $OD=OE$ (bán kính) nên cân tại $O$.\n\n$OH$ là đường trung tuyến ($H$ là trung điểm của $DE$ (gt))\n\nnên $OH$ cũng là đường cao, suy ra $OH\\perp DE$.\n\nMà $A\\in DE$ nên $\\widehat{AHO}=90^\\circ$.\n\nGọi $M$ là trung điểm của $AO$.\n\nXét $\\triangle ABO$ vuông tại $B$"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Ngọc Lâm (Bồ Đề) (T901)",
+  "ma": "HHC019935",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một phần bánh pizza có dạng hình quạt tròn $OAB$ (tâm $O$) với đường kính $30\\ \\text{cm}$, góc ở tâm là $45^\\circ$ được minh họa như hình vẽ (lấy $\\pi\\approx3{,}14$ và làm tròn kết quả đến hàng đơn vị).\na) Tính độ dài cung tròn $AB$ của miếng pizza.\nb) Tính diện tích của miếng pizza.",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** miếng pizza là một hình quạt tròn nên độ dài cung và diện tích đều tính từ bán kính và số đo góc ở tâm.\n\n**Bước 1.** Đổi đường kính đề cho thành bán kính của đường tròn chứa miếng pizza.\n\n**Bước 2.** Ý a: chọn công thức độ dài cung tròn ứng với góc ở tâm $45^\\circ$ rồi thay số.\n\n**Bước 3.** Ý b: chọn công thức diện tích hình quạt tròn với cùng bán kính và cùng góc ở tâm rồi thay số.\n\n**Bước 4.** Giữ nguyên $\\pi$ đến bước cuối, sau đó thay $\\pi\\approx3{,}14$ và làm tròn đến hàng đơn vị đúng một lần.\n\n**Chú ý:** công thức dùng bán kính chứ không dùng đường kí"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Ngọc Lâm (Bồ Đề) (T901)",
+  "ma": "HHC019936",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$ có hai đường kính $AB$ và $CD$ vuông góc với nhau tại $O$. Gọi $I$ là trung điểm của $OB$. Tia $CI$ cắt đường tròn $(O)$ tại $E$.\na) Chứng minh $OIED$ là tứ giác nội tiếp.\nb) Gọi $H$ là giao điểm của $AE$ và $CD$. Chứng minh: $AH\\cdot AE=2R^2$ và $OA=3\\cdot OH$.\nc) Gọi $K$ là hình chiếu của $O$ trên $BD$, $Q$ là giao điểm của $AD$ và $BE$. Chứng minh $Q$, $K$, $I$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $OI=\\dfrac{R}{2}<R$ nên $I$ nằm trong đường tròn $(O)$.\n\nMà đường thẳng $CI$ cắt $(O)$ tại $C$ và $E$ nên $I$ nằm giữa $C$ và $E$.\n\nSuy ra tia $EI$ trùng tia $EC$, do đó $\\widehat{DEI}=\\widehat{DEC}$.\n\nVì $E\\in(O)$ và $CD$ là đường kính của $(O)$ nên $\\widehat{DEC}=90^\\circ$.\n\n(góc nội tiếp chắn nửa đường tròn)\n\nVậy $\\widehat{DEI}=90^\\circ$.\n\n[[so-do:n2]]\n\nVì $AB\\perp CD$ tại $O$ (gt) và $I\\in OB$ nên $\\widehat{DOI}=90^\\circ$.\n\nGọi $M$ là trung điểm của $DI$.\n\nXét $\\triangle DOI$ vuông tại $O$ có $OM$ là đường trung tuyến\n\nứng với cạnh huyền $DI$.\n\nN"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Ngọc Lâm (phường Bồ Đề, Hà Nội) (mã đề T902)",
+  "ma": "HHC020689",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một chiếc quạt giấy khi mở có dạng một phần hình quạt tròn. Biết chiều dài nan quạt (tính từ tâm đến mép ngoài của vành giấy) là $20\\ \\text{cm}$ và góc ở tâm tạo bởi hai nan ngoài cùng là $120^\\circ$. (Lấy $\\pi\\approx3{,}14$ và kết quả làm tròn đến phần mười)\na) Tính độ dài cung tròn do vành quạt tạo thành.\nb) Tính diện tích phần hình quạt tròn tạo bởi chiếc quạt đó.",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vành quạt là cung tròn bán kính bằng chiều dài nan quạt với số đo cung bằng góc ở tâm, nên dùng công thức độ dài cung và diện tích hình quạt.\n\n**Bước 1.** Xác định bán kính của hình quạt và số đo góc ở tâm từ dữ kiện của đề.\n\n**Bước 2.** Ý a: tính độ dài cung tròn bằng công thức $l=\\dfrac{\\pi Rn}{180}$, giữ nguyên $\\pi$ đến khi cần làm tròn.\n\n**Bước 3.** Ý b: tính diện tích hình quạt bằng công thức $S_q=\\dfrac{\\pi R^2n}{360}$ với cùng bán kính và số đo góc ở tâm.\n\n**Bước 4.** Thay $\\pi\\approx3{,}14$ ở dòng cuối của mỗi ý rồi làm tròn đến phần mười theo yêu "
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Ngọc Lâm (phường Bồ Đề, Hà Nội) (mã đề T902)",
+  "ma": "HHC020690",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$ có hai đường kính $MN$ và $PQ$ vuông góc với nhau tại $O$. Gọi $K$ là trung điểm của đoạn thẳng $ON$. Tia $PK$ cắt đường tròn $(O)$ tại điểm thứ hai là $F$.\na) Chứng minh tứ giác $OKFQ$ nội tiếp.\nb) Gọi $G$ là giao điểm của $MF$ và $PQ$. Chứng minh $MG\\cdot MF=2R^2$ và $OM=3\\cdot OG$.\nc) Gọi $S$ là hình chiếu vuông góc của $O$ trên $NQ$, $L$ là giao điểm của $MQ$ và $NF$. Chứng minh ba điểm $L$, $S$, $K$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $K$ nằm trong đường tròn $(O)$ nên $K$ nằm giữa hai điểm $P$ và $F$.\n\nVì $PQ$ là đường kính của $(O)$ và $F\\in(O)$ nên $\\widehat{PFQ}=90^\\circ$.\n\n(góc nội tiếp chắn nửa đường tròn)\n\nMà $K$ nằm giữa $P$ và $F$ nên $\\widehat{QFK}=\\widehat{QFP}=90^\\circ$.\n\n[[so-do:n2]]\n\nVì $MN\\perp PQ$ tại $O$ (gt) và $K\\in ON$ nên $\\widehat{QOK}=90^\\circ$.\n\n[[so-do:n3]]\n\nGọi $I$ là trung điểm của $QK$.\n\nXét $\\triangle QOK$ vuông tại $O$ có $OI$ là đường trung tuyến\n\nứng với cạnh huyền $QK$.\n\nNên $OI=\\dfrac{QK}{2}=IQ=IK$. (1)\n\nXét $\\triangle QFK$ vuông tại $F$ có $FI$ l"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — xã Đông Anh (Hà Nội)",
+  "ma": "HHC019938",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một xưởng thiết kế đồ gỗ được đặt hàng làm một loại khung gỗ hình tam giác đều để đặt vừa khít một chiếc đồng hồ hình tròn. Biết một cạnh của khung gỗ dài $30\\ \\text{cm}$ (bỏ qua độ dày của khung). Hỏi với kích thước khung như vậy có đặt khít được chiếc đồng hồ có đường kính $1{,}8\\ \\text{dm}$ hay không?",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hình tròn lớn nhất nằm trong tam giác đều là đường tròn nội tiếp, nên so bán kính đồng hồ với bán kính đường tròn nội tiếp của khung.\n\n**Bước 1.** Đổi đường kính của đồng hồ sang xentimét rồi suy ra bán kính của đồng hồ.\n\n**Bước 2.** Dùng công thức bán kính đường tròn nội tiếp tam giác đều theo độ dài cạnh để tính bán kính lớn nhất của chiếc đồng hồ đặt vừa trong khung.\n\n**Bước 3.** So sánh hai bán kính bằng cách đưa các số vào cùng một căn bậc hai, rồi kết luận theo yêu cầu của đề.\n\n**Chú ý:** phải đổi đơn vị đềximét sang xentimét trước khi so sánh.\n\n**Phầ"
+ },
+ {
+  "de": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — xã Đông Anh (Hà Nội)",
+  "ma": "HHC019939",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho $\\triangle ABC$ nhọn có $AB<BC$, nội tiếp đường tròn $(O)$. Các đường cao $AE$, $BI$, $CN$ cắt nhau tại $H$.\na) Chứng minh bốn điểm $B$, $E$, $H$, $N$ cùng thuộc một đường tròn.\nb) Kẻ đường kính $BK$ của đường tròn $(O)$ cắt cạnh $AC$ tại $Q$. Gọi $P$ là giao điểm của $BH$ và $EN$. Chứng minh $\\widehat{IBA}=\\widehat{CBQ}$.\nc) Chứng minh $\\triangle BEP\\backsim\\triangle BAQ$ và $PQ\\parallel HK$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $AE$ là đường cao của $\\triangle ABC$ (gt) nên $AE\\perp BC$.\n\nMà $H\\in AE$ (gt) và $E\\in BC$ nên $\\widehat{BEH}=90^\\circ$.\n\nVì $CN$ là đường cao của $\\triangle ABC$ (gt) nên $CN\\perp AB$.\n\nMà $H\\in CN$ (gt) và $N\\in AB$ nên $\\widehat{BNH}=90^\\circ$.\n\n[[so-do:n2]]\n\nGọi $M$ là trung điểm của $BH$.\n\nXét $\\triangle BEH$ vuông tại $E$ có $EM$ là đường trung tuyến ứng với cạnh huyền $BH$\n\nnên $EM=\\dfrac{BH}{2}=MB=MH$. (1)\n\nXét $\\triangle BNH$ vuông tại $N$ có $NM$ là đường trung tuyến ứng với cạnh huyền $BH$\n\nnên $NM=\\dfrac{BH}{2}$. (2)\n\nTừ (1) và (2) suy "
+ },
+ {
+  "de": "Đề thi thử vào lớp 10 Toán chuyên năm học 2024-2025 — Trường THPT chuyên Đại học Sư phạm Hà Nội (lần 1)",
+  "ma": "HHC021046",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho tam giác nhọn, không cân $ABC$ nội tiếp đường tròn $(O)$, gọi $AH$, $AD$ lần lượt là đường cao và đường phân giác trong góc $A$ ($H$, $D\\in BC$). Gọi $M$ là giao điểm của $AO$ và $BC$. Đường trung trực của đoạn thẳng $AD$ cắt $(O)$ tại $E$, $F$. Chứng minh rằng\na) Trực tâm của tam giác $DEF$ thuộc $(O)$.\nb) Bốn điểm $H$, $E$, $F$, $M$ cùng thuộc một đường tròn.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nGọi $L$ là giao điểm của $AD$ và $EF$.\n\nVì $EF$ là đường trung trực của đoạn $AD$ (gt)\n\nnên $L$ là trung điểm của $AD$ và $EF\\perp AD$ tại $L$.\n\nVì $E$, $F$ thuộc đường trung trực của $AD$\n\nnên $EA=ED$ và $FA=FD$ (tính chất đường trung trực).\n\nVì $D$ nằm trong $(O)$ nên $L$ thuộc đoạn $AD$ cũng nằm trong $(O)$.\n\nSuy ra $L$ nằm giữa $E$ và $F$.\n\nGọi $K$ là giao điểm thứ hai của $AD$ với $(O)$.\n\nVì $D$ nằm trong $(O)$ nên $D$ nằm giữa $A$ và $K$.\n\nDo đó $L$ cũng nằm giữa $A$ và $K$.\n\n[[so-do:n2]]\n\nHai dây $AK$ và $EF$ cắt nhau tại $L$ nằm trong $(O)$\n\nnên"
+ },
+ {
+  "de": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Thọ Lộc (huyện Phúc Thọ, Hà Nội) (lần 2)",
+  "ma": "HHC021045",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O;R)$ và một điểm $A$ nằm ngoài đường tròn. Từ $A$ kẻ hai tiếp tuyến $AB$ và $AC$ với đường tròn $(O)$ ($B$, $C$ là các tiếp điểm).\na) Chứng minh bốn điểm $A$, $B$, $O$, $C$ cùng thuộc một đường tròn.\nb) Kẻ đường kính $BD$ của đường tròn $(O)$. Gọi $H$ là giao điểm của $AO$ và $BC$. Chứng minh $HO\\parallel CD$.\nc) Kẻ $CK$ vuông góc với $BD$ tại $K$. Gọi $I$ là giao điểm của $AD$ và $CK$. Chứng minh $CK\\cdot OC=AC\\cdot KD$ và $HI\\perp AB$.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $AB$, $AC$ là tiếp tuyến của $(O)$ tại $B$, $C$ (gt)\n\nnên $AB\\perp OB$ và $AC\\perp OC$\n\n(tiếp tuyến vuông góc với bán kính tại tiếp điểm).\n\nSuy ra $\\triangle ABO$ vuông tại $B$ và $\\triangle ACO$ vuông tại $C$.\n\nGọi $M$ là trung điểm của $AO$.\n\nTrong $\\triangle ABO$ vuông tại $B$\n\ncó $BM$ là đường trung tuyến ứng với cạnh huyền $AO$\n\nnên $MB=\\dfrac{AO}{2}=MA=MO$\n\n(định lí trung tuyến ứng với cạnh huyền).\n\nTrong $\\triangle ACO$ vuông tại $C$\n\ncó $CM$ là đường trung tuyến ứng với cạnh huyền $AO$\n\nnên $MC=\\dfrac{AO}{2}$\n\n(định lí trung tuyến ứng với cạn"
+ },
+ {
+  "de": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Hà Đông (phường Hà Đông, Hà Nội) (lần 2)",
+  "ma": "HHC021047",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Một chiếc quạt giấy có hình dạng là một hình quạt tròn bán kính $20\\ \\text{cm}$ gồm hai phần. Phần thứ nhất là phần lấy gió được dán giấy, phần còn lại là phần để cầm tay (không dán) có bán kính $5\\ \\text{cm}$. Góc mở lớn nhất khi quạt mở hết cỡ là $150^\\circ$.\na) Tính diện tích bề mặt cả chiếc quạt khi mở hết cỡ.\nb) Tính diện tích giấy dán để làm $10$ chiếc quạt như trên biết rằng mỗi chiếc quạt được dán giấy cả hai mặt. Bỏ qua mép dán. (lấy $\\pi\\approx3{,}14$ làm tròn đến chữ số thập phân thứ hai).",
+  "lg": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cả chiếc quạt là hình quạt tròn bán kính lớn, phần dán giấy là hình quạt lớn trừ hình quạt nhỏ của phần cầm tay (cùng góc ở tâm), và dán hai mặt nên diện tích giấy gấp đôi.\n\n**Bước 1.** Ý a: nhận ra cả chiếc quạt khi mở hết cỡ là hình quạt tròn bán kính $20\\ \\text{cm}$ với góc ở tâm $150^\\circ$ rồi chọn công thức diện tích hình quạt.\n\n**Bước 2.** Ý a: thay số, rút gọn phân số trước khi nhân $\\pi$ và chỉ thay $\\pi\\approx3{,}14$ ở bước cuối cùng.\n\n**Bước 3.** Ý b: tính diện tích hình quạt nhỏ của phần cầm tay rồi lấy hình quạt lớn trừ hình quạt nhỏ để được di"
+ },
+ {
+  "de": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Hà Đông (phường Hà Đông, Hà Nội) (lần 2)",
+  "ma": "HHC021048",
+  "loai": "tu_luan",
+  "dang": "HH00190",
+  "nd": "Cho đường tròn $(O)$ đường kính $AB$ và điểm $C$ thuộc đường tròn $(O)$ ($C$ khác $A$, $B$) sao cho $AC>BC$. Qua $O$ vẽ đường thẳng vuông góc với dây cung $AC$ tại $H$. Tiếp tuyến tại $A$ của đường tròn $(O)$ cắt tia $OH$ tại $D$. Đoạn thẳng $DB$ cắt đường tròn $(O)$ tại $E$.\na) Chứng minh tứ giác $ADCO$ nội tiếp.\nb) Chứng minh: $DH\\cdot DO=DE\\cdot DB$ và $\\widehat{DHE}=\\widehat{OBE}$.\nc) Vẽ dây $CM$ vuông góc với $AB$ tại $K$. Từ $M$ kẻ $MI\\perp BH$ tại $I$, từ $K$ kẻ $KF\\perp BC$ tại $F$. Chứng minh $F$, $I$, $M$ thẳng hàng.",
+  "lg": "**Phần 2. Trình bày**\n\na)\n\n[[so-do:n1]]\n\nVì $OA=OC$ nên $\\triangle OAC$ cân tại $O$.\n\n$OH\\perp AC$ (gt) nên $OH$ là đường cao, cũng là đường trung tuyến.\n\nSuy ra $H$ là trung điểm của $AC$, tức là $HA=HC$. (1)\n\nXét $\\triangle DHA$ và $\\triangle DHC$ có:\n\n$DH$ chung;\n\n$\\widehat{DHA}=\\widehat{DHC}=90^\\circ$ ($D\\in OH$, $OH\\perp AC$);\n\n$HA=HC$ (cmt).\n\nDo đó $\\triangle DHA=\\triangle DHC$ (c.g.c).\n\nSuy ra $DA=DC$ (hai cạnh tương ứng). (2)\n\n[[so-do:n2]]\n\nXét $\\triangle DAO$ và $\\triangle DCO$ có:\n\n$DA=DC$ (cmt);\n\n$OA=OC$ (bán kính);\n\n$DO$ chung.\n\nDo đó $\\triangle DAO=\\triangle DCO$ (c.c.c).\n\nSuy ra "
+ }
+]

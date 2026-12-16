@@ -1,0 +1,4055 @@
+[
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 01 – THCS Bế Văn Đàn",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O đường kính AB = 2R. Gọi C là trung điểm của OA, qua C kẻ dây MN của (O) vuông góc với OA tại C. Gọi K là điểm tùy ý trên cung nhỏ BM, H là giao điểm của AK và MN. Tia BK cắt đường thẳng MN tại điểm P.",
+  "y": [
+   "a) Chứng minh bốn điểm B, C, H, K cùng thuộc một đường tròn.",
+   "b) Chứng minh: ∠MHK = ∠ANK; ΔAMH đồng dạng với ΔAKM.",
+   "c) Chứng minh HM·PN = HN·PM."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 là bài thực tế (hộp bóng hình trụ), không chép.",
+  "_tram": "tt1",
+  "trung": [
+   "Cuối kì II 2024-2025 – THCS Phúc Đồng (Long Biên), đề số 901"
+  ],
+  "id": "k1"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 02 – THCS Bế Văn Đàn",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O). Kẻ đường cao AD của tam giác ABC, đường kính AK của đường tròn (O). Gọi E và F lần lượt là chân đường vuông góc kẻ từ B và C đến AK.",
+  "y": [
+   "a) Chứng minh 4 điểm A, D, F, C cùng nằm trên một đường tròn.",
+   "b) Chứng minh: ∠BAD = ∠CAK.",
+   "c) Gọi M và N lần lượt là trung điểm của BC và AC. Chứng minh MN ⊥ DF và M là tâm đường tròn ngoại tiếp tam giác DEF."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (kem ốc quế). Ký hiệu góc ở b) và MN ⊥ DF suy từ lớp chữ hơi hỏng.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k2"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 03 – THCS Cát Linh",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O;R), đường kính AB. Từ điểm M bất kì trên tiếp tuyến Ax của nửa đường tròn (O) vẽ tiếp tuyến thứ hai MC (C là tiếp điểm). Gọi I là giao điểm của OM và AC.",
+  "y": [
+   "1) Chứng minh bốn điểm A, M, C, O cùng thuộc một đường tròn.",
+   "2) Chứng minh: OI·OM = R² và OM ∥ BC.",
+   "3) Gọi H là chân đường vuông góc kẻ từ C đến AB, MB cắt đường tròn (O) tại D và cắt CH tại K. Chứng minh K là trung điểm của CH."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (lon coca). Đề đánh số ý 1), 2), 3).",
+  "_tram": "tt1",
+  "trung": [
+   "KSCL Toán thi vào lớp 10 năm 2026-2027 lần 1 – phường Hà Đông"
+  ],
+  "id": "k3"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 04 – THCS Đống Đa",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O) đường kính AB. Lấy điểm C nằm trên đường tròn (O). Gọi K là trung điểm của dây cung BC. Qua B dựng tiếp tuyến với (O) cắt OK tại D.",
+  "y": [
+   "a) Chứng minh rằng DO ⊥ BC và ΔABC vuông.",
+   "b) Chứng minh DC là tiếp tuyến của đường tròn (O).",
+   "c) Vẽ CH ⊥ AB tại H. Gọi I là trung điểm của CH. Tiếp tuyến tại A của đường tròn (O) cắt BI tại E. Chứng minh E, C, D thẳng hàng."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (nón lá).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k4"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 05 – THCS Đống Đa",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC) nội tiếp đường tròn (O) có hai đường cao BD, CE cắt nhau ở điểm H.",
+  "y": [
+   "a) Chứng minh: Tứ giác BCDE là tứ giác nội tiếp.",
+   "b) Tia CE cắt đường tròn (O) tại điểm thứ hai là G. Chứng minh: ΔBHG cân ở B.",
+   "c) Hai điểm M và N lần lượt là trung điểm của hai đoạn thẳng CH và CG. Đường thẳng NO cắt cạnh AC tại điểm P. Chứng minh: CD·CP = CM·CG và MB ⊥ MP."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (cốc hình trụ, quả trứng).",
+  "_tram": "tt1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026"
+  ],
+  "id": "k5"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 06 – THCS Huy Văn",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Bài III.3 (đề đánh số Bài III, 4 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và một điểm A cố định nằm ngoài đường tròn. Từ A ta kẻ hai tiếp tuyến AB và AC. Lấy điểm E bất kì thuộc cung nhỏ BC, đường thẳng AE cắt đường tròn (O) tại điểm thứ 2 là F. Gọi I là trung điểm của dây EF.",
+  "y": [
+   "a. Chứng minh 5 điểm A, B, I, O, C cùng thuộc một đường tròn.",
+   "b. Gọi K là giao điểm thứ hai của đường thẳng CI với đường tròn. Chứng minh ∠AOC = ∠BKC. Từ đó chứng minh BK ∥ EF.",
+   "c. Xác định vị trí điểm E trên cung nhỏ BC để diện tích tam giác AKF lớn nhất."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. Đề ghi NĂM HỌC 2024 - 2025 (nam=2024). Bài III.1 (lọ thuốc), III.2 (cây cau gãy) thực tế, không chép.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k6"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 07 – THCS Khương Thượng",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) và dây cung BC cố định (BC < 2R). Điểm A di động trên (O; R) sao cho ΔABC có ba góc nhọn và AB < AC. Vẽ đường cao BK và CD cắt nhau tại H, kẻ đường kính AM. Hạ CE vuông góc với AM tại E.",
+  "y": [
+   "a) Chứng minh bốn điểm A, D, E, C cùng thuộc một đường tròn.",
+   "b) Chứng minh rằng ∠ABH = ∠DEA và DE·BC = DC·BM.",
+   "c) Kéo dài DE cắt BM tại F. Chứng minh rằng DF luôn đi qua một điểm cố định."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (nhãn hộp sữa). Dấu < ở 'BC < 2R', 'AB < AC' suy từ lớp chữ hỏng.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k7"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 08 – THCS Láng Thượng",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC nhọn nội tiếp đường tròn (O), hai đường cao AN, CK cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh: Bốn điểm B, K, H, N cùng thuộc một đường tròn. Xác định tâm I của đường tròn đó.",
+   "b) Gọi E là trung điểm của AC. Chứng minh: ∠KBH = ∠KCA và KE là tiếp tuyến của đường tròn (I).",
+   "c) Đường tròn (I) cắt (O) tại M. Chứng minh BM vuông góc với ME."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (bình nước hình hộp, ly trụ).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k8"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 09 – THCS Lý Thường Kiệt",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC (AB < AC). Đường cao BE và CF cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh 4 điểm B, F, E, C cùng thuộc một đường tròn.",
+   "b) Bx là tiếp tuyến của đường tròn ngoại tiếp tứ giác BFEC. CF cắt Bx tại I, đường cao AD giao với EF tại J. Chứng minh: ∠DEC = ∠CIB và FD·JE = ED·JF.",
+   "c) K là trung điểm của AH. Chứng minh: ΔKEJ ∽ ΔKDE."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (đài phun nước hình nón). Ký hiệu góc/đồng dạng ở b), c) suy từ lớp chữ hỏng, nên đối chiếu ảnh. Giả thiết gốc là tam giác, không nêu đường tròn.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k9"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 10 – THCS Nguyễn Trường Tộ",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC có ba góc nhọn và AB < AC. Vẽ các đường cao AD, BE, CF của tam giác đó. Gọi H là giao điểm của các đường cao vừa vẽ.",
+  "y": [
+   "a) Chứng minh rằng các tứ giác AEHF và BFEC là các tứ giác nội tiếp.",
+   "b) Gọi M, N lần lượt là trung điểm của các đoạn thẳng AH, BC. Chứng minh rằng FM·FC = FN·FA.",
+   "c) Gọi P, Q lần lượt là chân các đường vuông góc kẻ từ M, N đến đường thẳng DF. Chứng minh rằng đường tròn đường kính PQ đi qua giao điểm của EF và MN."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (bình nước, cốc). Giả thiết gốc là tam giác, không nêu đường tròn.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k10"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 11 – THCS Phương Mai",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC có ba góc nhọn nội tiếp đường tròn tâm O bán kính R và AH là đường cao của ΔABC. Gọi M, N thứ tự là hình chiếu của H trên AB, AC.",
+  "y": [
+   "a) Chứng minh AMHN là tứ giác nội tiếp.",
+   "b) Chứng minh ∠ABC = ∠ANM và OA ⊥ MN.",
+   "c) Chứng minh ba điểm M, O, N thẳng hàng. Biết AH = R√2 (?)."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (chai nước). Ở c) điều kiện 'Biết AH = R√2' đọc từ lớp chữ hỏng ('AH  R 2'), không chắc, nên đối chiếu ảnh.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k11"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 12 – THCS Quang Trung",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) có hai đường kính AB và CD vuông góc với nhau. Lấy điểm M thuộc đoạn thẳng AC (M khác A, C). Đường thẳng qua điểm O vuông góc với đường thẳng OM cắt đường thẳng BC tại điểm N. Tia AN cắt tia DB tại điểm E. Gọi F là chân đường vuông góc của B đến đường thẳng CE.",
+  "y": [
+   "a) Chứng minh bốn điểm M, O, N, C cùng thuộc một đường tròn.",
+   "b) Chứng minh CO·CD = CF·CE và AC là tiếp tuyến của đường tròn ngoại tiếp tam giác AFE.",
+   "c) Chứng minh ba điểm F, N, O thẳng hàng."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (kho ngũ cốc). Năm học không ghi trên đề, giả định 2025.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k12"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 13 – THCS Tam Khương",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O) đường kính AB. Điểm M nằm trên nửa đường tròn (M ≠ A; B). Tiếp tuyến tại M cắt tiếp tuyến tại A và B của đường tròn (O) lần lượt tại C và D.",
+  "y": [
+   "a) Chứng minh rằng: tứ giác ACMO nội tiếp.",
+   "b) Gọi P là giao điểm CD và AB. Chứng minh: ∠CAM = ∠ODM và PA·PO = PC·PM.",
+   "c) Gọi E là giao điểm của AM và BD; F là giao điểm của AC và BM. Chứng minh: E, F, P thẳng hàng."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (hai lọ thủy tinh). ∠CAM = ∠ODM suy từ lớp chữ hỏng.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k13"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 14 – THCS Thái Thịnh",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O;R) có hai đường kính AB, CD vuông góc với nhau. Gọi I là trung điểm của OB. Tia CI cắt đường tròn (O;R) tại E. Nối AE cắt CD tại H; nối BD cắt AE tại K.",
+  "y": [
+   "a) Chứng minh bốn điểm O, E, I, D cùng thuộc một đường tròn.",
+   "b) Chứng minh AH·AE = 2R² và tính OH/OA.",
+   "c) Gọi M là trung điểm của AC. Chứng minh K, O, M thẳng hàng."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (khúc gỗ hình trụ).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k14"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 15 – THCS Thái Thịnh",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O). Kẻ đường cao AD của tam giác ABC, đường kính AK của đường tròn (O). Gọi M là trung điểm của AC, F là hình chiếu của C trên AK.",
+  "y": [
+   "a) Chứng minh: Tứ giác ADFC nội tiếp được đường tròn.",
+   "b) Chứng minh: BK ∥ FC.",
+   "c) Kẻ BE vuông góc với AK tại E. Lấy N là trung điểm của BC. Chứng minh MN ⊥ DF và N là tâm đường tròn ngoại tiếp tam giác DEF."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (hộp bóng tennis). Cùng mô hình với Đề 02 (Bế Văn Đàn) và Đề 18.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k15"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 16 – THCS Thịnh Quang",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O, dây cung BC, J là trung điểm của BC. Trên cung lớn BC lấy điểm A sao cho AB < AC. Gọi AD, BE, CF là các đường cao của ΔABC. Đường thẳng EF và đường thẳng BC cắt nhau tại I.",
+  "y": [
+   "a) Chứng minh bốn điểm B, C, E, F cùng thuộc một đường tròn.",
+   "b) Chứng minh: IB·IC = IE·IF.",
+   "c) Đường thẳng đi qua D và song song với EF, cắt AB và AC lần lượt tại M và N. Chứng minh: DF = DM và ∠MIJ = ∠MNJ."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (ly nước hình nón, bi cầu). 'AB < AC' suy từ lớp chữ.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k16"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 17 – THCS Tô Vĩnh Diện",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O;R), hai đường kính AB và CD vuông góc với nhau. Lấy điểm H nằm giữa O và A. Từ H kẻ đường thẳng vuông góc với AB, cắt AC tại I và cắt BC tại E; AE cắt đường tròn (O) tại F.",
+  "y": [
+   "a) Chứng minh tứ giác BHIC nội tiếp đường tròn",
+   "b) Chứng minh 3 điểm B, I, F thẳng hàng và IF·IB = IA·IC",
+   "c) Chứng minh CA là phân giác của góc FCH"
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. IV.1 thực tế (hình trụ bị cắt).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k17"
+ },
+ {
+  "tep": "Thi thử vào 10/bo-de-minh-hoa-toan-tuyen-sinh-lop-10-2025-2026-phong-gddt-dong-da-ha-noi.pdf",
+  "nguon": "Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 18 – THCS (không rõ tên trường, đề số 18)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O;R) và dây BC cố định không đi qua O. Trên cung lớn BC lấy điểm A sao cho AB < AC, kẻ đường kính AK. Kẻ AD vuông góc với BC tại D, BE vuông góc với AK tại E, CF vuông góc với AK tại F.",
+  "y": [
+   "a) Chứng minh bốn điểm A, D, F, C cùng thuộc một đường tròn.",
+   "b) Chứng minh AB·AC = AD·2R và DF song song BK.",
+   "c) Chứng minh ΔMDF cân và tâm đường tròn ngoại tiếp ΔDEF là một điểm cố định khi A di động trên cung lớn BC."
+  ],
+  "ghi_chu": "Bộ 18 đề trong 1 tệp; chép từ lớp chữ PDF (tên điểm đọc khớp), chưa đối chiếu ảnh từng bài. Đề 18 không có tên trường trong lớp chữ. Ở c) điểm M không được định nghĩa trong đề (?). IV.1 thực tế (hộp chè). Cùng mô hình với Đề 02, 15.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k18"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-chuyen-tuyen-sinh-lop-10-nam-2026-truong-chuyen-son-tay-ha-noi.pdf",
+  "nguon": "Khảo sát kiến thức thi vào 10 THPT năm 2026 – Chuyên Sơn Tây – môn Toán (chuyên Toán)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV (3,0 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A (AB < AC) và nội tiếp đường tròn tâm O. Gọi các điểm M, N lần lượt là trung điểm của các đoạn thẳng AB và đoạn thẳng AC. Tiếp tuyến của đường tròn (O) tại A cắt các tiếp tuyến của đường tròn (O) tại các điểm B, C lần lượt tại D và E.",
+  "y": [
+   "1) Chứng minh các đường thẳng MN, BE và CD cùng đi qua một điểm.",
+   "2) Gọi G là giao điểm của BE và AC. Chứng minh GA/GC = BA²/BC².",
+   "3) Gọi K là giao điểm của AB và CD, trung điểm của các đoạn thẳng BG, CK lần lượt là X và Y. Chứng minh ∠XCB = ∠YBC."
+  ],
+  "ghi_chu": "chuyên. Tệp gồm 2 đề: trang 1 = chuyên Toán (HDC ở trang 2-5), trang 6 = chuyên Tin (phần tử kế).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k19"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-chuyen-tuyen-sinh-lop-10-nam-2026-truong-chuyen-son-tay-ha-noi.pdf",
+  "nguon": "Khảo sát kiến thức thi vào 10 THPT năm 2026 – Chuyên Sơn Tây – môn Toán (chuyên Tin)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV (3,0 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A. Đường tròn tâm O đường kính AB cắt các đoạn BC và OC lần lượt là D và I. Gọi H là hình chiếu của A lên OC, AH cắt BC tại M.",
+  "y": [
+   "1. Chứng minh rằng tứ giác ACDH nội tiếp và ∠CHD = ∠ABC.",
+   "2. Chứng minh rằng hai tam giác OHB và OBC đồng dạng với nhau và HM là tia phân giác của góc BHD.",
+   "3. Gọi K là trung điểm của BD. Chứng minh rằng MD·BC = MB·CD và MB·MD = MK·MC."
+  ],
+  "ghi_chu": "chuyên (Tin). Đề thứ 2 trong cùng tệp.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k20"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-thi-vao-10-lan-1-nam-2025-2026-truong-chuyen-son-tay-ha-noi.pdf",
+  "nguon": "Khảo sát thi vào 10 lần 1 – Chuyên Sơn Tây",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm (O;R) và điểm I nằm ngoài đường tròn. Qua I dựng hai tiếp tuyến IA và IB (A, B là hai tiếp điểm) và một đường thẳng qua điểm I không đi qua tâm O, cắt đường tròn (O; R) tại M, N sao cho N thuộc cung nhỏ cung AB, B thuộc cung lớn cung MN. Gọi H là trung điểm của đoạn thẳng MN.",
+  "y": [
+   "a) Chứng minh 4 điểm A, I, B, H cùng nằm trên một đường tròn.",
+   "b) Gọi J là giao điểm của đoạn thẳng IO với (O). Chứng minh J là tâm đường tròn nội tiếp của tam giác IAB.",
+   "c) Tia AH cắt đường tròn (O) tại điểm D (khác điểm A), chứng minh MN ∥ BD. Khi J vừa là tâm đường tròn ngoại tiếp và nội tiếp tam giác IAB, tính diện tích lớn nhất của tam giác MID đạt được theo R."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (ly nước hình trụ, 5 quả cầu). Có HDC kèm trong tệp.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k21"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-thi-vao-10-lan-2-nam-2025-2026-truong-chuyen-son-tay-ha-noi.pdf",
+  "nguon": "Khảo sát thi vào 10 lần 2 – Chuyên Sơn Tây",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC (AB < AC) nội tiếp đường tròn (O) và có các đường cao AD, BE, CF cắt nhau tại trực tâm H.",
+  "y": [
+   "a) Chứng minh bốn điểm A, F, D, C cùng thuộc một đường tròn.",
+   "b) Gọi M là trung điểm của đoạn thẳng BC, K là giao điểm của hai đường thẳng BC và EF. Chứng minh FB là tia phân giác của góc DFK và KD·KM = KE·KF.",
+   "c) Chứng minh MF là tiếp tuyến của đường tròn ngoại tiếp tam giác KDF."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (nón, hố hình trụ). 'AB < AC' suy từ lớp chữ.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k22"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-tuyen-sinh-lop-10-nam-2026-truong-chuyen-son-tay-ha-noi.pdf",
+  "nguon": "Khảo sát kiến thức thi vào 10 THPT năm 2026 – Chuyên Sơn Tây – môn Toán (đề chung)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm (O) bán kính R, đường kính AB. Vẽ tia Ax vuông góc với AB, trên tia Ax lấy điểm M sao cho AM > R. Từ M kẻ tiếp tuyến MN tới đường tròn (O) (N là tiếp điểm, N khác A).",
+  "y": [
+   "a) Chứng minh bốn điểm A, M, N, O cùng thuộc một đường tròn.",
+   "b) Gọi C là giao điểm thứ hai của MB với đường tròn (O). Qua O kẻ đường thẳng song song với AC cắt BC và AN lần lượt tại I, E. Chứng minh IC là tia phân giác của ∠AIN và EB vuông góc với AB.",
+   "c) Gọi F là giao điểm của AC và NB. Chứng minh M, E, F thẳng hàng."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (cốc nước, bể cá cầu).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k23"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-vao-lop-10-dot-1-nam-2026-truong-nguyen-tat-thanh-ha-noi.pdf",
+  "nguon": "Khảo sát vào lớp 10 đợt 1 năm 2026 – ĐHSP Hà Nội / THCS-THPT Nguyễn Tất Thành (mã đề 901)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 9 (2,5 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) có AB là đường kính. Lấy điểm C thuộc (O) (C không trùng với A và B) và gọi D là trung điểm của AC. Kẻ DH vuông góc với AB tại H. Đường thẳng qua A song song với BD cắt (O) tại E (E không trùng với A). Đường thẳng DO cắt AE tại F.",
+  "y": [
+   "1) Chứng minh BHDC là tứ giác nội tiếp.",
+   "2) Chứng minh AD·AC = AH·AB và AD·AC + AF·AE = 4R².",
+   "3) Đường thẳng DH cắt đường thẳng BC tại K và đường thẳng BD cắt đường thẳng AK tại T. Chứng minh rằng TD = EF."
+  ],
+  "ghi_chu": "Chỉ đọc mã đề 901 (2 trang đầu); tệp 7 trang còn các mã đề khác chưa đọc. Câu 6, 7 (hình chóp, hình hoa thị) thực tế, không chép.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k24"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-vao-lop-10-dot-2-nam-2026-truong-nguyen-tat-thanh-ha-noi.pdf",
+  "nguon": "Khảo sát vào lớp 10 đợt 2 năm 2026 – Nguyễn Tất Thành",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 9",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn (AB < AC) nội tiếp đường tròn (O). Kẻ đường kính AD của đường tròn (O), AH vuông góc với BC tại H, BE vuông góc với AD tại E. Gọi G là giao điểm của AH với đường tròn (O) (G khác A). Gọi N là giao điểm của HE và AC.",
+  "y": [
+   "a) Chứng minh tứ giác ABHE nội tiếp.",
+   "b) Chứng minh GD song song với BC và tam giác AHN là tam giác vuông.",
+   "c) Tia phân giác của ∠BAC cắt đường tròn (O) tại F. Gọi M là giao điểm của OF và BC; K là trung điểm của AB; I là giao điểm của KM và HE. Chứng minh AB·EI = AE·EM."
+  ],
+  "ghi_chu": "Câu 6, 7 thực tế (lều, kiến bò) không chép. Chỉ đọc 2 trang đầu của tệp 6 trang. Ở đề, 'Kẻ đường kính AD' ghi trước 'Kẻ ... AD của (O)'.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k25"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-vao-lop-10-nam-2025-2026-dot-2-truong-nguyen-tat-thanh-ha-noi.pdf",
+  "nguon": "Khảo sát vào lớp 10 năm 2025-2026 đợt 2 – Nguyễn Tất Thành (mã đề 901)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 9 (2,5 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) có đường kính AB vuông góc với dây CD tại trung điểm M của OB. Gọi E là điểm thuộc cung nhỏ AD sao cho EA > ED. Kẻ CH ⊥ AE tại H, AF ⊥ CE tại F.",
+  "y": [
+   "1) Chứng minh tứ giác CMFH nội tiếp.",
+   "2) Chứng minh MC·MD = 3R²/4 và MF ∥ CH.",
+   "3) Gọi I là giao điểm của MF và DE. Chứng minh tam giác EIF cân."
+  ],
+  "ghi_chu": "Câu 7 (hình nón-trụ quay) thực tế, không chép. Chỉ đọc mã đề 901 (2 trang đầu của tệp 8 trang).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k26"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-vao-lop-10-mon-toan-nam-2025-truong-nguyen-tat-thanh-ha-noi.pdf",
+  "nguon": "Khảo sát vào lớp 10 môn Toán năm 2025 – Nguyễn Tất Thành (mã đề 901)",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 10 (2,0 điểm) – ý 1, 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC (AC < AB) có các đường cao là AD, BE và CF đồng quy tại điểm H. Kẻ AK vuông góc với EF tại K. Kẻ đường thẳng d vuông góc với AC tại C. Đường thẳng d cắt đường thẳng AK tại T. Chứng minh rằng:",
+  "y": [
+   "1) AE·AC = AF·AB và ∠ABC = ∠AEF.",
+   "2) Tứ giác BTCH là hình bình hành."
+  ],
+  "ghi_chu": "Năm học đầu suy từ 'năm 2025' (tuyển sinh 2025 nên 2024-2025), không chắc. Đề ghi '(AC < AB)' (đọc ảnh) dù ở lớp chữ khác. Câu 8 (hình vuông nội tiếp, diện tích phần tô) thực tế không chép. Chỉ đọc 2 trang đầu của tệp 7 trang. Giả thiết gốc là tam giác, không nêu đường tròn.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k27"
+ },
+ {
+  "tep": "Thi thử vào 10/de-tham-khao-vao-lop-10-mon-toan-nam-2025-2026-truong-nguyen-tat-thanh-ha-noi.pdf",
+  "nguon": "Đề tham khảo vào lớp 10 môn Toán 2025-2026 – Nguyễn Tất Thành (mã đề 101)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 9 (2,5 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn tâm O đường kính AB = 2R có dây cung CD = R (C và D không trùng với A và B, C thuộc cung nhỏ BD). Hai đường thẳng AD và BC cắt nhau tại E, hai đường thẳng AC và BD cắt nhau tại H. Đường tròn tâm T ngoại tiếp tam giác OCD cắt AE tại F và cắt AB tại K (F không trùng với D và K không trùng với O).",
+  "y": [
+   "1) Chứng minh DECH là tứ giác nội tiếp.",
+   "2) Chứng minh ED·EA = EC·EB và tam giác CEF đều.",
+   "3) Chứng minh ba điểm E, H, K thẳng hàng."
+  ],
+  "ghi_chu": "Câu 6 (đồ chơi nón-nửa cầu), 7 (hình hoa thị) thực tế, không chép.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k28"
+ },
+ {
+  "tep": "Thi thử vào 10/de-khao-sat-toan-vao-lop-10-lan-2-nam-2026-truong-thcs-phuc-dien-ha-noi.pdf",
+  "nguon": "Khảo sát vào lớp 10 THPT lần 2 – THCS Phúc Diễn",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn tâm O. Hai đường cao BD và CE cắt nhau tại H. Kéo dài AH cắt đường tròn tại K, cắt BC tại M.",
+  "y": [
+   "a) Chứng minh tứ giác BEDC là tứ giác nội tiếp",
+   "b) Chứng minh AE·AB = AD·AC",
+   "c) Gọi Q là giao điểm của đường thẳng KD với đường tròn. Chứng minh ΔHMD ∽ ΔEBD và BQ đi qua trung điểm cạnh DE."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (cây kem hình nón + nửa cầu).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k29"
+ },
+ {
+  "tep": "Thi thử vào 10/de-kscl-thi-thu-vao-lop-10-mon-toan-lan-2-nam-2026-truong-thcs-le-loi-ha-noi.pdf",
+  "nguon": "KSCL thi thử vào lớp 10 môn Toán lần 2 – THCS Lê Lợi",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A, vẽ đường tròn tâm O đường kính AB, đường tròn tâm O cắt BC tại D. Từ A kẻ đường thẳng vuông góc với OC tại H, AH cắt (O) tại điểm thứ hai là E.",
+  "y": [
+   "a) Chứng minh OE ⊥ CE và 4 điểm A, C, E, O cùng thuộc một đường tròn.",
+   "b) Chứng minh CA² = CH·CO và CH·CO = CD·CB",
+   "c) Chứng minh ∠CHD = ∠CBO và EH² = DE² + DH²"
+  ],
+  "ghi_chu": "Câu IV.1 thực tế (bồn hoa hình quạt). Chỉ đọc trang 2; ý c) dấu cung/góc theo ảnh.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k30"
+ },
+ {
+  "tep": "Thi thử vào 10/de-kscl-thi-thu-vao-lop-10-mon-toan-lan-6-nam-2026-truong-thcs-le-loi-ha-noi.pdf",
+  "nguon": "KSCL thi thử vào lớp 10 môn Toán lần 6 – THCS Lê Lợi",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có 3 góc nhọn nội tiếp đường tròn (O), AD và BE là 2 đường cao cắt nhau tại H. Gọi G là điểm đối xứng của C qua O, K là giao điểm của CG và DE.",
+  "y": [
+   "a) Chứng minh: 4 điểm C, E, H, D cùng thuộc một đường tròn; 4 điểm B, D, K, G cùng thuộc một đường tròn.",
+   "b) Gọi GH cắt AB tại I, chứng minh OI ⊥ AB. Cho góc AOB bằng 120°, chứng minh tam giác OCH cân.",
+   "c) Gọi P là tâm đường tròn ngoại tiếp tam giác CDE, PI cắt BE tại N, OI cắt AD tại M. Chứng minh MN ∥ AC."
+  ],
+  "ghi_chu": "Câu IV.1 thực tế (khăn trải bàn tròn) không chép. Chỉ đọc trang 2.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k31"
+ },
+ {
+  "tep": "Thi thử vào 10/de-kscl-toan-thi-vao-lop-10-nam-2026-2027-lan-2-phuong-ha-dong-ha-noi.pdf",
+  "nguon": "KSCL Toán thi vào lớp 10 năm 2026-2027 lần 2 – phường Hà Đông",
+  "nam": 2026,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) có hai đường kính AB và MN vuông góc với nhau. Trên tia đối của tia MA lấy điểm C khác điểm M. Kẻ MH vuông góc với BC (H thuộc BC).",
+  "y": [
+   "a. Chứng minh 4 điểm B, O, M, H cùng thuộc một đường tròn.",
+   "b. MB cắt OH tại E. Chứng minh HO là tia phân giác của ∠MHB và ME·MB = EB·MC.",
+   "c. Gọi giao điểm của đường tròn (O) với đường tròn ngoại tiếp ΔMHC là K. Chứng minh ba điểm C, K, E thẳng hàng."
+  ],
+  "ghi_chu": "Bài IV.1 (bồn nước inox hình trụ) thực tế.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k32"
+ },
+ {
+  "tep": "Thi thử vào 10/de-kscl-toan-vao-lop-10-nam-2025-2026-phong-gddt-ha-dong-ha-noi.pdf",
+  "nguon": "KSCL Toán vào lớp 10 năm 2025-2026 – Phòng GD&ĐT Hà Đông",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O;R) và dây cung BC cố định (BC < 2R). Điểm A di động trên (O;R) sao cho ΔABC có ba góc nhọn và AB < AC. Vẽ đường cao CD của ΔABC và đường kính AM. Hạ CE vuông góc với AM tại E, gọi H là trực tâm của ΔABC, BH cắt AC tại K",
+  "y": [
+   "a. Chứng minh rằng tứ giác ADEC nội tiếp được một đường tròn.",
+   "b. Chứng minh rằng ∠ABH = ∠DEA; DE·BC = DC·BM",
+   "c. Kéo dài DE cắt BM tại F. Chứng minh rằng DF luôn đi qua một điểm cố định và KF ∥ AM."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (vỏ hộp sữa hình trụ). Cùng mô hình với Đống Đa Đề 07 (thêm trực tâm H, K, ý KF ∥ AM). Chỉ đọc trang 2 của tệp 7 trang.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k33"
+ },
+ {
+  "tep": "Thi thử vào 10/de-tham-khao-tuyen-sinh-lop-10-mon-toan-chung-nam-2025-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Đề tham khảo tuyển sinh lớp 10 môn Toán (chung) năm 2025 – Chuyên ĐHSP Hà Nội",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 15 (2,5 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC cân tại A và nội tiếp đường tròn (O). Gọi M là trung điểm của cạnh BC. Lấy điểm D tùy ý nằm trên cung AC không chứa điểm B (D khác A và C). Gọi H là hình chiếu vuông góc của điểm A trên đường thẳng BD.",
+  "y": [
+   "a) (0,5 điểm). Chứng minh rằng bốn điểm A, B, M, H cùng thuộc một đường tròn.",
+   "b) (1,0 điểm). Chứng minh rằng MH vuông góc với AD.",
+   "c) (1,0 điểm). Cho ∠BAC = 40°, tính (BD − CD)/AH (làm tròn kết quả đến hàng phần mười)."
+  ],
+  "ghi_chu": "Năm học đầu suy từ 'tuyển sinh 2025' nên 2024. Phần tự luận Câu 13-16; Câu 15 là hình duy nhất. Ý c) là tính toán.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k34"
+ },
+ {
+  "tep": "Thi thử vào 10/de-tham-khao-tuyen-sinh-lop-10-mon-toan-chuyen-nam-2025-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Đề tham khảo tuyển sinh lớp 10 môn Toán (chuyên) năm 2025 – Chuyên ĐHSP Hà Nội",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 3 (3,0 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn, không cân ABC có đường tròn nội tiếp (I). Gọi D, E, F theo thứ tự là tiếp điểm của (I) với BC, CA, AB. Gọi M và N lần lượt là trực tâm của các tam giác BDF và CDE. Chứng minh rằng",
+  "y": [
+   "a) AI vuông góc với MN.",
+   "b) IB·IM = IC·IN.",
+   "c) Đường tròn ngoại tiếp tam giác DMN đi qua hình chiếu vuông góc của A trên BC."
+  ],
+  "ghi_chu": "chuyên. Năm học đầu suy từ 'năm 2025' nên 2024.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k35"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-10-lan-2-nam-2025-2026-phong-gddt-chuong-my-ha-noi.pdf",
+  "nguon": "Thi thử Toán vào 10 lần 2 – Phòng GD&ĐT Chương Mỹ",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn. Kẻ các đường cao AF, BD, CE cắt nhau tại H. Gọi hai điểm O, I thứ tự là trung điểm của BC, AH.",
+  "y": [
+   "a) Chứng minh bốn điểm A; E; D; H cùng thuộc một đường tròn.",
+   "b) Chứng minh ∠AEI = ∠OCE và EI ⊥ EO.",
+   "c) Chứng minh 1/AH² + 1/BC² = 1/ED²."
+  ],
+  "ghi_chu": "Bài IV.1 là bài thực tế (tháp, góc nâng 35° và 19°), không chép. Chép đúng theo ảnh trang 2; ý c) có thể đề gốc nhầm tên đoạn, đối chiếu ảnh nếu cần.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k36"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-10-lan-4-nam-2025-2026-phong-gddt-chuong-my-ha-noi.pdf",
+  "nguon": "Thi thử Toán vào 10 lần 4 – Phòng GD&ĐT Chương Mỹ",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm (O; R), đường kính PQ. Gọi D là trung điểm của đoạn OQ. Từ D kẻ dây AB của đường tròn (O) vuông góc với đường kính PQ. Lấy M là một điểm bất kì trên cung nhỏ AP, dây MQ cắt dây AB tại I.",
+  "y": [
+   "a) Chứng minh bốn điểm D, I, M, P cùng nằm trên một đường tròn.",
+   "b) Chứng minh: QI·QM = QB² và tính ∠APB.",
+   "c) Gọi C là điểm nằm trên dây MB sao cho MA = MC. Xác định vị trí của điểm M trên cung nhỏ AP để tổng S = MP + MA có giá trị lớn nhất."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (long đen). Trùng hoàn toàn Bài IV.2 của Thọ Lộc lần 3 (2025-2026). Đề ghi 'Tháng 2/2025' nhưng NĂM HỌC 2025–2026.",
+  "_tram": "tt1",
+  "trung": [
+   "THCS Thọ Lộc (Phúc Thọ), thi thử vào lớp 10 THPT lần 3"
+  ],
+  "id": "k37"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-10-lan-5-nam-2025-2026-phong-gddt-chuong-my-ha-noi.pdf",
+  "nguon": "Thi thử Toán vào 10 lần 5 – Phòng GD&ĐT Chương Mỹ",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R), hai đường kính AB và CD vuông góc với nhau. Điểm M bất kì trên cung nhỏ BC (M khác B và C). Tia CM cắt tia AB ở S, MD cắt AB ở F, CF cắt (O) ở K",
+  "y": [
+   "a) Chứng minh tứ giác OCMF nội tiếp.",
+   "b) Chứng minh ba điểm S, K, D thẳng hàng và SF·SO = SK·SD;",
+   "c) Gọi O' là tâm đường tròn ngoại tiếp ΔMBS. Chứng minh CB là tiếp tuyến của đường tròn (O')."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (hộp sữa Ông Thọ). Ở c) tâm ký hiệu 'O' trong lớp chữ (chắc là O' hoặc O₁, ?). Đề ghi 'Tháng 3/2024' nhưng NĂM HỌC 2025–2026.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k38"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-lan-1-nam-2027-2028-truong-thcs-chuong-my-1-ha-noi.pdf",
+  "nguon": "UBND phường Chương Mỹ – THCS Chương Mỹ 1, thi thử vào 10 lần 1 năm học 2027-2028 (tháng 10/2026)",
+  "nam": 2027,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A (AB < AC), đường cao AH. Kẻ HE ⊥ AB tại E.",
+  "y": [
+   "a) Chứng minh ΔAHB ∽ ΔAEH.",
+   "b) Kẻ HF ⊥ AC tại F. Chứng minh AH² = AF·AC và ΔAEF ∽ ΔACB.",
+   "c) Đặt ∠ACB = α. Chứng minh EF = BC·sin α·cos α."
+  ],
+  "ghi_chu": "Bài hình KHÔNG phải đường tròn (tam giác vuông, hệ thức lượng/tỉ số lượng giác). IV.1 thực tế (cột cờ, tan 56°). Lớp chữ trộn cả lời giải; đề chép từ phần đầu.",
+  "_tram": "tt1",
+  "trung": [
+   "UBND phường Chương Mỹ – THCS Chương Mỹ 1, thi thử vào 10 lần 1 năm học 2027-2028 (tháng 10/2026)"
+  ],
+  "id": "k39"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-lan-2-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "THCS Thọ Lộc (Phúc Thọ), thi thử vào lớp 10 THPT lần 2",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2 (đề Bài IV 3,5 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) và một điểm A nằm ngoài đường tròn. Từ A kẻ hai tiếp tuyến AB và AC với đường tròn (O) (B, C là các tiếp điểm).",
+  "y": [
+   "a) Chứng minh bốn điểm A, B, O, C cùng thuộc một đường tròn.",
+   "b) Kẻ đường kính BD của đường tròn (O). Gọi H là giao điểm của AO và BC. Chứng minh HO ∥ CD.",
+   "c) Kẻ CK vuông góc với BD tại K. Gọi I là giao điểm của AD và CK. Chứng minh CK·OC = AC·KD và HI ⊥ AB."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (dốc, góc 60°, 40°). Đề ghi ngày 15/1/2025 nhưng tên tệp 2025-2026; lấy nam=2025 theo tên tệp, không chắc.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k40"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-lan-3-nam-2025-phong-gddt-ung-hoa-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 3 – Phòng GD&ĐT Ứng Hòa (năm học 2024-2025)",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn có AB < AC, BC = 2a (a > 0 cho trước) và ∠BAC = 60°. Vẽ đường tròn tâm O, đường kính BC cắt AB, AC tại F và E. BE cắt CF tại H, AH cắt BC tại D.",
+  "y": [
+   "a) Chứng minh tứ giác AFHE nội tiếp. Xác định tâm I đường tròn ngoại tiếp tứ giác.",
+   "b) Chứng minh BF·BA = BD·BC. Tính BF·BA + CE·CA theo a.",
+   "c) Chứng minh IE, IF là tiếp tuyến với đường tròn (O)."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (ly nước, 5 viên bi) giống IV.1 Sơn Tây lần 1. 'AB < AC' và '∠BAC = 60°' suy từ lớp chữ hỏng.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k41"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-lan-3-nam-2026-2027-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "THCS Thọ Lộc (Phúc Thọ), thi thử vào lớp 10 THPT lần 3 năm học 2026-2027 (tháng 3/2026)",
+  "nam": 2026,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC nhọn (AB < AC) nội tiếp đường tròn (O). Ba đường cao AD, BE, CF của ΔABC đồng quy tại H. Gọi M là trung điểm cạnh BC.",
+  "y": [
+   "a) Chứng minh tứ giác AEHF nội tiếp",
+   "b) Đường tròn ngoại tiếp tứ giác AEHF cắt đường tròn (O) tại điểm thứ hai là G (G khác A) và cắt BG tại T (T khác G). Chứng minh AE·AC = AH·AD và tính ∠AGM.",
+   "c) Chứng minh ba điểm T, F, D thẳng hàng."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (bể cá hình hộp).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k42"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-lan-4-nam-2025-truong-thcs-phuong-trung-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 4 – THCS Phương Trung (Thanh Oai), năm học 2024-2025",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2 (đề Câu IV 3,5 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O). AD, BE, CF là ba đường cao của tam giác ABC cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh bốn điểm A, F, H, E cùng thuộc một đường tròn.",
+   "b) Kẻ đường kính AM của đường tròn (O). Chứng minh AD·AM = AB·AC",
+   "c) Gọi P là giao điểm của AH và EF, I là giao điểm của AM và BC, K là trung điểm của BC. Chứng minh: H, K, M thẳng hàng và PI ∥ HK"
+  ],
+  "ghi_chu": "IV.1 thực tế (dụng cụ trộn bê tông). Câu V là bài mảnh đất hình vuông, không chép.",
+  "_tram": "tt1",
+  "trung": [
+   "Thi thử vào 10 lần 4 – THCS Phương Trung (Thanh Oai), năm học 2024-2025"
+  ],
+  "id": "k43"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-lan-4-nam-2025-truong-thcs-thi-tran-soc-son-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 4 – THCS Thị trấn Sóc Sơn, năm học 2024-2025 (16/5/2025)",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O), đường kính AB = 2R. Đường thẳng d cố định vuông góc với bán kính OB tại H. Trên nửa đường tròn (O) lấy điểm D thay đổi (D khác A; B và D không nằm trên đường thẳng d). Tia AD cắt đường thẳng d tại C. Tia BD cắt đường thẳng d tại M. Tiếp tuyến tại D của nửa đường tròn cắt đường thẳng d ở K.",
+  "y": [
+   "a) Chứng minh bốn điểm A, D, M, H cùng thuộc một đường tròn.",
+   "b) Đường thẳng AM cắt nửa đường tròn (O) tại E. Chứng minh B, E, C thẳng hàng và KD = KE.",
+   "c) Chứng minh DE luôn đi qua một điểm cố định khi D thay đổi trên nửa đường tròn (O)."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (que kem ốc quế).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k44"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-lan-4-nam-2026-2027-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "THCS Thọ Lộc (Phúc Thọ), thi thử vào lớp 10 THPT lần 4 năm học 2026-2027 (tháng 5/2026)",
+  "nam": 2026,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC nhọn (AB < AC) nội tiếp đường tròn (O) đường kính AS. Các đường cao AD, BE, CF cắt nhau tại H. Tia EF cắt tia CB tại K.",
+  "y": [
+   "a) Chứng minh tứ giác BFEC nội tiếp.",
+   "b) Đường thẳng KA cắt (O) tại M. Chứng minh AS vuông góc với EF và tứ giác AEFM nội tiếp.",
+   "c) Gọi N là trung điểm BC. Chứng minh H là trực tâm của tam giác ANK."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (ống vitamin C hình trụ, viên cầu).",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k45"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-lan-5-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "THCS Thọ Lộc (Phúc Thọ), thi thử vào lớp 10 THPT lần 5 năm học 2025-2026 (tháng 5/2025)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm (O) và dây BC cố định không đi qua O. Trên cung lớn BC lấy điểm A sao cho AB < AC. Kẻ đường kính AK, qua C kẻ đường thẳng vuông góc với AK tại E, gọi M là trung điểm của BC.",
+  "y": [
+   "a) Chứng minh bốn điểm C, E, M, O cùng thuộc một đường tròn.",
+   "b) Kẻ AD vuông góc với BC tại D. Chứng minh AD·AK = AB·AC và ΔMDE cân.",
+   "c) Kẻ BF vuông góc với AK tại F. Chứng minh khi A di chuyển trên cung lớn BC thì tâm đường tròn ngoại tiếp ΔDEF là một điểm cố định."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (nón chú hề). Cùng mô hình với Đống Đa Đề 18.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k46"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-toan-vao-lop-10-nam-2025-2026-lan-2-phong-gddt-thanh-oai-ha-noi.pdf",
+  "nguon": "Thi thử vào lớp 10 lần 2 – Phòng GD&ĐT Thanh Oai (22/4/2025)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) đường kính AB. Lấy điểm C (khác A, B) thuộc đường tròn sao cho AC = R. Trên cung nhỏ BC lấy điểm D (D khác B, C); AC cắt BD tại E; hạ EH vuông góc với AB tại H, EH cắt AD tại I. Tia DH cắt (O; R) tại điểm thứ hai là F.",
+  "y": [
+   "a) Chứng minh tứ giác AHDE là tứ giác nội tiếp",
+   "b) Chứng minh EH ∥ CF và ΔBCF là tam giác đều.",
+   "c) Xác định vị trí của D để chu vi tứ giác ABDC đạt giá trị lớn nhất."
+  ],
+  "ghi_chu": "Bài IV.1 thực tế (cốc nước hình trụ, viên bi). Đề gốc viết 'AC cắt BD cắt tại E' (lỗi chữ), chép gọn thành 'AC cắt BD tại E'.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k47"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-10-chuyen-mon-toan-chung-nam-2025-lan-1-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên năm 2025 lần 1 – Chuyên ĐHSP Hà Nội – Bài thi môn 2: Toán chung",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 4 (3 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Từ điểm A nằm ngoài đường tròn (O; R) kẻ hai tiếp tuyến AB, AC tới (O) (B, C là các tiếp điểm). Gọi H là giao điểm của BC với OA; I là giao điểm của đoạn thẳng OA với (O).",
+  "y": [
+   "a) Chứng minh BI là tia phân giác của góc ABH.",
+   "b) Kẻ đường kính BD của (O). Tiếp tuyến với (O) tại D cắt đường thẳng BC tại điểm E. Chứng minh AD vuông góc với OE.",
+   "c) Trong trường hợp góc BDC bằng 60°, hãy tính theo R diện tích phần hình phẳng nằm phía trong tam giác ABC và nằm phía ngoài (O)."
+  ],
+  "ghi_chu": "Năm học đầu suy từ 'năm 2025' nên 2024. Ý c) là tính diện tích.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k48"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-10-chuyen-mon-toan-chuyen-nam-2025-lan-1-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên năm 2025 lần 1 – Chuyên ĐHSP Hà Nội – Bài thi Toán chuyên",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 5 (3,0 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn, không cân ABC nội tiếp đường tròn (O), gọi AH, AD lần lượt là đường cao và đường phân giác trong góc A (H, D ∈ BC). Gọi M là giao điểm của AO và BC. Đường trung trực của đoạn thẳng AD cắt (O) tại E, F. Chứng minh rằng",
+  "y": [
+   "a/ Trực tâm của tam giác DEF thuộc (O).",
+   "b/ Bốn điểm H, E, F, M cùng thuộc một đường tròn."
+  ],
+  "ghi_chu": "chuyên. Năm học đầu suy từ 'năm 2025' nên 2024.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k49"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-chuyen-mon-toan-lan-1-nam-2026-truong-thcs-cau-giay-ha-noi.pdf",
+  "nguon": "Thi thử vào lớp 10 THPT chuyên lần 1 – THCS Cầu Giấy (Yên Hòa), 14/05/2026",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV (3,0 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn, AB < AC. Gọi M, N, P lần lượt là trung điểm của BC, CA, AB. Dựng E, F thuộc cạnh BC sao cho ∠NEC = ½∠AMB, ∠PFB = ½∠AMC. Gọi K là giao điểm của PF và NE.",
+  "y": [
+   "1) Chứng minh tam giác PKN vuông.",
+   "2) Kẻ AH vuông góc BC tại H. Chứng minh HK, PN, AM đồng quy tại một điểm gọi là Q.",
+   "3) Đường tròn ngoại tiếp các tam giác BHN và CHP cắt nhau tại T khác H. Chứng minh các điểm H, Q, T thẳng hàng."
+  ],
+  "ghi_chu": "chuyên. Giả thiết gốc là tam giác, đường tròn chỉ xuất hiện ở ý 3.",
+  "_tram": "tt1",
+  "trung": [],
+  "id": "k50"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chung-nam-2025-lan-2-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên ĐHSP Hà Nội 2025 lần 2 – Toán chung (chỉ có đáp án)",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 15",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "?",
+  "y": [
+   "a) Chứng minh bốn điểm A, D, C, H cùng nằm trên một đường tròn (suy từ lời giải).",
+   "b) Chứng minh HD·BB' = AB·BC (suy từ lời giải).",
+   "c) Chứng minh BH = BE (suy từ lời giải)."
+  ],
+  "ghi_chu": "Tệp chỉ có ĐÁP ÁN, không có đề. Từ lời giải chỉ suy ra: ABCD là hình bình hành (AB∥CD, BC∥AD), H thỏa CH⊥AB, AH⊥BC (H là trực tâm tam giác ABC), có điểm B', đường kính BK của đường tròn (O) (ngoại tiếp ABC), E (BE ∥ KD). Giả thiết gốc và ý a,b,c nguyên văn là '?'. Cần tìm đề thật (mã đề 101-104).",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k51"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chung-nam-2025-lan-3-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên ĐHSP Hà Nội 2025 lần 3 – Toán chung",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 15",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn, không cân ABC nội tiếp đường tròn (O) (AB < AC). Các đường cao AD, BE và CF của tam giác ABC cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh bốn điểm A, B, D, E cùng nằm trên một đường tròn.",
+   "b) Gọi I là giao điểm của đường thẳng AD với đường tròn (O) (I khác A); M là giao điểm của đường thẳng AO với BC và N là trung điểm của AM. Chứng minh tam giác BHI cân và đường thẳng DN đi qua trung điểm của OH.",
+   "c) Trên đường thẳng OB lấy điểm T sao cho FT ∥ AH. Chứng minh rằng IT ⊥ OB."
+  ],
+  "ghi_chu": "Tệp có 4 mã đề (301...) cùng nội dung bài hình.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k52"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chung-nam-2026-lan-1-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử (ĐGNL) vào 10 chuyên ĐHSP Hà Nội 2026 lần 1 – Toán chung",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 15",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tứ giác ABCD nội tiếp đường tròn và ABD là tam giác đều. Gọi I là giao điểm của AC và BD. Chứng minh rằng",
+  "y": [
+   "a) IB·CD = ID·BC.",
+   "b) Diện tích tam giác BCD bằng (√3/4)·CB·CD.",
+   "c) 1/CI = 1/CB + 1/CD."
+  ],
+  "ghi_chu": "",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k53"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chung-nam-2026-lan-2-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên ĐHSP Hà Nội 2026 lần 2 – Toán chung (tệp là đáp án, có chép đề)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 15",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC nội tiếp đường tròn (O) (AB < AC) có đường cao AH và đường phân giác AD. Gọi I là giao điểm của đường thẳng AD với đường tròn (O) (I khác A); M là hình chiếu của điểm D trên đường thẳng AB, N là hình chiếu của điểm C trên đường thẳng AI. Chứng minh rằng",
+  "y": [
+   "a) IB² = ID·IA.",
+   "b) Ba điểm M, H, N thẳng hàng.",
+   "c) S_ABIC / S_IBC = (AB + AC) / BC."
+  ],
+  "ghi_chu": "Chép từ phần đề in trong tệp đáp án; lớp chữ làm rơi chữ N nên tên điểm N suy từ lời giải (b: M, H, N thẳng hàng). Chưa đối chiếu ảnh.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k54"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chung-nam-2026-lan-2-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên ĐHSP Hà Nội 2026 lần 2 – Toán chung (tệp là đáp án, có chép đề)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 16",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho hai đường tròn đồng tâm (C1) và (C2), có bán kính tương ứng là 9 và 41. Tìm số nguyên dương k nhỏ nhất có tính chất: nếu qua một điểm tuỳ ý nằm trên (C1), kẻ k dây cung tuỳ ý của (C2) thì chắc chắn có một dây cung có độ dài không là số nguyên.",
+  "y": [],
+  "ghi_chu": "Bài tìm k, thiên về đếm/dây cung, không phải mô hình chứng minh.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k55"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chung-nam-2026-lan-3-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên ĐHSP Hà Nội 2026 lần 3 – Toán chung (tệp là đáp án, có chép đề)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 15",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC nội tiếp đường tròn (O) (AB < AC) có đường cao AH. Đường thẳng AH cắt (O) tại điểm thứ hai D (D khác A). Gọi P và Q lần lượt là hình chiếu của điểm D trên đường thẳng OB và đường thẳng OC.",
+  "y": [
+   "a) Chứng minh tứ giác BDHP nội tiếp.",
+   "b) Chứng minh H là tâm đường tròn nội tiếp tam giác DPQ.",
+   "c) Gọi M là giao điểm của đường thẳng OB và đường thẳng AC; N là giao điểm của đường thẳng OC và đường thẳng AB. Biết ∠BAC = 45°, chứng minh OH ⊥ MN."
+  ],
+  "ghi_chu": "Lớp chữ rơi chữ N: tên điểm N ở ý c suy từ lời giải (OC cắt AB tại N, chứng minh OH ⊥ MN). Chưa đối chiếu ảnh.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k56"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chuyen-nam-2025-lan-2-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên ĐHSP Hà Nội 2025 lần 2 – Toán chuyên",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC, nội tiếp đường tròn (O) và ngoại tiếp đường tròn (I). Đường tròn (I) tiếp xúc với các cạnh BC, CA, AB lần lượt tại D, E, F. Đường tròn đường kính AI cắt đường tròn (O) tại điểm thứ hai K (khác A). Đường thẳng KD cắt lại đường tròn đường kính AI tại điểm thứ hai P (khác K). Giả sử các đường thẳng AK và BC cắt nhau tại Q. Chứng minh rằng",
+  "y": [
+   "a) ΔKEC ∽ ΔKFB và KD là phân giác của góc BKC.",
+   "b) AP ⊥ BC.",
+   "c) IQ là tiếp tuyến của đường tròn ngoại tiếp tam giác IBC."
+  ],
+  "ghi_chu": "chuyên",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k57"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chuyen-nam-2026-lan-1-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên ĐHSP Hà Nội 2026 lần 1 – Toán chuyên",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và điểm P cố định nằm ngoài đường tròn. Qua O kẻ một đường thẳng d không trùng với OP, cắt (O) tại hai điểm A, B. Giả sử các đường thẳng PA, PB cắt (O) tương ứng tại các điểm thứ hai B', A'. Gọi C và D tương ứng là trực tâm các tam giác PAB và PA'B'. Chứng minh rằng",
+  "y": [
+   "a) (DA' + DB')/(CA + CB) = A'B'/AB.",
+   "b) Khi d thay đổi, điểm C luôn nằm trên một đường thẳng cố định."
+  ],
+  "ghi_chu": "chuyên",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k58"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chuyen-nam-2026-lan-2-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 chuyên ĐHSP Hà Nội 2026 lần 2 – Toán chuyên (chỉ có đáp án)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 4 (3,0 điểm)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "?",
+  "y": [
+   "a) (suy từ lời giải) chứng minh KI ⊥ AI",
+   "b) ?",
+   "c) ?"
+  ],
+  "ghi_chu": "chuyên. Tệp chỉ có ĐÁP ÁN, không có đề. Hình vẽ trong lời giải có các điểm A, B, C, M, K, I, D, E, N, A', O; lời giải dùng đường tròn (O), E là giao điểm thứ hai của AD (D thuộc BC) với (O), I (có vẻ là tâm nội tiếp), KM·KA = KB·KC, đường tròn đường kính AI; ý cuối chứng minh KB/KC = BN/CN. Giả thiết và ý b, c là '?'. Cần tìm đề thật.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k59"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-chuyen-nam-2026-lan-3-truong-chuyen-dhsp-ha-noi.pdf",
+  "nguon": "Thi thử (ĐGNL) vào 10 chuyên ĐHSP Hà Nội 2026 lần 3 – Toán chuyên",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn, không cân ABC nội tiếp đường tròn (O), BE là đường cao. Gọi M là trung điểm của BC. Đường tròn ngoại tiếp tam giác CEM cắt (O) lần thứ hai tại N (khác C). Gọi P là giao điểm của MN và CE. Chứng minh",
+  "y": [
+   "a) Các tam giác BAN, MEN đồng dạng.",
+   "b) Trực tâm của tam giác PBC thuộc đường tròn (O)."
+  ],
+  "ghi_chu": "chuyên",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k60"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-lan-1-nam-2026-truong-thcs-cau-giay-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 1 – THCS Cầu Giấy (2025-2026)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A (AC < AB), nội tiếp đường tròn (O). Tiếp tuyến tại A với đường tròn (O) cắt đường thẳng BC tại K. Từ K kẻ tiếp tuyến thứ hai với (O) tại D. Gọi H là giao điểm của AD và BC.",
+  "y": [
+   "a) Chứng minh O, A, K, D thuộc một đường tròn.",
+   "b) Kẻ đường kính DE của (O). KE cắt (O) tại F (F ≠ E). Gọi G là giao điểm của AF với BK. Chứng minh AE song song với BC và GF·GA = GH².",
+   "c) Kẻ AM vuông góc với BD tại M. Gọi I là trung điểm của đoạn thẳng AM. Chứng minh B, I, F thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k61"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-lan-2-nam-2025-truong-thpt-ngo-quyen-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 2 – THPT Ngô Quyền (Đông Anh) 2025",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn tâm O đường kính AB = 2R (R không đổi). Lấy điểm C thuộc nửa đường tròn (C không trùng với A, B), kẻ CH vuông góc với AB tại H, kẻ HM vuông góc với AC tại M, kẻ HN vuông góc với BC tại N.",
+  "y": [
+   "a) Chứng minh 4 điểm C, M, H, N cùng thuộc một đường tròn.",
+   "b) Gọi I, K lần lượt là trung điểm của AH và HB, P là giao điểm của IN và KM. Chứng minh tam giác NMC đồng dạng với tam giác ABC và HP vuông góc với MN.",
+   "c) Xác định vị trí điểm C để MK² + NI² đạt giá trị lớn nhất."
+  ],
+  "ghi_chu": "Đề đánh số hai bài 'Bài IV' (bài sau là Bài V).",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k62"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-lan-2-nam-2026-truong-thcs-ha-dong-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 2 – THCS Hà Đông 2026",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) đường kính AB và điểm C thuộc đường tròn (O) (C khác A, B) sao cho AC > BC. Qua O vẽ đường thẳng vuông góc với dây cung AC tại H. Tiếp tuyến tại A của đường tròn (O) cắt tia OH tại D. Đoạn thẳng DB cắt đường thẳng (O) tại E.",
+  "y": [
+   "a) Chứng minh tứ giác ADCO nội tiếp.",
+   "b) Chứng minh: DH·DO = DE·DB và ∠DHE = ∠OBE (góc, ký hiệu cung trong đề).",
+   "c) Vẽ dây CM vuông góc với AB tại K. Từ M kẻ MI ⊥ BH tại I, từ K kẻ KF ⊥ BC tại F. Chứng minh F, I, M thẳng hàng."
+  ],
+  "ghi_chu": "Tệp quét ảnh; đã đọc từ ảnh. Đề viết 'cắt đường thẳng (O)' ở chỗ 'cắt đường tròn (O)'.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k63"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-lan-2-nam-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 2 – THCS Thọ Lộc (Phúc Thọ), tháng 1/2026",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) và điểm A nằm ngoài đường tròn. Từ A kẻ tiếp tuyến AB với đường tròn (O) (B là tiếp điểm). Kẻ đường kính BC của đường tròn (O), đoạn thẳng AC cắt đường tròn (O) tại điểm thứ hai D. Kẻ OH ⊥ CD (H ∈ CD).",
+  "y": [
+   "a) Chứng minh bốn điểm A, B, O, H cùng thuộc một đường tròn.",
+   "b) Chứng minh ΔOHC ∽ ΔABC và CH·CA = 2R².",
+   "c) Gọi N là giao điểm của BH và DO. Kẻ AK ⊥ BH (K ∈ BH), AK cắt BD tại I. Chứng minh các điểm C, N, I thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k64"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-lan-3-nam-2025-truong-thcs-cau-giay-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 3 – THCS Cầu Giấy (2024-2025)",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R), đường kính AB vuông góc với dây CD tại điểm I (I nằm giữa A và O). Lấy điểm E bất kì trên cung nhỏ BC (E khác B và C). Gọi K là giao điểm của AE và CD.",
+  "y": [
+   "a) Chứng minh bốn điểm K, E, B, I cùng thuộc một đường tròn.",
+   "b) Gọi P là giao điểm của tia BE và tia DC, Q là giao điểm của AP và BK. Chứng minh PQ·PA = PE·PB.",
+   "c) Kẻ PF vuông góc với EQ tại F. Gọi J là trung điểm của PK, JO cắt EQ tại M. Chứng minh OQ là tiếp tuyến của đường tròn ngoại tiếp tam giác PQE và KM ∥ IF."
+  ],
+  "ghi_chu": "",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k65"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-lan-3-nam-2026-truong-thcs-cau-giay-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 3 – THCS Cầu Giấy (2025-2026)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O). Vẽ các đường cao AD, BE, CF của tam giác ABC. Gọi điểm H là trực tâm của tam giác ABC.",
+  "y": [
+   "a) Chứng minh bốn điểm A, F, H, E cùng thuộc một đường tròn.",
+   "b) Kẻ đường kính AM của đường tròn (O). Chứng minh AD·AM = AB·AC.",
+   "c) Gọi điểm P là giao điểm của đường thẳng AH và đường thẳng EF. Gọi điểm I là giao điểm của đường thẳng AM và đường thẳng BC. Gọi K là trung điểm của đoạn thẳng BC. Chứng minh: các điểm H, K, M thẳng hàng và PI song song với HK."
+  ],
+  "ghi_chu": "",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k66"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-lan-3-nam-2026-truong-thcs-yen-hoa-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 lần 3 – THCS Yên Hòa 2026",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O) đường kính AB. Lấy điểm M thuộc nửa đường tròn sao cho AM < MB. Trên tia đối của tia MA lấy điểm C. Kẻ MH vuông góc với AB tại H, MK vuông góc với BC tại K. Gọi N là giao của BC với nửa đường tròn (O) (N khác B).",
+  "y": [
+   "a) Chứng minh bốn điểm M, K, B, H cùng thuộc một đường tròn.",
+   "b) Chứng minh ∠MKH = ∠MNA (góc, cung) và BH·BA = BK·BC.",
+   "c) KH cắt MN và AN lần lượt tại I và E. Gọi S là tâm đường tròn ngoại tiếp tam giác MEH. Chứng minh SI ⊥ BC."
+  ],
+  "ghi_chu": "Tệp quét ảnh; đã đọc từ ảnh độ phân giải 90 dpi, ý b có thể là ∠MKH = ∠MNA (đề viết ký hiệu cung).",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k67"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2025-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 – THCS Ngô Sĩ Liên (28/5/2025)",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC) nội tiếp đường tròn (O). Các đường cao AD và BE của tam giác ABC cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh tứ giác HDCE là tứ giác nội tiếp;",
+   "b) Chứng minh rằng AH·AD = AE·AC;",
+   "c) Gọi K là trung điểm của AH. Đường thẳng vuông góc với BK tại K cắt AC tại N. Chứng minh rằng ∠KNB = ∠ECB (góc);",
+   "d) Kẻ đường kính BM của đường tròn (O). Chứng minh rằng NM = NC."
+  ],
+  "ghi_chu": "Có 4 ý a-d.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k68"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2025-truong-thpt-soc-son-ha-noi.doc",
+  "nguon": "Thi thử vào 10 – THPT Sóc Sơn 2024-2025",
+  "nam": 2024,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC có AB < AC, nội tiếp đường tròn (O), các đường cao AD, BE, CF đồng quy tại H. Các đường thẳng AD, BE cắt đường tròn (O) tại các điểm thứ hai tương ứng là M, N.",
+  "y": [
+   "a) Chứng minh bốn điểm A, B, D, E cùng nằm trên một đường tròn.",
+   "b) Chứng minh MN song song với DE và OC vuông góc với MN.",
+   "c) Chứng minh AE·AC·CE = CD·AB·EF."
+  ],
+  "ghi_chu": "Cùng đề với tệp #19 (pdf) (bản pdf). Đề mở bằng ảnh PDF; bản doc đã chuyển PDF đọc khớp.",
+  "_tram": "tt2",
+  "trung": [
+   "Thi thử vào 10 – THPT Sóc Sơn 2024-2025"
+  ],
+  "id": "k69"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-2027-cum-thcs-cong-lap-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 – Cụm trường THCS Công Lập (22/4/2026), năm học 2026-2027 (tệp là hướng dẫn chấm, có chép đề)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và dây cung AB khác đường kính. Trên tia đối của tia AB lấy điểm C. Từ điểm chính giữa P của cung lớn AB kẻ đường kính PQ của đường tròn (O) cắt dây AB tại D. Tia CP cắt đường tròn (O) tại điểm I (điểm I khác điểm P). Các dây AB và QI cắt nhau tại K.",
+  "y": [
+   "a) Chứng minh tứ giác PDKI nội tiếp.",
+   "b) Chứng minh rằng CI·CP = CK·CD và IC là phân giác góc ngoài tại đỉnh I của tam giác AIB.",
+   "c) Giả sử ba điểm A, B, C cố định. Chứng minh khi đường tròn (O) thay đổi nhưng vẫn đi qua hai điểm A và B thì đường thẳng QI luôn đi qua một điểm cố định."
+  ],
+  "ghi_chu": "Tệp là hướng dẫn chấm; ý a,b,c lấy từ đầu mục HDC (đề in lại).",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k70"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-2027-truong-thcs-my-dinh-2-ha-noi.pdf",
+  "nguon": "Khảo sát thi vào lớp 10 (đề thi thử) – THCS Mỹ Đình 2, năm học 2026-2027",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và một dây DE cố định khác đường kính. Lấy F là một điểm bất kỳ thuộc cung lớn DE sao cho ΔFDE nhọn và FD < FE. Kẻ EM vuông góc với DF tại M, kẻ FN vuông góc với DE tại N. Kẻ đường kính FP của đường tròn (O). Gọi Q là hình chiếu vuông góc của E trên FP.",
+  "y": [
+   "a) Chứng minh bốn điểm F, N, Q, E cùng thuộc một đường tròn.",
+   "b) Tia phân giác của ∠DFE cắt DE tại G và cắt đường tròn (O) tại điểm thứ hai là H. Chứng minh: ΔFDN ∽ ΔFPE và FN·FP = FG·FH.",
+   "c) Gọi K là trung điểm của DE. Chứng minh khi điểm F di động trên cung lớn DE và thỏa mãn điều kiện của đề bài thì ba điểm M, K, Q thẳng hàng."
+  ],
+  "ghi_chu": "Tệp quét ảnh.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k71"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-2027-truong-thcs-thai-thinh-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 – THCS Thái Thịnh, năm học 2026-2027",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O; R) đường kính AB. Qua A kẻ tia tiếp tuyến Ax với nửa đường tròn (tia Ax cùng phía với nửa đường tròn đối với AB). Trên tia Ax lấy điểm D. Từ D kẻ tiếp tuyến DC với nửa đường tròn (O) (C là tiếp điểm, C khác A).",
+  "y": [
+   "a) Chứng minh bốn điểm A, O, C, D cùng thuộc một đường tròn.",
+   "b) Đoạn thẳng BD cắt nửa đường tròn (O) tại điểm thứ hai là F. Chứng minh AD² = DF·DB và ∠DCF = ∠DBC (cung trong đề).",
+   "c) Kẻ CH vuông góc với AB tại H, CH cắt BD tại K. Chứng minh K là trung điểm CH."
+  ],
+  "ghi_chu": "",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k72"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-truong-thcs-giang-vo-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 – THCS Giảng Võ 2026",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn (AB < AC), nội tiếp đường tròn (O). Các đường cao BE và CF của tam giác ABC cắt nhau tại điểm H.",
+  "y": [
+   "a) Chứng minh bốn điểm B, F, E, C cùng nằm trên một đường tròn.",
+   "b) Gọi G và I lần lượt là trung điểm của các đoạn thẳng EF và BC. Chứng minh ∠AEF = ∠ABC và GE·AI = AG·BI.",
+   "c) Đường thẳng AG cắt đường thẳng BC tại điểm N. Gọi K là giao điểm của hai đường thẳng AI và EF. Chứng minh đường thẳng KN song song với đường thẳng AH."
+  ],
+  "ghi_chu": "",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k73"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-truong-thcs-kim-giang-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 – THCS Kim Giang (4/3/2026)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O; R) (AB < AC). Các đường cao AD, BE, CF cắt nhau tại H. Gọi M là trung điểm của BC.",
+  "y": [
+   "a) Chứng minh tứ giác BCEF là tứ giác nội tiếp.",
+   "b) Kẻ đường kính AK cắt CF tại N. Chứng minh ΔAEF ∽ ΔABC và AH = AN·BH / CN.",
+   "c) Gọi I là trung điểm EF. Đường thẳng AM cắt EF tại S, AI cắt BC tại P. Chứng minh SP ⊥ BC."
+  ],
+  "ghi_chu": "Tệp quét ảnh, đọc ở 90 dpi; ý b công thức AH = AN·BH/CN đọc từ ảnh.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k74"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 – THCS Thọ Lộc (Phúc Thọ), tháng 10/2025",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC vuông tại A (AB < AC).",
+  "y": [
+   "a) Tính độ dài cạnh BC và số đo góc B của tam giác ABC (kết quả số đo góc làm tròn đến độ), biết AB = 6 cm, AC = 8 cm.",
+   "b) Gọi M là trung điểm của AC, qua A kẻ AI vuông góc với BM (I ∈ BM). Chứng minh ΔAMB ∽ ΔIMA và sin²∠ABM = IM/BM.",
+   "c) Gọi K là hình chiếu của M trên BC. Tia AI cắt đường thẳng qua C và vuông góc với AC tại N. Chứng minh ba điểm M, K, N thẳng hàng."
+  ],
+  "ghi_chu": "Bài này KHÔNG có đường tròn (tam giác vuông, hệ thức lượng).",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k75"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-truong-thcs-tu-lap-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 – THCS Tự Lập (6/5/2026), bản PDF",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O) đường kính AB. Trên nửa đường tròn, lấy điểm C sao cho AC < BC. Trên đoạn BC lấy điểm H bất kỳ, gọi K là chân đường vuông góc kẻ từ H tới AB.",
+  "y": [
+   "a) Chứng minh bốn điểm A, K, H, C cùng thuộc một đường tròn.",
+   "b) Đường thẳng AC và đường thẳng HK cắt nhau tại D. Gọi I là trung điểm của DH. Chứng minh rằng: KA·KB = KH·KD và IC là tiếp tuyến của đường tròn (O).",
+   "c) Gọi P, Q lần lượt là trung điểm của AD và HB. Đặt S là tâm đường tròn ngoại tiếp tam giác ICK. Chứng minh ba điểm P, Q, S thẳng hàng."
+  ],
+  "ghi_chu": "Cùng đề với tệp #28 (docx); đọc từ bản docx để chắc ký hiệu (bản pdf lặp ký tự).",
+  "_tram": "tt2",
+  "trung": [
+   "Thi thử vào 10 – THCS Tự Lập (6/5/2026), bản docx"
+  ],
+  "id": "k76"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-truong-thcs-vat-lai-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 THPT – THCS Vật Lại (14/3/2026)",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC nhọn (AB < AC) nội tiếp đường tròn (O) có các đường cao AD, BE, CF cắt nhau tại H.",
+  "y": [
+   "a. Chứng minh: Tứ giác BFEC nội tiếp.",
+   "b. Kẻ đường kính AQ của đường tròn (O). Chứng minh: ΔADB đồng dạng ΔACQ và OA ⊥ EF.",
+   "c. Kẻ CI ⊥ AQ tại I. Gọi M là trung điểm của BC. Chứng minh: 3 điểm F, M, I thẳng hàng."
+  ],
+  "ghi_chu": "Tệp quét ảnh.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k77"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-nam-2026-truong-thpt-soc-son-trung-gia-ha-noi.pdf",
+  "nguon": "Thi thử tuyển sinh vào 10 – Liên trường THPT Sóc Sơn – Trung Giã 2026",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) đường kính AB. Trên đường tròn (O) lấy điểm C không trùng với B sao cho CA > CB. Các tiếp tuyến của đường tròn (O) tại A và C cắt nhau tại D.",
+  "y": [
+   "a) Chứng minh rằng bốn điểm O, A, D, C cùng nằm trên một đường tròn.",
+   "b) Gọi H là hình chiếu vuông góc của C trên AB. Chứng minh rằng OD song song với BC và ∠ACH = ½∠AOC.",
+   "c) Gọi M là giao điểm của hai đường thẳng BD và CH, E là giao điểm của AC và OD. Chứng minh rằng OC/EM − EO/ED = 1."
+  ],
+  "ghi_chu": "Ý c đọc từ ảnh: OC/EM − EO/ED = 1.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k78"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-thang-4-nam-2026-phuong-tay-tuu-ha-noi.docx",
+  "nguon": "Thi thử vào 10 tháng 4/2026 – Phường Tây Tựu (năm học 2026-2027), bản docx",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Từ điểm A nằm ngoài đường tròn (O) vẽ các tiếp tuyến AM, AN với đường tròn (O) với M, N là các tiếp điểm. Qua A kẻ đường thẳng cắt đường tròn (O) tại hai điểm B và C (B nằm giữa A và C, tia AC nằm giữa tia AO và AM). Đường thẳng AO cắt MN tại H và cắt đường tròn (O) tại các điểm P và Q (P nằm giữa A và O).",
+  "y": [
+   "a) Chứng minh tứ giác ANOM nội tiếp.",
+   "b) Chứng minh H là trung điểm của MN và AH·AO = AB·AC.",
+   "c) Gọi D là trung điểm của HQ, từ H kẻ đường thẳng HJ vuông góc với MD (J ∈ MD) và cắt đường thẳng MP tại E. Chứng minh hai tam giác EMH và MQD đồng dạng và P là trung điểm của ME."
+  ],
+  "ghi_chu": "Cùng đề với tệp #32 (pdf).",
+  "_tram": "tt2",
+  "trung": [
+   "Thi thử vào 10 tháng 4/2026 – Phường Tây Tựu (năm học 2026-2027), bản pdf"
+  ],
+  "id": "k79"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-thang-5-nam-2026-lien-truong-thcs-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 tháng 5/2026 – Liên trường THCS Hà Nội",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nội tiếp (O) đường kính AB (AC < BC). Trên dây BC lấy điểm H khác B và C, tia AH cắt đường tròn (O) tại điểm thứ hai là D. Kẻ HE vuông góc với AB (E ∈ AB). Tia CE cắt đường tròn (O) tại điểm thứ hai F.",
+  "y": [
+   "a) Chứng minh: tứ giác ACHE nội tiếp.",
+   "b) Chứng minh: EH là tia phân giác của ∠CED (cung trong đề) từ đó suy ra DF ∥ HE.",
+   "c) Gọi M, N lần lượt là chân đường vuông góc kẻ từ F xuống AC, BC. Chứng minh: MN, AB, DF đồng quy."
+  ],
+  "ghi_chu": "Tệp quét ảnh; không ghi rõ tên đơn vị trong phần đã xem (suy từ tên tệp).",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k80"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-thang-5-nam-2026-truong-thcs-my-dinh-1-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 tháng 5/2026 – THCS Mỹ Đình 1",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn với AB > AC. Các đường cao BM và CN cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh BNMC là tứ giác nội tiếp.",
+   "b) Gọi D là giao điểm của AH và BC. Chứng minh AN·AB = AM·AC và DA là tia phân giác của góc NDM.",
+   "c) Đường thẳng qua điểm D và song song với MN cắt AB và CN lần lượt tại hai điểm P và Q. Chứng minh D là trung điểm của PQ."
+  ],
+  "ghi_chu": "Tệp quét ảnh. Bài KHÔNG nêu đường tròn trong giả thiết (chỉ có tứ giác nội tiếp ở ý a).",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k81"
+ },
+ {
+  "tep": "Thi thử vào 10/de-thi-thu-vao-lop-10-mon-toan-thang-5-nam-2026-truong-thcs-tay-mo-ha-noi.pdf",
+  "nguon": "Thi thử vào 10 tháng 5/2026 – THCS Tây Mỗ",
+  "nam": 2025,
+  "loai": "khao_sat",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và điểm A nằm ngoài đường tròn. Kẻ các tiếp tuyến AB, AC tới đường tròn (O), (B, C là các tiếp điểm). Qua điểm A kẻ một đường thẳng cắt đường tròn (O) tại hai điểm M, N sao cho AM < AN và tia AM nằm giữa hai tia AB và AO. Đoạn thẳng BC cắt đoạn thẳng AO tại điểm I. Hạ OH vuông góc với MN tại điểm H.",
+  "y": [
+   "a) Chứng minh các điểm A, B, H, O, C cùng thuộc một đường tròn.",
+   "b) Tia BH cắt đường tròn (O) tại điểm thứ hai là D. Chứng minh: OB² = OI·OA và ∠ODI = ∠OAD (góc/cung trong đề).",
+   "c) Đường thẳng NM cắt BC tại điểm K. Đường thẳng DA cắt đường tròn (O) tại điểm thứ hai là E. Chứng minh: ΔAKC ∽ ΔBCD và CE đi qua trung điểm của đoạn thẳng KA."
+  ],
+  "ghi_chu": "Tệp quét ảnh.",
+  "_tram": "tt2",
+  "trung": [],
+  "id": "k82"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-chuyen-nam-2025-2026-so-gddt-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 Hà Nội – Toán chuyên (vòng 2) 2025-2026 (tệp là hướng dẫn giải CLB Toán Cơ Sở)",
+  "nam": 2025,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu IV (Toán chuyên)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "?",
+  "y": [],
+  "ghi_chu": "chuyên. Tệp chỉ có LỜI GIẢI, không có đề bài. Từ lời giải: AK là đường kính đường tròn (O) ngoại tiếp ABC, H trực tâm, M trung điểm BC, T,H,K thẳng hàng, có các điểm D,N,E,F,G,X,U; không đủ để chép giả thiết",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k83"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-chuyen-nam-2025-2026-so-gddt-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 Hà Nội – Toán chuyên Tin 2025-2026 (tệp là hướng dẫn giải CLB Toán Cơ Sở)",
+  "nam": 2025,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu IV (Tin chuyên)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "?",
+  "y": [],
+  "ghi_chu": "chuyên. Tệp chỉ có LỜI GIẢI, không có đề bài; có các điểm M,N,P,Q,S,D,I,L,H không chắc vai trò",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k84"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-chuyen-nam-2026-2027-so-gddt-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 Hà Nội – Toán chuyên (Chuyên Toán) 2026-2027",
+  "nam": 2026,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu IV (Chuyên Toán)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC cân tại A, có đường cao AH. Lấy điểm O thuộc đoạn thẳng AH sao cho OH > OA. Đường thẳng AB cắt đường tròn tâm O bán kính OB tại điểm thứ hai T. Lấy điểm E thuộc đoạn thẳng AB sao cho AE > AT. Đường trung trực của đoạn thẳng CE cắt đường thẳng AH tại điểm N.",
+  "y": [
+   "1) Chứng minh bốn điểm A, E, N, C cùng thuộc một đường tròn.",
+   "2) Đường thẳng qua điểm A và song song với đường thẳng BC cắt đường trung trực của đoạn thẳng CE tại điểm K. Gọi F là trung điểm của đoạn thẳng ET. Chứng minh ∠OFK = 90°.",
+   "3) Chứng minh đường tròn tâm O bán kính OB, đường tròn đường kính NK và đường thẳng TK cùng đi qua một điểm."
+  ],
+  "ghi_chu": "chuyên; tệp cũng có lời giải",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k85"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-chuyen-nam-2026-2027-so-gddt-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 Hà Nội – Toán chuyên (Chuyên Tin) 2026-2027",
+  "nam": 2026,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu IV (Chuyên Tin)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn (AB < AC), nội tiếp đường tròn (O). Gọi M là trung điểm của đoạn thẳng BC. Đường thẳng MO cắt đường tròn (O) tại hai điểm E, F (ME < MF). Kẻ đường thẳng qua E vuông góc với đường thẳng AC tại điểm D. Gọi H là trực tâm của tam giác ABC và S là trung điểm của đoạn thẳng HE.",
+  "y": [
+   "1) Chứng minh tam giác BAF đồng dạng với tam giác MDC.",
+   "2) Đường thẳng AH cắt đường tròn (O) tại điểm thứ hai Q. Đường thẳng QF cắt đường thẳng BC tại điểm T. Chứng minh điểm S thuộc đường thẳng MD và ∠TSO = 90°.",
+   "3) Đường thẳng qua S vuông góc với đường thẳng BS cắt đường thẳng AC tại điểm P. Chứng minh PA = PF."
+  ],
+  "ghi_chu": "chuyên; tệp cũng có lời giải",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k86"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-nam-2025-2026-so-gddt-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 Hà Nội – môn Toán 2025-2026 (đề chính thức, 08/6/2025)",
+  "nam": 2025,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn (AB < AC), nội tiếp đường tròn (O). Đường cao AD của tam giác ABC cắt đường tròn (O) tại điểm E (E khác A). Gọi K là chân đường vuông góc kẻ từ điểm E đến đường thẳng AB.",
+  "y": [
+   "a) Chứng minh bốn điểm E, D, B, K cùng thuộc một đường tròn.",
+   "b) Đường thẳng AO cắt đường thẳng BC tại điểm S. Chứng minh EA là tia phân giác của góc CEK và AB·AC = AE·AS.",
+   "c) Gọi H là trực tâm của tam giác ABC và I là trung điểm của đoạn thẳng AB. Chứng minh đường thẳng SI vuông góc với đường thẳng HK."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026"
+  ],
+  "id": "k87"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-nam-2026-2027-so-gddt-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 Hà Nội – môn Toán 2026-2027 (đề chính thức, 31/5/2026)",
+  "nam": 2026,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A (AB < AC) nội tiếp đường tròn tâm O, đường kính BC. Lấy điểm H thuộc đoạn thẳng AB sao cho HB > HA (H khác A). Kẻ đường thẳng qua H vuông góc với đường thẳng BC tại điểm D và cắt đường thẳng AC tại điểm E.",
+  "y": [
+   "a) Chứng minh bốn điểm A, H, D, C cùng thuộc một đường tròn.",
+   "b) Đường thẳng CH cắt đường tròn (O) tại điểm thứ hai F. Đường thẳng qua A vuông góc với đường thẳng ED cắt đường thẳng DF tại điểm M. Chứng minh AE·BC = EH·AB và ∠EMH = 90°.",
+   "c) Đường thẳng BM cắt đường tròn (O) tại điểm thứ hai K. Chứng minh tam giác HKM là tam giác cân."
+  ],
+  "ghi_chu": "câu a) đề in 'A, H, D, C' (không phải B)",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k88"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-vong-1-nam-2025-truong-chuyen-khtn-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 chuyên KHTN (ĐHQG Hà Nội) – Toán vòng 1, 2025",
+  "nam": 2025,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu III",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn, không cân. Trên các cạnh CA, AB lần lượt lấy các điểm E, F (không trùng các đỉnh tam giác) sao cho AE = AF. Trên đường thẳng EF lấy các điểm M, N sao cho CM vuông góc CA, BN vuông góc BA. K là giao điểm của BN và CM.",
+  "y": [
+   "1) Chứng minh rằng KM = KN.",
+   "2) Dựng các hình bình hành ANQF và AMRE. Chứng minh rằng ∠NQK = ∠MRK.",
+   "3) Gọi L, J lần lượt là hình chiếu vuông góc của M, N lên đường thẳng BC, S là giao điểm của JF và LE, T là điểm đối xứng với S qua EF. Chứng minh rằng A, T, K thẳng hàng."
+  ],
+  "ghi_chu": "chuyên; giả thiết không có đường tròn (tam giác, hình bình hành). Kí hiệu góc ở câu 2 trong ảnh là dấu cung/góc in nhỏ, đọc là ∠NQK = ∠MRK",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k89"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-vong-1-nam-2026-truong-thpt-chuyen-khtn-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 chuyên KHTN (ĐHQG Hà Nội) – Toán vòng 1, 2026",
+  "nam": 2026,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu III",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho hình thoi ABCD với ∠BAD < 90°. Trên cạnh AD lấy điểm M (M ≠ A, D). Các đường thẳng CM và AB cắt nhau tại Q.",
+  "y": [
+   "1) Chứng minh rằng hai tam giác BCQ và DMC đồng dạng.",
+   "2) Trên cạnh AB lấy điểm N (N ≠ A, B). Đường thẳng CN cắt đường thẳng AD tại R. Chứng minh rằng BN/BQ = DM/DR.",
+   "3) Gọi (O) là đường tròn tiếp xúc với AB, AD lần lượt tại B, D. Giả sử tiếp tuyến qua R (khác RD) và tiếp tuyến qua Q (khác QB) của (O) cắt nhau tại P. Gọi giao điểm của AP và QR là S. Chứng minh rằng đường thẳng CS đi qua trung điểm của MN."
+  ],
+  "ghi_chu": "chuyên",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k90"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-vong-2-nam-2025-truong-chuyen-khtn-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 chuyên KHTN (ĐHQG Hà Nội) – Toán vòng 2, 2025",
+  "nam": 2025,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu III",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC cân tại A có O là trung điểm BC và ∠BAC < 90°. Xét đường tròn (O) tiếp xúc các cạnh CA, AB theo thứ tự tại R, Q. Trên các cạnh CA, AB lần lượt lấy E, F (không trùng các đỉnh tam giác) sao cho EF tiếp xúc (O) tại P và EF không song song BC. Gọi H, K lần lượt là trực tâm các tam giác OFB, OEC. Gọi giao điểm của FH, EK với BC lần lượt là M, N.",
+  "y": [
+   "1) Chứng minh rằng hai tam giác OHM, OKN đồng dạng và OK/OH = AE/AF.",
+   "2) Dựng điểm G sao cho OHGK là hình bình hành. Chứng minh rằng O, G, P thẳng hàng.",
+   "3) Lấy S, T lần lượt đối xứng với Q, R qua BC. Giả sử X là giao điểm của SF và TE, D là giao điểm của BS và CT. Chứng minh rằng AX song song với PD."
+  ],
+  "ghi_chu": "chuyên",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k91"
+ },
+ {
+  "tep": "Đề chính thức vào 10/de-tuyen-sinh-lop-10-mon-toan-vong-2-nam-2026-truong-thpt-chuyen-khtn-ha-noi.pdf",
+  "nguon": "Tuyển sinh vào 10 chuyên KHTN (ĐHQG Hà Nội) – Toán vòng 2, 2026 (tệp có lời giải MathExpress)",
+  "nam": 2026,
+  "loai": "vao10_chinh_thuc",
+  "vi_tri": "Câu IV",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tứ giác ABCD nội tiếp đường tròn (O) với ∠DCB < ∠ADC < 90°, giả sử có điểm P nằm trong tứ giác ABCD sao cho PA vuông góc AD và PB vuông góc BC. Dựng hình bình hành PAQB. Gọi K là hình chiếu vuông góc của Q lên AB.",
+  "y": [
+   "1) Chứng minh rằng ∠KQB = ∠BCD.",
+   "2) Gọi H là hình chiếu vuông góc của P lên CD. Chứng minh rằng HD/HC = KB/KA.",
+   "3) Lấy điểm R sao cho DR song song AH và CR song song BH. Gọi giao điểm của hai đường thẳng RH và AB là L. Chứng minh rằng các điểm D, C, K, L cùng nằm trên một đường tròn."
+  ],
+  "ghi_chu": "chuyên",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k92"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-cuoi-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập cuối HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Phần II.3 Hình học – Dạng 3, Bài 35",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O), các đường cao AD, BE và CF cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh tứ giác BFEC nội tiếp, xác định tâm và bán kính của đường tròn ngoại tiếp tứ giác BFEC.",
+   "b) Đường thẳng EF cắt đường thẳng BC tại M và cắt đường tròn (O) tại K và T (K nằm giữa M và T). Chứng minh rằng: MK·MT = ME·MF.",
+   "c) Chứng minh ∠MDK = ∠MTI."
+  ],
+  "ghi_chu": "? điểm I ở câu c) không được định nghĩa trong đề (có thể in nhầm, ví dụ ∠MTD); chữ in/scan nhỏ",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương ôn tập cuối HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025"
+  ],
+  "id": "k93"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-cuoi-ki-2-toan-9-nam-2024-2025-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập cuối HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Phần II.3 Hình học – Dạng 3, Bài 49",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho hình bình hành ABCD có đỉnh D nằm trên đường tròn đường kính AB. Kẻ DM và BN cùng vuông góc với đường chéo AC.",
+  "y": [
+   "Chứng minh tứ giác CBMD nội tiếp."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k94"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-cuoi-ki-2-toan-9-nam-2024-2025-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập cuối HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Phần II.3 Hình học – Dạng 3, Bài 50",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A. Lấy điểm M bất kì trên đoạn AC, đường tròn đường kính CM cắt hai đường thẳng BM và BC lần lượt tại D và N.",
+  "y": [
+   "a) Tứ giác ABCD nội tiếp.",
+   "b) Các đường thẳng AB, MN, CD cùng đi qua một điểm."
+  ],
+  "ghi_chu": "đề in 'Chứng minh rằng: a) Tứ giác ABCD nội tiếp'",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k95"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Chủ đề 4 Hình học – Bài 1.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn với AB < AC. Các đường cao BM, CN cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh tứ giác AMHN nội tiếp.",
+   "b) Gọi D là giao điểm của AH và BC. Chứng minh AD là phân giác của ∠MDN.",
+   "c) Đường thẳng qua D và song song với MN cắt AB, CN lần lượt tại I, J. Chứng minh D là trung điểm IJ."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k96"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Chủ đề 4 Hình học – Bài 2.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A (AB < AC) nội tiếp trong đường tròn tâm O. Dựng đường thẳng d qua A song song BC, đường thẳng d' qua C song song BA, gọi D là giao điểm của d và d'. Dựng AE vuông góc BD (E nằm trên BD), F là giao điểm của BD với đường tròn (O).",
+  "y": [
+   "a) Tứ giác AECD nội tiếp được trong đường tròn.",
+   "b) Chứng minh ∠AOF = 2∠CAE.",
+   "c) Chứng minh tứ giác AECF là hình bình hành.",
+   "d) Chứng minh DF·DB = 2AB²."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025"
+  ],
+  "id": "k97"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Chủ đề 4 Hình học – Bài 3.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) và dây MN cố định (MN < 2R). Kẻ đường kính AB vuông góc với dây MN tại E. Lấy điểm C thuộc dây MN (C khác M, N, E). Đường thẳng BC cắt đường tròn (O; R) tại điểm K (K khác B).",
+  "y": [
+   "a) Chứng minh AKCE là tứ giác nội tiếp.",
+   "b) Chứng minh BM² = BK·BC.",
+   "c) Gọi I là giao điểm của hai đường thẳng AK, MN; D là giao điểm của hai đường thẳng AC và BI. Chứng minh điểm C cách đều ba cạnh của tam giác DEK."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k98"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Chủ đề 4 Hình học – Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn và AB < AC. Vẽ các đường cao AD, BE, CF của tam giác đó. Gọi H là giao điểm của các đường cao vừa vẽ.",
+  "y": [
+   "a) Chứng minh rằng các tứ giác AEHF và BFEC nội tiếp.",
+   "b) Gọi M, N lần lượt là trung điểm của các đoạn thẳng AH, BC. Chứng minh rằng FM·FC = FN·FA.",
+   "c) Gọi P, Q lần lượt là chân các đường vuông góc kẻ từ M, N đến đường thẳng DF. Chứng minh rằng đường tròn đường kính PQ đi qua giao điểm của FE, MN."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k99"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Chủ đề 4 Hình học – Bài 5.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A nội tiếp đường tròn tâm O. Kẻ đường kính AD. Tiếp tuyến của đường tròn (O) tại D cắt các đường thẳng AB, AC lần lượt tại E và F.",
+  "y": [
+   "a) Chứng minh hai tam giác ABC và AFE đồng dạng với nhau.",
+   "b) Gọi I là trung điểm của EF và K là hình chiếu vuông góc của A trên cạnh BC. Chứng minh ba điểm A, K, I thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k100"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Đề ôn 01 – Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) có hai đường kính AB và MN vuông góc với nhau. Trên tia đối của tia MA lấy điểm C khác điểm M. Gọi H là chân đường vuông góc kẻ từ điểm M đến đường thẳng BC.",
+  "y": [
+   "a) Chứng minh bốn điểm O, M, H, B cùng thuộc một đường tròn.",
+   "b) Hai đường thẳng MB và OH cắt nhau tại E. Chứng minh ∠MHO = ∠MNA và ME·MH = BE·HC.",
+   "c) Gọi P là giao điểm thứ hai của đường tròn (O) và đường tròn ngoại tiếp tam giác MHC. Chứng minh ba điểm C, P, E thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k101"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Đề ôn 02 – Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC) nội tiếp đường tròn (O). Hai đường cao BE và CF của tam giác ABC cắt nhau tại điểm H. Gọi K là trung điểm BC.",
+  "y": [
+   "a) Chứng minh ΔAEF đồng dạng ΔABC.",
+   "b) Chứng minh đường thẳng OA vuông góc với đường thẳng EF.",
+   "c) Đường phân giác góc FHB cắt AB và AC lần lượt tại M và N. Gọi I là trung điểm của MN, J là trung điểm của AH. Chứng minh tứ giác AFHI nội tiếp và ba điểm I, J, K thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập cuối HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026",
+   "Ôn tập giữa HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026",
+   "Ôn tập giữa kì 2 Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2024-2025",
+   "Ôn tập giữa kì 2 Toán 9 – THCS Nguyễn Bỉnh Khiêm (Hà Nội) 2025-2026"
+  ],
+  "id": "k102"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Đề ôn 03 – Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm (O) và dây BC cố định không đi qua O. Trên cung lớn BC lấy điểm A sao cho AB < AC. Kẻ đường kính AK, E là hình chiếu của C trên AK. M là trung điểm của BC.",
+  "y": [
+   "a) Chứng minh bốn điểm C, E, M, O cùng thuộc một đường tròn.",
+   "b) Kẻ AD ⊥ BC tại D. Chứng minh AD·AK = AB·AC và ΔMDE cân.",
+   "c) Gọi F là hình chiếu của B trên AK. Chứng minh khi A di chuyển trên cung lớn BC thì tâm đường tròn ngoại tiếp ΔDEF là 1 điểm cố định."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập cuối HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026"
+  ],
+  "id": "k103"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Đề ôn 04 – Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O, R) có hai đường kính AB và CD vuông góc tại O. Gọi I là trung điểm của OB. Tia CI cắt đường tròn (O) tại E. Gọi H là giao điểm của AE và CD.",
+  "y": [
+   "a) Chứng minh rằng bốn điểm O, I, E, D cùng thuộc một đường tròn.",
+   "b) Chứng minh rằng AH·AE = 2R² và OA = 3·OH.",
+   "c) Gọi K là hình chiếu của O trên BD, Q là giao điểm của AD và BE. Chứng minh rằng Q, K, I thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa kì 2 Toán 9 – THCS Nguyễn Bỉnh Khiêm (Hà Nội) 2024-2025",
+   "Ôn tập giữa HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026"
+  ],
+  "id": "k104"
+ },
+ {
+  "tep": "Đề cương/CKII/de-cuong-hoc-ki-2-toan-9-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nguon": "Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Đề ôn 05 – Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tứ giác ABCD nội tiếp đường tròn tâm O, đường kính AD (B thuộc cung nhỏ AC). Gọi giao điểm hai đường chéo AC, BD là H. Kẻ HK ⊥ AD tại K. Tia BK cắt (O) tại điểm thứ hai là F.",
+  "y": [
+   "a) Chứng minh rằng bốn điểm A, B, H, K cùng thuộc một đường tròn.",
+   "b) Chứng minh rằng AD ⊥ CF.",
+   "c) Gọi P, Q lần lượt là hình chiếu vuông góc của F trên các đường thẳng AB, BD. Chứng minh rằng PQ ∥ BC và ba đường thẳng PQ, AD, CF đồng quy."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k105"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-van-yen-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Văn Yên (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Phần II Hình học – Dạng 2, Bài 1",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) đường kính AB. Gọi I là trung điểm của AO, qua I kẻ dây CD ⊥ AB.",
+  "y": [
+   "a) Chứng minh: Tứ giác ACOD là hình thoi.",
+   "b) Gọi CB cắt AD tại E, qua E kẻ EH ⊥ AB. Chứng minh: bốn điểm E, H, A, C cùng thuộc 1 đường tròn.",
+   "c) Chứng minh: HC là tiếp tuyến của (O)."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập cuối HK II Toán 9 – THCS Văn Yên 2024-2025 (bản .docx, nội dung trùng tệp .pdf)"
+  ],
+  "id": "k106"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-van-yen-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Văn Yên (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Phần II Hình học – Dạng 2, Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC vuông tại A (AB > AC), đường cao AH. Trên nửa mặt phẳng bờ BC có chứa điểm A vẽ nửa đường tròn (O) đường kính BH cắt AB tại M, nửa đường tròn (O') đường kính HC cắt AC tại N.",
+  "y": [
+   "a) Chứng minh: A, N, H, M cùng thuộc 1 đường tròn.",
+   "b) Chứng minh: AM·AB = AN·AC = MN².",
+   "c) Chứng minh: MN là tiếp tuyến chung của (O) và (O')."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập cuối HK II Toán 9 – THCS Văn Yên 2024-2025 (bản .docx, nội dung trùng tệp .pdf)"
+  ],
+  "id": "k107"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-van-yen-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Văn Yên (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Phần II Hình học – Dạng 2, Bài 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R), lấy điểm A nằm bên ngoài đường tròn. Kẻ đường thẳng d vuông góc với OA tại A. Lấy điểm M ∈ d, kẻ tiếp tuyến MB, MC với (O) (B, C là tiếp điểm), dây BC cắt OM, OA thứ tự tại H, K.",
+  "y": [
+   "a) Chứng minh năm điểm A, B, O, C, M cùng thuộc 1 đường tròn.",
+   "b) Chứng minh: OH·OM = R²; OK·OA = OH·OM.",
+   "c) Tìm vị trí của M để diện tích tam giác OHK max."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập cuối HK II Toán 9 – THCS Văn Yên 2024-2025 (bản .docx, nội dung trùng tệp .pdf)"
+  ],
+  "id": "k108"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-van-yen-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Văn Yên (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Phần II Hình học – Dạng 2, Bài 4",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho (O; R), đường kính AB, bán kính OC ⊥ AB, M thuộc cung AC nhỏ, BM cắt AC tại H, K là hình chiếu của H trên AB, trên đoạn BM lấy E sao cho BE = AM.",
+  "y": [
+   "a) Tứ giác CBKH nội tiếp.",
+   "b) cung ACM = cung ACK (∠ACM = ∠ACK, dấu cung trong ảnh).",
+   "c) ΔECM vuông cân.",
+   "d) AH·AC + BH·BM = 4R²"
+  ],
+  "ghi_chu": "K hình chiếu H trên AB; câu b đề in dấu cung/góc, chép ∠ACM = ∠ACK",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập cuối HK II Toán 9 – THCS Văn Yên 2024-2025 (bản .docx, nội dung trùng tệp .pdf)"
+  ],
+  "id": "k109"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-van-yen-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Văn Yên (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Phần II Hình học – Dạng 2, Bài 5",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC nhọn nội tiếp (O; R), các đường cao BE, CF cắt nhau tại H cắt đường tròn (O) lần lượt tại M, N.",
+  "y": [
+   "a) BCEF nội tiếp.",
+   "b) AE·AC = AF·AB, FE ∥ MN.",
+   "c) MN/AH < 2."
+  ],
+  "ghi_chu": "M,N: BE cắt (O) tại M, CF cắt (O) tại N (đề viết 'lần lượt')",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập cuối HK II Toán 9 – THCS Văn Yên 2024-2025 (bản .docx, nội dung trùng tệp .pdf)"
+  ],
+  "id": "k110"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Dạng 4 Hình học – Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O), dây cung CD cố định. Gọi B là điểm chính giữa cung nhỏ CD, kẻ đường kính AB cắt CD tại I. Lấy điểm H bất kỳ trên cung lớn CD, HB cắt CD tại E. Đường thẳng AH cắt đường thẳng CD tại P.",
+  "y": [
+   "a) Chứng minh: Tứ giác PHIB nội tiếp.",
+   "b) Chứng minh: AH·AP = AI·AB.",
+   "c) Gọi K là giao điểm của đường thẳng AE và BP. Kẻ KM ⊥ AB cắt AB tại M, cắt đường tròn (O) tại N. Chứng minh N, I, H thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k111"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Đề minh họa số 01 – Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn nội tiếp đường tròn tâm O bán kính R và AH là đường cao của tam giác ABC. Gọi M, N lần lượt là chân đường vuông góc kẻ từ H đến AB và AC.",
+  "y": [
+   "a) Chứng minh bốn điểm A, M, H, N cùng thuộc một đường tròn.",
+   "b) Chứng minh AH² = AM·AB và ∠ANM = ∠ABC.",
+   "c) Cho biết AH = R√2. Chứng minh M, O, N thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập cuối HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026",
+   "Cuối kì II 2025-2026 – THCS Ngô Gia Tự (Việt Hưng, Long Biên), đề số 2",
+   "Cuối kì II 2025-2026 – THCS Ngô Gia Tự (Việt Hưng, Long Biên), đề số 2",
+   "Cuối kì II 2024-2025 – THCS Ngọc Thụy (Long Biên), đề 1"
+  ],
+  "id": "k112"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Ngọc Lâm (Long Biên) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Dạng 5 Hình học tổng hợp – Bài 21",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Từ điểm A ở ngoài đường tròn (O; R) vẽ hai tiếp tuyến AB và AC và một đường thẳng qua A không đi qua tâm cắt (O) lần lượt tại D và E (B, C là các tiếp điểm và AD < AE). Gọi I là trung điểm của DE.",
+  "y": [
+   "a) Chứng minh 5 điểm A, B, O, I, C cùng thuộc một đường tròn, xác định tâm và bán kính của đường tròn đó?",
+   "b) Gọi H là giao điểm của OA và BC. Chứng minh: 1) ΔABD ∽ ΔAEB. 2) AH·AO = AD·AE.",
+   "c) Qua B vẽ dây BK ∥ DE. Chứng minh ba điểm K, I, C thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k113"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Ngọc Lâm (Long Biên) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Dạng 5 Hình học tổng hợp – Bài 22",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC nhọn nội tiếp đường tròn (O). AD, BE, CF là ba đường cao của ΔABC cắt nhau tại H.",
+  "y": [
+   "1) Chứng minh bốn điểm A, F, H, E cùng thuộc một đường tròn.",
+   "2) Kẻ đường kính AM của đường tròn (O). Chứng minh AD·AM = AB·AC.",
+   "3) Gọi P là giao điểm của AH và EF. I là giao điểm của AM và BC. K là trung điểm của BC. Chứng minh: H, K, M thẳng hàng và PI ∥ HK."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k114"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Ngọc Lâm (Long Biên) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Dạng 5 Hình học tổng hợp – Bài 23",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A. Vẽ đường tròn tâm C bán kính CA. Từ điểm B kẻ tiếp tuyến BM với đường tròn (C; CA) (M là tiếp điểm, M và A nằm khác phía đối với đường thẳng BC).",
+  "y": [
+   "a) Chứng minh bốn điểm A, C, M và B cùng thuộc một đường tròn.",
+   "b) Lấy điểm N thuộc đoạn AB (N khác A, B). Lấy điểm P thuộc tia đối của tia MB sao cho MP = AN. Chứng minh tam giác CPN là tam giác cân và đường thẳng AM đi qua trung điểm của đoạn NP."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k115"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Ngọc Lâm (Long Biên) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Dạng 5 Hình học tổng hợp – Bài 24",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R). Qua điểm A nằm ngoài đường tròn, vẽ đường thẳng d không đi qua O cắt đường tròn tại hai điểm M và N (M nằm giữa A và N). Vẽ các tiếp tuyến AB, AC với đường tròn (B, C là hai tiếp điểm). Gọi H là trung điểm của MN.",
+  "y": [
+   "1) Chứng minh 4 điểm A, B, O, H cùng thuộc một đường tròn.",
+   "2) Chứng minh AB² = AM·AN.",
+   "3) Qua M vẽ đường thẳng song song với AC cắt BC tại P. Đường thẳng NP cắt AC tại I. Chứng minh rằng ∠BHM = ∠BPM và I là trung điểm của AC."
+  ],
+  "ghi_chu": "c) dấu góc ∠BHM = ∠BPM đọc từ ảnh scan",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k116"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-cuoi-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nguon": "Ôn tập cuối HK II Toán 9 – THCS Ngọc Lâm (Long Biên) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "Dạng 5 Hình học tổng hợp – Bài 25",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O) đường kính BC. Lấy điểm A trên nửa đường tròn (O) sao cho AB < AC (A ≠ B). Kẻ AH vuông góc với BC tại điểm H. Đường tròn (I) đường kính AH cắt các cạnh AB, AC lần lượt tại các điểm E, F (E, F ≠ A).",
+  "y": [
+   "1) Chứng minh tứ giác AEHF là hình chữ nhật.",
+   "2) Chứng minh ∠HAC = ∠ABC và tứ giác BEFC là tứ giác nội tiếp.",
+   "3) Đường tròn (I) cắt nửa đường tròn (O) tại điểm S (S ≠ A). Đường thẳng EF cắt đường thẳng BC tại điểm K. Chứng minh AO vuông góc với EF và A, S, K là ba điểm thẳng hàng."
+  ],
+  "ghi_chu": "2) dấu góc ∠HAC = ∠ABC đọc từ ảnh scan",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k117"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-ba-dinh-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "III. Hình học – Bài 37",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R), dây MN cố định (MN < 2R). Kẻ đường kính AB vuông góc với dây MN tại E. Lấy điểm C thuộc dây MN (C khác M, N, E), BC cắt đường tròn (O) tại điểm K (K khác B).",
+  "y": [
+   "a) Chứng minh AKCE là tứ giác nội tiếp.",
+   "b) Chứng minh BM² = BC·BK.",
+   "c) Gọi I là giao điểm của MN và AK, D là giao điểm của AC và IB. Chứng minh D thuộc (O) và DA là tia phân giác của góc KDE.",
+   "d) Chứng minh tâm đường tròn ngoại tiếp tam giác MCK nằm trên một đường thẳng cố định khi C chuyển động trên MN."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k118"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-ba-dinh-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "III. Hình học – Bài 38",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn (AB < AC), nội tiếp đường tròn (O). Tiếp tuyến tại điểm A của đường tròn (O) cắt đường thẳng BC tại điểm S. Gọi I là chân đường vuông góc kẻ từ điểm O đến đường thẳng BC.",
+  "y": [
+   "a) Chứng minh tứ giác SAOI là tứ giác nội tiếp.",
+   "b) Gọi H và D lần lượt là chân các đường vuông góc kẻ từ điểm A đến các đường thẳng SC. Chứng minh ∠OAH = ∠IAD.",
+   "c) Vẽ đường cao CE của tam giác ABC. Gọi Q là trung điểm của đoạn thẳng BE. Đường thẳng QD cắt đường thẳng AH tại điểm K. Chứng minh BQ·BA = BD·BI."
+  ],
+  "ghi_chu": "b) đề in 'đến các đường thẳng SC' (thiếu 'SO và', xem Câu 42 đề cương Nghĩa Tân tệp 22: H, D là chân đường vuông góc từ A đến SO và SC)",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025",
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k119"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-ba-dinh-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "III. Hình học – Bài 39",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC). Vẽ đường tròn tâm O đường kính BC cắt các đường thẳng AB, AC lần lượt tại M và N. Gọi H là giao điểm của BN và CM.",
+  "y": [
+   "a) Chứng minh tứ giác AMHN nội tiếp.",
+   "b) Chứng minh MA·MB = MH·MC.",
+   "c) Gọi D là trung điểm của đoạn thẳng MN. Gọi E là giao điểm của đường thẳng MN và tiếp tuyến của (O) tại điểm C. Qua C kẻ đường thẳng song song với BN, cắt AB tại K. Chứng minh ∠NDC = ∠EOC và ba điểm O, E, K thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2025-2026",
+   "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2024-2025"
+  ],
+  "id": "k120"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-ba-dinh-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "III. Hình học – Bài 40",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) và một điểm S nằm ngoài đường tròn. Từ điểm S vẽ hai tiếp tuyến SA, SB với (O) (A, B là các tiếp điểm).",
+  "y": [
+   "a) Chứng minh OASB là tứ giác nội tiếp.",
+   "b) Kẻ đường kính BD của (O). Đường thẳng SD cắt (O) tại C (C khác D). Chứng minh SA·SB = SC·SD.",
+   "c) Gọi I là giao điểm của hai đoạn thẳng SO và AB. Tia CI cắt đường tròn (O) tại điểm thứ hai là M. Chứng minh ΔSCI ∽ ΔSOD và ba điểm A, O, M thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k121"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-ba-dinh-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "III. Hình học – Bài 41",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và một dây BC cố định khác đường kính. Lấy điểm A là điểm bất kì trên cung lớn BC sao cho tam giác ABC nhọn và AB < AC. Kẻ các đường cao AE, CF của ΔABC và đường kính AD của (O). Gọi N là hình chiếu vuông góc của C trên AD.",
+  "y": [
+   "a) Chứng minh 4 điểm A, E, N, C cùng thuộc một đường tròn và EN ∥ BD.",
+   "b) Tia phân giác của góc BAC cắt BC tại P và cắt (O) tại điểm thứ hai là Q. Chứng minh AB·AC = AP·AQ.",
+   "c) Chứng minh khi điểm A di động trên cung lớn BC và thoả mãn điều kiện đề bài thì đường thẳng NF luôn đi qua một điểm cố định."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k122"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-ba-dinh-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "III. Hình học – Bài 42",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC (AB > AC) nội tiếp (O). Gọi M là trung điểm của BC. Hai điểm E và F lần lượt là chân đường vuông góc kẻ từ M đến AB, AC.",
+  "y": [
+   "a) Chứng minh AEMF là tứ giác nội tiếp.",
+   "b) Đường thẳng AM cắt (O) tại điểm thứ hai là K. Chứng minh ∠KBC = ∠MEF và BC·ME = EF·BK.",
+   "c) Đường thẳng AO cắt BC tại D. Gọi S là trung điểm của EF. Chứng minh AD ∥ SM."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k123"
+ },
+ {
+  "tep": "Đề cương/CKII/on-tap-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-ba-dinh-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_ck2",
+  "vi_tri": "III. Hình học – Bài 43",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R), đường kính AB và CD vuông góc với nhau. Điểm M di động trên cung nhỏ BC. Gọi N, E lần lượt là giao điểm của AM với CD, CB. Tia CM cắt AB tại S, MD cắt AB tại F. Kẻ CH vuông góc với AM tại H.",
+  "y": [
+   "a) Chứng minh A, C, H, O cùng thuộc một đường tròn.",
+   "b) Chứng minh SA·SB = SO·SF.",
+   "c) Chứng minh OH ∥ DM và OH là tia phân giác của góc COM.",
+   "d) Chứng minh diện tích tứ giác ANFD không phụ thuộc vào vị trí điểm M di động trên cung nhỏ BC."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k124"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hk2-toan-9-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 5 Hình học phẳng – Bài 38",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) đường kính AB = 2R. Gọi C là trung điểm của OA. Dây MN vuông góc AB tại C. Trên cung nhỏ MB lấy điểm E bất kì (E khác M, B). Nối AE cắt MN tại H.",
+  "y": [
+   "a) Chứng minh 4 điểm B, C, H, E cùng thuộc một đường tròn.",
+   "b) Chứng minh AH·AE = AB·AC và tam giác BMN đều.",
+   "c) Tìm vị trí của điểm E trên cung nhỏ MB để tổng EM + EN + EB có giá trị lớn nhất."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k125"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hk2-toan-9-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 5 Hình học phẳng – Bài 39",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Từ một điểm A nằm ngoài đường tròn (O) kẻ hai tiếp tuyến AB và AC đến đường tròn (B và C là các tiếp điểm).",
+  "y": [
+   "a) Chứng minh ABOC là tứ giác nội tiếp.",
+   "b) Từ C hạ CK ⊥ BA (K thuộc AB). Đường thẳng qua O vuông góc với CK cắt CK và CA lần lượt tại E và F. Chứng minh OF = OA và OE·OF = R².",
+   "c) Gọi I là giao điểm của OK và BF. Chứng minh rằng: ΔKBO ∽ ΔBOF và CI ⊥ IA."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k126"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hk2-toan-9-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 5 Hình học phẳng – Bài 40",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn, các đường cao AE, BF và CN cắt nhau tại H (E ∈ BC, F ∈ AC, N ∈ AB).",
+  "y": [
+   "a) Chứng minh tứ giác CEHF nội tiếp.",
+   "b) Kéo dài FE cắt đường tròn đường kính BC tại M. Chứng minh BM = BN.",
+   "c) Biết AH = BC. Tính số đo góc A của tam giác ABC."
+  ],
+  "ghi_chu": "b) chép theo lớp chữ PDF ('đường tròn đường kính BC'); ảnh scan nhỏ có thể đọc là 'đường thẳng BC'",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k127"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hk2-toan-9-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 5 Hình học phẳng – Bài 41",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và điểm A nằm bên ngoài đường tròn. Từ A kẻ các tiếp tuyến AM, AN với đường tròn (O) (M, N là các tiếp điểm). Một đường thẳng đi qua A cắt đường tròn (O) tại hai điểm P, Q sao cho P nằm giữa A và Q, dây cung PQ không đi qua tâm O. Gọi I là trung điểm của đoạn PQ, J là giao điểm của hai đường thẳng AQ và MN.",
+  "y": [
+   "a) Năm điểm A, M, O, I, N cùng nằm trên một đường tròn và ∠JIM = ∠JIN.",
+   "b) Tam giác AMP đồng dạng với tam giác AQM. Và AP·AQ = AI·AJ."
+  ],
+  "ghi_chu": "đề in 'AQ và MN' ; J là giao AQ và MN theo ảnh",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k128"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hk2-toan-9-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 5 Hình học phẳng – Bài 42",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O, đường kính AB. Lấy điểm C thuộc đường tròn sao cho 0 < CA < CB. Lấy điểm H trên cạnh BC, tia AH cắt đường tròn tại điểm thứ hai D. Kẻ HE vuông góc với AB tại E.",
+  "y": [
+   "a) Chứng minh ACHE là tứ giác nội tiếp.",
+   "b) Tia CE cắt đường tròn (O) tại điểm thứ hai F. Chứng minh EH ∥ DF.",
+   "c) Gọi I là giao điểm của DE và BC. Chứng minh: CH·IB = IH·BC."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k129"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hk2-toan-9-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 5 Hình học phẳng – Bài 44",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) đường kính AB. Dây cung MN vuông góc với AB (AM < BM). Hai đường thẳng BM và NA cắt nhau tại K. Gọi H là chân đường vuông góc kẻ từ K đến đường thẳng AB.",
+  "y": [
+   "a) Chứng minh tứ giác AHKM nội tiếp trong một đường tròn.",
+   "b) Chứng minh rằng NB·HK = AN·HB.",
+   "c) Chứng minh HM là tiếp tuyến của đường tròn (O)."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025",
+   "Hướng dẫn ôn tập giữa kì II Toán 9 – THCS Yên Thường 2025-2026"
+  ],
+  "id": "k130"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hk2-toan-9-nam-2024-2025-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 5 Hình học phẳng – Bài 45",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn, AB < AC và nội tiếp đường tròn (O). Gọi BE, CF là các đường cao và H là trực tâm của tam giác ABC.",
+  "y": [
+   "a) Chứng minh tứ giác AEHF là tứ giác nội tiếp.",
+   "b) Đường tròn ngoại tiếp tứ giác AEHF cắt đường tròn (O) tại điểm thứ hai I (A không trùng với I). Chứng minh hai tam giác IBC và IFE đồng dạng với nhau.",
+   "c) Hai đường thẳng BC và EF cắt nhau tại K. Chứng minh ba điểm A, I, K thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k131"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 1",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Từ điểm A nằm ngoài đường tròn (O; R) (OA > 2R) kẻ hai tiếp tuyến AB, AC (B, C là hai tiếp điểm). Kẻ đường kính CK của (O), AK cắt (O) tại E. Gọi H là giao điểm của OA và BC.",
+  "y": [
+   "a) Chứng minh: OA ⊥ BC tại H và tứ giác ABOC nội tiếp.",
+   "b) Tính số đo ∠KEC và chứng minh: tứ giác AEHC nội tiếp."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k132"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O có hai đường kính AB và CD vuông góc với nhau. Lấy điểm M bất kì trên cung nhỏ CB (M khác B và C), kẻ AM cắt CD tại N.",
+  "y": [
+   "a) Tính ∠AMB và chứng minh: tứ giác MNOB nội tiếp.",
+   "b) Đoạn thẳng MD cắt BC ở H. Tính ∠NCH và chứng minh: tứ giác CNHM nội tiếp.",
+   "c) Chứng minh: NH song song với AB."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k133"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho điểm A ở ngoài đường tròn (O). Kẻ hai tiếp tuyến AB, AC với (O), (B, C là tiếp điểm). Kẻ CD vuông góc với AB (D thuộc AB), CD cắt (O) tại M. Vẽ đường tròn đường kính MC cắt AB, AC thứ tự tại E và F. Gọi H là giao điểm của MB và FD, I là giao điểm của MC và EF.",
+  "y": [
+   "a) Chứng minh: tứ giác MDBF nội tiếp.",
+   "b) Chứng minh: DF² = DM·DC.",
+   "c) Trên đoạn AC lấy điểm K sao cho CK = HF. Chứng minh ba điểm H, I, K thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k134"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 4",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Trên nửa đường tròn đường kính AB, lấy hai điểm P, Q sao cho P thuộc cung AQ. Gọi C là giao điểm của tia AP và tia BQ; H là giao điểm của hai dây cung AQ và BP.",
+  "y": [
+   "a) Chứng minh tứ giác CPHQ nội tiếp đường tròn.",
+   "b) Chứng minh ΔCBP ∽ ΔHAP.",
+   "c) Biết AB = 2R, tính theo R giá trị của biểu thức: S = AP·AC + BQ·BC."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k135"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 5",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O; R) đường kính AC, B là điểm chính giữa của cung AC. Lấy điểm N thuộc cung nhỏ AB (N khác A và B). Qua điểm N kẻ tiếp tuyến d với nửa đường tròn đã cho, gọi K là giao điểm của CN và OB. Từ K kẻ đường thẳng vuông góc với OB cắt đường thẳng d ở F.",
+  "y": [
+   "a) Chứng minh tứ giác OKNF nội tiếp được một đường tròn.",
+   "b) Tính độ dài đoạn FK theo R.",
+   "c) Kẻ NH vuông góc với OB tại H. Đường tròn ngoại tiếp ΔOBC cắt NC tại điểm thứ hai là I. Chứng minh ∠OHI = 45°."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k136"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 6",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC (AB > AC). Gọi AH là đường cao của ΔABC (H ∈ BC). Vẽ đường tròn (O) đường kính BC, đường tròn (O) cắt AB tại E. Trên cung nhỏ BE lấy điểm D, CD cắt AH tại G.",
+  "y": [
+   "a) Chứng minh tứ giác BDGH nội tiếp trong một đường tròn.",
+   "b) Đường thẳng EG cắt đường tròn (O) tại điểm M. Hai đường thẳng AH và BM cắt nhau tại I. Chứng minh GA·GI = GE·GM.",
+   "c) Hai đường thẳng AD và CB cắt nhau tại N, DB và CI cắt nhau tại K. Chứng minh NK ∥ AH."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k137"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 7",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) và điểm A cố định nằm ngoài (O). Vẽ đường thẳng d ⊥ OA tại A. Trên d lấy điểm M. Qua M kẻ hai tiếp tuyến ME, MF. FE cắt OA tại B.",
+  "y": [
+   "a) Chứng minh tứ giác MEOF nội tiếp.",
+   "b) Chứng minh OM ⊥ EF và OA·OB = OH·OM.",
+   "c) Gọi MO cắt (O) tại H. Tìm vị trí điểm M để diện tích ABHO lớn nhất."
+  ],
+  "ghi_chu": "? điểm H: b) dùng H (giao OM với EF theo ngữ cảnh) rồi c) lại 'Gọi MO cắt (O) tại H' – nguyên văn đề, không rõ",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k138"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 8",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O, đường kính AB, dây CD vuông góc với AB tại F. Gọi M là một điểm thuộc cung nhỏ BC (M khác B, C), hai đường thẳng AM và CD cắt nhau tại E.",
+  "y": [
+   "a) Chứng minh tứ giác BMEF nội tiếp.",
+   "b) Chứng minh tia MA là phân giác của góc CMD.",
+   "c) Chứng minh AC² = AE·AM."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025"
+  ],
+  "id": "k139"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 10",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho điểm M nằm ngoài đường tròn tâm O. Vẽ tiếp tuyến MA, MB của đường tròn với A, B là các tiếp điểm. Vẽ cát tuyến MCD không đi qua tâm O (C nằm giữa M và D); OM cắt AB và (O) lần lượt tại H, I. Gọi E là trung điểm của DC.",
+  "y": [
+   "a) Chứng minh: MAOB, ABOE nội tiếp.",
+   "b) Chứng minh MC·MD = MA² và ∠MHC = ∠MDO.",
+   "c) Chứng minh: OH·OM + MC·MD = MO²."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025",
+   "Hướng dẫn ôn tập giữa kì II Toán 9 – THCS Yên Thường 2025-2026"
+  ],
+  "id": "k140"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 11",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A nội tiếp (O). Từ một điểm D trên cạnh BC kẻ đường thẳng vuông góc với BC cắt AC tại F và cắt tia đối của tia AB tại E. Gọi H là giao điểm của BF và CE, tia HD cắt (O) tại K.",
+  "y": [
+   "a) Chứng minh tứ giác AECD nội tiếp.",
+   "b) Chứng minh BF·BH = BD·BC và AK ⊥ BC.",
+   "c) Gọi I là trung điểm của EF. Chứng minh OI ⊥ AH."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+   "Hướng dẫn ôn tập giữa kì II Toán 9 – THCS Yên Thường 2025-2026"
+  ],
+  "id": "k141"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 2 Bài tập tổng hợp – Bài 12",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) cố định và một điểm M cố định nằm ngoài đường tròn. Từ M kẻ các tiếp tuyến MA, MB với đường tròn (A, B là các tiếp điểm). Qua M kẻ đường thẳng d bất kì sao cho d cắt đường tròn (O; R) tại hai điểm D, E (D thuộc cung nhỏ AB). Vẽ dây cung AC song song với đường thẳng d. Gọi I, K lần lượt là giao điểm của đường thẳng d với AB và CB.",
+  "y": [
+   "1) Chứng minh tứ giác MAOB nội tiếp.",
+   "2) Chứng minh ΔMAI ∽ ΔBKI và ID/IM = IK/IE.",
+   "3) Tìm điều kiện của đường thẳng d để diện tích của tam giác AKB lớn nhất."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k142"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-da-ton-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Đề minh họa – Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC (AB < AC) có ba góc nhọn nội tiếp đường tròn (O). Các đường cao AD, BE, CF của ΔABC cắt nhau tại H.",
+  "y": [
+   "1) Chứng minh tứ giác CDHE nội tiếp;",
+   "2) Đường thẳng AD cắt đường tròn (O) tại điểm thứ hai là I (I ≠ A). Chứng minh DB·DC = DI·DA; và EB là tia phân giác của ∠DEF.",
+   "3) Gọi đường tròn ngoại tiếp các tam giác AEF cắt (O) tại điểm thứ hai là F. Gọi Q là trung điểm của BC. Chứng minh ba điểm L, H, Q thẳng hàng."
+  ],
+  "ghi_chu": "câu 3: đề in 'tại điểm thứ hai là F' nhưng kết luận dùng L ⇒ lỗi in, điểm thứ hai là L (không chắc); Bài tập thực tế Dạng 1 tính riêng",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)"
+  ],
+  "id": "k143"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Hình học – Câu 36",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O), các đường cao AD, BE, CF cắt nhau tại H. Kẻ đường kính AQ của đường tròn (O) cắt cạnh BC tại I.",
+  "y": [
+   "a) Chứng minh bốn điểm A, F, H, E cùng thuộc một đường tròn.",
+   "b) Chứng minh: ∠BAD = ∠CAQ.",
+   "c) Gọi P là giao điểm của AH và EF. Chứng minh ΔAEP ∽ ΔABI và PI ∥ HQ."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương giữa kì 2 Toán 9 – THCS Thăng Long (Hà Nội) 2024-2025",
+   "Cuối kì II 2024-2025 – Phòng GD&ĐT Thạch Thất (Hà Nội)",
+   "Cuối kì II 2024-2025 – Phòng GD&ĐT Thạch Thất (Hà Nội)"
+  ],
+  "id": "k144"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Hình học – Câu 37",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC nhọn có AB < BC nội tiếp đường tròn (O). Kẻ đường kính BD của đường tròn (O), AH ⊥ BC tại H, AK ⊥ BD tại K.",
+  "y": [
+   "a) Chứng minh tứ giác ABHK là tứ giác nội tiếp.",
+   "b) Chứng minh ∠BAD = 90° và AB² = BK·BD.",
+   "c) Gọi I là trung điểm của AC. Chứng minh ∠AHK = ∠ACD và ba điểm H, K, I thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương giữa kì 2 Toán 9 – THCS Thăng Long (Hà Nội) 2024-2025"
+  ],
+  "id": "k145"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Hình học – Câu 38",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC nhọn, nội tiếp đường tròn (O), ba đường cao AD, BE, CF cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh tứ giác AEHF nội tiếp.",
+   "b) Kẻ đường kính AK của đường tròn (O), gọi M là hình chiếu vuông góc của C trên AK. Chứng minh AB·AC = AD·AK và MD ∥ BK.",
+   "c) Giả sử BC là dây cố định của đường tròn (O) còn A di động trên cung lớn BC. Tìm vị trí của điểm A để diện tích ΔAEH lớn nhất."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương giữa kì 2 Toán 9 – THCS Thăng Long (Hà Nội) 2024-2025"
+  ],
+  "id": "k146"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Hình học – Câu 39",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có 3 góc nhọn (AB < AC) nội tiếp đường tròn (O; R). Vẽ AH vuông góc với BC, từ H vẽ HM vuông góc với AB và HN vuông góc với AC (H ∈ BC, M ∈ AB, N ∈ AC). Vẽ đường kính AE cắt MN tại I, tia MN cắt đường tròn (O; R) tại K (với K nằm trên cung nhỏ AC).",
+  "y": [
+   "a) Chứng minh tứ giác AMHN nội tiếp;",
+   "b) Chứng minh AM·AB = AN·AC;",
+   "c) Chứng minh AE vuông góc với MN và AH = AK."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương giữa kì 2 Toán 9 – THCS Thăng Long (Hà Nội) 2024-2025"
+  ],
+  "id": "k147"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Hình học – Câu 40",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC) có đường cao AD và đường phân giác trong AO (D, O thuộc cạnh BC). Kẻ OM ⊥ AB tại M, ON ⊥ AC tại N.",
+  "y": [
+   "a) Chứng minh bốn điểm O, M, D, N cùng nằm trên một đường tròn.",
+   "b) Chứng minh: ∠AON = ∠AOM và ∠BDM = ∠ODN.",
+   "c) Qua O kẻ đường thẳng vuông góc với BC cắt MN tại I, AI cắt BC tại K. Qua I kẻ đường thẳng song song với BC cắt AB, AC tại P, Q. Chứng minh IP = IQ và K là trung điểm của BC."
+  ],
+  "ghi_chu": "câu b) '∠BDM = ∠ODN' theo ảnh (có thể dấu hiệu nhỏ); câu c) tên điểm I/P/Q theo ảnh",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương giữa kì 2 Toán 9 – THCS Thăng Long (Hà Nội) 2024-2025"
+  ],
+  "id": "k148"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Hình học – Câu 41",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A. Đường tròn (O; R) đường kính AB cắt đoạn thẳng BC tại điểm thứ hai là D. Kẻ đường thẳng AH vuông góc với đường thẳng OC tại điểm H; đường thẳng AH cắt đoạn thẳng BC tại điểm M.",
+  "y": [
+   "a) Chứng minh tứ giác ACDH là tứ giác nội tiếp.",
+   "b) Chứng minh OH·OC = R² và tam giác OHB đồng dạng với tam giác OBC.",
+   "c) Từ O kẻ đường thẳng vuông góc với BD tại K. Chứng minh HM là tia phân giác của góc DHB và MB·MD = MK·MC."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương giữa kì 2 Toán 9 – THCS Thăng Long (Hà Nội) 2024-2025"
+  ],
+  "id": "k149"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Hình học – Câu 43",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông ở A, với AC > AB. Trên AC lấy điểm M, vẽ đường tròn tâm O đường kính MC. Tia BM cắt đường tròn (O) tại D. Đường thẳng qua A và D cắt đường tròn (O) tại S.",
+  "y": [
+   "a) Chứng minh ABCD là tứ giác nội tiếp.",
+   "b) Chứng minh AC là tia phân giác của góc SCB.",
+   "c) Gọi E là giao điểm của BC với đường tròn (O). Chứng minh rằng các đường thẳng BA, EM, CD đồng quy.",
+   "d) Chứng minh DM là tia phân giác của góc ADE.",
+   "e) Chứng minh M là tâm đường tròn nội tiếp tam giác ADE."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)",
+   "Đề cương giữa kì 2 Toán 9 – THCS Thăng Long (Hà Nội) 2024-2025"
+  ],
+  "id": "k150"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 1, Bài 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O, đường kính AB và S là một điểm nằm ngoài đường tròn. Các đường thẳng SA, SB lần lượt cắt đường tròn (O) tại điểm thứ hai M, N. Gọi H là giao điểm của AN với BM.",
+  "y": [
+   "a) SH ⊥ AB.",
+   "b) HM·HB = HN·HA."
+  ],
+  "ghi_chu": "đề in 'Chứng minh rằng:' rồi a), b)",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025"
+  ],
+  "id": "k151"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 1, Bài 4",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho (O) và điểm M cố định. Qua M kẻ hai đường thẳng, đường thẳng thứ nhất cắt đường tròn (O) tại A và B, đường thẳng thứ hai cắt đường tròn tại C và D.",
+  "y": [
+   "Chứng minh rằng MA·MB = MC·MD."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025"
+  ],
+  "id": "k152"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 3, Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn. Vẽ các đường cao BD và CE của tam giác ABC. Gọi H là giao điểm của BD và CE.",
+  "y": [
+   "a) Chứng minh ADHE là tứ giác nội tiếp.",
+   "b) Chứng minh BCDE là tứ giác nội tiếp."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025"
+  ],
+  "id": "k153"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 3, Bài 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A. Kẻ đường cao AH và phân giác trong AD của góc HAC. Phân giác trong của ∠ABC cắt AH, AD lần lượt tại M, N.",
+  "y": [
+   "Chứng minh rằng: MHDN là tứ giác nội tiếp."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025"
+  ],
+  "id": "k154"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 5, Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ngũ giác đều ABCDE, gọi I là giao điểm của AD và BE.",
+  "y": [
+   "Chứng minh rằng: a) DIBC là hình bình hành;",
+   "b) DI² = AI·AD."
+  ],
+  "ghi_chu": "đa giác đều (không phải đường tròn thuần, có đường tròn ngoại tiếp ngũ giác)",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k155"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 5, Bài 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Đường tròn tâm O nội tiếp hình vuông ABCD, tiếp điểm trên AB là M. Một tiếp tuyến với (O) cắt các cạnh BC, CD lần lượt ở E, F.",
+  "y": [
+   "Chứng minh rằng a) Các tam giác DFO và BOE đồng dạng.",
+   "b) ME ∥ AF."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025"
+  ],
+  "id": "k156"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ky-2-toan-9-nam-2024-2025-truong-nguyen-tat-thanh-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS & THPT Nguyễn Tất Thành 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần III Tự luận – Bài 11",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) và điểm M nằm ngoài đường tròn. Qua M kẻ hai tiếp tuyến MA, MB với đường tròn (O; R) (A, B là tiếp điểm). Đoạn thẳng OM cắt đường thẳng AB tại điểm H và cắt đường tròn (O; R) tại điểm I.",
+  "y": [
+   "a) Chứng minh bốn điểm M, A, B, O cùng thuộc một đường tròn.",
+   "b) Kẻ đường kính AD của đường tròn (O; R). Đoạn thẳng MD cắt đường tròn (O; R) tại điểm C khác D. Chứng minh: MA² = MH·MO = MC·MD.",
+   "c) Chứng minh: IH·IO = IM·OH."
+  ],
+  "ghi_chu": "đề in 'cắt đường tròn AB' (có thể 'đường thẳng AB' ); chữ nhỏ",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k157"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ky-2-toan-9-nam-2024-2025-truong-nguyen-tat-thanh-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS & THPT Nguyễn Tất Thành 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần III Tự luận – Bài 12",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho (O; R), đường kính AB. Kẻ tiếp tuyến Ax, lấy P trên Ax (AP > R). Từ P kẻ tiếp tuyến PM của (O) (M là tiếp điểm).",
+  "y": [
+   "a) Chứng minh A, P, M, O cùng thuộc một đường tròn.",
+   "b) Chứng minh BM ∥ OP.",
+   "c) Đường thẳng vuông góc với AB tại O cắt tia BM tại N. Chứng minh tứ giác OBNP là hình bình hành.",
+   "d) Giả sử AN cắt OP tại K; PM cắt ON tại I; PN cắt OM tại J. Chứng minh I, J, K thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k158"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ky-2-toan-9-nam-2024-2025-truong-nguyen-tat-thanh-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS & THPT Nguyễn Tất Thành 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần III Tự luận – Bài 13",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC) nội tiếp đường tròn (O; R). Các tiếp tuyến của (O; R) tại B, C cắt nhau tại M. Từ M kẻ đường thẳng song song với AB, đường thẳng này cắt đường tròn (O; R) tại D và E (D thuộc cung nhỏ BC), cắt BC tại F, cắt AC tại I.",
+  "y": [
+   "a) Chứng minh rằng 5 điểm B, O, I, C, M cùng thuộc một đường tròn.",
+   "b) Chứng minh rằng FI/FD = FE/FM.",
+   "c) Đường thẳng OI cắt đường tròn (O; R) tại P, Q (P thuộc cung nhỏ AB). Chứng minh rằng F là trực tâm của tam giác MPQ."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k159"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-le-quy-don-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần III Hình học – Bài 26",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn nội tiếp đường tròn tâm O. Các đường cao AD, BE, CF cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh AEHF, BCEF là các tứ giác nội tiếp.",
+   "b) Kẻ đường kính AM của đường tròn (O). Chứng minh tứ giác BHCM là hình bình hành và AB·AC = AM·AD.",
+   "c) Cho BC cố định, A di động trên cung lớn BC sao cho ABC có ba góc nhọn; BE cắt (O) tại I, CF cắt (O) tại J. Chứng minh đoạn IJ có độ dài không đổi."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2024-2025"
+  ],
+  "id": "k160"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-le-quy-don-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần III Hình học – Bài 27",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O, điểm A nằm ngoài đường tròn. Từ A kẻ tiếp tuyến AB, AC với đường tròn (O) (B, C là các tiếp điểm).",
+  "y": [
+   "a) Chứng minh tứ giác ABOC nội tiếp.",
+   "b) Kẻ cát tuyến AMN của (O) sao cho M nằm giữa A và N, tia AN nằm giữa hai tia AO và AC. Gọi H là giao điểm của AO và BC. Chứng minh AC² = AM·AN.",
+   "c) Gọi D là trung điểm của MN. Tia CD cắt (O) tại điểm thứ hai E. Chứng minh OD ⊥ BE.",
+   "d) Gọi I là giao điểm của AN và BC. Chứng minh 1/S_ABM + 1/S_ABN = 2/S_ABI."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2024-2025"
+  ],
+  "id": "k161"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-le-quy-don-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần III Hình học – Bài 28",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R), đường kính AB. Trên tia đối của tia BA lấy điểm C (C không trùng với B). Kẻ tiếp tuyến CD với đường tròn (O) (D là tiếp điểm), tiếp tuyến tại A của đường tròn (O) cắt đường thẳng CD tại E. Gọi H là giao điểm của AD và OE, K là giao điểm của BE với đường tròn (O) (K không trùng với B).",
+  "y": [
+   "a) Chứng minh tứ giác AEDB nội tiếp.",
+   "b) Chứng minh ΔEHK ∽ ΔEBO.",
+   "c) Cho BC = 4 cm, CD = √32 cm. Tính bán kính của đường tròn (O).",
+   "d) Đường thẳng vuông góc với AB tại O cắt CE tại M. Chứng minh AE/EM − EM/CM = 1."
+  ],
+  "ghi_chu": "dấu '−' ở câu d) theo ảnh",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2024-2025"
+  ],
+  "id": "k162"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-le-quy-don-ha-noi.pdf",
+  "nguon": "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần III Hình học – Bài 30",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm (O; R) và dây BC cố định. Trên tia đối của tia BC lấy điểm A. Kẻ các tiếp tuyến AM, AN với đường tròn (O) (M và N là các tiếp điểm, N thuộc cung nhỏ BC). Gọi H là trung điểm của dây BC.",
+  "y": [
+   "a) Chứng minh bốn điểm A, M, O, H cùng thuộc một đường tròn.",
+   "b) MN cắt OA tại điểm I. Chứng minh AI·AO = AM².",
+   "c) Tia MH cắt đường tròn (O) tại điểm thứ hai D. Giả sử 3 điểm A, B, C cố định, đường tròn (O) di động. Chứng minh ND ∥ AC và đường thẳng MN luôn đi qua một điểm cố định."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2024-2025"
+  ],
+  "id": "k163"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 1, Bài 5",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có góc A nhọn nội tiếp đường tròn (O; R).",
+  "y": [
+   "Chứng minh rằng BC = 2R·sin∠BAC."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k164"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 4, Bài 4",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A nội tiếp đường tròn (O). Từ một điểm D trên cạnh BC kẻ đường thẳng vuông góc với BC cắt AC tại F và cắt tia đối của tia AB tại E. Gọi H là giao điểm của BF và CE, tia HD cắt (O) tại K.",
+  "y": [
+   "a) Chứng minh tứ giác AECD nội tiếp.",
+   "b) Chứng minh BF·BH = BD·BC và AK ⊥ BC.",
+   "c) Gọi I là trung điểm của EF. Chứng minh OI ⊥ AH."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k165"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 4, Bài 5",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) có dây AB cố định. Kẻ đường kính IK vuông góc với AB tại N (I thuộc cung lớn AB). Lấy điểm M bất kì trên cung lớn AB, MK cắt AB tại D. Hai đường thẳng IM và AB cắt nhau tại C.",
+  "y": [
+   "a) Chứng minh rằng INDM là tứ giác nội tiếp.",
+   "b) Chứng minh ND·NC = NI·NK.",
+   "c) Gọi E là giao điểm của đường thẳng ID và CK. Chứng minh E ∈ (O).",
+   "d) Xác định vị trí của M trên cung lớn AB để tích DM·DK đạt giá trị lớn nhất."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k166"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-tho-loc-ha-noi.pdf",
+  "nguon": "Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Phần II.2 Hình học – Dạng 5, Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ngũ giác đều ABCDE, gọi I là giao điểm của AD và BE.",
+  "y": [
+   "Chứng minh rằng: a) DIBC là hình bình hành;",
+   "b) DI² = AI·AD."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k167"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2024-2025-truong-thcs-nguyen-binh-khiem-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Nguyễn Bỉnh Khiêm (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Bài 11",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC có ba góc nhọn (AB < AC). Ba đường cao AD, BE, CF cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh tứ giác BFEC nội tiếp. Xác định tâm O của đường tròn ngoại tiếp tứ giác BFEC.",
+   "b) Gọi I là trung điểm của AH. Chứng minh IE là tiếp tuyến của đường tròn (O).",
+   "c) Vẽ CI cắt đường tròn (O) tại M (M khác C), EF cắt AD tại K. Chứng minh ba điểm B, K, M thẳng hàng."
+  ],
+  "ghi_chu": "AB < AC theo lớp chữ ('AB AC' mất dấu)",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026"
+  ],
+  "id": "k168"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "I. Bài 6 (các ô hình vẽ)",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Quan sát hình vẽ: (1) tam giác ABC có hai đường cao BM, CN cắt nhau tại H; (2) AB, AC là tiếp tuyến của (O) tại B, C.",
+  "y": [
+   "Chứng minh tứ giác BNMC là tứ giác nội tiếp.",
+   "Chứng minh tứ giác ABOC là tứ giác nội tiếp."
+  ],
+  "ghi_chu": "hai bài ngắn trong bảng hình vẽ của Bài 6 (còn lại là tính góc)",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k169"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 1",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC nội tiếp đường tròn (O), kẻ đường cao AH (H thuộc BC). Gọi hai điểm I và K lần lượt là chân đường vuông góc kẻ từ A đến hai tiếp tuyến tại B và C của đường tròn (O).",
+  "y": [
+   "a) Chứng minh tứ giác AHBI là tứ giác nội tiếp.",
+   "b) Chứng minh ∠AHK = ∠ABC và AH² = AI·AK.",
+   "c) Gọi M và N lần lượt là trung điểm của AI và AK. Chứng minh nếu AH = AM + AN thì ba điểm A, O, H thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k170"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và đường thẳng d không đi qua tâm O cắt đường tròn tại hai điểm A và B. Gọi C là điểm thuộc đường thẳng d sao cho A nằm giữa B và C. Vẽ đường kính PQ vuông góc với dây AB tại D (P thuộc cung lớn AB). Tia CP cắt đường tròn (O) tại điểm thứ hai là I (I khác P), AB cắt IQ tại K.",
+  "y": [
+   "a) Chứng minh tứ giác PDKI nội tiếp;",
+   "b) Chứng minh KB·IQ = BQ·BI;",
+   "c) Chứng minh IK là đường phân giác trong của tam giác AIB và AC/BC = AK/BK.",
+   "d) Cho ba điểm A, B, C cố định và đường tròn (O) thay đổi nhưng luôn đi qua A, B. Chứng minh đường thẳng IQ luôn đi qua một điểm cố định."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k171"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 3",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O; R). Đường cao AD, BE cắt nhau tại H. Kéo dài BE cắt đường tròn (O; R) tại F.",
+  "y": [
+   "a) Chứng minh tứ giác BDEA là tứ giác nội tiếp;",
+   "b) Chứng minh tam giác AHF cân;",
+   "c) Kẻ tia Et là tiếp tuyến của đường tròn ngoại tiếp tam giác CDE tại E. M là giao điểm của Et và AB. Chứng minh M là trung điểm của AB.",
+   "d) Cho BC cố định và BC = R√3. Hãy xác định vị trí của A trên (O; R) để AD·DH lớn nhất."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k172"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 4",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O, R) đường kính AB và một điểm M thuộc (O; R) với AM < BM. Trên cạnh MB lấy điểm C sao cho MC = MA. Gọi OD là bán kính vuông góc với AB (M và D ở hai phía đường thẳng AB).",
+  "y": [
+   "a) Chứng minh ∠AMB = 90°.",
+   "b) Chứng minh MD là tia phân giác của góc AMB và MD vuông góc với AC.",
+   "c) Chứng minh D là tâm đường tròn ngoại tiếp tam giác ABC.",
+   "d) Đường tròn đi qua ba đỉnh của tam giác ABC cắt MD tại I. Chứng minh I là tâm đường tròn nội tiếp tam giác MAB."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k173"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 5",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) đường kính AB cố định. H là điểm cố định thuộc đoạn thẳng OA (H không trùng với O và A). Qua H vẽ đường thẳng vuông góc với AB cắt đường tròn (O) tại C và D. Gọi K là điểm tuỳ ý thuộc cung lớn CD (K không trùng với C, D, B). Gọi I là giao điểm của AK và CD.",
+  "y": [
+   "a) Chứng minh bốn điểm H, I, K, B cùng thuộc một đường tròn.",
+   "b) Chứng minh AI·AK = AH·AB.",
+   "c) Chứng minh khi điểm K thay đổi trên cung lớn CD của (O) thì tâm đường tròn ngoại tiếp ΔKCI luôn thuộc một đường thẳng cố định."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k174"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 6",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O, R) và một dây cung BC cố định. Gọi A là điểm nằm chính giữa cung nhỏ BC. Lấy điểm M bất kì trên cung nhỏ AC, kẻ tia Bx vuông góc với tia MA ở I và cắt tia CM tại D.",
+  "y": [
+   "a) Chứng minh ∠AMD = ∠ABC và MA là tia phân giác của góc BMD.",
+   "b) Chứng minh A là tâm đường tròn ngoại tiếp tam giác BCD.",
+   "c) Tia DA cắt BC tại E và cắt đường tròn (O) tại điểm thứ hai là F. Chứng minh AB là tiếp tuyến của đường tròn ngoại tiếp tam giác BEF."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k175"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 7",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) có BC là dây cung BC cố định nhỏ hơn đường kính, A là điểm di động trên cung lớn BC (A không trùng B và C). Gọi AD, BE, CF là các đường cao của tam giác ABC, EF cắt BC tại M, qua D kẻ đường thẳng song song với EF cắt AB tại P và cắt AC tại Q.",
+  "y": [
+   "a) Chứng minh tứ giác BFEC nội tiếp ∠BPQ = ∠BCQ.",
+   "b) Chứng minh rằng tam giác DFP cân tại D.",
+   "c) Gọi N là trung điểm của BC. Chứng minh rằng MF·ME = MD·MN.",
+   "d) Chứng minh rằng đường tròn ngoại tiếp tam giác MPQ luôn đi qua một điểm cố định khi A di động trên cung lớn BC."
+  ],
+  "ghi_chu": "câu a) đề viết gộp: 'BFEC nội tiếp' và '∠BPQ = ∠BCQ' (hai ý)",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k176"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 8",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho (O; R) dây AB và M là điểm nằm chính giữa cung nhỏ AB. Trên dây AB lấy hai điểm C và D. Các đường thẳng MC, MD cắt (O) theo thứ tự tại E và F.",
+  "y": [
+   "a) Chứng minh ∠MCD = ∠DFE và tứ giác CDFE nội tiếp",
+   "b) Chứng minh MA² = MC·ME",
+   "c) Chứng minh MA là tiếp tuyến của đường tròn (I) ngoại tiếp tam giác ACE",
+   "d) Kẻ đường kính MN của đường tròn (O). Tính độ dài của dây AB theo R để tứ giác BCIN là tứ giác nội tiếp."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k177"
+ },
+ {
+  "tep": "Đề cương/GKII/de-cuong-giua-ky-2-toan-9-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nguon": "Đề cương giữa kì 2 Toán 9 – THCS Thành Công (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Các dạng bài tập tổng hợp – Bài 9",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp (O), AD là đường phân giác của tam giác ABC, AD cắt (O) tại P. Gọi M là điểm thay đổi trên đoạn AD (M khác A, D). E và F theo thứ tự là hình chiếu của M trên AB và AC. Gọi K là giao điểm của AD và EF.",
+  "y": [
+   "a) Chứng minh tứ giác AEMF nội tiếp và ∠MAF = ∠MFE",
+   "b) Kẻ PO cắt (O) tại Q. Chứng minh EF ∥ AQ",
+   "c) Gọi I là giao điểm của PQ và BC. Chứng minh AK·PI = QI·KM",
+   "d) Kẻ IH vuông góc với EF. Chứng minh MH luôn đi qua điểm cố định khi M thay đổi trên AD"
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [
+   "Ôn tập giữa HK II Toán 9 – THCS Thành Công (Hà Nội) 2024-2025"
+  ],
+  "id": "k178"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.pdf",
+  "nguon": "Ôn tập giữa HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Đề 2 – Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn nội tiếp đường tròn (O). Ba đường cao AD, BE, CF cắt nhau tại H. M là trung điểm của BC.",
+  "y": [
+   "a) Chứng minh tứ giác BCEF nội tiếp.",
+   "b) Chứng minh ΔAEF ∽ ΔABC và DH là đường phân giác của ∠FDE.",
+   "c) Đường tròn ngoại tiếp tam giác AEF cắt đường tròn (O) tại K. Chứng minh K, H, M thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k179"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-my-dinh-2-ha-noi.pdf",
+  "nguon": "Ôn tập giữa kì 2 Toán 9 – THCS Mỹ Đình 2 (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 6 Hình học – Bài 24",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) bán kính R và dây cung BC cố định. Một điểm A di động trên cung lớn BC sao cho tam giác ABC luôn nhọn. Các đường cao AD, BE của tam giác ABC cắt nhau tại H. BE cắt đường tròn (O) tại F (F khác B).",
+  "y": [
+   "a) Chứng minh rằng tứ giác DHEC nội tiếp.",
+   "b) Kẻ đường kính AM của đường tròn (O) và OI vuông góc với BC tại I. Chứng minh rằng I là trung điểm của HM và tính AF biết BC = R√3.",
+   "c) Khi BC cố định, xác định vị trí của A trên đường tròn (O) để DH·DA lớn nhất."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k180"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-my-dinh-2-ha-noi.pdf",
+  "nguon": "Ôn tập giữa kì 2 Toán 9 – THCS Mỹ Đình 2 (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 6 Hình học – Bài 25",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O có hai đường kính AB và MN vuông góc với nhau. Trên tia đối của tia MA lấy điểm C khác điểm M. Kẻ MH vuông góc với BC (H thuộc BC).",
+  "y": [
+   "a) Chứng minh BOMH là tứ giác nội tiếp.",
+   "b) MB cắt OH tại E. Chứng minh ME·MH = BE·HC.",
+   "c) Gọi giao điểm của đường tròn (O) với đường tròn ngoại tiếp ΔMHC là K. Chứng minh ba điểm C, K, E thẳng hàng."
+  ],
+  "ghi_chu": "trùng Đề 01 Bài IV.2 tệp 12 (Archimedes)",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k181"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-my-dinh-2-ha-noi.pdf",
+  "nguon": "Ôn tập giữa kì 2 Toán 9 – THCS Mỹ Đình 2 (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 6 Hình học – Bài 26",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O). Các đường cao BD và CE cắt nhau tại H. Gọi M, N lần lượt là trung điểm của BC và AH.",
+  "y": [
+   "a) Chứng minh tứ giác BCDE nội tiếp.",
+   "b) Chứng minh ∠NDM = ∠NEM.",
+   "c) Gọi K, L lần lượt là giao điểm của hai đường thẳng OM và CE, MN và BD. Chứng minh ∠MLB = ∠MKB."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k182"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-my-dinh-2-ha-noi.pdf",
+  "nguon": "Ôn tập giữa kì 2 Toán 9 – THCS Mỹ Đình 2 (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 6 Hình học – Bài 27",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R) có hai đường kính AB và CD vuông góc với nhau. Lấy điểm M trên cung nhỏ AC (M khác A và C). Gọi P, Q lần lượt là giao điểm của AB với MC và MD.",
+  "y": [
+   "a) Chứng minh rằng tứ giác OMPD nội tiếp.",
+   "b) Gọi I, J lần lượt là giao điểm của MB với CA và CD. Chứng minh rằng BJ·BM = 2R².",
+   "c) Biết QI ∥ CO, xác định vị trí điểm M để tam giác MQJ có diện tích lớn nhất."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k183"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-my-dinh-2-ha-noi.pdf",
+  "nguon": "Ôn tập giữa kì 2 Toán 9 – THCS Mỹ Đình 2 (Hà Nội) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 6 Hình học – Bài 28",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và dây cung BC. Điểm A di chuyển trên cung lớn BC sao cho tam giác ABC nhọn. Đường cao BE, CF của tam giác ABC cắt nhau tại H và cắt đường tròn (O) theo thứ tự tại M, N.",
+  "y": [
+   "a) Chứng minh tứ giác BCEF nội tiếp.",
+   "b) Chứng minh EF ∥ MN và EF ⊥ OA.",
+   "c) Giả sử đường tròn (O) và dây BC cố định, xác định vị trí điểm A trên cung lớn BC để diện tích tam giác AEH đạt giá trị lớn nhất."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k184"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-thuy-ha-noi.pdf",
+  "nguon": "Ôn tập giữa kì 2 Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Đường tròn – Bài 1",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn nội tiếp đường tròn (O). Các đường cao BE và CF cắt nhau tại H. Gọi M là trung điểm của BC.",
+  "y": [
+   "a) Chứng minh tứ giác BCEF là tứ giác nội tiếp.",
+   "b) Chứng minh CE·CA + BF·BA = BC².",
+   "c) Đường tròn ngoại tiếp tam giác AEF cắt đường tròn (O) tại K. Chứng minh ba điểm K, M, H thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k185"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-thuy-ha-noi.pdf",
+  "nguon": "Ôn tập giữa kì 2 Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2024-2025",
+  "nam": 2024,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Dạng 4 Đường tròn – Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho ΔABC (AB < AC) nội tiếp (O; R) đường kính BC, trên cung nhỏ AC lấy điểm D, BD cắt AC tại E, từ E vẽ EF ⊥ BC tại F.",
+  "y": [
+   "a) Chứng minh tứ giác BAEF nội tiếp đường tròn.",
+   "b) Chứng minh DB là phân giác góc ADF.",
+   "c) Gọi M là trung điểm EC. Chứng minh DM·CA = CF·CO."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k186"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi.pdf",
+  "nguon": "Ôn tập giữa kì 2 Toán 9 – THCS Nguyễn Bỉnh Khiêm (Hà Nội) 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "Đề minh họa 1 – Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn (AB < AC), nội tiếp đường tròn (O), các đường cao BE, CF cắt nhau ở H.",
+  "y": [
+   "a) Chứng minh tứ giác BFEC là tứ giác nội tiếp.",
+   "b) Tia EF cắt tia CB tại M. Chứng minh MF·ME = MB·MC.",
+   "c) Tia AH cắt BC tại D. Đường thẳng qua B và song song với AC, cắt tia AD tại P, cắt đoạn thẳng AM tại Q. Chứng minh FC là tia phân giác của góc EFD và BP = BQ."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k187"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2025-2026-truong-thcs-yen-thuong-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập giữa kì II Toán 9 – THCS Yên Thường 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Hình học – Bài 2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O, đường kính AB, dây CD vuông góc với AB tại F. Gọi M là một điểm thuộc cung nhỏ BC (M khác B, C), hai đường thẳng AM và CD cắt nhau E.",
+  "y": [
+   "a) Tứ giác BMEF nội tiếp;",
+   "b) Tia MA là phân giác của góc CMD;",
+   "c) AC² = AE·AM."
+  ],
+  "ghi_chu": "trùng Bài 8 đề cương Đa Tốn (tệp 20)",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k188"
+ },
+ {
+  "tep": "Đề cương/GKII/on-tap-giua-ki-2-toan-9-nam-2025-2026-truong-thcs-yen-thuong-ha-noi.pdf",
+  "nguon": "Hướng dẫn ôn tập giữa kì II Toán 9 – THCS Yên Thường 2025-2026",
+  "nam": 2025,
+  "loai": "de_cuong_gk2",
+  "vi_tri": "II. Hình học – Bài 6",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) có dây cung AB cố định. Kẻ đường kính IK vuông góc với AB tại N (I thuộc cung lớn AB). Lấy điểm M bất kì trên cung lớn AB, MK cắt AB tại D. Hai đường thẳng IM và AB cắt nhau tại C.",
+  "y": [
+   "a) Chứng minh rằng INDM là tứ giác nội tiếp.",
+   "b) Chứng minh ND·NC = NI·NK.",
+   "c) Gọi E là giao điểm của đường thẳng ID và CK. Chứng minh E ∈ (O).",
+   "d) Xác định vị trí của M trên cung lớn AB để tích DM·DK đạt giá trị lớn nhất."
+  ],
+  "ghi_chu": "trùng tệp 26 Dạng 4 Bài 5",
+  "_tram": "ck1",
+  "trung": [],
+  "id": "k189"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-hoc-ki-2-toan-9-nam-2024-2025-truong-m-v-lomonoxop-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – THCS M.V. Lômônôxốp (Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC) nội tiếp đường tròn (O). Hai đường cao BE và CF của tam giác ABC cắt nhau tại điểm H.",
+  "y": [
+   "a) Chứng minh bốn điểm A, F, H, E thuộc cùng một đường tròn;",
+   "b) Chứng minh AE·AC = AF·AB và ∠AEF = ∠ABC;",
+   "c) Đường phân giác của góc FHB cắt AB và AC lần lượt tại M và N. Gọi I là trung điểm của MN, và J là trung điểm của AH. Chứng minh tứ giác AFHI nội tiếp và IJ ∥ AO."
+  ],
+  "ghi_chu": "Chép từ ảnh scan; ∠AEF=∠ABC ký hiệu mũ góc trong đề",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k190"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-phuc-loi-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – THCS Phúc Lợi (Long Biên), mã đề 901",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có ba góc nhọn (AB < AC) nội tiếp đường tròn (O). Kẻ đường kính AD của đường tròn (O), AH vuông góc với BC tại H, BE vuông góc với AD tại E. Gọi G là giao điểm của AH với đường tròn (O) (G khác A).",
+  "y": [
+   "a) Chứng minh bốn điểm A, B, H, E cùng thuộc một đường tròn;",
+   "b) Gọi N là giao điểm của HE và AC. Chứng minh GD ∥ BC và tam giác AHN là tam giác vuông;",
+   "c) Tia phân giác của ∠BAC cắt đường tròn (O) tại F. Gọi M là giao điểm của OF và BC, K là trung điểm của AB, I là giao điểm của KM và HE. Chứng minh AB·EI = AE·EM."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k191"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-le-hong-phong-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Lê Hồng Phong (Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài V.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn, nội tiếp đường tròn (O) và có đường cao AD. Tiếp tuyến tại điểm A của đường tròn (O) cắt đường thẳng BC tại điểm E. Gọi M là chân đường vuông góc hạ từ điểm O đến đường thẳng BC.",
+  "y": [
+   "a) Chứng minh tứ giác AOME nội tiếp đường tròn.",
+   "b) Kẻ đường cao BF của tam giác ABC và đường cao AH của tam giác OAE. Gọi I là trung điểm của đoạn thẳng CF. Chứng minh ∠OAM = ∠HAD và CA·CI = CD·CM.",
+   "c) Gọi P là chân đường vuông góc hạ từ điểm B đến đường thẳng AH. Chứng minh ba điểm I, D, P là ba điểm thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k192"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Phúc Đồng (Long Biên), đề số 902",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC có 3 góc nhọn và đường cao BE. Gọi H, K lần lượt là chân đường vuông góc kẻ từ điểm E đến AB, AC.",
+  "y": [
+   "a) Chứng minh tứ giác BHEK nội tiếp;",
+   "b) Chứng minh: BH·BA = BK·BC;",
+   "c) Gọi F là chân đường vuông góc kẻ từ điểm C đến đường thẳng AB, I là trung điểm của đoạn thẳng EF. Chứng minh rằng H, I, K thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [
+   "Cuối kì II 2025-2026 – THCS Phúc Đồng (Long Biên), đề số 902"
+  ],
+  "id": "k193"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-thai-thinh-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Thái Thịnh (Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC (AB < AC) có ba góc nhọn nội tiếp đường tròn (O; R). Các đường cao AD, CE, BF của tam giác ABC cắt nhau tại H.",
+  "y": [
+   "a) Chứng minh tứ giác AEHF là tứ giác nội tiếp.",
+   "b) Tia AD cắt đường tròn (O) tại điểm thứ hai là K. Tia KE cắt (O) tại điểm thứ hai là I. Gọi N là giao điểm của CI và EF. Chứng minh ∠CIE = ∠NEC và CE² = CN·CI.",
+   "c) Gọi M là trung điểm BC. Gọi P là tâm đường tròn ngoại tiếp tam giác AEF. Chứng minh ba điểm M, N, P thẳng hàng."
+  ],
+  "ghi_chu": "Câu IV.1 (trang 1) chưa đọc; câu V: hộp chữ nhật tối ưu vật liệu",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k194"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-thang-long-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Thăng Long (Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O;R) và dây BC cố định không đi qua tâm O. Gọi A là một điểm bất kì trên cung lớn BC (A khác B và C) sao cho tam giác ABC nhọn (AB < AC). Kẻ các đường cao AD, BE của tam giác ABC.",
+  "y": [
+   "a) Chứng minh: Tứ giác AEDB nội tiếp đường tròn.",
+   "b) Kẻ đường kính AK của đường tròn tâm O. Gọi F là hình chiếu của điểm B trên AK. Chứng minh rằng: AB·AC = AK·AD và DF vuông góc với AC.",
+   "c) Gọi M là trung điểm của BC. Chứng minh: E, F, M thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k195"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-thi-tran-van-dien-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – THCS Thị trấn Văn Điển (Thanh Trì, Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O); đường kính AB, D là điểm thuộc nửa đường tròn sao cho AD < BD. Vẽ tiếp tuyến Bx của nửa đường tròn (O). Kẻ tiếp tuyến của (O) tại D, tiếp tuyến này cắt Bx tại C.",
+  "y": [
+   "a) Chứng minh bốn điểm O, C, D, B cùng thuộc một đường tròn.",
+   "b) AC cắt (O) tại M (M ≠ A). Chứng minh AM·AC = AB².",
+   "c) OC cắt BD tại K. Gọi E là trung điểm của CK; BE cắt (O) tại H (H ≠ B). Chứng minh AK ⊥ BE."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k196"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-hat-mon-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Hát Môn (Phúc Thọ, Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông tại A. Lấy điểm M bất kì trên đoạn AC, đường tròn đường kính CM cắt hai đường thẳng BM, BC lần lượt tại D, N.",
+  "y": [
+   "a) Tứ giác ABCD nội tiếp.",
+   "b) BM·BD = BN·BC",
+   "c) Các đường thẳng AB, MN, CD cùng đi qua một điểm."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [
+   "Cuối kì II 2025-2026 – THCS Hát Môn (Phúc Thọ, Hà Nội)"
+  ],
+  "id": "k197"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-ki-2-toan-9-nam-2025-2026-truong-thcs-cau-dien-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Cầu Diễn (Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) có hai đường kính AB và CD vuông góc với nhau tại O. Trên tia đối của tia CA lấy điểm M (M khác C). Kẻ CH vuông góc với BM tại H. Gọi E là giao điểm của CB và OH.",
+  "y": [
+   "a) Chứng minh tứ giác BOCH nội tiếp.",
+   "b) Chứng minh HO là tia phân giác của ∠BHC và CE·CH = HM·EB.",
+   "c) Gọi giao điểm của đường tròn (O) và đường tròn ngoại tiếp ΔMHC là K (K khác C). Chứng minh ba điểm E, K, M thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k198"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-ki-2-toan-9-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Ngô Gia Tự (Việt Hưng, Long Biên), đề số 01",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Đề 1 Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O), đường kính AB. Lấy điểm D thuộc nửa đường tròn, điểm C thuộc cung AD; AC cắt BD tại E, AD cắt BC tại H.",
+  "y": [
+   "a) Chứng minh tứ giác CHDE nội tiếp.",
+   "b) Chứng minh ∠DAB = ∠DEH.",
+   "c) Vẽ tiếp tuyến của (O) tại D, cắt EH tại I. Chứng minh I là trung điểm của EH."
+  ],
+  "ghi_chu": "Tệp pdf chứa cả đề 1 và đề 2",
+  "_tram": "ck2",
+  "trung": [
+   "Cuối kì II 2025-2026 – THCS Ngô Gia Tự (Việt Hưng, Long Biên), đề số 01"
+  ],
+  "id": "k199"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-ky-2-toan-9-nam-2024-2025-phong-gddt-gia-lam-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – Phòng GD&ĐT Gia Lâm (Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn. Đường tròn (O) đường kính BC cắt AB, AC lần lượt tại E và D; BD cắt CE tại H. Từ A kẻ tiếp tuyến AM, AN của đường tròn (O) (M, N là các tiếp điểm).",
+  "y": [
+   "a) Chứng minh tứ giác AEHD nội tiếp, chỉ rõ vị trí tâm đường tròn.",
+   "b) Chứng minh AB·AE = AC·AD và AH ⊥ BC.",
+   "c) Chứng minh ba điểm M, H, N thẳng hàng."
+  ],
+  "ghi_chu": "Bài IV.1 (trang 1) không đọc",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k200"
+ },
+ {
+  "tep": "Đề thi/CKII/de-cuoi-ky-2-toan-9-nam-2024-2025-phong-gddt-ha-dong-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – Phòng GD&ĐT Hà Đông (Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn tâm O, đường kính AB. Lấy điểm C thuộc nửa đường tròn sao cho CA < CB và điểm D thuộc đoạn OA (D khác O và A). Đường thẳng qua C vuông góc với CD cắt các tiếp tuyến của nửa đường tròn (O) tại A và B lần lượt tại E và F.",
+  "y": [
+   "a) Chứng minh bốn điểm A, C, D, E cùng thuộc một đường tròn.",
+   "b) Chứng minh ∠CFD = ∠CBA và tam giác DEF là tam giác vuông.",
+   "c) AC cắt DE tại M; BC cắt DF tại N và MN cắt CO tại I. Chứng minh I là trung điểm của MN"
+  ],
+  "ghi_chu": "Câu IV.1 (trang 1) không đọc; ảnh scan chất lượng thấp",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k201"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ki-2-toan-9-nam-2024-2025-phong-gddt-hoai-duc-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – Phòng GD&ĐT Hoài Đức (Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O;R), đường kính AB vuông góc với dây CD tại điểm I (biết I nằm giữa A và O). Lấy điểm E bất kì trên cung nhỏ BC (E khác B và C), AE cắt CD tại K.",
+  "y": [
+   "a. Chứng minh: Tứ giác KEBI là tứ giác nội tiếp.",
+   "b. Chứng minh: AK·AE = AI·AB.",
+   "c. Gọi P là giao điểm của tia BE và tia DC, Q là giao điểm của AP và BK. Chứng minh IK là phân giác của ∠EIQ."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k202"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – THCS Ngọc Lâm (Long Biên), mã đề T901",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O; R), dây BC (BC < 2R). Trên cung lớn BC lấy điểm A sao cho AB < AC. Các đường cao AD và BF của tam giác ABC cắt nhau tại I.",
+  "y": [
+   "a) Chứng minh tứ giác ABDF nội tiếp đường tròn.",
+   "b) Chứng minh CD·CB = CF·CA.",
+   "c) Đường tròn ngoại tiếp tam giác CDF cắt đường tròn (O; R) tại điểm H (H khác C). Vẽ đường kính CK của đường tròn (O) và gọi E là trung điểm của AB. Chứng minh ba điểm K, E, H thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k203"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ki-2-toan-9-nam-2025-2026-truong-m-v-lomonoxop-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS M.V. Lômônôxốp (Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn có AB < AC nội tiếp đường tròn (O; R). Các đường cao BE, CF, AD của tam giác ABC cắt nhau tại H (E thuộc AC, F thuộc AB, D thuộc BC).",
+  "y": [
+   "a) Chứng minh bốn điểm B, F, E, C cùng nằm trên một đường tròn;",
+   "b) Kẻ đường kính AK của đường tròn (O). Chứng minh △ADB đồng dạng với △ACK và AK vuông góc với EF;",
+   "c) Giả sử BC cố định và BC = R√3. Điểm A di chuyển trên cung BC lớn sao cho tam giác ABC luôn là tam giác nhọn. Tính độ dài cạnh AH theo R. Xác định vị trí của điểm A để diện tích tam giác EAH lớn nhất."
+  ],
+  "ghi_chu": "Có ý cực trị (c)",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k204"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-be-van-dan-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Bế Văn Đàn (Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho △ABC có 3 góc nhọn và đường cao BE. Gọi H, K lần lượt là chân đường vuông góc kẻ từ điểm E đến AB, AC.",
+  "y": [
+   "a) Chứng minh tứ giác BHEK nội tiếp;",
+   "b) Chứng minh: BH·BA = BK·BC;",
+   "c) Gọi F là chân đường vuông góc kẻ từ điểm C đến đường thẳng AB, I là trung điểm của đoạn thẳng EF. Chứng minh rằng H, I, K thẳng hàng."
+  ],
+  "ghi_chu": "Trùng đề Phúc Đồng 902 (mục 4/5), kể cả lỗi 'AB, AC' (đúng ra E hạ xuống AB, BC)",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k205"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-mai-dich-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Mai Dịch (Từ Liêm, Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho (O; R) và điểm H cố định nằm ngoài đường tròn. Qua H kẻ một đường thẳng d vuông góc với OH. Từ điểm M nằm trên đường thẳng d (M ≠ H), kẻ tiếp tuyến MA, MB với (O) (A, B là tiếp điểm). Gọi I, K lần lượt là giao điểm của AB với OM, OH.",
+  "y": [
+   "a) Chứng minh: 4 điểm M, H, O, A cùng thuộc một đường tròn.",
+   "b) Chứng minh: △OIA ∽ △OAM và OH·OK = R².",
+   "c) Vẽ đường thẳng đi qua điểm O, vuông góc với OM, cắt MA, MB lần lượt tại P, Q. Tìm vị trí điểm M để diện tích tam giác MPQ nhỏ nhất?"
+  ],
+  "ghi_chu": "Có ý cực trị (c)",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k206"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Nghĩa Tân (Cầu Giấy, Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC) nội tiếp đường tròn (O). Kẻ đường cao AH của tam giác ABC và đường kính AK của (O). Gọi M là hình chiếu của C trên AK.",
+  "y": [
+   "a) Chứng minh tứ giác AHMC là tứ giác nội tiếp.",
+   "b) Chứng minh HM ∥ BK và AH·AC = AM·AB.",
+   "c) Gọi I là hình chiếu của O trên BC, F là hình chiếu của C trên AB. Chứng minh ba điểm F, I, M thẳng hàng."
+  ],
+  "ghi_chu": "Bài IV.1 (trang 1) không đọc",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k207"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-nguyen-du-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Nguyễn Du (Hoàn Kiếm, Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn tâm O đường kính AB. Lấy điểm C thuộc (O) sao cho AC > BC. Kẻ đường thẳng d là tiếp tuyến của (O) tại A. Tiếp tuyến của (O) tại C cắt đường thẳng d tại D.",
+  "y": [
+   "a) Chứng minh tứ giác ADCO nội tiếp.",
+   "b) Kẻ đường kính CF của (O). Gọi E là giao của DF với (O) (E khác F). Gọi H là giao điểm của DO và AC. Chứng minh DE·DF = DC² và ∠HEF = ∠DOC (cung HEF = cung DOC trong đề: ký hiệu mũ góc).",
+   "c) Gọi M là trung điểm của DH; gọi K là giao của CM và FH. Chứng minh K thuộc (O)."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k208"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ki-2-toan-9-nam-2025-2026-truong-thcs-trung-vuong-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Trưng Vương (Cửa Nam, Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn không cân (AB < AC) nội tiếp (O). Đường thẳng qua O vuông góc với BC tại M, cắt cung BC lớn, cung BC nhỏ của đường tròn (O) lần lượt tại S và K. Gọi D là giao điểm của AK và BC.",
+  "y": [
+   "a) Chứng minh tứ giác ADMS là tứ giác nội tiếp.",
+   "b) Tia phân giác của ∠AOC cắt đường thẳng AS tại Q. Chứng minh KB² = KD·KA và tam giác AOQ đồng dạng với tam giác DBA.",
+   "c) Gọi T là trung điểm của đoạn thẳng AD. Chứng minh CT vuông góc với QK."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [
+   "Cuối kì II 2025-2026 – THCS Trưng Vương (Cửa Nam, Hà Nội)"
+  ],
+  "id": "k209"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ky-2-toan-9-nam-2024-2025-phong-gddt-ba-dinh-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – Phòng GD&ĐT Ba Đình (Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài IV",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O) và BC là một dây của (O) khác đường kính. Gọi A là điểm trên cung nhỏ BC, sao cho A khác B, C và thỏa mãn AB < AC. Kẻ đường kính AK của đường tròn (O). Gọi D là chân đường vuông góc kẻ từ A đến BC và E là chân đường vuông góc kẻ từ B đến AK.",
+  "y": [
+   "a) Chứng minh tứ giác ABDE nội tiếp.",
+   "b) Chứng minh DE song song với KC.",
+   "c) Gọi I là trung điểm của BC. Chứng minh △IDE cân."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [
+   "Cuối kì II 2024-2025 – Phòng GD&ĐT Ba Đình (Hà Nội)"
+  ],
+  "id": "k210"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ky-2-toan-9-nam-2024-2025-phong-gddt-hai-ba-trung-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – Phòng GD&ĐT Hai Bà Trưng (Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn (O) đường kính AB. Trên nửa đường tròn lấy điểm C sao cho AC < BC. Trên đoạn BC lấy điểm H, gọi K là chân đường vuông góc kẻ từ H tới AB.",
+  "y": [
+   "a) Chứng minh bốn điểm A, K, H, C cùng thuộc một đường tròn.",
+   "b) Đường thẳng AC và đường thẳng HK cắt nhau tại D. Gọi I là trung điểm DH. Chứng minh KA·KB = KH·KD và IC là tiếp tuyến của đường tròn (O).",
+   "c) Gọi P, Q lần lượt là trung điểm của AD và HB và S là tâm đường tròn ngoại tiếp tam giác ICK. Chứng minh P, Q, S thẳng hàng."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k211"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-chu-van-an-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – THCS Chu Văn An (Tây Hồ, Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho nửa đường tròn tâm O, đường kính AB = 2R. Lấy điểm C thuộc đường tròn (O) (C không trùng với A, B). Kẻ CH vuông góc với AB (H ∈ AB), HM vuông góc với AC (M ∈ AC), HN vuông góc với BC (N ∈ BC).",
+  "y": [
+   "a) Chứng minh bốn điểm C, M, H, N thuộc một đường tròn.",
+   "b) Chứng minh △NMC ∽ △ABC và tính diện tích của △NMC theo R nếu ∠CAB = 60°.",
+   "c) Gọi I, K lần lượt là trung điểm của AH và HB, P là giao điểm của MK và IN. Chứng minh HP vuông góc với MN."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k212"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ky-2-toan-9-nam-2024-2025-truong-thpt-chuyen-ha-noi-amsterdam.pdf",
+  "nguon": "Cuối kì II 2024-2025 – THPT chuyên Hà Nội – Amsterdam",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Bài 4.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC vuông cân tại A, nội tiếp (O). Lấy điểm D bất kỳ trên cung nhỏ AB (D không trùng A và B). Đường thẳng CD cắt đường thẳng AO ở K. Đường thẳng AD và đường thẳng BC cắt nhau tại E. Điểm L là trung điểm đoạn thẳng AE.",
+  "y": [
+   "a) Chứng minh đường thẳng AO vuông góc với đường thẳng BC và 4 điểm D, B, O, K thuộc 1 cùng một đường tròn.",
+   "b) Tính góc EDB và chứng minh AD·AE = AC² = BO·BC.",
+   "c) Tia phân giác góc BDC cắt đường tròn tâm L đường kính AE ở I. Tia ID cắt đường tròn (L) tại giao điểm thứ hai là J. Chứng minh tứ giác JBIC nội tiếp được trong một đường tròn và ∠BJD = ∠OJC."
+  ],
+  "ghi_chu": "chuyên; ảnh scan chất lượng thấp, ∠BJD=∠OJC đọc từ ký hiệu mũ góc",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k213"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-dai-ang-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Đại Áng (Ngọc Hồi, Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn nội tiếp đường tròn (O) (AB < AC). Các đường cao AD, BE, CF của tam giác ABC cắt nhau tại điểm H.",
+  "y": [
+   "a) Chứng minh tứ giác ABDE nội tiếp.",
+   "b) Kẻ đường kính AT của đường tròn (O). Chứng minh rằng: AB·AC = AD·AT và ∠DEF = ∠COT",
+   "c) Kẻ CI vuông góc với AT tại I. Gọi M là trung điểm của BC. Chứng minh ba điểm F, I, M thẳng hàng."
+  ],
+  "ghi_chu": "∠DEF = ∠COT đọc từ lớp chữ (ký hiệu mũ góc), chưa đối chiếu ảnh",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k214"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ky-2-toan-9-nam-2025-2026-truong-thcs-xuan-dinh-ha-noi.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THCS Xuân Đỉnh (Hà Nội)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Bài IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho đường tròn (O;R) và một điểm A nằm ngoài đường tròn (O;R) với OA > 2R. Từ A vẽ hai tiếp tuyến AB và AC của đường tròn (O;R) (B, C là tiếp điểm). Gọi H là giao điểm của OA và BC. Tia AO cắt đường tròn (O;R) tại M và N (M nằm giữa A và N).",
+  "y": [
+   "a) Chứng minh tứ giác ABOC nội tiếp.",
+   "b) Chứng minh AO vuông góc với BC và AM·AN = AB².",
+   "c) Kẻ đường kính BD. Đường thẳng qua C và vuông góc với BD cắt tia AO tại K. Gọi T là giao điểm của AC và KD. Chứng minh HT song song với BD."
+  ],
+  "ghi_chu": "",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k215"
+ },
+ {
+  "tep": "Đề thi/CKII/de-hoc-ky-2-toan-9-nam-2025-2026-truong-thpt-chuyen-ha-noi-amsterdam.pdf",
+  "nguon": "Cuối kì II 2025-2026 – THPT chuyên Hà Nội – Amsterdam (Tổ Toán-Tin)",
+  "nam": 2025,
+  "loai": "ck2",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác ABC nhọn (AB < AC), nội tiếp đường tròn (O). Các đường cao AD, BE, CF của tam giác ABC cắt nhau tại H, M là trung điểm của BC.",
+  "y": [
+   "a. Chứng minh bốn điểm B, F, E, C cùng thuộc một đường tròn và HB·HE = HC·HF.",
+   "b. Vẽ đường thẳng qua A và song song với BC, cắt đường tròn (O) tại điểm thứ hai là K. Gọi N là điểm đối xứng với M qua D. Chứng minh tứ giác AKMN là hình bình hành.",
+   "c. Gọi I là trung điểm của đoạn EF, J là điểm thuộc đường thẳng EF sao cho HI = HJ. Đường thẳng AD cắt đường tròn (O) tại điểm thứ hai là P. Chứng minh tam giác PBC đồng dạng với tam giác HFE và ∠FAJ = ∠BKN."
+  ],
+  "ghi_chu": "chuyên; chữ in nhỏ, ∠FAJ=∠BKN (ký hiệu mũ góc) đọc từ ảnh 100dpi, tên điểm K/N ở ý b có thể cần đối chiếu lại",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k216"
+ },
+ {
+  "tep": "Đề thi/CKII/de-kiem-tra-hoc-ky-2-toan-9-nam-2024-2025-phong-gddt-cau-giay-ha-noi.pdf",
+  "nguon": "Cuối kì II 2024-2025 – Phòng GD&ĐT Cầu Giấy (Hà Nội)",
+  "nam": 2024,
+  "loai": "ck2",
+  "vi_tri": "Câu IV.2",
+  "loai_hinh": "chung_minh",
+  "gia_thiet": "Cho tam giác nhọn ABC (AB < AC) có đường cao AD. Gọi N, T lần lượt là chân đường vuông góc kẻ từ D đến AB, AC.",
+  "y": [
+   "a) Chứng minh bốn điểm A, N, D, T cùng thuộc một đường tròn.",
+   "b) Đường thẳng qua D song song với AB cắt NT tại E. Chứng minh ∠DNT = ∠DAT và DN·DC = DE·DA.",
+   "c) Chứng minh CE vuông góc với AB."
+  ],
+  "ghi_chu": "Không có hình tròn tường minh ngoài ý a (tứ giác nội tiếp)",
+  "_tram": "ck2",
+  "trung": [],
+  "id": "k217"
+ }
+]

@@ -1,0 +1,587 @@
+[
+  {
+    "nguon": "Tuyển sinh 10 Hà Nội 2018-2019 (Câu IV)",
+    "nam": 2018,
+    "loai": "vao10_chinh_thuc",
+    "link": "https://thcs.toanmath.com/2018/06/de-toan-tuyen-sinh-vao-lop-10-thpt-2018-2019-so-gd-va-dt-ha-noi.html",
+    "gia_thiet": "(O;R), dây AB không qua tâm; S bất kì trên tia đối tia AB (S≠A); từ S kẻ hai tiếp tuyến SC, SD (C, D là tiếp điểm, C thuộc cung nhỏ AB); H là trung điểm AB",
+    "y": [
+      "1) CM năm điểm C, D, H, O, S thuộc đường tròn đường kính SO",
+      "2) Khi SO = 2R: tính SD theo R và số đo ∠SCD",
+      "3) Đường thẳng qua A song song SC cắt đoạn CD tại K. CM ADHK nội tiếp và BK đi qua trung điểm SC",
+      "4) E là trung điểm BD, F là hình chiếu của E trên AD. CM khi S thay đổi trên tia đối tia AB thì F luôn thuộc một đường tròn cố định"
+    ],
+    "ghi_chu": "Bản gõ lại của toanmath ghi 'tiếp tuyến SC, CD' (lỗi gõ, đúng là SC, SD) và 'trung điểm của đường thẳng BD' (đúng là đoạn BD)."
+  },
+  {
+    "nguon": "Tuyển sinh 10 Hà Nội 2019-2020 (Bài IV)",
+    "nam": 2019,
+    "loai": "vao10_chinh_thuc",
+    "link": "https://thcs.toanmath.com/2019/06/de-toan-tuyen-sinh-vao-lop-10-thpt-nam-hoc-2019-2020-so-gddt-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB<AC) nội tiếp (O); hai đường cao BE, CF cắt nhau tại H",
+    "y": [
+      "1) CM B, C, E, F cùng thuộc một đường tròn",
+      "2) CM OA ⊥ EF",
+      "3) K là trung điểm BC; AO cắt BC tại I; EF cắt AH tại P. CM △APE ∽ △AIB và KH // IP"
+    ]
+  },
+  {
+    "nguon": "Tuyển sinh 10 Hà Nội 2020-2021 (Bài IV)",
+    "nam": 2020,
+    "loai": "vao10_chinh_thuc",
+    "link": "https://thcs.toanmath.com/2020/07/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2020-2021-so-gddt-ha-noi.html",
+    "gia_thiet": "△ABC nhọn, đường cao BE; H, K lần lượt là chân đường vuông góc kẻ từ E đến AB và BC (không có đường tròn ngoại tiếp cho sẵn)",
+    "y": [
+      "1) CM BHEK nội tiếp",
+      "2) CM BH·BA = BK·BC",
+      "3) F là chân đường vuông góc kẻ từ C đến AB, I là trung điểm EF. CM H, I, K thẳng hàng"
+    ]
+  },
+  {
+    "nguon": "Tuyển sinh 10 Hà Nội 2021-2022 (Bài IV)",
+    "nam": 2021,
+    "loai": "vao10_chinh_thuc",
+    "link": "https://thcs.toanmath.com/2021/06/de-tuyen-sinh-lop-10-mon-toan-nam-2021-2022-so-gddt-ha-noi.html",
+    "gia_thiet": "△ABC vuông tại A; vẽ đường tròn (C; CA); từ B kẻ tiếp tuyến BM với (C; CA) (M là tiếp điểm, M và A khác phía đối với BC)",
+    "y": [
+      "1) CM A, C, M, B cùng thuộc một đường tròn",
+      "2) Lấy N thuộc đoạn AB (N≠A, B), P thuộc tia đối tia MB sao cho MP = AN. CM △CPN cân và AM đi qua trung điểm NP"
+    ],
+    "ghi_chu": "Đề chỉ có 2 ý."
+  },
+  {
+    "nguon": "Tuyển sinh 10 Hà Nội 2022-2023 (Bài IV)",
+    "nam": 2022,
+    "loai": "vao10_chinh_thuc",
+    "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-ha-noi.html",
+    "gia_thiet": "△ABC vuông cân tại A; E bất kì trên tia CA sao cho A nằm giữa C và E; M, H lần lượt là chân đường vuông góc kẻ từ A đến BC và BE",
+    "y": [
+      "1) CM AMBH nội tiếp",
+      "2) CM BC·BM = BH·BE và HM là tia phân giác ∠AHB",
+      "3) Lấy N sao cho M là trung điểm AN; K là giao điểm EN và AB. CM H, K, M thẳng hàng"
+    ]
+  },
+  {
+    "nguon": "Tuyển sinh 10 Hà Nội 2023-2024 (Câu IV)",
+    "nam": 2023,
+    "loai": "vao10_chinh_thuc",
+    "link": "https://thcs.toanmath.com/2023/06/de-tuyen-sinh-lop-10-mon-toan-nam-2023-2024-so-gddt-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB<AC) nội tiếp (O); tiếp tuyến tại A của (O) cắt BC tại S; I là chân đường vuông góc từ O đến BC",
+    "y": [
+      "1) CM SAOI nội tiếp",
+      "2) H, D lần lượt là chân đường vuông góc từ A đến SO và SC. CM ∠OAH = ∠IAD",
+      "3) Vẽ đường cao CE của △ABC; Q là trung điểm BE; QD cắt AH tại K. CM BQ·BA = BD·BI và CK // SO"
+    ],
+    "ghi_chu": "Đọc từ bản OCR lỗi font của PDF scan; tên điểm đã đối chiếu theo ngữ cảnh, khá chắc nhưng không nhìn trực tiếp ảnh."
+  },
+  {
+    "nguon": "Tuyển sinh 10 Hà Nội 2024-2025 (Câu IV)",
+    "nam": 2024,
+    "loai": "vao10_chinh_thuc",
+    "link": "https://thcs.toanmath.com/2024/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2024-2025-so-gddt-ha-noi.html",
+    "gia_thiet": "Từ A ngoài (O) kẻ hai tiếp tuyến AB, AC (B, C là tiếp điểm)",
+    "y": [
+      "1) CM ABOC nội tiếp",
+      "2) Vẽ đường kính BD; E là giao điểm thứ hai của AD với (O); BC cắt AO tại H. CM AB² = AE·AD = AH·AO và ∠HDO = ∠HBE",
+      "3) M thuộc tia đối tia CB; N là chân đường vuông góc từ M đến AB. CM BE đi qua trung điểm MN"
+    ]
+  },
+  {
+    "nguon": "Tuyển sinh 10 Hà Nội 2025-2026 (Câu IV.2)",
+    "nam": 2025,
+    "loai": "vao10_chinh_thuc",
+    "link": "https://docs.google.com/document/d/1Qed-kTXNaneTrNBVdX1TP08xWGZNK2SF/export?format=pdf",
+    "gia_thiet": "△ABC nhọn (AB<AC) nội tiếp (O); đường cao AD cắt (O) tại E (E≠A); K là chân đường vuông góc kẻ từ E đến AB",
+    "y": [
+      "a) CM E, D, B, K cùng thuộc một đường tròn",
+      "b) AO cắt BC tại S. CM EA là tia phân giác ∠CEK và AB·AC = AE·AS",
+      "c) H là trực tâm △ABC, I là trung điểm AB. CM SI ⊥ HK"
+    ],
+    "ghi_chu": "Câu IV.1 là bài hình trụ thực tế (đã bỏ). Đề lấy từ PDF Google Docs 'đề chính thức + HDG' (bản gõ lại), cũng có trên thcs.toanmath.com/2025/06/de-tuyen-sinh-lop-10-mon-toan-nam-2025-2026-so-gddt-ha-noi.html"
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Ba Vì",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-cuoi-hoc-ki-2-toan-9-nam-2023-2024-phong-gddt-ba-vi-ha-noi.html",
+    "gia_thiet": "△ABC nhọn nội tiếp (O); đường cao BE, CF cắt nhau tại H",
+    "y": [
+      "a) CM BFEC nội tiếp",
+      "b) CM AF·AB = AE·AC",
+      "c) I là trung điểm BC; kẻ đường kính AK của (O). CM H, I, K thẳng hàng"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Long Biên",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-cuoi-hoc-ki-2-toan-9-nam-2023-2024-phong-gddt-long-bien-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB>AC) nội tiếp (O); đường cao BE, CF cắt nhau tại H",
+    "y": [
+      "a) CM B, F, E, C cùng thuộc một đường tròn và CH·CF = CE·CA",
+      "b) Trên nửa mặt phẳng bờ BC chứa A kẻ tiếp tuyến Cx của (O); từ E kẻ đường vuông góc với OC cắt BC tại D. CM A, H, D thẳng hàng",
+      "c) Tia DE cắt (O) tại M; đường tròn ngoại tiếp BFEC cắt đoạn AH tại K. CM △KMC cân"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Hà Đông",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-cuoi-ki-2-toan-9-nam-2023-2024-phong-gddt-ha-dong-ha-noi.html",
+    "gia_thiet": "(O;R), dây BC cố định (BC<2R); A thuộc cung lớn BC sao cho △ABC nhọn; đường cao AD, BE, CF cắt nhau tại H",
+    "y": [
+      "1) CM AEHF nội tiếp",
+      "2) CM AE·AC = AF·AB",
+      "3) Trên tia đối tia BA lấy M sao cho DM = DF. CM MD // EF và đường tròn ngoại tiếp △DEF luôn đi qua một điểm cố định khi A di chuyển trên cung lớn BC"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Thạch Thất",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-hoc-ki-2-toan-9-nam-2023-2024-phong-gddt-thach-that-ha-noi.html",
+    "gia_thiet": "△ABC nhọn; đường tròn đường kính BC cắt AB, AC lần lượt tại M, N; H là giao điểm BN và CM",
+    "y": [
+      "a) CM AMHN nội tiếp",
+      "b) K là giao điểm BC với AH. CM △BHK ∽ △ACK",
+      "c) CM KM + KN ≤ BC; dấu '=' xảy ra khi nào"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Thanh Trì",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/05/de-hoc-ki-2-toan-9-nam-2023-2024-phong-gddt-thanh-tri-ha-noi.html",
+    "gia_thiet": "△ABC nhọn nội tiếp (O;R), AB<AC; đường cao BM, CN cắt nhau tại H (M∈AC, N∈AB); P là giao điểm MN và CB; AP cắt (O) tại K (K≠A)",
+    "y": [
+      "1) CM BNMC nội tiếp",
+      "2) CM PB·PC = PN·PM và △PKN ∽ △PMA",
+      "3) I là trung điểm BC. CM K, H, I thẳng hàng"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Trường THCS Trưng Vương",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-hoc-ki-2-toan-9-nam-2023-2024-truong-thcs-trung-vuong-ha-noi.html",
+    "gia_thiet": "M ngoài (O); kẻ tiếp tuyến MA (A là tiếp điểm) và cát tuyến MBC (MB<MC) sao cho tia MB nằm giữa MA và MO; H là chân đường vuông góc từ A lên OM; K là trung điểm dây BC",
+    "y": [
+      "1) CM MOKA nội tiếp",
+      "2) CM MB·MC = MA² = MH·MO và HA là phân giác ∠BHC",
+      "3) Từ B kẻ đường song song AM, cắt đoạn AH, AC lần lượt tại N, P. CM N là trung điểm BP"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Ba Đình",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-hoc-ky-2-toan-9-nam-2023-2024-phong-gddt-ba-dinh-ha-noi.html",
+    "gia_thiet": "Nửa đường tròn (O) đường kính AB; C trên đoạn AO (C≠A, O); đường thẳng qua C vuông góc AB cắt nửa đường tròn tại K; M bất kì trên cung KB (M≠K, B); CK cắt AM, BM lần lượt tại H, D; BH cắt (O) tại N",
+    "y": [
+      "1) CM ACMD nội tiếp",
+      "2) CM CA·CB = CH·CD",
+      "3) CM A, N, D thẳng hàng"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Bắc Từ Liêm",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-hoc-ky-2-toan-9-nam-2023-2024-phong-gddt-bac-tu-liem-ha-noi.html",
+    "gia_thiet": "(O;R), A ngoài đường tròn; kẻ hai tiếp tuyến AB, AC (B, C là tiếp điểm) và cát tuyến AED (AE<AD) sao cho tia AD nằm giữa AB và AO",
+    "y": [
+      "1) CM A, B, O, C cùng thuộc một đường tròn",
+      "2) CM AB² = AD·AE",
+      "3) Kẻ dây BF // DE; G là giao điểm AD và BC; I là giao điểm CF và AD. CM I là trung điểm DE và AD/GA = ID/GE"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Cầu Giấy",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-hoc-ky-2-toan-9-nam-2023-2024-phong-gddt-cau-giay-ha-noi.html",
+    "gia_thiet": "(O;R), A ngoài đường tròn; đường thẳng d không qua O cắt (O) tại M, N (M nằm giữa A và N); kẻ tiếp tuyến AB, AC (B, C là tiếp điểm); H là trung điểm MN",
+    "y": [
+      "1) CM A, B, O, H cùng thuộc một đường tròn",
+      "2) CM AB² = AM·AN",
+      "3) Qua M kẻ đường song song AC cắt BC tại P; NP cắt AC tại I. CM ∠BHM = ∠BPM và I là trung điểm AC"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Trường THCS Nguyễn Trường Tộ",
+    "nam": "2023-2024",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2024/04/de-thi-hoc-ky-2-toan-9-nam-2023-2024-truong-thcs-nguyen-truong-to-ha-noi.html",
+    "gia_thiet": "(O;R), đường thẳng d cắt (O) tại C, D; M trên d, ngoài (O), MC>MD; kẻ tiếp tuyến MA, MB (A, B là tiếp điểm); H là trung điểm CD",
+    "y": [
+      "a) CM A, B, M, O, H cùng thuộc một đường tròn",
+      "b) CM MA² = MC·MD và HM là tia phân giác ∠AHB",
+      "c) Vẽ DK // AM (K∈AB). CM HK // AC"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Trường THCS Phúc Lợi (Bài 4.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/05/de-cuoi-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-phuc-loi-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB<AC) nội tiếp (O); kẻ đường kính AD; AH ⊥ BC tại H; BE ⊥ AD tại E; G là giao điểm thứ hai của AH với (O)",
+    "y": [
+      "a) CM A, B, H, E cùng thuộc một đường tròn",
+      "b) N là giao điểm HE và AC. CM GD // BC và △AHN vuông",
+      "c) Tia phân giác ∠BAC cắt (O) tại F; M là giao điểm OF và BC; K là trung điểm AB; I là giao điểm KM và HE. CM AB·EI = AE·EM"
+    ],
+    "ghi_chu": "Bài 4.1 (cung tròn ròng rọc) đã bỏ."
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Thạch Thất (Bài 4.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/04/de-hoc-ki-2-toan-9-nam-2024-2025-phong-gddt-thach-that-ha-noi.html",
+    "gia_thiet": "△ABC nhọn nội tiếp (O); đường cao AD, BE, CF cắt nhau tại H; kẻ đường kính AQ của (O) cắt cạnh BC tại I",
+    "y": [
+      "a) CM A, F, H, E cùng thuộc một đường tròn",
+      "b) CM ∠BAD = ∠CAQ",
+      "c) P là giao điểm AH và EF. CM △AEP ∽ △ABI và PI // HQ"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Trường THCS Ngọc Thụy (Bài IV.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/05/de-hoc-ki-2-toan-9-nam-2024-2025-truong-thcs-ngoc-thuy-ha-noi.html",
+    "gia_thiet": "△ABC nhọn nội tiếp (O;R); AH là đường cao; M, N lần lượt là chân đường vuông góc kẻ từ H đến AB, AC",
+    "y": [
+      "a) CM A, M, H, N cùng thuộc một đường tròn",
+      "b) CM AH² = AM·AB và ∠ANM = ∠ABC",
+      "c) Cho AH = R√2. CM M, O, N thẳng hàng"
+    ],
+    "ghi_chu": "Ý c) bản text mất ký hiệu: đọc là 'AH = R√2' (theo ngữ cảnh)."
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Ba Đình",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/04/de-hoc-ky-2-toan-9-nam-2024-2025-phong-gddt-ba-dinh-ha-noi.html",
+    "gia_thiet": "(O), dây BC không phải đường kính; A trên cung nhỏ BC (theo đề), A≠B, C, AB<AC; kẻ đường kính AK; D là chân đường vuông góc từ A đến BC; E là chân đường vuông góc từ B đến AK",
+    "y": [
+      "a) CM ABDE nội tiếp",
+      "b) CM DE // KC",
+      "c) I là trung điểm BC. CM △IDE cân"
+    ],
+    "ghi_chu": "Đề ghi 'A là điểm trên cung nhỏ BC' (cả đề lẫn đáp án đều ghi vậy) — có thể là cung lớn; giữ nguyên như đề."
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Hai Bà Trưng (Bài IV.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/04/de-hoc-ky-2-toan-9-nam-2024-2025-phong-gddt-hai-ba-trung-ha-noi.html",
+    "gia_thiet": "Nửa đường tròn (O) đường kính AB; C trên nửa đường tròn sao cho AC<BC; H trên đoạn BC; K là chân đường vuông góc từ H tới AB",
+    "y": [
+      "a) CM A, K, H, C cùng thuộc một đường tròn",
+      "b) AC cắt HK tại D; I là trung điểm DH. CM KA·KB = KH·KD và IC là tiếp tuyến của (O)",
+      "c) P, Q lần lượt là trung điểm AD, HB; S là tâm đường tròn ngoại tiếp △ICK. CM P, Q, S thẳng hàng"
+    ],
+    "ghi_chu": "Dấu so sánh AC ? BC bị mất trong bản text; đọc là AC < BC."
+  },
+  {
+    "nguon": "CK2 Toán 9 Trường THCS Chu Văn An (Bài IV.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/04/de-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-chu-van-an-ha-noi.html",
+    "gia_thiet": "Nửa đường tròn (O) đường kính AB = 2R; C thuộc (O) (C≠A, B); CH ⊥ AB (H∈AB); HM ⊥ AC (M∈AC); HN ⊥ BC (N∈BC)",
+    "y": [
+      "a) CM C, M, H, N cùng thuộc một đường tròn",
+      "b) CM △NMC ∽ △ABC và tính S(△NMC) theo R khi ∠CAB = 60°",
+      "c) I, K lần lượt là trung điểm AH, HB; P là giao điểm MK và IN. CM HP ⊥ MN"
+    ],
+    "ghi_chu": "Cùng mô hình với đề thi thử THPT Ngô Quyền 2025 lần 2."
+  },
+  {
+    "nguon": "CK2 Toán 9 Trường THCS Thị trấn Văn Điển – Đề 2 (Bài IV.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/04/de-cuoi-hoc-ky-2-toan-9-nam-2024-2025-truong-thcs-thi-tran-van-dien-ha-noi.html",
+    "gia_thiet": "Nửa đường tròn (O) đường kính AB; D thuộc nửa đường tròn, AD<BD; tiếp tuyến Bx; tiếp tuyến tại D cắt Bx tại C",
+    "y": [
+      "a) CM O, C, D, B cùng thuộc một đường tròn",
+      "b) AC cắt (O) tại M (M≠A). CM AM·AC = AB²",
+      "c) OC cắt BD tại K; E là trung điểm CK; BE cắt (O) tại H (H≠B). CM AK ⊥ BE"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Gia Lâm (Bài IV.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/04/de-cuoi-ky-2-toan-9-nam-2024-2025-phong-gddt-gia-lam-ha-noi.html",
+    "gia_thiet": "△ABC nhọn; đường tròn (O) đường kính BC cắt AB, AC lần lượt tại E, D; BD cắt CE tại H; từ A kẻ tiếp tuyến AM, AN với (O) (M, N là tiếp điểm)",
+    "y": [
+      "a) CM AEHD nội tiếp, chỉ rõ tâm",
+      "b) CM AB·AE = AC·AD và AH ⊥ BC",
+      "c) CM M, H, N thẳng hàng"
+    ]
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Hà Đông (Câu IV.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/04/de-cuoi-ky-2-toan-9-nam-2024-2025-phong-gddt-ha-dong-ha-noi.html",
+    "gia_thiet": "Nửa đường tròn (O) đường kính AB; C thuộc nửa đường tròn, CA<CB; D thuộc đoạn OA (D≠O, A); đường thẳng qua C vuông góc CD cắt các tiếp tuyến tại A và B của nửa đường tròn lần lượt tại E, F",
+    "y": [
+      "a) CM A, C, D, E cùng thuộc một đường tròn",
+      "b) CM ∠CFD = ∠CBA và △DEF vuông",
+      "c) AC cắt DE tại M; BC cắt DF tại N; MN cắt CO tại I. CM I là trung điểm MN"
+    ],
+    "ghi_chu": "Ảnh scan hơi mờ ở ý b) (có gạch xoá), đọc là ∠CFD = ∠CBA."
+  },
+  {
+    "nguon": "CK2 Toán 9 Phòng GD&ĐT Cầu Giấy (Câu IV.2)",
+    "nam": "2024-2025",
+    "loai": "ck2",
+    "link": "https://thcs.toanmath.com/2025/04/de-kiem-tra-hoc-ky-2-toan-9-nam-2024-2025-phong-gddt-cau-giay-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB<AC), đường cao AD; N, T lần lượt là chân đường vuông góc từ D đến AB, AC (không cho đường tròn ngoại tiếp)",
+    "y": [
+      "a) CM A, N, D, T cùng thuộc một đường tròn",
+      "b) Đường qua D song song AB cắt NT tại E. CM ∠DNT = ∠DAT và DN·DC = DE·DA",
+      "c) CM CE ⊥ AB"
+    ]
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 1 – Trường THCS&THPT Lương Thế Vinh (Bài 3.2)",
+    "nam": 2024,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2024/01/de-thi-thu-toan-vao-10-lan-1-nam-2024-2025-truong-luong-the-vinh-ha-noi.html",
+    "gia_thiet": "(O;R), A ngoài đường tròn; kẻ tiếp tuyến AE (E là tiếp điểm); dây EM ⊥ AO tại H",
+    "y": [
+      "a) Cho R = 5cm, OH = 3cm. Tính EM",
+      "b) CM AM là tiếp tuyến của (O). Đường qua O vuông góc OA cắt AM tại B; từ B kẻ tiếp tuyến BF (F≠M). CM E, O, F thẳng hàng",
+      "c) Trên tia đối tia BM lấy I (I≠B); qua I kẻ tiếp tuyến thứ hai cắt BF, AE lần lượt tại C, D; IF cắt AE tại Q. CM AE = DQ"
+    ],
+    "ghi_chu": "Đề thi tháng 1/2024 (toanmath gọi 'năm 2024-2025' = kỳ tuyển sinh 2024)."
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 1 – Phòng GD&ĐT Quốc Oai (Câu 4)",
+    "nam": 2024,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2024/04/de-thi-thu-toan-vao-lop-10-lan-1-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html",
+    "gia_thiet": "Tứ giác ABCD nội tiếp (O), đường kính AD (B thuộc cung nhỏ AC); H là giao điểm AC và BD; HK ⊥ AD tại K",
+    "y": [
+      "a) CM ABHK nội tiếp và AH·AC = AK·AD",
+      "b) CM BD là tia phân giác ∠CBK",
+      "c) Tia BK cắt (O) tại F; P, Q là hình chiếu của F trên BA, BD. CM PQ // BC và AD, CF, PQ đồng quy"
+    ]
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 2 – Phòng GD&ĐT Quốc Oai (Câu 4)",
+    "nam": 2024,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2024/05/de-thi-thu-toan-vao-lop-10-lan-2-nam-2024-2025-phong-gddt-quoc-oai-ha-noi.html",
+    "gia_thiet": "Nửa (O) đường kính AB; tiếp tuyến Ax cùng phía nửa đường tròn; C trên Ax sao cho AC = AB; D là giao điểm BC với nửa (O); M bất kì trên đoạn AD; MH ⊥ AB tại H; MI ⊥ AC tại I",
+    "y": [
+      "a) CM BHMD nội tiếp và AD·AM = AH·AB",
+      "b) CM ∠MBD = ∠MID",
+      "c) Kẻ HK ⊥ ID tại K. CM K thuộc (O)"
+    ]
+  },
+  {
+    "nguon": "Kiểm tra Toán 9 thi vào 10 đợt 1 – Phòng GD&ĐT Ứng Hòa (Câu IV)",
+    "nam": 2024,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2024/04/de-kiem-tra-toan-9-thi-vao-10-nam-2024-2025-dot-1-phong-gddt-ung-hoa-ha-noi.html",
+    "gia_thiet": "Nửa đường tròn (O;R) đường kính AB; K trên tia đối tia AB (K≠A); kẻ tiếp tuyến KM (M là tiếp điểm); trên nửa mặt phẳng bờ AB chứa M kẻ tiếp tuyến Ax, By; Ax cắt KM tại E",
+    "y": [
+      "1) CM AOME nội tiếp",
+      "2) CM KA·KB = KM²",
+      "3) KE cắt By tại F; BM cắt Ax tại N; MH ⊥ AB tại H, MH cắt BE tại I. CM E là trung điểm AN và A, I, F thẳng hàng"
+    ]
+  },
+  {
+    "nguon": "Kiểm tra Toán 9 thi vào 10 đợt 2 – Phòng GD&ĐT Ứng Hòa (Câu IV)",
+    "nam": 2024,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2024/05/de-kiem-tra-toan-9-thi-vao-10-nam-2024-2025-dot-2-phong-gddt-ung-hoa-ha-noi.html",
+    "gia_thiet": "(O;R), hai đường kính AB ⊥ CD; M thuộc cung nhỏ BC; AM cắt CD tại E; tiếp tuyến tại D cắt BM tại N; P là hình chiếu của B trên DN",
+    "y": [
+      "1) CM M, N, D, E cùng thuộc một đường tròn",
+      "2) CM EN // CB",
+      "3) CM AM·BN = 2R² và tìm vị trí M trên cung nhỏ BC để S(△BNC) lớn nhất"
+    ]
+  },
+  {
+    "nguon": "Khảo sát vào 10 – Trường THCS Giảng Võ (Bài IV)",
+    "nam": 2024,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2024/05/de-khao-sat-toan-vao-lop-10-nam-2024-2025-truong-thcs-giang-vo-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB<AC) nội tiếp (O); hai đường cao BD, CE cắt nhau tại H",
+    "y": [
+      "1) CM BEDC nội tiếp",
+      "2) CM AE·AB = AD·AC",
+      "3) Tiếp tuyến tại B, C của (O) cắt nhau tại P; PO cắt BC tại I; qua P kẻ đường song song DE cắt AB, AC tại K, M; J là trung điểm AH; JI cắt DE tại N. CM △MPC cân tại P và A, N, P thẳng hàng"
+    ],
+    "ghi_chu": "Dấu so sánh AB ? AC bị mất trong bản text; đọc là AB < AC."
+  },
+  {
+    "nguon": "Thi thử vào 10 – Trường THCS Thái Thịnh (Câu IV)",
+    "nam": 2024,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2024/05/de-thi-thu-toan-tuyen-sinh-lop-10-nam-2024-2025-truong-thcs-thai-thinh-ha-noi.html",
+    "gia_thiet": "(O) đường kính AB = 2R; C là trung điểm OA; dây MN ⊥ OA tại C; K tùy ý trên cung nhỏ BM; H là giao điểm AK và MN; tia BK cắt MN tại P",
+    "y": [
+      "1) CM BCHK nội tiếp",
+      "2) CM ∠MHK = ∠ANK",
+      "3) CM △AMH ∽ △AKM và HM·PN = HN·PM"
+    ],
+    "ghi_chu": "Ý 2 bản text mất ký hiệu góc; đọc là ∠MHK = ∠ANK."
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 4 – Phòng GD&ĐT Chương Mỹ (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/03/de-thi-thu-toan-vao-10-lan-4-nam-2025-2026-phong-gddt-chuong-my-ha-noi.html",
+    "gia_thiet": "(O;R) đường kính PQ; D là trung điểm OQ; từ D kẻ dây AB ⊥ PQ; M bất kì trên cung nhỏ AP; dây MQ cắt dây AB tại I",
+    "y": [
+      "a) CM D, I, M, P cùng thuộc một đường tròn",
+      "b) CM QI·QM = QB² và tính ∠APB",
+      "c) C trên dây MB sao cho MA = MC. Xác định vị trí M trên cung nhỏ AP để S = MP + MA lớn nhất"
+    ],
+    "ghi_chu": "Trùng nguyên bài với đề thi thử lần 3 THCS Thọ Lộc 2025 (không nhập lần 2)."
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 5 – Phòng GD&ĐT Chương Mỹ (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/03/de-thi-thu-toan-vao-10-lan-5-nam-2025-2026-phong-gddt-chuong-my-ha-noi.html",
+    "gia_thiet": "(O;R), hai đường kính AB ⊥ CD; M bất kì trên cung nhỏ BC (M≠B, C); tia CM cắt tia AB tại S; MD cắt AB tại F; CF cắt (O) tại K",
+    "y": [
+      "a) CM OCMF nội tiếp",
+      "b) CM S, K, D thẳng hàng và SF·SO = SK·SD",
+      "c) O' là tâm đường tròn ngoại tiếp △MBS. CM CB là tiếp tuyến của (O')"
+    ],
+    "ghi_chu": "Bản text mất dấu phẩy: 'Gọi O là tâm đường tròn ngoại tiếp MBS' — hiểu là O'."
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 2 – Trường THCS Thọ Lộc, Phúc Thọ (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/01/de-thi-thu-toan-vao-lop-10-lan-2-nam-2025-2026-truong-thcs-tho-loc-ha-noi.html",
+    "gia_thiet": "(O;R), A ngoài đường tròn; kẻ hai tiếp tuyến AB, AC (B, C là tiếp điểm)",
+    "y": [
+      "a) CM A, B, O, C cùng thuộc một đường tròn",
+      "b) Kẻ đường kính BD; H là giao điểm AO và BC. CM HO // CD",
+      "c) Kẻ CK ⊥ BD tại K; I là giao điểm AD và CK. CM CK·OC = AC·KD và HI ⊥ AB"
+    ],
+    "ghi_chu": "Ý c) ký hiệu giữa HI và AB bị mất trong bản text; đáp án dùng 'HI là đường trung bình △BCK' ⇒ HI // BK ⇒ HI ⊥ AB."
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 5 – Trường THCS Thọ Lộc (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/05/de-thi-thu-toan-vao-lop-10-lan-5-nam-2025-2026-truong-thcs-tho-loc-ha-noi.html",
+    "gia_thiet": "(O), dây BC cố định không qua O; A trên cung lớn BC sao cho AB<AC; kẻ đường kính AK; qua C kẻ đường vuông góc AK tại E; M là trung điểm BC",
+    "y": [
+      "a) CM C, E, M, O cùng thuộc một đường tròn",
+      "b) Kẻ AD ⊥ BC tại D. CM AD·AK = AB·AC và △MDE cân",
+      "c) Kẻ BF ⊥ AK tại F. CM khi A di chuyển trên cung lớn BC thì tâm đường tròn ngoại tiếp △DEF cố định"
+    ]
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 3 – Phòng GD&ĐT Ứng Hòa (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/05/de-thi-thu-toan-vao-lop-10-lan-3-nam-2025-phong-gddt-ung-hoa-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB<AC), BC = 2a, ∠BAC = 60°; đường tròn (O) đường kính BC cắt AB, AC tại F, E; BE cắt CF tại H; AH cắt BC tại D",
+    "y": [
+      "a) CM AFHE nội tiếp; xác định tâm I của đường tròn ngoại tiếp",
+      "b) CM BF·BA = BD·BC; tính BF·BA + CE·CA theo a",
+      "c) CM IE, IF là tiếp tuyến của (O)"
+    ],
+    "ghi_chu": "Dấu so sánh AB ? AC và dấu '+' trong ý b) bị mất trong bản text; đọc theo ngữ cảnh."
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 4 – Trường THCS Phương Trung (Câu IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/05/de-thi-thu-toan-vao-lop-10-lan-4-nam-2025-truong-thcs-phuong-trung-ha-noi.html",
+    "gia_thiet": "△ABC nhọn nội tiếp (O); ba đường cao AD, BE, CF cắt nhau tại H",
+    "y": [
+      "a) CM A, F, H, E cùng thuộc một đường tròn",
+      "b) Kẻ đường kính AM của (O). CM AD·AM = AB·AC",
+      "c) P là giao điểm AH và EF; I là giao điểm AM và BC; K là trung điểm BC. CM H, K, M thẳng hàng và PI // HK"
+    ]
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 4 – Trường THCS Thị trấn Sóc Sơn (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/05/de-thi-thu-toan-vao-lop-10-lan-4-nam-2025-truong-thcs-thi-tran-soc-son-ha-noi.html",
+    "gia_thiet": "Nửa (O) đường kính AB = 2R; đường thẳng d cố định vuông góc bán kính OB tại H; D thay đổi trên nửa đường tròn (D≠A, B, D không thuộc d); tia AD cắt d tại C; tia BD cắt d tại M; tiếp tuyến tại D cắt d tại K",
+    "y": [
+      "a) CM A, D, M, H cùng thuộc một đường tròn",
+      "b) AM cắt nửa (O) tại E. CM B, E, C thẳng hàng và KD = KE",
+      "c) CM DE luôn đi qua một điểm cố định khi D thay đổi"
+    ]
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 2 – Phòng GD&ĐT Thanh Oai (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/04/de-thi-thu-toan-vao-lop-10-nam-2025-2026-lan-2-phong-gddt-thanh-oai-ha-noi.html",
+    "gia_thiet": "(O;R) đường kính AB; C thuộc đường tròn (C≠A, B) sao cho AC = R; D trên cung nhỏ BC (D≠B, C); AC cắt BD tại E; EH ⊥ AB tại H; EH cắt AD tại I; tia DH cắt (O) tại F",
+    "y": [
+      "a) CM AHDE nội tiếp",
+      "b) CM EH // CF và △BCF đều",
+      "c) Xác định vị trí D để chu vi ABDC lớn nhất"
+    ]
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 2 – Trường THPT Ngô Quyền, Đông Anh (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/05/de-thi-thu-vao-lop-10-mon-toan-lan-2-nam-2025-truong-thpt-ngo-quyen-ha-noi.html",
+    "gia_thiet": "Nửa đường tròn (O) đường kính AB = 2R; C thuộc nửa đường tròn (C≠A, B); CH ⊥ AB tại H; HM ⊥ AC tại M; HN ⊥ BC tại N",
+    "y": [
+      "a) CM C, M, H, N cùng thuộc một đường tròn",
+      "b) I, K lần lượt là trung điểm AH, HB; P là giao điểm IN và KM. CM △NMC ∽ △ABC và HP ⊥ MN",
+      "c) Xác định vị trí C để MK² + NI² lớn nhất"
+    ],
+    "ghi_chu": "Cùng mô hình với CK2 THCS Chu Văn An 2024-2025."
+  },
+  {
+    "nguon": "Thi thử vào 10 lần 3 – Trường THCS Cầu Giấy (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/05/de-thi-thu-vao-lop-10-mon-toan-lan-3-nam-2025-truong-thcs-cau-giay-ha-noi.html",
+    "gia_thiet": "(O;R), đường kính AB ⊥ dây CD tại I (I nằm giữa A và O); E bất kì trên cung nhỏ BC (E≠B, C); K là giao điểm AE và CD",
+    "y": [
+      "a) CM K, E, B, I cùng thuộc một đường tròn",
+      "b) P là giao điểm tia BE và tia DC; Q là giao điểm AP và BK. CM PQ·PA = PE·PB",
+      "c) Kẻ PF ⊥ EQ tại F; J là trung điểm PK; JO cắt EQ tại M. CM OQ là tiếp tuyến của đường tròn ngoại tiếp △PQE và KM // IF"
+    ],
+    "ghi_chu": "Ý b) bản text mất dấu nhân/bằng; đọc là PQ·PA = PE·PB."
+  },
+  {
+    "nguon": "Thi thử vào 10 – Trường THCS Ngô Sĩ Liên (Bài 4.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/05/de-thi-thu-vao-lop-10-mon-toan-nam-2025-truong-thcs-ngo-si-lien-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB<AC) nội tiếp (O); đường cao AD, BE cắt nhau tại H",
+    "y": [
+      "a) CM HDCE nội tiếp",
+      "b) CM AH·AD = AE·AC",
+      "c) K là trung điểm AH; đường vuông góc với BK tại K cắt AC tại N. CM ∠KNB = ∠ECB",
+      "d) Kẻ đường kính BM của (O). CM NM = NC"
+    ],
+    "ghi_chu": "Ý c) bản text mất ký hiệu góc; đọc là ∠KNB = ∠ECB."
+  },
+  {
+    "nguon": "Thi thử vào 10 – Trường THPT Sóc Sơn (Bài IV.2)",
+    "nam": 2025,
+    "loai": "khao_sat",
+    "link": "https://thcs.toanmath.com/2025/05/de-thi-thu-vao-lop-10-mon-toan-nam-2025-truong-thpt-soc-son-ha-noi.html",
+    "gia_thiet": "△ABC nhọn (AB<AC) nội tiếp (O); đường cao AD, BE, CF đồng quy tại H; AD, BE cắt (O) tại điểm thứ hai M, N",
+    "y": [
+      "a) CM A, B, D, E cùng thuộc một đường tròn",
+      "b) CM MN // DE và OC ⊥ MN",
+      "c) CM AE·AC·CE = CD·AB·EF"
+    ]
+  }
+]
