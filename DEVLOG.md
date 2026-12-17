@@ -84853,3 +84853,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai của t giữa chừng:** viết `.goc(q1, đỉnh, q2)` — hàm vẽ nhận ĐỈNH ở đối số đầu ⇒ cung góc nằm sai đỉnh ở cả loạt; phát hiện khi xem lưới hình, đổi chỗ 59 lời gọi. Hình 5.2 / 5.5 lúc đầu M quá xa (hình dẹt) ⇒ dò số chọn lại 4 điểm.
 - **Kiểm:** `xem.mjs` 0 công thức lỗi · 0 thiếu hình · 0 trỏ câu hỏng · kiemSvg 0 lỗi · xem tận mắt lưới 37 hình + phần chữ trên trình duyệt.
 - **Còn lại:** chưa ghi ERP (chờ Thùy duyệt bản HTML rồi nói "ghi").
+
+### 17/12 — App TA: phiếu luyện SAU GIỜ in giấy không nhập được kết quả (Thùy "không nhập được kết quả bài luyện khi chọn in giấy, in test thì vẫn nhập được")
+- **Đo:** 22/11–17/12 ca sau giờ (`bo_tro_nhe`) in ~100 phiếu luyện (`bai_test.loai='bo_tro'`), **0 phiếu có `bai_lam`**; test sau giờ cùng kỳ nhập đều. Ca yếu chế độ 📄 giấy KHÔNG lỗi (đi `fn_btyeu_giay_nhap`, 568 câu luyện đã nhập).
+- **Nguyên nhân:** chưa từng có đường nhập luyện sau giờ — `fn_btnhe_nhap_dcs` chặn cứng "Chỉ nhập Đ/C/S cho bài test", `fn_btnhe_ta_nhap_ds` chỉ JOIN bài test, `SauGioCa` chỉ có nút 🖨 cho phiếu luyện.
+- **Sửa:** mig `202612172016_sau_gio_nhap_dcs_phieu_luyen` (**ĐÃ ÁP 17/12** — Thùy dán SQL Editor; kiểm lại: 2 hàm bản mới, chủ claude_build, anon không gọi được, sổ _migrations khớp băm; fn_btnhe_nhap_dcs chỉ thiếu 1 dòng ghi chú so với file): nhập Đ/C/S nhận cả `bo_tro` của buổi sau giờ; danh sách thêm khoá `luyen` (phiếu đã in + Đ/C/S từng câu), buổi chỉ mới in luyện cũng hiện (test = null). Thử phần đọc trên DB thật: 60 ms toàn hệ, khuôn JSON đúng. App: `SauGioNhapTA` thêm khối ✏️ Phiếu luyện (lưu từng ô, không nộp, 👁 đáp án), khối test chỉ hiện khi đã in test; `SauGioCa` mở khối nhập khi có phiếu luyện. Kèm: `listPhieuGiayCuaCa` — `.order().limit(50)` bị nuốt vào comment, tách ra.
+- **Luyện không nộp / không tính mastery** (spec-mastery §2) — `bai_lam` luyện giữ `dang_lam` như ca yếu; có `bai_lam` luyện cũng chặn `_btnhe_tu_vang` tự đánh vắng (đúng: em có làm bài).
+- `check:kien-truc`: K1 325 > trần 322 — có sẵn trên DB trước mig này (origin/main cũng 322), không do việc này.
