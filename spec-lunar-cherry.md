@@ -28,6 +28,10 @@
 
 - Mặc định **cộng trong phạm vi 20** (CEO 08/10). Tuỳ chọn: cộng/trừ/cả hai · phạm vi 5/10/20/50/100 (50, 100 chỉ phép không nhớ) · chọn đáp án hoặc bấm số · hình minh hoạ để đếm (≤10) · câu tìm số còn thiếu.
 - 12 màn = 12 boss; mở lần lượt. Máy đọc đề bằng tiếng Việt (giọng máy, nếu có).
+- **Dạng ⚖️ Cân thăng bằng** (Thùy 17/12, bài học lớp 1 của con): màn Chọn màn có 2 tab **➕ Cộng trừ** / **⚖️ Cân thăng bằng**, cùng 12 boss, sao riêng từng dạng.
+  Đề = 2 cái cân: "1 hình tròn nặng bằng 2 hình vuông" → "2 hình tròn nặng bằng mấy hình vuông?" (k, n = 2–3, đáp án 4–9). **Trắc nghiệm, 2 kiểu hỏi trộn**: chọn số (dãy liền nhau chứa đáp án, vd 3 · 4 · 5) · chọn hình (3 đáp án vẽ 3, 4, 5 hình vuông).
+  Máy đọc đề tiếng Việt; trả lời đúng ⇒ dấu ? trên cân thay bằng đúng số vật, máy đọc lời giải; boss chạm ⇒ chỉ đáp án + đọc lời giải.
+  Đồ vật đổi được ở Cài đặt: Trộn (mặc định) · Hình · Con vật · Hoa quả. Code: `js/can.js`.
 
 ## 3. Môn Tiếng Anh (CEO chốt 09/10 sau đề xuất nghiên cứu 10 app)
 
