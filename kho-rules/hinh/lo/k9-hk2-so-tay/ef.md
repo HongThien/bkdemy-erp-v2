@@ -369,7 +369,7 @@ Bước 3: Hệ thức
 (Nâng cao) Gọi $K$ là giao điểm thứ hai của $AM$ với $(O)$; $AO$ cắt $BC$ tại $D$; $S$ là trung điểm của $EF$. Chứng minh $AD\parallel SM$.
 Bài giải:
 Bước 1: $\widehat{BKM}=\widehat{EMS}$
-- $\triangle KBC\backsim\triangle MEF$ (câu @E3.3), $M$, $S$ là trung điểm $BC$, $EF$ $\Rightarrow\triangle KBM\backsim\triangle MES$ (cặp trung điểm)
+- $\triangle KBC\backsim\triangle MEF$ (câu @E3.3), $M$, $S$ là trung điểm $BC$, $EF$ $\Rightarrow\triangle KBM\backsim\triangle MES$ (trung tuyến tương ứng)
 - $\Rightarrow\widehat{BKM}=\widehat{EMS}$
 Bước 2: $\widehat{EMS}=\widehat{ACB}$
 - $\widehat{BKM}=\widehat{BKA}=\widehat{ACB}$ (góc nội tiếp cùng chắn cung $\overset\frown{AB}$)

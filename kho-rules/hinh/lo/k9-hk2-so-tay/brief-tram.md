@@ -47,7 +47,7 @@ Bạn soạn MỘT nhóm bài toán của sổ tay (nguồn `.md` + file hình `
   | `(phương tích)` | hai dây AB, CD (hoặc hai cát tuyến) cắt nhau tại M ⇒ $MA\cdot MB=MC\cdot MD$; tiếp tuyến MT: $MT^2=MA\cdot MB$ |
   | `(phương tích đảo)` | $MA\cdot MB=MC\cdot MD$ (M cùng nằm trong hoặc cùng nằm ngoài hai đoạn) ⇒ A, B, C, D cùng thuộc một đường tròn |
   | `(tam giác xoay)` | △ABC ∽ △ADE (chung đỉnh A, cùng hướng) ⇒ △ABD ∽ △ACE |
-  | `(cặp trung điểm)` | △ABC ∽ △A'B'C', M, M' là trung điểm BC, B'C' ⇒ △ABM ∽ △A'B'M' (và △AMC ∽ △A'M'C') |
+  | `(trung tuyến tương ứng)` | △ABC ∽ △A'B'C', M, M' là trung điểm BC, B'C' ⇒ △ABM ∽ △A'B'M' (và △AMC ∽ △A'M'C') |
   | `(đường kính vuông góc với dây)` · `(điểm chính giữa cung)` | đường kính ⊥ dây ⇔ đi qua trung điểm dây ⇔ đi qua điểm chính giữa cung; M chính giữa cung BC ⇒ AM là phân giác $\widehat{BAC}$, OM ⊥ BC |
   | `(tiếp tuyến – cát tuyến)` | hai tiếp tuyến MA, MB, cát tuyến MCD, H = MO ∩ AB ⇒ $MA^2=MC\cdot MD=MH\cdot MO$ ⇒ tứ giác CHOD nội tiếp |
   | `(bổ đề trực tâm)` | H trực tâm △ABC nội tiếp (O), AK đường kính, M trung điểm BC ⇒ BHCK là hình bình hành, M là trung điểm HK, $AH=2\,OM$; điểm đối xứng của H qua BC nằm trên (O) |
