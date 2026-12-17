@@ -178,7 +178,7 @@ Lưới an toàn bắt lỗi ENGINE và lỗi thiết kế lọt lưới. **Lư�
 - Giữ cấu trúc đề gốc: câu kho đã tách ý (Bài 2a–2d) **in lại thành MỘT bài đủ ý** (13/10); 2 cột / chế độ hình / cỡ / vị trí hình theo từng câu (19/10).
 
 ### 5.8 Sổ tay bài tập
-- `DeThiPrintView`; mặc định **Đề + lời giải** (công tắc "Chỉ đề"); "Bài N. (nguồn)" đếm liên tục; **không ô họ tên / điểm**; giữ dòng kẻ (khác đề thi).
+- `DeThiPrintView`; mặc định **Đề + lời giải** (công tắc "Chỉ đề"); "Bài N. (nguồn)" đếm liên tục; **không ô họ tên / điểm**; **không dòng kẻ, builder không có ô đặt dòng** (Thùy 17/12 — sổ tay là tài liệu để đọc, không phải phiếu làm bài; luật trình bày chung mọi sổ tay: `spec-so-tay-kien-thuc.md` §5b). Số dòng cũ trong `cau_hinh` bản in bỏ qua (`deKhongKeDong`).
 - Bài Hình–Luyện in bằng `BaiHinhIn`: đề + đề các ý cột trái, hình cột phải, **lời giải từng ý DƯỚI cả khối** (07/12).
 
 ### 5.9 Sổ tay kiến thức

@@ -121,6 +121,34 @@ Vậy …                                       ← dòng kết: in đậm, có 
 
 ---
 
+## 5b. Logic trình bày chung — MỌI sổ tay (Thùy chốt 17/12)
+
+Áp cho **mọi** sổ tay: sổ tay kiến thức (bản HTML / PDF chuẩn và bản trên ERP — chuyên đề có mục văn bản, in qua `PrintView`) **và** sổ tay bài tập
+(`tai_lieu loai='so_tay'`, soạn ở màn đề thi, in qua `DeThiPrintView` — `spec-builder.md` §7b). Luật bản in chi tiết: `spec-in-tai-lieu.md` §5.8–§5.9.
+
+**Gốc của mọi luật dưới đây: sổ tay là tài liệu để ĐỌC** (kiến thức + bài mẫu + cách giải, học sinh giữ lâu, đóng quyển), **không phải phiếu làm bài**.
+Học sinh làm bài ra vở / giấy riêng. Thứ gì chỉ có nghĩa khi giấy là chỗ làm bài thì sổ tay không có.
+
+1. **Không dòng kẻ / dòng chấm để viết** (Thùy 17/12: *"tất cả sổ tay trên ERP không có dòng chấm chấm, bỏ khỏi builder luôn"*):
+   - Bản in không kẻ dòng ở **mọi** chế độ ("Chỉ đề" lẫn "Đề + lời giải"), mọi loại câu (tự luận, trả lời ngắn, bài Hình–Luyện cả bài).
+   - Builder sổ tay **không có ô đặt dòng**: không ô "dòng" từng câu, không ô "Dòng kẻ · cả phần", không ô "dòng" của thẻ bài Hình–Luyện.
+   - Số dòng đã đặt tay trước 17/12 vẫn nằm trong `cau_hinh.btvnLinesByCau` (đo 17/12: 8 sổ tay bài tập · 2 sổ tay kiến thức đều 0 câu có số dòng — dòng chấm trước đây là số MẶC ĐỊNH 4 dòng của câu tự luận / bài Hình–Luyện) — không xoá, bản in bỏ qua.
+   - Khi bài của sổ tay được dùng lại ở tài liệu khác (BTVN, ET, giáo trình…) thì dòng kẻ theo luật của tài liệu đó, không theo sổ tay.
+2. **Không ô Họ và tên · Lớp · SBD · Điểm** ở đầu trang. Chỗ ghi tên chỉ có ở **BÌA** (§1, khung dòng chấm của bìa là chỗ DUY NHẤT của sổ tay có dòng chấm).
+3. **Mặc định đề + lời giải**, lời giải nằm ngay dưới đề của bài đó (builder sổ tay bài tập mở sẵn lời giải). Bản "Chỉ đề" chỉ bỏ lời giải, không thêm gì vào chỗ trống.
+4. **Đánh số:** sổ tay bài tập in "Bài N. (nguồn)", N đếm liên tục cả sổ, mục không đếm lại · sổ tay kiến thức in "Câu N" ở khung `##VD`, Đại và Hình đếm riêng (§1).
+5. **Nguồn bài:** có thì in sau số bài (`fn_tl_nguon_cau`); không có thì để trống, không bịa.
+6. **Hình:** bài Hình in hình bên phải đề, đề các ý ở cột trái, lời giải từng ý in DƯỚI cả khối · sổ tay kiến thức: hình góc trên phải lời giải (§4).
+7. **Ngắt trang:** một bài được chia sang trang sau, không đẩy cả bài sang trang mới để lại khoảng trắng (§5) — khối không xé chỉ bọc phần đề (`spec-in-tai-lieu.md` luật khối nguyên tử).
+
+**Code (17/12):** một chỗ quyết định dòng kẻ cho mọi tài liệu in qua màn đề thi (đề thi · đề cương · sổ tay) = `deKhongKeDong` (luôn đúng) + `dongCuaCauDe`
+(`src/lib/dethi.ts`); bài Hình–Luyện trong sổ tay in `BaiHinhIn` với `lines = 0`; builder `KhoDeThi.tsx` không còn ô dòng, thẻ bài Hình–Luyện gọi
+`BaiLuyenXem … khongDong`. Sổ tay kiến thức trên ERP (chuyên đề) vốn in kiểu danh sách, không kẻ dòng. **File PDF đã lưu sẵn trước 17/12 (nút 🔗 Copy link)
+vẫn còn dòng chấm cho tới khi dựng lại link** (`spec-in-tai-lieu.md` §6 — đổi khuôn in ⇒ dựng lại link cả loại). 17/12 có 3 sổ tay bài tập đã có link:
+Sổ tay lớp 9 · Sổ tay nâng cao 9 · Sổ tay toán 12 — dựng lại sau khi deploy bản này (chờ lệnh).
+
+---
+
 ## 6. Công cụ (dựng HTML + xuất PDF + ghi DB: `scripts/so-tay/` chung, mỗi cuốn một file cấu hình)
 
 | File | Việc |

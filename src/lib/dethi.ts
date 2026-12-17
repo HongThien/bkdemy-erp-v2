@@ -91,8 +91,10 @@ export const coDongKeDeThi = (loaiCau: string | null | undefined) => loaiCau ===
 export const dongMacDinhDeThi = (loaiCau: string | null | undefined) => (loaiCau === 'tu_luan' ? DONG_TU_LUAN_MAC_DINH : 0)
 // ⭐ Thùy 08/12 (chốt lần 2, cùng ngày): tài liệu của KHO ĐỀ THI — ĐỀ THI và ĐỀ CƯƠNG — KHÔNG có dòng kẻ và KHÔNG có ô đặt dòng
 // (đề in riêng, giấy làm bài của học sinh riêng). Bản in bỏ qua cả số dòng đã đặt tay trước đó (`btvnLinesByCau` còn nguyên trong DB,
-// không xoá — bản đề gán vào buổi chép cau_hinh vẫn đọc). Sổ tay bài tập · bản đề đã gán vào buổi (in qua PrintView) giữ dòng kẻ như cũ.
-export const deKhongKeDong = (d: { loai?: string | null }): boolean => d.loai !== 'so_tay'
+// không xoá — bản đề gán vào buổi chép cau_hinh vẫn đọc). Bản đề đã gán vào buổi (in qua PrintView) giữ dòng kẻ như cũ.
+// ⭐ Thùy 17/12: SỔ TAY cũng KHÔNG có dòng kẻ (sổ tay = bài + cách giải để đọc, không phải phiếu làm bài) và builder sổ tay
+// không còn ô đặt dòng (spec-so-tay-kien-thuc.md §5b) ⇒ mọi tài liệu in qua màn đề thi (đề thi · đề cương · sổ tay) đều không kẻ.
+export const deKhongKeDong = (_d: { loai?: string | null }): boolean => true
 export const dongCuaCauDe = (khongKe: boolean, lines: Record<string, number>, maCau: string, loaiCau: string | null | undefined) =>
   khongKe || !coDongKeDeThi(loaiCau) ? 0 : (lines[maCau] ?? dongMacDinhDeThi(loaiCau))
 export function soDongDeThi(d: Pick<DeThi, 'cau_hinh'>): Record<string, number> { return (d.cau_hinh?.btvnLinesByCau ?? {}) as Record<string, number> }

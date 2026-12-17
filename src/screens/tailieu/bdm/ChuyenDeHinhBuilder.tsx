@@ -492,7 +492,8 @@ function ChonBai({ moHinhId, ten, daChon, khoa, onClose, onConfirm }: { moHinhId
 //   giáo trình — cùng bộ điều khiển câu Học (KhoiCau): dòng kẻ sau cả bài · chế độ hình · cỡ ảnh / hình phải. Khoá = mã gốc bài
 //   (btvnLinesByCau / hinhCheDoByCau / anhMmByCau của tài liệu); in đọc ở BaiHinhIn. Chuyên đề cũng có đủ bộ điều khiển (Thùy 26/11 — cùng chuẩn spec §2.7).
 // moSan = lời giải mở sẵn (sổ tay bài tập dùng lại thẻ này — sổ tay là bài + cách giải, KhoDeThi `TheBaiLuyen`).
-export function BaiLuyenXem({ b, cfg, dongMacDinh = 0, moSan = false }: { b: CdhBai; cfg: CfgCau | null; dongMacDinh?: number; moSan?: boolean }) {
+// khongDong = không có ô dòng kẻ (sổ tay — Thùy 17/12: sổ tay không kẻ dòng, builder không đặt dòng).
+export function BaiLuyenXem({ b, cfg, dongMacDinh = 0, moSan = false, khongDong = false }: { b: CdhBai; cfg: CfgCau | null; dongMacDinh?: number; moSan?: boolean; khongDong?: boolean }) {
   const motY = !b.gia_thiet_chung?.trim() && b.y.length === 1
   const anh = motY ? (b.y[0]?.anh_de ?? b.anh_de) : b.anh_de
   const cd = cfg?.cheDo[b.ma_bai] ?? 'hien'
@@ -504,10 +505,10 @@ export function BaiLuyenXem({ b, cfg, dongMacDinh = 0, moSan = false }: { b: Cdh
       {nguon && <div className="mt-1 text-[11.5px] italic text-slate-500" title="Nguồn tài liệu của bài (đề cương / đề thi) — bản in chuyên đề in cùng dòng này">Nguồn: {nguon}</div>}
       {cfg && (
         <div className="mt-1 flex flex-wrap items-center justify-end gap-2">
-          <label className="flex shrink-0 items-center gap-1 text-[11px] text-slate-400" title="Số dòng kẻ cho HS viết, in sau cả bài (bản HS)">dòng
+          {!khongDong && <label className="flex shrink-0 items-center gap-1 text-[11px] text-slate-400" title="Số dòng kẻ cho HS viết, in sau cả bài (bản HS)">dòng
             <input type="number" min={0} max={100} value={cfg.lines[b.ma_bai] ?? dongMacDinh} onChange={(e) => cfg.onLine(b.ma_bai, Math.max(0, Math.min(100, +e.target.value || 0)))}
               className="h-7 w-12 rounded border border-slate-300 px-1 text-center text-[12px]" />
-          </label>
+          </label>}
           {anh && <CheDoHinhBtn cur={cd} onChange={(v) => cfg.onCheDo(b.ma_bai, v)} />}
           {anh && cd !== 'khong' && <AnhMmCtl ma={b.ma_bai} url={anh} />}
         </div>

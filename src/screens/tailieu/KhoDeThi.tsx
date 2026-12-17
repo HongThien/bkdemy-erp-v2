@@ -13,7 +13,7 @@ import { useMonScope } from '../../hooks/useMonScope'
 import {
   getDeThi, createDeThi, renameDeThi, deThiMeta, updateDeThiMeta, attachPdfGoc, addPhanDeThi, listPhanDeThi,
   deThiCau, laBaiLuyen, deThiThieu, duyetDeThi, xoaCauVaoRac, suaCauDeThi, themCauVaoPhan, bangCuaKho, nhanhCuaKhoPicker, canhBaoNhap, nhanGocCau, nhomBaiCuaDe, boLoiDan,
-  demKhoDeThi, listKhoDeThi, tagCuaDe, ganTagDe, KHO_DE_CUA_MON, MON_DE_THI, soDongDeThi, setSoDongDeThi, coDongKeDeThi, dongMacDinhDeThi,
+  demKhoDeThi, listKhoDeThi, tagCuaDe, ganTagDe, KHO_DE_CUA_MON, MON_DE_THI,
   patchCauHinhDeThi, tronCauHinh, KY_DE, dangMoiCuaDe, duyetKhoCuaDe, duyetHinhCuaDe, ganDangMoi, namHocKhoDeThi, tenNamHoc,
   type DeThi, type KyDe, type LocNamHoc, type DangMoi, type DuyetKho, type DuyetHinh, type DeThiMeta, type DeThiCau, type DeThiThieu, type DeThiDong, type Kho, type LoiDeThi, type SuaCauPatch, type TabKhoDe, type DemKhoDe, type TagDe,
 } from '../../lib/dethi'
@@ -534,11 +534,6 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
   async function luuMeta(patch: Partial<DeThiMeta>) { setMeta((m) => (m ? { ...m, ...patch } : m)); try { await updateDeThiMeta(id, patch); danhDauDoi(); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) } }
   async function luuTen() { if (d && ten.trim() && ten.trim() !== d.ten) { try { await renameDeThi(id, ten.trim()); danhDauDoi(); setD({ ...d, ten: ten.trim() }); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) } } }
   async function dinhKemGoc(f: File) { try { const { url } = await uploadKhoFile(f); await attachPdfGoc(id, url); setMeta((m) => (m ? { ...m, pdfGocUrl: url } : m)); setXemGoc(true) } catch (e: any) { flash(false, e.message ?? String(e)) } }
-  // Số dòng kẻ câu TỰ LUẬN trên bản in: vá `d.cau_hinh` tại chỗ rồi ghi (không tải lại đề). patch = 1 câu hoặc cả phần.
-  async function datSoDong(patch: Record<string, number>) {
-    setD((x) => (x ? { ...x, cau_hinh: { ...x.cau_hinh, btvnLinesByCau: { ...soDongDeThi(x), ...patch } } } : x))
-    try { await setSoDongDeThi(id, patch); danhDauDoi(); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) }
-  }
   // Cấu hình IN theo câu như builder giáo trình (2 cột · chế độ hình · cỡ ảnh · màu): vá `d.cau_hinh` tại chỗ rồi ghi đúng khoá đó.
   async function luuCh(patch: Record<string, unknown>) {
     setD((x) => (x ? { ...x, cau_hinh: tronCauHinh(x.cau_hinh, patch) } : x))
@@ -570,15 +565,14 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
   const soTrungKho = cauDuyet.filter(trungKho).length
   const soDaKho = cauDuyet.filter((c) => oKhoCua(c)).length + soTrungKho   // đếm thẻ đang hiện (badge) — trạng thái từng câu do DB trả
   const soChuaKho = cauDuyet.filter((c) => !c.xoa && !oKhoCua(c) && !trungKho(c)).length   // chỉ đếm câu có bảng duyệt; DB là cổng thật (fn_de_thi_duyet)
-  const soDong = soDongDeThi(d)
   const ch = d.cau_hinh as { colByCau?: Record<string, number>; hinhCheDoByCau?: Record<string, CheDoHinh>; anhMmByCau?: Record<string, number>; anhPctByCau?: Record<string, number>; mau?: string }
   const jump = (elId: string) => document.getElementById(elId)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   const coLoiGiai = (c: DeThiCau) => laBaiLuyen(c) ? coGiaiBai(bl[c.ma_cau]) : !!(nd[c.ma_cau]?.loi_giai || nd[c.ma_cau]?.anh_dap_an || (c.menh_de ?? []).some((m) => m.loi_giai))
   const soChuaGiai = laSoTay ? (caus ?? []).filter((c) => !c.xoa && !coLoiGiai(c)).length : 0
-  // Cấu hình in của bài Hình–Luyện — cùng khoá cau_hinh với câu thường (dòng kẻ · chế độ hình; cỡ ảnh qua AnhMmEditCtx)
+  // Cấu hình in của bài Hình–Luyện — cùng khoá cau_hinh với câu thường (chế độ hình; cỡ ảnh qua AnhMmEditCtx). Không dòng kẻ (Thùy 17/12).
   const cfgBl: CfgCau = {
-    lines: soDong, cols: ch.colByCau ?? {}, cheDo: ch.hinhCheDoByCau ?? {},
-    onLine: (m, n) => { void datSoDong({ [m]: n }) }, onLineAll: (ms, n) => { void datSoDong(Object.fromEntries(ms.map((m) => [m, n]))) },
+    lines: {}, cols: ch.colByCau ?? {}, cheDo: ch.hinhCheDoByCau ?? {},
+    onLine: () => {}, onLineAll: () => {},
     onCol: (m, n) => { void luuCh({ colByCau: { [m]: n } }) }, onCheDo: (m, v) => { void luuCh({ hinhCheDoByCau: { [m]: v } }) },
   }
 
@@ -682,7 +676,6 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
                       className="min-w-[200px] max-w-[420px] flex-1 rounded-md border border-transparent bg-transparent px-1.5 py-0.5 text-[14px] font-bold uppercase tracking-wide text-white outline-none placeholder:text-white/60 hover:border-white/40 focus:border-white focus:bg-white/10" />
                     <span className="text-[12px] text-white/80">{cs.length} câu</span>
                     <span className="ml-auto flex flex-wrap items-center gap-2">
-                      {laSoTay && cs.some((c) => coDongKeDeThi(c.loai_cau)) && <DongCaPhan toi onDat={(n) => datSoDong(Object.fromEntries(cs.filter((c) => coDongKeDeThi(c.loai_cau)).map((c) => [c.ma_cau, n])))} />}
                       <button onClick={() => setXemPhan(p.id)} disabled={!cs.length} title="Xem nhanh bản in CHỈ phần này" className="whitespace-nowrap rounded-md bg-white/15 px-2.5 py-1 text-[12px] font-medium text-white hover:bg-white/25 disabled:opacity-40">👁 Xem phần</button>
                       <button onClick={() => setThemVao(themVao === p.id ? null : p.id)} className="whitespace-nowrap rounded-md bg-white px-2.5 py-1 text-[12px] font-medium text-indigo-700 hover:bg-indigo-50">+ Thêm câu có sẵn trong kho</button>
                       <button onClick={() => xoaPhan(p)} title="Xoá phần khỏi đề (câu vẫn còn trong kho)" className="text-[12px] text-white/70 hover:text-white">✕</button>
@@ -719,7 +712,6 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
                           <CauThe soTay={laSoTay} nguon={nguon[c.ma_cau]} daSoTay={daSoTay[c.ma_cau]} deId={id} khoi={d.khoi}
                             onDaDay={(tenSo, mas) => setDaSoTay((s) => { const r = { ...s }; for (const m of mas) r[m] = [...(r[m] ?? []), tenSo]; return r })} nx={nxCau.cua(monTuKho(c.kho), c.ma_cau)} onCanSua={(t) => { nxCau.vaNX(t); flash(true, `Đã gửi nhận xét ${c.ma_cau} — chờ Claude sửa`) }} c={c} mon={d.mon} so={i + 1} nd={nd[c.ma_cau]} tenDang={tenDang} moi={moi[c.ma_cau]} onChonMoi={() => setPickMoi({ c, duyet: false })} loi={loiCua.get(c.ma_cau) ?? []} ghiChu={ghiChu[c.ma_cau] ?? []} nhan={nhanGoc[c.ma_cau]} nhom={gr ? { y: gr.y, dan: gr.dan } : undefined}
                             dau={i === 0} cuoi={i === cs.length - 1}
-                            soDong={soDong[c.ma_cau] ?? dongMacDinhDeThi(c.loai_cau)} onSoDong={(n) => datSoDong({ [c.ma_cau]: n })}
                             cot={ch.colByCau?.[c.ma_cau] ?? 1} onCot={(n) => luuCh({ colByCau: { [c.ma_cau]: n } })}
                             cheDo={ch.hinhCheDoByCau?.[c.ma_cau] ?? 'hien'} onCheDo={(v) => luuCh({ hinhCheDoByCau: { [c.ma_cau]: v } })}
                             onChonDang={(md) => setPick({ c, md })} onSua={(patch, localNd) => sua(c, patch, localNd)}
@@ -852,20 +844,6 @@ function ThemCauCoSan({ mon, onPick }: { mon: string; onPick: (maCau: string, kh
   )
 }
 
-// Ô số dòng kẻ (0–50) — ghi khi rời ô / Enter, không ghi từng phím. `key` theo giá trị để "đặt cả phần" đổi được ô từng câu.
-const kepDong = (v: string) => Math.max(0, Math.min(100, Math.round(+v || 0)))
-function ODong({ value, onDat, title }: { value: number | ''; onDat: (n: number) => void; title: string }) {
-  return <input key={value} type="number" min={0} max={100} defaultValue={value} title={title} placeholder="—"
-    onKeyDown={(e) => { if (e.key === 'Enter') (e.target as HTMLInputElement).blur() }}
-    onBlur={(e) => { if (e.target.value === '') return; const n = kepDong(e.target.value); if (n !== value) onDat(n) }}
-    className="w-12 rounded border border-slate-200 px-1 py-0.5 text-center text-[12px] text-slate-700 focus:border-indigo-400 focus:outline-none" />
-}
-// Đặt nhanh số dòng cho MỌI câu tự luận + trả lời ngắn của 1 phần (vd "Phần 2. Tự luận").
-function DongCaPhan({ onDat, toi }: { onDat: (n: number) => void; toi?: boolean }) {
-  return <label className={`flex items-center gap-1 text-[11px] ${toi ? 'text-white/85' : 'text-slate-400'}`}>Dòng kẻ · cả phần
-    <ODong value="" onDat={onDat} title="Gõ số rồi Enter: đặt số dòng kẻ cho MỌI câu tự luận / trả lời ngắn của phần này (bản in)" /></label>
-}
-
 // Bài Hình–Luyện có lời giải: ý nào có đáp án / lời giải / hình lời giải là đủ (sổ tay chỉ nêu, không chặn).
 const coGiaiBai = (b?: CdhBai) => !!b?.y.some((y) => y.dap_an?.trim() || y.loi_giai?.trim() || y.anh_loi_giai)
 
@@ -892,12 +870,12 @@ function TheBaiLuyen({ c, b, so, nguon, cfg, dau, cuoi, onBo, onDoiCho }: {
         </span>
       </div>
       {nguon && <div className="mb-1 text-[12px] italic text-slate-500">Nguồn: {nguon}</div>}
-      {c.xoa ? null : b ? <BaiLuyenXem b={b} cfg={cfg} dongMacDinh={dongMacDinhDeThi('tu_luan')} moSan /> : <div className="text-[12px] text-slate-400">Đang tải bài…</div>}
+      {c.xoa ? null : b ? <BaiLuyenXem b={b} cfg={cfg} moSan khongDong /> : <div className="text-[12px] text-slate-400">Đang tải bài…</div>}
     </div>
   )
 }
 
-function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nhom, dau, cuoi, soDong, onSoDong, cot, onCot, cheDo, onCheDo, onChonDang, onSua, onBo, onDoiCho, nx, onCanSua,
+function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, tenDang, moi, onChonMoi, loi, ghiChu, nhan, nhom, dau, cuoi, cot, onCot, cheDo, onCheDo, onChonDang, onSua, onBo, onDoiCho, nx, onCanSua,
   dk, them, tag, dauTag, hep, moiLG, onTb, onDangKhac, onDaDuyet, dkh, themHinh, tagHinh, dauTagHinh, onBaiKhac, onDaDuyetHinh, onDoiKhoHinh }: {
   // Câu Hình (Thùy 08/12 tối, §18.6): dkh = trạng thái duyệt của câu kho Hình–Học (null ⇒ không phải câu Hình / sổ tay / câu đã xoá)
   dkh?: DuyetHinh | null; themHinh?: DangChon; tagHinh: TagCauApi; dauTagHinh?: DauTag; onBaiKhac: () => void; onDaDuyetHinh: (kq: DuyetHinh) => void
@@ -908,7 +886,6 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
   onTb: (ok: boolean, t: string) => void; onDangKhac: () => void; onDaDuyet: (kq: DuyetKho) => void
   soTay?: boolean; nguon?: string; daSoTay?: string[]; deId: string; khoi: string; onDaDay: (tenSo: string, mas: string[]) => void
   c: DeThiCau; mon: string; so: number; nd?: NoiDungCau; tenDang: Record<string, string>; moi?: DangMoi; onChonMoi: () => void; loi: LoiDeThi[]; ghiChu: string[]; nhan?: string; nhom?: { y: string; dan: string }; dau: boolean; cuoi: boolean
-  soDong: number; onSoDong: (n: number) => void
   cot: number; onCot: (n: number) => void; cheDo: CheDoHinh; onCheDo: (v: CheDoHinh) => void
   onChonDang: (md: number | null) => void
   onSua: (patch: SuaCauPatch, localNd?: Partial<NoiDungCau>) => Promise<boolean>
@@ -948,14 +925,12 @@ function CauThe({ soTay, nguon, daSoTay, deId, khoi, onDaDay, c, mon, so, nd, te
         </span>
       </div>
 
-      {/* Cấu hình IN của câu — cùng bộ nút với builder giáo trình (2 cột · chế độ hình · cỡ ảnh). Ô dòng kẻ CHỈ ở sổ tay:
-          đề thi + đề cương không kẻ dòng, không có ô đặt dòng (Thùy 08/12). LUÔN HIỆN ở mọi thẻ, kể cả thẻ có bảng duyệt vào kho
+      {/* Cấu hình IN của câu — cùng bộ nút với builder giáo trình (2 cột · chế độ hình · cỡ ảnh). KHÔNG có ô dòng kẻ:
+          đề thi + đề cương (Thùy 08/12) và sổ tay (Thùy 17/12) đều không kẻ dòng. LUÔN HIỆN ở mọi thẻ, kể cả thẻ có bảng duyệt vào kho
           (Thùy 09/12: "builder đề thi có chức năng 2 cột giống builder giáo trình… cả chỉnh hình: vị trí, kích cỡ") — trước đó gập sau nút 🖨. */}
       {!c.xoa && (
         <div className="mb-2 flex flex-wrap items-center gap-3 rounded-lg bg-slate-50 px-2.5 py-1">
           <span className="text-[11px] font-medium text-slate-400">🖨 Bản in:</span>
-          {soTay && coDongKeDeThi(c.loai_cau) && <label className="flex items-center gap-1 text-[11px] text-slate-400">dòng
-            <ODong value={soDong} onDat={onSoDong} title="Số dòng kẻ để HS viết câu này (bản in) — 0 = không kẻ" /></label>}
           <ColSel value={cot} onChange={onCot} />
           {nd?.anh_de && <CheDoHinhBtn cur={cheDo} onChange={onCheDo} />}
           {nd?.anh_de && <AnhMmCtl ma={c.ma_cau} url={nd.anh_de} />}
