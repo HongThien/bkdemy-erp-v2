@@ -32,6 +32,7 @@
   Đề = 2 cái cân: "1 hình tròn nặng bằng 2 hình vuông" → "2 hình tròn nặng bằng mấy hình vuông?" (k, n = 2–3, đáp án 4–9). **Trắc nghiệm, 2 kiểu hỏi trộn**: chọn số (dãy liền nhau chứa đáp án, vd 3 · 4 · 5) · chọn hình (3 đáp án vẽ 3, 4, 5 hình vuông).
   Máy đọc đề tiếng Việt; trả lời đúng ⇒ dấu ? trên cân thay bằng đúng số vật, máy đọc lời giải; boss chạm ⇒ chỉ đáp án + đọc lời giải.
   Đồ vật đổi được ở Cài đặt: Trộn (mặc định) · Hình · Con vật · Hoa quả. Code: `js/can.js`.
+  **Chậm hơn phép tính** (Thùy 17/12: "mới học cần tư duy"): boss đi chậm gấp 1,5 lần thời gian trong Cài đặt (Vừa 13 ⇒ 20 giây), máy đọc đề chậm hơn (0,82), boss chỉ đi khi đọc gần xong. Hệ số `CAN_CHAM` trong `game.js`.
 
 ## 3. Môn Tiếng Anh (CEO chốt 09/10 sau đề xuất nghiên cứu 10 app)
 
