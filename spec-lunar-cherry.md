@@ -33,6 +33,10 @@
   Máy đọc đề tiếng Việt; trả lời đúng ⇒ dấu ? trên cân thay bằng đúng số vật, máy đọc lời giải; boss chạm ⇒ chỉ đáp án + đọc lời giải.
   Đồ vật đổi được ở Cài đặt: Trộn (mặc định) · Hình · Con vật · Hoa quả. Code: `js/can.js`.
   **Chậm hơn phép tính** (Thùy 17/12: "mới học cần tư duy"): boss đi chậm gấp 1,5 lần thời gian trong Cài đặt (Vừa 13 ⇒ 20 giây), máy đọc đề chậm hơn (0,82), boss chỉ đi khi đọc gần xong. Hệ số `CAN_CHAM` trong `game.js`.
+  **Chỉ chọn MỘT lần** (Thùy 17/12): chọn sai ⇒ khoá mọi đáp án, bảng to "❌ Bé làm sai rồi!" + lời giải, tô xanh đáp án đúng, lấp đáp án lên cân, máy đọc, rồi sang câu khác (câu đó mất sao, boss không mất máu). Hết giờ cũng vậy ("⏰ Hết giờ rồi!").
+  **Kiểu Kéo thả** (Thùy 17/12, "để trẻ hiểu tỉ lệ"): 3 cân xếp ngang (màn ngang không đủ cao cho 3 hàng dọc) — ① 1 cam = 2 táo cho sẵn · ② 1 cam, bé kéo táo vào đĩa trống · ③ 4 táo, bé kéo cam vào đĩa trống.
+  Khay dưới có 2 vật nguồn (lấy bao nhiêu cũng được), chạm vật trên cân để bỏ ra, ↺ làm lại, **Xong ✓** chấm một lần (đúng = ② toàn táo đủ số, ③ toàn cam đủ số). Số nhỏ: ② ≤ 6 vật, ③ ≤ 3 vật. Boss đi chậm thêm × 1,8 (Vừa ⇒ 36 giây).
+  Cài đặt → Kiểu câu: Trộn (mặc định, cả 3 kiểu) · Chọn đáp án · Kéo thả.
 
 ## 3. Môn Tiếng Anh (CEO chốt 09/10 sau đề xuất nghiên cứu 10 app)
 
