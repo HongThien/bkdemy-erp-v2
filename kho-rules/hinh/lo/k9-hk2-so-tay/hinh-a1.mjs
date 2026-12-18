@@ -134,17 +134,13 @@ const a3 = (() => {
   const NB = giua(B, H), NC = giua(C, H), NAB = giua(A, B), NAC = giua(A, C)
   const P3 = 'A:90 B:200 C:-20 D:-90 E:30 F:150 H:60'
 
-  HINH_A1['a1-c1'] = tg(khung({ A, B, C, D, E, F, H }, false, [...vien(M, r(B, C)), ...vien(J, r(A, H))]))
-    .nhat(A, D).doan(B, E).doan(C, F).vuong(E, B, A).vuong(F, C, A)
-    .tronNet(M, r(B, C)).tronNet(J, r(A, H)).net(E, F).diem(P3).xong()
-
-  HINH_A1['a1-c2'] = tg(khung({ A, B, C, D, E, F, H }, false, [...vien(NAB, r(A, B)), ...vien(NAC, r(A, C))]))
+  HINH_A1['a1-c1'] = tg(khung({ A, B, C, D, E, F, H }, false, [...vien(M, r(B, C)), ...vien(NAB, r(A, B)), ...vien(NAC, r(A, C))]))
     .doan(A, D).doan(B, E).doan(C, F).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A)
-    .tronNet(NAB, r(A, B)).tronNet(NAC, r(A, C)).net(D, E).net(D, F).diem(P3).xong()
+    .tronNet(M, r(B, C)).tronNet(NAB, r(A, B)).tronNet(NAC, r(A, C)).diem(P3).xong()
 
-  HINH_A1['a1-c3'] = tg(khung({ A, B, C, D, E, F, H }, false, [...vien(NB, r(B, H)), ...vien(NC, r(C, H))]))
+  HINH_A1['a1-c2'] = tg(khung({ A, B, C, D, E, F, H }, false, [...vien(J, r(A, H)), ...vien(NB, r(B, H)), ...vien(NC, r(C, H))]))
     .doan(A, D).doan(B, E).doan(C, F).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A)
-    .tronNet(NB, r(B, H)).tronNet(NC, r(C, H)).net(D, E).net(D, F).diem(P3).xong()
+    .tronNet(J, r(A, H)).tronNet(NB, r(B, H)).tronNet(NC, r(C, H)).diem(P3).xong()
 
   HINH_A1['a1-c4'] = tg(khung({ A, B, C, D, E, F, H }))
     .doan(A, D).doan(B, E).doan(C, F).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A)

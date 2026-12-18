@@ -20,7 +20,7 @@ const cau = new Map(), deGoc = {}; { let n = 0, bt = null, k = 0
     if (bt && /^##TC Đề bài/.test(d)) deGoc[bt] = d.split('\n').slice(1).join(' ')
     if (/^##VD[ \t]*(\n|$)/.test(d)) { n++; k++; if (bt) cau.set(`${bt}.${k}`, { so: n, kho: /\(Nâng cao\)/.test(d), chu: d.split('\n').slice(1).join(' ').split('Bài giải:')[0].replace('(Nâng cao) ', '').trim() }) } } }
 // hai câu sổ tay là một phát biểu ⇒ hỏi câu này cũng là luyện câu kia
-const CUNG = {}; for (const [a, b] of [['A2.1', 'A3.2'], ['A1.4', 'A5.3'], ['A1.12', 'A5.9']]) { (CUNG[a] ??= []).push(b); (CUNG[b] ??= []).push(a) }
+const CUNG = {}; for (const [a, b] of [['A2.1', 'A3.2'], ['A1.3', 'A5.3'], ['A1.11', 'A5.9']]) { (CUNG[a] ??= []).push(b); (CUNG[b] ??= []).push(a) }
 // ---- đọc quyển
 const nhom = []; let b = null, so = 0, chuyen = false
 for (const l of fs.readFileSync(join(DAY, 'a.md'), 'utf8').replace(/\r/g, '').split('\n')) {
@@ -39,7 +39,7 @@ for (const x of nhom.flatMap(n => n.bai)) for (const y of x.y) {
 const viTri = x => nhom.findIndex(n => n.bai.includes(x)), moiY = nhom.flatMap(n => n.bai).flatMap(x => x.y.map(y => ({ x, y, g: viTri(x) })))
 const hoi = c => moiY.filter(o => o.y.gom.has(c)), moRong = c => moiY.filter(o => !o.y.gom.has(c) && o.y.mo.includes(c))
 const chuoi = ma => [...cau].filter(([c]) => c.startsWith(ma + '.')).map(([c, v]) => ({ c, ...v, h: hoi(c), m: moRong(c) }))
-const thuTu = nhom.map(n => n.ma), bac = c => thuTu.indexOf(c.split('.')[0]), DE = new Set(['A1.1', 'A1.2', 'A1.3', 'A3.1'])
+const thuTu = nhom.map(n => n.ma), bac = c => thuTu.indexOf(c.split('.')[0]), DE = new Set(['A1.1', 'A1.2', 'A3.1'])
 const luyen = i => nhom.slice(i + 1).flatMap(n => n.bai).map(x => ({ so: x.so, y: x.y.filter(y => y.cau.length && y.cau.every(c => bac(c) <= i) && y.cau.some(c => bac(c) === i && !DE.has(c))).map(y => y.ten) })).filter(x => x.y.length)
 // ---- công thức
 const e = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')

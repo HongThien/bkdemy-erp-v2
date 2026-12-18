@@ -85101,3 +85101,7 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sửa:** màn chính chỉ có con thú; nút trái Chăm · Đổi thú · Chuồng, nút phải Đồ thú · Shop học tập · Shop xu, nút Đua to ở góc dưới, số dư góc trên bấm vào là mở shop tương ứng. Mỗi nút một popup (✕ hoặc bấm ra ngoài để đóng). Tủ đồ / hai shop / Chuồng có ô bên trái nhìn thẳng ra con thú thật đang mặc thử; Chăm là popup thấp để thấy thú diễn. Vào shop từ Tủ đồ / Đường đua thì có nút lùi về chỗ cũ.
 - **Kỹ thuật:** không dựng cảnh 3D thứ hai: popup để trống một ô, `camera.setViewOffset` dời thú vào giữa ô đó.
 - **Kiểm:** 1080×810, 810×1080, 844×390, bản Nhẹ + Đẹp, không lỗi; chưa đo iPad gen 7. Đã lên Pages (trang thử, chưa vào app HS).
+
+## 2026-12-19 — Sổ tay Hình 9 HK2: gộp câu 1, 2, 3 thành hai câu (Thùy: "6 tứ giác này chia thành 2 nhóm mà")
+- Câu 1: BCEF, ABDE, ACDF (hai góc vuông cùng nhìn một cạnh). Câu 2: AEHF, BDHF, CDHE (hai góc vuông đối nhau). Vẽ lại hai hình. Mô hình trực tâm còn 61 câu, cả sổ tay 246 câu; mọi câu từ câu 4 cũ trở đi giảm 1.
+- Quyển bài tập không đổi bài; đọc lại 51 ý hỏi tứ giác nội tiếp để chia nhãn theo hai nhóm mới, 61/61 số câu khớp sổ tay in. Ba câu chỉ có bài hỏi dạng khác nay là 21, 22, 51.
