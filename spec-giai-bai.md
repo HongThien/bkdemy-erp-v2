@@ -19,6 +19,8 @@
 > *"Bước 1: Claude chỉ đưa đề bài vào kho — không giải · Bước 2: Nhân sự tích standard các tài liệu · Bước 3: Claude chỉ giải các đề có nhãn standard theo quy chuẩn — mặc định không có bước hướng dẫn, cái này chỉ khi người yêu cầu mới cần — các bài toán dài cần được chia nhỏ thành các bước, có header các bước đầy đủ; cái này chỉ làm với các câu Hình và Đại nâng cao (Hình chủ yếu là ý c — ý khó; Đại là bài cuối trong đề thi và bài nâng cao trong đề cương), tham khảo spec giải Hình 8."*
 > Luật ở **§C0** (mới) · **§A6c** (chia Bước theo độ dài) · sửa §A5 · §A6b · §A9 · §C2 · §C4 · §C10. Từ 11/12 nhập đề thi / đề cương KHÔNG còn "giải ngay lúc nhập" (luồng 08/12 vẫn đúng cho phần sau: câu chờ duyệt, máy chỉ đề xuất dạng, người duyệt mới vào kho).
 >
+> **Cập nhật 18/12 (Thùy):** kiến trúc Hình (bài – ý – mô hình – dạng, kho, đánh giá) ở `spec-hinh.md`. Luật GIẢI · trình bày · tách ý · vẽ Hình vẫn ở file này.
+>
 > | Phần | Nội dung | Ai đọc, lúc nào |
 > |---|---|---|
 > | **A** | Luật CHUNG mọi khối, mọi phần kiến thức | Mọi trạm, đầu mỗi batch |

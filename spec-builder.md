@@ -9,7 +9,7 @@
 > **Ranh giới (chỉ trỏ, không chép):**
 > nhịp tuần · ca TKB ⇄ buổi builder 1-1 · duyệt giáo trình tuần · ngày dạy mặc định · BTVN xếp chồng 3 buổi ⇒ `spec-van-hanh-tuan.md` §3, §4.7 (cũ §8.1) ·
 > câu nào được vào kho · MCQ / điền ô / clone · bóc câu đề thi · quy chuẩn hiển thị câu (`MathText`) ⇒ `spec-kho-cau-hoi.md` ·
-> cấu trúc bản đồ (chủ đề → chuyên đề → nhóm → dạng bài; Hình–Học / Hình–Luyện; thẻ lý thuyết) ⇒ `spec-ban-do-toan.md` ·
+> cấu trúc bản đồ (chủ đề → chuyên đề → nhóm → dạng bài; thẻ lý thuyết) ⇒ `spec-ban-do-toan.md` · **Hình (bài – ý – mô hình – dạng, chọn ý, gợi ý) ⇒ `spec-hinh.md`** (từ 18/12 luật Hình mới của builder ghi ở đó, §A6) ·
 > đo / mastery từ bài làm ⇒ `spec-mastery.md` · luật giải, đáp án, gán dạng, duyệt câu của đề ⇒ `spec-giai-bai.md` ·
 > chấm ET / BTVN / MT của TA, Đ/C/S, lưới chấm, đóng phase ⇒ spec trợ giảng **#10** (chưa viết) · bổ trợ chọn câu `_btyeu_chon_cau` ⇒ `spec-bo-tro.md` ·
 > giao diện app HS ⇒ spec **#12** / `design/STYLE-HS.md` · đề test đầu vào, đăng ký test ⇒ spec **#8**.

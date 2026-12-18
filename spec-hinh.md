@@ -1,0 +1,486 @@
+# spec-hinh.md — KIẾN TRÚC HÌNH HỌC: bài · ý · mô hình · dạng · đánh giá · soạn tài liệu
+
+> **Lập 18/12/2026 theo lệnh Thùy:** *"Tạo 1 spec mới về Kiến trúc hình học đi. Về sau mọi thứ liên quan đến Hình đều ở bên này."*
+> **Đọc BẮT BUỘC trước khi đụng bất cứ thứ gì của Hình** (kho, bản đồ, mô hình, đánh giá, giáo trình, ET · MT · BTVN, bổ trợ, duyệt câu). **Luật Hình mới chỉ ghi vào file này.**
+>
+> File có hai nửa, đừng lẫn:
+> - **Phần A — kiến trúc MỚI (đích).** Chưa build gì. Mỗi luật có nhãn: **✅ Thùy** = Thùy nói 18/12 · **📝 đề xuất** = Claude đề xuất, Thùy chưa xác nhận riêng (gom ở §A12).
+> - **Phần B → F — hệ ĐANG CHẠY.** Chuyển nguyên văn từ các spec cũ, vẫn là luật hiện hành cho tới khi đợt tương ứng ở §A10 được build. Chỗ nào sẽ bị Phần A thay: bảng §A11.
+>
+> **Hai thứ của Hình không nằm ở đây:** luật **giải · trình bày · tách ý · vẽ hình** ở `spec-giai-bai.md` Phần B (máy `scripts/kho/cat-luat.mjs` cắt luật phát cho trạm giải đọc thẳng file đó) · Hình **giải tích** (vectơ, toạ độ, lượng giác) đi theo khuôn Đại, ở `spec-ban-do-toan.md`. Các mẩu khác: bảng §F1.
+
+## MỤC LỤC
+- **Phần A — Kiến trúc mới:** A1 vì sao · A2 từ dùng · A3 luật lõi · A4 danh mục dạng · A5 kho · A6 soạn tài liệu · A7 đánh giá · A8 bài nhiều ý của Đại · A9 dữ liệu · A10 thứ tự làm · A11 luật cũ sẽ bị thay · A12 chờ Thùy
+- **Phần B — Bản đồ và kho đang chạy:** B7 vùng chung · B9 Hình–Học · B10 Hình–Luyện (cây mô hình) · B12b việc chờ lệnh
+- **Phần C — Đánh giá đang chạy** · **Phần D — Mô hình trong bổ trợ yếu** · **Phần E — Duyệt câu Hình trên màn đề** · **Phần F — Luật Hình còn ở file khác**
+
+---
+
+# PHẦN A — KIẾN TRÚC MỚI (đích, Thùy 18/12/2026)
+
+## A1. Vì sao làm lại
+
+Thùy 18/12, sau kì chạy thực hành: *"Lẫn giữa hình học và hình luyện — dạng bài và mô hình"* · *"1 bài hình có nhiều ý, mà hiện tại cả 3 ý trong 1 chỗ thì sai ý nào cũng tính là kho đấy dù 3 câu 3 dạng khác nhau."*
+
+Số đo 18/12 (DB thật, chỉ đọc):
+
+| Vấn đề | Đo được |
+|---|---|
+| Mọi ý của một bài bị ép chung một chỗ | **1.038 bài nhiều ý** (3.044 ý) ở Hình–Học, **0 bài** có hai ý khác dạng. Nguyên nhân: trigger `_trg_hh_y_ghep` ép dạng của ý theo bài |
+| Các ý thật ra khác nhau | Đếm thô theo từ khoá câu hỏi (chưa đọc tay): khoảng 87 % bài K7–K9 có từ 2 kiểu hỏi. Từ 01/10, 1.768 lượt em làm ≥ 2 ý của cùng một bài: **51 % có kết quả khác nhau giữa các ý** (K7 47 % · K8 47 % · K9 65 %) |
+| Danh mục bài học trộn bốn loại | kiến thức ("Hình thoi") · **tên mô hình** ("Cụng đầu") · **kiểu hỏi** ("Chuyên đề chứng minh quan hệ vuông góc") · không phải kiến thức ("Ôn thi giữa kì I", "Chưa phân dạng"). 1.271 / 10.618 lượt chấm K7–K9 (12 %) rơi vào loại cuối |
+| Một bài có hai bản chép | 676 bài đang dùng ở Hình–Luyện đều chép từ Hình–Học; 495 bài trong số đó bên Học cũng đã tách ý. Chấm bản này, bản kia không biết |
+
+Ví dụ: `HHB001327` (K9) gồm a) bốn điểm cùng thuộc đường tròn · b) song song · c) hình thang cân · d) tính diện tích. Cả bốn ý đang tính vào "Bài toán về hai tiếp tuyến cắt nhau" — vốn là tên mô hình.
+
+## A2. Từ dùng
+
+| Từ | Nghĩa | Ví dụ (`HHB001327`) |
+|---|---|---|
+| **Bài** | một đề hình: giả thiết + hình vẽ + các ý | cả đề |
+| **Ý** | một câu hỏi trong bài; đơn vị chọn, chấm, đánh giá | ý a, b, c, d |
+| **Mô hình** | *đề cho hình gì* — cấu hình giả thiết; thuộc về **bài** | Hai tiếp tuyến |
+| **Dạng** | *ý đó hỏi gì và giải bằng gì*; thuộc về **ý** | chứng minh song song, bằng cùng vuông góc với một đường |
+| **Nhóm dạng** | gom các dạng cùng *hỏi gì* | chứng minh song song |
+| **Bài học** | đơn vị *dạy*: lý thuyết + ví dụ | Tính chất hai tiếp tuyến cắt nhau |
+
+Đứng trên vai: *testlet* (Wainer & Kiely — nhóm câu chung một đề dẫn) cho bài nhiều ý · *Q-matrix* trong chẩn đoán nhận thức (Tatsuoka — một câu gắn nhiều thuộc tính) cho việc một ý đọc theo cả dạng lẫn mô hình.
+
+## A3. Luật lõi
+
+1. **✅ Thùy — mỗi ý có dạng riêng và được đánh giá riêng.** Bài có ba ý a, b, c thuộc ba dạng A, B, C thì ý nào tính vào dạng nấy.
+2. **✅ Thùy — một bài xuất hiện ở mọi chỗ nó thuộc về:** trong mô hình X và trong cả kho dạng A, B, C.
+3. **📝 Xuất hiện nhiều chỗ, lưu MỘT bản.** Bốn chỗ trên suy ra từ nhãn (mô hình của bài + dạng của từng ý), không chép bài. Sửa đề một lần là mọi chỗ đổi.
+4. **✅ Thùy — khi soạn tài liệu, giáo viên chủ động chọn số ý** của bài.
+5. **✅ Thùy — đánh giá Hình nằm riêng với Đại, khuôn riêng**, gồm hai phần tách nhau: theo **dạng** (Hình học) và theo **mô hình** (Hình luyện).
+6. **✅ Thùy — khuôn "các câu liên quan thành một bài" dùng cho cả phần khác** như rút gọn K8, K9 (§A8).
+7. **📝 Không chắc thì để trống** (theo CLAUDE §1.5): ý chưa rõ dạng ⇒ không có dạng, không tính vào dạng nào; bài chưa rõ mô hình ⇒ không có mô hình. Không có nút "Chưa phân dạng" hay "Ôn thi" trong đánh giá.
+
+## A4. Danh mục dạng Hình
+
+### A4.1 Luật đặt danh mục 📝
+- **Hai tầng: nhóm dạng → dạng.** Nhóm = hỏi gì. Dạng = cách giải.
+  Ví dụ: nhóm *Chứng minh thẳng hàng* → dạng *cùng đường* · *cộng góc* · *tiên đề Ơ-clit* (đang có thật ở K7: HH00170–172).
+- **Kết luận ở tầng nhóm**, dạng để soi sâu. Lý do là mật độ đo: trung vị mỗi em trong 30 ngày có 42 ý Hình ở K7, 22 ở K8, 23 ở K9. Chia cho vài chục nút thì ô nào cũng thiếu lần đo.
+- **Mỗi khối khoảng 8–12 nhóm.** Nhiều hơn thì phải gộp.
+- **Tên dạng không chứa tên cấu hình cụ thể.** "Bài toán hai tiếp tuyến", "Cụng đầu" là mô hình, không phải dạng. Phép thử: *đổi sang hình vẽ khác mà cách giải vẫn vậy ⇒ là dạng.*
+- **Một ý = một dạng chính.** Ý dùng nhiều kiến thức ⇒ lấy dạng của bước quyết định; phân vân hai dạng ⇒ người duyệt chọn.
+- **Phạm vi kiến thức giữ nguyên:** dạng chỉ dùng kiến thức đã học tới thời điểm đó.
+- Máy chỉ **đề xuất** dạng (chắc một dạng · phân vân hai dạng · để trống); trưởng khối đúng khối duyệt, cả bài trên một thẻ, chọn dạng từng ý.
+
+### A4.2 Nháp danh sách nhóm dạng THCS 📝 (để bàn, chưa phải danh mục)
+1. Tính độ dài, góc, diện tích, tỉ số
+2. Chứng minh bằng nhau (đoạn, góc, tam giác)
+3. Chứng minh song song
+4. Chứng minh vuông góc
+5. Chứng minh thẳng hàng, đồng quy
+6. Chứng minh hình đặc biệt (tam giác cân, trung điểm, tứ giác đặc biệt)
+7. Chứng minh hệ thức, đồng dạng
+8. Chứng minh cùng thuộc đường tròn, tiếp tuyến
+9. Tìm điều kiện, cực trị, điểm cố định
+10. Bài toán thực tế
+
+### A4.3 Dọn danh mục bài học đang có 📝 (lượt phân loại đầu, đọc theo TÊN bài học 18/12 — trưởng khối soát lại)
+
+| Loại | Đi đâu | Những bài học thuộc loại này |
+|---|---|---|
+| **Tên mô hình** | câu chuyển sang gán mô hình; từng ý gán dạng thật | HH00023 ↔ MH.076 · HH00024 ↔ MH.085 · HH00026 ↔ MH.126 · HH00096 ↔ MH.132 · HH00097 ↔ MH.131 · HH00109 ↔ MH.128 · HH00027 "Mô hình 3 góc bù", HH00028 "Đối đỉnh thêm tia" (chưa có trên cây) · HH00084, HH00086 (K9, đang rỗng) |
+| **Kiểu hỏi** | thành nhóm dạng hoặc dạng | K7 HH00170–172 · K8 HH00173–176, HH00183–188, HH00151 · K9 HH00100 · K11 HH00191, HH00147, HH00148 |
+| **Kiến thức** | giữ làm bài học (lý thuyết + ví dụ); ý của nó gán vào dạng | K7 HH00001, 020–022, 098, 099, 101–104, 192 · K8 HH00058–065, 142–144 · K9 HH00105, 108, 110, 095 · K11 HH00087, 137, 141, 149, 150 · 8T cả 20 bài |
+| **Không phải kiến thức** | bỏ khỏi đánh giá; câu chờ phân dạng | "Ôn thi giữa kì I" HH00138, 139, 140 · "Ôn tập chương" HH00111, 112 · "Hình học" HH00025 · "Chưa phân dạng" HH06 / 07 / 08 / 8T / 11000000 · "Hình học học kì II (chờ phân loại)" HH00190 · "Test" HH00066, 085 · HH00106, 107 (đã chuyển sang Hình giải tích, rỗng) |
+
+**Không xoá bài học nào** trong bước này. Khối 8T chia theo kiến thức (Thùy 14/11) ⇒ làm sau cùng, hỏi riêng.
+
+## A5. Kho
+
+- **Kho của dạng A** = mọi bài có ít nhất một ý thuộc A. Thẻ vẫn hiện **cả bài**; ý thuộc A sáng lên, ý khác mờ, kèm tên dạng của nó.
+- **Kho của mô hình X** = mọi bài gắn mô hình X, mỗi ý ghi tên dạng.
+- Số đếm ghi rõ hai con số: số bài và số ý thuộc dạng. Cộng các kho dạng lại sẽ lớn hơn tổng số bài; đó là đúng, không phải trùng.
+- **Một bài gắn tối đa một mô hình gốc.** 📝
+- **Kho gốc = Hình–Học** (`HHB…` / `HHC…`) 📝, vì đã nối với duyệt câu, ET, bổ trợ, sổ tay. Kho Hình–Luyện (`HLB…` / `HLY…`) giữ để đọc lịch sử, không nhập bài mới vào. **Cây mô hình giữ nguyên** (§B10.1–B10.5) làm tài liệu dạy.
+- **Bài thuộc mô hình thì xem được trong cây**, nhưng **không phải gán từng ý vào nốt**. Việc đó mới làm được 1 / 1.767 ý; cấp phụ của mô hình giờ là các **dạng** nằm trong nó. 📝
+
+## A6. Soạn tài liệu
+
+- ✅ Thùy: giáo viên tự chọn số ý. Mở từ kho nào cũng chọn được cả ý khác dạng trong cùng bài.
+- Bỏ ý trước mà chọn ý sau ⇒ đề **vẫn giữ giả thiết** mà các ý trước thêm vào, không in câu hỏi của chúng (luật 28/11, đã chạy).
+- Ý sau cần **kết quả** của ý trước ⇒ đề in "Biết …" (cột `da_biet`, đã có).
+- Các ý cùng bài trong một tài liệu luôn đứng thành **một khối**: đề dẫn và hình in một lần, dòng kẻ chung sau ý cuối (luật 14/12, đã chạy).
+- 📝 **Gợi ý tự động:** từ kho dạng A, máy đề xuất bài, tick sẵn ý thuộc A cùng các ý đứng trước nó; giáo viên thêm bớt. Thay luật "gợi ý nguyên bài đủ mọi ý" (16/11).
+- 📝 **Báo trùng theo BÀI:** bài đã có trong tài liệu (dù được chọn từ kho dạng khác hay từ mô hình) ⇒ hiện dấu "đã có ý a, b", không chèn bài lần hai.
+
+## A7. Đánh giá
+
+- **Mỗi ý chấm một lần, đọc theo hai chiều:**
+  - *Theo dạng:* một lần của dạng A = trung bình các ý thuộc A trong một bài làm.
+  - *Theo mô hình:* một lần của mô hình X = trung bình mọi ý của các bài thuộc X trong một bài làm.
+- **Công thức không đổi** (`spec-mastery.md` §1, §2, §4): chỉ bài test tính · ≤ 3 lần gần nhất · 30 ngày · ngưỡng 80 / 50.
+- **Màn riêng cho Hình** ✅, hai bảng *Dạng* và *Mô hình*. Bấm ô dạng ⇒ các ý đã làm. Bấm ô mô hình ⇒ em yếu ở dạng nào trong mô hình đó.
+- **📝 KPI và số nhóm yếu chỉ đếm theo nhóm dạng;** mô hình yếu hiện cột riêng, vẫn chọn được để bổ trợ. Cộng cả hai thì một bài sai bị tính hai lần (18/12: 14 em đang yếu cả hai chiều). Thay chốt 30/11 "mô hình tính như nhóm".
+- **📝 Điểm cũ:** bài đã chấm từng ý ⇒ tính lại theo dạng mới của ý. Bài từng chấm chung một ô (từ 01/10: 1.720 lượt BTVN, 416 ET, 43 MT) ⇒ chỉ tính cho mô hình, không đoán dạng. Báo cáo tuần đã nộp và ảnh chụp tuần cũ giữ nguyên.
+
+## A8. Bài nhiều ý ngoài Hình (rút gọn K8, K9…)
+
+- Cùng khuôn: bài → ý, mỗi ý một dạng, chọn ý, chấm từng ý. **Không có chiều mô hình.**
+- Khác Hình một điểm: kết quả ý trước không nằm sẵn trong đề ("Rút gọn B") ⇒ ý có thêm cột `ket_qua`, ý sau in "Biết B = …".
+- **Đã có nền 16/12:** bảng `kho_bai_y` + 14 bài mẫu K9 (45 ý) chờ duyệt; màn duyệt và builder chưa đọc được. Thiết kế: `kho-rules/dai/lo/k9-tach-y-rut-gon/THIET-KE.md`. Luật kho Đại vẫn ghi ở `spec-kho-cau-hoi.md`; file này chỉ giữ phần khuôn chung.
+
+## A9. Dữ liệu (thiết kế kỹ thuật 📝 — chốt khi viết migration)
+
+| Việc | Cách làm |
+|---|---|
+| Bài | mã gốc của bài = `coalesce(bai_y, parent_ma_cau, ma_cau)` — cùng khoá nhãn lọc đang dùng; câu một ý thì chính câu là bài |
+| Bài → mô hình | một bảng gán: mã gốc bài → mô hình gốc, kèm nguồn (người / máy), ai, lúc nào. Chưa gán = không có dòng. Cột cũ `hinh_hoc_cau_hoi.mo_hinh_id` (300 dòng từ 17/09, trỏ mô hình đời cũ) không dùng lại |
+| Ý → dạng | chính cột `dang_chinh` của câu-ý. Bỏ đoạn ép dạng trong `_trg_hh_y_ghep` và lan dạng ở `trg_hh_bai_y_lan`; phần ghép đề và hình giữ nguyên |
+| Ý chưa rõ dạng | cột `dang_chinh` bắt buộc có giá trị ⇒ giữ mã chờ của khối (`HH09000000`…) ở DB, nhưng mã chờ và các nút "không phải kiến thức" (§A4.3) **không vào đánh giá** |
+| Danh mục dạng | dùng tiếp mã `HH…` (không lập danh mục dạng thứ hai — `hinh_dang` đang rỗng), thêm tầng nhóm dạng. Mã bất biến |
+| Đề xuất dạng từng ý | bảng đề xuất riêng, máy chỉ ghi vào đó, không ghi thẳng `dang_chinh` |
+| Đo theo dạng | lấy dạng **hiện tại** của ý. Hiện đang lấy mã chép sẵn trong ô chấm, nên gán lại dạng mà điểm cũ không đi theo |
+| Đo theo mô hình | nối thêm ô chấm ý Hình–Học qua bảng gán mô hình |
+| Bản Luyện cũ | 676 bài nối về câu gốc qua `nguon_ma_cau`. Số ý hai bản khớp ở 466 / 495 bài; **29 bài lệch phải xem tay**, không ghép theo thứ tự ý |
+
+- Phải rà trước khi sửa: 17 hàm DB đọc `hinh_hoc_bai_y` · 31 hàm đọc `dang_chinh` của câu Hình · 47 hàm đọc `hinh_bai` / `hinh_y`.
+- Mỗi migration đi theo phiếu 10 câu (`spec-kien-truc.md` §9), thử qua API trước khi coi là xong, và **xin Thùy trước khi áp**.
+
+## A10. Thứ tự làm (mỗi đợt một lệnh của Thùy)
+
+| Đợt | Việc | Ghi DB? |
+|---|---|---|
+| **H0 — mẫu K9** | danh mục nhóm dạng + dạng K9 · khoảng 20 bài mô hình *Hai tiếp tuyến* gán từng ý · trang xem thử kho dạng, kho mô hình, bảng đánh giá | Không |
+| **H1 — nền** | bảng gán mô hình, gỡ ép dạng. Mọi ý giữ dạng cũ ⇒ **số đánh giá không đổi** | Có |
+| **H2 — màn kho + duyệt** | thẻ cả bài, ý sáng / mờ, duyệt dạng từng ý | Ít (hàm đọc, hàm duyệt) |
+| **H3 — gán dạng từng ý** | máy đề xuất, trưởng khối duyệt; K9 → K8 → K7 | Có |
+| **H4 — builder** | chọn ý từ mọi kho, gợi ý mới, báo trùng theo bài | Ít |
+| **H5 — đánh giá** | màn Hình hai bảng; KPI · báo cáo tuần · bổ trợ đọc theo nhóm dạng | Có |
+| **H6 — gộp bản Luyện** | nối điểm cũ về bài gốc, ngừng nhập kho Luyện | Có |
+
+H1 phải trước H3. H5 chỉ bật cho khối đã gán dạng xong, nếu không bảng sẽ trống.
+
+## A11. Luật cũ sẽ bị thay — vẫn hiệu lực tới khi đợt tương ứng xong
+
+| Luật đang chạy | Ngày | Ở đâu | Thay bằng | Đợt |
+|---|---|---|---|---|
+| Mọi ý thuộc bài học của bài | 09/11 | §B9 | dạng theo từng ý (A3) | H1, H3 |
+| Bài nhiều ý xếp cả bài theo đích ý cuối (10 chuyên đề K8, 3 bài Thẳng hàng K7) | 16/11, 23/11 | §B9 | mỗi ý vào dạng của nó | H3 |
+| Hình–Học không cần dạng bài, bài học = nhóm = dạng | 28/10, 23/11 | §B9 | nhóm dạng → dạng (A4) | H3 |
+| Chỉ chia theo kiến thức, "yêu cầu của đề" không là tầng | 14/11 | §B7 | dạng = hỏi gì + cách giải; bài học kiến thức giữ để dạy | H3 (8T hỏi riêng) |
+| Học và Luyện là hai kho, chép câu Học sang Luyện | 14/10, 08/12 | §B10.6 · Phần E | một kho, bài gắn mô hình | H6 |
+| Một câu chỉ một đường: Hình học **hoặc** Hình luyện | 11/12 | Phần E | chọn cả hai: dạng từng ý **và** mô hình của bài | H2 |
+| Mô hình tính như nhóm (nhóm yếu, KPI) | 30/11 | §C6.3 | KPI theo nhóm dạng, mô hình cột riêng | H5 |
+| Cấp phụ của mô hình = nốt trên cây | 30/11 | §C6.1 | các dạng trong mô hình | H5 |
+| Giáo trình gợi ý nguyên bài đủ mọi ý | 16/11 | `spec-giai-bai.md` (Hình › Tách ý, mục 4) | tick sẵn ý thuộc dạng (A6) | H4 |
+
+## A12. Chờ Thùy
+
+| # | Câu hỏi | Đề xuất đang ghi trong spec |
+|---|---|---|
+| 1 | Dạng Hình mấy tầng? | Hai tầng: nhóm (hỏi gì, để kết luận) → dạng (cách giải) |
+| 2 | Mô hình yếu có tính vào nhóm yếu / KPI? | Không; hiện cột riêng |
+| 3 | Kho nào làm gốc? | Hình–Học; Hình–Luyện chỉ còn lịch sử và cây mô hình |
+| 4 | Điểm cũ tính lại theo dạng mới? | Có với bài chấm từng ý; bài chấm chung một ô chỉ tính cho mô hình |
+| 5 | Phần Học của giáo trình chọn theo bài học hay theo dạng? | Bàn lúc xem mẫu K9 (H0) |
+| 6 | Khối 8T có chuyển theo khuôn mới? | Để sau cùng |
+
+---
+
+# PHẦN B — BẢN ĐỒ VÀ KHO ĐANG CHẠY
+
+> Nguyên văn từ `spec-ban-do-toan.md` (18/12). Số mục giữ như cũ, thêm chữ B (§9 ⇒ §B9). Trong phần này, "§7 · §9 · §10" là mục của chính file này; các số khác (§1–§6, §8, §11, §12) vẫn là mục của `spec-ban-do-toan.md`.
+> Luật nào sắp bị thay: bảng §A11.
+
+## B7. Hình — vùng chung
+
+- Chủ đề Hình (`nhanh='hinh'`) mang cả bài học (Học) lẫn mô hình (Luyện). Đo 17/11: 13 chủ đề Hình (K7 3 · K8 2 · 8T 5 · K9 2 · K11 1).
+- **Luật chia (Thùy 14/11, 8T):** MỘT chiều = **KIẾN THỨC** (đối tượng / định lí có lý thuyết riêng). "Yêu cầu của đề" (chứng minh vuông góc, tính góc…) **không** là tầng bản đồ. Câu xếp theo kiến thức lời giải thật sự cần ("dạng sau thắng"). Mỗi chuyên đề nằm trọn một phía của một kiến thức then chốt (vd chuyên đề Thalès **cấm** đồng dạng / hệ thức lượng / diện tích).
+- **Thang đo Hình = 3 lần** (CEO 14/10) cho cả Học lẫn Luyện — công thức ở `spec-mastery.md` §1, §6.
+
+## B9. Hình–Học — bài học là nút (khuôn 3 tầng)
+
+- **Chủ đề → bài học → câu** (`hinh_hoc_bai` → `hinh_hoc_cau_hoi`). Không tầng chuyên đề giả, không ép vào 4 tầng Đại, **không có mô hình** (CEO 14/10).
+- **Đo ở BÀI HỌC, không ở bài tập** (bài tập hình gần như duy nhất): bài học = dạng = nhóm = chuyên đề khi cuộn lên (`hinh_hoc_bai.ma_dang = ma_bai`, 0 lệch đo 17/11). **Đơn vị là bài học (kiến thức), không phải buổi** — buổi nào dạy bài nào là việc của giáo trình.
+- Bài học lên bản đồ mới qua `hinh_hoc_bai.chu_de_id → dai_bdm_chu_de` (vùng `hinh`); `ma_chuyen_de` / `ten_chuyen_de` chỉ là cột bản đồ cũ.
+- **Bài nhiều ý** (Thùy 09/11, đảo luật 21/09 "Hình không tách ý"): `hinh_hoc_bai_y` (`HHB…`, lời dẫn + hình chung, thuộc 1 bài học); mỗi ý = 1 câu `hinh_hoc_cau_hoi` có `bai_y` · `nhan_y` · `cau_hoi_y` (+ `da_biet`); trigger **ghép** `noi_dung` + **ép** `anh_de` / `dang_chinh` theo bài ⇒ mọi nơi đọc câu chạy như cũ, mỗi ý là 1 ô chấm; sửa thẳng `noi_dung` của ý bị từ chối. "Về đánh giá không khác — mọi ý thuộc bài học đó." Câu cả bài cũ giữ cho tài liệu / điểm cũ, rút khỏi kho (không xoá). UI giả thiết của ý: tô nền, không ghi chữ "Đã biết" (Thùy 16/11). **Chọn lẻ ý (Thùy 28/11):** chỉ chọn ý c (không a, b) ⇒ đề KHÔNG có câu hỏi của a, b nhưng VẪN có giả thiết (`da_biet`) mà a, b thêm vào — `noi_dung` của ý = lời dẫn + giả thiết các ý TRƯỚC (bỏ trùng, theo nhãn) + giả thiết của chính ý + câu hỏi ý (mig 202611281536). Giả thiết của ý gồm `da_biet` (nhập tay) **và** `gia_thiet_them` (mig 202611281556 — DB tự tách từ `cau_hoi_y`: phần đứng trước câu lệnh hỏi đầu tiên Chứng minh / Tính / Tìm…; ý bắt đầu bằng câu hỏi ⇒ rỗng; đúng ~915 / 2.909 ý). Tách sai một ý ⇒ nhập giả thiết đúng vào `da_biet` của ý SAU (được ưu tiên, bỏ trùng).
+  - **⚠ Câu GỐC đã tách ý luôn `rut_khoi_kho=true`** (giữ cho tài liệu / điểm cũ; các ý là bản vào kho) — bật nhầm gốc ⇒ kho hiện trùng cả bài + ý (lỗi 23/11, `hh-k8-goc-chuoi-rut-khoi-kho.mjs`). **⚠ LUẬT DỜI BÀI (lỗi 23/11 — đọc trước khi đẩy câu Hình vào bài khác):** câu đã tách ý thì **bài nằm ở THẺ Ý** (`hinh_hoc_bai_y.dang_chinh`), không ở câu gốc; trigger `_trg_hh_y_ghep` ép `dang_chinh` của mọi ý theo thẻ, và `count_cau_by_bai_hh` (màn kho) **ẩn câu gốc đã có thẻ ý, đếm / hiện các ý**. Muốn dời cả chuỗi sang bài khác: (1) `update hinh_hoc_bai_y set dang_chinh = <bài mới>` — trigger `trg_hh_bai_y_lan` tự lan sang mọi ý; (2) đổi luôn `dang_chinh` câu gốc cho khớp (câu gốc giữ cho tài liệu / điểm cũ); (3) duyệt các ý (`da_duyet`), không chỉ câu gốc; (4) đọc lại bằng chính công thức đếm của `count_cau_by_bai_hh`, không tin đếm câu gốc. Chỉ đổi câu gốc ⇒ kho bài đích báo "chưa có câu" còn ý kẹt ở bài cũ (đã dính 23/11: 136 câu cuối kì 1 K8). **Hình vẽ của chuỗi ở `hinh_hoc_bai_y.anh_de`** (trigger ép cho mọi ý) — câu nhập từ đề thi thường để hình ở `anh_dap_an` (ảnh dưới lời giải) nên khi đẩy vào kho phải gán `anh_de` của thẻ ý := `anh_dap_an` của câu gốc, không thì kho không hiện hình (`hh-k8-cuoi-ki-hinh-vao-de.mjs`, 23/11) — **và gán luôn `anh_de` của câu gốc** (danh sách kho vẫn liệt kê câu gốc; `hh-k8-hinh-goc-theo-the-y.mjs`). Lời dẫn / chữ đề của câu đã tách ý sửa ở thẻ ý (`loi_dan`) hoặc `cau_hoi_y`, không sửa `noi_dung` (bị từ chối). Script máy được ghi dù bản đồ khoá; mẫu: `scripts/kho/hh-k8-cuoi-ki-doi-the-y.mjs`.
+- **Độ khó Hình–Học (CEO 27/09, ghi spec 23/11):** độ khó nằm **ở BÀI HỌC**, không ở câu và không ở nút khác — Hình không có tầng "dạng bài" riêng (bài học = dạng, xem trên), nên **thay hẳn bậc S/A/B/C** của Đại bằng **độ khó 1–5** (`hinh_hoc_bai.muc_do`, smallint, NULL = chưa đánh — "chưa đánh" là trạng thái thật, không đoán, không mặc định 3; khác Đại/KHTN `muc_do ?? 3`).
+  - **Đặt:** chip tròn góc phải header thẻ bài (`BaiCard`, `KhoHinhHocScreen.tsx`) dùng **module độ khó chung `DoKhoChon`** (§8.3): bấm chip ⇒ popup chọn 1–5 (✕ = bỏ), ghi ngay `updateHinhHocBai(ma_bai, {muc_do})` rồi tải lại. *(Cách "bấm xoay 1→2→3→4→5→bỏ" cũ đã bỏ 24/11 — bất tiện.)*
+  - **Màu** (ramp ấm, đồng bộ `MUCDO_TONE` của Đại): 1 emerald · 2 lime · 3 amber · 4 orange · 5 rose (chữ trắng); chưa đánh = xám nhạt, chữ "?".
+  - **Dùng:** `muc_do` truyền sang bộ chọn dạng (`DangPicker.mucDo`, `hinhhoc.ts` `leafTen/mucDo`) để lọc / ghi snapshot khi gán đề (`detest.ts` `mucDo`); `api.ts` ghi chú "Hình: độ khó ở Bài, không ở node".
+  - **Hình–Luyện có nhãn độ khó RIÊNG** (1–5, **trên bài mô hình** — nốt `hinh_baitoan`, bảng `hinh_baitoan_do_kho`, ghi qua `fn_hl_bai_do_kho_dat`, đọc `fn_hl_bai_nhan_cay`; ý trong kho kế thừa từ nốt) — §10.5; hai thang độc lập, **không quy đổi** giữa độ khó bài học (Học) và độ khó nốt (Luyện).
+  - Đo 23/11: `muc_do` có giá trị ở **1/86** bài học Hình (K9) — các khối còn lại chưa đánh · nhãn độ khó nốt Luyện **0** dòng ⇒ chức năng đã build, **chưa có dữ liệu** (việc của trưởng khối Hình, cùng loại L14).
+- **Hình–Học KHÔNG có tầng dạng bài riêng (Thùy 23/11 — chốt, thay lời "ba tầng có tên khác nhau" cùng ngày):** *bài học vừa là chuyên đề, vừa là nhóm bài*; "Hình học không cần dạng bài — nếu cần phải có thì giống nhóm luôn" ⇒ giữ luật 28/10 (bài học = dạng = nhóm = chuyên đề cùng tên), **không đổi DB, không đổi hàm cuộn lên mastery**. Đánh giá HS ở các tầng khác nhau vẫn có qua chủ đề → bài học.
+- **Bốn + sáu bài "Chuyên đề" K8 (Thùy 23/11):** là **chuyên đề NÂNG CAO gắn với CÂU CUỐI của bài hình nhiều câu** — logic xếp câu Hình thi theo **đích của ý cuối** (ngoại lệ luật 14/11 §7 "yêu cầu của đề không là tầng bản đồ" — Thùy chốt cho phép). Chủ đề Thales (NCD00209), thứ tự 17–26: HH00173 vuông góc · HH00174 song song · HH00175 thẳng hàng – đồng quy · HH00176 hệ thức · HH00183 tứ giác đặc biệt · HH00184 tìm điều kiện để tứ giác đặc biệt · HH00185 trung điểm · HH00186 yếu tố đặc biệt trong tam giác (phân giác · cân · trọng tâm · trực tâm) · HH00187 tính độ dài – tỉ số – diện tích · HH00188 bài toán thực tế. Kho của chúng là kho thường như Thales / đường trung bình (câu `hinh_hoc_cau_hoi.dang_chinh`). Đã đẩy **136/136 câu cuối kì 1 K8** (nguồn: `k8-de-thi.json`, 136 câu "cuối học kì 1") vào kho chuẩn — câu lẻ HHC015574 ("Chứng minh BK=CE") xếp vào HH00176 hệ thức. **Duyệt câu 23/11 (Thùy "tự duyệt luôn"):** 136/136 câu `da_duyet=true`, `duyet_nguon='ai'`, `duyet_boi` NULL — trong đó 2 câu máy nghi đề gốc lỗi được **sửa chữ đề rồi duyệt** (Thùy 23/11 "Sửa rồi duyệt"): HHC015483 thêm định nghĩa E ("Gọi D, E lần lượt là điểm đối xứng với H qua AB và AC"), HHC015613 ý a "DECF" → "EMCF"; bản lùi `_luu-tru/du-lieu/hh-k8-sua-de-2-cau-loi-23-11.json`. 10 bài chuyên đề đều `da_duyet=true` (HH00183–188 do Claude duyệt, `duyet_boi` NULL). Đa số câu đề thi Hình không kèm hình (HS tự vẽ) — chỉ 8/136 có `anh_de`; cả 136 có lời giải. **Lưu ý kỹ thuật:** 136 câu này đã TÁCH Ý (`hinh_hoc_bai_y`) — màn kho ẩn câu gốc, hiện thẻ ý (434 ý) nên dời bài phải đổi `hinh_hoc_bai_y.dang_chinh` (trigger lan sang các ý), không chỉ câu gốc (`hh-k8-cuoi-ki-doi-the-y.mjs`). Script `scripts/kho/hh-k8-cuoi-ki-*.mjs`, bản lùi `_luu-tru/du-lieu/hh-k8-cuoi-ki-vao-chuyen-de-23-11.json`. Cách xếp: vế "Chứng minh…" cuối của ý cuối (hoặc khẳng định trần ở ý cuối); đề "Tính / Tìm điều kiện / thực tế" xếp theo từ khoá ở ý cuối; chỉ dời khi chắc.
+- **Độ khó 10 bài chuyên đề K8 (Thùy 23/11, theo đề xuất của Claude — Thùy sửa được bằng chip):** HH00173 vuông góc **4** · HH00174 song song **3** · HH00175 thẳng hàng – đồng quy **5** · HH00176 hệ thức **5** · HH00183 tứ giác đặc biệt **3** · HH00184 tìm điều kiện **4** · HH00185 trung điểm **3** · HH00186 yếu tố đặc biệt trong tam giác **4** · HH00187 tính độ dài – tỉ số – diện tích **3** · HH00188 bài toán thực tế **2**. Thang 1–5 tương đối trong nhóm chuyên đề nâng cao; các bài học K8 cũ vẫn chưa đánh (NULL). Script `scripts/kho/hh-k8-chuyen-de-duyet-cau-do-kho.mjs`.
+- **Ba bài Thẳng hàng K7 — HH00170 cùng đường · HH00171 cộng góc · HH00172 tiên đề Ơ-clit (Thùy 16/11; đẩy thêm 23/11 — "sao ít bài tập thế, đẩy thêm vào đi", "đẩy luôn"):** bài hình nhiều ý mà **ý trọng tâm là chứng minh ba điểm thẳng hàng** thì **CẢ BÀI (đủ ý a–b–c…) nằm ở bài Thẳng hàng theo PHƯƠNG PHÁP của ý đó** (luật phân dạng + bảng được thêm / cấm: `spec-giai-bai.md` Khối 7 › Hình). Cùng khuôn với 10 bài "Chuyên đề" K8 ở trên: xếp theo đích của ý cuối.
+  - **Vì sao trước 23/11 mỗi bài chỉ 6 bài–ý:** đợt 16/11 chỉ chuyển ý ĐÃ tách bài–ý; 32 câu nhiều ý CHƯA tách (đề thi nhập 13/11, nằm ở dạng chờ `HH07000000`) được ghi "cần tách trước" rồi bỏ đó. 23/11 quét lại K7: 72 câu / ý có chứng minh thẳng hàng nằm ngoài ba bài; **đọc lời giải từng câu** (không lọc bằng từ khoá — "kề bù", "$180^\circ$" có ở gần hết lời giải) ⇒ 36 câu nhiều ý chưa tách thuộc ba phương pháp.
+  - **Đã làm 23/11:** tách bài–ý + đưa cả bài vào bài đích: **HH00170 +12 bài–ý / +46 ý ⇒ 18 bài–ý · 65 câu** · **HH00171 +10 / +36 ⇒ 16 · 57** · **HH00172 +7 / +26 ⇒ 13 · 49** (đếm bằng đúng công thức của `count_cau_by_bai_hh`; thẻ ý: HH00171 `HHB001510–001519` · HH00170 `HHB001543–001554` · HH00172 `HHB001555–001561`). Câu gốc: `rut_khoi_kho=true`, `dang_chinh` đổi theo thẻ ý (LUẬT DỜI BÀI ở trên), không xoá, không sửa chữ. **108 ý mới CHƯA duyệt** (`da_duyet=false`, vẫn tính kho chuẩn như câu gốc) — chờ trưởng khối 7. Công cụ: `scripts/hinh-k7-cong-goc-them.mjs --dich HH00170|HH00171|HH00172 [--ghi]` · `scripts/hinh-k7-thang-hang-goc-khop-the-y.mjs`.
+  - **KHÔNG đưa (7 câu, vẫn ở `HH07000000`):** trùng đề với bản đã đưa (chỉ khác cách gõ, vd có / không `\widehat`): `HHC015116` · `HHC015146` · `HHC015160` · `HHC015167` · `HHC015200` — hai bản trùng chỉ lấy MỘT; máy kiểm `nghi` (đề bị đổi theo suy luận, cần người xác nhận đề gốc): `HHC015089` · `HHC015210`.
+  - **Thiếu, đã biết (23/11):** **25 / 29 bài–ý mới KHÔNG có hình** (đề thi nhập chỉ có chữ; cả `anh_de` lẫn `anh_dap_an` trống) ⇒ cần vẽ mới (`ve_moi_xuat.mjs`, §12b #9) · "qua một điểm chỉ có một đường vuông góc ⇒ hai đường trùng" đang xếp HH00172 từ 16/11, **chờ Thùy xác nhận** (§12b #10) · nhiều bài cùng một họ đề (vd 5 bài "phân giác $BD$, $BE=BA$, $AF=CE$ ⇒ $F, D, E$ thẳng hàng" ở HH00171) — đề thật của các trường, giữ hết.
+- Cụm Hình–Học: `hinh_hoc_cum_bai` (15) + `hinh_hoc_cum_tien_de` (0) — luật cụm §3.5.
+- Màn: `KhoHinhHocScreen` (tái dùng `LyThuyetModal`). **Lối vào đích: chỉ còn Bản đồ mới** (CEO 14/10); lối cũ Kho › Hình học (Học | Luyện) chạy song song tới khi Bản đồ mới ổn định, không phát triển thêm.
+- Đo 17/11: **82 bài học** (K7 24 · K8 16 · K9 12 · K11 9 · 8T 21), 56 bài gắn chủ đề bản đồ mới · **9.139 câu sống** (trên 70 bài) · 937 bài nhiều ý. 8T: 5 chủ đề · 20 bài có mô tả, **0 lý thuyết + ví dụ** (Thùy 14/11 cần đủ 5 phần).
+
+## B10. Hình–Luyện — cây mô hình (khuôn mô hình–bài–ý)
+
+### B10.1 Các tầng (Thùy 09/11 — thay "nhóm mô hình" 18/10)
+
+| Tầng | Là gì | Đánh giá? | Ứng với Đại (báo cáo) | DB |
+|---|---|---|---|---|
+| **Chủ đề** | gom | gom | chủ đề | `dai_bdm_chu_de` (`hinh`) · `hinh_mo_hinh.chu_de_id` chỉ ở gốc |
+| **Mô hình** | gốc cây: bó giả thiết gốc + hình | **CÓ — tầng chính**, gộp mọi nốt | chuyên đề | `hinh_mo_hinh` `phan='luyen'`, `la_mo_hinh`, không cha |
+| **Trọng điểm** | **nhóm bài** (luôn là trọng điểm) **hoặc** một nốt được đánh dấu | **CÓ — đánh giá sâu** | dạng bài | nút `vai='nhom_bai'` · `hinh_baitoan.la_trong_diem` |
+| Nhánh / giả thiết | cấu trúc dựng đề (giả thiết hiệu lực) | không — báo cáo không hiện | — | `hinh_mo_hinh` `la_mo_hinh=false` + cạnh `hinh_mo_hinh_cha(chinh)` |
+| **Nốt (bài mô hình)** | bài toán nhỏ / tính chất chuẩn (B1, B2…) | hạt đo (thang 3) | câu | `hinh_baitoan` |
+| Bài kho · ý | đề thi thật nhiều ý · từng ý | đo ở ý, quy về nốt | — | `hinh_bai` (`HLB`) · `hinh_y` (`HLY`) |
+
+- **⭐ Phần ĐO (Thùy 30/11 — nguồn đúng: `spec-mastery.md` §6):** Hình–Luyện đo **CHÍNH theo mô hình** (gốc cây), **PHỤ theo nốt trên cây**; Hình–Học đo theo bài học; cả hai phải lên Dashboard học tập. Cột "Đánh giá?" của bảng trên đọc theo luật này — trọng điểm / nhóm bài có còn là cấp đo hay không: chờ Thùy (`spec-mastery` §6.3 b).
+- "Trọng điểm có thể không có nhóm bài, nhưng nhóm bài chắc chắn là trọng điểm." Đánh dấu trọng điểm: **trưởng khối trở lên** bật / tắt trên bản đồ (`fn_hl_trong_diem_dat`).
+- **Mô hình con kiểu cũ** (viền đứt, đi vào màn riêng): `la_mo_hinh=true` có cha.
+- Đứng trên vai (R7): *rooted ordered tree* + *path-condition* (symbolic execution) cho giả thiết hiệu lực · định lý & định lý đảo / *two-out-of-three* cho nhóm bài · *anchor tasks* (learning progressions) cho trọng điểm · *testlet* (Wainer & Kiely) cho bài kho nhiều ý · *problem family* (Pólya).
+
+### B10.2 Luật cây (Thùy 22/10 — THAY "rẽ nhánh từ bài mẹ" 14/10)
+
+- **Giả thiết nối giả thiết, bài nối bài.** Giả thiết mô hình (gốc chuỗi) và mỗi giả thiết thêm là CÙNG một kiểu nút. Nhánh rẽ ra từ **giả thiết**, không từ bài. **Không bao giờ bài nối vào giả thiết**; bài chỉ nối bài theo trước → sau (tiền đề, AND, nhiều cái được).
+- Cạnh cha: `hinh_mo_hinh_cha(mo_hinh_id → cha_id, chinh)`; **một cha** (unique). ⭐ **Bỏ nhánh chính / phụ** [21/11 · Thùy: "chỉ là nhánh thôi, vì có nhiều bài không sâu nhưng rất rộng — nhiều nhánh"]: các nhánh con của một giả thiết là **song song, ngang hàng**; không còn "nhánh chính". Cột `chinh` **giữ nguyên trong DB** (không xoá) nhưng chuỗi dựng từ 21/11 luôn `chinh=false`; luật cũ "`chinh=true` ≤ 1/cha" hết hiệu lực. Các cạnh `chinh=true` cũ (K8 · K9) để nguyên tới khi sửa code (§12b #8).
+- RPC: `fn_hl_them_gia_thiet(cha, ten, gt_them, chinh)` · `fn_hl_doi_cha_gia_thiet` · `fn_hl_them_bai` / `fn_hl_them_bai_sau` · `fn_hl_sua_bai` (bài + cách giải mặc định + tiền đề trong 1 transaction; tiền đề phải cùng cây) · `fn_hl_chuyen_bai` (cùng cây; cấm vòng) · `fn_hl_doi_thu_tu` · `fn_hl_tao_mo_hinh` (sinh `phan='luyen'`). `fn_hl_re_nhanh*` / `fn_hl_doi_neo` **đã khoá** (raise). Chuyển bài sang cây khác: cấm.
+- **Giả thiết hiệu lực** của bài = `gia_thiet` gốc + `gia_thiet_them` của từng nút trên đường gốc → nút của bài + `gia_thiet_rieng` của bài (`_hl_duong_mo_hinh`, `fn_hl_gia_thiet_hieu_luc`, `fn_hl_gia_thiet_phan`). `gt_thay_the=true` ⇒ thay thế thay vì cộng. Con thấy cha, **anh em không thấy nhau**. Luật 17/08 "bài kế thừa giả thiết bài cha" **bỏ**. Tính ở DB; TS chỉ gọi RPC / render.
+- **Bất biến "nhánh chứa tiền đề":** mọi tiền đề *t* của bài *b* nằm trên đường gốc → nút(*b*). Vi phạm ⇒ cờ vàng **⚠ sai nhánh** (`fn_hl_sai_nhanh`), **không chặn lưu**, nhưng builder / in đề **từ chối** bài sai nhánh; cờ nổi ở mọi mức gập. Tiền đề lấy từ cách giải mặc định (`hinh_cach_tien_de`) — **tiền đề gắn ở CÁCH GIẢI**, không ở bài (v3).
+- **Mã:** `BT.<khối>.<mh gốc>.<stt>` — bám mô hình GỐC của cây, stt = max cả cây + 1, không tái dùng; trigger `hinh_baitoan_gen_ma` **ép `ma = old.ma` ở mọi UPDATE** (đã sửa, đo 17/11 ✅). Mã không mã hoá nhánh / cành. Số hiển thị **B1, B2…** theo thứ tự tạo trong cả cây (`fn_hl_so_hien_thi`).
+
+### B10.3 Nhóm bài — "nhiều mặt của một bài toán" (Thùy 09/11)
+
+- Một **nền** + bộ **sự kiện** A, B, C…; mỗi **thành viên** là một bài CÓ THẬT "cho mọi sự kiện trừ một, hỏi cái còn lại"; **đầu ra** = nền + đủ sự kiện = giả thiết để chuỗi đi tiếp. Ca "tách ra rồi nhập lại" cũng là nhóm bài (mỗi đường tách = một thành viên). Khuôn khác "n−1 ⇒ 1" chưa biết có — cấu trúc không chặn.
+- Nhóm bài có thể là gốc mô hình hoặc giữa chuỗi; một mô hình nhiều nhóm bài được. Thành viên nhiều ý (mỗi ý một nốt; cùng nội dung ở 3 thành viên = 3 nốt, đo riêng).
+- **Giữ cây** (không đổi sang nhiều cha): cột `hinh_mo_hinh.vai` ∈ `thuong` · `nhom_bai` · `thanh_vien`. Nút `nhom_bai`: giả thiết = đầu ra; bài đi tiếp treo dưới nó. Nút `thanh_vien`: con của nút nhóm, `gt_thay_the=true`, giả thiết = **nguyên văn đề thật**.
+- Sự kiện `hinh_nhom_bai_su_kien` (mã bất biến; nhãn A, B, C suy từ `thu_tu`) · cho/hỏi `hinh_thanh_vien_su_kien(vai ∈ cho|hoi)` — **chỉ có dòng cho bài thật**, không tự đẻ đủ tổ hợp.
+- **Hai luật ở DB:** (1) **thành viên KHÔNG có nhánh con** (RPC từ chối cha `thanh_vien`; trigger `_hl_canh_vai_chk`); (2) thành viên đứng **trước** nút nhóm khi xét đường đi và khi in. Cờ sai nhánh tự bắt nốt ngoài nhóm dựa vào nốt thành viên.
+
+### B10.4 Chọn ý (MT · ET · giáo trình) và in
+
+- Tick **từng ý** trên bản đồ (`ChonYTuCay.tsx`). **Đường hợp lệ:** từ ý đầu tới ý cuối đi một đường theo chiều mũi tên, không quay lại, bỏ qua ý giữa được. Sai: 2 thành viên cùng nhóm · ý ở 2 nhánh anh em ⇒ **chỉ CẢNH BÁO, không chặn** (Thùy 09/11). *Luật cũ "rẽ nhánh phụ tối đa 1 lần" gắn với nhánh chính / phụ ⇒ **bỏ theo 21/11** (hệ quả; chờ Thùy xác nhận khi sửa `ChonYTuCay.tsx`).*
+- **In** (`fn_hl_ghep_y`, `mucGhep`): có ý thành viên ⇒ in giả thiết thành viên, ý thành viên đứng đầu, rồi giả thiết thêm của các nhánh sau nút nhóm (không in lại đầu ra); không tick thành viên ⇒ in thẳng đầu ra. Giả thiết thêm của mỗi nhánh in ngay trước ý đầu tiên của nhánh. **Thứ tự ý cố định LÚC CHỌN** — lúc in không xếp lại (ô chấm ET đi theo đúng thứ tự đó).
+- **In chuỗi** (🖨, `ChuoiHinhPrintView.tsx`, 23/10): mỗi giả thiết có bài = 1 khối (nhãn + giả thiết + hình); "Bài N." = số B; sao độ khó; bản GV thêm lời giải.
+  **Thứ tự khối (Thùy 30/11, thay "xếp theo số B nhỏ nhất" — cách đó in nhóm bài sai: B4–B6 trước B1–B3):** đi theo CÂY (`xepKhoiIn`, `src/lib/kho/chuoiIn.ts`) — nút thường in khối của nó rồi các nhánh con theo `thu_tu`; **nút nhóm bài in TRƯỚC các thành viên (mỗi thành viên một khối "Cách hỏi k", dùng chung hình đại diện của nhóm), rồi khối "Đầu ra của nhóm" (giả thiết đầu ra + bài đi tiếp), rồi các nhánh con thường**. Nhãn: "Giả thiết" · "Nhánh: tên (— đi tiếp từ «…»)" · "Cách hỏi k" · "Đầu ra của nhóm: tên" (không còn "Nhánh chính / phụ"). Đã kiểm trên dữ liệu thật K7 (MH.126/130/131/132) và K8 (MH.072/073/074/250): không bài nào in trước tiền đề của nó.
+
+### B10.5 Hiển thị — màn Cây nhánh (`CayNhanh.tsx`)
+
+- **Tab ① Chuỗi:** chỉ hai hướng — **XUỐNG** và **SANG PHẢI** (không vòng trái, không rẽ lên). **Các nhánh con của một giả thiết ngang hàng: rẽ sang PHẢI, xếp dọc** (Thùy 21/11 + 23/11: không còn nhánh chính / phụ; "những cái rẽ nhánh vẫn làm như cũ"; menu chỉ còn "Thêm nhánh", `laChinh` luôn false); trong mỗi giả thiết **chuỗi bài nằm ngang**: cột = cấp theo tiền đề cùng giả thiết, bài con ĐẦU TIÊN (theo số) đi tiếp cùng hàng, mỗi bài con sau xuống một hàng mới; tiền đề còn lại ghi ở góc thẻ; **mũi tên đi trong khe, không đè thẻ**. Nhánh phía sau ưu tiên gần trên, nhánh phía trước vướng thì lùi xuống — không bao giờ đè. Xếp chỗ thuần hiển thị (client, `xepGiaThiet`).
+- **Nhóm bài trên màn (Thùy 23/11):** chuỗi là các node nối nhau; **một bài có nhiều cách hỏi = MỘT node to (nhóm) chứa các thành viên** (vd MH.126: B1·B2·B3 là MỘT node; B4, B5, B6 là các bài riêng đi tiếp). **KHUNG "Nhóm bài (A·B·C)" (cam) ôm CHỈ các thành viên và nằm TRONG hàng chuỗi của khối, giữa ô hình và các bài đi tiếp, có mũi tên sang các bài đó**; thẻ giả thiết (kèm hình) là giả thiết đầu ra, hiện như thẻ thường, **KHÔNG mang nhãn / viền nhóm bài** (ở tab Nhóm và màn chọn ý chỉ ghi nhỏ "đầu ra của nhóm bài"). **Các thành viên của nhóm có hình giống nhau ⇒ KHÔNG vẽ hình riêng từng thành viên: cả nhóm dùng MỘT hình đại diện = hình của giả thiết đầu ra (đủ tính chất mọi thành viên), nằm ngay bên trái khung (Thùy 23/11).** Thẻ thành viên chỉ có chữ giả thiết + bài của nó. Chỗ LƯU vẫn như §10.3 (nút `vai='nhom_bai'` giữ giả thiết đầu ra + các bài đi tiếp, thành viên là con) — chỉ cách HIỂN THỊ đổi. Trước 23/11 màn tô cả thẻ có B4–B6 thành "Nhóm bài" và đẩy thành viên sang phải — hiểu sai.
+  - Trạng thái 23/11: đã sửa `xepGiaThiet` (`src/lib/kho/hinhCay.ts`: thành viên xếp trong khung `khung`, khối thành viên không có ô hình, cao 180 thay 242) + `TabChuoi` (`CayNhanh.tsx`: khung cam "◈ Nhóm bài (A·B·C)", mũi tên khung → từng bài đi tiếp, không vẽ hình thành viên). `anh_cau_hinh` của nút thành viên **vẫn lưu trong DB**, chỉ không hiện. **Mới kiểm bằng toạ độ trên cây dạng MH.126, CHƯA xem trên app thật** (commit `27ed6dd8` · `f45a7bc0`).
+- **Thẻ:** bài = trắng bo góc, viền màu nhánh, số + tên 1 dòng, cờ ⚠ · giả thiết thêm = **lục giác màu đặc** (khác hẳn thẻ bài), bấm = gập / mở · mô hình con = viền đứt xanh lá · ô gập = viền chấm "▸ N bài" + ⚠. Mỗi nhánh một dải nền nhạt; dây tiền đề xuyên nhánh **mặc định không vẽ** (chỉ bài đang chọn: xanh; sai nhánh: đỏ đứt).
+- **Popup bài:** đề · đáp án · lời giải · **hình** (theo giả thiết hiệu lực; bản thật = `anh_de` của bài / ý, resolve như `fn_hl_bai_full`; chưa có hình thì khung "chưa có hình", không chặn) · giả thiết hiệu lực (gốc → nhánh → riêng) · tiền đề (bấm nhảy) · cờ sai nhánh + nút chuyển · **Nhãn**: Độ khó 1–5 · Dạng bài · Bổ đề (danh mục `hinh_dang` / `hinh_bo_de`, khối nhãn ≤ khối mô hình; `fn_hl_bai_nhan_dat`, `fn_hl_bai_do_kho_dat`, đọc `fn_hl_bai_nhan_cay`).
+- **Gập:** không có ngưỡng tự gập (CEO 14/10); người dùng tự gập, mặc định mở hết, nhớ theo người dùng. **Tập trung:** chọn bài ⇒ phần ngoài đường gốc → bài và cây con mờ đi. **Tab ② Nhóm:** card lồng theo cây, select "Chuyển nhánh" vá tại chỗ. **Tab ③ Kho bài:** kho của mô hình, mỗi chuỗi ý một dòng. Nhóm bài: khung nền + sự kiện + thành viên cho/hỏi, một mũi tên "đầu ra".
+- Giữ trạng thái màn: module-level bộ lọc + cây đã vá + scrollTop + nhánh gập + bài đang chọn. Layout / màn mới ⇒ **mockup HTML cho Thùy duyệt TRƯỚC khi code** (mockup chốt: `docs/mockup-hinh-gia-thiet-mh072.html`, `docs/mockup-hinh-nhieu-cua.html`).
+
+### B10.6 Kho Luyện — bài kho nhiều ý (`spec-hinh-luyen.md` + `spec-kho-hinh-v3.md`)
+
+- **Bài kho** `hinh_bai` = đề thi thật nguyên văn (chữ cái của đề gốc, không chuẩn hoá); `gia_thiet_chung` (phần trước ý a) · `huong_dan` · `loai_cau` · `nguon_ma_cau` (khoá chống nhập trùng) · bỏ qua có log (`hinh_bai_trang_thai_log`). **Ý** `hinh_y` = bản thể hiện: câu hỏi nguyên văn · `gia_thiet_them` (dữ kiện xuất hiện LẦN ĐẦU ở ý đó, không đưa ngược lên giả thiết chung) · `anh_de` riêng (NULL = hình gần nhất phía trước) · đáp án / lời giải · `da_duyet` · `baitoan_id` (gán nốt) · `co_thieu_node` + `mo_ta_thieu` (hàng chờ).
+- Quan hệ ý–ý: tuyến tính theo `thu_tu` (ý sau dùng mọi ý trước). Giả thiết hiệu lực của ý *i* = chung + ∪ thêm (*j* ≤ *i*) (`fn_hl_bai_full`). Chọn tập ý bất kỳ (D3): ý bỏ chọn nằm trước ý chọn **nở thành bước** trong lời giải (`fn_hl_chon_y`).
+- **Vào kho của mô hình chỉ cần gán BÀI KHO vào MÔ HÌNH** (CEO 14/10) — gán từng ý vào nốt **không** là điều kiện. "Chưa phân mô hình" = bài chưa có `hinh_bai.mo_hinh_id` và không ý nào đã gán nốt. Một ý dùng được (in · giao · đo) khi có câu hỏi + đáp án/lời giải + `da_duyet`.
+- **Luật lá (v3 + 13/10, vẫn đúng):** gán ở **tầng ý** · **màn gán không tạo nốt** (gặp ý chưa có nốt ⇒ cờ thiếu + hàng chờ; vị trí lưới không suy được từ đề) · **không ánh xạ / thay chữ** giữa đề gốc và nốt chuẩn · lá lưu nguyên văn, phần trùng mô hình suy lúc gán, không lưu kép · ý có GT thiếu so với mô hình ⇒ gán lên cha, thừa ⇒ con (mô hình tối thiểu) · **ý đã gán KẾ THỪA nhãn của nốt** (suy lúc đọc `fn_hl_y_nhan_hieu_luc`, DB chặn dán nhãn riêng).
+- **Builder hai nguồn, không trộn trong một đề:** *Cành* (tick nốt, ghép xuyên nốt cùng cây vì cùng bộ chữ) · *Lá* (tick ý của **một** bài kho; ghép ý của 2 bài kho khác nhau = cấm). Muốn ghép ý trường X với ý trường Y ⇒ đi qua cành.
+- **Đáp án hai bậc** (v3): ý có lời giải riêng = chuẩn xác; trống ⇒ rơi về lời giải cách mặc định của nốt (khác tên điểm, có nhãn bậc); chưa duyệt chỉ GV xem.
+- **Nhập** (`scripts/hinh-luyen/nhap_tu_de_thi.mjs --khoi <k>` khô · `--thu` · `--ghi`): máy chỉ tách phần chắc — mốc `a) b) c)` / `1) 2) 3)` nối tiếp · trước mốc đầu = giả thiết chung · câu dẫn kết thúc ":" chép vào đầu từng ý · "Phần 1. Hướng dẫn" → `huong_dan` · "Phần 2. Trình bày" tách theo cùng mốc → `loi_giai` · số ý ≠ số đoạn lời giải hoặc câu Đúng/Sai ⇒ không tách, cờ `can_tach_tay`. Câu Hình của đề thi ở kho Học ⇒ **chép** sang kho Luyện thành bài + ý mới, không dời dòng cũ. Luật bóc / giải: `spec-giai-bai.md`.
+- **41 mô hình + 367 bài cũ (`phan IS NULL`, xây top-down trước 14/10): ẨN làm tham khảo**, không sửa, không xoá; màn Cây nhánh chỉ đọc `phan='luyen'`; không ẩn ở `loadLuoi` vì 507 lượt làm bài và tài liệu MT/ET cũ phải hiện được (§12 L13).
+- Đo: lượt làm bài quy về nốt, ở `_mastery_cells_hinh_tai` (`spec-mastery` §6); lịch sử ý không đổi khi gán ý → nốt (spec v3 dặn mọi ô chấm Hình mang mã ý — chưa kiểm lại hook 17/11). Dashboard: chuyên đề Hình = mô hình gốc, nhóm = trọng điểm (`H:N:<nút nhóm>` · `H:T:<nốt>` · `H:<gốc>`, mig `202611091750`).
+
+### B10.7 Nhóm mô hình — BỎ HẲN (Thùy 09/11 bỏ khỏi màn · 17/11 "xoá hẳn", gật danh sách xoá)
+
+- Lý do: chỉ để hiển thị, 8/15 nhóm có đúng 1 mô hình. **Nhóm chỉ gom** (không kế thừa giả thiết, không đo riêng).
+- **Bước 1 (không xoá gì) — ĐÃ BUILD 09/11:** gỡ nhóm khỏi màn bản đồ, tạo mô hình không cần nhóm, báo cáo / dashboard mới lấy cấp "chuyên đề" Hình = mô hình; `_dgcc_nut` · `_phien_hinh_khoi` · `_bdm_chu_de_co_noi_dung` còn dùng nhóm làm dự phòng tra chủ đề.
+- **Bước 2 — Thùy gật 17/11.** Đo lại: chỉ **17** báo cáo tuần đã nộp có mục `H:<nhóm>` (con số 135 cũ là mọi mục Hình) và cả 17 đã lưu sẵn tên trong `du_lieu` ⇒ không phải chép tên, không có bảng từ điển. Bản chép 16 nhóm (tên · mô tả · mô hình): `_luu-tru/du-lieu/hinh_nhom_mo_hinh-17-11.json`.
+  - **2a ĐÃ ÁP 17/11** (mig `202611171835`): gỡ dự phòng nhóm khỏi 6 hàm (`_bdm_chu_de_co_noi_dung` · `_dbht_cau` · `_dgcc_nut` · `_phien_hinh_khoi` · `_tl_hl_dong_bo_bai` · `fn_bc_ky_tinh`) — đo trước: 27/27 mô hình có chủ đề riêng khớp nhóm ⇒ không đổi số. Client thôi đọc nhóm (`chuyenDeHinh.ts`, `hinhCay.ts` bỏ 7 hàm nhóm, `hinh.ts`, `CayNhanh.tsx`, `ChuyenDeHinhBuilder.tsx`); xoá `scripts/kho/test_nhom_mo_hinh.mjs`.
+  - **2b CHỜ DEPLOY ERP rồi mới áp:** `supabase/cho-ap/bo_nhom_mo_hinh_buoc2.sql` — xoá bảng `hinh_nhom_mo_hinh`, cột `hinh_mo_hinh.nhom_mh_id`, 3 trigger, 5 hàm. Giữ 34 dòng `dai_bdm_log` (vết).
+
+### B10.8 Số liệu Hình–Luyện (đo 17/11)
+
+- Mô hình gốc `phan='luyen'`: **27** (K7 13 · K8 10 · K9 4), đủ chủ đề · nút giả thiết `luyen` khác: 27 thường · 4 nhóm bài (1 là gốc) · 10 thành viên · cạnh cha 60 (16 chính) · sự kiện 10 · cho/hỏi 26.
+- Nốt `hinh_baitoan` của cây luyện: **93**; trọng điểm bật: **0** · nhãn độ khó / dạng / bổ đề: **0 dòng**; danh mục `hinh_dang` / `hinh_bo_de`: **0**.
+- Kho Luyện: **792 bài** (K7 60 · K8 224 · K9 508) · **1.878 ý** (duyệt 187) · 223 bài đã gán mô hình · **1 ý** đã gán nốt.
+
+- **Đo 21/11:** mô hình gốc luyện K7 **12** (MH.133 xoá) · tổng gốc luyện 27 · cạnh cha 59 (6 còn `chinh=true`, thuộc K8 · K9) · nốt cây luyện 107.
+
+### B10.9 K7 "Tam giác bằng nhau" — dựng lại theo `Documents\Mô hình 7.docx` (Thùy 21/11)
+
+- **Phạm vi:** 4 mô hình gốc **MH.126** Phân giác trong tam giác vuông · **MH.130** … tam giác nhọn · **MH.131** Tam giác cụng đầu · **MH.132** Tam giác cân. **MH.133** "Hai trung điểm" BỎ. 8 mô hình "Đường thẳng song song" (MH.076, 085–091) chưa có file chuỗi — giữ nguyên.
+- **Cấu trúc (đọc lại DB 21/11):** MH.126 8 nút (2 nhóm bài · 5 thành viên) · 11 bài · 4 tiền đề · MH.130 3 · 7 · 6 · MH.131 9 · 14 · 12 · MH.132 7 · 27 · 27; sai nhánh 0. "Nhóm" của file chỉ là **nhóm bài ở MH.126** (nhóm 1 ba thành viên: ba cách phát biểu; nhóm 2 hai kiểu điểm F); mọi chỗ khác "nhóm" trong file = các nhánh giả thiết song song. **Tam giác cân = 3 nhánh riêng** (hai đường cao · hai phân giác · hai trung tuyến), không gộp nhóm. Bài ngoài nhóm không được dựa vào bài thành viên (§10.3) ⇒ tiền đề "(B6.1, B6.2) → B7" của MH.126 **bỏ** [Thùy 21/11].
+- **Hình** (nút nào có bài thì có `anh_cau_hinh`; 27/27 nút): `scripts/anh/ve_hinh_k7_tam_giac_v2.mjs` → `gan_hinh.mjs --bang mohinh`. Hình một nút **cộng dồn** giả thiết trên đường gốc → nút; chỉ vẽ dữ kiện + đoạn đề nhắc tên, **không vẽ điều phải chứng minh**; thành viên nhóm bài chỉ vẽ đúng điều đề thành viên đó cho. Hình bài riêng (`anh_chuan`) chưa làm — bài lấy hình của nút chứa nó.
+- **Lời giải** (59/59 bài, `da_duyet=false`): `scripts/kho/hl-loi-giai-k7-tam-giac-v1.mjs`; luật `spec-giai-bai.md` Khối 7 Hình (b) mục "Hình–Luyện cây". Mỗi khẳng định đã kiểm toạ độ (`…-kiem.mjs`, 69.008 phép, 0 FAIL). Tiền đề MH.131: nhánh N,P ← B2 · nhánh L,Q ← B1 [Thùy 21/11 "Đổi tiền đề"].
+- **Còn mở:** B4 cụng đầu — file ghi "AD ∥ BC và AD = BC" (sai hình học), cây giữ "AC ∥ BD và AC = BD", **chờ Thùy xác nhận** · sơ đồ tư duy cho bài chứng minh (cây Luyện chưa có chỗ lưu — spec-giai-bai §A6 chỉ có ở `hinh_hoc_cau_so_do`) · duyệt lời giải · xem trên app thật.
+
+## B12b. Việc Hình chờ lệnh (số giữ như `spec-ban-do-toan.md` §12b)
+
+| # | Việc | Từ |
+|---|---|---|
+| 5 | Chuyển nhóm `NNB02044` (K11) thành bài học Hình–Học | L12 |
+| 6 | Bỏ nhóm mô hình bước 2b: áp `supabase/cho-ap/bo_nhom_mo_hinh_buoc2.sql` SAU khi deploy ERP | L13 |
+| 7 | Bài Hình–Luyện cũ: `supabase/cho-ap/hinh_luyen_chep_loi_giai_xoa_36_bai_cu.sql` (chưa có lệnh áp); phần còn lại Thùy "bỏ" 17/11 | L13 |
+| 8 | Bỏ nhánh chính / phụ ở code (Thùy 21/11). **ĐÃ LÀM 23/11 phía màn Chuỗi / Nhóm / chọn ý:** nhãn "Nhánh", menu "Thêm nhánh", bỏ nút chọn chính/phụ, `laChinh` luôn false, layout mọi nhánh rẽ phải. **CÒN:** `ChonYTuCay.tsx` luật rẽ phụ ≤ 1 (đã bỏ nhãn, luật cảnh báo chưa xét lại) · tham số `chinh` của `fn_hl_them_gia_thiet` / `fn_hl_doi_cha_gia_thiet` (app luôn gửi false) · 6 cạnh `chinh=true` còn lại ở K8 · K9 (layout đã bỏ qua; đổi về false khi Thùy gật) | §10.2 |
+| 9 | Vẽ hình MỚI cho 25 bài–ý Thẳng hàng K7 chưa có hình (thẻ ý `HHB0015xx` của HH00170–172 có `anh_de` trống) — `scripts/anh/ve_moi_xuat.mjs --khoi 7`, gắn `--bang baiy` | 23/11 |
+| 10 | Thùy xác nhận: câu thẳng hàng bằng "qua một điểm chỉ có một đường VUÔNG GÓC ⇒ hai đường trùng" xếp HH00172 (Ơ-clit) hay bài khác — đang có ~10 bài–ý xếp theo cách này (6 từ 16/11 + 4 từ 23/11) | 16/11 · 23/11 |
+| 11 | Dạng chờ `HH07000000` còn **356 câu** K7 chưa phân dạng (đo 23/11, sau khi rút 29 câu) — câu nhiều ý trong đó chưa tách bài–ý; 2 câu `nghi` (`HHC015089` · `HHC015210`) cần người xác nhận đề gốc | 23/11 |
+
+---
+
+# PHẦN C — ĐÁNH GIÁ ĐANG CHẠY
+
+> Nguyên văn từ `spec-mastery.md` §6 (18/12). "§1 · §2 · §3 · §4" trong phần này là mục của `spec-mastery.md` (công thức chung). Đích mới: §A7.
+
+## C6. Hình — đo khác Đại (Thùy 30/11)
+
+### C6.1 Luật (Thùy 30/11 — "Hình khác Đại")
+
+| Phần | Cấp CHÍNH (kết luận) | Cấp PHỤ (soi sâu) | Ứng với Đại |
+|---|---|---|---|
+| **Hình–Học** | **bài học** (`hinh_hoc_bai`, `HH…`) | — (không có tầng dưới bài; bài học = dạng = nhóm = chuyên đề khi cuộn, luật 28/10 + 23/11 giữ nguyên) | nhóm bài |
+| **Hình–Luyện** | **mô hình** (gốc cây, `hinh_mo_hinh` `MH.nnn`) — gộp mọi câu của lần thuộc cây đó | **nốt trên cây** (bài mô hình `hinh_baitoan`) | mô hình ↔ nhóm bài · nốt ↔ dạng |
+
+- **Cả hai PHẢI lên Dashboard học tập để kết luận** (Thùy 30/11): Hình–Học cột theo bài học · Hình–Luyện cột theo mô hình, bấm ô ⇒ từng lần + từng nốt.
+- Công thức KHÔNG đổi (§2 + §4, thang Hình: ≤ 3 lần gần nhất · 30 ngày · độ tin 3 / 2 · chỉ test tính). "Mỗi cấp tự gộp lần của mình":
+  một lần ở **mô hình** = trung bình mọi câu của lần đó nằm trong cây mô hình (kể cả ý của bài kho CHƯA gán nốt — quy qua bài kho → mô hình);
+  một lần ở **nốt** = các câu của lần gắn đúng nốt đó. Ý chưa gán nốt ⇒ có ô ở mô hình, không có ô ở nốt (§1.5 CLAUDE: không đoán nốt).
+- Thay §10.1 `spec-ban-do-toan.md` ở phần đo: "trọng điểm / nhóm bài = đánh giá sâu" (09/11) không còn là cấp đo riêng — 30/11 chỉ nêu mô hình + nốt
+  *(cách hiểu của CTO; đo 30/11: 0 trọng điểm bật — chờ Thùy xác nhận, §6.3)*.
+
+### C6.2 Hiện trạng TRƯỚC khi áp mig 30/11 (đo DB 30/11 15:00, chỉ đọc — giữ làm mốc so sánh; sau khi áp xem §6.3)
+
+| | Đang chạy | So với luật |
+|---|---|---|
+| **Hình–Học** | Đi chung lõi Toán (`_mastery_luot_do_quy` → `_mastery_lan_d` → `_mastery_lan_cap_t`, thang 3). Nút = mã bài học chép vào ô chấm lúc đồng bộ đề (`gami_session_problems.ma_dang` / `bai_test_cau.ma_dang`). Lưu sẵn trong `mastery_luu_san`: 818 ô × 3 cấp giống nhau (dạng · nhóm · chuyên đề), 194 em, 52 ô yếu. **Đã có trên Dashboard** (cột "Hình · <tên bài>" ở cấp nhóm + chuyên đề, tính vào "Nhóm yếu"). | ✅ **đúng luật.** Lệch nhỏ với §3 "đo đi theo câu": Hình–Học theo MÃ CHÉP, dời câu sang bài khác thì lần đo cũ ở lại bài cũ (30 ngày: 1 / 6.259 lượt chấm lệch — HH00108 → HH00109). |
+| **Hình–Luyện — cấp nốt** | Đường riêng `_mastery_cells_hinh_tai` (theo `gami_session_problems.hinh_baitoan_id`), **không lưu sẵn**, tính mỗi lượt gọi. Còn 135 ô (27 em · 5 nốt, cùng cây MH.072) từ 2 buổi MT 01–02/11 ⇒ **sau 02/12 không còn ô nào**. | ⚠ có, nhưng là cấp PHỤ và sắp trống. |
+| **Hình–Luyện — cấp mô hình** | **Chưa có** trong mastery. `_dbht_cau` còn quy `H:<gốc>` theo luật 09/11 nhưng Dashboard từ 10/11 không đọc. | ❌ thiếu cấp CHÍNH. |
+| **Ô chấm theo Ý bài kho** (`hinh_y_id`, không có nốt, không có `ma_dang`) | 112 ô chấm · **1.192 lượt chấm, 1.164 trong 30 ngày** (MT 584 · BTVN 508 · ET 72; gần nhất 25/11) · 112 / 112 thuộc bài kho đã gán mô hình. **Không vào mastery ở cấp nào** (cả hai nguồn đều lọc theo nốt / mã dạng). Ý đã gán nốt: 1 / 1.878. | ❌ **đây là phần Hình–Luyện đang dạy và chấm thật** — theo luật 30/11 phải đo ở mô hình. |
+| **Dashboard học tập** | Không có cột Hình–Luyện (từ 10/11). | ❌ |
+
+### C6.3 Đã làm / còn lại cho luật 30/11
+
+**⭐ Thùy chốt 30/11 chiều: "Có, tính như nhóm"** — mô hình yếu = nhóm yếu (HS yếu · KPI / Báo cáo tuần · gợi ý bổ trợ).
+
+**ĐÃ ÁP 30/11 15:30 (mig `202611300830_mastery_hinh_luyen_do_theo_mo_hinh` — tên theo giờ UTC do lỗi lệnh, giờ VN là 15:30):**
+1. Hàm mới **`_mastery_luot_do_hinh_luyen`** = nguồn lượt đo Hình–Luyện quy về MÔ HÌNH GỐC: ô chấm có nốt ⇒ nốt → nút → gốc (`fn_hl_goc_mo_hinh`);
+   ô chấm theo ý ⇒ nốt của ý nếu đã gán, không thì bài kho (`hinh_bai.mo_hinh_id`) → gốc. Cùng luật nguồn với §6.4 (chỉ test, một lần = một bài làm).
+2. **`_mastery_lan_d` nối thêm nguồn này:** nhóm = chuyên đề = **mã mô hình gốc `MH.nnn`** · chủ đề = chủ đề của gốc · thang 3 (cờ `hh`) · **cấp dạng để trống**
+   (nốt = cấp phụ, vẫn đo ở `_mastery_cells_hinh_tai` — chưa đưa vào cấp dạng của lõi vì 13 hàm đọc cấp dạng: tự luyện, bản đồ phiêu lưu, bổ trợ… sẽ nhận mã nốt; làm riêng).
+   ⇒ bản lưu sẵn `mastery_luu_san` (cấp nhóm · chuyên đề · chủ đề), Dashboard, popup lịch sử ô tự có. `_mastery_lan_cap_t`: cấp dạng bỏ dòng không có dạng.
+3. **Dashboard học tập** (`fn_dbht_bang`): cột **"Mô hình · <tên>"** ở cấp nhóm + chuyên đề, chủ đề cha, xếp trong khu Hình sau các bài học; **tính vào cột "Nhóm yếu"**.
+   Popup ô (`fn_dbht_o_lich_su`): từng lần của mô hình. **Ô cấp CHỦ ĐỀ của chủ đề Hình nay gộp cả lần Hình–Luyện** (đổi có chủ ý).
+4. **Số so cũ–mới (402 em, giao dịch rollback, 30/11 15:25):** cấp dạng · nhóm · chuyên đề: 0 ô cũ mất, 0 ô đổi số · thêm **237 ô mô hình** (135 em · 7 mô hình:
+   K7 MH.085 · MH.126 · MH.132 — K8 MH.072 — K9 MH.124 · MH.128 · MH.129; 36 yếu · 134 cần luyện · 67 đạt; phần lớn mới 1 lần ⇒ độ tin thấp) ·
+   cấp chủ đề: +121 ô, 86 ô đổi số (26 đổi mức) · nhóm yếu 864 → 900 · em có ≥ 1 nhóm yếu 243 → 247 · tốc độ lõi 9,0 s → 8,7 s / 402 em (không đổi).
+
+**ĐÃ ÁP 30/11 16:20 — KPI / Báo cáo tuần / ảnh chụp (Thùy: "Ngay tuần này"; mig `202611301616_nhom_yeu_tinh_mo_hinh_hinh_luyen`):**
+5. **`_nhom_yeu_tai_lo` nhận mô hình là nhóm** (tên "Mô hình · <tên>") ⇒ `dang_yeu_hien_tai` · `dang_yeu_dau_tuan` · `fn_bctk_so` · QLCL đếm mô hình yếu là nhóm yếu.
+6. **Ảnh đã chụp: chỉ CỘNG THÊM mục mô hình, không chụp lại cả ảnh** — tính lại cả ảnh kéo theo điểm chấm muộn (ảnh 30/11 lưu 857 nhóm yếu, tính lại theo luật cũ ra 898).
+   Cộng vào **ảnh 30/11** (đầu tuần này: +43 mục / 36 em) và **ảnh 23/11** (+42 mục / 36 em — vì ảnh 30/11 cũng là CUỐI của tuần 23–29/11, báo cáo tuần đó chưa nộp và
+   `fn_bctk_lay` / `fn_bctk_nop` tính trực tiếp từ hai ảnh; không cộng 23/11 thì K9 ra 246 → 281 giả, cộng rồi là 274 → 281) + ảnh hiện tại (+36 mục / 33 em).
+   Mục đã chụp giữ nguyên (đã kiểm: 0 mục cũ mất · số dạng yếu không đổi · `so_nhom_yeu` = số mục). Bản trước khi cộng: `_luu-tru/du-lieu/nhom-yeu-truoc-mo-hinh-30-11.json`.
+   **KHÔNG đụng:** ảnh 09/11 · 16/11 · sổ `bctk_so_tuan_o` (tổng quan tuần đã chốt — tuần 23/11 ở màn tổng quan vẫn là số luật cũ ở CẢ hai đầu, lệch MỨC với bản chi tiết ~+40 nhóm
+   nhưng cùng chênh lệch đầu–cuối) · báo cáo đã nộp. Mở lại chi tiết tuần 16/11 (đã nộp) sẽ thấy cuối tuần có mô hình, đầu tuần không.
+
+**CÒN LẠI (chưa làm):**
+- ✅ **Bổ trợ: ĐÃ ÁP 01/12** (mig `202612011344_mo_hinh_vao_bo_tro_yeu`) — mô hình chọn được trong popup, đi chung luồng Yếu, học giấy, test cuối ca giấy tính mastery mô hình
+  (`_mastery_luot_do_hinh_luyen` nhận `bai_test_cau.ma_dang = MH.nnn`). Thiết kế + giới hạn: `spec-bo-tro.md` §7.5a.
+- **Mục tiêu tuần Phần 2** (`_mtt_tinh`) và **Kết quả tuần của bổ trợ** (`fn_botro_ket_qua_tuan`): chưa hiện mô hình (lọc nhóm theo `dai_bdm_nhom` / `hinh_hoc_bai`, đọc cấp dạng) — không vỡ.
+- **Cấp phụ (nốt) trên Dashboard:** chưa hiện; ý đã gán nốt mới 1 / 1.878 nên cấp nốt gần như trống. Đưa nốt vào cấp dạng của lõi = việc riêng (xem mục 2).
+- **Đánh bẩn khi đổi mô hình của bài kho** (`hinh_bai.mo_hinh_id`) / gán ý vào nốt: chưa có trigger ⇒ số đổi theo sau lưới đêm 02:00.
+- **(b) Trọng điểm / nhóm bài** (09/11): bỏ khỏi phần đo như ghi ở §6.1, hay vẫn giữ làm cấp giữa? — chờ Thùy.
+
+### C6.4 Đường đo cấp NỐT (cấp phụ) — hàm riêng, không lưu sẵn
+
+- Câu của bài mô hình (`hinh_baitoan`) không đi qua §3 (nút = bài mô hình); đo ở **một** hàm `_mastery_cells_hinh_tai` (`fn_mastery_cells_hinh` chỉ gọi vào đó).
+- **Luật (Thùy 17/11 "chuyển sang luật mới toàn bộ"):** như §2 + §4 — một lần = một bài làm · TB ≤ **3** lần gần nhất (thang Hình 3, CEO 14/10) · 30 ngày tới mốc · không trọng số · chỉ TEST tính, luyện / retest không tính · độ tin 3 / 2.
+- *Trước mig `202611171010`:* theo câu, 3 câu gần nhất, trọng số MT 3 · ET 2 · khác 1, không giới hạn 30 ngày, có tính luyện bổ trợ + retest.
+- Dashboard học tập từ 10/11 **không còn cột Hình–Luyện** (chưa quy câu Hình–Luyện vào nhóm). Bổ trợ Hình chạy riêng (`spec-bo-tro`).
+
+---
+
+# PHẦN D — MÔ HÌNH TRONG BỔ TRỢ YẾU
+
+> Nguyên văn từ `spec-bo-tro.md` §7.5a (18/12). Số mục khác trong phần này là của `spec-bo-tro.md`.
+
+### D7.5a Mô hình Hình–Luyện vào luồng YẾU — Thùy 30/11 "Có, làm tiếp" → "Duyệt, làm đi" (**ĐÃ ÁP 01/12 13:44** — mig `202612011344_mo_hinh_vao_bo_tro_yeu`; chưa có ca thật nào chạy hết luồng)
+
+**Thiết kế đã build (thắng "phương án đề xuất" ở dưới chỗ nào khác):** không dựng đường mới — mở rộng cổng nối **nhánh `hinh_mo_hinh`** có từ 14/10 (dạng = bài mô hình, dạy + chấm trên GIẤY).
+- **Mã mô hình GỐC `MH.nnn` là một "dạng" của nhánh `hinh_mo_hinh`** (`_kho_nhanh_cua_dang` · `_btyeu_la_hinh_mh` · view `hmh_ban_do`, tên "Mô hình · <tên>") ⇒ mọi hàm của ca
+  (`fn_btyeu_ca_ta` · `fn_btyeu_in_sinh_hinh` · `fn_btyeu_dong_ca` · `fn_btyeu_giay_nhap` · app HS báo "học trên giấy" · nhãn Hình ở app TA) chạy NGUYÊN, không sửa.
+- **Kho câu của "dạng" đó = bài kho của cả cây mô hình; MỘT bài kho = MỘT câu** (view `hmh_cau_hoi`: đề nguyên văn đủ ý `hinh_bai.de_bai` + lời giải ghép từng ý + hình).
+  Bài thiếu lời giải ở bất kỳ ý nào ⇒ `kho_chuan = false` ⇒ không tự chọn. **TA chấm Đúng / Sai theo BÀI** (chưa theo từng ý — đường nhập giấy của nhánh này chỉ có Đúng / Sai).
+- **Popup · lưu · duyệt · sau giờ nhận mô hình** (`_btk_nhom_hs` · `fn_btk_goi_y` · `fn_btk_goi_y_tat_ca` · `fn_btk_dang_nhom` · `fn_btk_luu` · `_btk_duyet_chay` · `_btnhe_dang_chot`):
+  mô hình hiện như một nhóm, cha "Hình học · kho N bài in được"; **kho < 3 bài thì KHÔNG tick sẵn** (phiếu luyện chừa 2 bài cho test ⇒ dưới 3 bài là ca rỗng);
+  duyệt ⇒ mô hình vào case là MỘT dòng `bo_tro_yeu_dang` mã `MH.nnn` (nó là "dạng" duy nhất của chính nó).
+- **Đo:** test cuối ca của ca 📄 giấy (`bo_tro_test`) tính mastery mô hình (`_mastery_luot_do_hinh_luyen` nhận `bai_test_cau.ma_dang = MH.nnn`); bài luyện không tính.
+- **Thử 30/11 (giao dịch rollback):** 1.595 mã dạng không đổi nhánh / tên · popup 71 em: 0 dòng cũ đổi, +68 dòng mô hình · `_btnhe_dang_chot` 80 em L1 không đổi ·
+  dạng yếu / nhóm yếu / mastery không đổi · chọn bài cho phiếu: MH.128 · MH.129 · MH.072 · MH.085 ra 2 luyện + 2 test.
+- **Giới hạn đã biết:** chấm theo bài, chưa theo ý · chưa né bài em đã làm ở MT / BTVN (chỉ né trong cùng ca) · ca 📱 app: mô hình in riêng và test cuối ca KHÔNG có bài mô hình (như nốt từ 14/10) —
+  muốn đo sau ca thì chọn ca 📄 giấy · **MH.124 chỉ 1 bài kho, MH.126 / MH.130 / MH.131 / MH.132 chưa có lời giải ⇒ chưa in được phiếu** (cần bổ sung kho) ·
+  Kết quả tuần của bổ trợ (`fn_botro_ket_qua_tuan`) và Phần 2 Mục tiêu tuần chưa hiện mô hình.
+- Công cụ: `scripts/mastery/gen-mig-mo-hinh-bo-tro.mjs` (sinh từ thân hàm đang chạy) · `scripts/mastery/thu-mig-mo-hinh-bo-tro.mjs` (thử rollback).
+
+*Ghi chú trước khi build (giữ làm bối cảnh):*
+
+- **Bối cảnh:** 30/11 Thùy chốt mô hình Hình–Luyện "tính như nhóm" (`spec-mastery.md` §6) ⇒ mô hình yếu đã vào cột Nhóm yếu, KPI, báo cáo tuần; và **phải chọn được trong popup Bổ trợ**.
+  Đây KHÔNG mở lại loại "Bổ trợ Hình" riêng (§7.5 vẫn bỏ) — mô hình đi CHUNG luồng Yếu (L1 sau giờ · L2–L4 ca khối).
+- **Vì sao chưa làm ngay:** cả luồng là "nhóm quyết, DẠNG thực thi" (§4) — duyệt đổ dạng, ca luyện + test lấy câu theo dạng từ kho câu. Mô hình không có dạng trong lõi (nốt là cấp phụ,
+  ý đã gán nốt 1 / 1.878) và kho của nó là **bài kho nhiều ý** (`hinh_bai` → `hinh_y`), không phải kho câu ⇒ chỉ cho tick ở popup thì ca của em rỗng, đóng "không học".
+- **Phương án CTO đề xuất (chờ duyệt):** (1) popup + lưu + duyệt nhận mô hình (`_btk_nhom_hs` · `fn_btk_goi_y` · `fn_btk_luu` · `_btk_duyet_chay`); (2) mô hình vào case như MỘT dòng
+  `bo_tro_yeu_dang` mã `MH.nnn` (`_kho_ten_dang` trả "Mô hình · <tên>"); (3) mô hình **chỉ học GIẤY**: phiếu luyện + phiếu test lấy **bài kho của mô hình mà em chưa làm**
+  (cả bài, đủ ý, có lời giải), đi đúng đường giấy đang có (`bai_test` / `bai_test_cau` → TA nhập Đ / C / S từng ý, `fn_btyeu_giay_nhap`); (4) test cuối ca tính mastery mô hình
+  (nối `bai_test_cau.ma_dang = MH.nnn` vào `_mastery_luot_do_hinh_luyen`); (5) sau giờ L1 và Mục tiêu tuần Phần 2 đọc cùng nguồn.
+- **Số đo 30/11:** 33 em có mô hình yếu, trong đó **4 em chỉ yếu mô hình** (29 em còn lại đã có nhóm yếu khác). Kho theo mô hình (bài kho · ý · ý có lời giải):
+  MH.128 87 · 271 · 271 — MH.129 26 · 99 · 99 — MH.072 19 · 61 · 61 — MH.085 4 · 10 · 10 — MH.124 1 · 3 · 3 — **MH.126 5 · 18 · 0 — MH.132 8 · 30 · 0** (hai mô hình K7 chưa có lời giải ở kho).
+  Ý đã duyệt: chỉ MH.072 và MH.124 (5 / 7 mô hình 0 ý duyệt — đề đang dùng ở MT / BTVN vẫn lấy ý chưa duyệt).
+
+---
+
+# PHẦN E — DUYỆT CÂU HÌNH TRÊN MÀN ĐỀ
+
+> Nguyên văn từ `spec-kho-cau-hoi.md` §18.6 (18/12). Số mục khác trong phần này là của `spec-kho-cau-hoi.md`.
+
+### E18.6 Câu HÌNH duyệt ngay trên màn đề (Thùy 08/12 tối — ĐÃ BUILD, mig `202612081808`)
+
+> Thùy 08/12: *"Phần hình đang chưa duyệt được nữa. Hình vẫn duyệt như bình thường chứ. Hình học thì chọn bài học – hình luyện thì chọn vào mô hình (đương nhiên người dùng phải chọn xem hình học hay hình luyện trước)."*
+
+- **Câu Hình của đề** nằm ở `hinh_hoc_cau_hoi` — một câu = cả bài (các ý a) b) c) nằm trong đề; đo 08/12: không câu nào của đề là ý của bài nhiều ý `HHB…`). Thẻ câu Hình có **bảng duyệt riêng** (`BangDuyetHinh`, cùng bố cục hai nửa với câu Đại).
+- **Bước đầu bắt buộc: người duyệt chọn `Hình học` hay `Hình luyện`** — không chọn sẵn thay người. **MỘT câu MỘT đường (Thùy 11/12, mig `202612111601` — thay luật "hai đường độc lập" 08/12):** duyệt đường nào thì DB gỡ đường kia trong cùng lượt ghi. Chọn Hình luyện ⇒ câu Hình–Học bỏ dấu duyệt (giữ bài học đang xếp) + bỏ dấu Kho Test; câu đã có bản chép `HHL…` ở Kho trên lớp ⇒ từ chối, gỡ bản chép trước. Chọn Hình học ⇒ bản luyện bỏ duyệt + gỡ mô hình (về "chưa phân" như lúc mới chép) + bỏ dấu Kho Test; bản luyện đã có ý xếp vào cây mô hình ⇒ từ chối, gỡ ở Hình–Luyện trước. Bảng duyệt báo trước bằng một dòng ⚠ khi chọn đường khác đường câu đang ở. *(Thùy: "Cương duyệt nhầm 1 câu thành hình học - sau đó duyệt lại hình luyện nhưng hệ thống lưu cả 2 luôn".)* Luật áp cho lượt duyệt từ 11/12; dữ liệu cũ KHÔNG tự gỡ — đo 11/12: 67 câu đang ở cả hai đường (63 là bản luyện chép theo lô 17–29/10 khi câu vẫn ở bài học; 4 câu duyệt ngày 11/12: HHC002957 · HHC014406 · HHC014409 của Cường, HHC013999 của Hải — Thùy 11/12 "Gỡ 4 câu đó": ĐÃ gỡ Hình học, giữ Hình luyện). 63 câu lô cũ giữ nguyên.
+
+  | Đường | Đích phải chọn | Kho đích | Bấm ✓ Duyệt thì DB làm gì |
+  |---|---|---|---|
+  | **Hình học** | **bài học** `HH…` — hiện sẵn: bài đang xếp (nếu không phải bài "chưa phân dạng") · bài Claude đề xuất lúc nhập (`dang_ai_de_xuat`, không chọn sẵn) · "Bài học khác…" (hộp chọn bài học sẵn có `DangPickerOne`) | 🏫 Lớp (Giảng / Luyện) · 📚 Bài tập · 🎯 Test | Bài tập / Test: câu (cả bản sao) về bài học đó (`fn_hh_cau_chuyen_dang`) + ký duyệt bằng lõi `fn_kho_duyet_cau` (`duyet_nguon = 'nguoi'`) + dấu Kho Test (`fn_kho_test_gan`). Trên lớp: CHÉP lên `hinh_hoc_cau_lop` (`fn_hh_lop_chep_tu_kho`, mã `HHL…`), câu gốc giữ nguyên — như câu Đại §18.2 |
+  | **Hình luyện** | **mô hình luyện** gốc của khối (ô chọn sẵn có `ChonMoHinh`) | 📚 Bài tập · 🎯 Test (Hình–Luyện chưa có Kho trên lớp ⇒ 🏫 khoá) | Câu đã có bản luyện (`hinh_bai.nguon_ma_cau`, do `scripts/hinh-luyen/nhap_tu_de_thi.mjs` chép trước đó) ⇒ dùng lại bài đó. Chưa có ⇒ **chép** sang kho Hình–Luyện: một `hinh_bai` + MỘT `hinh_y` chứa trọn đề + trọn lời giải; đề có mốc a) b) ⇒ cờ `can_tach_tay` (DB không tách chữ — tách ý sau ở kho Hình–Luyện, hoặc chạy script chép theo lô TRƯỚC khi duyệt để được bản đã tách ý). Rồi gán mô hình (`fn_hl_gan_bai_mo_hinh`), duyệt bài + mọi ý (`fn_hl_duyet_bai`), dấu Kho Test. Câu gốc ở kho Hình–Học KHÔNG đổi |
+
+- **Chỉ bài tự luận / trả lời ngắn vào được Hình luyện** (như script chép; trắc nghiệm · Đúng/Sai ⇒ nút Hình luyện khoá kèm lý do). Câu Đúng/Sai không lên Kho trên lớp. Bài "chưa phân dạng" (mã `…000000`) không phải đích hợp lệ. Bài luyện đang "bỏ qua" ⇒ từ chối, khôi phục ở kho Hình–Luyện trước.
+- **Trạng thái SUY ở DB** (`fn_de_thi_duyet_hinh`, một lượt cho cả đề, chỉ gọi khi đề có câu Hình — đo 54 ms đề 21 câu Hình): Hình học "đã vào kho" = `da_duyet` + bài học thật (🎯 nếu có dấu Kho Test) hoặc có bản chép `HHL…` còn sống; Hình luyện "đã vào kho" = bản luyện đã duyệt + có mô hình + không bị bỏ qua. Ô xanh hiện từng đường một dòng; **✎ Duyệt lại** mở lại bảng (đổi bài học / mô hình / kho, hoặc đổi sang đường kia — đường cũ được gỡ). Câu Hình đã duyệt nội dung lúc ✅ Duyệt đề và đang nằm ở một bài học thật thì hiện là đã ở Kho bài tập — đúng thực tế (hàm chọn câu Hình lấy theo bài học).
+- **Quyền:** trưởng khối đúng (môn × khối) của đề trở lên, kiểm thêm theo khối của bài học / mô hình đích. Người khác xem được trạng thái.
+- **Nhãn:** ⭐ Standard chỉ ở đường Hình học (dấu của câu Hình–Học; lên lớp thì gắn ở bản chép, khoá `hinh_hoc_lop`); 🔁 Giải lại · 🖼 Vẽ lại hình ghi ở câu Hình–Học như kho. Bộ đếm "Đã vào kho n / tổng", ô lọc "Chỉ câu chưa vào kho" và biểu tượng kho trên cây trái tính cả câu Hình.
+- **Hàm:** đọc `fn_de_thi_duyet_hinh(p_de, p_ma_cau)` · ghi `fn_de_thi_duyet_hinh_vao_kho(p_de, p_ma_cau, p_loai 'hoc' | 'luyen', p_dich_id, p_dich, p_vai)` — gọi lại lõi đã có, không chép công thức. Index mới `hinh_hoc_cau_lop_nguon_idx`. Client: `duyetHinhCuaDe` / `duyetHinhVaoKho` (`src/lib/dethi.ts`), `BangDuyetHinh` (`DuyetVaoKho.tsx`).
+- **Đã kiểm:** `node scripts/_test_duyet_hinh_man_de.mjs [--khoi 8]` (chạy thử trong giao dịch rồi huỷ, quyền trưởng khối thật) — 25 đạt: đọc · 10 ca từ chối · Hình học → Bài tập → Test → Bài tập → Trên lớp (bấm hai lần, một bản chép) · Hình luyện chép bài mới / dùng lại bản luyện 4 ý / → Test / bài bị bỏ qua · người không phải trưởng khối · chưa đăng nhập. **Chưa nhìn tận mắt trên app** (cần phiên đăng nhập thật).
+- **Đề xuất MÔ HÌNH luyện (Thùy 11/12, mig `202612111722`):** bảng `hinh_cau_de_xuat_mo_hinh` (mã câu → mô hình luyện gốc; `chac` 'cao' = chắc một mô hình · 'vua' = phân vân hai mô hình; không biết ⇒ không có dòng). Hàm đọc trả thêm `de_xuat_mh`. Bảng duyệt: câu chưa vào kho có đề xuất ⇒ mở sẵn Hình luyện, chắc ⇒ chọn sẵn mô hình đó (như dạng chắc của câu Đại), phân vân ⇒ hiện hai hàng để chọn; mô hình bản luyện đang gán cũng hiện một hàng. Người vẫn đổi sang Hình học / mô hình khác được. Nạp: `scripts/hinh-luyen/nap-de-xuat-mo-hinh.mjs <thư mục lô> <khối> <lô> [--ghi]` — chỉ ghi đề xuất. **Lô đầu — K9 đề thi + đề cương Cuối kì I** (Thùy: "Sửa lại toàn bộ phần đề xuất duyệt cho bài hình. Bỏ duyệt cũ, duyệt lại theo các mô hình Hình luyện của khối 9" → "Bỏ duyệt hết"): 451 câu Hình; đã bỏ duyệt 325 câu Hình học + 4 bản luyện (trạng thái cũ lưu ở `kho-rules/hinh/lo/k9-ck1-mo-hinh/bo-duyet-1112.json`; dấu Kho Test nguồn `bai_test` = đã thi thật thì giữ); Sonnet đề xuất theo 7 mô hình luyện K9 (brief + kết quả cùng thư mục).
+- **⇄ Không phải Hình (Thùy 11/12, mig `202612111535` + `202612111537`):** câu bị xếp nhầm vào kho Hình (vd lượng giác) ⇒ nút "⇄ Không phải Hình…" trên bảng duyệt chuyển câu sang kho Đại số / Hình giải tích (`fn_de_thi_cau_chuyen_kho`; mã mới, câu cũ kho rác, cùng cách chuyển của lệnh 01/12). **Kho của câu lúc nhập chỉ là phán đoán của máy — người đổi được (Thùy 11/12, mig `202612111750`):** rào chỉ còn câu là một ý của bài nhiều ý · bản sao · thuộc cụm · khối chưa có kho đích. Thứ máy tự sinh (bản luyện chưa xếp ý vào cây ⇒ gỡ mô hình + bỏ qua; bài nhiều ý HHB chưa dùng / chưa duyệt ⇒ kho rác; dấu Kho Test người chọn ⇒ bỏ) không còn chặn. Câu đã dùng (BTVN, ET, ô chấm, app, bản sao, Kho trên lớp…) ⇒ đề thi / đề cương sang mã mới, câu cũ GIỮ (bỏ duyệt) cho lịch sử. Lỗi hiện ngay trong hộp ⇄. Đo 11/12 (chạy thử rồi huỷ): 451/451 câu Hình K9 cuối kì chuyển được (trước: 256 câu bị chặn). Hộp chọn chủ đề / dạng (`ChonMotDangBai`) hiện chủ đề của CẢ HAI kho Đại + Hình giải tích; chọn chủ đề kho kia ⇒ câu tự chuyển kho (`fn_kho_cau_chuyen_kho`). **15/12 (mig `202612151709`, CHƯA ÁP):** lệnh chuyển Đại ↔ Hình giải tích này cũng theo luật trên — câu mang dấu duyệt mà chưa ở kho nào chuyển được, câu đã dùng thì đề sang mã mới + câu cũ giữ nguyên (chi tiết §15 "Sửa 15/12").
+- **Chưa làm:** đề xuất bài học / mô hình của Claude cho câu Hình lúc nhập (D4 — hiện chỉ dùng lại cột `dang_ai_de_xuat` có sẵn, phần lớn là bài "chưa phân dạng") · tách ý tự động khi chép sang Hình–Luyện ngay lúc duyệt · nhãn lọc động (§14) trên bảng duyệt · khối 6 và khối 11 chưa có mô hình luyện nào (đo 08/12: mô hình luyện K7 12 · K8 11 · K9 5).
+
+---
+
+# PHẦN F — LUẬT HÌNH CÒN Ở FILE KHÁC · BẢN ĐỒ CODE
+
+## F1. Nằm ở đâu
+
+| Việc | Nguồn đúng | Vì sao chưa chuyển |
+|---|---|---|
+| Giải · trình bày · khuôn Bước · tách ý · phạm vi kiến thức · vẽ hình, theo từng khối | `spec-giai-bai.md` §A6, §A6b, §A8 và Phần B (mục "Hình — luật chung mọi khối" + mục Hình của từng khối) | `cat-luat.mjs` cắt luật từ đúng file đó; chuyển đi là đổi mã `luat:` của mọi lô đang soạn |
+| Vẽ lại hình: dây chuyền, tên tệp, gắn hình | `spec-kho-cau-hoi.md` §13 | dùng chung với Hình giải tích và kho Đại |
+| Nhãn lọc động | `spec-kho-cau-hoi.md` §14 | module chung, mở được cho kho khác |
+| Điền ô chứng minh Hình | `spec-kho-cau-hoi.md` §4.2 | đi cùng form trắc nghiệm, điền ô |
+| Giáo trình Hình · bài nhiều ý trong ET, MT · chuyên đề Hình · sổ tay | `spec-builder.md` §2.7–§2.8, §3.5, §4, §5, §7, §7b | nằm xen trong chuẩn chung của builder |
+| In | `spec-in-tai-lieu.md` | luật in chỉ ở file đó |
+| Mô hình 3D, bài du hành | `spec-day-hinh-3d.md` · `spec-toan-du-hanh.md` | site riêng |
+
+Luật Hình **mới** thuộc các mục trên: ghi ở `spec-hinh.md`, rồi đặt một dòng trỏ ở file kia. Ngoại lệ duy nhất là dòng đầu bảng: luật giải Hình ghi thẳng vào `spec-giai-bai.md`.
+**Hình không làm trắc nghiệm** (Thùy): bổ trợ Hình hiện đề, làm giấy, trợ giảng chấm. Chỉ Hình giải tích có trắc nghiệm.
+
+## F2. Bản đồ code (từ `spec-ban-do-toan.md` §11)
+
+| Phần | DB | Màn / client |
+|---|---|---|
+| Hình–Học | `hinh_hoc_bai` · `_bai_ly_thuyet` · `_bai_y` · `_cau_hoi` · `_cau_lop` · `_cum_bai` · trigger `trg_hh_bai_y_*` | `kho/hinh/KhoHinhHocScreen.tsx` · `lib/kho/hinhhoc.ts` |
+| Hình–Luyện cây | `hinh_mo_hinh` · `_cha` · `_ly_thuyet` · `hinh_baitoan` · `hinh_cach_giai` · `hinh_cach_tien_de` · `hinh_nhom_bai_su_kien` · `hinh_thanh_vien_su_kien` · `hinh_baitoan_do_kho/_dang/_bo_de` · `fn_hl_*` / `_hl_*` (≈ 80 hàm) · `hinh_baitoan_gen_ma` | `kho/hinh/CayNhanh.tsx` · `ChonYTuCay.tsx` · `ChuoiHinhPrintView.tsx` · `lib/kho/hinhCay.ts` · `lib/kho/hinh.ts` |
+| Kho Luyện | `hinh_bai` · `hinh_y` · `hinh_y_*` · `fn_hl_bai_full` · `fn_hl_chon_y` · `fn_hl_kho_chua_phan` · `fn_hl_gan_y` · `fn_hl_gan_bai_mo_hinh` · `fn_hl_tien_do` · `fn_hl_duyet_bai` | `kho/hinh/KhoHinhScreen.tsx` · `KhoTam.tsx` · `HangCho.tsx` · `DonMoHinh.tsx` · `scripts/hinh-luyen/` |
+| Nhóm mô hình (đang bỏ) | `hinh_nhom_mo_hinh` · `nhom_mh_id` · `fn_hl_nhom_mh_*` · `fn_hl_tao_mo_hinh_trong_nhom` · `trg_hl_nhom_mh_*` · `trg_hl_mo_hinh_khop_nhom` | `chuyenDeHinh.ts` · `ChuyenDeHinhBuilder.tsx` |
