@@ -64,6 +64,7 @@ const a1 = (() => {
   kiem(bang(goc(A, E, F), goc(A, B, C)) && bang(goc(A, B, C), goc(A, K, C)) && vuongTai(C, A, K) && bang(goc(A, E, F) + goc(K, A, C), 90), 'a1 ∠AEF = ∠AKC, ∠AEF + ∠KAC = 90°')
   kiem(bang(dai(A, E) / dai(A, F), dai(A, B) / dai(A, C)) && bang(dai(A, E) / dai(A, D), dai(A, H) / dai(A, C)) && bang(dai(H, A) / dai(H, B), dai(H, E) / dai(H, D)) && bang(dai(H, B) / dai(H, C), dai(H, F) / dai(H, E)), 'a1 c4, c5 các cặp tam giác đồng dạng')
   kiem(Math.abs(A[0] * (F[0] - E[0]) + A[1] * (F[1] - E[1])) < 1e-9, 'a1 OA ⊥ EF')
+  kiem(Math.abs(B[0] * (F[0] - D[0]) + B[1] * (F[1] - D[1])) < 1e-9 && Math.abs(C[0] * (E[0] - D[0]) + C[1] * (E[1] - D[1])) < 1e-9, 'a1 OB ⊥ DF, OC ⊥ DE')
   kiem(songSong(E, F, P, Q) && Math.abs(A[0] * (P[0] - Q[0]) + A[1] * (P[1] - Q[1])) < 1e-9 && bang(dai(A, P), dai(A, Q)), 'a1 EF ∥ PQ, OA ⊥ PQ, AP = AQ')
   kiem(cungPhia(B, E, F, Q) && nam(E, B, P) && bang(goc(Q, P, B), goc(F, E, B)), 'a1 E giữa B, P; F, Q cùng phía BE; ∠QPB = ∠FEB')
   kiem(bang(dai(M, E), dai(M, F)) && bang(goc(F, E, M), goc(B, A, C)), 'a1 ME = MF, ∠FEM = ∠BAC')
@@ -173,10 +174,10 @@ const a3 = (() => {
 
   HINH_A1['a1-c9'] = (() => {
     const T0 = cat(O, A, E, F)
-    return tg(khung({ A, B, C, E, F, O, K }, true))
+    return tg(khung({ A, B, C, D, E, F, O, K }, true))
       .nhat(A, D).doan(B, E).doan(C, F).net(O, K).net(K, C).vuong(C, A, K, DO).do(O, A).do(E, F).vuong(T0, A, E, DO)
       .goc(E, A, F, 1, XANH, 14).goc(B, A, C, 1, XANH, 18).goc(K, A, C, 1, XANH, 18)
-      .diem('A:90 B:200 C:-20 E:30 F:150 O:-30 K:-80').xong()
+      .diem('A:90 B:200 C:-20 D:-100 E:30 F:150 O:-30 K:-80').xong()
   })()
 
   HINH_A1['a1-c10'] = (() => {

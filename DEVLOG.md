@@ -85110,3 +85110,4 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - Câu 1, 2: trình bày một tứ giác, hai tứ giác còn lại ghi tương tự (kèm cặp góc vuông và đường kính).
 - Câu 3, 5, 6: đề ghi đủ hệ thức / cặp đồng dạng của ba đỉnh (a, b, c); lời giải đầy đủ cho một đỉnh, hai đỉnh kia ghi tương tự kèm cặp tam giác. Câu 4 vốn đã gồm cả ba đỉnh, chỉ rút bước 2. Hình câu 5 thêm đường cao CF.
 - Các hệ thức mới thêm đều kiểm toạ độ trong `hinh-a1.mjs`. Số câu không đổi (trực tâm 61, cả sổ tay 246).
+- **Câu 7, 8 sửa tiếp (Thùy: "bài gốc thì nên nhìn toàn diện", câu có kẻ thêm điểm thì thôi):** câu 7 hỏi cả ba tia phân giác rồi suy ra H là tâm nội tiếp; câu 8 thêm OB ⊥ DF, OC ⊥ DE (đã kiểm toạ độ), bỏ ô "Cách cho khác" vì nội dung đã vào đề. Câu 9 trở đi giữ nguyên. Quy ước ghi ở `k9-hk2-so-tay/brief-tram.md`.
