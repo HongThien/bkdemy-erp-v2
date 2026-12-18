@@ -85034,3 +85034,15 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Luật đua giữ nguyên bản chốt 18/12** (`luat-dua.ts`). TẠM, chưa chốt: +10 kinh nghiệm mỗi việc, 30 = 1 cấp, đủ 3 việc được 1 cà rốt gió, điểm 60·50·40·35·30·25, mỗi ngày 1 cuộc tính điểm, đối thủ lệch ±3 cấp.
 - **Đo luật (3.000 cuộc mỗi ca):** cùng cấp không mang đồ về nhất 16,1 % · có cà rốt 25,2 % · hơn 16 cấp 25,7 % · cả hai 39,1 %.
 - **Chưa có:** số khung hình trên iPad gen 7 (khung xem trên máy tính bị hãm nhịp nên số ở đó vô nghĩa; mỗi khung vẽ 1,7 ms trên RX 5700, bản Đẹp).
+
+## 2026-12-19 — Hình 9: đề vào 10 các tỉnh trên toanmath (Thùy: "lọc trên đó là đủ r. Bổ sung thêm 1 ít bài chuyên… cuối chuỗi"; "sao lại chỉ bóc trực tâm. tải toàn bộ về để còn check các mô hình khác")
+
+**Quyển trực tâm.** 52 → **74 bài**: thêm 12 bài đề tỉnh / thi thử + 10 bài chuyên, bài chuyên đặt ở mục "Cuối chuỗi · bài chuyên" của từng nhóm (`+++` trong `a.md`). Chuỗi 64 câu: 50 câu hỏi từ 2 lần (trước 39), 14 câu mới 1 lần: 55 60 62 68 75 80 84 85 87 91 92 93 101 102. `kiem-so.mjs`: 226 ý đúng theo toạ độ; cố tình sửa sai 3 phép thì máy báo đủ 3.
+
+**Sai rồi sửa.** Lượt đầu chỉ lọc bài có đường cao / trực tâm trong 1.423 bài đăng đã tải. Bóc lại TOÀN BỘ: `kho-rules/hinh/lo/k9-hk2-toanmath/` — `boc.mjs` (bóc + gom trùng) · `bai.json` (888 bài) · `xep.json` (mô hình, nhóm) · `xem.mjs` → `reports/kho-hinh-9-de-vao-10-toanmath.html`.
+
+**Số.** 924 đoạn Hình trong 859 / 1.410 đề từ 2017 → 888 bài khác nhau, 40 đã có trong kho → 848 bài mới, **800 dùng được** (480 đề chung, 320 đề chuyên), 48 đề cụt hoặc không phải bài hình. Theo mô hình: A 191 · B 102 · C 146 · D 56 · E 34 · F 11 · ngoài sáu mô hình 260. Đề chung: 387/480 thuộc sáu mô hình; đề chuyên: 153/320.
+
+**Cách xếp.** Luật từ khoá thử trên 293 bài đã xếp tay chỉ trúng 212 ⇒ bỏ; 6 trạm Sonnet đọc từng bài, trộn 48 bài đối chứng: trúng mô hình 45, trúng ít nhất một nhóm 44. 178 bài trạm ghi "phân vân", chưa ai đọc lại.
+
+**Giới hạn.** Chỉ có phần TRÍCH trên trang (robots.txt của toanmath cấm máy tải thư mục PDF), nên 551 đề không có bài Hình trong phần trích, và bài 2021–2023 hay rơi ký hiệu. Bài nào đưa vào quyển phải viết lại đủ ký hiệu + kiểm toạ độ; chưa so với PDF gốc. Chưa ghi ERP.

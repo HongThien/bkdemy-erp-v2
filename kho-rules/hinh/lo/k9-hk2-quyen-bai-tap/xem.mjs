@@ -72,7 +72,7 @@ body:not(.hs) .lt,.hs .chuoi,.hs .nhan,.hs .d{display:none}
 </style><h1>QUYỂN BÀI TẬP HÌNH HỌC KÌ 2 — TOÁN 9</h1><p class="phu">Phần A · Mô hình trực tâm · ${tong} bài, ${nhom.length} nhóm · bản xem thử, chưa ghi vào hệ thống · <i class="sao">★</i> ý nâng cao</p>
 <p class="nut"><button type="button" onclick="document.body.classList.toggle('hs');this.textContent=document.body.classList.contains('hs')?'Xem bản duyệt':'Xem bản học sinh'">Xem bản học sinh</button></p>
 <table class="tong"><tr><th>Nhóm</th><th></th><th>Bài tập</th><th class="d">Câu trong chuỗi</th><th class="d">Hỏi từ 2 lần</th><th class="d">Hỏi 1 lần</th><th class="d">Chưa hỏi</th></tr>${nhom.map((n, i) => { const v = chuoi(n.ma), q = k => v.filter(k).length; return `<tr><td>${i + 1}</td><td><a href="#${n.ma}">${t(n.ten)}</a></td><td>${n.bai[0].so}–${n.bai.at(-1).so}</td><td class="d">${v.length}</td><td class="d">${q(z => z.h.length > 1)}</td><td class="d">${q(z => z.h.length === 1)}</td><td class="d">${q(z => !z.h.length)}</td></tr>` }).join('')}</table>
-<p class="chu d">Mỗi ý bài tập ghi rõ là câu nào trong chuỗi. <b>Từ câu …</b>: ý không có sẵn trong sổ lý thuyết nhưng làm được từ câu đó. Dòng nền vàng: kho chỉ có một bài hỏi. Số bài màu xám nằm ở nhóm khác.</p>
+<p class="chu d">Mỗi ý bài tập ghi rõ là câu nào trong chuỗi. <b>Từ câu …</b>: ý không có sẵn trong sổ lý thuyết nhưng làm được từ câu đó. Dòng nền vàng: mới có một bài hỏi. Số bài màu xám nằm ở nhóm khác.</p>
 ${nhom.map(raNhom).join('\n')}</html>`
 fs.writeFileSync(join(GOC, 'reports/quyen-bai-tap-hinh-9-hk2.html'), html)
 const mc = nhom.flatMap(n => chuoi(n.ma)), soY = k => moiY.filter(k).length
