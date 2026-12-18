@@ -85008,3 +85008,15 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 **Phát hiện phụ, chưa xử.** Ngay trong kho Hình 9 trên ERP (814 bài, chủ yếu kì 1), máy thấy 47 nhóm giống ≥80% chữ, dư 57 bài, 33 nhóm có ≥2 bài đã duyệt — chưa ai đọc xác nhận.
 
 **CHƯA làm:** không ghi DB, không xoá câu nào. Bảng `kho_cau_trung` chưa nhận kho Hình (CHECK chỉ `dai` · `hgt`).
+
+## 2026-12-19 — Quyển bài tập Hình 9 kì 2, bản thử mô hình trực tâm (Thùy: "ko nên in hết… trước mắt cứ làm thử đi. Mô hình quan trọng nhất là trực tâm"; "html trước, đừng làm pdf")
+
+**Làm.** `kho-rules/hinh/lo/k9-hk2-quyen-bai-tap/`: `a.md` (56 bài chọn từ 100 bài mô hình A, 6 nhóm đúng thứ tự sổ tay: 10·10·10·10·8·8) · `xem.mjs` → `reports/quyen-bai-tap-hinh-9-hk2.html` (chỉ đề, không lời giải; đầu nhóm nhắc câu sổ tay phải học trước; cuối nhóm chỉ ý của bài sau làm được ngay; bảng giáo viên: từng ý ↔ câu sổ tay) · `kiem-so.mjs` (dựng hình bằng toạ độ, 12 tam giác ngẫu nhiên mỗi bài).
+
+**Cách giới hạn.** Trần 10 bài / nhóm; ưu tiên bài ra ở nhiều đề và phủ các câu sổ tay; mỗi ý khó vẫn giữ vài bài gần giống để luyện lại. Bài kéo qua nhiều nhóm in ở nhóm học SAU CÙNG.
+
+**Kiểm.** 170 ý đều đúng theo toạ độ; cố tình sửa sai 2 phép kiểm thì máy báo cả hai. Bài tìm vị trí điểm A chỉ kiểm được là có chỗ lớn nhất, chưa so đáp số.
+
+**Sửa đề so với nguồn.** k18 (bài 29): nguồn dùng điểm M mà không nói M là gì ⇒ thêm "M là trung điểm BC". k176 (bài 35), k131, k179, k8, k185: thêm chữ nối / "khác A" cho rõ. w12 (bài 48): nguồn chỉ có bản tóm tắt ⇒ viết lại đủ câu.
+
+**Còn lại.** 44 bài mô hình A chưa in (vẫn ở kho lọc trùng) · 7 câu sổ tay chưa có bài nào hỏi: 43, 49, 55, 56, 61, 62, 85 · 18 ý trong quyển chưa có ở sổ tay · chưa ghi ERP.
