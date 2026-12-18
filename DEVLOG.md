@@ -84996,3 +84996,15 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - Địa chỉ: `https://hongthien.github.io/ban-thu-hinh/` — Pages dựng xong sau ~40 giây; 7 trang + các file JS trả 200 đúng kiểu (`curl`). CHƯA mở bằng trình duyệt ở địa chỉ này (cùng bản build đã xem chạy ở máy qua cổng 5290); CHƯA đo trên iPad gen 7.
 - Cập nhật bản mới: ở worktree `BatThu-ban-thu` chạy `npm run build:ban-thu` → chép `dist-ban-thu/` đè vào một bản clone của repo `ban-thu-hinh` (giữ `.nojekyll`, thêm lại thẻ `noindex`) → commit + push. Chưa viết thành một lệnh.
 - Còn lại chưa dọn (chờ Thùy theo Luật xoá): nhánh `gh-pages` trên repo private (không dùng được), thư mục tạm của nó.
+
+## 2026-12-19 — Lọc trùng bài Hình 9 kì 2 (Thùy: "Trước tiên m phải lọc trùng đã")
+
+**Làm.** `kho-rules/hinh/lo/k9-hk2-loc-trung/`: gom 391 bản ghi nguồn (69 bài kho ERP + 217 kho máy + 58 Bộ đề 9 + 47 mạng) cùng 789 bài Hình 9 khác trên ERP (`gom.mjs`, chỉ đọc DB) → máy chấm cặp giống (`so.mjs`, có đổi tên điểm) → 4 trạm Sonnet đọc trọn từng mô hình → điều phối đọc lại mọi nhóm, sửa tay ở `chinh.json` → `gop.mjs` ghép + dựng `reports/loc-trung-hinh-9-hk2.html`.
+
+**Kết quả.** 4 bản ghi không có đề (k51, k59, k83, k84) loại khỏi số đếm. 387 bản ghi → **326 bài**; 56 bài có ≥2 bản, gộp 61 bản, nguồn giữ đủ. 41 nhóm GẦN giống (100 bài kì 2: cùng giả thiết, chung ý khó, khác một vài ý) để riêng chờ Thùy. Bài trong 6 mô hình: 293 → 259.
+
+**Sai / sửa.** Trạm A ghi nhầm mã (g195 = k195, k40 = g40) và xếp trùng hẳn 3 cặp khác một ý (g2–g37, g27–k195, g19–k102) ⇒ hạ xuống "gần giống". Máy so chữ không đủ: nhiều bài chỉ đổi tên điểm (g63 = g61, g65 = k144) điểm giống rất thấp, phải đọc.
+
+**Phát hiện phụ, chưa xử.** Ngay trong kho Hình 9 trên ERP (814 bài, chủ yếu kì 1), máy thấy 47 nhóm giống ≥80% chữ, dư 57 bài, 33 nhóm có ≥2 bài đã duyệt — chưa ai đọc xác nhận.
+
+**CHƯA làm:** không ghi DB, không xoá câu nào. Bảng `kho_cau_trung` chưa nhận kho Hình (CHECK chỉ `dai` · `hgt`).

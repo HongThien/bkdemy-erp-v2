@@ -1,0 +1,158 @@
+{
+ "ghi_chu": "Điều phối soát lại kết luận của trạm. bo = bỏ mọi nhóm chứa mã này; them = nhóm thay thế; khong_de = bài nguồn không có đề, loại khỏi số đếm; giu = ép làm bản giữ (bản khác sai đề).",
+ "khong_de": [
+  "k51",
+  "k59",
+  "k83",
+  "k84"
+ ],
+ "giu": [
+  "b49"
+ ],
+ "bo": [
+  "g61",
+  "w6",
+  "g2",
+  "g29",
+  "g19",
+  "k187",
+  "k41",
+  "k158"
+ ],
+ "them": [
+  {
+   "ids": [
+    "g61",
+    "g63",
+    "k104",
+    "b21",
+    "b31"
+   ],
+   "muc": "T",
+   "ly_do": "Hai đường kính vuông góc, I trung điểm OB, CI cắt (O) tại E; ý cuối Q, K, I thẳng hàng",
+   "khac": "",
+   "tram": "BF"
+  },
+  {
+   "ids": [
+    "w6",
+    "k192",
+    "k119"
+   ],
+   "muc": "G",
+   "ly_do": "△ABC nhọn nội tiếp (O), tiếp tuyến tại A cắt BC, đường cao AD, đường cao thứ hai CE, trung điểm đoạn BE",
+   "khac": "w6: ý cuối CK ∥ SO. k192: ý cuối I, D, P thẳng hàng (cùng bản chất, hỏi khác). k119: chỉ hỏi BQ·BA = BD·BI, đề nguồn chép thiếu chữ ở ý b.",
+   "tram": "CDE"
+  },
+  {
+   "ids": [
+    "g2",
+    "g37",
+    "g27",
+    "k195",
+    "k145",
+    "k214",
+    "k77",
+    "k207",
+    "d003259",
+    "d021299",
+    "d011606"
+   ],
+   "muc": "G",
+   "trung": [
+    [
+     "d021299",
+     "d011606"
+    ]
+   ],
+   "ly_do": "△ABC nhọn nội tiếp (O), đường kính AK, hình chiếu của một đỉnh lên AK; ý cuối: chân đường cao, hình chiếu đó và trung điểm BC thẳng hàng",
+   "khac": "Khác ở ý b và bước dẫn tới ý cuối. g2: BOFM nội tiếp. g37: DF ∥ CK. g27: DF ∥ BE. k195: DF ⊥ AC. k77: OA ⊥ EF. k214: ∠DEF = ∠COT. k207: HM ∥ BK. k145: AB² = BK·BD. Hai bài đang ở ERP cũng thuộc nhóm này.",
+   "tram": "A"
+  },
+  {
+   "ids": [
+    "g29",
+    "g40",
+    "w20",
+    "k144",
+    "b23",
+    "g65",
+    "k43",
+    "k66",
+    "k114",
+    "w2"
+   ],
+   "muc": "G",
+   "trung": [
+    [
+     "k43",
+     "k66",
+     "k114"
+    ],
+    [
+     "w20",
+     "k144",
+     "b23",
+     "g65"
+    ]
+   ],
+   "ly_do": "△ABC nhọn nội tiếp (O), đường kính AQ cắt BC tại I, P = EF ∩ AH; ý cuối PI ∥ HQ",
+   "khac": "k144: ∠BAD = ∠CAQ và △AEP ∽ △ABI. k43: AD·AM = AB·AC và H, K, M thẳng hàng. g29: ∠BAD = ∠QAC và AE·AQ = AB·AH. g40: △BAM ∽ △QAC và AN·AQ = AB·AH. w2 (vào 10 Hà Nội 2019): OA ⊥ EF.",
+   "tram": "A"
+  },
+  {
+   "ids": [
+    "g19",
+    "k102",
+    "k190"
+   ],
+   "muc": "G",
+   "trung": [],
+   "ly_do": "△ABC nhọn nội tiếp (O), BE cắt CF tại H, phân giác góc FHB cắt AB, AC tại M, N; ý cuối AFHI nội tiếp và I, J, K thẳng hàng (IJ ∥ AO)",
+   "khac": "g19: ý a BFEC nội tiếp. k102: ý a △AEF ∽ △ABC, còn lại như g19. k190: ý a AFHE nội tiếp, ý b AE·AC = AF·AB, ý cuối hỏi IJ ∥ AO.",
+   "tram": "A"
+  },
+  {
+   "ids": [
+    "k187",
+    "b53"
+   ],
+   "muc": "G",
+   "ly_do": "EF cắt BC tại M; đường thẳng qua B song song AC cắt AD tại P, AM tại Q; ý cuối BP = BQ",
+   "khac": "k187 thêm FC là phân giác góc EFD. b53 thêm △MFA ∽ △MKE.",
+   "tram": "A"
+  },
+  {
+   "ids": [
+    "k41",
+    "d013977"
+   ],
+   "muc": "G",
+   "ly_do": "Trung điểm AH nối với chân đường cao là tiếp tuyến của đường tròn đường kính BC",
+   "khac": "k41 cho góc BAC = 60°, BC = 2a và tính BF·BA + CE·CA. Bài ở ERP hỏi AE·AB = AD·AC và ∠ADE = ∠ABC.",
+   "tram": "A"
+  },
+  {
+   "ids": [
+    "k158",
+    "d011441",
+    "d011406",
+    "d011499",
+    "d011516",
+    "d003218"
+   ],
+   "muc": "G",
+   "trung": [
+    [
+     "k158",
+     "d011441",
+     "d011406",
+     "d011499"
+    ]
+   ],
+   "ly_do": "(O; R) đường kính AB, tiếp tuyến Ax, tiếp tuyến thứ hai PM; ý cuối I, J, K thẳng hàng",
+   "khac": "Một bài ở ERP thêm AONP là hình chữ nhật và MNPO là hình thang cân; một bài khác hỏi OP ⊥ AM và bỏ ý hình bình hành.",
+   "tram": "CDE"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{"nhom":[
+{"ids":["g18","d011529","d011402"],"muc":"T","doi_ten":"cùng đề","ly_do":"hình quạt bán kính 2 dm, góc ở tâm 150°: a) diện tích, b) độ dài cung","khac":""},
+{"ids":["g32","g60"],"muc":"T","doi_ten":"cùng tên điểm O,A,B","ly_do":"pizza đường kính 30 cm, quạt góc 45°: a) độ dài cung, b) diện tích","khac":"g60 có thêm yêu cầu làm tròn"},
+{"ids":["g28","g58"],"muc":"T","doi_ten":"cùng tên điểm","ly_do":"bồn cây tròn R=15 m, quạt AOB 120°: a) chu vi hàng rào quạt, b) diện tích phần lát gạch","khac":"g58 yêu cầu làm tròn hàng phần mười"},
+{"ids":["g51","b17"],"muc":"T","doi_ten":"cùng tên điểm","ly_do":"△ABC AB<AC nội tiếp (O), đường cao AD,BE cắt tại H; ABDE nội tiếp; OM⊥BC cắt AB,AC tại P,Q, N trung điểm PQ; I,A,N thẳng hàng","khac":"g51 nói thêm tam giác nhọn"},
+{"ids":["w4","k115"],"muc":"T","doi_ten":"cùng tên điểm","ly_do":"△ABC vuông tại A, đường tròn (C;CA), tiếp tuyến BM; A,C,M,B đồng viên; N trên AB, P trên tia đối MB, MP=AN; CPN cân và AM qua trung điểm NP","khac":""},
+{"ids":["k155","k167"],"muc":"T","doi_ten":"cùng tên điểm","ly_do":"ngũ giác đều ABCDE, I=AD∩BE: DIBC là hình bình hành; DI²=AI·AD","khac":""},
+{"ids":["g6","g41","d003258","d021910"],"muc":"G","doi_ten":"cùng số liệu","ly_do":"quạt giấy nửa hình tròn bán kính 2,2 dm, khi gấp lại phần giấy dài 1,6 dm: tính diện tích phần giấy","khac":"g41 giấy dán 2 mặt (đáp số gấp đôi); d003258 thêm ý a độ dài cung lớn nhất; d021910 thêm ý b logo vành khuyên 12 và 18 cm; g6 chỉ một ý tính diện tích giấy một mặt"},
+{"ids":["k75","d003116","d011475","d003200","d000865"],"muc":"G","doi_ten":"cùng tên điểm","ly_do":"△ABC vuông tại A AB<AC; a) AB=6 AC=8 tính BC và góc; b) AMB∽IMA, sin²ABM=IM/BM; c) M,K,N thẳng hàng","khac":"d003200 và d000865 ở ý a tính thêm góc C (thủ tục); k75, d003116, d011475 chỉ tính BC và góc B","trung":[["k75","d003116","d011475"],["d003200","d000865"]]}
+],
+"nghi":[
+{"ids":["k201","b30"],"ly_do":"cùng cấu hình nửa đường tròn AB, C, D thuộc OA, đường qua C vuông CD cắt tiếp tuyến tại E,F; ý a giống, ý b tương tự (∠CFD=∠CBA vs ∠FCB=∠FDB, DEF vuông), nhưng ý c khác (I trung điểm MN vs MN, PQ, CO đồng quy) nên không gom"},
+{"ids":["g6","g41"],"ly_do":"đã đưa vào nhóm G cùng kho; g41 dán 2 mặt đổi đáp số, nếu coi là khác bài thì tách"},
+{"ids":["k51","k59","k83","k84"],"ly_do":"đề trống hoặc chỉ có dấu ?, không so được"}
+]}
