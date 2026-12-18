@@ -53,6 +53,12 @@ const a1 = (() => {
   kiem(bang(dai(D, B) * dai(D, C), dai(D, A) * dai(D, H)) && bang(goc(D, B, H), goc(D, A, C)), 'a1 DB·DC = DA·DH')
   kiem(bang(dai(A, E) / dai(A, B), dai(A, F) / dai(A, C)) && bang(dai(A, E) / dai(A, B), dai(E, F) / dai(B, C)), 'a1 △AEF ∽ △ABC')
   kiem(bang(dai(H, E) / dai(H, C), dai(H, F) / dai(H, B)) && bang(dai(H, E) / dai(H, C), dai(E, F) / dai(B, C)), 'a1 △HEF ∽ △HCB')
+  const dd = (a, b, c, x, y, z) => bang(dai(a, b) / dai(x, y), dai(b, c) / dai(y, z)) && bang(dai(a, b) / dai(x, y), dai(a, c) / dai(x, z))
+  const tich = (...v) => v.every(([p, q, r]) => bang(dai(p, q) * dai(p, r), dai(v[0][0], v[0][1]) * dai(v[0][0], v[0][2])))
+  kiem(dd(B, F, C, B, D, A) && dd(B, D, H, B, E, C) && tich([B, F, A], [B, D, C], [B, H, E]), 'a1 câu 3 đỉnh B')
+  kiem(dd(C, D, A, C, E, B) && dd(C, E, H, C, F, A) && tich([C, D, B], [C, E, A], [C, H, F]), 'a1 câu 3 đỉnh C')
+  kiem(dd(E, A, H, E, B, C) && tich([E, A, C], [E, B, H]) && dd(F, A, H, F, C, B) && tich([F, A, B], [F, C, H]), 'a1 câu 5 chân E, F')
+  kiem(dd(B, D, F, B, A, C) && dd(H, D, F, H, C, A) && dd(C, D, E, C, A, B) && dd(H, D, E, H, B, A), 'a1 câu 6 đỉnh B, C')
   kiem(bang(goc(F, D, H), goc(H, D, E)) && bang(goc(D, E, H), goc(H, E, F)) && bang(goc(E, F, H), goc(H, F, D)), 'a1 H là tâm nội tiếp DEF')
   const K = nhan(A, -1)      // AK là đường kính
   kiem(bang(goc(A, E, F), goc(A, B, C)) && bang(goc(A, B, C), goc(A, K, C)) && vuongTai(C, A, K) && bang(goc(A, E, F) + goc(K, A, C), 90), 'a1 ∠AEF = ∠AKC, ∠AEF + ∠KAC = 90°')
@@ -150,10 +156,10 @@ const a3 = (() => {
     .do(A, D).do(B, E).do(C, F).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A)
     .diem(P3).xong()
 
-  HINH_A1['a1-c6'] = tg(khung({ A, B, C, D, E, H }))
-    .vung([D, B, H], LAM).vung([D, A, C], HONG, 0.7).doan(B, E).doan(A, D).vuong(D, A, B).vuong(E, B, A)
+  HINH_A1['a1-c6'] = tg(khung({ A, B, C, D, E, F, H }))
+    .vung([D, B, H], LAM).vung([D, A, C], HONG, 0.7).doan(B, E).doan(C, F).doan(A, D).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A)
     .do(D, B).do(D, C).do(D, A).goc(B, D, H, 1, DO, 20).goc(A, D, C, 1, DO, 20)
-    .diem('A:90 B:200 C:-20 D:-90 E:30 H:60').xong()
+    .diem(P3).xong()
 
   HINH_A1['a1-c7'] = tg(khung({ A, B, C, D, E, F, H }))
     .vung([A, E, F], LAM, 0.7).nhat(A, D).doan(B, E).doan(C, F).vuong(E, B, A).vuong(F, C, A).do(E, F).do(B, C)

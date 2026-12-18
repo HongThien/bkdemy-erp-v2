@@ -85105,3 +85105,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 ## 2026-12-19 — Sổ tay Hình 9 HK2: gộp câu 1, 2, 3 thành hai câu (Thùy: "6 tứ giác này chia thành 2 nhóm mà")
 - Câu 1: BCEF, ABDE, ACDF (hai góc vuông cùng nhìn một cạnh). Câu 2: AEHF, BDHF, CDHE (hai góc vuông đối nhau). Vẽ lại hai hình. Mô hình trực tâm còn 61 câu, cả sổ tay 246 câu; mọi câu từ câu 4 cũ trở đi giảm 1.
 - Quyển bài tập không đổi bài; đọc lại 51 ý hỏi tứ giác nội tiếp để chia nhãn theo hai nhóm mới, 61/61 số câu khớp sổ tay in. Ba câu chỉ có bài hỏi dạng khác nay là 21, 22, 51.
+
+## 2026-12-19 — Sổ tay Hình 9 HK2: câu 1–6 viết đủ ba đỉnh, phần giống nhau ghi "chứng minh tương tự" (Thùy)
+- Câu 1, 2: trình bày một tứ giác, hai tứ giác còn lại ghi tương tự (kèm cặp góc vuông và đường kính).
+- Câu 3, 5, 6: đề ghi đủ hệ thức / cặp đồng dạng của ba đỉnh (a, b, c); lời giải đầy đủ cho một đỉnh, hai đỉnh kia ghi tương tự kèm cặp tam giác. Câu 4 vốn đã gồm cả ba đỉnh, chỉ rút bước 2. Hình câu 5 thêm đường cao CF.
+- Các hệ thức mới thêm đều kiểm toạ độ trong `hinh-a1.mjs`. Số câu không đổi (trực tâm 61, cả sổ tay 246).
