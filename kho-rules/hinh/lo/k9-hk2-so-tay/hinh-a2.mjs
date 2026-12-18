@@ -54,12 +54,15 @@ const tamGiac = (A = [1.5, 3.5], B = [0, 0], C = [6, 0]) => {
   kiem(bang(dai(D, F), dai(D, P)) && bang(dai(D, E), dai(D, Q)), 'a4 DF = DP, DE = DQ')
   kiem(bang(dai(D, F) * dai(D, E), dai(D, T) * dai(D, M)) && cungTron(T, P, Q, M), 'a4 đường tròn (TPQ) qua M')
   // câu 9
-  const Z = tam3(T, D, F)
+  const Z = tam3(T, D, F), L = doiXung(F, Z)
+  kiem(bang(goc(M, F, D), goc(F, T, D)) && bang(goc(F, L, D), goc(F, T, D)) && bang(goc(F, D, L), Math.PI / 2) && bang(goc(M, F, D) + goc(D, F, L), Math.PI / 2), 'a4 c9 ∠MFD = ∠FTD = ∠FLD, MF ⊥ FL')
   kiem(bang(dai(M, F) ** 2, dai(M, D) * dai(M, T)) && vuongGoc(Z, F, M), 'a4 MF tiếp tuyến (TDF)')
   // câu 10
   const G = [2 * O[0] - A[0], A[1]], U = giaoThu2(O, G, D), V = giaoThu2(O, U, T)
   kiem(songSong(A, G, B, C) && trenTron(O, R, G) && trenTron(O, R, U) && trenTron(O, R, V), 'a4 G, U, V thuộc (O)')
   kiem(thangHang(A, M, V) && thangHang(T, U, V) && cungTron(D, M, V, U), 'a4 A, M, V thẳng hàng')
+  kiem(dai(T, U) < dai(T, V) && bang(goc(T, U, B), goc(T, C, V)) && bang(dai(T, U) * dai(T, V), dai(T, D) * dai(T, M)) && bang(goc(T, D, U), goc(T, V, M)), 'a4 c10 △TUB ∽ △TCV, △TUD ∽ △TMV')
+  kiem(bang(goc(T, F, B), goc(T, C, E)) && bang(goc(T, N, B), goc(T, C, A)) && bang(goc(T, N, F), goc(T, E, A)) && bang(goc(D, T, P), goc(D, Q, M)) && dai(D, P) < dai(P, Q) && dai(D, Q) < dai(P, Q), 'a4 c1–3, c8 các cặp góc')
   kiem(bang(goc(M, V, U), goc(G, D, M)) && bang(goc(A, G, D), goc(G, D, M)) && bang(goc(A, V, U), goc(A, G, U)) && bang(goc(D, P, F), goc(A, F, E)) && bang(goc(D, Q, E), goc(A, E, F)), 'a4 các góc dùng ở câu 7, 8, 10')
 
   const co = (P2, o = {}) => ve(P2, { them: vien(O, R), ...o })
@@ -68,12 +71,12 @@ const tamGiac = (A = [1.5, 3.5], B = [0, 0], C = [6, 0]) => {
 
   HINH_A2['a4-c1'] = co({ A, B, C, E, F, T, M })
     .tron(O, R, { mau: NHAT, day: 1.1 }).tronNet(M, r).daGiac([A, B, C]).doan(B, E).doan(C, F).doan(T, F).doan(T, B).doan(F, E)
-    .vuong(E, B, C).vuong(F, C, B).do(T, C).do(T, E)
+    .vuong(E, B, C).vuong(F, C, B).do(T, C).do(T, E).goc(F, T, B, 1, XANH, 17).goc(C, B, E, 1, XANH, 20)
     .diem('A:90 B:-100 C:-20 E:30 F:150 T:-120 M:-60').xong()
 
   HINH_A2['a4-c2'] = co({ A, B, C, E, F, T, N })
-    .tron(O, R).tronNet(M, r).nhat(B, E).nhat(C, F).daGiac([A, B, C]).doan(T, F).doan(T, B).doan(F, E).doan(A, T)
-    .do(T, N).do(T, E)
+    .tron(O, R).tronNet(M, r).nhat(B, E).nhat(C, F).daGiac([A, B, C]).doan(T, F).doan(T, B).doan(F, E).doan(A, T).net(N, B)
+    .do(T, N).do(T, E).goc(N, T, B, 1, XANH, 15).goc(C, B, A, 1, XANH, 20)
     .diem('A:90 B:-100 C:-20 E:30 F:150 T:-120 N:150').xong()
 
   HINH_A2['a4-c3'] = co({ A, B, C, E, F, H, T, N, I })
@@ -105,13 +108,13 @@ const tamGiac = (A = [1.5, 3.5], B = [0, 0], C = [6, 0]) => {
     .do(T, P).do(T, Q).do(M, Q).do(M, P)
     .diem('A:90 B:-100 C:-20 D:-90 E:30 F:150 T:-120 P:-150 Q:20 M:-60').xong()
 
-  HINH_A2['a4-c9'] = co({ A, B, C, D, E, F, T, M })
+  HINH_A2['a4-c9'] = co({ A, B, C, D, E, F, T, M, L })
     .tron(O, R, { mau: NHAT, day: 1.1 }).tronNet(M, r).tronNet(Z, dai(Z, T)).daGiac([A, B, C]).doan(T, F).doan(F, E).doan(T, B).doan(A, D)
-    .net(F, D).do(M, F).vuong(Z, F, M, DO, 7)
-    .diem('A:90 B:-100 C:-20 D:-110 E:30 F:150 T:-120 M:-60').xong()
+    .net(F, D).net(F, L).net(L, D).do(M, F).vuong(F, M, L, DO, 7).vuong(D, F, L, DO, 7).goc(T, F, D, 1, XANH, 22).goc(L, F, D, 1, XANH, 20).goc(F, M, D, 1, XANH, 22)
+    .diem('A:90 B:-100 C:-20 D:-60 E:30 F:150 T:-120 M:-60 L:-120').xong()
 
   HINH_A2['a4-c10'] = co({ A, B, C, D, M, T, G, U, V })
-    .tron(O, R).daGiac([A, B, C]).doan(A, D).doan(A, G).doan(G, U).doan(T, B).doan(T, V).net(D, M).net(D, V).net(U, V)
+    .tron(O, R).daGiac([A, B, C]).doan(A, D).doan(A, G).doan(G, U).doan(T, B).doan(T, V).net(D, M).net(U, B).net(C, V)
     .do(A, V).do(M, V)
     .diem('A:90 B:-100 C:-20 D:-110 M:-70 T:-120 G:60 U:-110 V:-60').xong()
 }
@@ -141,6 +144,7 @@ const tamGiac = (A = [1.5, 3.5], B = [0, 0], C = [6, 0]) => {
   const P = [px - hh * uy, py + hh * ux], Q = [px + hh * uy, py - hh * ux]
   kiem(vuongGoc(A, P, M) && vuongGoc(A, Q, M) && thangHang(P, H, Q), 'a5 P, H, Q thẳng hàng')
   const Jp = cat(P, Q, A, M)
+  kiem([P, Q].every((p) => bang(goc(A, p, F), goc(p, B, F)) && bang(goc(A, p, F) + goc(F, p, M), Math.PI / 2) && bang(2 * goc(p, B, F), goc(p, M, F)) && bang(dai(A, p) ** 2, dai(A, F) * dai(A, B))), 'a5 c10 ∠APF = ∠PBF = ½∠PMF, AP² = AF·AB')
   kiem(vuongGoc(A, Jp, H) && bang(dai(A, Jp) * dai(A, M), dai(A, H) * dai(A, D)), 'a5 AJ·AM = AH·AD')
   const Fq = [F[0], -F[1]]
   kiem(trenTron(M, r, Fq) && thangHang(Fq, D, E) && bang(dai(D, F), dai(D, Fq)), 'a5 F\', D, E thẳng hàng')
@@ -199,9 +203,9 @@ const tamGiac = (A = [1.5, 3.5], B = [0, 0], C = [6, 0]) => {
     .tron(M, r).daGiac([A, B, C]).doan(B, E).doan(C, F).doan(I, M).net(M, E).net(M, F).do(I, E).do(I, F).vuong(E, I, M, DO, 7).vuong(F, I, M, DO, 7)
     .diem('A:90 B:-100 C:-20 F:150 E:30 H:-60 M:-90 I:120').xong()
 
-  HINH_A2['a5-c10'] = co({ A, B, C, F, E, H, D, M, P, Q }, { rong: 300, cao: 300 })
-    .tron(M, r).daGiac([A, B, C]).doan(B, E).doan(C, F).doan(A, D).net(A, P).net(A, Q).net(M, P).net(M, Q).do(P, Q).vuong(P, A, M, DO, 6).vuong(Q, A, M, DO, 6)
-    .diem('A:90 B:-100 C:-20 F:150 E:30 H:-30 D:-90 M:-90 P:180 Q:0').xong()
+  HINH_A2['a5-c10'] = co({ A, B, C, F, E, H, D, M, P, Q, J: Jp }, { rong: 320, cao: 320 })
+    .tron(M, r).daGiac([A, B, C]).doan(B, E).doan(C, F).doan(A, D).net(A, P).net(A, Q).net(M, P).net(M, Q).net(A, M).net(P, F).net(P, B).net(M, F).do(P, Q).vuong(P, A, M, DO, 6).vuong(Q, A, M, DO, 6)
+    .diem('A:90 B:-100 C:-20 F:150 E:30 H:-120 D:-90 M:-90 P:180 Q:0 J:-20').xong()
 
   HINH_A2['a5-c11'] = co({ A, B, C, F, E, D, Fq }, { cao: 300 })
     .tron(M, r).daGiac([A, B, C]).doan(A, D).doan(F, E).net(D, Fq).net(F, Fq).net(Fq, B).net(Fq, C).do(D, E).do(D, F).vuong(D, A, C, XANH, 7)

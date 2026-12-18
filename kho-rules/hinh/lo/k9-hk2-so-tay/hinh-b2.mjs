@@ -18,6 +18,12 @@ const chungTron = (...q) => {
   const det = (m) => m.length === 1 ? m[0][0] : m[0].reduce((s, v, j) => s + (j % 2 ? -1 : 1) * v * det(m.slice(1).map((r) => r.filter((_, k) => k !== j))), 0)
   return Math.abs(det(M)) < 1e-9
 }
+// Đầu kia của đường kính qua p của đường tròn ngoại tiếp tam giác pqr.
+const dauKinh = (p, q, r) => {
+  const d = 2 * (p[0] * (q[1] - r[1]) + q[0] * (r[1] - p[1]) + r[0] * (p[1] - q[1])), f = (a) => a[0] * a[0] + a[1] * a[1]
+  const o = [(f(p) * (q[1] - r[1]) + f(q) * (r[1] - p[1]) + f(r) * (p[1] - q[1])) / d, (f(p) * (r[0] - q[0]) + f(q) * (p[0] - r[0]) + f(r) * (q[0] - p[0])) / d]
+  return { o, r: dai(o, p), l: [2 * o[0] - p[0], 2 * o[1] - p[1]] }
+}
 // Giao điểm thứ hai của đường thẳng PQ với đường tròn (O;1), biết P nằm trên đường tròn.
 const tron2 = (P, Q) => { const d = [Q[0] - P[0], Q[1] - P[1]], t = -2 * (P[0] * d[0] + P[1] * d[1]) / (d[0] * d[0] + d[1] * d[1]); return [P[0] + t * d[0], P[1] + t * d[1]] }
 // Hướng ưu tiên cho tên điểm: mặc định hướng ra ngoài tâm O.
@@ -53,7 +59,7 @@ export const HINH_B2 = {}
   HINH_B2['b4-c1'] = nen(PT).dam(A, B).doan(A, C).doan(B, D).doan(E, H).doan(A, D).doan(B, C)
     .do(A, D).do(B, C).vuong(D, A, E).vuong(C, B, E).vuong(H, A, E).vuong(H, B, E)
     .diem(lb('A B C D E H')).xong()
-  HINH_B2['b4-c2'] = nen(PT).do(A, B).doan(A, C).doan(B, D).doan(E, H).doan(A, D).doan(B, C)
+  HINH_B2['b4-c2'] = nen(PT).vuong(D, A, E).vuong(C, B, E).vuong(H, A, E).do(A, B).doan(A, C).doan(B, D).doan(E, H).doan(A, D).doan(B, C)
     .diem(lb('A B C D E H')).xong()
   HINH_B2['b4-c3'] = nen(PT).dam(A, B).doan(A, E).doan(B, E).dam(H, C).dam(H, D).dam(C, D)
     .do(C, E).do(D, E).do(H, E).goc(D, C, E, 1, DO, 17).goc(D, E, H, 1, DO, 21)
@@ -132,9 +138,12 @@ export const HINH_B2 = {}
   HINH_B2['b5-c5'] = nen(P5, { rong: 340 }).dam(A, B).dam(C, D).doan(C, S).doan(D, M).doan(C, K).do(S, D)
     .vuong(O, A, C).vuong(M, C, D)
     .diem(lb(P5, 'A B C D M F S K! O', { F: 110, S: 60, K: -30, O: -135, M: 130 })).xong()
-  const P6 = { A, B, C, D, M, S, O }
-  HINH_B2['b5-c6'] = nen(P6, { rong: 340 }).dam(A, B).dam(C, D).doan(C, S).doan(M, B).do(C, B).net(M, B)
-    .diem(lb(P6, 'A B C D M S O', { S: 60, O: -135, M: 100 })).xong()
+  const k6 = dauKinh(B, M, S), L = k6.l
+  kiem(bang(gocRad(C, B, M), gocRad(B, S, M)) && bang(gocRad(B, L, M), gocRad(B, S, M)) && vuongGoc(B, M, L) && vuongGoc(C, B, L), 'b5 c6 ∠CBM = ∠CSB = ∠BLM, CB ⊥ BL')
+  const P6 = { A, B, C, D, M, S, O, L }
+  HINH_B2['b5-c6'] = nen(P6, { rong: 340, them: [...vien(O, 1), ...vien(k6.o, k6.r)] }).dam(A, B).doan(B, S).dam(C, D).doan(C, S).doan(M, B).doan(D, M).tronNet(k6.o, k6.r).do(C, B).net(B, L).net(L, M)
+    .vuong(M, B, L, DO, 7).goc(B, C, M, 1, DO, 22).goc(S, B, M, 1, XANH, 20).goc(L, B, M, 1, XANH, 18)
+    .diem(lb(P6, 'A B C D M S O L', { B: -60, S: -20, O: -135, M: 100, L: 60 })).xong()
   const P7 = { A, B, C, D, M, E, N, O }
   HINH_B2['b5-c7'] = nen(P7).dam(A, B).dam(C, D).doan(A, M).doan(B, N).doan(D, N).doan(E, N).do(C, B).do(B, N).do(C, N).do(C, E)
     .diem(lb(P7, 'A B C D M E N O', { E: 120, N: -20, O: -135, M: 60 })).xong()
@@ -213,8 +222,10 @@ export const HINH_B2 = {}
   HINH_B2['b6-c2'] = nenB(P1).doan(K, S).doan(A_K(Aa, K)[0], A_K(Aa, K)[1]).doan(Aa, S).do(Aa, D).do(D, S).do(Aa, S)
     .vuong(Aa, D, S).vuong(Mm, D, S)
     .diem(lb(P1, 'A B C K S M D', { M: 20, D: 110 })).xong()
-  HINH_B2['b6-c3'] = nenB(P1).doan(A_K(Aa, K)[0], A_K(Aa, K)[1]).doan(K, Bb).doan(K, Cc).do(K, Bb).do(K, D).do(K, Aa).goc(Bb, K, D, 1, XANH, 18)
-    .diem(lb(P1, 'A B C K D', { D: 110 })).xong()
+  const k3 = dauKinh(Bb, Aa, D), L = k3.l, P3 = { A: Aa, B: Bb, C: Cc, K, D, L }
+  kiem(bang(gocRad(K, Bb, D), gocRad(Bb, Aa, D)) && bang(gocRad(Bb, L, D), gocRad(Bb, Aa, D)) && vuongGoc(Bb, D, L) && vuongGoc(K, Bb, L), 'b6 c3 ∠KBD = ∠BAD = ∠BLD, KB ⊥ BL')
+  HINH_B2['b6-c3'] = nen(P3, { them: [...vien(O, 1), ...vien(k3.o, k3.r)] }).daGiac([Aa, Bb, Cc]).tronNet(k3.o, k3.r).doan(K, Cc).do(K, Bb).do(K, D).do(K, Aa).net(Bb, L).net(L, D).vuong(D, Bb, L, DO, 7).goc(Bb, K, D, 1, XANH, 18).goc(Aa, Bb, D, 1, XANH, 18).goc(L, Bb, D, 1, XANH, 18)
+    .diem(lb(P3, 'A B C K D L', { D: -60, L: 100 })).xong()
   HINH_B2['b6-c4'] = nenB(P1).doan(A_K(Aa, K)[0], A_K(Aa, K)[1]).doan(K, Cc).doan(K, Bb).do(Aa, Bb).do(Aa, Cc).do(Aa, D).do(D, K)
     .diem(lb(P1, 'A B C K D', { D: 110 })).xong()
   const P5 = { A: Aa, B: Bb, C: Cc, K, I, D }

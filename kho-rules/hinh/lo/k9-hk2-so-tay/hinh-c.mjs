@@ -71,15 +71,17 @@ const HC = {}
   kiem(bang(dai(O, P7), dai(O, Q7), 1e-9) && thangHang(M, B, Q7) && bang(dai(M, Q7), dai(Q7, B), 1e-9) && vuongGoc(O, Ip, P7), 'C1: △OPQ cân, Q trung điểm MB')
   kiem(vuongGoc(O, Ip, K7) && bang(dai(Ip, P7), dai(Ip, Q7), 1e-9) && bang(dai(Q7, K7), 0, 1e-9), 'C1: IK ⊥ OI')
 
+  kiem(bang(goc(O, A, C), Math.PI / 2 - goc(A, O, C) / 2) && bang(goc(M, A, C), goc(A, O, C) / 2) && bang(goc(A, D, C), goc(A, O, C) / 2), 'C1.2: ∠MAC = ½∠AOC = ∠ADC')
+  kiem(bang(goc(M, A, Jj), Math.PI / 2 - goc(O, A, Jj)) && bang(goc(Jj, A, B), Math.PI / 2 - goc(O, Jj, A)) && bang(dai(O, H) * dai(M, H), dai(A, H) ** 2), 'C1.5, C1.7: các góc tại J, OH·MH = AH²')
   const co = (P, them) => nen(P, them)
   HC['c1-c1'] = co({ M, A, B, O, C, D })
     .doan(M, A).doan(M, B).doan(O, A).doan(O, B).nhat(M, D).vuong(A, M, O).vuong(B, M, O)
     .tronNet(giua(M, O), dai(M, O) / 2)
     .diem('M:0 A:100 B:-100 O:180 C:45 D:135').xong()
 
-  HC['c1-c2'] = co({ M, A, C, D })
-    .doan(M, A).doan(M, D).net(A, C).net(A, D).do(M, A).do(M, C).goc(A, M, C, 1, XANH, 20).goc(D, A, M, 1, XANH, 20)
-    .diem('M:0 A:100 C:45 D:150').xong()
+  HC['c1-c2'] = co({ M, A, C, D, O })
+    .doan(M, A).doan(M, D).doan(A, C).doan(A, D).net(O, A).net(O, C).vuong(A, M, O, DO).do(M, A).do(M, C).goc(A, M, C, 1, XANH, 20).goc(D, A, M, 1, XANH, 20)
+    .diem('M:0 A:100 C:45 D:150 O:-90').xong()
 
   HC['c1-c3'] = co({ M, A, B, O, H, C, D }, [])
     .doan(M, A).doan(M, B).doan(M, O).doan(A, B).doan(M, D).net(C, H).net(O, D).vuong(H, M, A)
@@ -170,7 +172,7 @@ const HC = {}
   kiem(songSong(A, N, C, D) && thangHang(B, I, N), 'C3 nền: AN ∥ CD, N, I, B thẳng hàng')
   kiem(bang(dai(E, A) * dai(E, B), dai(E, C) * dai(E, D), 1e-9) && bang(dai(E, A) / dai(E, D), dai(E, C) / dai(E, B), 1e-9), 'C3.1: △EAC ∽ △EDB')
   kiem(bang(goc(M, O, B), goc(M, I, B), 1e-9) && bang(goc(A, N, B), goc(M, I, B), 1e-9), 'C3.2: ∠MOB = ∠MIB = ∠ANB')
-  kiem(bang(dai(E, C) / dai(E, M), dai(E, Ku) / dai(E, D), 1e-9), 'C3.3: EC/EM = EI/ED')
+  kiem(bang(dai(E, C) / dai(E, M), dai(E, Ku) / dai(E, D), 1e-9) && bang(goc(M, A, B), goc(M, I, B)) && bang(dai(E, A) * dai(E, B), dai(E, M) * dai(E, I)), 'C3.3: EC/EM = EI/ED')
   // hình phương án của câu 4: cát tuyến qua O
   const M4 = M, C4 = Jtr, D4 = Jx
   const aire = (D_) => 0.5 * dai(A, B) * Math.abs(D_[0] - H[0])
@@ -188,7 +190,7 @@ const HC = {}
     .diem('M:0 A:100 B:-100 O:180 I:-100 C:45 D:150 N:100').xong()
 
   HC['c3-c3'] = nen({ M, A, B, O, I, C, D, E })
-    .doan(M, A).doan(M, B).doan(M, D).doan(A, B).nhat(M, O).do(E, C).do(E, M).do(E, I).do(E, D)
+    .doan(M, A).doan(M, B).doan(M, D).doan(A, B).nhat(M, O).net(I, B).net(A, C).net(B, D).tronNet(giua(M, O), dai(M, O) / 2).do(E, C).do(E, M).do(E, I).do(E, D)
     .diem('M:0 A:100 B:-100 O:180 I:120 C:45 D:150 E:-30').xong()
 
   const T4 = [H[0], 0]

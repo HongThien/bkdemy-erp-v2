@@ -41,7 +41,8 @@ const HB = {}
   kiem(dongTron(H, K, E, B) && vuongGoc(K, H, B) && vuongGoc(K, E, B), 'b1 c1 HKEB nội tiếp')
   kiem(bang(dai(A, K) * dai(A, E), dai(A, H) * dai(A, B)) && bang(dai(A, H) * dai(A, B), dai(A, C) ** 2), 'b1 c2 AK·AE = AH·AB = AC²')
   kiem(bang(goc(C, E, A), goc(A, E, D), 1e-7), 'b1 c3 EA phân giác CED')
-  const Z = tam3(C, K, E)
+  const Z = tam3(C, K, E), L = doiXung(C, Z)
+  kiem(bang(goc(C, L, K), goc(A, C, K), 1e-7) && bang(goc(C, K, L), 90, 1e-7) && bang(goc(A, C, K) + goc(K, C, L), 90, 1e-7), 'b1 c4 ∠CLK = ∠ACK, AC ⊥ CL')
   kiem(bang(goc(A, C, K), goc(A, E, C), 1e-7) && bang(dai(A, C) / dai(A, E), dai(A, K) / dai(A, C)), 'b1 c4 △ACK ∽ △AEC')
   kiem(Math.abs((Z[0] - C[0]) * (A[0] - C[0]) + (Z[1] - C[1]) * (A[1] - C[1])) < 1e-9, 'b1 c4 AC ⊥ ZC (tiếp tuyến của (CKE))')
 
@@ -59,10 +60,10 @@ const HB = {}
     .goc(E, C, A, 1, DO, 22).goc(E, A, D, 1, DO, 22)
     .diem('A:180 B:0 C:100 D:260 H:-70 O:-110 K:140 E:60').xong()
 
-  HB['b1-c4'] = nen({ O, A, B, C, D, H, E, K, Z }, { them: [...vien(O, 1), ...khung(Z, dai(Z, C))] })
-    .doan(E, C).do(A, C).tronNet(Z, dai(Z, C))
-    .goc(C, A, K, 1, DO, 17).goc(E, C, K, 1, DO, 20)
-    .diem('A:180 B:0 C:100 D:260 H:-70 O:-110 K:-20 E:60').xong()
+  HB['b1-c4'] = nen({ O, A, B, C, D, H, E, K, L }, { them: [...vien(O, 1), ...khung(Z, dai(Z, C))] })
+    .doan(E, C).do(A, C).tronNet(Z, dai(Z, C)).net(C, L).net(L, K).vuong(K, C, L, DO, 7)
+    .goc(C, A, K, 1, DO, 17).goc(E, C, K, 1, DO, 20).goc(L, C, K, 1, DO, 20)
+    .diem('A:180 B:0 C:100 D:260 H:-70 O:-110 K:-110 E:20 L:60').xong()
 }
 {
   const { O, A, B, H, C, D, E, K } = mohinh(-0.5, 40)
@@ -100,8 +101,9 @@ const HB = {}
   kiem(Math.abs((B[0] - K[0]) * (P[0] - A[0]) + (B[1] - K[1]) * (P[1] - A[1])) < 1e-9 && thangHang(A, Q, P) && thangHang(B, K, Q), 'b2 c2 BK ⊥ AP')
   kiem(bang(dai(O, Q), 1) && bang(dai(P, Q) * dai(P, A), dai(P, E) * dai(P, B)), 'b2 c3 Q ∈ (O), PQ·PA = PE·PB')
   kiem(bang(goc(E, H, K), goc(K, H, Q), 1e-7), 'b2 c4 HK phân giác EHQ')
+  kiem(bang(goc(K, A, C), goc(K, D, E), 1e-7) && bang(goc(H, F, K), goc(H, P, A), 1e-7) && bang(goc(O, E, A), goc(O, A, E), 1e-7), 'b2 c7, c8, c9 các cặp góc')
   kiem(vuongGoc(I, E, O) && vuongGoc(I, Q, O) && bang(dai(I, E), dai(I, K)) && bang(dai(I, Q), dai(I, P)), 'b2 c5 IE, IQ tiếp tuyến')
-  kiem(bang(dai(K, C) * dai(P, D), dai(K, D) * dai(P, C)), 'b2 c6 KC·PD = KD·PC')
+  kiem(bang(dai(K, C) * dai(P, D), dai(K, D) * dai(P, C)) && bang(dai(H, C) ** 2, dai(H, K) * dai(H, P)) && bang(goc(H, A, C), goc(H, C, B), 1e-7) && bang(dai(K, C) * dai(P, D), dai(H, C) * (dai(H, P) - dai(H, K))), 'b2 c6 KC·PD = KD·PC, HC² = HK·HP')
   kiem(bang(dai(K, A) * dai(K, E), dai(K, C) * dai(K, D)) && bang(dai(K, C) * dai(K, D), dai(H, C) ** 2 - dai(H, K) ** 2), 'b2 c7 KA·KE = HC² − HK²')
   for (const t of [-60, -20, 5, 40, 100]) { const e = tren(t), k = cat(A, e, C, D); kiem(dai(k, A) * dai(k, e) < dai(H, C) ** 2 - 1e-9, 'b2 c7 KA·KE < HC² khi E ≠ B, t=' + t) }
   kiem(bang(dai(H, A) * dai(H, B), dai(H, C) ** 2), 'b2 c7 E ≡ B: KA·KE = HA·HB = HC²')
@@ -159,23 +161,23 @@ const HB = {}
     .diem('A:180 B:0 C:110 D:260 H:-60 O:-110 K:-30 E:50 P:90 Q:200 I:10').xong()
 
   HB['b2-c6'] = co({ O, A, B, C, D, H, E, K, P }, them)
-    .doan(C, P).doan(E, P).doan(B, E).doan(A, E).doan(E, C).doan(E, D).do(P, D)
-    .goc(E, C, K, 1, DO, 20).goc(E, K, D, 1, DO, 20).vuong(E, K, P, XANH, 8)
+    .doan(C, P).doan(E, P).doan(B, E).doan(A, E).net(A, C).net(C, B).do(P, D).gach(H, C, 1).gach(H, D, 1)
+    .goc(A, C, H, 1, XANH, 18).goc(C, H, B, 1, XANH, 22).vuong(E, K, P, XANH, 8).vuong(H, C, B, XANH, 7)
     .diem('A:180 B:0 C!:110 D!:260 H:-60 O:-110 K!:140 E:50 P!:90').xong()
 
   HB['b2-c7'] = co({ O, A, B, C, D, H, E, K }, them)
-    .doan(A, E).do(K, A).do(K, E).gach(H, C).gach(H, D)
+    .doan(A, E).net(A, C).net(D, E).do(K, A).do(K, E).gach(H, C).gach(H, D).goc(A, C, K, 1, XANH, 18).goc(D, K, E, 1, XANH, 22)
     .diem('A!:180 B:0 C:110 D:260 H:-60 O:-110 K!:140 E!:50').xong()
 
   const Z = tam3(A, K, P), rZ = dai(Z, A)
   const tr = [(A[0] + F[0]) / 2, Z[1] + 1.6], tr2 = [(A[0] + F[0]) / 2, Z[1] - 1.6]
   HB['b2-c8'] = ve({ O, A, B, C, D, H, E, K, P, F, Z }, { them: [...them, ...khung(Z, rZ)] }).tron(O, 1)
     .dam(A, B).doan(C, P).doan(D, H).doan(A, E).doan(B, E).doan(A, P).doan(P, E)
-    .tronNet(Z, rZ).net(F, B).net(tr, tr2).gach(H, B).gach(H, F, 1, DO).do(F, A)
+    .tronNet(Z, rZ).net(F, B).net(F, K).net(tr, tr2).gach(H, B).gach(H, F, 1, DO).do(F, A)
     .diem('A:150 B:0 C:110 D:260 H:-50 O:-110 K:30 E:50 P:90 F!:200 Z!:-20').xong()
 
   HB['b2-c9'] = ve({ O, A, B, C, D, H, E, K, P, X }, { them }).tron(O, 1)
-    .dam(A, B).doan(C, X).doan(D, H).doan(A, E).doan(B, E).doan(E, P).do(X, E).do(X, K)
+    .dam(A, B).doan(C, X).doan(D, H).doan(A, E).doan(B, E).doan(E, P).net(O, E).vuong(E, X, O, DO, 7).do(X, E).do(X, K)
     .gach(X, E, 2, DO).gach(X, K, 2, DO).goc(E, X, K, 1, DO, 16).goc(K, X, E, 1, DO, 16)
     .diem('A:180 B:0 C:110 D:260 H:-60 O:-110 K:-30 E:30 X:100').xong()
 

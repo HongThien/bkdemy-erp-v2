@@ -5,8 +5,9 @@
 ##TC Cách dùng
 Phần này gồm 10 nhóm bổ đề; mỗi nhóm mở bằng khung "Nhận ra khi nào", sau đó là từng bổ đề: phát biểu · hình · chứng minh.
 Lời giải ở các Phần sau trích bổ đề bằng TÊN trong ngoặc (tên ghi ở đầu khung bổ đề), không chứng minh lại.
-Các tên hay trích: (trung tuyến ứng với cạnh huyền) · (dấu hiệu tứ giác nội tiếp) · (phương tích) · (phương tích đảo) · (góc tạo bởi tiếp tuyến và dây) · (mẹ con) · (mẹ con đảo) · (trung tuyến tương ứng) · (tam giác xoay) · (tiếp tuyến – cát tuyến) · (đường kính vuông góc với dây) · (điểm chính giữa cung) · (bổ đề trực tâm) · (bổ đề $OA\perp EF$).
-Khi làm bài thi, kết quả nào không có trong sách giáo khoa thì chép lại phần chứng minh ngắn của bổ đề trước khi dùng.
+Các tên hay trích: (trung tuyến ứng với cạnh huyền) · (đường kính vuông góc với dây) · (điểm chính giữa cung).
+Lời giải các bài toán ở những Phần sau chỉ dùng kiến thức trong sách giáo khoa: góc nội tiếp, góc ở tâm, tứ giác nội tiếp, hai tam giác vuông chung cạnh huyền, tam giác đồng dạng.
+Các bổ đề KHÔNG có trong sách giáo khoa: phương tích, phương tích đảo, dấu hiệu tứ giác nội tiếp (từ hai góc bằng nhau), góc tạo bởi tiếp tuyến và dây, mẹ con đảo, trung tuyến tương ứng, tam giác xoay, bổ đề trực tâm. Đọc để nhìn ra hướng làm; khi viết bài không ưu tiên dùng, muốn dùng thì phải chép lại phần chứng minh.
 
 ##CY
 Gần như mọi bài hình học kì 2 đều đi một đường: chứng minh tứ giác nội tiếp $\Rightarrow$ đổi góc $\Rightarrow$ tam giác đồng dạng $\Rightarrow$ hệ thức.
@@ -276,6 +277,7 @@ Cần đổi một góc thành góc bằng nó ở đỉnh khác $\Rightarrow$ t
 Hệ thức dạng tích $MA\cdot MB=MC\cdot MD$ với bốn điểm trên một đường tròn $\Rightarrow$ bổ đề 5.1, 5.2.
 Hay gặp: trực tâm $HA\cdot HD=HB\cdot HE=HC\cdot HF$ (mô hình A) · $AK\cdot AE=AH\cdot AB$ (mô hình B) · $MH\cdot MO=MC\cdot MD$ (mô hình C, D).
 Cần chứng minh nội tiếp mà không tìm được góc $\Rightarrow$ đi từ hệ thức tích (bổ đề 5.4, 5.5).
+Cả nhóm này không có trong sách giáo khoa: khi viết bài thì chứng minh hai tam giác đồng dạng rồi suy ra tích, không ghi "phương tích".
 
 ##TC Bổ đề 5.1 — Phương tích (hai dây cắt nhau)
 Cho tứ giác $ABCD$ nội tiếp đường tròn, $AC$ cắt $BD$ tại $I$.
@@ -304,7 +306,7 @@ Nếu $MT$ là tiếp tuyến ($T$ là tiếp điểm) thì $MT^2=MA\cdot MD$ (b
 Chứng minh $MA\cdot MD=MB\cdot MC$ khi $M$ nằm ngoài đường tròn ($A$ nằm giữa $M$ và $D$, $B$ nằm giữa $M$ và $C$).
 Bài giải:
 Bước 1: $\triangle MAB\backsim\triangle MCD$
-- $\widehat{MAB}=\widehat{BCD}$ (góc ngoài bằng góc trong đối diện của tứ giác nội tiếp), tức $\widehat{MAB}=\widehat{MCD}$
+- $\widehat{MAB}=\widehat{BCD}$ (cùng bù với $\widehat{BAD}$, tứ giác $ABCD$ nội tiếp), tức $\widehat{MAB}=\widehat{MCD}$
 - $\widehat{M}$ chung $\Rightarrow\triangle MAB\backsim\triangle MCD$ (g.g)
 Bước 2: Lập tỉ số
 - $\triangle MAB\backsim\triangle MCD$ $\Rightarrow\dfrac{MA}{MC}=\dfrac{MB}{MD}$
@@ -321,18 +323,14 @@ Ngược lại, tứ giác nội tiếp thì các góc nội tiếp cùng chắn
 ##VD Chứng minh
 Chứng minh tứ giác $ABCD$ nội tiếp.
 Bài giải:
-Gọi $I$ là giao điểm của $AC$ và $BD$.
-Bước 1: $\triangle IAB\backsim\triangle IDC$
-- $\widehat{IBA}=\widehat{ICD}$ (giả thiết), $\widehat{AIB}=\widehat{DIC}$ (đối đỉnh) $\Rightarrow\triangle IAB\backsim\triangle IDC$ (g.g)
-- $\Rightarrow\dfrac{IA}{ID}=\dfrac{IB}{IC}$
-Bước 2: $\widehat{CAD}=\widehat{CBD}$
-- $\dfrac{IA}{IB}=\dfrac{ID}{IC}$, $\widehat{AID}=\widehat{BIC}$ (đối đỉnh) $\Rightarrow\triangle IAD\backsim\triangle IBC$ (c.g.c)
-- $\Rightarrow\widehat{IAD}=\widehat{IBC}$, tức $\widehat{CAD}=\widehat{CBD}$
-Bước 3: $\widehat{BAD}+\widehat{BCD}=180^\circ$
-- $\widehat{BAD}+\widehat{BCD}=\widehat{BAC}+\widehat{CAD}+\widehat{BCA}+\widehat{ACD}$
-- $=\widehat{BAC}+\widehat{CBD}+\widehat{BCA}+\widehat{ABD}$ (bước 2, giả thiết)
-- $=\widehat{BAC}+\widehat{ABC}+\widehat{BCA}=180^\circ$ (tổng ba góc của $\triangle ABC$)
-Vậy tứ giác $ABCD$ nội tiếp (tổng hai góc đối bằng $180^\circ$).
+Gọi $C'$ là giao điểm thứ hai của tia $AC$ với đường tròn ngoại tiếp $\triangle ABD$.
+Bước 1: $\widehat{AC'D}=\widehat{ACD}$
+- $\widehat{AC'D}=\widehat{ABD}$ (góc nội tiếp cùng chắn cung $\overset\frown{AD}$)
+- $\widehat{ABD}=\widehat{ACD}$ (giả thiết) $\Rightarrow\widehat{AC'D}=\widehat{ACD}$
+Bước 2: $C'$ trùng $C$
+- Nếu $C'$ khác $C$ thì hai góc bằng nhau $\widehat{AC'D}$, $\widehat{ACD}$ ở vị trí đồng vị $\Rightarrow C'D\parallel CD$
+- Hai đường thẳng $C'D$, $CD$ cùng đi qua $D$ nên không thể song song $\Rightarrow C'$ trùng $C$
+Vậy $C$ thuộc đường tròn ngoại tiếp $\triangle ABD$, tức tứ giác $ABCD$ nội tiếp.
 
 ##TC Bổ đề 5.4 — Phương tích đảo (hai đoạn cắt nhau)
 Cho tứ giác $ABCD$, $AC$ cắt $BD$ tại $I$ và $IA\cdot IC=IB\cdot ID$.
@@ -348,7 +346,7 @@ Bước 1: $\triangle IAB\backsim\triangle IDC$
 - $\widehat{AIB}=\widehat{DIC}$ (đối đỉnh) $\Rightarrow\triangle IAB\backsim\triangle IDC$ (c.g.c)
 Bước 2: $\widehat{ABD}=\widehat{ACD}$
 - $\triangle IAB\backsim\triangle IDC$ $\Rightarrow\widehat{IBA}=\widehat{ICD}$, tức $\widehat{ABD}=\widehat{ACD}$
-Vậy tứ giác $ABCD$ nội tiếp (dấu hiệu tứ giác nội tiếp).
+Vậy tứ giác $ABCD$ nội tiếp (bổ đề 5.3).
 
 ##TC Bổ đề 5.5 — Phương tích đảo (hai cát tuyến)
 Cho tứ giác $ABCD$, $AD$ cắt $BC$ tại $M$ ($A$ nằm giữa $M$ và $D$, $B$ nằm giữa $M$ và $C$) và $MA\cdot MD=MB\cdot MC$.
@@ -357,15 +355,15 @@ Khi đó $ABCD$ nội tiếp: $\widehat{A}+\widehat{C}=\widehat{B}+\widehat{D}=1
 [HÌNH: bd5-5]
 
 ##VD Chứng minh
-Chứng minh $\widehat{DAB}+\widehat{BCD}=180^\circ$.
+Chứng minh tứ giác $ABCD$ nội tiếp.
 Bài giải:
-Bước 1: $\triangle MAB\backsim\triangle MCD$
-- $MA\cdot MD=MB\cdot MC$ $\Rightarrow\dfrac{MA}{MC}=\dfrac{MB}{MD}$
-- $\widehat{M}$ chung $\Rightarrow\triangle MAB\backsim\triangle MCD$ (c.g.c)
-Bước 2: $\widehat{DAB}+\widehat{BCD}=180^\circ$
-- $\triangle MAB\backsim\triangle MCD$ $\Rightarrow\widehat{MAB}=\widehat{MCD}=\widehat{BCD}$
-- $\widehat{DAB}+\widehat{MAB}=180^\circ$ (kề bù) $\Rightarrow\widehat{DAB}+\widehat{BCD}=180^\circ$
-Vậy tứ giác $ABCD$ nội tiếp (tổng hai góc đối bằng $180^\circ$).
+Kẻ $AC$, $BD$.
+Bước 1: $\triangle MAC\backsim\triangle MBD$
+- $MA\cdot MD=MB\cdot MC$ $\Rightarrow\dfrac{MA}{MB}=\dfrac{MC}{MD}$
+- $\widehat{M}$ chung $\Rightarrow\triangle MAC\backsim\triangle MBD$ (c.g.c)
+Bước 2: $\widehat{ACB}=\widehat{ADB}$
+- $\triangle MAC\backsim\triangle MBD$ $\Rightarrow\widehat{MCA}=\widehat{MDB}$, tức $\widehat{ACB}=\widehat{ADB}$
+Vậy tứ giác $ABCD$ nội tiếp (bổ đề 5.3).
 
 ### 1.6. Bổ đề góc tạo bởi tiếp tuyến và dây cung
 
@@ -373,6 +371,7 @@ Vậy tứ giác $ABCD$ nội tiếp (tổng hai góc đối bằng $180^\circ$)
 Đề có tiếp tuyến và cần một góc ở tiếp điểm $\Rightarrow$ đổi sang góc nội tiếp (bổ đề 6.3).
 Cần chứng minh $XY^2=XZ\cdot XT$ ($X$, $Z$, $T$ thẳng hàng) $\Rightarrow$ tìm cặp tam giác "mẹ con" chung góc $X$ (bổ đề 6.1).
 Cần chứng minh một đường thẳng là tiếp tuyến $\Rightarrow$ chỉ ra góc bằng góc nội tiếp (bổ đề 6.4) hoặc hệ thức bình phương (bổ đề 6.5).
+Góc tạo bởi tiếp tuyến và dây không có trong sách giáo khoa: khi viết bài thì kẻ đường kính qua tiếp điểm rồi dùng góc nội tiếp như phần chứng minh của bổ đề 6.3.
 
 ##TC Bổ đề 6.1 — Mẹ con
 Cho $\triangle ABC$, điểm $M$ thuộc cạnh $BC$ sao cho $\widehat{BAM}=\widehat{ACB}$.
@@ -469,7 +468,8 @@ Bước 1: $MA^2=MC\cdot MD$
 - $\Rightarrow MA^2=MC\cdot MD$
 Bước 2: $MA^2=MH\cdot MO$
 - $MA=MB$, $OA=OB$ $\Rightarrow MO$ là trung trực của $AB$ $\Rightarrow AH\perp MO$
-- $\triangle MAO$ vuông tại $A$, đường cao $AH$ $\Rightarrow MA^2=MH\cdot MO$ (hệ thức lượng)
+- $\widehat{MHA}=\widehat{MAO}=90^\circ$, $\widehat{AMO}$ chung $\Rightarrow\triangle MAH\backsim\triangle MOA$ (g.g)
+- $\Rightarrow\dfrac{MA}{MO}=\dfrac{MH}{MA}$ $\Rightarrow MA^2=MH\cdot MO$
 Bước 3: $CHOD$ nội tiếp
 - $MC\cdot MD=MH\cdot MO$ (bước 1, 2) $\Rightarrow CHOD$ nội tiếp (phương tích đảo)
 Vậy $MA^2=MC\cdot MD=MH\cdot MO$ và tứ giác $CHOD$ nội tiếp.
@@ -727,7 +727,7 @@ Bước 2: $DH=DG$
 Vậy $G$ đối xứng với $H$ qua $BC$.
 
 ##TC Bổ đề 10.3 — Bán kính qua đỉnh vuông góc với đường nối chân hai đường cao
-Cho $\triangle ABC$ nội tiếp $(O)$, hai đường cao $BE$, $CF$.
+Cho $\triangle ABC$ nhọn nội tiếp $(O)$, hai đường cao $BE$, $CF$.
 Khi đó $OA\perp EF$ (tiếp tuyến tại $A$ song song với $EF$).
 Kết quả vẫn đúng khi $E$, $F$ là hai điểm bất kì trên $AC$, $AB$ mà $BCEF$ nội tiếp — ví dụ $E$, $F$ là hình chiếu của chân đường cao $D$ lên $AC$, $AB$ (mô hình E).
 
@@ -736,11 +736,12 @@ Kết quả vẫn đúng khi $E$, $F$ là hai điểm bất kì trên $AC$, $AB$
 ##VD Chứng minh
 Chứng minh $OA\perp EF$.
 Bài giải:
-Kẻ tiếp tuyến $Ax$ của $(O)$ (tia $Ax$ và điểm $C$ nằm khác phía đối với $AB$).
-Bước 1: $\widehat{xAB}=\widehat{AFE}$
-- $\widehat{xAB}=\widehat{ACB}$ (góc tạo bởi tiếp tuyến và dây)
-- $BCEF$ nội tiếp ($\widehat{BEC}=\widehat{BFC}=90^\circ$) $\Rightarrow\widehat{AFE}=\widehat{ACB}$ (góc ngoài bằng góc trong đối diện)
-- $\Rightarrow\widehat{xAB}=\widehat{AFE}$
-Bước 2: $Ax\parallel EF$
-- $\widehat{xAB}=\widehat{AFE}$ ở vị trí so le trong $\Rightarrow Ax\parallel EF$
-Vậy $OA\perp Ax$ $\Rightarrow OA\perp EF$.
+Kẻ đường kính $AK$ của $(O)$.
+Bước 1: $\widehat{AEF}=\widehat{AKC}$
+- $\widehat{BEC}=\widehat{BFC}=90^\circ$ $\Rightarrow B$, $C$, $E$, $F$ cùng thuộc đường tròn đường kính $BC$ (trung tuyến ứng với cạnh huyền)
+- $\widehat{AEF}=\widehat{ABC}$ (cùng bù với $\widehat{FEC}$, tứ giác $BCEF$ nội tiếp)
+- $\widehat{ABC}=\widehat{AKC}$ (góc nội tiếp cùng chắn cung $\overset\frown{AC}$) $\Rightarrow\widehat{AEF}=\widehat{AKC}$
+Bước 2: $\widehat{AEF}+\widehat{KAC}=90^\circ$
+- $\widehat{ACK}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) $\Rightarrow\widehat{AKC}+\widehat{KAC}=90^\circ$
+- $\Rightarrow\widehat{AEF}+\widehat{KAC}=90^\circ$ (bước 1)
+Vậy $AK\perp EF$, tức $OA\perp EF$.

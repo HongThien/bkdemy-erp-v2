@@ -47,7 +47,8 @@ const sub = (PT, ks) => Object.fromEntries(ks.split(' ').map((k) => { const [a, 
   kiem(cungTron(M, A, O, B) && bang(dai(Sm, A), dai(Sm, B)), 'd1 c1 MAOB nội tiếp')
   kiem(songSong(O, M, A, D) && vgoc(O, M, A, B), 'd1 c1 OM ∥ AD, OM ⊥ AB')
   kiem(bang(dai(M, B) ** 2, dai(M, E) * dai(M, D)) && bang(dai(M, B) ** 2, dai(M, H) * dai(M, O)), 'd1 c2 MB² = ME·MD = MH·MO')
-  kiem(cungTron(H, E, D, O), 'd1 c2 HEDO nội tiếp')
+  kiem(cungTron(H, E, D, O) && vuongGoc(B, E, D) && bang(g(M, H, E), g(M, D, O)), 'd1 c2 HEDO nội tiếp')
+  kiem(bang(g(M, B, E), g(B, D, E)) && bang(dai(D, K) ** 2, dai(D, Ck) * dai(D, A)) && bang(dai(D, Ck) / dai(D, H), dai(D, Ik) / dai(D, A)) && vuongGoc(D, Ik, Ck), 'd1 c10 ∠MBE = ∠BDE; c15 DC·DA = DI·DH, ∠DIC = 90°')
   kiem(bang(g(M, H, E), g(O, D, E)) && bang(g(H, D, O), g(H, B, E)), 'd1 c3 ∠MHE = ∠ODE, ∠HDO = ∠HBE')
   kiem(bang(g(H, D, O), g(O, M, D)) && bang(g(O, M, D), g(A, D, M)) && bang(g(A, D, E), g(A, B, E)), 'd1 c3 bước trung gian')
   kiem(vgoc(A, K, B, D) && bang(dai(A, K) * dai(O, A), dai(M, A) * dai(K, D)), 'd1 c4 AK·OA = MA·KD')
@@ -86,7 +87,7 @@ const sub = (PT, ks) => Object.fromEntries(ks.split(' ').map((k) => { const [a, 
 
   // c2: MB² = ME·MD = MH·MO, HEDO nội tiếp (đường tròn qua H, E, D, O: nét đứt đỏ)
   HINH_D['d1-c2'] = nen('O B D M H A E', ['MB', 'BD', 'MD', 'MO', 'AB'], vien(tam, dai(tam, D)))
-    .tronNet(tam, dai(tam, D)).doan(O, B).do(H, E).vuong(H, M, A).vuong(B, M, O)
+    .tronNet(tam, dai(tam, D)).doan(O, B).net(B, E).do(H, E).vuong(H, M, A).vuong(B, M, O).vuong(E, B, D, DO, 7)
     .diem('A:60 B:200 D:-20 M:130 O:-90 H:200 E:100').xong()
 
   // c3: ∠MHE = ∠ODE, ∠HDO = ∠HBE
@@ -146,7 +147,7 @@ const sub = (PT, ks) => Object.fromEntries(ks.split(' ').map((k) => { const [a, 
 
   // c14: DH ⊥ BZ
   HINH_D['d1-c14'] = nen('O B D M H A W Z Yd=Y', ['MB', 'BD', 'MO', 'AB'])
-    .net(A, D).net(B, W).do(B, Z).do(D, H).doan(M, A).vuong(Yd, B, D, DO, 8)
+    .net(A, D).net(O, A).net(B, W).do(B, Z).do(D, H).doan(M, A).vuong(Yd, B, D, DO, 8)
     .diem('A:60 B:200 D:-20 M:130 O:-90 H:200 W:110 Z:-60 Y:150').xong()
 
   // c15: C, I, V thẳng hàng
@@ -193,9 +194,9 @@ const sub = (PT, ks) => Object.fromEntries(ks.split(' ').map((k) => { const [a, 
     .diem('A:200 B:-20 O:-90 M:60 C:150 D:20').xong()
 
   // c4: P = CD ∩ AB, PA·PO = PC·PM
-  HINH_D['d2-c4'] = nen('A B O M C D P N', vien(Nm, dai(O, C) / 2))
-    .doan(A, C).doan(B, D).doan(C, P).doan(B, P).doan(O, M).net(O, C).tronNet(Nm, dai(O, C) / 2).do(P, A).do(P, C)
-    .diem('A:200 B:-60 O:-90 M:60 C:150 D:20 P!:-60 N:120').xong()
+  HINH_D['d2-c4'] = nen('A B O M C D P')
+    .doan(A, C).doan(B, D).doan(C, P).doan(B, P).doan(O, M).do(P, A).do(P, C).vuong(A, P, C).vuong(M, P, O)
+    .diem('A:-90 B:-60 O:-90 M:60 C:150 D:20 P!:-60').xong()
 
   // c5: E = AM ∩ By, F = BM ∩ Ax, E, F, P thẳng hàng
   HINH_D['d2-c5'] = nen('A B O M C D P E F')

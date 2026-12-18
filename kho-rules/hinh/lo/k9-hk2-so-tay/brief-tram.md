@@ -35,7 +35,17 @@ Bạn soạn MỘT nhóm bài toán của sổ tay (nguồn `.md` + file hình `
 - Câu có biến thể cách cho / cách hỏi khác đáng ghi (đầu vào ghi `ghi:`) ⇒ thêm khối `##NX Cách cho khác` ngay sau câu đó, 1–3 dòng ngắn. Không bắt buộc.
 - Ký hiệu: `$\widehat{ABC}$`, `$\triangle ABC\backsim\triangle DEF$`, `$\perp$`, `$\parallel$`, `$\Rightarrow$` (TRONG `$…$`, không gõ ⇒ ngoài công thức), `$\dfrac{a}{b}$`, `$AB\cdot AC$`, `$R\sqrt3$`, `$(O)$`, `$\overset\frown{AB}$` cho cung.
 - **Một câu văn một dòng, mỗi dòng chỉ MỘT lần suy ra** (spec §3.1). Ngắn, ký hiệu, hướng làm — như m9.md. Không viết đoạn văn.
-- Lý do trong ngoặc: ngắn nhất. **Kết quả "dùng ở mọi bài" trích bằng ĐÚNG tên bổ đề** (Phần 1 của sổ tay chứng minh sẵn, câu KHÔNG chứng minh lại):
+- **⭐ Lời giải bài toán CHỈ dùng kiến thức trong sách giáo khoa (Thùy 18/12)** — góc nội tiếp, góc ở tâm, hai góc đối của tứ giác nội tiếp bù nhau, hai tam giác vuông chung cạnh huyền, tam giác đồng dạng. Bảng cấm gốc: spec-giai-bai.md (mục K9). Cách thay:
+  | KHÔNG dùng | Viết thay |
+  |---|---|
+  | góc tạo bởi tiếp tuyến và dây | tiếp tuyến ⊥ bán kính + tam giác cân ⇒ góc bằng nửa góc ở tâm = góc nội tiếp; có sẵn đường kính thì hai góc cùng phụ |
+  | phương tích | hai góc nội tiếp bằng nhau ⇒ tam giác đồng dạng (g.g) ⇒ tỉ số |
+  | phương tích đảo · dấu hiệu tứ giác nội tiếp | hai góc vuông ⇒ đường tròn đường kính (trung tuyến ứng với cạnh huyền); không có góc vuông ⇒ gọi X' là giao điểm thứ hai của đường tròn qua ba điểm với đường thẳng, chứng minh X' trùng X |
+  | góc ngoài bằng góc trong đối | "(cùng bù với …)" |
+  | hệ thức lượng · mẹ con · mẹ con đảo · tam giác xoay · trung tuyến tương ứng | viết rõ cặp tam giác đồng dạng và dòng tỉ số |
+  | phân giác ngoài · ba góc vuông ⇒ hình chữ nhật | tỉ số từ hai cặp tam giác đồng dạng · tổng bốn góc 360° ⇒ đủ bốn góc vuông |
+  | bổ đề trực tâm · bổ đề OA ⊥ EF | trỏ câu đã chứng minh trong sổ (A2.4, A1.9) |
+- Lý do trong ngoặc: ngắn nhất. Bảng tên dưới đây là tên bổ đề ở Phần 1; **trong lời giải bài toán chỉ được trích: trung tuyến ứng với cạnh huyền · góc nội tiếp · tứ giác nội tiếp (hai góc đối bù nhau) · đường kính vuông góc với dây · điểm chính giữa cung**:
   | Trích | Nội dung |
   |---|---|
   | `(trung tuyến ứng với cạnh huyền)` | tam giác vuông: trung điểm cạnh huyền cách đều 3 đỉnh ⇒ hai tam giác vuông chung cạnh huyền ⇒ 4 điểm cùng thuộc đường tròn |
@@ -52,7 +62,7 @@ Bạn soạn MỘT nhóm bài toán của sổ tay (nguồn `.md` + file hình `
   | `(tiếp tuyến – cát tuyến)` | hai tiếp tuyến MA, MB, cát tuyến MCD, H = MO ∩ AB ⇒ $MA^2=MC\cdot MD=MH\cdot MO$ ⇒ tứ giác CHOD nội tiếp |
   | `(bổ đề trực tâm)` | H trực tâm △ABC nội tiếp (O), AK đường kính, M trung điểm BC ⇒ BHCK là hình bình hành, M là trung điểm HK, $AH=2\,OM$; điểm đối xứng của H qua BC nằm trên (O) |
   | `(bổ đề $OA\perp EF$)` | BE, CF là đường cao của △ABC nội tiếp (O) ⇒ $OA\perp EF$ |
-  Công cụ kì 1 (hệ thức lượng, hai tiếp tuyến cắt nhau, Thales, đường trung bình, c.g.c…) ghi lý do ngắn như m9.md.
+  Công cụ kì 1 (hai tiếp tuyến cắt nhau, Thales, đường trung bình, c.g.c…) ghi lý do ngắn như m9.md.
   Bổ đề có sẵn KHÔNG phải là câu của bài toán — nhưng nếu đầu vào có câu mà chính nó là bổ đề (vd A2 "AH = 2·OM"), vẫn soạn câu đó đầy đủ (lời giải ngắn).
 
 ## File hình `hinh-<nhóm>.mjs`

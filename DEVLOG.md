@@ -84872,3 +84872,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai của t trong phiên:** lượt đầu ghi Nông trại "mới mở cho lớp test" — sai, đã mở rộng từ cuối tháng 10 (đã sửa lời ngay lượt sau).
 - **(tiếp, 18/12) Thùy chốt: CÓ ĐUA THÚ.** Game = nuôi + bắt + sưu tầm + đua + trang trí (phụ kiện thú, chuồng, nông trại) + thi cuối tuần giáo viên chấm. Luật đua (nhóm ngang sức, mùa, thưởng gì) CHƯA bàn.
   Kiểm hình cho việc đua (repo `BatThu`, chỉ đọc): khuôn 4 chân dựng bằng code đã có Đi · Chạy · Nhảy; khuôn ngựa có Phi nước đại · gói thú GLB có sẵn: con đi bộ (vd `blob_cat`) chỉ có Walk · Jump, KHÔNG có Run; con bay có Fast_Flying ⇒ đua nghiêng về thú dựng bằng code làm nguồn chính. Khuôn bay / bơi / rắn: chưa kiểm động tác di chuyển nhanh.
+
+## 2026-12-18 — Sổ tay Hình HK2 Toán 9: lời giải bài toán chỉ dùng kiến thức sách (Thùy "tiếp tuyến và dây cung ko có trong sgk, muốn dùng phải chứng minh … chỉ dùng kiến thức trong sách là góc nội tiếp thôi", vd bổ đề 10.3 và câu 9 bài toán A1)
+- **Hình:** bổ đề 1.2 vẽ lệch hẳn (hết giống hình chữ nhật) · bổ đề 8.5 mở rộng góc ở A và C (≈ 35°).
+- **Lời giải:** viết lại ~100 chỗ ở Phần 2–7 + các bổ đề 5.2–5.5, 6.6, 10.3. Bỏ: góc tạo bởi tiếp tuyến và dây, phương tích (thuận, đảo), dấu hiệu tứ giác nội tiếp, góc ngoài = góc trong đối, hệ thức lượng, mẹ con, tam giác xoay, trung tuyến tương ứng, phân giác ngoài, ba góc vuông ⇒ hình chữ nhật, bổ đề trực tâm (trỏ câu A2.4). Thay bằng góc nội tiếp, góc ở tâm, đồng dạng có dòng tỉ số, hai tam giác vuông chung cạnh huyền; chỗ cần "bốn điểm cùng đường tròn" mà không có góc vuông ⇒ gọi giao điểm thứ hai rồi chứng minh trùng. Câu hỏi và thứ tự câu giữ nguyên.
+- **OA ⊥ EF (10.3, A1 câu 9):** kẻ đường kính AK, ∠AEF = ∠ABC = ∠AKC, cộng ∠KAC = 90° (∠ACK = 90°).
+- **Luật:** `spec-so-tay-kien-thuc.md` §3.3 + bảng cách thay ở `brief-tram.md`; danh sách cấm gốc vẫn là `spec-giai-bai.md` (K9).
+- **Sai của t:** hai lượt soạn trước để lời giải trích thẳng bổ đề ngoài sách dù `spec-giai-bai.md` đã cấm ở K9 — brief sổ tay tự mở ngoại lệ "trích bằng tên bổ đề", không đối chiếu bảng cấm.
+- **Kiểm:** quét lại cụm cấm ở Phần 2–7 = 0 · 249 câu, 249 hình, 0 công thức lỗi, kiemSvg 0 lỗi, số liệu hình khớp từng bước mới · xem tận mắt 35 hình đã đổi.
+- **Còn lại:** chưa ghi ERP (chờ Thùy nói "ghi").

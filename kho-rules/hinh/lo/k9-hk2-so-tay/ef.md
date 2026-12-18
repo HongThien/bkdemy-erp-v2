@@ -23,9 +23,11 @@ Vậy $JA=JM=JD=JN$ $\Rightarrow A, M, D, N\in(J)$.
 Chứng minh $AM\cdot AB=AD^2=AN\cdot AC$.
 Bài giải:
 Bước 1: $AM\cdot AB=AD^2$
-- $\triangle ADB$ vuông tại $D$ ($AD\perp BC$), $DM\perp AB$ $\Rightarrow AD^2=AM\cdot AB$ (hệ thức lượng)
+- $\widehat{AMD}=\widehat{ADB}=90^\circ$, $\widehat{BAD}$ chung $\Rightarrow\triangle AMD\backsim\triangle ADB$ (g.g)
+- $\Rightarrow\dfrac{AM}{AD}=\dfrac{AD}{AB}$ $\Rightarrow AD^2=AM\cdot AB$
 Bước 2: $AN\cdot AC=AD^2$
-- $\triangle ADC$ vuông tại $D$, $DN\perp AC$ $\Rightarrow AD^2=AN\cdot AC$ (hệ thức lượng)
+- $\widehat{AND}=\widehat{ADC}=90^\circ$, $\widehat{CAD}$ chung $\Rightarrow\triangle AND\backsim\triangle ADC$ (g.g)
+- $\Rightarrow\dfrac{AN}{AD}=\dfrac{AD}{AC}$ $\Rightarrow AD^2=AN\cdot AC$
 Vậy $AM\cdot AB=AD^2=AN\cdot AC$.
 
 [HÌNH: e1-c3]
@@ -36,7 +38,10 @@ Bài giải:
 Bước 1: $AM\cdot AB=AN\cdot AC$
 - $AM\cdot AB=AD^2=AN\cdot AC$ (câu @E1.2)
 Bước 2: $B, M, N, C$ cùng thuộc một đường tròn
-- $AM\cdot AB=AN\cdot AC$ $\Rightarrow B, M, N, C$ cùng thuộc một đường tròn ($A$ nằm ngoài hai đoạn $MB$, $NC$) (phương tích đảo)
+- Đường tròn $(BMC)$ cắt $AC$ tại điểm thứ hai $N'$ $\Rightarrow\widehat{AN'M}=\widehat{ABC}$ (cùng bù với $\widehat{MN'C}$)
+- Chung $\widehat{A}$ $\Rightarrow\triangle AN'M\backsim\triangle ABC$ (g.g) $\Rightarrow AN'\cdot AC=AM\cdot AB$
+- $AM\cdot AB=AN\cdot AC$ (bước 1) $\Rightarrow AN'=AN$ $\Rightarrow N'$ trùng $N$
+Vậy tứ giác $BMNC$ nội tiếp.
 
 [HÌNH: e1-c4]
 
@@ -54,13 +59,14 @@ Bước 2: $\widehat{ANM}=\widehat{ABC}$
 ##VD
 Chứng minh $OA\perp MN$.
 Bài giải:
-Kẻ tiếp tuyến $Ax$ của $(O)$ ($x$ và $B$ khác phía đối với $AC$).
-Bước 1: $Ax\parallel MN$
-- $\widehat{xAC}=\widehat{ABC}$ (góc tạo bởi tiếp tuyến và dây)
-- $\widehat{ANM}=\widehat{ABC}$ (câu @E1.4) $\Rightarrow\widehat{xAN}=\widehat{ANM}$
-- hai góc so le trong bằng nhau $\Rightarrow Ax\parallel MN$
-Bước 2: $OA\perp MN$
-- $OA\perp Ax$ (tiếp tuyến), $Ax\parallel MN$ $\Rightarrow OA\perp MN$
+Kẻ đường kính $AL$ của $(O)$.
+Bước 1: $\widehat{ANM}=\widehat{ALC}$
+- $\widehat{ANM}=\widehat{ABC}$ (câu @E1.4)
+- $\widehat{ABC}=\widehat{ALC}$ (góc nội tiếp cùng chắn cung $\overset\frown{AC}$) $\Rightarrow\widehat{ANM}=\widehat{ALC}$
+Bước 2: $\widehat{ANM}+\widehat{LAC}=90^\circ$
+- $\widehat{ACL}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) $\Rightarrow\widehat{ALC}+\widehat{LAC}=90^\circ$
+- $\Rightarrow\widehat{ANM}+\widehat{LAC}=90^\circ$ (bước 1)
+Vậy $AL\perp MN$, tức $OA\perp MN$.
 
 [HÌNH: e1-c6]
 
@@ -86,7 +92,7 @@ Bước 2: $\widehat{IDM}=\widehat{DAC}$
 - $M$, $F$ là hình chiếu của $D$, $C$ trên $AB$, $D$ nằm giữa $B$ và $C$ $\Rightarrow M$ nằm giữa $B$ và $F$ $\Rightarrow M$, $B$ cùng phía đối với $DF$
 - $D$ nằm giữa $B$ và $C$ $\Rightarrow C$, $B$ khác phía đối với $DF$ $\Rightarrow M$, $C$ khác phía đối với $DF$
 - $DM\parallel CF$ (cùng $\perp AB$) $\Rightarrow\widehat{MDF}=\widehat{DFC}$ (so le trong)
-- $\widehat{AFC}=\widehat{ADC}=90^\circ$ $\Rightarrow A, F, D, C$ cùng thuộc một đường tròn (dấu hiệu tứ giác nội tiếp)
+- $\widehat{AFC}=\widehat{ADC}=90^\circ$ $\Rightarrow A, F, D, C$ cùng thuộc đường tròn đường kính $AC$ (trung tuyến ứng với cạnh huyền)
 - $\widehat{DFC}=\widehat{DAC}$ (góc nội tiếp cùng chắn cung $\overset\frown{DC}$)
 Bước 3: $\widehat{DMN}=\widehat{DAC}$
 - $AMDN$ nội tiếp (câu @E1.1) $\Rightarrow\widehat{DMN}=\widehat{DAN}$ (góc nội tiếp cùng chắn cung $\overset\frown{DN}$)
@@ -143,7 +149,8 @@ Bước 2: $\widehat{AKM}=\widehat{ABK}$
 - $\overset\frown{AQ}=\overset\frown{AK}$ $\Rightarrow\widehat{AKQ}=\widehat{ABK}$ (hai góc nội tiếp chắn hai cung bằng nhau)
 - $M\in KQ$ $\Rightarrow\widehat{AKM}=\widehat{AKQ}=\widehat{ABK}$
 Bước 3: $AK^2=AM\cdot AB$
-- chung $\widehat{A}$, $\widehat{AKM}=\widehat{ABK}$ $\Rightarrow\triangle AKM\backsim\triangle ABK$ (g.g) $\Rightarrow AK^2=AM\cdot AB$ (mẹ con)
+- chung $\widehat{A}$, $\widehat{AKM}=\widehat{ABK}$ $\Rightarrow\triangle AKM\backsim\triangle ABK$ (g.g)
+- $\Rightarrow\dfrac{AK}{AB}=\dfrac{AM}{AK}$ $\Rightarrow AK^2=AM\cdot AB$
 Bước 4: $AK=AD$
 - $AM\cdot AB=AD^2$ (câu @E1.2) $\Rightarrow AK^2=AD^2$
 Vậy $AK=AD$.
@@ -163,8 +170,9 @@ Bước 1: $GM=GN=GC=GH$
 - $\widehat{CMH}=90^\circ$ ($HM\perp AC$) $\Rightarrow GM=\dfrac{CH}{2}$ (trung tuyến ứng với cạnh huyền)
 - $\widehat{CNH}=90^\circ$ ($HN\perp BC$) $\Rightarrow GN=\dfrac{CH}{2}$ (trung tuyến ứng với cạnh huyền)
 Bước 2: $CMHN$ là hình chữ nhật
-- $\widehat{ACB}=90^\circ$ (góc nội tiếp chắn nửa đường tròn), $\widehat{CMH}=\widehat{CNH}=90^\circ$ $\Rightarrow CMHN$ có ba góc vuông
-- $\Rightarrow CMHN$ là hình chữ nhật $\Rightarrow MN=CH$, $G$ là trung điểm của $MN$
+- $\widehat{ACB}=90^\circ$ (góc nội tiếp chắn nửa đường tròn), $\widehat{CMH}=\widehat{CNH}=90^\circ$
+- $\Rightarrow\widehat{MHN}=360^\circ-3\cdot90^\circ=90^\circ$ (tổng bốn góc của tứ giác)
+- $CMHN$ có bốn góc vuông $\Rightarrow CMHN$ là hình chữ nhật $\Rightarrow MN=CH$, $G$ là trung điểm của $MN$
 Vậy $C, M, H, N\in(G)$, $MN$ là đường kính của $(G)$.
 
 [HÌNH: e2-c2]
@@ -173,9 +181,11 @@ Vậy $C, M, H, N\in(G)$, $MN$ là đường kính của $(G)$.
 Chứng minh $\triangle NMC\backsim\triangle ABC$.
 Bài giải:
 Bước 1: $CM\cdot CA=CH^2$
-- $\triangle AHC$ vuông tại $H$, $HM\perp AC$ $\Rightarrow CH^2=CM\cdot CA$ (hệ thức lượng)
+- $\widehat{CMH}=\widehat{CHA}=90^\circ$, $\widehat{ACH}$ chung $\Rightarrow\triangle CMH\backsim\triangle CHA$ (g.g)
+- $\Rightarrow\dfrac{CM}{CH}=\dfrac{CH}{CA}$ $\Rightarrow CH^2=CM\cdot CA$
 Bước 2: $CN\cdot CB=CH^2$
-- $\triangle BHC$ vuông tại $H$, $HN\perp BC$ $\Rightarrow CH^2=CN\cdot CB$ (hệ thức lượng)
+- $\widehat{CNH}=\widehat{CHB}=90^\circ$, $\widehat{BCH}$ chung $\Rightarrow\triangle CNH\backsim\triangle CHB$ (g.g)
+- $\Rightarrow\dfrac{CN}{CH}=\dfrac{CH}{CB}$ $\Rightarrow CH^2=CN\cdot CB$
 Bước 3: $\triangle NMC\backsim\triangle ABC$
 - $CM\cdot CA=CN\cdot CB$ $\Rightarrow\dfrac{CM}{CB}=\dfrac{CN}{CA}$
 - chung $\widehat{C}$ $\Rightarrow\triangle CMN\backsim\triangle CBA$ (c.g.c) $\Rightarrow\triangle NMC\backsim\triangle ABC$
@@ -238,7 +248,8 @@ Bước 1: Biểu diễn theo $CH$
 - $MN=CH$ (câu @E2.1), $IM=IH=\dfrac{AH}{2}$, $NK=KH=\dfrac{HB}{2}$
 - $\Rightarrow MK^2+NI^2=2CH^2+\dfrac{AH^2+HB^2}{4}$
 Bước 2: Rút gọn
-- $AH+HB=2R$, $AH\cdot HB=CH^2$ (hệ thức lượng) $\Rightarrow AH^2+HB^2=4R^2-2CH^2$
+- $\widehat{AHC}=\widehat{CHB}=90^\circ$, $\widehat{HAC}=\widehat{HCB}$ (cùng phụ với $\widehat{HCA}$) $\Rightarrow\triangle AHC\backsim\triangle CHB$ (g.g) $\Rightarrow AH\cdot HB=CH^2$
+- $AH+HB=2R$, $AH\cdot HB=CH^2$ $\Rightarrow AH^2+HB^2=4R^2-2CH^2$
 - $\Rightarrow MK^2+NI^2=2CH^2+R^2-\dfrac{CH^2}{2}=R^2+\dfrac{3}{2}CH^2$
 Bước 3: Đánh giá
 - $CH\le OC=R$ (đường vuông góc ngắn hơn đường xiên) $\Rightarrow MK^2+NI^2\le R^2+\dfrac{3R^2}{2}=\dfrac{5R^2}{2}$
@@ -253,7 +264,10 @@ Bài giải:
 Bước 1: $CM\cdot CA=CN\cdot CB$
 - $CM\cdot CA=CH^2=CN\cdot CB$ (câu @E2.2)
 Bước 2: $A, M, N, B$ cùng thuộc một đường tròn
-- $CM\cdot CA=CN\cdot CB$ $\Rightarrow A, M, N, B$ cùng thuộc một đường tròn ($C$ nằm ngoài hai đoạn $MA$, $NB$) (phương tích đảo)
+- Đường tròn $(AMB)$ cắt $CB$ tại điểm thứ hai $N'$ $\Rightarrow\widehat{CN'M}=\widehat{CAB}$ (cùng bù với $\widehat{MN'B}$)
+- Chung $\widehat{C}$ $\Rightarrow\triangle CN'M\backsim\triangle CAB$ (g.g) $\Rightarrow CN'\cdot CB=CM\cdot CA$
+- $CM\cdot CA=CN\cdot CB$ (bước 1) $\Rightarrow CN'=CN$ $\Rightarrow N'$ trùng $N$
+Vậy tứ giác $AMNB$ nội tiếp.
 
 [HÌNH: e2-c8]
 
@@ -276,6 +290,7 @@ Vậy $CO\perp MN$.
 ##VD
 (Nâng cao) Cho $C$ không là điểm chính giữa của nửa đường tròn. Gọi $S$ là giao điểm thứ hai của $(O)$ với đường tròn $(CMHN)$, $Q$ là giao điểm của $MN$ và $AB$. Chứng minh $C$, $S$, $Q$ thẳng hàng.
 Bài giải:
+Xét $Q$ thuộc tia đối của tia $AB$ ($Q$ thuộc tia đối của tia $BA$ thì làm tương tự).
 Bước 1: $Q$ nằm ngoài $(O)$ và ngoài đoạn $MN$
 - $M$ nằm giữa $C$ và $A$ $\Rightarrow C$, $A$ khác phía đối với $MN$; tương tự $C$, $B$ khác phía đối với $MN$
 - $\Rightarrow A$, $B$ cùng phía đối với $MN$ $\Rightarrow Q$ nằm ngoài đoạn $AB$ $\Rightarrow OQ>R$ $\Rightarrow Q$ nằm ngoài $(O)$
@@ -284,12 +299,14 @@ Bước 2: $QC$ cắt $(O)$ tại điểm thứ hai $S'\ne C$
 - $CO\perp MN$ (câu @E2.8); nếu $QC\perp OC$ thì $QC$ trùng $MN$ (cùng đi qua $Q$, cùng $\perp CO$) $\Rightarrow C\in MN$, vô lí ($\widehat{MCN}=90^\circ$)
 - $\Rightarrow QC$ không là tiếp tuyến của $(O)$ $\Rightarrow QC$ cắt $(O)$ tại điểm thứ hai $S'\ne C$, $Q$ nằm ngoài đoạn $S'C$
 Bước 3: $QS'\cdot QC=QM\cdot QN$
-- $AMNB$ nội tiếp (câu @E2.7), $Q$ nằm ngoài hai đoạn $AB$, $MN$ $\Rightarrow QM\cdot QN=QA\cdot QB$ (phương tích)
-- $QS'\cdot QC=QA\cdot QB$ (phương tích, đường tròn $(O)$)
-- $\Rightarrow QS'\cdot QC=QM\cdot QN$
+- $AMNB$ nội tiếp (câu @E2.7) $\Rightarrow\widehat{QMA}=\widehat{QBN}$ (cùng bù với $\widehat{AMN}$), chung $\widehat{Q}$ $\Rightarrow\triangle QMA\backsim\triangle QBN$ (g.g)
+- $\Rightarrow QM\cdot QN=QA\cdot QB$
+- $AS'CB$ nội tiếp $(O)$ $\Rightarrow\widehat{QS'A}=\widehat{QBC}$ (cùng bù với $\widehat{AS'C}$), chung $\widehat{Q}$ $\Rightarrow\triangle QS'A\backsim\triangle QBC$ (g.g)
+- $\Rightarrow QS'\cdot QC=QA\cdot QB$ $\Rightarrow QS'\cdot QC=QM\cdot QN$
 Bước 4: $S'\in(CMHN)$
-- $QS'\cdot QC=QM\cdot QN$, $Q$ nằm ngoài hai đoạn $S'C$, $MN$ $\Rightarrow S', C, M, N$ cùng thuộc một đường tròn (phương tích đảo)
-- đường tròn đó là $(CMHN)$ $\Rightarrow S'\in(CMHN)$
+- $QC$ cắt $(CMHN)$ tại điểm thứ hai $S''$ $\Rightarrow\widehat{QS''M}=\widehat{QNC}$ (cùng bù với $\widehat{CS''M}$)
+- Chung $\widehat{Q}$ $\Rightarrow\triangle QS''M\backsim\triangle QNC$ (g.g) $\Rightarrow QS''\cdot QC=QM\cdot QN$
+- $QS'\cdot QC=QM\cdot QN$ (bước 3) $\Rightarrow QS''=QS'$ $\Rightarrow S''$ trùng $S'$ $\Rightarrow S'\in(CMHN)$
 Bước 5: $S'\equiv S$
 - $S'$ thuộc cả $(O)$ và $(CMHN)$, $S'\ne C$ $\Rightarrow S'\equiv S$
 Vậy $C, S, Q$ thẳng hàng.
@@ -369,7 +386,8 @@ Bước 3: Hệ thức
 (Nâng cao) Gọi $K$ là giao điểm thứ hai của $AM$ với $(O)$; $AO$ cắt $BC$ tại $D$; $S$ là trung điểm của $EF$. Chứng minh $AD\parallel SM$.
 Bài giải:
 Bước 1: $\widehat{BKM}=\widehat{EMS}$
-- $\triangle KBC\backsim\triangle MEF$ (câu @E3.3), $M$, $S$ là trung điểm $BC$, $EF$ $\Rightarrow\triangle KBM\backsim\triangle MES$ (trung tuyến tương ứng)
+- $\triangle KBC\backsim\triangle MEF$ (câu @E3.3), $M$, $S$ là trung điểm $BC$, $EF$ $\Rightarrow\dfrac{KB}{ME}=\dfrac{BC}{EF}=\dfrac{BM}{ES}$
+- $\widehat{KBM}=\widehat{MES}$ $\Rightarrow\triangle KBM\backsim\triangle MES$ (c.g.c)
 - $\Rightarrow\widehat{BKM}=\widehat{EMS}$
 Bước 2: $\widehat{EMS}=\widehat{ACB}$
 - $\widehat{BKM}=\widehat{BKA}=\widehat{ACB}$ (góc nội tiếp cùng chắn cung $\overset\frown{AB}$)
@@ -386,9 +404,10 @@ Vậy $AD\parallel SM$.
 Lấy điểm $P$ trên cung nhỏ $BC$ của $(O)$. Gọi $X$, $Y$, $Z$ lần lượt là hình chiếu của $P$ trên $BC$, $AB$, $AC$. Chứng minh các tứ giác $PXBY$ và $PXCZ$ nội tiếp.
 Bài giải:
 Bước 1: $PXBY$ nội tiếp
-- $\widehat{PXB}=\widehat{PYB}=90^\circ$ $\Rightarrow\widehat{PXB}+\widehat{PYB}=180^\circ$ $\Rightarrow PXBY$ nội tiếp (dấu hiệu tứ giác nội tiếp)
+- $\widehat{PXB}=\widehat{PYB}=90^\circ$ $\Rightarrow P$, $X$, $B$, $Y$ cùng thuộc đường tròn đường kính $PB$ (trung tuyến ứng với cạnh huyền)
 Bước 2: $PXCZ$ nội tiếp
-- $\widehat{PXC}=\widehat{PZC}=90^\circ$ $\Rightarrow\widehat{PXC}+\widehat{PZC}=180^\circ$ $\Rightarrow PXCZ$ nội tiếp (dấu hiệu tứ giác nội tiếp)
+- $\widehat{PXC}=\widehat{PZC}=90^\circ$ $\Rightarrow P$, $X$, $C$, $Z$ cùng thuộc đường tròn đường kính $PC$ (trung tuyến ứng với cạnh huyền)
+Vậy các tứ giác $PXBY$ và $PXCZ$ nội tiếp.
 
 [HÌNH: e3-c6]
 
@@ -396,7 +415,7 @@ Bước 2: $PXCZ$ nội tiếp
 Lấy điểm $P$ trên cung nhỏ $BC$ của $(O)$. Gọi $X$, $Y$, $Z$ lần lượt là hình chiếu của $P$ trên $BC$, $AB$, $AC$. Chứng minh $PY\cdot PC=PZ\cdot PB$.
 Bài giải:
 Bước 1: $\widehat{PBY}=\widehat{PCZ}$
-- $ABPC$ nội tiếp $\Rightarrow\widehat{PBY}=\widehat{PCA}$ (góc ngoài bằng góc trong đối)
+- $ABPC$ nội tiếp $\Rightarrow\widehat{PBY}=\widehat{PCA}$ (cùng bù với $\widehat{ABP}$)
 - $Z\in CA$ $\Rightarrow\widehat{PCA}=\widehat{PCZ}$
 Bước 2: $\triangle PYB\backsim\triangle PZC$
 - $\widehat{PYB}=\widehat{PZC}=90^\circ$, $\widehat{PBY}=\widehat{PCZ}$ $\Rightarrow\triangle PYB\backsim\triangle PZC$ (g.g)
@@ -435,11 +454,13 @@ Vậy $JA=JU=JB=JV$ $\Rightarrow A, U, B, V\in(J)$.
 Gọi $U$, $V$, $W$ lần lượt là hình chiếu của $A$ trên $BC$ và trên hai tiếp tuyến của $(O)$ tại $B$, $C$. Chứng minh $\widehat{AUW}=\widehat{ABC}$.
 Bài giải:
 Bước 1: $AUCW$ nội tiếp
-- $\widehat{AUC}=\widehat{AWC}=90^\circ$ $\Rightarrow\widehat{AUC}+\widehat{AWC}=180^\circ$ $\Rightarrow AUCW$ nội tiếp (dấu hiệu tứ giác nội tiếp)
+- $\widehat{AUC}=\widehat{AWC}=90^\circ$ $\Rightarrow A$, $U$, $C$, $W$ cùng thuộc đường tròn đường kính $AC$ (trung tuyến ứng với cạnh huyền)
 Bước 2: $\widehat{AUW}=\widehat{ACW}$
 - $AUCW$ nội tiếp $\Rightarrow\widehat{AUW}=\widehat{ACW}$ (góc nội tiếp cùng chắn cung $\overset\frown{AW}$)
 Bước 3: $\widehat{ACW}=\widehat{ABC}$
-- $CW$ là tiếp tuyến $\Rightarrow\widehat{ACW}=\widehat{ABC}$ (góc tạo bởi tiếp tuyến và dây)
+- $OC\perp CW$ ($CW$ là tiếp tuyến) $\Rightarrow\widehat{ACW}=90^\circ-\widehat{OCA}$
+- $OA=OC$ $\Rightarrow\widehat{OCA}=90^\circ-\dfrac12\widehat{AOC}$ $\Rightarrow\widehat{ACW}=\dfrac12\widehat{AOC}$
+- $\widehat{ABC}=\dfrac12\widehat{AOC}$ (góc nội tiếp và góc ở tâm cùng chắn cung $\overset\frown{AC}$) $\Rightarrow\widehat{ACW}=\widehat{ABC}$
 Vậy $\widehat{AUW}=\widehat{ABC}$.
 
 [HÌNH: e3-c10]
@@ -452,7 +473,7 @@ Bước 1: $\widehat{AVU}=\widehat{AUW}$
 - $\widehat{AUW}=\widehat{ABC}$ (câu @E3.9)
 Bước 2: $\widehat{AUV}=\widehat{AWU}$
 - $AUBV$ nội tiếp $\Rightarrow\widehat{AUV}=\widehat{ABV}$ (góc nội tiếp cùng chắn cung $\overset\frown{AV}$)
-- $\widehat{ABV}=\widehat{ACB}$ (góc tạo bởi tiếp tuyến và dây)
+- $OB\perp BV$, $OA=OB$ $\Rightarrow\widehat{ABV}=90^\circ-\widehat{OBA}=\dfrac12\widehat{AOB}=\widehat{ACB}$ (làm như bước 3 câu @E3.9)
 - $AUCW$ nội tiếp (câu @E3.9) $\Rightarrow\widehat{AWU}=\widehat{ACU}=\widehat{ACB}$ (góc nội tiếp cùng chắn cung $\overset\frown{AU}$)
 Bước 3: Hệ thức
 - $\triangle AVU\backsim\triangle AUW$ (g.g) $\Rightarrow\dfrac{AV}{AU}=\dfrac{AU}{AW}$ $\Rightarrow AU^2=AV\cdot AW$
@@ -482,10 +503,12 @@ Vậy $JA=JB=JC=JD$ $\Rightarrow A, B, C, D\in(J)$.
 ##VD
 Chứng minh $\triangle BDE\backsim\triangle BCM$.
 Bài giải:
-Bước 1: $BM\cdot BD=BE\cdot BC$
-- $B$ nằm ngoài $(O)$, hai cát tuyến $BMD$ và $BEC$ $\Rightarrow BM\cdot BD=BE\cdot BC$ (phương tích)
+Bước 1: $\widehat{BDE}=\widehat{BCM}$
+- $\widehat{MDE}=\widehat{MCE}$ (góc nội tiếp cùng chắn cung $\overset\frown{ME}$)
+- $M\in BD$, $E\in BC$ $\Rightarrow\widehat{BDE}=\widehat{BCM}$
 Bước 2: $\triangle BDE\backsim\triangle BCM$
-- $\dfrac{BD}{BC}=\dfrac{BE}{BM}$, chung $\widehat{B}$ $\Rightarrow\triangle BDE\backsim\triangle BCM$ (c.g.c)
+- $\widehat{BDE}=\widehat{BCM}$, chung $\widehat{B}$ $\Rightarrow\triangle BDE\backsim\triangle BCM$ (g.g)
+Vậy $\triangle BDE\backsim\triangle BCM$.
 
 [HÌNH: f1-c3]
 
@@ -519,9 +542,8 @@ Vậy $AB$, $EM$, $CD$ cùng đi qua $Q$.
 Đường thẳng $AD$ cắt $(O)$ tại $S$ ($S\ne D$). Chứng minh $AC$ là tia phân giác của $\widehat{SCB}$.
 Bài giải:
 Bước 1: $\widehat{ACS}=\widehat{ADM}$
-- $M$ nằm giữa $A$ và $C$ $\Rightarrow A$ nằm ngoài $(O)$; hai cát tuyến $ADS$, $AMC$ $\Rightarrow AD\cdot AS=AM\cdot AC$ (phương tích)
-- $\Rightarrow\dfrac{AD}{AC}=\dfrac{AM}{AS}$; $S$ thuộc tia $AD$, $C$ thuộc tia $AM$ $\Rightarrow\widehat{DAM}=\widehat{CAS}$
-- $\Rightarrow\triangle ADM\backsim\triangle ACS$ (c.g.c) $\Rightarrow\widehat{ADM}=\widehat{ACS}$
+- $MDSC$ nội tiếp $(O)$ $\Rightarrow\widehat{ADM}=\widehat{MCS}$ (cùng bù với $\widehat{MDS}$)
+- $M\in AC$ $\Rightarrow\widehat{MCS}=\widehat{ACS}$ $\Rightarrow\widehat{ADM}=\widehat{ACS}$
 Bước 2: $\widehat{ACS}=\widehat{ACB}$
 - $M$ nằm giữa $B$ và $D$ $\Rightarrow\widehat{ADM}=\widehat{ADB}$
 - $ABCD$ nội tiếp (câu @F1.1) $\Rightarrow\widehat{ADB}=\widehat{ACB}$ (góc nội tiếp cùng chắn cung $\overset\frown{AB}$)
@@ -553,7 +575,8 @@ Bước 1: $DM$ là phân giác của $\widehat{ADE}$
 Bước 2: $AM$ là phân giác của $\widehat{DAE}$
 - $\widehat{DAM}=\widehat{DAC}=\widehat{DBC}$ ($ABCD$ nội tiếp, góc nội tiếp cùng chắn cung $\overset\frown{DC}$)
 - $\widehat{DBC}=\widehat{MBE}$ ($M\in BD$, $E\in BC$)
-- $\widehat{BAM}=\widehat{BEM}=90^\circ$ $\Rightarrow ABEM$ nội tiếp (dấu hiệu tứ giác nội tiếp) $\Rightarrow\widehat{MBE}=\widehat{MAE}$ (góc nội tiếp cùng chắn cung $\overset\frown{ME}$)
+- $\widehat{BAM}=\widehat{BEM}=90^\circ$ $\Rightarrow A$, $B$, $E$, $M$ cùng thuộc đường tròn đường kính $BM$ (trung tuyến ứng với cạnh huyền)
+- $\Rightarrow\widehat{MBE}=\widehat{MAE}$ (góc nội tiếp cùng chắn cung $\overset\frown{ME}$)
 - $\Rightarrow\widehat{DAM}=\widehat{MAE}$
 Vậy $M$ là giao điểm hai đường phân giác $DM$, $AM$ của $\triangle ADE$ $\Rightarrow M$ là tâm đường tròn nội tiếp $\triangle ADE$.
 
@@ -609,7 +632,8 @@ Vậy $\widehat{CHD}=\widehat{ABC}$.
 Chứng minh $OH\cdot OC=R^2$ và $\triangle OHB\backsim\triangle OBC$.
 Bài giải:
 Bước 1: $OH\cdot OC=R^2$
-- $\triangle OAC$ vuông tại $A$ ($CA\perp AB$), $AH\perp OC$ $\Rightarrow OA^2=OH\cdot OC$ (hệ thức lượng)
+- $\widehat{OHA}=\widehat{OAC}=90^\circ$, $\widehat{AOC}$ chung $\Rightarrow\triangle OAH\backsim\triangle OCA$ (g.g)
+- $\Rightarrow\dfrac{OA}{OC}=\dfrac{OH}{OA}$ $\Rightarrow OA^2=OH\cdot OC$
 - $OA=R$ $\Rightarrow OH\cdot OC=R^2$
 Bước 2: $\triangle OHB\backsim\triangle OBC$
 - $OB=R$ $\Rightarrow OH\cdot OC=OB^2$ $\Rightarrow\dfrac{OH}{OB}=\dfrac{OB}{OC}$
@@ -621,9 +645,11 @@ Bước 2: $\triangle OHB\backsim\triangle OBC$
 Chứng minh $CA^2=CH\cdot CO=CD\cdot CB$.
 Bài giải:
 Bước 1: $CA^2=CH\cdot CO$
-- $\triangle OAC$ vuông tại $A$, $AH\perp OC$ $\Rightarrow CA^2=CH\cdot CO$ (hệ thức lượng)
+- $\widehat{CHA}=\widehat{CAO}=90^\circ$, $\widehat{ACO}$ chung $\Rightarrow\triangle CAH\backsim\triangle COA$ (g.g)
+- $\Rightarrow\dfrac{CA}{CO}=\dfrac{CH}{CA}$ $\Rightarrow CA^2=CH\cdot CO$
 Bước 2: $CA^2=CD\cdot CB$
-- $\triangle ABC$ vuông tại $A$, $AD\perp BC$ $\Rightarrow CA^2=CD\cdot CB$ (hệ thức lượng)
+- $\widehat{ADB}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) $\Rightarrow\widehat{CDA}=\widehat{CAB}=90^\circ$
+- $\widehat{ACB}$ chung $\Rightarrow\triangle CAD\backsim\triangle CBA$ (g.g) $\Rightarrow\dfrac{CA}{CB}=\dfrac{CD}{CA}$ $\Rightarrow CA^2=CD\cdot CB$
 Vậy $CA^2=CH\cdot CO=CD\cdot CB$.
 
 [HÌNH: f2-c4]
@@ -646,8 +672,10 @@ Vậy $HM$ là tia phân giác của $\widehat{BHD}$.
 (Nâng cao) Gọi $K$ là trung điểm của $BD$. Chứng minh $MB\cdot MD=MK\cdot MC$.
 Bài giải:
 Bước 1: $\dfrac{MB}{MD}=\dfrac{CB}{CD}$
-- $HM$ là phân giác trong của $\widehat{BHD}$ (câu @F2.4), $HC\perp HM$ $\Rightarrow HC$ là phân giác ngoài
-- $\Rightarrow\dfrac{MB}{MD}=\dfrac{HB}{HD}=\dfrac{CB}{CD}$ (tính chất đường phân giác)
+- $HM$ là phân giác của $\widehat{BHD}$ (câu @F2.4) $\Rightarrow\dfrac{MB}{MD}=\dfrac{HB}{HD}$ (tính chất đường phân giác)
+- $\triangle OHB\backsim\triangle OBC$ (câu @F2.2) $\Rightarrow\dfrac{HB}{BC}=\dfrac{OB}{OC}$ $\Rightarrow HB=\dfrac{CB\cdot OB}{CO}$
+- $\widehat{CHD}=\widehat{CBO}$ (câu @F2.1), chung $\widehat{C}$ $\Rightarrow\triangle CHD\backsim\triangle CBO$ (g.g) $\Rightarrow HD=\dfrac{OB\cdot CH}{CB}$
+- $\Rightarrow\dfrac{HB}{HD}=\dfrac{CB^2}{CH\cdot CO}=\dfrac{CB^2}{CD\cdot CB}=\dfrac{CB}{CD}$ (câu @F2.3) $\Rightarrow\dfrac{MB}{MD}=\dfrac{CB}{CD}$
 Bước 2: $CM\cdot(MB-MD)=2\,MB\cdot MD$
 - $CB=CM+MB$, $CD=CM-MD$ $\Rightarrow MB\,(CM-MD)=MD\,(CM+MB)$
 - $\Rightarrow CM\cdot MB-MB\cdot MD=CM\cdot MD+MB\cdot MD$

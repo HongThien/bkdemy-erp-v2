@@ -10,11 +10,11 @@ Từ điểm $M$ nằm ngoài đường tròn $(O;R)$ kẻ hai tiếp tuyến $M
 ##VD
 Chứng minh tứ giác $MAOB$ nội tiếp.
 Bài giải:
-Bước 1: Hai góc đối đều vuông
+Bước 1: $\widehat{MAO}=\widehat{MBO}=90^\circ$
 - $MA\perp OA$, $MB\perp OB$ (tiếp tuyến) $\Rightarrow\widehat{MAO}=\widehat{MBO}=90^\circ$
-Bước 2: Tổng hai góc đối
-- $\widehat{MAO}+\widehat{MBO}=180^\circ$
-Vậy $MAOB$ nội tiếp (dấu hiệu tứ giác nội tiếp).
+Bước 2: $M$, $A$, $O$, $B$ cùng thuộc một đường tròn
+- $\widehat{MAO}=\widehat{MBO}=90^\circ$ $\Rightarrow A$, $B$ cùng thuộc đường tròn đường kính $MO$ (trung tuyến ứng với cạnh huyền)
+Vậy $MAOB$ nội tiếp đường tròn đường kính $MO$.
 
 [HÌNH: c1-c2]
 
@@ -22,8 +22,10 @@ Vậy $MAOB$ nội tiếp (dấu hiệu tứ giác nội tiếp).
 Chứng minh $MA^2=MC\cdot MD$.
 Bài giải:
 Bước 1: $\triangle MAC\backsim\triangle MDA$
-- $\widehat{MAC}=\widehat{MDA}$ (góc tạo bởi tiếp tuyến và dây, cùng chắn $\overset\frown{AC}$)
-- chung $\widehat{M}$ $\Rightarrow\triangle MAC\backsim\triangle MDA$ (g.g)
+- $OA=OC$ $\Rightarrow\widehat{OAC}=90^\circ-\dfrac12\widehat{AOC}$
+- $MA\perp OA$ (tiếp tuyến) $\Rightarrow\widehat{MAC}=90^\circ-\widehat{OAC}=\dfrac12\widehat{AOC}$
+- $\widehat{ADC}=\dfrac12\widehat{AOC}$ (góc nội tiếp và góc ở tâm cùng chắn $\overset\frown{AC}$) $\Rightarrow\widehat{MAC}=\widehat{MDA}$
+- $\widehat{MAC}=\widehat{MDA}$, chung $\widehat{M}$ $\Rightarrow\triangle MAC\backsim\triangle MDA$ (g.g)
 Bước 2: Tỉ số đồng dạng
 - $\dfrac{MA}{MD}=\dfrac{MC}{MA}$
 Vậy $MA^2=MC\cdot MD$.
@@ -35,11 +37,14 @@ Chứng minh $MH\cdot MO=MC\cdot MD$, suy ra tứ giác $CHOD$ nội tiếp.
 Bài giải:
 Bước 1: $MH\cdot MO=MA^2$
 - $MA=MB$ (hai tiếp tuyến cắt nhau), $OA=OB$ $\Rightarrow MO$ là trung trực của $AB$ $\Rightarrow AH\perp MO$
-- $\triangle MAO$ vuông tại $A$, đường cao $AH$ $\Rightarrow MA^2=MH\cdot MO$ (hệ thức lượng)
+- $\widehat{MHA}=\widehat{MAO}=90^\circ$, $\widehat{AMO}$ chung $\Rightarrow\triangle MAH\backsim\triangle MOA$ (g.g)
+- $\Rightarrow\dfrac{MA}{MO}=\dfrac{MH}{MA}$ $\Rightarrow MA^2=MH\cdot MO$
 Bước 2: $MH\cdot MO=MC\cdot MD$
 - $MA^2=MC\cdot MD$ (câu @C1.2) $\Rightarrow MH\cdot MO=MC\cdot MD$
 Bước 3: $CHOD$ nội tiếp
-- $H$, $O$ cùng thuộc tia $MO$; $C$, $D$ cùng thuộc tia $MD$ $\Rightarrow C$, $H$, $O$, $D$ cùng thuộc một đường tròn (phương tích đảo)
+- Đường tròn $(CDO)$ cắt tia $MO$ tại điểm thứ hai $H'$ $\Rightarrow\widehat{MH'C}=\widehat{MDO}$ (cùng bù với $\widehat{CH'O}$)
+- Chung $\widehat{M}$ $\Rightarrow\triangle MH'C\backsim\triangle MDO$ (g.g) $\Rightarrow MH'\cdot MO=MC\cdot MD$
+- $MH\cdot MO=MC\cdot MD$ (bước 2) $\Rightarrow MH'=MH$ $\Rightarrow H'$ trùng $H$
 Vậy $CHOD$ nội tiếp.
 
 [HÌNH: c1-c4]
@@ -48,7 +53,7 @@ Vậy $CHOD$ nội tiếp.
 Chứng minh $\widehat{MHC}=\widehat{ODC}$ và $HA$ là tia phân giác của $\widehat{CHD}$.
 Bài giải:
 Bước 1: $\widehat{MHC}=\widehat{ODC}$
-- $CHOD$ nội tiếp (câu @C1.3) $\Rightarrow\widehat{MHC}=\widehat{ODC}$ (góc ngoài bằng góc trong đối)
+- $CHOD$ nội tiếp (câu @C1.3) $\Rightarrow\widehat{MHC}=\widehat{ODC}$ (cùng bù với $\widehat{CHO}$)
 Bước 2: $\widehat{MHC}=\widehat{OHD}$
 - $OC=OD$ $\Rightarrow\widehat{ODC}=\widehat{OCD}$
 - $\widehat{OCD}=\widehat{OHD}$ (góc nội tiếp cùng chắn $\overset\frown{OD}$ của $(CHOD)$)
@@ -66,10 +71,9 @@ Bài giải:
 Bước 1: $MJ$ là phân giác của $\widehat{AMB}$
 - $MA$, $MB$ là hai tiếp tuyến cắt nhau $\Rightarrow MO$ là phân giác của $\widehat{AMB}$
 Bước 2: $AJ$ là phân giác của $\widehat{MAB}$
-- $OJ\perp AB$ ($MO$ là trung trực của $AB$) $\Rightarrow J$ là điểm chính giữa của $\overset\frown{AB}$ (điểm chính giữa cung)
-- $\widehat{MAJ}=\widehat{ABJ}$ (góc tạo bởi tiếp tuyến và dây)
-- $\overset\frown{AJ}=\overset\frown{JB}$ $\Rightarrow\widehat{ABJ}=\widehat{JAB}$ (góc nội tiếp chắn hai cung bằng nhau)
-- $\widehat{MAJ}=\widehat{JAB}$
+- $MA\perp OA$ (tiếp tuyến) $\Rightarrow\widehat{MAJ}=90^\circ-\widehat{OAJ}$
+- $MO\perp AB$ ($MO$ là trung trực của $AB$) $\Rightarrow\widehat{JAB}=90^\circ-\widehat{OJA}$
+- $OA=OJ$ $\Rightarrow\widehat{OAJ}=\widehat{OJA}$ $\Rightarrow\widehat{MAJ}=\widehat{JAB}$
 Vậy $J$ là giao của hai đường phân giác $MJ$, $AJ$ $\Rightarrow J$ là tâm đường tròn nội tiếp $\triangle MAB$.
 
 [HÌNH: c1-c6]
@@ -78,7 +82,8 @@ Vậy $J$ là giao của hai đường phân giác $MJ$, $AJ$ $\Rightarrow J$ l�
 (Nâng cao) Chứng minh $OH\cdot OM+MC\cdot MD=MO^2$.
 Bài giải:
 Bước 1: $OH\cdot OM=R^2$
-- $\triangle OAM$ vuông tại $A$, đường cao $AH$ $\Rightarrow OH\cdot OM=OA^2=R^2$ (hệ thức lượng)
+- $\widehat{OHA}=\widehat{OAM}=90^\circ$, $\widehat{AOM}$ chung $\Rightarrow\triangle OAH\backsim\triangle OMA$ (g.g)
+- $\Rightarrow\dfrac{OA}{OM}=\dfrac{OH}{OA}$ $\Rightarrow OH\cdot OM=OA^2=R^2$
 Bước 2: $MC\cdot MD=MA^2$
 - $MC\cdot MD=MA^2$ (câu @C1.2)
 Bước 3: Cộng lại
@@ -104,7 +109,8 @@ Bước 3: $OI\perp IK$ với $K$ là trung điểm của $MB$
 - Gọi $K$, $X$ lần lượt là trung điểm của $MB$, $HB$
 - $H$ là trung điểm của $AB$ $\Rightarrow HI=HX=\dfrac{AH}{2}$, $IX=AH$
 - $XK\parallel MH$, $XK=\dfrac{MH}{2}$ (đường trung bình $\triangle BHM$) $\Rightarrow XK\perp AB$
-- $OH\cdot MH=AH^2$ (hệ thức lượng trong $\triangle OAM$) $\Rightarrow\dfrac{OH}{IX}=\dfrac{HI}{XK}$
+- $\widehat{OHA}=\widehat{AHM}=90^\circ$, $\widehat{OAH}=\widehat{AMH}$ (cùng phụ với $\widehat{MAH}$) $\Rightarrow\triangle OHA\backsim\triangle AHM$ (g.g)
+- $\Rightarrow OH\cdot MH=AH^2$ $\Rightarrow\dfrac{OH}{IX}=\dfrac{HI}{XK}$
 - $\widehat{OHI}=\widehat{IXK}=90^\circ$ $\Rightarrow\triangle OHI\backsim\triangle IXK$ (c.g.c) $\Rightarrow\widehat{HOI}=\widehat{XIK}$
 - $\widehat{OIH}+\widehat{HOI}=90^\circ$ ($\triangle OHI$ vuông tại $H$) $\Rightarrow\widehat{OIK}=\widehat{OIH}+\widehat{XIK}=90^\circ$
 Bước 4: $K\equiv Q$
@@ -248,7 +254,7 @@ Bước 2: $\widehat{ANB}=\widehat{MIB}$
 Bước 3: $N$, $I$, $B$ thẳng hàng
 - Gọi $I'$ là giao điểm của $BN$ và $CD$
 - $AN\parallel MI'$ $\Rightarrow\widehat{MI'B}=\widehat{ANB}$ (đồng vị)
-- $\widehat{MI'B}=\widehat{MIB}$ $\Rightarrow I'\equiv I$ ($I$, $I'$ cùng thuộc tia $MD$, cùng nhìn $MB$ dưới một góc)
+- $\widehat{MI'B}=\widehat{MIB}$; nếu $I'$ khác $I$ thì hai góc đồng vị bằng nhau $\Rightarrow I'B\parallel IB$, vô lí $\Rightarrow I'\equiv I$
 Vậy $N$, $I$, $B$ thẳng hàng.
 
 [HÌNH: c3-c3]
@@ -257,9 +263,11 @@ Vậy $N$, $I$, $B$ thẳng hàng.
 (Nâng cao) Chứng minh $\dfrac{EC}{EM}=\dfrac{EI}{ED}$.
 Bài giải:
 Bước 1: $EA\cdot EB=EM\cdot EI$
-- $AB$, $MI$ là hai dây của đường tròn đường kính $MO$ cắt nhau tại $E$ (câu @C2.1) $\Rightarrow EA\cdot EB=EM\cdot EI$ (phương tích)
+- $M$, $A$, $I$, $B$ cùng thuộc đường tròn đường kính $MO$ (câu @C2.1) $\Rightarrow\widehat{MAB}=\widehat{MIB}$ (góc nội tiếp cùng chắn $\overset\frown{MB}$)
+- $\widehat{AEM}=\widehat{IEB}$ (đối đỉnh) $\Rightarrow\triangle EAM\backsim\triangle EIB$ (g.g)
+- $\Rightarrow\dfrac{EA}{EI}=\dfrac{EM}{EB}$ $\Rightarrow EA\cdot EB=EM\cdot EI$
 Bước 2: $EA\cdot EB=EC\cdot ED$
-- $AB$, $CD$ là hai dây của $(O)$ cắt nhau tại $E$ $\Rightarrow EA\cdot EB=EC\cdot ED$ (phương tích)
+- $\triangle EAC\backsim\triangle EDB$ (câu @C3.1) $\Rightarrow\dfrac{EA}{ED}=\dfrac{EC}{EB}$ $\Rightarrow EA\cdot EB=EC\cdot ED$
 Bước 3: Kết luận
 - $EM\cdot EI=EC\cdot ED$ $\Rightarrow\dfrac{EC}{EM}=\dfrac{EI}{ED}$
 Vậy $\dfrac{EC}{EM}=\dfrac{EI}{ED}$.
@@ -300,7 +308,10 @@ Bước 2: $\widehat{MAB}=\widehat{CIB}$
 - $M$, $A$, $I$, $O$, $B$ cùng thuộc một đường tròn (câu @C2.1) $\Rightarrow\widehat{MAB}=\widehat{MIB}$ (góc nội tiếp cùng chắn $\overset\frown{MB}$)
 - $C$ thuộc tia $IM$ $\Rightarrow\widehat{MIB}=\widehat{CIB}$
 Bước 3: Kết luận
-- $\widehat{CNB}=\widehat{CIB}$ $\Rightarrow B$, $C$, $I$, $N$ cùng thuộc một đường tròn (dấu hiệu tứ giác nội tiếp)
+- Đường tròn $(BCI)$ cắt $AB$ tại điểm thứ hai $N'$ $\Rightarrow\widehat{CN'B}=\widehat{CIB}$ (góc nội tiếp cùng chắn $\overset\frown{BC}$)
+- $\widehat{CNB}=\widehat{CIB}$ (bước 1, 2) $\Rightarrow\widehat{CN'B}=\widehat{CNB}$
+- Nếu $N'$ khác $N$ thì hai góc đồng vị bằng nhau $\Rightarrow CN'\parallel CN$, vô lí $\Rightarrow N'$ trùng $N$
+Vậy $B$, $C$, $I$, $N$ cùng thuộc một đường tròn.
 
 [HÌNH: c4-c2]
 
@@ -351,7 +362,7 @@ Bước 1: $A$, $C$, $I$, $X$ cùng thuộc một đường tròn
 - $CX\parallel MB$, $X\in AB$ $\Rightarrow\widehat{CXA}=\widehat{MBA}$ (đồng vị)
 - $\widehat{MBA}=\widehat{MIA}$ (góc nội tiếp cùng chắn $\overset\frown{MA}$, câu @C2.1)
 - $C$ thuộc tia $IM$ $\Rightarrow\widehat{MIA}=\widehat{CIA}$
-- $\widehat{CXA}=\widehat{CIA}$ $\Rightarrow A$, $C$, $I$, $X$ cùng thuộc một đường tròn (dấu hiệu tứ giác nội tiếp)
+- $\widehat{CXA}=\widehat{CIA}$ $\Rightarrow A$, $C$, $I$, $X$ cùng thuộc một đường tròn (chứng minh như bước 3 câu @C4.1, với đường tròn $(ACI)$)
 Bước 2: $IX\parallel BD$
 - $ACIX$ nội tiếp $\Rightarrow\widehat{CIX}=\widehat{CAX}$ (góc nội tiếp cùng chắn $\overset\frown{CX}$)
 - $\widehat{CAX}=\widehat{CAB}=\widehat{CDB}$ (góc nội tiếp cùng chắn $\overset\frown{CB}$ của $(O)$)
@@ -391,8 +402,9 @@ Chứng minh $OH\cdot OM=R^2$.
 Bài giải:
 Bước 1: $AH\perp OM$
 - $OA=OB$, $MA=MB$ (hai tiếp tuyến cắt nhau) $\Rightarrow OM$ là trung trực của $AB$ $\Rightarrow AH\perp OM$
-Bước 2: Hệ thức lượng
-- $\triangle OAM$ vuông tại $A$, đường cao $AH$ $\Rightarrow OH\cdot OM=OA^2$ (hệ thức lượng)
+Bước 2: $\triangle OAH\backsim\triangle OMA$
+- $\widehat{OHA}=\widehat{OAM}=90^\circ$, $\widehat{AOM}$ chung $\Rightarrow\triangle OAH\backsim\triangle OMA$ (g.g)
+- $\Rightarrow\dfrac{OA}{OM}=\dfrac{OH}{OA}$ $\Rightarrow OH\cdot OM=OA^2$
 Vậy $OH\cdot OM=R^2$.
 
 [HÌNH: c5-c3]

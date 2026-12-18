@@ -54,9 +54,9 @@ const a1 = (() => {
   kiem(bang(dai(A, E) / dai(A, B), dai(A, F) / dai(A, C)) && bang(dai(A, E) / dai(A, B), dai(E, F) / dai(B, C)), 'a1 △AEF ∽ △ABC')
   kiem(bang(dai(H, E) / dai(H, C), dai(H, F) / dai(H, B)) && bang(dai(H, E) / dai(H, C), dai(E, F) / dai(B, C)), 'a1 △HEF ∽ △HCB')
   kiem(bang(goc(F, D, H), goc(H, D, E)) && bang(goc(D, E, H), goc(H, E, F)) && bang(goc(E, F, H), goc(H, F, D)), 'a1 H là tâm nội tiếp DEF')
-  const tx = xoay90(A)
-  const Xa = cong(A, nhan(tx, 0.55)), Xb = cong(A, nhan(tx, -0.55)), Xx = cungPhia(A, C, Xa, B) ? Xb : Xa      // x và B khác phía AC
-  kiem(!cungPhia(A, C, Xx, B) && vuongTai(A, O, Xx) && bang(goc(Xx, A, C), goc(A, B, C)) && bang(goc(Xx, A, C), goc(A, E, F)), 'a1 Ax ∥ EF (so le trong)')
+  const K = nhan(A, -1)      // AK là đường kính
+  kiem(bang(goc(A, E, F), goc(A, B, C)) && bang(goc(A, B, C), goc(A, K, C)) && vuongTai(C, A, K) && bang(goc(A, E, F) + goc(K, A, C), 90), 'a1 ∠AEF = ∠AKC, ∠AEF + ∠KAC = 90°')
+  kiem(bang(dai(A, E) / dai(A, F), dai(A, B) / dai(A, C)) && bang(dai(A, E) / dai(A, D), dai(A, H) / dai(A, C)) && bang(dai(H, A) / dai(H, B), dai(H, E) / dai(H, D)) && bang(dai(H, B) / dai(H, C), dai(H, F) / dai(H, E)), 'a1 c4, c5 các cặp tam giác đồng dạng')
   kiem(Math.abs(A[0] * (F[0] - E[0]) + A[1] * (F[1] - E[1])) < 1e-9, 'a1 OA ⊥ EF')
   kiem(songSong(E, F, P, Q) && Math.abs(A[0] * (P[0] - Q[0]) + A[1] * (P[1] - Q[1])) < 1e-9 && bang(dai(A, P), dai(A, Q)), 'a1 EF ∥ PQ, OA ⊥ PQ, AP = AQ')
   kiem(cungPhia(B, E, F, Q) && nam(E, B, P) && bang(goc(Q, P, B), goc(F, E, B)), 'a1 E giữa B, P; F, Q cùng phía BE; ∠QPB = ∠FEB')
@@ -92,10 +92,11 @@ const a1 = (() => {
   const N = cat(J, M, E, F), eF = tru(F, E)
   const K1 = cat(S, cong(S, eF), A, B), T = cat(S, cong(S, eF), A, C)
   kiem(songSong(J, M, A, O) && bang(dai(J, M), 1) && vuongTai(N, J, E) && bang(dai(N, E), dai(N, F)), 'a1 JM ∥ AO, N trung điểm EF')
+  kiem(bang(goc(O, B, A), 90 - goc(A, C, B)) && bang(goc(O, C, A), 90 - goc(A, B, C)) && vuongTai(D, J, M), 'a1 ∠OBA = 90° − ∠C, ∠OCA = 90° − ∠B, ∠JDM = 90°')
   kiem(thangHang(A, N, S), 'a1 A, N, S thẳng hàng')
   kiem(bang(dai(S, T), dai(S, C)) && bang(goc(S, T, C), goc(S, C, T)) && bang(goc(S, C, T), goc(A, B, C)) && bang(goc(S, T, C), goc(A, E, F)) && nam(C, A, T), 'a1 △TSC cân tại S')
   kiem(bang(dai(S, K1), dai(S, B)) && bang(dai(S, K1), dai(S, T)) && bang(goc(S, K1, B), goc(S, B, K1)) && bang(goc(S, K1, B), goc(A, C, B)) && bang(goc(S, B, K1), goc(A, C, B)) && nam(B, A, K1), 'a1 SK = SB = ST')
-  return { A, B, C, D, E, F, H, M, J, P, Q, U, V, I, X1, N9, G, L, S, N, K1, T, tx, Xx, t110, t80 }
+  return { A, B, C, D, E, F, H, M, J, P, Q, U, V, I, X1, N9, G, L, S, N, K1, T, K, t110, t80 }
 })()
 
 // ════════════════ Bài toán A2 ════════════════
@@ -127,7 +128,7 @@ const a3 = (() => {
 
 // ════════════════ Hình — A1 ════════════════
 {
-  const { A, B, C, D, E, F, H, M, J, P, Q, U, V, I, X1, N9, G, L, S, N, K1, T, tx, Xx, t110, t80 } = a1
+  const { A, B, C, D, E, F, H, M, J, P, Q, U, V, I, X1, N9, G, L, S, N, K1, T, K, t110, t80 } = a1
   const tg = (b) => b.daGiac([A, B, C])
   const r = (p, q) => dai(p, q) / 2
   const NB = giua(B, H), NC = giua(C, H), NAB = giua(A, B), NAC = giua(A, C)
@@ -145,13 +146,13 @@ const a3 = (() => {
     .doan(A, D).doan(B, E).doan(C, F).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A)
     .tronNet(NB, r(B, H)).tronNet(NC, r(C, H)).net(D, E).net(D, F).diem(P3).xong()
 
-  HINH_A1['a1-c4'] = tg(khung({ A, B, C, D, E, F, H }, false, [...vien(M, r(B, C)), ...vien(NC, r(C, H))]))
+  HINH_A1['a1-c4'] = tg(khung({ A, B, C, D, E, F, H }))
     .doan(A, D).doan(B, E).doan(C, F).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A)
-    .tronNet(M, r(B, C)).tronNet(NC, r(C, H)).do(A, E).do(A, F).do(A, H).diem(P3).xong()
+    .do(A, E).do(A, F).do(A, H).diem(P3).xong()
 
-  HINH_A1['a1-c5'] = tg(khung({ A, B, C, D, E, F, H }, false, [...vien(NAB, r(A, B)), ...vien(M, r(B, C))]))
+  HINH_A1['a1-c5'] = tg(khung({ A, B, C, D, E, F, H }))
     .do(A, D).do(B, E).do(C, F).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A)
-    .tronNet(NAB, r(A, B)).tronNet(M, r(B, C)).diem(P3).xong()
+    .diem(P3).xong()
 
   HINH_A1['a1-c6'] = tg(khung({ A, B, C, D, E, H }))
     .vung([D, B, H], LAM).vung([D, A, C], HONG, 0.7).doan(B, E).doan(A, D).vuong(D, A, B).vuong(E, B, A)
@@ -170,10 +171,10 @@ const a3 = (() => {
 
   HINH_A1['a1-c9'] = (() => {
     const T0 = cat(O, A, E, F)
-    return tg(khung({ A, B, C, E, F, O, X: Xx }, true))
-      .nhat(A, D).doan(B, E).doan(C, F).net(A, Xx).doan(E, F).do(O, A).do(E, F).vuong(T0, A, E, DO)
-      .goc(A, Xx, C, 1, DO, 16).goc(E, A, F, 1, DO, 16)
-      .diem('A:90 B:200 C:-20 E:30 F:150 O:-30 X:140').xong()
+    return tg(khung({ A, B, C, E, F, O, K }, true))
+      .nhat(A, D).doan(B, E).doan(C, F).net(O, K).net(K, C).vuong(C, A, K, DO).do(O, A).do(E, F).vuong(T0, A, E, DO)
+      .goc(E, A, F, 1, XANH, 14).goc(B, A, C, 1, XANH, 18).goc(K, A, C, 1, XANH, 18)
+      .diem('A:90 B:200 C:-20 E:30 F:150 O:-30 K:-80').xong()
   })()
 
   HINH_A1['a1-c10'] = (() => {
@@ -223,10 +224,10 @@ const a3 = (() => {
       .diem('A:90 B:200 C:-20 E:30 F:150 H:60 O:130 X!:-90').xong()
   })()
 
-  HINH_A1['a1-c18'] = tg(khung({ A, B, C, D, E, F, M }, false, vien(N9, 0.5)))
-    .nhat(A, D).nhat(B, E).nhat(C, F).tronNet(N9, 0.5).net(D, E).net(E, F).net(F, D).net(M, E).net(M, F)
-    .goc(D, E, F, 2, DO, 14).goc(M, E, F, 2, DO, 14)
-    .diem('A:90 B:200 C:-20 D:-90 E:30 F:150 M!:-60').xong()
+  HINH_A1['a1-c18'] = tg(khung({ A, B, C, D, E, F, H, J, M }, false, vien(N9, 0.5)))
+    .doan(A, D).nhat(B, E).nhat(C, F).tronNet(N9, 0.5).net(J, M).net(J, E).net(J, F).net(M, E).net(M, F)
+    .vuong(E, J, M, DO).vuong(F, J, M, DO).vuong(D, J, M)
+    .diem('A:90 B:200 C:-20 D:-100 E:30 F:150 H:180 J:70 M!:-60').xong()
 
   HINH_A1['a1-c19'] = tg(khung({ A, B, C, D, E, F, H }))
     .vung([H, B, C], HONG, 0.8).do(A, D).do(B, E).do(C, F).vuong(D, A, B).vuong(E, B, A).vuong(F, C, A).diem(P3).xong()
@@ -248,14 +249,14 @@ const a3 = (() => {
 
   HINH_A1['a1-c23'] = (() => {
     return tg(khung({ A, B, C, E, F, J, M, N, O, S, K: K1, T }, true))
-      .nhat(A, D).nhat(B, E).nhat(C, F).doan(S, B).doan(S, C).doan(S, O).doan(E, F).doan(J, M).net(K1, T).do(A, S).vuong(M, C, S)
+      .nhat(A, D).nhat(B, E).nhat(C, F).doan(S, B).doan(S, C).doan(S, O).net(O, B).net(O, A).vuong(B, O, S).doan(E, F).doan(J, M).net(K1, T).net(B, K1).net(C, T).do(A, S).vuong(M, C, S)
       .diem('A:90 B:200 C:-20 E:30 F:150 J:100 M:-90 N!:60 O:-30 S:0 K:180 T:-90').xong()
   })()
 
-  HINH_A1['a1-c24'] = tg(khung({ A, B, C, E, F, S, T }))
-    .nhat(A, D).nhat(B, E).nhat(C, F).doan(E, F).doan(S, B).doan(S, C).doan(C, T).do(S, T).do(S, C).gach(S, T, 2, DO).gach(S, C, 2, DO)
+  HINH_A1['a1-c24'] = tg(khung({ A, B, C, E, F, O, S, T }))
+    .nhat(A, D).nhat(B, E).nhat(C, F).doan(E, F).doan(S, B).doan(S, C).net(O, A).net(O, C).vuong(C, O, S, DO).doan(C, T).do(S, T).do(S, C).gach(S, T, 2, DO).gach(S, C, 2, DO)
     .goc(T, S, C, 1, DO, 16).goc(C, S, T, 1, DO, 16)
-    .diem('A:90 B:200 C:-20 E:30 F:150 S:0 T:-90').xong()
+    .diem('A:90 B:200 C:-20 E:30 F:150 O:-90 S:0 T:-90').xong()
 }
 
 // ════════════════ Hình — A2 ════════════════

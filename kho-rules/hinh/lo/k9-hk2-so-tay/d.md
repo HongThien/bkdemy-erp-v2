@@ -30,12 +30,17 @@ Vậy $M,A,O,B\in(S)$ nên $MAOB$ nội tiếp, và $OM\parallel AD$.
 Chứng minh $MB^2=ME\cdot MD=MH\cdot MO$ và tứ giác $HEDO$ nội tiếp.
 Bài giải:
 Bước 1: $MB^2=ME\cdot MD$
-- $MB$ là tiếp tuyến, $MED$ là cát tuyến $\Rightarrow MB^2=ME\cdot MD$ (phương tích)
+- $\widehat{BED}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) $\Rightarrow\widehat{MEB}=90^\circ$
+- $\widehat{MEB}=\widehat{MBD}=90^\circ$, chung $\widehat{M}$ $\Rightarrow\triangle MBE\backsim\triangle MDB$ (g.g)
+- $\Rightarrow\dfrac{MB}{MD}=\dfrac{ME}{MB}$ $\Rightarrow MB^2=ME\cdot MD$
 Bước 2: $MB^2=MH\cdot MO$
 - $OM\perp AB$ tại $H$ (câu @D1.1) $\Rightarrow BH\perp MO$
-- $\triangle MBO$ vuông tại $B$, $BH\perp MO$ $\Rightarrow MB^2=MH\cdot MO$ (hệ thức lượng)
+- $\widehat{MHB}=\widehat{MBO}=90^\circ$, $\widehat{BMO}$ chung $\Rightarrow\triangle MBH\backsim\triangle MOB$ (g.g)
+- $\Rightarrow\dfrac{MB}{MO}=\dfrac{MH}{MB}$ $\Rightarrow MB^2=MH\cdot MO$
 Bước 3: $HEDO$ nội tiếp
-- $ME\cdot MD=MH\cdot MO$ $\Rightarrow H,E,D,O$ cùng thuộc một đường tròn (phương tích đảo)
+- Đường tròn $(EDO)$ cắt tia $MO$ tại điểm thứ hai $H'$ $\Rightarrow\widehat{MH'E}=\widehat{MDO}$ (cùng bù với $\widehat{EH'O}$)
+- Chung $\widehat{M}$ $\Rightarrow\triangle MH'E\backsim\triangle MDO$ (g.g) $\Rightarrow MH'\cdot MO=ME\cdot MD$
+- $MH\cdot MO=ME\cdot MD$ (bước 1, 2) $\Rightarrow MH'=MH$ $\Rightarrow H'$ trùng $H$
 Vậy $MB^2=ME\cdot MD=MH\cdot MO$ và $HEDO$ nội tiếp.
 
 [HÌNH: d1-c3]
@@ -47,7 +52,7 @@ Bước 1: $\widehat{MHE}=\widehat{ODE}$
 - $\widehat{MHE}+\widehat{EHO}=180^\circ$ (kề bù)
 - $\widehat{EHO}+\widehat{EDO}=180^\circ$ ($HEDO$ nội tiếp, câu @D1.2) $\Rightarrow\widehat{MHE}=\widehat{ODE}$
 Bước 2: $\widehat{HDO}=\widehat{OMD}$
-- $\triangle OBM$ vuông tại $B$, $BH\perp OM$ $\Rightarrow OB^2=OH\cdot OM$ (hệ thức lượng)
+- $\widehat{OHB}=\widehat{OBM}=90^\circ$, $\widehat{BOM}$ chung $\Rightarrow\triangle OBH\backsim\triangle OMB$ (g.g) $\Rightarrow OB^2=OH\cdot OM$
 - $OD=OB$ $\Rightarrow OD^2=OH\cdot OM$ $\Rightarrow\dfrac{OH}{OD}=\dfrac{OD}{OM}$
 - chung $\widehat{O}$ $\Rightarrow\triangle OHD\backsim\triangle ODM$ (c.g.c) $\Rightarrow\widehat{HDO}=\widehat{OMD}$
 Bước 3: $\widehat{OMD}=\widehat{HBE}$
@@ -132,7 +137,7 @@ Vậy $A,O,X$ thẳng hàng.
 (Nâng cao) Tia $OM$ cắt $(O)$ tại $P$. Chứng minh $PH\cdot PO=PM\cdot OH$.
 Bài giải:
 Bước 1: $OH\cdot OM=R^2$
-- $\triangle OBM$ vuông tại $B$, $BH\perp OM$ $\Rightarrow OB^2=OH\cdot OM$ (hệ thức lượng)
+- $\widehat{OHB}=\widehat{OBM}=90^\circ$, $\widehat{BOM}$ chung $\Rightarrow\triangle OBH\backsim\triangle OMB$ (g.g) $\Rightarrow OB^2=OH\cdot OM$
 - $OB=R$ $\Rightarrow OH\cdot OM=R^2$
 Bước 2: $PH=R-OH$ và $PM=OM-R$
 - $OH=\dfrac{R^2}{OM}<R=OP$ $\Rightarrow H$ nằm giữa $O$ và $P$ $\Rightarrow PH=R-OH$
@@ -156,7 +161,8 @@ Bước 2: $\triangle YLB\backsim\triangle MBD$
 - $LY=\dfrac{LS}{2}$, $BD=2\,OB$ $\Rightarrow\dfrac{LY}{BM}=\dfrac{BL}{BD}$
 - $\widehat{YLB}=\widehat{MBD}=90^\circ$ $\Rightarrow\triangle YLB\backsim\triangle MBD$ (c.g.c) $\Rightarrow\widehat{LBY}=\widehat{BDM}$
 Bước 3: $B$, $E$, $Y$ thẳng hàng
-- $\widehat{MBE}=\widehat{BDM}$ (góc tạo bởi tiếp tuyến và dây) $\Rightarrow\widehat{LBY}=\widehat{MBE}$
+- $\widehat{MBD}=90^\circ$ $\Rightarrow\widehat{MBE}=90^\circ-\widehat{EBD}$; $\triangle BED$ vuông tại $E$ $\Rightarrow\widehat{BDE}=90^\circ-\widehat{EBD}$
+- $\Rightarrow\widehat{MBE}=\widehat{BDE}=\widehat{BDM}$ $\Rightarrow\widehat{LBY}=\widehat{MBE}$
 - $Y$ và $E$ cùng phía đối với $BM$ $\Rightarrow$ hai tia $BY$, $BE$ trùng nhau
 Vậy $BE$ đi qua trung điểm $Y$ của $SL$.
 
@@ -170,7 +176,7 @@ Vậy $BE$ đi qua trung điểm $Y$ của $SL$.
 Bài giải:
 Bước 1: $BGFH$ nội tiếp
 - $\widehat{BGF}=90^\circ$ ($FG\perp BD$), $\widehat{BHF}=90^\circ$ ($BH\perp MO$)
-- $\widehat{BGF}+\widehat{BHF}=180^\circ$ $\Rightarrow BGFH$ nội tiếp (dấu hiệu tứ giác nội tiếp)
+- $\widehat{BGF}=\widehat{BHF}=90^\circ$ $\Rightarrow B$, $G$, $F$, $H$ cùng thuộc đường tròn đường kính $BF$ (trung tuyến ứng với cạnh huyền)
 Bước 2: $\widehat{BHG}=\widehat{BFG}$
 - $BGFH$ nội tiếp $\Rightarrow\widehat{BHG}=\widehat{BFG}$ (góc nội tiếp cùng chắn $\overset\frown{BG}$)
 Bước 3: $HG\perp HD$
@@ -225,7 +231,7 @@ Bước 1: $AD=2\,OH$
 - $OM$ là trung trực của $AB$ (câu @D1.1) $\Rightarrow H$ là trung điểm của $AB$
 - $H$, $O$ là trung điểm của $AB$, $BD$ $\Rightarrow AD=2\,OH$ (đường trung bình $\triangle ABD$)
 Bước 2: $\dfrac{AD}{AH}=\dfrac{HB}{HW}$
-- $\triangle MAO$ vuông tại $A$, $AH\perp MO$ $\Rightarrow AH^2=OH\cdot MH$ (hệ thức lượng)
+- $\widehat{OHA}=\widehat{AHM}=90^\circ$, $\widehat{OAH}=\widehat{AMH}$ (cùng phụ với $\widehat{MAH}$) $\Rightarrow\triangle OHA\backsim\triangle AHM$ (g.g)
 - $\Rightarrow\dfrac{OH}{AH}=\dfrac{AH}{MH}$
 - $HB=AH$, $HW=\dfrac{MH}{2}$ $\Rightarrow\dfrac{HB}{HW}=\dfrac{2\,AH}{MH}=\dfrac{2\,OH}{AH}=\dfrac{AD}{AH}$
 Bước 3: $\widehat{ADH}=\widehat{HBW}$
@@ -254,11 +260,13 @@ Bước 2: $\widehat{DHK}=\widehat{ABD}-\widehat{BDH}$
 Bước 3: $DK^2=DI\cdot DH$
 - $\widehat{DKI}=\widehat{DHK}$ (bước 1, bước 2), chung $\widehat{D}$ $\Rightarrow\triangle DKI\backsim\triangle DHK$ (g.g)
 - $\Rightarrow\dfrac{DK}{DH}=\dfrac{DI}{DK}$ $\Rightarrow DK^2=DI\cdot DH$
-Bước 4: $C,A,H,I$ cùng thuộc một đường tròn
-- $\triangle DKA$ vuông tại $K$, $KC\perp DA$ $\Rightarrow DK^2=DC\cdot DA$ (hệ thức lượng)
-- $DC\cdot DA=DI\cdot DH$, $D$ nằm ngoài hai đoạn $CA$, $IH$ $\Rightarrow C,A,H,I$ cùng thuộc một đường tròn (phương tích đảo)
+Bước 4: $DC\cdot DA=DI\cdot DH$
+- $\widehat{DCK}=\widehat{DKA}=90^\circ$, chung $\widehat{ADK}$ $\Rightarrow\triangle DKC\backsim\triangle DAK$ (g.g)
+- $\Rightarrow\dfrac{DK}{DA}=\dfrac{DC}{DK}$ $\Rightarrow DK^2=DC\cdot DA$
+- $DK^2=DI\cdot DH$ (bước 3) $\Rightarrow DC\cdot DA=DI\cdot DH$
 Bước 5: $C$, $I$, $V$ thẳng hàng
-- $\widehat{DIC}=\widehat{DAH}$ (góc ngoài của tứ giác nội tiếp $CAHI$) $\Rightarrow\widehat{DIC}=90^\circ$
+- $\dfrac{DC}{DH}=\dfrac{DI}{DA}$, chung $\widehat{ADH}$ $\Rightarrow\triangle DCI\backsim\triangle DHA$ (c.g.c)
+- $\widehat{DAB}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) $\Rightarrow\widehat{DIC}=\widehat{DAH}=90^\circ$
 - $CI\perp DH$, $VI\perp DH$ $\Rightarrow C,I,V$ thẳng hàng
 Vậy $C$, $I$, $V$ thẳng hàng.
 
@@ -293,7 +301,8 @@ Bước 1: $\widehat{COD}=90^\circ$
 - $\widehat{AOM}+\widehat{MOB}=180^\circ$ (kề bù) $\Rightarrow\widehat{COD}=\dfrac{180^\circ}{2}=90^\circ$
 Bước 2: $AC\cdot BD=R^2$
 - $AC=CM$, $BD=DM$ (hai tiếp tuyến cắt nhau) $\Rightarrow AC\cdot BD=CM\cdot DM$
-- $\triangle COD$ vuông tại $O$, $OM\perp CD$ $\Rightarrow CM\cdot DM=OM^2=R^2$ (hệ thức lượng)
+- $\widehat{CMO}=\widehat{OMD}=90^\circ$, $\widehat{MCO}=\widehat{MOD}$ (cùng phụ với $\widehat{MOC}$) $\Rightarrow\triangle CMO\backsim\triangle OMD$ (g.g)
+- $\Rightarrow\dfrac{CM}{OM}=\dfrac{MO}{MD}$ $\Rightarrow CM\cdot DM=OM^2=R^2$
 Vậy $\widehat{COD}=90^\circ$ và $AC\cdot BD=R^2$.
 
 [HÌNH: d2-c3]
@@ -313,8 +322,11 @@ Vậy $\widehat{CAM}=\widehat{ODM}$.
 ##VD
 Gọi $P$ là giao điểm của $CD$ và $AB$. Chứng minh $PA\cdot PO=PC\cdot PM$.
 Bài giải:
-Bước 1: $PA\cdot PO=PC\cdot PM$
-- $ACMO$ nội tiếp (câu @D2.1), $PAO$ và $PMC$ là hai cát tuyến của $(N)$ $\Rightarrow PA\cdot PO=PM\cdot PC$ (phương tích)
+Bước 1: $\triangle PAC\backsim\triangle PMO$
+- $CA\perp AB$, $OM\perp CD$ (tiếp tuyến) $\Rightarrow\widehat{PAC}=\widehat{PMO}=90^\circ$
+- Chung $\widehat{P}$ $\Rightarrow\triangle PAC\backsim\triangle PMO$ (g.g)
+Bước 2: Lập tỉ số
+- $\dfrac{PA}{PM}=\dfrac{PC}{PO}$ $\Rightarrow PA\cdot PO=PC\cdot PM$
 Vậy $PA\cdot PO=PC\cdot PM$.
 
 [HÌNH: d2-c5]

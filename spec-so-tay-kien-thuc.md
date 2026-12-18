@@ -73,7 +73,9 @@ Vậy …                                       ← dòng kết: in đậm, có 
 - Chia **bước trước**: mỗi bước là một điều trung gian cần chứng minh; bên trong là các dòng siêu ngắn, **hướng làm**, không giải thích dài.
 - Mỗi dòng: **điều đã có ⇒ điều suy ra (lý do ngắn)**. Dùng ký hiệu, hạn chế lời văn. Vd:
   `$IC\parallel DF$ $\Rightarrow\triangle BIC\backsim\triangle BDF$ $\Rightarrow\dfrac{IC}{DF}=\dfrac{BI}{BD}$`
-- Lý do trong ngoặc ngắn nhất có thể: "(hai tiếp tuyến cắt nhau)", "(góc nội tiếp chắn nửa đường tròn)", "(Thales)", "(c.g.c)", "(đường trung bình)", "(hệ thức lượng)".
+- Lý do trong ngoặc ngắn nhất có thể: "(hai tiếp tuyến cắt nhau)", "(góc nội tiếp chắn nửa đường tròn)", "(Thales)", "(c.g.c)", "(đường trung bình)".
+- **Lời giải bài toán chỉ dùng kiến thức trong sách giáo khoa (Thùy 18/12):** bổ đề không có trong sách (góc tạo bởi tiếp tuyến và dây, phương tích, dấu hiệu tứ giác nội tiếp, hệ thức lượng, mẹ con…) muốn dùng phải chứng minh ⇒ không ưu tiên, viết bằng **góc nội tiếp, góc ở tâm, tam giác đồng dạng**. Danh sách cấm: `spec-giai-bai.md` (mục K9). Phần Bổ đề của sổ tay vẫn có các bổ đề đó để học sinh nhìn ra hướng, kèm chứng minh cũng bằng kiến thức sách, và ghi rõ là không có trong sách. Bảng cách thay: `kho-rules/hinh/lo/k9-hk2-so-tay/brief-tram.md`.
+- **Hình vẽ không được trông như trường hợp đặc biệt (Thùy 18/12):** tứ giác nội tiếp vẽ lệch hẳn, không giống hình chữ nhật; góc đang nói tới phải đủ to để nhìn.
 - Bốn điểm cùng thuộc đường tròn (hai góc vuông chung cạnh huyền): K9 dùng **trung tuyến ứng với cạnh huyền** — gọi trung điểm cạnh huyền, chỉ ra cách đều 4 điểm (theo ví dụ Thùy đưa 06/12; câu 1, 2, 22 Phần Hình K9).
 - Câu sau dùng kết quả câu trước: ghi "(câu N)" làm lý do.
 

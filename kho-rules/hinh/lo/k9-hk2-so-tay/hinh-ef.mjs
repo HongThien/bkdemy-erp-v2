@@ -83,12 +83,13 @@ export const HINH_EF = {}
     .goc(N, A, M, 1, DO, 17).goc(B, A, C, 1, DO, 17)
     .diem('A:90 B:200 C:-20 M:180 N:20').xong()
 
-  const tA = [-(A[1] - O[1]), A[0] - O[0]] // phương tiếp tuyến tại A (⊥ OA)
-  HINH_EF['e1-c5'] = nen({ A, B, C, O, M, N })
+  const L5 = [-A[0], -A[1]]
+  kiem(bang(goc(A, N, M), goc(A, L5, C)) && bang(goc(A, C, L5), 90) && bang(goc(A, N, M) + goc(L5, A, C), 90), 'E1 c5 ∠ANM = ∠ALC, ∠ANM + ∠LAC = 90°')
+  HINH_EF['e1-c5'] = nen({ A, B, C, D, O, M, N, L: L5 })
     .daGiac([A, B, C]).doan(D, M).doan(D, N).doan(A, D)
-    .net([A[0] - tA[0] * 0.9, A[1] - tA[1] * 0.9], [A[0] + tA[0] * 0.9, A[1] + tA[1] * 0.9])
-    .do(M, N).do(O, A).vuong(A, O, [A[0] + tA[0], A[1] + tA[1]], DO)
-    .diem('A:60 B:200 C:-20 O:-90 M:180 N:20').xong()
+    .net(O, L5).net(L5, C).vuong(C, A, L5, DO).do(M, N).do(O, A)
+    .goc(N, A, M, 1, XANH, 16).goc(B, A, C, 1, XANH, 18).goc(L5, A, C, 1, XANH, 18)
+    .diem('A:90 B:200 C:-20 D:-90 O:20 M:180 N:20 L:-90').xong()
 
   HINH_EF['e1-c6'] = khung({ A: A6, B: B6, C: C6, O, D: D6, M: M6, N: N6, L: L6 }).tron(O, R, { mau: NHAT, day: 1.1 })
     .daGiac([A6, B6, C6]).doan(A6, D6).doan(D6, M6).doan(D6, N6).vuong(M6, A6, D6).vuong(N6, A6, D6)
@@ -149,6 +150,7 @@ export const HINH_EF = {}
   kiem(bang(dai(C, M) * dai(C, A), dai(N, M) ** 2) && bang(dai(C, N) * dai(C, B), dai(N, M) ** 2), 'E2 CM·CA = CN·CB = MN²')
   kiem(bang(dai(I, M), dai(A, H) / 2) && vuongGoc(I, M, N) || bang((M[0] - I[0]) * (N[0] - M[0]) + (M[1] - I[1]) * (N[1] - M[1]), 0), 'E2 MN ⊥ IM')
 
+  kiem(dai(Q, A) < dai(Q, B) && bang(goc(Q, M, A), goc(Q, B, N)) && bang(goc(Q, S, A), goc(Q, B, C)) && bang(goc(Q, S, M), goc(Q, N, C)), 'E2 c9 các cặp góc bù')
   const nen = (P, o = {}) => ve(P, { them: [[0, 1], ...(o.them || [])] }).cung(O, R, 0, 180).doan(A, B)
   HINH_EF['e2-c1'] = nen({ A, B, C, H, M, N })
     .doan(A, C).doan(B, C).doan(C, H).doan(H, M).doan(H, N).vuong(C, A, B).vuong(H, C, A).vuong(M, H, C).vuong(N, H, C)
@@ -190,10 +192,13 @@ export const HINH_EF = {}
     .do(C, O).vuong(Z, C, M, DO, 6)
     .diem('A:200 B:-20 C:90 O:-90 H:-60 M:150 N:30 Z:0').xong()
 
-  HINH_EF['e2-c9'] = ve({ A, B, C, H, M, N, S, Q }, { them: [[0, 1]] }).cung(O, R, 0, 180).doan(A, B).doan(Q, B)
-    .doan(A, C).doan(B, C).doan(C, H).doan(H, M).doan(H, N).doan(M, N).doan(Q, M).tron(G, rG)
-    .do(Q, C).doan(C, S)
-    .diem('A:200 B:-20 C:90 H:-90 M:150 N:30 S!:0 Q:-90').xong()
+  // C lệch ít hơn các câu khác để Q ra xa A (hình đỡ chật).
+  const U9 = dung(117), S9 = giaoTronTron(O, R, U9.G, dai(U9.C, U9.H) / 2, U9.C), C9 = U9.C, Q9 = U9.Q
+  kiem(thangHang(C9, S9, Q9) && bang(goc(Q9, S9, U9.M), goc(Q9, U9.N, C9)) && bang(goc(Q9, S9, A), goc(Q9, B, C9)), 'E2 c9 (C = 117°)')
+  HINH_EF['e2-c9'] = ve({ A, B, C: C9, H: U9.H, M: U9.M, N: U9.N, S: S9, Q: Q9 }, { them: [[0, 1]], rong: 360 }).cung(O, R, 0, 180).doan(A, B).doan(Q9, B)
+    .doan(A, C9).doan(B, C9).doan(C9, U9.H).doan(U9.H, U9.M).doan(U9.H, U9.N).doan(U9.M, U9.N).doan(Q9, U9.M).tron(U9.G, dai(C9, U9.H) / 2)
+    .do(Q9, C9).net(A, S9).net(S9, U9.M)
+    .diem('A:-90 B:-20 C:90 H:-90 M:-20 N:30 S!:120 Q:-90').xong()
 
   HINH_EF['e2-c10'] = nen({ A, B, C, H, M, N, I, K })
     .doan(A, C).doan(B, C).doan(C, H).doan(H, M).doan(H, N).cung(I, dai(A, H) / 2, 0, 180).cung(K, dai(H, B) / 2, 0, 180)
@@ -282,16 +287,17 @@ export const HINH_EF = {}
     .vuong(U, A, B).vuong(V, A, B).tronNet(giua(A, B), dai(A, B) / 2)
     .diem('A:90 B:200 C:-20 U:-90 V:200 W:-20').xong()
 
-  HINH_EF['e3-c9'] = ve({ A, B, C, U, V, W }, { them: vien(O, R) }).tron(O, R)
-    .daGiac([A, B, C]).doan(ra(B, V), V).doan(ra(C, W), W).doan(A, U).doan(A, W).doan(U, W).vuong(U, A, B).vuong(W, A, C)
+  kiem(bang(goc(A, C, W), 90 - goc(O, C, A)) && bang(goc(A, C, W), goc(A, O, C) / 2) && bang(goc(A, B, V), 90 - goc(O, B, A)) && bang(goc(A, B, V), goc(A, O, B) / 2), 'E3 c9–10 ∠ACW = ½∠AOC, ∠ABV = ½∠AOB')
+  HINH_EF['e3-c9'] = ve({ A, B, C, O, U, V, W }, { them: vien(O, R) }).tron(O, R)
+    .daGiac([A, B, C]).doan(ra(B, V), V).doan(ra(C, W), W).doan(A, U).doan(A, W).doan(U, W).net(O, A).net(O, C).vuong(U, A, B).vuong(W, A, C).vuong(C, O, W, DO, 6)
     .tronNet(giua(A, C), dai(A, C) / 2).goc(U, A, W, 1, DO, 17).goc(B, A, C, 1, DO, 17)
-    .diem('A:90 B:200 C:-20 U:-90 V:200 W:-20').xong()
+    .diem('A:90 B:200 C:-80 O:200 U:-90 V:200 W:-20').xong()
 
-  HINH_EF['e3-c10'] = ve({ A, B, C, U, V, W }, { them: vien(O, R) }).tron(O, R)
+  HINH_EF['e3-c10'] = ve({ A, B, C, O, U, V, W }, { them: vien(O, R) }).tron(O, R)
     .vung([A, V, U], LAM).vung([A, U, W], HONG)
-    .daGiac([A, B, C]).doan(ra(B, V), V).doan(ra(C, W), W).doan(A, V).doan(A, W).doan(V, U).doan(U, W).vuong(U, A, B)
+    .daGiac([A, B, C]).doan(ra(B, V), V).doan(ra(C, W), W).doan(A, V).doan(A, W).doan(V, U).doan(U, W).net(O, B).net(O, A).vuong(U, A, B).vuong(B, O, V, DO, 6)
     .do(A, U)
-    .diem('A:90 B:200 C:-20 U:-90 V:200 W:-20').xong()
+    .diem('A:90 B:-110 C:-20 O:0 U:-90 V:200 W:-20').xong()
 }
 
 // ═════════ F1 — △ABC vuông tại A; M ∈ AC; đường tròn (O) đường kính MC cắt BC tại E, cắt BM tại D ═════════
@@ -326,7 +332,7 @@ export const HINH_EF = {}
 
   HINH_EF['f1-c2'] = nen({ A, B, C, D, M, E })
     .vung([B, D, E], HONG).vung([B, C, M], LAM).doan(A, B).doan(A, C).doan(B, C).doan(B, D).doan(D, E).doan(E, M)
-    .vuong(A, B, C).do(D, E)
+    .vuong(A, B, C).do(D, E).goc(D, B, E, 1, XANH, 20).goc(C, B, M, 1, XANH, 24)
     .diem('A:200 B:90 C:-20 D:-60 M:90 E:45').xong()
 
   HINH_EF['f1-c3'] = nen({ A, B, C, D, M, E })
