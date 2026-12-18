@@ -52,14 +52,14 @@ export default function SauGioCa({ ca, onDoi }: { ca: CaTA; onDoi: () => void })
         )}
       </div>
 
-      <div className={`mb-3 rounded-2xl border border-slate-200/70 bg-white p-3.5 shadow-sm ${!coTest && !xong ? 'opacity-60' : ''}`}>
+      <div className={`mb-3 rounded-2xl border border-slate-200/70 bg-white p-3.5 shadow-sm ${!coTest && !phieu.length && !xong ? 'opacity-60' : ''}`}>
         <div className="mb-2 flex items-center gap-2">
-          <span className={`flex h-6 w-6 items-center justify-center rounded-full text-[12px] font-bold ${xong ? 'bg-emerald-500 text-white' : coTest ? 'bg-indigo-600 text-white' : 'bg-slate-200 text-slate-500'}`}>{xong ? '✓' : 3}</span>
-          <p className="text-[14px] font-bold text-slate-800">Nhập kết quả bài test</p>
+          <span className={`flex h-6 w-6 items-center justify-center rounded-full text-[12px] font-bold ${xong ? 'bg-emerald-500 text-white' : coTest || phieu.length ? 'bg-indigo-600 text-white' : 'bg-slate-200 text-slate-500'}`}>{xong ? '✓' : 3}</span>
+          <p className="text-[14px] font-bold text-slate-800">Nhập kết quả phiếu luyện · bài test</p>
         </div>
-        {/* Thùy 12/11: em làm ra GIẤY ⇒ nhập Đ / C / S từng câu (không khoanh A–D) — cùng màn nhập của app TA */}
-        {!coTest && !xong ? <p className="text-[13px] text-slate-500">Soạn & in bài test ở khối trên, em làm tại chỗ, rồi nhập Đ / C / S từng câu ở đây.</p>
-          : <SauGioNhapTA chiBuoi={ca.buoi_id} onBack={() => {}} onDoi={onDoi} />}
+        {/* Thùy 12/11: em làm ra GIẤY ⇒ nhập Đ / C / S từng câu (không khoanh A–D) — cùng màn nhập của app TA. 17/12: cả phiếu luyện */}
+        {!coTest && !phieu.length && !xong ? <p className="text-[13px] text-slate-500">Soạn & in phiếu luyện / bài test ở khối trên, em làm tại chỗ, rồi nhập Đ / C / S từng câu ở đây.</p>
+          : <SauGioNhapTA key={`${phieu.length}-${ca.test?.bai_test_id ?? ""}`} chiBuoi={ca.buoi_id} onBack={() => {}} onDoi={onDoi} />}
       </div>
 
       {phieuIn && <InSauGioET bais={[phieuIn]} onDong={() => setPhieuIn(null)} />}

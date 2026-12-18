@@ -84854,6 +84854,13 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Kiểm:** `xem.mjs` 0 công thức lỗi · 0 thiếu hình · 0 trỏ câu hỏng · kiemSvg 0 lỗi · xem tận mắt lưới 37 hình + phần chữ trên trình duyệt.
 - **Còn lại:** chưa ghi ERP (chờ Thùy duyệt bản HTML rồi nói "ghi").
 
+### 17/12 — App TA: phiếu luyện SAU GIỜ in giấy không nhập được kết quả (Thùy "không nhập được kết quả bài luyện khi chọn in giấy, in test thì vẫn nhập được")
+- **Đo:** 22/11–17/12 ca sau giờ (`bo_tro_nhe`) in ~100 phiếu luyện (`bai_test.loai='bo_tro'`), **0 phiếu có `bai_lam`**; test sau giờ cùng kỳ nhập đều. Ca yếu chế độ 📄 giấy KHÔNG lỗi (đi `fn_btyeu_giay_nhap`, 568 câu luyện đã nhập).
+- **Nguyên nhân:** chưa từng có đường nhập luyện sau giờ — `fn_btnhe_nhap_dcs` chặn cứng "Chỉ nhập Đ/C/S cho bài test", `fn_btnhe_ta_nhap_ds` chỉ JOIN bài test, `SauGioCa` chỉ có nút 🖨 cho phiếu luyện.
+- **Sửa:** mig `202612172016_sau_gio_nhap_dcs_phieu_luyen` (**ĐÃ ÁP 17/12** — Thùy dán SQL Editor; kiểm lại: 2 hàm bản mới, chủ claude_build, anon không gọi được, sổ _migrations khớp băm; fn_btnhe_nhap_dcs chỉ thiếu 1 dòng ghi chú so với file): nhập Đ/C/S nhận cả `bo_tro` của buổi sau giờ; danh sách thêm khoá `luyen` (phiếu đã in + Đ/C/S từng câu), buổi chỉ mới in luyện cũng hiện (test = null). Thử phần đọc trên DB thật: 60 ms toàn hệ, khuôn JSON đúng. App: `SauGioNhapTA` thêm khối ✏️ Phiếu luyện (lưu từng ô, không nộp, 👁 đáp án), khối test chỉ hiện khi đã in test; `SauGioCa` mở khối nhập khi có phiếu luyện. Kèm: `listPhieuGiayCuaCa` — `.order().limit(50)` bị nuốt vào comment, tách ra.
+- **Luyện không nộp / không tính mastery** (spec-mastery §2) — `bai_lam` luyện giữ `dang_lam` như ca yếu; có `bai_lam` luyện cũng chặn `_btnhe_tu_vang` tự đánh vắng (đúng: em có làm bài).
+- `check:kien-truc`: K1 325 > trần 322 — có sẵn trên DB trước mig này (origin/main cũng 322), không do việc này.
+
 ## 2026-12-18 — Game app HS: Thùy chốt hướng NUÔI THÚ + BẮT THÚ + trang trí (chỉ bàn và research, CHƯA code, CHƯA sửa spec, CHƯA ghi DB)
 - **Thùy:** học sinh chán Nông trại, muốn game khác; game là lý do em ở lại app ở nhà và phải đổi cả tình hình làm bài ở nhà; luyện yếu cũ rồi.
 - **Số đo (chỉ đọc, 18/12):** Nông trại 90–130 em / tuần nhưng 2,4–4,9 phút / ngày chơi (thiết kế 10–15) · lượt tự luyện 1.397 → 860 / tuần sau 8 tuần (12/10 → 07/12), số em giữ ~100–110; 20 em chăm nhất = 44 % lượt 30 ngày · BTVN Toán 8 tuần: 66 % đúng hạn · 22 % muộn · 10 % không làm (khối 11, 12: 24 % không làm) · nửa giờ đông nhất 9 tuần chỉ 24 em cùng bắt đầu bài ⇒ đảo MMO sẽ vắng · tự luyện Toán khối 4–9: 90 % lượt xong trong 40–75 giây / câu; lượt < 6 giây / câu đúng 68 %, ≥ 15 giây đúng 82 %; 29 % lượt 10 câu đúng cả 10 · 49 em đã mua "bạn đồng hành" ở Nông trại dù chưa có tác dụng.
