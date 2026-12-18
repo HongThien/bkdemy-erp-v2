@@ -141,6 +141,16 @@ if (!CHI_CODE) {
     them('db_ham_cham', 'Hàm client gọi có trung bình ≥ 1 giây (số cộng dồn, chỉ để theo dõi) — K10', 'canh_bao', r.length, r.slice(0, 8).map((x) => `${x.ten} ${x.ms}ms×${x.calls}`))
   } catch { them('db_thong_ke', 'Thống kê cron / hàm chậm: không đọc được (thiếu hàm _audit_*)', 'canh_bao', 0) }
 
+  // Sổ đo tải (spec-kien-truc.md §15, mig 202612190022): máy đo còn chạy không + cảnh báo / báo động 7 ngày qua. Chỉ cảnh báo — chi tiết: npm run do:tai.
+  try {
+    r = await q(`select coalesce(round(extract(epoch from now() - max(luc)) / 60), -1)::int phut from public.tai_mau_may`)
+    const phut = r[0].phut
+    them('db_do_tai_ngung', 'Máy đo tải ngừng chạy (mẫu cuối quá 25 phút — job cron tai-chup-mau) — §15', 'canh_bao', phut < 0 || phut > 25 ? 1 : 0, [phut < 0 ? 'sổ chưa có mẫu nào' : `mẫu cuối ${phut} phút trước`])
+    r = await q(`select n.ten || ' — ' || c.muc || ' ×' || count(*) || ', cao nhất ' || max(c.gia_tri) || ' ' || n.don_vi ten from public.tai_canh_bao c join public.tai_nguong n on n.ma = c.ma
+       where c.luc > now() - interval '7 days' group by n.ten, c.muc, n.don_vi order by (c.muc = 'bao_dong') desc, count(*) desc`)
+    them('db_do_tai_canh_bao', 'Chỉ số tải chạm ngưỡng trong 7 ngày (làm theo spec-kien-truc.md §15.3) — §15', 'canh_bao', r.length, ds(r))
+  } catch { them('db_do_tai', 'Sổ đo tải: không đọc được (chưa áp mig 202612190022?)', 'canh_bao', 0) }
+
   await c.end()
   if (KHOI && !fs.existsSync(F_CHO)) {
     const lyDo = (n) => (/^fn_(pt|ta)_push|^fn_tg_|^fn_troly_tuan_tu_dong/.test(n) ? 'bot/cron gọi bằng khoá công khai, hàm tự kiểm p_secret'

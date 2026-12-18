@@ -84947,3 +84947,31 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - Bắt được lúc sửa màn: màn Xếp lịch nhớ mức theo EM ⇒ em có hai case hiện lẫn mức; đổi sang theo case.
   - Bài học: mỗi lượt thử giữ khoá bảng ~11 giây, mà 00:09–00:23 trưởng khối K4, K5 đang chốt thật ⇒ thử DDL trên DB sống phải kiểm người đang ghi trước, lượt kiểm cuối chỉ áp + đọc quyền (~1 giây).
   - Chờ Thùy: cho áp · tách 15 lần chốt trộn chưa dạy.
+
+## 2026-12-19 — Sổ đo tải liên tục + kế hoạch khi quá tải (Thùy: "tách game để sau nhưng phải setup sẵn luồng đo và tracking và plan khi có dấu hiệu quá tải — mấy lần bị ngu request ở Supabase và Vercel rồi")
+
+**Bối cảnh.** Thùy hỏi dài hạn có nên mở server riêng cho game; t khuyên vẫn Supabase, tách sang project thứ hai theo số đo. Thùy chốt "tách để sau" + lệnh trên. Trước đó hệ chỉ có số cộng dồn (`_audit_pss()`) và buổi rà tháng — không có lưu vết theo thời gian, không ngưỡng, không tách theo mảng. Buổi rà tháng 12 (hạn tuần đầu tháng) CHƯA làm — `reports/` chỉ có bản tháng 11.
+
+**Làm.**
+- Mig `202612190022_tai_do_luong_so_mau` (ĐÃ ÁP 00:25, `--only`): 8 bảng `tai_*` (mẫu 10 phút theo mảng × vai · hàm nóng · sức khoẻ máy · sổ ngày · ngưỡng · cảnh báo · luật xếp mảng · mốc cộng dồn), hàm `_tai_chup()` (lấy hiệu số pss + kết nối, xét ngưỡng, sang ngày thì gom + dọn theo hạn giữ), 3 hàm đọc `fn_tai_tinh_trang / fn_tai_theo_mang / fn_tai_ham_nong`. Chỉ THÊM đối tượng mới, không trigger, không đụng bảng / hàm đang có. Quyền: `anon` + `authenticated` không có gì.
+- Mig `202612190032_tai_chup_bo_doi_tuong_khac` (ĐÃ ÁP 00:33): ngưỡng theo hàm bỏ qua nhóm `(khác)` (lệnh điều khiển con trỏ của FDW — không phải một hàm).
+- File `202612190023_tai_do_luong_cron_sql_editor.sql` — **CHƯA chạy**: bật job `tai-chup-mau` mỗi 10 phút, phải chạy ở SQL Editor (`claude_build` không vào được schema `cron`). Chạy xong thì `migrate.mjs --ghi-so`. Chưa bật thì sổ chỉ có 2 mẫu t chụp tay.
+- `npm run do:tai` (`scripts/kien-truc/do-tai.mjs`, chỉ đọc): máy đo còn chạy không · từng chỉ số so ngưỡng · tải theo mảng · 15 hàm tốn nhất · cảnh báo · số lượt build Vercel mỗi ngày (đếm qua danh sách deployment GitHub giữ — không cần khoá Vercel).
+- `check:kien-truc`: thêm 2 mục chỉ-cảnh-báo (máy đo ngừng · chỉ số chạm ngưỡng 7 ngày). `tran.json` `db_cron_job` 7 → 8: job đo có cron riêng vì máy đo không được phụ thuộc bộ điều phối nó đang đo (ngoại lệ có chủ đích của K4).
+- `spec-kien-truc.md` §15 (mới): máy đo · bảng ngưỡng · chạm ngưỡng thì làm gì (cảnh báo / báo động từng chỉ số) · 4 luật cho game mới + mốc tách DB game (25 % chuẩn bị, 40 % tách) · thứ chưa đo được · việc chờ Thùy. §13 bước 3 trỏ sang sổ. CLAUDE.md thêm một dòng trỏ §15.
+
+**Sai / sửa trong lúc làm.**
+- `_tai_xet_nguong(numeric)` bị gọi với `double precision` ⇒ lỗi ngay lượt thử trong giao dịch hoàn tác; đổi tham số sang `double precision` TRƯỚC khi áp.
+- Lượt chụp thật thứ hai lộ nhóm `(khác)` của FDW đứng đầu số lượt ⇒ mig sửa thứ hai (trên).
+- Spec bản đầu ghi "mỗi project còn bước bỏ-qua-build" — SAI: `scripts/vercel-ignore.mjs` đã gỡ khỏi `vercel.json` từ 24/09 (deploy tay). Đọc file rồi sửa lại trước khi commit.
+
+**Số đo.**
+- Chi phí máy đo: `_tai_chup()` 97–265 ms mỗi lượt (đọc pss ~90 ms, kết nối ~50 ms), 4.979 dòng mốc = 1,2 MB. Không trigger ⇒ không đổi đường GHI nào (K28 không áp).
+- Nền 33 ngày (15/11 23:09 → 19/12 00:20, cộng dồn pss, mức tối thiểu): việc nền ~176.000 giây DB (riêng `_tinh_san_chay` 173.608 — 18,2 s mỗi lượt, dài nhất 65,6 s) · hệ thống ~54.000 · người dùng 39.169 · Claude ~6.400 · app PH qua FDW ~4.700 giây nhưng 12,6 triệu câu lệnh. Game (nông trại + vòng quay) ~1.050 giây = **2,7 %** tải người dùng; Thế giới ~1.490 = 3,8 %.
+- Trần kết nối hiện 90 (lúc sự cố 11/11 là 60); lúc đo 21–34 kết nối. DB 1.443 MB.
+- Vercel: 7 ngày gần nhất nhiều nhất 4 lượt build / ngày (trần 100).
+- CHƯA có số giờ cao điểm — phải chờ job chạy qua vài tối có lớp; ngưỡng `tai_tong` (coi máy 2 nhân) và `co_db_mb` (coi đĩa 8 GB) là TẠM.
+
+**Phát hiện phụ, chưa xử.** (1) app PH ~380.000 câu lệnh / ngày qua FDW, 00:30 đêm vẫn ~290 câu / phút. (2) `linkgen_jobs` + `hinh_linkgen_jobs` bị đọc thẳng ~220.000 lượt / 33 ngày. (3) `check:kien-truc` đang ✗ ở mục "hàm nội bộ client gọi được" 325 > trần 322 — KHÔNG do đợt này (6 hàm `_tai_*` / `fn_tai_*` đã thu quyền `authenticated`, kiểm bằng `has_function_privilege`); 3 hàm thừa có từ trước. (4) Cổng báo 1 job cron có lượt lỗi trong 24 giờ.
+
+**Chờ Thùy.** Chạy file cron ở SQL Editor · chọn nơi nhận tin báo động (Telegram) · xác nhận cỡ máy + gói đĩa Supabase.

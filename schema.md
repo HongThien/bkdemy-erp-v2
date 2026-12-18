@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-645 bảng · 44 view · 0 enum · 542 trigger · 2260 function
+653 bảng · 44 view · 0 enum · 542 trigger · 2267 function
 
 ## _app_secrets
 
@@ -5294,7 +5294,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→thanh_tuu.mon |  |
+| mon | text |  |  | PK FK→huy_hieu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -7622,6 +7622,17 @@ END |  |  |
 | nguoi_ghi | uuid |  |  | FK→nhan_su.id |  |
 | created_at | timestamp with time zone |  | now() |  |  |
 
+## tai_canh_bao
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | bigint |  |  | PK |  |
+| luc | timestamp with time zone |  | now() |  |  |
+| ma | text |  |  | FK→tai_nguong.ma |  |
+| muc | text |  |  |  | `canh_bao` · `bao_dong` |
+| gia_tri | numeric |  |  |  |  |
+| chi_tiet | text | Y |  |  |  |
+
 ## tai_khoan
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -7726,6 +7737,98 @@ END |  |  |
 | mon | text |  |  |  |  |
 | boi | uuid |  |  |  |  |
 | at | timestamp with time zone |  | now() |  |  |
+
+## tai_mang_luat
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| thu_tu | integer |  |  | PK |  |
+| mau | text |  |  |  |  |
+| mang | text |  |  |  |  |
+| ghi_chu | text | Y |  |  |  |
+
+## tai_mau
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| luc | timestamp with time zone |  |  | PK |  |
+| mang | text |  |  | PK |  |
+| vai | text |  |  | PK |  |
+| luot | bigint |  |  |  |  |
+| ms | double precision |  |  |  |  |
+| trang_dia | bigint |  |  |  |  |
+
+## tai_mau_ham
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| luc | timestamp with time zone |  |  | PK |  |
+| doi_tuong | text |  |  | PK |  |
+| vai | text |  |  | PK |  |
+| mang | text |  |  |  |  |
+| luot | bigint |  |  |  |  |
+| ms | double precision |  |  |  |  |
+| trang_dia | bigint |  |  |  |  |
+
+## tai_mau_may
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| luc | timestamp with time zone |  |  | PK |  |
+| khoang_s | integer |  |  |  |  |
+| ket_noi | integer |  |  |  |  |
+| ket_noi_ban | integer |  |  |  |  |
+| ket_noi_treo_gd | integer |  |  |  |  |
+| ket_noi_tran | integer |  |  |  |  |
+| gd_dai_nhat_s | integer |  |  |  |  |
+| co_db_mb | integer |  |  |  |  |
+| d_rollback | bigint |  |  |  |  |
+| d_deadlock | bigint |  |  |  |  |
+| d_trang_dia | bigint |  |  |  |  |
+| d_file_tam | bigint |  |  |  |  |
+| tl_rollback | bigint |  |  |  |  |
+| tl_deadlock | bigint |  |  |  |  |
+| tl_trang_dia | bigint |  |  |  |  |
+| tl_file_tam | bigint |  |  |  |  |
+| chup_ms | integer | Y |  |  |  |
+
+## tai_ngay
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| ngay | date |  |  | PK |  |
+| mang | text |  |  | PK |  |
+| vai | text |  |  | PK |  |
+| luot | bigint |  |  |  |  |
+| giay | numeric |  |  |  |  |
+| luot_cao_diem | bigint |  |  |  |  |
+| giay_cao_diem | numeric |  |  |  |  |
+| dinh_10p_giay | numeric |  |  |  |  |
+
+## tai_nguong
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| ma | text |  |  | PK |  |
+| ten | text |  |  |  |  |
+| canh_bao | numeric |  |  |  |  |
+| bao_dong | numeric |  |  |  |  |
+| don_vi | text |  |  |  |  |
+| ghi_chu | text | Y |  |  |  |
+
+## tai_pss_moc
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| userid | oid |  |  | PK |  |
+| dbid | oid |  |  | PK |  |
+| queryid | bigint |  |  | PK |  |
+| toplevel | boolean |  |  | PK |  |
+| vai | text |  |  |  |  |
+| doi_tuong | text |  |  |  |  |
+| luot | bigint |  |  |  |  |
+| ms | double precision |  |  |  |  |
+| trang_dia | bigint |  |  |  |  |
 
 ## task_nhac_han
 
@@ -13278,6 +13381,10 @@ WITH luot AS (
 - `_ta_pc_khoang()` → TABLE(nhan_su_id uuid, lop_id uuid, tu date, den date)
 - `_ta_tg_tai(p_ngay date, p_lop uuid DEFAULT NULL::uuid, p_ns uuid DEFAULT NULL::uuid)` → TABLE(nhan_su_id uuid, lop_id uuid, la_chinh boolean)
 - `_ta_thong_so_ky(p_ky date)` → jsonb
+- `_tai_chup()` → jsonb
+- `_tai_gom_ngay(p_ngay date)` → integer
+- `_tai_mang(p_vai text, p_doi_tuong text)` → text
+- `_tai_xet_nguong(p_ma text, p_gia_tri double precision, p_chi_tiet text)` → void
 - `_task_danh_co_tre(p_task uuid, p_nguoi_lam uuid, p_ly_do text, p_tieu_de text, p_me uuid)` → boolean
 - `_task_huy_xin_gia_han(p_task uuid)` → void
 - `_task_la_admin()` → boolean
@@ -14534,9 +14641,12 @@ WITH luot AS (
 - `fn_ta_tien_trinh(p_ym text)` → jsonb
 - `fn_ta_viec_thang(p_tu date, p_den date)` → TABLE(nhan_su_id uuid, ho_ten text, an_xep_hang boolean, ten_lop text, ngay date, tab text, kq text, ly_do text)
 - `fn_ta_xoa_don_gia(p_id uuid, p_ly_do text)` → void
+- `fn_tai_ham_nong(p_gio integer DEFAULT 24, p_gioi_han integer DEFAULT 20)` → TABLE(doi_tuong text, mang text, vai text, luot bigint, giay numeric, tb_ms numeric, dinh_10p_luot bigint, dinh_luc timestamp with time zone)
 - `fn_tai_lieu_facets()` → TABLE(loai text, mon text)
 - `fn_tai_lieu_tag(p_de uuid)` → jsonb
 - `fn_tai_lieu_tag_gan(p_de uuid, p_tag text, p_bat boolean)` → jsonb
+- `fn_tai_theo_mang(p_gio integer DEFAULT 24)` → TABLE(mang text, luot bigint, giay numeric, ti_trong_pt numeric, dinh_10p_giay numeric, dinh_luc timestamp with time zone)
+- `fn_tai_tinh_trang(p_gio integer DEFAULT 24)` → jsonb
 - `fn_task_bang()` → TABLE(id uuid, tieu_de text, mo_ta text, trang_thai text, han date, han_goc date, so_lan_gia_han integer, den_han boolean, qua_han boolean, nguoi_lam_id uuid, nguoi_lam_ten text, nguoi_giao_id uuid, nguoi_giao_ten text, tien_do_bao_cao numeric, ket_qua_pct numeric, nhan_xet text, cap_nhat_cuoi_at timestamp with time zone, created_at timestamp with time zone, dong_at timestamp with time zone)
 - `fn_task_bang_v2()` → TABLE(id uuid, tieu_de text, mo_ta text, trang_thai text, han date, han_goc date, so_lan_gia_han integer, den_han boolean, qua_han boolean, nguoi_lam_id uuid, nguoi_lam_ten text, nguoi_giao_id uuid, nguoi_giao_ten text, tien_do_bao_cao numeric, ket_qua_pct numeric, nhan_xet text, cap_nhat_cuoi_at timestamp with time zone, created_at timestamp with time zone, dong_at timestamp with time zone, xong_at timestamp with time zone, dung_han boolean, xin_gia_han jsonb)
 - `fn_task_bao_xong(p_task uuid, p_ghi_chu text DEFAULT NULL::text)` → void

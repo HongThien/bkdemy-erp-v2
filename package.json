@@ -23,6 +23,7 @@
     "schema": "node scripts/introspect.mjs",
     "check:kien-truc": "node scripts/check-kien-truc.mjs",
     "ra:kien-truc": "node scripts/ra-kien-truc.mjs",
+    "do:tai": "node scripts/kien-truc/do-tai.mjs",
     "check:style-hs": "node scripts/check-style-hs.mjs",
     "smoke:sotay": "node scripts/smoke-sotay.mjs",
     "migrate": "node scripts/migrate.mjs",

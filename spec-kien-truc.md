@@ -359,7 +359,7 @@ Dọn nhân bản hàm theo nhánh môn (35 họ × 3) và 137 hàm không ai g�
 **Các bước (khoảng 1–2 giờ; bước 1–2 chạy được bằng một lệnh):**
 1. **`npm run ra:kien-truc`** (`scripts/ra-kien-truc.mjs`, chỉ đọc) — in sẵn: cài đặt máy · kết nối đang mở (`_audit_ket_noi`) · việc nền 30 ngày (lỗi, lượt bị cắt, ms lớn nhất theo sổ) · hàm người dùng gọi tốn nhiều nhất và hàm trung bình ≥ 0,5 s (số cộng dồn — chỉ để chọn chỗ đo tiếp) · dung lượng DB + 12 bảng lớn nhất · file đẩy lên kho trong khung 17–22 h · số trần của cổng.
 2. **`npm run check:kien-truc`** — mục CỨNG phải = 0; mục TRẦN nào đã giảm thì `--ha-tran`. Mục nào tăng trong tháng ⇒ tìm commit gây ra, sửa hoặc ghi lý do.
-3. **Đo giờ đông (bắt buộc, không thay bằng số cộng dồn):** một tối có lớp, chụp `_audit_pss()` hai lần cách nhau 10 phút, lấy hiệu số của vai `authenticated`: xếp theo tổng thời gian VÀ theo trang đọc đĩa. Hàm màn gọi vượt ngân sách §5 ⇒ vào danh sách việc.
+3. **Đo giờ đông (bắt buộc, không thay bằng số cộng dồn):** *từ 19/12 sổ đo tải ghi sẵn mỗi 10 phút — `npm run do:tai -- --gio 720 --ghi` cho đỉnh từng tối, từng mảng, từng hàm (§15); cách chụp tay bên dưới chỉ dùng khi máy đo ngừng.* một tối có lớp, chụp `_audit_pss()` hai lần cách nhau 10 phút, lấy hiệu số của vai `authenticated`: xếp theo tổng thời gian VÀ theo trang đọc đĩa. Hàm màn gọi vượt ngân sách §5 ⇒ vào danh sách việc.
 4. **Kết nối:** đỉnh trong tháng trên dashboard Supabase (Observability → Database → Database Connections) so với trần của gói; `_audit_ket_noi()` lúc đông xem ai giữ.
 5. **Thứ MỚI trong tháng:** `git log --since` trên `supabase/migrations/` và `src/screens/` — mỗi bảng / hàm / màn mới: có phiếu 10 câu không, có rơi vào mẫu nào của §12 không. Đây là bước bắt "hàm quét cả DB" mới sinh.
 6. **Sự cố trong tháng:** đọc DEVLOG tìm timeout, nghẽn, lỗi kết nối, số sai. Mỗi sự cố ⇒ một dòng mới ở §12 + (nếu được) một mục cổng để máy bắt lần sau (K23).
@@ -390,3 +390,109 @@ Luật gốc: CLAUDE.md §2.0 (mọi query tổng hợp + phép tính nghiệp v
 
 **Mẫu tham chiếu đúng:** `xep_hang_tu_luyen` (rank ở RPC) · `count_cau_by_dang` · các `fn_hocphi_*` ở trên.
 **Bài học từ so khớp:** parity harness bắt cả bug của bản JS cũ (`\b` ASCII cắt chữ có dấu; `Math.round` JS ≠ `round` SQL với số âm; xếp hạng hoà phụ thuộc thứ tự fetch) — so khớp không chỉ để chứng minh bản mới đúng, mà để tìm lỗi bản cũ.
+
+## 15. ĐO TẢI LIÊN TỤC + KẾ HOẠCH KHI QUÁ TẢI (Thùy 19/12: *"setup sẵn luồng đo và tracking và plan khi có dấu hiệu quá tải — mấy lần bị ngu request ở Supabase và Vercel rồi"*)
+
+> Trước 19/12 hệ chỉ có số CỘNG DỒN (`_audit_pss()`) và buổi rà mỗi tháng: sự cố xảy ra rồi mới biết, và không trả lời được "tối qua ai ngốn DB". Mục này là máy ghi lại tải **mỗi 10 phút**, tách theo **mảng**, có **ngưỡng** và **việc phải làm khi chạm ngưỡng**. Nó cũng là thứ quyết định **khi nào tách DB cho game** (§15.4) — không tách theo cảm giác.
+
+### 15.1 Máy đo — cái gì đang chạy
+
+- **Job cron `tai-chup-mau`** (phút :04, :14, :24…) gọi `public._tai_chup()`: lấy hiệu số `pg_stat_statements` so với lượt trước + đếm kết nối, ghi vào sổ. Mỗi lượt 0,1–0,3 giây (đo 19/12). Mig `202612190022` + `202612190032`; job bật bằng file `202612190023_…_cron_sql_editor.sql`.
+- **Có cron RIÊNG, không đăng ký vào `_tinh_san_chay` (ngoại lệ có chủ đích của K4):** máy đo không được phụ thuộc vào thứ nó đo — bộ điều phối tính sẵn là việc nặng nhất DB.
+- **Sổ** (tên bắt đầu `tai_` = *tải*, không phải tài liệu / tài khoản; `anon` + `authenticated` không có quyền gì):
+
+| Bảng | Giữ gì | Hạn giữ |
+|---|---|---|
+| `tai_mau` | mỗi 10 phút × mảng × vai DB: lượt gọi, giây DB, trang đọc đĩa | 90 ngày |
+| `tai_mau_ham` | mỗi 10 phút: hàm / bảng NÓNG (≥ 0,5 giây DB hoặc ≥ 100 lượt trong mẫu) | 35 ngày |
+| `tai_mau_may` | mỗi 10 phút: kết nối (đang mở / đang chạy / treo giữa giao dịch / trần), giao dịch dài nhất, cỡ DB, khoá chéo, giao dịch huỷ | 90 ngày |
+| `tai_ngay` | mỗi ngày × mảng: tổng, phần giờ cao điểm 17–22 h, mẫu 10 phút nặng nhất | giữ mãi |
+| `tai_nguong` | bảng ngưỡng (§15.2) — sửa ngưỡng = sửa một dòng, bằng migration | — |
+| `tai_canh_bao` | mỗi lần một chỉ số chạm ngưỡng (cùng mã + cùng mức: 60 phút ghi một lần) | 365 ngày |
+| `tai_mang_luat` | luật xếp mảng theo tên hàm / bảng | — |
+| `tai_pss_moc` | số cộng dồn của lượt chụp trước (chỉ để lấy hiệu số) | ghi đè |
+
+- **Mảng** — vai DB quyết định trước, rồi mới tới tên đối tượng (`_tai_mang`): `viec_nen` (job cron, vai `postgres`) · `app_ph` (app phụ huynh đọc qua FDW) · `claude` (phiên Claude, migrate) · `he_thong` (Supabase) · còn lại là người dùng app, xếp theo bảng `tai_mang_luat`: **`game`** (`fn_nt_*` nông trại, `fn_may_man*`, mọi thứ `game_*` / `fn_game_*`) · **`the_gioi`** · **`app_hs`** (`fn_hs_*`, tự luyện, thành tựu, Đấu Từ…) · **`erp_khac`** (mọi thứ chưa có luật). Thêm mảng / chuyển một nhóm hàm sang mảng khác = thêm một dòng `tai_mang_luat`.
+- **Đọc sổ: `npm run do:tai`** (`-- --gio 168` cho 7 ngày, `-- --ghi` để lưu `reports/do-tai/`). In: máy đo còn chạy không · từng chỉ số so ngưỡng · tải theo mảng · 15 hàm tốn nhất · cảnh báo đã ghi · số lượt build Vercel mỗi ngày. Thoát mã 1 khi có báo động hoặc máy đo ngừng.
+- **Ai nhìn thấy cảnh báo (K23):** `npm run check:kien-truc` có hai mục chỉ-cảnh-báo — "máy đo tải ngừng chạy" và "chỉ số tải chạm ngưỡng trong 7 ngày" — nên phiên Claude nào chạy cổng sau migrate cũng thấy. **Chưa có đường đẩy tin tới người** (Telegram) — xem §15.6.
+
+### 15.2 Chỉ số và ngưỡng (nguồn: bảng `tai_nguong`; số dưới là mức đặt 19/12)
+
+| Mã | Đo cái gì | Cảnh báo | Báo động | Vì sao mức này |
+|---|---|---|---|---|
+| `ket_noi_pt` | kết nối đang mở / trần (trần hiện 90) | 60 % | 80 % | tối 11/11 chạm 58 / 60, cron lỗi kết nối đúng giờ học |
+| `tai_tong` | giây DB mỗi giây thật của cả DB (≈ số phiên đang bận cùng lúc) | 1,0 | 1,6 | TẠM, coi máy 2 nhân. Số này gồm cả lúc chờ đĩa / chờ khoá nên là "số phiên bận", không phải % CPU |
+| `tai_nguoi_dung` | như trên, chỉ phần do người dùng các app | 0,5 | 1,0 | phần còn lại của máy phải để cho việc nền |
+| `ham_nong_luot` | một hàm / bảng bị gọi bao nhiêu lượt trong 10 phút | 3.000 | 8.000 | bắt polling, vòng lặp gọi, màn tự gọi lại (thẻ Thế giới 11/11: 5.943 lượt × 4 giây làm nghẽn cả DB một tối) |
+| `ham_nong_giay` | một hàm ngốn bao nhiêu giây DB trong 10 phút | 120 | 300 | 120 giây = 20 % một nhân chỉ cho một hàm |
+| `gd_dai_s` | giao dịch đang mở lâu nhất | 180 giây | 600 giây | giao dịch dài giữ khoá (14/11: khoá bảng 7 phút) |
+| `deadlock` | số lần khoá chéo trong 10 phút | 3 | 10 | |
+| `co_db_mb` | dung lượng DB (hiện 1.443 MB) | 5.000 | 7.000 | TẠM, coi gói kèm 8 GB đĩa |
+| `game_ti_trong` | phần của mảng `game` trong tải người dùng **giờ cao điểm**, cộng 7 ngày | 25 % | 40 % | mốc tách DB game — §15.4 |
+| *(Vercel)* | số lượt build mỗi ngày, mọi project (đếm ở `npm run do:tai`) | 50 | 80 | trần gói 100 / ngày; đã vượt một lần khi 8 project cùng build theo mỗi push |
+
+Ngưỡng TẠM sẽ chỉnh lại sau **2 tuần có số giờ cao điểm thật** (việc của buổi rà tháng 01/2027): đặt cảnh báo ≈ 1,5 lần mức tối bình thường, báo động ≈ 70 % mức đã từng gây sự cố.
+
+**Số nền để so về sau** (cộng dồn từ lúc máy khởi động 15/11 23:09 tới 19/12 00:20 — 33 ngày, đọc `_audit_pss()`; con số là mức TỐI THIỂU vì bảng thống kê có đẩy bớt câu lệnh cũ):
+
+| Mảng | Giây DB | Ghi chú |
+|---|---|---|
+| Việc nền (job cron) | ~176.000 | riêng `_tinh_san_chay` 173.608 giây — 9.518 lượt, **18,2 giây mỗi lượt**, lượt dài nhất 65,6 giây |
+| Hệ thống Supabase | ~54.000 | |
+| Người dùng các app (`authenticated`) | 39.169 | nặng nhất: `fn_de_thi_ds` 3.180 · `fn_thanh_tuu_cho_nhan` 1.452 · `fn_ta_doi_chieu` 1.440 · `fn_tu_luyen_sinh_tu_dong` 1.378 · `fn_btyeu_de_xuat_dang_moi` 1.349 · `fn_the_gioi_home` 1.321 |
+| ↳ trong đó game (nông trại + vòng quay) | ~1.050 (**2,7 %**) | `fn_nt_luu_ghi` 61.406 lượt × 2 ms · `fn_may_man_hs_cua_toi` 23.900 lượt × 18 ms |
+| ↳ trong đó Thế giới BK | ~1.490 (3,8 %) | |
+| Phiên Claude | ~6.400 | |
+| App phụ huynh (FDW) | ~4.700 | **12,6 triệu câu lệnh** (~380.000 / ngày) — rẻ về giây nhưng nhiều nhất về số lượt; 00:30 đêm 19/12 vẫn ~290 câu / phút |
+
+Trung bình cả 33 ngày ≈ 0,1 phiên bận — máy rảnh phần lớn thời gian; thứ gây sự cố là ĐỈNH giờ học, nên ngưỡng xét theo mẫu 10 phút chứ không theo trung bình ngày.
+
+### 15.3 Chạm ngưỡng thì làm gì
+
+Nguyên tắc: **tìm thủ phạm bằng sổ trước, sửa nguồn gây tải trước, mua máy to hơn sau cùng.** Mọi lần chạm BÁO ĐỘNG ⇒ một dòng DEVLOG có số trước–sau (K19) và, nếu là kiểu lỗi mới, một dòng ở §12.
+
+| Chỉ số | Cảnh báo — làm trong tuần | Báo động — làm ngay |
+|---|---|---|
+| `ham_nong_luot` | `npm run do:tai` xem hàm nào, lúc nào → grep tên hàm trong `src/` tìm màn gọi → sửa theo K11 (một màn một lượt gọi) / K13 (polling qua `src/lib/poll.ts`, có điều kiện dừng) / §2 React (mutation không tải lại cả danh sách) | Nếu là bản vừa deploy: quay về bản deploy trước trên Vercel (Promote bản cũ) rồi mới sửa. Nếu là script / phiên Claude: dừng tiến trình đó |
+| `ham_nong_giay` | `explain (analyze, buffers)` hàm đó bằng tài khoản đông dữ liệu nhất; rơi vào mẫu nào của §12 (quét lịch sử đo, tính cả hệ rồi lọc, bảng tạm thiếu `analyze`, policy gọi hàm từng dòng) thì sửa theo luật tương ứng | Như trên, cộng: màn gọi nó tạm chuyển sang đọc số cũ kèm "tính lúc HH:MM" nếu có sổ tính sẵn |
+| `tai_nguoi_dung` · `tai_tong` | Xem mảng nào chiếm (bảng "tải theo mảng"), hàm nào đứng đầu ⇒ xử như hai dòng trên. Việc nền chiếm chính ⇒ giảm ngân sách `_tinh_san_chay` giờ cao điểm | (1) dừng mọi lô của máy đang chạy (K22) · (2) tắt tạm job nền không gấp bằng `cron.alter_job(…, active := false)` — theo thứ tự: `_tinh_san_chay` trước (màn vẫn đọc số cũ), các job tự động BTVN / buổi GIỮ · (3) vẫn đỏ sau 30 phút ⇒ nâng cỡ máy Supabase một bậc (máy khởi động lại vài phút — báo Thùy trước, tránh giữa ca học nếu chịu được) |
+| `ket_noi_pt` | `select * from _audit_ket_noi()` xem vai nào giữ; kết nối treo giữa giao dịch ⇒ tìm script / phiên quên đóng | Dừng script và phiên Claude đang nối thẳng DB · kiểm app phụ huynh (FDW) có mở kết nối bất thường không · vẫn ≥ 80 % ⇒ nâng cỡ máy (trần kết nối đi theo cỡ máy) |
+| `gd_dai_s` · `deadlock` | Tìm giao dịch đó trong `pg_stat_activity`; thường là lượt thử / lô ghi của máy (K26) | Dừng tiến trình giữ giao dịch (chỉ tiến trình do mình chạy; của người khác ⇒ báo Thùy) |
+| `co_db_mb` | Xem bảng nào lớn nhanh nhất; bảng chỉ-thêm chưa khai hạn giữ (K17) ⇒ khai và dọn theo hạn (xoá dữ liệu ⇒ theo Luật xoá, hỏi Thùy) | Tăng đĩa của gói trước, rồi dọn |
+| Vercel build / ngày | Gom nhiều commit vào một lần deploy; kiểm `vercel.json` còn `git.deploymentEnabled: false` (mỗi lượt deploy là bấm tay cho đúng một project) | Ngừng deploy tới hôm sau trừ bản vá gấp. Nếu có ngày mở lại tự-deploy-theo-push thì PHẢI bật lại bước bỏ-qua-build (`scripts/vercel-ignore.mjs`, đang tắt từ 24/09) trước — repo gắn 8 project, mỗi push build cả 8 |
+| `game_ti_trong` | §15.4 mức "chuẩn bị" | §15.4 mức "tách" |
+
+### 15.4 Game — luật để đo được và mốc tách DB (Thùy 19/12: *"tách để sau"*)
+
+Quyết định hiện tại: **game vẫn nằm trong Supabase của ERP, chưa mở server riêng.** Để hôm cần tách thì tách được trong vài ngày, game mới (nuôi thú · bắt thú · đua) phải theo bốn luật ngay từ dòng đầu:
+
+1. **Tên:** mọi bảng `game_*`, mọi hàm `fn_game_*` / `_game_*`. Máy đo xếp mảng theo tên — đặt tên khác là tải của game lẫn vào `erp_khac`, và hôm tách không biết bảng nào của game.
+2. **Cổng hẹp sang ERP:** game KHÔNG nối (join) thẳng bảng ERP. Chỗ duy nhất chạm ERP là vài hàm cổng có tên rõ (đọc ĐHT / lượt học thật của em · trừ–cộng xu · đọc tên, lớp). Danh sách hàm cổng ghi trong spec game; thêm cổng mới là một quyết định kiến trúc, không phải tiện tay.
+3. **Xu đi qua sổ có khoá chống ghi hai lần:** mỗi giao dịch xu của game mang một mã do game cấp, hàm cổng ghi sổ theo mã đó (gọi lại không trừ lần hai). Khi tách sang DB khác, đây là thứ cho phép đối chiếu hai bên.
+4. **Ngân sách request của game:** mở game ≤ 3 lượt gọi; trong lúc chơi không polling dưới 5 phút; lưu trạng thái gom theo nhịp (không ghi mỗi thao tác). `fn_nt_luu_ghi` của Nông trại đang là HÀM bị người dùng gọi nhiều nhất (61.406 lượt / 33 ngày, chỉ sau vài bảng bị đọc thẳng) — game mới không lặp lại kiểu đó.
+
+**Mốc hành động** (chỉ số `game_ti_trong`, máy tự ghi cảnh báo):
+
+| Mức | Dấu hiệu | Việc |
+|---|---|---|
+| Bình thường | game < 25 % tải người dùng giờ cao điểm (19/12: ~2,7 % tính cả ngày) | Không làm gì thêm |
+| **Chuẩn bị** | ≥ 25 % trong 7 ngày, HOẶC một hàm game chạm `ham_nong_giay` hai tuần liền | Tối ưu hàm game trước (thường đủ). Viết sẵn kịch bản tách: danh sách bảng `game_*`, danh sách hàm cổng, cách chuyển dữ liệu, cách đối chiếu xu. Chưa tách |
+| **Tách** | ≥ 40 % trong 7 ngày, HOẶC giờ cao điểm `tai_tong` chạm báo động mà game là mảng đứng đầu, sau khi đã tối ưu | Mở project Supabase thứ hai cho game; game đọc ERP qua đúng các hàm cổng (cùng cách app phụ huynh đang đọc qua FDW); chạy song song – so khớp – rồi cắt (K18) |
+| **Server realtime riêng** | Không theo tải. Chỉ khi Thùy chốt tính năng "thấy nhau di chuyển / đấu trực tiếp có điều khiển" | Khi đó mới chọn; DB vẫn là Supabase |
+
+### 15.5 Thứ máy này CHƯA đo — phải xem tay
+
+| Thứ | Xem ở đâu | Nhịp |
+|---|---|---|
+| CPU / RAM / đĩa thật của máy Supabase, băng thông ra, số request Auth · Storage · Realtime | Dashboard Supabase → Reports / Usage | Khi có cảnh báo + buổi rà tháng (§13) |
+| Request, băng thông, số lượt chạy hàm của Vercel | Vercel → Usage (từng project) | Buổi rà tháng; ngay khi Vercel gửi thư cảnh báo hạn mức |
+| Số request mỗi lần mở một màn (phía trình duyệt) | Tab Network lúc mở màn | Trước khi một màn mới lên (K10, K11) |
+
+Giới hạn của máy đo: (1) bảng thống kê của Postgres tự đẩy bớt câu lệnh ít dùng ⇒ số của sổ là mức tối thiểu; (2) câu lệnh không gọi tên bảng / hàm nào gom vào `(khác)`; (3) "giây DB" gồm cả lúc chờ đĩa, chờ khoá; (4) job ngừng thì sổ thủng đúng đoạn đó — cổng báo sau 25 phút.
+
+### 15.6 Việc còn mở (chờ Thùy)
+
+- **Đường báo tới người:** cảnh báo hiện chỉ nằm trong sổ và hiện ở cổng kiểm của phiên Claude. Đề xuất: mức BÁO ĐỘNG gửi một tin Telegram cho Thùy qua bot sẵn có (cần Thùy chọn nhóm / tài khoản nhận). Chưa làm.
+- **Xác nhận cỡ máy và gói đĩa Supabase** để bỏ chữ TẠM ở `tai_tong` và `co_db_mb`.
+- **Số Vercel ngoài build** (request, hàm, băng thông): muốn máy tự đếm thì cần một khoá chỉ-đọc của Vercel do Thùy cấp; chưa có thì theo §15.5.
+- **Hai chỗ nghi "request thừa" lộ ra ngay lượt đo đầu, chưa tìm nguồn:** app phụ huynh ~380.000 câu lệnh mỗi ngày qua FDW, nửa đêm vẫn chạy (repo `bkdemy-ph-app`) · bảng `linkgen_jobs` + `hinh_linkgen_jobs` bị đọc thẳng ~220.000 lượt / 33 ngày (dáng của polling hàng đợi dựng link). Cả hai rẻ về giây DB, nhưng đúng kiểu cần soi.
