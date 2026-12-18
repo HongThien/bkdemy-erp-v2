@@ -113,6 +113,28 @@ t1960:['<',({O,A,B,C,D:d0,E,F,H,K:D,M,T:L})=>{const K=lai(A,d0,O),P=gl(A,C,K,D),
 t10765:['<',({O,A,B,C,D,E,H})=>{const M=mid(A,H),N=gl(M,p(M,per(s(M,B))),A,C),K=lai(A,D,O),T=lai(K,N,O);return[nt(B,M,E,N)&&eg(M,B,N,K,A,C),eq(d(B,H),d(B,K))&&th(B,O,T)]}],
 t7363:['>',({O,A,B,C,D:H})=>{const D=lai(A,H,O),M=ch(D,A,B),N=ch(D,A,C);return[nt(B,M,H,D)&&eg(M,D,A,A,D,C),th(M,H,N),eq(d(A,B)**2+d(A,C)**2+d(C,D)**2+d(B,D)**2,8)]}], // P = 8R²
 t7564:['<',({O,A,B,C,D:K,E,F})=>{const M=lai(A,K,O),N=lai(B,E,O),P=lai(C,F,O),S=ch(K,A,B),Q=ch(K,A,C),G=gl(Q,S,B,C),J=lai(A,G,O),sh=(a,b,c)=>Math.abs(cr(s(b,a),s(c,a)))/2;return[ss(E,F,P,N),eq(sh(A,E,O)+sh(A,F,O),d(E,F)/2),eq(d(A,M)/d(A,K)+d(B,N)/d(B,E)+d(C,P)/d(C,F),4),th(cc(B,C,Q),K,J)]}], // tổng = 4
+// ---- thêm 19/12 (2): chỉ lấy bài từ năm học 2024–2025 trở đi (Thùy: sách mới) — thay 23 bài năm cũ
+t16353:['<',({O,A,B,C,D,E,F,H})=>{const I=lai(A,D,O),K=lai(I,E,O);return[nt(B,F,E,C)&&eq(d(B,H)*d(B,E),d(B,D)*d(B,C)),dx(B,F,E,D,H,E),th(B,mid(E,F),K)]}],
+s51:['<',({O,A,B,C,E,F,M})=>{const K=mid(E,F),I=lai(A,K,O),N=gl(A,M,E,F),D=ch(N,B,C),Q=gl(A,p(A,per(A)),B,C);return[nt(B,C,E,F),eg(A,F,E,A,I,B)&&dx(A,B,I,A,M,C),eq(d(Q,B)*d(D,C),d(Q,C)*d(D,B))]}],
+v37:['<',({O,A,B,C,D,E,F,H,M:m})=>{const K=k(m,1/dot(m,m)),x=p(K,s(E,F)),M=gl(K,x,A,B),N=gl(K,x,A,C);return[nt(C,D,H,E),eg(E,F,C,E,B,C)&&eq(d(H,E)*d(D,B),d(H,F)*d(D,E)),vg(A,M,B,N)]}],
+t17049:['<',({O,A,B,C,D,E:M,F:N,H})=>{const E=s(k(N,2),D),K=gl(A,D,M,N),P=gl(E,K,A,B);return[nt(B,N,M,C)&&eg(A,C,B,A,H,M),th(M,N,mid(H,P))]}],
+s55:['<',({O,A,B,C,D,E,F,H,M})=>{const I=gl(B,E,D,F),h=ch(O,E,F),P=p(h,k(s(F,E),Math.sqrt(1-dot(h,h))/d(E,F)));return[nt(B,C,E,F),eg(D,F,C,C,F,E)&&eq(d(H,I)*d(B,E),d(H,E)*d(B,I)),eq(d(A,P)**2,2*d(A,D)*d(O,M))]}],
+s71:['<',({O,A,B,C,D,E,F,H,K:M,M:I})=>{const P=gl(A,M,C,F),K=gl(A,I,E,F),N=ch(K,B,C);return[nt(B,C,E,F),dx(A,B,D,A,M,C)&&eq(d(A,P)*d(B,H),d(A,H)*d(C,P)),th(A,N,mid(E,F))]}],
+t19347:['<',({O,A,B,C,D,E,F,H,K,M})=>{const h=ch(O,E,F),u=k(s(F,E),Math.sqrt(1-dot(h,h))/d(E,F)),P=p(h,u),Q=s(h,u),L=gl(K,Q,B,C),X=gl(A,L,H,Q);return[eg(O,A,C,B,A,H),eq(d(A,P)**2,2*d(A,D)*d(O,M)),nt(A,E,F,X)]}],
+t16303:['<',({A,B,C,D,K,M})=>{const E=ch(B,A,K),F=ch(C,A,K),N=mid(A,C);return[nt(A,D,F,C),eg(B,A,D,C,A,K),vg(M,N,D,F)&&tr(cc(D,E,F),M)]}],
+t16932:['<',({A,B,C,D:H,K:D,M})=>{const E=ch(B,A,D);return[nt(A,B,H,E),ss(H,E,D,C),eq(d(A,B)*d(H,E)/d(A,E)/d(H,M),2)]}], // = 2
+t20026:['<',({A:C,B:A,C:B,D,K:I,M})=>{const E=ch(B,C,I),F=ch(A,C,I);return[nt(B,C,D,E),eq(d(C,D)*d(C,I),d(C,A)*d(C,B))&&ss(D,E,A,I),tr(cc(D,E,F),M)]}],
+s59:['<',({B,C,D,E,F,T:K,M})=>[nt(B,C,E,F),eq(d(K,B)*d(K,C),d(K,E)*d(K,F))&&eg(K,F,B,B,F,D),vg(cc(D,F,K),F,M,F)]],
+l194231:['<',({O,A,B,C,D:M,E:N,F:P,H})=>{const K=mid(A,B),I=mid(C,H),Q=s(k(ch(C,O,I),2),C);return[nt(H,M,C,N),vg(K,M,M,I),eq(d(H,Q)*d(H,K),2*d(H,I)*d(H,P))]}],
+t17096:['<',({A,B,C,D,E,F,H,T:S,M})=>{const N=mid(E,F),I=mid(A,H),J=gl(A,H,E,F),P=s(k(ch(N,B,C),2),N);return[eq(d(S,B)*d(S,C),d(S,E)*d(S,F))&&eq(d(S,E)*d(S,F),d(S,J)*d(S,N)),vg(I,J,B,C)&&vg(B,J,I,C),eg(B,I,P,C,I,M)]}],
+k151:['',({A:S_,B:A,C:B,E:M,F:N,H})=>[vg(S_,H,A,B),eq(d(H,M)*d(H,A),d(H,N)*d(H,B))]],
+s37:['<',({A,B,C,E:D,F:E,H,M:O})=>{const r=d(O,B),c=r*r/d(O,A),u=k(s(A,O),1/d(O,A)),h=Math.sqrt(r*r-c*c),g=p(O,k(u,c)),w=k(per(u),h);return[nt(A,D,H,E),eq(d(A,H)*d(B,D),d(A,D)*d(B,C)),th(p(g,w),H,s(g,w))]}],
+s92:['<',({A,B,C,E:D,F:E,H,M:I})=>{const K=s(k(I,2),H);return[nt(A,E,D,H),vg(A,C,C,K),eq(d(B,E)*d(B,A)+d(C,D)*d(C,A),4*d(I,C)**2)]}],
+s89:['<',({A,B,C,E:D,F:E,H,M:I})=>{const O=mid(A,H),S=gl(O,p(O,per(s(I,A))),D,E);return[nt(B,D,C,E)&&d(E,D)<d(B,C),eq(d(A,E)*d(A,B),d(A,D)*d(A,C))&&vg(O,E,E,I),ss(S,A,B,C)]}],
+t16024:['<',({O,A,B,C,E,H,M})=>{const N=ch(H,A,M),K=lai(B,E,O);return[nt(A,H,N,E),eg(H,C,E,E,C,K),eq(d(M,B)**2,d(M,N)*d(M,A))]}],
+t17176:['<',({O,A,B,C,D:H,K:D})=>{const E=gl(A,D,B,C),F=lai(A,H,O),K=ch(D,B,C),I=lai(F,K,O),J=gl(A,K,E,I),S=gl(A,p(A,per(A)),B,C),X=gl(S,D,E,I);return[eq(d(F,H),d(D,K)),eq(d(J,E)*d(J,I),d(J,A)*d(J,K)),eq(d(O,X),1)]}],
+t17064:['<',({O,A,B,C,D,E,F,H})=>{const K=lai(A,D,O),I=lai(C,A,cc(C,H,K)),J=lai(B,A,cc(B,H,K));return[tr(mid(H,K),D)&&vg(H,K,B,C),ss(I,J,E,F),nt(C,mid(A,I),F,K)]}],
+t19530:['<',({O,A,B,C,D,E,F,H,M})=>{const I=mid(A,H),P=lai(A,D,O),K=gl(A,D,E,F),S=gl(O,I,A,p(A,s(C,B)));return[nt(M,D,I,E,F),eq(d(A,K)*d(A,P),d(A,H)*d(A,D)),th(S,K,M)]}],
 }
 const md=fs.readFileSync(new URL('./a.md',import.meta.url),'utf8');const bai=[...md.matchAll(/^=== (\S+)[^\n]*\n([\s\S]*?)(?=^===|^\+\+\+|^## |$(?![\s\S]))/gm)].map(m=>[m[1],(m[2].match(/^[a-d]\)/gm)||[]).length])
 let hong=0,soY=0

@@ -85068,3 +85068,15 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Đo (1.500 cuộc mỗi ca):** bốn ô đáng giá như nhau (mỗi ô huyền thoại: về nhất 20–21 %). Đủ bộ huyền thoại ở rank 1 / 4 / 7 / 10: về nhất 60 / 47 / 31 / 16 %; tay không: 13 / 8 / 3 / 1 %.
 - **Sai rồi sửa:** hạt của hiệu ứng đuôi sinh lệch vào bụng thú vì `updateWorldMatrix` không cập nhật `bindMatrixInverse` của SkinnedMesh ⇒ phải `updateMatrixWorld(true)`.
 - **TẠM, chưa chốt:** giá 100 / 300 / 800 / 2.000 điểm, món nào bậc nào, cúp +30 +20 +10 0 −10 −20, 100 cúp một bậc, trả bằng Điểm học tập. 40 phụ kiện cũ vẫn mở sẵn. Chưa đo trên iPad gen 7.
+
+## 2026-12-19 — Hình 9: chỉ lấy bài hai năm thi gần đây (Thùy: "lấy 2 năm thi gần đây thôi. vì sách mới ko cho dùng tứ giác nội tiếp kiểu cũ")
+
+**Quyết định.** Ranh giới = từ năm học 2024–2025 (khoá lớp 9 đầu tiên học sách mới): đề vào 10 / thi thử / đề cương / đề kiểm tra trước đó không dùng. Bài năm cũ vẫn nằm trong `bai.json`, chỉ không lên trang (`node kho-rules/hinh/lo/k9-hk2-toanmath/xem.mjs tat-ca` để xem cả).
+
+**Nguồn thêm.** 96 đề minh hoạ + thi thử 2026 trên vietjack (6 trạm Sonnet đọc ảnh, 9 đề có chữ ngay trên trang lấy thẳng): 92 bài Hình, 45 đã có trong kho, 46 bài mới. Kho đề vào 10 hai năm: 199 bài dùng được, chưa có trong kho ERP (A 71 · B 19 · C 21 · D 36 · E 10 · F 4 · ngoài 38). 46 bài mới do một lượt đọc xếp mô hình, chưa đối chứng.
+
+**Quyển trực tâm.** 74 bài → vẫn 74 bài (10 chuyên), 222 ý: thay 23 bài năm cũ (18 bài đề vào 10 2017–2024 và 5 bài bộ `w` là đề Hà Nội 2023–2024) bằng 23 bài mới; t7279 đổi nhãn sang Sơn La 2025 vì trùng đề. Mọi ý kiểm bằng toạ độ. Bài Phan Bội Châu 2025 bỏ vì bản chép trên toanmath sai ở ý b.
+
+**Chuỗi 64 câu sau khi thay.** 45 câu hỏi từ 2 lần, 14 câu 1 lần, 3 câu (61, 62, 91) chỉ có bài hỏi dạng khác, 2 câu (55, 96) không có bài nào từ 2024–2025 trở đi; hai câu này vốn chỉ dựa vào một đề 2023–2024.
+
+**Sổ tay lý thuyết** không phải đổi: lời giải từ 18/12 đã bỏ dấu hiệu tứ giác nội tiếp, phương tích, góc tạo bởi tiếp tuyến và dây.
