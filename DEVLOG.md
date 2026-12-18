@@ -84917,3 +84917,7 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - (18/12, tiếp) **`spec-hinh.md` §A5b — Hình luyện đổi sang ba tầng mô hình → nhóm bài → bài** (Thùy: "Bên dưới mô hình là các Nhóm bài… Mô hình sẽ là chuỗi các nhóm bài liên kết với nhau. Khác lớn nhất so với cái cũ là ko còn bài lẻ nữa", theo Sổ tay Hình 9 kì 2). Chỉ tài liệu: KHÔNG code, KHÔNG migration, KHÔNG ghi DB.
   - Đo (chỉ đọc): sổ tay 6 mô hình · 24 nhóm · 211 bài (3–24 bài / nhóm); trích kết quả bài khác 193 lần: 180 trong nhóm, 13 sang nhóm khác, 0 sang mô hình khác. 293 bài nguồn: 213 có ý ở một nhóm, 80 ở từ hai nhóm ⇒ đề xuất gắn nhóm bài theo Ý. Cây đang có: 30 mô hình, 8 có bài (K9 rỗng), 45 nút có bài, 19 nút một bài.
   - Đổi theo: cấp phụ đánh giá của mô hình = nhóm bài (thay "các dạng trong mô hình" ghi sáng nay) · "nhóm bài" nghĩa cũ 09/11 (sự kiện A·B·C) ⇒ khung "Cách cho khác / Cách hỏi khác" trong nhóm · thêm đợt H3b, 3 dòng luật bị thay (§A11), câu hỏi #7 #8 (§A12). Mọi chi tiết ngoài ba tầng + không bài lẻ là 📝 đề xuất.
+
+- (18/12, tiếp) **`spec-hinh.md` — Thùy chốt: gán nhóm bài đến TỪNG Ý, đánh giá Hình theo NHÓM BÀI, chuỗi nhóm bài = lý thuyết in cho học sinh, kho bài tập (một kho) để luyện.** Chỉ tài liệu.
+  - Sai của lượt trước: ghi "kết luận ở mô hình, nhóm bài là cấp dưới" và "mặc định cả bài một nhóm" ⇒ Thùy sửa: ba câu ba mức độ thì thường ba nhóm khác nhau. Đã viết lại A3, A5, A5b, A7, A9–A12.
+  - Hệ quả Claude đề xuất, CHỜ Thùy (§A12 #1): bỏ danh mục "dạng" (hỏi gì, giải bằng gì) ⇒ mỗi ý một nhãn; §A4 gắn cờ tạm gác, không xoá.
