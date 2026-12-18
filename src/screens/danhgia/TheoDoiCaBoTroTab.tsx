@@ -5,6 +5,7 @@
 // ⭐ Kết quả bài giấy: nhân sự bấm lại đáp án EM KHOANH (A–D), MÁY chấm theo key (fn_btyeu_giay_nhap) — không tự phán đúng/sai.
 // Số liệu tổng hợp ở DB (fn_btyeu_ca_theo_doi — §2.0); ở đây chỉ render + đếm item đang hiện cho chip tóm tắt.
 import { batPoll } from '../../lib/poll'
+import NhanPhan from '../../components/NhanPhan'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { caTheoDoi, inSinhBaiGiay, inLayBaiGiay, boTroTrongNgay, type CaTheoDoi, type BaiInGiay, type BuoiNgay, type RetestNgay } from '../../lib/botro_yeu_ca'
 import { homNayVN, ddmmVN, thuCuaNgay } from '../../lib/tuan'
@@ -143,6 +144,7 @@ export default function TheoDoiCaBoTroTab({ monF, khoiF, ngay: ngayNgoai, anBuoi
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="rounded-md bg-rose-600 px-1.5 py-0.5 text-[11px] font-bold text-white">Yếu</span>
                       <span className="text-[14px] font-semibold text-slate-800">{c.ho_ten}</span>
+                      <NhanPhan phan={c.phan} />
                       <span className="text-[11.5px] text-slate-400">{c.ma_hs} · K{c.khoi} · {c.mon} · L{c.level}{c.uu_tien === 3 ? ' · ▲ ưu tiên cao' : ''}</span>
                       <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${TT[tt].cls}`}>{TT[tt].ten}{tt === 'im' && im != null ? ` ${im}'` : ''}</span>
                       <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${c.che_do === 'giay' ? 'bg-amber-100 text-amber-800' : c.che_do === 'app' ? 'bg-indigo-50 text-indigo-700' : 'bg-slate-50 text-slate-400'}`}>{c.che_do === 'giay' ? '📄 Giấy' : c.che_do === 'app' ? '📱 App' : 'chưa chọn chế độ'}</span>

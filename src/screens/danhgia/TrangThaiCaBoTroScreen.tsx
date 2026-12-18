@@ -2,6 +2,7 @@
 // Filter toggle theo mức, số tổng mỗi mức ngay trên nút. Bấm card ⇒ popup đủ chi tiết ca (dạng · buổi · retest · lịch sử duyệt).
 // MỨC tính ở DB (fn_btyeu_trang_thai_ca, §2.0) — màn chỉ lọc + đếm số dòng đang có để hiện trên nút.
 import { useEffect, useMemo, useState } from 'react'
+import NhanPhan from '../../components/NhanPhan'
 import MucUuTienCase, { type DoiMucUuTien } from '../botro/MucUuTienCase'
 import { listTrangThaiCa, chiTietCase, MUC_CA, RETEST_BAT, KET_QUA_CASE_TEN, type TrangThaiCa, type MucCa, type ChiTietCase } from '../../lib/botro_yeu'
 import { norm } from '../../components/SearchSelect'
@@ -106,6 +107,7 @@ export default function TrangThaiCaBoTroScreen() {
                 <button key={c.id} onClick={() => setMoId(c.id)} className="flex w-full items-center gap-3 border-b border-slate-100 px-4 py-2 text-left last:border-b-0 hover:bg-indigo-50/40">
                   <div className="flex min-w-0 flex-1 items-baseline gap-2">
                     <span className="max-w-[220px] shrink-0 truncate text-[13.5px] font-semibold text-slate-800">{c.ho_ten}</span>
+                    <NhanPhan phan={c.phan} />
                     <span className="min-w-0 truncate text-[11.5px] text-slate-400">{c.lop ?? `K${c.khoi ?? '?'}`} · {c.mon} · L{c.level}{c.uu_tien === 3 ? ' · ▲ cao' : c.uu_tien === 1 ? ' · ▽ thấp' : ''}</span>
                   </div>
                   <span className="hidden w-[190px] shrink-0 truncate text-right text-[11.5px] text-slate-500 md:inline">{chiTietMuc(c)}</span>

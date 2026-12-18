@@ -5,6 +5,7 @@
 // Chạy ca = CaDetail của ca Yếu (điểm danh · in phiếu luyện + test · nhập giấy · đóng ca · hoàn tất) — không dựng máy thứ hai.
 // Mọi kiểm tra ở DB (fn_btnhe_*). Sau mutation: vá/refetch nền, không xoá list (CLAUDE.md §2 React).
 import { useEffect, useMemo, useState } from 'react'
+import NhanPhan from '../../components/NhanPhan'
 import { taoCaNhe, dsCaNhe, huyCaNhe, choSauGio, lopCoEmDuyet, hsDaDuyet, buoiCuaLop, doiTaSauGio, ghiChuTaSauGio, type GhiChuTaSauGio, type CaNhe, type HsCaNhe, type ChoSauGio, type LopCho, type HsDuyet, type BuoiLop } from '../../lib/botro_nhe'
 import ThongBaoSauGioAnh from './ThongBaoSauGioAnh'
 import NutInSauGio from './NutInSauGio'
@@ -111,7 +112,7 @@ export default function BoTroNheScreen() {
                 <span className="text-[11.5px] text-slate-400">{ds[0].mon} · K{ds[0].khoi}</span>
                 {ds.map((x) => (
                   <span key={x.de_xuat_id} title={x.nhom.map((n) => n.ten).join('\n') + (x.ghi_chu ? '\n— ' + x.ghi_chu : '')}
-                    className="inline-flex items-center gap-1 rounded-full bg-amber-100 py-0.5 pl-2 pr-0.5 text-[12px] text-amber-900">{x.ho_ten} · {x.so_dang} dạng
+                    className="inline-flex items-center gap-1 rounded-full bg-amber-100 py-0.5 pl-2 pr-0.5 text-[12px] text-amber-900">{x.ho_ten} <NhanPhan phan={x.phan} /> · {x.so_dang} dạng
                       <DoiMuc hs={x.hoc_sinh_id} mon={x.mon} ten={x.ho_ten} onXong={(r) => {
                         // vá tại chỗ: em rời hàng chờ (đã sang bổ trợ khối / riêng)
                         setCho((p) => { const n = (p ?? []).filter((z) => z.de_xuat_id !== x.de_xuat_id); NHO.cho = n; return n })
@@ -119,7 +120,7 @@ export default function BoTroNheScreen() {
                       }} /></span>
                 ))}
                 {ds[0].lop_id && <button onClick={() => { setDau(ds[0].lop_id!); setTao(true) }}
-                  className="ml-auto rounded-lg bg-amber-600 px-3 py-1 text-[12.5px] font-semibold text-white hover:bg-amber-700">Khởi tạo ca · {ds.length} em</button>}
+                  className="ml-auto rounded-lg bg-amber-600 px-3 py-1 text-[12.5px] font-semibold text-white hover:bg-amber-700">Khởi tạo ca · {new Set(ds.map((x) => x.hoc_sinh_id)).size} em</button>}
               </div>
             ))}
           </div>

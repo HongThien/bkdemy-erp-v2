@@ -8,7 +8,8 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { LichRanhHS } from '../../components/LichRanh'
 import { hoSoHocTap, type BoTroNhom, type BuoiHoSo, type HoSoHocTap, type MucMastery, type NhomHoSo } from '../../lib/hoSoHocTap'
-import { dangTrongNhom, TEN_UU_TIEN, NHAN_TT, type DangTrongNhom } from '../../lib/boTroTk'
+import { dangTrongNhom, TEN_UU_TIEN, NHAN_TT, TEN_PHAN, type DangTrongNhom, type Phan } from '../../lib/boTroTk'
+import NhanPhan from '../../components/NhanPhan'
 import {
   ketLuanBoTro, huyHoatDong, themGhiChuHoSo, danhDauDaXem, dsHoatDong, TT_HD, TEN_NGUON, TEN_KET_LUAN, TEN_DUONG,
   type HoSoNgay, type KeHoach, type SuKienNgay, type SuKienCa, type NguonGhiChu, type DsHoatDong, type CaLs,
@@ -424,56 +425,35 @@ function Buoc({ k }: { k: KeHoach }) {
 }
 // Tên kết luận gần nhất — kết luận của đường bài tập (hinh_thuc = 'tu_lam') gọi đúng tên việc đã làm, không gọi là "Chốt bổ trợ"
 const tenKL = (kl: NonNullable<HoSoNgay['ket_luan']>) => kl.hinh_thuc === 'tu_lam' ? (kl.kieu === 'huy' ? 'Huỷ nhóm bài tập' : 'Giao bài tập bổ trợ') : TEN_KET_LUAN[kl.kieu]
+// 19/12 (mig 202612190015, spec-hinh §A7b): bổ trợ ĐẠI và bổ trợ HÌNH luôn riêng ⇒ khối có Hình hiện HAI mục, mỗi mục một hoạt động, chốt / sửa / huỷ độc lập.
+// "Kết luận hôm nay" (giữ nguyên / không cần bổ trợ) là kết luận cho EM nên vẫn chung một chỗ.
 function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; hsId: string; mon: string; onXong: (tin: string) => void }) {
-  const k = n.ke_hoach
-  const [popup, setPopup] = useState(false)
-  const [moHuy, setMoHuy] = useState(false)
-  const [lyDo, setLyDo] = useState('')
+  const ds = n.ke_hoach_ds ?? (n.ke_hoach ? [n.ke_hoach] : [])
+  const phans = [...new Set<Phan>([...(n.phan_ds ?? ['chung' as const]), ...ds.map((k) => k.phan ?? 'chung')])]
+  const tach = phans.length > 1
   const [dang, setDang] = useState(false)
   const [loi, setLoi] = useState<string | null>(null)
-  useEffect(() => { setPopup(false); setMoHuy(false); setLyDo(''); setLoi(null) }, [hsId, mon])
-  async function lam(viec: () => Promise<unknown>, tin: string) {
+  useEffect(() => { setLoi(null) }, [hsId, mon])
+  async function ketLuan(kieu: 'khong_can' | 'giu', tin: string) {
     setDang(true); setLoi(null)
-    try { await viec(); setMoHuy(false); setLyDo(''); onXong(tin) }
+    try { await ketLuanBoTro(hsId, mon, kieu); onXong(tin) }
     catch (e: any) { setLoi(e?.message ?? String(e)) } finally { setDang(false) }
   }
   const gan = n.ls.gan_nhat
   const kl = n.ket_luan
-  const khongSua = k && !k.sua_duoc ? 'Em đã có mặt ở ca — chờ ca xong rồi chốt hoạt động kế tiếp' : undefined
 
   return (
     <The className="border-l-4 border-indigo-400">
-      <Tieu>Kế hoạch đang triển khai</Tieu>
-      {!k ? (
-        <div>
-          <div className="text-[14px] text-slate-500">Chưa có hoạt động nào đang mở</div>
-          <div className="mt-1 text-[12.5px] text-slate-400">
-            {gan ? <>Gần nhất: {gan.muc ? `L${gan.muc} ` : ''}{TEN_CA[gan.loai]?.toLowerCase() ?? 'ca bổ trợ'} {ddmmVN(gan.ngay)}{gan.test_tong > 0 ? ` — test ${gan.test_dung}/${gan.test_tong} câu` : ''}</> : 'Em chưa có ca bổ trợ nào trong 90 ngày.'}
-          </div>
-          {n.cho_duyet && (
-            <p className="mt-2.5 rounded-xl bg-amber-50 px-3 py-2 text-[12.5px] leading-relaxed text-amber-800">
-              Còn đề xuất theo luật cũ đang “{NHAN_TT[n.cho_duyet.tt].t}”: L{n.cho_duyet.muc} · {n.cho_duyet.nhom.map((v) => v.ten).join(', ')}. Bấm <b className="font-semibold">Chốt bổ trợ</b> để dùng luôn — hiệu lực ngay.
-            </p>
-          )}
-        </div>
-      ) : (
-        <div>
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-md bg-indigo-600 px-1.5 py-0.5 text-[12px] font-semibold text-white">L{k.muc}</span>
-            <span className="text-[14.5px] font-medium text-slate-800">
-              {k.muc === 1 ? 'Ca sau giờ' : 'Ca khối'} · {k.ca ? [`${thuCuaNgay(k.ca.ngay)} ${ddmmVN(k.ca.ngay)}`, k.ca.gio, k.ca.phong].filter(Boolean).join(' · ') : 'chưa có ca'}
-            </span>
-            <span className={`rounded-full border px-2 py-px text-[11.5px] font-medium ${TT_HD[k.tt].cls}`}>{TT_HD[k.tt].t}{k.tt === 'cho_xep_lai' ? ` · lần ${k.lan}` : ''}</span>
-          </div>
-          <div className="mt-1.5 text-[12.5px] leading-relaxed text-slate-500">
-            {[k.ca?.nguoi && `${k.ca.nguoi} dạy`, `${k.nhom.map((v) => v.ten).join(', ')}${k.so_dang ? ` (${k.so_dang} dạng)` : ''}`, `ưu tiên ${TEN_UU_TIEN[k.uu_tien] ?? k.uu_tien}`,
-              `chốt ${ddmmVN(ngayCua(k.chot_at))}${k.chot_ten ? ` bởi ${k.chot_ten}` : ''}`].filter(Boolean).join(' · ')}
-          </div>
-          {k.lan > 1 && <div className="mt-1 text-[12.5px] text-slate-500">Lần {k.lan - 1}: ca {k.hut_ngay ? ddmmVN(k.hut_ngay) : ''} — <span className="text-rose-700">{k.hut_ly_do || 'không diễn ra'}</span></div>}
-          {!k.ca && k.cho_ngay > 7 && <div className="mt-1 text-[12.5px] text-rose-700">Đã chờ {k.cho_ngay} ngày chưa có ca.</div>}
-          {k.tt === 'da_xep' && k.ca?.qua_ngay && <div className="mt-1 text-[12.5px] text-rose-700">Ca đã qua ngày mà chưa có điểm danh / kết quả.</div>}
-          {k.ghi_chu && <div className="mt-1 text-[12.5px] text-slate-500">Ghi chú: {k.ghi_chu}</div>}
-          <Buoc k={k} />
+      <Tieu phu={tach ? 'Đại và Hình chốt riêng' : undefined}>Kế hoạch đang triển khai</Tieu>
+      <div className={tach ? 'space-y-2.5' : ''}>
+        {phans.map((p) => (
+          <MucKeHoach key={`${hsId}|${mon}|${p}`} phan={tach ? p : null} k={ds.find((k) => (k.phan ?? 'chung') === p) ?? null} kia={tach ? ds.find((k) => (k.phan ?? 'chung') !== p) ?? null : null}
+            choDuyet={n.cho_duyet && (n.cho_duyet.phan ?? 'chung') === p ? n.cho_duyet : null} quyen={n.quyen_chot} x={x} hsId={hsId} mon={mon} onXong={onXong} />
+        ))}
+      </div>
+      {ds.length === 0 && (
+        <div className="mt-2 text-[12.5px] text-slate-400">
+          {gan ? <>Gần nhất: {gan.muc ? `L${gan.muc} ` : ''}{TEN_CA[gan.loai]?.toLowerCase() ?? 'ca bổ trợ'} {ddmmVN(gan.ngay)}{gan.test_tong > 0 ? ` — test ${gan.test_dung}/${gan.test_tong} câu` : ''}</> : 'Em chưa có ca bổ trợ nào trong 90 ngày.'}
         </div>
       )}
 
@@ -485,38 +465,94 @@ function KhoiKeHoach({ n, x, hsId, mon, onXong }: { n: HoSoNgay; x: HoSoHocTap; 
             : kl?.hom_nay ? <span className="text-emerald-700">✓ {gioCua(kl.at)} — {tenKL(kl)}{kl.nguoi ? ` · ${kl.nguoi}` : ''}</span>
               : <span className="text-slate-400">{kl ? `lần gần nhất ${ddmmVN(ngayCua(kl.at))} — ${tenKL(kl).toLowerCase()}; chưa có gì mới` : 'chưa có hoạt động mới'}</span>}
         </div>
-        {!n.quyen_chot ? <p className="text-[12.5px] text-slate-400">Chỉ trưởng khối {n.khoi ?? ''} môn {mon} (hoặc trưởng bộ môn) kết luận và chốt bổ trợ.</p> : !k ? (
-          <div className="flex flex-wrap gap-2">
-            <button disabled={dang} onClick={() => lam(() => ketLuanBoTro(hsId, mon, 'khong_can'), 'Đã kết luận: không cần bổ trợ')} className={NUT}>Không cần bổ trợ</button>
-            <button disabled={dang} onClick={() => setPopup(true)} className={NUT_CHINH}>Chốt bổ trợ ▸</button>
-          </div>
-        ) : (
-          <div className="flex flex-wrap gap-2">
-            <button disabled={dang} onClick={() => lam(() => ketLuanBoTro(hsId, mon, 'giu'), 'Đã kết luận: giữ nguyên kế hoạch')} className={NUT_CHINH}>Giữ nguyên</button>
-            <button disabled={dang || !k.sua_duoc} title={khongSua} onClick={() => setPopup(true)} className={NUT}>Sửa mức / nhóm</button>
-            <button disabled={dang || !k.sua_duoc} title={khongSua} onClick={() => setMoHuy(!moHuy)} className={NUT_DO}>Huỷ…</button>
-          </div>
-        )}
-        {moHuy && k && (
-          <div className="mt-2.5 rounded-xl bg-rose-50/70 p-3">
-            <div className="mb-1.5 text-[12.5px] text-rose-800">Huỷ hoạt động L{k.muc} này — bắt buộc ghi lý do. Ca chưa học của em (nếu có) sẽ được gỡ; lịch sử vẫn giữ.</div>
-            <textarea value={lyDo} onChange={(e) => setLyDo(e.target.value)} rows={2} placeholder="Lý do huỷ (ví dụ: phụ huynh báo bận dài ngày)…"
-              className="w-full resize-none rounded-lg border border-rose-200 bg-white px-2.5 py-1.5 text-[13px] outline-none focus:border-rose-400" />
-            <div className="mt-2 flex justify-end gap-2">
-              <button onClick={() => { setMoHuy(false); setLyDo('') }} className={NUT}>Thôi</button>
-              <button disabled={dang || lyDo.trim() === ''} onClick={() => lam(() => huyHoatDong(k.id, lyDo), 'Đã huỷ hoạt động bổ trợ')} className={NUT_DO}>Xác nhận huỷ</button>
-            </div>
-          </div>
-        )}
+        {!n.quyen_chot ? <p className="text-[12.5px] text-slate-400">Chỉ trưởng khối {n.khoi ?? ''} môn {mon} (hoặc trưởng bộ môn) kết luận và chốt bổ trợ.</p>
+          : ds.length === 0 ? <button disabled={dang} onClick={() => ketLuan('khong_can', 'Đã kết luận: không cần bổ trợ')} className={NUT}>Không cần bổ trợ</button>
+            : <button disabled={dang} onClick={() => ketLuan('giu', 'Đã kết luận: giữ nguyên kế hoạch')} className={NUT_CHINH}>Giữ nguyên{ds.length > 1 ? ' cả hai' : ''}</button>}
         {loi && <p className="mt-2 rounded-lg bg-rose-50 px-3 py-1.5 text-[12.5px] text-rose-700">{loi}</p>}
       </div>
-
-      {popup && (
-        <BoTroPopup cheDo="chot" hs={{ id: hsId, ten: x.hs.ho_ten, lop: x.hs.lop }} mon={mon} dau={k ? { nhom: k.nhom, muc: k.muc, uu_tien: k.uu_tien, ghi_chu: k.ghi_chu } : null}
-          onDong={() => setPopup(false)}
-          onChot={(kq) => { setPopup(false); onXong(kq.kieu === 'sua' ? `Đã sửa — L${kq.muc}, hiệu lực ngay` : `Đã chốt L${kq.muc} — hiệu lực ngay`) }} />
-      )}
     </The>
+  )
+}
+
+// Một PHẦN của kế hoạch: hoạt động đang mở (nếu có) + nút chốt / sửa / huỷ của riêng phần đó. phan = null ⇒ môn / khối không có Hình, không cần tiêu đề phần.
+function MucKeHoach({ phan, k, kia, choDuyet, quyen, x, hsId, mon, onXong }: {
+  phan: Phan | null; k: KeHoach | null; kia: KeHoach | null; choDuyet: HoSoNgay['cho_duyet']; quyen: boolean
+  x: HoSoHocTap; hsId: string; mon: string; onXong: (tin: string) => void
+}) {
+  const [popup, setPopup] = useState(false)
+  const [moHuy, setMoHuy] = useState(false)
+  const [lyDo, setLyDo] = useState('')
+  const [dang, setDang] = useState(false)
+  const [loi, setLoi] = useState<string | null>(null)
+  const ten = phan ? ` ${TEN_PHAN[phan]}` : ''
+  const khongSua = k && !k.sua_duoc ? 'Em đã có mặt ở ca — chờ ca xong rồi chốt hoạt động kế tiếp' : undefined
+  const tron = phan && k ? k.nhom.filter((v) => v.phan && v.phan !== phan) : []   // lần chốt trước 19/12 để chung hai phần
+  async function huy(id: string) {
+    setDang(true); setLoi(null)
+    try { await huyHoatDong(id, lyDo); setMoHuy(false); setLyDo(''); onXong(`Đã huỷ hoạt động bổ trợ${ten}`) }
+    catch (e: any) { setLoi(e?.message ?? String(e)) } finally { setDang(false) }
+  }
+  return (
+    <div className={phan ? 'rounded-xl border border-slate-200 px-3 py-2.5' : ''}>
+      {!k ? (
+        <div>
+          <div className="flex flex-wrap items-center gap-2">
+            {phan && <NhanPhan phan={phan} du />}
+            <span className="text-[14px] text-slate-500">Chưa có hoạt động nào đang mở</span>
+            {quyen && <button onClick={() => setPopup(true)} className={`${NUT_CHINH} ml-auto`}>Chốt bổ trợ{ten} ▸</button>}
+          </div>
+          {choDuyet && (
+            <p className="mt-2.5 rounded-xl bg-amber-50 px-3 py-2 text-[12.5px] leading-relaxed text-amber-800">
+              Còn đề xuất theo luật cũ đang “{NHAN_TT[choDuyet.tt].t}”: L{choDuyet.muc} · {choDuyet.nhom.map((v) => v.ten).join(', ')}. Bấm <b className="font-semibold">Chốt bổ trợ{ten}</b> để dùng luôn — hiệu lực ngay.
+            </p>
+          )}
+        </div>
+      ) : (
+        <div>
+          <div className="flex flex-wrap items-center gap-2">
+            {phan && <NhanPhan phan={phan} du />}
+            <span className="rounded-md bg-indigo-600 px-1.5 py-0.5 text-[12px] font-semibold text-white">L{k.muc}</span>
+            <span className="text-[14.5px] font-medium text-slate-800">
+              {k.muc === 1 ? 'Ca sau giờ' : 'Ca khối'} · {k.ca ? [`${thuCuaNgay(k.ca.ngay)} ${ddmmVN(k.ca.ngay)}`, k.ca.gio, k.ca.phong].filter(Boolean).join(' · ') : 'chưa có ca'}
+            </span>
+            <span className={`rounded-full border px-2 py-px text-[11.5px] font-medium ${TT_HD[k.tt].cls}`}>{TT_HD[k.tt].t}{k.tt === 'cho_xep_lai' ? ` · lần ${k.lan}` : ''}</span>
+            {quyen && (
+              <span className="ml-auto flex gap-2">
+                <button disabled={dang || !k.sua_duoc} title={khongSua} onClick={() => setPopup(true)} className={NUT}>Sửa mức / nhóm</button>
+                <button disabled={dang || !k.sua_duoc} title={khongSua} onClick={() => setMoHuy(!moHuy)} className={NUT_DO}>Huỷ…</button>
+              </span>
+            )}
+          </div>
+          <div className="mt-1.5 text-[12.5px] leading-relaxed text-slate-500">
+            {[k.ca?.nguoi && `${k.ca.nguoi} dạy`, `${k.nhom.map((v) => v.ten).join(', ')}${k.so_dang ? ` (${k.so_dang} dạng)` : ''}`, `ưu tiên ${TEN_UU_TIEN[k.uu_tien] ?? k.uu_tien}`,
+              `chốt ${ddmmVN(ngayCua(k.chot_at))}${k.chot_ten ? ` bởi ${k.chot_ten}` : ''}`].filter(Boolean).join(' · ')}
+          </div>
+          {tron.length > 0 && <div className="mt-1 text-[12.5px] text-amber-700">Lần chốt này còn để chung cả {TEN_PHAN[phan === 'chung' ? 'hinh' : 'chung']} ({tron.map((v) => v.ten).join(', ')}){k.sua_duoc ? ' — bấm “Sửa mức / nhóm” để tách ra.' : '.'}</div>}
+          {k.lan > 1 && <div className="mt-1 text-[12.5px] text-slate-500">Lần {k.lan - 1}: ca {k.hut_ngay ? ddmmVN(k.hut_ngay) : ''} — <span className="text-rose-700">{k.hut_ly_do || 'không diễn ra'}</span></div>}
+          {!k.ca && k.cho_ngay > 7 && <div className="mt-1 text-[12.5px] text-rose-700">Đã chờ {k.cho_ngay} ngày chưa có ca.</div>}
+          {k.tt === 'da_xep' && k.ca?.qua_ngay && <div className="mt-1 text-[12.5px] text-rose-700">Ca đã qua ngày mà chưa có điểm danh / kết quả.</div>}
+          {k.ghi_chu && <div className="mt-1 text-[12.5px] text-slate-500">Ghi chú: {k.ghi_chu}</div>}
+          <Buoc k={k} />
+          {moHuy && (
+            <div className="mt-2.5 rounded-xl bg-rose-50/70 p-3">
+              <div className="mb-1.5 text-[12.5px] text-rose-800">Huỷ hoạt động{ten} L{k.muc} này — bắt buộc ghi lý do. Ca chưa học của em (nếu có) sẽ được gỡ; lịch sử vẫn giữ.</div>
+              <textarea value={lyDo} onChange={(e) => setLyDo(e.target.value)} rows={2} placeholder="Lý do huỷ (ví dụ: phụ huynh báo bận dài ngày)…"
+                className="w-full resize-none rounded-lg border border-rose-200 bg-white px-2.5 py-1.5 text-[13px] outline-none focus:border-rose-400" />
+              <div className="mt-2 flex justify-end gap-2">
+                <button onClick={() => { setMoHuy(false); setLyDo('') }} className={NUT}>Thôi</button>
+                <button disabled={dang || lyDo.trim() === ''} onClick={() => huy(k.id)} className={NUT_DO}>Xác nhận huỷ</button>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+      {loi && <p className="mt-2 rounded-lg bg-rose-50 px-3 py-1.5 text-[12.5px] text-rose-700">{loi}</p>}
+      {popup && (
+        <BoTroPopup cheDo="chot" phan={phan ?? undefined} phanKia={kia} hs={{ id: hsId, ten: x.hs.ho_ten, lop: x.hs.lop }} mon={mon} dau={k ? { nhom: k.nhom, muc: k.muc, uu_tien: k.uu_tien, ghi_chu: k.ghi_chu } : null}
+          onDong={() => setPopup(false)}
+          onChot={(kq) => { setPopup(false); onXong(kq.kieu === 'sua' ? `Đã sửa bổ trợ${ten} — L${kq.muc}, hiệu lực ngay` : `Đã chốt bổ trợ${ten} L${kq.muc} — hiệu lực ngay`) }} />
+      )}
+    </div>
   )
 }
 

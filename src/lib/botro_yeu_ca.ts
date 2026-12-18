@@ -181,7 +181,7 @@ export async function cauCuaEm(hocSinhId: string, buoiId: string | null, soNgay 
 export type CaTheoDoi = {
   buoi_id: string; ngay: string; gio_bat_dau: string | null; gio_ket_thuc: string | null; phong: string | null; trang_thai: string
   nguoi_day_tg: string | null; nguoi_ten: string | null; mon: string; case_id: string; uu_tien: number
-  hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; khoi: string | null; diem_danh: string | null; buoi_hoc_hs_id: string; level: number
+  phan?: 'chung' | 'hinh'; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; khoi: string | null; diem_danh: string | null; buoi_hoc_hs_id: string; level: number
   so_dang: number; so_cau: number; so_dung: number; cau_cuoi_at: string | null
   che_do: CheDoCa | null
   bai_giay: { bai_test_id: string; loai: 'bo_tro' | 'bo_tro_test'; so_cau: number; in_giay_at: string; da_nhap: number }[]

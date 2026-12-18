@@ -3,13 +3,16 @@
 import { supabase } from './supabase'
 
 export type TrangThaiBtk = 'nhap' | 'cho_duyet' | 'da_duyet' | 'tra_lai' | 'huy'
-export type NhomGoiY = { ma: string; ten: string; cha: string | null; p: number; n: number; muc: 'yeu' | 'can_luyen' | 'dat'; tin: string; dang_chua_dat: number; dang_da_do: number; dang_yeu?: number; tick: boolean }
-export type NhomChon = { ma: string; ten: string; cha: string | null; p: number | null; n: number | null; muc: string | null }
+// 19/12 (mig 202612190015, spec-hinh §A7b): bổ trợ ĐẠI và bổ trợ HÌNH luôn riêng — 'chung' = Đại / môn không có Hình. DB tự xếp phần theo mã nhóm, màn chỉ đặt tên.
+export type Phan = 'chung' | 'hinh'
+export const TEN_PHAN: Record<Phan, string> = { chung: 'Đại', hinh: 'Hình' }
+export type NhomGoiY = { phan?: Phan; ma: string; ten: string; cha: string | null; p: number; n: number; muc: 'yeu' | 'can_luyen' | 'dat'; tin: string; dang_chua_dat: number; dang_da_do: number; dang_yeu?: number; tick: boolean }
+export type NhomChon = { phan?: Phan; ma: string; ten: string; cha: string | null; p: number | null; n: number | null; muc: string | null }
 export type DeXuat = {
   id: string; hoc_sinh_id: string; mon: string; khoi: string; nhom: NhomChon[]; muc: 1 | 2 | 3; uu_tien: 1 | 2 | 3; ghi_chu: string
-  trang_thai: TrangThaiBtk; ly_do_tra: string | null
+  trang_thai: TrangThaiBtk; ly_do_tra: string | null; phan?: Phan
 }
-export type GoiY = { khoi: string; so_nhom_do: number; so_nhom_yeu: number; dang_yeu: number | null; dang_yeu_trong_nhom_yeu?: number; nhom: NhomGoiY[]; de_xuat: DeXuat | null; dang_bo_tro: boolean }
+export type GoiY = { khoi: string; so_nhom_do: number; so_nhom_yeu: number; dang_yeu: number | null; dang_yeu_trong_nhom_yeu?: number; phan_ds?: Phan[]; nhom: NhomGoiY[]; de_xuat: DeXuat | null; dang_bo_tro: boolean }
 // 18/11 (mig 202611181302): chuông GV / TA trong tuần của đề xuất · các ca bổ trợ em có tên trong 2 tuần gần đây + kết quả (số do DB trả)
 export type BaoDongBtk = { at: string; nguon: string; ghi_chu: string | null; nguoi: string | null; lop: string | null }
 export type CaLichSu = {

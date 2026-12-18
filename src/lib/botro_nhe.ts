@@ -58,6 +58,7 @@ export async function huyCaNhe(caId: string, lyDo: string): Promise<number> {
 // ── BỔ TRỢ SAU GIỜ = L1 (Thùy 11/11, mig 202611111627) ──
 // Hàng chờ: em được trưởng bộ môn DUYỆT L1, chưa khởi tạo ca sau giờ (fn_btnhe_cho).
 export type ChoSauGio = {
+  phan?: 'chung' | 'hinh'   // 19/12: em có thể mở cả bổ trợ Đại và bổ trợ Hình
   de_xuat_id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; mon: string; khoi: string
   lop_id: string | null; ten_lop: string | null; nhom: { ma: string; ten: string }[]; uu_tien: number; ghi_chu: string; duyet_at: string; so_dang: number
 }

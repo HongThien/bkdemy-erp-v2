@@ -2,7 +2,7 @@
 // Trưởng khối review từng em mỗi ngày ở Hồ sơ học tập, chốt tại đó, hiệu lực ngay. Một HOẠT ĐỘNG = em × môn × một lần chốt → một ca.
 // Mọi luật (quyền chốt, một hoạt động mở / em × môn, trạng thái, việc tồn, số đếm) ở DB — file này chỉ gọi hàm + gõ kiểu.
 import { supabase } from './supabase'
-import type { NhomChon } from './boTroTk'
+import type { NhomChon, Phan } from './boTroTk'
 import type { BaiTapDs } from './baiTapBoTro'
 
 const rpc = async <T,>(fn: string, args: Record<string, unknown>): Promise<T> => {
@@ -45,7 +45,7 @@ export type SuKienNgay =
   | (SkGoc & { loai: 'huy'; muc?: number | null; ly_do?: string | null; nguoi?: string | null })
 export type CaKeHoach = { ngay: string; gio: string | null; phong: string | null; nguoi: string | null; diem_danh?: string | null; qua_ngay?: boolean }
 export type KeHoach = {
-  id: string; muc: number; uu_tien: number; nhom: NhomChon[]; ghi_chu: string; so_dang: number | null
+  phan?: Phan; id: string; muc: number; uu_tien: number; nhom: NhomChon[]; ghi_chu: string; so_dang: number | null
   chot_at: string; chot_ten: string | null; tt: TtHoatDong; lan: number; cho_ngay: number; sua_duoc: boolean
   hut_ngay: string | null; hut_ly_do: string | null; ca: CaKeHoach | null
 }
@@ -63,8 +63,10 @@ export type HoSoNgay = {
   xem: { at: string; kieu: KieuKetLuan | 'xem'; nguoi: string | null; hom_nay: boolean } | null   // lần XEM (mở hồ sơ) / kết luận gần nhất — mốc "đã xem" (mig 202612041442)
   moi_tu: string | null            // ngày của hoạt động sớm nhất chưa xem — null = không có việc tồn
   su_kien: SuKienNgay[]            // 7 ngày (Thùy 04/12 "tối đa 1 tuần"), mới nhất trước; moi = xảy ra sau mốc đã xem
-  ke_hoach: KeHoach | null
-  cho_duyet: { id: string; tt: 'nhap' | 'cho_duyet' | 'tra_lai'; muc: number; nhom: NhomChon[]; uu_tien: number; ghi_chu: string } | null
+  ke_hoach: KeHoach | null         // hoạt động của một phần (giữ cho DB chưa áp mig 202612190015) — màn đọc ke_hoach_ds
+  ke_hoach_ds?: KeHoach[]          // 19/12: mỗi PHẦN (Đại / Hình) tối đa một hoạt động đang mở
+  phan_ds?: Phan[]                 // khối này có những phần nào (một phần ⇒ màn không tách)
+  cho_duyet: { phan?: Phan; id: string; tt: 'nhap' | 'cho_duyet' | 'tra_lai'; muc: number; nhom: NhomChon[]; uu_tien: number; ghi_chu: string } | null
   ls: {
     ca: CaLs[]
     gan_nhat: { ngay: string; loai: string; muc: number | null; diem_danh: string | null; xong: boolean; test_dung: number; test_tong: number } | null
@@ -75,7 +77,7 @@ export type HoSoNgay = {
 }
 
 // ── GHI (hiệu lực ngay) ──
-export type KqChot = { id: string; kieu: 'chot' | 'sua'; muc: number }
+export type KqChot = { id: string; kieu: 'chot' | 'sua'; muc: number; phan?: Phan }
 export const chotBoTro = (x: { hs: string; mon: string; nhom: string[]; muc: number; uuTien: number; ghiChu: string }) =>
   rpc<KqChot>('fn_bt_chot', { p_hs: x.hs, p_mon: x.mon, p_nhom: x.nhom, p_muc: x.muc, p_uu_tien: x.uuTien, p_ghi_chu: x.ghiChu })
 export const ketLuanBoTro = (hs: string, mon: string, kieu: 'khong_can' | 'giu', ghiChu = '') =>
@@ -93,6 +95,7 @@ export const themGhiChuHoSo = (hs: string, mon: string, nguon: NguonGhiChu, noiD
 export type EmReview = {
   id: string; ho_ten: string; ma_hs: string | null; lop_id: string; lop: string
   can_xem: boolean; moi_tu: string | null; ton: boolean; da_xem: boolean; hd: { muc: number; tt: TtHoatDong } | null
+  hd_ds?: { muc: number; tt: TtHoatDong; phan: Phan }[] | null   // 19/12: hoạt động mở của từng phần
   da_kl: boolean; kl: string | null   // ĐÃ XEM (bền): đã mở hồ sơ / kết luận và từ đó chưa có gì mới · ngày xem gần nhất (mig 202612041442)
 }
 export type ReviewHang = {
@@ -104,7 +107,7 @@ export const reviewHang = (mon: string, khoi: string) => rpc<ReviewHang>('fn_bt_
 
 // Danh sách bổ trợ · tab Tổng: mỗi hoạt động một dòng. hs ≠ null ⇒ mọi hoạt động của một em (popup Lịch sử bổ trợ ở Hồ sơ) + buổi bù / đuổi.
 export type DongHd = {
-  id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; lop: string | null; khoi: string
+  phan?: Phan; id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; lop: string | null; khoi: string
   muc: number; uu_tien: number; nhom: NhomChon[]; so_dang: number | null; ghi_chu: string
   chot_at: string; chot_ten: string | null; tt: TtHoatDong; lan: number; cho_ngay: number | null; hut_ngay: string | null; hut_ly_do: string | null
   ca: { ngay: string; gio: string | null; phong: string | null; nguoi: string | null; qua_ngay?: boolean } | null
@@ -113,9 +116,9 @@ export type DongHd = {
 }
 export type BuoiKhac = { buoi_id: string; ngay: string; loai: 'bu' | 'bo_tro_duoi'; diem_danh: string | null; xong: boolean; huy: boolean }
 // dem: số hoạt động theo trạng thái trên TOÀN BỘ tập đã lọc ở DB (môn · khối · lớp · mức · khoảng ngày) + dang_mo + tat_ca; cat = danh sách bị cắt ở 600 dòng
-export type DsHoatDong = { tu: string; den: string; dem: Partial<Record<TtHoatDong | 'dang_mo' | 'tat_ca', number>>; cat?: boolean; rows: DongHd[]; khac: BuoiKhac[] | null }
-export const dsHoatDong = (x: { mon: string; khoi?: string | null; tu?: string | null; den?: string | null; hs?: string | null; lop?: string | null; muc?: number | null }) =>
-  rpc<DsHoatDong>('fn_bt_ds', { p_mon: x.mon, p_khoi: x.khoi ?? null, p_tu: x.tu ?? null, p_den: x.den ?? null, p_hs: x.hs ?? null, p_lop: x.lop ?? null, p_muc: x.muc ?? null })
+export type DsHoatDong = { tu: string; den: string; dem: Partial<Record<TtHoatDong | 'dang_mo' | 'tat_ca', number>>; cat?: boolean; co_hinh?: boolean; rows: DongHd[]; khac: BuoiKhac[] | null }
+export const dsHoatDong = (x: { mon: string; khoi?: string | null; tu?: string | null; den?: string | null; hs?: string | null; lop?: string | null; muc?: number | null; phan?: Phan | null }) =>
+  rpc<DsHoatDong>('fn_bt_ds', { p_mon: x.mon, p_khoi: x.khoi ?? null, p_tu: x.tu ?? null, p_den: x.den ?? null, p_hs: x.hs ?? null, p_lop: x.lop ?? null, p_muc: x.muc ?? null, ...(x.phan ? { p_phan: x.phan } : {}) })
 
 // Danh sách bổ trợ · tab Dashboard
 export type DashboardBt = {

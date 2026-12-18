@@ -91,7 +91,7 @@ function DanhGiaModal({ c, onDong, onXong }: { c: CaseHoanThanh; onDong: () => v
       await dongCase(c.id)
       if (hv.giu && hv.chot != null) {
         const conYeu = dangs.filter((d) => d.sau == null || d.sau < 0.5).map((d) => d.ma_dang)
-        await moHoacGopCaseBoTroYeu({ hocSinhId: c.hoc_sinh_id, mon: c.mon, maDangs: conYeu, nguon: 'thu_cong', lyDo: `Đánh giá: ${hv.ten}` })
+        await moHoacGopCaseBoTroYeu({ hocSinhId: c.hoc_sinh_id, mon: c.mon, phan: c.phan, maDangs: conYeu, nguon: 'thu_cong', lyDo: `Đánh giá: ${hv.ten}` })
         await duyetLevel({ hocSinhId: c.hoc_sinh_id, mon: c.mon, loai: 'kien_thuc', levelChot: hv.chot, lyDoNguoi: `Đánh giá ca bổ trợ: ${hv.ten}` })
       } else if (hv.chot != null) {
         await duyetLevel({ hocSinhId: c.hoc_sinh_id, mon: c.mon, loai: 'kien_thuc', levelChot: hv.chot, lyDoNguoi: `Đánh giá ca bổ trợ: ${hv.ten}` })

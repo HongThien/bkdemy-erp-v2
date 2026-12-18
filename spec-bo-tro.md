@@ -55,6 +55,7 @@
 
 ### 0b.3 Hoạt động bổ trợ — đơn vị mới thay "lượt chốt tuần"
 - **Một hoạt động = một em × một môn × MỘT LẦN chốt (mức + nhóm + ưu tiên) ⇒ MỘT ca.** **Mức L thuộc về hoạt động** — không phải nhãn của em, không thuộc tuần (Thùy 03/12 "Level là theo ca. Sau mỗi ca tự động reset"). "Em đang L mấy" = mức của hoạt động đang mở; không có hoạt động mở ⇒ em không có mức.
+- **⭐ 19/12 — Đại và Hình luôn riêng (`spec-hinh.md` §A7b, Thùy 18/12):** môn có Hình thì "một hoạt động đang mở" tính theo TỪNG PHẦN (Đại một, Hình một, độc lập). Đang chờ áp DB, xem §A7b.5.
 - **Mỗi (em × môn) tối đa MỘT hoạt động đang mở.** "Xong hoạt động nào là đóng hoạt động đấy và mở hoạt động tiếp theo" (Thùy 03/12): ca xong ⇒ hoạt động tự đóng; hôm sau trưởng khối xem kết quả ca trong Hồ sơ rồi quyết có mở hoạt động kế không.
 - **KHÔNG trần · KHÔNG "1 tuần 1 lần" · KHÔNG hạn tự đóng · KHÔNG reset thứ Hai.** Hoạt động nằm đó tới khi diễn ra hoặc có người bấm **Huỷ** (Thùy 03/12 "không còn deadline nữa nên vẫn tồn tại ở đấy, và vẫn có nút Huỷ").
 - **Trạng thái của một hoạt động** (chỉ Xong / Huỷ là lưu; phần còn lại suy từ dữ liệu con):

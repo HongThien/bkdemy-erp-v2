@@ -14,7 +14,8 @@ import NoiDungBoTroYeuScreen from '../danhgia/NoiDungBoTroYeuScreen'
 import TrangThaiCaBoTroScreen from '../danhgia/TrangThaiCaBoTroScreen'
 import DanhGiaCaBoTroScreen from '../danhgia/DanhGiaCaBoTroScreen'
 import { dsHoatDong, dashboardBoTro, huyHoatDong, TT_HD, TEN_DUONG, type DsHoatDong, type DongHd, type DashboardBt, type TtHoatDong } from '../../lib/boTroNgay'
-import { TEN_UU_TIEN } from '../../lib/boTroTk'
+import { TEN_UU_TIEN, type Phan } from '../../lib/boTroTk'
+import NhanPhan from '../../components/NhanPhan'
 import { listLop, type Lop } from '../../lib/nhansu'
 import { norm } from '../../components/SearchSelect'
 import { MON_CO_KHO } from '../../lib/mon'
@@ -34,8 +35,8 @@ const TABS: { k: DsBoTroTab; ten: string; mo_ta: string }[] = [
 const YEU_SUB: [YeuSub, string][] = [['noidung', 'Nội dung'], ['xep', 'Xếp bổ trợ'], ['trangthai', 'Trạng thái ca'], ['danhgia', 'Đánh giá ca']]
 type LocTt = TtHoatDong | 'dang_mo' | 'tat_ca'
 // Nhớ trên từng máy: tab + bộ lọc (giữ lâu). Chỉ lựa chọn, không dữ liệu.
-const NHO = nhoBen<{ tab: DsBoTroTab; yeu: YeuSub; mon: string | null; khoi: string; muc: number; tt: LocTt }>(
-  'ds-bo-tro', { tab: 'tong', yeu: 'xep', mon: null, khoi: '', muc: 0, tt: 'dang_mo' }, { luu: ['tab', 'yeu', 'mon', 'khoi', 'muc', 'tt'] })
+const NHO = nhoBen<{ tab: DsBoTroTab; yeu: YeuSub; mon: string | null; khoi: string; muc: number; tt: LocTt; phan: Phan | '' }>(
+  'ds-bo-tro', { tab: 'tong', yeu: 'xep', mon: null, khoi: '', muc: 0, tt: 'dang_mo', phan: '' }, { luu: ['tab', 'yeu', 'mon', 'khoi', 'muc', 'tt', 'phan'] })
 let capNhat: ((t: DsBoTroTab) => void) | null = null
 // Nhảy tới đúng tab từ nơi khác (Việc của tôi, Trợ lý, Phòng làm việc…): gọi TRƯỚC hoặc SAU khi chuyển sang lá 'ds_bo_tro' đều được.
 export function moDsBoTro(t: DsBoTroTab, yeu?: YeuSub) { NHO.tab = t; if (yeu) NHO.yeu = yeu; capNhat?.(t) }
@@ -90,6 +91,7 @@ function TongTab({ onMoHoSo }: { onMoHoSo?: (hs: string, mon: string) => void })
   const [khoi, setKhoiS] = useState(NHO.khoi)
   const [lop, setLop] = useState('')
   const [muc, setMucS] = useState(NHO.muc)
+  const [phan, setPhanS] = useState<Phan | ''>(NHO.phan ?? '')   // 19/12: lọc Đại / Hình (lọc ở DB để các ô đếm theo đúng phần)
   const [tu, setTu] = useState('')            // '' = mặc định của DB (7 ngày gần đây)
   const [tt, setTtS] = useState<LocTt>(NHO.tt)
   const [tim, setTim] = useState('')
@@ -102,6 +104,7 @@ function TongTab({ onMoHoSo }: { onMoHoSo?: (hs: string, mon: string) => void })
   const [tin, setTin] = useState<string | null>(null)
   const setKhoi = (v: string) => { NHO.khoi = v; setKhoiS(v); setLop('') }
   const setMuc = (v: number) => { NHO.muc = v; setMucS(v) }
+  const setPhan = (v: Phan | '') => { NHO.phan = v; setPhanS(v) }
   const setTt = (v: LocTt) => { NHO.tt = v; setTtS(v) }
 
   useEffect(() => { listLop().then(setLops).catch(() => setLops([])) }, [])
@@ -110,10 +113,10 @@ function TongTab({ onMoHoSo }: { onMoHoSo?: (hs: string, mon: string) => void })
     if (!mon) return
     let song = true
     setLoi(null); setDangTai(true)
-    dsHoatDong({ mon, khoi: khoi || null, lop: lop || null, muc: muc || null, tu: tu || null, den: tu ? homNayVN() : null })
+    dsHoatDong({ mon, khoi: khoi || null, lop: lop || null, muc: muc || null, phan: phan || null, tu: tu || null, den: tu ? homNayVN() : null })
       .then((x) => { if (song) setD(x) }).catch((e) => { if (song) setLoi(e?.message ?? String(e)) }).finally(() => { if (song) setDangTai(false) })
     return () => { song = false }
-  }, [mon, khoi, lop, muc, tu, luot])
+  }, [mon, khoi, lop, muc, phan, tu, luot])
   useEffect(() => { if (!tin) return; const t = setTimeout(() => setTin(null), 3500); return () => clearTimeout(t) }, [tin])
 
   const lopMon = lops.filter((l) => l.mon === mon && l.trang_thai === 'dang_hoc')
@@ -130,9 +133,16 @@ function TongTab({ onMoHoSo }: { onMoHoSo?: (hs: string, mon: string) => void })
     <div className="min-h-0 flex-1 overflow-auto px-8 py-4">
       <div className="mb-3 flex flex-wrap items-center gap-2">
         <Nhan>Môn</Nhan>
-        <select value={mon} disabled={monChon.mons.length <= 1} onChange={(e) => { NHO.mon = e.target.value; monChon.setMon(e.target.value); setKhoi('') }} className={O_LOC}>
+        <select value={mon} disabled={monChon.mons.length <= 1} onChange={(e) => { NHO.mon = e.target.value; monChon.setMon(e.target.value); setKhoi(''); setPhan('') }} className={O_LOC}>
           {monChon.mons.map((m) => <option key={m} value={m}>{m}</option>)}
         </select>
+        {(d?.co_hinh || phan) && (
+          <div className="inline-flex h-9 items-center rounded-lg border border-slate-200 bg-white p-0.5 text-[13px] font-medium">
+            {([['', 'Tất cả'], ['chung', 'Đại'], ['hinh', 'Hình']] as [Phan | '', string][]).map(([k, ten]) => (
+              <button key={k} onClick={() => setPhan(k)} className={`h-full rounded-md px-3 ${phan === k ? 'bg-indigo-600 text-white' : 'text-slate-600 hover:bg-slate-50'}`}>{ten}</button>
+            ))}
+          </div>
+        )}
         <Nhan>Khối</Nhan>
         <select value={khoi} onChange={(e) => setKhoi(e.target.value)} className={O_LOC}>
           <option value="">Tất cả</option>{khoiDs.map((k) => <option key={k} value={k}>{k}</option>)}
@@ -150,7 +160,7 @@ function TongTab({ onMoHoSo }: { onMoHoSo?: (hs: string, mon: string) => void })
           title="Hoạt động ĐANG MỞ luôn hiện; hoạt động đã xong / huỷ hiện theo ngày chốt từ mốc này (tối đa 100 ngày)" />
         <button onClick={() => setLuot((v) => v + 1)} title="Đọc lại" className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-[13px] text-slate-600 hover:bg-slate-50">↻</button>
         {tin && <span className="rounded-full bg-emerald-600 px-3 py-1 text-[12.5px] font-medium text-white">✓ {tin}</span>}
-        <input value={tim} onChange={(e) => setTim(e.target.value)} placeholder="Tìm học sinh, lớp, người chốt…" className={`${O_LOC} ml-auto w-64 font-normal`} />
+        <input value={tim} onChange={(e) => setTim(e.target.value)} placeholder="Tìm học sinh, lớp, người chốt…" className={`${O_LOC} ml-auto w-52 font-normal`} />
       </div>
 
       <div className="mb-3 grid grid-cols-3 gap-2 sm:grid-cols-5 xl:grid-cols-9">
@@ -178,7 +188,7 @@ function TongTab({ onMoHoSo }: { onMoHoSo?: (hs: string, mon: string) => void })
                     <td className={TD}><span className="font-medium text-slate-800">{r.ho_ten}</span><small className="block text-[11px] text-slate-400">{r.ma_hs ?? ''}</small></td>
                     <td className={`${TD} whitespace-nowrap`}>{r.lop ?? '—'}</td>
                     <td className={`${TD} whitespace-nowrap`}><span className="mr-1 rounded bg-indigo-50 px-1 text-[12px] font-medium text-indigo-700">L{r.muc}</span><span className="text-[12px] text-slate-500">{TEN_DUONG(r.muc)}</span></td>
-                    <td className={`${TD} max-w-[320px]`}>{r.nhom.map((v) => v.ten).join(' · ')}
+                    <td className={`${TD} max-w-[320px]`}>{d.co_hinh && (r.nhom.length ? [...new Set(r.nhom.map((v) => v.phan ?? r.phan))] : [r.phan]).map((p) => <span key={p} className="mr-1"><NhanPhan phan={p} du /></span>)}{r.nhom.map((v) => v.ten).join(' · ')}
                       {(r.so_dang || r.ghi_chu) && <small className="block text-[11px] text-slate-400">{[r.so_dang ? `${r.so_dang} dạng` : null, r.ghi_chu || null].filter(Boolean).join(' · ')}</small>}</td>
                     <td className={`${TD} whitespace-nowrap ${r.uu_tien === 3 && !r.dong ? 'text-rose-700' : ''}`}>{TEN_UU_TIEN[r.uu_tien] ?? r.uu_tien}</td>
                     <td className={`${TD} whitespace-nowrap`}>
@@ -205,7 +215,7 @@ function TongTab({ onMoHoSo }: { onMoHoSo?: (hs: string, mon: string) => void })
         </table>
       </div>
       <p className="mt-2 text-[11.5px] leading-relaxed text-slate-400">
-        Một dòng = một hoạt động (em × môn × một lần chốt → một ca). Chốt và sửa mức / nhóm ở Hồ sơ học tập — bấm một dòng để mở hồ sơ của em.
+        Một dòng = một hoạt động (em × môn × một lần chốt → một ca). Bổ trợ Đại và bổ trợ Hình luôn là hai hoạt động riêng. Chốt và sửa mức / nhóm ở Hồ sơ học tập — bấm một dòng để mở hồ sơ của em.
         Em vắng hoặc ca bị huỷ ⇒ hoạt động về “Chờ xếp lại”, không tự đóng; chỉ Huỷ (có lý do) mới đóng. Không có hạn, không reset thứ Hai.
       </p>
       {huy && <PopupHuy r={huy} onDong={() => setHuy(null)} onXong={() => { setHuy(null); setTin(`Đã huỷ hoạt động của ${huy.ho_ten}`); setLuot((v) => v + 1) }} />}

@@ -46,15 +46,18 @@ export async function moHoacGopCaseBoTroYeu(input: {
   maDangs: string[]           // dạng cần bổ trợ — chọn ở bước "duyệt nội dung" (bước riêng, SAU bước này)
   nguon: NguonBoTroYeu
   lyDo?: string | null
+  phan?: 'chung' | 'hinh'     // 19/12: bổ trợ Đại và Hình luôn riêng, mỗi phần một đợt mở. Không truyền ⇒ không lọc (DB chưa áp mig 202612190015 thì case chưa có phần)
   uuTien?: UuTienCase // Thùy 20/09: mức ưu tiên của CASE (khác level) — chỉ ghi khi MỞ MỚI; case đang mở giữ ưu tiên cũ (sửa ở Xếp lịch)
 }): Promise<{ boTroYeuId: string; moMoi: boolean; caseTruocId: string | null }> {
   const { data: { user } } = await supabase.auth.getUser()
   const actor = user?.id ?? null
+  const phan = input.phan
 
-  const { data: dangXu, error: eSel } = await supabase.from('bo_tro_yeu')
+  let qDangXu = supabase.from('bo_tro_yeu')
     .select('id')
     .eq('hoc_sinh_id', input.hocSinhId).eq('mon', input.mon).eq('trang_thai', 'dang_xu')
-    .maybeSingle()
+  if (phan) qDangXu = qDangXu.eq('phan', phan)
+  const { data: dangXu, error: eSel } = await qDangXu.order('created_at').limit(1).maybeSingle()
   if (eSel) throw eSel
 
   let boTroYeuId: string
@@ -66,15 +69,17 @@ export async function moHoacGopCaseBoTroYeu(input: {
   } else {
     // Đợt gần nhất đã hoàn_thành của (HS, môn) — nối chuỗi lịch sử leo thang (mig 202608181007,
     // Thùy 08-18: cần biết "HS này đã bổ trợ mấy lần" ở màn Đánh giá hiệu suất).
-    const { data: dotTruoc } = await supabase.from('bo_tro_yeu')
+    let qTruoc = supabase.from('bo_tro_yeu')
       .select('id')
       .eq('hoc_sinh_id', input.hocSinhId).eq('mon', input.mon).eq('trang_thai', 'hoan_thanh')
+    if (phan) qTruoc = qTruoc.eq('phan', phan)
+    const { data: dotTruoc } = await qTruoc
       .order('created_at', { ascending: false }).limit(1).maybeSingle()
     caseTruocId = (dotTruoc as any)?.id ?? null
 
     const { data: created, error: eIns } = await supabase.from('bo_tro_yeu').insert({
       hoc_sinh_id: input.hocSinhId, mon: input.mon, nguon: input.nguon,
-      ly_do: input.lyDo ?? null, actor, case_truoc_id: caseTruocId, uu_tien: input.uuTien ?? 2,
+      ly_do: input.lyDo ?? null, actor, case_truoc_id: caseTruocId, uu_tien: input.uuTien ?? 2, ...(phan ? { phan } : {}),
     }).select('id').single()
     if (eIns) throw eIns
     boTroYeuId = (created as any).id
@@ -206,6 +211,7 @@ export type BuoiChoHoc = { buoi_id: string; ngay: string; gio_bat_dau: string | 
 export type GiaiDoanVong = 'dang_bo_tro' | 'cho_retest' | 'hoan_thanh'
 export const GIAI_DOAN_TEN: Record<GiaiDoanVong, string> = { dang_bo_tro: 'Đang bổ trợ', cho_retest: 'Chờ retest', hoan_thanh: 'Hoàn thành' }
 export type CaseChoXep = CaseBoTroYeuItem & {
+  phan?: 'chung' | 'hinh'   // 19/12: bổ trợ Đại và Hình là hai case riêng
   daXep: boolean; uuTien: UuTienCase; level: number; soDangChuaDay: number; soBuoiDaHoc: number
   buoiChoHoc: BuoiChoHoc | null; soDangMoiSauXep: number // >0 = "đợt mới" gộp vào SAU khi buổi đã xếp
   giaiDoan: GiaiDoanVong
@@ -301,7 +307,7 @@ export async function listCaseChoXepLich(mon?: string): Promise<CaseChoXep[]> {
     .map((r) => ({
       id: r.id, hoc_sinh_id: r.hoc_sinh_id, ho_ten: r.ho_ten ?? '?', ma_hs: r.ma_hs ?? null, khoi: r.khoi ?? null, mon: r.mon,
       nguon: r.nguon, ly_do: r.ly_do, created_at: r.created_at, soDang: r.so_dang,
-      daXep: !!r.buoi_cho_hoc, uuTien: r.uu_tien as UuTienCase, level: r.level ?? 0, soDangChuaDay: r.so_dang_chua_day, soBuoiDaHoc: r.so_buoi_da_hoc,
+      daXep: !!r.buoi_cho_hoc, uuTien: r.uu_tien as UuTienCase, phan: r.phan, level: r.level ?? 0, soDangChuaDay: r.so_dang_chua_day, soBuoiDaHoc: r.so_buoi_da_hoc,
       buoiChoHoc: r.buoi_cho_hoc ?? null, soDangMoiSauXep: r.so_dang_moi_sau_xep ?? 0,
       giaiDoan: (r.giai_doan ?? 'dang_bo_tro') as GiaiDoanVong,
       soDangCanDay: r.so_dang_can_day ?? 0, soDangChoRetest: r.so_dang_cho_retest ?? 0, soDangXong: r.so_dang_xong ?? 0, soDangMay: r.so_dang_may ?? 0, soDangBaoDong: r.so_dang_bao_dong ?? 0,
@@ -492,11 +498,11 @@ export async function listBuoiCuaCase(boTroYeuId: string): Promise<BuoiBoTroYeuD
 // Mức tính ở DB (`fn_btyeu_trang_thai_ca`, buoc='cho_danh_gia') — cùng nguồn với màn Trạng thái ca. Đóng case thật khi người duyệt
 // bấm 1 trong 5 hành vi — `dongCase`. ⚠ Hold retest (Thùy 29/09): bổ trợ yếu KẾT THÚC ngay khi hết dạng + TA đóng ca (DB đóng case,
 // ket_qua 'day_xong') ⇒ không case nào tới mức này; "đánh giá sau bổ trợ" là việc học thuật — luồng khác, chưa build.
-export type CaseHoanThanh = { id: string; hoc_sinh_id: string; ho_ten: string; mon: string; created_at: string; caseTruocId: string | null }
+export type CaseHoanThanh = { phan?: 'chung' | 'hinh'; id: string; hoc_sinh_id: string; ho_ten: string; mon: string; created_at: string; caseTruocId: string | null }
 export async function listCaseChoDanhGia(mon?: string): Promise<CaseHoanThanh[]> {
   const ds = await listTrangThaiCa(1) // chỉ cần case đang mở — hoàn thành lấy ngắn nhất
   return ds.filter((c) => c.buoc === 'cho_danh_gia' && (!mon || c.mon === mon)).map((c) => ({
-    id: c.id, hoc_sinh_id: c.hoc_sinh_id, ho_ten: c.ho_ten, mon: c.mon, created_at: c.created_at, caseTruocId: c.case_truoc_id,
+    phan: c.phan, id: c.id, hoc_sinh_id: c.hoc_sinh_id, ho_ten: c.ho_ten, mon: c.mon, created_at: c.created_at, caseTruocId: c.case_truoc_id,
   }))
 }
 
@@ -646,7 +652,7 @@ export const MUC_CA: { k: MucCa; ten: string }[] = [
 ].filter((m) => RETEST_BAT || (m.k !== 'cho_retest' && m.k !== 'cho_danh_gia')) as { k: MucCa; ten: string }[]
 // ↑ hold retest: bổ trợ yếu KẾT THÚC khi hết dạng + TA đóng ca (Thùy 29/09) — "Chờ đánh giá" là việc học thuật, DB không trả 2 mức này nữa
 export type TrangThaiCa = {
-  id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; khoi: string | null; mon: string; lop: string | null
+  phan?: 'chung' | 'hinh'; id: string; hoc_sinh_id: string; ho_ten: string; ma_hs: string | null; khoi: string | null; mon: string; lop: string | null
   level: number; uu_tien: number; created_at: string; hoan_thanh_at: string | null; ket_qua: string | null; case_truoc_id: string | null
   so_dang: number; so_dang_can_day: number; so_dang_cho_retest: number; so_dang_xong: number
   buoi_cho_ngay: string | null; buoi_cho_gio: string | null; buoi_cho_nguoi: string | null; retest_ngay: string | null

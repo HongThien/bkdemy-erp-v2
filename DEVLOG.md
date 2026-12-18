@@ -84940,3 +84940,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Dùng được ngay:** iPad cùng Wi-Fi mở `http://192.168.1.14:5290` (đã kiểm máy chủ nghe mọi địa chỉ + tường lửa cho Node). Chỉ chạy khi máy này bật và phiên còn mở.
 - Chờ Thùy chọn đường deploy: (a) t tạo repo CÔNG KHAI mới chỉ chứa bản build + bật GitHub Pages; (b) Thùy tạo project Vercel từ nhánh `ban-thu-hinh`.
 - Thêm cấu hình `ban-thu-xem` (cổng 5290) vào `.claude/launch.json` repo ERP — vẫn không commit file này.
+
+- (19/12) **Tách bổ trợ Đại / Hình — viết xong, chạy thử xong, CHƯA áp DB** (Thùy: "Bắt đầu sửa"; luật `spec-hinh.md` §A7b, chi tiết §A7b.5).
+  - File `202612190015_bo_tro_tach_dai_hinh.sql.cho-duyet`: cột `phan`, 3 khoá "một cái mở" thêm phần, 3 trigger chặn trộn, ~35 hàm dựng từ bản đang chạy. Đổi đuôi vì phiên khác chạy `npm run migrate` là áp luôn mọi file treo.
+  - Thử trong giao dịch rồi hoàn tác: số đọc cũ–mới giống nhau (trừ gợi ý nhóm: nay 5 nhóm MỖI phần; và thứ tự các dòng đồng hạng) · 12 ca thử ghi đạt (chốt trộn bị chặn, hai phần song song, huỷ / xong / mở lại một phần không đụng phần kia, trùng giờ, sau giờ hai ca, báo động dạng Hình không chen vào case Đại).
+  - Bắt được lúc sửa màn: màn Xếp lịch nhớ mức theo EM ⇒ em có hai case hiện lẫn mức; đổi sang theo case.
+  - Bài học: mỗi lượt thử giữ khoá bảng ~11 giây, mà 00:09–00:23 trưởng khối K4, K5 đang chốt thật ⇒ thử DDL trên DB sống phải kiểm người đang ghi trước, lượt kiểm cuối chỉ áp + đọc quyền (~1 giây).
+  - Chờ Thùy: cho áp · tách 15 lần chốt trộn chưa dạy.

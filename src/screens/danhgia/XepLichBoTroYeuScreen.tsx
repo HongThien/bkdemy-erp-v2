@@ -10,6 +10,7 @@
 // Phòng: danh mục thật `phong` + báo trùng qua `kiemTraTrungPhong` (dự án phòng học đã xong — thay
 // mảng ROOMS tạm của PLAN §0 mục 9). Báo trùng = CẢNH BÁO, không chặn (OPS tự quyết với PH).
 import { useEffect, useMemo, useState } from 'react'
+import NhanPhan from '../../components/NhanPhan'
 import { LichCuaEm } from '../../components/LichRanh'
 import { ghiLichRanh, thuSoCuaNgay } from '../../lib/lichRanh'
 import {
@@ -57,7 +58,7 @@ const soNgayCach = (a: string, b: string) => Math.round((Date.parse(b + 'T00:00:
 
 export default function XepLichBoTroYeuScreen() {
   const [items, setItems] = useState<CaseChoXep[]>([])
-  const [muc, setMuc] = useState<Map<string, number>>(new Map()) // hoc_sinh_id → level kiến thức
+  const [muc, setMuc] = useState<Map<string, number>>(new Map()) // case → mức (19/12: theo CASE, không theo em — em có thể mở cả bổ trợ Đại và Hình ở hai mức khác nhau)
   const [loading, setLoading] = useState(true)
   const [moId, setMoId] = useState<string | null>(null)
   // Thùy 09-14: tab "Lịch trực" — OPS nhập lịch trực bổ trợ theo khối/lớp; form xếp đọc lịch này để tự đề xuất ca.
@@ -89,7 +90,7 @@ export default function XepLichBoTroYeuScreen() {
     // Mở màn = dọn ca đã xếp mà không diễn ra (qua ngày không điểm danh) ⇒ tự huỷ. Bổ trợ theo NGÀY (03/12, spec-bo-tro §0b): buổi huỷ thì case vẫn mở, em về Cần xếp "chờ xếp lại" — không còn "1 lần / em / tuần".
     donCaKhongDienRa().then((d) => setVuaDon(d.length)).catch(() => {}).then(() => (RETEST_BAT ? buRetestTon().catch(() => 0) : 0)).then(() => listCaseChoXepLich()).then((r) => {
       setItems(r)
-      setMuc(new Map(r.map((c) => [c.hoc_sinh_id, c.level]))) // level đi kèm RPC — không gọi getLevels riêng nữa
+      setMuc(new Map(r.map((c) => [c.id, c.level]))) // level đi kèm RPC — không gọi getLevels riêng nữa
     }).finally(() => setLoading(false))
   }
   useEffect(() => { reload() }, [])
@@ -112,7 +113,7 @@ export default function XepLichBoTroYeuScreen() {
   // Thùy 28/09: đổi mức ngay trên card — em tự luyện hết yếu thì hạ L0 (đóng case, không phải xếp nữa); L1↔L2 đổi đơn vị buổi chờ.
   // Thùy 29/09: control dùng chung (MucUuTienCase) tự gọi DB + báo lỗi trần; ở đây chỉ VÁ tại chỗ + sắp lại theo ưu tiên.
   function vaMuc(c: CaseChoXep, kq: DoiMucUuTien) {
-    setMuc((m) => { const n = new Map(m); n.set(c.hoc_sinh_id, kq.dongCase ? 0 : kq.level); return n })
+    setMuc((m) => { const n = new Map(m); n.set(c.id, kq.dongCase ? 0 : kq.level); return n })
     setItems((prev) => sapXep(prev.map((x) => x.id !== c.id ? x : kq.dongCase ? { ...x, level: 0, trangThai: 'hoan_thanh', giaiDoan: 'hoan_thanh', ketQua: 'bo', hoanThanhAt: new Date().toISOString(), daXep: false, buoiChoHoc: null } : { ...x, level: kq.level, uuTien: kq.uuTien })))
   }
   // Thùy 02/12: huỷ vì KHÔNG XẾP ĐƯỢC (HS bận…) — case đóng 'bo', mức giữ nguyên; vá tại chỗ ⇒ thẻ sang tab Hoàn thành.
@@ -122,7 +123,7 @@ export default function XepLichBoTroYeuScreen() {
   const vaSauXep = (caseId: string, b: BuoiChoHoc | null) => {
     setItems((prev) => prev.map((x) => x.id === caseId ? { ...x, daXep: !!b, buoiChoHoc: b } : x))
     setLoiNap(null)
-    listCaseChoXepLich().then((r) => { setItems(r); setMuc(new Map(r.map((c) => [c.hoc_sinh_id, c.level]))) })
+    listCaseChoXepLich().then((r) => { setItems(r); setMuc(new Map(r.map((c) => [c.id, c.level]))) })
       .catch((e: any) => setLoiNap(`Đã lưu buổi nhưng nạp lại danh sách lỗi: ${e?.message ?? String(e)} — bấm ↻`))
   }
   const moCase = items.find((c) => c.id === moId) ?? null
@@ -172,13 +173,13 @@ export default function XepLichBoTroYeuScreen() {
             {vuaDon > 0 && <p className="mb-3 rounded-xl bg-amber-50 px-3 py-2 text-[12px] text-amber-800 ring-1 ring-amber-200">⚠ Vừa tự huỷ {vuaDon} buổi đã xếp mà không diễn ra (qua ngày, không điểm danh) — các em đó quay lại Cần xếp, chờ xếp lại.</p>}
             {tab === 'can_xep' && (
               <div className="space-y-3">
-                {choXep.map((c) => <CaseCard key={c.id} c={c} mucLv={muc.get(c.hoc_sinh_id) ?? 0} onMo={() => setMoId(c.id)} onDoiMuc={(kq) => vaMuc(c, kq)} deXuat={deXuat.get(c.id) ?? []} onThemMay={() => themDangMay(c)} onHuy={() => vaHuy(c)} />)}
+                {choXep.map((c) => <CaseCard key={c.id} c={c} mucLv={muc.get(c.id) ?? 0} onMo={() => setMoId(c.id)} onDoiMuc={(kq) => vaMuc(c, kq)} deXuat={deXuat.get(c.id) ?? []} onThemMay={() => themDangMay(c)} onHuy={() => vaHuy(c)} />)}
                 {choXep.length === 0 && <p className="text-[12px] text-slate-400">Không còn case nào cần xếp.</p>}
               </div>
             )}
             {tab === 'da_xep' && (
               <div className="space-y-3">
-                {daXep.map((c) => <CaseCard key={c.id} c={c} mucLv={muc.get(c.hoc_sinh_id) ?? 0} onMo={() => setMoId(c.id)} onDoiMuc={(kq) => vaMuc(c, kq)} deXuat={deXuat.get(c.id) ?? []} onThemMay={() => themDangMay(c)} daXep />)}
+                {daXep.map((c) => <CaseCard key={c.id} c={c} mucLv={muc.get(c.id) ?? 0} onMo={() => setMoId(c.id)} onDoiMuc={(kq) => vaMuc(c, kq)} deXuat={deXuat.get(c.id) ?? []} onThemMay={() => themDangMay(c)} daXep />)}
                 {daXep.length === 0 && <p className="text-[12px] text-slate-400">Chưa có case nào đã xếp.</p>}
               </div>
             )}
@@ -220,7 +221,7 @@ export default function XepLichBoTroYeuScreen() {
         )}
       </div>
       {/* Xếp/sửa/huỷ xong = vá case tại chỗ NGAY rồi mới nạp lại đồng bộ (không blank list, không mất chỗ) — CLAUDE.md §2 React. */}
-      {moCase && <XepModal c={moCase} mucLv={muc.get(moCase.hoc_sinh_id) ?? 0} onDong={() => setMoId(null)}
+      {moCase && <XepModal c={moCase} mucLv={muc.get(moCase.id) ?? 0} onDong={() => setMoId(null)}
         onDoi={(b) => vaSauXep(moCase.id, b)} />}
     </section>
   )
@@ -234,7 +235,7 @@ function CaseCard({ c, mucLv, onMo, onDoiMuc, daXep, deXuat, onThemMay, onHuy }:
       <div className="flex items-center justify-between gap-3">
         <div>
           <div className="text-[14px] font-semibold text-slate-800">
-            {c.ho_ten} <span className="font-normal text-slate-400">· {c.mon}{c.khoi ? ` · Khối ${c.khoi}` : ''}</span>
+            {c.ho_ten} <span className="font-normal text-slate-400">· {c.mon}{c.khoi ? ` · Khối ${c.khoi}` : ''}</span> <NhanPhan phan={c.phan} />
           </div>
           <div className="mt-1 flex items-center gap-1.5">
             <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-[11px] font-bold text-indigo-700">{GIAI_DOAN_TEN[c.giaiDoan]}</span>
@@ -465,7 +466,7 @@ function XepModal({ c, mucLv, onDong, onDoi }: { c: CaseChoXep; mucLv: number; o
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4" onClick={onDong}>
       <div className={`max-h-[85vh] ${!daXepLich && !muc1 && !suaId && cheDo === 'lich' ? 'w-[1340px]' : 'w-[680px]'} max-w-full overflow-auto rounded-2xl bg-white p-6 shadow-2xl`} onClick={(e) => e.stopPropagation()}>
         <div className="mb-1 flex items-start justify-between">
-          <h3 className="text-[16px] font-bold text-slate-800">{c.ho_ten} · {c.mon}{c.khoi ? ` · Khối ${c.khoi}` : ''}</h3>
+          <h3 className="text-[16px] font-bold text-slate-800">{c.ho_ten} · {c.mon}{c.khoi ? ` · Khối ${c.khoi}` : ''} <NhanPhan phan={c.phan} /></h3>
           <button onClick={onDong} className="text-slate-400 hover:text-slate-600">✕</button>
         </div>
         <div className="mb-4 flex items-center gap-2">

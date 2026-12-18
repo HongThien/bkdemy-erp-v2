@@ -1,0 +1,2433 @@
+-- Bổ trợ ĐẠI và bổ trợ HÌNH luôn riêng (Thùy 18/12: "thực tế ko bổ trợ Hình và Đại cùng nhau bao giờ cả. vẫn luôn riêng"; lệnh "Bắt đầu sửa" 19/12). spec-hinh.md §A7b.
+-- Trước: mỗi (em × môn) một hoạt động mở, popup chốt để chung nhóm Đại + Hình ⇒ 51 lần chốt trộn, 25 đề test cuối ca trộn (03–18/12).
+-- Sau: hoạt động + case mang cột `phan` ('chung' = Đại / môn không có Hình · 'hinh'); mỗi (em × môn × phần) một hoạt động mở; DB chặn trộn ở lúc chốt và lúc thêm dạng vào case.
+-- Mức L thuộc hoạt động: em mở cả hai phần ⇒ đơn vị ca, trần tuần, mức hiện trên màn đọc theo TỪNG case; hs_level = mức cao nhất trong các hoạt động đang mở.
+-- KHÔNG xoá dòng dữ liệu nào. Hoạt động trộn đã chốt trước đó để nguyên (phan = 'chung'), tách bằng migration riêng sau khi Thùy xem danh sách.
+-- Thân hàm dựng từ pg_get_functiondef bản đang chạy 19/12.
+
+-- ── 1. CỘT + NHẬN DIỆN PHẦN ──
+
+create or replace function public._bt_phan_ma(p_ma text) returns text
+ language sql stable set search_path to 'public'
+as $function$
+  -- phần của một mã nhóm HOẶC mã dạng: bài học Hình · mô hình · bài toán mô hình ⇒ 'hinh'; còn lại (Đại, Hình giải tích, môn khác) ⇒ 'chung'
+  select case when exists (select 1 from hinh_hoc_bai where ma_bai = p_ma) or exists (select 1 from hinh_mo_hinh where ma = p_ma)
+                or exists (select 1 from hinh_baitoan where ma = p_ma) then 'hinh' else 'chung' end
+$function$;
+
+create or replace function public._bt_phan_nhom(p_nhom jsonb) returns text
+ language sql stable set search_path to 'public'
+as $function$
+  -- 'chung' | 'hinh' | 'tron' (có cả hai)
+  select case when bool_and(x.p = 'hinh') then 'hinh' when bool_or(x.p = 'hinh') then 'tron' else 'chung' end
+    from (select public._bt_phan_ma(e->>'ma') as p from jsonb_array_elements(coalesce(p_nhom, '[]'::jsonb)) e) x
+$function$;
+
+create or replace function public._bt_nhom_kem_phan(p_nhom jsonb) returns jsonb
+ language sql stable set search_path to 'public'
+as $function$
+  -- gắn phần vào từng nhóm (giữ thứ tự) — màn dùng để tách lần chốt trộn cũ
+  select coalesce(jsonb_agg(t.e || jsonb_build_object('phan', public._bt_phan_ma(t.e->>'ma')) order by t.o), '[]'::jsonb)
+    from jsonb_array_elements(coalesce(p_nhom, '[]'::jsonb)) with ordinality t(e, o)
+$function$;
+
+create or replace function public._bt_phan_ds(p_mon text, p_khoi text) returns text[]
+ language sql stable set search_path to 'public'
+as $function$
+  -- các phần của một khối × môn: khối có bài Hình học ⇒ hai phần, còn lại một phần (màn dùng để biết có tách khối chốt hay không). p_khoi null = cả môn
+  select case when public._kho_ban_do_tbl(p_mon) = 'dai_ban_do'
+               and exists (select 1 from hinh_hoc_bai h where p_khoi is null or h.khoi = p_khoi or h.khoi = regexp_replace(p_khoi, '\D', '', 'g'))
+              then array['chung', 'hinh'] else array['chung'] end
+$function$;
+
+alter table bo_tro_de_xuat add column if not exists phan text not null default 'chung' constraint bo_tro_de_xuat_phan_ck check (phan in ('chung', 'hinh'));
+alter table bo_tro_yeu     add column if not exists phan text not null default 'chung' constraint bo_tro_yeu_phan_ck     check (phan in ('chung', 'hinh'));
+comment on column bo_tro_de_xuat.phan is 'Phần của hoạt động: chung (Đại / môn không có Hình) · hinh. Trigger tự điền theo nhóm đã chốt; không trộn hai phần (spec-hinh §A7b)';
+comment on column bo_tro_yeu.phan is 'Phần của case, lấy theo hoạt động (de_xuat_id)';
+
+-- Dòng cũ: chỉ hoạt động TOÀN nhóm Hình ⇒ 'hinh'; dòng trộn giữ 'chung'. Không đụng updated_at / log (trigger log chỉ ghi khi nhóm, mức, trạng thái đổi).
+update bo_tro_de_xuat set phan = 'hinh' where public._bt_phan_nhom(nhom) = 'hinh';
+update bo_tro_yeu y set phan = 'hinh' from bo_tro_de_xuat d where d.id = y.de_xuat_id and d.phan = 'hinh';
+update bo_tro_yeu y set phan = 'hinh' where y.de_xuat_id is null
+   and exists (select 1 from bo_tro_yeu_dang x where x.bo_tro_yeu_id = y.id)
+   and not exists (select 1 from bo_tro_yeu_dang x where x.bo_tro_yeu_id = y.id and public._bt_phan_ma(x.ma_dang) <> 'hinh');
+
+-- ── 2. RÀNG BUỘC: mỗi (em × môn × PHẦN) một hoạt động mở / một đề xuất sống / một case khối mở ──
+drop index if exists public.bo_tro_de_xuat_mo_uq;
+create unique index bo_tro_de_xuat_mo_uq on public.bo_tro_de_xuat (hoc_sinh_id, mon, phan) where (trang_thai = 'da_duyet' and dong_at is null);
+drop index if exists public.bo_tro_de_xuat_song_uq;
+create unique index bo_tro_de_xuat_song_uq on public.bo_tro_de_xuat (hoc_sinh_id, mon, phan) where (trang_thai = any (array['nhap', 'cho_duyet', 'tra_lai']));
+drop index if exists public.bo_tro_yeu_dang_xu_uq;
+create unique index bo_tro_yeu_dang_xu_uq on public.bo_tro_yeu (hoc_sinh_id, mon, phan) where (trang_thai = 'dang_xu');
+
+-- ── 3. DB CHẶN TRỘN ──
+create or replace function public._trg_bt_dx_phan() returns trigger
+ language plpgsql security definer set search_path to 'public'
+as $function$
+declare v text := public._bt_phan_nhom(new.nhom);
+begin
+  if v = 'tron' then
+    raise exception 'Bổ trợ Đại và bổ trợ Hình luôn riêng — chốt hai lần, mỗi lần một phần.';
+  end if;
+  new.phan := v;
+  return new;
+end $function$;
+drop trigger if exists trg_bt_dx_phan_them on bo_tro_de_xuat;
+create trigger trg_bt_dx_phan_them before insert or update of nhom on bo_tro_de_xuat for each row execute function public._trg_bt_dx_phan();
+-- đề xuất luật cũ còn treo mà trộn: không duyệt thẳng được
+drop trigger if exists trg_bt_dx_phan_duyet on bo_tro_de_xuat;
+create trigger trg_bt_dx_phan_duyet before update of trang_thai on bo_tro_de_xuat for each row
+  when (new.trang_thai = 'da_duyet' and old.trang_thai is distinct from new.trang_thai) execute function public._trg_bt_dx_phan();
+
+create or replace function public._trg_bt_case_phan() returns trigger
+ language plpgsql security definer set search_path to 'public'
+as $function$
+begin
+  if new.de_xuat_id is not null then select d.phan into new.phan from bo_tro_de_xuat d where d.id = new.de_xuat_id; end if;
+  return new;
+end $function$;
+drop trigger if exists trg_bt_case_phan on bo_tro_yeu;
+create trigger trg_bt_case_phan before insert on bo_tro_yeu for each row execute function public._trg_bt_case_phan();
+
+create or replace function public._trg_bt_dang_phan() returns trigger
+ language plpgsql security definer set search_path to 'public'
+as $function$
+declare v text;
+begin
+  select y.phan into v from bo_tro_yeu y where y.id = new.bo_tro_yeu_id;
+  if v is distinct from public._bt_phan_ma(new.ma_dang) then
+    raise exception '%', case when v = 'hinh' then 'Đợt này là bổ trợ Hình — phần Đại phải chốt bổ trợ riêng.' else 'Đợt này không phải bổ trợ Hình — bài Hình phải chốt bổ trợ Hình riêng.' end;
+  end if;
+  return new;
+end $function$;
+drop trigger if exists trg_bt_dang_phan on bo_tro_yeu_dang;
+create trigger trg_bt_dang_phan before insert on bo_tro_yeu_dang for each row execute function public._trg_bt_dang_phan();
+
+-- ── 4. MỨC · ĐƠN VỊ · TRÙNG GIỜ theo từng case ──
+create or replace function public._bt_muc_cao_nhat(p_hs uuid, p_mon text) returns smallint
+ language sql stable set search_path to 'public'
+as $function$ select max(d.muc)::smallint from bo_tro_de_xuat d where d.hoc_sinh_id = p_hs and d.mon = p_mon and d.trang_thai = 'da_duyet' and d.dong_at is null $function$;
+
+create or replace function public._bt_muc_case(p_case uuid) returns smallint
+ language sql stable set search_path to 'public'
+as $function$
+  -- một hoạt động mở ⇒ hs_level như cũ; mở cả hai phần (hoặc mức của em vừa bị đặt về 0 khi đóng phần kia) ⇒ mức của đúng hoạt động sinh ra case
+  select (case when dx.muc is not null and dx.trang_thai = 'da_duyet' and dx.dong_at is null and (coalesce(l.level, 0) = 0 or (select count(*) from bo_tro_de_xuat o where o.hoc_sinh_id = y.hoc_sinh_id and o.mon = y.mon and o.trang_thai = 'da_duyet' and o.dong_at is null) > 1)
+               then dx.muc else l.level end)::smallint
+    from bo_tro_yeu y left join bo_tro_de_xuat dx on dx.id = y.de_xuat_id
+    left join hs_level l on l.hoc_sinh_id = y.hoc_sinh_id and l.mon = y.mon and l.loai = 'kien_thuc' where y.id = p_case
+$function$;
+
+create or replace function public._ca_bo_tro_dv_muc(p_muc integer) returns smallint
+ language sql immutable set search_path to 'public'
+as $function$ select (case p_muc when 0 then 1 when 1 then 1 when 2 then 2 else 4 end)::smallint $function$;
+create or replace function public._ca_bo_tro_don_vi_case(p_case uuid) returns smallint
+ language sql stable set search_path to 'public'
+as $function$ select public._ca_bo_tro_dv_muc(coalesce(public._bt_muc_case(p_case), 1)::int) $function$;
+
+CREATE OR REPLACE FUNCTION public._ca_bo_tro_don_vi(p_loai text, p_hs uuid, p_mon text)
+ RETURNS smallint
+ LANGUAGE sql
+ STABLE
+AS $function$
+  select case when p_loai in ('duoi', 'bu') then 4
+              when p_loai = 'hinh' then (case when coalesce((select h.muc from bo_tro_hinh h where h.hoc_sinh_id = p_hs and h.trang_thai = 'dang_xu' order by h.created_at desc limit 1), 1) <= 1 then 1 else 4 end)
+              -- Thùy 11/11 thang L1–L4: L1 sau giờ = 1 (ngoài ca khối, giữ số cũ nếu lỡ gắn ca) · L2 = 2 · L3 = 4 · L4 GV riêng = 4 (ngoài ca khối)
+              else public._ca_bo_tro_dv_muc(coalesce((select l.level from hs_level l where l.hoc_sinh_id = p_hs and l.mon = p_mon and l.loai = 'kien_thuc'), 1)::int) end::smallint
+$function$;
+
+-- đơn vị ca khối trong tuần của MỘT phần (trần tuần tính riêng từng phần); p_phan null = mọi phần
+create or replace function public._btyeu_dv_tuan(p_hs uuid, p_mon text, p_ngay date, p_phan text) returns integer
+ language sql stable security definer set search_path to 'public'
+as $function$
+  select coalesce(sum(hh.don_vi), 0)::int
+    from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id join ca_bo_tro c on c.id = b.ca_bo_tro_id left join bo_tro_yeu y on y.id = hh.bo_tro_yeu_id
+   where hh.hoc_sinh_id = p_hs and c.mon = p_mon and b.loai = 'bo_tro_yeu' and b.trang_thai <> 'huy'
+     and (p_phan is null or coalesce(y.phan, 'chung') = p_phan)
+     and coalesce(hh.diem_danh, '') not in ('vang', 'vang_phep')
+     and b.ngay >= date_trunc('week', p_ngay)::date and b.ngay < date_trunc('week', p_ngay)::date + 7
+$function$;
+
+-- em có buổi bổ trợ khác (sau giờ / ca khối, chưa xong) đè giờ này không
+create or replace function public._bt_trung_gio(p_hs uuid, p_ngay date, p_bd time, p_kt time) returns boolean
+ language sql stable set search_path to 'public'
+as $function$
+  select exists (select 1 from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id
+                  where hh.hoc_sinh_id = p_hs and b.ngay = p_ngay and b.loai in ('bo_tro_yeu', 'bo_tro_nhe') and b.trang_thai = 'mo' and b.danh_gia_xong_at is null
+                    and coalesce(hh.diem_danh, '') not in ('vang', 'vang_phep') and b.gio_bat_dau < p_kt and b.gio_ket_thuc > p_bd)
+$function$;
+
+create or replace function public._bt_muc_ve_0(p_hs uuid, p_mon text, p_dx uuid, p_ly_do text)
+ returns void
+ language plpgsql
+ security definer
+ set search_path to 'public'
+as $function$
+declare v_con smallint := public._bt_muc_cao_nhat(p_hs, p_mon);
+begin
+  if v_con is not null then
+    -- 19/12: còn hoạt động của PHẦN kia đang mở ⇒ mức của em = mức cao nhất còn lại (không về L0)
+    insert into hs_level_log (hoc_sinh_id, mon, loai, level_cu, level_may_de_xuat, ly_do_may, level_chot, ly_do_nguoi, actor)
+    select l.hoc_sinh_id, l.mon, 'kien_thuc', l.level, null, jsonb_build_object('nguon', 'con_phan_khac', 'de_xuat_id', p_dx), v_con, p_ly_do, public.jwt_uid()
+      from hs_level l where l.hoc_sinh_id = p_hs and l.mon = p_mon and l.loai = 'kien_thuc' and l.level <> v_con;
+    insert into hs_level (hoc_sinh_id, mon, loai, level, updated_at) values (p_hs, p_mon, 'kien_thuc', v_con, now())
+    on conflict (hoc_sinh_id, mon, loai) do update set level = excluded.level, updated_at = now() where hs_level.level <> excluded.level;
+    return;
+  end if;
+  if exists (select 1 from bo_tro_yeu y where y.hoc_sinh_id = p_hs and y.mon = p_mon and y.trang_thai = 'dang_xu') then return; end if;
+  with ghi as (
+    insert into hs_level_log (hoc_sinh_id, mon, loai, level_cu, level_may_de_xuat, ly_do_may, level_chot, ly_do_nguoi, actor)
+    select l.hoc_sinh_id, l.mon, 'kien_thuc', l.level, null, jsonb_build_object('nguon', 'dong_hoat_dong', 'de_xuat_id', p_dx), 0, p_ly_do, public.jwt_uid()
+      from hs_level l where l.hoc_sinh_id = p_hs and l.mon = p_mon and l.loai = 'kien_thuc'
+    returning hoc_sinh_id, mon
+  )
+  delete from hs_level l using ghi g where l.hoc_sinh_id = g.hoc_sinh_id and l.mon = g.mon and l.loai = 'kien_thuc';
+end $function$;
+
+-- ── 5. SAU GIỜ (L1) theo từng hoạt động ──
+
+-- dạng của MỘT hoạt động sau giờ (thân cũ của _btnhe_dang_chot, chọn theo mã hoạt động)
+CREATE OR REPLACE FUNCTION public._btnhe_dang_hd(p_dx uuid)
+ RETURNS TABLE(ma_dang text, ten_dang text, nhom text, nhom_yeu boolean, score numeric, n integer, thu_tu integer)
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  with dx as (
+    select d.nhom from bo_tro_de_xuat d
+     where d.id = p_dx and d.trang_thai = 'da_duyet' and d.muc = 1 and d.dong_at is null   /* 03/12: hoạt động L1 đang mở */
+  ),
+  nchot as (select e->>'ma' as nhom, o::int as stt from dx, jsonb_array_elements(dx.nhom) with ordinality t(e, o)),
+  m as materialized (
+    select * from public._mastery_lan_cap_nhanh(public._mastery_bdm_bat(), array[(select d.hoc_sinh_id from bo_tro_de_xuat d where d.id = p_dx)], true, null, null, array['dang', 'nhom'], 5, 5, 3) x0
+     where x0.cap = 'dang' or (x0.cap = 'nhom' and exists (select 1 from hinh_mo_hinh mh0 where mh0.ma = x0.nut and mh0.la_mo_hinh is distinct from false))
+  ),
+  dg as (
+    select m.nut as ma_dang, m.score, m.n, m.muc, coalesce(hh.ma_bai, db.nhom_id, mhl.ma) as nhom
+      from m left join hinh_hoc_bai hh on hh.ma_bai = m.nut left join dai_bdm_dang_bai db on db.id = m.nut
+      left join hinh_mo_hinh mhl on m.cap = 'nhom' and mhl.ma = m.nut and mhl.la_mo_hinh is distinct from false   /* 30/11: mô hình = dạng duy nhất của chính nó */
+  ),
+  x as (
+    select dg.*, nc.stt,
+           row_number() over (partition by dg.nhom order by dg.score, dg.n desc, dg.ma_dang) as rn,
+           bool_or(dg.muc = 'yeu') over (partition by dg.nhom) as co_yeu
+      from dg join nchot nc on nc.nhom = dg.nhom
+  ),
+  chon as (select * from x where x.muc = 'yeu' or (not x.co_yeu and x.rn = 1 and x.muc <> 'dat'))
+  select c.ma_dang, t.ten_dang::text, c.nhom, true, c.score, c.n::int,
+         (row_number() over (order by c.stt, c.score, c.ma_dang))::int
+    from chon c cross join lateral (select public._kho_ten_dang((select d.mon from bo_tro_de_xuat d where d.id = p_dx), c.ma_dang) as ten_dang) t
+   where t.ten_dang is not null and not public._kho_dang_da_xoa_mem(c.ma_dang)
+$function$;
+
+create or replace function public._btnhe_dang_chot(p_hs uuid, p_mon text)
+ returns table(ma_dang text, ten_dang text, nhom text, nhom_yeu boolean, score numeric, n integer, thu_tu integer)
+ language sql stable security definer set search_path to 'public'
+as $function$
+  select h.* from bo_tro_de_xuat d cross join lateral public._btnhe_dang_hd(d.id) h
+   where d.hoc_sinh_id = p_hs and d.mon = p_mon and d.trang_thai = 'da_duyet' and d.muc = 1 and d.dong_at is null
+$function$;
+
+create or replace function public._btnhe_hd_co_ca(p_dx uuid) returns boolean
+ language sql stable set search_path to 'public'
+as $function$
+  -- hoạt động L1 này đang có ca sau giờ chưa xong (thay _btnhe_da_co_tuan tính theo em × môn)
+  select exists (select 1 from bo_tro_yeu y join buoi_hoc_hs hh on hh.bo_tro_yeu_id = y.id join buoi_hoc b on b.id = hh.buoi_hoc_id join ca_bo_tro_nhe cn on cn.id = b.ca_bo_tro_nhe_id
+                  where y.de_xuat_id = p_dx and y.nguon = 'nhe' and y.trang_thai = 'nhe_mo' and cn.trang_thai <> 'huy')
+$function$;
+
+CREATE OR REPLACE FUNCTION public._btnhe_dang_buoi(p_buoi uuid)
+ RETURNS TABLE(ma_dang text, ten_dang text, nhom_yeu boolean, thu_tu integer)
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  with b as (select * from public._btyeu_buoi(p_buoi)),
+  mo as (select d.ma_dang, d.diem_luc_mo, d.created_at from bo_tro_yeu_dang d, b where d.bo_tro_yeu_id = b.bo_tro_yeu_id and d.dong_at is null),
+  sg as (select s.* from b cross join lateral public._btnhe_dang_hd((select y.de_xuat_id from bo_tro_yeu y where y.id = b.bo_tro_yeu_id)) s)   -- 13/11: nhóm GV đã chốt
+  select mo.ma_dang, coalesce(sg.ten_dang, public._kho_ten_dang((select mon from b), mo.ma_dang))::text,
+         coalesce(sg.nhom_yeu, false),
+         (row_number() over (order by coalesce(sg.nhom_yeu, false) desc, sg.thu_tu nulls last, mo.diem_luc_mo nulls last, mo.created_at))::int
+    from mo left join sg on sg.ma_dang = mo.ma_dang
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btnhe_fill_dang(p_case uuid)
+ RETURNS integer
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_hs uuid; v_mon text; v_dx uuid; v_n integer := 0; r record;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  select hoc_sinh_id, mon, de_xuat_id into v_hs, v_mon, v_dx from bo_tro_yeu where id = p_case and trang_thai = 'nhe_mo';
+  if v_hs is null then raise exception 'Case sau giờ không mở.'; end if;
+  for r in select * from public._btnhe_dang_hd(v_dx) order by thu_tu loop   -- 13/11: dạng yếu trong nhóm GV đã chốt
+    insert into bo_tro_yeu_dang (bo_tro_yeu_id, ma_dang, nguon, diem_luc_mo, so_lan_do_luc_mo)
+      values (p_case, r.ma_dang, 'may', r.score, least(r.n, 32767)::smallint) on conflict (bo_tro_yeu_id, ma_dang) do nothing;
+    if found then v_n := v_n + 1; end if;
+  end loop;
+  return v_n;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btnhe_cho()
+ RETURNS jsonb
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  select coalesce(jsonb_agg(jsonb_build_object(
+      'de_xuat_id', d.id, 'hoc_sinh_id', d.hoc_sinh_id, 'ho_ten', h.ho_ten, 'ma_hs', h.ma_hs, 'mon', d.mon, 'khoi', d.khoi,
+      'lop_id', d.lop_id, 'ten_lop', l.ten_lop, 'nhom', d.nhom, 'uu_tien', d.uu_tien, 'ghi_chu', d.ghi_chu, 'duyet_at', d.duyet_at,
+      'phan', d.phan, 'so_dang', (select count(*) from public._btnhe_dang_hd(d.id)))
+    order by d.mon, d.khoi, l.ten_lop, h.ho_ten, d.phan), '[]'::jsonb)
+    from bo_tro_de_xuat d join hoc_sinh h on h.id = d.hoc_sinh_id left join lop l on l.id = d.lop_id
+   where d.trang_thai = 'da_duyet' and d.muc = 1 and d.dong_at is null
+     and public.la_thanh_vien() and public._btnhe_duoc_tao(d.mon, d.khoi)
+     and not public._btnhe_hd_co_ca(d.id)
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btnhe_lop_cho()
+ RETURNS TABLE(lop_id uuid, ten_lop text, mon text, khoi text, so_em integer, so_cho integer)
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  with em as (
+    select l.id as lop_id, l.ten_lop, l.mon, l.khoi, dx.hoc_sinh_id,
+           not public._btnhe_hd_co_ca(dx.id) as cho
+      from bo_tro_de_xuat dx join hoc_sinh_lop hl on hl.hoc_sinh_id = dx.hoc_sinh_id and hl.trang_thai = 'dang_hoc'
+      join lop l on l.id = hl.lop_id and l.mon = dx.mon and l.trang_thai = 'dang_hoc'
+     where dx.trang_thai = 'da_duyet' and dx.muc = 1 and dx.dong_at is null
+       and public.la_thanh_vien() and public._btnhe_duoc_tao(l.mon, l.khoi)
+  )
+  select lop_id, ten_lop, mon, khoi, count(distinct hoc_sinh_id)::int, count(distinct hoc_sinh_id) filter (where cho)::int   /* 19/12: em có thể mở cả Đại và Hình */
+    from em group by lop_id, ten_lop, mon, khoi
+   order by mon, khoi, ten_lop
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btnhe_hs_duyet(p_lop uuid)
+ RETURNS TABLE(hoc_sinh_id uuid, ho_ten text, ma_hs text, cho boolean, duyet_at timestamp with time zone, so_ca_tuan integer, so_dang integer, nhom jsonb, ghi_chu text)
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+#variable_conflict use_column
+declare l record; v_tuan date := date_trunc('week', (now() at time zone 'Asia/Ho_Chi_Minh')::date)::date;
+begin
+  select * into l from lop where id = p_lop;
+  if l.id is null then raise exception 'Không thấy lớp.'; end if;
+  if not public.la_thanh_vien() or not public._btnhe_duoc_tao(l.mon, l.khoi) then raise exception 'Lớp ngoài phạm vi khối của bạn.'; end if;
+  return query
+  with dx as (
+    select distinct on (d.hoc_sinh_id) d.*
+      from bo_tro_de_xuat d
+      join hoc_sinh_lop hl on hl.hoc_sinh_id = d.hoc_sinh_id and hl.lop_id = p_lop and hl.trang_thai = 'dang_hoc'
+     where d.mon = l.mon and d.trang_thai = 'da_duyet' and d.muc = 1 and d.dong_at is null   /* 03/12: hoạt động L1 đang mở, không còn theo tuần */
+     order by d.hoc_sinh_id, public._btnhe_hd_co_ca(d.id), d.duyet_at   /* 19/12: em mở cả hai phần ⇒ hiện hoạt động chưa có ca, chốt trước */
+  )
+  select h.id, h.ho_ten, h.ma_hs,
+         not public._btnhe_hd_co_ca(dx.id)   /* 03/12: chưa có ca sau giờ đang chờ */,
+         dx.duyet_at,
+         (case when public._btnhe_hd_co_ca(dx.id) then 1 else 0 end)   /* 03/12: số ca sau giờ ĐANG CHỜ (0 / 1) — không còn đếm theo tuần; tên cột giữ cho màn đang chạy */,
+         (select count(*)::int from public._btnhe_dang_hd(dx.id)),
+         dx.nhom, dx.ghi_chu
+    from dx join hoc_sinh h on h.id = dx.hoc_sinh_id
+
+   order by h.ho_ten;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btnhe_tao(p_lop uuid, p_kieu text, p_ngay date, p_gio_bat_dau time without time zone, p_phut integer, p_phong text, p_hs uuid[], p_ta uuid)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare l record; v_me uuid := public.current_nhan_su_id(); v_ca uuid; v_kt time; v_tuan date := date_trunc('week', p_ngay)::date;
+  v_hs uuid; v_dx uuid; v_case uuid; v_buoi uuid; v_ten text; v_n int; v_khong text[] := '{}'; v_trung int := 0; v_trung_ds jsonb := '[]'::jsonb;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  select * into l from lop where id = p_lop and trang_thai = 'dang_hoc';
+  if l.id is null then raise exception 'Không thấy lớp đang học.'; end if;
+  if not public._btnhe_duoc_tao(l.mon, l.khoi) then raise exception 'Chỉ trưởng khối % · % (hoặc Quản lý chất lượng) tạo được ca Nhẹ cho lớp này.', l.mon, l.khoi; end if;
+  if p_kieu not in ('sau_buoi', 'khac') then raise exception 'Loại thời gian phải là sau_buoi | khac.'; end if;
+  if p_ngay is null or p_gio_bat_dau is null then raise exception 'Thiếu ngày/giờ.'; end if;
+  if coalesce(p_phut, 0) < 10 or p_phut > 90 then raise exception 'Thời lượng 10–90 phút.'; end if;
+  if coalesce(cardinality(p_hs), 0) = 0 then raise exception 'Chưa chọn học sinh.'; end if;
+  if p_ta is not null and not exists (select 1 from nhan_su where id = p_ta) then raise exception 'TA không hợp lệ.'; end if;
+  v_kt := p_gio_bat_dau + make_interval(mins => p_phut);
+  if v_kt <= p_gio_bat_dau then raise exception 'Ca vắt qua nửa đêm.'; end if;
+
+  foreach v_hs in array p_hs loop
+    select h.ho_ten into v_ten from hoc_sinh_lop hl join hoc_sinh h on h.id = hl.hoc_sinh_id
+     where hl.lop_id = p_lop and hl.hoc_sinh_id = v_hs and hl.trang_thai = 'dang_hoc';
+    if v_ten is null then raise exception 'Có học sinh không thuộc lớp %.', l.ten_lop; end if;
+    -- 03/12 bổ trợ theo NGÀY: không còn "1 lần / tuần", lượt chốt không hết hạn theo tuần. Điều kiện: em có hoạt động L1 ĐANG MỞ và chưa có ca sau giờ nào đang chờ.
+    if not exists (select 1 from bo_tro_de_xuat d where d.hoc_sinh_id = v_hs and d.mon = l.mon and d.trang_thai = 'da_duyet' and d.muc = 1 and d.dong_at is null) then
+      raise exception '% không có hoạt động bổ trợ sau giờ (L1) đang mở — trưởng khối chốt ở Hồ sơ học tập trước.', v_ten;
+    end if;
+    if not exists (select 1 from bo_tro_de_xuat d where d.hoc_sinh_id = v_hs and d.mon = l.mon and d.trang_thai = 'da_duyet' and d.muc = 1 and d.dong_at is null and not public._btnhe_hd_co_ca(d.id)) then raise exception '% đang có ca sau giờ chưa xong — không khởi tạo ca thứ hai.', v_ten; end if;
+    if public._bt_trung_gio(v_hs, p_ngay, p_gio_bat_dau, v_kt) then raise exception '% đã có ca bổ trợ khác trùng giờ này.', v_ten; end if;   -- 19/12: Đại và Hình mở song song
+  end loop;
+
+  -- Trùng phòng: CẢNH BÁO, không chặn (spec §8.2) — đếm trên lịch phòng chung, TRƯỚC khi ghi ca này
+  if nullif(trim(coalesce(p_phong, '')), '') is not null then
+    select count(*), coalesce(jsonb_agg(jsonb_build_object('tieu_de', x.tieu_de, 'gio_bat_dau', to_char(x.gio_bat_dau, 'HH24:MI'), 'gio_ket_thuc', to_char(x.gio_ket_thuc, 'HH24:MI'), 'nguon', x.nguon) order by x.gio_bat_dau), '[]'::jsonb)
+      into v_trung, v_trung_ds
+      from public.fn_phong_kiem_trung(trim(p_phong), p_ngay, p_gio_bat_dau, v_kt) x;
+  end if;
+
+  insert into ca_bo_tro_nhe (lop_id, mon, khoi, kieu, ngay, gio_bat_dau, gio_ket_thuc, phong, truong_khoi_id, ta_id, created_by)
+    values (p_lop, l.mon, l.khoi, p_kieu, p_ngay, p_gio_bat_dau, v_kt, nullif(trim(coalesce(p_phong, '')), ''), v_me, p_ta, public.jwt_uid())
+    returning id into v_ca;
+
+  foreach v_hs in array p_hs loop
+    select d.id into v_dx from bo_tro_de_xuat d where d.hoc_sinh_id = v_hs and d.mon = l.mon and d.trang_thai = 'da_duyet' and d.muc = 1 and d.dong_at is null
+       and not public._btnhe_hd_co_ca(d.id) order by d.duyet_at limit 1;   -- cùng thứ tự với fn_btnhe_hs_duyet
+    insert into bo_tro_yeu (hoc_sinh_id, lop_id, mon, nguon, ly_do, trang_thai, muc, uu_tien, de_xuat_id)
+      values (v_hs, p_lop, l.mon, 'nhe', 'Bổ trợ Nhẹ ' || to_char(p_ngay, 'DD/MM'), 'nhe_mo', 1, 2, v_dx)
+      returning id into v_case;
+    if public.fn_btnhe_fill_dang(v_case) = 0 then -- 11/11: dạng sau giờ = nhóm yếu trước (_sau_gio_dang)
+      v_khong := v_khong || (select ho_ten from hoc_sinh where id = v_hs);
+    end if;
+    insert into buoi_hoc (loai, lop_id, ngay, thu, gio_bat_dau, gio_ket_thuc, phong, nguoi_day_tg, trang_thai, created_by, ca_bo_tro_nhe_id)
+      values ('bo_tro_nhe', null, p_ngay, public._thu_cua_ngay(p_ngay), p_gio_bat_dau, v_kt, nullif(trim(coalesce(p_phong, '')), ''),
+              v_me, 'mo', public.jwt_uid(), v_ca)
+      returning id into v_buoi;
+    insert into buoi_hoc_hs (buoi_hoc_id, hoc_sinh_id, bo_tro_yeu_id) values (v_buoi, v_hs, v_case);
+  end loop;
+
+  return jsonb_build_object('ca_id', v_ca, 'so_hs', cardinality(p_hs), 'em_khong_dang', to_jsonb(v_khong), 'trung_phong', v_trung, 'trung_ds', v_trung_ds);
+end
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btnhe_doi_muc(p_hs uuid, p_mon text, p_muc integer)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v bo_tro_de_xuat; v_r jsonb; v_moi bo_tro_de_xuat;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.' using errcode = '42501'; end if;
+  if p_muc not in (2, 3, 4) then raise exception 'Chỉ đổi từ sau giờ (L1) lên L2, L3 hoặc L4.'; end if;
+  if (select count(*) from bo_tro_de_xuat where hoc_sinh_id = p_hs and mon = p_mon and trang_thai = 'da_duyet' and dong_at is null and muc = 1) > 1 then
+    raise exception 'Em đang có cả bổ trợ Đại và bổ trợ Hình ở sau giờ — đổi mức từng phần ở Hồ sơ học tập.'; end if;
+  select * into v from bo_tro_de_xuat where hoc_sinh_id = p_hs and mon = p_mon and trang_thai = 'da_duyet' and dong_at is null order by muc limit 1;
+  if v.id is null or v.muc <> 1 then raise exception 'Em không đang ở bổ trợ sau giờ (L1) — không đổi mức ở đây.'; end if;
+  v_r := public.fn_bt_chot(p_hs, p_mon, (select array_agg(n->>'ma') from jsonb_array_elements(v.nhom) n), p_muc, v.uu_tien,
+                           'Đổi mức từ bổ trợ sau giờ (L1) lên L' || p_muc || case when v.ghi_chu <> '' then ' · ' || v.ghi_chu else '' end);
+  select * into v_moi from bo_tro_de_xuat where id = (v_r->>'id')::uuid;
+  return jsonb_build_object('de_xuat_id', v_moi.id, 'muc', p_muc, 'case_id', v_moi.case_id, 'so_dang', coalesce(v_moi.so_dang, 0), 'ca_sau_gio_con_mo', 0);
+end $function$;
+
+-- ── 6. CHỐT · ĐÓNG · MỞ LẠI ──
+
+CREATE OR REPLACE FUNCTION public.fn_bt_chot(p_hs uuid, p_mon text, p_nhom text[], p_muc integer, p_uu_tien integer, p_ghi_chu text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare
+  v_lop record; v_mo bo_tro_de_xuat; v_nhom jsonb; v_id uuid; v_me uuid := public.current_nhan_su_id();
+  v_kieu text := 'chot'; v_lv_cu smallint; v_nhe uuid; v_n integer; v_phan text; v_lv smallint;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.' using errcode = '42501'; end if;
+  select * into v_lop from public._btk_lop_hs(p_hs, p_mon);
+  if v_lop.khoi is null then raise exception 'Em không học lớp % nào đang mở.', p_mon; end if;
+  if not public._bt_duoc_chot(p_mon, v_lop.khoi) then
+    raise exception 'Chỉ trưởng khối % môn % (hoặc trưởng bộ môn) chốt bổ trợ.', v_lop.khoi, p_mon using errcode = '42501'; end if;
+  if coalesce(cardinality(p_nhom), 0) = 0 then raise exception 'Chọn ít nhất 1 nhóm.'; end if;
+  if p_muc is null or p_muc not in (1, 2, 3, 4) or p_uu_tien is null or p_uu_tien not in (1, 2, 3) then raise exception 'Mức / ưu tiên không hợp lệ.'; end if;
+  v_nhom := public._btk_nhom_chup(p_hs, p_mon, p_nhom);
+  if v_nhom is null then raise exception 'Nhóm không có trong bản đồ.'; end if;
+  v_phan := public._bt_phan_nhom(v_nhom);
+  if v_phan = 'tron' then raise exception 'Bổ trợ Đại và bổ trợ Hình luôn riêng — chốt hai lần, mỗi lần một phần.'; end if;
+
+  select * into v_mo from bo_tro_de_xuat where hoc_sinh_id = p_hs and mon = p_mon and phan = v_phan and trang_thai = 'da_duyet' and dong_at is null for update;
+
+  if v_mo.id is not null then
+    v_kieu := 'sua';
+    if public._bt_em_da_co_mat(v_mo.id) then raise exception 'Em đã có mặt ở ca — không sửa được nữa; chờ ca xong rồi chốt hoạt động kế tiếp.'; end if;
+    if (v_mo.muc = 1) = (p_muc = 1) then
+      -- ── cùng đường: sửa TẠI CHỖ ──
+      update bo_tro_de_xuat set nhom = v_nhom, muc = p_muc, uu_tien = p_uu_tien, ghi_chu = coalesce(p_ghi_chu, ''), updated_at = now() where id = v_mo.id;
+      if v_mo.muc <> p_muc then
+        select level into v_lv_cu from hs_level where hoc_sinh_id = p_hs and mon = p_mon and loai = 'kien_thuc';
+        v_lv := public._bt_muc_cao_nhat(p_hs, p_mon);   -- 19/12: mức của em = cao nhất trong các phần đang mở
+        insert into hs_level_log (hoc_sinh_id, mon, loai, level_cu, level_may_de_xuat, ly_do_may, level_chot, ly_do_nguoi, actor)
+        values (p_hs, p_mon, 'kien_thuc', coalesce(v_lv_cu, 0), null, jsonb_build_object('nguon', 'sua_hoat_dong', 'de_xuat_id', v_mo.id), v_lv, 'Trưởng khối sửa mức hoạt động bổ trợ', public.jwt_uid());
+        insert into hs_level (hoc_sinh_id, mon, loai, level, updated_at) values (p_hs, p_mon, 'kien_thuc', v_lv, now())
+        on conflict (hoc_sinh_id, mon, loai) do update set level = excluded.level, updated_at = now();
+      end if;
+      if p_muc >= 2 and v_mo.case_id is not null then
+        update bo_tro_yeu set uu_tien = p_uu_tien where id = v_mo.case_id;
+        -- dạng chưa dạy của lần chốt cũ: bỏ, đổ lại theo nhóm mới (dòng suy ra từ nhóm, chưa mang kết quả nào)
+        delete from bo_tro_yeu_dang where bo_tro_yeu_id = v_mo.case_id and nguon = 'duyet' and day_at is null and dong_at is null;
+        v_n := public._btk_do_dang(v_mo.case_id, p_hs, p_mon, p_nhom);
+        update bo_tro_de_xuat set so_dang = (select count(*) from bo_tro_yeu_dang where bo_tro_yeu_id = v_mo.case_id and dong_at is null) where id = v_mo.id;
+        update buoi_hoc_hs hh set don_vi = public._ca_bo_tro_don_vi_case(v_mo.case_id)
+          from buoi_hoc b where b.id = hh.buoi_hoc_id and hh.bo_tro_yeu_id = v_mo.case_id and b.trang_thai = 'mo' and b.danh_gia_xong_at is null and hh.don_vi is not null;
+      elsif p_muc = 1 then
+        -- lần xếp sau giờ đang sống mà CHƯA soạn bài ⇒ đổ lại dạng theo nhóm mới; đã soạn thì giữ bài đã soạn
+        select y.id into v_nhe from bo_tro_yeu y where y.de_xuat_id = v_mo.id and y.trang_thai = 'nhe_mo'
+           and not exists (select 1 from buoi_hoc_hs hh join bai_test bt on bt.buoi_hoc_id = hh.buoi_hoc_id where hh.bo_tro_yeu_id = y.id) limit 1;
+        if v_nhe is not null then
+          delete from bo_tro_yeu_dang where bo_tro_yeu_id = v_nhe and day_at is null and dong_at is null;
+          perform public.fn_btnhe_fill_dang(v_nhe);
+        end if;
+        update bo_tro_de_xuat set so_dang = (select count(*) from public._btnhe_dang_hd(v_mo.id)) where id = v_mo.id;
+      end if;
+      v_id := v_mo.id;
+    end if;
+    -- đổi đường: rơi xuống "chốt mới" — _btk_duyet_chay tự huỷ hoạt động cũ (huỷ buổi chưa học) rồi mở hoạt động mới
+  end if;
+
+  if v_id is null then
+    select id into v_id from bo_tro_de_xuat where hoc_sinh_id = p_hs and mon = p_mon and phan = v_phan and trang_thai in ('nhap', 'cho_duyet', 'tra_lai') for update;
+    if v_id is null then
+      insert into bo_tro_de_xuat (hoc_sinh_id, mon, khoi, lop_id, nhom, muc, uu_tien, ghi_chu, tao_boi, trang_thai, gui_boi, gui_at)
+      values (p_hs, p_mon, v_lop.khoi, v_lop.lop_id, v_nhom, p_muc, p_uu_tien, coalesce(p_ghi_chu, ''), v_me, 'cho_duyet', v_me, now())
+      returning id into v_id;
+    else
+      update bo_tro_de_xuat set nhom = v_nhom, muc = p_muc, uu_tien = p_uu_tien, ghi_chu = coalesce(p_ghi_chu, ''), khoi = v_lop.khoi, lop_id = v_lop.lop_id,
+             trang_thai = 'cho_duyet', gui_boi = v_me, gui_at = now(), ly_do_tra = null, updated_at = now()
+       where id = v_id;
+    end if;
+    perform public._btk_duyet_chay(v_id);
+  end if;
+
+  insert into bo_tro_ket_luan (hoc_sinh_id, mon, khoi, kieu, de_xuat_id, ghi_chu, nguoi)
+  values (p_hs, p_mon, v_lop.khoi, v_kieu, v_id, coalesce(p_ghi_chu, ''), v_me);
+  return jsonb_build_object('id', v_id, 'kieu', v_kieu, 'muc', p_muc, 'phan', v_phan);
+end $function$;
+
+CREATE OR REPLACE FUNCTION public._btk_duyet_chay(p_id uuid)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare
+  v bo_tro_de_xuat; v_chan text; v_lv_cu smallint; v_case uuid; v_truoc uuid; v_n integer := 0;
+  v_nhom text[]; v_uid uuid := public.jwt_uid(); v_ly_do text; v_khac uuid; v_lv smallint;
+begin
+  select * into v from bo_tro_de_xuat where id = p_id for update;
+  if v.id is null then raise exception 'Không thấy dòng bổ trợ.'; end if;
+  if v.trang_thai <> 'cho_duyet' then raise exception 'Dòng không ở trạng thái chờ duyệt.'; end if;
+  -- 03/12 bổ trợ theo NGÀY: mỗi em × môn tối đa MỘT hoạt động mở ⇒ lượt chốt mới THAY hoạt động đang mở
+  -- (huỷ buổi đã xếp mà em chưa học; em đã có mặt ⇒ _bt_dong_hd từ chối).
+  for v_khac in select d.id from bo_tro_de_xuat d
+                 where d.hoc_sinh_id = v.hoc_sinh_id and d.mon = v.mon and d.phan = v.phan and d.trang_thai = 'da_duyet' and d.dong_at is null and d.id <> p_id loop
+    perform public._bt_dong_hd(v_khac, 'Thay bằng lượt chốt mới (L' || v.muc || ')', public.current_nhan_su_id());
+  end loop;
+
+  -- (1) trần 70 em / 20 Cao — cùng hàm màn duyệt cũ (trigger trg_btyeu_suc_chua vẫn chặn lần nữa khi mở case)
+  if v.muc <> 1 and not exists (select 1 from bo_tro_yeu y where y.hoc_sinh_id = v.hoc_sinh_id and y.mon = v.mon and y.phan = v.phan and y.trang_thai = 'dang_xu') then -- L1 sau giờ: không mở case khối ⇒ không kiểm trần
+    v_chan := public.fn_btyeu_kiem_suc_chua(v.hoc_sinh_id, v.mon, v.uu_tien::int);
+    if v_chan is not null then raise exception '%', v_chan; end if;
+  end if;
+
+  -- (2) mức: ghi log trước rồi trạng thái (y như duyetLevel)
+  select level into v_lv_cu from hs_level where hoc_sinh_id = v.hoc_sinh_id and mon = v.mon and loai = 'kien_thuc';
+  select string_agg(n->>'ten', ', ') into v_ly_do from jsonb_array_elements(v.nhom) n;
+  v_ly_do := 'Trưởng khối chốt bổ trợ — nhóm: ' || coalesce(v_ly_do, '') || case when v.ghi_chu <> '' then ' · ' || v.ghi_chu else '' end;
+  v_lv := greatest(v.muc, coalesce(public._bt_muc_cao_nhat(v.hoc_sinh_id, v.mon), 0));   -- 19/12: phần kia có thể đang mở ở mức cao hơn
+  insert into hs_level_log (hoc_sinh_id, mon, loai, level_cu, level_may_de_xuat, ly_do_may, level_chot, ly_do_nguoi, actor)
+  values (v.hoc_sinh_id, v.mon, 'kien_thuc', coalesce(v_lv_cu, 0), null, jsonb_build_object('nguon', 'truong_khoi_de_xuat', 'de_xuat_id', v.id),
+          v_lv, v_ly_do, v_uid);
+  insert into hs_level (hoc_sinh_id, mon, loai, level, updated_at) values (v.hoc_sinh_id, v.mon, 'kien_thuc', v_lv, now())
+  on conflict (hoc_sinh_id, mon, loai) do update set level = excluded.level, updated_at = now();
+
+  -- 11/11 Thùy: L1 = bổ trợ SAU GIỜ ⇒ KHÔNG mở case vào hàng xếp của Lộc; em vào HÀNG CHỜ SAU GIỜ (fn_btnhe_cho) chờ khởi tạo ca.
+  if v.muc = 1 then
+    update bo_tro_de_xuat set trang_thai = 'da_duyet', duyet_boi = public.current_nhan_su_id(), duyet_at = now(),
+           case_id = null, so_dang = (select count(*) from public._btnhe_dang_hd(v.id)), updated_at = now()
+     where id = p_id;
+    -- 13/11: đếm SAU khi dòng đã duyệt (_btnhe_dang_chot đọc lượt chốt da_duyet mới nhất)
+    update bo_tro_de_xuat set so_dang = (select count(*) from public._btnhe_dang_hd(v.id)) where id = p_id;
+    return jsonb_build_object('case_id', null, 'sau_gio', true, 'so_dang', (select so_dang from bo_tro_de_xuat where id = p_id));
+  end if;
+
+  -- (3) mở case mới hoặc gộp vào case đang mở (y như moHoacGopCaseBoTroYeu)
+  select id into v_case from bo_tro_yeu where hoc_sinh_id = v.hoc_sinh_id and mon = v.mon and phan = v.phan and trang_thai = 'dang_xu';
+  if v_case is null then
+    select id into v_truoc from bo_tro_yeu where hoc_sinh_id = v.hoc_sinh_id and mon = v.mon and phan = v.phan and trang_thai = 'hoan_thanh' order by created_at desc limit 1;
+    insert into bo_tro_yeu (hoc_sinh_id, lop_id, mon, nguon, ly_do, actor, case_truoc_id, uu_tien, phan)
+    values (v.hoc_sinh_id, v.lop_id, v.mon, 'thu_cong', v_ly_do, v_uid, v_truoc, v.uu_tien, v.phan)
+    returning id into v_case;
+  end if;
+  update bo_tro_yeu set de_xuat_id = p_id where id = v_case;   -- 03/12: case thuộc hoạt động nào
+
+  -- (4) dạng vào case: "nhóm quyết, dạng thực thi" — mọi dạng ĐÃ ĐO chưa đạt của nhóm tick; nhóm mà mọi dạng đạt ⇒ dạng thấp nhất
+  select array_agg(n->>'ma') into v_nhom from jsonb_array_elements(v.nhom) n;
+  v_n := public._btk_do_dang(v_case, v.hoc_sinh_id, v.mon, v_nhom);   -- 03/12: tách ra để lúc SỬA nhóm dùng lại
+
+  update bo_tro_de_xuat set trang_thai = 'da_duyet', duyet_boi = public.current_nhan_su_id(), duyet_at = now(),
+         case_id = v_case, so_dang = v_n, updated_at = now()
+   where id = p_id;
+  return jsonb_build_object('case_id', v_case, 'so_dang', v_n);
+end $function$;
+
+CREATE OR REPLACE FUNCTION public._trg_bt_hd_sau_case()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_dx uuid; v_kieu text; v_muc smallint;
+begin
+  if new.trang_thai is not distinct from old.trang_thai then return new; end if;
+  if new.trang_thai = 'nhe_xong' then
+    if new.ket_qua = 'day_xong' and new.de_xuat_id is not null then
+      update bo_tro_de_xuat set dong_at = coalesce(new.hoan_thanh_at, now()), dong_kieu = 'xong', dong_boi = new.dong_boi, updated_at = now()
+       where id = new.de_xuat_id and trang_thai = 'da_duyet' and dong_at is null returning id into v_dx;
+    end if;
+  elsif new.trang_thai = 'hoan_thanh' then
+    v_kieu := case when new.ket_qua = 'day_xong' then 'xong' else 'huy' end;
+    update bo_tro_de_xuat set dong_at = coalesce(new.hoan_thanh_at, now()), dong_kieu = v_kieu, dong_boi = new.dong_boi,
+           dong_ly_do = case when v_kieu = 'huy' then new.ghi_chu_dong end, updated_at = now()
+     where case_id = new.id and trang_thai = 'da_duyet' and dong_at is null returning id into v_dx;
+  elsif new.trang_thai = 'dang_xu' and old.trang_thai = 'hoan_thanh' then
+    -- mở lại case ca khối ⇒ mở lại đúng hoạt động của nó (nếu em chưa có hoạt động mở khác) + trả mức
+    update bo_tro_de_xuat d set dong_at = null, dong_kieu = null, dong_boi = null, dong_ly_do = null, updated_at = now()
+     where d.case_id = new.id and d.trang_thai = 'da_duyet' and d.dong_kieu in ('xong', 'huy')
+       and not exists (select 1 from bo_tro_de_xuat o where o.hoc_sinh_id = d.hoc_sinh_id and o.mon = d.mon and o.phan = d.phan and o.trang_thai = 'da_duyet' and o.dong_at is null)
+    returning d.muc into v_muc;
+    if v_muc is not null then
+      insert into hs_level (hoc_sinh_id, mon, loai, level, updated_at) values (new.hoc_sinh_id, new.mon, 'kien_thuc', greatest(v_muc, public._bt_muc_cao_nhat(new.hoc_sinh_id, new.mon)), now())
+      on conflict (hoc_sinh_id, mon, loai) do update set level = excluded.level, updated_at = now();
+    end if;
+    return new;
+  end if;
+  if v_dx is not null then
+    perform public._bt_muc_ve_0(new.hoc_sinh_id, new.mon, v_dx, case when new.ket_qua = 'day_xong' then 'Xong ca bổ trợ — hoạt động đóng' else coalesce(new.ghi_chu_dong, 'Hoạt động bổ trợ đóng') end);
+  end if;
+  return new;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_bt_ket_luan(p_hs uuid, p_mon text, p_kieu text, p_ghi_chu text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_lop record; v_mo uuid; v_me uuid := public.current_nhan_su_id(); v_id uuid;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.' using errcode = '42501'; end if;
+  select * into v_lop from public._btk_lop_hs(p_hs, p_mon);
+  if v_lop.khoi is null then raise exception 'Em không học lớp % nào đang mở.', p_mon; end if;
+  if not public._bt_duoc_chot(p_mon, v_lop.khoi) then
+    raise exception 'Chỉ trưởng khối % môn % (hoặc trưởng bộ môn) kết luận.', v_lop.khoi, p_mon using errcode = '42501'; end if;
+  if p_kieu is null or p_kieu not in ('khong_can', 'giu') then raise exception 'Kết luận phải là khong_can | giu.'; end if;
+
+  -- 14/12 (Thùy): bài tập bổ trợ = giao THÊM, không tính bổ trợ yếu ⇒ kết luận "không cần / giữ nguyên" chỉ xét hoạt động L1–L4 đang mở;
+  -- nhóm bài tập đang treo không chặn "không cần bổ trợ" và không phải thứ để "giữ nguyên".
+  select id into v_mo from bo_tro_de_xuat where hoc_sinh_id = p_hs and mon = p_mon and trang_thai = 'da_duyet' and dong_at is null order by duyet_at desc limit 1;   -- 19/12: có thể mở cả hai phần; kết luận là cho EM
+  if p_kieu = 'khong_can' and v_mo is not null then raise exception 'Em đang có hoạt động bổ trợ mở — chọn Giữ nguyên, Sửa hoặc Huỷ.'; end if;
+  if p_kieu = 'giu' and v_mo is null then raise exception 'Em không có hoạt động bổ trợ nào đang mở.'; end if;
+  insert into bo_tro_ket_luan (hoc_sinh_id, mon, khoi, kieu, de_xuat_id, ghi_chu, nguoi)
+  values (p_hs, p_mon, v_lop.khoi, p_kieu, v_mo, coalesce(btrim(p_ghi_chu), ''), v_me) returning id into v_id;
+  return jsonb_build_object('id', v_id, 'kieu', p_kieu);
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btk_luu(p_id uuid, p_hs uuid, p_mon text, p_nhom text[], p_muc integer, p_uu_tien integer, p_ghi_chu text)
+ RETURNS uuid
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_lop record; v_dx bo_tro_de_xuat; v_nhom jsonb; v_id uuid; v_me uuid := public.current_nhan_su_id();
+begin
+  if p_id is not null then
+    select * into v_dx from bo_tro_de_xuat where id = p_id for update;
+    if v_dx.id is null then raise exception 'Không thấy dòng bổ trợ.'; end if;
+    p_hs := v_dx.hoc_sinh_id; p_mon := v_dx.mon;
+  end if;
+  select * into v_lop from public._btk_lop_hs(p_hs, p_mon);
+  if v_lop.khoi is null then raise exception 'Em không học lớp % nào đang mở.', p_mon; end if;
+  if not public._btk_la_tk(p_mon, v_lop.khoi) then raise exception 'Không có quyền đề xuất bổ trợ khối % môn %', v_lop.khoi, p_mon using errcode = '42501'; end if;
+  if coalesce(cardinality(p_nhom), 0) = 0 then raise exception 'Chọn ít nhất 1 nhóm.'; end if;
+  if p_muc not in (1, 2, 3, 4) or p_uu_tien not in (1, 2, 3) then raise exception 'Mức / ưu tiên không hợp lệ.'; end if;
+  -- ảnh chụp nhóm do DB đọc lại (không tin số client gửi); nhóm em chưa đo vẫn nhận (p null)
+  v_nhom := public._btk_nhom_chup(p_hs, p_mon, p_nhom);   -- 03/12: một công thức chụp nhóm, dùng chung với fn_bt_chot
+  if v_nhom is null then raise exception 'Nhóm không có trong bản đồ.'; end if;
+  if public._bt_phan_nhom(v_nhom) = 'tron' then raise exception 'Bổ trợ Đại và bổ trợ Hình luôn riêng — lập hai dòng, mỗi dòng một phần.'; end if;
+
+  if p_id is null then
+    if exists (select 1 from bo_tro_yeu y where y.hoc_sinh_id = p_hs and y.mon = p_mon and y.phan = public._bt_phan_nhom(v_nhom) and y.trang_thai = 'dang_xu') then
+      raise exception 'Em đang có case bổ trợ % mở — chờ xong case rồi đề xuất tiếp.', p_mon;
+    end if;
+    if exists (select 1 from bo_tro_de_xuat where hoc_sinh_id = p_hs and mon = p_mon and phan = public._bt_phan_nhom(v_nhom) and trang_thai in ('nhap', 'cho_duyet', 'tra_lai')) then
+      raise exception 'Em đã có trong Danh sách bổ trợ — sửa dòng đó.';
+    end if;
+    insert into bo_tro_de_xuat (hoc_sinh_id, mon, khoi, lop_id, nhom, muc, uu_tien, ghi_chu, tao_boi)
+    values (p_hs, p_mon, v_lop.khoi, v_lop.lop_id, v_nhom, p_muc, p_uu_tien, coalesce(p_ghi_chu, ''), v_me)
+    returning id into v_id;
+    return v_id;
+  end if;
+  if v_dx.trang_thai not in ('nhap', 'tra_lai') then raise exception 'Dòng đã gửi trưởng bộ môn / đã xử lý — không sửa được.'; end if;
+  update bo_tro_de_xuat set nhom = v_nhom, muc = p_muc, uu_tien = p_uu_tien, ghi_chu = coalesce(p_ghi_chu, ''),
+         trang_thai = 'nhap', khoi = v_lop.khoi, lop_id = v_lop.lop_id, updated_at = now()
+   where id = p_id;
+  return p_id;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_doi_level(p_case uuid, p_level integer, p_ly_do text DEFAULT NULL::text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare y record; v_cu integer; v_huy integer := 0; v_rt integer := 0; v_ly text := nullif(trim(coalesce(p_ly_do, '')), '');
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  if p_level not in (0, 1, 2, 3, 4) then raise exception 'Mức phải là 0–4.'; end if;
+  select * into y from bo_tro_yeu where id = p_case;
+  if y.id is null then raise exception 'Không thấy case.'; end if;
+  if y.trang_thai <> 'dang_xu' then raise exception 'Case đã đóng — không đổi mức được.'; end if;
+  v_cu := coalesce(public._bt_muc_case(p_case), 0);   -- 19/12: mức của đúng case (em có thể mở cả Đại và Hình)
+  if p_level = 1 and (select count(*) from bo_tro_de_xuat o where o.hoc_sinh_id = y.hoc_sinh_id and o.mon = y.mon and o.trang_thai = 'da_duyet' and o.dong_at is null) > 1 then
+    raise exception 'Em đang có cả bổ trợ Đại và bổ trợ Hình — đổi mức từng phần ở Hồ sơ học tập.'; end if;
+  if p_level = v_cu then return jsonb_build_object('level', v_cu, 'khong_doi', true); end if;
+  if p_level = 0 and exists (select 1 from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id
+                             where hh.bo_tro_yeu_id = p_case and b.loai = 'bo_tro_yeu' and b.trang_thai = 'mo' and b.danh_gia_xong_at is null and hh.diem_danh = 'co_mat') then
+    raise exception 'Em đang có ca đã điểm danh có mặt mà chưa đóng — TA hoàn tất ca đó trước rồi mới hạ L0.';
+  end if;
+
+  -- Log TRƯỚC (bằng chứng) — cùng khuôn duyetLevel (src/lib/danhgia.ts)
+  insert into hs_level_log (hoc_sinh_id, mon, loai, level_cu, level_may_de_xuat, ly_do_may, level_chot, ly_do_nguoi, actor)
+    values (y.hoc_sinh_id, y.mon, 'kien_thuc', v_cu, null, jsonb_build_object('nguon', 'doi_level_case', 'case_id', p_case), p_level,
+            coalesce(v_ly, case when p_level = 0 then 'Hạ L0 — hết yếu, dừng bổ trợ' else 'Đổi mức bổ trợ' end), public.jwt_uid());
+  if p_level = 0 then
+    delete from hs_level where hoc_sinh_id = y.hoc_sinh_id and mon = y.mon and loai = 'kien_thuc'; -- L0 = không có dòng (§1.5)
+    update buoi_hoc b set trang_thai = 'huy', ly_do_huy = 'Hạ L0 — dừng bổ trợ' || coalesce(': ' || v_ly, ''), updated_at = now()
+      from buoi_hoc_hs hh where hh.buoi_hoc_id = b.id and hh.bo_tro_yeu_id = p_case and b.loai = 'bo_tro_yeu' and b.trang_thai = 'mo' and b.danh_gia_xong_at is null
+        and hh.diem_danh is null;
+    get diagnostics v_huy = row_count;
+    update bai_test t set trang_thai = 'dong', dong_at = now()
+      where t.loai = 'retest' and t.trang_thai = 'mo' and t.hoc_sinh_id = y.hoc_sinh_id
+        and exists (select 1 from buoi_hoc_hs hh where hh.buoi_hoc_id = t.buoi_hoc_id and hh.bo_tro_yeu_id = p_case)
+        and not exists (select 1 from bai_lam bl where bl.bai_test_id = t.id and bl.trang_thai = 'da_nop');
+    get diagnostics v_rt = row_count;
+    update bo_tro_yeu set trang_thai = 'hoan_thanh', hoan_thanh_at = now(), ket_qua = 'bo',
+      ghi_chu_dong = concat_ws(' — ', 'Hạ L0 (hết yếu, dừng bổ trợ)', v_ly) where id = p_case;
+  else
+    insert into hs_level (hoc_sinh_id, mon, loai, level, updated_at) values (y.hoc_sinh_id, y.mon, 'kien_thuc', greatest(p_level, coalesce((select max(o.muc) from bo_tro_de_xuat o where o.hoc_sinh_id = y.hoc_sinh_id and o.mon = y.mon and o.trang_thai = 'da_duyet' and o.dong_at is null and o.case_id is distinct from p_case), 0)), now())
+      on conflict (hoc_sinh_id, mon, loai) do update set level = excluded.level, updated_at = now();
+    if p_level >= 2 then   -- 03/12: mức thuộc HOẠT ĐỘNG
+      update bo_tro_de_xuat set muc = p_level, updated_at = now() where case_id = p_case and trang_thai = 'da_duyet' and dong_at is null and muc <> p_level;
+    end if;
+    -- đơn vị của buổi đã xếp chưa học theo mức mới (L1 = 1 · L2+ = 4)
+    update buoi_hoc_hs hh set don_vi = public._ca_bo_tro_don_vi_case(p_case)
+      from buoi_hoc b where b.id = hh.buoi_hoc_id and hh.bo_tro_yeu_id = p_case and b.trang_thai = 'mo' and b.danh_gia_xong_at is null and hh.don_vi is not null;
+  end if;
+  return jsonb_build_object('level_cu', v_cu, 'level', p_level, 'buoi_huy', v_huy, 'retest_dong', v_rt, 'dong_case', p_level = 0);
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_huy_khong_xep(p_case uuid, p_ly_do text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare y record; v_ly text := nullif(trim(coalesce(p_ly_do, '')), ''); v_ghi text; v_ha int := 0;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  if v_ly is null then raise exception 'Phải ghi lý do không xếp được.'; end if;
+  select * into y from bo_tro_yeu where id = p_case for update;
+  if y.id is null then raise exception 'Không thấy case.'; end if;
+  if not public._mon_duoc_xem(y.mon) then raise exception 'Môn % ngoài quyền môn của bạn.', y.mon; end if;
+  if y.trang_thai <> 'dang_xu' then raise exception 'Case đã đóng — không huỷ được.'; end if;
+  if exists (select 1 from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id
+             where hh.bo_tro_yeu_id = p_case and b.loai = 'bo_tro_yeu' and b.trang_thai = 'mo' and b.danh_gia_xong_at is null) then
+    raise exception 'Em đã có buổi xếp — gỡ em khỏi ca ở Lịch phòng (hoặc huỷ buổi) thay vì huỷ ở đây.';
+  end if;
+  v_ghi := 'Không xếp được — ' || v_ly;
+  update bo_tro_yeu set trang_thai = 'hoan_thanh', hoan_thanh_at = now(), ket_qua = 'bo',
+    dong_boi = public.current_nhan_su_id(), ghi_chu_dong = v_ghi where id = p_case;
+
+  -- 02/12: hạ mức ngay (em không còn case mở nào khác của môn này) — Dashboard không còn "Chờ xếp ca", trưởng khối đề xuất lại được
+  if not exists (select 1 from bo_tro_yeu o where o.hoc_sinh_id = y.hoc_sinh_id and o.mon = y.mon and o.trang_thai in ('dang_xu', 'nhe_mo'))
+     and public._bt_muc_cao_nhat(y.hoc_sinh_id, y.mon) is null then   -- 19/12: phần kia còn mở ⇒ không hạ
+    with ghi as (
+      insert into hs_level_log (hoc_sinh_id, mon, loai, level_cu, level_may_de_xuat, ly_do_may, level_chot, ly_do_nguoi, actor)
+      select l.hoc_sinh_id, l.mon, 'kien_thuc', l.level, null, jsonb_build_object('nguon', 'khong_xep_duoc', 'case_id', p_case), 0, v_ghi, public.jwt_uid()
+        from hs_level l where l.hoc_sinh_id = y.hoc_sinh_id and l.mon = y.mon and l.loai = 'kien_thuc'
+      returning hoc_sinh_id, mon
+    )
+    delete from hs_level l using ghi g where l.hoc_sinh_id = g.hoc_sinh_id and l.mon = g.mon and l.loai = 'kien_thuc';
+    get diagnostics v_ha = row_count;
+  end if;
+  return jsonb_build_object('case_id', p_case, 'ghi_chu_dong', v_ghi, 'ha_muc', v_ha > 0);
+end $function$;
+
+-- ── 7. DẠNG VÀO CASE: chỉ dạng cùng phần ──
+
+CREATE OR REPLACE FUNCTION public._trg_btyeu_bao_dong_vao_case()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_mon text; v_case uuid; v_bd text; v_ma text;
+begin
+  if new.ma_dang is null then return new; end if;
+  v_mon := public._btyeu_mon_cua_bao_dong(new.hoc_sinh_id, new.buoi_hoc_id);
+  if v_mon is null then return new; end if;
+  select id, ban_do into v_case, v_bd from bo_tro_yeu where hoc_sinh_id = new.hoc_sinh_id and mon = v_mon and phan = public._bt_phan_ma(new.ma_dang) and trang_thai = 'dang_xu' limit 1;
+  if v_case is null then return new; end if; -- chưa có bổ trợ ⇒ engine đưa vào hàng đợi Duyệt (báo động tự đủ tín hiệu)
+  v_ma := new.ma_dang;
+  if v_bd = 'moi' then v_ma := coalesce(public._bdm_dang_cu_mot_dich(public._do_nhom_cua_o(null, new.ma_dang)), new.ma_dang); end if;
+  insert into bo_tro_yeu_dang (bo_tro_yeu_id, ma_dang, nguon) values (v_case, v_ma, 'bao_dong')
+    on conflict (bo_tro_yeu_id, ma_dang) do nothing;
+  return new;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_fill_dang_yeu(p_case uuid)
+ RETURNS integer
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_hs uuid; v_mon text; v_phan text; v_n integer := 0; r record;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  select hoc_sinh_id, mon, phan into v_hs, v_mon, v_phan from bo_tro_yeu where id = p_case and trang_thai in ('dang_xu', 'nhe_mo'); -- 29/10: + case Bổ trợ Nhẹ
+  if v_hs is null then raise exception 'Case không mở.'; end if;
+  -- dạng yếu theo bản đồ mới (đã chuyển hẳn 28/10)
+  for r in select * from public.fn_btyeu_dang_yeu_2_cua_so_moi(v_hs, v_mon) f where public._bt_phan_ma(f.ma_dang) = v_phan loop
+    insert into bo_tro_yeu_dang (bo_tro_yeu_id, ma_dang, nguon, diem_luc_mo, so_lan_do_luc_mo)
+      values (p_case, r.ma_dang, 'may', r.score, r.n) on conflict (bo_tro_yeu_id, ma_dang) do nothing;
+    if found then v_n := v_n + 1; end if;
+  end loop;
+  return v_n;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_hinh_yeu_dua_vao_case(p_hoc_sinh uuid, p_baitoan uuid)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_b record; v_case uuid; v_score numeric; v_n int; v_moi boolean := false;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  select b.id, b.ma, b.mon into v_b from hinh_baitoan b where b.id = p_baitoan;
+  if v_b.id is null then raise exception 'Không thấy bài toán Hình.'; end if;
+  select y.id into v_case from bo_tro_yeu y where y.hoc_sinh_id = p_hoc_sinh and y.mon = v_b.mon and y.phan = 'hinh' and y.trang_thai = 'dang_xu' limit 1;
+  if v_case is null then
+    return jsonb_build_object('ok', false, 'ly_do', 'chua_co_case'); -- chưa mở case: phải qua Duyệt bổ trợ (trần 70/20)
+  end if;
+  select h.score, h.n into v_score, v_n from public.fn_mastery_cells_hinh(array[p_hoc_sinh], true) h where h.hinh_baitoan_id = p_baitoan;
+  insert into bo_tro_yeu_dang (bo_tro_yeu_id, ma_dang, nguon, diem_luc_mo, so_lan_do_luc_mo)
+    values (v_case, v_b.ma, 'tay', v_score, v_n) on conflict (bo_tro_yeu_id, ma_dang) do nothing;
+  v_moi := found;
+  return jsonb_build_object('ok', true, 'moi', v_moi, 'case_id', v_case);
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_de_xuat_dang_moi(p_mon text DEFAULT NULL::text, p_case uuid DEFAULT NULL::uuid, p_thuc_hien boolean DEFAULT false)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_bd text; v_mon text; v_n integer := 0; v_out jsonb := '[]'::jsonb; r record; v_lan boolean := public._mastery_theo_lan_bat();
+begin
+  if not public.la_thanh_vien() then return jsonb_build_object('them', 0, 'chi_tiet', '[]'::jsonb); end if;
+  if p_thuc_hien and p_case is null then raise exception 'Thêm dạng phải chỉ rõ case.'; end if;
+  for v_mon in select distinct mon from bo_tro_yeu where trang_thai = 'dang_xu' and (p_mon is null or mon = p_mon) and (p_case is null or id = p_case)
+                 and ((select public._mon_xem_ds()) is null or mon = any((select public._mon_xem_ds())::text[])) loop   -- 16/11: quyền môn (máy / cron: không lọc)
+    v_bd := public._kho_ban_do_tbl(v_mon);
+    if v_lan then
+      -- 10/11: dạng thuộc NHÓM yếu, nhóm có đo từ ngày mở case
+      for r in
+        select y.id as case_id, y.hoc_sinh_id, d.ma_dang, d.ten_dang, d.score, d.n
+        from bo_tro_yeu y
+        cross join lateral public._btyeu_dang_theo_nhom(array[y.hoc_sinh_id], v_mon, null, (y.created_at at time zone 'Asia/Ho_Chi_Minh')::date, null) d
+        where y.mon = v_mon and y.trang_thai = 'dang_xu' and (p_case is null or y.id = p_case) and public._bt_phan_ma(d.ma_dang) = y.phan
+          and not exists (select 1 from bo_tro_yeu_dang x where x.bo_tro_yeu_id = y.id and x.ma_dang = d.ma_dang)
+        order by y.id, coalesce(d.nhom_score, d.score), d.score
+      loop
+        if p_thuc_hien then
+          insert into bo_tro_yeu_dang (bo_tro_yeu_id, ma_dang, nguon, diem_luc_mo, so_lan_do_luc_mo)
+            values (r.case_id, r.ma_dang, 'may', r.score, r.n) on conflict (bo_tro_yeu_id, ma_dang) do nothing;
+          if found then v_n := v_n + 1; end if;
+        end if;
+        v_out := v_out || jsonb_build_object('case_id', r.case_id, 'hoc_sinh_id', r.hoc_sinh_id, 'ma_dang', r.ma_dang, 'ten_dang', r.ten_dang, 'score', r.score, 'n', r.n);
+      end loop;
+    else
+    for r in execute format($q$
+      with cs as (select y.id as case_id, y.hoc_sinh_id, y.created_at, y.ban_do, y.phan from bo_tro_yeu y where y.mon = $1 and y.trang_thai = 'dang_xu' and ($2::uuid is null or y.id = $2)),
+      m as (select c.hoc_sinh_id, c.ma_dang, c.score, c.n from public.fn_mastery_cells_bdm((select array_agg(hoc_sinh_id) from cs), true) c
+            where c.muc = 'yeu'),
+      gan as materialized (
+        select cs.case_id, public._do_o_bdm(d.ma_cau, d.ma_dang) as md
+        from cs cross join lateral (select distinct p.ma_cau, p.ma_dang from gami_grades g join gami_session_problems p on p.id = g.problem_id
+                                    where g.hoc_sinh_id = cs.hoc_sinh_id and p.ma_dang is not null and g.graded_at > cs.created_at) d)
+      select cs.case_id, cs.hoc_sinh_id, m.ma_dang, bd.ten_dang, m.score, m.n
+      from cs join m on m.hoc_sinh_id = cs.hoc_sinh_id
+      join lateral (select public._kho_ten_dang($1, m.ma_dang) as ten_dang) bd on bd.ten_dang is not null and not public._kho_dang_da_xoa_mem(m.ma_dang)
+      where not exists (select 1 from bo_tro_yeu_dang d where d.bo_tro_yeu_id = cs.case_id and d.ma_dang = m.ma_dang) and public._bt_phan_ma(m.ma_dang) = cs.phan
+        and exists (select 1 from gan where gan.case_id = cs.case_id and gan.md = m.ma_dang)
+      order by cs.case_id, (m.n >= 3) desc, m.score
+    $q$, v_bd) using v_mon, p_case loop
+      if p_thuc_hien then
+        insert into bo_tro_yeu_dang (bo_tro_yeu_id, ma_dang, nguon, diem_luc_mo, so_lan_do_luc_mo)
+          values (r.case_id, r.ma_dang, 'may', r.score, r.n) on conflict (bo_tro_yeu_id, ma_dang) do nothing;
+        if found then v_n := v_n + 1; end if;
+      end if;
+      v_out := v_out || jsonb_build_object('case_id', r.case_id, 'hoc_sinh_id', r.hoc_sinh_id, 'ma_dang', r.ma_dang, 'ten_dang', r.ten_dang, 'score', r.score, 'n', r.n);
+    end loop;
+    end if;
+    -- 14/10: bài mô hình Hình yếu, có đo SAU khi mở case (ET/BTVN/MT) hoặc từ kết quả bổ trợ — cùng luật dạng thường.
+    for r in
+      select y.id as case_id, y.hoc_sinh_id, hb.ma as ma_dang, public._kho_ten_dang(v_mon, hb.ma) as ten_dang, h.score, h.n
+      from bo_tro_yeu y
+      cross join lateral public.fn_mastery_cells_hinh(array[y.hoc_sinh_id], true) h
+      join hinh_baitoan hb on hb.id = h.hinh_baitoan_id and hb.mon = v_mon
+      where y.mon = v_mon and y.trang_thai = 'dang_xu' and (p_case is null or y.id = p_case) and y.phan = 'hinh' and h.muc = 'yeu'
+        and not exists (select 1 from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id and d.ma_dang = hb.ma)
+        and exists (select 1 from gami_grades g join gami_session_problems p on p.id = g.problem_id
+                    where g.hoc_sinh_id = y.hoc_sinh_id and p.hinh_baitoan_id = hb.id and g.graded_at > y.created_at)
+      order by y.id, (h.n >= 2) desc, h.score
+    loop
+      if p_thuc_hien then
+        insert into bo_tro_yeu_dang (bo_tro_yeu_id, ma_dang, nguon, diem_luc_mo, so_lan_do_luc_mo)
+          values (r.case_id, r.ma_dang, 'may', r.score, r.n) on conflict (bo_tro_yeu_id, ma_dang) do nothing;
+        if found then v_n := v_n + 1; end if;
+      end if;
+      v_out := v_out || jsonb_build_object('case_id', r.case_id, 'hoc_sinh_id', r.hoc_sinh_id, 'ma_dang', r.ma_dang, 'ten_dang', r.ten_dang, 'score', r.score, 'n', r.n);
+    end loop;
+  end loop;
+  return jsonb_build_object('them', v_n, 'chi_tiet', v_out);
+end $function$;
+
+-- ── 8. XẾP CA KHỐI ──
+
+CREATE OR REPLACE FUNCTION public.fn_ca_bo_tro_xep(p_ca uuid, p_loai text, p_hoc_sinh uuid, p_ref uuid)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare c record; t record; v_buoi uuid; v_bhh uuid; v_dv smallint; v_nguoi uuid; v_lop uuid; v_ta uuid; v_bu_cho uuid; v_phut int; v_delta int;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  if p_loai not in ('duoi', 'bu', 'yeu', 'hinh') then raise exception 'Loại phải là duoi | bu | yeu | hinh.'; end if;
+  select * into c from ca_bo_tro where id = p_ca for update;
+  if c.id is null then raise exception 'Không thấy ca.'; end if;
+  if not public._mon_duoc_xem(c.mon) then raise exception 'Môn % ngoài quyền môn của bạn.', c.mon; end if;   -- 16/11: quyền môn
+  if c.trang_thai <> 'mo' then raise exception 'Ca đã huỷ.'; end if;
+  v_phut := (extract(epoch from (c.gio_ket_thuc - c.gio_bat_dau)) / 60)::int;
+  if p_loai = 'duoi' and v_phut < 60 then raise exception 'Bổ trợ đuổi cần đủ 1 tiếng — ca này chỉ % phút.', v_phut; end if;
+  v_dv := case when p_loai = 'yeu' then public._ca_bo_tro_don_vi_case(p_ref) else public._ca_bo_tro_don_vi(p_loai, p_hoc_sinh, c.mon) end;   -- 19/12: theo case
+  v_delta := v_dv;
+  -- Thùy 14/11: BÙ cùng lớp cùng buổi gốc chia đơn vị — 1 em 4 · 2 em 3/em (6) · 3 em 2/em (6). Chặn theo PHẦN TĂNG THÊM của ca; đơn vị lưu cho cả nhóm do trigger tính lại.
+  if p_loai = 'bu' then
+    select b.id into v_bu_cho from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id where hh.id = p_ref and hh.hoc_sinh_id = p_hoc_sinh;
+    if v_bu_cho is not null then
+      v_delta := public._ca_bo_tro_dv_them_bu(p_ca, v_bu_cho, p_hoc_sinh);
+      v_dv := public._ca_bo_tro_dv_bu_moi_em(public._ca_bo_tro_n_bu(p_ca, v_bu_cho, p_hoc_sinh) + 1);
+    end if;
+  end if;
+  -- Thùy 24/09: Lộc chốt với PH RỒI mới điền ⇒ xếp = đã chốt ⇒ trừ đơn vị NGAY, chặn luôn lúc xếp (không còn bước "chờ PH / Xác nhận").
+  select * into t from public._ca_bo_tro_tinh(p_ca);
+  if t.don_vi_dung + v_delta > c.don_vi then raise exception 'Ca chỉ còn % đơn vị, em cần % — ca đã đủ đơn vị.', c.don_vi - t.don_vi_dung, v_delta; end if;
+
+  -- lớp của em (để tìm TA lớp) + kiểm tra ref thuộc đúng em
+  if p_loai = 'duoi' then
+    select lop_id into v_lop from bo_tro_duoi where id = p_ref and hoc_sinh_id = p_hoc_sinh and trang_thai = 'can_duoi';
+    if not found then raise exception 'Đợt đuổi không hợp lệ.'; end if;
+  elsif p_loai = 'bu' then
+    select b.lop_id, b.id into v_lop, v_bu_cho from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id where hh.id = p_ref and hh.hoc_sinh_id = p_hoc_sinh;
+    if not found then raise exception 'Lần nghỉ không hợp lệ.'; end if;
+    if exists (select 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where x.hoc_sinh_id = p_hoc_sinh and x.bu_cho_buoi_id = v_bu_cho and bb.trang_thai <> 'huy' and coalesce(x.diem_danh, '') not in ('vang', 'vang_phep'))
+      then raise exception 'Lần nghỉ này đã có buổi bù còn hiệu lực.'; end if;
+  elsif p_loai = 'yeu' then
+    if not exists (select 1 from bo_tro_yeu where id = p_ref and hoc_sinh_id = p_hoc_sinh and trang_thai = 'dang_xu') then raise exception 'Case yếu không hợp lệ.'; end if;
+    if public._bt_trung_gio(p_hoc_sinh, c.ngay, c.gio_bat_dau, c.gio_ket_thuc) then raise exception 'Em đã có ca bổ trợ khác trùng giờ này.'; end if;   -- 19/12: Đại và Hình mở song song, không chung một ca
+    -- Thùy 12/11: trần TUẦN = đơn vị của mức (L2 = 2 · L3 = 4)
+    if public._btyeu_dv_tuan(p_hoc_sinh, c.mon, c.ngay, (select y.phan from bo_tro_yeu y where y.id = p_ref)) + v_dv > v_dv then
+      raise exception 'Em đã dùng đủ % đơn vị bổ trợ yếu tuần này (mức L%) — không xếp thêm ca khối trong tuần.', v_dv,
+        coalesce(public._bt_muc_case(p_ref), 1);
+    end if;
+    select l.id into v_lop from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = p_hoc_sinh and l.mon = c.mon limit 1;
+  else
+    if not exists (select 1 from bo_tro_hinh where id = p_ref and hoc_sinh_id = p_hoc_sinh and trang_thai = 'dang_xu') then raise exception 'Case Hình không hợp lệ.'; end if;
+    select l.id into v_lop from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = p_hoc_sinh and l.mon = c.mon limit 1;
+  end if;
+  -- Thùy 09/10: suất theo TRỌNG SỐ LỚP (S 0.5 · A 0.75 · B/C 1), 3 suất/TA. Em đã có lượt trong ca này (vd 2 lần bù) không tính thêm.
+  if not exists (select 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where bb.ca_bo_tro_id = p_ca and bb.trang_thai <> 'huy'
+                 and x.hoc_sinh_id = p_hoc_sinh and x.don_vi is not null and coalesce(x.diem_danh, '') not in ('vang', 'vang_phep'))
+     and public._ca_bo_tro_suc_nguoi(p_ca) + public._bt_trong_so_lop(v_lop) > 3 * c.so_ta then
+    raise exception 'Ca hết suất: còn % suất, em cần % (lớp bậc %).', 3 * c.so_ta - public._ca_bo_tro_suc_nguoi(p_ca), public._bt_trong_so_lop(v_lop),
+      coalesce((select bac from lop where id = v_lop), '?');
+  end if;
+  -- người dạy mặc định (câu 6): yếu = người trực; bù/đuổi = TA lớp em nếu đang trực ca này, không thì người trực
+  v_ta := case when v_lop is null then null else public._ta_cua_lop(v_lop) end;
+  v_nguoi := case when p_loai not in ('yeu', 'hinh') and v_ta is not null and v_ta in (c.nhan_su_id, c.nhan_su_2_id) then v_ta else c.nhan_su_id end;
+
+  if p_loai = 'bu' then
+    select id into v_buoi from buoi_hoc where ca_bo_tro_id = p_ca and loai = 'bu' and trang_thai = 'mo' order by created_at limit 1;
+  end if;
+  if v_buoi is null then
+    insert into buoi_hoc (loai, lop_id, ngay, thu, gio_bat_dau, gio_ket_thuc, phong, nguoi_day_tg, trang_thai, created_by, ca_bo_tro_id)
+    values (case p_loai when 'duoi' then 'bo_tro_duoi' when 'bu' then 'bu' when 'hinh' then 'bo_tro_hinh' else 'bo_tro_yeu' end, null, c.ngay, public._thu_cua_ngay(c.ngay),
+            c.gio_bat_dau, c.gio_ket_thuc, c.phong, v_nguoi, 'mo', public.jwt_uid(), p_ca)
+    returning id into v_buoi;
+  end if;
+  insert into buoi_hoc_hs (buoi_hoc_id, hoc_sinh_id, bo_tro_duoi_id, bu_cho_buoi_id, bo_tro_yeu_id, bo_tro_hinh_id, don_vi, xac_nhan_ph_at, xac_nhan_boi)
+  values (v_buoi, p_hoc_sinh, case when p_loai = 'duoi' then p_ref end, v_bu_cho, case when p_loai = 'yeu' then p_ref end, case when p_loai = 'hinh' then p_ref end, v_dv, now(), public.jwt_uid())
+  returning id into v_bhh;
+  return jsonb_build_object('buoi_hoc_id', v_buoi, 'bhh_id', v_bhh, 'don_vi', v_dv, 'nguoi_day_tg', v_nguoi);
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_ca_bo_tro_ung_vien(p_ca uuid)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare c record; t record; v_con int; v_cho_hs numeric; v_phut int; v_out jsonb;
+begin
+  if not public.la_thanh_vien() then return '{}'::jsonb; end if;
+  select * into c from ca_bo_tro where id = p_ca;
+  if c.id is null then raise exception 'Không thấy ca.'; end if;
+  if not public._mon_duoc_xem(c.mon) then raise exception 'Ca môn % ngoài quyền môn của bạn.', c.mon; end if;   -- 16/11
+  select * into t from public._ca_bo_tro_tinh(p_ca);
+  v_con := c.don_vi - t.don_vi_dung;
+  v_cho_hs := 3 * c.so_ta - public._ca_bo_tro_suc_nguoi(p_ca); -- Thùy 09/10: suất còn lại theo trọng số lớp
+  v_phut := (extract(epoch from (c.gio_ket_thuc - c.gio_bat_dau)) / 60)::int;
+
+  with
+  duoi as (
+    select d.id as ref_id, d.hoc_sinh_id, hs.ho_ten, hs.ma_hs, hs.khoi, l.ten_lop as lop, l.id as lop_id, d.created_at,
+           (select count(*) from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where x.bo_tro_duoi_id = d.id and bb.trang_thai <> 'huy' and bb.danh_gia_xong_at is not null and x.diem_danh = 'co_mat') as da_hoc,
+           (select count(*) from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where x.bo_tro_duoi_id = d.id and bb.trang_thai = 'mo' and bb.danh_gia_xong_at is null) as dang_cho,
+           d.so_buoi_du_kien
+    from bo_tro_duoi d join hoc_sinh hs on hs.id = d.hoc_sinh_id left join lop l on l.id = d.lop_id
+    where d.trang_thai = 'can_duoi' and d.dang_duyet_at is not null and l.mon = c.mon and (c.khoi is null or hs.khoi = c.khoi)
+      and not exists (select 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where x.bo_tro_duoi_id = d.id and bb.trang_thai = 'mo' and bb.ngay = c.ngay)
+  ),
+  bu as (
+    select hh.id as ref_id, hh.hoc_sinh_id, hs.ho_ten, hs.ma_hs, hs.khoi, l.ten_lop as lop, l.id as lop_id, b.ngay as ngay_nghi, hh.buoi_hoc_id as bai
+    from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id join lop l on l.id = b.lop_id join hoc_sinh hs on hs.id = hh.hoc_sinh_id
+    where hh.diem_danh in ('vang', 'vang_phep') and b.loai = 'thuong' and b.trang_thai <> 'huy' and l.mon = c.mon and (c.khoi is null or l.khoi = c.khoi)
+      and not exists (select 1 from bang_khong_bu k where k.buoi_hoc_hs_id = hh.id)
+      and not exists (select 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id
+                      where x.hoc_sinh_id = hh.hoc_sinh_id and x.bu_cho_buoi_id = hh.buoi_hoc_id and bb.trang_thai <> 'huy' and coalesce(x.diem_danh, '') not in ('vang', 'vang_phep'))
+  ),
+  yeu as (
+    select y.id as ref_id, y.hoc_sinh_id, hs.ho_ten, hs.ma_hs, hs.khoi, y.uu_tien, y.created_at, y.phan,
+           (select l.ten_lop from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = y.hoc_sinh_id and l.mon = y.mon limit 1) as lop,
+           (select l.id from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = y.hoc_sinh_id and l.mon = y.mon limit 1) as lop_id,
+           coalesce(public._bt_muc_case(y.id), 1) as level,
+           (select count(*) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id and d.dong_at is null and (d.day_at is null or d.dat = false)) as so_dang
+    from bo_tro_yeu y join hoc_sinh hs on hs.id = y.hoc_sinh_id
+    where y.trang_thai = 'dang_xu' and y.mon = c.mon and (c.khoi is null or hs.khoi = c.khoi)
+      and public._bt_muc_case(y.id) >= 2 -- Thùy 17/11: L2 · L3 · L4 cùng một đường ca khối (chỉ khác người dạy); L1 sau giờ; L0 = không bổ trợ
+      and exists (select 1 from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id and d.dong_at is null and (d.day_at is null or d.dat = false))
+      and not exists (select 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where x.bo_tro_yeu_id = y.id and bb.loai = 'bo_tro_yeu' and bb.trang_thai = 'mo' and bb.danh_gia_xong_at is null)
+      -- Thùy 12/11: trần TUẦN = đơn vị của mức (L2 = 2 · L3 = 4); đủ thì không hiện ứng viên
+      and public._btyeu_dv_tuan(y.hoc_sinh_id, y.mon, c.ngay, y.phan) <= 0   /* 19/12: trần tuần tính riêng từng phần */
+      and not public._bt_trung_gio(y.hoc_sinh_id, c.ngay, c.gio_bat_dau, c.gio_ket_thuc)
+  ),
+  hinh as (
+    select y.id as ref_id, y.hoc_sinh_id, hs.ho_ten, hs.ma_hs, hs.khoi, y.uu_tien, y.created_at, y.muc, y.ly_do,
+           (select l.ten_lop from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = y.hoc_sinh_id and l.mon = y.mon limit 1) as lop,
+           (select l.id from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = y.hoc_sinh_id and l.mon = y.mon limit 1) as lop_id
+    from bo_tro_hinh y join hoc_sinh hs on hs.id = y.hoc_sinh_id
+    where y.trang_thai = 'dang_xu' and y.mon = c.mon and (c.khoi is null or hs.khoi = c.khoi)
+      and not exists (select 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where x.bo_tro_hinh_id = y.id and bb.loai = 'bo_tro_hinh' and bb.trang_thai = 'mo' and bb.danh_gia_xong_at is null)
+  )
+  select jsonb_build_object(
+    'ca', jsonb_build_object('id', c.id, 'don_vi', c.don_vi, 'don_vi_dung', t.don_vi_dung, 'don_vi_cho', t.don_vi_cho, 'con', v_con, 'so_hs_xn', t.so_hs_xn, 'cho_hs', v_cho_hs, 'toi_da_hs', 3 * c.so_ta, 'phut', v_phut),
+    'duoi', (select coalesce(jsonb_agg(jsonb_build_object(
+        'loai', 'duoi', 'ref_id', ref_id, 'hoc_sinh_id', hoc_sinh_id, 'ho_ten', ho_ten, 'ma_hs', ma_hs, 'khoi', khoi, 'lop', lop, 'don_vi', 4,
+        'chi_tiet', case when da_hoc = 0 then 'CHƯA đuổi buổi nào' else 'đã đuổi ' || da_hoc || coalesce('/' || so_buoi_du_kien, '') end || ' · vào ' || to_char(created_at, 'DD/MM') || ' (' || ((now() at time zone 'Asia/Ho_Chi_Minh')::date - created_at::date) || ' ngày)',
+        'ta_lop_id', public._ta_cua_lop(lop_id), 'ta_lop_ten', (select ho_ten from nhan_su where id = public._ta_cua_lop(lop_id)),
+        'ta_dang_truc', public._ta_cua_lop(lop_id) in (c.nhan_su_id, c.nhan_su_2_id),
+        'da_tung_bo_tro', public._ca_bo_tro_da_tung(hoc_sinh_id, c.lich_truc_id, c.ngay),
+        'da_xep_ngay_khac', dang_cho > 0,
+        'trong_so', public._bt_trong_so_lop(lop_id),
+        'vua', v_con >= 4 and v_cho_hs >= public._bt_trong_so_lop(lop_id) and v_phut >= 60, 'ly_do_khong_vua', case when v_phut < 60 then 'Đuổi cần ca ≥60''' when v_con < 4 then 'cần 4 · còn ' || v_con when v_cho_hs < public._bt_trong_so_lop(lop_id) then 'hết suất (còn ' || trim(to_char(v_cho_hs, 'FM990.99')) || ', em cần ' || trim(to_char(public._bt_trong_so_lop(lop_id), 'FM0.99')) || ')' end
+      ) order by (da_hoc = 0) desc, created_at), '[]'::jsonb) from duoi where so_buoi_du_kien is null or da_hoc + dang_cho < so_buoi_du_kien),
+    'bu', (select coalesce(jsonb_agg(jsonb_build_object(
+        'loai', 'bu', 'ref_id', ref_id, 'hoc_sinh_id', hoc_sinh_id, 'ho_ten', ho_ten, 'ma_hs', ma_hs, 'khoi', khoi, 'lop', lop,
+        'don_vi', public._ca_bo_tro_dv_bu_moi_em(public._ca_bo_tro_n_bu(p_ca, bai, hoc_sinh_id) + 1), 'them_dv', public._ca_bo_tro_dv_them_bu(p_ca, bai, hoc_sinh_id),
+        'chi_tiet', 'nghỉ ' || to_char(ngay_nghi, 'DD/MM') || ' · ' || ((now() at time zone 'Asia/Ho_Chi_Minh')::date - ngay_nghi) || ' ngày chưa bù',
+        'ta_lop_id', public._ta_cua_lop(lop_id), 'ta_lop_ten', (select ho_ten from nhan_su where id = public._ta_cua_lop(lop_id)),
+        'ta_dang_truc', public._ta_cua_lop(lop_id) in (c.nhan_su_id, c.nhan_su_2_id),
+        'da_tung_bo_tro', public._ca_bo_tro_da_tung(hoc_sinh_id, c.lich_truc_id, c.ngay),
+        'trong_so', public._bt_trong_so_lop(lop_id),
+        'vua', v_con >= public._ca_bo_tro_dv_them_bu(p_ca, bai, hoc_sinh_id) and v_cho_hs >= public._bt_trong_so_lop(lop_id), 'ly_do_khong_vua', case when v_con < public._ca_bo_tro_dv_them_bu(p_ca, bai, hoc_sinh_id) then 'cần ' || public._ca_bo_tro_dv_them_bu(p_ca, bai, hoc_sinh_id) || ' · còn ' || v_con when v_cho_hs < public._bt_trong_so_lop(lop_id) then 'hết suất (còn ' || trim(to_char(v_cho_hs, 'FM990.99')) || ', em cần ' || trim(to_char(public._bt_trong_so_lop(lop_id), 'FM0.99')) || ')' end
+      ) order by ngay_nghi, ho_ten), '[]'::jsonb) from bu),
+    'yeu', (select coalesce(jsonb_agg(jsonb_build_object(
+        'loai', 'yeu', 'ref_id', ref_id, 'hoc_sinh_id', hoc_sinh_id, 'ho_ten', ho_ten, 'ma_hs', ma_hs, 'khoi', khoi, 'lop', lop, 'don_vi', public._ca_bo_tro_don_vi_case(ref_id),
+        'phan', phan, 'chi_tiet', case when phan = 'hinh' then 'Hình · ' else '' end || 'L' || level || ' · ưu tiên ' || case uu_tien when 3 then 'Cao' when 1 then 'Thấp' else 'Thường' end || ' · ' || so_dang || ' dạng cần dạy · mở ' || to_char(created_at, 'DD/MM'),
+        'uu_tien', uu_tien, 'level', level,
+        'ta_lop_id', public._ta_cua_lop(lop_id), 'ta_lop_ten', (select ho_ten from nhan_su where id = public._ta_cua_lop(lop_id)),
+        'ta_dang_truc', public._ta_cua_lop(lop_id) in (c.nhan_su_id, c.nhan_su_2_id),
+        'da_tung_bo_tro', public._ca_bo_tro_da_tung(hoc_sinh_id, c.lich_truc_id, c.ngay),
+        'trong_so', public._bt_trong_so_lop(lop_id),
+        'vua', v_con >= (public._ca_bo_tro_don_vi_case(ref_id)) and v_cho_hs >= public._bt_trong_so_lop(lop_id),
+        'ly_do_khong_vua', case when v_cho_hs < public._bt_trong_so_lop(lop_id) then 'hết suất (còn ' || trim(to_char(v_cho_hs, 'FM990.99')) || ', em cần ' || trim(to_char(public._bt_trong_so_lop(lop_id), 'FM0.99')) || ')' when v_con < (public._ca_bo_tro_don_vi_case(ref_id)) then 'cần ' || (public._ca_bo_tro_don_vi_case(ref_id)) || ' · còn ' || v_con end
+      ) order by uu_tien desc, created_at), '[]'::jsonb) from yeu),
+    'hinh', (select coalesce(jsonb_agg(jsonb_build_object(
+        'loai', 'hinh', 'ref_id', ref_id, 'hoc_sinh_id', hoc_sinh_id, 'ho_ten', ho_ten, 'ma_hs', ma_hs, 'khoi', khoi, 'lop', lop, 'don_vi', case when muc <= 1 then 1 else 4 end,
+        'chi_tiet', 'Hình L' || muc || ' · ưu tiên ' || case uu_tien when 3 then 'Cao' when 1 then 'Thấp' else 'Thường' end || ' · mở ' || to_char(created_at, 'DD/MM') || coalesce(' · ' || left(ly_do, 60), ''),
+        'uu_tien', uu_tien, 'level', muc,
+        'ta_lop_id', public._ta_cua_lop(lop_id), 'ta_lop_ten', (select ho_ten from nhan_su where id = public._ta_cua_lop(lop_id)),
+        'ta_dang_truc', public._ta_cua_lop(lop_id) in (c.nhan_su_id, c.nhan_su_2_id),
+        'da_tung_bo_tro', public._ca_bo_tro_da_tung(hoc_sinh_id, c.lich_truc_id, c.ngay),
+        'trong_so', public._bt_trong_so_lop(lop_id),
+        'vua', v_con >= (case when muc <= 1 then 1 else 4 end) and v_cho_hs >= public._bt_trong_so_lop(lop_id),
+        'ly_do_khong_vua', case when v_cho_hs < public._bt_trong_so_lop(lop_id) then 'hết suất (còn ' || trim(to_char(v_cho_hs, 'FM990.99')) || ', em cần ' || trim(to_char(public._bt_trong_so_lop(lop_id), 'FM0.99')) || ')' when v_con < (case when muc <= 1 then 1 else 4 end) then 'cần ' || (case when muc <= 1 then 1 else 4 end) || ' · còn ' || v_con end
+      ) order by uu_tien desc, created_at), '[]'::jsonb) from hinh)
+  ) into v_out;
+  -- 07/12 (spec-van-hanh-trung-tam §3.8): gắn NHÃN LỊCH RẢNH cho từng ứng viên (ranh: chac · hay · chua · ban + ranh_ly_do)
+  -- và sắp NHÃN trước (chắc rảnh → hay đi → chưa biết → bận), trong cùng nhãn giữ nguyên thứ tự ưu tiên cũ của loại. Một lượt gọi _hs_ranh_nhan cho cả ca.
+  with ids as (
+    select array_agg(distinct (e.j ->> 'hoc_sinh_id')::uuid) as a
+      from unnest(array['duoi', 'bu', 'yeu', 'hinh']) kk(khoa) cross join lateral jsonb_array_elements(v_out -> kk.khoa) e(j)),
+  nh as materialized (
+    select n.hoc_sinh_id, n.nhan, n.ly_do from ids cross join lateral public._hs_ranh_nhan(ids.a, c.ngay, c.gio_bat_dau, c.gio_ket_thuc, p_ca) n)
+  select jsonb_build_object('ca', v_out -> 'ca') || coalesce(jsonb_object_agg(k.khoa, k.ds), '{}'::jsonb)
+    into v_out
+    from (
+      select kk.khoa,
+             coalesce((select jsonb_agg(e.j || jsonb_build_object('ranh', coalesce(n.nhan, 'chua'), 'ranh_ly_do', coalesce(n.ly_do, ''))
+                                order by case coalesce(n.nhan, 'chua') when 'chac' then 0 when 'hay' then 1 when 'chua' then 2 else 3 end, e.stt)
+                         from jsonb_array_elements(v_out -> kk.khoa) with ordinality e(j, stt)
+                         left join nh n on n.hoc_sinh_id = (e.j ->> 'hoc_sinh_id')::uuid), '[]'::jsonb) as ds
+        from unnest(array['duoi', 'bu', 'yeu', 'hinh']) kk(khoa)
+    ) k;
+  return v_out;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_hs_lich_cua_em(p_hs uuid, p_mon text, p_loai text, p_ref uuid)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare
+  v_hn  date := (now() at time zone 'Asia/Ho_Chi_Minh')::date;
+  v_gio time := (now() at time zone 'Asia/Ho_Chi_Minh')::time;
+  v_t2  date;   -- thứ Hai tuần này
+  v_den date;   -- Chủ nhật tuần sau
+  v_khoi text; v_lop uuid; v_bai uuid; v_w numeric; v_dv int; v_out jsonb;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.' using errcode = '42501'; end if;
+  if not public._mon_duoc_xem(p_mon) then raise exception 'Môn % ngoài quyền môn của bạn.', coalesce(p_mon, '(trống)') using errcode = '42501'; end if;
+  if p_loai is null or p_loai not in ('yeu', 'bu', 'duoi') then raise exception 'Loại phải là yeu | bu | duoi.'; end if;
+  select hs.khoi into v_khoi from hoc_sinh hs where hs.id = p_hs;
+  if not found then raise exception 'Không thấy học sinh.'; end if;
+  if p_loai = 'bu' then
+    select b.id, b.lop_id, l.khoi into v_bai, v_lop, v_khoi
+      from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id join lop l on l.id = b.lop_id
+     where hh.id = p_ref and hh.hoc_sinh_id = p_hs and l.mon = p_mon;
+    if not found then raise exception 'Lần nghỉ không hợp lệ (không thuộc em này / môn này).'; end if;
+  elsif p_loai = 'duoi' then
+    select d.lop_id into v_lop from bo_tro_duoi d join lop l on l.id = d.lop_id and l.mon = p_mon
+     where d.id = p_ref and d.hoc_sinh_id = p_hs and d.trang_thai = 'can_duoi';
+    if not found then raise exception 'Đợt đuổi không hợp lệ (không thuộc em này / môn này).'; end if;
+  else
+    if not exists (select 1 from bo_tro_yeu y where y.id = p_ref and y.hoc_sinh_id = p_hs and y.mon = p_mon and y.trang_thai = 'dang_xu') then
+      raise exception 'Case yếu không hợp lệ.';
+    end if;
+    select l.id into v_lop from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = p_hs and l.mon = p_mon limit 1;
+  end if;
+  v_w  := public._bt_trong_so_lop(v_lop);
+  v_dv := case when p_loai = 'yeu' then public._ca_bo_tro_don_vi_case(p_ref) else public._ca_bo_tro_don_vi(p_loai, p_hs, p_mon) end;   -- 19/12: theo case
+  v_t2  := v_hn - (extract(isodow from v_hn)::int - 1);
+  v_den := v_t2 + 13;
+
+  with ngay_ds as materialized (
+    select d::date as ngay from generate_series(v_hn::timestamp, v_den::timestamp, interval '1 day') d
+  ),
+  ca as (
+    -- ca THẬT đã sinh
+    select c.id as ca_id, c.lich_truc_id, c.ngay, c.gio_bat_dau, c.gio_ket_thuc, c.phong, c.nhan_su_id, c.don_vi::int as don_vi,
+           (c.don_vi - t.don_vi_dung)::int as con,
+           (3 * c.so_ta - public._ca_bo_tro_suc_nguoi(c.id))::numeric as cho_hs,
+           (case when p_loai = 'bu' then public._ca_bo_tro_dv_them_bu(c.id, v_bai, p_hs) else v_dv end)::int as can
+      from ca_bo_tro c cross join lateral public._ca_bo_tro_tinh(c.id) t
+     where c.trang_thai = 'mo' and c.mon = p_mon and (c.khoi is null or c.khoi = v_khoi)
+       and c.ngay between v_hn and v_den and (c.ngay > v_hn or c.gio_bat_dau > v_gio)
+    union all
+    -- ca DỰ KIẾN: Lịch khối chiếu lên ngày chưa sinh ca (cùng luật bỏ dòng giống hệt của fn_ca_bo_tro_sinh_ngay)
+    select null::uuid, k.id, g.ngay, k.gio_bat_dau, k.gio_ket_thuc, k.phong, k.nhan_su_id, k.don_vi::int,
+           k.don_vi::int, (3 * k.so_ta)::numeric,
+           (case when p_loai = 'bu' then public._ca_bo_tro_dv_bu_nhom(1) else v_dv end)::int
+      from ngay_ds g
+      join lich_truc_bo_tro k on k.thu = public._thu_cua_ngay(g.ngay) and k.hieu_luc_tu <= g.ngay and (k.hieu_luc_den is null or k.hieu_luc_den >= g.ngay)
+     where k.mon = p_mon and (k.khoi is null or k.khoi = v_khoi) and (g.ngay > v_hn or k.gio_bat_dau > v_gio)
+       and not exists (select 1 from ca_bo_tro c where c.lich_truc_id = k.id and c.ngay = g.ngay)
+       and not exists (select 1 from lich_truc_bo_tro u where u.id < k.id and u.mon = k.mon and u.khoi = k.khoi and u.thu = k.thu
+                         and u.gio_bat_dau = k.gio_bat_dau and u.gio_ket_thuc = k.gio_ket_thuc
+                         and u.nhan_su_id is not distinct from k.nhan_su_id and u.nhan_su_2_id is not distinct from k.nhan_su_2_id and u.phong is not distinct from k.phong
+                         and u.hieu_luc_tu <= g.ngay and (u.hieu_luc_den is null or u.hieu_luc_den >= g.ngay))
+  ),
+  xet as materialized (
+    select ca.*, (extract(epoch from (ca.gio_ket_thuc - ca.gio_bat_dau)) / 60)::int as phut, n.nhan, n.ly_do,
+           case
+             when p_loai = 'duoi' and (extract(epoch from (ca.gio_ket_thuc - ca.gio_bat_dau)) / 60) < 60 then 'Đuổi cần ca ≥ 60 phút'
+             when ca.con < ca.can then 'cần ' || ca.can || ' · còn ' || ca.con
+             when ca.cho_hs < v_w then 'hết suất'
+             when p_loai = 'yeu' and public._btyeu_dv_tuan(p_hs, p_mon, ca.ngay, (select y.phan from bo_tro_yeu y where y.id = p_ref)) > 0 then 'tuần đó em đã có ca yếu'
+             when p_loai = 'yeu' and public._bt_trung_gio(p_hs, ca.ngay, ca.gio_bat_dau, ca.gio_ket_thuc) then 'trùng giờ ca bổ trợ khác'
+             when p_loai = 'duoi' and exists (select 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id
+                                               where x.bo_tro_duoi_id = p_ref and bb.trang_thai = 'mo' and bb.ngay = ca.ngay) then 'đã có buổi đuổi ngày này'
+           end as khong_vua
+      from ca cross join lateral public._hs_ranh_nhan(array[p_hs], ca.ngay, ca.gio_bat_dau, ca.gio_ket_thuc, ca.ca_id) n
+  ),
+  -- khung em ghi RẢNH chiếu lên TỪNG ngày của cửa sổ; bỏ khung đang vướng lớp học / buổi khác / dòng bận, và khung đã có ca khối vừa em nằm trọn trong
+  kr as materialized (
+    select r.id, r.lap, g.ngay, r.gio_tu, r.gio_den, r.nguon, r.ghi_chu, r.tao_at, r.nguoi, n.nhan, n.ly_do,
+           least(interval '60 minutes', r.gio_den - r.gio_tu) as can_trong
+      from hs_lich_ranh r
+      join ngay_ds g on (r.lap = 'mot_ngay' and r.ngay = g.ngay)
+                     or (r.lap = 'hang_tuan' and r.thu = public._thu_cua_ngay(g.ngay) and r.hieu_luc_tu <= g.ngay and (r.hieu_luc_den is null or r.hieu_luc_den >= g.ngay))
+      cross join lateral public._hs_ranh_nhan(array[p_hs], g.ngay, r.gio_tu, r.gio_den) n
+     where r.hoc_sinh_id = p_hs and r.dong_at is null and r.kieu = 'ranh'
+       and (g.ngay > v_hn or r.gio_tu > v_gio)
+       and n.nhan <> 'ban'
+       and not exists (select 1 from xet x where x.ngay = g.ngay and x.nhan <> 'ban' and x.khong_vua is null
+                          and x.gio_bat_dau >= r.gio_tu and x.gio_ket_thuc <= r.gio_den)
+  ),
+  -- lịch phòng (nguồn duy nhất) — chỉ đọc khi có khung riêng cần xét phòng
+  pl as materialized (
+    select l.ngay, l.phong_ma, l.gio_bat_dau, coalesce(l.gio_ket_thuc, (l.gio_bat_dau + interval '90 minutes')::time) as gio_ket_thuc
+      from public.fn_phong_lich(v_hn, v_den) l
+     where exists (select 1 from kr) and l.phong_ma is not null and l.gio_bat_dau is not null
+  ),
+  krp as materialized (
+    select k.*,
+           coalesce((select jsonb_agg(jsonb_build_object('phong', f.ma_phong, 'tu', to_char(f.tu, 'HH24:MI'), 'den', to_char(f.tu + k.can_trong, 'HH24:MI')) order by f.tu, f.thu_tu, f.ma_phong)
+                       from (select p.ma_phong, p.thu_tu, min(s.tu) as tu
+                               from phong p
+                               cross join lateral (
+                                 select k.gio_tu as tu
+                                 union
+                                 select o.gio_ket_thuc from pl o
+                                  where o.ngay = k.ngay and o.phong_ma = p.ma_phong and o.gio_ket_thuc > k.gio_tu and o.gio_ket_thuc < k.gio_den) s
+                              where p.dang_hoat_dong
+                                and k.gio_den - s.tu >= k.can_trong
+                                and not exists (select 1 from pl o where o.ngay = k.ngay and o.phong_ma = p.ma_phong
+                                                   and o.gio_bat_dau < s.tu + k.can_trong and o.gio_ket_thuc > s.tu)
+                              group by p.ma_phong, p.thu_tu) f), '[]'::jsonb) as phong_trong
+      from kr k
+  ),
+  the0 as (
+    select 'ca'::text as loai, x.ca_id, x.lich_truc_id, null::uuid as ranh_id, x.ngay, x.gio_bat_dau, x.gio_ket_thuc, x.phut, x.phong,
+           (select ns.ho_ten from nhan_su ns where ns.id = x.nhan_su_id) as nguoi, x.don_vi, x.con, x.can, x.nhan, x.ly_do,
+           case when x.nhan = 'chac' then 0 when x.nhan = 'hay' then 1 when x.ly_do like 'đi 1 lần%' then 2 else 3 end as bac,
+           (x.khong_vua is null) as khoi_ok, x.khong_vua as khoi_ly_do,
+           (coalesce(btrim(x.phong), '') <> '') as phong_ok, '[]'::jsonb as phong_trong
+      from xet x
+    union all
+    select 'rieng', null, null, k.id, k.ngay, k.gio_tu, k.gio_den, (extract(epoch from (k.gio_den - k.gio_tu)) / 60)::int, null,
+           null, null::int, null::int, null::int, k.nhan, k.ly_do, 0,
+           false, 'Lịch khối không có ca nào vừa em trong khung này',
+           jsonb_array_length(k.phong_trong) > 0, k.phong_trong
+      from krp k
+  ),
+  the as materialized (
+    select t.*,
+           (t.loai = 'ca' and t.nhan in ('chac', 'hay') and t.khoi_ok and t.phong_ok) as de_xuat,
+           (t.loai = 'ca' and t.nhan = 'chua' and t.khoi_ok and t.phong_ok) as nen_goi,
+           row_number() over (order by t.bac, t.ngay, t.gio_bat_dau, t.loai) as hang
+      from the0 t
+  ),
+  -- lịch cố định của em, chiếu lên từng ngày của cửa sổ
+  co_dinh as (
+    select g.ngay, k.gio_bat_dau as tu, k.gio_ket_thuc as den, 'hoc'::text as loai, coalesce(l.mon || ' ', '') || l.ten_lop as chu
+      from ngay_ds g
+      join hoc_sinh_lop hl on hl.hoc_sinh_id = p_hs and hl.trang_thai = 'dang_hoc'
+      join lop l on l.id = hl.lop_id and l.trang_thai = 'dang_hoc' and (l.ngay_khai_giang is null or l.ngay_khai_giang <= g.ngay)
+      join thoi_khoa_bieu k on k.lop_id = l.id and k.thu = public._thu_cua_ngay(g.ngay) and k.hieu_luc_tu <= g.ngay and (k.hieu_luc_den is null or k.hieu_luc_den >= g.ngay)
+     where not exists (select 1 from buoi_hoc bx where bx.lop_id = l.id and bx.ngay = g.ngay and bx.loai = 'thuong' and bx.trang_thai = 'huy')
+    union all
+    -- buổi của em đã xếp; buổi thường trùng giờ TKB của lớp thì dải "học" ở trên đã nói rồi
+    select b.ngay, b.gio_bat_dau, coalesce(b.gio_ket_thuc, (b.gio_bat_dau + interval '60 minutes')::time), 'da_xep',
+           case b.loai when 'thuong' then 'buổi học' when 'mt' then 'buổi MT' when 'bu' then 'buổi bù' when 'bo_tro_yeu' then 'ca yếu'
+                       when 'bo_tro_duoi' then 'ca đuổi' when 'bo_tro_nhe' then 'ca sau giờ' when 'bo_tro_on_thi' then 'buổi ôn thi' else 'buổi khác' end
+             || coalesce(' · ' || nullif(btrim(b.phong), ''), '')
+      from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id
+     where hh.hoc_sinh_id = p_hs and b.ngay between v_hn and v_den and b.trang_thai <> 'huy' and b.gio_bat_dau is not null
+       and coalesce(hh.diem_danh, '') not in ('vang', 'vang_phep')
+       and not (b.loai = 'thuong' and exists (
+             select 1 from thoi_khoa_bieu k
+              where k.lop_id = b.lop_id and k.thu = public._thu_cua_ngay(b.ngay) and k.hieu_luc_tu <= b.ngay and (k.hieu_luc_den is null or k.hieu_luc_den >= b.ngay)
+                and k.gio_bat_dau < coalesce(b.gio_ket_thuc, (b.gio_bat_dau + interval '60 minutes')::time) and k.gio_ket_thuc > b.gio_bat_dau))
+    union all
+    select g.ngay, r.gio_tu, r.gio_den, 'ban',
+           case r.nguon when 'hoc_sinh' then 'HS báo' when 'nhan_su' then 'nhân sự ghi' else 'PH báo' end
+             || case when r.lap = 'mot_ngay' then ' riêng ngày này' else '' end
+             || case when btrim(r.ghi_chu) <> '' then ' — ' || left(btrim(r.ghi_chu), 60) else '' end
+      from ngay_ds g
+      join hs_lich_ranh r on r.hoc_sinh_id = p_hs and r.kieu = 'ban' and r.dong_at is null
+                         and ((r.lap = 'mot_ngay' and r.ngay = g.ngay)
+                           or (r.lap = 'hang_tuan' and r.thu = public._thu_cua_ngay(g.ngay) and r.hieu_luc_tu <= g.ngay and (r.hieu_luc_den is null or r.hieu_luc_den >= g.ngay)))
+  )
+  select jsonb_build_object(
+    'can', jsonb_build_object('don_vi', v_dv, 'trong_so', v_w, 'khoi', v_khoi),
+    'tu', v_hn, 'den', v_den, 'hom_nay', v_hn,
+    'ngay', (select jsonb_agg(jsonb_build_object('ngay', d::date, 'thu', public._thu_cua_ngay(d::date), 'qua', d::date < v_hn, 'hom_nay', d::date = v_hn) order by d)
+               from generate_series(v_t2::timestamp, v_den::timestamp, interval '1 day') d),
+    'the', coalesce((select jsonb_agg(jsonb_build_object(
+              'loai', t.loai, 'ca_id', t.ca_id, 'lich_truc_id', t.lich_truc_id, 'ranh_id', t.ranh_id,
+              'ngay', t.ngay, 'thu', public._thu_cua_ngay(t.ngay),
+              'gio_bat_dau', to_char(t.gio_bat_dau, 'HH24:MI'), 'gio_ket_thuc', to_char(t.gio_ket_thuc, 'HH24:MI'), 'phut', t.phut,
+              'phong', nullif(btrim(t.phong), ''), 'nguoi', t.nguoi, 'don_vi', t.don_vi, 'con', t.con, 'can', t.can,
+              'nhan', t.nhan, 'ly_do', t.ly_do, 'di_1_lan', t.bac = 2,
+              'khoi_ok', t.khoi_ok, 'khoi_ly_do', t.khoi_ly_do, 'phong_ok', t.phong_ok, 'phong_trong', t.phong_trong,
+              'de_xuat', t.de_xuat, 'nen_goi', t.nen_goi, 'hang', t.hang)
+              order by t.ngay, t.gio_bat_dau, t.loai) from the t), '[]'::jsonb),
+    'co_dinh', coalesce((select jsonb_agg(jsonb_build_object(
+              'ngay', c.ngay, 'gio_tu', to_char(c.tu, 'HH24:MI'), 'gio_den', to_char(c.den, 'HH24:MI'), 'loai', c.loai, 'chu', c.chu)
+              order by c.ngay, c.tu) from co_dinh c), '[]'::jsonb),
+    -- ── khoá cũ (bản app trước 08/12) — suy từ cùng tập thẻ ──
+    'ca', coalesce((select jsonb_agg(jsonb_build_object(
+              'ca_id', x.ca_id, 'lich_truc_id', x.lich_truc_id, 'ngay', x.ngay, 'thu', public._thu_cua_ngay(x.ngay),
+              'gio_bat_dau', to_char(x.gio_bat_dau, 'HH24:MI'), 'gio_ket_thuc', to_char(x.gio_ket_thuc, 'HH24:MI'), 'phut', x.phut,
+              'phong', x.phong, 'nguoi', x.nguoi, 'don_vi', x.don_vi, 'con', x.con, 'can', x.can, 'nhan', x.nhan, 'ly_do', x.ly_do)
+              order by x.hang)
+            from (select * from the where loai = 'ca' and nhan <> 'ban' and khoi_ok order by hang limit 12) x), '[]'::jsonb),
+    'bi_loai', coalesce((select jsonb_agg(jsonb_build_object(
+              'ngay', x.ngay, 'thu', public._thu_cua_ngay(x.ngay), 'gio_bat_dau', to_char(x.gio_bat_dau, 'HH24:MI'), 'gio_ket_thuc', to_char(x.gio_ket_thuc, 'HH24:MI'), 'ly_do', x.ly_do)
+              order by x.ngay, x.gio_bat_dau)
+            from (select * from the where loai = 'ca' and nhan = 'ban' and khoi_ok order by ngay, gio_bat_dau limit 8) x), '[]'::jsonb),
+    'het_cho', (select count(*) from the where loai = 'ca' and not khoi_ok and nhan <> 'ban'),
+    'khung_ranh', coalesce((select jsonb_agg(jsonb_build_object(
+              'id', k.id, 'lap', k.lap, 'thu', public._thu_cua_ngay(k.ngay), 'ngay', k.ngay,
+              'gio_tu', to_char(k.gio_tu, 'HH24:MI'), 'gio_den', to_char(k.gio_den, 'HH24:MI'),
+              'nguon', k.nguon, 'ghi_chu', k.ghi_chu, 'nguoi', (select ns.ho_ten from nhan_su ns where ns.id = k.nguoi), 'tao_at', k.tao_at)
+              order by k.ngay, k.gio_tu)
+            from (select distinct on (id) * from kr order by id, ngay) k), '[]'::jsonb)
+  ) into v_out;
+  return v_out;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_capacity_khoi(p_mon text DEFAULT NULL::text)
+ RETURNS jsonb
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  with lich as (
+    select khoi, sum(don_vi)::int dv_lich
+    from lich_truc_bo_tro
+    where hieu_luc_tu <= current_date and (hieu_luc_den is null or hieu_luc_den >= current_date)
+      and (p_mon is null or mon = p_mon) and khoi is not null
+    group by khoi),
+  cs as (
+    select hs.khoi, public._ca_bo_tro_don_vi_case(y.id)::int dv, (y.uu_tien = 3) cao
+    from bo_tro_yeu y join hoc_sinh hs on hs.id = y.hoc_sinh_id
+    where y.trang_thai = 'dang_xu' and (p_mon is null or y.mon = p_mon)
+      -- Thùy 11/11: chỉ L2 · L3 dùng đơn vị khối (L1 sau giờ · L4 riêng GV ngoài khối)
+      and public._bt_muc_case(y.id) in (2, 3)
+    union all
+    select hs.khoi, public._ca_bo_tro_don_vi('hinh', h.hoc_sinh_id, 'Toán')::int, (h.uu_tien = 3)
+    from bo_tro_hinh h join hoc_sinh hs on hs.id = h.hoc_sinh_id
+    where h.trang_thai = 'dang_xu' and (p_mon is null or p_mon = 'Toán')),
+  dung as (select khoi, sum(dv)::int dv, count(*)::int n, count(*) filter (where cao)::int n_cao from cs where khoi is not null group by khoi)
+  select coalesce(jsonb_agg(jsonb_build_object(
+      'khoi', k.khoi, 'dv_lich', coalesce(l.dv_lich, 0), 'capacity', round(0.4 * coalesce(l.dv_lich, 0), 1),
+      'dung', coalesce(d.dv, 0), 'case_n', coalesce(d.n, 0), 'cao_n', coalesce(d.n_cao, 0))
+    order by (regexp_replace(k.khoi, '\D', '', 'g'))::int, k.khoi), '[]'::jsonb)
+  from (select khoi from lich union select khoi from dung) k
+  left join lich l using (khoi) left join dung d using (khoi)
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_case_xep_lich(p_mon text DEFAULT NULL::text)
+ RETURNS jsonb
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  select case when not public.la_thanh_vien() then '[]'::jsonb else coalesce(jsonb_agg(x order by x_ht desc nulls first, x_uu desc, x_tao), '[]'::jsonb) end
+  from (
+    select y.uu_tien as x_uu, y.created_at as x_tao, y.hoan_thanh_at as x_ht, jsonb_build_object(
+      'id', y.id, 'hoc_sinh_id', y.hoc_sinh_id, 'ho_ten', hs.ho_ten, 'ma_hs', hs.ma_hs, 'khoi', hs.khoi, 'mon', y.mon,
+      'nguon', y.nguon, 'ly_do', y.ly_do, 'created_at', y.created_at, 'uu_tien', y.uu_tien, 'trang_thai', y.trang_thai,
+      'hoan_thanh_at', y.hoan_thanh_at, 'ket_qua', y.ket_qua,
+      'phan', y.phan, 'level', coalesce(public._bt_muc_case(y.id), 0),
+      'so_dang', dc.tong, 'so_dang_can_day', dc.can_day, 'so_dang_cho_retest', dc.cho_retest, 'so_dang_xong', dc.xong, 'so_dang_may', dc.may, 'so_dang_bao_dong', dc.bao_dong,
+      'so_dang_chua_day', dc.can_day,
+      'giai_doan', case when y.trang_thai = 'hoan_thanh' then 'hoan_thanh' when dc.can_day > 0 or not public._btyeu_retest_bat() then 'dang_bo_tro' when dc.cho_retest > 0 and public._btyeu_retest_bat() then 'cho_retest' else 'hoan_thanh' end,
+      'so_buoi_da_hoc', bh.da_hoc, 'so_buoi_khong_dien_ra', bh.khong_dien_ra, 'khong_dien_ra_gan_nhat', bh.khong_dien_ra_gan_nhat,
+      'buoi_cho_hoc', ch.j,
+      'so_dang_moi_sau_xep', case when ch.xep_at is null then 0 else (select count(*) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id and d.created_at > ch.xep_at) end,
+      'retest_ngay', (select min(t.ngay) filter (where public._btyeu_retest_bat()) from bai_test t where t.loai = 'retest' and t.hoc_sinh_id = y.hoc_sinh_id and t.mon = y.mon and t.trang_thai = 'mo'
+                        and not exists (select 1 from bai_lam bl where bl.bai_test_id = t.id and bl.trang_thai = 'da_nop')
+                        and exists (select 1 from buoi_hoc_hs hh where hh.buoi_hoc_id = t.buoi_hoc_id and hh.bo_tro_yeu_id = y.id))
+    ) as x
+    from bo_tro_yeu y
+    join hoc_sinh hs on hs.id = y.hoc_sinh_id
+    join lateral (
+      select count(*) as tong,
+             count(*) filter (where d.dong_at is null and (d.day_at is null or d.dat = false)) as can_day,
+             count(*) filter (where d.dong_at is null and d.day_at is not null and d.dat is distinct from false) as cho_retest,
+             count(*) filter (where d.dong_at is not null) as xong,
+             count(*) filter (where d.nguon = 'may' and d.day_at is null) as may,
+             count(*) filter (where d.nguon = 'bao_dong' and d.day_at is null) as bao_dong
+      from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id
+    ) dc on true
+    join lateral (
+      select count(*) filter (where b.trang_thai = 'hoan_tat' or b.danh_gia_xong_at is not null) as da_hoc,
+             count(*) filter (where b.trang_thai = 'huy') as khong_dien_ra,
+             max(b.ngay) filter (where b.trang_thai = 'huy') as khong_dien_ra_gan_nhat
+      from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id where hh.bo_tro_yeu_id = y.id and b.loai = 'bo_tro_yeu'
+    ) bh on true
+    left join lateral (
+      select b.created_at as xep_at, jsonb_build_object('buoi_id', b.id, 'ngay', b.ngay, 'gio_bat_dau', b.gio_bat_dau, 'gio_ket_thuc', b.gio_ket_thuc,
+               'phong', b.phong, 'nguoi_day_tg', b.nguoi_day_tg, 'nguoi_ten', ns.ho_ten, 'diem_danh', hh.diem_danh,
+               'qua_ngay', b.ngay < (now() at time zone 'Asia/Ho_Chi_Minh')::date) as j
+      from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id left join nhan_su ns on ns.id = b.nguoi_day_tg
+      where hh.bo_tro_yeu_id = y.id and b.loai = 'bo_tro_yeu' and b.trang_thai = 'mo' and b.danh_gia_xong_at is null
+      order by b.ngay limit 1
+    ) ch on true
+    where (p_mon is null or y.mon = p_mon) and ((select public._mon_xem_ds()) is null or y.mon = any((select public._mon_xem_ds())::text[])) and   -- 16/11: quyền môn
+          (y.trang_thai = 'hoan_thanh' or (dc.tong > 0 and public._bt_muc_case(y.id) >= 1)) -- Thùy 28/09: màn Xếp hiện L1/L2/L3, ẩn L0
+  ) s
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_chi_tiet_case(p_case uuid)
+ RETURNS jsonb
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  select case when not public.la_thanh_vien() then null else jsonb_build_object(
+    'case', jsonb_build_object('id', y.id, 'ho_ten', hs.ho_ten, 'ma_hs', hs.ma_hs, 'khoi', hs.khoi, 'mon', y.mon, 'nguon', y.nguon, 'ly_do', y.ly_do,
+              'trang_thai', y.trang_thai, 'uu_tien', y.uu_tien, 'created_at', y.created_at, 'hoan_thanh_at', y.hoan_thanh_at, 'ket_qua', y.ket_qua, 'ghi_chu_dong', y.ghi_chu_dong,
+              'lop', (select l.ten_lop from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = y.hoc_sinh_id and l.mon = y.mon limit 1),
+              'phan', y.phan, 'level', coalesce(public._bt_muc_case(y.id), 0),
+              'mo_boi', (select ns.ho_ten from tai_khoan tk join nhan_su ns on ns.id = tk.nhan_su_id where tk.id = y.actor)),
+    'dang', (select coalesce(jsonb_agg(jsonb_build_object(
+               'ma_dang', d.ma_dang, 'ten_dang', coalesce(public._kho_ten_dang(y.mon, d.ma_dang), d.ma_dang), 'nguon', d.nguon, 'them_at', d.created_at,
+               'diem_luc_mo', d.diem_luc_mo, 'so_lan_do_luc_mo', d.so_lan_do_luc_mo, 'day_at', d.day_at, 'retest_diem', d.retest_diem, 'retest_at', d.retest_at,
+               'dat', d.dat, 'dong_at', d.dong_at,
+               'tt', case when d.dong_at is not null then 'xong' when d.day_at is null then 'chua_day' when d.dat = false then 'day_lai' when public._btyeu_retest_bat() then 'cho_retest' else 'da_day' end
+             ) order by d.dong_at nulls first, d.day_at nulls first, d.created_at), '[]'::jsonb) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id),
+    'buoi', (select coalesce(jsonb_agg(jsonb_build_object(
+               'ngay', b.ngay, 'gio_bat_dau', b.gio_bat_dau, 'gio_ket_thuc', b.gio_ket_thuc, 'phong', b.phong, 'nguoi', ns.ho_ten,
+               'trang_thai', b.trang_thai, 'ly_do_huy', b.ly_do_huy, 'diem_danh', hh.diem_danh, 'danh_gia_xong_at', b.danh_gia_xong_at, 'che_do', hh.btyeu_che_do,
+               'ca_truc', b.ca_bo_tro_id is not null
+             ) order by b.ngay desc, b.gio_bat_dau desc nulls last), '[]'::jsonb)
+             from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id left join nhan_su ns on ns.id = b.nguoi_day_tg
+             where hh.bo_tro_yeu_id = y.id and b.loai = 'bo_tro_yeu'),
+    'retest', (select coalesce(jsonb_agg(jsonb_build_object(
+               'ngay', t.ngay, 'so_cau', t.so_cau,
+               'da_nop', exists (select 1 from bai_lam bl where bl.bai_test_id = t.id and bl.trang_thai = 'da_nop'),
+               'so_dung', (select count(*) from bai_lam bl join bai_lam_cau blc on blc.bai_lam_id = bl.id where bl.bai_test_id = t.id and blc.verdict = 'correct')
+             ) order by t.ngay desc), '[]'::jsonb)
+             from bai_test t where t.loai = 'retest' and t.hoc_sinh_id = y.hoc_sinh_id and t.mon = y.mon
+               and (public._btyeu_retest_bat() or exists (select 1 from bai_lam bl where bl.bai_test_id = t.id and bl.trang_thai = 'da_nop'))
+               and exists (select 1 from buoi_hoc_hs hh where hh.buoi_hoc_id = t.buoi_hoc_id and hh.bo_tro_yeu_id = y.id)),
+    'duyet', (select coalesce(jsonb_agg(jsonb_build_object(
+               'at', g.created_at, 'level_cu', g.level_cu, 'level_may', g.level_may_de_xuat, 'level_chot', g.level_chot,
+               'ly_do_may', g.ly_do_may -> 'lyDo', 'kenh', g.ly_do_may -> 'kenh', 'ly_do_nguoi', g.ly_do_nguoi,
+               'nguoi', (select ns.ho_ten from tai_khoan tk join nhan_su ns on ns.id = tk.nhan_su_id where tk.id = g.actor)
+             ) order by g.created_at desc), '[]'::jsonb)
+             from hs_level_log g where g.hoc_sinh_id = y.hoc_sinh_id and g.mon = y.mon and g.loai = 'kien_thuc'
+               and g.created_at >= y.created_at - interval '1 day' and (y.hoan_thanh_at is null or g.created_at <= y.hoan_thanh_at + interval '1 day'))
+  ) end
+  from bo_tro_yeu y join hoc_sinh hs on hs.id = y.hoc_sinh_id
+  where y.id = p_case and ((select public._mon_xem_ds()) is null or y.mon = any((select public._mon_xem_ds())::text[]))   -- 16/11: quyền môn
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_trang_thai_ca(p_so_ngay_ht integer DEFAULT 60)
+ RETURNS jsonb
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  select case when not public.la_thanh_vien() then '[]'::jsonb else coalesce(jsonb_agg(s.x order by s.thu, s.uu desc, s.tao), '[]'::jsonb) end
+  from (
+    select array_position(array['cho_noi_dung','can_xep','da_xep','cho_retest','cho_danh_gia','hoan_thanh'], m.buoc) as thu, y.uu_tien as uu, y.created_at as tao,
+      jsonb_build_object(
+        'id', y.id, 'hoc_sinh_id', y.hoc_sinh_id, 'ho_ten', hs.ho_ten, 'ma_hs', hs.ma_hs, 'khoi', hs.khoi, 'mon', y.mon,
+        'lop', (select l.ten_lop from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = y.hoc_sinh_id and l.mon = y.mon limit 1),
+        'phan', y.phan, 'level', coalesce(public._bt_muc_case(y.id), 0),
+        'uu_tien', y.uu_tien, 'created_at', y.created_at, 'case_truoc_id', y.case_truoc_id, 'hoan_thanh_at', y.hoan_thanh_at, 'ket_qua', y.ket_qua,
+        'so_dang', dc.tong, 'so_dang_can_day', dc.can_day, 'so_dang_cho_retest', dc.cho_retest, 'so_dang_xong', dc.xong,
+        'buoi_cho_ngay', ch.ngay, 'buoi_cho_gio', ch.gio_bat_dau, 'buoi_cho_nguoi', ch.nguoi,
+        'retest_ngay', (select min(t.ngay) filter (where public._btyeu_retest_bat()) from bai_test t where t.loai = 'retest' and t.hoc_sinh_id = y.hoc_sinh_id and t.mon = y.mon and t.trang_thai = 'mo'
+                          and not exists (select 1 from bai_lam bl where bl.bai_test_id = t.id and bl.trang_thai = 'da_nop')
+                          and exists (select 1 from buoi_hoc_hs hh where hh.buoi_hoc_id = t.buoi_hoc_id and hh.bo_tro_yeu_id = y.id)),
+        'buoc', m.buoc) as x
+    from bo_tro_yeu y
+    join hoc_sinh hs on hs.id = y.hoc_sinh_id
+    cross join lateral (
+      select count(*) as tong,
+             count(*) filter (where d.dong_at is null and (d.day_at is null or d.dat = false)) as can_day,
+             count(*) filter (where d.dong_at is null and d.day_at is not null and d.dat is distinct from false) as cho_retest,
+             count(*) filter (where d.dong_at is not null) as xong
+      from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id
+    ) dc
+    left join lateral (
+      select b.ngay, b.gio_bat_dau, ns.ho_ten as nguoi from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id left join nhan_su ns on ns.id = b.nguoi_day_tg
+      where hh.bo_tro_yeu_id = y.id and b.loai = 'bo_tro_yeu' and b.trang_thai = 'mo' and b.danh_gia_xong_at is null
+      order by b.ngay limit 1
+    ) ch on true
+    cross join lateral (select case
+        when y.trang_thai = 'hoan_thanh' then 'hoan_thanh'
+        when dc.tong = 0 then 'cho_noi_dung'
+        when (dc.can_day > 0 or not public._btyeu_retest_bat()) and ch.ngay is null then 'can_xep'
+        when dc.can_day > 0 or not public._btyeu_retest_bat() then 'da_xep'
+        when dc.cho_retest > 0 and public._btyeu_retest_bat() then 'cho_retest'
+        else 'cho_danh_gia' end as buoc) m
+    where (y.trang_thai = 'dang_xu' or y.hoan_thanh_at >= now() - make_interval(days => greatest(1, coalesce(p_so_ngay_ht, 60))))
+      and ((select public._mon_xem_ds()) is null or y.mon = any((select public._mon_xem_ds())::text[]))   -- 16/11: quyền môn
+  ) s
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_ca_theo_doi(p_ngay date DEFAULT NULL::date)
+ RETURNS jsonb
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  select case when not public.la_thanh_vien() then '[]'::jsonb else coalesce(jsonb_agg(jsonb_build_object(
+    'buoi_id', b.id, 'ngay', b.ngay, 'gio_bat_dau', b.gio_bat_dau, 'gio_ket_thuc', b.gio_ket_thuc, 'phong', b.phong, 'trang_thai', b.trang_thai,
+    'nguoi_day_tg', b.nguoi_day_tg, 'nguoi_ten', ns.ho_ten, 'mon', y.mon, 'case_id', y.id, 'uu_tien', y.uu_tien,
+    'hoc_sinh_id', hs.id, 'ho_ten', hs.ho_ten, 'ma_hs', hs.ma_hs, 'khoi', hs.khoi, 'diem_danh', hh.diem_danh, 'buoi_hoc_hs_id', hh.id,
+    'che_do', hh.btyeu_che_do,
+    'phan', y.phan, 'level', coalesce(public._bt_muc_case(y.id), 0),
+    'so_dang', (select count(*) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id and d.dong_at is null),
+    'so_cau', coalesce(td.so_cau, 0), 'so_dung', coalesce(td.so_dung, 0), 'cau_cuoi_at', td.cau_cuoi_at,
+    'bai_giay', coalesce((select jsonb_agg(jsonb_build_object('bai_test_id', g.id, 'loai', g.loai, 'so_cau', g.so_cau, 'in_giay_at', g.in_giay_at,
+                   'da_nhap', (select count(*) from bai_lam bl join bai_lam_cau blc on blc.bai_lam_id = bl.id where bl.bai_test_id = g.id and blc.verdict is not null)) order by g.in_giay_at)
+                 from bai_test g where g.buoi_hoc_id = b.id and g.loai in ('bo_tro', 'bo_tro_test') and g.in_giay_at is not null), '[]'::jsonb),
+    'da_dong', exists (select 1 from bai_test t where t.buoi_hoc_id = b.id and t.loai = 'bo_tro_test'),
+    'test_da_nop', exists (select 1 from bai_test t join bai_lam bl on bl.bai_test_id = t.id where t.buoi_hoc_id = b.id and t.loai = 'bo_tro_test' and bl.trang_thai = 'da_nop'),
+    'danh_gia_xong_at', b.danh_gia_xong_at
+  ) order by b.gio_bat_dau nulls last, ns.ho_ten, hs.ho_ten), '[]'::jsonb) end
+  from buoi_hoc b
+  join buoi_hoc_hs hh on hh.buoi_hoc_id = b.id and hh.bo_tro_yeu_id is not null
+  join bo_tro_yeu y on y.id = hh.bo_tro_yeu_id
+  join hoc_sinh hs on hs.id = hh.hoc_sinh_id
+  left join nhan_su ns on ns.id = b.nguoi_day_tg
+  left join lateral (select sum(so_cau)::int so_cau, sum(so_dung)::int so_dung, max(cau_cuoi_at) cau_cuoi_at from public._btyeu_tien_do(b.id)) td on true
+  where b.loai = 'bo_tro_yeu' and b.trang_thai <> 'huy' and ((select public._mon_xem_ds()) is null or y.mon = any((select public._mon_xem_ds())::text[]))   -- 16/11: quyền môn
+    and b.ngay = coalesce(p_ngay, (now() at time zone 'Asia/Ho_Chi_Minh')::date)
+$function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_ca_ta(p_buoi uuid)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare b record; v_bd text; v_cautbl text; v_cumtbl text; v_dangs jsonb; v_test jsonb; v_retest jsonb; v_dg jsonb; v_hs jsonb;
+  rd record; v_nh text; v_mot jsonb; v_cum_src text; v_khong_cum boolean;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  select * into b from public._btyeu_buoi(p_buoi);
+  if b.buoi_id is null then return null; end if;
+  v_bd := public._kho_ban_do_tbl(b.mon); v_cautbl := public._kho_cau_tbl(b.mon); v_cumtbl := public._kho_cum_tbl(v_cautbl);
+
+  select jsonb_build_object('id', h.id, 'ho_ten', h.ho_ten, 'ma_hs', h.ma_hs, 'khoi', h.khoi,
+           'level', public._bt_muc_case(b.bo_tro_yeu_id))
+    into v_hs from hoc_sinh h where h.id = b.hoc_sinh_id;
+
+  v_dangs := '[]'::jsonb;
+  -- 29/09: mỗi dạng tra bản đồ/cụm theo NHÁNH của chính nó (Đại · Hình GT · Hình học) — trước 1 bảng cho cả case.
+  for rd in select d.id, d.ma_dang from bo_tro_yeu_dang d where d.bo_tro_yeu_id = b.bo_tro_yeu_id
+              and not (d.dong_at is not null and public._kho_ten_dang(b.mon, d.ma_dang) is null) -- Thùy 10/10: dạng đã xoá khỏi bản đồ (đã đóng) không hiện nữa
+            order by d.diem_luc_mo nulls last, d.created_at loop
+    v_nh := public._kho_nhanh_cua_dang(b.mon, rd.ma_dang);
+    v_bd := public._kho_ban_do_tbl(b.mon, v_nh); v_cautbl := public._kho_cau_tbl(b.mon, v_nh); v_cumtbl := public._kho_cum_tbl(v_cautbl);
+    -- 29/10: bản đồ mới (bdm) KHÔNG có cụm; nhánh nào không có bảng cụm cũng vậy ⇒ không join (trước đây join view bdm_cum_bai của bảng cụm CŨ, giờ view đã bỏ)
+    v_khong_cum := (v_nh = 'bdm' or to_regclass('public.' || quote_ident(v_cumtbl)) is null);
+    v_cum_src := case when v_khong_cum
+                      then '(select null::text as ma_cum, null::text as ten, null::int as thu_tu where false)' else format('%I', v_cumtbl) end;
+  execute format($q$
+    with td as (select * from public._btyeu_tien_do($1))
+    select jsonb_build_object(
+      'ma_dang', d.ma_dang, 'ten_dang', coalesce(bd.ten_dang, d.ma_dang), 'ten_chuyen_de', coalesce(bd.ten_chuyen_de, ''), 'la_hinh_mh', $3,
+      'day_at', d.day_at, 'day_buoi_id', d.day_buoi_id, 'dong_at', d.dong_at, 'diem_luc_mo', d.diem_luc_mo,
+      'retest_diem', d.retest_diem, 'retest_at', d.retest_at, 'dat', d.dat,
+      'so_cau', coalesce((select sum(so_cau) from td where td.ma_dang = d.ma_dang), 0),
+      'so_dung', coalesce((select sum(so_dung) from td where td.ma_dang = d.ma_dang), 0),
+      'so_goi_y', coalesce((select sum(so_goi_y) from td where td.ma_dang = d.ma_dang), 0),
+      'cau_cuoi_at', (select max(cau_cuoi_at) from td where td.ma_dang = d.ma_dang),
+      'cums', coalesce(case when $4 then (select jsonb_build_array(jsonb_build_object('ma_cum', null, 'ten', 'Cả dạng', 'so_cau', sum(td.so_cau), 'so_dung', sum(td.so_dung), 'so_goi_y', sum(td.so_goi_y), 'cau_cuoi_at', max(td.cau_cuoi_at))) from td where td.ma_dang = d.ma_dang having count(*) > 0) end, (select jsonb_agg(jsonb_build_object(
+          'ma_cum', td.ma_cum, 'ten', coalesce(c.ten, case when td.ma_cum is null then 'Cả dạng' else td.ma_cum end),
+          'so_cau', td.so_cau, 'so_dung', td.so_dung, 'so_goi_y', td.so_goi_y, 'cau_cuoi_at', td.cau_cuoi_at) order by c.thu_tu nulls last)
+        from td left join %2$s c on c.ma_cum = td.ma_cum where td.ma_dang = d.ma_dang), '[]'::jsonb)
+    )
+    from bo_tro_yeu_dang d left join %1$I bd on bd.ma_dang = d.ma_dang
+    where d.id = $2
+  $q$, v_bd, v_cum_src) into v_mot using p_buoi, rd.id, coalesce(v_nh = 'hinh_mo_hinh', false), v_khong_cum;
+    v_dangs := v_dangs || jsonb_build_array(v_mot);
+  end loop;
+
+  -- Test cuối ca: điểm theo dạng (đã nộp) — chấm ở DB, app chỉ hiện.
+  select jsonb_build_object('bai_test_id', bt.id, 'so_cau', bt.so_cau,
+           'da_nop', bl.trang_thai = 'da_nop', 'nop_at', bl.nop_at,
+           'theo_dang', coalesce((
+             select jsonb_agg(jsonb_build_object('ma_dang', x.ma_dang, 'so_cau', x.n, 'so_dung', x.d))
+             from (select btc.ma_dang, count(*) n, count(*) filter (where blc.verdict = 'correct') d
+                   from bai_test_cau btc left join bai_lam_cau blc on blc.bai_test_cau_id = btc.id and blc.bai_lam_id = bl.id
+                   where btc.bai_test_id = bt.id group by btc.ma_dang) x), '[]'::jsonb))
+    into v_test
+  from bai_test bt left join bai_lam bl on bl.bai_test_id = bt.id
+  where bt.buoi_hoc_id = p_buoi and bt.loai = 'bo_tro_test' limit 1;
+
+  select jsonb_build_object('bai_test_id', bt.id, 'ngay', bt.ngay, 'so_cau', bt.so_cau,
+           'da_nop', coalesce(bl.trang_thai = 'da_nop', false), 'nop_at', bl.nop_at)
+    into v_retest
+  from bai_test bt left join bai_lam bl on bl.bai_test_id = bt.id
+  where bt.buoi_hoc_id = p_buoi and bt.loai = 'retest' limit 1;
+
+  select jsonb_build_object('nhan_xet', g.nhan_xet, 'muc_ma', g.muc_ma) into v_dg
+    from buoi_danh_gia g where g.buoi_hoc_id = p_buoi and g.hoc_sinh_id = b.hoc_sinh_id;
+
+  return jsonb_build_object(
+    'buoi_id', b.buoi_id, 'mon', b.mon, 'ngay', b.ngay, 'trang_thai', b.trang_thai, 'diem_danh', b.diem_danh,
+    'buoi_hoc_hs_id', b.buoi_hoc_hs_id, 'nguoi_day_tg', b.nguoi_day_tg, 'danh_gia_xong_at', b.danh_gia_xong_at,
+    'bo_tro_yeu_id', b.bo_tro_yeu_id, 'hs', v_hs, 'dangs', v_dangs, 'test', v_test, 'retest', v_retest, 'danh_gia', v_dg,
+    'case_trang_thai', (select y.trang_thai from bo_tro_yeu y where y.id = b.bo_tro_yeu_id),
+    'case_ket_qua', (select y.ket_qua from bo_tro_yeu y where y.id = b.bo_tro_yeu_id),
+    'so_dang_con_day', (select count(*) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = b.bo_tro_yeu_id and d.dong_at is null and (d.day_at is null or d.dat = false)),
+    'so_lan_huy', (select count(*) from buoi_hoc_hs hh2 join buoi_hoc b2 on b2.id = hh2.buoi_hoc_id
+                   where hh2.bo_tro_yeu_id = b.bo_tro_yeu_id and b2.trang_thai = 'huy'));
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btyeu_viec_cua_toi()
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_ns uuid := public._btyeu_my_ns(); v_admin boolean; v_today date := public._btyeu_today(); v_ca jsonb; v_rt jsonb;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.'; end if;
+  select la_admin into v_admin from public.my_quyen();
+  v_admin := coalesce(v_admin, false);
+
+  select coalesce(jsonb_agg(x order by x.ngay, x.gio_bat_dau nulls last), '[]'::jsonb) into v_ca from (
+    select b.id as buoi_id, b.ngay, b.gio_bat_dau, b.gio_ket_thuc, b.phong,
+           h.id as hoc_sinh_id, h.ho_ten, h.ma_hs, h.khoi, y.mon,
+           public._bt_muc_case(y.id) as level, y.phan,
+           hh.diem_danh,
+           (select count(*) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = y.id) as so_dang,
+           exists (select 1 from bai_test bt where bt.buoi_hoc_id = b.id and bt.loai = 'bo_tro_test') as co_test,
+           exists (select 1 from bai_test bt join bai_lam bl on bl.bai_test_id = bt.id
+                   where bt.buoi_hoc_id = b.id and bt.loai = 'bo_tro_test' and bl.trang_thai = 'da_nop') as test_da_nop,
+           b.danh_gia_xong_at, (b.loai = 'bo_tro_nhe') as nhe
+    from buoi_hoc b
+    join buoi_hoc_hs hh on hh.buoi_hoc_id = b.id and hh.bo_tro_yeu_id is not null
+    join bo_tro_yeu y on y.id = hh.bo_tro_yeu_id
+    join hoc_sinh h on h.id = hh.hoc_sinh_id
+    where b.loai in ('bo_tro_yeu', 'bo_tro_nhe') and b.trang_thai = 'mo'   -- 11/11: + ca sau giờ (TA cùng làm nhập test)
+      and (v_admin or b.nguoi_day_tg = v_ns
+           or (b.loai = 'bo_tro_nhe' and exists (select 1 from ca_bo_tro_nhe cn where cn.id = b.ca_bo_tro_nhe_id and cn.ta_id = v_ns)))
+      and b.ngay <= v_today + 7
+      and (b.danh_gia_xong_at is null or b.ngay = v_today)   -- nợ cũ + hôm nay (kể cả đã xong để xem lại) + sắp tới
+  ) x;
+
+  select coalesce(jsonb_agg(x order by x.ngay, x.ho_ten), '[]'::jsonb) into v_rt from (
+    select bt.id as bai_test_id, bt.ngay, bt.mon, bt.so_cau, bt.lop_id, l.ten_lop,
+           h.id as hoc_sinh_id, h.ho_ten, h.ma_hs,
+           coalesce(bl.trang_thai = 'da_nop', false) as da_nop,
+           (select ngay from buoi_hoc where id = bt.buoi_hoc_id) as buoi_bo_tro_ngay
+    from bai_test bt
+    join lop l on l.id = bt.lop_id
+    join hoc_sinh h on h.id = bt.hoc_sinh_id
+    left join bai_lam bl on bl.bai_test_id = bt.id and bl.hoc_sinh_id = bt.hoc_sinh_id
+    where bt.loai = 'retest' and bt.trang_thai = 'mo' and bt.ngay <= v_today and public._btyeu_retest_bat()
+      and (bl.trang_thai is distinct from 'da_nop')
+      and (v_admin or exists (select 1 from phan_cong_lop pc where pc.lop_id = bt.lop_id and pc.nhan_su_id = v_ns and pc.vai_tro = 'tg'))
+  ) x;
+
+  return jsonb_build_object('ca', v_ca, 'retest', v_rt);
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_ca_bo_tro_ngay(p_ngay date)
+ RETURNS jsonb
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  select case when not public.la_thanh_vien() then '[]'::jsonb else coalesce(jsonb_agg(jsonb_build_object(
+    'id', c.id, 'lich_truc_id', c.lich_truc_id, 'ngay', c.ngay, 'gio_bat_dau', c.gio_bat_dau, 'gio_ket_thuc', c.gio_ket_thuc,
+    'phut', (extract(epoch from (c.gio_ket_thuc - c.gio_bat_dau)) / 60)::int,
+    'mon', c.mon, 'khoi', c.khoi, 'phong', c.phong, 'so_ta', c.so_ta,
+    'nhan_su_id', c.nhan_su_id, 'nhan_su_ten', ns.ho_ten, 'nhan_su_2_id', c.nhan_su_2_id, 'nhan_su_2_ten', ns2.ho_ten,
+    'don_vi', c.don_vi, 'don_vi_dung', t.don_vi_dung, 'don_vi_cho', t.don_vi_cho, 'so_hs_xn', t.so_hs_xn, 'so_hs_cho', t.so_hs_cho,
+    'trang_thai', c.trang_thai, 'ly_do_huy', c.ly_do_huy, 'toi_da_hs', 3 * c.so_ta,
+    'suc_nguoi', public._ca_bo_tro_suc_nguoi(c.id), -- Thùy 09/10: suất theo trọng số lớp (S 0.5 · A 0.75 · B/C 1)
+    'day_nguoi', public._ca_bo_tro_suc_nguoi(c.id) >= 3 * c.so_ta, 'day_don_vi', t.don_vi_dung >= c.don_vi,
+    'phong_so_ca', (select count(*) from ca_bo_tro x where x.trang_thai = 'mo' and x.ngay = c.ngay and x.phong = c.phong and x.phong is not null
+                    and x.gio_bat_dau < c.gio_ket_thuc and x.gio_ket_thuc > c.gio_bat_dau),
+    'hs', (select coalesce(jsonb_agg(jsonb_build_object(
+             'bhh_id', hh.id, 'buoi_hoc_id', b.id, 'loai', case b.loai when 'bo_tro_duoi' then 'duoi' when 'bu' then 'bu' when 'bo_tro_hinh' then 'hinh' else 'yeu' end,
+             'hoc_sinh_id', hh.hoc_sinh_id, 'ho_ten', hs.ho_ten, 'ma_hs', hs.ma_hs, 'khoi', hs.khoi,
+             'lop', (select l.ten_lop from hoc_sinh_lop hl join lop l on l.id = hl.lop_id where hl.hoc_sinh_id = hh.hoc_sinh_id and l.mon = c.mon limit 1),
+             'don_vi', hh.don_vi, 'xac_nhan_ph_at', hh.xac_nhan_ph_at, 'diem_danh', hh.diem_danh,
+             'nguoi_day_tg', b.nguoi_day_tg, 'nguoi_day_ten', nd.ho_ten,
+             'chi_tiet', case b.loai
+               when 'bu' then 'nghỉ ' || to_char((select m.ngay from buoi_hoc m where m.id = hh.bu_cho_buoi_id), 'DD/MM')
+               when 'bo_tro_duoi' then 'đuổi · buổi ' || (select count(*) + 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where x.bo_tro_duoi_id = hh.bo_tro_duoi_id and bb.id <> b.id and bb.trang_thai <> 'huy' and bb.danh_gia_xong_at is not null and x.diem_danh = 'co_mat')
+                                          || coalesce('/' || (select d.so_buoi_du_kien from bo_tro_duoi d where d.id = hh.bo_tro_duoi_id), '')
+               when 'bo_tro_hinh' then 'Hình L' || coalesce((select h.muc from bo_tro_hinh h where h.id = hh.bo_tro_hinh_id), 1)
+                                       || ' · ưu tiên ' || case coalesce((select h.uu_tien from bo_tro_hinh h where h.id = hh.bo_tro_hinh_id), 2) when 3 then 'Cao' when 1 then 'Thấp' else 'Thường' end
+                                       || ' · buổi ' || (select count(*) + 1 from buoi_hoc_hs x join buoi_hoc bb on bb.id = x.buoi_hoc_id where x.bo_tro_hinh_id = hh.bo_tro_hinh_id and bb.id <> b.id and bb.trang_thai <> 'huy' and bb.danh_gia_xong_at is not null and x.diem_danh = 'co_mat')
+               else case when (select y.phan from bo_tro_yeu y where y.id = hh.bo_tro_yeu_id) = 'hinh' then 'yếu · Hình L' else 'yếu L' end || coalesce(public._bt_muc_case(hh.bo_tro_yeu_id), 1)
+                    -- Thùy 13/10: ghi rõ nghĩa — ca đã xong thì nói ca này dạy mấy dạng; "còn x/y" = case có y dạng, còn x dạng chưa dạy xong (số hiện tại)
+                    || case when b.danh_gia_xong_at is not null
+                            then ' · ca này dạy ' || (select count(*) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = hh.bo_tro_yeu_id and d.day_buoi_id = b.id) || ' dạng' else '' end
+                    || ' · còn ' || (select count(*) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = hh.bo_tro_yeu_id and d.dong_at is null and (d.day_at is null or d.dat = false))
+                    || '/' || (select count(*) from bo_tro_yeu_dang d where d.bo_tro_yeu_id = hh.bo_tro_yeu_id) || ' dạng cần dạy' end
+           ) order by hh.xac_nhan_ph_at nulls last, hs.ho_ten), '[]'::jsonb)
+           from buoi_hoc b join buoi_hoc_hs hh on hh.buoi_hoc_id = b.id join hoc_sinh hs on hs.id = hh.hoc_sinh_id
+           left join nhan_su nd on nd.id = b.nguoi_day_tg
+           where b.ca_bo_tro_id = c.id and b.trang_thai <> 'huy' and hh.don_vi is not null)
+  ) order by c.gio_bat_dau, c.phong nulls last, c.khoi), '[]'::jsonb) end
+  from ca_bo_tro c
+  left join nhan_su ns on ns.id = c.nhan_su_id left join nhan_su ns2 on ns2.id = c.nhan_su_2_id
+  cross join lateral public._ca_bo_tro_tinh(c.id) t
+  where c.ngay = p_ngay and ((select public._mon_xem_ds()) is null or c.mon = any((select public._mon_xem_ds())::text[]))   -- 16/11: quyền môn
+$function$;
+
+-- ── 9. MÀN ĐỌC: gợi ý nhóm · hồ sơ · danh sách · review · mục tiêu tuần ──
+
+create or replace view public.bt_hoat_dong_v as
+ SELECT d.id,
+    d.hoc_sinh_id,
+    d.mon,
+    d.khoi,
+    d.lop_id,
+    d.muc,
+    d.uu_tien,
+    d.nhom,
+    d.ghi_chu,
+    d.so_dang,
+    d.duyet_at AS chot_at,
+    d.duyet_boi AS chot_boi,
+    d.case_id,
+    d.dong_at,
+    d.dong_kieu,
+    d.dong_boi,
+    d.dong_ly_do,
+    a.buoi_id,
+    a.ngay,
+    a.gio_bat_dau,
+    a.gio_ket_thuc,
+    a.phong,
+    a.nguoi_day,
+    a.diem_danh,
+    COALESCE(h.n, 0) AS so_lan_hut,
+    h.ngay_gan_nhat AS hut_ngay,
+    h.ly_do AS hut_ly_do,
+        CASE
+            WHEN d.dong_kieu = 'xong'::text THEN 'xong'::text
+            WHEN d.dong_kieu = 'luat_cu'::text THEN 'luat_cu'::text
+            WHEN d.dong_kieu IS NOT NULL THEN 'huy'::text
+            WHEN a.buoi_id IS NOT NULL AND (a.diem_danh = 'co_mat'::text OR a.co_bai) THEN 'cho_ket_qua'::text
+            WHEN a.buoi_id IS NOT NULL THEN 'da_xep'::text
+            WHEN COALESCE(h.n, 0) > 0 THEN 'cho_xep_lai'::text
+            WHEN d.muc = 1 THEN 'cho_khoi_tao'::text
+            ELSE 'cho_xep'::text
+        END AS tt,
+    d.phan
+   FROM bo_tro_de_xuat d
+     LEFT JOIN LATERAL ( SELECT b.id AS buoi_id,
+            b.ngay,
+            b.gio_bat_dau,
+            b.gio_ket_thuc,
+            b.phong,
+            b.nguoi_day_tg AS nguoi_day,
+            hh.diem_danh,
+            (EXISTS ( SELECT 1
+                   FROM bai_test bt
+                     JOIN bai_lam bl ON bl.bai_test_id = bt.id AND bl.hoc_sinh_id = hh.hoc_sinh_id
+                  WHERE bt.buoi_hoc_id = b.id)) AS co_bai
+           FROM bo_tro_yeu y
+             JOIN buoi_hoc_hs hh ON hh.bo_tro_yeu_id = y.id
+             JOIN buoi_hoc b ON b.id = hh.buoi_hoc_id
+          WHERE y.de_xuat_id = d.id AND (b.loai = ANY (ARRAY['bo_tro_yeu'::text, 'bo_tro_nhe'::text])) AND b.trang_thai = 'mo'::text AND b.danh_gia_xong_at IS NULL
+          ORDER BY b.ngay, b.gio_bat_dau
+         LIMIT 1) a ON d.dong_at IS NULL
+     LEFT JOIN LATERAL ( SELECT count(*)::integer AS n,
+            max(b.ngay) AS ngay_gan_nhat,
+            (array_agg(b.ly_do_huy ORDER BY b.ngay DESC))[1] AS ly_do
+           FROM bo_tro_yeu y
+             JOIN buoi_hoc_hs hh ON hh.bo_tro_yeu_id = y.id
+             JOIN buoi_hoc b ON b.id = hh.buoi_hoc_id
+          WHERE y.de_xuat_id = d.id AND (b.loai = ANY (ARRAY['bo_tro_yeu'::text, 'bo_tro_nhe'::text])) AND b.trang_thai = 'huy'::text) h ON d.dong_kieu IS DISTINCT FROM 'xong'::text
+  WHERE d.trang_thai = 'da_duyet'::text;
+
+CREATE OR REPLACE FUNCTION public.fn_btk_goi_y(p_hs uuid, p_mon text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_lop record; v jsonb;
+begin
+  select * into v_lop from public._btk_lop_hs(p_hs, p_mon);
+  if v_lop.khoi is null then raise exception 'Em không học lớp % nào đang mở.', p_mon; end if;
+  if not (public._btk_la_tk(p_mon, v_lop.khoi) or public._btk_la_tbm(p_mon, v_lop.khoi) or public._bt_duoc_giao(p_mon, v_lop.khoi)) then
+    raise exception 'Không có quyền với khối % môn %', v_lop.khoi, p_mon using errcode = '42501';
+  end if;
+  with nh as (select * from public._btk_nhom_hs(array[p_hs], p_mon)),
+  dg as (   -- dạng đã đo / chưa đạt trong nhóm — biết tick nhóm này sẽ đổ bao nhiêu dạng
+    select coalesce(hh.ma_bai, db.nhom_id, mhl.ma) as nhom, count(*) filter (where m.muc <> 'dat')::int as chua_dat, count(*)::int as da_do,
+           count(*) filter (where m.muc = 'yeu')::int as yeu
+      from public._mastery_lan_cap_nhanh(public._mastery_bdm_bat(), array[p_hs], true, null, null, array['dang', 'nhom'], 5, 5, 3) m
+      left join hinh_hoc_bai hh on hh.ma_bai = m.nut left join dai_bdm_dang_bai db on db.id = m.nut
+      left join hinh_mo_hinh mhl on m.cap = 'nhom' and mhl.ma = m.nut and mhl.la_mo_hinh is distinct from false   /* 30/11: mô hình = dạng duy nhất của chính nó */
+     where (m.cap = 'dang' or mhl.id is not null) group by 1
+  )
+  select jsonb_build_object(
+    'khoi', v_lop.khoi,
+    'so_nhom_do', (select count(*) from nh),
+    'so_nhom_yeu', (select count(*) from nh where muc = 'yeu'),
+    'dang_yeu', (select coalesce(sum(yeu), 0)::int from dg),   -- 13/11: cùng luật với nhóm (mastery theo lần), không lấy dang_yeu_hien_tai (luật 2 cửa sổ)
+    'dang_yeu_trong_nhom_yeu', (select coalesce(sum(dg.yeu), 0)::int from dg join nh on nh.ma = dg.nhom where nh.muc = 'yeu'),
+    'phan_ds', to_jsonb(public._bt_phan_ds(p_mon, v_lop.khoi)),   -- 19/12: Đại và Hình chốt riêng ⇒ 5 nhóm thấp nhất của TỪNG phần
+    'nhom', coalesce((select jsonb_agg(jsonb_build_object('phan', z.phan, 'ma', z.ma, 'ten', z.ten, 'cha', z.cha || case when exists (select 1 from hinh_mo_hinh mh2 where mh2.ma = z.ma and mh2.la_mo_hinh is distinct from false) then ' · kho ' || kb.k || ' bài in được' else '' end, 'p', round(100 * z.score)::int, 'n', z.n,
+                         'muc', z.muc, 'tin', z.tin, 'dang_chua_dat', coalesce(dg.chua_dat, 0), 'dang_da_do', coalesce(dg.da_do, 0), 'dang_yeu', coalesce(dg.yeu, 0), 'tick', z.muc = 'yeu' and not (exists (select 1 from hinh_mo_hinh mh3 where mh3.ma = z.ma and mh3.la_mo_hinh is distinct from false) and kb.k < 3))
+                       order by z.score, z.ten)
+                      from (select * from (select n0.*, public._bt_phan_ma(n0.ma) as phan, row_number() over (partition by public._bt_phan_ma(n0.ma) order by n0.score, n0.ten) as rn from nh n0) n1 where n1.rn <= 5) z left join dg on dg.nhom = z.ma left join lateral (select count(*)::int as k from hmh_cau_hoi c where z.cha = 'Hình học' and c.dang_chinh = z.ma and c.kho_chuan and c.xoa_at is null
+                                    and exists (select 1 from hinh_mo_hinh mh1 where mh1.ma = z.ma and mh1.la_mo_hinh is distinct from false)) kb on true), '[]'::jsonb),
+    'de_xuat', (select to_jsonb(dx) - 'tao_boi' - 'gui_boi' - 'duyet_boi' from bo_tro_de_xuat dx
+                 where dx.hoc_sinh_id = p_hs and dx.mon = p_mon and dx.trang_thai in ('nhap', 'cho_duyet', 'tra_lai') order by dx.phan limit 1),
+    'dang_bo_tro', exists (select 1 from bo_tro_yeu y where y.hoc_sinh_id = p_hs and y.mon = p_mon and y.trang_thai = 'dang_xu')
+  ) into v;
+  return v;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_btk_goi_y_tat_ca(p_hs uuid, p_mon text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v_lop record;
+begin
+  select * into v_lop from public._btk_lop_hs(p_hs, p_mon);
+  if v_lop.khoi is null then raise exception 'Em không học lớp % nào đang mở.', p_mon; end if;
+  if not (public._btk_la_tk(p_mon, v_lop.khoi) or public._btk_la_tbm(p_mon, v_lop.khoi) or public._bt_duoc_giao(p_mon, v_lop.khoi)) then
+    raise exception 'Không có quyền với khối % môn %', v_lop.khoi, p_mon using errcode = '42501';
+  end if;
+  return (
+    with nh as (select * from public._btk_nhom_hs(array[p_hs], p_mon)),
+    dg as (
+      select coalesce(hh.ma_bai, db.nhom_id, mhl.ma) as nhom, count(*) filter (where m.muc <> 'dat')::int as chua_dat, count(*)::int as da_do
+        from public._mastery_lan_cap_nhanh(public._mastery_bdm_bat(), array[p_hs], true, null, null, array['dang', 'nhom'], 5, 5, 3) m
+        left join hinh_hoc_bai hh on hh.ma_bai = m.nut left join dai_bdm_dang_bai db on db.id = m.nut
+      left join hinh_mo_hinh mhl on m.cap = 'nhom' and mhl.ma = m.nut and mhl.la_mo_hinh is distinct from false   /* 30/11: mô hình = dạng duy nhất của chính nó */
+       where (m.cap = 'dang' or mhl.id is not null) group by 1
+    )
+    select coalesce(jsonb_agg(jsonb_build_object('phan', public._bt_phan_ma(z.ma), 'ma', z.ma, 'ten', z.ten, 'cha', z.cha || case when exists (select 1 from hinh_mo_hinh mh2 where mh2.ma = z.ma and mh2.la_mo_hinh is distinct from false) then ' · kho ' || kb.k || ' bài in được' else '' end, 'p', round(100 * z.score)::int, 'n', z.n,
+                     'muc', z.muc, 'tin', z.tin, 'dang_chua_dat', coalesce(dg.chua_dat, 0), 'dang_da_do', coalesce(dg.da_do, 0), 'tick', z.muc = 'yeu' and not (exists (select 1 from hinh_mo_hinh mh3 where mh3.ma = z.ma and mh3.la_mo_hinh is distinct from false) and kb.k < 3))
+                   order by z.score, z.ten), '[]'::jsonb)
+      from nh z left join dg on dg.nhom = z.ma left join lateral (select count(*)::int as k from hmh_cau_hoi c where z.cha = 'Hình học' and c.dang_chinh = z.ma and c.kho_chuan and c.xoa_at is null
+                                    and exists (select 1 from hinh_mo_hinh mh1 where mh1.ma = z.ma and mh1.la_mo_hinh is distinct from false)) kb on true
+  );
+end $function$;
+
+CREATE OR REPLACE FUNCTION public._ho_so_ngay(p_hs uuid, p_mon text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare
+  v_hn date := (now() at time zone 'Asia/Ho_Chi_Minh')::date;
+  v_khoi text; v_kl record; v_moc record; v_tu timestamptz; v_ls jsonb; v_kh jsonb;
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.' using errcode = '42501'; end if;
+  select x.khoi into v_khoi from public._btk_lop_hs(p_hs, p_mon) x;
+  select k.tao_at, k.kieu, k.nguoi, k.ghi_chu, k.hinh_thuc, n.ho_ten into v_kl
+    from bo_tro_ket_luan k left join nhan_su n on n.id = k.nguoi
+   where k.hoc_sinh_id = p_hs and k.mon = p_mon order by k.tao_at desc limit 1;
+  -- 04/12 (2): mốc ĐÃ XEM = lần mở hồ sơ (ho_so_da_xem) hoặc kết luận gần nhất; "chưa xem" tính trong 7 ngày
+  select m.at, m.kieu, m.nguoi, n.ho_ten into v_moc from public._bt_moc_xem(p_hs, p_mon) m left join nhan_su n on n.id = m.nguoi;
+  v_tu := greatest(coalesce(v_moc.at, '-infinity'), now() - interval '7 days');
+  v_ls := public._bt_lich_su_hs(p_hs, p_mon, v_hn - 90);
+
+  select jsonb_agg(jsonb_build_object('id', v.id, 'phan', v.phan, 'muc', v.muc, 'uu_tien', v.uu_tien, 'nhom', public._bt_nhom_kem_phan(v.nhom), 'ghi_chu', v.ghi_chu, 'so_dang', v.so_dang,
+                          'chot_at', v.chot_at, 'chot_ten', ns.ho_ten, 'tt', v.tt, 'lan', v.so_lan_hut + 1,
+                          'cho_ngay', v_hn - (v.chot_at at time zone 'Asia/Ho_Chi_Minh')::date,
+                          'sua_duoc', v.tt <> 'cho_ket_qua',
+                          'hut_ngay', v.hut_ngay, 'hut_ly_do', v.hut_ly_do,
+                          'ca', case when v.buoi_id is not null then jsonb_build_object('ngay', v.ngay, 'gio', to_char(v.gio_bat_dau, 'HH24:MI'), 'phong', v.phong, 'nguoi', nd.ho_ten, 'diem_danh', v.diem_danh, 'qua_ngay', v.ngay < v_hn) end) order by v.phan) into v_kh
+                   from bt_hoat_dong_v v left join nhan_su ns on ns.id = v.chot_boi left join nhan_su nd on nd.id = v.nguoi_day
+                  where v.hoc_sinh_id = p_hs and v.mon = p_mon and v.dong_at is null;
+
+  return jsonb_build_object(
+    'khoi', v_khoi,
+    -- 14/12 (Thùy): bài tập bổ trợ (nhóm treo, giao thêm) đứng SONG SONG với "Kế hoạch đang triển khai" (L1–L4) cho mọi em — không còn cờ luyen_de
+    'bai_tap', public._bt_nhom_treo_ds(p_hs, p_mon),
+    'quyen_chot', v_khoi is not null and public._bt_duoc_chot(p_mon, v_khoi),
+    -- 16/12: cờ RIÊNG cho nút Giao bài tập (người được cấp quyền giao không có quyen_chot — mở hồ sơ không ghi dấu đã xem)
+    'quyen_giao', v_khoi is not null and public._bt_duoc_giao(p_mon, v_khoi),
+    'ket_luan', case when v_kl.tao_at is not null then jsonb_build_object('at', v_kl.tao_at, 'kieu', v_kl.kieu, 'hinh_thuc', v_kl.hinh_thuc, 'nguoi', v_kl.ho_ten, 'ghi_chu', v_kl.ghi_chu,
+                                                                         'hom_nay', (v_kl.tao_at at time zone 'Asia/Ho_Chi_Minh')::date = v_hn) end,
+    'xem', case when v_moc.at is not null then jsonb_build_object('at', v_moc.at, 'kieu', v_moc.kieu, 'nguoi', v_moc.ho_ten,
+                                                                  'hom_nay', (v_moc.at at time zone 'Asia/Ho_Chi_Minh')::date = v_hn) end,
+    'moi_tu', (select (min(e.at) at time zone 'Asia/Ho_Chi_Minh')::date from public._bt_su_kien(p_hs, p_mon, v_tu) e
+                where not (e.loai in ('ghi_chu', 'huy') and e.nguoi is not distinct from v_moc.nguoi)),
+    -- Mới nhất: sự kiện 7 ngày (Thùy 04/12 "tối đa 1 tuần"), mới nhất trước; `moi` = xảy ra sau lần xem / kết luận gần nhất
+    'su_kien', (select coalesce(jsonb_agg(x.j order by x.at desc), '[]'::jsonb) from (
+        select e.at, jsonb_build_object('loai', e.loai, 'id', e.ref, 'at', e.at, 'ngay', (e.at at time zone 'Asia/Ho_Chi_Minh')::date,
+                 'moi', e.at > v_tu and not (e.loai in ('ghi_chu', 'huy') and e.nguoi is not distinct from v_moc.nguoi))
+               || coalesce(case e.loai
+                    when 'ca' then (
+                      select jsonb_build_object('ca_loai', b.loai, 'ca_ngay', b.ngay, 'diem_danh', hh.diem_danh, 'huy', b.trang_thai = 'huy', 'nguoi', ns.ho_ten,
+                               'muc', case when b.loai = 'bo_tro_nhe' then 1 else (select d.muc from bo_tro_yeu y join bo_tro_de_xuat d on d.id = y.de_xuat_id where y.id = hh.bo_tro_yeu_id) end,
+                               'nhom', (select string_agg(n->>'ten', ' · ') from bo_tro_yeu y join bo_tro_de_xuat d on d.id = y.de_xuat_id cross join lateral jsonb_array_elements(d.nhom) n where y.id = hh.bo_tro_yeu_id),
+                               'so_dang', (select count(*)::int from bo_tro_yeu_dang x where x.bo_tro_yeu_id = hh.bo_tro_yeu_id and x.day_buoi_id = b.id),
+                               'het_yeu', (select count(*)::int from bo_tro_yeu_dang x join mastery_luu_san m on m.hoc_sinh_id = p_hs and m.btvn and m.cap = 'dang' and m.nut = x.ma_dang
+                                            where x.bo_tro_yeu_id = hh.bo_tro_yeu_id and x.day_buoi_id = b.id and m.muc <> 'yeu'),
+                               'test_dung', t.dung, 'test_tong', t.tong, 'nhan_xet', nullif(btrim(dg.nhan_xet), ''))
+                        from buoi_hoc b join buoi_hoc_hs hh on hh.buoi_hoc_id = b.id and hh.hoc_sinh_id = p_hs
+                        left join nhan_su ns on ns.id = b.nguoi_day_tg
+                        left join buoi_danh_gia dg on dg.buoi_hoc_id = b.id and dg.hoc_sinh_id = p_hs
+                        cross join lateral (select count(*)::int as tong, count(*) filter (where blc.verdict = 'correct')::int as dung
+                                              from bai_test bt join bai_lam bl on bl.bai_test_id = bt.id and bl.hoc_sinh_id = p_hs join bai_lam_cau blc on blc.bai_lam_id = bl.id
+                                             where bt.buoi_hoc_id = b.id) t
+                       where b.id = e.ref)
+                    when 'bao_dong' then (
+                      select jsonb_build_object('nguon', cb.nguon, 'nguoi', ns.ho_ten,
+                               'ghi_chu', (select string_agg(distinct nullif(btrim(o.ghi_chu), ''), ' · ') from canh_bao_yeu o
+                                            where o.hoc_sinh_id = p_hs and o.buoi_hoc_id is not distinct from cb.buoi_hoc_id and o.created_by is not distinct from cb.created_by
+                                              and (o.created_at at time zone 'Asia/Ho_Chi_Minh')::date = (cb.created_at at time zone 'Asia/Ho_Chi_Minh')::date),
+                               'dang', (select string_agg(distinct public._kho_ten_dang(p_mon, o.ma_dang), ' · ') from canh_bao_yeu o
+                                         where o.hoc_sinh_id = p_hs and o.buoi_hoc_id is not distinct from cb.buoi_hoc_id and o.created_by is not distinct from cb.created_by
+                                           and (o.created_at at time zone 'Asia/Ho_Chi_Minh')::date = (cb.created_at at time zone 'Asia/Ho_Chi_Minh')::date and o.ma_dang is not null))
+                        from canh_bao_yeu cb left join nhan_su ns on ns.id = cb.created_by where cb.id = e.ref)
+                    when 'ghi_chu' then (
+                      select jsonb_build_object('nguon', g.nguon, 'noi_dung', g.noi_dung, 'nguoi', ns.ho_ten)
+                        from ho_so_ghi_chu g left join nhan_su ns on ns.id = g.nguoi where g.id = e.ref)
+                    when 'huy' then (
+                      select jsonb_build_object('muc', d.muc, 'ly_do', d.dong_ly_do, 'nguoi', ns.ho_ten)
+                        from bo_tro_de_xuat d left join nhan_su ns on ns.id = d.dong_boi where d.id = e.ref)
+                  end, '{}'::jsonb) as j
+          from public._bt_su_kien(p_hs, p_mon, now() - interval '7 days') e
+         order by e.at desc limit 20) x),
+    -- Kế hoạch đang triển khai: hoạt động mở (tối đa một)
+    'ke_hoach', v_kh->0, 'ke_hoach_ds', coalesce(v_kh, '[]'::jsonb), 'phan_ds', to_jsonb(public._bt_phan_ds(p_mon, v_khoi)),   -- 19/12: mỗi PHẦN (Đại / Hình) tối đa một hoạt động; ke_hoach giữ cho bản app cũ
+    -- đề xuất của luật cũ còn treo (nháp / chờ trưởng bộ môn duyệt / bị trả lại) — chốt ở Hồ sơ là dùng luôn dòng này
+    'cho_duyet', (select jsonb_build_object('id', dx.id, 'phan', dx.phan, 'tt', dx.trang_thai, 'muc', dx.muc, 'nhom', public._bt_nhom_kem_phan(dx.nhom), 'uu_tien', dx.uu_tien, 'ghi_chu', dx.ghi_chu)
+                    from bo_tro_de_xuat dx where dx.hoc_sinh_id = p_hs and dx.mon = p_mon and dx.trang_thai in ('nhap', 'cho_duyet', 'tra_lai') order by dx.phan limit 1),
+    -- Lịch sử bổ trợ: tóm tắt 30 ngày + danh sách ca 90 ngày (bảng đầy đủ trong popup)
+    'ls', (select jsonb_build_object(
+                    'ca', v_ls,
+                    'gan_nhat', (select to_jsonb(c) from jsonb_to_recordset(v_ls) as c(ngay date, loai text, muc int, diem_danh text, xong boolean, test_dung int, test_tong int)
+                                  where c.diem_danh is distinct from 'vang' and c.diem_danh is distinct from 'vang_phep' and (c.xong or c.diem_danh = 'co_mat') order by c.ngay desc limit 1),
+                    'so_ca_30', count(*) filter (where c.ngay >= v_hn - 30 and (c.xong or c.diem_danh = 'co_mat')),
+                    'vang_30', count(*) filter (where c.ngay >= v_hn - 30 and c.diem_danh in ('vang', 'vang_phep')),
+                    'l1_30', count(*) filter (where c.ngay >= v_hn - 30 and (c.xong or c.diem_danh = 'co_mat') and c.muc = 1),
+                    'dang_30', coalesce(sum(c.so_dang) filter (where c.ngay >= v_hn - 30 and (c.xong or c.diem_danh = 'co_mat')), 0),
+                    'het_yeu_30', coalesce(sum(c.het_yeu) filter (where c.ngay >= v_hn - 30 and (c.xong or c.diem_danh = 'co_mat')), 0))
+             from jsonb_to_recordset(v_ls) as c(ngay date, muc int, diem_danh text, xong boolean, so_dang int, het_yeu int)),
+    'huy_30', (select count(*) from bo_tro_de_xuat d where d.hoc_sinh_id = p_hs and d.mon = p_mon and d.dong_kieu = 'huy' and d.dong_at >= now() - interval '30 days'),
+    'ghi_chu', (select coalesce(jsonb_agg(jsonb_build_object('id', g.id, 'at', g.tao_at, 'nguon', g.nguon, 'noi_dung', g.noi_dung, 'nguoi', ns.ho_ten) order by g.tao_at desc), '[]'::jsonb)
+                  from (select * from ho_so_ghi_chu g0 where g0.hoc_sinh_id = p_hs and g0.mon = p_mon order by g0.tao_at desc limit 30) g
+                  left join nhan_su ns on ns.id = g.nguoi));
+end $function$;
+
+CREATE OR REPLACE FUNCTION public.fn_bt_review_hang(p_mon text, p_khoi text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v jsonb; v_hq timestamptz := (((now() at time zone 'Asia/Ho_Chi_Minh')::date - 1)::timestamp at time zone 'Asia/Ho_Chi_Minh');
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.' using errcode = '42501'; end if;
+  if not public._mon_duoc_xem(p_mon) then raise exception 'Không có quyền xem môn %.', coalesce(p_mon, '(trống)') using errcode = '42501'; end if;
+  if p_khoi is null then raise exception 'Chọn khối.'; end if;
+  with r as materialized (select * from public._bt_review_hs(p_mon, p_khoi)),
+  lp as (select r.lop_id, r.ten_lop, count(*) as so, count(*) filter (where r.xem_hom_nay or r.moi_tu is not null) as can_xem,
+                count(*) filter (where r.moi_tu is not null) as con_xem, count(*) filter (where r.xem_hom_nay and r.moi_tu is null) as da_xem,
+                count(*) filter (where r.kl_at is not null and r.moi_tu is null) as da_kl
+           from r group by r.lop_id, r.ten_lop)
+  select jsonb_build_object(
+           'quyen_chot', public._bt_duoc_chot(p_mon, p_khoi),
+           'so_hs', count(*),
+           'da_xem', count(*) filter (where r.xem_hom_nay and r.moi_tu is null),
+           'da_kl', count(*) filter (where r.kl_at is not null and r.moi_tu is null),
+           'can_xem', count(*) filter (where r.xem_hom_nay or r.moi_tu is not null),
+           'con_xem', count(*) filter (where r.moi_tu is not null),
+           'ton', count(*) filter (where r.moi_tu < v_hq),
+           'lop', (select coalesce(jsonb_agg(jsonb_build_object('lop_id', lp.lop_id, 'lop', lp.ten_lop, 'so', lp.so, 'can_xem', lp.can_xem, 'con_xem', lp.con_xem, 'da_xem', lp.da_xem, 'da_kl', lp.da_kl)
+                                             order by lp.ten_lop), '[]'::jsonb) from lp),
+           'hs', coalesce(jsonb_agg(jsonb_build_object(
+                   'id', r.hoc_sinh_id, 'ho_ten', h.ho_ten, 'ma_hs', h.ma_hs, 'lop_id', r.lop_id, 'lop', r.ten_lop,
+                   'can_xem', r.moi_tu is not null, 'moi_tu', (r.moi_tu at time zone 'Asia/Ho_Chi_Minh')::date,
+                   'ton', coalesce(r.moi_tu < v_hq, false), 'da_xem', r.xem_hom_nay and r.moi_tu is null,
+                   'da_kl', r.kl_at is not null and r.moi_tu is null, 'kl', (r.kl_at at time zone 'Asia/Ho_Chi_Minh')::date,
+                   'hd', (select jsonb_build_object('muc', v.muc, 'tt', v.tt) from bt_hoat_dong_v v
+                           where v.hoc_sinh_id = r.hoc_sinh_id and v.mon = p_mon and v.dong_at is null order by v.phan limit 1),
+                   'hd_ds', (select jsonb_agg(jsonb_build_object('muc', v.muc, 'tt', v.tt, 'phan', v.phan) order by v.phan) from bt_hoat_dong_v v
+                              where v.hoc_sinh_id = r.hoc_sinh_id and v.mon = p_mon and v.dong_at is null))
+                 order by r.ten_lop, h.ho_ten), '[]'::jsonb))
+    into v
+    from r join hoc_sinh h on h.id = r.hoc_sinh_id;
+  return v;
+end $function$;
+
+-- fn_bt_ds thêm tham số p_phan (bộ lọc Đại / Hình): phải bỏ bản 7 tham số, nếu không API không biết gọi bản nào. App đang chạy gọi 7 tham số vẫn khớp bản mới.
+drop function if exists public.fn_bt_ds(text, text, date, date, uuid, uuid, integer);
+
+CREATE OR REPLACE FUNCTION public.fn_bt_ds(p_mon text, p_khoi text, p_tu date, p_den date, p_hs uuid DEFAULT NULL::uuid, p_lop uuid DEFAULT NULL::uuid, p_muc integer DEFAULT NULL::integer, p_phan text DEFAULT NULL::text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare v jsonb; v_hn date := (now() at time zone 'Asia/Ho_Chi_Minh')::date;
+  v_tu timestamptz := (coalesce(p_tu, v_hn - 7)::timestamp at time zone 'Asia/Ho_Chi_Minh');
+  v_den timestamptz := ((coalesce(p_den, v_hn) + 1)::timestamp at time zone 'Asia/Ho_Chi_Minh');
+begin
+  if not public.la_thanh_vien() then raise exception 'Chỉ nhân sự.' using errcode = '42501'; end if;
+  if not public._mon_duoc_xem(p_mon) then raise exception 'Không có quyền xem môn %.', coalesce(p_mon, '(trống)') using errcode = '42501'; end if;
+  if v_den - v_tu > interval '100 days' then raise exception 'Khoảng ngày tối đa 100 ngày.'; end if;
+  with hd0 as materialized (
+    select v.* from bt_hoat_dong_v v
+     where v.mon = p_mon and (p_khoi is null or v.khoi = p_khoi) and (p_lop is null or v.lop_id = p_lop) and (p_muc is null or v.muc = p_muc) and (p_phan is null or v.phan = p_phan)
+       and case when p_hs is not null then v.hoc_sinh_id = p_hs else (v.dong_at is null or (v.chot_at >= v_tu and v.chot_at < v_den)) end
+  ),
+  hd as (select * from hd0 order by (hd0.dong_at is not null), hd0.chot_at desc limit 600)
+  select jsonb_build_object(
+           'co_hinh', cardinality(public._bt_phan_ds(p_mon, p_khoi)) > 1,
+           'tu', coalesce(p_tu, v_hn - 7), 'den', coalesce(p_den, v_hn),
+           'dem', (select coalesce(jsonb_object_agg(x.tt, x.n), '{}'::jsonb) from (select hd0.tt, count(*) as n from hd0 group by hd0.tt) x)
+                  || (select jsonb_build_object('dang_mo', count(*) filter (where hd0.dong_at is null), 'tat_ca', count(*)) from hd0),
+           'cat', (select count(*) from hd0) > 600,
+           'rows', coalesce((select jsonb_agg(jsonb_build_object(
+                     'id', hd.id, 'hoc_sinh_id', hd.hoc_sinh_id, 'ho_ten', hs.ho_ten, 'ma_hs', hs.ma_hs, 'lop', l.ten_lop, 'khoi', hd.khoi,
+                     'phan', hd.phan, 'muc', hd.muc, 'uu_tien', hd.uu_tien, 'nhom', public._bt_nhom_kem_phan(hd.nhom), 'so_dang', hd.so_dang, 'ghi_chu', hd.ghi_chu,
+                     'chot_at', hd.chot_at, 'chot_ten', nc.ho_ten, 'tt', hd.tt, 'lan', hd.so_lan_hut + 1,
+                     'cho_ngay', case when hd.dong_at is null and hd.buoi_id is null then v_hn - (hd.chot_at at time zone 'Asia/Ho_Chi_Minh')::date end,
+                     'hut_ngay', hd.hut_ngay, 'hut_ly_do', hd.hut_ly_do,
+                     'ca', case when hd.buoi_id is not null then jsonb_build_object('ngay', hd.ngay, 'gio', to_char(hd.gio_bat_dau, 'HH24:MI'), 'phong', hd.phong, 'nguoi', nd.ho_ten, 'qua_ngay', hd.ngay < v_hn)
+                                when kq.buoi is not null then jsonb_build_object('ngay', kq.ngay, 'gio', to_char(kq.gio, 'HH24:MI'), 'phong', kq.phong, 'nguoi', kq.nguoi) end,
+                     'kq', case when hd.dong_kieu = 'xong' and kq.buoi is not null then jsonb_build_object('test_dung', kq.dung, 'test_tong', kq.tong, 'so_dang', kq.so_dang, 'het_yeu', kq.het_yeu) end,
+                     'dong', case when hd.dong_at is not null then jsonb_build_object('at', hd.dong_at, 'kieu', hd.dong_kieu, 'ly_do', hd.dong_ly_do, 'nguoi', ng.ho_ten) end)
+                   order by (hd.dong_at is not null), hd.chot_at desc)
+                   from hd
+                   join hoc_sinh hs on hs.id = hd.hoc_sinh_id
+                   left join lop l on l.id = hd.lop_id
+                   left join nhan_su nc on nc.id = hd.chot_boi left join nhan_su nd on nd.id = hd.nguoi_day left join nhan_su ng on ng.id = hd.dong_boi
+                   left join lateral (   -- ca đã diễn ra của hoạt động đã xong: kết quả test + dạng hết yếu
+                     select b.id as buoi, b.ngay, b.gio_bat_dau as gio, b.phong, ns.ho_ten as nguoi, t.tong, t.dung, dg.so_dang, dg.het_yeu
+                       from bo_tro_yeu y join buoi_hoc_hs hh on hh.bo_tro_yeu_id = y.id join buoi_hoc b on b.id = hh.buoi_hoc_id
+                       left join nhan_su ns on ns.id = b.nguoi_day_tg
+                       cross join lateral (select count(*)::int as tong, count(*) filter (where blc.verdict = 'correct')::int as dung
+                                             from bai_test bt join bai_lam bl on bl.bai_test_id = bt.id and bl.hoc_sinh_id = hd.hoc_sinh_id join bai_lam_cau blc on blc.bai_lam_id = bl.id
+                                            where bt.buoi_hoc_id = b.id and bt.loai = 'bo_tro_test') t
+                       cross join lateral (select count(*)::int as so_dang, count(*) filter (where m.muc is not null and m.muc <> 'yeu')::int as het_yeu
+                                             from bo_tro_yeu_dang x left join mastery_luu_san m on m.hoc_sinh_id = hd.hoc_sinh_id and m.btvn and m.cap = 'dang' and m.nut = x.ma_dang
+                                            where x.bo_tro_yeu_id = y.id and x.day_buoi_id = b.id) dg
+                      where y.de_xuat_id = hd.id and b.danh_gia_xong_at is not null and b.trang_thai <> 'huy'
+                      order by b.danh_gia_xong_at desc limit 1) kq on hd.dong_kieu = 'xong'), '[]'::jsonb),
+           'khac', case when p_hs is not null then (
+                     select coalesce(jsonb_agg(jsonb_build_object('buoi_id', x.id, 'ngay', x.ngay, 'loai', x.loai, 'diem_danh', x.diem_danh,
+                              'xong', x.danh_gia_xong_at is not null or x.trang_thai = 'hoan_tat', 'huy', x.trang_thai = 'huy') order by x.ngay desc), '[]'::jsonb)
+                       from (select b.id, b.ngay, b.loai, hh.diem_danh, b.trang_thai, b.danh_gia_xong_at,
+                                    public._bo_tro_mon(hh.bo_tro_yeu_id, hh.bo_tro_hinh_id, hh.bo_tro_duoi_id, hh.bu_cho_buoi_id, b.ca_bo_tro_nhe_id, b.ca_bo_tro_id) as mon
+                               from buoi_hoc_hs hh join buoi_hoc b on b.id = hh.buoi_hoc_id
+                              where hh.hoc_sinh_id = p_hs and b.loai in ('bu', 'bo_tro_duoi')
+                              order by b.ngay desc limit 40 offset 0) x
+                      where x.mon = p_mon) end)
+    into v;
+  return v;
+end $function$;
+
+CREATE OR REPLACE FUNCTION public._mtt_tinh(p_hs uuid, p_mon text, p_tuan date, p_den timestamp with time zone DEFAULT NULL::timestamp with time zone)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+declare
+  v_bdm    boolean := public._mastery_bdm_bat();
+  v_tu     date := p_tuan;
+  v_toi    date := p_tuan + 6;
+  v_den    timestamptz := coalesce(p_den, now());
+  v_today  date := (coalesce(p_den, now()) at time zone 'Asia/Ho_Chi_Minh')::date;
+  v_han30  bigint := extract(epoch from public._mtt_moc(p_tuan + 7) - interval '30 days')::bigint;
+  v_hs     record;
+  v_lop    uuid[];
+  v_lop1   uuid;
+  v_chot   boolean;
+  v_buoi   jsonb;
+  v_ho_tro jsonb;
+  v_p      jsonb;
+  v_dau    jsonb;
+  v_n2     text[];
+  v_nhom   jsonb;
+  v_viec   jsonb;
+  v_tl     jsonb;
+  v_sap    jsonb;
+  v_hang   jsonb;
+  v_td     numeric;
+  v_td_dau numeric;
+  v_kh     record;
+  v_dmap   jsonb;
+  v_them   jsonb := '[]'::jsonb;
+  /* 08/12 (Thùy: "tính theo thực tế, rule đo chung với mọi lớp"): tính TẠI / SAU mốc đóng tuần = TỔNG KẾT tuần ⇒ bỏ qua bản khoá kế hoạch,
+     nhóm · số lần đo · mục tiêu lấy từ buổi lớp đã học thật (lớp có công bố hay không đều một luật). Tờ trong tuần (p_den null) giữ nguyên. */
+  v_tk     boolean := p_den is not null and p_den >= public._mtt_moc(p_tuan + 7);
+  v_nd     int;
+  v_nt     int;
+begin
+  select h.id, h.ho_ten, h.khoi into v_hs from hoc_sinh h where h.id = p_hs;
+  if not found then return null; end if;
+
+  -- lớp của em cho môn này có mặt trong tuần (vào trước hết tuần, chưa rời trước đầu tuần)
+  select array_agg(distinct l.id), (array_agg(l.id order by hl.ngay_vao desc))[1]
+    into v_lop, v_lop1
+    from hoc_sinh_lop hl join lop l on l.id = hl.lop_id
+   where hl.hoc_sinh_id = p_hs and l.mon = p_mon
+     and hl.ngay_vao <= v_toi and coalesce(hl.ngay_roi, 'infinity'::date) >= v_tu;
+  v_lop := coalesce(v_lop, '{}');
+  v_chot := exists (select 1 from mtt_lop_chot c where c.tuan = p_tuan and c.lop_id = any(v_lop));
+
+  -- buổi thường của lớp quanh tuần + buổi kế (lead) — chỉ buổi em đã ở trong lớp
+  -- 16/11 Giáo trình tuần (spec-giao-trinh-tuan §6): buổi thường tương lai chưa có dòng buoi_hoc (sinh lúc mở buổi) ⇒ thêm CA CHIẾU từ TKB
+  -- (_gtt_ca, từ hôm nay trở đi, chưa có buổi thường, không huỷ; id null). Nhờ vậy cửa sổ "buổi cuối tuần trước + buổi đầu tuần này" đủ ngay
+  -- thứ Hai (lead 'sau' thấy buổi kế), và nhóm của buổi sắp dạy lấy từ kế hoạch tuần (_mtt_nhom_buoi nhánh gtt_ca).
+  with b0 as (
+    select bh.id, bh.lop_id, bh.ngay, bh.gio_bat_dau
+      from buoi_hoc bh
+     where bh.lop_id = any(v_lop) and bh.loai = 'thuong' and bh.trang_thai <> 'huy'
+       and bh.ngay between v_tu - 28 and v_toi + 21
+    union all
+    select null::uuid, c.lop_id, c.ngay, c.gio_bat_dau
+      from public._gtt_ca(v_lop, greatest(v_tu - 28, v_today), v_toi + 21) c
+     where c.buoi_hoc_id is null and not c.huy
+  ),
+  b as (
+    select b0.*, lead(b0.ngay) over (partition by b0.lop_id order by b0.ngay, b0.gio_bat_dau) as sau from b0
+  )
+  select coalesce(jsonb_agg(jsonb_build_object(
+           'id', b.id, 'lop_id', b.lop_id, 'ngay', b.ngay, 'sau', b.sau,
+           'w', b.ngay between v_tu and v_toi, 's', coalesce(b.sau between v_tu and v_toi, false),
+           'dd', (select x.diem_danh from buoi_hoc_hs x where x.buoi_hoc_id = b.id and x.hoc_sinh_id = p_hs limit 1),
+           'nhom', to_jsonb(public._mtt_nhom_buoi(b.lop_id, b.ngay, b.id)),
+           'lui', case when coalesce(b.sau between v_tu and v_toi, false)
+                       then to_jsonb(public._mtt_nhom_lui(b.lop_id, b.ngay)) else '[]'::jsonb end) order by b.ngay, b.gio_bat_dau), '[]'::jsonb)
+    into v_buoi
+    from b
+   where (b.ngay between v_tu and v_toi or b.sau between v_tu and v_toi)
+     and exists (select 1 from hoc_sinh_lop hl where hl.hoc_sinh_id = p_hs and hl.lop_id = b.lop_id
+                    and hl.ngay_vao <= b.ngay and coalesce(hl.ngay_roi, 'infinity'::date) >= b.ngay);
+
+  -- ca hỗ trợ trong tuần: test sau giờ (bo_tro_nhe) · bổ trợ yếu (bo_tro_yeu)
+  select coalesce(jsonb_agg(jsonb_build_object(
+           'id', b.id, 'loai', b.loai, 'ngay', b.ngay, 'gio', to_char(b.gio_bat_dau, 'HH24:MI'),
+           'phong', coalesce(b.phong, cn.phong, cb.phong), 'dd', x.diem_danh) order by b.ngay, b.gio_bat_dau), '[]'::jsonb)
+    into v_ho_tro
+    from buoi_hoc_hs x
+    join buoi_hoc b on b.id = x.buoi_hoc_id
+    left join ca_bo_tro_nhe cn on cn.id = b.ca_bo_tro_nhe_id
+    left join ca_bo_tro cb on cb.id = b.ca_bo_tro_id
+    left join lop lb on lb.id = b.lop_id
+   where x.hoc_sinh_id = p_hs and b.loai in ('bo_tro_nhe', 'bo_tro_yeu') and b.trang_thai <> 'huy'
+     and b.ngay between v_tu and v_toi
+     and coalesce(cn.mon, cb.mon, lb.mon) = p_mon
+     and coalesce(cn.trang_thai, 'mo') <> 'huy' and coalesce(cb.trang_thai, 'mo') <> 'huy';
+
+  -- % nhóm hiện tại = mastery theo lần ĐANG CHẠY (có BTVN), chỉ nhóm của bản đồ môn này (như Dashboard học tập / bổ trợ)
+  select coalesce(jsonb_object_agg(m.nut, jsonb_build_object('s', round(m.score, 4), 'n', m.n, 'muc', m.muc)), '{}'::jsonb)
+    into v_p
+    from public._mastery_lan_cap_nhanh(v_bdm, array[p_hs], true, null, p_den, array['nhom'], 5, 5, 3) m
+    left join dai_bdm_nhom nb on nb.id = m.nut
+    left join hinh_hoc_bai hh on hh.ma_bai = m.nut
+   where public._kho_ban_do_tbl(p_mon) = 'dai_ban_do' and m.cap = 'nhom' and m.score is not null
+     and (nb.id is not null or hh.ma_bai is not null);
+
+  -- số đầu tuần: bản chụp nếu đã có (bất biến), chưa có thì tính tại mốc
+  select d.nhom into v_dau from mtt_dau d where d.tuan = p_tuan and d.hoc_sinh_id = p_hs;
+  v_dau := coalesce(v_dau, public._mtt_dau_tinh(p_hs, p_tuan));
+
+  -- Phần 2 = nhóm do lượt chốt bổ trợ đưa vào: đề xuất MỚI NHẤT đã duyệt gần đây + dạng của case bổ trợ còn mở
+  select coalesce(array_agg(distinct x.ma) filter (where x.ma is not null), '{}') into v_n2 from (
+    select e->>'ma' as ma
+      from bo_tro_de_xuat d cross join lateral jsonb_array_elements(d.nhom) e
+     where d.hoc_sinh_id = p_hs and d.mon = p_mon and d.trang_thai = 'da_duyet'
+       and d.id = (select d2.id from bo_tro_de_xuat d2 where d2.hoc_sinh_id = p_hs and d2.mon = p_mon and d2.phan = d.phan   /* 19/12: lượt mới nhất của TỪNG phần */
+                     and d2.tao_at < v_den order by d2.tao_at desc limit 1)
+       and coalesce(d.duyet_at, d.tao_at) >= public._mtt_moc(v_tu) and coalesce(d.duyet_at, d.tao_at) < v_den   /* 16/11: lượt chốt chỉ hiệu lực trong tuần duyệt */
+    union all
+    select public._mtt_nhom_cua_o(public._do_o_quy(v_bdm, false, '', yd.ma_dang))   /* 16/11: ô → nhóm */
+      from bo_tro_yeu y join bo_tro_yeu_dang yd on yd.bo_tro_yeu_id = y.id
+     where y.hoc_sinh_id = p_hs and y.mon = p_mon and y.trang_thai in ('dang_xu', 'nhe_mo')
+       and yd.dong_at is null and y.created_at < v_den
+  ) x;
+
+  -- NHÓM của tờ: Phần 1 (dạy trong cửa sổ) + Phần 2 (nợ). Một nhóm chỉ ở 1 phần (nợ ưu tiên).
+  with bb as (select e as b from jsonb_array_elements(v_buoi) e),
+  n1 as (   -- nhóm của buổi thuộc cửa sổ (s) + số lần đo dự kiến trong tuần: ET của buổi trong tuần (w) + BTVN của buổi cửa sổ (s)
+    -- 13/11 BTVN xếp chồng: nhóm luyện lại trong phiếu của buổi cửa sổ (lui) = thêm 1 lần đo, vẫn thuộc Phần 1
+    select x.ma, sum(x.k)::int as k, bool_or(x.s) as trong_cua_so,
+           jsonb_agg(distinct x.ngay) filter (where x.s and x.goc) as ngay_hoc
+      from (
+        select n.value #>> '{}' as ma,
+               case when (bb.b->>'s')::boolean then 2 else 0 end as k,
+               (bb.b->>'s')::boolean as s, true as goc, bb.b->'ngay' as ngay   /* 17/11 tối (Thùy): buổi thuộc tuần của BUỔI KẾ (lùi một buổi); ET + BTVN của buổi đi CÙNG buổi ⇒ 2 lần đo */
+          from bb cross join lateral jsonb_array_elements(bb.b->'nhom') n
+        union all
+        select n.value #>> '{}', 1, true, false, bb.b->'ngay'
+          from bb cross join lateral jsonb_array_elements(coalesce(bb.b->'lui', '[]'::jsonb)) n
+         where not coalesce(bb.b->'nhom', '[]'::jsonb) @> jsonb_build_array(n.value)
+      ) x
+     group by 1
+  ),
+  tat as (
+    select coalesce(n2.ma, n1.ma) as ma,
+           case when n2.ma is not null then 2 else 1 end as phan,
+           coalesce(n1.k, 0) + case when n2.ma is not null then jsonb_array_length(v_ho_tro) else 0 end as k,
+           n1.ngay_hoc
+      from (select ma, k, ngay_hoc from n1 where trong_cua_so) n1
+      full join (select unnest(v_n2) as ma) n2 on n2.ma = n1.ma
+  ),
+  t2 as (
+    select tat.*, public._mtt_ten_nhom(tat.ma) as ten,
+           (v_p->tat.ma->>'s')::numeric as p, (v_p->tat.ma->>'n')::int as n,
+           (public._mtt_dau_buoi(v_dau->tat.ma, tat.ngay_hoc)->>'s')::numeric as p_dau,   /* 17/11 tối: khởi điểm = TRƯỚC buổi của tuần */
+           coalesce((v_dau->tat.ma->>'cs')::int, case when tat.ma like 'HH%' then 3 else 5 end) as cs,
+           coalesce(public._mtt_dau_buoi(v_dau->tat.ma, tat.ngay_hoc)->'lan', '[]'::jsonb) as lan,
+           (select count(*) from dai_bdm_dang_bai db where db.nhom_id = tat.ma)::int as tong_dang
+      from tat
+  ),
+  t3 as (
+    select t2.*,
+           case when t2.k > 0 then (
+             select least(0.8, avg(z.v)) from (
+               select s.v from (
+                 select 0.8::numeric as v, 0 as o, gs as i from generate_series(1, t2.k) gs
+                 union all
+                 select (a.e->>1)::numeric, 1, a.ord::int from jsonb_array_elements(t2.lan) with ordinality as a(e, ord)
+                  where (a.e->>0)::bigint > v_han30
+               ) s order by s.o, s.i limit t2.cs
+             ) z) end as mt
+      from t2
+  )
+  select coalesce(jsonb_agg(jsonb_build_object(
+           'ma', t3.ma, 'ten', t3.ten, 'phan', t3.phan,
+           'p', case when t3.p is not null then round(100 * t3.p)::int end, 'n', t3.n,
+           'muc', v_p->t3.ma->>'muc',   /* 17/11 tối: mức của nhóm (dat · can_luyen · yeu — ngưỡng 80/50 của mastery) ⇒ màn hiện Đạt · Chưa đạt · Yếu */
+           'p_dau', case when t3.p_dau is not null then round(100 * t3.p_dau)::int end,
+           'd', case when t3.p is not null and t3.p_dau is not null then round(100 * t3.p)::int - round(100 * t3.p_dau)::int end,
+           'mt', case when t3.mt is not null then round(100 * t3.mt)::int end, 'dich', 80,
+           'k', t3.k, 'tong_dang', t3.tong_dang, 'ngay_hoc', coalesce(t3.ngay_hoc, '[]'::jsonb),
+           'tien', case when t3.p is not null and t3.mt is not null and t3.mt > 0 then round(least(t3.p / t3.mt, 1), 4) end,
+           'tien_dau', case when t3.p_dau is not null and t3.mt is not null and t3.mt > 0 then round(least(t3.p_dau / t3.mt, 1), 4) end)
+         order by t3.phan, t3.p nulls last, t3.ten), '[]'::jsonb)
+    into v_nhom
+    from t3;
+
+  -- ⭐ KẾ HOẠCH ĐÃ KHOÁ lúc chốt lớp (mig 202611161844): danh sách nhóm · phần · mục tiêu tuần · số lần đo = bản khoá;
+  -- số đo (% hiện tại, đầu tuần, tiến độ) vẫn tính trực tiếp. Nhóm mới xuất hiện sau khi chốt ⇒ them_sau_chot (chỉ để nhân sự thấy).
+  select k.nhom, k.viec, k.chot_at into v_kh from mtt_ke_hoach k where k.tuan = p_tuan and k.mon = p_mon and k.hoc_sinh_id = p_hs
+     and k.chot_at >= coalesce(public._mtt_moc_cong_bo_lai(p_tuan, v_lop), '-infinity'::timestamptz)   /* 18/11: công bố lại ⇒ bản khoá cũ hết hiệu lực (mig 202611181916) */
+   order by k.chot_at desc limit 1;
+  if found and not v_tk then
+    select coalesce(jsonb_agg(jsonb_build_object('ma', e->>'ma', 'ten', e->>'ten', 'phan', (e->>'phan')::int)), '[]'::jsonb)
+      into v_them
+      from jsonb_array_elements(v_nhom) e
+     where (e->>'phan')::int = 1   /* 17/11 tối: chỉ Phần 1 bị khoá — Phần 2 luôn theo lượt chốt bổ trợ mới nhất */
+       and not exists (select 1 from jsonb_array_elements(v_kh.nhom) x where x->>'ma' = e->>'ma' and (x->>'phan')::int = 1);
+    with x as (
+      select x.e->>'ma' as ma, x.e->>'ten' as ten, (x.e->>'phan')::int as phan, (x.e->>'mt')::numeric / 100 as mt,
+             (x.e->>'k')::int as k, coalesce(x.e->'ngay_hoc', '[]'::jsonb) as ngay_hoc, x.o
+        from jsonb_array_elements(v_kh.nhom) with ordinality as x(e, o)
+       where (x.e->>'phan')::int = 1   /* 17/11 tối: bản khoá chỉ giữ Phần 1; nhóm nay là nợ (Phần 2 sống) thì nhường cho Phần 2 */
+         and not exists (select 1 from jsonb_array_elements(v_nhom) l where (l->>'phan')::int = 2 and l->>'ma' = x.e->>'ma')
+    ),
+    y as (
+      select x.*, (v_p->x.ma->>'s')::numeric as p, (v_p->x.ma->>'n')::int as n, (public._mtt_dau_buoi(v_dau->x.ma, x.ngay_hoc)->>'s')::numeric as p_dau,   /* 17/11 tối: khởi điểm trước buổi */
+             (select count(*) from dai_bdm_dang_bai db where db.nhom_id = x.ma)::int as tong_dang
+        from x
+    )
+    select coalesce(jsonb_agg(jsonb_build_object(
+             'ma', y.ma, 'ten', y.ten, 'phan', y.phan,
+             'p', case when y.p is not null then round(100 * y.p)::int end, 'n', y.n,
+             'muc', v_p->y.ma->>'muc',   /* 17/11 tối */
+             'p_dau', case when y.p_dau is not null then round(100 * y.p_dau)::int end,
+             'd', case when y.p is not null and y.p_dau is not null then round(100 * y.p)::int - round(100 * y.p_dau)::int end,
+             'mt', case when y.mt is not null then round(100 * y.mt)::int end, 'dich', 80,
+             'k', y.k, 'tong_dang', y.tong_dang, 'ngay_hoc', y.ngay_hoc,
+             'tien', case when y.p is not null and y.mt is not null and y.mt > 0 then round(least(y.p / y.mt, 1), 4) end,
+             'tien_dau', case when y.p_dau is not null and y.mt is not null and y.mt > 0 then round(least(y.p_dau / y.mt, 1), 4) end)
+           order by y.o), '[]'::jsonb)
+           || coalesce((select jsonb_agg(l order by l->>'ten') from jsonb_array_elements(v_nhom) l where (l->>'phan')::int = 2), '[]'::jsonb)   /* 17/11 tối: Phần 2 LUÔN SỐNG */
+      into v_nhom
+      from y;
+  end if;
+
+  -- DẠNG của từng nhóm trong tuần (Thùy 16/11: "học sinh có mục tiêu học dạng A, click vào dạng A ⇒ lý thuyết · luyện tập") — để app mở thẳng màn dạng
+  -- của Học từ đầu. Không khoá: là đường dẫn, đơn vị đánh giá vẫn là NHÓM. Nhóm không có dạng nào thấy được ⇒ 'dang' = [] (app hiện nút chung).
+  v_dmap := public._mtt_dang_nhom(p_hs, p_mon, v_buoi, v_den, v_bdm);
+  select coalesce(jsonb_agg(e || jsonb_build_object('dang', coalesce(v_dmap->(e->>'ma'), '[]'::jsonb),
+                                              /* mig 202611180010: cờ đạt mục tiêu tuần — cùng điều kiện với tiến độ */
+                                              'dat_mt', (e->>'p') is not null and (e->>'p')::numeric >= coalesce((e->>'mt')::numeric, (e->>'dich')::numeric, 80))
+                              order by o), '[]'::jsonb)
+    into v_nhom
+    from jsonb_array_elements(v_nhom) with ordinality as t(e, o);
+
+  -- đầu tuần: cùng tập nhóm đang tính tiến độ; nhóm CHƯA có số lúc đầu tuần (kiến thức mới) tính 0 — chưa học thì chưa tới đâu
+  -- TIẾN ĐỘ (Thùy 17/11 khuya, mig 202611172340) = số nhóm CHẠM MỤC TIÊU TUẦN ÷ MỌI nhóm trên tờ (chưa đo = chưa đạt;
+  -- nhóm không có mục tiêu tuần ⇒ so với đích 80). Đầu tuần: cùng phép đếm trên p_dau.
+  select round(100.0 * count(*) filter (where e->>'p' is not null
+                 and (e->>'p')::numeric >= coalesce((e->>'mt')::numeric, (e->>'dich')::numeric, 80)) / nullif(count(*), 0), 1),
+         round(100.0 * count(*) filter (where e->>'p_dau' is not null
+                 and (e->>'p_dau')::numeric >= coalesce((e->>'mt')::numeric, (e->>'dich')::numeric, 80)) / nullif(count(*), 0), 1),
+         count(*) filter (where (e->>'dat_mt')::boolean), count(*)   /* 08/12: số nhóm đạt / mọi nhóm — màn đọc, không tự đếm */
+    into v_td, v_td_dau, v_nd, v_nt
+    from jsonb_array_elements(v_nhom) e;
+
+  -- đang xếp hàng: nhóm đang YẾU mà chưa vào tờ tuần này
+  select coalesce(jsonb_agg(jsonb_build_object('ma', k.key, 'ten', public._mtt_ten_nhom(k.key),
+                                                'p', round(100 * (k.value->>'s')::numeric)::int) order by (k.value->>'s')::numeric), '[]'::jsonb)
+    into v_hang
+    from jsonb_each(v_p) k
+   where k.value->>'muc' = 'yeu'
+     and not exists (select 1 from jsonb_array_elements(v_nhom) e where e->>'ma' = k.key);
+
+  -- sắp học: buổi trong tuần mà buổi kế đã sang tuần sau ⇒ tính vào mục tiêu tuần sau
+  select jsonb_build_object('ngay', e->'ngay',
+           'nhom', coalesce((select jsonb_agg(public._mtt_ten_nhom(n.value #>> '{}')) from jsonb_array_elements(e->'nhom') n), '[]'::jsonb))
+    into v_sap
+    from jsonb_array_elements(v_buoi) e
+   where (e->>'w')::boolean and not (e->>'s')::boolean   /* 17/11 tối: khôi phục — buổi trong tuần mà buổi kế sang tuần sau ⇒ tính vào tuần sau */
+   order by e->>'ngay' limit 1;
+
+  -- VIỆC CỦA CON
+  with bb as (select e as b from jsonb_array_elements(v_buoi) e),
+  et as (
+    select case when exists (select 1 from tai_lieu tl where tl.loai = 'mt_buoi' and tl.lop_id = (bb.b->>'lop_id')::uuid
+                                and tl.ngay = (bb.b->>'ngay')::date and tl.hoc_sinh_id is null)
+                  or exists (select 1 from gtt_ca_mt gm where gm.lop_id = (bb.b->>'lop_id')::uuid and gm.ngay = (bb.b->>'ngay')::date)   /* 23/11: ca đã đặt Kiểm tra tháng ở Giáo trình tuần */
+                then 'mt' else 'et' end::text as loai,   /* 17/11 tối: buổi có MT ⇒ việc MT thay ET (như việc nhân sự: buổi gán MT chỉ có Chấm MT) */
+           (bb.b->>'id')::uuid as buoi_id, (bb.b->>'ngay')::date as ngay, null::date as han, bb.b->>'dd' as dd, 1 as o
+      from bb where (bb.b->>'s')::boolean   /* 17/11 tối: ET của buổi thuộc tuần (s) — kể cả ca chiếu chưa mở buổi (id null ⇒ "sắp tới") */
+  ),
+  bt as (
+    select 'btvn'::text, (bb.b->>'id')::uuid, (bb.b->>'ngay')::date, (bb.b->>'sau')::date, bb.b->>'dd', 2
+      from bb where (bb.b->>'s')::boolean   /* 17/11 tối: BTVN của buổi thuộc tuần (s) — đi cùng ET của buổi đó, kể cả ca chiếu */
+       /* 23/11 (Thùy: "MT ko có bài tập về nhà"): buổi KIỂM TRA THÁNG (đã gán đề MT, hoặc đã đặt MT ở Giáo trình tuần) KHÔNG có việc BTVN — không ngoại lệ */
+       and not (exists (select 1 from tai_lieu tl where tl.loai = 'mt_buoi' and tl.lop_id = (bb.b->>'lop_id')::uuid and tl.ngay = (bb.b->>'ngay')::date and tl.hoc_sinh_id is null)
+                or exists (select 1 from gtt_ca_mt gm where gm.lop_id = (bb.b->>'lop_id')::uuid and gm.ngay = (bb.b->>'ngay')::date))
+  ),
+  ht as (
+    select case h.value->>'loai' when 'bo_tro_nhe' then 'sau_gio' else 'bo_tro' end, (h.value->>'id')::uuid, (h.value->>'ngay')::date,
+           null::date, h.value->>'dd', 3
+      from jsonb_array_elements(v_ho_tro) h
+  ),
+  tat as (select * from et union all select * from bt union all select * from ht),
+  d as (
+    select tat.*, dm.pct, dm.so_cau,
+           kq.thai_do, kq.trang_thai_nop,
+           exists (select 1 from btvn_nop np where np.hoc_sinh_id = p_hs and np.buoi_hoc_id = tat.buoi_id and np.nop_at < v_den) as da_nop
+      from tat
+      left join lateral public._mtt_diem(p_hs, tat.buoi_id, case when tat.loai in ('btvn', 'mt') then tat.loai else 'et' end, p_den) dm on true
+      left join btvn_ket_qua kq on tat.loai = 'btvn' and kq.hoc_sinh_id = p_hs and kq.buoi_hoc_id = tat.buoi_id
+  ),
+  d2 as (
+    select d.*,
+           case
+             when d.pct is not null then 'xong'
+             when d.loai = 'btvn' then case when d.da_nop or d.trang_thai_nop in ('nop_dung_han', 'nop_muon') then 'cho_cham'
+                                            when d.trang_thai_nop = 'xin_phep' then 'xin_phep'
+                                            when d.han is null or d.han > v_today then 'sap_toi'
+                                            else 'chua_nop' end
+             when d.ngay >= v_today then 'sap_toi'
+             when d.dd in ('vang', 'vang_phep') then 'vang'
+             else 'cho_cham'
+           end as tt,
+           case when d.pct is null then null
+                when d.loai = 'btvn' and d.thai_do is not null and d.thai_do <> 'nghiem_tuc' then public._mtt_ha_muc(public._mtt_muc(d.pct))
+                else public._mtt_muc(d.pct) end as muc
+      from d
+  )
+  select coalesce(jsonb_agg(jsonb_build_object(
+           'loai', d2.loai, 'buoi_id', d2.buoi_id, 'ngay', d2.ngay, 'han', d2.han, 'tt', d2.tt,
+           'pct', case when d2.pct is not null then round(100 * d2.pct)::int end, 'so_cau', d2.so_cau, 'muc', d2.muc,
+           'thai_do', d2.thai_do, 'nop', d2.trang_thai_nop, 'dd', d2.dd,
+           'ghi_chu', case when d2.loai = 'btvn' and d2.pct is not null and d2.thai_do is not null and d2.thai_do <> 'nghiem_tuc'
+                             then 'Thiếu nghiêm túc (hạ 1 mức)'
+                           when d2.tt = 'vang' then 'Vắng — cần học bù'
+                           when d2.loai = 'btvn' and d2.trang_thai_nop = 'nop_muon' then 'Nộp muộn' end,
+           'nhom', case when d2.loai in ('sau_gio', 'bo_tro') then
+                     (select jsonb_agg(e->'ten') from jsonb_array_elements(v_nhom) e where (e->>'phan')::int = 2)
+                   else (select jsonb_agg(public._mtt_ten_nhom(n.value #>> '{}'))
+                           from jsonb_array_elements(v_buoi) bx cross join lateral jsonb_array_elements(bx->'nhom') n
+                          where (bx->>'id')::uuid = d2.buoi_id
+                             or (d2.buoi_id is null and bx->>'id' is null and (bx->>'ngay')::date = d2.ngay)) end,   /* 17/11 tối: việc của ca chiếu */
+           'gio', (select h.value->>'gio' from jsonb_array_elements(v_ho_tro) h where (h.value->>'id')::uuid = d2.buoi_id),
+           'phong', (select h.value->>'phong' from jsonb_array_elements(v_ho_tro) h where (h.value->>'id')::uuid = d2.buoi_id))
+         order by d2.ngay, d2.o), '[]'::jsonb)
+    into v_viec
+    from d2;
+
+  -- tự luyện trên app (không bắt buộc, không tính vào x/y)
+  select jsonb_build_object('so_cau', count(*), 'so_luot', count(distinct bl.id),
+           'pct', case when count(*) > 0 then round(100 * avg(case blc.verdict when 'correct' then 1.0 when 'partial' then 0.5 else 0 end))::int end,
+           'nhom', coalesce((select jsonb_agg(distinct public._mtt_ten_nhom(q.n)) from (
+                     select public._mtt_nhom_cua_o(public._do_o_quy(v_bdm, false, coalesce(btc2.ma_cau, ''), coalesce(btc2.ma_dang, ''))) as n   /* 16/11: ô → nhóm */
+                       from bai_lam bl2 join bai_test bt2 on bt2.id = bl2.bai_test_id
+                       join bai_lam_cau blc2 on blc2.bai_lam_id = bl2.id join bai_test_cau btc2 on btc2.id = blc2.bai_test_cau_id
+                      where bl2.hoc_sinh_id = p_hs and bt2.loai = 'tu_luyen' and bt2.mon = p_mon and blc2.verdict is not null
+                        and blc2.cham_at >= public._mtt_moc(v_tu) and blc2.cham_at < least(v_den, public._mtt_moc(v_toi + 1))
+                      group by 1 limit 6) q where q.n is not null), '[]'::jsonb))
+    into v_tl
+    from bai_lam bl join bai_test bt on bt.id = bl.bai_test_id
+    join bai_lam_cau blc on blc.bai_lam_id = bl.id
+   where bl.hoc_sinh_id = p_hs and bt.loai = 'tu_luyen' and bt.mon = p_mon and blc.verdict is not null
+     and blc.cham_at >= public._mtt_moc(v_tu) and blc.cham_at < least(v_den, public._mtt_moc(v_toi + 1));
+
+  if v_kh.nhom is not null and not v_tk then
+    select coalesce(jsonb_agg(e || jsonb_build_object('them_sau', e->>'loai' not in ('sau_gio', 'bo_tro') and not exists (   /* 17/11 tối: ca bổ trợ luôn sống */
+             select 1 from jsonb_array_elements(v_kh.viec) x where x->>'loai' = e->>'loai' and x->>'ngay' = e->>'ngay'))   /* 17/11 tối: so theo NGÀY — lúc công bố buổi sắp dạy chưa có mã buổi */
+           order by o), '[]'::jsonb)
+      into v_viec
+      from jsonb_array_elements(v_viec) with ordinality as t(e, o);
+  end if;
+
+  return jsonb_build_object(
+    'tuan', v_tu, 'den_ngay', v_toi, 'mon', p_mon, 'chot', v_chot, 'tong_ket', v_tk,
+    'ke_hoach_at', v_kh.chot_at, 'them_sau_chot', v_them,
+    'hs', jsonb_build_object('id', v_hs.id, 'ten', v_hs.ho_ten, 'khoi', v_hs.khoi,
+                             'lop_id', v_lop1, 'lop', (select l.ten_lop from lop l where l.id = v_lop1)),
+    'tien_do', v_td, 'tien_do_dau', v_td_dau, 'tien_do_d', round(v_td - v_td_dau), 'nhom_dat', v_nd, 'nhom_tong', v_nt,
+    'nhom', v_nhom, 'xep_hang_cho', v_hang, 'sap_hoc', v_sap,
+    'viec', v_viec,
+    'viec_tong', jsonb_array_length(v_viec),
+    'viec_xong', (select count(*) from jsonb_array_elements(v_viec) e where e->>'tt' in ('xong', 'cho_cham')),
+    'viec_den_han', (select count(*) from jsonb_array_elements(v_viec) e where e->>'tt' <> 'sap_toi'),
+    'tu_luyen', v_tl,
+    'tinh_at', now());
+end $function$;
+
+-- ── 10. QUYỀN: hàm nội bộ mới chỉ để hàm khác gọi (mọi hàm dùng chúng đều security definer) ⇒ client không gọi thẳng (K1) ──
+revoke execute on function public._bt_phan_ma(text) from authenticated;
+revoke execute on function public._bt_phan_nhom(jsonb) from authenticated;
+revoke execute on function public._bt_nhom_kem_phan(jsonb) from authenticated;
+revoke execute on function public._bt_phan_ds(text, text) from authenticated;
+revoke execute on function public._bt_muc_cao_nhat(uuid, text) from authenticated;
+revoke execute on function public._bt_muc_case(uuid) from authenticated;
+revoke execute on function public._ca_bo_tro_dv_muc(integer) from authenticated;
+revoke execute on function public._ca_bo_tro_don_vi_case(uuid) from authenticated;
+revoke execute on function public._bt_trung_gio(uuid, date, time, time) from authenticated;
+revoke execute on function public._btnhe_dang_hd(uuid) from authenticated;
+revoke execute on function public._btnhe_hd_co_ca(uuid) from authenticated;
+revoke execute on function public._trg_bt_dx_phan() from authenticated;
+revoke execute on function public._trg_bt_case_phan() from authenticated;
+revoke execute on function public._trg_bt_dang_phan() from authenticated;
+revoke execute on function public._btyeu_dv_tuan(uuid, text, date, text) from authenticated;

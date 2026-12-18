@@ -229,7 +229,16 @@ Phần vận hành phải chung vì một em chỉ có một quỹ thời gian: 
 
 - Thay hướng 30/11 "mô hình đi chung luồng Yếu" (§D7.5a).
 - **Không dựng lại "Bổ trợ Hình" đã bỏ 17/11** (bảng `bo_tro_hinh`, 0 ca): đó là một hệ riêng cả lịch lẫn phòng. Cái mới dùng chung bảng hoạt động, chỉ thêm nhãn phần.
-- Dữ liệu: `bo_tro_de_xuat` thêm cột phần (`dai` / `hinh`); khoá "một hoạt động mở" đổi từ (em, môn) sang (em, môn, phần). Các hàm nhận phần làm tham số, không chép hàm thứ hai.
+- Dữ liệu: `bo_tro_de_xuat` và `bo_tro_yeu` thêm cột `phan` (`chung` = Đại và mọi môn không có Hình · `hinh`), DB tự điền theo mã nhóm; khoá "một hoạt động mở" đổi từ (em, môn) sang (em, môn, phần). Không chép hàm thứ hai.
+
+### A7b.5 H5b bước 1 — đã viết và chạy thử 19/12, CHƯA áp vào hệ thống thật
+
+- **File:** `supabase/migrations/202612190015_bo_tro_tach_dai_hinh.sql.cho-duyet` (đuôi `.cho-duyet` để `npm run migrate` không tự áp; Thùy duyệt thì bỏ đuôi rồi áp). Màn đã sửa trong cùng commit, chạy được cả khi DB chưa áp. Thứ tự: **áp DB trước, deploy sau**.
+- **DB chặn trộn ở hai chỗ:** lúc chốt / sửa nhóm, và lúc thêm dạng vào case. Đề test sinh từ dạng của case nên không trộn được nữa.
+- **Mức L theo từng hoạt động:** em mở cả hai phần ở hai mức khác nhau thì đơn vị ca, trần đơn vị tuần, mức trên các màn đều theo đúng case; mức chung của em (`hs_level`) = mức cao nhất đang mở.
+- **Chặn trùng giờ** giữa ca Đại, ca Hình, ca sau giờ của cùng một em.
+- **Màn:** Hồ sơ có hai mục Đại / Hình, chốt · sửa · huỷ riêng; "Kết luận hôm nay" vẫn là một cho cả em · Danh sách bổ trợ lọc Đại / Hình ở DB · nhãn Hình ở Xếp lịch, Trạng thái ca, Theo dõi ca, Sau giờ, cột học sinh. Khối hoặc môn không có Hình: giữ nguyên một mục.
+- **Lần chốt trộn cũ:** để nguyên ở phần `chung`; bấm "Sửa mức / nhóm" là bỏ nhóm Hình ra, rồi chốt Hình riêng. Tách hàng loạt cần Thùy duyệt danh sách.
 
 ## A8. Bài nhiều ý ngoài Hình (rút gọn K8, K9…)
 
@@ -266,7 +275,7 @@ Phần vận hành phải chung vì một em chỉ có một quỹ thời gian: 
 | **H3b — gán nhóm bài + bài học từng ý** | máy đề xuất, trưởng khối duyệt; K9 → K8 → K7 | Có |
 | **H4 — builder** | chọn ý từ mọi kho, gợi ý mới, báo trùng theo bài | Ít |
 | **H5 — đánh giá** | màn Hình hai bảng + đọc chéo; KPI · báo cáo tuần · bổ trợ theo hai bảng | Có |
-| **H5b — bổ trợ Hình riêng** | bước 1: tách hoạt động Đại / Hình, cấm trộn trong một ca — **làm được ngay, không phải chờ gán nhãn** · bước 2: nội dung ca theo §A7b.3, sau khi khối đã gán nhãn xong | Có |
+| **H5b — bổ trợ Hình riêng** | bước 1: tách hoạt động Đại / Hình, cấm trộn trong một ca — **làm được ngay, không phải chờ gán nhãn** (19/12: viết + chạy thử xong, chờ Thùy cho áp — §A7b.5) · bước 2: nội dung ca theo §A7b.3, sau khi khối đã gán nhãn xong | Có |
 | **H6 — gộp bản Luyện** | nối điểm cũ về bài gốc, ngừng nhập kho Luyện | Có |
 
 H1 trước H3, H3 trước H3b (có nhóm rồi mới gán). H5 chỉ bật cho khối đã gán xong, nếu không bảng sẽ trống.

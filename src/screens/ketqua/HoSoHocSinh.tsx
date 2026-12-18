@@ -167,7 +167,9 @@ function DongEm({ e, ten, on, onChon }: { e: EmReview; ten: string; on: boolean;
       className={`flex w-full items-center gap-1.5 px-3 py-1.5 text-left text-[13px] ${on ? 'bg-indigo-50 text-indigo-700' : e.da_kl ? 'text-slate-400 hover:bg-slate-50' : 'text-slate-700 hover:bg-slate-50'}`}>
       <span className={`min-w-0 flex-1 truncate ${on ? 'font-medium' : ''}`}>{ten}</span>
       {e.can_xem && e.moi_tu && <span className={`shrink-0 text-[11px] ${e.ton ? 'font-medium text-rose-600' : 'text-amber-600'}`}>từ {ddmmVN(e.moi_tu)}</span>}
-      {e.hd && <span title={`Đang có hoạt động L${e.hd.muc} — ${TT_HD[e.hd.tt].t}`} className="shrink-0 rounded bg-indigo-50 px-1 text-[10.5px] font-medium text-indigo-700">L{e.hd.muc}</span>}
+      {(e.hd_ds ?? (e.hd ? [{ ...e.hd, phan: 'chung' as const }] : [])).map((h) => (
+        <span key={h.phan} title={`Đang có hoạt động${h.phan === 'hinh' ? ' Hình' : ''} L${h.muc} — ${TT_HD[h.tt].t}`} className={`shrink-0 rounded px-1 text-[10.5px] font-medium ${h.phan === 'hinh' ? 'bg-teal-50 text-teal-700' : 'bg-indigo-50 text-indigo-700'}`}>{h.phan === 'hinh' ? 'Hình ' : ''}L{h.muc}</span>
+      ))}
       {e.da_kl && <span title={`Đã xem ${e.kl ? ddmmVN(e.kl) : ''} — từ đó chưa có gì mới`} className="shrink-0 text-[12px] font-semibold text-emerald-600">✓</span>}
     </button>
   )
