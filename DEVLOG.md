@@ -85060,3 +85060,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 **Bão hoà.** Đề chung thuộc sáu mô hình: 81% trước, 81% ở bài mới ⇒ khung mô hình không đổi. Ý cuối thì không bão hoà: đọc tay 33 bài trực tâm đầu tiên, khoảng một nửa có ý cuối không nằm trong chuỗi sổ tay, năm nào cũng vậy. Cột `la` của trạm bắt rộng tay (127/151), đừng dùng làm số đo.
 
 **Giới hạn.** Trùng đo bằng cặp từ liền nhau, vùng .5–.7 đọc tay, dưới .5 chưa đọc. 16 bài đối chứng: trúng mô hình 14. 9 bài có chỗ ảnh mờ `[?]`. Thi thử và đề chuyên trên vietjack (ảnh) chưa lấy. Chưa ghi ERP, quyển trực tâm chưa đổi.
+
+## 19/12 — Game thú: SHOP + cánh + hiệu ứng đuôi + trang bị đua + rank (bản chơi thử)
+- **Thùy chốt:** thêm nhiều loại cánh và hiệu ứng đuôi (cháy, phát sáng) · đua có ô trang bị, đồ chia bậc hiếm (rare / epic / legend) · cày để mua đồ lắp vào · có rank, cùng rank đua với nhau · mọi món này **phải mua ở shop, không có sẵn**.
+- **Làm (repo game, nhánh `ban-thu-hinh`, đã lên Pages):** `choi/canh-dep.ts` 10 cánh biết vỗ (mỗi đôi 1 lệnh vẽ, vỗ + lửa + lấp lánh tính trong shader) · `choi/hieu-ung-duoi.ts` 8 hiệu ứng, ô đeo riêng `hieu` (vỏ cắt từ chính lưới đuôi của con thú + hạt bay) · `choi/shop.ts` danh mục + giá + rank · `choi/trang-bi.ts` hình 16 món · màn Shop mặc thử trước khi mua, rời shop chưa mua thì trả lại.
+- **Luật đua thêm** (`luat-dua.ts`): 4 ô Chuông gió (40 m đầu) · Yên (hai khúc cua) · Móng (đoạn thẳng dài) · Bùa (nước rút); sức một món quy ra cả cuộc 0,15 / 0,3 / 0,5 / 0,75 % theo 4 bậc. Cánh + hiệu ứng đuôi chỉ để đẹp, không cộng tốc độ. Rank dùng đúng 10 tên bậc của app HS nhưng cúp tính riêng.
+- **Đo (1.500 cuộc mỗi ca):** bốn ô đáng giá như nhau (mỗi ô huyền thoại: về nhất 20–21 %). Đủ bộ huyền thoại ở rank 1 / 4 / 7 / 10: về nhất 60 / 47 / 31 / 16 %; tay không: 13 / 8 / 3 / 1 %.
+- **Sai rồi sửa:** hạt của hiệu ứng đuôi sinh lệch vào bụng thú vì `updateWorldMatrix` không cập nhật `bindMatrixInverse` của SkinnedMesh ⇒ phải `updateMatrixWorld(true)`.
+- **TẠM, chưa chốt:** giá 100 / 300 / 800 / 2.000 điểm, món nào bậc nào, cúp +30 +20 +10 0 −10 −20, 100 cúp một bậc, trả bằng Điểm học tập. 40 phụ kiện cũ vẫn mở sẵn. Chưa đo trên iPad gen 7.
