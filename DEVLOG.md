@@ -85094,3 +85094,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Đo:** đấu tay đôi 6.000 cuộc, đủ bộ xu thắng đủ bộ học tập cùng bậc 52–53 %; cuộc 6 con 1.500 lượt, đủ huyền thoại về nhất ở rank 1 / 4 / 7 / 10: học tập 59 / 46 / 30 / 15 %, xu 64 / 51 / 34 / 18 %. Sử thi xu vẫn thua huyền thoại học tập (40–60).
 - **Căn cứ giá xu (đọc DB):** xu chốt mỗi tháng của một em, giữa bảng: 32 (T9) · 40 (T10) · 39 (T11); số dư giữa bảng 72; một lần đổi quà ~25 xu ⇒ giá tạm 12 / 30 / 80 xu cho hiếm / sử thi / huyền thoại. ĐHT giữ 100 / 300 / 800 / 2.000.
 - Xu trong bản thử là xu giả, không dính ví thật. Khi làm thật: trừ xu phải qua sổ `qlht_xu_ledger` (cần thêm `loai` mới, CHECK hiện chưa có) trong cùng giao dịch với ghi món đã mua.
+
+### 19/12 — Game thú: bỏ bảng tab bên phải, mỗi mục một nút riêng trên màn + popup
+- **Thùy:** "UI ko nên làm thế. Các header kia có nút bấm riêng ở màn hình, ấn vào hiện popup của từng cái mới đúng."
+- **Sai:** bản trước dồn 6 mục vào một bảng tab chiếm 1/3 màn bên phải (kiểu màn quản lý), che mất con thú.
+- **Sửa:** màn chính chỉ có con thú; nút trái Chăm · Đổi thú · Chuồng, nút phải Đồ thú · Shop học tập · Shop xu, nút Đua to ở góc dưới, số dư góc trên bấm vào là mở shop tương ứng. Mỗi nút một popup (✕ hoặc bấm ra ngoài để đóng). Tủ đồ / hai shop / Chuồng có ô bên trái nhìn thẳng ra con thú thật đang mặc thử; Chăm là popup thấp để thấy thú diễn. Vào shop từ Tủ đồ / Đường đua thì có nút lùi về chỗ cũ.
+- **Kỹ thuật:** không dựng cảnh 3D thứ hai: popup để trống một ô, `camera.setViewOffset` dời thú vào giữa ô đó.
+- **Kiểm:** 1080×810, 810×1080, 844×390, bản Nhẹ + Đẹp, không lỗi; chưa đo iPad gen 7. Đã lên Pages (trang thử, chưa vào app HS).
