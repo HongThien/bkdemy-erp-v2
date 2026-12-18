@@ -12,13 +12,13 @@ import * as H2 from '../k9-hk2-so-tay/hinh-a2.mjs'
 const DAY = dirname(fileURLToPath(import.meta.url)), GOC = join(DAY, '../../../..'), ST = join(DAY, '../k9-hk2-so-tay')
 const HINH = Object.assign({}, ...[H1, H2].flatMap(m => Object.values(m)).filter(v => v && typeof v === 'object'))
 const HINH_NHOM = { A1: 'a1-c8', A2: 'a2-c4', A3: 'a3-c5', A4: 'a4-c1', A5: 'a5-c4', A6: 'a6-c1' }
-// ---- số câu của sổ tay (đếm đúng cách sổ tay đếm)
+// ---- số câu của sổ tay (đếm đúng cách sổ tay đếm: `##VD Chứng minh` của bổ đề không mang số câu)
 const cau = new Map(), deGoc = {}; { let n = 0, bt = null, k = 0
   for (const f of ['bo-de', 'a1', 'a2']) for (const d of fs.readFileSync(join(ST, f + '.md'), 'utf8').replace(/\r/g, '').split(/\n[ \t]*\n/).map(x => x.trim())) {
     const h = d.match(/^### [\d.]+ Bài toán ([A-F]\d)/); if (h) { bt = h[1]; k = 0; continue }
     if (d === '[ĐẾM CÂU LẠI]') { n = 0; continue }
     if (bt && /^##TC Đề bài/.test(d)) deGoc[bt] = d.split('\n').slice(1).join(' ')
-    if (/^##VD/.test(d)) { n++; k++; if (bt) cau.set(`${bt}.${k}`, { so: n, kho: /\(Nâng cao\)/.test(d), chu: d.split('\n').slice(1).join(' ').split('Bài giải:')[0].replace('(Nâng cao) ', '').trim() }) } } }
+    if (/^##VD[ \t]*(\n|$)/.test(d)) { n++; k++; if (bt) cau.set(`${bt}.${k}`, { so: n, kho: /\(Nâng cao\)/.test(d), chu: d.split('\n').slice(1).join(' ').split('Bài giải:')[0].replace('(Nâng cao) ', '').trim() }) } } }
 // hai câu sổ tay là một phát biểu ⇒ hỏi câu này cũng là luyện câu kia
 const CUNG = {}; for (const [a, b] of [['A2.1', 'A3.2'], ['A1.4', 'A5.3'], ['A1.12', 'A5.9']]) { (CUNG[a] ??= []).push(b); (CUNG[b] ??= []).push(a) }
 // ---- đọc quyển
