@@ -62,32 +62,32 @@ b) Tia $AH$ cắt cạnh $BC$ tại $D$. Trên tia $DN$ lấy điểm $E$ sao ch
 Cho $\triangle ABC$ nhọn nội tiếp $(O;R)$, các đường cao $BE$, $CF$ cắt nhau tại $H$ và cắt đường tròn $(O)$ lần lượt tại $M$, $N$.
 a) Chứng minh $BCEF$ là tứ giác nội tiếp. {A1.1}
 b) Chứng minh $AE\cdot AC=AF\cdot AB$ và $FE\parallel MN$. {A1.4,A1.10}
-c) Chứng minh $\dfrac{MN}{AH}<2$. {A1.20}
+c) Chứng minh $\dfrac{MN}{AH}<2$. {A1.19}
 
 === g25 | Giữa HK2, THCS Phúc Lợi 2024–2025
 Cho đường tròn $(O;R)$ và dây cung $BC$ không đi qua tâm $O$. Trên cung lớn $BC$ lấy điểm $A$ sao cho $AB<AC$ và tam giác $ABC$ nhọn. Kẻ $BE$ vuông góc với $AC$ tại $E$, $CF$ vuông góc với $AB$ tại $F$, $BE$ cắt $CF$ tại $H$.
 a) Chứng minh bốn điểm $B$, $F$, $E$, $C$ cùng thuộc một đường tròn. {A1.1}
 b) Tia $BE$ và tia $CF$ cắt đường tròn $(O)$ lần lượt tại $P$, $Q$. Chứng minh $\triangle HEF\backsim\triangle HCB$ và $EF\parallel PQ$. {A1.7,A1.10}
-c) Chứng minh $\dfrac{PQ}{AH}<2$. {A1.20}
+c) Chứng minh $\dfrac{PQ}{AH}<2$. {A1.19}
 
 === s51 | Thi thử vào 10, THCS Quang Tiến (Nghệ An) 2026
 Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $(O)$, có các đường cao $BE$, $CF$.
 a) Chứng minh tứ giác $BCEF$ nội tiếp. {A1.1}
-b) Gọi $M$, $K$ lần lượt là trung điểm của $BC$ và $EF$, $I$ là giao điểm thứ hai của $AK$ và $(O)$. Chứng minh $\widehat{AFE}=\widehat{AIB}$ và $\triangle ABI\backsim\triangle AMC$. {~A1.7,~A1.23}
-c) Gọi $N$ là giao điểm của $AM$ và $EF$. Kẻ $ND$ vuông góc với $BC$ tại $D$. Tiếp tuyến của $(O)$ tại $A$ cắt $BC$ tại $Q$. Chứng minh $QB\cdot DC=QC\cdot DB$. {~A1.23}
+b) Gọi $M$, $K$ lần lượt là trung điểm của $BC$ và $EF$, $I$ là giao điểm thứ hai của $AK$ và $(O)$. Chứng minh $\widehat{AFE}=\widehat{AIB}$ và $\triangle ABI\backsim\triangle AMC$. {~A1.7,~A1.22}
+c) Gọi $N$ là giao điểm của $AM$ và $EF$. Kẻ $ND$ vuông góc với $BC$ tại $D$. Tiếp tuyến của $(O)$ tại $A$ cắt $BC$ tại $Q$. Chứng minh $QB\cdot DC=QC\cdot DB$. {~A1.22}
 
 === k68 | Thi thử vào 10, THCS Ngô Sĩ Liên 2025
 Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O)$. Các đường cao $AD$ và $BE$ của tam giác $ABC$ cắt nhau tại $H$.
 a) Chứng minh tứ giác $HDCE$ là tứ giác nội tiếp. {A1.3}
 b) Chứng minh $AH\cdot AD=AE\cdot AC$. {A1.4}
-c) Gọi $K$ là trung điểm của $AH$. Đường thẳng vuông góc với $BK$ tại $K$ cắt $AC$ tại $N$. Chứng minh $\widehat{KNB}=\widehat{ECB}$. {A1.21}
-d) Kẻ đường kính $BM$ của đường tròn $(O)$. Chứng minh $NM=NC$. {A1.22}
+c) Gọi $K$ là trung điểm của $AH$. Đường thẳng vuông góc với $BK$ tại $K$ cắt $AC$ tại $N$. Chứng minh $\widehat{KNB}=\widehat{ECB}$. {A1.20}
+d) Kẻ đường kính $BM$ của đường tròn $(O)$. Chứng minh $NM=NC$. {A1.21}
 
 === v37 | Tuyển sinh 10 Quảng Nam 2025–2026
 Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $(O)$. Ba đường cao $AD$, $BE$, $CF$ của tam giác $ABC$ đồng quy tại $H$.
 a) Chứng minh tứ giác $CDHE$ nội tiếp được đường tròn. {A1.3}
 b) Chứng minh $\widehat{EFC}=\widehat{EBC}$ và $HE\cdot DB=HF\cdot DE$. {~A1.7,~A1.8}
-c) Hai tiếp tuyến của đường tròn $(O)$ tại $B$ và $C$ cắt nhau tại $K$. Qua $K$ vẽ đường thẳng $d$ song song với $EF$, $d$ cắt hai đường thẳng $AB$, $AC$ lần lượt tại $M$, $N$. Chứng minh $AM$ vuông góc với $BN$. {~A1.24}
+c) Hai tiếp tuyến của đường tròn $(O)$ tại $B$ và $C$ cắt nhau tại $K$. Qua $K$ vẽ đường thẳng $d$ song song với $EF$, $d$ cắt hai đường thẳng $AB$, $AC$ lần lượt tại $M$, $N$. Chứng minh $AM$ vuông góc với $BN$. {~A1.23}
 
 +++ Bài chuyên
 
@@ -100,7 +100,7 @@ c) Chứng minh đoạn thẳng $DE$ có độ dài không đổi. {~A1.7}
 === t17182 | Tuyển sinh 10 chuyên Hà Giang 2025–2026 (lược ý cuối)
 Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $(O)$. Các đường cao $AD$, $BE$, $CF$ của tam giác $ABC$ cắt nhau tại $H$.
 a) Chứng minh $DA$ là tia phân giác của $\widehat{EDF}$. {A1.8}
-b) Chứng minh $\dfrac{HD}{AD}+\dfrac{HE}{BE}+\dfrac{HF}{CF}=1$. {A1.19}
+b) Chứng minh $\dfrac{HD}{AD}+\dfrac{HE}{BE}+\dfrac{HF}{CF}=1$. {A1.18}
 c) Gọi $M$ là giao điểm của tia $EF$ với đường tròn $(O)$. Gọi $P$, $Q$ lần lượt là tâm đường tròn ngoại tiếp tam giác $BMF$ và tam giác $CME$. Chứng minh $AM\perp PQ$. {~A1.9}
 
 ## A2 | Thêm đường kính $AK$
@@ -121,13 +121,13 @@ c) Cho $BC$ cố định, $A$ di động trên cung lớn $BC$ sao cho tam giác
 Cho tam giác $MNE$ nhọn ($MN<ME$) nội tiếp đường tròn $(O)$, các đường cao $MA$, $NQ$, $EF$ cắt nhau tại $H$. Lấy $B$ là trung điểm của $NE$. Kẻ $MD$ là đường kính của $(O)$.
 a) Chứng minh tứ giác $NEQF$ là tứ giác nội tiếp. {A1.1}
 b) Chứng minh $NDEH$ là hình bình hành và $MH=2OB$. {A2.4}
-c) Chứng minh $QH$ là phân giác của $\widehat{FQA}$ và $\widehat{FBN}=\widehat{FQA}$. {A1.8,A1.18}
+c) Chứng minh $QH$ là phân giác của $\widehat{FQA}$ và $\widehat{FBN}=\widehat{FQA}$. {A1.8,A1.17}
 
 === g15 | Giữa HK2, THCS Nguyễn Du (Hoàn Kiếm) 2024–2025
 Cho tam giác $ABC$ có ba góc nhọn nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ của tam giác $ABC$ cắt nhau tại $H$.
 a) Chứng minh bốn điểm $A$, $B$, $D$, $E$ cùng thuộc một đường tròn. {A1.2}
 b) Đường thẳng $AO$ cắt đường tròn $(O;R)$ tại điểm $K$ ($K$ khác $A$). Gọi $I$ là giao điểm của hai đường thẳng $HK$ và $BC$. Chứng minh $DB\cdot DC=DH\cdot DA$ và $I$ là trung điểm của đoạn thẳng $BC$. {A1.6,A2.4}
-c) Tính $\dfrac{AH}{AD}+\dfrac{BH}{BE}+\dfrac{CH}{CF}$. {A1.19}
+c) Tính $\dfrac{AH}{AD}+\dfrac{BH}{BE}+\dfrac{CH}{CF}$. {A1.18}
 
 === k204 | Cuối HK2, THCS M.V. Lômônôxốp 2025–2026
 Cho tam giác $ABC$ nhọn có $AB<AC$ nội tiếp đường tròn $(O;R)$. Các đường cao $BE$, $CF$, $AD$ của tam giác $ABC$ cắt nhau tại $H$ ($E$ thuộc $AC$, $F$ thuộc $AB$, $D$ thuộc $BC$).
@@ -169,7 +169,7 @@ c) Tia $EF$ cắt đường tròn $(O)$ tại $P$. Chứng minh $AP^2=2\,AD\cdot
 Cho tam giác $ABC$ có ba góc nhọn ($AB<AC$) nội tiếp đường tròn $(O)$. Các đường cao $AD$, $BE$, $CF$ của tam giác $ABC$ cắt nhau tại $H$.
 a) Chứng minh bốn điểm $B$, $C$, $E$, $F$ cùng thuộc một đường tròn. {A1.1}
 b) Đường kính $AM$ của đường tròn $(O)$ cắt đường thẳng $CF$ tại $P$. Chứng minh $\triangle ABD\backsim\triangle AMC$ và $AP\cdot BH=AH\cdot CP$. {A2.1,~A2.3}
-c) Gọi $I$ là trung điểm của đoạn thẳng $BC$, đường thẳng $AI$ cắt $EF$ tại $K$. Kẻ $KN$ vuông góc với $BC$ tại $N$. Chứng minh $AN$ đi qua trung điểm của $EF$. {~A1.23}
+c) Gọi $I$ là trung điểm của đoạn thẳng $BC$, đường thẳng $AI$ cắt $EF$ tại $K$. Kẻ $KN$ vuông góc với $BC$ tại $N$. Chứng minh $AN$ đi qua trung điểm của $EF$. {~A1.22}
 
 === g4 | Giữa HK2, THCS Cổ Đông 2024–2025
 Cho $\triangle ABC$ có ba góc nhọn nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ của tam giác cắt nhau tại $H$. Gọi $I$ là điểm đối xứng của $A$ qua $O$ và $M$ là trung điểm của $BC$.
@@ -335,7 +335,7 @@ c) Đường thẳng qua $A$ song song với đường thẳng $BC$ cắt $(O;R)
 === t16901 | Tuyển sinh 10, Phổ thông Năng khiếu TP HCM 2025–2026
 Cho tam giác nhọn $ABC$ nội tiếp đường tròn $(O)$ có $AB<AC$. Gọi $H$ là trực tâm; $D$, $E$, $F$ lần lượt là chân các đường cao trên $BC$, $CA$, $AB$; $I$ là trung điểm của $BC$ và $K$ là giao điểm của $AD$ với $(O)$ ($K$ khác $A$).
 a) Chứng minh tứ giác $BCEF$ nội tiếp và $\widehat{BIF}=2\widehat{BCF}$, $\widehat{CIE}=2\widehat{CBE}$. {A1.1,~A1.11}
-b) Gọi $S$ là giao điểm của $EF$ với $BC$. Chứng minh tứ giác $DIEF$ nội tiếp và $SD\cdot SI=SB\cdot SC$. {A1.18,A4.6}
+b) Gọi $S$ là giao điểm của $EF$ với $BC$. Chứng minh tứ giác $DIEF$ nội tiếp và $SD\cdot SI=SB\cdot SC$. {A1.17,A4.6}
 c) Gọi $R$ là giao điểm của $SK$ với $(O)$ ($R$ khác $K$) và $L$ là giao điểm của $RI$ với $(O)$ ($L$ khác $R$). Chứng minh $AL$ song song với $BC$ và $AB\cdot CR=AC\cdot BR$. {~A4.10}
 
 === t17096 | Tuyển sinh 10 chuyên Ninh Bình 2025–2026
@@ -460,6 +460,6 @@ c) Tiếp tuyến tại $A$ của $(O)$ cắt $BC$ ở $S$. Chứng minh $SD$, $
 
 === t19530 | Khảo sát vào 10 chuyên Thái Nguyên 2026–2027
 Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $(O)$, các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$. Gọi $M$, $I$ lần lượt là trung điểm của $BC$, $AH$; $P$ là giao điểm khác $A$ của $AH$ và đường tròn $(O)$; $K$ là giao điểm của $AD$ và $EF$.
-a) Chứng minh năm điểm $M$, $D$, $I$, $E$, $F$ cùng thuộc một đường tròn. {A1.18}
+a) Chứng minh năm điểm $M$, $D$, $I$, $E$, $F$ cùng thuộc một đường tròn. {A1.17}
 b) Chứng minh $AK\cdot AP=AH\cdot AD$. {~A1.7}
 c) Tia $OI$ cắt đường thẳng qua $A$ và song song với $BC$ tại $S$. Chứng minh $S$, $K$, $M$ thẳng hàng. {-}

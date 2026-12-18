@@ -85080,3 +85080,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 **Chuỗi 64 câu sau khi thay.** 45 câu hỏi từ 2 lần, 14 câu 1 lần, 3 câu (61, 62, 91) chỉ có bài hỏi dạng khác, 2 câu (55, 96) không có bài nào từ 2024–2025 trở đi; hai câu này vốn chỉ dựa vào một đề 2023–2024.
 
 **Sổ tay lý thuyết** không phải đổi: lời giải từ 18/12 đã bỏ dấu hiệu tứ giác nội tiếp, phương tích, góc tạo bởi tiếp tuyến và dây.
+
+## 2026-12-19 — Sổ tay Hình 9 HK2: bỏ hai câu không còn đề nào hỏi (Thùy: "Bỏ hai câu")
+- Bỏ câu 55 cũ (từ E kẻ vuông góc với OC cắt BC tại X, A–H–X thẳng hàng) và câu 96 cũ (DE + DF ≤ BC) khỏi `k9-hk2-so-tay/a1.md`, `a2.md` cùng hai hình. Mô hình trực tâm còn 62 câu (39–100), cả sổ tay 247 câu.
+- Số câu dồn lại: 56–95 cũ giảm 1, từ 97 cũ giảm 2. Nhãn câu trong quyển bài tập đổi theo, đã so 263 nhãn: nhãn nào cũng vẫn trỏ đúng phát biểu cũ. Quyển không đổi bài nào.
+- Chuỗi trực tâm: 45 câu hỏi từ 2 lần, 14 câu 1 lần, 3 câu (60, 61, 90) chỉ có bài hỏi dạng khác.

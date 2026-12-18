@@ -217,13 +217,6 @@ const a3 = (() => {
     .do(A, U).do(A, V).gach(A, U, 2, DO).gach(A, V, 2, DO)
     .diem('A:90 B:200 C:-20 F:150 H:-90 O:-30 U:170 V:20 I:50 J:100').xong()
 
-  HINH_A1['a1-c17'] = (() => {
-    const T2 = cat(O, C, E, X1)
-    return tg(khung({ A, B, C, E, F, H, O, X: X1 }, true))
-      .doan(B, E).doan(C, F).doan(O, C).doan(E, X1).do(A, X1).vuong(T2, C, E)
-      .diem('A:90 B:200 C:-20 E:30 F:150 H:60 O:130 X!:-90').xong()
-  })()
-
   HINH_A1['a1-c18'] = tg(khung({ A, B, C, D, E, F, H, J, M }, false, vien(N9, 0.5)))
     .doan(A, D).nhat(B, E).nhat(C, F).tronNet(N9, 0.5).net(J, M).net(J, E).net(J, F).net(M, E).net(M, F)
     .vuong(E, J, M, DO).vuong(F, J, M, DO).vuong(D, J, M)

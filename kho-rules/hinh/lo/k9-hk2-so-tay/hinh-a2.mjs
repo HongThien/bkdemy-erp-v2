@@ -206,10 +206,6 @@ const tamGiac = (A = [1.5, 3.5], B = [0, 0], C = [6, 0]) => {
   HINH_A2['a5-c10'] = co({ A, B, C, F, E, H, D, M, P, Q, J: Jp }, { rong: 320, cao: 320 })
     .tron(M, r).daGiac([A, B, C]).doan(B, E).doan(C, F).doan(A, D).net(A, P).net(A, Q).net(M, P).net(M, Q).net(A, M).net(P, F).net(P, B).net(M, F).do(P, Q).vuong(P, A, M, DO, 6).vuong(Q, A, M, DO, 6)
     .diem('A:90 B:-100 C:-20 F:150 E:30 H:-120 D:-90 M:-90 P:180 Q:0 J:-20').xong()
-
-  HINH_A2['a5-c11'] = co({ A, B, C, F, E, D, Fq }, { cao: 300 })
-    .tron(M, r).daGiac([A, B, C]).doan(A, D).doan(F, E).net(D, Fq).net(F, Fq).net(Fq, B).net(Fq, C).do(D, E).do(D, F).vuong(D, A, C, XANH, 7)
-    .diem('A:90 B:-100 C:-20 F:150 E:30 D:-90').ten(Fq, "F'", 250).xong()
 }
 
 // ───────── Bài toán A6 — AD cắt (O) tại G (điểm đối xứng của H qua BC); AO cắt BC tại S ─────────
