@@ -1,0 +1,363 @@
+{
+ "bang": {
+  "2018": {
+   "tinh": 63,
+   "đã có bài Hình": 25,
+   "chỉ có PDF toanmath": 6,
+   "đề không có bài chứng minh": 0,
+   "chưa thấy": 32
+  },
+  "2019": {
+   "tinh": 63,
+   "đã có bài Hình": 51,
+   "chỉ có PDF toanmath": 3,
+   "đề không có bài chứng minh": 0,
+   "chưa thấy": 9
+  },
+  "2020": {
+   "tinh": 63,
+   "đã có bài Hình": 45,
+   "chỉ có PDF toanmath": 1,
+   "đề không có bài chứng minh": 0,
+   "chưa thấy": 17
+  },
+  "2021": {
+   "tinh": 63,
+   "đã có bài Hình": 49,
+   "chỉ có PDF toanmath": 3,
+   "đề không có bài chứng minh": 0,
+   "chưa thấy": 11
+  },
+  "2022": {
+   "tinh": 63,
+   "đã có bài Hình": 39,
+   "chỉ có PDF toanmath": 11,
+   "đề không có bài chứng minh": 0,
+   "chưa thấy": 13
+  },
+  "2023": {
+   "tinh": 63,
+   "đã có bài Hình": 53,
+   "chỉ có PDF toanmath": 0,
+   "đề không có bài chứng minh": 2,
+   "chưa thấy": 8
+  },
+  "2024": {
+   "tinh": 63,
+   "đã có bài Hình": 52,
+   "chỉ có PDF toanmath": 0,
+   "đề không có bài chứng minh": 4,
+   "chưa thấy": 7
+  },
+  "2025": {
+   "tinh": 63,
+   "đã có bài Hình": 54,
+   "chỉ có PDF toanmath": 1,
+   "đề không có bài chứng minh": 2,
+   "chưa thấy": 6
+  },
+  "2026": {
+   "tinh": 34,
+   "đã có bài Hình": 26,
+   "chỉ có PDF toanmath": 3,
+   "đề không có bài chứng minh": 2,
+   "chưa thấy": 3
+  }
+ },
+ "tai": [
+  {
+   "y": 2018,
+   "t": "Bình Phước",
+   "ten": "Đề Toán tuyển sinh lớp 10 năm 2018 – 2019 sở GD và ĐT Bình Phước (đề chung)",
+   "link": "https://thcs.toanmath.com/2018/06/de-toan-tuyen-sinh-lop-10-nam-2018-2019-so-gd-va-dt-binh-phuoc-de-chung.html"
+  },
+  {
+   "y": 2018,
+   "t": "Đắk Lắk",
+   "ten": "Đề Toán tuyển sinh lớp 10 THPT năm 2018 – 2019 sở GD và ĐT Đắk Lắk",
+   "link": "https://thcs.toanmath.com/2018/06/de-toan-tuyen-sinh-lop-10-thpt-nam-2018-2019-so-gd-va-dt-dak-lak.html"
+  },
+  {
+   "y": 2018,
+   "t": "Ninh Bình",
+   "ten": "Đề tuyển sinh lớp 10 THPT năm 2018 – 2019 môn Toán sở GD và ĐT Ninh Bình",
+   "link": "https://thcs.toanmath.com/2018/06/de-tuyen-sinh-lop-10-thpt-nam-2018-2019-mon-toan-so-gd-va-dt-ninh-binh.html"
+  },
+  {
+   "y": 2018,
+   "t": "Quảng Ninh",
+   "ten": "Đề tuyển sinh vào lớp 10 THPT môn Toán năm 2018 – 2019 sở GD và ĐT Quảng Ninh",
+   "link": "https://thcs.toanmath.com/2018/06/de-tuyen-sinh-vao-lop-10-thpt-mon-toan-nam-2018-2019-so-gd-va-dt-quang-ninh.html"
+  },
+  {
+   "y": 2018,
+   "t": "Tây Ninh",
+   "ten": "Đề tuyển sinh vào lớp 10 THPT 2018 – 2019 môn Toán sở GD và ĐT Tây Ninh (không chuyên)",
+   "link": "https://thcs.toanmath.com/2018/06/de-tuyen-sinh-vao-lop-10-thpt-2018-2019-mon-toan-so-gd-va-dt-tay-ninh-khong-chuyen.html"
+  },
+  {
+   "y": 2018,
+   "t": "Tiền Giang",
+   "ten": "Đề tuyển sinh lớp 10 môn Toán năm 2018 – 2019 sở GD và ĐT Tiền Giang",
+   "link": "https://thcs.toanmath.com/2018/06/de-tuyen-sinh-lop-10-mon-toan-nam-2018-2019-so-gd-va-dt-tien-giang.html"
+  },
+  {
+   "y": 2019,
+   "t": "Lai Châu",
+   "ten": "Đề tuyển sinh lớp 10 THPT năm 2019 – 2020 môn Toán sở GD&ĐT Lai Châu",
+   "link": "https://thcs.toanmath.com/2019/09/de-tuyen-sinh-lop-10-thpt-nam-2019-2020-mon-toan-so-gddt-lai-chau.html"
+  },
+  {
+   "y": 2019,
+   "t": "Lạng Sơn",
+   "ten": "Đề tuyển sinh lớp 10 THPT năm 2019 – 2020 môn Toán sở GD&ĐT Lạng Sơn",
+   "link": "https://thcs.toanmath.com/2019/09/de-tuyen-sinh-lop-10-thpt-nam-2019-2020-mon-toan-so-gddt-lang-son.html"
+  },
+  {
+   "y": 2019,
+   "t": "Long An",
+   "ten": "Đề tuyển sinh lớp 10 THPT năm 2019 – 2020 môn Toán sở GD&ĐT Long An",
+   "link": "https://thcs.toanmath.com/2019/09/de-tuyen-sinh-lop-10-thpt-nam-2019-2020-mon-toan-so-gddt-long-an.html"
+  },
+  {
+   "y": 2020,
+   "t": "Long An",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2020 – 2021 sở GD&ĐT Long An",
+   "link": "https://thcs.toanmath.com/2020/08/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2020-2021-so-gddt-long-an.html"
+  },
+  {
+   "y": 2021,
+   "t": "Bắc Kạn",
+   "ten": "Đề tuyển sinh vào lớp 10 môn Toán năm 2021 – 2022 sở GD&ĐT Bắc Kạn",
+   "link": "https://thcs.toanmath.com/2021/06/de-tuyen-sinh-vao-lop-10-mon-toan-nam-2021-2022-so-gddt-bac-kan.html"
+  },
+  {
+   "y": 2021,
+   "t": "Hồ Chí Minh",
+   "ten": "Đề tuyển sinh lớp 10 môn Toán (không chuyên) năm 2021 – 2022 trường PTNK – TP HCM",
+   "link": "https://thcs.toanmath.com/2021/06/de-tuyen-sinh-lop-10-mon-toan-khong-chuyen-nam-2021-2022-truong-ptnk-tp-hcm.html"
+  },
+  {
+   "y": 2021,
+   "t": "Yên Bái",
+   "ten": "Đề thi tuyển sinh vào lớp 10 môn Toán năm 2021 – 2022 sở GD&ĐT Yên Bái",
+   "link": "https://thcs.toanmath.com/2021/07/de-thi-tuyen-sinh-vao-lop-10-mon-toan-nam-2021-2022-so-gddt-yen-bai.html"
+  },
+  {
+   "y": 2022,
+   "t": "Bắc Giang",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT Bắc Giang",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-bac-giang.html"
+  },
+  {
+   "y": 2022,
+   "t": "Bình Định",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT Bình Định",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-binh-dinh.html"
+  },
+  {
+   "y": 2022,
+   "t": "Bình Thuận",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán (chung) năm 2022 – 2023 sở GD&ĐT Bình Thuận",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-chung-nam-2022-2023-so-gddt-binh-thuan.html"
+  },
+  {
+   "y": 2022,
+   "t": "Cần Thơ",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT Cần Thơ",
+   "link": "https://thcs.toanmath.com/2022/07/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-can-tho.html"
+  },
+  {
+   "y": 2022,
+   "t": "Hải Dương",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT Hải Dương",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-hai-duong.html"
+  },
+  {
+   "y": 2022,
+   "t": "Hải Phòng",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT Hải Phòng",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-hai-phong.html"
+  },
+  {
+   "y": 2022,
+   "t": "Hồ Chí Minh",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT TP Hồ Chí Minh",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-tp-ho-chi-minh.html"
+  },
+  {
+   "y": 2022,
+   "t": "Hưng Yên",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT Hưng Yên",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-hung-yen.html"
+  },
+  {
+   "y": 2022,
+   "t": "Phú Yên",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT Phú Yên",
+   "link": "https://thcs.toanmath.com/2022/07/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-phu-yen.html"
+  },
+  {
+   "y": 2022,
+   "t": "Trà Vinh",
+   "ten": "Đề tuyển sinh vào lớp 10 môn Toán năm 2022 – 2023 sở GD&ĐT Trà Vinh",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-vao-lop-10-mon-toan-nam-2022-2023-so-gddt-tra-vinh.html"
+  },
+  {
+   "y": 2022,
+   "t": "Yên Bái",
+   "ten": "Đề tuyển sinh lớp 10 THPT môn Toán năm 2022 – 2023 sở GD&ĐT Yên Bái",
+   "link": "https://thcs.toanmath.com/2022/06/de-tuyen-sinh-lop-10-thpt-mon-toan-nam-2022-2023-so-gddt-yen-bai.html"
+  },
+  {
+   "y": 2025,
+   "t": "Hà Tĩnh",
+   "ten": "Đề tuyển sinh lớp 10 môn Toán năm 2025 – 2026 sở GD&ĐT Hà Tĩnh",
+   "link": "https://thcs.toanmath.com/2025/06/de-tuyen-sinh-lop-10-mon-toan-nam-2025-2026-so-gddt-ha-tinh.html"
+  },
+  {
+   "y": 2026,
+   "t": "Cần Thơ",
+   "ten": "Đề tuyển sinh lớp 10 môn Toán (chung) năm 2026 – 2027 sở GD&ĐT Cần Thơ",
+   "link": "https://thcs.toanmath.com/2026/06/de-tuyen-sinh-lop-10-mon-toan-chung-nam-2026-2027-so-gddt-can-tho.html"
+  },
+  {
+   "y": 2026,
+   "t": "Lâm Đồng",
+   "ten": "Đề tuyển sinh lớp 10 chuyên môn Toán (không chuyên) năm 2026 – 2027 sở GD&ĐT Lâm Đồng",
+   "link": "https://thcs.toanmath.com/2026/07/de-tuyen-sinh-lop-10-chuyen-mon-toan-khong-chuyen-nam-2026-2027-so-gddt-lam-dong.html"
+  },
+  {
+   "y": 2026,
+   "t": "Vĩnh Long",
+   "ten": "Đề tuyển sinh lớp 10 chuyên môn Toán (không chuyên) năm 2026 – 2027 sở GD&ĐT Vĩnh Long",
+   "link": "https://thcs.toanmath.com/2026/07/de-tuyen-sinh-lop-10-chuyen-mon-toan-khong-chuyen-nam-2026-2027-so-gddt-vinh-long.html"
+  }
+ ],
+ "chuaThay": {
+  "2018": [
+   "Bà Rịa",
+   "Bạc Liêu",
+   "Bắc Kạn",
+   "Bến Tre",
+   "Cà Mau",
+   "Cao Bằng",
+   "Đắk Nông",
+   "Điện Biên",
+   "Đồng Nai",
+   "Gia Lai",
+   "Hà Giang",
+   "Hà Nam",
+   "Hà Tĩnh",
+   "Hậu Giang",
+   "Hòa Bình",
+   "Khánh Hòa",
+   "Kon Tum",
+   "Lai Châu",
+   "Lạng Sơn",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Long An",
+   "Nam Định",
+   "Ninh Thuận",
+   "Quảng Bình",
+   "Quảng Nam",
+   "Quảng Ngãi",
+   "Quảng Trị",
+   "Sóc Trăng",
+   "Sơn La",
+   "Tuyên Quang",
+   "Yên Bái"
+  ],
+  "2019": [
+   "Bắc Kạn",
+   "Cao Bằng",
+   "Gia Lai",
+   "Hà Giang",
+   "Kon Tum",
+   "Ninh Bình",
+   "Quảng Nam",
+   "Trà Vinh",
+   "Yên Bái"
+  ],
+  "2020": [
+   "Bà Rịa",
+   "Bắc Kạn",
+   "Bắc Ninh",
+   "Cà Mau",
+   "Cần Thơ",
+   "Điện Biên",
+   "Hà Giang",
+   "Hưng Yên",
+   "Kiên Giang",
+   "Kon Tum",
+   "Quảng Bình",
+   "Quảng Nam",
+   "Quảng Trị",
+   "Tây Ninh",
+   "Trà Vinh",
+   "Tuyên Quang",
+   "Yên Bái"
+  ],
+  "2021": [
+   "Bà Rịa",
+   "Cao Bằng",
+   "Điện Biên",
+   "Gia Lai",
+   "Hà Giang",
+   "Hà Nam",
+   "Hưng Yên",
+   "Kon Tum",
+   "Lạng Sơn",
+   "Long An",
+   "Quảng Nam"
+  ],
+  "2022": [
+   "Bắc Kạn",
+   "Cao Bằng",
+   "Đồng Tháp",
+   "Gia Lai",
+   "Hà Giang",
+   "Kiên Giang",
+   "Kon Tum",
+   "Lai Châu",
+   "Lâm Đồng",
+   "Long An",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Sóc Trăng"
+  ],
+  "2023": [
+   "Cà Mau",
+   "Đắk Nông",
+   "Đồng Tháp",
+   "Gia Lai",
+   "Hà Giang",
+   "Kon Tum",
+   "Vĩnh Long",
+   "Yên Bái"
+  ],
+  "2024": [
+   "Cà Mau",
+   "Đắk Nông",
+   "Điện Biên",
+   "Đồng Tháp",
+   "Gia Lai",
+   "Hà Giang",
+   "Vĩnh Long"
+  ],
+  "2025": [
+   "Bình Thuận",
+   "Cà Mau",
+   "Hậu Giang",
+   "Kiên Giang",
+   "Lâm Đồng",
+   "Vĩnh Long"
+  ],
+  "2026": [
+   "Điện Biên",
+   "Cao Bằng",
+   "Cà Mau"
+  ]
+ }
+}

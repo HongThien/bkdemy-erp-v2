@@ -85046,3 +85046,17 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 **Cách xếp.** Luật từ khoá thử trên 293 bài đã xếp tay chỉ trúng 212 ⇒ bỏ; 6 trạm Sonnet đọc từng bài, trộn 48 bài đối chứng: trúng mô hình 45, trúng ít nhất một nhóm 44. 178 bài trạm ghi "phân vân", chưa ai đọc lại.
 
 **Giới hạn.** Chỉ có phần TRÍCH trên trang (robots.txt của toanmath cấm máy tải thư mục PDF), nên 551 đề không có bài Hình trong phần trích, và bài 2021–2023 hay rơi ký hiệu. Bài nào đưa vào quyển phải viết lại đủ ký hiệu + kiểm toạ độ; chưa so với PDF gốc. Chưa ghi ERP.
+
+## 2026-12-19 — Hình 9: bù nguồn đề vào 10 (Thùy: "còn cách nào research nguồn ko đã. nguồn phải đầy đủ thì mình làm đoạn sau mới ko mất công… in lại tài liệu ko được")
+
+**Lỗ hổng trước lượt này.** Phần trích trên toanmath gần như không có bài Hình của đề chung 2025 (11/68 đề) và 2026 (2/44 đề).
+
+**Nguồn thêm.** loigiaihay.com (314 trang đề, có chữ + công thức) · vietjack.com (đề dạng ảnh; 63 đề tỉnh còn thiếu, 4 trạm Sonnet đọc ảnh, chép phần đề). Không dùng: thuvienhoclieu, hocmai (robots.txt cấm máy; trang hocmai đã mở thử 1 trang trước khi đọc luật, không lấy bài nào). hoatieu, giaitoan: nội dung là ảnh hoặc nằm trong file tải.
+
+**Số.** 192 bài chưa có (2025: 53 · 2026: 22), 186 dùng được ⇒ kho đề vào 10 từ 800 lên **986 bài** dùng được (666 đề chung, 320 đề chuyên). File: `kho-rules/hinh/lo/k9-hk2-nguon-them/` — `bai.json` · `xep.json` (cột `la` = ý trạm cho là ngoài chuỗi) · `nguon-trung.json` (nguồn thêm cho bài đã có) · `phu.json` (tỉnh × năm). Trang xem dùng chung `k9-hk2-toanmath/xem.mjs`.
+
+**Phủ đề chung.** 2023–2026: 185/223 đề tỉnh có bài Hình, 10 đề đã xem và không có bài chứng minh, 4 đề chỉ có PDF, 24 đề chưa thấy ở nguồn nào. 2018–2022: 209/315, 24 chỉ có PDF, 82 chưa thấy.
+
+**Bão hoà.** Đề chung thuộc sáu mô hình: 81% trước, 81% ở bài mới ⇒ khung mô hình không đổi. Ý cuối thì không bão hoà: đọc tay 33 bài trực tâm đầu tiên, khoảng một nửa có ý cuối không nằm trong chuỗi sổ tay, năm nào cũng vậy. Cột `la` của trạm bắt rộng tay (127/151), đừng dùng làm số đo.
+
+**Giới hạn.** Trùng đo bằng cặp từ liền nhau, vùng .5–.7 đọc tay, dưới .5 chưa đọc. 16 bài đối chứng: trúng mô hình 14. 9 bài có chỗ ảnh mờ `[?]`. Thi thử và đề chuyên trên vietjack (ảnh) chưa lấy. Chưa ghi ERP, quyển trực tâm chưa đổi.
