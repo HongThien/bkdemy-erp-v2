@@ -85027,3 +85027,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 
 **Làm.** 56 → **52 bài** (13·10·9·9·6·5): thêm 11 bài để lấp câu thiếu (k216 w10 w11 w34 g25 k180 g40 g2 w13 g17 b22), bỏ 15 bài có ý ngoài chuỗi hoặc không thêm gì. 158 ý: 147 đúng một câu trong chuỗi, 8 mở rộng từ một câu, 3 ngoài chuỗi (4b, 4c và ý c bài w10). 64 / 64 câu đã được hỏi; 39 câu ≥2 lần, 25 câu chỉ 1 lần vì trong 326 bài đã lọc gần như không có bài thứ hai. Cặp câu cùng phát biểu tính chung: 63–70, 42–88, 50–94.
 **Trang xem:** đầu mỗi nhóm là bảng chuỗi (câu · nội dung · ý nào hỏi lại · số lần), mỗi ý ghi số câu bên phải; nút "Xem bản học sinh" ẩn phần duyệt. `kiem-so.mjs`: 158 ý đúng.
+
+## 19/12 — Game thú: bản CHƠI THỬ CẢ VÒNG (Thùy: "t muốn test gameplay hoàn chỉnh cơ")
+- **Làm:** trang mới `ban-thu-choi.html` (repo game, nhánh `ban-thu-hinh`) nối 4 mảng thành một vòng: chăm thú (ăn · chơi · tắm) → đeo đồ lên THÚ THẬT (40 món, 5 chỗ đeo, 3 phối màu) → đổi nhà + 5 chỗ bày chuồng → đua bằng chính con đó có đồ đang đeo → về nhận điểm. Sổ lưu trong máy (localStorage `bt-choi`), không DB. Đã lên `https://hongthien.github.io/ban-thu-hinh/`.
+- **Nối mảng:** `choi/deo-do.ts` (món trang trí ↔ xương thú, qua `ganDonVi`) · `duong-dua/thu-that.ts` (thay thú khối tròn; nhịp chân lấy từ quãng đường) · `?tran=1` đọc đội hình từ sổ thú.
+- **Luật đua giữ nguyên bản chốt 18/12** (`luat-dua.ts`). TẠM, chưa chốt: +10 kinh nghiệm mỗi việc, 30 = 1 cấp, đủ 3 việc được 1 cà rốt gió, điểm 60·50·40·35·30·25, mỗi ngày 1 cuộc tính điểm, đối thủ lệch ±3 cấp.
+- **Đo luật (3.000 cuộc mỗi ca):** cùng cấp không mang đồ về nhất 16,1 % · có cà rốt 25,2 % · hơn 16 cấp 25,7 % · cả hai 39,1 %.
+- **Chưa có:** số khung hình trên iPad gen 7 (khung xem trên máy tính bị hãm nhịp nên số ở đó vô nghĩa; mỗi khung vẽ 1,7 ms trên RX 5700, bản Đẹp).
