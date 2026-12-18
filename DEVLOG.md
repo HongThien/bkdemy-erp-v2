@@ -84987,3 +84987,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 **Chờ Thùy.** Deploy project app TA · chạy dòng cron ở SQL Editor (từ mục trước) · rồi t gọi `_tai_bao_tin(true)` để thử tin thật.
 
 **Bổ sung 00:46 — thử tin Telegram thật.** Thùy deploy project app TA (bản `8a253e5b`, GitHub ghi 00:45). Lượt gọi `_tai_bao_tin(true)` lúc bản mới chưa lên: 400 như bản cũ; gọi lại sau khi deploy xong: **200, `nguoi_nhan: 1`, đã gửi tin thử** (đọc ở `net._http_response`). Job cron `tai-chup-mau` lúc đó VẪN CHƯA bật (`_audit_cron_job()` không có dòng `tai%`; sổ mới có 3 mẫu chụp tay).
+
+## 2026-12-19 — Bản thử hình game thú: ĐÃ LÊN địa chỉ riêng (Thùy: "Làm Pages")
+
+- Thùy chọn đường repo công khai + GitHub Pages (so với project Vercel: không đụng trần 100 build / ngày, t tự làm được; đổi lại bản đã build nằm trong repo ai cũng xem được).
+- Repo công khai MỚI `HongThien/ban-thu-hinh` — CHỈ chứa bản đã build của nhánh `ban-thu-hinh` (HEAD `408008d`): 19 file, 1,3 MB, thêm `.nojekyll` + thẻ `noindex` ở 7 trang html. Mã nguồn vẫn ở repo private `bk-bat-thu`. Commit dùng địa chỉ noreply của GitHub (không lộ email thật).
+- Soát trước khi công khai: grep bản build tìm khoá, token, địa chỉ email, địa chỉ nội bộ, tên miền của trung tâm ⇒ không có dòng nào.
+- Địa chỉ: `https://hongthien.github.io/ban-thu-hinh/` — Pages dựng xong sau ~40 giây; 7 trang + các file JS trả 200 đúng kiểu (`curl`). CHƯA mở bằng trình duyệt ở địa chỉ này (cùng bản build đã xem chạy ở máy qua cổng 5290); CHƯA đo trên iPad gen 7.
+- Cập nhật bản mới: ở worktree `BatThu-ban-thu` chạy `npm run build:ban-thu` → chép `dist-ban-thu/` đè vào một bản clone của repo `ban-thu-hinh` (giữ `.nojekyll`, thêm lại thẻ `noindex`) → commit + push. Chưa viết thành một lệnh.
+- Còn lại chưa dọn (chờ Thùy theo Luật xoá): nhánh `gh-pages` trên repo private (không dùng được), thư mục tạm của nó.
