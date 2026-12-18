@@ -334,6 +334,7 @@ Duyệt (mở / gộp case, đổ dạng) → Cần xếp → Đã xếp (1 bu�
 > **Đã chuyển 18/12 sang `spec-hinh.md` Phần D** (nguyên văn). Mô hình yếu vẫn chọn được trong popup Bổ trợ, học giấy, đi chung luồng Yếu.
 
 ### 7.5 Hình — BỎ HẲN (Thùy 17/11)
+- **⭐ 18/12 Thùy: bổ trợ Hình sẽ TÁCH RIÊNG khỏi Đại** (phát hiện · chốt · nội dung ca · số liệu riêng; xếp lịch, phòng, điểm danh, báo phụ huynh vẫn chung). Thiết kế: `spec-hinh.md` §A7b — CHƯA build, không dựng lại bảng `bo_tro_hinh` cũ dưới đây. Tới khi build xong, luật đang chạy vẫn như cũ.
 - Bổ trợ Hình độc lập (17/10) chưa từng chạy (0 case). Thùy 17/11: bỏ hẳn. Còn trong code / DB: tab Hình ở hub Bổ trợ, Lịch phòng tab Hình, `CaHinhTA`, bảng `bo_tro_hinh` (+ `_log`, `_tai_lieu`), hàm `fn_bthinh_*`, trigger `trg_bthinh_*` — **gỡ = Luật xoá: liệt kê chính xác rồi chờ Thùy gật**. Nhánh cũ "Hình theo mô hình" cũng nằm trong danh sách gỡ (§11).
 
 ### 7.6 Ôn thi

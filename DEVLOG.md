@@ -84926,3 +84926,7 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 
 - (18/12, tiếp) **`spec-hinh.md`: mỗi ý HAI nhãn, nhóm bài (Hình luyện) VÀ bài học (Hình học); hai bảng đánh giá tính riêng.** Thùy sửa luật "mỗi ý một nhãn" Claude tự chọn lượt trước: sai ý 3 ⇒ sai cả nhóm D và bài học Z; bài khác đúng Z ⇒ vấn đề là nhóm D, và ngược lại.
   - Viết lại A3, A5, A7 (thêm §A7.2 bảng đọc chéo), A9–A12. 📝 chờ Thùy: bảng kết luận đọc chéo, KPI hai số riêng không cộng.
+
+- (18/12, tiếp) **`spec-hinh.md` §A7b — Hình là mảng riêng (bản đồ, theo dõi, bổ trợ) tách khỏi Đại** (Thùy: "Hình có 1 bản đồ riêng… theo dõi độc lập với đại. T nghĩ bổ trợ cũng tách riêng ra luôn cho đỡ lỗi"). Chỉ tài liệu.
+  - Đo (chỉ đọc) Toán 03/12–18/12: 619 lần chốt · 521 chỉ Đại · 47 chỉ Hình · 51 trộn (K7 36 / 86).
+  - Claude đề xuất, chờ Thùy: vận hành (lịch, phòng, điểm danh, báo PH) vẫn chung · mỗi em một hoạt động Đại + một hoạt động Hình cùng lúc · tách hoạt động làm được trước khi gán nhãn (H5b bước 1).
