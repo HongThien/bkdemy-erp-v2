@@ -84930,3 +84930,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - (18/12, tiếp) **`spec-hinh.md` §A7b — Hình là mảng riêng (bản đồ, theo dõi, bổ trợ) tách khỏi Đại** (Thùy: "Hình có 1 bản đồ riêng… theo dõi độc lập với đại. T nghĩ bổ trợ cũng tách riêng ra luôn cho đỡ lỗi"). Chỉ tài liệu.
   - Đo (chỉ đọc) Toán 03/12–18/12: 619 lần chốt · 521 chỉ Đại · 47 chỉ Hình · 51 trộn (K7 36 / 86).
   - Claude đề xuất, chờ Thùy: vận hành (lịch, phòng, điểm danh, báo PH) vẫn chung · mỗi em một hoạt động Đại + một hoạt động Hình cùng lúc · tách hoạt động làm được trước khi gán nhãn (H5b bước 1).
+
+- (18/12, tiếp) **Bổ trợ Đại / Hình luôn riêng — Thùy chốt** ("thực tế ko bổ trợ Hình và Đại cùng nhau bao giờ cả. vẫn luôn riêng") ⇒ `spec-hinh.md` §A7b.3 ✅, bỏ ý "xếp hai ca liền nhau". Kiểm DB (chỉ đọc): hệ ĐANG trộn — 51 lần chốt chọn cả hai, 25 đề test cuối ca có cả câu Hình lẫn Đại (17 đề em đã làm cả hai) từ 03/12. Chưa sửa code, chờ lệnh (H5b bước 1).

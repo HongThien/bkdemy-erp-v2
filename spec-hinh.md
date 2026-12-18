@@ -197,7 +197,9 @@ Thùy 18/12: *"T nghĩ bổ trợ cũng tách riêng ra luôn cho đỡ lỗi."*
 ### A7b.1 Vì sao
 
 - Bổ trợ Đại chạy theo *nhóm → dạng → câu*. Hình chạy theo *nhóm bài và bài học → ý trong bài*, học giấy, không trắc nghiệm, chấm từng ý. Ép chung thì mô hình phải đóng vai một "dạng" giả (§D7.5a), chấm theo cả bài, và ca trên app không có bài mô hình.
-- Đo 03/12 → 18/12, môn Toán: 619 lần chốt bổ trợ, 521 chỉ Đại · 47 chỉ Hình · **51 trộn cả hai trong một ca**. Riêng K7: **36 / 86 lần là trộn**.
+- Thùy 18/12: *"Thực tế không bổ trợ Hình và Đại cùng nhau bao giờ cả, vẫn luôn riêng."* **Hệ thống đang không giữ luật đó.** Đo 03/12 → 18/12, môn Toán:
+  - 619 lần chốt: 521 chỉ Đại · 47 chỉ Hình · **51 chọn cả hai trong một lần chốt** (K7 36 / 86), vì popup liệt kê chung và mỗi em chỉ được mở một hoạt động cho cả môn;
+  - hậu quả: **25 đề test cuối ca có cả câu Hình lẫn câu Đại** (K7 18 · K11 4 · K8 2 · K9 1), 17 đề học sinh đã làm cả hai phần.
 
 ### A7b.2 Tách gì, giữ chung gì 📝
 
@@ -211,11 +213,11 @@ Thùy 18/12: *"T nghĩ bổ trợ cũng tách riêng ra luôn cho đỡ lỗi."*
 
 Phần vận hành phải chung vì một em chỉ có một quỹ thời gian: hai hệ xếp lịch riêng sẽ xếp đè ca lên nhau.
 
-### A7b.3 Luật 📝
+### A7b.3 Luật (📝 trừ chỗ ghi ✅)
 
-- **Một hoạt động chỉ thuộc một phần: Đại hoặc Hình. Không trộn trong một ca.**
-- **Mỗi em được mở tối đa một hoạt động Đại và một hoạt động Hình cùng lúc** (hiện là một hoạt động cho cả môn). Lúc chốt, màn hiện rõ em đang mở hoạt động gì ở phần kia.
-- Em có cả hai ⇒ hai ca. Hệ ưu tiên gợi ý xếp liền nhau trong một buổi để em đỡ đi lại. Chưa đủ giờ thì trưởng khối chọn phần làm trước.
+- **✅ Thùy — bổ trợ Đại và bổ trợ Hình luôn riêng.** Một lần chốt, một ca, một đề test chỉ thuộc một phần. DB chặn trộn, không chỉ nhắc trên màn.
+- **Hai phần chạy độc lập:** đang mở bổ trợ Đại không chặn mở bổ trợ Hình, và ngược lại. Trong mỗi phần vẫn tối đa một hoạt động đang mở. Lúc chốt, màn hiện em đang mở gì ở phần kia.
+- Em yếu cả hai ⇒ hai lần chốt, hai ca xếp như hai ca bất kỳ; hệ chỉ chặn trùng giờ.
 - **Nội dung một ca Hình:**
   1. hổng nhóm bài D ⇒ học lại chuỗi nhóm D (bản in) · hổng bài học Z ⇒ học lại lý thuyết Z;
   2. luyện các ý mang nhãn đó trong kho, ưu tiên bài em chưa làm;
@@ -296,7 +298,6 @@ H1 trước H3, H3 trước H3b (có nhóm rồi mới gán). H5 chỉ bật cho
 | 4 | Bài mẫu trong chuỗi có được đem giao / kiểm tra không? | Không, vì lời giải đã in cho học sinh |
 | 5 | Khối 8T có chuyển theo khuôn mới? | Để sau cùng |
 | 6 | Nhóm bài tối thiểu mấy bài mẫu? | 3; ít hơn thì gộp |
-| 7 | Một em được mở bổ trợ Đại và bổ trợ Hình cùng lúc? | Được, mỗi phần một hoạt động, hai ca riêng |
 
 *Đã chốt 18/12:* mỗi ý hai nhãn, nhóm bài (Hình luyện) và bài học (Hình học) · hai bảng đánh giá tính riêng, đọc chéo để tìm chỗ hổng · chuỗi nhóm bài là lý thuyết để in, kho bài tập để luyện · một kho · Hình không dùng chữ "dạng" · Hình có bản đồ riêng, theo dõi độc lập với Đại · bổ trợ Hình tách riêng.
 
