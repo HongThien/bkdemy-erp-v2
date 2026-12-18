@@ -85116,3 +85116,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - Phát biểu thêm vai còn thiếu: 5.1 (△IAD ∽ △IBC) · 5.3 (đủ bốn cặp góc là dấu hiệu) · 6.3 (góc NAC = ABC ở phía bên kia tiếp tuyến) · 7.1–7.3 (cặp tam giác con thứ hai) · 9.2 (B là điểm chính giữa cung còn lại) · 10.2 (P, Q đối xứng H qua CA, AB) · 10.3 (OB ⊥ DF, OC ⊥ DE). Hình 6.3, 10.2, 10.3 vẽ thêm điểm; phần thêm đều kiểm toạ độ.
 - Rút phần chứng minh lặp thành "tương tự": 1.2 · 1.3 · 5.2 · 8.2 · 8.3. Các bổ đề khác không có vai trùng nên giữ nguyên.
 - Lời giải của quyển trực tâm: 15/74 bài đã có lời giải trong ERP (`hinh_hoc_cau_hoi`, chờ duyệt), 59 bài chưa; 199 bài kho đề 2025–2026 chưa giải.
+
+## 2026-12-19 — Game thú: cho thú "đi chơi", kết quả ngẫu nhiên và hài (bản chơi thử)
+- **Thùy:** phần nuôi thú có thêm việc cho thú làm hành động, kết quả ngẫu nhiên, "hài hước, bất ngờ, ko dự đoán được" (ví dụ chó Mic đi dạo ở hồ gặp em chó xinh, suýt quên đường về) → "Làm luôn".
+- **Làm:** 4 việc (đi dạo · tự đi tắm · đi học · tìm kho báu), mỗi ngày 3 lượt. 45 chuyện viết sẵn (không để AI bịa lúc chơi): 40 chuyện lẻ chia Thường / Hiếm / Siêu hiếm + một chuyện dài 5 tập "Bạn ở hồ" (mỗi ngày nhiều nhất một tập). Bốn chuyện chỉ vài loài mới gặp; vài chuyện kéo thú của bạn cùng lớp vào (bản thử dùng tên giả). Gặp hết mới lặp.
+- **Nhịp hài:** ảnh về còn mờ, chỉ hiện câu mở; bấm "Rồi sao nữa?" mới rõ ảnh và ra câu kết.
+- **Ảnh** dựng bằng chính con thú đang nuôi, đúng bộ đồ lúc đó, trong 8 bối cảnh. Chụp bằng khung vẽ của màn chơi (không mở thêm khung WebGL); album chỉ lưu "ai, mặc gì", ảnh dựng lại khi mở.
+- **Luật giữ:** chỉ được ảnh + đồ kỷ niệm; không xu, không làm thú đua nhanh hơn; thú không chết, không mất đồ. Số lượt và tỉ lệ 60 / 30 / 10 là TẠM.
+- **Kiểm:** chạy máy 200 lượt chơi × 60 ngày, không sai luật lần nào; gom đủ 40 chuyện mất 14–24 ngày. Xem đủ 45 ảnh, thử thú đeo cánh to, loài bay, loài bơi; màn 1080×810, 810×1080, 844×390, 390×800. Chưa đo iPad gen 7. Đã lên Pages (trang thử, chưa vào app HS).
