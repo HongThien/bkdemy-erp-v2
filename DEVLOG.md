@@ -84923,3 +84923,6 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - Hệ quả Claude đề xuất, CHỜ Thùy (§A12 #1): bỏ danh mục "dạng" (hỏi gì, giải bằng gì) ⇒ mỗi ý một nhãn; §A4 gắn cờ tạm gác, không xoá.
 
 - (18/12, tiếp) **`spec-hinh.md`: Hình bỏ chữ "dạng"** (Thùy: "có thể coi 1 bài là 1 dạng, tùy m muốn như nào cho đỡ lẫn" ⇒ Claude chọn). Mỗi ý một nhãn: nhóm bài nếu thuộc mô hình, bài học nếu không. Bỏ khỏi spec bản nháp danh mục dạng viết sáng 18/12 (10 nhóm "chứng minh song song / vuông góc…", còn trong git ở commit 0f4ff050); giữ bảng dọn bài học (nay §A4.1).
+
+- (18/12, tiếp) **`spec-hinh.md`: mỗi ý HAI nhãn, nhóm bài (Hình luyện) VÀ bài học (Hình học); hai bảng đánh giá tính riêng.** Thùy sửa luật "mỗi ý một nhãn" Claude tự chọn lượt trước: sai ý 3 ⇒ sai cả nhóm D và bài học Z; bài khác đúng Z ⇒ vấn đề là nhóm D, và ngược lại.
+  - Viết lại A3, A5, A7 (thêm §A7.2 bảng đọc chéo), A9–A12. 📝 chờ Thùy: bảng kết luận đọc chéo, KPI hai số riêng không cộng.
