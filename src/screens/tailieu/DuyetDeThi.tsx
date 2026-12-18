@@ -3,6 +3,7 @@
 // Giáo trình / BTVN, hoặc mở bài kiểm tra), bảng "đã gán vào buổi" và bảng kết quả từng lượt thi.
 // Snapshot + chấm + kết quả đều ở Postgres (fn_de_thi_*) — client chỉ gọi + hiển thị.
 import { useEffect, useState } from 'react'
+import { tenPhanHienThi } from '../../lib/phanTuLuan'
 import { moDeThi, ganDeThi, listDeDaGan, listLuotThi, ketQuaLuot, thuBaiLuot, datKhoaDapAn, kiemLuyenDe, giaoLuyenDe, listLuotLuyenDe, phieuNhapThay, nhapThayLuyenDe, TEN_LOAI_GAN, type DeThi, type LuotThi, type KetQuaLuot, type KetQuaHS, type LoaiGan, type DeDaGan, type KiemLuyenDe, type DuongLuyenDe, type LuotLuyenDe, type PhieuNhapThay, type DapAnNhapThay } from '../../lib/dethi'
 import { phatHanhTest, moToanBo, type CheDoPhatHanh } from '../../lib/testonline'
 import { listLop, type Lop } from '../../lib/nhansu'
@@ -372,7 +373,9 @@ function NhapThayModal({ baiTestId, hs, onClose, onXong }: {
   }, [baiTestId, hs.hoc_sinh_id])
   const coDapAn = (v: DapAnNhapThay | undefined) => v != null && (Array.isArray(v) ? v.some((x) => x != null) : typeof v === 'string' ? v.trim() !== '' : true)
   const caus = ph?.cau ?? []
-  const phans = [...new Set(caus.map((c) => c.phan ?? ''))]
+  const tenPhan = tenPhanHienThi(caus.map((c) => c.phan))   // các phần "Tự luận - Câu N" hiện thành một phần
+  const phanCua = (c: { phan: string | null }) => tenPhan.get(c.phan ?? '') ?? c.phan ?? ''
+  const phans = [...new Set(caus.map(phanCua))]
   const soDaNhap = caus.filter((c) => coDapAn(da[c.id])).length
   async function nop() {
     if (!ph || !soDaNhap) return
@@ -394,7 +397,7 @@ function NhapThayModal({ baiTestId, hs, onClose, onXong }: {
         </div>
         <div className="flex-1 overflow-y-auto px-5 py-3">
           {!ph ? <p className="text-[13px] text-slate-400">{loi ?? 'Đang tải phiếu…'}</p> : phans.map((pn) => {
-            const ds = caus.filter((c) => (c.phan ?? '') === pn)
+            const ds = caus.filter((c) => phanCua(c) === pn)
             return (
               <div key={pn} className="mb-4">
                 <p className="mb-1.5 text-[12.5px] font-semibold text-slate-700">{pn || 'Câu hỏi'}</p>

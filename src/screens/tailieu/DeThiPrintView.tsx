@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { createPortal } from 'react-dom'
 import { Previewer } from '../../lib/paged'   // qua cửa chung: có bản vá mất chữ ở chỗ ngắt trang (src/lib/paged.ts)
 import { getTaiLieuFull, kieuCols, anhPhaiCua, type TaiLieuFull } from '../../lib/tailieu'
+import { gopPhanTuLuan } from '../../lib/phanTuLuan'
 import { deThiMeta as getMeta, deKhongKeDong, dongCuaCauDe, baiTheoDe } from '../../lib/dethi'
 import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { CauFlow, itemsTheoDe, CHROME_CSS, buildPagedCss, uploadPagesAsLink, pageChrome, printWithFilename } from './PrintView'
@@ -186,7 +187,8 @@ function DeThiDocInner({ full, gv, nguon, bl, onlyPhanId }: { full: TaiLieuFull;
   const lines = ch.btvnLinesByCau ?? {}
   const nhanhByCau = (ch.nhanhByCau ?? {}) as Record<string, string>
   const deCuong = ((ch as { deThi?: { kieu?: string } }).deThi)?.kieu === 'de_cuong' // đề cương in "Bài N." (đúng đề gốc), đề thi in "Câu N."
-  const phans = full.phans.filter((p) => p.loai_phan === 'custom')
+  const phansGoc = full.phans.filter((p) => p.loai_phan === 'custom')
+  const phans = soTay ? phansGoc : gopPhanTuLuan(phansGoc) // mỗi câu tự luận một dòng phần ⇒ in thành MỘT phần (Thùy 18/12)
   let no = 0
   const next = () => ++no
   // Nhóm BÀI: các câu kho đã tách ý (Bài 2a–2d) IN LẠI thành MỘT bài có đủ ý — đề giữ cấu trúc gốc (CEO 13/10); kho vẫn là câu riêng.

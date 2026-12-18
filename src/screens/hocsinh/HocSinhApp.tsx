@@ -18,6 +18,7 @@ import {
   getETDe, luuDapAnET, nopET, getETDapAnDaLuu, xemGoiY, daHetHan, laNopMuon,
   type BaiTestCuaHS, type BaiTestFull, type BaiLamCau, type ETCauDe, type ETReveal,
 } from '../../lib/testonline'
+import { tenPhanHienThi } from '../../lib/phanTuLuan'
 import { diemDeThiCuaToi, type DiemCuaToi } from '../../lib/dethi'
 import { mucDeadline, nhanConLai } from '../../lib/tuan'
 import {
@@ -2077,7 +2078,10 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
   const correctOrigTN = laTN && daNop ? chiSoCuaChu(rv?.dap_an_key) : -1
   const menhOrder = laDS && cau ? (cau.menh_de ?? []).map((item, orig) => ({ item, orig })) : []
   // Số câu hiển thị: đề thi đánh số LẠI trong từng phần như đề giấy (Phần II bắt đầu lại Câu 1).
-  const soTrongPhan = laDeThi && cau ? caus.slice(0, idx + 1).filter((c) => (c.phan ?? '') === (cau.phan ?? '')).length : idx + 1
+  // Các phần "Tự luận - Câu N" liền nhau là MỘT phần (Thùy 18/12) ⇒ số câu cũng đếm tiếp trong phần đó.
+  const tenPhan = tenPhanHienThi(laDeThi ? caus.map((c) => c.phan) : [])
+  const phanCua = (c: { phan?: string | null }) => tenPhan.get(c.phan ?? '') ?? c.phan ?? ''
+  const soTrongPhan = laDeThi && cau ? caus.slice(0, idx + 1).filter((c) => phanCua(c) === phanCua(cau)).length : idx + 1
   const dongHo = conLai != null ? `${Math.floor(conLai / 60)}:${String(conLai % 60).padStart(2, '0')}` : null
 
 
@@ -2114,7 +2118,7 @@ function LamET({ test, hocSinhId, onXong }: { test: BaiTestCuaHS; hocSinhId: str
 
       <div className="flex-1 overflow-y-auto px-4 pb-4">
         <div className="p-4" style={THE}>
-          {laDeThi && cau.phan && <p className="mb-1 text-[13px] font-bold uppercase tracking-wide" style={{ ...HEAD, color: MAU.muted }}>{cau.phan}</p>}
+          {laDeThi && cau.phan && <p className="mb-1 text-[13px] font-bold uppercase tracking-wide" style={{ ...HEAD, color: MAU.muted }}>{phanCua(cau)}</p>}
           <div className="mb-2 flex items-center justify-between">
             <p className="text-[14.5px] font-semibold" style={{ color: MAU.muted }}>Câu {soTrongPhan}</p>
             {cau.ly_thuyet && <button onClick={() => setGoiY((v) => !v)} className="rounded-full px-3 py-1 text-[13px] font-medium" style={NUT_GOI_Y(goiY)}>💡 Gợi ý</button>}

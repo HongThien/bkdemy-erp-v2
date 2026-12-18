@@ -16,6 +16,7 @@ import { AnhMmCtx, AnhPhaiCtx } from './anhMmCtx'
 import { noiDung as noiDungBdm, nguonCau, type NoiDung } from '../../lib/tailieuBdm'
 import { cdhNoiDung, type CdhNoiDung, type CdhPhan, type CdhBtvnLuyen } from '../../lib/chuyenDeHinh'
 import { BaiHinhIn, CDH_CSS } from './bdm/HinhLuyenIn'
+import { gopPhanTuLuan } from '../../lib/phanTuLuan'
 import { coDongKeDeThi, dongMacDinhDeThi, baiTheoDe, type MucDe } from '../../lib/dethi'
 
 // Bộ đếm render TOÀN CỤC → mỗi lần dựng trang có 1 class scope riêng (`pv-scope-N`) gắn lên container.
@@ -622,7 +623,7 @@ function DocInnerCu({ full, hl, nguon, gv, scope, lt = true, onlyBuoiId, perHS =
   const hinhCheDoByCau: Record<string, CheDoHinh> | undefined = ch.hinhCheDoByCau ?? {} // 12/10 (Thùy): MỌI nhánh (Đại · Giải tích · Hình) đều chọn được hiện/ẩn hình từng câu
   const ngayRaw = (taiLieu as { ngay?: string | null }).ngay ?? ''
   const ngayPhat = ngayRaw ? ngayRaw.split('-').reverse().join('/') : ''
-  let buois = buildBuois(phans)
+  let buois = buildBuois(gopPhanTuLuan(phans)) // bản gán từ đề: các phần "Tự luận - Câu N" liền nhau in thành một phần (Thùy 18/12)
   if (onlyBuoiId) buois = buois.filter((b) => b.id === onlyBuoiId)
   // BTVN gán từ đề thi (fn_de_thi_gan chép cau_hinh.deThi) ⇒ phiếu in theo khuôn đề, không chia dạng (Thùy 22/10)
   const deBtvn = taiLieu.loai === 'btvn' && (ch as { deThi?: unknown }).deThi ? { cau_hinh: ch } : undefined

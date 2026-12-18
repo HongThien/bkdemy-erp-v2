@@ -18,6 +18,7 @@ import {
   type DeThi, type KyDe, type LocNamHoc, type DangMoi, type DuyetKho, type DuyetHinh, type DeThiMeta, type DeThiCau, type DeThiThieu, type DeThiDong, type Kho, type LoiDeThi, type SuaCauPatch, type TabKhoDe, type DemKhoDe, type TagDe,
 } from '../../lib/dethi'
 import { setCauOfPhan, deletePhan, updatePhan, anhPhaiCua, type TaiLieuPhan } from '../../lib/tailieu'
+import { nhomPhanTuLuan, type NhomPhan } from '../../lib/phanTuLuan'
 import type { CheDoHinh } from '../../lib/kho/hinhGiaoTrinh'
 import { ColSel, AnhXem, AnhMmCtl, CheDoHinhBtn, MAU_PRESET } from './TaiLieuBuilder'
 import { AnhMmEditCtx } from './anhMmCtx'
@@ -487,6 +488,9 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
   }
   // ── cấu trúc đề: bớt câu · đổi thứ tự · thêm câu có sẵn · phần ──
   const cauCuaPhan = (pid: string) => (caus ?? []).filter((c) => c.phan_id === pid)
+  // Đề có mỗi câu tự luận là một dòng phần riêng ⇒ hiện thành MỘT phần (Thùy 18/12, lib/phanTuLuan). Sổ tay: mục nào ra mục đó.
+  const nhomPhans: NhomPhan<TaiLieuPhan>[] = d?.loai === 'so_tay' ? phans.map((p) => ({ dau: p, cac: [p], tieuDe: p.tieu_de ?? '' })) : nhomPhanTuLuan(phans)
+  const cauCuaNhom = (n: NhomPhan<TaiLieuPhan>) => n.cac.flatMap((p) => cauCuaPhan(p.id))
   async function datThuTu(pid: string, mas: string[]) {
     if (!d) return
     try { await setCauOfPhan(pid, mas); danhDauDoi(); await supabase.from('tai_lieu').update({ updated_at: new Date().toISOString() }).eq('id', id); await taiCau(d.mon); flash(true, 'Đã lưu') }
@@ -526,10 +530,10 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
     const tieuDe = prompt(soTayRef.current ? 'Tên mục:' : 'Tên phần:', soTayRef.current ? `Mục ${phans.length + 1}` : `Phần ${phans.length + 1}`)?.trim(); if (!tieuDe) return
     try { await addPhanDeThi(id, tieuDe); danhDauDoi(); await taiCau(d.mon) } catch (e: any) { flash(false, e.message ?? String(e)) }
   }
-  async function xoaPhan(p: TaiLieuPhan) {
+  async function xoaPhan(n: NhomPhan<TaiLieuPhan>) {
     if (!d) return
-    if (!confirm(`Xoá "${p.tieu_de}" khỏi đề? ${cauCuaPhan(p.id).length} câu của phần này bị gỡ khỏi đề (câu VẪN CÒN trong kho).`)) return
-    try { await deletePhan(p.id); danhDauDoi(); await taiCau(d.mon); flash(true, 'Đã xoá phần') } catch (e: any) { flash(false, e.message ?? String(e)) }
+    if (!confirm(`Xoá "${n.tieuDe}" khỏi đề? ${cauCuaNhom(n).length} câu của phần này bị gỡ khỏi đề (câu VẪN CÒN trong kho).`)) return
+    try { for (const p of n.cac) await deletePhan(p.id); danhDauDoi(); await taiCau(d.mon); flash(true, 'Đã xoá phần') } catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   async function luuMeta(patch: Partial<DeThiMeta>) { setMeta((m) => (m ? { ...m, ...patch } : m)); try { await updateDeThiMeta(id, patch); danhDauDoi(); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) } }
   async function luuTen() { if (d && ten.trim() && ten.trim() !== d.ten) { try { await renameDeThi(id, ten.trim()); danhDauDoi(); setD({ ...d, ten: ten.trim() }); flash(true, 'Đã lưu') } catch (e: any) { flash(false, e.message ?? String(e)) } } }
@@ -543,8 +547,9 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
     const co = v && v.mm > 0
     luuCh({ anhMmByCau: { [ma]: co ? v!.mm : null }, anhPctByCau: { [ma]: co ? v!.pct : null } })
   }
-  async function doiTenPhan(p: TaiLieuPhan, t: string) {
-    try { await updatePhan(p.id, { tieu_de: t }); danhDauDoi(); setPhans((ps) => ps.map((x) => (x.id === p.id ? { ...x, tieu_de: t } : x))); flash(true, 'Đã lưu') }
+  async function doiTenPhan(n: NhomPhan<TaiLieuPhan>, t: string) {
+    const ids = new Set(n.cac.map((p) => p.id))
+    try { for (const id of ids) await updatePhan(id, { tieu_de: t }); danhDauDoi(); setPhans((ps) => ps.map((x) => (ids.has(x.id) ? { ...x, tieu_de: t } : x))); flash(true, 'Đã lưu') }
     catch (e: any) { flash(false, e.message ?? String(e)) }
   }
   function dong() { if (banInDoi.current || (d && !d.file_url)) useStore.getState().enqueueLinkGen(id, soTayRef.current ? 'so_tay' : 'de_thi'); onClose() }
@@ -640,7 +645,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
 
       <div className="flex min-h-0 flex-1">
         <aside className="w-[270px] shrink-0 overflow-auto border-r border-slate-200 bg-white p-3">
-          <CayDe soTay={laSoTay} ten={ten} phans={phans} cauCuaPhan={cauCuaPhan} nhanGoc={nhanGoc} nhomCua={nhomCua} loiCua={loiCua} ghiChu={ghiChu} oKho={(c) => oKhoCua(c)} onJump={jump} />
+          <CayDe soTay={laSoTay} ten={ten} nhoms={nhomPhans} cauCuaNhom={cauCuaNhom} nhanGoc={nhanGoc} nhomCua={nhomCua} loiCua={loiCua} ghiChu={ghiChu} oKho={(c) => oKhoCua(c)} onJump={jump} />
         </aside>
         <div className="min-h-0 min-w-0 flex-1 overflow-auto p-5">
           {nxDe.cua(monDe, id) && <div className="mb-3"><NhanXetCu hienChoSua t={nxDe.cua(monDe, id)} /></div>}
@@ -664,25 +669,28 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
               </div>
             </details>
 
-            {!caus ? <p className="text-sm text-slate-400">Đang tải câu…</p> : phans.map((p) => {
-              const cs = cauCuaPhan(p.id)
+            {!caus ? <p className="text-sm text-slate-400">Đang tải câu…</p> : nhomPhans.map((n) => {
+              const p = n.dau
+              const cs = cauCuaNhom(n)
+              // ↑↓ chỉ đổi chỗ trong cùng một dòng phần gốc ⇒ câu ở mép dòng phần thì khoá nút
+              const mep = (c: DeThiCau, i: number, h: -1 | 1) => cs[i + h]?.phan_id !== c.phan_id
               const hien = cs.filter((c) => !(chiCanXem && !canXem(c)) && !(chiChuaKho && (oKhoCua(c) || trungKho(c))))
               const nlCua = (c: DeThiCau) => nd[c.ma_cau]?.ngu_lieu ?? null
               return (
                 <div key={p.id} id={`p-${p.id}`} className="scroll-mt-3 overflow-hidden rounded-xl border border-indigo-200 bg-white">
                   <div className="flex flex-wrap items-center gap-2 bg-indigo-600 px-3 py-2 text-white">
-                    <input key={p.tieu_de ?? ''} defaultValue={p.tieu_de ?? ''} onBlur={(e) => { const v = e.target.value.trim(); if (v && v !== p.tieu_de) doiTenPhan(p, v) }}
+                    <input key={n.tieuDe} defaultValue={n.tieuDe} onBlur={(e) => { const v = e.target.value.trim(); if (v && v !== n.tieuDe) doiTenPhan(n, v) }}
                       onKeyDown={(e) => { if (e.key === 'Enter') (e.target as HTMLInputElement).blur() }} title="Bấm để sửa tên phần"
                       className="min-w-[200px] max-w-[420px] flex-1 rounded-md border border-transparent bg-transparent px-1.5 py-0.5 text-[14px] font-bold uppercase tracking-wide text-white outline-none placeholder:text-white/60 hover:border-white/40 focus:border-white focus:bg-white/10" />
                     <span className="text-[12px] text-white/80">{cs.length} câu</span>
                     <span className="ml-auto flex flex-wrap items-center gap-2">
                       <button onClick={() => setXemPhan(p.id)} disabled={!cs.length} title="Xem nhanh bản in CHỈ phần này" className="whitespace-nowrap rounded-md bg-white/15 px-2.5 py-1 text-[12px] font-medium text-white hover:bg-white/25 disabled:opacity-40">👁 Xem phần</button>
                       <button onClick={() => setThemVao(themVao === p.id ? null : p.id)} className="whitespace-nowrap rounded-md bg-white px-2.5 py-1 text-[12px] font-medium text-indigo-700 hover:bg-indigo-50">+ Thêm câu có sẵn trong kho</button>
-                      <button onClick={() => xoaPhan(p)} title="Xoá phần khỏi đề (câu vẫn còn trong kho)" className="text-[12px] text-white/70 hover:text-white">✕</button>
+                      <button onClick={() => xoaPhan(n)} title="Xoá phần khỏi đề (câu vẫn còn trong kho)" className="text-[12px] text-white/70 hover:text-white">✕</button>
                     </span>
                   </div>
                   <div className="space-y-3 p-3">
-                  {themVao === p.id && <ThemCauCoSan mon={d.mon} onPick={(ma, kho) => themCau(p.id, ma, kho)} />}
+                  {themVao === p.id && <ThemCauCoSan mon={d.mon} onPick={(ma, kho) => themCau(n.cac[n.cac.length - 1].id, ma, kho)} />}
                   {cs.length === 0 && <div className="text-[12px] italic text-slate-400">{laSoTay ? 'Mục chưa có bài — bấm 📓 trên thẻ câu ở Kho đề thi / kho bài tập, hoặc “+ Thêm câu có sẵn trong kho”.' : 'Phần chưa có câu — bấm “+ Thêm câu có sẵn trong kho”.'}</div>}
                   <div className="space-y-3">
                     {hien.map((c, k) => {
@@ -693,7 +701,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
                       const dauBai = gr && (k === 0 || nhomCua.get(hien[k - 1].ma_cau)?.nhan !== gr.nhan)
                       if (laBaiLuyen(c)) return (
                         <div key={c.ma_cau} id={`c-${c.ma_cau}`} className="scroll-mt-3">
-                          <TheBaiLuyen c={c} b={bl[c.ma_cau]} so={i + 1} nguon={nguon[c.ma_cau]} cfg={cfgBl} dau={i === 0} cuoi={i === cs.length - 1}
+                          <TheBaiLuyen c={c} b={bl[c.ma_cau]} so={i + 1} nguon={nguon[c.ma_cau]} cfg={cfgBl} dau={mep(c, i, -1)} cuoi={mep(c, i, 1)}
                             onBo={() => boCau(c)} onDoiCho={(h) => doiCho(c, h)} />
                         </div>
                       )
@@ -711,7 +719,7 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
                           {moiNl && <NguLieuBlock nl={nl[maNl!]} />}
                           <CauThe soTay={laSoTay} nguon={nguon[c.ma_cau]} daSoTay={daSoTay[c.ma_cau]} deId={id} khoi={d.khoi}
                             onDaDay={(tenSo, mas) => setDaSoTay((s) => { const r = { ...s }; for (const m of mas) r[m] = [...(r[m] ?? []), tenSo]; return r })} nx={nxCau.cua(monTuKho(c.kho), c.ma_cau)} onCanSua={(t) => { nxCau.vaNX(t); flash(true, `Đã gửi nhận xét ${c.ma_cau} — chờ Claude sửa`) }} c={c} mon={d.mon} so={i + 1} nd={nd[c.ma_cau]} tenDang={tenDang} moi={moi[c.ma_cau]} onChonMoi={() => setPickMoi({ c, duyet: false })} loi={loiCua.get(c.ma_cau) ?? []} ghiChu={ghiChu[c.ma_cau] ?? []} nhan={nhanGoc[c.ma_cau]} nhom={gr ? { y: gr.y, dan: gr.dan } : undefined}
-                            dau={i === 0} cuoi={i === cs.length - 1}
+                            dau={mep(c, i, -1)} cuoi={mep(c, i, 1)}
                             cot={ch.colByCau?.[c.ma_cau] ?? 1} onCot={(n) => luuCh({ colByCau: { [c.ma_cau]: n } })}
                             cheDo={ch.hinhCheDoByCau?.[c.ma_cau] ?? 'hien'} onCheDo={(v) => luuCh({ hinhCheDoByCau: { [c.ma_cau]: v } })}
                             onChonDang={(md) => setPick({ c, md })} onSua={(patch, localNd) => sua(c, patch, localNd)}
@@ -765,22 +773,23 @@ export function DeThiSoan({ id, onClose, tuKho, onSao }: { id: string; onClose: 
 }
 
 // Cây trái (như builder giáo trình): Phần → Câu, chấm màu = tình trạng (đỏ: chặn duyệt · vàng: cần xem · xanh: ổn). Bấm = nhảy tới.
-function CayDe({ soTay, ten, phans, cauCuaPhan, nhanGoc, nhomCua, loiCua, ghiChu, oKho, onJump }: {
+function CayDe({ soTay, ten, nhoms, cauCuaNhom, nhanGoc, nhomCua, loiCua, ghiChu, oKho, onJump }: {
   oKho?: (c: DeThiCau) => 'bai_tap' | 'test' | 'lop' | null | undefined   // câu đã vào kho nào (bảng duyệt, §18) — hiện biểu tượng kho cạnh tên câu
-  soTay?: boolean; ten: string; phans: TaiLieuPhan[]; cauCuaPhan: (pid: string) => DeThiCau[]; nhanGoc: Record<string, string>
+  soTay?: boolean; ten: string; nhoms: NhomPhan<TaiLieuPhan>[]; cauCuaNhom: (n: NhomPhan<TaiLieuPhan>) => DeThiCau[]; nhanGoc: Record<string, string>
   nhomCua: Map<string, { nhan: string; y: string }>; loiCua: Map<string, LoiDeThi[]>; ghiChu: Record<string, string[]>; onJump: (elId: string) => void
 }) {
   const item = 'flex w-full items-center gap-1.5 rounded px-2 py-1 text-left text-[13px] hover:bg-slate-100'
   return (
     <div>
       <div className="mb-2 truncate px-1 text-[13px] font-bold text-slate-700">{soTay ? '📓' : '📄'} {ten || (soTay ? 'Sổ tay' : 'Đề thi')}</div>
-      {phans.length === 0 && <div className="px-2 py-3 text-[12px] italic text-slate-400">Chưa có phần.</div>}
-      {phans.map((p) => {
-        const cs = cauCuaPhan(p.id)
+      {nhoms.length === 0 && <div className="px-2 py-3 text-[12px] italic text-slate-400">Chưa có phần.</div>}
+      {nhoms.map((n) => {
+        const p = n.dau
+        const cs = cauCuaNhom(n)
         return (
           <div key={p.id} className="mb-1">
             <button onClick={() => onJump(`p-${p.id}`)} className={`${item} font-semibold text-indigo-700`}>
-              <span className="min-w-0 flex-1 truncate">📑 {p.tieu_de}</span><span className="shrink-0 text-[11px] font-normal text-slate-300">{cs.length}</span>
+              <span className="min-w-0 flex-1 truncate">📑 {n.tieuDe}</span><span className="shrink-0 text-[11px] font-normal text-slate-300">{cs.length}</span>
             </button>
             <div className="ml-2 border-l border-slate-100 pl-1">
               {cs.map((c, i) => {

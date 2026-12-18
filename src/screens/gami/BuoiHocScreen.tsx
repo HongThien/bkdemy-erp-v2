@@ -20,6 +20,7 @@ import { listNhanSu, type NhanSu } from '../../lib/nhansu'
 import TruocBuoiTab from './TruocBuoiTab'
 import XepHangBuoi from './XepHangBuoi'
 import { listBdmMap, type CauHoi } from '../../lib/kho/api'
+import { tenPhanHienThi } from '../../lib/phanTuLuan'
 import { nhanhChonCuaKhoi, khoCuaMon } from '../../lib/tailieu'
 import { MathText, TenCT } from '../kho/ui'
 import SearchSelect from '../../components/SearchSelect'
@@ -1355,10 +1356,11 @@ export function LiveTab({ buoiId, roster, mon }: { buoiId: string; roster: BuoiH
   // ⭐ Bài gán từ ĐỀ THI (câu mang tên PHẦN của đề): nhóm + phát hành theo PHẦN (Phần I / II / III), không theo dạng —
   // một dạng rải ở nhiều phần của đề, mở theo dạng là lộ câu của phần chưa tới (CEO 02/10 "phát hành từng phần").
   const theoPhan = caus.some((c) => !!c.phan)
+  const tenPhan = tenPhanHienThi(caus.map((c) => c.phan))   // các phần "Tự luận - Câu N" liền nhau = một phần, khớp bản in (Thùy 18/12)
   const groups: { ma_dang: string; caus: BaiTestCau[] }[] = []
   let cur: { ma_dang: string; caus: BaiTestCau[] } | null = null
   for (const c of caus) {
-    const key = theoPhan ? (c.phan ?? '__none__') : (c.ma_dang ?? '__none__')
+    const key = theoPhan ? (tenPhan.get(c.phan ?? '') ?? c.phan ?? '__none__') : (c.ma_dang ?? '__none__')
     if (!cur || cur.ma_dang !== key) { cur = { ma_dang: key, caus: [] }; groups.push(cur) }
     cur.caus.push(c)
   }
