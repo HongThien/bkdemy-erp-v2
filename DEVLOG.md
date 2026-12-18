@@ -85111,3 +85111,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - Câu 3, 5, 6: đề ghi đủ hệ thức / cặp đồng dạng của ba đỉnh (a, b, c); lời giải đầy đủ cho một đỉnh, hai đỉnh kia ghi tương tự kèm cặp tam giác. Câu 4 vốn đã gồm cả ba đỉnh, chỉ rút bước 2. Hình câu 5 thêm đường cao CF.
 - Các hệ thức mới thêm đều kiểm toạ độ trong `hinh-a1.mjs`. Số câu không đổi (trực tâm 61, cả sổ tay 246).
 - **Câu 7, 8 sửa tiếp (Thùy: "bài gốc thì nên nhìn toàn diện", câu có kẻ thêm điểm thì thôi):** câu 7 hỏi cả ba tia phân giác rồi suy ra H là tâm nội tiếp; câu 8 thêm OB ⊥ DF, OC ⊥ DE (đã kiểm toạ độ), bỏ ô "Cách cho khác" vì nội dung đã vào đề. Câu 9 trở đi giữ nguyên. Quy ước ghi ở `k9-hk2-so-tay/brief-tram.md`.
+
+## 2026-12-19 — Sổ tay Hình 9 HK2: bổ đề theo quy tắc "phát biểu đủ các vai, chứng minh một vai" (Thùy: "các bổ đề cũng phải theo quy tắc này đó")
+- Phát biểu thêm vai còn thiếu: 5.1 (△IAD ∽ △IBC) · 5.3 (đủ bốn cặp góc là dấu hiệu) · 6.3 (góc NAC = ABC ở phía bên kia tiếp tuyến) · 7.1–7.3 (cặp tam giác con thứ hai) · 9.2 (B là điểm chính giữa cung còn lại) · 10.2 (P, Q đối xứng H qua CA, AB) · 10.3 (OB ⊥ DF, OC ⊥ DE). Hình 6.3, 10.2, 10.3 vẽ thêm điểm; phần thêm đều kiểm toạ độ.
+- Rút phần chứng minh lặp thành "tương tự": 1.2 · 1.3 · 5.2 · 8.2 · 8.3. Các bổ đề khác không có vai trùng nên giữ nguyên.
+- Lời giải của quyển trực tâm: 15/74 bài đã có lời giải trong ERP (`hinh_hoc_cau_hoi`, chờ duyệt), 59 bài chưa; 199 bài kho đề 2025–2026 chưa giải.

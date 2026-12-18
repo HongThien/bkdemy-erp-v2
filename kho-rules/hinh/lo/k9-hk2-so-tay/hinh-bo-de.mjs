@@ -142,12 +142,12 @@ const H = HINH_BO_DE
 // ── Nhóm 5. Phương tích ──
 {
   const O = [0, 0], R = 2, A = tr(O, R, 150), B = tr(O, R, 70), C = tr(O, R, -20), D = tr(O, R, -120), I = cat(A, C, B, D)
-  kiem(gan(dai(I, A) * dai(I, C), dai(I, B) * dai(I, D)) && gan(goc(I, A, B), goc(I, D, C)), 'bd5-1 IA·IC = IB·ID')
+  kiem(gan(dai(I, A) * dai(I, C), dai(I, B) * dai(I, D)) && gan(goc(I, A, B), goc(I, D, C)) && gan(goc(I, A, D), goc(I, B, C)), 'bd5-1 IA·IC = IB·ID, △IAD ∽ △IBC')
   const nen = () => ve({ A, B, C, D, I }, { them: vien(O, R) })
   H['bd5-1'] = nen().tron(O, R).dam(A, C).dam(B, D).net(A, B).net(D, C)
     .goc(A, B, C, 1, XANH, 20).goc(D, B, C, 1, XANH, 20)
     .diem('A:150 B:70 C:-20 D:-120 I:-90').xong()
-  kiem(gan(goc(A, B, D), goc(A, C, D)), 'bd5-3 ABD = ACD')
+  kiem(gan(goc(A, B, D), goc(A, C, D)) && gan(goc(A, C, B), goc(A, D, B)) && gan(goc(B, A, C), goc(B, D, C)) && gan(goc(C, A, D), goc(C, B, D)), 'bd5-3 bốn cặp góc')
   H['bd5-3'] = ve({ A, B, C, D }, { them: vien(O, R) }).tron(O, R, { mau: DO, dut: true, day: 1.4 }).daGiac([A, B, C, D]).doan(A, C).doan(B, D)
     .goc(B, A, D, 1, XANH, 20).goc(C, A, D, 1, XANH, 20)
     .diem('A:150 B:70 C:-20 D:-120').xong()
@@ -158,7 +158,7 @@ const H = HINH_BO_DE
 {
   const O = [0, 0], R = 2, A = tr(O, R, 110), B = tr(O, R, 60), C = tr(O, R, 10), D = tr(O, R, 240)
   const M = cat(A, D, B, C), N = cat(A, B, C, D)
-  kiem(gan(dai(M, A) * dai(M, D), dai(M, B) * dai(M, C)) && gan(dai(N, A) * dai(N, B), dai(N, C) * dai(N, D)), 'bd5-2 phương tích')
+  kiem(gan(dai(M, A) * dai(M, D), dai(M, B) * dai(M, C)) && gan(dai(N, A) * dai(N, B), dai(N, C) * dai(N, D)) && gan(goc(N, A, D), goc(N, C, B)), 'bd5-2 phương tích')
   kiem(dai(M, A) < dai(M, D) && dai(M, B) < dai(M, C), 'bd5-2 A giữa M, D; B giữa M, C')
   H['bd5-2'] = ve({ A, B, C, D, M, N }, { them: vien(O, R) })
     .tron(O, R).daGiac([A, B, C, D]).doan(M, A).doan(M, B).doan(N, B).doan(N, C)
@@ -186,11 +186,13 @@ const H = HINH_BO_DE
 {
   const O = [0, 0], R = 2, A = [0, -2], M = [3, -2], X2 = [-1.2, -2], B = tr(O, R, 15), C = tr(O, R, 145), D = [0, 2]
   kiem(gan(goc(M, A, B), goc(A, C, B)) && gan(goc(M, A, B), goc(A, D, B)), 'bd6-3 MAB = ACB = ADB')
-  H['bd6-3'] = ve({ A, B, C, D, O, M }, { them: [...vien(O, R), X2] })
-    .tron(O, R).doan(X2, M).doan(A, B).doan(A, C).doan(C, B).vuong(A, M, O)
+  const N = [-3, -2]
+  kiem(gan(goc(N, A, C), goc(A, B, C)) && gan(goc(N, A, C), goc(A, D, C)), 'bd6-3 NAC = ABC = ADC')
+  H['bd6-3'] = ve({ A, B, C, D, O, M, N }, { them: vien(O, R) })
+    .tron(O, R).doan(N, M).goc(A, N, C, 2, DO, 18).goc(B, C, A, 2, DO, 18).doan(A, B).doan(A, C).doan(C, B).vuong(A, M, O)
     .net(A, D).net(D, B).vuong(B, A, D, DO)
     .goc(A, M, B, 1, DO, 22).goc(C, A, B, 1, DO, 22).goc(D, A, B, 1, XANH, 22)
-    .diem('A:-90 B:10 C:150 D:90 O:180 M:-90').xong()
+    .diem('A:-90 B:10 C:150 D:90 O:180 M:-90 N:-90').xong()
   H['bd6-4'] = ve({ A, B, C, D, O, M }, { them: [...vien(O, R), X2] })
     .tron(O, R).do(X2, M).doan(A, B).doan(A, C).doan(C, B).vuong(A, M, O, DO)
     .net(A, D).net(D, B).vuong(B, A, D, DO)
@@ -223,21 +225,21 @@ const H = HINH_BO_DE
     .vung([A, B, diemA], mau).vung([M, N, diemM], mau).daGiac([A, B, C]).daGiac([M, N, P]).doan(A, diemA).doan(M, diemM)
   {
     const D = chan(A, B, C), Hh = chan(M, N, P)
-    kiem(gan(dai(A, D) / dai(M, Hh), dai(A, B) / dai(M, N)), 'bd7-1 AD/MH = AB/MN')
+    kiem(gan(dai(A, D) / dai(M, Hh), dai(A, B) / dai(M, N)) && gan(dai(C, D) / dai(P, Hh), dai(A, C) / dai(M, P)), 'bd7-1 AD/MH = AB/MN, △ACD ∽ △MPH')
     H['bd7-1'] = hai(D, Hh, ['D', 'H'], '#f9d5da').vuong(D, A, C).vuong(Hh, M, P)
       .goc(B, A, C, 1, XANH, 16).goc(N, M, P, 1, XANH, 12)
       .diem('A:90 B:-150 C:-30 D:-90 M:90 N:-150 P:-30 H:-90').xong()
   }
   {
     const E = chanPg(A, B, C), I = chanPg(M, N, P)
-    kiem(gan(goc(B, A, E), goc(N, M, I)) && gan(dai(A, E) / dai(M, I), dai(A, B) / dai(M, N)), 'bd7-2 ABE ∽ MNI')
+    kiem(gan(goc(B, A, E), goc(N, M, I)) && gan(dai(A, E) / dai(M, I), dai(A, B) / dai(M, N)) && gan(dai(C, E) / dai(P, I), dai(A, C) / dai(M, P)), 'bd7-2 ABE ∽ MNI, ACE ∽ MPI')
     H['bd7-2'] = hai(E, I, ['E', 'I'], '#f9d5da').goc(A, B, E, 1, XANH, 16).goc(A, E, C, 1, XANH, 20).goc(M, N, I, 1, XANH, 12).goc(M, I, P, 1, XANH, 15)
       .goc(B, A, C, 2, XANH, 14).goc(N, M, P, 2, XANH, 10)
       .diem('A:90 B:-150 C:-30 E:-90 M:90 N:-150 P:-30 I:-90').xong()
   }
   {
     const F = giua(B, C), K = giua(N, P)
-    kiem(gan(goc(B, A, F), goc(N, M, K)) && gan(dai(A, F) / dai(M, K), dai(A, B) / dai(M, N)), 'bd7-3 ABF ∽ MNK')
+    kiem(gan(goc(B, A, F), goc(N, M, K)) && gan(dai(A, F) / dai(M, K), dai(A, B) / dai(M, N)) && gan(dai(C, F) / dai(P, K), dai(A, C) / dai(M, P)), 'bd7-3 ABF ∽ MNK, ACF ∽ MPK')
     H['bd7-3'] = hai(F, K, ['F', 'K'], '#f9d5da').gach(B, F).gach(F, C).gach(N, K, 2).gach(K, P, 2)
       .goc(B, A, C, 1, XANH, 16).goc(N, M, P, 1, XANH, 12)
       .diem('A:90 B:-150 C:-30 F:-90 M:90 N:-150 P:-30 K:-90').xong()
@@ -300,7 +302,7 @@ const H = HINH_BO_DE
 // ── Nhóm 9. Đường kính và dây cung ──
 {
   const O = [0, 0], R = 2, A = [-2, 0], B = [2, 0], Hh = [-0.8, 0], C = [-0.8, Math.sqrt(4 - 0.64)], D = [-0.8, -Math.sqrt(4 - 0.64)], E = tr(O, R, 20)
-  kiem(gan(dai(Hh, C), dai(Hh, D)) && gan(goc(A, C, D), goc(A, E, C)) && gan(goc(A, E, C), goc(A, E, D)), 'bd9 HC = HD, ACD = AEC = AED')
+  kiem(gan(dai(Hh, C), dai(Hh, D)) && gan(goc(A, C, D), goc(A, E, C)) && gan(goc(A, E, C), goc(A, E, D)) && gan(goc(A, D, C), goc(A, E, C)) && gan(dai(B, C), dai(B, D)), 'bd9 HC = HD, ACD = AEC = AED')
   H['bd9-1'] = ve({ A, B, C, D, O, H: Hh }, { them: vien(O, R) })
     .tron(O, R).dam(A, B).dam(C, D).doan(O, C).doan(O, D).vuong(Hh, B, C).gach(Hh, C, 1, DO).gach(Hh, D, 1, DO)
     .diem('A:180 B:0 C:100 D:-100 O:-60 H:-140').xong()
@@ -320,18 +322,23 @@ const H = HINH_BO_DE
     .tron(O, R).daGiac([A, B, C]).doan(B, E).doan(C, F).vuong(E, B, C).vuong(F, C, A).net(A, K)
     .do(B, K).do(C, K).do(Hh, K).do(O, M).do(A, Hh).vuong(M, O, C, DO)
     .diem('A:100 B:210 C:-20 H:160 K:-80 M:-90 O:20 E:30 F:150').xong()
-  H['bd10-2'] = ve({ A, B, C, H: Hh, D, G }, { them: vien(O, R) })
-    .tron(O, R).daGiac([A, B, C]).doan(A, G).doan(B, Hh).doan(B, G).vuong(D, C, A)
+  const P = doiXung(Hh, A, C), Q = doiXung(Hh, A, B)
+  kiem(gan(dai(O, P), R) && gan(dai(O, Q), R) && thang(B, E, P) && thang(C, F, Q) && gan(goc(P, C, A), goc(Hh, C, A)) && gan(goc(Q, A, B), goc(Hh, A, B)), 'bd10-2 P, Q đối xứng H qua CA, AB')
+  H['bd10-2'] = ve({ A, B, C, H: Hh, D, E, F, G, P, Q }, { them: vien(O, R) })
+    .tron(O, R).daGiac([A, B, C]).doan(A, G).doan(B, P).doan(C, Q).doan(B, G).vuong(D, C, A).vuong(E, B, C).vuong(F, C, A)
+    .gach(E, Hh, 2, DO).gach(E, P, 2, DO).gach(F, Hh, 3, DO).gach(F, Q, 3, DO)
     .goc(B, C, Hh, 1, XANH, 26).goc(B, G, C, 1, XANH, 30).gach(D, Hh, 1, DO).gach(D, G, 1, DO)
-    .diem('A:100 B:210 C:-20 H:160 D:-60 G!:-90').xong()
+    .diem('A:100 B:210 C:-20 H:160 D:-60 E:60 F:130 P!:40 Q!:150 G!:-90').xong()
 }
 {
   const O = [0, 0], R = 2, A = tr(O, R, 105), B = tr(O, R, 212), C = tr(O, R, 332), E = chan(B, A, C), F = chan(C, A, B)
   const K = [-A[0], -A[1]]
   kiem(gan((E[0] - F[0]) * A[0] + (E[1] - F[1]) * A[1], 0), 'bd10-3 OA ⊥ EF')
+  const D = chan(A, B, C)
+  kiem(vgoc(O, B, D, F) && vgoc(O, C, D, E), 'bd10-3 OB ⊥ DF, OC ⊥ DE')
   kiem(gan(goc(A, E, F), goc(A, B, C)) && gan(goc(A, B, C), goc(A, K, C)) && gan(goc(A, C, K), 90), 'bd10-3 góc AEF = ABC = AKC, ACK = 90')
-  H['bd10-3'] = ve({ A, B, C, O, E, F, K }, { them: vien(O, R) })
-    .tron(O, R).daGiac([A, B, C]).doan(B, E).doan(C, F).vuong(E, B, C).vuong(F, C, A).doan(E, F)
+  H['bd10-3'] = ve({ A, B, C, D, O, E, F, K }, { them: vien(O, R) })
+    .tron(O, R).daGiac([A, B, C]).nhat(A, D).doan(B, E).doan(C, F).vuong(E, B, C).vuong(F, C, A).doan(E, F)
     .net(O, K).net(K, C).vuong(C, A, K, DO).do(O, A).goc(E, A, F, 1, XANH, 16).goc(B, A, C, 1, XANH, 20).goc(K, A, C, 1, XANH, 18)
-    .diem('A:100 B:210 C:-20 O:20 E:20 F:160 K:-80').xong()
+    .diem('A:100 B:210 C:-20 D:-110 O:20 E:20 F:160 K:-80').xong()
 }

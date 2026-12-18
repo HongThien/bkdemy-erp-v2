@@ -48,10 +48,9 @@ Khi đó bốn điểm $A$, $B$, $C$, $D$ cùng thuộc đường tròn đườn
 Chứng minh $A$, $B$, $C$, $D$ cùng thuộc đường tròn đường kính $AC$.
 Bài giải:
 Gọi $I$ là trung điểm của $AC$.
-Bước 1: $IB=IA=IC$
+Bước 1: $IA=IB=IC=ID$
 - $\triangle ABC$ vuông tại $B$ $\Rightarrow IB=\dfrac{AC}{2}$ (bổ đề 1.1)
-Bước 2: $ID=IA=IC$
-- $\triangle ADC$ vuông tại $D$ $\Rightarrow ID=\dfrac{AC}{2}$ (bổ đề 1.1)
+- Tương tự, $\triangle ADC$ vuông tại $D$ $\Rightarrow ID=\dfrac{AC}{2}$
 Vậy $IA=IB=IC=ID$ $\Rightarrow A$, $B$, $C$, $D$ cùng thuộc đường tròn tâm $I$ đường kính $AC$.
 
 ##TC Bổ đề 1.3 — Trung tuyến bằng nửa cạnh (đảo)
@@ -66,8 +65,7 @@ Bài giải:
 Bước 1: $\widehat{BAC}=\widehat{B}+\widehat{C}$
 - $MA=MB=\dfrac{BC}{2}$ $\Rightarrow\triangle MAB$ cân tại $M$
 - $\Rightarrow\widehat{MAB}=\widehat{B}$
-- $MA=MC=\dfrac{BC}{2}$ $\Rightarrow\triangle MAC$ cân tại $M$
-- $\Rightarrow\widehat{MAC}=\widehat{C}$
+- Tương tự, $MA=MC=\dfrac{BC}{2}$ $\Rightarrow\widehat{MAC}=\widehat{C}$
 - $\widehat{BAC}=\widehat{MAB}+\widehat{MAC}=\widehat{B}+\widehat{C}$
 Bước 2: $\widehat{BAC}=90^\circ$
 - $\widehat{BAC}+\widehat{B}+\widehat{C}=180^\circ$ $\Rightarrow 2\,\widehat{BAC}=180^\circ$
@@ -281,16 +279,17 @@ Cả nhóm này không có trong sách giáo khoa: khi viết bài thì chứng 
 
 ##TC Bổ đề 5.1 — Phương tích (hai dây cắt nhau)
 Cho tứ giác $ABCD$ nội tiếp đường tròn, $AC$ cắt $BD$ tại $I$.
-Khi đó $IA\cdot IC=IB\cdot ID$.
+Khi đó $\triangle IAB\backsim\triangle IDC$, $\triangle IAD\backsim\triangle IBC$ và $IA\cdot IC=IB\cdot ID$.
 
 [HÌNH: bd5-1]
 
 ##VD Chứng minh
-Chứng minh $IA\cdot IC=IB\cdot ID$.
+Chứng minh $\triangle IAB\backsim\triangle IDC$, $\triangle IAD\backsim\triangle IBC$ và $IA\cdot IC=IB\cdot ID$.
 Bài giải:
 Bước 1: $\triangle IAB\backsim\triangle IDC$
 - $\widehat{IAB}=\widehat{CAB}=\widehat{CDB}=\widehat{IDC}$ (góc nội tiếp cùng chắn cung $\overset\frown{BC}$)
 - $\widehat{AIB}=\widehat{DIC}$ (đối đỉnh) $\Rightarrow\triangle IAB\backsim\triangle IDC$ (g.g)
+- Chứng minh tương tự (hai góc cùng chắn cung $\overset\frown{CD}$) $\Rightarrow\triangle IAD\backsim\triangle IBC$ (g.g)
 Bước 2: Lập tỉ số
 - $\triangle IAB\backsim\triangle IDC$ $\Rightarrow\dfrac{IA}{ID}=\dfrac{IB}{IC}$
 Vậy $IA\cdot IC=IB\cdot ID$.
@@ -303,7 +302,7 @@ Nếu $MT$ là tiếp tuyến ($T$ là tiếp điểm) thì $MT^2=MA\cdot MD$ (b
 [HÌNH: bd5-2]
 
 ##VD Chứng minh
-Chứng minh $MA\cdot MD=MB\cdot MC$ khi $M$ nằm ngoài đường tròn ($A$ nằm giữa $M$ và $D$, $B$ nằm giữa $M$ và $C$).
+Chứng minh $MA\cdot MD=MB\cdot MC$ và $NA\cdot NB=NC\cdot ND$ ($A$ nằm giữa $M$ và $D$, $B$ nằm giữa $M$ và $C$).
 Bài giải:
 Bước 1: $\triangle MAB\backsim\triangle MCD$
 - $\widehat{MAB}=\widehat{BCD}$ (cùng bù với $\widehat{BAD}$, tứ giác $ABCD$ nội tiếp), tức $\widehat{MAB}=\widehat{MCD}$
@@ -311,17 +310,20 @@ Bước 1: $\triangle MAB\backsim\triangle MCD$
 Bước 2: Lập tỉ số
 - $\triangle MAB\backsim\triangle MCD$ $\Rightarrow\dfrac{MA}{MC}=\dfrac{MB}{MD}$
 - $\Rightarrow MA\cdot MD=MB\cdot MC$
-Vậy $MA\cdot MD=MB\cdot MC$; chứng minh tương tự $NA\cdot NB=NC\cdot ND$.
+Bước 3: Điểm $N$, chứng minh tương tự
+- $\triangle NAD\backsim\triangle NCB$ (g.g) $\Rightarrow NA\cdot NB=NC\cdot ND$
+Vậy $MA\cdot MD=MB\cdot MC$ và $NA\cdot NB=NC\cdot ND$.
 
 ##TC Bổ đề 5.3 — Dấu hiệu tứ giác nội tiếp
 Cho tứ giác $ABCD$ có $\widehat{ABD}=\widehat{ACD}$ (hai đỉnh kề $B$, $C$ cùng nhìn cạnh $AD$ dưới hai góc bằng nhau).
 Khi đó $ABCD$ nội tiếp, do đó $\widehat{ACB}=\widehat{ADB}$, $\widehat{BAC}=\widehat{BDC}$, $\widehat{CAD}=\widehat{CBD}$.
+Mỗi cặp góc bằng nhau sau cũng là một dấu hiệu: $\widehat{ACB}=\widehat{ADB}$ (cùng nhìn cạnh $AB$) · $\widehat{BAC}=\widehat{BDC}$ (cùng nhìn cạnh $BC$) · $\widehat{CAD}=\widehat{CBD}$ (cùng nhìn cạnh $CD$).
 Ngược lại, tứ giác nội tiếp thì các góc nội tiếp cùng chắn một cung bằng nhau · hai góc đối bù nhau · góc ngoài bằng góc trong đối diện.
 
 [HÌNH: bd5-3]
 
 ##VD Chứng minh
-Chứng minh tứ giác $ABCD$ nội tiếp.
+Chứng minh tứ giác $ABCD$ nội tiếp khi $\widehat{ABD}=\widehat{ACD}$ (ba cặp góc còn lại: chứng minh tương tự).
 Bài giải:
 Gọi $C'$ là giao điểm thứ hai của tia $AC$ với đường tròn ngoại tiếp $\triangle ABD$.
 Bước 1: $\widehat{AC'D}=\widehat{ACD}$
@@ -406,11 +408,12 @@ Vậy $\widehat{BAM}=\widehat{BCA}$.
 ##TC Bổ đề 6.3 — Góc tạo bởi tiếp tuyến và dây
 Cho $\triangle ABC$ nội tiếp $(O)$, $MA$ là tiếp tuyến của $(O)$ tại $A$ ($M$ và $C$ nằm khác phía đối với $AB$).
 Khi đó $\widehat{MAB}=\widehat{ACB}$.
+Ở phía bên kia, $N$ thuộc tia đối của tia $AM$ thì $\widehat{NAC}=\widehat{ABC}$.
 
 [HÌNH: bd6-3]
 
 ##VD Chứng minh
-Chứng minh $\widehat{MAB}=\widehat{ACB}$.
+Chứng minh $\widehat{MAB}=\widehat{ACB}$ và $\widehat{NAC}=\widehat{ABC}$.
 Bài giải:
 Kẻ đường kính $AD$ của $(O)$.
 Bước 1: $\widehat{MAB}=\widehat{ADB}$
@@ -419,7 +422,9 @@ Bước 1: $\widehat{MAB}=\widehat{ADB}$
 - $\Rightarrow\widehat{MAB}=\widehat{ADB}$
 Bước 2: $\widehat{ADB}=\widehat{ACB}$
 - $\widehat{ADB}=\widehat{ACB}$ (góc nội tiếp cùng chắn cung $\overset\frown{AB}$)
-Vậy $\widehat{MAB}=\widehat{ACB}$.
+Bước 3: Chứng minh tương tự
+- $\widehat{NAC}=\widehat{ADC}$ (cùng phụ với $\widehat{CAD}$), $\widehat{ADC}=\widehat{ABC}$ (góc nội tiếp cùng chắn cung $\overset\frown{AC}$) $\Rightarrow\widehat{NAC}=\widehat{ABC}$
+Vậy $\widehat{MAB}=\widehat{ACB}$ và $\widehat{NAC}=\widehat{ABC}$.
 
 ##TC Bổ đề 6.4 — Dấu hiệu tiếp tuyến (từ góc)
 Cho $\triangle ABC$ nội tiếp $(O)$, điểm $M$ nằm ngoài $(O)$ ($M$ và $C$ nằm khác phía đối với $AB$) sao cho $\widehat{MAB}=\widehat{ACB}$.
@@ -483,47 +488,53 @@ Hay gặp nhất: $\triangle AEF\backsim\triangle ABC$ ($E$, $F$ là chân đư�
 
 ##TC Bổ đề 7.1 — Đường cao tương ứng
 Cho $\triangle ABC\backsim\triangle MNP$, $AD$ và $MH$ là hai đường cao.
-Khi đó $\triangle ABD\backsim\triangle MNH$ và $\dfrac{AD}{MH}=\dfrac{AB}{MN}$.
+Khi đó $\triangle ABD\backsim\triangle MNH$, $\triangle ACD\backsim\triangle MPH$ và $\dfrac{AD}{MH}=\dfrac{AB}{MN}$.
 
 [HÌNH: bd7-1]
 
 ##VD Chứng minh
-Chứng minh $\triangle ABD\backsim\triangle MNH$.
+Chứng minh $\triangle ABD\backsim\triangle MNH$ và $\triangle ACD\backsim\triangle MPH$.
 Bài giải:
-Bước 1: Hai cặp góc bằng nhau
+Bước 1: $\triangle ABD\backsim\triangle MNH$
 - $\widehat{B}=\widehat{N}$ (hai tam giác đồng dạng)
-- $\widehat{ADB}=\widehat{MHN}=90^\circ$
-Vậy $\triangle ABD\backsim\triangle MNH$ (g.g), suy ra $\dfrac{AD}{MH}=\dfrac{AB}{MN}$.
+- $\widehat{ADB}=\widehat{MHN}=90^\circ$ $\Rightarrow\triangle ABD\backsim\triangle MNH$ (g.g)
+Bước 2: Chứng minh tương tự
+- $\widehat{C}=\widehat{P}$ $\Rightarrow\triangle ACD\backsim\triangle MPH$ (g.g)
+Vậy có hai cặp tam giác đồng dạng, suy ra $\dfrac{AD}{MH}=\dfrac{AB}{MN}$.
 
 ##TC Bổ đề 7.2 — Phân giác tương ứng
 Cho $\triangle ABC\backsim\triangle MNP$, $AE$ và $MI$ là hai đường phân giác.
-Khi đó $\triangle ABE\backsim\triangle MNI$ và $\dfrac{AE}{MI}=\dfrac{AB}{MN}$.
+Khi đó $\triangle ABE\backsim\triangle MNI$, $\triangle ACE\backsim\triangle MPI$ và $\dfrac{AE}{MI}=\dfrac{AB}{MN}$.
 
 [HÌNH: bd7-2]
 
 ##VD Chứng minh
-Chứng minh $\triangle ABE\backsim\triangle MNI$.
+Chứng minh $\triangle ABE\backsim\triangle MNI$ và $\triangle ACE\backsim\triangle MPI$.
 Bài giải:
-Bước 1: Hai cặp góc bằng nhau
+Bước 1: $\triangle ABE\backsim\triangle MNI$
 - $\widehat{B}=\widehat{N}$ (hai tam giác đồng dạng)
-- $\widehat{BAE}=\dfrac{\widehat{BAC}}{2}=\dfrac{\widehat{NMP}}{2}=\widehat{NMI}$ (phân giác)
-Vậy $\triangle ABE\backsim\triangle MNI$ (g.g), suy ra $\dfrac{AE}{MI}=\dfrac{AB}{MN}$.
+- $\widehat{BAE}=\dfrac{\widehat{BAC}}{2}=\dfrac{\widehat{NMP}}{2}=\widehat{NMI}$ (phân giác) $\Rightarrow\triangle ABE\backsim\triangle MNI$ (g.g)
+Bước 2: Chứng minh tương tự
+- $\widehat{C}=\widehat{P}$, $\widehat{CAE}=\widehat{PMI}$ $\Rightarrow\triangle ACE\backsim\triangle MPI$ (g.g)
+Vậy có hai cặp tam giác đồng dạng, suy ra $\dfrac{AE}{MI}=\dfrac{AB}{MN}$.
 
 ##TC Bổ đề 7.3 — Trung tuyến tương ứng
 Cho $\triangle ABC\backsim\triangle MNP$, $AF$ và $MK$ là hai đường trung tuyến.
-Khi đó $\triangle ABF\backsim\triangle MNK$ (và $\triangle AFC\backsim\triangle MKP$), $\dfrac{AF}{MK}=\dfrac{AB}{MN}$.
+Khi đó $\triangle ABF\backsim\triangle MNK$, $\triangle ACF\backsim\triangle MPK$ và $\dfrac{AF}{MK}=\dfrac{AB}{MN}$.
 
 [HÌNH: bd7-3]
 
 ##VD Chứng minh
-Chứng minh $\triangle ABF\backsim\triangle MNK$.
+Chứng minh $\triangle ABF\backsim\triangle MNK$ và $\triangle ACF\backsim\triangle MPK$.
 Bài giải:
 Bước 1: $\dfrac{AB}{MN}=\dfrac{BF}{NK}$
 - $\triangle ABC\backsim\triangle MNP$ $\Rightarrow\dfrac{AB}{MN}=\dfrac{BC}{NP}$
 - $BF=\dfrac{BC}{2}$, $NK=\dfrac{NP}{2}$ $\Rightarrow\dfrac{AB}{MN}=\dfrac{BF}{NK}$
-Bước 2: Góc xen giữa
-- $\widehat{B}=\widehat{N}$ (hai tam giác đồng dạng)
-Vậy $\triangle ABF\backsim\triangle MNK$ (c.g.c).
+Bước 2: $\triangle ABF\backsim\triangle MNK$
+- $\widehat{B}=\widehat{N}$ (hai tam giác đồng dạng) $\Rightarrow\triangle ABF\backsim\triangle MNK$ (c.g.c)
+Bước 3: Chứng minh tương tự
+- $\dfrac{AC}{MP}=\dfrac{CF}{PK}$, $\widehat{C}=\widehat{P}$ $\Rightarrow\triangle ACF\backsim\triangle MPK$ (c.g.c)
+Vậy có hai cặp tam giác đồng dạng, suy ra $\dfrac{AF}{MK}=\dfrac{AB}{MN}$.
 
 ### 1.8. Bổ đề tam giác xoay
 
@@ -564,7 +575,7 @@ Chứng minh $DM\perp DN$.
 Bài giải:
 Bước 1: $\widehat{MDA}=\widehat{NDC}$
 - $\triangle ABD$ vuông tại $D$ $\Rightarrow MD=MA$ (trung tuyến ứng với cạnh huyền) $\Rightarrow\widehat{MDA}=\widehat{MAD}=\widehat{BAD}$
-- $\triangle CHD$ vuông tại $D$ $\Rightarrow ND=NC$ (trung tuyến ứng với cạnh huyền) $\Rightarrow\widehat{NDC}=\widehat{NCD}=\widehat{HCD}$
+- Tương tự, $\triangle CHD$ vuông tại $D$ $\Rightarrow\widehat{NDC}=\widehat{HCD}$
 - $\widehat{BAD}=\widehat{HCD}$ $\Rightarrow\widehat{MDA}=\widehat{NDC}$
 Bước 2: $\widehat{MDN}=90^\circ$
 - $\widehat{MDN}=\widehat{MDA}+\widehat{ADN}=\widehat{NDC}+\widehat{ADN}=\widehat{ADC}=90^\circ$
@@ -581,7 +592,7 @@ Chứng minh $DE\perp DF$.
 Bài giải:
 Bước 1: $\widehat{EDA}=\widehat{FDC}$
 - $\widehat{EDA}=90^\circ-\widehat{EAD}=90^\circ-\widehat{BAD}$ ($\triangle AED$ vuông tại $E$)
-- $\widehat{FDC}=90^\circ-\widehat{FCD}=90^\circ-\widehat{HCD}$ ($\triangle CFD$ vuông tại $F$)
+- Tương tự, $\widehat{FDC}=90^\circ-\widehat{HCD}$ ($\triangle CFD$ vuông tại $F$)
 - $\widehat{BAD}=\widehat{HCD}$ $\Rightarrow\widehat{EDA}=\widehat{FDC}$
 Bước 2: $\widehat{EDF}=90^\circ$
 - $\widehat{EDF}=\widehat{EDA}+\widehat{ADF}=\widehat{FDC}+\widehat{ADF}=\widehat{ADC}=90^\circ$
@@ -666,20 +677,22 @@ Vậy $AB\perp CD$ khi và chỉ khi $HC=HD$.
 
 ##TC Bổ đề 9.2 — Điểm chính giữa cung
 Cho $(O)$, đường kính $AB$ vuông góc với dây $CD$; điểm $E$ thuộc cung $CD$ không chứa $A$.
-Khi đó $A$ là điểm chính giữa của cung $CD$: $AC=AD$, $\widehat{ACD}=\widehat{AEC}$ và tia $EA$ là phân giác của $\widehat{CED}$.
+Khi đó $A$ là điểm chính giữa của cung $CD$: $AC=AD$, $\widehat{ACD}=\widehat{ADC}=\widehat{AEC}=\widehat{AED}$ và tia $EA$ là phân giác của $\widehat{CED}$.
+Tương tự, $B$ là điểm chính giữa của cung $CD$ còn lại: $BC=BD$.
 
 [HÌNH: bd9-2]
 
 ##VD Chứng minh
-Chứng minh $\widehat{ACD}=\widehat{AEC}$ và $EA$ là phân giác của $\widehat{CED}$.
+Chứng minh $AC=AD$, $\widehat{ACD}=\widehat{ADC}=\widehat{AEC}=\widehat{AED}$ và $EA$ là phân giác của $\widehat{CED}$.
 Bài giải:
 Bước 1: $\overset\frown{AC}=\overset\frown{AD}$
 - $AB$ vuông góc với $CD$ tại trung điểm của $CD$ (đường kính vuông góc với dây) $\Rightarrow AC=AD$
-- $\Rightarrow\overset\frown{AC}=\overset\frown{AD}$
-Bước 2: $\widehat{ACD}=\widehat{AEC}=\widehat{AED}$
+- $\Rightarrow\overset\frown{AC}=\overset\frown{AD}$; tương tự $BC=BD$
+Bước 2: $\widehat{ACD}=\widehat{ADC}=\widehat{AEC}=\widehat{AED}$
+- $AC=AD$ $\Rightarrow\triangle ACD$ cân tại $A$ $\Rightarrow\widehat{ACD}=\widehat{ADC}$
 - $\widehat{ACD}$, $\widehat{AEC}$ là hai góc nội tiếp chắn hai cung bằng nhau $\overset\frown{AD}$, $\overset\frown{AC}$ $\Rightarrow\widehat{ACD}=\widehat{AEC}$
 - $\widehat{AED}$ chắn cung $\overset\frown{AD}=\overset\frown{AC}$ $\Rightarrow\widehat{AED}=\widehat{AEC}$
-Vậy $\widehat{ACD}=\widehat{AEC}$ và $EA$ là phân giác của $\widehat{CED}$.
+Vậy $\widehat{ACD}=\widehat{ADC}=\widehat{AEC}=\widehat{AED}$ và $EA$ là phân giác của $\widehat{CED}$.
 
 ### 1.10. Bổ đề trực tâm
 
@@ -709,13 +722,13 @@ Bước 3: $AH=2\,OM$
 Vậy $AH=2\,OM$.
 
 ##TC Bổ đề 10.2 — Điểm đối xứng của trực tâm qua một cạnh
-Cho $\triangle ABC$ nhọn nội tiếp $(O)$, $H$ là trực tâm, $AD$ là đường cao, tia $AD$ cắt $(O)$ tại $G$.
-Khi đó $G$ đối xứng với $H$ qua $BC$.
+Cho $\triangle ABC$ nhọn nội tiếp $(O)$, ba đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$; các tia $AD$, $BE$, $CF$ cắt $(O)$ lần lượt tại $G$, $P$, $Q$.
+Khi đó $G$, $P$, $Q$ lần lượt đối xứng với $H$ qua $BC$, $CA$, $AB$.
 
 [HÌNH: bd10-2]
 
 ##VD Chứng minh
-Chứng minh $DH=DG$.
+Chứng minh $DH=DG$, $EH=EP$, $FH=FQ$.
 Bài giải:
 Bước 1: $\widehat{GBC}=\widehat{HBC}$
 - $\widehat{GBC}=\widehat{GAC}$ (góc nội tiếp cùng chắn cung $\overset\frown{GC}$)
@@ -724,24 +737,29 @@ Bước 1: $\widehat{GBC}=\widehat{HBC}$
 Bước 2: $DH=DG$
 - $\triangle BHG$ có $BD$ vừa là đường cao vừa là phân giác $\Rightarrow\triangle BHG$ cân tại $B$
 - $\Rightarrow BD$ cũng là trung tuyến $\Rightarrow DH=DG$
-Vậy $G$ đối xứng với $H$ qua $BC$.
+Bước 3: Điểm $P$ và điểm $Q$, chứng minh tương tự
+- $\widehat{PCA}=\widehat{HCA}$ $\Rightarrow EH=EP$; $\widehat{QAB}=\widehat{HAB}$ $\Rightarrow FH=FQ$
+Vậy $G$, $P$, $Q$ lần lượt đối xứng với $H$ qua $BC$, $CA$, $AB$.
 
 ##TC Bổ đề 10.3 — Bán kính qua đỉnh vuông góc với đường nối chân hai đường cao
-Cho $\triangle ABC$ nhọn nội tiếp $(O)$, hai đường cao $BE$, $CF$.
-Khi đó $OA\perp EF$ (tiếp tuyến tại $A$ song song với $EF$).
-Kết quả vẫn đúng khi $E$, $F$ là hai điểm bất kì trên $AC$, $AB$ mà $BCEF$ nội tiếp — ví dụ $E$, $F$ là hình chiếu của chân đường cao $D$ lên $AC$, $AB$ (mô hình E).
+Cho $\triangle ABC$ nhọn nội tiếp $(O)$, ba đường cao $AD$, $BE$, $CF$.
+Khi đó $OA\perp EF$, $OB\perp DF$, $OC\perp DE$ (tiếp tuyến tại $A$, $B$, $C$ lần lượt song song với $EF$, $DF$, $DE$).
+Kết quả $OA\perp EF$ vẫn đúng khi $E$, $F$ là hai điểm bất kì trên $AC$, $AB$ mà $BCEF$ nội tiếp — ví dụ $E$, $F$ là hình chiếu của chân đường cao $D$ lên $AC$, $AB$ (mô hình E).
 
 [HÌNH: bd10-3]
 
 ##VD Chứng minh
-Chứng minh $OA\perp EF$.
+Chứng minh $OA\perp EF$, $OB\perp DF$, $OC\perp DE$.
 Bài giải:
 Kẻ đường kính $AK$ của $(O)$.
 Bước 1: $\widehat{AEF}=\widehat{AKC}$
 - $\widehat{BEC}=\widehat{BFC}=90^\circ$ $\Rightarrow B$, $C$, $E$, $F$ cùng thuộc đường tròn đường kính $BC$ (trung tuyến ứng với cạnh huyền)
 - $\widehat{AEF}=\widehat{ABC}$ (cùng bù với $\widehat{FEC}$, tứ giác $BCEF$ nội tiếp)
 - $\widehat{ABC}=\widehat{AKC}$ (góc nội tiếp cùng chắn cung $\overset\frown{AC}$) $\Rightarrow\widehat{AEF}=\widehat{AKC}$
-Bước 2: $\widehat{AEF}+\widehat{KAC}=90^\circ$
+Bước 2: $OA\perp EF$
 - $\widehat{ACK}=90^\circ$ (góc nội tiếp chắn nửa đường tròn) $\Rightarrow\widehat{AKC}+\widehat{KAC}=90^\circ$
-- $\Rightarrow\widehat{AEF}+\widehat{KAC}=90^\circ$ (bước 1)
-Vậy $AK\perp EF$, tức $OA\perp EF$.
+- $\Rightarrow\widehat{AEF}+\widehat{KAC}=90^\circ$ (bước 1) $\Rightarrow AK\perp EF$, tức $OA\perp EF$
+Bước 3: Đỉnh $B$ và đỉnh $C$, chứng minh tương tự
+- $ACDF$ nội tiếp, kẻ đường kính của $(O)$ qua $B$ $\Rightarrow OB\perp DF$
+- $ABDE$ nội tiếp, kẻ đường kính của $(O)$ qua $C$ $\Rightarrow OC\perp DE$
+Vậy $OA\perp EF$, $OB\perp DF$, $OC\perp DE$.
