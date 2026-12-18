@@ -10,7 +10,7 @@
 > **Hai thứ của Hình không nằm ở đây:** luật **giải · trình bày · tách ý · vẽ hình** ở `spec-giai-bai.md` Phần B (máy `scripts/kho/cat-luat.mjs` cắt luật phát cho trạm giải đọc thẳng file đó) · Hình **giải tích** (vectơ, toạ độ, lượng giác) đi theo khuôn Đại, ở `spec-ban-do-toan.md`. Các mẩu khác: bảng §F1.
 
 ## MỤC LỤC
-- **Phần A — Kiến trúc mới:** A1 vì sao · A2 từ dùng · A3 luật lõi · A4 danh mục dạng (tạm gác) · A5 kho · **A5b chuỗi nhóm bài (lý thuyết) và kho bài tập** · A6 soạn tài liệu · A7 đánh giá · A8 bài nhiều ý của Đại · A9 dữ liệu · A10 thứ tự làm · A11 luật cũ sẽ bị thay · A12 chờ Thùy
+- **Phần A — Kiến trúc mới:** A1 vì sao · A2 từ dùng · A3 luật lõi · A4 bài học · A5 kho · **A5b chuỗi nhóm bài (lý thuyết) và kho bài tập** · A6 soạn tài liệu · A7 đánh giá · A8 bài nhiều ý của Đại · A9 dữ liệu · A10 thứ tự làm · A11 luật cũ sẽ bị thay · A12 chờ Thùy
 - **Phần B — Bản đồ và kho đang chạy:** B7 vùng chung · B9 Hình–Học · B10 Hình–Luyện (cây mô hình) · B12b việc chờ lệnh
 - **Phần C — Đánh giá đang chạy** · **Phần D — Mô hình trong bổ trợ yếu** · **Phần E — Duyệt câu Hình trên màn đề** · **Phần F — Luật Hình còn ở file khác**
 
@@ -43,58 +43,39 @@ Ví dụ: `HHB001327` (K9) gồm a) bốn điểm cùng thuộc đường tròn 
 | **Nhóm bài** | một chùm bài tương tự, liên kết chặt; nằm dưới mô hình (§A5b). **Nhãn của từng ý, đơn vị đánh giá Hình** | "Trung điểm I của dây CD" |
 | **Chuỗi nhóm bài** | các nhóm của một mô hình xếp nối nhau, kèm lời giải: **phần lý thuyết in cho học sinh học** | cuốn sổ tay Hình 9 kì 2 |
 | **Kho bài tập** | các bài thi thật, từng ý gán nhóm bài: **để luyện và kiểm tra** | `HHB…` |
-| **Dạng** (tạm gác, §A4) | *ý đó hỏi gì và giải bằng gì*; thuộc về **ý** | chứng minh song song, bằng cùng vuông góc với một đường |
-| **Nhóm dạng** (tạm gác) | gom các dạng cùng *hỏi gì* | chứng minh song song |
-| **Bài học** | đơn vị *dạy*: lý thuyết + ví dụ | Tính chất hai tiếp tuyến cắt nhau |
+| **Bài học** | đơn vị của phần Hình học: một kiến thức (lý thuyết + ví dụ) và các bài luyện kiến thức đó. **Nhãn đánh giá của ý không thuộc mô hình nào** | Tính chất hai tiếp tuyến cắt nhau |
+
+**Hình không dùng chữ "dạng".** Thùy 18/12: *"Bên hình học chúng ta có Bài học, thực ra có thể coi 1 bài là 1 dạng, tùy m muốn như nào cho đỡ lẫn"* ⇒ Claude chọn: chỉ gọi **bài học**. "Dạng" chỉ dùng cho Đại. (Câu Thùy nói "dạng A, B, C" ở §A1 nay đọc là nhóm bài của từng ý.)
 
 Đứng trên vai: *testlet* (Wainer & Kiely — nhóm câu chung một đề dẫn) cho bài nhiều ý · *Q-matrix* trong chẩn đoán nhận thức (Tatsuoka — một câu gắn nhiều thuộc tính) cho việc gán nhãn từng ý.
 
 ## A3. Luật lõi
 
-1. **✅ Thùy — mỗi ý có nhãn riêng và được đánh giá riêng.** Nhãn đó là **nhóm bài**. Bài thi ba ý thường ở ba mức độ, nên ba ý thuộc ba nhóm khác nhau là chuyện bình thường; ý nào tính vào nhóm nấy.
+1. **✅ Thùy — mỗi ý có nhãn riêng và được đánh giá riêng.** Bài thi ba ý thường ở ba mức độ, nên ba ý thuộc ba nhóm khác nhau là chuyện bình thường; ý nào tính vào nhóm nấy.
+   **Mỗi ý đúng MỘT nhãn** (Claude chọn khi Thùy giao "tùy m" 18/12): thuộc mô hình ⇒ **nhóm bài** (Hình luyện); không thuộc mô hình nào ⇒ **bài học** (Hình học). Không gán cả hai, nên một ý sai không bị tính hai lần.
 2. **✅ Thùy — một bài xuất hiện ở mọi chỗ nó thuộc về:** trong mô hình X và trong mọi nhóm bài có ý của nó.
 3. **✅ Thùy — chỉ có MỘT kho bài tập** (*"Thực tế mình vẫn có 1 kho bài tập — được gán nhóm bài đến từng ý"*). Các chỗ trên suy ra từ nhãn, không chép bài. Sửa đề một lần là mọi chỗ đổi.
 4. **✅ Thùy — khi soạn tài liệu, giáo viên chủ động chọn số ý** của bài.
 5. **✅ Thùy — đánh giá Hình nằm riêng với Đại, khuôn riêng, và đánh giá theo NHÓM BÀI** (§A7).
 6. **✅ Thùy — khuôn "các câu liên quan thành một bài" dùng cho cả phần khác** như rút gọn K8, K9 (§A8).
-7. **📝 Không chắc thì để trống** (theo CLAUDE §1.5): ý chưa rõ nhóm bài ⇒ không có nhãn, không tính vào đâu. Không có nút "Chưa phân dạng" hay "Ôn thi" trong đánh giá.
+7. **📝 Không chắc thì để trống** (theo CLAUDE §1.5): ý chưa rõ nhóm bài hay bài học ⇒ không có nhãn, không tính vào đâu. Không có nút "Chưa phân dạng" hay "Ôn thi" trong đánh giá.
 8. **✅ Thùy — Hình luyện có ba tầng: mô hình → nhóm bài → bài; không còn bài lẻ** (§A5b).
 9. **✅ Thùy — chuỗi nhóm bài là LÝ THUYẾT, kho bài tập là để LUYỆN.** Hai thứ dùng chung tên nhóm bài nhưng không trộn vào nhau (§A5b.2).
 
-## A4. Danh mục dạng Hình
+## A4. Bài học (phần Hình học)
 
-> **⚠ Tạm gác (Thùy 18/12 chiều: "Đánh giá hình là đánh giá theo nhóm bài").** Mục này viết lúc nhãn của ý còn là *dạng*. Claude đề xuất **không lập danh mục "hỏi gì, giải bằng gì" nữa**: mỗi ý một nhãn duy nhất là nhóm bài. Ý của bài cơ bản không thuộc mô hình nào thì nhãn là **bài học** của nó. Chờ Thùy ở §A12 #1. Bảng dọn bài học ở §A4.3 vẫn dùng được.
+- Bài học = một kiến thức, có tên theo kiến thức ("Hình thoi", "Tính chất hai tiếp tuyến cắt nhau"). Giữ luật đang chạy: bài học là đơn vị dạy và cũng là đơn vị đánh giá, không có tầng dưới.
+- **Phép thử khi đặt tên:** tên của một hình cho sẵn ("Cụng đầu") là mô hình, tên của một câu hỏi ("Chứng minh vuông góc") cũng không phải bài học.
+- Máy đề xuất nhãn từng ý (chắc một · phân vân hai · để trống); trưởng khối đúng khối duyệt, cả bài trên một thẻ.
 
-### A4.1 Luật đặt danh mục 📝
-- **Hai tầng: nhóm dạng → dạng.** Nhóm = hỏi gì. Dạng = cách giải.
-  Ví dụ: nhóm *Chứng minh thẳng hàng* → dạng *cùng đường* · *cộng góc* · *tiên đề Ơ-clit* (đang có thật ở K7: HH00170–172).
-- **Kết luận ở tầng nhóm**, dạng để soi sâu. Lý do là mật độ đo: trung vị mỗi em trong 30 ngày có 42 ý Hình ở K7, 22 ở K8, 23 ở K9. Chia cho vài chục nút thì ô nào cũng thiếu lần đo.
-- **Mỗi khối khoảng 8–12 nhóm.** Nhiều hơn thì phải gộp.
-- **Tên dạng không chứa tên cấu hình cụ thể.** "Bài toán hai tiếp tuyến", "Cụng đầu" là mô hình, không phải dạng. Phép thử: *đổi sang hình vẽ khác mà cách giải vẫn vậy ⇒ là dạng.*
-- **Một ý = một dạng chính.** Ý dùng nhiều kiến thức ⇒ lấy dạng của bước quyết định; phân vân hai dạng ⇒ người duyệt chọn.
-- **Phạm vi kiến thức giữ nguyên:** dạng chỉ dùng kiến thức đã học tới thời điểm đó.
-- Máy chỉ **đề xuất** dạng (chắc một dạng · phân vân hai dạng · để trống); trưởng khối đúng khối duyệt, cả bài trên một thẻ, chọn dạng từng ý.
-
-### A4.2 Nháp danh sách nhóm dạng THCS 📝 (để bàn, chưa phải danh mục)
-1. Tính độ dài, góc, diện tích, tỉ số
-2. Chứng minh bằng nhau (đoạn, góc, tam giác)
-3. Chứng minh song song
-4. Chứng minh vuông góc
-5. Chứng minh thẳng hàng, đồng quy
-6. Chứng minh hình đặc biệt (tam giác cân, trung điểm, tứ giác đặc biệt)
-7. Chứng minh hệ thức, đồng dạng
-8. Chứng minh cùng thuộc đường tròn, tiếp tuyến
-9. Tìm điều kiện, cực trị, điểm cố định
-10. Bài toán thực tế
-
-### A4.3 Dọn danh mục bài học đang có 📝 (lượt phân loại đầu, đọc theo TÊN bài học 18/12 — trưởng khối soát lại)
+### A4.1 Dọn danh mục bài học đang có 📝 (lượt phân loại đầu, đọc theo TÊN bài học 18/12 — trưởng khối soát lại)
 
 | Loại | Đi đâu | Những bài học thuộc loại này |
 |---|---|---|
-| **Tên mô hình** | câu chuyển sang gán mô hình; từng ý gán dạng thật | HH00023 ↔ MH.076 · HH00024 ↔ MH.085 · HH00026 ↔ MH.126 · HH00096 ↔ MH.132 · HH00097 ↔ MH.131 · HH00109 ↔ MH.128 · HH00027 "Mô hình 3 góc bù", HH00028 "Đối đỉnh thêm tia" (chưa có trên cây) · HH00084, HH00086 (K9, đang rỗng) |
-| **Kiểu hỏi** | thành nhóm dạng hoặc dạng | K7 HH00170–172 · K8 HH00173–176, HH00183–188, HH00151 · K9 HH00100 · K11 HH00191, HH00147, HH00148 |
-| **Kiến thức** | giữ làm bài học (lý thuyết + ví dụ); ý của nó gán vào dạng | K7 HH00001, 020–022, 098, 099, 101–104, 192 · K8 HH00058–065, 142–144 · K9 HH00105, 108, 110, 095 · K11 HH00087, 137, 141, 149, 150 · 8T cả 20 bài |
-| **Không phải kiến thức** | bỏ khỏi đánh giá; câu chờ phân dạng | "Ôn thi giữa kì I" HH00138, 139, 140 · "Ôn tập chương" HH00111, 112 · "Hình học" HH00025 · "Chưa phân dạng" HH06 / 07 / 08 / 8T / 11000000 · "Hình học học kì II (chờ phân loại)" HH00190 · "Test" HH00066, 085 · HH00106, 107 (đã chuyển sang Hình giải tích, rỗng) |
+| **Tên mô hình** | từng ý gán nhóm bài của mô hình đó | HH00023 ↔ MH.076 · HH00024 ↔ MH.085 · HH00026 ↔ MH.126 · HH00096 ↔ MH.132 · HH00097 ↔ MH.131 · HH00109 ↔ MH.128 · HH00027 "Mô hình 3 góc bù", HH00028 "Đối đỉnh thêm tia" (chưa có trên cây) · HH00084, HH00086 (K9, đang rỗng) |
+| **Kiểu hỏi** | từng ý gán nhóm bài nếu thuộc mô hình, không thì về bài học kiến thức của ý | K7 HH00170–172 · K8 HH00173–176, HH00183–188, HH00151 · K9 HH00100 · K11 HH00191, HH00147, HH00148 |
+| **Kiến thức** | giữ nguyên, là danh mục bài học để đánh giá | K7 HH00001, 020–022, 098, 099, 101–104, 192 · K8 HH00058–065, 142–144 · K9 HH00105, 108, 110, 095 · K11 HH00087, 137, 141, 149, 150 · 8T cả 20 bài |
+| **Không phải kiến thức** | bỏ khỏi đánh giá; câu chờ gán nhãn | "Ôn thi giữa kì I" HH00138, 139, 140 · "Ôn tập chương" HH00111, 112 · "Hình học" HH00025 · "Chưa phân dạng" HH06 / 07 / 08 / 8T / 11000000 · "Hình học học kì II (chờ phân loại)" HH00190 · "Test" HH00066, 085 · HH00106, 107 (đã chuyển sang Hình giải tích, rỗng) |
 
 **Không xoá bài học nào** trong bước này. Khối 8T chia theo kiến thức (Thùy 14/11) ⇒ làm sau cùng, hỏi riêng.
 
@@ -176,10 +157,10 @@ Số đo từ sổ tay K9 kì 2 (18/12): 6 mô hình · 24 nhóm · 211 bài, m�
 - **✅ Thùy — đơn vị đánh giá là NHÓM BÀI.** Một lần đo của nhóm N = trung bình các ý thuộc N trong một bài làm. Đạt / yếu kết luận ở đây.
 - **Mô hình chỉ là chỗ gom** để xem cho gọn: mở mô hình ra thấy các nhóm bài của nó. 📝 Không kết luận đạt / yếu riêng cho mô hình, nếu không một ý sai bị tính hai lần.
 - **Chuỗi nhóm bài (lý thuyết) không có điểm.** Điểm chỉ đến từ bài làm lấy ở kho bài tập.
-- 📝 **Phần Hình học cơ bản** (bài không thuộc mô hình nào) đánh giá theo **bài học**, cùng bảng Hình, tách thành khối riêng. Mỗi ý chỉ vào một bên.
+- **Hai khối trong bảng Hình:** *Hình luyện* (cột = nhóm bài, gom theo mô hình) và *Hình học* (cột = bài học). Mỗi ý chỉ vào một khối. Đúng ý Thùy đánh giá Hình học và Hình luyện riêng.
 - **Công thức không đổi** (`spec-mastery.md` §1, §2, §4): chỉ bài test tính · ≤ 3 lần gần nhất · 30 ngày · ngưỡng 80 / 50.
-- **Màn riêng cho Hình** ✅: cột là nhóm bài, gom theo mô hình. Bấm ô ⇒ các ý em đã làm.
-- **📝 KPI và số nhóm yếu đếm theo nhóm bài,** giống Đại. Bổ trợ yếu giao theo nhóm bài: in chuỗi của nhóm cho em học lại, rồi luyện bằng bài trong kho. Thay chốt 30/11 "mô hình tính như nhóm".
+- **Màn riêng cho Hình** ✅, gồm hai khối trên. Bấm ô ⇒ các ý em đã làm.
+- **📝 KPI và số nhóm yếu đếm nhóm bài + bài học,** giống Đại. Bổ trợ yếu giao theo nhóm bài: in chuỗi của nhóm cho em học lại, rồi luyện bằng bài trong kho. Thay chốt 30/11 "mô hình tính như nhóm".
 - **⚠ Mật độ đo:** trung vị mỗi em trong 30 ngày có 42 ý Hình ở K7, 22 ở K8, 23 ở K9, trong khi sổ tay K9 kì 2 đã có 24 nhóm. Nhiều ô sẽ là "chưa đo"; bài test phải chọn ý theo nhóm đang dạy thì số mới dày.
 - **📝 Điểm cũ:** bài đã chấm từng ý ⇒ tính lại theo nhóm bài của ý. Bài từng chấm chung một ô (từ 01/10: 1.720 lượt BTVN, 416 ET, 43 MT) ⇒ không đoán được ý nào sai, không tính vào nhóm bài. Báo cáo tuần đã nộp và ảnh chụp tuần cũ giữ nguyên.
 
@@ -198,8 +179,8 @@ Số đo từ sổ tay K9 kì 2 (18/12): 6 mô hình · 24 nhóm · 211 bài, m�
 | Ý → nhóm bài | một bảng gán: mã ý → nhóm bài (mỗi ý tối đa một dòng), kèm nguồn (người / máy), ai, lúc nào. Mô hình suy từ nhóm. Chưa gán = không có dòng |
 | Bài → mô hình | dòng gán cho bài mới biết mô hình mà chưa xếp nhóm (danh sách "Chưa xếp nhóm"): mã gốc bài → mô hình gốc. Cột cũ `hinh_hoc_cau_hoi.mo_hinh_id` (300 dòng từ 17/09, trỏ mô hình đời cũ) không dùng lại |
 | Ý → bài học | cột `dang_chinh` của câu-ý, giữ như đang chạy; chỉ dùng để đánh giá khi ý **không** có nhóm bài. Có cần gỡ phần ép cả bài một bài học (`_trg_hh_y_ghep`, `trg_hh_bai_y_lan`) hay không: xét ở H1 |
-| Mã chờ | `HH09000000`… và các nút "không phải kiến thức" (§A4.3) vẫn ở DB vì `dang_chinh` bắt buộc có giá trị, nhưng **không vào đánh giá** |
-| Danh mục bài học | giữ mã `HH…`, bất biến; không lập danh mục dạng thứ hai (`hinh_dang` đang rỗng) |
+| Mã chờ | `HH09000000`… và các nút "không phải kiến thức" (§A4.1) vẫn ở DB vì `dang_chinh` bắt buộc có giá trị, nhưng **không vào đánh giá** |
+| Danh mục bài học | giữ mã `HH…`, bất biến; không lập danh mục dạng (`hinh_dang` đang rỗng) |
 | Đề xuất nhóm bài từng ý | bảng đề xuất riêng, máy chỉ ghi vào đó; người duyệt thì mới sang bảng gán |
 | Đo theo nhóm bài | nối ô chấm của ý với bảng gán, lấy nhóm **hiện tại** của ý, để gán lại thì điểm cũ đi theo |
 | Bản Luyện cũ | 676 bài nối về câu gốc qua `nguon_ma_cau`. Số ý hai bản khớp ở 466 / 495 bài; **29 bài lệch phải xem tay**, không ghép theo thứ tự ý |
@@ -241,15 +222,14 @@ H1 trước H3, H3 trước H3b (có nhóm rồi mới gán). H5 chỉ bật cho
 
 | # | Câu hỏi | Đề xuất đang ghi trong spec |
 |---|---|---|
-| 1 | Ngoài nhóm bài, mỗi ý có cần thêm nhãn "dạng" (hỏi gì, giải bằng gì) không? | Không. Một ý một nhãn; bài cơ bản không thuộc mô hình thì nhãn là bài học |
-| 2 | KPI / số nhóm yếu của Hình đếm gì? | Nhóm bài (và bài học với phần cơ bản); không đếm mô hình |
-| 3 | Kho nào làm gốc? | Hình–Học; Hình–Luyện chỉ còn lịch sử |
-| 4 | Điểm cũ? | Bài chấm từng ý thì tính lại theo nhóm bài; bài chấm chung một ô thì không tính |
-| 5 | Bài mẫu trong chuỗi có được đem giao / kiểm tra không? | Không, vì lời giải đã in cho học sinh |
-| 6 | Khối 8T có chuyển theo khuôn mới? | Để sau cùng |
-| 7 | Nhóm bài tối thiểu mấy bài mẫu? | 3; ít hơn thì gộp |
+| 1 | KPI / số nhóm yếu của Hình đếm gì? | Nhóm bài (và bài học với phần cơ bản); không đếm mô hình |
+| 2 | Kho nào làm gốc? | Hình–Học; Hình–Luyện chỉ còn lịch sử |
+| 3 | Điểm cũ? | Bài chấm từng ý thì tính lại theo nhóm bài; bài chấm chung một ô thì không tính |
+| 4 | Bài mẫu trong chuỗi có được đem giao / kiểm tra không? | Không, vì lời giải đã in cho học sinh |
+| 5 | Khối 8T có chuyển theo khuôn mới? | Để sau cùng |
+| 6 | Nhóm bài tối thiểu mấy bài mẫu? | 3; ít hơn thì gộp |
 
-*Đã chốt 18/12:* gán nhóm bài đến từng ý · đánh giá theo nhóm bài · chuỗi nhóm bài là lý thuyết để in, kho bài tập để luyện · một kho.
+*Đã chốt 18/12:* gán nhóm bài đến từng ý · đánh giá theo nhóm bài · chuỗi nhóm bài là lý thuyết để in, kho bài tập để luyện · một kho · Hình không dùng chữ "dạng", mỗi ý một nhãn: nhóm bài hoặc bài học (Thùy giao Claude chọn cách gọi).
 
 ---
 
