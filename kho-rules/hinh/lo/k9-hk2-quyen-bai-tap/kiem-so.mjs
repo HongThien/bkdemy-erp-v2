@@ -79,6 +79,17 @@ b29:['<',({O,A,B,C,D,E,F,H})=>{const K=lai(B,E,O),I=lai(K,D,O),M=gl(A,I,D,F);ret
 b7:['<',({O,A,B,C,D:F,E:D_,F:E,H,M:K,T:N})=>{const M=lai(B,D_,O);return[nt(A,D_,H,E),eq(d(C,M),d(C,H))&&eq(d(A,H),2*d(O,K)),eq(d(B,N)*d(C,F),d(C,N)*d(B,F))]}],
 k25:['<',({O,A,B,C,D:H,K:D_,M})=>{const E=ch(B,A,D_),G=lai(A,H,O),N=gl(H,E,A,C),K=mid(A,B),I=gl(K,M,H,E);return[nt(A,B,H,E),ss(G,D_,B,C)&&vg(H,N,A,C),eq(d(A,B)*d(E,I),d(A,E)*d(E,M))]}],
 k87:['<',({O,A,B,C,D,H,K:a})=>{const E=lai(A,D,O),K=ch(E,A,B),S=gl(A,O,B,C),I=mid(A,B);return[nt(E,D,B,K),eg(C,E,A,A,E,K)&&eq(d(A,B)*d(A,C),d(A,E)*d(A,S)),vg(S,I,H,K)]}],
+k216:['<',({O,A,B,C,D,E,F,H,M})=>{const K=lai(A,p(A,s(C,B)),O),N=s(k(D,2),M),I=mid(E,F),J=s(k(ch(H,E,F),2),I),P=lai(A,D,O);return[nt(B,C,E,F)&&eq(d(H,B)*d(H,E),d(H,C)*d(H,F)),tr(mid(A,M),mid(K,N)),dx(P,B,C,H,F,E)&&eg(F,A,J,B,K,N)]}],
+w10:['>',({O,A,B,C,D:d0,E,F,H,M:m,BC})=>{const D=gl(E,p(E,per(s(C,O))),B,C),u=k(s(E,D),1/d(E,D)),q=dot(D,u),M=p(D,k(u,-q+Math.sqrt(q*q-dot(D,D)+1))),K=p(d0,k(s(A,d0),Math.sqrt(BC*BC/4-d(m,d0)**2)/d(A,d0)));return[nt(B,C,E,F)&&eq(d(C,H)*d(C,F),d(C,E)*d(C,A)),th(A,H,D),eq(d(C,K),d(C,M))]}],
+w11:['',({A,B,C,D,E,F,H,M:m})=>{const M=s(k(ch(D,A,B),2),F);return[nt(A,E,H,F),eq(d(A,E)*d(A,C),d(A,F)*d(A,B)),dot(s(M,B),s(A,B))<0&&ss(M,D,E,F)&&nt(D,E,F,m)]}],
+w34:['<',({O,A,B,C,E:D,F:E,H,M:I})=>{const P=k(I,1/dot(I,I)),x=p(P,s(D,E)),M=gl(P,x,A,C),J=mid(A,H),N=gl(J,I,D,E);return[nt(B,E,D,C),eq(d(A,E)*d(A,B),d(A,D)*d(A,C)),vg(P,C,C,O)&&eq(d(P,M),d(P,C))&&th(A,N,P)]}],
+g25:['<',({O,A,B,C,E,F,H})=>{const P=lai(B,E,O),Q=lai(C,F,O);return[nt(B,C,E,F),dx(H,E,F,H,C,B)&&ss(E,F,P,Q),d(P,Q)/d(A,H)<2]}],
+k180:['R3',({O,A,B,C,D,E,H,K:M})=>{const F=lai(B,E,O),I=ch(O,B,C);return[nt(D,H,E,C),tr(I,mid(H,M))&&eq(d(A,F),1),hhd()]}],
+g40:['<',({A,B,C,D:M,E:N,F:P,H,K:Q})=>{const E=gl(N,P,A,M),I=gl(A,Q,B,C);return[nt(B,C,N,P),dx(B,A,M,Q,A,C)&&eq(d(A,N)*d(A,Q),d(A,B)*d(A,H)),ss(E,I,H,Q)]}],
+g2:['<',({O,A,B,C,D,E,K,M})=>{const F=ch(B,A,K);return[nt(A,E,D,B),dx(A,D,B,A,C,K)&&eq(d(A,B)*d(A,C),2*d(A,D)),nt(B,O,F,M)&&th(E,F,M)]}],
+w13:['<',({O,A,B,C,E:M,F:N,H,T:P,M:I})=>{const K=lai(A,P,O);return[nt(B,N,M,C),eq(d(P,B)*d(P,C),d(P,N)*d(P,M))&&dx(P,K,N,P,M,A),th(K,H,I)]}],
+g17:['<',({O,A,B,C,D,E,F,T:M,M:I})=>{const G=lai(A,p(A,s(C,B)),O),H=lai(G,D,O),K=lai(H,M,O);return[nt(B,C,E,F),eq(d(M,F)*d(M,E),d(M,B)*d(M,C))&&eg(F,E,I,B,A,C),th(A,I,K)]}],
+b22:['',({O,A,B,C,D:N,F:K,H})=>{const I=mid(B,H),E=mid(A,C),M=s(k(ch(B,O,I),2),B);return[nt(B,K,H,N),eq(d(A,N)*d(N,H),d(N,B)*d(C,N))&&eg(K,B,H,K,C,A),vg(K,E,K,I)&&vg(B,M,M,E)]}],
 }
 const md=fs.readFileSync(new URL('./a.md',import.meta.url),'utf8');const bai=[...md.matchAll(/^=== (\S+)[^\n]*\n([\s\S]*?)(?=^===|^## |$(?![\s\S]))/gm)].map(m=>[m[1],(m[2].match(/^[a-d]\)/gm)||[]).length])
 let hong=0,soY=0

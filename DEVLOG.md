@@ -85020,3 +85020,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 **Sửa đề so với nguồn.** k18 (bài 29): nguồn dùng điểm M mà không nói M là gì ⇒ thêm "M là trung điểm BC". k176 (bài 35), k131, k179, k8, k185: thêm chữ nối / "khác A" cho rõ. w12 (bài 48): nguồn chỉ có bản tóm tắt ⇒ viết lại đủ câu.
 
 **Còn lại.** 44 bài mô hình A chưa in (vẫn ở kho lọc trùng) · 7 câu sổ tay chưa có bài nào hỏi: 43, 49, 55, 56, 61, 62, 85 · 18 ý trong quyển chưa có ở sổ tay · chưa ghi ERP.
+
+## 2026-12-19 — Quyển bài tập Hình 9: chọn bài theo CHUỖI lý thuyết (Thùy: "khó duyệt, cần logic… bài tập phải cover hết các bài trong sổ lý thuyết, ít nhất mỗi bài 1–2 lần")
+
+**Quyết định (Thùy).** Mỗi nhóm = một chuỗi câu trọng tâm ở sổ lý thuyết, dạy liền; bài tập phải hỏi lại hết chuỗi, mỗi câu ≥1–2 lần; ý của bài tập bản chất là câu trong chuỗi, chỉ không liền nhau. Trần "10 bài / nhóm" lượt trước bỏ, số bài do chuỗi quyết.
+
+**Làm.** 56 → **52 bài** (13·10·9·9·6·5): thêm 11 bài để lấp câu thiếu (k216 w10 w11 w34 g25 k180 g40 g2 w13 g17 b22), bỏ 15 bài có ý ngoài chuỗi hoặc không thêm gì. 158 ý: 147 đúng một câu trong chuỗi, 8 mở rộng từ một câu, 3 ngoài chuỗi (4b, 4c và ý c bài w10). 64 / 64 câu đã được hỏi; 39 câu ≥2 lần, 25 câu chỉ 1 lần vì trong 326 bài đã lọc gần như không có bài thứ hai. Cặp câu cùng phát biểu tính chung: 63–70, 42–88, 50–94.
+**Trang xem:** đầu mỗi nhóm là bảng chuỗi (câu · nội dung · ý nào hỏi lại · số lần), mỗi ý ghi số câu bên phải; nút "Xem bản học sinh" ẩn phần duyệt. `kiem-so.mjs`: 158 ý đúng.
