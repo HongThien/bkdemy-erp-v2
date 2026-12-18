@@ -1,6 +1,7 @@
 // Dựng bản XEM THỬ "Quyển bài tập Hình 9 học kì 2" — mô hình A (trực tâm). Chỉ đọc file, không đụng DB.
 // node kho-rules/hinh/lo/k9-hk2-quyen-bai-tap/xem.mjs  → reports/quyen-bai-tap-hinh-9-hk2.html
 // Nguồn: a.md (## nhóm · === mã | nguồn · đề · ý kèm {câu sổ tay A1.8…} — ~A1.8 = mở rộng từ câu đó, {-} = ngoài chuỗi lý thuyết)
+// `+++ Bài chuyên` trong một nhóm = các bài đứng sau là bài chuyên, học cuối chuỗi (Thùy 19/12)
 // Logic (Thùy 19/12): mỗi nhóm = một CHUỖI câu lý thuyết dạy liền; bài tập phải hỏi lại HẾT chuỗi, mỗi câu ít nhất 1–2 lần ⇒ đầu nhóm in bảng phủ.. Kiểm đề: kiem-so.mjs.
 import fs from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -21,11 +22,12 @@ const cau = new Map(), deGoc = {}; { let n = 0, bt = null, k = 0
 // hai câu sổ tay là một phát biểu ⇒ hỏi câu này cũng là luyện câu kia
 const CUNG = {}; for (const [a, b] of [['A2.1', 'A3.2'], ['A1.4', 'A5.3'], ['A1.12', 'A5.9']]) { (CUNG[a] ??= []).push(b); (CUNG[b] ??= []).push(a) }
 // ---- đọc quyển
-const nhom = []; let b = null, so = 0
+const nhom = []; let b = null, so = 0, chuyen = false
 for (const l of fs.readFileSync(join(DAY, 'a.md'), 'utf8').replace(/\r/g, '').split('\n')) {
   let m
-  if ((m = l.match(/^## (\w+) \| (.*)$/))) { nhom.push({ ma: m[1], ten: m[2], bai: [] }); b = null }
-  else if ((m = l.match(/^=== (\S+) \| (.*)$/))) { b = { so: ++so, id: m[1], nguon: m[2], de: [], y: [] }; nhom.at(-1).bai.push(b) }
+  if ((m = l.match(/^## (\w+) \| (.*)$/))) { nhom.push({ ma: m[1], ten: m[2], bai: [] }); b = null; chuyen = false }
+  else if (/^\+\+\+/.test(l)) { chuyen = true; b = null }
+  else if ((m = l.match(/^=== (\S+) \| (.*)$/))) { b = { so: ++so, id: m[1], nguon: m[2], chuyen, de: [], y: [] }; nhom.at(-1).bai.push(b) }
   else if ((m = l.match(/^([a-d])\) (.*) \{([^}]*)\}$/))) b.y.push({ ten: m[1], chu: m[2], cau: m[3].split(',').filter(c => /^[A-F]/.test(c)), mo: m[3].split(',').filter(c => c[0] === '~').map(c => c.slice(1)) })
   else if (l.trim()) { if (!b || b.y.length) throw new Error('dòng lạ: ' + l); b.de.push(l) }
 }
@@ -49,7 +51,7 @@ const nhan = y => `<em class="nhan">${[...y.cau.map(c => `<a href="#c${cau.get(c
 const noi = (ds, i) => { const a = [...ds.filter(o => o.g === i), ...ds.filter(o => o.g !== i)], g = a.slice(0, 7); return g.map(o => `<a class="${o.g === i ? 'day' : 'khac'}" href="#b${o.x.so}">${o.x.so}${o.y.ten}</a>`).join(' ') + (a.length > 7 ? ` <span class="khac">và ${a.length - 7} ý nữa</span>` : '') }
 const raChuoi = (n, i) => `<table class="chuoi"><tr><th>Câu</th><th>Chuỗi lý thuyết dạy liền</th><th>Bài tập hỏi lại</th><th>Số lần</th></tr>${chuoi(n.ma).map(v => `<tr id="c${v.so}" class="${v.h.length > 1 ? '' : v.h.length ? 'mot' : 'ko'}"><td>${v.so}</td><td>${t(v.chu.replace(/@([A-F]\d\.\d+)/g, (_, c) => cau.get(c).so))}${v.kho ? '<i class="sao">★</i>' : ''}</td><td>${noi(v.h, i)}${v.m.length ? ` <span class="khac">· mở rộng ${noi(v.m, i)}</span>` : ''}</td><td>${v.h.length}</td></tr>`).join('')}</table>`
 const raBai = x => `<article class="bai" id="b${x.so}"><div class="de"><b class="so">Bài ${x.so}.</b> <span class="ng">(${e(x.nguon)})</span><p>${t(x.de.join(' '))}</p></div>${x.y.map(y => `<p class="y"><b>${y.ten})</b><span>${t(y.chu)}${y.kho ? '<i class="sao" title="ý nâng cao">★</i>' : ''}</span>${nhan(y)}</p>`).join('')}</article>`
-const raNhom = (n, i) => { const l = luyen(i); return `<section id="${n.ma}"><header class="nh"><div><h2><small>Nhóm ${i + 1}</small>${t(n.ten)}</h2><p>${t(deGoc[n.ma])}</p><p class="st">Học trước: <b>câu ${khoang(n.ma)}</b> trong Sổ tay (bài toán ${n.ma}).</p></div><figure>${HINH[HINH_NHOM[n.ma]]}</figure></header>${raChuoi(n, i)}${n.bai.map(raBai).join('')}${l.length ? `<p class="lt"><b>Luyện thêm khi học xong nhóm này:</b> ${l.map(x => `ý ${x.y.join(', ')} <a href="#b${x.so}">bài ${x.so}</a>`).join(' · ')}.</p>` : ''}</section>` }
+const raNhom = (n, i) => { const l = luyen(i); return `<section id="${n.ma}"><header class="nh"><div><h2><small>Nhóm ${i + 1}</small>${t(n.ten)}</h2><p>${t(deGoc[n.ma])}</p><p class="st">Học trước: <b>câu ${khoang(n.ma)}</b> trong Sổ tay (bài toán ${n.ma}).</p></div><figure>${HINH[HINH_NHOM[n.ma]]}</figure></header>${raChuoi(n, i)}${n.bai.filter(x => !x.chuyen).map(raBai).join('')}${n.bai.some(x => x.chuyen) ? `<h3 class="ch">Cuối chuỗi · bài chuyên</h3>${n.bai.filter(x => x.chuyen).map(raBai).join('')}` : ''}${l.length ? `<p class="lt"><b>Luyện thêm khi học xong nhóm này:</b> ${l.map(x => `ý ${x.y.join(', ')} <a href="#b${x.so}">bài ${x.so}</a>`).join(' · ')}.</p>` : ''}</section>` }
 const tong = nhom.reduce((s, n) => s + n.bai.length, 0)
 const html = `<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quyển bài tập Hình 9 học kì 2 — mô hình trực tâm (xem thử)</title><style>${css}
 *{box-sizing:border-box}body{font:17px/1.65 "Times New Roman",serif;color:#1c2733;max-width:860px;margin:0 auto;padding:24px 18px 80px;background:#fff}
@@ -58,7 +60,7 @@ h1{font-size:28px;color:#1f3a5f;text-align:center;margin:6px 0 4px}.phu{text-ali
 .nh{display:flex;gap:20px;align-items:center;border:1px solid #cfdde9;border-left:6px solid #1f5f8b;border-radius:10px;background:#f6fafd;padding:12px 18px;margin:44px 0 18px}.nh>div{flex:1;min-width:0}.nh p{margin:4px 0}.nh figure{margin:0;width:210px;flex:none}.nh svg{display:block;width:100%;height:auto}
 h2{font-size:21px;line-height:1.3;color:#1f3a5f;margin:0 0 6px}h2 small{display:block;font-size:15px;color:#b23a72}.st{color:#1f5f8b}
 .bai{margin:0 0 20px}.bai p{margin:2px 0}.so{color:#1f5f8b;font-size:18px}.ng{color:#5b6b7b;font-style:italic;font-size:15px}.y{display:flex;gap:8px;padding-left:14px}.y>b{flex:none;width:1.3em}.sao{font-style:normal;color:#c9761a;margin-left:5px}
-.lt{border-top:1px dashed #9db3c6;padding-top:10px;color:#22303f}.lt a{color:#1f5f8b}
+.ch{font-size:18px;color:#b23a72;border-top:2px solid #f0d3e0;padding-top:10px;margin:26px 0 12px}.lt{border-top:1px dashed #9db3c6;padding-top:10px;color:#22303f}.lt a{color:#1f5f8b}
 .nut{text-align:center}.nut button{font:bold 15px Arial,sans-serif;color:#fff;background:#1f5f8b;border:0;border-radius:8px;padding:9px 18px;cursor:pointer}.chu{color:#4b5a69;font-size:15.5px;line-height:1.5}
 .tong,.chuoi{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.45}.tong{margin:0 0 10px}.tong td,.tong th,.chuoi td,.chuoi th{border:1px solid #cfdde9;padding:5px 8px;text-align:left;vertical-align:top}.tong th,.chuoi th{background:#eef4f9;color:#1f3a5f}.tong a,.chuoi a,.nhan a{color:#1f5f8b;text-decoration:none}
 .chuoi{margin:0 0 26px}.chuoi td:first-child{font-weight:bold;color:#b23a72;text-align:center}.chuoi td:nth-child(3){width:27%}.chuoi td:last-child{text-align:center;font-weight:bold;width:52px}.chuoi .day{font-weight:bold}.chuoi .khac,.chuoi .khac a{color:#6c7a88}.chuoi .mot td{background:#fff8e6}.chuoi .ko td{background:#fde8e8}tr:target td{outline:2px solid #b23a72}
@@ -74,6 +76,6 @@ body:not(.hs) .lt,.hs .chuoi,.hs .nhan,.hs .d{display:none}
 ${nhom.map(raNhom).join('\n')}</html>`
 fs.writeFileSync(join(GOC, 'reports/quyen-bai-tap-hinh-9-hk2.html'), html)
 const mc = nhom.flatMap(n => chuoi(n.ma)), soY = k => moiY.filter(k).length
-console.log(tong, 'bài ·', nhom.map(n => n.ma + ' ' + n.bai.length).join(' · '), '·', moiY.length, 'ý: trong chuỗi', soY(o => o.y.cau.length), '· mở rộng', soY(o => !o.y.cau.length && o.y.mo.length), '· ngoài', soY(o => !o.y.cau.length && !o.y.mo.length))
+console.log(tong, 'bài (' + nhom.flatMap(n => n.bai).filter(x => x.chuyen).length + ' bài chuyên) ·', nhom.map(n => n.ma + ' ' + n.bai.length).join(' · '), '·', moiY.length, 'ý: trong chuỗi', soY(o => o.y.cau.length), '· mở rộng', soY(o => !o.y.cau.length && o.y.mo.length), '· ngoài', soY(o => !o.y.cau.length && !o.y.mo.length))
 console.log('Chuỗi', mc.length, 'câu · hỏi ≥2 lần', mc.filter(v => v.h.length > 1).length, '· 1 lần', mc.filter(v => v.h.length === 1).map(v => v.so).join(' '), '· chưa hỏi', mc.filter(v => !v.h.length).map(v => v.so).join(' ') || 'không')
 console.log('Câu không có bài nào trong CHÍNH nhóm của nó:', nhom.map((n, i) => n.ma + ': ' + (chuoi(n.ma).filter(v => !v.h.some(o => o.g === i)).map(v => `${v.so} (${v.h.map(o => o.x.so + o.y.ten).join(' ')})`).join(', ') || '—')).join(' | '))
