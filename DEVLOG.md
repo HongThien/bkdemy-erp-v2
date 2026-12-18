@@ -85132,3 +85132,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai / sửa:** xuất ảnh bằng chụp màn hình mất hơn 1 phút; chuyển sang canvas một trang, tắt GPU còn 2 giây.
 - **Bảng mã:** `kho-rules/hinh/lo/k9-hk2-vao-kho/ma.json` (mã bài quyển ↔ HHB/HHC + nhóm A1–A6 + nguồn) vì DB chưa có bảng gán nhóm bài Hình luyện.
 - **Chưa làm:** khoảng 175 bài còn lại của kho đề 2024–2026 (đề chưa gõ công thức, chưa có hình). HHC021293 có sẵn nhưng chưa tách ý.
+
+## 2026-12-19 — Game thú "đi chơi": mỗi ngày một lần, 148 chuyện (Thùy: "ngày 1 lần thôi", "đa dạng để ko bị trùng nhau cũng như các học sinh ít bị trùng")
+- **Luật đổi (thay số tạm 3 lượt/ngày):** mỗi em **một lượt mỗi ngày, tính chung cả 4 việc**, đổi con thú không có thêm lượt. Một hằng số `LUOT_DI` ở `choi/chuyen.ts`.
+- **Kho chuyện 45 → 148** (`choi/chuyen-kho-2.ts` thêm 103; đạo cụ ở `choi/dao-cu-2.ts`): đi dạo 36, tắm 33, đi học 39, kho báu 35, chuyện dài 5 tập. 70 chuyện có đồ kỷ niệm. Thêm 3 bối cảnh: vườn đêm có quầng sáng đèn, sân trường, bãi biển.
+- **Đo bằng mô phỏng (lớp 20 em, 60 ngày, 200 lớp):** một em chọn đều 4 việc thì tới ngày 125 mới gặp lại chuyện cũ; chỉ bấm mãi "Đi dạo" thì ngày 37.
+  Quay ngẫu nhiên thuần: 16,9% lượt trùng với một bạn cùng lớp trong ngày; sau 30 ngày hai bạn bất kỳ có chung 9,7/30 chuyện.
+  Máy chủ tránh chuyện cả lớp gặp trong 7 ngày gần đây: còn 3,5% và 5,3/30.
+- **Để lại cho bản thật:** `quayChuyen` đã nhận tham số `tranh` (danh sách chuyện bạn cùng lớp vừa gặp) nhưng bản thử chưa nối máy chủ nên để trống, tức đang ở mức 16,9%.
+- **Đã kiểm:** đủ 103 ảnh mới bằng mắt, thử thêm loài to / loài cá / thú đeo cánh, bản Nhẹ và Đẹp, màn 1080×810 và 844×390, trang thật. Chưa đo iPad gen 7.
