@@ -21,6 +21,7 @@
 // ============================================================================
 import webpush from 'web-push'
 import { createClient } from '@supabase/supabase-js'
+import { guiBaoDongTai } from './_tg_lib.mjs'
 
 const SB_URL = process.env.VITE_SUPABASE_URL
 const SB_ANON = process.env.VITE_SUPABASE_KEY
@@ -29,6 +30,24 @@ const VAPID_PUBLIC = process.env.VITE_PUSH_VAPID_PUBLIC
 const VAPID_SUBJECT = process.env.PUSH_VAPID_SUBJECT || 'mailto:admin@bkacademy.edu.vn'
 
 export default async function handler(req, res) {
+  // ── Nhánh BÁO ĐỘNG TẢI (spec-kien-truc.md §15, mig 202612190038): DB gọi cùng đường này với viec = 'tai-bao-dong'.
+  // Đặt ở đây chứ không mở route mới để không tăng số hàm serverless của repo; bản cũ của file gặp thân này trả 400 (vô hại).
+  // Chỉ project app TA có TG_BOT_TOKEN ⇒ project khác 204. secret do hàm DB fn_tai_tin_cho_gui tự kiểm.
+  if (req.method === 'POST' && req.body?.viec === 'tai-bao-dong') {
+    const TOKEN = process.env.TG_BOT_TOKEN
+    if (!TOKEN) return res.status(204).end()
+    if (!SB_URL || !SB_ANON || !req.body.secret) return res.status(400).json({ error: 'thieu cau hinh hoac secret' })
+    const sb = createClient(SB_URL, SB_ANON)
+    const rpc = async (fn, args) => { const { data, error } = await sb.rpc(fn, args); if (error) throw new Error(`${fn}: ${error.message}`); return data }
+    const tg = async (method, body) => {
+      const r = await (await fetch(`https://api.telegram.org/bot${TOKEN}/${method}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })).json()
+      if (!r.ok) throw new Error(`Telegram ${method}: ${r.description}`)
+      return r.result
+    }
+    try { return res.status(200).json(await guiBaoDongTai({ rpc, tg, secret: req.body.secret, thu: req.body.thu === true })) }
+    catch (e) { return res.status(/sai secret/.test(String(e?.message)) ? 401 : 500).json({ error: String(e?.message ?? e) }) }
+  }
+
   // Project khác cùng repo (không có khoá riêng) → không phải việc của mình (khuôn *-nhac-viec.mjs).
   if (!VAPID_PRIVATE || !VAPID_PUBLIC) return res.status(204).end()
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' })

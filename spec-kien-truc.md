@@ -409,12 +409,14 @@ Luật gốc: CLAUDE.md §2.0 (mọi query tổng hợp + phép tính nghiệp v
 | `tai_ngay` | mỗi ngày × mảng: tổng, phần giờ cao điểm 17–22 h, mẫu 10 phút nặng nhất | giữ mãi |
 | `tai_nguong` | bảng ngưỡng (§15.2) — sửa ngưỡng = sửa một dòng, bằng migration | — |
 | `tai_canh_bao` | mỗi lần một chỉ số chạm ngưỡng (cùng mã + cùng mức: 60 phút ghi một lần) | 365 ngày |
+| `tai_canh_bao_gui` | cảnh báo nào ĐÃ gửi Telegram tới ai (chưa gửi = không có dòng) | theo `tai_canh_bao` |
 | `tai_mang_luat` | luật xếp mảng theo tên hàm / bảng | — |
 | `tai_pss_moc` | số cộng dồn của lượt chụp trước (chỉ để lấy hiệu số) | ghi đè |
 
 - **Mảng** — vai DB quyết định trước, rồi mới tới tên đối tượng (`_tai_mang`): `viec_nen` (job cron, vai `postgres`) · `app_ph` (app phụ huynh đọc qua FDW) · `claude` (phiên Claude, migrate) · `he_thong` (Supabase) · còn lại là người dùng app, xếp theo bảng `tai_mang_luat`: **`game`** (`fn_nt_*` nông trại, `fn_may_man*`, mọi thứ `game_*` / `fn_game_*`) · **`the_gioi`** · **`app_hs`** (`fn_hs_*`, tự luyện, thành tựu, Đấu Từ…) · **`erp_khac`** (mọi thứ chưa có luật). Thêm mảng / chuyển một nhóm hàm sang mảng khác = thêm một dòng `tai_mang_luat`.
 - **Đọc sổ: `npm run do:tai`** (`-- --gio 168` cho 7 ngày, `-- --ghi` để lưu `reports/do-tai/`). In: máy đo còn chạy không · từng chỉ số so ngưỡng · tải theo mảng · 15 hàm tốn nhất · cảnh báo đã ghi · số lượt build Vercel mỗi ngày. Thoát mã 1 khi có báo động hoặc máy đo ngừng.
-- **Ai nhìn thấy cảnh báo (K23):** `npm run check:kien-truc` có hai mục chỉ-cảnh-báo — "máy đo tải ngừng chạy" và "chỉ số tải chạm ngưỡng trong 7 ngày" — nên phiên Claude nào chạy cổng sau migrate cũng thấy. **Chưa có đường đẩy tin tới người** (Telegram) — xem §15.6.
+- **Ai nhìn thấy cảnh báo (K23):** `npm run check:kien-truc` có hai mục chỉ-cảnh-báo — "máy đo tải ngừng chạy" và "chỉ số tải chạm ngưỡng trong 7 ngày" — nên phiên Claude nào chạy cổng sau migrate cũng thấy.
+- **Báo tới người qua Telegram (Thùy 19/12, mig `202612190038`):** cuối mỗi lượt chụp, nếu có cảnh báo đủ mức chưa gửi thì DB gọi (pg_net) đường nhận `api/push-cap-nhat` của project app TA với `viec = 'tai-bao-dong'`; đường đó hỏi DB tin nào chưa gửi (`fn_tai_tin_cho_gui`), gửi MỘT tin gom cho mỗi người, rồi báo DB ghi đã gửi (`fn_tai_tin_da_gui`). **Mức được báo:** mọi BÁO ĐỘNG; riêng `game_ti_trong` báo từ mức cảnh báo (cột `tai_nguong.bao_tin_tu`). **Người nhận:** nhân sự là quản trị hệ thống, đang làm, đã nối Telegram với bot (`tg_lien_ket`) — hiện là một người; thêm người nhận = người đó là quản trị và bấm nối bot, không sửa code. Cùng một chỉ số cùng mức tối đa một tin mỗi giờ; gửi hỏng thì 10 phút sau thử lại, quá 2 giờ thì thôi. Thử đường: `select public._tai_bao_tin(true)` gửi một tin thử. **Không báo được ca "máy đo ngừng"** (job chết thì không còn ai gọi) — ca đó chỉ cổng kiểm bắt.
 
 ### 15.2 Chỉ số và ngưỡng (nguồn: bảng `tai_nguong`; số dưới là mức đặt 19/12)
 
@@ -492,7 +494,7 @@ Giới hạn của máy đo: (1) bảng thống kê của Postgres tự đẩy b
 
 ### 15.6 Việc còn mở (chờ Thùy)
 
-- **Đường báo tới người:** cảnh báo hiện chỉ nằm trong sổ và hiện ở cổng kiểm của phiên Claude. Đề xuất: mức BÁO ĐỘNG gửi một tin Telegram cho Thùy qua bot sẵn có (cần Thùy chọn nhóm / tài khoản nhận). Chưa làm.
+- **Đường Telegram chờ deploy project app TA:** DB và code đã xong (19/12); bản đang chạy trên Vercel chưa có nhánh `tai-bao-dong` nên lượt gọi hiện trả 400 (vô hại). Deploy xong thì chạy `select public._tai_bao_tin(true)` để nhận tin thử.
 - **Xác nhận cỡ máy và gói đĩa Supabase** để bỏ chữ TẠM ở `tai_tong` và `co_db_mb`.
 - **Số Vercel ngoài build** (request, hàm, băng thông): muốn máy tự đếm thì cần một khoá chỉ-đọc của Vercel do Thùy cấp; chưa có thì theo §15.5.
 - **Hai chỗ nghi "request thừa" lộ ra ngay lượt đo đầu, chưa tìm nguồn:** app phụ huynh ~380.000 câu lệnh mỗi ngày qua FDW, nửa đêm vẫn chạy (repo `bkdemy-ph-app`) · bảng `linkgen_jobs` + `hinh_linkgen_jobs` bị đọc thẳng ~220.000 lượt / 33 ngày (dáng của polling hàng đợi dựng link). Cả hai rẻ về giây DB, nhưng đúng kiểu cần soi.

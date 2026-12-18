@@ -82,3 +82,36 @@ export async function dangBanTin({ rpc, tg, secret, ngay, ngu = (ms) => new Prom
   }
   return { ngay: d.ngay, so_ta: tin.length, nhom: kq }
 }
+
+// ───────────────────────── BÁO ĐỘNG TẢI (spec-kien-truc.md §15, mig 202612190038) ─────────────────────────
+// DB gọi api/push-cap-nhat với { viec: 'tai-bao-dong', secret } khi sổ đo tải có cảnh báo đủ mức chưa gửi. Ở đây CHỈ định dạng chữ + gửi;
+// tin nào cần gửi, gửi cho ai, đã gửi chưa đều do DB quyết (fn_tai_tin_cho_gui / fn_tai_tin_da_gui). Mỗi người MỘT tin gom.
+const soVN = (x) => Number(x ?? 0).toLocaleString('vi-VN', { maximumFractionDigits: 2 })
+const gioVN = (d) => new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit', hour12: false }).format(new Date(d))
+
+export function dungTinTai(tin) {
+  const coBaoDong = tin.some((t) => t.muc === 'bao_dong')
+  const dong = [coBaoDong ? '🚨 <b>BÁO ĐỘNG TẢI — DB ERP</b>' : '⚠️ <b>Cảnh báo tải — DB ERP</b>']
+  for (const t of tin) {
+    const nguong = t.muc === 'bao_dong' ? `ngưỡng báo động ${soVN(t.bao_dong)}` : `ngưỡng cảnh báo ${soVN(t.canh_bao)}`
+    dong.push(`\n${t.muc === 'bao_dong' ? '🔴' : '🟡'} <b>${esc(t.ten)}</b>\n   ${soVN(t.gia_tri)} ${esc(t.don_vi)} (${nguong}) · ${gioVN(t.luc)}${t.chi_tiet ? `\n   ${esc(t.chi_tiet)}` : ''}`)
+  }
+  dong.push('\nXem số: <code>npm run do:tai</code> · việc phải làm: spec-kien-truc.md §15.3')
+  return dong.join('\n')
+}
+
+export async function guiBaoDongTai({ rpc, tg, secret, thu = false }) {
+  const ds = await rpc('fn_tai_tin_cho_gui', { p_secret: secret })   // sai secret ⇒ hàm DB ném lỗi, không gửi gì
+  const kq = []
+  for (const r of ds ?? []) {
+    if (thu) {
+      await tg('sendMessage', { chat_id: r.chat_id, text: '✅ <b>Tin thử — sổ đo tải DB ERP</b>\nĐường báo động đã thông: khi một chỉ số tải chạm mức báo động, tin sẽ về đây.', parse_mode: 'HTML' })
+      kq.push({ chat: r.chat_id, thu: true }); continue
+    }
+    if (!r.tin?.length) continue
+    const m = await tg('sendMessage', { chat_id: r.chat_id, text: dungTinTai(r.tin), parse_mode: 'HTML', disable_web_page_preview: true })
+    const n = await rpc('fn_tai_tin_da_gui', { p_secret: secret, p_chat: r.chat_id, p_ids: r.tin.map((t) => t.id), p_message_id: m.message_id })
+    kq.push({ chat: r.chat_id, so_tin: r.tin.length, da_ghi: n })
+  }
+  return { nguoi_nhan: (ds ?? []).length, gui: kq }
+}

@@ -84975,3 +84975,13 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 **Phát hiện phụ, chưa xử.** (1) app PH ~380.000 câu lệnh / ngày qua FDW, 00:30 đêm vẫn ~290 câu / phút. (2) `linkgen_jobs` + `hinh_linkgen_jobs` bị đọc thẳng ~220.000 lượt / 33 ngày. (3) `check:kien-truc` đang ✗ ở mục "hàm nội bộ client gọi được" 325 > trần 322 — KHÔNG do đợt này (6 hàm `_tai_*` / `fn_tai_*` đã thu quyền `authenticated`, kiểm bằng `has_function_privilege`); 3 hàm thừa có từ trước. (4) Cổng báo 1 job cron có lượt lỗi trong 24 giờ.
 
 **Chờ Thùy.** Chạy file cron ở SQL Editor · chọn nơi nhận tin báo động (Telegram) · xác nhận cỡ máy + gói đĩa Supabase.
+
+## 2026-12-19 — Báo động tải gửi Telegram (Thùy: "Làm Telegram")
+
+**Làm.** Mig `202612190038_tai_bao_dong_telegram` (ĐÃ ÁP, `--only`): cột `tai_nguong.bao_tin_tu` (mặc định chỉ báo động; `game_ti_trong` báo từ cảnh báo) · bảng `tai_canh_bao_gui` (đã gửi tới ai) · `_tai_nguoi_nhan()` (quản trị hệ thống đang làm, đã nối bot) · `_tai_tin_chua_gui()` · `_tai_bao_tin(p_thu)` (pg_net → `ta.bkacademy.edu.vn/api/push-cap-nhat`, bí mật `push_cron` trong thân, y khuôn push realtime) · `fn_tai_tin_cho_gui` / `fn_tai_tin_da_gui` (secdef, tự kiểm `p_secret`, `anon` gọi được — đã ghi `cho-phep.json`) · `_tai_chup` thêm đúng một dòng gọi `_tai_bao_tin()` (thân so với bản đang chạy: khớp). Code: `api/_tg_lib.mjs` thêm `dungTinTai` + `guiBaoDongTai`; `api/push-cap-nhat.mjs` thêm nhánh `viec = 'tai-bao-dong'`.
+
+**Quyết định.** (1) KHÔNG mở route mới: `api/` đã có 11 hàm serverless, gói Vercel đang dùng có trần số hàm mỗi lần deploy ⇒ đi nhờ đường DB-gọi sẵn có. (2) Không đi nhờ `api/tg-ban-tin`: bản đang chạy của nó gặp lượt gọi nào có Bearer đúng cũng ĐĂNG bản tin TA ⇒ trước khi deploy bản mới, một báo động sẽ làm bản tin TA đăng sai giờ. `push-cap-nhat` bản cũ gặp thân lạ chỉ trả 400. (3) Người nhận suy từ `la_admin_he_thong` + `tg_lien_ket`, không gõ cứng ai — hiện ra đúng một người.
+
+**Kiểm.** Trong giao dịch hoàn tác: dựng 3 cảnh báo giả (kết nối báo động · hàm nóng cảnh báo · game cảnh báo) ⇒ hàm trả đúng 2 tin đủ mức; ghi đã gửi ⇒ còn 0; secret sai ⇒ "sai secret". Định dạng + luồng gửi chạy với Telegram giả: đúng. Sau khi áp: `_tai_bao_tin(true)` ⇒ Vercel trả 400 `thieu secret/nhan_su_id/app` (bản cũ, đúng dự tính — đường DB → Vercel thông). Quyền: 4 hàm `_tai_*` đóng với `anon` + `authenticated`; 2 hàm `fn_tai_tin_*` chỉ `anon`. **CHƯA có tin Telegram thật nào được gửi** — phải chờ deploy project app TA.
+
+**Chờ Thùy.** Deploy project app TA · chạy dòng cron ở SQL Editor (từ mục trước) · rồi t gọi `_tai_bao_tin(true)` để thử tin thật.

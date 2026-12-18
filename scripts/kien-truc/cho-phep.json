@@ -43,6 +43,8 @@
     "fn_rank_diem_mt_lop": "hàm kiểm quyền / tiện ích dùng trong policy, view, ràng buộc (trả false/rỗng cho người chưa đăng nhập)",
     "fn_ta_push_dem": "bot/cron gọi bằng khoá công khai, hàm tự kiểm p_secret",
     "fn_ta_push_dem_1": "bot/cron gọi bằng khoá công khai, hàm tự kiểm p_secret",
+    "fn_tai_tin_cho_gui": "đường báo động tải (Vercel) gọi bằng khoá công khai, hàm tự kiểm p_secret",
+    "fn_tai_tin_da_gui": "đường báo động tải (Vercel) gọi bằng khoá công khai, hàm tự kiểm p_secret",
     "fn_tg_ban_tin": "bot/cron gọi bằng khoá công khai, hàm tự kiểm p_secret",
     "fn_tg_ghi_ban_tin": "bot/cron gọi bằng khoá công khai, hàm tự kiểm p_secret",
     "fn_tg_nhan": "bot/cron gọi bằng khoá công khai, hàm tự kiểm p_secret",

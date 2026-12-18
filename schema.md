@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-653 bảng · 44 view · 0 enum · 542 trigger · 2267 function
+654 bảng · 44 view · 0 enum · 542 trigger · 2272 function
 
 ## _app_secrets
 
@@ -5294,7 +5294,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→huy_hieu.mon |  |
+| mon | text |  |  | PK FK→thanh_tuu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -7377,7 +7377,7 @@ END |  |  |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
 | mon | text |  |  | FK→sotay_ct_hinh.mon |  |
-| khoi | text |  |  | FK→sotay_ct_hinh.khoi |  |
+| khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
 | ten | text |  |  |  |  |
@@ -7633,6 +7633,15 @@ END |  |  |
 | gia_tri | numeric |  |  |  |  |
 | chi_tiet | text | Y |  |  |  |
 
+## tai_canh_bao_gui
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| canh_bao_id | bigint |  |  | PK FK→tai_canh_bao.id |  |
+| chat_id | bigint |  |  | PK |  |
+| message_id | bigint |  |  |  |  |
+| gui_at | timestamp with time zone |  | now() |  |  |
+
 ## tai_khoan
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
@@ -7815,6 +7824,7 @@ END |  |  |
 | bao_dong | numeric |  |  |  |  |
 | don_vi | text |  |  |  |  |
 | ghi_chu | text | Y |  |  |  |
+| bao_tin_tu | text |  | 'bao_dong'::text |  | `canh_bao` · `bao_dong` |
 
 ## tai_pss_moc
 
@@ -13381,9 +13391,12 @@ WITH luot AS (
 - `_ta_pc_khoang()` → TABLE(nhan_su_id uuid, lop_id uuid, tu date, den date)
 - `_ta_tg_tai(p_ngay date, p_lop uuid DEFAULT NULL::uuid, p_ns uuid DEFAULT NULL::uuid)` → TABLE(nhan_su_id uuid, lop_id uuid, la_chinh boolean)
 - `_ta_thong_so_ky(p_ky date)` → jsonb
+- `_tai_bao_tin(p_thu boolean DEFAULT false)` → text
 - `_tai_chup()` → jsonb
 - `_tai_gom_ngay(p_ngay date)` → integer
 - `_tai_mang(p_vai text, p_doi_tuong text)` → text
+- `_tai_nguoi_nhan()` → TABLE(chat_id bigint, ho_ten text)
+- `_tai_tin_chua_gui(p_gio integer)` → TABLE(chat_id bigint, id bigint, luc timestamp with time zone, ma text, ten text, muc text, gia_tri numeric, don_vi text, canh_bao numeric, bao_dong numeric, chi_tiet text)
 - `_tai_xet_nguong(p_ma text, p_gia_tri double precision, p_chi_tiet text)` → void
 - `_task_danh_co_tre(p_task uuid, p_nguoi_lam uuid, p_ly_do text, p_tieu_de text, p_me uuid)` → boolean
 - `_task_huy_xin_gia_han(p_task uuid)` → void
@@ -14646,6 +14659,8 @@ WITH luot AS (
 - `fn_tai_lieu_tag(p_de uuid)` → jsonb
 - `fn_tai_lieu_tag_gan(p_de uuid, p_tag text, p_bat boolean)` → jsonb
 - `fn_tai_theo_mang(p_gio integer DEFAULT 24)` → TABLE(mang text, luot bigint, giay numeric, ti_trong_pt numeric, dinh_10p_giay numeric, dinh_luc timestamp with time zone)
+- `fn_tai_tin_cho_gui(p_secret text)` → jsonb
+- `fn_tai_tin_da_gui(p_secret text, p_chat bigint, p_ids bigint[], p_message_id bigint)` → integer
 - `fn_tai_tinh_trang(p_gio integer DEFAULT 24)` → jsonb
 - `fn_task_bang()` → TABLE(id uuid, tieu_de text, mo_ta text, trang_thai text, han date, han_goc date, so_lan_gia_han integer, den_han boolean, qua_han boolean, nguoi_lam_id uuid, nguoi_lam_ten text, nguoi_giao_id uuid, nguoi_giao_ten text, tien_do_bao_cao numeric, ket_qua_pct numeric, nhan_xet text, cap_nhat_cuoi_at timestamp with time zone, created_at timestamp with time zone, dong_at timestamp with time zone)
 - `fn_task_bang_v2()` → TABLE(id uuid, tieu_de text, mo_ta text, trang_thai text, han date, han_goc date, so_lan_gia_han integer, den_han boolean, qua_han boolean, nguoi_lam_id uuid, nguoi_lam_ten text, nguoi_giao_id uuid, nguoi_giao_ten text, tien_do_bao_cao numeric, ket_qua_pct numeric, nhan_xet text, cap_nhat_cuoi_at timestamp with time zone, created_at timestamp with time zone, dong_at timestamp with time zone, xong_at timestamp with time zone, dung_han boolean, xin_gia_han jsonb)
