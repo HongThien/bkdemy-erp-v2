@@ -1,0 +1,640 @@
+[
+ {
+  "id": "k153",
+  "bai": "HHB002130",
+  "nhom": "A1",
+  "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2025–2026",
+  "y": {
+   "a": "HHC022682",
+   "b": "HHC022683"
+  }
+ },
+ {
+  "id": "t16353",
+  "bai": "HHB002131",
+  "nhom": "A1",
+  "nguon": "Khảo sát lớp 9, Phòng GD&ĐT Tiền Hải (Thái Bình) 2025–2026",
+  "y": {
+   "a": "HHC022684",
+   "b": "HHC022685",
+   "c": "HHC022686"
+  }
+ },
+ {
+  "id": "k96",
+  "bai": "HHB002132",
+  "nhom": "A1",
+  "nguon": "Đề cương HK2, THCS Archimedes Đông Anh 2024–2025",
+  "y": {
+   "a": "HHC022687",
+   "b": "HHC022688",
+   "c": "HHC022689"
+  }
+ },
+ {
+  "id": "k69",
+  "bai": "HHB002133",
+  "nhom": "A1",
+  "nguon": "Thi thử vào 10, THPT Sóc Sơn 2024–2025",
+  "y": {
+   "a": "HHC022690",
+   "b": "HHC022691",
+   "c": "HHC022692"
+  }
+ },
+ {
+  "id": "t7279",
+  "bai": "HHB002134",
+  "nhom": "A1",
+  "nguon": "Tuyển sinh 10 Sơn La 2025–2026",
+  "y": {
+   "a": "HHC022693",
+   "b": "HHC022694",
+   "c": "HHC022695"
+  }
+ },
+ {
+  "id": "k216",
+  "bai": "HHB002135",
+  "nhom": "A1",
+  "nguon": "Cuối HK2, THPT chuyên Hà Nội – Amsterdam 2025–2026",
+  "y": {
+   "a": "HHC022696",
+   "b": "HHC022697",
+   "c": "HHC022698"
+  }
+ },
+ {
+  "id": "k184",
+  "bai": "HHB002136",
+  "nhom": "A1",
+  "nguon": "Ôn tập giữa HK2, THCS Mỹ Đình 2 2024–2025",
+  "y": {
+   "a": "HHC022699",
+   "b": "HHC022700",
+   "c": "HHC022701"
+  }
+ },
+ {
+  "id": "k190",
+  "bai": "HHB002137",
+  "nhom": "A1",
+  "nguon": "Cuối HK2, THCS M.V. Lômônôxốp 2024–2025",
+  "y": {
+   "a": "HHC022702",
+   "b": "HHC022703",
+   "c": "HHC022704"
+  }
+ },
+ {
+  "id": "t17049",
+  "bai": "HHB002138",
+  "nhom": "A1",
+  "nguon": "Tuyển sinh 10 Nam Định 2025–2026",
+  "y": {
+   "a": "HHC022705",
+   "b": "HHC022706"
+  }
+ },
+ {
+  "id": "k110",
+  "bai": "HHB002139",
+  "nhom": "A1",
+  "nguon": "Ôn tập cuối HK2, THCS Văn Yên 2024–2025",
+  "y": {
+   "a": "HHC022707",
+   "b": "HHC022708",
+   "c": "HHC022709"
+  }
+ },
+ {
+  "id": "s51",
+  "bai": "HHB002140",
+  "nhom": "A1",
+  "nguon": "Thi thử vào 10, THCS Quang Tiến (Nghệ An) 2026",
+  "y": {
+   "a": "HHC022710",
+   "b": "HHC022711",
+   "c": "HHC022712"
+  }
+ },
+ {
+  "id": "k68",
+  "bai": "HHB002141",
+  "nhom": "A1",
+  "nguon": "Thi thử vào 10, THCS Ngô Sĩ Liên 2025",
+  "y": {
+   "a": "HHC022713",
+   "b": "HHC022714",
+   "c": "HHC022715",
+   "d": "HHC022716"
+  }
+ },
+ {
+  "id": "v37",
+  "bai": "HHB002142",
+  "nhom": "A1",
+  "nguon": "Tuyển sinh 10 Quảng Nam 2025–2026",
+  "y": {
+   "a": "HHC022717",
+   "b": "HHC022718",
+   "c": "HHC022719"
+  }
+ },
+ {
+  "id": "t17035",
+  "bai": "HHB002143",
+  "nhom": "A1",
+  "nguon": "Tuyển sinh 10 chuyên Quảng Bình 2025–2026",
+  "y": {
+   "a": "HHC022720",
+   "b": "HHC022721",
+   "c": "HHC022722"
+  }
+ },
+ {
+  "id": "t17182",
+  "bai": "HHB002144",
+  "nhom": "A1",
+  "nguon": "Tuyển sinh 10 chuyên Hà Giang 2025–2026 (lược ý cuối)",
+  "y": {
+   "a": "HHC022723",
+   "b": "HHC022724",
+   "c": "HHC022725"
+  }
+ },
+ {
+  "id": "k160",
+  "bai": "HHB002145",
+  "nhom": "A2",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "y": {
+   "a": "HHC022726",
+   "b": "HHC022727",
+   "c": "HHC022728"
+  }
+ },
+ {
+  "id": "k204",
+  "bai": "HHB002146",
+  "nhom": "A2",
+  "nguon": "Cuối HK2, THCS M.V. Lômônôxốp 2025–2026",
+  "y": {
+   "a": "HHC022729",
+   "b": "HHC022730",
+   "c": "HHC022731"
+  }
+ },
+ {
+  "id": "k180",
+  "bai": "HHB002147",
+  "nhom": "A2",
+  "nguon": "Ôn tập giữa HK2, THCS Mỹ Đình 2 2024–2025",
+  "y": {
+   "a": "HHC022732",
+   "b": "HHC022733",
+   "c": "HHC022734"
+  }
+ },
+ {
+  "id": "s55",
+  "bai": "HHB002148",
+  "nhom": "A2",
+  "nguon": "Thi thử vào 10, THCS Nghĩa Mai (Nghệ An) 2026",
+  "y": {
+   "a": "HHC022735",
+   "b": "HHC022736",
+   "c": "HHC022737"
+  }
+ },
+ {
+  "id": "s71",
+  "bai": "HHB002149",
+  "nhom": "A2",
+  "nguon": "Thi thử vào 10, THCS Thái Thịnh (Hà Nội) 2026",
+  "y": {
+   "a": "HHC022738",
+   "b": "HHC022739",
+   "c": "HHC022740"
+  }
+ },
+ {
+  "id": "t19347",
+  "bai": "HHB002150",
+  "nhom": "A2",
+  "nguon": "Khảo sát vào 10 chuyên Lam Sơn (Thanh Hoá) 2026–2027",
+  "y": {
+   "a": "HHC022741",
+   "b": "HHC022742",
+   "c": "HHC022743"
+  }
+ },
+ {
+  "id": "k146",
+  "bai": "HHB002151",
+  "nhom": "A3",
+  "nguon": "Đề cương giữa HK2, THCS Nghĩa Tân 2024–2025",
+  "y": {
+   "a": "HHC022744",
+   "b": "HHC022745",
+   "c": "HHC022746"
+  }
+ },
+ {
+  "id": "k210",
+  "bai": "HHB002152",
+  "nhom": "A3",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Ba Đình 2024–2025",
+  "y": {
+   "a": "HHC022747",
+   "b": "HHC022748",
+   "c": "HHC022749"
+  }
+ },
+ {
+  "id": "k214",
+  "bai": "HHB002153",
+  "nhom": "A3",
+  "nguon": "Cuối HK2, THCS Đại Áng 2025–2026",
+  "y": {
+   "a": "HHC022750",
+   "b": "HHC022751",
+   "c": "HHC022752"
+  }
+ },
+ {
+  "id": "k207",
+  "bai": "HHB002154",
+  "nhom": "A3",
+  "nguon": "Cuối HK2, THCS Nghĩa Tân 2025–2026",
+  "y": {
+   "a": "HHC022753",
+   "b": "HHC022754",
+   "c": "HHC022755"
+  }
+ },
+ {
+  "id": "k46",
+  "bai": "HHB002155",
+  "nhom": "A3",
+  "nguon": "Thi thử vào 10, THCS Thọ Lộc 2025–2026",
+  "y": {
+   "a": "HHC022756",
+   "b": "HHC022757",
+   "c": "HHC022758"
+  }
+ },
+ {
+  "id": "k18",
+  "bai": "HHB002156",
+  "nhom": "A3",
+  "nguon": "Đề minh hoạ vào 10 năm 2025, Đống Đa, đề 18",
+  "y": {
+   "a": "HHC022759",
+   "b": "HHC022760",
+   "c": "HHC022761"
+  }
+ },
+ {
+  "id": "t16303",
+  "bai": "HHB002157",
+  "nhom": "A3",
+  "nguon": "Thi thử vào 10 lần 2, Phòng GD&ĐT Nga Sơn (Thanh Hoá) 2025–2026",
+  "y": {
+   "a": "HHC022762",
+   "b": "HHC022763",
+   "c": "HHC022764"
+  }
+ },
+ {
+  "id": "t16932",
+  "bai": "HHB002158",
+  "nhom": "A3",
+  "nguon": "Tuyển sinh 10 chuyên Khoa học Huế 2025–2026",
+  "y": {
+   "a": "HHC022765",
+   "b": "HHC022766",
+   "c": "HHC022767"
+  }
+ },
+ {
+  "id": "t20026",
+  "bai": "HHB002159",
+  "nhom": "A3",
+  "nguon": "Tuyển sinh 10 chuyên Khánh Hoà 2026–2027",
+  "y": {
+   "a": "HHC022768",
+   "b": "HHC022769",
+   "c": "HHC022770"
+  }
+ },
+ {
+  "id": "s59",
+  "bai": "HHB002160",
+  "nhom": "A4",
+  "nguon": "Thi thử vào 10, THCS Ngô Gia Tự (Hà Nội) 2026",
+  "y": {
+   "a": "HHC022771",
+   "b": "HHC022772",
+   "c": "HHC022773"
+  }
+ },
+ {
+  "id": "k187",
+  "bai": "HHB002161",
+  "nhom": "A4",
+  "nguon": "Ôn tập giữa HK2, THCS Nguyễn Bỉnh Khiêm (Hà Nội) 2025–2026",
+  "y": {
+   "a": "HHC022774",
+   "b": "HHC022775",
+   "c": "HHC022776"
+  }
+ },
+ {
+  "id": "k131",
+  "bai": "HHB002162",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Ngô Sĩ Liên 2024–2025",
+  "y": {
+   "a": "HHC022777",
+   "b": "HHC022778",
+   "c": "HHC022779"
+  }
+ },
+ {
+  "id": "k45",
+  "bai": "HHB002163",
+  "nhom": "A4",
+  "nguon": "Thi thử vào 10, THCS Thọ Lộc 2026–2027",
+  "y": {
+   "a": "HHC022780",
+   "b": "HHC022781",
+   "c": "HHC022782"
+  }
+ },
+ {
+  "id": "b22",
+  "bai": "HHB002164",
+  "nhom": "A4",
+  "nguon": "Khảo sát lớp 9 lần 2, thị xã Sơn Tây 2024–2025",
+  "y": {
+   "a": "HHC022783",
+   "b": "HHC022784",
+   "c": "HHC022785"
+  }
+ },
+ {
+  "id": "l194231",
+  "bai": "HHB002165",
+  "nhom": "A4",
+  "nguon": "Tuyển sinh 10 Thái Nguyên 2026–2027",
+  "y": {
+   "a": "HHC022786",
+   "b": "HHC022787",
+   "c": "HHC022788"
+  }
+ },
+ {
+  "id": "k176",
+  "bai": "HHB002166",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2025–2026",
+  "y": {
+   "a": "HHC022789",
+   "b": "HHC022790",
+   "c": "HHC022791",
+   "d": "HHC022792"
+  }
+ },
+ {
+  "id": "t16901",
+  "bai": "HHB002167",
+  "nhom": "A4",
+  "nguon": "Tuyển sinh 10, Phổ thông Năng khiếu TP HCM 2025–2026",
+  "y": {
+   "a": "HHC022793",
+   "b": "HHC022794",
+   "c": "HHC022795"
+  }
+ },
+ {
+  "id": "t17096",
+  "bai": "HHB002168",
+  "nhom": "A4",
+  "nguon": "Tuyển sinh 10 chuyên Ninh Bình 2025–2026",
+  "y": {
+   "a": "HHC022796",
+   "b": "HHC022797",
+   "c": "HHC022798"
+  }
+ },
+ {
+  "id": "k151",
+  "bai": "HHB002169",
+  "nhom": "A5",
+  "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2025–2026",
+  "y": {
+   "a": "HHC022799",
+   "b": "HHC022800"
+  }
+ },
+ {
+  "id": "b39",
+  "bai": "HHB002170",
+  "nhom": "A5",
+  "nguon": "Khảo sát lớp 9 lần 3, thị xã Sơn Tây 2024–2025",
+  "y": {
+   "a": "HHC022801",
+   "b": "HHC022802",
+   "c": "HHC022803"
+  }
+ },
+ {
+  "id": "s37",
+  "bai": "HHB002171",
+  "nhom": "A5",
+  "nguon": "Thi thử vào 10, THCS Lý Tự Trọng (Quảng Ninh) 2026",
+  "y": {
+   "a": "HHC022804",
+   "b": "HHC022805",
+   "c": "HHC022806"
+  }
+ },
+ {
+  "id": "k41",
+  "bai": "HHB002172",
+  "nhom": "A5",
+  "nguon": "Thi thử vào 10, Phòng GD&ĐT Ứng Hoà 2024–2025",
+  "y": {
+   "a": "HHC022807",
+   "b": "HHC022808",
+   "c": "HHC022809"
+  }
+ },
+ {
+  "id": "k185",
+  "bai": "HHB002173",
+  "nhom": "A5",
+  "nguon": "Ôn tập giữa HK2, THCS Ngọc Thuỵ 2024–2025",
+  "y": {
+   "a": "HHC022810",
+   "b": "HHC022811",
+   "c": "HHC022812"
+  }
+ },
+ {
+  "id": "s89",
+  "bai": "HHB002174",
+  "nhom": "A5",
+  "nguon": "Thi thử vào 10, THCS Phú Diễn (Hà Nội) 2026",
+  "y": {
+   "a": "HHC022813",
+   "b": "HHC022814",
+   "c": "HHC022815"
+  }
+ },
+ {
+  "id": "k127",
+  "bai": "HHB002175",
+  "nhom": "A5",
+  "nguon": "Đề cương giữa HK2, THCS Ngô Sĩ Liên 2024–2025",
+  "y": {
+   "a": "HHC022816",
+   "b": "HHC022817",
+   "c": "HHC022818"
+  }
+ },
+ {
+  "id": "k200",
+  "bai": "HHB002176",
+  "nhom": "A5",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Gia Lâm 2024–2025",
+  "y": {
+   "a": "HHC022819",
+   "b": "HHC022820",
+   "c": "HHC022821"
+  }
+ },
+ {
+  "id": "s92",
+  "bai": "HHB002177",
+  "nhom": "A5",
+  "nguon": "Thi thử vào 10, THCS Phú Thượng (Hà Nội) 2026",
+  "y": {
+   "a": "HHC022822",
+   "b": "HHC022823",
+   "c": "HHC022824"
+  }
+ },
+ {
+  "id": "k172",
+  "bai": "HHB002178",
+  "nhom": "A6",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2025–2026",
+  "y": {
+   "a": "HHC022825",
+   "b": "HHC022826",
+   "c": "HHC022827",
+   "d": "HHC022828"
+  }
+ },
+ {
+  "id": "b37",
+  "bai": "HHB002179",
+  "nhom": "A6",
+  "nguon": "Khảo sát lớp 9, quận Long Biên 2024–2025",
+  "y": {
+   "a": "HHC022829",
+   "b": "HHC022830",
+   "c": "HHC022831"
+  }
+ },
+ {
+  "id": "t16024",
+  "bai": "HHB002180",
+  "nhom": "A6",
+  "nguon": "Thi thử vào 10 lần 1, Bà Rịa – Vũng Tàu 2025",
+  "y": {
+   "a": "HHC022832",
+   "b": "HHC022833",
+   "c": "HHC022834"
+  }
+ },
+ {
+  "id": "b7",
+  "bai": "HHB002181",
+  "nhom": "A6",
+  "nguon": "Tuyển sinh vào 10, Bình Định 2025–2026",
+  "y": {
+   "a": "HHC022835",
+   "b": "HHC022836",
+   "c": "HHC022837"
+  }
+ },
+ {
+  "id": "b46",
+  "bai": "HHB002182",
+  "nhom": "A6",
+  "nguon": "Khảo sát lớp 9 tháng 5, THCS Nghĩa Tân 2024–2025",
+  "y": {
+   "a": "HHC022838",
+   "b": "HHC022839",
+   "c": "HHC022840"
+  }
+ },
+ {
+  "id": "k25",
+  "bai": "HHB002183",
+  "nhom": "A6",
+  "nguon": "Khảo sát vào 10, Nguyễn Tất Thành 2026",
+  "y": {
+   "a": "HHC022841",
+   "b": "HHC022842",
+   "c": "HHC022843"
+  }
+ },
+ {
+  "id": "k87",
+  "bai": "HHB002184",
+  "nhom": "A6",
+  "nguon": "Tuyển sinh vào 10 Hà Nội 2025–2026",
+  "y": {
+   "a": "HHC022844",
+   "b": "HHC022845",
+   "c": "HHC022846"
+  }
+ },
+ {
+  "id": "t17064",
+  "bai": "HHB002185",
+  "nhom": "A6",
+  "nguon": "Tuyển sinh 10 chuyên Đại học Vinh 2025–2026",
+  "y": {
+   "a": "HHC022847",
+   "b": "HHC022848",
+   "c": "HHC022849"
+  }
+ },
+ {
+  "id": "t17176",
+  "bai": "HHB002186",
+  "nhom": "A6",
+  "nguon": "Tuyển sinh 10 chuyên Tuyên Quang 2025–2026",
+  "y": {
+   "a": "HHC022850",
+   "b": "HHC022851",
+   "c": "HHC022852"
+  }
+ },
+ {
+  "id": "t19530",
+  "bai": "HHB002187",
+  "nhom": "A6",
+  "nguon": "Khảo sát vào 10 chuyên Thái Nguyên 2026–2027",
+  "y": {
+   "a": "HHC022853",
+   "b": "HHC022854",
+   "c": "HHC022855"
+  }
+ }
+]

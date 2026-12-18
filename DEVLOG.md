@@ -85124,3 +85124,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Ảnh** dựng bằng chính con thú đang nuôi, đúng bộ đồ lúc đó, trong 8 bối cảnh. Chụp bằng khung vẽ của màn chơi (không mở thêm khung WebGL); album chỉ lưu "ai, mặc gì", ảnh dựng lại khi mở.
 - **Luật giữ:** chỉ được ảnh + đồ kỷ niệm; không xu, không làm thú đua nhanh hơn; thú không chết, không mất đồ. Số lượt và tỉ lệ 60 / 30 / 10 là TẠM.
 - **Kiểm:** chạy máy 200 lượt chơi × 60 ngày, không sai luật lần nào; gom đủ 40 chuyện mất 14–24 ngày. Xem đủ 45 ảnh, thử thú đeo cánh to, loài bay, loài bơi; màn 1080×810, 810×1080, 844×390, 390×800. Chưa đo iPad gen 7. Đã lên Pages (trang thử, chưa vào app HS).
+
+## 2026-12-19 — Quyển trực tâm Hình 9 HK2: đề + hình + tách ý đã vào kho ERP, chưa giải (Thùy: "chuẩn hóa đề và vẽ hình trước - tách ý đưa vào kho đi đã, giải để sau")
+- **Ghi:** 58 bài, 174 ý vào `HH00190` (chờ phân loại), mã HHB002130–HHB002187, `da_duyet = false`, không lời giải, không đáp án. Mỗi bài một hình đề vẽ mới (nhãn `ve_moi`). Lời giải làm sau khi Thùy duyệt sổ tay.
+- **Không nhập lại 16/74 bài đã có trong ERP** (`co-san.json`). k102 phát hiện thêm lúc so trùng: ý b, c y hệt HHB001908.
+- **Hình:** dựng bằng toạ độ, có thử kết luận của bài bằng số. Thêm hai phép soát sau khi nhìn mắt: tên điểm nằm gần chấm khác hơn chấm của nó, và đường vẽ vô tình đi qua một điểm (k216: KN qua H) ⇒ đổi dáng tam giác 23 hình.
+- **Sai / sửa:** xuất ảnh bằng chụp màn hình mất hơn 1 phút; chuyển sang canvas một trang, tắt GPU còn 2 giây.
+- **Bảng mã:** `kho-rules/hinh/lo/k9-hk2-vao-kho/ma.json` (mã bài quyển ↔ HHB/HHC + nhóm A1–A6 + nguồn) vì DB chưa có bảng gán nhóm bài Hình luyện.
+- **Chưa làm:** khoảng 175 bài còn lại của kho đề 2024–2026 (đề chưa gõ công thức, chưa có hình). HHC021293 có sẵn nhưng chưa tách ý.
