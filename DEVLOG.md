@@ -84985,3 +84985,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 **Kiểm.** Trong giao dịch hoàn tác: dựng 3 cảnh báo giả (kết nối báo động · hàm nóng cảnh báo · game cảnh báo) ⇒ hàm trả đúng 2 tin đủ mức; ghi đã gửi ⇒ còn 0; secret sai ⇒ "sai secret". Định dạng + luồng gửi chạy với Telegram giả: đúng. Sau khi áp: `_tai_bao_tin(true)` ⇒ Vercel trả 400 `thieu secret/nhan_su_id/app` (bản cũ, đúng dự tính — đường DB → Vercel thông). Quyền: 4 hàm `_tai_*` đóng với `anon` + `authenticated`; 2 hàm `fn_tai_tin_*` chỉ `anon`. **CHƯA có tin Telegram thật nào được gửi** — phải chờ deploy project app TA.
 
 **Chờ Thùy.** Deploy project app TA · chạy dòng cron ở SQL Editor (từ mục trước) · rồi t gọi `_tai_bao_tin(true)` để thử tin thật.
+
+**Bổ sung 00:46 — thử tin Telegram thật.** Thùy deploy project app TA (bản `8a253e5b`, GitHub ghi 00:45). Lượt gọi `_tai_bao_tin(true)` lúc bản mới chưa lên: 400 như bản cũ; gọi lại sau khi deploy xong: **200, `nguoi_nhan: 1`, đã gửi tin thử** (đọc ở `net._http_response`). Job cron `tai-chup-mau` lúc đó VẪN CHƯA bật (`_audit_cron_job()` không có dòng `tai%`; sổ mới có 3 mẫu chụp tay).
