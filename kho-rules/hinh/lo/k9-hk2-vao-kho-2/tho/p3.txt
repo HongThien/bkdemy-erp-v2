@@ -1,0 +1,112 @@
+##### B
+[t20054|B2,B1|] {Đề tuyển sinh lớp 10 môn Toán (chuyên) năm 2026 – 2027 sở GD&ĐT Hải Phòng} 2026-06-03
+Cho nửa đường tròn (O), đường kính AB. Gọi C là điểm cố định thuộc đoạn thẳng OB (C khác O và B). Đường thẳng d vuông góc với AB tại điểm C cắt nửa đường tròn (O) tại điểm M. Trên cung nhỏ MB lấy điểm N bất kỳ (N khác M và B), tia AN cắt đường thẳng d tại điểm F, tia BN cắt đường thẳng d tại điểm E. Đường thẳng AE cắt nửa đường tròn (O) tại điểm D (D khác A). 1. Chứng minh EN.AB = EA.ND. 2. Chứng minh F là tâm đường tròn nội tiếp tam giác CDN. 3. Gọi I là tâm đường tròn ngoại tiếp tam giác AEF. Chứng minh rằng điểm I luôn nằm trên một đường thẳng cố định khi điểm N thay đổi.
+
+[t19764|B1|] {Đề KSCL Toán tuyển sinh lớp 10 năm 2026 – 2027 trường Nobel School II – Thanh Hóa ; Đề tuyển sinh vào lớp 10 môn Toán năm 2023 – 2024 sở GD&ĐT Bắc Ninh ; Đề thi thử Toán vào lớp 10 năm 2025-2026 Trường TH, THCS & THPT Nobels Schoo} 2026-05-07
+Cho đường tròn tâm O đường kính BC. Trên đường tròn đã cho lấy điểm A cố định (A khác B và C) và lấy điểm D thay đổi trên cung nhỏ AC (D khác A và C). Kẻ AH vuông góc với BC (H thuộc BC). Hai đường thẳng BD và AH cắt nhau tại I. a) Chứng minh rằng tứ giác IHCD là tứ giác nội tiếp. b) Chứng minh rằng AB2 = BI.BD. c) Lấy điểm M trên đoạn thẳng BC sao cho BM = AB. Chứng minh rằng tâm đường tròn ngoại tiếp ∆MID luôn nằm trên một đường thẳng cố định khi D thay đổi trên cung nhỏ AC.
+!! b) AB^2 = BI·BD.
+
+[t19619|B5|] {Đề tham khảo tuyển sinh lớp 10 môn Toán năm 2026 – 2027 sở GD&ĐT Cần Thơ} 2026-04-26
+Cho nửa đường tròn tâm O, đường kính AB = 2R. Đường thẳng qua O và vuông góc với AB cắt cung AB tại C. Gọi E là trung điểm của đoạn thẳng BC, AE cắt nửa đường tròn tâm O tại F (F khác A). Đường thẳng qua điểm C và vuông góc với AF tại G cắt AB tại H. a) Chứng minh 4 điểm A, C, G, O cùng nằm trên một đường tròn. b) Chứng minh HO.HA = HG.HC. c) Tính diện tích tam giác FAB theo R.
+
+[t17001|B2,B1|] {Đề tuyển sinh lớp 10 môn Toán năm 2025 – 2026 sở GD&ĐT Phú Thọ ; Đề thi vào 10 môn Toán Phú Thọ năm 2025} 2025-06-06
+Cho đường tròn (O) và dây cung AB khác đường kính. Điểm C nằm trên đường thẳng AB sao cho A nằm giữa B và C. Vẽ đường kính DE của (O) vuông góc với dây cung AB tại K (L nằm trên cung lớn AB). Tia CD cắt (O) tại I (I khác D). Các dây AB và EI cắt nhau tại H. a) Chứng minh tứ giác DIHK nội tiếp đường tròn. b) Chứng minh CI.CD = CH.CK và HA.IB = HB.IA. c) Vẽ DT vuông góc với đường thẳng AI tại T, đường tròn đường kính CK cắt đoạn thẳng CD tại G (G khác D). Chứng minh K, G, T thẳng hàng.
+!! "D nằm trên cung lớn AB" (bản bóc ghi L); "đường tròn đường kính CK cắt đoạn thẳng CD tại G (G khác C)".
+
+[t16943|B3|] {Đề khảo sát Toán vào lớp 10 năm 2025 – 2026 lần 4 trường Hoằng Sơn 1 – Thanh Hóa} 2025-05-31
+Cho đường tròn (O) đường kính AB. Gọi H là điểm nằm giữa O và B. Kẻ dây CD vuông góc với AB tại H. Trên cung nhỏ AC lấy điểm E bất kỳ (E khác A và C). Kẻ CK vuông góc với AE tại K. Đường thẳng DE cắt CK tại F. a)Chứng minh tứ giác AHCK là tứ giác nội tiếp. b)Chứng minh Klà trung điểm CF. Tìm vị trí của điểm E để diện tích tam giác ADF lớn nhất.
+
+[t16305|B1|] {Đề thi thử Toán (chung) vào lớp 10 năm 2025 đợt 1 trường chuyên Hùng Vương – Phú Thọ ; Đề thi thử Toán vào lớp 10 năm 2021 – 2022 phòng GD&ĐT Anh Sơn – Nghệ An ; Đề thi vào 10 môn Toán Ninh Thuận năm 2020} 2025-04-01
+Cho đường tròn tâm O đường kính AB. Vẽ dây cung CD vuông góc với AB tại I (I nằm giữa A và O). Lấy điểm E trên cung nhỏ BC (E khác B và C), AE cắt CD tại F. a) Chứng minh tứ giác BEFI nội tiếp đường tròn. b) Chứng minh IA.IB = IC.ID và AE.AF = AC2. c) Khi E chạy trên cung nhỏ BC, chứng minh tâm đường tròn ngoại tiếp tam giác CEF luôn thuộc một đường thẳng cố định.
+!! b) AE·AF = AC^2.
+
+[t15735|B4|] {Đề thi thử Toán vào lớp 10 năm 2025 – 2026 trường THCS Quảng Long – Quảng Bình} 2025-02-11
+Cho tứ giác ABCD nội tiếp đường tròn đường kính AD. Hai đường chéo AC và BD cắt nhau tại E. Kẻ EF vuông góc với AD tại F. a) Chứng minh: Tứ giác ABEF nội tiếp. b) Chứng minh: Tia BD là tia phân giác của góc CBF.
+
+[t15131|B1|] {Đề tham khảo tuyển sinh lớp 10 môn Toán năm 2025 – 2026 sở GD&ĐT Vĩnh Phúc} 2024-11-29
+Cho đường tròn (O) đường kính AB = 2R. Dây MN vuông góc với AB tại I, với IA < IB. Trên đoạn MI lấy điểm E (E khác M và I). Tia AE cắt đường tròn (O) tại điểm thứ hai là K. a) Chứng minh rằng tứ giác IEKB nội tiếp một đường tròn. b) Chứng minh rằng tam giác AME đồng dạng với tam giác AKM và AE.AK + BI.BA = 4R2. c) Tính độ dài đoạn thẳng OI theo R khi chu vi tam giác MIO đạt giá trị lớn nhất.
+!! b) AE·AK + BI·BA = 4R^2.
+
+[l194290|B1|] {Đề thi vào 10 môn Toán Bắc Ninh năm 2026} 2026
+Trên nửa đường tròn tâm O đường kính AB = 2R, lấy điểm C (C khác A và B), từ C kẻ CH vuông góc với AB(H ∈ AB). Gọi D là điểm bất kì trên đoạn CH(D khác C và H), đường thẳng AD cắt nửa đường tròn đã cho tại điểm thứ hai E. a) Chứng minh bốn điểm B, H, D, E nằm trên một đường tròn. b) Chứng minh tam giác ABH đồng dạng với tam giác ABE và tính theo R giá trị của biểu thức AD . AE + BH . BA. c) Khi điểm C di động trên nửa đường tròn đã cho, C khác A và ∠AOC < 90°, tính giá trị nhỏ nhất của T = \frac1CH + R + \frac1HB theo R.
+!! b) tam giác ADH đồng dạng với tam giác ABE (đề bóc ghi ABH là sai). c) T = 1/(CH+R) + 1/HB.
+
+[l185728|B5|] {Đề thi vào 10 môn Toán Thái Bình năm 2025 ; Đề thi vào 10 môn Toán Thái Bình năm 2025} 2025
+Cho đường tròn ( O;R ) có hai đường kính AB và CD vuông góc với nhau. Lấy điểm M thuộc cung nhỏ BC (M khác B và M khác C). Đoạn thẳng MD cắt đoạn thẳng OB tại I, đoạn thẳng OC cắt đoạn thẳng AM tại K. a) Chứng minh tứ giác OBMK nội tiếp. b) Chứng minh rằng DI.DM = 2R^2. c) Tia phân giác của góc ∠IOM cắt MI tại điểm E. Chứng minh rằng \tan ∠ODI = \fracEIEM d) Cho IB = 2.IO. Tính tỉ số \fracMBMC.
+!! c) tan góc ODI = EI/EM. d) Cho IB = 2IO, tính MB/MC. Lời dẫn c: tia phân giác của góc IOM cắt MI tại E.
+
+[l186377|B3|] {Đề thi vào 10 môn Toán Tiền Giang năm 2025} 2025
+Cho đường tròn (O), đường kính AB. Trên đoạn thẳng OB lấy điểm M bất kì (M không trùng với O và B). Gọi H là trung điểm của đoạn thẳng AM. Qua H kẻ dây cung CD vuông góc với AM. Kẻ ME vuông góc với BC tại E. a) Chứng minh MHCE là tứ giác nội tiếp. b) Chứng minh tứ giác ACMD là hình thoi và ba điểm E, M, D thẳng hàng.
+
+[l186950|B5|] {Đề thi vào 10 môn Toán Bến Tre năm 2025} 2025
+Cho nửa đường tròn tâm O đường kính AB. Tại điểm O, kẻ đường thẳng vuông góc với AB cắt nửa đường tròn tâm O tại điểm M. Lấy điểm E bất kỳ trên cung AM (E khác A và M). Gọi K là giao điểm của MO và BE. a) Bốn điểm A, E, K, O có cùng thuộc một đường tròn không? Vì sao? b) Chứng minh rằng △AMB vuông cân. c) Hai đường thẳng AE và OM cắt nhau tại D. Chứng minh rằng MK.ED = MD.EK.
+
+[l194482|B5|] {Đề thi vào 10 môn Toán Ninh Bình năm 2026} 2026
+Cho đường tròn (O; R) có hai đường kính AB, CD vuông góc với nhau. Lấy điểm M trên cung nhỏ BC (M khác B và C). Đường thẳng AM cắt đường thẳng CD tại K. a) Chứng minh tứ giác OKMB nội tiếp và ∠MBK = 2∠MAC. b) Tiếp tuyến của (O; R) tại D cắt đường thẳng MB tại N. Biết diện tích tam giác CNK bằng \frac4R^29. Tính giá trị biểu thức T = MA^2 + 3MB.MN theo R.
+!! S(CNK) = 4R²/9.
+
+[v26|B1,B2|] {Đề vào 10 Hà Giang 2025 (ảnh)} 2025
+Cho nửa đường tròn tâm O, đường kính AB. Trên nửa đường tròn (O) lấy điểm C sao cho CA < CB, kẻ CD vuông góc với AB, D thuộc AB. Gọi F là một điểm trên đoạn CD (F khác C và D), tia AF cắt nửa đường tròn (O) tại E. a) Chứng minh tứ giác DFEB là tứ giác nội tiếp. b) Gọi M, N lần lượt là chân đường vuông góc kẻ từ O xuống AE và BF; H là giao điểm của BE và DF; I là trung điểm của HF. Chứng minh OI đi qua trung điểm của MN.
+
+[v33|B1|] {Đề vào 10 Kon Tum 2025 (ảnh)} 2025
+Cho đường tròn tâm O, đường kính AB. Gọi H là trung điểm của đoạn thẳng AO, dây cung MN vuông góc với AO tại H. (Học sinh có thể tham khảo hình vẽ dưới đây và phải vẽ hình vào bài làm). 1) Chứng minh MA = MO và △AMO đều. 2) Trên tia OA lấy điểm C sao cho A là trung điểm của đoạn thẳng OC. Qua C vẽ đường thẳng cắt đoạn thẳng MH tại K (K khác hai điểm M và H), cắt đường tròn đã cho tại hai điểm E, F (E nằm giữa C và F). Gọi I là trung điểm của đoạn thẳng EF. Chứng minh tứ giác CMIO nội tiếp và CM^2 = CI.CK.
+!! Bỏ câu trong ngoặc "(Học sinh có thể tham khảo hình vẽ…)".
+
+[v54|B1|] {Đề vào 10 Sơn La 2026 (ảnh)} 2026
+Cho đường tròn (O) đường kính AB = 2R, C là trung điểm của đoạn OA và dây MN vuông góc với OA tại C. Gọi K là điểm tùy ý trên cung nhỏ MB, H là giao điểm của AK và MN. a) Chứng minh: Tứ giác BCHK nội tiếp. b) Chứng minh: AK.AH = AC.AB và AMON là hình thoi. c) Trên KN lấy I sao cho KI = KM. Chứng minh NI = KB và tìm vị trí điểm K để chu vi tam giác MKB lớn nhất.
+
+[s08|B5|] {Đề tham khảo tuyển sinh vào lớp 10 Toán (không chuyên) Phú Thọ năm 2026} 2026
+Cho đường tròn (O,R) có đường kính AB. Kẻ đường kính CD vuông góc với AB. Lấy điểm M thuộc cung nhỏ BC, gọi E là giao điểm của AM và CD. Tiếp tuyến của đường tròn (O) tại D cắt đường thẳng BM tại N. a) Chứng minh bốn điểm M, N, D, E cùng thuộc một đường tròn. b) Chứng minh EN // CB. c) Chứng minh AM.BN = 2R^2 và tìm vị trí điểm M trên cung nhỏ BC để tam giác BNC có diện tích lớn nhất.
+!! Nguồn thêm: và Đề tham khảo vào 10 Hà Nội 2025–2026, đề số 9 (cùng bài).
+
+[s25|B4|] {Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THCS Nghĩa Tân (Hà Nội)} 2026
+Cho nửa đường tròn tâm O, đường kính MN. Trên đoạn thẳng MO lấy điểm P (P khác M và O). Đường thẳng d đi qua P và vuông góc với MN cắt nửa đường tròn (O) tại Q. Trên tia PQ lấy điểm F sao cho F nằm ngoài nửa đường tròn (O). Kẻ FN cắt nửa đường tròn (O) tại A. Đường thẳng MA cắt đường thẳng d tại E. Đường thẳng NE cắt nửa đường tròn (O) tại điểm thứ hai là K. a) Chứng minh tứ giác NAEP là tứ giác nội tiếp. b) Chứng minh ∠APE = ∠AMK và PM.PN = PE.PF. c) Kẻ đường thẳng AK cắt đường thẳng MN tại S. Chứng minh PE là tia phân giác của ∠KPA và SE ⊥ FO.
+
+##### F
+[l186407|F2|] {Đề thi vào 10 môn Toán Tây Ninh năm 2025} 2025
+Cho tam giác ABC vuông tại A(AB < AC). Gọi D, E lần lượt là trung điểm của cạnh AC và AB. Đường tròn đường kính AC cắt cạnh BC tại F. Chứng minh A, E, F, D cùng thuộc một đường tròn.
+!! Một ý a duy nhất.
+
+[l185719|F1|] {Đề thi vào 10 môn Toán Sóc Trăng năm 2025} 2025
+Cho tam giác ABC vuông tại A có I là trung điểm của AC. Vẽ đường tròn tâm O đường kính IC. Gọi D là giao điểm khác I của BI với (O). a) Chứng minh ABCD là tứ giác nội tiếp. b) Chứng minh IA . IC = IB . ID. c) Cho AB = 3 cm,AC = 4 cm,K là giao điểm của hai đường thẳng AB và CD. Tính độ dài doạn thẳng IK.
+
+[v45|F2|] {Đề vào 10 Đồng Tháp 2025 (ảnh)} 2025
+Cho đường tròn (O) đường kính AB. Trên tiếp tuyến của (O) tại A, lấy điểm C (với C khác A). Kẻ CB cắt đường tròn (O) tại điểm D, kẻ AH ⊥ CO (với H ∈ CO). a) Chứng minh rằng ACDH là tứ giác nội tiếp. b) Chứng minh rằng ∠ADH = ∠BAH và △ADH ∽ △BAH.
+
+[s56|F2|HỎNG] {Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THCS Chu Văn An - Yên Sở (Hà Nội)} 2026
+Cho đường tròn (O;R) đường kính AC, lấy D thuộc đường tròn (AD > DC). Tiếp tuyến tại C của (O) cắt AD tại B. Kẻ CE vuông góc với OB tại E. a) Chứng minh tứ giác BDEC là tứ giác nội tiếp b) DE cắt đường tròn tại điểm thứ hai K. Kẻ đường kính KH. Chứng minh: ∠ECO = ∠CDE và C, E, H thẳng hàng. c) Qua O kẻ đường thẳng vuông góc với AD tại F và cắt CH tại I. Chứng minh EK // [?]
+!! c) Chứng minh EK // HF (thử số: đây là đường duy nhất qua hai điểm của đề song song với EK). Ghi > phục dựng.
+
+##### X5
+[t17003||] {Đề tuyển sinh lớp 10 môn Toán (chuyên) năm 2025 – 2026 sở GD&ĐT Phú Yên} 2025-06-06
+Cho tam giác ABC vuông cân tại A có độ dài BC = a. Điểm D di động trên tia đối của tia AC sao cho 0° < ABD < 45°. Gọi E là hình chiếu vuông góc của D trên đường thẳng BC, H là giao điểm của hai đường thẳng DE và AB, F là giao điểm của hai đường thẳng CH và DB. a) Chứng minh rằng HF.HC = HE.HD. b) Xác định vị trí của điểm D trên tia đối của tia AC sao cho HF.HC có giá trị lớn nhất.
+!! 0° < góc ABD < 45°.
+
+##### X7
+[t16983||] {Đề tuyển sinh lớp 10 môn Toán (chuyên) năm 2025 – 2026 sở GD&ĐT Quảng Ninh} 2025-06-04
+Cho đường tròn (O), đường kính BC (điểm O là tâm của đường tròn). Điểm A thay đổi thuộc đường tròn (O) sao cho AB ≤ AC và A khác B. Điểm H là hình chiếu vuông góc của A trên đường thẳng BC. Điểm D là điểm đối xứng với H qua C, điểm E là điểm đối xứng với H qua A. Tiếp tuyến tại A của đường tròn ngoại tiếp tam giác ABD cắt các đường thẳng EB, ED lần lượt tại M và N. a) Chứng minh A là trực tâm tam giác BED. b) Chứng minh M thuộc đường tròn (O). c) Khi điểm A thay đổi và thỏa mãn các giả thiết của bài toán, tìm vị trí điểm A để AM.AN lớn nhất.
+
+[t16963||] {Đề tuyển sinh lớp 10 môn Toán năm 2025 – 2026 sở GD&ĐT Quảng Ninh ; Đề thi vào 10 môn Toán Quảng Ninh năm 2025} 2025-06-03
+Cho đường tròn (O) đường kính BC, điểm A nằm trên đường tròn (O) sao cho AB < AC (A khác B). Kẻ đường cao AH của tam giác ABC (H thuộc BC). Qua điểm O kẻ đường thẳng vuông góc với đường thẳng AB tại điểm D. a) Chứng minh bốn điểm A, D, H, O cùng nằm trên một đường tròn. b) Điểm I là giao điểm của các đường thẳng AH và OD. Đường thẳng BI cắt đường thẳng AC tại điểm F. Tiếp tuyến tại B của đường tròn (O) cắt đường thẳng AC tại điểm M. Chứng minh AB2 = AH.BM và AM = AF. c) Qua điểm I kẻ đường thẳng (d) song song với đường thẳng AO, qua điểm B kẻ đường thẳng (d) song song với đường thẳng AC, hai đường thẳng (d) và (d’) cắt nhau tại K. Chứng minh tam giác KFC cân.
+!! b) AB^2 = AH·BM. c) đường thẳng (d) và (d').
+
+[t16961||] {Đề tuyển sinh lớp 10 môn Toán năm 2025 – 2026 sở GD&ĐT Vĩnh Phúc ; Đề thi vào 10 môn Toán Vĩnh Phúc năm 2025 ; Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THCS Phú Diễn (Hà Nội - tháng 3)} 2025-06-02
+Cho nửa đường tròn đường kính AB, có tâm là điểm O. Đường thẳng đi qua tâm O và vuông góc với đường kính AB cắt nửa đường tròn đã cho tại điểm C. Trên tia đối của tia CA lấy điểm D (D không trùng với C), kẻ CH vuông góc với đường thẳng BD tại điểm H. a) Chứng minh tứ giác OBHC nội tiếp. b) Gọi E là giao điểm của hai đường thẳng HO và BC. Chứng minh HO là tia phân giác của CHB và CE.CH = BE.HD. c) Đường tròn ngoại tiếp tam giác CDH cắt nửa đường tròn đường kính AB tại điểm K (K không trùng với C). Chứng minh DE > 2CK.
+!! b) HO là tia phân giác của góc CHB.
+
+[t14748||] {Đề tham khảo tuyển sinh lớp 10 môn Toán năm 2025 – 2026 sở GD&ĐT Bắc Giang} 2024-10-29
+Cho đường tròn (O; R) có đường kính AB cố định. Trên tia đối của tia AB lấy điểm C sao cho AC = R. Qua C kẻ đường thẳng d vuông góc với CA. Lấy điểm M bất kỳ trên đường tròn (O), M khác A và B. Tia BM cắt đường thẳng d tại P. Tia CM cắt đường tròn (O) tại điểm thứ hai là N, tia PA cắt đường tròn (O) tại điểm thứ hai là Q. 1) Chứng minh tứ giác ACPM là tứ giác nội tiếp. 2) Tính BM.BP theo R. 3) Gọi G là trọng tâm của tam giác CMB. Chứng minh rằng điểm G luôn nằm trên một đường tròn cố định khi điểm M thay đổi trên đường tròn (O).
+
+[l182568||] {Đề tham khảo thi vào 10 môn Toán TP Hồ Chí Minh năm 2025 - Đề số 6} 2025
+Cho đường tròn ( O;R ) đường kính AB. Trên tiếp tuyến tại A, lấy M sao cho AM = 2R, MB cắt đường tròn ( O ) tại C. a) Kẻ AH ⊥ OM tại H. Chứng minh tứ giác AMCH nội tiếp. b) Chứng minh MA^2 = MB.MC và \fracMBMC = \fracAB^2AC^2. c) Chứng minh HB ⊥ HC và tính diện tích tứ giác BCHO theo R.
+
+[l175873||] {Đề thi minh hoạ vào 10 môn Toán Ninh Bình năm 2025} 2025
+Cho nửa đường tròn ( O;R ) có đường kính AB. Trên nửa đường tròn lấy điểm C sao cho AC > BC. Gọi H là hình chiếu của C trên AB a. Chứng minh rằng ∠ACO = ∠BCH b. Chứng minh rằng: AB.AC = AC.AH + BC.CH 2) Một máy bay lên từ mặt đất với vận tốc 600km/h. Đường bay lên tạo với phương nằm ngang một góc $23°$. Hỏi sau 1,2 phút máy bay bay lên cao được bao nhiêu kilômét so với mặt đất?
+!! Bỏ mục 2) máy bay.
+
+[v46||] {Đề vào 10 An Giang 2026 (ảnh)} 2026
+Cho đường tròn (O) có đường kính AB = 2R. Trên tia đối của tia BA lấy điểm C sao cho BC = R, trên đường tròn lấy điểm D sao cho BD = R, đường thẳng vuông góc với BC tại C cắt AD tại E. a) Chứng minh tứ giác BCED nội tiếp. b) Chứng minh tam giác ABE là tam giác cân.
+
+[s38||] {Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THPT Ba Đình (Thanh Hóa) ; Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THCS & THPT Thống Nhất (Thanh Hóa)} 2026
+Cho nửa đường tròn (O) đường kính AB. Qua điểm C thuộc nửa đường tròn (khác với A và B). Từ điểm A và B kẻ các đường thẳng vuông góc với d tại M và N. Từ C hạ CH vuông góc với AB tại H. a) (1,0 điểm) Chứng minh bốn điểm A, M, C, H cùng thuộc một đường tròn. b) (1,0 điểm) Khi A, B cố định, chứng minh rằng: CH^2 = AH.BH và xác định vị trí của C trên nửa đường tròn (O) để AM.BN lớn nhất.
+!! "Qua điểm C thuộc nửa đường tròn (C khác A và B) kẻ tiếp tuyến d của nửa đường tròn." (bản bóc mất chữ tiếp tuyến).

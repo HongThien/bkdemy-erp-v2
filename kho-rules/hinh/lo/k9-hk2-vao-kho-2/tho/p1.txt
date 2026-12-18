@@ -1,0 +1,79 @@
+##### A
+[t20036|A1|] {Đề tuyển sinh lớp 10 môn Toán (vòng 2) năm 2026 – 2027 trường chuyên ĐH Vinh – Nghệ An} 2026-06-01
+Cho tam giác nhọn ABC có các đường cao AD, BE, CF đồng quy tại H. Điểm M di động trên cạnh BC (M khác B và C). Đường tròn ngoại tiếp tam giác CME cắt AM tại điểm thứ hai là N. a) Chứng minh rằng AM.AN = AB.AF. b) Chứng minh rằng HN vuông góc với AM. c) Kẻ MI, MJ lần lượt là đường kính của đường tròn ngoại tiếp tam giác BMF, CME. Đường thẳng đi qua A và vuông góc với MH cắt IJ tại S. Chứng minh rằng S luôn thuộc một đường thẳng cố định khi M di động trên cạnh BC.
+
+[t19984|A5|] {Đề tuyển sinh lớp 10 môn Toán (chuyên) năm 2026 – 2027 sở GD&ĐT Ninh Bình} 2026-05-25
+Cho tam giác ABC (AB < AC) nội tiếp đường tròn (O;R) đường kính ВС. Lấy điểm H nằm trên đoạn thẳng OC (H không trùng với O và C). Đường thẳng đi qua H và vuông góc với đường thẳng BC cắt đường thẳng AC tại E và cắt đường thẳng AB tại F. Gọi D là giao điểm của đường thẳng BE với đường tròn (O;R) (D không trùng với B). Gọi I là giao điểm của hai đường thẳng AD và BC. Tiếp tuyến tại A của đường tròn (O;R) cắt đường thẳng EF tại G. 1. Chứng minh ba điểm F, D, C thẳng hàng và tam giác FAD đồng dạng với tam giác FCВ. 2. Chứng minh G là trung điểm của EF và tìm vị trí của điểm H trên đoạn thẳng OC sao cho OI + 4OH đạt giá trị nhỏ nhất. 3. Đường thẳng qua B song song với đường thẳng FC cắt đường thẳng CA tại S. Gọi K là giao điểm của hai đường thẳng FH và AD. Chứng minh đường thẳng OS song song với đường thẳng CK.
+
+[t4980|A2,A1|] {Đề thi vào 10 môn Toán (chung) năm 2021 – 2022 trường chuyên Lê Hồng Phong – Nam Định (Đề 2) ; Đề thi vào 10 môn Toán (chung) năm 2021 – 2022 trường chuyên Lê Hồng Phong – Nam Định (Đề 1) ; Đề thi thử Toán vào lớp 10 năm 2025-2026} 2021-07-06
+Cho tam giác nhọn ABC AB AC nội tiếp đường tròn tâm O đường kính AP. Các đường cao BE và CF cắt nhau tại H. 1) Chứng minh rằng tứ giác BCEF nội tiếp và AE AC AF AB. 2) Gọi K I lần lượt là trung điểm của EF và AH. Chứng minh AP EF và AP // IK. 3) Gọi M là giao điểm của IK và BC; N là giao điểm của MH với cung nhỏ AC của đường tròn (O). Chứng minh rằng M là trung điểm của đoạn BC và HMC HAN.
+!! a) bốn điểm/tứ giác BCEF nội tiếp và AE·AC = AF·AB. b) AP ⊥ EF và AP // IK. c) góc HMC = góc HAN.
+
+[t19169|A1|] {Đề thi thử vào lớp 10 lần 1 môn Toán năm 2026 – 2027 trường THCS Thạch Linh – Hà Tĩnh} 2026-03-28
+Cho ∆ABC nhọn có AB > AC, nội tiếp đường tròn (O), các đường cao AD, CE cắt nhau tại H (D ∈ BC, E ∈ AB). Qua O kẻ đường thẳng song song với AD, cắt BC, AB, AC lần lượt tại M, N và P. a) Chứng minh 4 điểm A, C, D, E nằm trên một đường tròn. b) Gọi I là trung điểm của PN. Chứng minh rằng AP.BM = PI.HB và IA ⊥ MH.
+
+[t17094|A1,A4|] {Đề tuyển sinh lớp 10 môn Toán (chuyên) năm 2025 – 2026 sở GD&ĐT Hải Dương} 2025-07-02
+Cho tam giác ABC nhọn có AB < AC và các đường cao AD, BE, CF cắt nhau tại H. Gọi I là giao điểm của EF và AH. Kẻ IJ song song với BC (J thuộc HE). Đường thẳng AJ cắt BC tại M. a) Chứng minh AEF = AMB. b) Gọi L là giao điểm của hai đường thẳng EF và BC. Chứng minh AC.LE = AB.LC.
+!! a) góc AEF = góc AMB.
+
+[t17027|A1,A2|] {Đề tuyển sinh lớp 10 môn Toán (chuyên) năm 2025 – 2026 sở GD&ĐT Hà Nội} 2025-06-11
+Cho tam giác ABC có ba góc nhọn (AB < AC), nội tiếp đường tròn (O). Hai đường cao AD, CF của tam giác ABC cắt nhau tại điểm H. Gọi M là trung điểm của đoạn thẳng BC. Tia MH cắt đường tròn (O) tại điểm T. Kẻ đường kính AK của đường tròn (O). 1) Chứng minh ba điểm T, H, K thẳng hàng. 2) Đường thẳng qua B và vuông góc với đường thẳng AM tại điểm E, cắt đường thẳng AD tại điểm G. Đường tròn ngoại tiếp tam giác MDG cắt đường tròn ngoại tiếp tam giác ADC tại hai điểm D và N. Chứng minh đường thẳng NE song song với đường thẳng BF. 3) Kẻ dây cung AX của đường tròn (O) sao cho đường thẳng AX song song với đường thẳng BC. Chứng minh ba đường thẳng MX, TD và AN đồng quy.
+
+[t20016|A1,A4|] {Đề tuyển sinh lớp 10 môn Toán (chuyên) năm 2025 – 2026 trường chuyên Lê Quý Đôn – Đà Nẵng} 2025-06-10
+Cho tam giác nhọn ABC (AB < AC) nội tiếp đường tròn (O) và có các đường cao AD, BE, CF cắt nhau tại H. Hai tiếp tuyến của (O) tại B và C cắt nhau tại M. Các đường thẳng EF và MB cắt nhau tại N. Gọi K là trung điểm BC. Chứng minh rằng: a) Đường thẳng BN song song với đường thẳng DF. b) Ba đường thẳng DE, KN, HM đồng quy.
+
+[t17017|A1,A2|] {Đề tuyển sinh lớp 10 môn Toán năm 2025 – 2026 trường chuyên Phan Bội Châu – Nghệ An} 2025-06-09
+Cho tam giác ABC nhọn (AB > AC) nội tiếp đường tròn tâm O, bán kính R. Các đường cao AD, BE, CF của tam giác ABC cắt nhau tại H. Đường kính AK của đường tròn (O) cắt EF tại N. a) Chứng minh tứ giác BKNF nội tiếp và AKD = AHN. b) Đường thẳng qua C song song với AB cắt đường thẳng BE tại M. Gọi Q là giao điểm của BC và HK, đường thẳng EF cắt QM tại P. Chứng minh tam giác BPC vuông. c) Giả sử A, C và đường tròn (O) cố định, AC < R√3, điểm B di động trên cung lớn AC. Xác định vị trí của điểm B để tổng chu vi của các tam giác AEF, BFD, CED lớn nhất.
+!! a) … và góc AKD = góc AHN.
+
+[t16887|A1|] {Đề tuyển sinh lớp 10 môn Toán (chuyên) năm 2025 – 2026 sở GD&ĐT Bạc Liêu} 2025-05-25
+Cho tam giác ABC nhọn, các đường cao BE, CF cắt nhau tại H, AH cắt BC tại D. Gọi M là trung điểm của HC, N là trung điểm của AC, AM cắt HN tại G. Đường thẳng qua M vuông góc với HC và đường thẳng qua N vuông góc với AC cắt nhau tại K. a) Chứng minh tứ giác AFDC nội tiếp. b) Tính giá trị của biểu thức T. c) Giả sử tam giác ABC nội tiếp đường tròn (O;R), AO cắt BC tại P, BO cắt AC tại Q, CO cắt AB tại T. Hãy tìm giá trị nhỏ nhất của biểu thức P = AP + BQ + CT theo R.
+!! Ý b mất biểu thức T, không tìm được bản gốc ⇒ BỎ ý b và bỏ các điểm M, N, G, K cùng hai đường vuông góc khỏi lời dẫn; còn a) AFDC nội tiếp; b) = ý c cũ. Ghi > đã bỏ ý b (đề bóc mất biểu thức T).
+
+[t16423|A5|] {Đề thi thử Toán vào 10 năm 2025 – 2026 lần 4 trường THCS Nhữ Bá Sỹ – Thanh Hóa ; Đề thi thử Toán vào 10 lần 1 năm 2025 – 2026 trường THCS Trần Mai Ninh – Thanh Hóa} 2025-04-10
+Cho nửa đường tròn (O) đường kính BC. Trên cung BC lấy các điểm F, E (F thuộc cung BE; E, F khác B và C); đường thẳng BF và CE cắt nhau tại A; BE và CF cắt nhau tại H; đường thẳng AH cắt EF và BC lần lượt tại I và D. Đường thẳng qua I song song với BC cắt AB, BE lần lượt tại P, Q. Tia AQ cắt BC tại K. a) Chứng minh các tứ giác AEHF, ACDF là tứ giác nội tiếp. b) Chứng minh AI.HD = AD.HI và D là trung điểm của BK.
+
+[t14646|A5|] {Đề minh họa tuyển sinh lớp 10 môn Toán (chung) năm 2025 – 2026 sở GD&ĐT Quảng Ninh} 2024-10-20
+Cho nửa đường tròn tâm O, đường kính AB. Trên nửa đường tròn (O) lấy điểm C bất kì (C khác A và B), trên cung AC lấy điểm M sao cho MC = MA. Hai đường thẳng BC và AM cắt nhau tại E, hai đường thẳng BM và AC cắt nhau tại H. a) Chứng minh BM là tia phân giác của góc ABC. b) Chứng minh ME2 = MH.MB. c) Đường tròn ngoại tiếp tam giác BEH cắt nửa đường tròn (O) tại F, tia EF cắt AB tại P, hai đường thẳng BM và AF cắt nhau tại Q. Chứng minh PQ ⊥ AB.
+!! "trên cung AC lấy điểm M sao cho cung MC = cung MA" (M là điểm chính giữa cung AC). ME^2 = MH·MB.
+
+[t13551|A1,A6|] {Đề thi thử Toán vào lớp 10 năm 2024 – 2025 phòng GD&ĐT Hưng Nguyên – Nghệ An ; Đề thi vào 10 môn Toán Bắc Giang năm 2023 ; Đề thi vào 10 môn Toán Bắc Giang năm 2023 ; Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THCS Thượng Tha} 2024-04-30
+Cho ∆ABC có ba góc nhọn nội tiếp đường tròn (O;R). Các đường cao AD, CE của ∆ABC cắt nhau tại H. a) Chứng minh tứ giác BEHD nội tiếp và BH AC. b) Kéo dài AD cắt đường tròn (O) tại điểm thứ hai K. Kéo dài KE cắt đường tròn (O) tại điểm thứ hai I. Gọi F là giao điểm của BH và AC, N là giao điểm của CI và EF. Chứng minh: CIE NEC và 2 CE CN CI. c) Kẻ OM vuông góc với BC tại M. Gọi P là tâm đường tròn ngoại tiếp ∆AEF. Chứng minh: ba điểm M, N, P thẳng hàng.
+!! a) … BH ⊥ AC. b) góc CIE = góc NEC và CE^2 = CN·CI.
+
+[l179544|A1|] {Đề tham khảo thi vào 10 môn Toán TP Hồ Chí Minh năm 2025 - Đề số 1} 2025
+Cho tam giác ABC ba góc nhọn nội tiếp (O;R), hai đường cao BE, CF cắt nhau tại H. a) Chứng minh tứ giác BFCE nội tiếp và AO ⊥ EF b) Chứng minh: \sin ^2∠BAC + cos^2∠BAC = 1 và BC^2 = AB^2 + AC^2 - 2.AB.AC.cos∠BAC c) Gọi S là diện tích tam giác ABC, chứng minh S = (1)/(2)AB.AC.\sin ∠BAC. Cho AB = 6; AC = 8;BC = 2√13 . Tính diện tích tam giác ABC.
+
+[l181829|A5,A1|] {Đề tham khảo thi vào 10 môn Toán TP Hồ Chí Minh năm 2025 - Đề số 2} 2025
+Cho đường tròn tâm O đường kính BC, điểm A nằm ngoài đường tròn sao cho ∠BAC < 90°. Gọi M, N là giao điểm của AB và AC với đường tròn ( O ) (M khác B, N khác C). Hai đường thẳng BN và CM cắt nhau tại I. a) Chứng minh AI ⊥ BC và tứ giác MANI là tứ giác nội tiếp. b) Gọi D là điểm trên cung nhỏ MN sao cho $\overset\frownMD=\overset\frownND$, P là giao điểm của BD và CM, Q là giao điểm của CD và BN. Chứng minh rằng DQ.CD = BD.DP và ∠IPD = ∠IQD. c) Giả sử ∠BAC = 60° và BC = 10cm. Tính độ dài MN và chu vi đường tròn ngoại tiếp △MIN. (lấy π \approx 3,14)
+
+[l181981|A5,A1|] {Đề tham khảo thi vào 10 môn Toán TP Hồ Chí Minh năm 2025 - Đề số 4} 2025
+Cho △ABC nhọn (AB < AC). Đường tròn ( O ) đường kính BC cắt AB,AC lần lượt tại E,D (E không trùng B, D không trùng C). BD cắt CE tại H, AH cắt BC tại F. a) Chứng minh AF ⊥ BC và tứ giác BEHF nội tiếp. b) Chứng minh FA là tia phân giác của ∠EFD và FE . FD = FH . FA. c) Trên tia đối của tia FE lấy điểm K sao cho FK = FD. Với BC = 11cm, FE = 4cm, FK = 6cm (FB < FC), tính số đo góc ∠BKC và độ dài FO.
+
+[l184122|A2,A1|] {Đề tham khảo thi vào 10 môn Toán TP Hồ Chí Minh năm 2025 - Đề số 9} 2025
+Cho tam giác ABC nhọn (với AB < AC) nội tiếp (O;R). Các đường cao AD, BE, CF của tam giác ABC cắt nhau tại H. Gọi I là trung điểm của BC. a) Chứng minh tứ giác BFEC nội tiếp đường tròn đường kính BC và OI vuông góc BC. b) Kẻ đường kính AM của (O). Chứng minh: AB . AC = AD . AM và ba điểm H, I, M thẳng hàng. c) Biết AH = R = 10cm. Tính độ dài đoạn thẳng BC và EF.
+
+[l194463|A2,A1|] {Đề thi vào 10 môn Toán TP Hồ Chí Minh năm 2026 ; Đề thi vào 10 môn Toán TP Hồ Chí Minh năm 2026} 2026
+Cho tam giác ABC nhọn nội tiếp đường tròn (O; R) (AB < AC) có các đường cao AD, BE, CF cắt nhau tại H. a) Chứng minh tứ giác BFEC nội tiếp. b) Kẻ đường kính AK của đường tròn (O). Chứng minh △ABD đồng dạng △AKC và AF . AK = AH . AC. c) Gọi I là giao điểm của EF và AH; J là giao điểm của AK và BC. i) Chứng minh HK// IJ. ii) Biết ∠BAC = 60°,∠ACB = 45°, tính diện tích tam giác IHJ theo R.
+
+[l188812|A2,A3|] {Đề thi minh hoạ vào 10 môn Toán TP Hồ Chí Minh năm 2026 ; Đề minh họa Toán vào lớp 10 Tp.HCM năm 2026} 2026
+Cho tam giác ABC có ba góc nhọn (AB < AC) nội tiếp đường tròn tâm O. Vẽ đường kính AD của đường tròn (O) và đường cao AH của tam giác ABC. a) Chứng minh ∠ACD = 90° và AB . AC = AH . AD. b) Vẽ CF ⊥ AD, chứng minh rằng AC^2 = AF . AD và ∠CHF = ∠DCF. c) Vẽ BK ⊥ AC, BK cắt AH tại I. Giả sử ∠BAC = 60°, BC = 10 cm, tính độ dài AI.
+
+[l175846|A5|] {Đề thi minh hoạ vào 10 môn Toán TP Hồ Chí Minh năm 2025 ; Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THCS Hậu Giang (TP. HCM)} 2025
+Cho tam giác ABC có ba góc nhọn (AB < AC). Đường tròn tâm O đường kính BC cắt hai cạnh AB, AC lần lượt tại E và F (E khác B, F khác C). Các đoạn thẳng BF và CE cắt nhau tại H, tia AH cắt BC tại K. a) Chứng minh ∠BEC = ∠BFC = 90°, từ đó suy ra tứ giác AEHF nội tiếp. b) Gọi D là giao điểm của AH và (O) (D nằm giữa A và H), chứng minh BD^2 = BK . BC và ∠BDH = ∠BFD c) Trong trường hợp góc BAC = 60° và BC = 6 cm, tính độ dài đoạn thẳng EF và bán kính đường tròn ngoại tiếp tam giác AEF.
+
+[l185532|A1,A5|] {Đề thi vào 10 môn Toán Đồng Nai năm 2025} 2025
+Cho tam giác nhọn ABC (với AB < AC) có hai đường cao BE, CF cắt nhau tại điểm H. 1) Chứng minh tứ giác AEHF nội tiếp đường tròn. 2) Gọi I là giao điếm của hai đường thẳng AH và EF. Chứng minh rằng IA . IH = IE . IF. 3) Gọi M là trung điểm của đoạn thẳng BC. Đường thẳng đi qua điểm H vuông góc với AM, cắt cung nhỏ CE của đường tròn đường kính BC tại điểm K. Chứng minh AK là tiếp tuyến của đường tròn đường kính BC.
+
+[l194467|A2,A1|] {Đề thi vào 10 môn Toán Đà Nẵng năm 2026} 2026
+Cho tam giác nhọn ABC (AB < AC) nội tiếp đường tròn (O), có các đường cao AD, BE, CF cắt nhau tại H. a) Chứng minh rằng bốn điểm B, C, E, F cùng nằm trên một đường tròn. b) Dựng các đường kính AM và BN của đường tròn (O). Chứng minh rằng ∠ABE = ∠NBC và AH . CM = BH . CN. c) Các đường thẳng EF và AO cắt nhau tại G, các đường thẳng DF và BO cắt nhau tại K. Chứng minh rằng EG = DK.
+
+[l188279|A1|] {Đề thi vào 10 môn Toán Đắk Lắk năm 2025 ; Đề thi vào 10 môn Toán Đắk Lắk năm 2025} 2025
+Cho tam giác ABC nhọn nội tiếp đường tròn ( O ), các đường cao AD,BE,CF của tam giác ABC (với D ∈ BC,E ∈ AC,F ∈ AB) cắt nhau tại điểm H. a) Chứng minh tứ giác BFEC nội tiếp đường tròn. b) Chứng minh: AE.AC = AF.AB. c) Gọi K là điểm đối xứng với O qua đường thẳng BC. Chứng minh rằng: HK ⊥ EF. 3. Chiếc nón lá do một làng nghề ở Huế làm thủ công là hình nón có chiều cao bằng 19cm, đường kính đáy bằng 40cm. Người ta dùng hai lớp lá để phủ lên bề mặt xung quanh của nón (tham khảo hình vẽ). Tính diện tích lá cần dùng để làm một chiếc nón (bỏ qua mọi hao hụt khi làm nón; lấy π = 3,14; kết quả làm tròn đến hàng đơn vị; cho S_xq = π rl,V = (1)/(3)π r^2h,l^2 = r^2 + h^2).
+!! Bỏ hẳn mục 3 (nón lá).
+
+[l186376|A5,A1|] {Đề thi vào 10 môn Toán Quảng Ngãi năm 2025} 2025
+Cho đường tròn (O) đường kính AB bằng 2R. Gọi D là trung điểm của OB, vẽ đường thẳng a qua D và vuông góc với AB. Trên đường thẳng a, lấy điểm C nằm ngoài đường tròn (O). Hai đường thẳng AC, BC cắt đường tròn (O) lần lượt tại E, F (với E khác A và F khác B ). Gọi H là giao điểm của AF và CD. a) Chứng minh tứ giác BDHF nội tiếp. b) Chứng minh AE . AC = 3R^2. c) Vẽ EI vuông góc với AB tại I, cho biết EI = 8 cm và R = 10 cm. Đường thẳng qua E cắt hai tia DA, DC lần lượt tại M, N. Đặt IM = x cm, tính DN theo x và tìm x để diện tích tam giác DMN nhỏ nhất.
+
+[l194277|A1,A2|] {Đề thi vào 10 môn Toán Huế năm 2026} 2026
+Cho tam giác ABC nhọn (AB < AC) có các đường cao AD, BE cắt nhau tại H. Gọi K là trung điểm của đoạn AH. Qua điểm K vẽ đường thẳng vuông góc với BK, đường thẳng này cắt AC tại điểm M. a) Chứng minh 4 điểm B, K, E, M cùng thuộc một đường tròn. b) Chứng minh ∠KMB = ∠ACB. c) Vẽ đường tròn tâm O ngoại tiếp tam giác ABC, kẻ đường kính BN của đường tròn (O). Chứng minh tam giác BKM đồng dạng với tam giác BAN và đường thẳng OM đi qua trung điểm của đoạn NC.

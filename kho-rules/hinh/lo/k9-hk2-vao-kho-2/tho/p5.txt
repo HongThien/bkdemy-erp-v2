@@ -1,0 +1,66 @@
+##### D
+[t18736|D1|] {Đề thi thử tuyển sinh lớp 10 môn Toán lần 1 năm 2026 sở GD&ĐT Lạng Sơn ; Đề minh họa Toán vào lớp 10 Sở GD&ĐT Lạng Sơn (Chung) năm 2026} 2026-01-31
+Cho đường tròn (O), từ điểm A nằm ngoài đường tròn này ta kẻ hai tiếp tuyến AB, АС với B, C thuộc (O), cho biết BAС = 60°. a) Chứng minh tam giác ABC đều. Tính số đo góc BOC và số đo cung lớn BC của đường tròn (O). b) Đoạn thẳng AO cắt (O) tại M; tia CO cắt (O) ở E (E ≠ C). Chứng minh rằng BE // AO và AE đi qua trung điểm của đoạn thẳng BM.
+
+[t17158|D1|] {Đề tuyển sinh lớp 10 môn Toán năm 2025 – 2026 sở GD&ĐT Cao Bằng ; Đề thi vào 10 môn Toán Cao Bằng năm 2025 ; Đề minh họa Toán vào lớp 10 Sở GD&ĐT Khánh Hòa (Chung) năm 2026} 2025-06-10
+Cho đường tròn (O;R) và một điểm S nằm ngoài đường tròn. Từ điểm S kẻ hai tiếp tuyến SA, SB với đường tròn (O;R) (A, B là các tiếp điểm). a) Chứng minh tứ giác OASB là tứ giác nội tiếp. b) Kẻ đường kính BD của đường tròn (O;R). Đường thẳng SD cắt đường tròn (O;R) tại C (C khác D). Gọi I là giao điểm của SO và AB. Tia CI cắt đường tròn (O;R) tại điểm thứ hai là M. Chứng minh SCI đồng dạng với SOD và SO song song với BM.
+
+[t16377|D1|] {Đề thi thử Toán vào lớp 10 năm 2025 – 2026 phòng GD&ĐT Kỳ Anh – Hà Tĩnh} 2025-04-05
+Cho đường tròn (O; R) và điểm M nằm ngoài đường tròn. Qua M kẻ hai tiếp tuyến MA, MB với đường tròn (O; R) (A, B là các tiếp điểm). Đoạn thẳng OM cắt AB tại H a) Chứng minh bốn điểm M, A, B, O cùng thuộc một đường tròn và tại H. b) Kẻ đường kính AD của (O; R). Đoạn thẳng qua O vuông góc MD tại C cắt tia AB tại E. Chứng minh OA2 = OC.OE. c) Cho OM = 6 cm, R = 3cm. Tính diện tích phần giới hạn bởi MA, MB và cung nhỏ AB của (O; R) (kết quả làm tròn tới phần thập phân thứ nhất).
+!! a) … và OM ⊥ AB tại H (bản bóc mất chữ). b) OA^2 = OC·OE.
+
+[t16351|D1|] {Đề khảo sát Toán vào lớp 10 năm 2025 – 2026 phòng GD&ĐT Vũ Thư – Thái Bình} 2025-04-04
+Cho đường tròn (O;R) và điểm A bất kì nằm ngoài đường tròn. Từ A kẻ hai tiếp tuyến AB và AC với đường tròn (O) với B và C là các tiếp điểm. a. Chứng minh tứ giác ABOC nội tiếp đường tròn. b. Vẽ điểm D đối xứng với điểm C qua O, chứng minh BD // AO. c. Khi AO = 2R. Tính bán kính đường tròn nội tiếp tam giác ABC. d. Đường thẳng AD cắt đường tròn tại E. Tiếp tuyến tại E của đường tròn (O) cắt tia CB tại S. Chứng minh SD là tiếp tuyến của đường tròn (O).
+
+[t15879|D2|] {Đề KSCL Toán vào 10 lần 1 năm 2025 – 2026 phòng GD&ĐT Thiệu Hóa – Thanh Hóa} 2025-03-03
+Cho đường tròn (O), bán kính R, đường kính AB. Đường thẳng nằm ngoài đường tròn d1, d2 là các đường thẳng lần lượt qua A, B và cùng vuông góc với đường kính AB. Qua điểm H bất kì thuộc nửa đường tròn kẻ tiếp tuyến thứ ba cắt các tiếp tuyến qua A, B tại M, N; OM, ON cắt đường tròn lần lượt tại E, F. Gọi giao điểm của ON và HB là G; OM và HA là K, kẻ HJ vuông góc với AB (J thuộc AB). a) Chứng minh tứ giác AOHM nội tiếp. b) Chứng minh JG2 + JK2 = R2. Xác định vị trí của M, N để diện tích tam giác MON đạt giá trị lớn nhất.
+!! Lời dẫn: "Gọi d1, d2 là các đường thẳng lần lượt qua A, B và cùng vuông góc với AB" (tên $d_1$, $d_2$). b) JG^2 + JK^2 = R^2; "diện tích tam giác MON đạt giá trị NHỎ nhất" (bản bóc ghi lớn nhất, vô lí vì không có giá trị lớn nhất) — ghi >.
+
+[t15500|D1|] {Đề thi thử Toán vào lớp 10 lần 1 năm 2025 – 2026 THCS Hoằng Thanh – Thanh Hóa} 2025-01-01
+Cho đường tròn (O; R) và một điểm A nằm ngoài đường tròn (O). Từ A vẽ hai tiếp tuyến AB, AC của đường tròn (O) (B, C là hai tiếp điểm). Gọi H là giao điểm của OA và BC Kẻ đường kính BD. a) Chứng minh 4 điểm A, B, O, C cùng thuộc một đường tròn và CD // AO b) AD cắt (O) tại điểm E khác D. Chứng minh: AB2 = AE.AD và AHE = ADO. c) Giả sử OA = 2R, tính diện tích hình quạt giới hạn bởi bán kính OB, OC và cung lớn BC.
+!! b) AB^2 = AE·AD và góc AHE = góc ADO.
+
+[t14001|D1|] {Đề tuyển sinh lớp 10 THPT môn Toán năm 2024 – 2025 sở GD&ĐT Hà Nội ; Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THCS Nguyễn Tri Phương (Hà Nội)} 2024-06-09
+Từ điểm A nằm bên ngoài đường tròn (O), kẻ hai tiếp tuyến AB, AC với đường tròn (O) (B, C là hai tiếp điểm). 1) Chứng minh tứ giác ABOC là tứ giác nội tiếp. 2) Vẽ đường kính BD của đường tròn (O). Gọi E là giao điểm thứ hai của đường thẳng AD và đường tròn (O). Đường thẳng BC và đường thẳng AO cắt nhau tại H. Chứng minh AB2 = AE.AD = AH.AO và HDO = HBE. 3) Lấy điểm M thuộc tia đối của tia CB. Gọi N là chân đường vuông góc kẻ từ điểm M đến đường thẳng AB. Chứng minh đường thẳng BE đi qua trung điểm của đoạn thẳng MN.
+!! b) … góc HDO = góc HBE.
+
+[t7471|D2,C1|] {Đề tuyển sinh lớp 10 môn Toán năm 2022 – 2023 sở GD&ĐT Hoà Bình ; Đề thi thử Toán vào lớp 10 năm 2025-2026 trường THCS Hải Hòa (Nghệ An)} 2022-06-23
+Cho đường tròn tâm O và điểm A nằm ngoài đường tròn, từ A kẻ các tiếp tuyến AM, AN với đường tròn (M, N là các tiếp điểm). Lấy điểm K thuộc cung nhỏ MN, kẻ tiếp tuyến với đường tròn O tại K cắt AM, AN theo thứ tự tại E và F. Gọi giao điểm của OE, OF với MN theo thứ tự là P và Q. 1) Chứng minh rằng: Tứ giác AMON là tứ giác nội tiếp. 2) Chứng minh rằng: 1 2 EOF MON. 3) Chứng minh rằng: ME OF OE MP. 4) Chứng minh rằng: OK, EQ, FP đồng quy.
+!! 2) góc EOF = 1/2 góc MON. 3) ME·OF = OE·MP — thử số xem đúng không rồi giữ.
+
+[l182562|D1|] {Đề tham khảo thi vào 10 môn Toán Hà Nội năm 2025 - Đề số 7} 2025
+Từ điểm A nằm ngoài (O), vẽ hai tiếp tuyến AB, AC với đường tròn (B, C là các tiếp điểm). Kẻ đường kính CD của (O). a) Chứng minh BD // AO. b) AD cắt (O) tại E (A, E, D theo thứ tự). Chứng minh rằng AB^2 = AE.AD. c) Vẽ BH ⊥ DC tại H. Gọi I là trung điểm của BH. Chứng minh ba điểm A, I, D thẳng hàng.
+
+[l181884|D1|] {Đề tham khảo thi vào 10 môn Toán TP Hồ Chí Minh năm 2025 - Đề số 3} 2025
+Cho điểm S ngoài (O; R) với SO = 2.R, vẽ 2 tiếp tuyến SA và SB đến đường tròn (A, B là tiếp điểm). Gọi I là giao điểm của AB với SO. a) Chứng minh: Bốn điểm S, A, O, B cùng thuộc một đường tròn và SO ⊥ AB tại I. b) Vẽ đường kính AD của đường tròn (O). Đoạn thẳng SD cắt đường tròn (O) tại điểm E (E khác D). Chứng minh: SE.SD = SA^2 và SE.SD = SI.SO. c) Biết bán kính R = 8cm. Tính diện tích hình phẳng giới hạn bởi OA, OB và cung AB nhỏ, làm tròn kết quả đến hàng đơn vị, lấy π \approx 3,14.
+
+[l182269|D1|] {Đề tham khảo thi vào 10 môn Toán TP Hồ Chí Minh năm 2025 - Đề số 5} 2025
+Cho điểm M nằm ngoài đường tròn (O; R). Qua M kẻ hai tiếp tuyến MA, MB. Vẽ đường kính BD và MD cắt ( O ) tại C. Gọi H là giao điểm của MO và AB. a) Chứng minh tứ giác MAOB nội tiếp và MA^2 = MC.MD. b) Gọi K là trung điểm của CD, L là giao điểm của AH và MC. Chứng minh MH.MO = ML.MK. c) Cho AB = R√3 và ∠MHC = 30°. Tính MH và bán kính đường tròn ngoại tiếp tam giác OLH theo R.
+
+[l182986|D1|] {Đề tham khảo thi vào 10 môn Toán TP Hồ Chí Minh năm 2025 - Đề số 7} 2025
+Cho đường tròn (O) đường kính BD = 2R, trên tiếp tuyến tại B của đường tròn (O) lấy điểm A sao cho BA = R. Từ A vẽ tiếp tuyến AC của (O) (C là tiếp điểm và C khác B). Một đường thẳng qua C lần lượt cắt tia BA và tia BO tại M và N. Vẽ BH vuông góc MN tại H. a) Chứng minh OBAC là hình vuông và 5 điểm O, B, A, C, H cùng thuộc một đường tròn. b) Chứng minh AM.ON = R^2. c) Tính độ dài AM và ON theo R biết diện tích tam giác MBN bằng \frac9R^24.
+
+[l195201|D1|] {Đề thi vào 10 môn Toán Quảng Ninh năm 2026} 2026
+Từ điểm M nằm bên ngoài đường tròn (O) kẻ hai tiếp tuyến MA, MB với đường tròn (A và B là các tiếp điểm). Vẽ đường kính BC của đường tròn (O), đường thẳng MC cắt đường tròn (O) tại điểm D khác C. Gọi H là giao điểm của AB và MO. a) Chứng minh AC// MO. b) Chứng minh tứ giác MDHB nội tiếp và △MDH∽△MOC. c) Đường thẳng qua C song song với DH cắt đường thẳng AB tại E. Chứng minh A là trung điểm của EH.
+
+[l194700|D1|] {Đề thi vào 10 môn Toán Thanh Hóa năm 2026} 2026
+Cho đường tròn (O;R) và điểm M ở bên ngoài đường tròn. Qua M kẻ hai tiếp tuyến MA và MB với đường tròn đó (A,B là các tiếp điểm). a) Chứng minh AOBM là tứ giác nội tiếp. b) Gọi I là giao điểm của OM và AB, K là điểm thuộc đoạn thẳng BI. Qua M kẻ đường thẳng d vuông góc với tại H. Chứng minh OK . OH = R^2. c) Kẻ đường kính BD của đường tròn (O), đường thẳng MD cắt đường tròn (O) tại điểm thứ hai C (C khác D). Gọi E là trung điểm của MI. Chứng minh ba điểm A,C,E thẳng hàng.
+!! b) đường thẳng d qua M vuông góc với OK tại H.
+
+[l194518|D2|] {Đề thi vào 10 môn Toán Phú Thọ năm 2026} 2026
+Cho đường tròn tâm O bán kính R, đường kính AB cố định. Một điểm M thay đồi trên đường tròn (O) (M khác A và B). Tiếp tuyến tại M của đường tròn (O) cắt các tiếp tuyến tại A, tại B của đường tròn (O) lần lượt tại C và D. a) Chứng minh rằng bốn điểm A, C, M, O cùng thuộc một đường tròn. b) Đường thẳng BC cắt OD, OM lần lượt tại K, N. Đường thẳng OC cắt AN tại H. Hai đường thẳng AC và OD cắt nhau tại E. Chứng minh rằng \fracHNHA = \fracONOA và EH vuông góc với CK. c) Đường thẳng EH cắt AB, BC lần lượt tại T, S. Tính độ dài AM theo R khi diện tích tam giác BST đạt giá trị lớn nhất.
+
+[l186378b|D1|] {Đề thi vào 10 môn Toán TP Hồ Chí Minh năm 2025} 2025
+Từ một điểm A nằm ngoài đường tròn ( O;R ) với OA = 2R, kẻ hai tiếp tuyến AB,AC đến đường tròn (B,C là các tiếp điểm). Vẽ đường kính BD của đường tròn ( O ). Gọi E là giao điểm thứ hai của đường thẳng AD với ( O ). Đường thẳng BC và AO cắt nhau tại H. a) Chứng minh rằng tam giác BED vuông và ABHE là tứ giác nội tiếp. b) Chứng minh rằng OD^2 = OH.OA và ∠HDO = ∠HBE. c) Tính theo R chu vi và diện tích tam giác DHE.
+
+[l194229|D1|] {Đề thi vào 10 môn Toán Đồng Nai năm 2026} 2026
+Từ một điểm M nằm ngoài đường tròn (O), vẽ hai tiếp tuyến MA, MB của đường tròn (O) với A và B là các tiếp điểm. 1. Chứng minh tứ giác MAOB nội tiếp đường tròn 2. Kẻ đường kính AC của đường tròn (O). Gọi D là giao điểm của đường thẳng MC với đường tròn (O) (D khác C). Chứng minh rằng MA^2 = MC.MD. 3. Gọi H là giao điểm của đường thẳng OM và đường thẳng AB, F là trung điểm của đoạn thẳng MH. Chứng minh rằng ba điểm B, D, F thẳng hàng.
+
+[l194268|D1|] {Đề thi vào 10 môn Toán Khánh Hòa năm 2026} 2026
+Cho đường tròn (O) và điểm S nằm ngoài đường tròn (O). Kẻ hai tiếp tuyến SA và SB của đường tròn (O), (với A,B là hai tiếp điểm). a) Chứng minh tứ giác SAOB nội tiếp. b) Tia BO cắt đường tròn (O) tại C; SC cắt đường tròn (O) tại D; DO cắt đường tròn (O) tại E; SO cắt AB tại F. Gọi K là trung điểm của CD. Chứng minh KE song song với DF.
+
+[l188291|D1|] {Đề thi vào 10 môn Toán Cần Thơ năm 2025} 2025
+Cho đường tròn tâm O, bán kính R. Từ điểm P nằm ngoài đường tròn ( O ) và cách O một khoảng OP = 2R, vẽ các tiếp tuyến PA, PB của ( O ) với A, B là các tiếp điểm. a) Chứng minh 4 điểm O,A,P,B cùng nằm trên một đường tròn. b) Kẻ đường kính AC của ( O ). Tia PC cắt ( O ) tại điểm E và cắt đường thẳng AB tại điểm D. Gọi H là giao điểm của hai đường thẳng AB và OP. Chứng minh đường thẳng OP vuông góc với đường thẳng AB và DA.DB = DC.DE. c) Tính diện tích tam giác APD theo R.
+
+[l194460|D1|] {Đề thi vào 10 môn Toán Tây Ninh năm 2026 ; Đề thi vào 10 môn Toán Tây Ninh năm 2026 ; Đề thi vào 10 môn Toán Tây Ninh năm 2026} 2026
+Từ điểm A nằm ngoài đường tròn (O) vẽ hai tiếp tuyến AB, AC với đường tròn (B, C là các tiếp điểm). 5.3.1 Chứng minh bốn điểm A, B, O, C cùng thuộc một đường tròn. 5.3.2 Vẽ đường kính BD của đường tròn (O). Qua điểm O, kẻ đường thẳng vuông góc với AD tại I và cắt đường thẳng BC tại điểm E. Chứng minh ED là tiếp tuyến của đường tròn (O).

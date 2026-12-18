@@ -1,0 +1,522 @@
+[
+ {
+  "id": "l186381",
+  "nguon": "Tuyển sinh 10 Long An 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Từ điểm $M$ nằm ngoài đường tròn $(O)$, kẻ các tiếp tuyến $MA$ và $MB$ với đường tròn $(O)$ ($A$, $B$ là các tiếp điểm).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $M$, $A$, $O$, $B$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $H$ là giao điểm của $OM$ và $AB$. Kẻ đường kính $AC$ của đường tròn $(O)$. Nối $MC$ cắt đường tròn $(O)$ tại $E$. Chứng minh $ME\\cdot MC=MH\\cdot MO$."
+   }
+  ]
+ },
+ {
+  "id": "v24",
+  "nguon": "Tuyển sinh 10 Bắc Kạn 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho đường tròn $(O)$ có bán kính bằng $3\\text{ cm}$. Từ điểm $M$ nằm ngoài đường tròn $(O)$ kẻ các tiếp tuyến $MA$, $MB$ với $(O)$ ($A$, $B$ lần lượt là các tiếp điểm). Kẻ đường kính $AC$, tiếp tuyến tại $C$ của $(O)$ cắt $AB$ tại $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $OAMB$ nội tiếp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số đo của $\\widehat{OCB}$, biết $BC=4\\text{ cm}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $N$ là giao điểm của $MC$ và $OD$. Chứng minh tam giác $MAC$ đồng dạng với tam giác $CND$."
+   }
+  ]
+ },
+ {
+  "id": "v34",
+  "nguon": "Tuyển sinh 10 Lạng Sơn 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho đường tròn $(O)$. Từ $P$ nằm ngoài đường tròn $(O)$ kẻ hai tiếp tuyến $PB$ và $PC$ ($B$ và $C$ là hai tiếp điểm).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $O$, $B$, $P$, $C$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết $OP$ cắt $BC$ tại $H$. Chứng minh rằng $OH\\perp BC$ và $OB^2=OP\\cdot OH$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ đường kính $BA$, đường thẳng qua $O$ vuông góc với $PA$ tại $I$ và cắt $BC$ tại $T$. Tia $PA$ cắt đường tròn $(O)$ tại điểm $M$ (khác $A$), tia $MO$ cắt đường tròn $(O)$ tại điểm $K$ (khác $M$). Chứng minh rằng $K$, $I$, $C$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "v47",
+  "nguon": "Tuyển sinh 10 Gia Lai 2026–2027",
+  "nhom": "D1",
+  "loi_dan": "Từ điểm $M$ nằm bên ngoài đường tròn $(O;R)$, kẻ hai tiếp tuyến $MA$ và $MB$ với đường tròn $(O;R)$ ($A$, $B$ là các tiếp điểm).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $AOBM$ nội tiếp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ đường kính $AC$ của đường tròn $(O;R)$, kẻ $BH$ vuông góc với $AC$ tại $H$. Gọi $K$ là giao điểm của $MC$ và $BH$, $D$ là giao điểm của hai đường thẳng $BC$ và $AM$. Chứng minh tam giác $MBD$ cân tại $M$ và $K$ là trung điểm của $BH$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $r$ là bán kính đường tròn nội tiếp tam giác $MAB$. Tính độ dài đoạn thẳng $BH$ theo $r$ và $R$."
+   }
+  ]
+ },
+ {
+  "id": "s93",
+  "nguon": "Thi thử vào 10, THCS Chu Văn An (Hà Nội) 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho điểm $M$ nằm ngoài đường tròn $(O;R)$. Kẻ hai tiếp tuyến $MA$, $MB$ của đường tròn $(O)$ với $A$, $B$ là các tiếp điểm. Gọi $I$ là trung điểm của $OM$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $A$, $O$, $B$, $M$ cùng thuộc một đường tròn (chỉ rõ tâm và bán kính của đường tròn đó)."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ đường kính $AE$ của $(O)$. Lấy điểm $C$ thuộc cung nhỏ $AB$. Đường thẳng $MC$ cắt đường tròn $(O)$ tại điểm thứ hai là $D$. Gọi $H$ là hình chiếu của $A$ trên $DC$. Chứng minh $AD\\cdot AC=AH\\cdot AE$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi giao điểm của $EM$ với đường tròn $(O)$ là $K$. Chứng minh $KE\\cdot EM=4R^2$."
+   }
+  ]
+ },
+ {
+  "id": "s27",
+  "nguon": "Thi thử vào 10, UBND phường Xuân Phương (Hà Nội) 2025–2026",
+  "nhom": "D2",
+  "loi_dan": "Cho nửa đường tròn $(O)$, đường kính $AB$. Kẻ tiếp tuyến $Bx$ với $(O)$. Lấy điểm $M$ trên tia $Bx$ ($M\\neq B$), $AM$ cắt nửa đường tròn $(O)$ tại điểm $N$ ($N\\neq A$). Kẻ $OE$ vuông góc với $AN$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $E$, $O$, $B$, $M$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tiếp tuyến của nửa đường tròn $(O)$ tại $N$ cắt tia $OE$ tại $K$ và cắt $MB$ tại $D$. Chứng minh $KA$ là tiếp tuyến của $(O)$ và $\\widehat{EBO}=\\widehat{DOM}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ $NH$ vuông góc với $AB$ ($H\\in AB$). Đường thẳng $NH$ cắt đường thẳng $KO$ tại $P$, cắt $OD$ tại $Q$. Đường thẳng $AQ$ cắt đường thẳng $PB$ tại $S$. Chứng minh $K$, $N$, $S$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "s76",
+  "nguon": "Thi thử vào 10, THCS Đống Đa (Hà Nội) 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho đường tròn $(O)$ đường kính $BC$ và một điểm $A$ thuộc đường tròn $(O)$ ($A$ khác $C$, $B$) sao cho $AB>AC$. Vẽ tiếp tuyến $Bx$ của đường tròn $(O)$, qua $O$ vẽ đường thẳng vuông góc với dây cung $AB$ tại $I$ cắt tia $Bx$ tại $K$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $IA=IB$ và $OK\\parallel AC$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $KA$ là tiếp tuyến của đường tròn $(O)$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đoạn thẳng $KC$ cắt đường tròn $(O)$ tại $M$, trên tia đối của tia $MB$ lấy điểm $N$ sao cho $M$ là trung điểm của $BN$. Từ $N$ vẽ đường thẳng vuông góc với $Bx$ tại $P$. Chứng minh $NK=KB$ và $AC$ đi qua trung điểm của $NP$."
+   }
+  ]
+ },
+ {
+  "id": "s94",
+  "nguon": "Thi thử vào 10, THCS Nam Từ Liêm (Hà Nội) 2025–2026",
+  "nhom": "D2",
+  "loi_dan": "Cho đường tròn $(O)$, đường kính $AB$. Điểm $M$ nằm trên đường tròn ($M\\neq A$, $M\\neq B$, $MA<MB$). Từ điểm $A$ kẻ tia $Ax$ vuông góc với $AB$, từ điểm $B$ kẻ tia $By$ vuông góc với $AB$ (điểm $M$, tia $Ax$ và $By$ nằm cùng phía với $AB$). Qua $M$ kẻ đường thẳng vuông góc với $MO$ cắt tia $Ax$, $By$ lần lượt tại $C$, $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $A$, $C$, $M$, $O$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $E$ là giao điểm của đường thẳng $AM$ và đường thẳng $BD$. Chứng minh $MB^2=MA\\cdot ME$ và $\\triangle OMB\\backsim\\triangle DME$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $F$ là giao điểm của đường thẳng $AC$ và đường thẳng $BM$, $P$ là giao điểm của đường thẳng $CD$ và đường thẳng $AB$. Chứng minh $D$ là trung điểm của đoạn thẳng $BE$ và ba điểm $P$, $F$, $E$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "s58",
+  "nguon": "Thi thử vào 10, UBND xã Ngọc Hồi (Hà Nội), tháng 5, 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho đường tròn $(O)$, đường kính $AB$. Lấy điểm $C$ trên đường tròn ($C$ khác $A$, $B$) sao cho $AC<BC$. Kẻ $OH$ vuông góc với $BC$ tại $H$. Tiếp tuyến của $(O)$ tại $B$ cắt tia $OH$ tại điểm $D$. Đường thẳng $AD$ cắt đường tròn $(O)$ tại điểm $E$ ($E$ khác $A$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $BDEH$ là tứ giác nội tiếp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ $CK$ vuông góc với $AB$ tại $K$, $AD$ cắt các đường thẳng $BC$, $CK$ lần lượt tại $F$ và $I$. Chứng minh $\\widehat{ACI}=\\widehat{BEH}$ và $IH\\parallel AB$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ $AM$ vuông góc với đường thẳng $FK$ tại $M$. Chứng minh $MF$ là tia phân giác của $\\widehat{IMD}$."
+   }
+  ],
+  "ghi": [
+   "đã sửa: ý c của đề ghi \"vuông góc với đường thẳng $EK$\", thử số thì kết luận sai; sửa thành $FK$ thì đúng với mọi vị trí của $C$."
+  ]
+ },
+ {
+  "id": "s64",
+  "nguon": "Thi thử vào 10, THCS Thành Công (Hà Nội), tháng 4, 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho nửa đường tròn tâm $O$, đường kính $AB=2R$ và tia tiếp tuyến $Ax$ cùng phía với nửa đường tròn đối với $AB$. Từ điểm $M$ trên $Ax$ kẻ tiếp tuyến thứ hai $MC$ với nửa đường tròn ($C$ là tiếp điểm). $AC$ cắt $OM$ tại $E$; $MB$ cắt nửa đường tròn $(O)$ tại $D$ ($D\\neq B$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng bốn điểm $A$, $M$, $C$, $O$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính diện tích hình quạt $OCB$ theo $R$, trong trường hợp $\\widehat{AMC}=60^\\circ$ và chứng minh $\\widehat{ADE}=\\widehat{ACO}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $H$ là hình chiếu của $C$ trên $AB$. Chứng minh rằng $MB$ đi qua trung điểm của $CH$."
+   }
+  ]
+ },
+ {
+  "id": "s95",
+  "nguon": "Thi thử vào 10, THCS Nhật Tân (Hà Nội) 2025–2026",
+  "nhom": "D2",
+  "loi_dan": "Cho đường tròn $(O;R)$ đường kính $AB$. Vẽ tiếp tuyến $Ax$ của đường tròn $(O)$. Lấy điểm $C$ bất kì trên đường tròn $(O)$ sao cho $AC<BC$. Tiếp tuyến tại $C$ của đường tròn $(O)$ cắt $Ax$ tại $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $O$, $A$, $D$, $C$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường thẳng qua $O$ và vuông góc với $BC$ tại $M$ cắt đường thẳng $DC$ tại $E$. Chứng minh rằng $OM\\cdot OE=R^2$ và $BE$ là tiếp tuyến của đường tròn $(O)$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "$AM$ cắt đường tròn $(O)$ tại điểm thứ hai là $N$ ($N$ khác $A$). Gọi $K$ là trung điểm của $EM$. Chứng minh rằng $B$, $N$, $K$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "s29",
+  "nguon": "Thi thử vào 10, UBND phường Thanh Xuân (Hà Nội) 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho đường tròn $(O;R)$. Từ điểm $A$ nằm ngoài $(O)$ kẻ tiếp tuyến $AC$ tới $(O)$ ($C$ là tiếp điểm). Kẻ đường kính $CD$, đường thẳng $AD$ cắt đường tròn $(O)$ tại điểm $E$ (khác $D$). Đường thẳng $AO$ cắt $CE$ tại $I$. Kẻ $CH$ vuông góc với $AO$ tại $H$, $IM$ vuông góc với $CO$ tại $M$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $I$, $H$, $M$, $C$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tia $CH$ cắt $AD$ tại $Z$. Chứng minh $OH\\cdot OA=R^2$ và $HZ$ là tia phân giác của $\\widehat{EHD}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $B$ là trung điểm của $AC$, $IM$ cắt $CH$ tại $T$. Chứng minh ba điểm $O$, $T$, $B$ thẳng hàng."
+   }
+  ],
+  "ghi": [
+   "đã sửa: chỗ hỏng \"[?]\" thành \"đường kính $CD$\" và \"$OH\\cdot OA=R^2$\"."
+  ]
+ },
+ {
+  "id": "s12",
+  "nguon": "Thi thử vào 10, THCS Lê Ngọc Hân (Hà Nội), tháng 4, 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho điểm $M$ nằm ngoài $(O)$. Từ $M$ ta kẻ tiếp tuyến $MA$, $MB$ tới $(O)$ ($A$, $B$ là tiếp điểm). Dựng đường kính $AD$ của $(O)$, $H$ là giao điểm của đoạn thẳng $AB$ và $MO$, tia $DH$ cắt $(O)$ tại điểm $E$ khác $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $A$, $M$, $B$, $O$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tia $AE$ cắt đường thẳng $BD$ tại điểm $T$. Chứng minh $\\widehat{THB}=\\widehat{TDA}$ và $MTBH$ là hình chữ nhật."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tia $BE$ cắt tia $DA$ tại điểm $P$. Chứng minh ba điểm $P$, $M$, $T$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "s42",
+  "nguon": "Thi thử vào 10, Cụm chuyên môn số 14, 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho điểm $M$ nằm ngoài đường tròn $(O)$. Kẻ hai tiếp tuyến $MA$, $MB$ với $(O)$ ($A$, $B$ là các tiếp điểm). Kẻ đường kính $AC$ của $(O)$, $MC$ cắt $AB$ tại $K$. Đoạn thẳng $MC$ cắt $(O)$ tại điểm thứ hai là $D$. Gọi $I$, $H$ lần lượt là giao điểm của $MO$ với $BD$, $AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $MAOB$ là tứ giác nội tiếp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $OM\\parallel BC$ và $IM^2=IB\\cdot ID$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $L$ là giao điểm của $IK$ và $HC$. Chứng minh $IM=IH$ và $M$, $B$, $L$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "s91",
+  "nguon": "Thi thử vào 10, THCS Nguyễn Du (Hà Nội) 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho điểm $A$ nằm ngoài đường tròn $(O)$, từ $A$ vẽ hai tiếp tuyến $AB$, $AC$ đến đường tròn $(O)$ ($B$, $C$ là các tiếp điểm), vẽ đường kính $BE$, đường thẳng $OA$ cắt đường thẳng $BC$ tại $H$. Đường thẳng $AE$ cắt $(O)$ tại điểm thứ hai là $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $A$, $B$, $O$, $C$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $OA\\perp BC$ và $AD\\cdot AE=AH\\cdot AO$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $M$ là trung điểm $DE$, tiếp tuyến với $(O)$ tại $E$ cắt đường thẳng $OM$ tại $K$. Chứng minh ba điểm $B$, $C$, $K$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "s68",
+  "nguon": "Thi thử vào 10, THCS Hoàng Văn Thụ (TP.HCM) 2025–2026",
+  "nhom": "D1",
+  "loi_dan": "Cho đường tròn $(O;R)$ đường kính $AB$, vẽ tiếp tuyến $x'x$ tại $A$ với đường tròn $(O)$. Trên $x'x$ lấy điểm $C$ ($C$ khác $A$). $BC$ cắt đường tròn $(O)$ tại $D$ ($D$ khác $B$). Kẻ $OI$ vuông góc với $BD$ tại $I$. Tia $IO$ cắt $x'x$ tại $E$. Tia $CO$ cắt $BE$ tại $F$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $CAOI$ nội tiếp được trong một đường tròn và $CO\\perp BE$ tại $F$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $IE$ là phân giác của $\\widehat{AIF}$ và $BF\\cdot BE=2R^2$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trong trường hợp $AC=\\dfrac{2R\\sqrt3}{3}$, tính theo $R$ diện tích phần tam giác $ABC$ nằm trong đường tròn $(O)$."
+   }
+  ],
+  "ghi": [
+   "đã sửa: đề bóc ghi \"Tia $OI$ cắt $x'x$ tại $E$\" nhưng tia $OI$ không bao giờ cắt $x'x$ (tia đi về phía $B$), sửa thành tia $IO$."
+  ]
+ },
+ {
+  "id": "t20024",
+  "nguon": "Tuyển sinh 10 chuyên Đồng Nai 2026–2027",
+  "nhom": "E1",
+  "loi_dan": "Cho tam giác $ABC$ ($AB<AC$) nhọn, nội tiếp đường tròn $(O)$ và có đường cao $AD$. Gọi $E$, $F$ lần lượt là hình chiếu vuông góc của $D$ lên các đường thẳng $AB$, $AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng tứ giác $BCFE$ nội tiếp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ đường kính $AG$ của đường tròn $(O)$ và gọi $I$ là trung điểm đoạn thẳng $GD$. Chứng minh rằng $IE=IF$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $R$ là giao điểm của đường tròn $(O)$ và đường thẳng $AD$ ($R\\neq A$), đường thẳng $EF$ cắt đường tròn $(O)$ tại hai điểm $P$, $Q$. Chứng minh rằng $D$ là tâm đường tròn nội tiếp tam giác $PQR$."
+   }
+  ]
+ },
+ {
+  "id": "t17021",
+  "nguon": "Tuyển sinh 10 chuyên Hùng Vương (Gia Lai) 2025–2026",
+  "nhom": "E2",
+  "loi_dan": "Cho nửa đường tròn $(O)$ đường kính $AB$. Lấy điểm $C$ trên đường tròn $(O)$ sao cho $AC>BC$. Kẻ $CH$ vuông góc với $AB$ ($H$ thuộc $AB$), $HE$ vuông góc với $AC$ ($E$ thuộc $AC$) và $HF$ vuông góc với $BC$ ($F$ thuộc $BC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $CEHF$ là hình chữ nhật và $OC\\perp EF$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường thẳng $EF$ cắt đường tròn $(O)$ tại $M$ và $N$ ($E$ nằm giữa $M$ và $F$). Chứng minh $CM^2=CE\\cdot CA$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $D$ là giao điểm của $MN$ và $AB$, $K$ là giao điểm của $CD$ và đường tròn $(O)$ ($K$ khác $C$). Chứng minh tam giác $EFK$ là tam giác vuông."
+   }
+  ]
+ },
+ {
+  "id": "t16307",
+  "nguon": "Thi thử vào 10 chuyên Hùng Vương (Phú Thọ) 2025–2026, đợt 1",
+  "nhom": "E2",
+  "loi_dan": "Cho điểm $A$ di động trên nửa đường tròn đường kính $BC$ tâm $O$. Gọi $H$ là hình chiếu của $A$ lên $BC$, dựng đường tròn tâm $I$ đường kính $AH$ cắt $AB$, $AC$ lần lượt tại $M$, $N$. Gọi $D$ là giao điểm của $MN$ và $OA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $HIDO$ nội tiếp và $\\dfrac{1}{AD}=\\dfrac{1}{HB}+\\dfrac{1}{HC}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Khi $AB<AC$, gọi $P$ là giao điểm của $BC$ và $MN$, $K$ là giao điểm thứ hai khác $A$ của đường tròn đường kính $BC$ và đường tròn đường kính $AH$. Chứng minh $A$, $K$, $P$ thẳng hàng."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $E$, $F$ lần lượt là tâm đường tròn nội tiếp các tam giác $ACH$ và $ABH$. Xác định vị trí điểm $A$ để chu vi tam giác $EFH$ lớn nhất."
+   }
+  ]
+ },
+ {
+  "id": "l186411",
+  "nguon": "Tuyển sinh 10 Nghệ An 2025–2026",
+  "nhom": "E1",
+  "loi_dan": "Cho tam giác nhọn $ABC$ ($AB<AC$), đường cao $AH$. Kẻ $HD$, $HE$ lần lượt vuông góc với $AB$, $AC$ ($D\\in AB$, $E\\in AC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $ADHE$ là tứ giác nội tiếp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $DH$ lấy điểm $F$ ($F\\neq D$). Đường thẳng qua $F$ vuông góc với $FB$ cắt đường thẳng $AH$ tại $G$. Kẻ $GI$ vuông góc với $HF$ ($I\\in HF$). Chứng minh tam giác $IFG$ đồng dạng với tam giác $HBG$ và $IF=DH$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tia phân giác của $\\widehat{HEC}$ cắt $CH$ tại $K$. Kẻ $KM$, $KN$ lần lượt vuông góc với $EH$, $EC$ ($M\\in EH$, $N\\in EC$). Hai đoạn thẳng $CM$ và $HN$ cắt nhau tại $T$. Gọi $P$ là giao điểm của $HN$ và $KM$, $Q$ là giao điểm của $CM$ và $KN$. Chứng minh $ET\\perp PQ$."
+   }
+  ]
+ },
+ {
+  "id": "l185530",
+  "nguon": "Tuyển sinh 10 Lai Châu 2025–2026",
+  "nhom": "E1",
+  "loi_dan": "Cho tam giác $ABC$ nhọn, có đường cao $AH$. Đường tròn $(O)$ ngoại tiếp tam giác $ABC$. Kẻ $HD$ vuông góc với $AB$ và $HE$ vuông góc với $AC$ ($D\\in AB$, $E\\in AC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $ADHE$ là tứ giác nội tiếp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số đo $\\widehat{EDB}$, biết $\\widehat{ACB}=40^\\circ$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đường thẳng đi qua $E$ và vuông góc với $AB$ cắt tia $AO$ tại $M$. Chứng minh $DM\\perp AE$."
+   }
+  ],
+  "ghi": [
+   "đã sửa: bỏ mục 5.1 (tính độ dài $BC$ trong tam giác vuông), chỉ lấy bài 5.2."
+  ]
+ },
+ {
+  "id": "v38",
+  "nguon": "Tuyển sinh 10 Quảng Trị 2025–2026",
+  "nhom": "E1",
+  "loi_dan": "Cho tam giác nhọn $ABC$ ($AB>AC$) nội tiếp đường tròn $(O)$. Kẻ đường cao $AH$ của tam giác $ABC$ ($H\\in BC$). Từ $H$ kẻ $HK$, $HI$ lần lượt vuông góc với $AB$, $AC$ ($K\\in AB$, $I\\in AC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $AKHI$ nội tiếp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ đường kính $AD$ của $(O)$, gọi $M$ là giao điểm của $AD$ với $IK$. Chứng minh rằng $\\widehat{AHM}=\\widehat{ADH}$."
+   }
+  ]
+ },
+ {
+  "id": "v55",
+  "nguon": "Tuyển sinh 10 Đắk Lắk 2026–2027",
+  "nhom": "E1",
+  "loi_dan": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O)$. Kẻ đường cao $AD$ của tam giác $ABC$. Qua điểm $D$ kẻ $DE$ vuông góc với $AB$ và $DF$ vuông góc với $AC$ ($E$ thuộc $AB$, $F$ thuộc $AC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $A$, $E$, $D$, $F$ cùng thuộc một đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AE\\cdot AB=AF\\cdot AC$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ đường kính $AI$ của đường tròn $(O)$. Gọi $J$ là trung điểm của $DI$. Chứng minh $JE=JF$."
+   }
+  ]
+ },
+ {
+  "id": "s48",
+  "nguon": "Thi thử vào 10, Cụm trường THCS số 06 (Ninh Bình) 2025–2026",
+  "nhom": "E1",
+  "loi_dan": "Cho tam giác $ABC$ nhọn, $AB<AC$ nội tiếp đường tròn $(O;R)$. Gọi $H$ là hình chiếu của $A$ lên cạnh $BC$; $M$, $N$ lần lượt là hình chiếu của $H$ lên các cạnh $AB$ và $AC$. Kẻ đường kính $AD$ của đường tròn $(O)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $AMHN$ nội tiếp và $\\widehat{ANM}=\\widehat{ADC}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết $AH=R\\sqrt2$. Chứng minh ba điểm $M$, $O$, $N$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "s67",
+  "nguon": "Thi thử vào 10, THCS Chu Văn An (TP.HCM) 2025–2026",
+  "nhom": "E2",
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$), đường cao $AH$. Vẽ đường tròn tâm $K$ đường kính $AH$ cắt $AB$ và $AC$ lần lượt tại $D$, $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $ADHE$ là hình chữ nhật và $AD\\cdot AB=AE\\cdot AC$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $O$ là trung điểm $BC$, $T$ là giao điểm của $AO$ và $DE$, $S$ là giao điểm của $OK$ và $HT$. Chứng minh $SK\\cdot SO=ST\\cdot SH$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Giả sử $AB=15\\text{ cm}$, $AC=20\\text{ cm}$. Đường trung trực của $DE$ và đường trung trực của $BC$ cắt nhau tại $I$. Tính bán kính đường tròn ngoại tiếp tứ giác $BDEC$ (làm tròn đến chữ số thập phân thứ hai)."
+   }
+  ]
+ },
+ {
+  "id": "s61",
+  "nguon": "Thi thử vào 10, THCS Chu Văn An (Hà Nội), tháng 4, 2025–2026",
+  "nhom": "E2",
+  "loi_dan": "Cho nửa đường tròn $(O)$ đường kính $AB=2R$, lấy điểm $C$ thuộc nửa đường tròn. Kẻ $CH$ vuông góc với $AB$ tại $H$, gọi $M$, $N$ lần lượt là hình chiếu của $H$ trên $AC$, $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $CMHN$ nội tiếp đường tròn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ các điểm $I$, $K$ lần lượt là trung điểm của $AH$, $HB$. Gọi $P$ là giao điểm của $IN$ và $KM$. Chứng minh $\\triangle NMC\\backsim\\triangle ABC$ và $HP\\perp MN$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Xác định vị trí điểm $C$ trên nửa đường tròn $(O)$ để $MK^2+NI^2$ đạt giá trị lớn nhất."
+   }
+  ]
+ }
+]

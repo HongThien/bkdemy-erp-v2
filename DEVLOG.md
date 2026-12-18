@@ -85141,3 +85141,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   Máy chủ tránh chuyện cả lớp gặp trong 7 ngày gần đây: còn 3,5% và 5,3/30.
 - **Để lại cho bản thật:** `quayChuyen` đã nhận tham số `tranh` (danh sách chuyện bạn cùng lớp vừa gặp) nhưng bản thử chưa nối máy chủ nên để trống, tức đang ở mức 16,9%.
 - **Đã kiểm:** đủ 103 ảnh mới bằng mắt, thử thêm loài to / loài cá / thú đeo cánh, bản Nhẹ và Đẹp, màn 1080×810 và 844×390, trang thật. Chưa đo iPad gen 7.
+
+## 2026-12-19 — Hình 9 HK2: phần còn lại của kho đề 2024–2026 đã vào kho ERP (lô 2), chưa giải (Thùy: "Làm tiếp")
+- **Ghi:** 171 bài, 477 ý vào `HH00190`, mã HHB002530–HHB002700, `da_duyet = false`, không lời giải. Mỗi bài một hình đề vẽ mới (`ve_moi`). Đọc lại DB: khớp chữ 100%, ảnh khớp từng byte.
+- **Bỏ 4 bài trùng:** s88 (đã có HHC003224) · s50 = s88 · l183564 = s08 · t19992 (chuyên Hưng Yên 2026) = t19827 (thi thử ĐH Vinh 2026), giữ một bản, ghi cả hai nguồn. So chữ (kể cả so với tên điểm đổi) không bắt được cặp cuối, phải đọc mới thấy.
+- **Đề in sai, phát hiện nhờ thử số trên hình:** s58 ý c (EK → FK) · s68 (tia OI → tia IO) · l182269 ý c (bỏ góc 30° trái với AB = R√3) · t15879 (lớn nhất → nhỏ nhất). Chữ hỏng phải phục dựng: v28, v40, s31, s56, s29. t16887 bỏ ý b vì đề gốc mất biểu thức.
+- **Sai / sửa:** máy vẽ đánh dấu vuông mà không kiểm góc ⇒ hai hình đặt dấu vuông sai chỗ. `may.mjs` nay báo lỗi nếu góc đánh dấu không vuông hoặc hai đoạn gạch không bằng nhau.
+- **Bảng mã + nhóm bài:** `kho-rules/hinh/lo/k9-hk2-vao-kho-2/ma.json`. Trang xem: `node kho-rules/hinh/lo/k9-hk2-vao-kho-2/xem.mjs` → `reports/hinh-9-hk2-lo-2.html`.
