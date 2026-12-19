@@ -76,7 +76,8 @@ const footerTemplate = GOC + `<div style="position:relative;width:100%;height:18
   <div style="position:absolute;left:0;right:0;top:8mm;text-align:center;color:#6a7a93;font-weight:700;font-size:7.5pt;white-space:pre">BK Academy   ·   Tel: 0963.209.309   ·   17A10 KĐT Geleximco</div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:3mm;background:${GRAD}"></div></div>`
 
-export async function xuatPdf({ nguon: NGUON, dich: DICH, dauTrang, tenPhan: TEN_PHAN, nhanPhan = 'Sổ tay kiến thức', cssThem = '', mocCuoi = false }) {
+export async function xuatPdf({ nguon: NGUON, dich: DICH, dauTrang, tenPhan: TEN_PHAN, nhanPhan = 'Sổ tay kiến thức', cssThem = '', mocCuoi = false, nhanSo = [] }) {
+// nhanSo (19/12): số in trên khung đầu từng Phần khi Phần đầu không phải 1 (sách bài tập Hình 7: 5 … 12); '' ⇒ khung không có số (phần cuối sách). Bỏ trống ⇒ 1, 2, 3 như cũ.
 // cssThem: CSS in riêng của một sổ tay (vd khung kiến thức dài được chảy qua trang) — không đổi bản của khối khác.
 if (!CHROME) throw new Error('Không thấy Chrome / Edge trên máy.')
 // mocCuoi (19/12): dấu mốc dò trang đặt CUỐI tiêu đề, chỗ chờ số trang rộng 3 chữ số. Khuôn Đại tô kiểu ô số bằng `h3.dang>span:first-child`,
@@ -87,21 +88,22 @@ try {
   const trang = await trinhDuyet.newPage()
   await trang.goto(pathToFileURL(NGUON).href, { waitUntil: 'networkidle0' })
   await trang.addStyleTag({ content: CSS_IN + cssThem })
-  const soPhan = await trang.evaluate((logo, tenPhan, nhan) => {
+  const soPhan = await trang.evaluate((logo, tenPhan, nhan, nhanSo) => {
     document.querySelector('.bia')?.remove() // khối tiêu đề của bản xem thử — không in: bìa là file riêng (xuat-bia.mjs)
     const ds = [...document.querySelectorAll('h1')]
     ds.forEach((h, i) => {
+      const so = nhanSo[i] ?? i + 1
       const mh = document.createElement('div')
       mh.className = 'mh' + (i === 0 ? ' dau' : '')
       mh.innerHTML = `<div class="mh-grid"></div><div class="mh-main"><img class="mh-logo" src="${logo}" alt="BK Academy"/>`
-        + `<div class="mh-kicker"><span class="mh-pill">Phần ${i + 1}</span><span class="mh-tag">${nhan}</span></div>`
-        + `<h2 class="mh-title"></h2></div><div class="mh-badge"><small>Phần</small><strong>${i + 1}</strong></div>`
+        + `<div class="mh-kicker">${so === '' ? '' : `<span class="mh-pill">Phần ${so}</span>`}<span class="mh-tag">${nhan}</span></div>`
+        + `<h2 class="mh-title"></h2></div>${so === '' ? '' : `<div class="mh-badge"><small>Phần</small><strong>${so}</strong></div>`}`
       mh.querySelector('.mh-title').textContent = tenPhan[i] ?? h.textContent
       if (h.id) mh.id = h.id // mục lục trỏ tới Phần bằng id của h1
       h.replaceWith(mh)
     })
     return ds.length
-  }, LOGO, TEN_PHAN, nhanPhan)
+  }, LOGO, TEN_PHAN, nhanPhan, nhanSo)
   if (soPhan > TEN_PHAN.length) throw new Error(`Số Phần trong bản xem thử (${soPhan}) khác bảng tên (${TEN_PHAN.length}) — sửa TEN_PHAN rồi xuất lại.`)
   await trang.evaluate(() => document.fonts.ready)
   // Soát công thức bị trình duyệt tự gãy dòng (Thùy 06/12: biến đổi dài phải ngắt trước dấu bằng, không gãy giữa chừng).
@@ -146,7 +148,7 @@ try {
     if (thieu.length) throw new Error(`Mục lục: ${thieu.length} mục không dò được số trang (${thieu.slice(0, 5).join(', ')}…) — không xuất.`)
     console.log(`Mục lục: đã điền số trang cho ${coMucLuc} mục (${pdf.numPages} trang).`)
   }
-  await trang.pdf({ path: DICH, ...thamSoIn })
+  await trang.pdf({ timeout: 120000, path: DICH, ...thamSoIn })
   console.log('Đã xuất', DICH, '· font công thức đã tải:', fontCongThuc)
 } finally { await trinhDuyet.close() }
 }

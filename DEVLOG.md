@@ -85788,3 +85788,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sổ tay:** bỏ "hệ quả Thalès", viết tỉ số qua cặp tam giác đồng dạng (theo lệ của lớp 8).
 - **Chạy lại:** `kho-rules/hinh/lo/k9-hk2-sach-bai-tap/`: `bai.mjs` (bảng phủ), `xem.mjs`, `xuat-pdf.mjs`; sổ tay: `kho-rules/hinh/lo/k9-hk2-so-tay/` `xem.mjs`, `xuat-pdf.mjs`.
 - **Kiểm:** thử số mọi kết luận của các bài gõ thêm, 0 công thức gãy dòng, đã xem ảnh dàn trang cả hai cuốn. Máy soát mục lục của sách báo lệch một dòng (Phần 2) là báo nhầm: mục lục in 29, đúng trang 29. 855 ý trong sách chưa có lời giải đi kèm.
+
+## 2026-12-19 · Xuất PDF in bộ Hình 7 học kì 2 (sổ tay, sách bài tập, lời giải)
+- **Thùy:** "xuất pdf đi".
+- **Làm:** `reports/So-tay-Hinh-hoc-7-hoc-ki-2.pdf` (169 trang) · `reports/Sach-bai-tap-Hinh-hoc-7-hoc-ki-2.pdf` (61 trang, bản học sinh, hình ở cuối sách) · `reports/Loi-giai-sach-bai-tap-Hinh-hoc-7-hoc-ki-2.pdf` (231 trang, đủ 134 bài, số bài trùng số trong sách). Ba bìa riêng ở `reports/bia-so-tay/`.
+- **Viết thêm chỉ để in, không ghi kho:** lời giải 10 ý của 3 bài kho đã có sẵn (`k7-hk2-giai/giai/co-san.md`), cho cùng kiểu trình bày với các bài khác. Muốn dựng trang đủ 134 bài phải đặt `CA_SACH=1`.
+- **Công cụ chung `scripts/so-tay/xuat-pdf.mjs`:** thêm tham số tuỳ chọn `nhanSo` (số trên khung đầu Phần khi không bắt đầu từ 1), hạn chờ ghi PDF 120 giây. Không truyền `nhanSo` thì như cũ.
+- **Sai đã sửa:** 3 công thức dài của sổ tay gãy dòng ⇒ tách hai dòng trong nguồn · hình rơi sang trang khác chữ ⇒ buộc hình với các dòng đầu lời giải · dấu "(" đứng một mình cuối dòng trước công thức ⇒ đưa vào trong công thức · CSS `@media (max-width)` ăn cả khi in ⇒ phải viết `@media screen and` · xuất hai quyển cùng lúc làm quyển dài quá hạn chờ ⇒ xuất lần lượt.
+- **Chạy lại:** `xuat-pdf.mjs` trong `k7-hk2-so-tay/`, `k7-hk2-sach-bai-tap/`, `k7-hk2-giai/` của `kho-rules/hinh/lo/`.
+- **Kiểm:** mục lục đúng trang 75/75, 43/43, 41/41; 10 ý viết thêm qua máy kiểm khẳng định; đã xem ảnh các trang của cả ba quyển ở cỡ thu nhỏ. Câu Hình 7 trong kho vẫn chờ duyệt.

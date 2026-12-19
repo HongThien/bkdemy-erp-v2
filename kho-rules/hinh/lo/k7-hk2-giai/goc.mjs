@@ -4,7 +4,7 @@ import { NHOM, loi, dung } from '../k7-hk2-sach-bai-tap/cong-cu.mjs'
 import { KQ, thu } from '../k7-hk2-so-tay/thu-cau.mjs'
 for (const f of ['a', 'b', 'c-e', 'f', 'g-i']) await import(`../k7-hk2-sach-bai-tap/${f}.mjs`)
 if (loi.length) throw new Error(loi.join('; '))
-const J = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')), BO = new Set(['a269', 'a259', 'a272'])   // ba bài kho đã có lời giải
+const J = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')), BO = new Set(process.env.CA_SACH ? [] : ['a269', 'a259', 'a272'])   // ba bài kho đã có lời giải: không ghi kho; CA_SACH=1 ⇒ lấy cả (giai/co-san.md) để in quyển lời giải
 const ma = new Map(J('../k7-hk2-vao-kho/ma.json').map((x) => [x.id, x])), sach = new Map(NHOM.flatMap((n) => n.bai.map((b) => [b.id, { ...b, g: n.id }])))
 // Nét của sách → nét của may-lg: =AB,AC ⇒ 1:AB,AC · ^BAM,CAM ⇒ g1:BAM,CAM · #BAC ⇒ v:BAC · ABC ⇒ *ABC · +x bỏ
 const doi = (net) => { let a = 0, b = 0; return net.trim().split(/\s+/).filter((x) => x[0] !== '+').map((x) => x[0] === '=' ? `${++a}:${x.slice(1)}` : x[0] === '^' ? `g${++b}:${x.slice(1)}` : x[0] === '#' ? 'v:' + x.slice(1) : x.length === 3 ? '*' + x : x).join(' ') }
