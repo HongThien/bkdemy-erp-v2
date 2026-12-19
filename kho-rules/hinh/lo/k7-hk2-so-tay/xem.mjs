@@ -20,20 +20,20 @@ export const PHAN=[
 export const MOI={};for(const[p,,n]of PHAN)n.split(' ').forEach((g,i)=>MOI[g.toUpperCase()]=p+(i+1))
 const chon=process.argv[2]?.split(','),co=g=>(!chon||chon.includes(g))&&existsSync(join(DAY,g+'.md'))
 const nguon=[],loi=[],so=new Map()
-for(const g of['nen',...PHAN.flatMap(p=>p[2].split(' '))])if(co(g)){nguon.push(g+'.md');if(existsSync(join(DAY,`hinh-${g}.mjs`)))await import(pathToFileURL(join(DAY,`hinh-${g}.mjs`)).href);else loi.push('thiếu hinh-'+g)}else if(!chon)loi.push('chưa có '+g+'.md')
+for(const g of['nen','bode',...PHAN.flatMap(p=>p[2].split(' '))])if(co(g)){nguon.push(g+'.md');if(existsSync(join(DAY,`hinh-${g}.mjs`)))await import(pathToFileURL(join(DAY,`hinh-${g}.mjs`)).href);else loi.push('thiếu hinh-'+g)}else if(!chon)loi.push('chưa có '+g+'.md')
 for(const[id,s]of Object.entries(HINH)){const l=kiemSvg(s);if(l.length)loi.push(id+': '+JSON.stringify(l).slice(0,150))}
 function sua(md){
   const ra=[];let mo=null,dem=0,id=null
   for(const x of md.split(/\n[ \t]*\n/).map(x=>x.trim())){
     const h=x.match(/^### Nhóm ([A-I]\d) — (.*)$/)
     if(h){const i=PHAN.findIndex(q=>q[2].split(' ').includes(h[1].toLowerCase()))
-      if(mo!==i){const lan1=mo===null;ra.push(`# PHẦN ${i+2}. ${i>5?'':'MÔ HÌNH '+PHAN[i][0]+' — '}${PHAN[i][1]}`);if(lan1)ra.push('[ĐẾM CÂU LẠI]');mo=i}
-      const m=MOI[h[1]];ra.push(`### ${i+2}.${m.slice(1)}. Nhóm ${m} — ${h[2]}`);continue}
+      if(mo!==i){if(mo===null)ra.push('# PHẦN 3. MÔ HÌNH','[ĐẾM CÂU LẠI]');ra.push(`# ${i>5?'':'MÔ HÌNH '+PHAN[i][0]+' — '}${PHAN[i][1]}`);mo=i}
+      const m=MOI[h[1]];ra.push(`### Nhóm ${m} — ${h[2]}`);continue}
     const a=x.match(/^\[HÌNH: ([a-i]\d)-c(\w+)\]$/);if(a)id=a[1].toUpperCase()+'.'+a[2]
     if(/^##VD\s*\n/.test(x)&&id){dem++;so.set(id,dem);id=null}
     ra.push(x)}
   const hong=new Set(),q=ra.join('\n\n').replace(/@([A-I]\d\.\d+[a-z]?)/g,(m,x)=>so.has(x)?so.get(x):(hong.add(x),'?')).replace(/\{([A-I]\d)\}(?!\$)/g,(m,x)=>MOI[x]??m)
   if(hong.size)loi.push('trỏ câu hỏng: '+[...hong].join(' '));return q}
 const ten=chon?'so-tay-hinh-7-hk2-thu.html':'so-tay-hinh-7-hk2.html'
-dungSoTay({thuMuc:DAY,nguon,ra:ten,canh:'ban-xem.html',title:'Sổ tay Hình học kì 2 — Toán 7',biaTieuDe:'SỔ TAY HÌNH HỌC KÌ 2',biaPhu:'Toán 7 · So sánh góc – cạnh, đường xiên, các đường đồng quy trong tam giác · bản chờ duyệt',hinh:HINH,mucLuc:true,suaNguon:sua})
+dungSoTay({thuMuc:DAY,nguon,ra:ten,canh:'ban-xem.html',title:'Sổ tay Hình học kì 2 — Toán 7',biaTieuDe:'SỔ TAY HÌNH HỌC KÌ 2',biaPhu:'Toán 7 · So sánh góc – cạnh, đường xiên, các đường đồng quy trong tam giác · bản chờ duyệt',hinh:HINH,mucLuc:true,suaNguon:sua,phanGon:t=>/^PHẦN [12]\./.test(t)})
 console.log(`${Object.keys(HINH).length} hình · ${so.size} câu`);if(loi.length)console.log('⚠ '+loi.join('\n⚠ '))

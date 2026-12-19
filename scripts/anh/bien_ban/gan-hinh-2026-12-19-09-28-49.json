@@ -1,0 +1,982 @@
+[
+ {
+  "ma": "BT.09.400.61",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.400.61.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.400.61-c8fa9298-4dad-40bb-bf95-8639a7ebac86.png"
+ },
+ {
+  "ma": "BT.09.407.01",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.01.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.01-bdf2fd4e-cf24-4672-a50d-3f78e2db4aff.png"
+ },
+ {
+  "ma": "BT.09.407.02",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.02.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.02-06ddda37-eaef-43d6-95e4-e615daa175d0.png"
+ },
+ {
+  "ma": "BT.09.407.03",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.03.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.03-db6b9051-2bbd-4c8a-9d5a-9f6e63e5a4bd.png"
+ },
+ {
+  "ma": "BT.09.407.04",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.04.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.04-ab75a846-9605-44f7-b51b-8b61339c1a87.png"
+ },
+ {
+  "ma": "BT.09.407.05",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.05.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.05-ce68c316-e1e7-400d-ba01-f3bd38837b43.png"
+ },
+ {
+  "ma": "BT.09.407.06",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.06.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.06-d06b9cfd-b4d5-4289-b46a-bc3258f44db7.png"
+ },
+ {
+  "ma": "BT.09.407.07",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.07.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.07-8b7f158a-1cd6-4088-b8e2-61910dcb5593.png"
+ },
+ {
+  "ma": "BT.09.407.08",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.08.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.08-fd8253c9-bf43-48a4-81b7-4d2f6f1114ec.png"
+ },
+ {
+  "ma": "BT.09.407.09",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.09.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.09-2a2ca011-4759-42d1-a04f-32a44d7d9fd2.png"
+ },
+ {
+  "ma": "BT.09.407.10",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.10.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.10-a6cf7dd9-f778-41d3-9284-eb7b0cac4efc.png"
+ },
+ {
+  "ma": "BT.09.407.11",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.11.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.11-d7bffb48-25b2-431d-a44a-be2019d44029.png"
+ },
+ {
+  "ma": "BT.09.407.12",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.12.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.12-e5abf765-22d3-4489-b749-4c217ebfe706.png"
+ },
+ {
+  "ma": "BT.09.407.13",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.13.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.13-b9a88f15-8e37-4f64-9123-1fd7a312e59d.png"
+ },
+ {
+  "ma": "BT.09.407.14",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.14.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.14-5318314e-b6c3-4c8b-8aba-eee87600a839.png"
+ },
+ {
+  "ma": "BT.09.407.15",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.15.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.15-951699b4-d2af-481c-9c83-5b44fa7de8e5.png"
+ },
+ {
+  "ma": "BT.09.407.16",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.16.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.16-1f3a2fc3-b4bd-430a-bfe3-4ca886f48943.png"
+ },
+ {
+  "ma": "BT.09.407.17",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.17.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.17-950dd076-4f3f-4108-980a-eb2962511753.png"
+ },
+ {
+  "ma": "BT.09.407.18",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.18.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.18-51ded3cf-05a8-41af-b1c0-4a4cf9b6056d.png"
+ },
+ {
+  "ma": "BT.09.407.19",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.19.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.19-0960fee9-d158-4095-9d3c-7b35ce23f6e0.png"
+ },
+ {
+  "ma": "BT.09.407.20",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.20.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.20-1ca16c1b-d5f5-48ce-854c-fe0870da7ae1.png"
+ },
+ {
+  "ma": "BT.09.407.21",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.21.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.21-f6e85f59-8866-494a-b46f-8d8d76f0d874.png"
+ },
+ {
+  "ma": "BT.09.407.22",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.22.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.22-6fa5a642-d305-4fd1-9477-b72a7980d5b3.png"
+ },
+ {
+  "ma": "BT.09.407.23",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.23.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.23-7e95e96a-65f8-48da-a7e3-416ad6dd1e50.png"
+ },
+ {
+  "ma": "BT.09.407.24",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.24.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.24-7c41e235-ba81-43a8-b647-d2cf590a1794.png"
+ },
+ {
+  "ma": "BT.09.407.25",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.25.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.25-a4cd7412-636f-4523-84b0-609ceea6a07f.png"
+ },
+ {
+  "ma": "BT.09.407.26",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.26.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.26-8def4dac-d737-4172-b265-ddeaafd119ea.png"
+ },
+ {
+  "ma": "BT.09.407.27",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.27.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.27-f724acfd-92f0-4a4e-85e3-b2f29fc61682.png"
+ },
+ {
+  "ma": "BT.09.407.28",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.28.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.28-6b4a4cd1-c914-4248-9e7c-7d7a803aa1b3.png"
+ },
+ {
+  "ma": "BT.09.407.29",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.29.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.29-ec497dbb-d152-4860-9b89-7261e66d2328.png"
+ },
+ {
+  "ma": "BT.09.407.30",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.30.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.30-30a37116-ea95-4cc5-ac7d-29658b845f6b.png"
+ },
+ {
+  "ma": "BT.09.407.31",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.31.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.31-8c2e550e-8f1f-4123-a021-5af44f28b114.png"
+ },
+ {
+  "ma": "BT.09.407.32",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.32.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.32-99e557e3-1eb1-4d86-9227-5dae7263425e.png"
+ },
+ {
+  "ma": "BT.09.407.33",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.33.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.33-96a994f8-8fb1-44cd-9a44-aa3d06cf300a.png"
+ },
+ {
+  "ma": "BT.09.407.34",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.34.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.34-f55d405f-899c-466a-8cf8-dfe0b7ec6587.png"
+ },
+ {
+  "ma": "BT.09.407.35",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.35.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.35-71235d07-d8cb-4c71-8dd7-f7de51190aa6.png"
+ },
+ {
+  "ma": "BT.09.407.36",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.36.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.36-bf7f4f59-cb2c-4d3a-890c-8fabaeee6796.png"
+ },
+ {
+  "ma": "BT.09.407.37",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.37.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.37-a5ebc735-2728-48ff-9d3e-6434006b5ef3.png"
+ },
+ {
+  "ma": "BT.09.407.38",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.38.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.38-8f6353e9-273b-4f66-95d5-1863a7dc5527.png"
+ },
+ {
+  "ma": "BT.09.407.39",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.39.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.39-b14fdc58-db9f-4451-b081-9efe5dcf3865.png"
+ },
+ {
+  "ma": "BT.09.407.40",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.40.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.40-9c964bb4-4d4c-432d-a20c-733e682c9dec.png"
+ },
+ {
+  "ma": "BT.09.407.41",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.41.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.41-e1ac2381-6085-4d2c-9707-56d0397c1a68.png"
+ },
+ {
+  "ma": "BT.09.407.42",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.42.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.42-8c867bef-7822-42ba-926d-c807526273c0.png"
+ },
+ {
+  "ma": "BT.09.407.43",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.43.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.43-9cf96548-8900-45c6-a37f-c5a0a8ed3940.png"
+ },
+ {
+  "ma": "BT.09.407.44",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.44.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.44-117c328d-ad77-4b2d-bac2-1c7f598e5b9c.png"
+ },
+ {
+  "ma": "BT.09.407.45",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.45.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.45-5ff67fc0-2d08-4a47-9332-cf1862559411.png"
+ },
+ {
+  "ma": "BT.09.407.46",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.46.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.46-4e16aeb9-b046-442c-8d47-1fc8e1edb12b.png"
+ },
+ {
+  "ma": "BT.09.407.47",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.47.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.47-af236412-aa1f-4e6d-902d-3468d2f0f5e8.png"
+ },
+ {
+  "ma": "BT.09.407.48",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.48.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.48-a857589a-c09e-4894-adbd-7565b9c35fb6.png"
+ },
+ {
+  "ma": "BT.09.407.49",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.49.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.49-91b00ed2-8cb4-470c-845d-2f77e685e7b4.png"
+ },
+ {
+  "ma": "BT.09.407.50",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.50.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.50-514ad10a-06a4-4b7d-8cf4-af0c2f957222.png"
+ },
+ {
+  "ma": "BT.09.407.51",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.407.51.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.407.51-6fd80797-47ad-40ff-9f88-a3baf4a301cf.png"
+ },
+ {
+  "ma": "BT.09.414.01",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.01.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.01-0deb565c-5670-4258-a207-2292d56a0e9b.png"
+ },
+ {
+  "ma": "BT.09.414.02",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.02.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.02-f6267513-a60e-4f6e-bf46-632560c4ea83.png"
+ },
+ {
+  "ma": "BT.09.414.03",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.03.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.03-dca3586c-fc27-48fd-81bd-33ab27486c1a.png"
+ },
+ {
+  "ma": "BT.09.414.04",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.04.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.04-fd20b051-f1d9-4f0c-bf2b-a9b7ea142390.png"
+ },
+ {
+  "ma": "BT.09.414.05",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.05.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.05-d93b0157-24cb-4dee-b974-ba7f274035b5.png"
+ },
+ {
+  "ma": "BT.09.414.06",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.06.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.06-fa09d529-01cf-4041-995a-e1664023b976.png"
+ },
+ {
+  "ma": "BT.09.414.07",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.07.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.07-eda5f877-40b6-472a-974e-eb3889a22940.png"
+ },
+ {
+  "ma": "BT.09.414.08",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.08.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.08-d4959421-95ef-4a99-a242-1ec922544190.png"
+ },
+ {
+  "ma": "BT.09.414.09",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.09.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.09-4f419a65-5d0f-47d8-973e-58e8a15055e3.png"
+ },
+ {
+  "ma": "BT.09.414.10",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.10.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.10-e05c3fe2-dc28-4ac1-93c7-65dd3976a6a7.png"
+ },
+ {
+  "ma": "BT.09.414.11",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.11.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.11-3d0fb2ea-42ce-49c8-9e67-b2a412d3fd71.png"
+ },
+ {
+  "ma": "BT.09.414.12",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.12.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.12-18ca7492-2d38-4b69-9cea-c22e8897964f.png"
+ },
+ {
+  "ma": "BT.09.414.13",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.13.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.13-9a2a16f1-9d03-4799-a1f2-e1e9125c529e.png"
+ },
+ {
+  "ma": "BT.09.414.14",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.14.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.14-471f6722-b9ba-4fa8-8040-e4bf3dd97722.png"
+ },
+ {
+  "ma": "BT.09.414.15",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.15.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.15-e49fd6b9-1812-4e6a-bf12-47531e9c042f.png"
+ },
+ {
+  "ma": "BT.09.414.16",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.16.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.16-5139f8bd-7f1d-4e2c-b0d7-c40e205e9ed6.png"
+ },
+ {
+  "ma": "BT.09.414.17",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.17.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.17-412b5bdb-c18e-48de-b026-233423f7854d.png"
+ },
+ {
+  "ma": "BT.09.414.18",
+  "bang": "hinh_baitoan",
+  "khoa": "ma",
+  "tep": "BT.09.414.18.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_chuan"
+  ],
+  "cu": {
+   "anh_chuan": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/BT.09.414.18-c200f379-d0ff-40e2-bae0-313ee3c5c809.png"
+ }
+]

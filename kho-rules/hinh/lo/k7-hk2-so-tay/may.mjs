@@ -19,7 +19,7 @@ const LAM='#cfe3f7',HONG='#f9d5da',ds=s=>(s||'').trim().split(/\s+/).filter(Bool
 /** hinh(id, P, 'A B C E!', kieu) — P: mọi điểm của nhóm; chuỗi tên: điểm HIỆN trên hình (thêm "!" ⇒ tên đỏ, ":góc" ⇒ hướng đặt tên, độ, 0 = phải, 90 = lên)
  * kieu: tam 'ABC' (tam giác chính, nét đậm) · doan 'BD DE' · nhat '…' (phần đề câu này không dùng) · do '…' (điều phải chứng minh) · net '…' (kẻ thêm, đứt đỏ)
  *       vuong 'BAC' / vuongDo '…' (đỉnh ở giữa) · gach ['BA BE','MB MC'] / gachDo [...] (mỗi phần tử một nhóm đoạn bằng nhau) · goc ['ABD DBE'] / gocDo [...]
- *       lam '…' / hong '…' (tô nền tam giác) · so [['AB','6 cm']] · cao (mặc định 270) */
+ *       lam '…' / hong '…' (tô nền tam giác) · so [['AB','6 cm']] · soGoc [['ABC','70°',khoảng cách tới đỉnh]] · cao (mặc định 270) */
 export function hinh(id,P,ten,k={}){
   if(HINH[id])throw Error('trùng id '+id)
   const T=ds(ten).map(x=>x.split(':')),hien=T.map(x=>x[0].replace('!','')),co=n=>{if(!P[n])throw Error(`${id}: chưa dựng điểm ${n}`);return P[n]},Q={}
@@ -36,6 +36,7 @@ export function hinh(id,P,ten,k={}){
   for(const[m,s]of[[XANH,k.vuong],[DO,k.vuongDo]])for(const w of ds(s)){if(Math.abs(goc(co(w[0]),co(w[1]),co(w[2]))-90)>1e-6)loi('không vuông '+w);b.vuong(co(w[1]),co(w[0]),co(w[2]),m,m===DO?8:7)}
   let n=0;for(const[m,l]of[[XANH,k.gach],[DO,k.gachDo]])for(const nhom of l||[]){n++;const c=cap(nhom),l0=d(...c[0]);for(const[p,q]of c){if(Math.abs(d(p,q)-l0)>1e-6)loi('không bằng nhau '+nhom);n>3?b.cheo(p,q,m):b.gach(p,q,n,m)}}
   n=0;for(const[m,l]of[[XANH,k.goc],[DO,k.gocDo]])for(const nhom of l||[]){n++;const w=ds(nhom),g0=goc(co(w[0][0]),co(w[0][1]),co(w[0][2]));w.forEach((x,i)=>{if(Math.abs(goc(co(x[0]),co(x[1]),co(x[2]))-g0)>1e-5)loi('góc không bằng nhau '+nhom);b.goc(co(x[1]),co(x[0]),co(x[2]),n>3?3:n,m,(k.r??17)+(i%2)*4)})}
+  for(const[w,chu,r=.3]of k.soGoc||[]){const o=co(w[1]),u=pg(co(w[0]),o,co(w[2]));b.ten(tren(o,u,r),chu,null)}
   for(const[w,chu]of k.so||[])b.ten(giua(co(w[0]),co(w[1])),chu,null)
   // kí hiệu phải nằm trên nét đã vẽ
   const net=[...ds(k.tam).flatMap(w=>[[w[0],w[1]],[w[1],w[2]],[w[2],w[0]]]),...[k.nhat,k.doan,k.net,k.do].flatMap(ds).map(w=>[w[0],w[1]])].map(([x,y])=>[co(x),co(y)])

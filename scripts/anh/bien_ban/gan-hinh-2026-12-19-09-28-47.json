@@ -1,0 +1,86 @@
+[
+ {
+  "ma": "MH.400",
+  "bang": "hinh_mo_hinh",
+  "khoa": "ma",
+  "tep": "MH.400.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_cau_hinh"
+  ],
+  "cu": {
+   "anh_cau_hinh": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/MH.400-876ada1d-f8ef-4c20-aef7-ef0e1a221102.png"
+ },
+ {
+  "ma": "MH.407",
+  "bang": "hinh_mo_hinh",
+  "khoa": "ma",
+  "tep": "MH.407.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_cau_hinh"
+  ],
+  "cu": {
+   "anh_cau_hinh": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/MH.407-fb89b671-a9cf-4ba7-bd99-f42add132a64.png"
+ },
+ {
+  "ma": "MH.414",
+  "bang": "hinh_mo_hinh",
+  "khoa": "ma",
+  "tep": "MH.414.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_cau_hinh"
+  ],
+  "cu": {
+   "anh_cau_hinh": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/MH.414-c57852f9-0968-4358-8c60-d2aa77665fef.png"
+ },
+ {
+  "ma": "MH.420",
+  "bang": "hinh_mo_hinh",
+  "khoa": "ma",
+  "tep": "MH.420.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_cau_hinh"
+  ],
+  "cu": {
+   "anh_cau_hinh": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/MH.420-925e58e3-ac04-4184-87c8-ddfa0f37f1e9.png"
+ },
+ {
+  "ma": "MH.423",
+  "bang": "hinh_mo_hinh",
+  "khoa": "ma",
+  "tep": "MH.423.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_cau_hinh"
+  ],
+  "cu": {
+   "anh_cau_hinh": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/MH.423-5db5a632-df14-4bde-b6a3-86d856b6d9db.png"
+ },
+ {
+  "ma": "MH.427",
+  "bang": "hinh_mo_hinh",
+  "khoa": "ma",
+  "tep": "MH.427.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_cau_hinh"
+  ],
+  "cu": {
+   "anh_cau_hinh": null
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/MH.427-52e974d7-5cf9-4f4b-bc92-d2fc87bed839.png"
+ }
+]

@@ -1070,9 +1070,9 @@ function PopupBai({ L, bai, nhanhById, baiById, duong, doSau, saiTienDe, onDong,
         <div className="grid gap-5 px-5 py-4 md:grid-cols-[1fr_270px]">
           <div className="min-w-0 space-y-3.5">
             <Muc ten="Đề bài">
-              {/* giả thiết hiệu lực nối bằng "; " ⇒ hiện thành các câu liền nhau (". "), không để dính ".;" */}
+              {/* giả thiết hiệu lực nối bằng "; " ⇒ hiện thành các câu liền nhau (". "), không để dính ".;". Phải có dấu cách sau ";" mới cắt: "$(O;R)$" là công thức */}
               {gt === null ? <span className="text-slate-400">đang lấy giả thiết…</span>
-                : <MathText>{[gt.split(/\s*;\s*/).map((x) => x.trim().replace(/[.;]+$/, '')).filter(Boolean).join('. '), bai.phat_bieu].filter(Boolean).join('. ')}</MathText>}
+                : <MathText>{[gt.split(/\s*;\s+/).map((x) => x.trim().replace(/[.;]+$/, '')).filter(Boolean).join('. '), bai.phat_bieu].filter(Boolean).join('. ')}</MathText>}
             </Muc>
             <Muc ten="Đáp án chi tiết">
               {cach?.loi_giai
