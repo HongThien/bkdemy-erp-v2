@@ -85567,3 +85567,13 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Bẫy:** so tên trường bằng cả chuỗi là dính tên quận ("THCS Lê Ngọc Hân, Hai Bà Trưng"); chỉ so phần trước dấu phẩy. Hai câu chỉ khác `\ne` với `\neq` vẫn lọt lọc trùng, phải đọc.
 - **Chưa chắc:** 36 câu gõ từ PDF in lỗi hoặc ảnh mờ, còn cờ `nghi` trong `cau.json`, đối chiếu lại trước khi dùng. Câu chép từ ảnh mới đối chiếu một phần.
 - **Dựng lại:** `k7-hk2-nguon/ghep.mjs` → `k7-hk2-loc-trung/loc.mjs` → `k7-hk2-nguon/phu.mjs` → `k7-hk2-ban-do/dem.mjs` → `dung.mjs`. Câu sửa tay ở `sua-tay.json`.
+
+## 19/12 — Đại 8 HK2: xoá 4 dạng trống, soạn thử sổ tay chuyên đề Phân thức đại số
+
+- **Đã ghi DB (Thùy gật "Xoá 4 dạng"):** xoá 4 dạng trống sau khi gộp, lý thuyết đã có ở dạng nhận. 5 chủ đề còn 74 dạng, 139 câu gán còn đủ. Sổ phân dạng đã cập nhật.
+- **Sổ tay thử (bước 5a):** `reports/so-tay-dai-8-hk2.html`, nguồn `kho-rules/dai/lo/k8-hk2-so-tay/`. Một Phần, 3 nhóm, 15 dạng, 39 câu mẫu ghi trường và năm. Mỗi nhóm: lý thuyết ngắn. Mỗi dạng: dấu hiệu nhận ra (một dòng), phương pháp theo bước, chú ý, câu mẫu có lời giải.
+- **Thử bằng máy:** `thu.mjs` đổi công thức ra số rồi so từng dấu "=": 177 chỗ là đồng nhất thức đều đúng, 74 chỗ là phương trình / điều kiện đã đọc lại; 20/20 đáp số tính lại thẳng từ đề đều đúng.
+- **Quyết định:** "Dấu hiệu nhận ra" để một dòng, không đóng khung, vì khung riêng tốn chỗ và hay đứng trơ cuối trang. Câu thiếu điều kiện trong đề (Q thiếu x ≠ −1, A thiếu x ≠ 0) giữ nguyên đề, ghi điều kiện thêm ở lời giải.
+- **Sai / sửa:** khung Phương pháp không hiện số thứ tự (bị cắt) ⇒ mỗi dòng ghi "Bước N:". CSS `h3 span` ăn cả vào công thức trong tiêu đề ⇒ chỉ nhắm span đầu.
+- **Chưa làm:** bản in A4 thử ra 31 trang, chưa xuất chính thức. Chờ Thùy duyệt khuôn rồi soạn 4 chủ đề còn lại.
+- **Dựng lại:** `k8-hk2-so-tay/thu.mjs` → `xem.mjs`.
