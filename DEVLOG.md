@@ -85340,3 +85340,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - Tách dùng chung cho sổ tay và sách: `k7-hk2-so-tay/nhom.mjs` (nhóm, số câu), `thu-cau.mjs` (thử số); dựng lại sổ tay ra đúng bản cũ.
   - Còn: chưa thử bản in, chưa giải, chưa ghi kho. Thẳng hàng bằng ba đường trung trực chưa có bài luyện (nguồn không có).
   - (19/12) **Thùy chốt: hình để cuối sách.** Trang chỉ còn "Bản duyệt" và "Bản học sinh" (đề không hình, phần "Hình để đối chiếu" ở cuối, in 58 trang). Kiểu đề trái hình phải vẫn mở được bằng `?ban=hinh`.
+
+- (19/12) **Tách tuyển tập tailieumontoan học kì 2 vào Kho đề thi: 226 đề** (lớp 7: 151 đề KNTT từ 6 tuyển tập; lớp 8: 75 đề từ 6 tuyển tập). Bước 1 của `spec-giai-bai.md` §C0: chỉ đề bài, câu chờ duyệt. Bộ lệnh ở `kho-rules/dai/lo/dot-1219-tuyentap/`, tệp soạn chung thư mục `dot-1219-hk2/soan/T*.soan.md`.
+  - Đọc lại DB: 3.949 lượt câu, 3.788 câu khác nhau (Đại 2.622, Hình 1.166), 321 hình, mất 0 câu, 226 PDF gốc mở được. Mọi đề đã đối chiếu từng câu với ảnh trang.
+  - **Sai:** danh sách cắt trang thiếu trang cuối ở 9 đề. T4168-01 đã ghi DB khi còn thiếu Bài 3c, 3d, Bài 4 ⇒ vá bằng `va-4168-01.mjs`; 8 đề kia sửa trước khi ghi. Sau đó dò chữ của trang kế tiếp cho cả 226 đề. Bài học: tách tuyển tập thì dò trang kế tiếp NGAY sau khi cắt, đừng đợi tổng điểm lệch.
+  - 18 đề học sinh giỏi lớp 8 in thang 20 mà `ghi.mjs` mặc định 10 ⇒ sửa bằng `thang-20.mjs`. 6 đề tổng điểm khác 10 do bản in (8,5 đến 10,25), giữ như in.
+  - Bỏ 3788, 3893 (Cánh Diều lớp 7). Chưa làm 5 sách chuyên đề: 4093 (lớp 7), 3424, 3433, 3503, 3506 (lớp 8).
+  - Khi ghi sách bài tập Hình 7, 8 vào kho: câu đã nằm trong các đề này ⇒ trỏ `co_san`, không tạo câu mới.

@@ -1,0 +1,3921 @@
+[
+ {
+  "ma": "3755-01",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   2,
+   3
+  ],
+  "truong": "THCS Ban Mai, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "mã đề 001",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, quan hệ góc cạnh",
+  "so_cau": "~4 câu + 5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "3 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3755-02",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   8,
+   9
+  ],
+  "truong": "THCS Cao Bá Quát, huyện Gia Lâm, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, quan hệ góc cạnh",
+  "so_cau": "~5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "2 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3755-03",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   10,
+   11
+  ],
+  "truong": "THCS Cao Bá Quát, huyện Gia Lâm, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, quan hệ góc cạnh",
+  "so_cau": "~5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "2 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3755-04",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   17,
+   18
+  ],
+  "truong": "Phòng GD&ĐT huyện Đan Phượng, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "canh_dieu",
+  "noi_dung": "xác suất, thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~8 câu + 3 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "Đề in \"Cánh Diều\"."
+ },
+ {
+  "ma": "3755-05",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   21,
+   23
+  ],
+  "truong": "THCS Đô Thị Việt Hưng, quận Long Biên, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, tam giác bằng nhau, cân",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "6 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3755-06",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   27,
+   29
+  ],
+  "truong": "THCS Dương Quang, huyện Gia Lâm, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "canh_dieu",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~16 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "Đề in \"Cánh Diều\"."
+ },
+ {
+  "ma": "3755-07",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   30,
+   32
+  ],
+  "truong": "THCS Dương Quang, huyện Gia Lâm, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 2",
+  "bo_sach": "canh_dieu",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~16 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "Trang 32 vừa có câu cuối đề 2 vừa bắt đầu hướng dẫn chấm. Tiêu đề in nhầm \"cuối học kì I\". Đề in \"Cánh Diều\"."
+ },
+ {
+  "ma": "3755-08",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   38,
+   40
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề T701",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "10 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3755-09",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   43,
+   45
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề T702",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "10 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3755-10",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   48,
+   49
+  ],
+  "truong": "THCS Chương Dương, quận Hoàn Kiếm, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề chính thức",
+  "bo_sach": "khong_ro",
+  "noi_dung": "thống kê, biểu đồ, đường đồng quy, tam giác bằng nhau, cân",
+  "so_cau": "~6 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "8 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3755-11",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   53,
+   54
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "Không in tên trường; ngày kiểm tra 19/03/2024. 6 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3755-12",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   58,
+   59
+  ],
+  "truong": "THCS Khương Thượng, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, đường đồng quy",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-13",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   62,
+   65
+  ],
+  "truong": "THCS Lương Yên, quận Hai Bà Trưng, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~8 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "11 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3755-14",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   77,
+   78
+  ],
+  "truong": "THCS Ngọc Hòa, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, quan hệ góc cạnh",
+  "so_cau": "~12 câu + 3 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "7 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3755-15",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   84,
+   85
+  ],
+  "truong": "THCS Phú La, quận Hà Đông, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, quan hệ góc cạnh",
+  "so_cau": "~12 câu + 3 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "5 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3755-16",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   86,
+   87
+  ],
+  "truong": "THCS Phú La, quận Hà Đông, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, quan hệ góc cạnh",
+  "so_cau": "~12 câu + 3 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "12 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3755-17",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   92,
+   95
+  ],
+  "truong": "THCS Phúc Đồng, quận Long Biên, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~12 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "10 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3755-18",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   102,
+   104
+  ],
+  "truong": "THCS Thạch Thất, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~10 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "5 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3755-19",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   112,
+   113
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": "Không in tên trường (tiết 67+68, ma trận ở tr.108-111)."
+ },
+ {
+  "ma": "3755-20",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   119,
+   119
+  ],
+  "truong": "THCS Bắc Hồng, huyện Đông Anh, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, quan hệ góc cạnh",
+  "so_cau": "không rõ",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-21",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   129,
+   130
+  ],
+  "truong": "THCS Chương Dương, quận Hoàn Kiếm, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề chính thức",
+  "bo_sach": "khong_ro",
+  "noi_dung": "thống kê, biểu đồ, đường đồng quy, tam giác bằng nhau, cân",
+  "so_cau": "~6 câu",
+  "bo": "trùng 3755-10",
+  "ghi": ""
+ },
+ {
+  "ma": "3755-22",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   136,
+   137
+  ],
+  "truong": "THCS Cổ Loa, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, tam giác bằng nhau, cân",
+  "so_cau": "~6 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-23",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   141,
+   142
+  ],
+  "truong": "THCS Cổ Loa, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, tam giác bằng nhau, cân",
+  "so_cau": "~6 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-24",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   148,
+   149
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, quan hệ góc cạnh, đường đồng quy",
+  "so_cau": "~18 câu",
+  "bo": null,
+  "ghi": "Không in tên trường."
+ },
+ {
+  "ma": "3755-25",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   154,
+   155
+  ],
+  "truong": "THCS La Phù, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-26",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   158,
+   159
+  ],
+  "truong": "THCS La Phù, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-27",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   163,
+   164
+  ],
+  "truong": "THCS Lê Quý Đôn, quận Cầu Giấy, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~8 câu",
+  "bo": null,
+  "ghi": "Đề in 2023-2024, hướng dẫn chấm kèm in 2022-2023."
+ },
+ {
+  "ma": "3755-28",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   168,
+   169
+  ],
+  "truong": "THCS Lý Thường Kiệt, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-29",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   170,
+   171
+  ],
+  "truong": "THCS Mai Dịch, quận Cầu Giấy, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-30",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   180,
+   183
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": "Không in tên trường (ma trận ở tr.176-179)."
+ },
+ {
+  "ma": "3755-31",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   192,
+   193
+  ],
+  "truong": "THCS Mỹ Đình 1, quận Nam Từ Liêm, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề chính thức",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-32",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   197,
+   198
+  ],
+  "trang_them": [
+   203
+  ],
+  "truong": "Trường liên cấp Tiểu học và THCS Ngôi Sao Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 01",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~10 câu",
+  "bo": null,
+  "ghi": "Tr.197-198 là bản chữ; tr.203 là ảnh chụp trang sau của đề 01 (từ Câu 8, tự luận). Tr.199-202 là ảnh bài giải viết tay."
+ },
+ {
+  "ma": "3755-33",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   204,
+   205
+  ],
+  "truong": "THCS Nguyễn Công Trứ, quận Ba Đình, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-34",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   206,
+   207
+  ],
+  "truong": "THCS Nguyễn Công Trứ, quận Ba Đình, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-35",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   212,
+   213
+  ],
+  "truong": "THCS Quảng Bị, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-36",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   217,
+   218
+  ],
+  "truong": "THCS Quỳnh Mai, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-37",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   224,
+   225
+  ],
+  "truong": "THCS Tam Hiệp, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-38",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   228,
+   229
+  ],
+  "truong": "THCS Tam Hiệp, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": "đảo câu của 3755-37",
+  "ghi": ""
+ },
+ {
+  "ma": "3755-39",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   232,
+   232
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~4 câu + 4 bài",
+  "bo": null,
+  "ghi": "Phòng GD&ĐT, trường THCS để trống tên."
+ },
+ {
+  "ma": "3755-40",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   236,
+   237
+  ],
+  "truong": "THCS Thụy Phương, quận Bắc Từ Liêm, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đại lượng tỉ lệ, đa thức một biến, quan hệ góc cạnh",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-41",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   247,
+   248
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~14 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-42",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   249,
+   250
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~14 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3755-43",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   251,
+   254
+  ],
+  "truong": "THCS Lương Yên, quận Hai Bà Trưng, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~8 câu",
+  "bo": "trùng 3755-13",
+  "ghi": ""
+ },
+ {
+  "ma": "3756-01",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   2,
+   3
+  ],
+  "truong": "THCS Ban Mai, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~4 câu + 6 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-02",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   8,
+   9
+  ],
+  "truong": "Phòng GD&ĐT huyện Đan Phượng, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "canh_dieu",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "Đề in \"Cánh Diều\"."
+ },
+ {
+  "ma": "3756-03",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   12,
+   13
+  ],
+  "truong": "THCS Đống Đa, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, đường đồng quy",
+  "so_cau": "~8 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-04",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   22,
+   24
+  ],
+  "truong": "THCS Đô Thị Việt Hưng, quận Long Biên, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "2 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ."
+ },
+ {
+  "ma": "3756-05",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   27,
+   28
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề 702",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": "Có 1 câu biểu đồ/bảng số liệu, còn lại khớp KNTT; giữ lại."
+ },
+ {
+  "ma": "3756-06",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   31,
+   32
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề 701",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": "Có 1 câu biểu đồ/bảng số liệu, còn lại khớp KNTT; giữ lại."
+ },
+ {
+  "ma": "3756-07",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   35,
+   37
+  ],
+  "truong": "THCS Phúc Đồng, quận Long Biên, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 02",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "5 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3756-08",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   40,
+   41
+  ],
+  "truong": "Phòng GD&ĐT Thạch Thất, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "chưa đọc rõ nội dung",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": "Chữ in bị lỗi font (công thức, hình), chưa đọc rõ nội dung."
+ },
+ {
+  "ma": "3756-09",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   44,
+   45
+  ],
+  "truong": "Phòng GD&ĐT Thạch Thất, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "chưa đọc rõ nội dung",
+  "so_cau": "~12 câu",
+  "bo": "trùng 3756-08",
+  "ghi": ""
+ },
+ {
+  "ma": "3756-10",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   53,
+   54
+  ],
+  "truong": "THCS Cổ Loa, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~6 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-11",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   55,
+   56
+  ],
+  "truong": "THCS Cổ Loa, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~6 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-12",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   61,
+   62
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "2 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3756-13",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   63,
+   64
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "2 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3756-14",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   68,
+   68
+  ],
+  "truong": "THCS Bắc Hồng, huyện Đông Anh, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "không rõ",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-15",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   74,
+   75
+  ],
+  "truong": "THCS Lê Quý Đôn, quận Cầu Giấy, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, hình hộp, lăng trụ, đường đồng quy",
+  "so_cau": "~8 câu",
+  "bo": null,
+  "ghi": "Đề in 2023-2024, hướng dẫn chấm kèm in 2022-2023."
+ },
+ {
+  "ma": "3756-16",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   79,
+   80
+  ],
+  "truong": "THCS Mai Dịch, quận Cầu Giấy, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 01",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~8 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-17",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   88,
+   89
+  ],
+  "truong": "THCS Mỹ Đình 1, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề chính thức",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-18",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   93,
+   94
+  ],
+  "truong": "THCS Tân Triều, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-19",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   97,
+   98
+  ],
+  "truong": "Phòng GD&ĐT Thanh Trì, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-20",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   102,
+   103
+  ],
+  "truong": "Phòng GD&ĐT Hoài Đức, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-21",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   111,
+   112
+  ],
+  "truong": "THCS Vĩnh Quỳnh, huyện Thanh Trì, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 6 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-22",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   115,
+   116
+  ],
+  "truong": "THCS Vĩnh Quỳnh, huyện Thanh Trì, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 6 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3756-23",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   119,
+   120
+  ],
+  "truong": "THCS Mai Dịch, quận Cầu Giấy, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": "đề số 01",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~8 câu",
+  "bo": "trùng 3756-16",
+  "ghi": ""
+ },
+ {
+  "ma": "3756-24",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   124,
+   125
+  ],
+  "truong": "Phòng GD&ĐT quận Tây Hồ, Hà Nội",
+  "nam": "2022-2023",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "Đề in \"Năm học 2022-2023\" nhưng bản hướng dẫn chấm đi kèm (tr.126) in 2023-2024; đặt nam theo hướng dẫn chấm, cần người xem lại. 1 dòng thống kê/biểu đồ/dữ liệu, có bài biểu đồ. Đề in \"Năm học 2022-2023\", hướng dẫn chấm kèm in 2023-2024; năm chưa chắc. 4262-10 (Kim Bảng) có chữ y hệt đề này."
+ },
+ {
+  "ma": "3784-01",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   6,
+   7
+  ],
+  "truong": "UBND huyện Thủy Nguyên",
+  "nam": null,
+  "de_so": "đề lẻ",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~15 câu + 3 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-02",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   8,
+   9
+  ],
+  "truong": "UBND huyện Thủy Nguyên",
+  "nam": null,
+  "de_so": "đề chẵn",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~15 câu + 3 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-03",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   14,
+   15
+  ],
+  "truong": "THCS Ba Đình, thị xã Bỉm Sơn",
+  "nam": "2023-2024",
+  "de_so": "đề A",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~11 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-04",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   16,
+   17
+  ],
+  "truong": "THCS Ba Đình, thị xã Bỉm Sơn",
+  "nam": "2023-2024",
+  "de_so": "đề B",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~11 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-05",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   23,
+   24
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, xác suất",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": "Không in tên trường."
+ },
+ {
+  "ma": "3784-06",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   28,
+   30
+  ],
+  "truong": "TH&THCS xã Bình Hoà, huyện Bình Sơn",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, đường đồng quy",
+  "so_cau": "~16 câu + 4 bài",
+  "bo": null,
+  "ghi": "Một bài kiểm tra gồm phần trắc nghiệm 30 phút (tr.28-29) và tự luận 60 phút (tr.30)."
+ },
+ {
+  "ma": "3784-07",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   41,
+   42
+  ],
+  "truong": "THCS Cam Giá, thành phố Thái Nguyên",
+  "nam": null,
+  "de_so": "đề số 1",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, quan hệ góc cạnh",
+  "so_cau": "~19 câu",
+  "bo": null,
+  "ghi": "Đề số 1 và đề số 2 dùng chung tr.42 (đề 1 kết thúc giữa tr.42, đề 2 bắt đầu ngay sau)."
+ },
+ {
+  "ma": "3784-08",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   42,
+   44
+  ],
+  "truong": "THCS Cam Giá, thành phố Thái Nguyên",
+  "nam": null,
+  "de_so": "đề số 2",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~19 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-09",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   51,
+   53
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, quan hệ góc cạnh",
+  "so_cau": "~19 câu",
+  "bo": "trùng 3784-07",
+  "ghi": "In theo mẫu có \"Họ tên / Lớp 7A\", ngày 2024; câu hỏi trùng đề Cam Giá. Gần giống 3784-07 (cùng bộ câu, tự luận đổi số và ý), giữ cả hai."
+ },
+ {
+  "ma": "3784-10",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   54,
+   56
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, đường đồng quy",
+  "so_cau": "~19 câu",
+  "bo": "trùng 3784-08",
+  "ghi": "Mẫu có \"Họ tên / Lớp 7A\"; tr.57 là dòng kẻ làm bài. Gần giống 3784-08 (cùng bộ câu, tự luận đổi số và ý), giữ cả hai."
+ },
+ {
+  "ma": "3784-11",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   58,
+   59
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": "Không in tên trường (chữ in bị lỗi)."
+ },
+ {
+  "ma": "3784-12",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   62,
+   63
+  ],
+  "truong": "PT DTNT THCS huyện Cư Kuin",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đường đồng quy, tam giác bằng nhau, cân",
+  "so_cau": "~15 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-13",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   73,
+   74
+  ],
+  "truong": "THCS Đại Thành",
+  "nam": "2023-2024",
+  "de_so": "đề 01",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-14",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   75,
+   76
+  ],
+  "truong": "THCS Đại Thành",
+  "nam": "2023-2024",
+  "de_so": "đề 02",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-15",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   84,
+   85
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 1",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": "Đề 1 kết thúc ở tr.85; đề 2 bắt đầu trong tr.85."
+ },
+ {
+  "ma": "3784-16",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   85,
+   87
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 2",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-17",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   94,
+   95
+  ],
+  "truong": "TH-THCS Đông Tân, huyện Đông Hưng",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đường đồng quy, tam giác bằng nhau, cân",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-18",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   99,
+   101
+  ],
+  "truong": null,
+  "nam": "2022-2023",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~16 câu + 5 bài",
+  "bo": "năm cũ",
+  "ghi": "Một đề trong tập đề nhiều trường ghép lại; in năm học 2022-2023. Đề in năm học 2022-2023."
+ },
+ {
+  "ma": "3784-19",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   102,
+   104
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 2",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~16 câu",
+  "bo": "trùng 3784-17",
+  "ghi": "Thuộc nhóm đề đánh số 2–10 liên tiếp, không in trường. Đề 2 kết thúc đầu tr.104."
+ },
+ {
+  "ma": "3784-20",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   104,
+   105
+  ],
+  "truong": null,
+  "nam": "2022-2023",
+  "de_so": "đề 3",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đường đồng quy, tam giác bằng nhau, cân",
+  "so_cau": "~16 câu",
+  "bo": "năm cũ",
+  "ghi": "Đề in năm học 2022-2023."
+ },
+ {
+  "ma": "3784-21",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   106,
+   108
+  ],
+  "truong": null,
+  "nam": "2022-2023",
+  "de_so": "đề 4",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~18 câu",
+  "bo": "năm cũ",
+  "ghi": "In \"Năm học 2022-2023\"; kết thúc đầu tr.108. Đề in năm học 2022-2023."
+ },
+ {
+  "ma": "3784-22",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   108,
+   110
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 5",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~18 câu",
+  "bo": null,
+  "ghi": "Bắt đầu cuối tr.108, kết thúc đầu tr.110."
+ },
+ {
+  "ma": "3784-23",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   110,
+   112
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 6 (in \"ĐỀ 9\")",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": "Nhãn \"Đề 6:\" rồi tiêu đề in \"ĐỀ 9\"; bắt đầu giữa tr.110, kết thúc đầu tr.112. Nhiều câu trùng với 3784-22 trong tập đề ghép; chưa chắc là đảo câu nên giữ."
+ },
+ {
+  "ma": "3784-24",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   112,
+   113
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 7",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-25",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   113,
+   115
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 8",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~17 câu",
+  "bo": "đề ghép, gần như 3784-24",
+  "ghi": "Nhiều câu trùng với 3784-24 và 3784-26 trong tập đề ghép; chưa chắc là đảo câu nên giữ."
+ },
+ {
+  "ma": "3784-26",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   115,
+   117
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 9",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu",
+  "bo": "đề ghép, câu nằm ở 3784-22 và 3784-24",
+  "ghi": "Nhiều câu trùng với 3784-25 trong tập đề ghép; chưa chắc là đảo câu nên giữ."
+ },
+ {
+  "ma": "3784-27",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   117,
+   119
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề 10",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-28",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   120,
+   121
+  ],
+  "truong": "Phòng GD&ĐT huyện Hiệp Hoà",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~24 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "2 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3784-29",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   124,
+   125
+  ],
+  "truong": "THCS Huỳnh Thúc Kháng",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-30",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   126,
+   127
+  ],
+  "truong": "THCS Huỳnh Thúc Kháng",
+  "nam": "2023-2024",
+  "de_so": "đề 2",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-31",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   136,
+   138
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 701",
+  "bo_sach": "kntt",
+  "noi_dung": "đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~25 câu",
+  "bo": null,
+  "ghi": "Nằm trong giáo án \"Tiết 56,57\" không in tên trường; tự luận kết thúc đầu tr.138."
+ },
+ {
+  "ma": "3784-32",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   138,
+   140
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 702",
+  "bo_sach": "kntt",
+  "noi_dung": "đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~25 câu",
+  "bo": "đảo câu của 3784-31",
+  "ghi": ""
+ },
+ {
+  "ma": "3784-33",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   150,
+   151
+  ],
+  "truong": "THCS Kim Trung, huyện Hưng Hà",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~10 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-34",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   154,
+   155
+  ],
+  "truong": "THCS Lê Thanh Nghị",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-35",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   162,
+   163
+  ],
+  "truong": "THCS Liên Khê",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-36",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   170,
+   173
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~24 câu",
+  "bo": null,
+  "ghi": "Không in tên trường (ma trận KNTT ở tr.166-169)."
+ },
+ {
+  "ma": "3784-37",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   176,
+   177
+  ],
+  "truong": "UBND huyện Vũ Thư",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~6 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-38",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   182,
+   183
+  ],
+  "truong": "Phòng GD&ĐT thị xã Mỹ Hào",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-39",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   187,
+   188
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề 101",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, xác suất",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-40",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   190,
+   191
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề 102",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, xác suất",
+  "so_cau": "~17 câu",
+  "bo": "đảo câu của 3784-39",
+  "ghi": "Tự luận khác 3784-39 vài chỗ nhỏ."
+ },
+ {
+  "ma": "3784-41",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   193,
+   194
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề 103",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, xác suất",
+  "so_cau": "~17 câu",
+  "bo": "đảo câu của 3784-39",
+  "ghi": "Trắc nghiệm cùng bộ câu với 3784-39 nhưng đảo thứ tự; tự luận có vài chỗ khác, chưa chắc là đảo câu nên giữ lại."
+ },
+ {
+  "ma": "3784-42",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   195,
+   196
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề 104",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, xác suất",
+  "so_cau": "~17 câu",
+  "bo": "đảo câu của 3784-39",
+  "ghi": "Trắc nghiệm cùng bộ câu với 3784-39 nhưng đảo thứ tự; tự luận có vài chỗ khác, chưa chắc là đảo câu nên giữ lại. Đề in 2023-2024, hướng dẫn chấm kèm in 2022-2023."
+ },
+ {
+  "ma": "3784-43",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   201,
+   202
+  ],
+  "truong": "Phòng GD&ĐT thị xã Mỹ Hào",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": "trùng 3784-38",
+  "ghi": ""
+ },
+ {
+  "ma": "3784-44",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   209,
+   210
+  ],
+  "truong": "THCS Nguyễn Thái Bình, quận Liên Chiểu",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-45",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   214,
+   215
+  ],
+  "truong": "UBND quận Thanh Khê",
+  "nam": "2023-2024",
+  "de_so": "đề A",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-46",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   218,
+   219
+  ],
+  "truong": "UBND quận Thanh Khê",
+  "nam": "2023-2024",
+  "de_so": "đề B",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-47",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   225,
+   226
+  ],
+  "truong": "UBND quận Cẩm Lệ",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-48",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   236,
+   237
+  ],
+  "truong": "THCS Phan Chu Trinh, quận Ba Đình",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~8 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-49",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   245,
+   246
+  ],
+  "truong": "TH&THCS Phù Đổng",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-50",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   249,
+   251
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, hình hộp, lăng trụ",
+  "so_cau": "~20 câu + 5 bài",
+  "bo": null,
+  "ghi": "Không in tên trường; đề \"Toán 7 (KNTT)\"; hướng dẫn chấm bắt đầu giữa tr.251."
+ },
+ {
+  "ma": "3784-51",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   254,
+   257
+  ],
+  "truong": "Phòng GD&ĐT thành phố Thanh Hóa (THCS Quang Trung)",
+  "nam": "2023-2024",
+  "de_so": "đề chẵn",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": null,
+  "ghi": "Tr.257 là phần bài làm / bảng đáp án."
+ },
+ {
+  "ma": "3784-52",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   258,
+   261
+  ],
+  "truong": "Phòng GD&ĐT thành phố Thanh Hóa (THCS Quang Trung)",
+  "nam": "2023-2024",
+  "de_so": "đề lẻ",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12345 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-53",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   272,
+   273
+  ],
+  "truong": "THCS TT Yên Lạc",
+  "nam": null,
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~18 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-54",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   277,
+   281
+  ],
+  "truong": "Phòng GD&ĐT Di Linh",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~19 câu",
+  "bo": null,
+  "ghi": "Tr.277-278 trắc nghiệm, tr.279-280 tự luận kèm dòng làm bài."
+ },
+ {
+  "ma": "3784-55",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   286,
+   287
+  ],
+  "truong": "THCS Tào Xuyên, thành phố Thanh Hóa",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-56",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   294,
+   295
+  ],
+  "truong": "THCS Thạch Khôi, thành phố Hải Dương",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, quan hệ góc cạnh",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-57",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   299,
+   300
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-58",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   301,
+   302
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-59",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   303,
+   304
+  ],
+  "truong": "THCS Tiền Phong, Phòng GD&ĐT thành phố",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-60",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   307,
+   308
+  ],
+  "truong": "UBND quận Hải Châu",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-61",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   315,
+   316
+  ],
+  "truong": "TH&THCS Võ Thị Sáu, thành phố Hòa Bình",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-62",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   317,
+   318
+  ],
+  "truong": "TH&THCS Võ Thị Sáu, thành phố Hòa Bình",
+  "nam": "2023-2024",
+  "de_so": "đề 2",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3784-63",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   323,
+   324
+  ],
+  "truong": null,
+  "nam": "2022-2023",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, tam giác bằng nhau, cân",
+  "so_cau": "~12 câu",
+  "bo": "năm cũ",
+  "ghi": "Trường để trống tên; năm học 2022-2023. Đề in năm học 2022-2023."
+ },
+ {
+  "ma": "3784-64",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   328,
+   330
+  ],
+  "truong": "Phòng GD&ĐT Yên Thế",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~24 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "Đề luyện kĩ năng làm bài thi kết hợp kiểm tra giữa kì II. 5 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3853-01",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   8,
+   10
+  ],
+  "truong": "UBND huyện Thủy Nguyên",
+  "nam": null,
+  "de_so": "đề chẵn",
+  "bo_sach": "kntt",
+  "noi_dung": "đại lượng tỉ lệ, đa thức một biến, xác suất",
+  "so_cau": "~15 câu + 4 bài",
+  "bo": null,
+  "ghi": "Đề chẵn kết thúc đầu tr.10; đề lẻ bắt đầu giữa tr.10."
+ },
+ {
+  "ma": "3853-02",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   10,
+   12
+  ],
+  "truong": "UBND huyện Thủy Nguyên",
+  "nam": "2023-2024",
+  "de_so": "đề lẻ",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~15 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-03",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   18,
+   20
+  ],
+  "truong": "Phòng GD&ĐT Ân Thi",
+  "nam": "2023-2024",
+  "de_so": "mã đề 200",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, hình hộp, lăng trụ",
+  "so_cau": "~25 câu + 5 bài",
+  "bo": null,
+  "ghi": "Hướng dẫn chấm bắt đầu cuối tr.20."
+ },
+ {
+  "ma": "3853-04",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   23,
+   24
+  ],
+  "truong": "THCS Ba Đình, thị xã Bỉm Sơn",
+  "nam": "2023-2024",
+  "de_so": "đề A",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~11 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-05",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   25,
+   26
+  ],
+  "truong": "THCS Ba Đình, thị xã Bỉm Sơn",
+  "nam": "2023-2024",
+  "de_so": "đề B",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~11 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-06",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   33,
+   34
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": "trùng 3756-13",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-07",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   35,
+   36
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": "trùng 3756-12",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-08",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   40,
+   42
+  ],
+  "truong": "Sở GD&ĐT Bắc Giang",
+  "nam": "2023-2024",
+  "de_so": "mã đề 171",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~20 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "Hướng dẫn chấm bắt đầu cuối tr.42. 5 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3853-09",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   45,
+   45
+  ],
+  "truong": "THCS Bắc Hồng, huyện Đông Anh",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "không rõ",
+  "bo": "trùng 3756-14",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-10",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   51,
+   52
+  ],
+  "truong": "Sở GD&ĐT Bắc Ninh",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đại lượng tỉ lệ, đa thức một biến, xác suất",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-11",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   56,
+   57
+  ],
+  "truong": "Phòng GD&ĐT huyện Cao Lộc",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-12",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   61,
+   62
+  ],
+  "truong": "Phòng GD&ĐT thành phố Chí Linh",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~18 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-13",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   71,
+   73
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 701",
+  "bo_sach": "kntt",
+  "noi_dung": "đường đồng quy",
+  "so_cau": "~21 câu",
+  "bo": null,
+  "ghi": "Trong giáo án \"Tiết 80,81\" không in tên trường. Chữ trích ra rất ít, chưa đọc rõ nội dung; cần xem ảnh."
+ },
+ {
+  "ma": "3853-14",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   73,
+   76
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 702",
+  "bo_sach": "kntt",
+  "noi_dung": "đường đồng quy",
+  "so_cau": "~26 câu",
+  "bo": null,
+  "ghi": "Chữ trích ra rất ít, chưa đọc rõ nội dung; cần xem ảnh."
+ },
+ {
+  "ma": "3853-15",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   86,
+   87
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 1",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, hình hộp, lăng trụ",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-16",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   88,
+   89
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề 2",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, hình hộp, lăng trụ, đường đồng quy",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": "Hướng dẫn chấm đề 1 bắt đầu giữa tr.89."
+ },
+ {
+  "ma": "3853-17",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   95,
+   96
+  ],
+  "truong": "TH-THCS Đông Tân, huyện Đông Hưng",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu + 6 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-18",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   100,
+   101
+  ],
+  "truong": "Phòng GD&ĐT thành phố Hải Dương",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~18 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-19",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   106,
+   108
+  ],
+  "truong": "Phòng GD&ĐT Giao Thủy",
+  "nam": "2022-2023",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~12 câu",
+  "bo": "năm cũ",
+  "ghi": "Mã đề 721. Đề in năm học 2022-2023."
+ },
+ {
+  "ma": "3853-20",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   109,
+   110
+  ],
+  "truong": "Phòng GD&ĐT huyện Hưng Hà",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "2 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "3853-21",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   117,
+   118
+  ],
+  "truong": "THCS Lê Quý Đôn, quận Cầu Giấy",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, hình hộp, lăng trụ, đường đồng quy",
+  "so_cau": "~8 câu",
+  "bo": "trùng 3756-15",
+  "ghi": "Đề in 2023-2024, hướng dẫn chấm kèm in 2022-2023."
+ },
+ {
+  "ma": "3853-22",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   129,
+   132
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~123 câu",
+  "bo": null,
+  "ghi": "Không in tên trường (ma trận KNTT ở tr.122-128); hướng dẫn chấm bắt đầu giữa tr.132."
+ },
+ {
+  "ma": "3853-23",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   135,
+   137
+  ],
+  "truong": "THCS Lý Thường Kiệt, tỉnh Quảng Nam",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-24",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   138,
+   139
+  ],
+  "truong": "UBND quận Sơn Trà",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đại lượng tỉ lệ, đa thức một biến, xác suất",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-25",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   142,
+   143
+  ],
+  "truong": "THCS Mai Dịch, quận Cầu Giấy",
+  "nam": "2023-2024",
+  "de_so": "đề số 01",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~8 câu",
+  "bo": "trùng 3756-16",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-26",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   147,
+   148
+  ],
+  "truong": "THCS Minh Lãng, huyện Vũ Thư",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-27",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   158,
+   159
+  ],
+  "truong": "PTDTBT THCS Nấm Lư",
+  "nam": "2023-2024",
+  "de_so": "đề 1",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~19 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-28",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   162,
+   163
+  ],
+  "truong": "PTDTBT THCS Nấm Lư",
+  "nam": "2023-2024",
+  "de_so": "đề 2",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~19 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-29",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   166,
+   166
+  ],
+  "truong": "PTDTBT THCS Nấm Lư",
+  "nam": "2023-2024",
+  "de_so": "đề 3",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~9 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-30",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   172,
+   173
+  ],
+  "truong": "THCS Mỹ Đình 1",
+  "nam": "2023-2024",
+  "de_so": "đề chính thức",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": "trùng 3756-17",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-31",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   177,
+   178
+  ],
+  "truong": "Phòng GD&ĐT thị xã Mỹ Hào",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-32",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   182,
+   183
+  ],
+  "truong": "THCS Ngô Gia Tự",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-33",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   193,
+   194
+  ],
+  "truong": "THCS Nguyễn Thái Bình, quận Liên Chiểu",
+  "nam": "2022-2023",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đại lượng tỉ lệ, đa thức một biến, xác suất",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": "Đề in \"Năm học 2022-2023\" nhưng hướng dẫn chấm đi kèm (tr.195) in 2023-2024; cần người xem lại năm. Đề in \"Năm học 2022-2023\" nhưng hướng dẫn chấm kèm in 2023-2024 (đề Nguyễn Thái Bình ở 3784-44 in 2023-2024); không chắc năm, giữ lại để người xem."
+ },
+ {
+  "ma": "3853-34",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   197,
+   199
+  ],
+  "truong": "THCS Phạm Công Bình, Phòng GD&ĐT Yên Lạc",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-35",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   208,
+   209
+  ],
+  "truong": "TH&THCS Phù Đổng, huyện Chư Prông",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-36",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   217,
+   219
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, hình hộp, lăng trụ",
+  "so_cau": "~20 câu + 4 bài",
+  "bo": null,
+  "ghi": "Đề kiểm tra HK II (2 tiết), không in trường; ma trận ở tr.212-216, đề bắt đầu cuối tr.217."
+ },
+ {
+  "ma": "3853-37",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   222,
+   225
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~20 câu + 4 bài",
+  "bo": null,
+  "ghi": "Không in tên trường; hướng dẫn chấm bắt đầu giữa tr.225 sau đề."
+ },
+ {
+  "ma": "3853-38",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   229,
+   230
+  ],
+  "truong": "THCS Sơn Tây, thị xã Sơn Tây",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đại lượng tỉ lệ, đa thức một biến, hình hộp, lăng trụ",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": "Hướng dẫn chấm bắt đầu cuối tr.230."
+ },
+ {
+  "ma": "3853-39",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   240,
+   241
+  ],
+  "truong": "THCS Tam Dương",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~14 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-40",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   245,
+   246
+  ],
+  "truong": "THCS Tân Triều, Hà Nội",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 4 bài",
+  "bo": "trùng 3756-18",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-41",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   249,
+   250
+  ],
+  "truong": "Phòng GD&ĐT thành phố Thái Bình",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-42",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   254,
+   257
+  ],
+  "truong": "Phòng GD&ĐT thành phố Thanh Hóa",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": "Tr.257 là dòng kẻ làm bài."
+ },
+ {
+  "ma": "3853-43",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   262,
+   263
+  ],
+  "truong": "Phòng GD&ĐT Thanh Trì",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": "trùng 3756-19",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-44",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   267,
+   268
+  ],
+  "truong": "Phòng GD&ĐT Tiền Hải",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": null,
+  "ghi": "Có 1 câu biểu đồ/bảng số liệu, còn lại khớp KNTT; giữ lại."
+ },
+ {
+  "ma": "3853-45",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   272,
+   273
+  ],
+  "truong": "Phòng GD&ĐT Hoài Đức",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": "trùng 3756-20",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-46",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   276,
+   277
+  ],
+  "truong": "Phòng GD&ĐT thị xã Kinh Môn",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-47",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   288,
+   289
+  ],
+  "truong": "THCS Vĩnh Quỳnh, huyện Thanh Trì",
+  "nam": "2023-2024",
+  "de_so": "đề số 1",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 6 bài",
+  "bo": "trùng 3756-21",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-48",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   292,
+   293
+  ],
+  "truong": "THCS Vĩnh Quỳnh, huyện Thanh Trì",
+  "nam": "2023-2024",
+  "de_so": "đề số 2",
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 6 bài",
+  "bo": "trùng 3756-22",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-49",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   296,
+   297
+  ],
+  "truong": "THCS Vũ Duệ, Phòng GD&ĐT Lâm Thao",
+  "nam": "2023-2024",
+  "de_so": "đề số 01",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-50",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   298,
+   299
+  ],
+  "truong": "THCS Vũ Duệ, Phòng GD&ĐT Lâm Thao",
+  "nam": "2023-2024",
+  "de_so": "đề số 02",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu",
+  "bo": "đảo câu của 3853-49",
+  "ghi": ""
+ },
+ {
+  "ma": "3853-51",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   300,
+   301
+  ],
+  "truong": "Phòng GD&ĐT huyện Vũ Thư",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~12 câu + 3 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-52",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   305,
+   306
+  ],
+  "truong": "UBND huyện Yên Định",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~18 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "3853-53",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   309,
+   310
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": "mã đề 701",
+  "bo_sach": "kntt",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~12 câu + 6 bài",
+  "bo": null,
+  "ghi": "Kiểm tra tham khảo học kì II, không in tên trường."
+ },
+ {
+  "ma": "4168-01",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   2,
+   4
+  ],
+  "truong": "Phòng GD&ĐT thị xã Mỹ Hào",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu + 3 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-02",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   7,
+   9
+  ],
+  "truong": "UBND thành phố Nha Trang",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "5 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "4168-03",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   16,
+   18
+  ],
+  "truong": "THCS Đông Sơn",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, quan hệ góc cạnh",
+  "so_cau": "~12 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "11 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "4168-04",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   30,
+   34
+  ],
+  "truong": "UBND thị xã Hoài Nhơn",
+  "nam": "2024-2025",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ",
+  "so_cau": "~21 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "5 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "4168-05",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   35,
+   39
+  ],
+  "truong": "UBND thị xã Hoài Nhơn",
+  "nam": "2024-2025",
+  "de_so": "đề 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ",
+  "so_cau": "~21 câu",
+  "bo": "đảo câu của 4168-04",
+  "ghi": ""
+ },
+ {
+  "ma": "4168-06",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   42,
+   43
+  ],
+  "truong": null,
+  "nam": "2022-2023",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu",
+  "bo": "năm cũ",
+  "ghi": "In năm học 2022-2023; không có tên trường. Đề in năm học 2022-2023."
+ },
+ {
+  "ma": "4168-07",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   51,
+   52
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": "Không in tên trường."
+ },
+ {
+  "ma": "4168-08",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   56,
+   57
+  ],
+  "truong": "Phòng GD&ĐT Thuận Thành",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, tam giác bằng nhau, cân",
+  "so_cau": "~11 câu",
+  "bo": null,
+  "ghi": "Hướng dẫn chấm bắt đầu giữa tr.57."
+ },
+ {
+  "ma": "4168-09",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   59,
+   60
+  ],
+  "truong": "THCS Trần Duy Hưng, quận Cầu Giấy",
+  "nam": "2024-2025",
+  "de_so": "đề 701",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~8 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-10",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   71,
+   72
+  ],
+  "truong": "THCS TT Chúc Sơn",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-11",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   76,
+   80
+  ],
+  "truong": "THCS TT Chúc Sơn",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": "trùng 4168-10",
+  "ghi": "Bản in có dòng kẻ làm bài (tr.78-80)."
+ },
+ {
+  "ma": "4168-12",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   84,
+   85
+  ],
+  "truong": "THCS Phùng Hưng, thị xã Sơn Tây",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-13",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   92,
+   93
+  ],
+  "truong": "THCS Quang Thành",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đại lượng tỉ lệ, quan hệ góc cạnh, đường đồng quy",
+  "so_cau": "~11 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-14",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   98,
+   99
+  ],
+  "truong": "THCS Tả Thanh Oai, Phòng GD&ĐT huyện Thanh Trì",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đại lượng tỉ lệ, đa thức một biến, quan hệ góc cạnh",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-15",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   104,
+   105
+  ],
+  "truong": "UBND quận Hải Châu",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đa thức một biến",
+  "so_cau": "~12 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-16",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   112,
+   114
+  ],
+  "truong": "UBND huyện Đại Lộc",
+  "nam": "2024-2025",
+  "de_so": "mã đề A",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu + 3 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-17",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   115,
+   116
+  ],
+  "truong": "UBND huyện Đại Lộc",
+  "nam": "2024-2025",
+  "de_so": "mã đề B",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu + 3 bài",
+  "bo": "đảo câu của 4168-16",
+  "ghi": ""
+ },
+ {
+  "ma": "4168-18",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   120,
+   121
+  ],
+  "truong": "THCS Thanh Quan",
+  "nam": "2024-2025",
+  "de_so": "đề số 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "xác suất, thống kê, biểu đồ, đường đồng quy",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": "không khớp KNTT",
+  "ghi": "10 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "4168-19",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   124,
+   125
+  ],
+  "truong": "UBND thị xã Điện Bàn",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, quan hệ góc cạnh",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4168-20",
+  "k": "7",
+  "ki": "gk2",
+  "trang": [
+   129,
+   130
+  ],
+  "truong": "THCS Mai Dịch, Phòng GD&ĐT Cầu Giấy",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đại lượng tỉ lệ, đường đồng quy",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-01",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   2,
+   3
+  ],
+  "truong": "Sở GD&ĐT Hà Nam",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~17 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-02",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   7,
+   9
+  ],
+  "truong": "THCS Trọng Điểm, thành phố Hạ Long",
+  "nam": "2024-2025",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, quan hệ góc cạnh",
+  "so_cau": "~9 câu + 4 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-03",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   9,
+   11
+  ],
+  "truong": "THCS Trọng Điểm, thành phố Hạ Long",
+  "nam": "2024-2025",
+  "de_so": "đề 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, quan hệ góc cạnh",
+  "so_cau": "~9 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-04",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   18,
+   18
+  ],
+  "truong": "THCS Phan Đình Giót, quận Thanh Xuân",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-05",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   23,
+   25
+  ],
+  "truong": "THCS Trần Đăng Ninh, quận Hà Đông",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~10 câu + 5 bài",
+  "bo": null,
+  "ghi": "Có 1 câu biểu đồ/bảng số liệu, còn lại khớp KNTT; giữ lại."
+ },
+ {
+  "ma": "4262-06",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   33,
+   35
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~12 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "Không in tên trường. 4 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "4262-07",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   38,
+   40
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, quan hệ góc cạnh",
+  "so_cau": "~18 câu + 20 bài",
+  "bo": null,
+  "ghi": "Mẫu \"Trường THCS …… GT1\", có ô đáp án cho phần trắc nghiệm. Có 1 câu biểu đồ/bảng số liệu, còn lại khớp KNTT; giữ lại."
+ },
+ {
+  "ma": "4262-08",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   41,
+   43
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": "đề 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, quan hệ góc cạnh",
+  "so_cau": "~18 câu + 20 bài",
+  "bo": "đảo câu của 4262-07",
+  "ghi": ""
+ },
+ {
+  "ma": "4262-09",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   54,
+   56
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, quan hệ góc cạnh",
+  "so_cau": "~18 câu + 20 bài",
+  "bo": "trùng 4262-07",
+  "ghi": "Mẫu \"Trường THCS …… GT1\"; chưa thấy số đề."
+ },
+ {
+  "ma": "4262-10",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   66,
+   67
+  ],
+  "truong": "UBND thị xã Kim Bảng",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": "trùng 3756-24",
+  "ghi": "Hướng dẫn chấm (tr.68-69) in nhầm năm học 2023-2024. Chữ y hệt 3756-24 (Tây Hồ); ở đây ghi Kim Bảng, năm 2024-2025."
+ },
+ {
+  "ma": "4262-11",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   70,
+   72
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, quan hệ góc cạnh",
+  "so_cau": "~18 câu + 20 bài",
+  "bo": "trùng 4262-07",
+  "ghi": ""
+ },
+ {
+  "ma": "4262-12",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   73,
+   75
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": "đề 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, quan hệ góc cạnh",
+  "so_cau": "~18 câu + 20 bài",
+  "bo": "đảo câu của 4262-07",
+  "ghi": ""
+ },
+ {
+  "ma": "4262-13",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   86,
+   89
+  ],
+  "truong": "THCS Huỳnh Khương Ninh, thành phố Vũng Tàu",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, quan hệ góc cạnh",
+  "so_cau": "~18 câu + 2 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-14",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   93,
+   95
+  ],
+  "truong": "Sở GD&ĐT Bắc Giang",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, thống kê, biểu đồ",
+  "so_cau": "~19 câu",
+  "bo": "không khớp KNTT",
+  "ghi": "3 dòng thống kê/biểu đồ/dữ liệu."
+ },
+ {
+  "ma": "4262-15",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   98,
+   99
+  ],
+  "truong": "THCS Đại Mỗ, Phòng GD&ĐT Nam Từ Liêm",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~8 câu + 5 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-16",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   122,
+   123
+  ],
+  "truong": "THCS Lương Thế Vinh",
+  "nam": "2024-2025",
+  "de_so": "mã đề 1 (thứ tự trong tuyển tập)",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, hình hộp, lăng trụ",
+  "so_cau": "~16 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-17",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   124,
+   125
+  ],
+  "truong": "THCS Lương Thế Vinh",
+  "nam": "2024-2025",
+  "de_so": "mã đề 2 (thứ tự trong tuyển tập)",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, hình hộp, lăng trụ",
+  "so_cau": "~16 câu",
+  "bo": "đảo câu của 4262-16",
+  "ghi": ""
+ },
+ {
+  "ma": "4262-18",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   126,
+   127
+  ],
+  "truong": "THCS Lương Thế Vinh",
+  "nam": "2024-2025",
+  "de_so": "mã đề 3 (thứ tự trong tuyển tập)",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, hình hộp, lăng trụ",
+  "so_cau": "~16 câu",
+  "bo": "đảo câu của 4262-16",
+  "ghi": ""
+ },
+ {
+  "ma": "4262-19",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   128,
+   129
+  ],
+  "truong": "THCS Lương Thế Vinh",
+  "nam": "2024-2025",
+  "de_so": "mã đề 4 (thứ tự trong tuyển tập)",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, hình hộp, lăng trụ",
+  "so_cau": "~16 câu",
+  "bo": "đảo câu của 4262-16",
+  "ghi": ""
+ },
+ {
+  "ma": "4262-20",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   132,
+   133
+  ],
+  "truong": "THCS Mỹ Thuận, thành phố Nam Định",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~12 câu + 4 bài",
+  "bo": null,
+  "ghi": "Có 1 câu biểu đồ/bảng số liệu, còn lại khớp KNTT; giữ lại."
+ },
+ {
+  "ma": "4262-21",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   138,
+   140
+  ],
+  "truong": "THCS Ngô Gia Tự",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~18 câu + 3 bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-22",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   143,
+   144
+  ],
+  "truong": "THCS Phạm Công Bình",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, xác suất, hình hộp, lăng trụ",
+  "so_cau": "~10 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-23",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   155,
+   156
+  ],
+  "truong": "THCS Mai Dịch, quận Cầu Giấy",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất, đường đồng quy",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4262-24",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   160,
+   161
+  ],
+  "trang_them": [
+   164
+  ],
+  "truong": "UBND thành phố Pleiku",
+  "nam": "2024-2025",
+  "de_so": "đề A (trắc nghiệm)",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu",
+  "bo": null,
+  "ghi": "Phần tự luận dùng chung cho đề A và B ở tr.164."
+ },
+ {
+  "ma": "4262-25",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   162,
+   163
+  ],
+  "trang_them": [
+   164
+  ],
+  "truong": "UBND thành phố Pleiku",
+  "nam": "2024-2025",
+  "de_so": "đề B (trắc nghiệm)",
+  "bo_sach": "khong_ro",
+  "noi_dung": "tỉ lệ thức, đa thức một biến, xác suất",
+  "so_cau": "~12 câu",
+  "bo": "đảo câu của 4262-24",
+  "ghi": "Phần tự luận dùng chung cho đề A và B ở tr.164."
+ },
+ {
+  "ma": "4262-26",
+  "k": "7",
+  "ki": "ck2",
+  "trang": [
+   167,
+   168
+  ],
+  "truong": "THCS Lê Quý Đôn, quận Cầu Giấy",
+  "nam": "2024-2025",
+  "de_so": "đề số 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "đa thức một biến, hình hộp, lăng trụ, đường đồng quy",
+  "so_cau": "~8 câu",
+  "bo": "trùng 3756-15",
+  "ghi": "Đề in 2024-2025, hướng dẫn chấm kèm in 2022-2023."
+ }
+]

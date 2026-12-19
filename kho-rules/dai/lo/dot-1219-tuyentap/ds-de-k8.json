@@ -1,0 +1,1464 @@
+[
+ {
+  "ma": "3581-01",
+  "k": "8",
+  "ki": "de_cuong",
+  "trang": [
+   1,
+   15
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức, PT bậc nhất, giải toán lập PT, tam giác đồng dạng, Pythagore",
+  "so_cau": "45 câu trắc nghiệm + 40 bài tự luận",
+  "bo": null,
+  "ghi": "Một đề cương ôn giữa kì 2 KNTT. Phần ĐỀ BÀI = tr.1-15 (tr.1 có tóm tắt kiến thức ngắn ở đầu; đề kết thúc ở \"HẾT\" giữa tr.15). Từ nửa dưới tr.15 đến tr.81 là HƯỚNG DẪN GIẢI CHI TIẾT: bảng đáp án rồi LỜI GIẢI TÁCH RIÊNG, mỗi câu nhắc lại đề rồi giải (không in lời giải ngay dưới câu ở phần đề). Tr.15 vừa có Bài 35-40 vừa bắt đầu phần giải."
+ },
+ {
+  "ma": "3596-01",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   7,
+   9
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 01 / mã đề MT101",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, tam giác đồng dạng",
+  "so_cau": "~15 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-02",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   24,
+   26
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 02 / mã đề MT102",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, tam giác đồng dạng",
+  "so_cau": "~15 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-03",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   42,
+   44
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 03 / mã đề MT103",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT",
+  "so_cau": "~15 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-04",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   59,
+   61
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 04 / mã đề MT104",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, tam giác đồng dạng",
+  "so_cau": "~15 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-05",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   76,
+   78
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 05 / mã đề MT105",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT",
+  "so_cau": "~15 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-06",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   94,
+   96
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 06 / mã đề MT201",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, tam giác đồng dạng",
+  "so_cau": "~13 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-07",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   112,
+   114
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 07 / mã đề MT202",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất",
+  "so_cau": "~12 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-08",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   130,
+   132
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 08 / mã đề MT203",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, tam giác đồng dạng",
+  "so_cau": "~13 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-09",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   148,
+   150
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 09 / mã đề MT204",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT",
+  "so_cau": "~13 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3596-10",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   167,
+   169
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 10 / mã đề MT205",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, tam giác đồng dạng",
+  "so_cau": "~12 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-01",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   12,
+   15
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 01 / mã đề MT101",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-02",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   35,
+   38
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 02 / mã đề MT102",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-03",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   57,
+   59
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 03 / mã đề MT103",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-04",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   80,
+   83
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 04 / mã đề MT104",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, thống kê, xác suất, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-05",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   105,
+   107
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 05 / mã đề MT105",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, Pythagore",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-06",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   125,
+   128
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 06 / mã đề MT201",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-07",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   147,
+   149
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 07 / mã đề MT202",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, thống kê, xác suất, tam giác đồng dạng",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-08",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   168,
+   171
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 08 / mã đề MT203",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-09",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   191,
+   194
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 09 / mã đề MT204",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "3620-10",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   214,
+   217
+  ],
+  "truong": null,
+  "nam": null,
+  "de_so": "đề số 10 / mã đề MT205",
+  "bo_sach": "kntt",
+  "noi_dung": "phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "Mỗi đề đi kèm khung ma trận, bản đặc tả (trước đề) và đáp án + hướng dẫn giải (sau đề), đều ngoài `trang`. Tên trường để \"…\"."
+ },
+ {
+  "ma": "4166-01",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   2,
+   4
+  ],
+  "truong": "THCS Thanh Quan, quận Hoàn Kiếm (Hà Nội)",
+  "nam": "2024-2025",
+  "de_so": "đề 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "hàm số bậc nhất, đồ thị, thống kê, xác suất",
+  "so_cau": "~13 câu/bài",
+  "bo": null,
+  "ghi": "Đề ngày 25/03/2025; có thống kê, xác suất; HDC tr.5-7."
+ },
+ {
+  "ma": "4166-02",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   8,
+   9
+  ],
+  "truong": "THCS Lý Tự Trọng, thị xã Điện Bàn",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, tam giác đồng dạng",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.10-12."
+ },
+ {
+  "ma": "4166-03",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   16,
+   17
+  ],
+  "truong": "THCS Minh Lãng, huyện Vũ Thư",
+  "nam": "2024-2025",
+  "de_so": "đề A",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, tam giác đồng dạng",
+  "so_cau": "~16 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.18-20."
+ },
+ {
+  "ma": "4166-04",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   21,
+   22
+  ],
+  "truong": "THCS Minh Lãng, huyện Vũ Thư",
+  "nam": "2024-2025",
+  "de_so": "đề B",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, tam giác đồng dạng",
+  "so_cau": "~16 câu/bài",
+  "bo": "đảo câu của 4166-03",
+  "ghi": "Cùng câu với đề A (TN xáo thứ tự, TL đổi biến x→y); tr.23 trống; HDC tr.24-26."
+ },
+ {
+  "ma": "4166-05",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   31,
+   32
+  ],
+  "truong": "THCS Trần Phú, huyện Đại Lộc",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.33-34."
+ },
+ {
+  "ma": "4166-06",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   35,
+   36
+  ],
+  "truong": "THCS Kim Long",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, tam giác đồng dạng, Pythagore",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "Đề ngày 19/03/2025; HDC tr.37-39."
+ },
+ {
+  "ma": "4166-07",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   47,
+   48
+  ],
+  "truong": "THCS Đông Sơn",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "hàm số bậc nhất, đồ thị, thống kê, xác suất",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.49-50."
+ },
+ {
+  "ma": "4166-08",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   51,
+   53
+  ],
+  "truong": "THCS Trưng Vương, thành phố Nha Trang",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "thống kê, xác suất, Thalès, đường trung bình",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.54-56."
+ },
+ {
+  "ma": "4166-09",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   57,
+   60
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "hàm số bậc nhất, đồ thị, Thalès, đường trung bình, tam giác đồng dạng",
+  "so_cau": "~27 câu/bài",
+  "bo": null,
+  "ghi": "Đề không in tên trường (Câu 8 nhắc huyện Thanh Bình). Đề kết thúc ở đầu tr.60, ngay sau là HDC (tr.60-61)."
+ },
+ {
+  "ma": "4166-10",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   62,
+   62
+  ],
+  "truong": "THCS Trần Duy Hưng, quận Cầu Giấy",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số",
+  "so_cau": "~5 câu/bài",
+  "bo": null,
+  "ghi": "Đề chỉ một trang, đủ 5 bài; HDC tr.63-67."
+ },
+ {
+  "ma": "4166-11",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   72,
+   73
+  ],
+  "truong": "THCS Thị trấn Chúc Sơn (kế hoạch bài dạy Toán 8 KNTT, tiết 101-102)",
+  "nam": "2024-2025",
+  "de_so": "đề số 1",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị",
+  "so_cau": "~20 câu/bài",
+  "bo": null,
+  "ghi": "Đề số 1 nằm tr.72-73; đề số 2 bắt đầu giữa tr.73. Đáp án + HDC ở tr.75-76; ma trận tr.68-71."
+ },
+ {
+  "ma": "4166-12",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   73,
+   75
+  ],
+  "truong": "THCS Thị trấn Chúc Sơn (kế hoạch bài dạy Toán 8 KNTT, tiết 101-102)",
+  "nam": "2024-2025",
+  "de_so": "đề số 2",
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị",
+  "so_cau": "~22 câu/bài",
+  "bo": "đảo câu của 4166-11",
+  "ghi": "TN xáo thứ tự, TL giống đề 1 (HDC ghi \"Đề số 1+2\"). Bắt đầu giữa tr.73; tr.75 nửa trên là hết đề, nửa dưới là đáp án."
+ },
+ {
+  "ma": "4166-13",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   83,
+   84
+  ],
+  "truong": "THCS Thị trấn Chúc Sơn, huyện Chương Mỹ (PGD&ĐT Chương Mỹ)",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "kntt",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "Tr.85-86 là giấy làm bài (dòng chấm). HDC tr.87-90, ghi \"sách KNTT & CS\". Ma trận tr.77-82."
+ },
+ {
+  "ma": "4166-14",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   95,
+   96
+  ],
+  "truong": "THCS Phùng Hưng",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.97-100."
+ },
+ {
+  "ma": "4166-15",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   104,
+   105
+  ],
+  "truong": "THCS Quang Thành",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số",
+  "so_cau": "~12 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.106-109; ma trận tr.101-103."
+ },
+ {
+  "ma": "4166-16",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   114,
+   114
+  ],
+  "truong": "THCS Tả Thanh Oai, huyện Thanh Trì",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số",
+  "so_cau": "~8 câu/bài",
+  "bo": null,
+  "ghi": "Đề đúng 1 trang (4 TN + 4 bài TL; số bài in nhảy 3→5); tr.113 là cuối bản đặc tả; HDC tr.115-117."
+ },
+ {
+  "ma": "4166-17",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   118,
+   119
+  ],
+  "truong": "THCS Trần Hưng Đạo, quận Hải Châu",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị, xác suất",
+  "so_cau": "~18 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.120-123."
+ },
+ {
+  "ma": "4166-18",
+  "k": "8",
+  "ki": "gk2",
+  "trang": [
+   131,
+   132
+  ],
+  "truong": "THCS Mai Dịch, quận Cầu Giấy",
+  "nam": "2024-2025",
+  "de_so": "đề 1 (theo HDC tr.133 ghi \"ĐỀ 1\")",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT",
+  "so_cau": "~13 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.133-135; đầu đề không in số đề."
+ },
+ {
+  "ma": "4263-01",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   2,
+   5
+  ],
+  "truong": "THCS Trọng Điểm, thành phố Hạ Long",
+  "nam": "2024-2025",
+  "de_so": "đề 01",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, hàm số bậc nhất, đồ thị, thống kê, xác suất, Thalès, đường trung bình, tam giác đồng dạng",
+  "so_cau": "~16 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.6-9."
+ },
+ {
+  "ma": "4263-02",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   10,
+   12
+  ],
+  "truong": "THCS Trần Đăng Ninh, quận Hà Đông",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, bài toán lập PT, xác suất, tam giác đồng dạng",
+  "so_cau": "~15 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.13-17."
+ },
+ {
+  "ma": "4263-03",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   18,
+   20
+  ],
+  "truong": "THCS Trần Đăng Ninh, quận Hà Đông",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, bài toán lập PT, xác suất, tam giác đồng dạng",
+  "so_cau": "~16 câu/bài",
+  "bo": "trùng 4263-02",
+  "ghi": "In lặp hết cả đề lẫn HDC (tr.21-25)."
+ },
+ {
+  "ma": "4263-04",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   34,
+   37
+  ],
+  "truong": "THCS Phước Thạnh, huyện Long Đất",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, Thalès, đường trung bình, tam giác đồng dạng",
+  "so_cau": "~21 câu/bài",
+  "bo": null,
+  "ghi": "Có phần đúng/sai, trả lời ngắn. Tr.38 chỉ mở đầu \"HẾT\" rồi HDC (tr.38-40). Ma trận tr.26-33."
+ },
+ {
+  "ma": "4263-05",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   46,
+   48
+  ],
+  "truong": "THCS Đông Sơn",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, thống kê, xác suất, Thalès, đường trung bình, tam giác đồng dạng",
+  "so_cau": "~18 câu/bài",
+  "bo": null,
+  "ghi": "Tr.49 mở đầu \"HẾT\", HDC tr.49-52. Ma trận tr.41-45."
+ },
+ {
+  "ma": "4263-06",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   53,
+   54
+  ],
+  "truong": "Phòng GD&ĐT huyện Bình Lục",
+  "nam": "2024-2025",
+  "de_so": "mã đề 604",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, thống kê, xác suất, tam giác đồng dạng",
+  "so_cau": "~16 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.55-57 (có thể còn mã đề khác ở đáp án)."
+ },
+ {
+  "ma": "4263-07",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   64,
+   67
+  ],
+  "truong": null,
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, hàm số bậc nhất, đồ thị, thống kê, xác suất, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "Đề in \"KTCKII_TOAN 8_\" không ghi trường. Câu 5 và HẾT ở đầu tr.67, kế đó là HDC. Ma trận tr.58-63."
+ },
+ {
+  "ma": "4263-08",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   75,
+   78
+  ],
+  "truong": "Phòng GD&ĐT Hoài Nhơn (trường THCS để trống)",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, thống kê, xác suất, tam giác đồng dạng",
+  "so_cau": "~20 câu/bài",
+  "bo": null,
+  "ghi": "Bản đề 1 chưa chia mã phách. HDC tr.79-80 (chung hai đề). Ma trận tr.71-74."
+ },
+ {
+  "ma": "4263-09",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   81,
+   82
+  ],
+  "truong": "THCS Đồng Hoá, thị xã Kim Bảng",
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, bài toán lập PT, thống kê, xác suất, tam giác đồng dạng",
+  "so_cau": "~13 câu/bài",
+  "bo": null,
+  "ghi": "Năm học 2023-2024 (ghi trên đề). HDC tr.83-85."
+ },
+ {
+  "ma": "4263-10",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   90,
+   94
+  ],
+  "truong": "Phòng GD&ĐT Hoài Nhơn (trường THCS để trống)",
+  "nam": "2024-2025",
+  "de_so": "ĐỀ 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, thống kê, xác suất, tam giác đồng dạng",
+  "so_cau": "~20 câu/bài",
+  "bo": "trùng 4263-08",
+  "ghi": "Cùng đề 1 (câu 1 đổi chữ), thêm mã phách và dòng gạch chéo. HDC tr.100-101 chung hai đề."
+ },
+ {
+  "ma": "4263-11",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   95,
+   99
+  ],
+  "truong": "Phòng GD&ĐT Hoài Nhơn (trường THCS để trống)",
+  "nam": "2024-2025",
+  "de_so": "ĐỀ 2",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, thống kê, xác suất, tam giác đồng dạng",
+  "so_cau": "~20 câu/bài",
+  "bo": null,
+  "ghi": "Khác đề 1 (câu 1 khác), giữ. Có mã phách, dòng gạch chéo."
+ },
+ {
+  "ma": "4263-12",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   102,
+   105
+  ],
+  "truong": "THCS Huỳnh Khương Ninh, thành phố Vũng Tàu",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng",
+  "so_cau": "~20 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.106-107; ma trận, đặc tả tr.108-113."
+ },
+ {
+  "ma": "4263-13",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   114,
+   116
+  ],
+  "truong": "Sở GD&ĐT Bắc Giang (đề cấp tỉnh)",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, tam giác đồng dạng",
+  "so_cau": "~24 câu/bài",
+  "bo": null,
+  "ghi": "Đề 03 trang trong bản gốc; HDC tr.117-119."
+ },
+ {
+  "ma": "4263-14",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   120,
+   121
+  ],
+  "truong": "THCS Nguyễn Thái Bình, quận Liên Chiểu",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng",
+  "so_cau": "~16 câu/bài",
+  "bo": null,
+  "ghi": "Đầu đề in Nguyễn Thái Bình nhưng HDC tr.122-124 và ma trận tr.125-129 ghi Ngô Thì Nhậm; coi là cùng bộ đề của quận Liên Chiểu."
+ },
+ {
+  "ma": "4263-15",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   130,
+   131
+  ],
+  "truong": "THCS Ngô Thì Nhậm, quận Liên Chiểu",
+  "nam": "2024-2025",
+  "de_so": "đề học sinh khuyết tật",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng",
+  "so_cau": "~16 câu/bài",
+  "bo": "bản rút gọn của 4263-14 (học sinh khuyết tật)",
+  "ghi": "Bản rút gọn của 4263-14 (bỏ vài ý, đổi điểm). Khác câu nên giữ; HDC tr.132-133."
+ },
+ {
+  "ma": "4263-16",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   141,
+   142
+  ],
+  "truong": null,
+  "nam": "2023-2024",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~18 câu/bài",
+  "bo": null,
+  "ghi": "Đề không in tiêu đề trường; ma trận tr.134-140 ghi \"cuối kì II năm 2023-2024\". HDC tr.143-144. Có hình chóp, thống kê."
+ },
+ {
+  "ma": "4263-17",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   151,
+   152
+  ],
+  "truong": "THCS Lương Thế Vinh, huyện Đăk Tô",
+  "nam": "2024-2025",
+  "de_so": "đề chính thức",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "Ma trận tr.145-150; HDC tr.153-155. Bản gốc, các tr.156-163 là các mã T8-01..04 của cùng đề."
+ },
+ {
+  "ma": "4263-18",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   156,
+   157
+  ],
+  "truong": "THCS Lương Thế Vinh, huyện Đăk Tô",
+  "nam": "2024-2025",
+  "de_so": "mã T8-01",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": "trùng 4263-17",
+  "ghi": "Cùng đề tr.151 thêm ô phách/chữ ký."
+ },
+ {
+  "ma": "4263-19",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   158,
+   159
+  ],
+  "truong": "THCS Lương Thế Vinh, huyện Đăk Tô",
+  "nam": "2024-2025",
+  "de_so": "mã T8-02",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": "đảo câu của 4263-17",
+  "ghi": "Đảo thứ tự/đáp án (câu 17 như nhau)."
+ },
+ {
+  "ma": "4263-20",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   160,
+   161
+  ],
+  "truong": "THCS Lương Thế Vinh, huyện Đăk Tô",
+  "nam": "2024-2025",
+  "de_so": "mã T8-03",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": "đảo câu của 4263-17",
+  "ghi": "Đảo thứ tự/đáp án."
+ },
+ {
+  "ma": "4263-21",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   162,
+   163
+  ],
+  "truong": "THCS Lương Thế Vinh, huyện Đăk Tô",
+  "nam": "2024-2025",
+  "de_so": "mã T8-04",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng",
+  "so_cau": "~17 câu/bài",
+  "bo": "đảo câu của 4263-17",
+  "ghi": "Đảo thứ tự/đáp án."
+ },
+ {
+  "ma": "4263-22",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   164,
+   165
+  ],
+  "truong": "THCS Mỹ Thuận, thành phố Nam Định",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~17 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.166-170."
+ },
+ {
+  "ma": "4263-23",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   171,
+   172
+  ],
+  "truong": "THCS Phạm Công Bình (HDC ghi Phòng GD&ĐT Yên Lạc)",
+  "nam": "2024-2025",
+  "de_so": null,
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~10 câu/bài",
+  "bo": null,
+  "ghi": "Thời gian 60 phút; HDC tr.173-176."
+ },
+ {
+  "ma": "4263-24",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   177,
+   179
+  ],
+  "truong": "THCS Mai Dịch, quận Cầu Giấy",
+  "nam": "2024-2025",
+  "de_so": "ĐỀ 1",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phương trình bậc nhất, bài toán lập PT, hàm số bậc nhất, đồ thị, xác suất, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "HDC tr.180-183 ghi ĐỀ 1."
+ },
+ {
+  "ma": "4263-25",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   193,
+   196
+  ],
+  "truong": "THCS Thị trấn Tuần Giáo, huyện Tuần Giáo",
+  "nam": "2024-2025",
+  "de_so": "mã đề I",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, thống kê, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~14 câu/bài",
+  "bo": null,
+  "ghi": "Đề gồm 03 trang; ma trận tr.184-192 (đặc tả in nhầm \"lớp 9\"); HDC tr.201-204 cho cả hai mã."
+ },
+ {
+  "ma": "4263-26",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   197,
+   200
+  ],
+  "truong": "THCS Thị trấn Tuần Giáo, huyện Tuần Giáo",
+  "nam": "2024-2025",
+  "de_so": "mã đề II",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, phương trình bậc nhất, thống kê, tam giác đồng dạng, hình chóp đều",
+  "so_cau": "~14 câu/bài",
+  "bo": "đảo câu của 4263-25",
+  "ghi": "Cùng câu, đảo thứ tự câu hỏi."
+ },
+ {
+  "ma": "4263-27",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   205,
+   209
+  ],
+  "truong": "THCS Trưng Vương, thành phố Pleiku",
+  "nam": "2024-2025",
+  "de_so": "đề A (trắc nghiệm 205-206; tự luận chung 209)",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, hàm số bậc nhất, đồ thị, thống kê, xác suất, hình chóp đều",
+  "so_cau": "~12 câu/bài",
+  "bo": null,
+  "ghi": "Phần trắc nghiệm 20 phút (tr.205-206), tự luận 70 phút dùng chung ở tr.209. HDC tr.210-211."
+ },
+ {
+  "ma": "4263-28",
+  "k": "8",
+  "ki": "ck2",
+  "trang": [
+   207,
+   209
+  ],
+  "truong": "THCS Trưng Vương, thành phố Pleiku",
+  "nam": "2024-2025",
+  "de_so": "đề B (trắc nghiệm 207-208; tự luận chung 209)",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân thức đại số, hàm số bậc nhất, đồ thị, thống kê, xác suất, hình chóp đều",
+  "so_cau": "~12 câu/bài",
+  "bo": "đảo câu của 4263-27",
+  "ghi": "TN đảo thứ tự/đáp án; tự luận (tr.209) giống hệt đề A."
+ },
+ {
+  "ma": "4339-01",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   2,
+   5
+  ],
+  "truong": "UBND xã Hạ Hoà",
+  "nam": "2025-2026",
+  "de_so": "cấp xã, 120 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng",
+  "so_cau": "14 câu TN (có đúng/sai) + 4 câu tự luận",
+  "bo": null,
+  "ghi": "Có phần trắc nghiệm (3 trang) và tự luận 12 điểm."
+ },
+ {
+  "ma": "4339-02",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   6,
+   6
+  ],
+  "truong": null,
+  "nam": "2025-2026",
+  "de_so": "cấp xã, 150 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng",
+  "so_cau": "~5 câu/bài",
+  "bo": null,
+  "ghi": "Không in tên xã/trường ở đầu đề."
+ },
+ {
+  "ma": "4339-03",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   7,
+   7
+  ],
+  "truong": "THCS Diễn Thành",
+  "nam": "2025-2026",
+  "de_so": "cấp trường, 150 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, số nguyên, nghiệm nguyên, chia hết, số học, hình học phẳng, phương trình",
+  "so_cau": "~4 câu/bài",
+  "bo": null,
+  "ghi": "Tr.8 chỉ có \"Hết\"."
+ },
+ {
+  "ma": "4339-04",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   9,
+   9
+  ],
+  "truong": "UBND xã Nga An",
+  "nam": "2025-2026",
+  "de_so": "cấp xã, 150 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "số nguyên, nghiệm nguyên, hình học phẳng, tổ hợp, xác suất",
+  "so_cau": "~10 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-05",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   10,
+   10
+  ],
+  "truong": "UBND xã Xuân Tín",
+  "nam": "2025-2026",
+  "de_so": "cấp xã, 150 phút, thi 18/4/2026",
+  "bo_sach": "khong_ro",
+  "noi_dung": "số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng, phương trình",
+  "so_cau": "~9 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-06",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   11,
+   11
+  ],
+  "truong": "UBND xã Bá Thước",
+  "nam": "2025-2026",
+  "de_so": "giao lưu cấp xã, 150 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng, phương trình",
+  "so_cau": "~9 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-07",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   12,
+   13
+  ],
+  "truong": "UBND xã Điền Lư",
+  "nam": "2025-2026",
+  "de_so": "giao lưu, 150 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng",
+  "so_cau": "~8 câu/bài",
+  "bo": null,
+  "ghi": "Kết thúc ở đầu tr.13 (Câu 9 trên tr.13); trong lớp chữ thiếu Câu 3."
+ },
+ {
+  "ma": "4339-08",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   14,
+   14
+  ],
+  "truong": "UBND xã Quảng Ngọc",
+  "nam": "2025-2026",
+  "de_so": "giao lưu HSG các câu lạc bộ lớp 6,7,8, thi 10/04/2026",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, số nguyên, nghiệm nguyên, chia hết, số học, hình học phẳng",
+  "so_cau": "~8 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-09",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   15,
+   15
+  ],
+  "truong": "UBND xã Tống Sơn",
+  "nam": "2025-2026",
+  "de_so": "giao lưu, 150 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng",
+  "so_cau": "~5 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-10",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   16,
+   17
+  ],
+  "truong": "UBND xã Đức Thọ",
+  "nam": "2025-2026",
+  "de_so": "cấp xã, 120 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân tích đa thức, số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng",
+  "so_cau": "~16 câu/bài",
+  "bo": null,
+  "ghi": "16 câu (12 TN + bài 13-16 tự luận), tr.17 có hết đề."
+ },
+ {
+  "ma": "4339-11",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   18,
+   18
+  ],
+  "truong": "THCS Tân Thọ",
+  "nam": "2025-2026",
+  "de_so": "khảo sát HSG, 150 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng, phương trình",
+  "so_cau": "~8 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-12",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   19,
+   19
+  ],
+  "truong": "THCS Lâm, Văn, Kiều",
+  "nam": "2025-2026",
+  "de_so": "khảo sát khá giỏi đợt 1, 120 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, hình học phẳng",
+  "so_cau": "~6 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-13",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   20,
+   20
+  ],
+  "truong": "THCS Lâm, Văn, Kiều",
+  "nam": "2025-2026",
+  "de_so": "khảo sát khá giỏi lần 2, 120 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "số nguyên, nghiệm nguyên, chia hết, số học, bất đẳng thức, GTLN-GTNN, phương trình, tổ hợp, xác suất",
+  "so_cau": "~6 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-14",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   21,
+   21
+  ],
+  "truong": null,
+  "nam": "2025-2026",
+  "de_so": "giao lưu Olympic, 120 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "phân tích đa thức, số nguyên, nghiệm nguyên, chia hết, số học, hình học phẳng, tổ hợp, xác suất",
+  "so_cau": "~5 câu/bài",
+  "bo": null,
+  "ghi": "Trường để trống (…)."
+ },
+ {
+  "ma": "4339-15",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   22,
+   23
+  ],
+  "truong": "UBND phường Nam Sầm Sơn",
+  "nam": "2025-2026",
+  "de_so": "cấp phường, 150 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, số nguyên, nghiệm nguyên, chia hết, số học, hình học phẳng, phương trình",
+  "so_cau": "~10 câu/bài",
+  "bo": null,
+  "ghi": "Kết thúc ở tr.23."
+ },
+ {
+  "ma": "4339-16",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   24,
+   24
+  ],
+  "truong": "Phòng VHXH xã Quảng Bình",
+  "nam": "2025-2026",
+  "de_so": "cấp xã, 120 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, số nguyên, nghiệm nguyên, chia hết, số học, hình học phẳng, tổ hợp, xác suất",
+  "so_cau": "~8 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-17",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   25,
+   25
+  ],
+  "truong": "UBND xã Nghĩa Lộc",
+  "nam": "2025-2026",
+  "de_so": "Olympic cấp xã, 120 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, phân tích đa thức, chia hết, số học, hình học phẳng, phương trình",
+  "so_cau": "~5 câu/bài",
+  "bo": null,
+  "ghi": ""
+ },
+ {
+  "ma": "4339-18",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   26,
+   27
+  ],
+  "truong": "UBND xã Lục Ngạn",
+  "nam": "2025-2026",
+  "de_so": "cấp xã, 120 phút",
+  "bo_sach": "khong_ro",
+  "noi_dung": "rút gọn biểu thức, phân tích đa thức, số nguyên, nghiệm nguyên, chia hết, số học, hình học phẳng",
+  "so_cau": "~20 câu/bài",
+  "bo": null,
+  "ghi": "Có trắc nghiệm 4 điểm (20 câu) + tự luận; kết thúc tr.27."
+ },
+ {
+  "ma": "4339-19",
+  "k": "8",
+  "ki": "hsg",
+  "trang": [
+   28,
+   29
+  ],
+  "truong": "THCS Hợp Thành",
+  "nam": "2025-2026",
+  "de_so": "kiểm định chất lượng HSG, 150 phút, thi 14/03/2026",
+  "bo_sach": "khong_ro",
+  "noi_dung": "số nguyên, nghiệm nguyên, chia hết, số học, hình học phẳng, phương trình, tổ hợp, xác suất",
+  "so_cau": "~9 câu/bài",
+  "bo": null,
+  "ghi": "Kết thúc tr.29."
+ }
+]
