@@ -1,0 +1,51 @@
+// Hình lời giải trạm h05.
+import { gl, ch, dx, d, tren, song, pg } from '../may-lg.mjs'
+// a228b.d: hình riêng có góc B = 60° (K là trung điểm của MC), dựng lại C, M, N, K từ A, B
+const B60 = ({ A, B, C: C0 }) => {
+  const C = tren(A, C0, Math.sqrt(3) * d(A, B) / d(A, C0)), M = gl(B, pg(A, B, C), A, C), N = ch(M, B, C)
+  return { C, M, N, K: gl(N, song(N, B, M), A, C), P: dx(M, N) }
+}
+export const LG = {
+  'a242.a': ['x:ABE h:DBE *ABC BE DE !AD !BD !AB v:BAC v:EDB 1:BA,BD'],
+  'a242.b': ['*ABC BE AH .D v:BAC v:AHB g1:ABE,CBE !1:AN,AE !g2:ANE,AEN'],
+  'a242.c': ['x:ABH h:ADH *ABC AD AH v:BAC v:AHB 1:BA,BD,AD g2:BAH,DAH !g1:HAD,CAD'],
+  'a242.d': ['x:AHD h:AKD *ABC AD AH ~DK !DC v:BAC v:AHB v:AKD g1:HAD,CAD !1:DH,DK', ({ A, C, D }) => ({ K: ch(D, A, C) })],
+  'a242.e': ['*ABC AD AH ~DK !AB !AC !BC !AH v:BAC v:AHB v:AKD 1:BA,BD 2:AH,AK', ({ A, C, D }) => ({ K: ch(D, A, C) })],
+  'a252.a': ['x:ACE h:AKE *ABC !AE EK !EC !EB v:ACB v:EKA 1:AK,AC 2:EC,EK !g1:CAE,BAE'],
+  'a252.b': ['x:EKA h:EKB *ABC AE EK v:ACB v:EKA g1:CAE,BAE,EBA !1:KA,KB,AC'],
+  'a252.c': ['*ABC AE EK !EB !AC v:ACB v:EKB 1:AC,KA,KB'],
+  'a252.d': ['x:ADB h:ADG *ABC AD .E BG CG !AG !AB !BG v:ADB v:ADG g1:BAD,GAD', null, 'E:60'],
+  'a144.a': ['x:ABM h:NBM *ABC BM MN v:BAC v:MNB g1:ABM,CBM !g2:AMB,NMB'],
+  'a144.b': ['*ABC BM MN !AN v:BAC v:MNB !v:AHB 1:BA,BN 2:MA,MN'],
+  'a144.c': ['*ABC BM MN AN NK !BN v:BAC v:MNB v:ANK !1:MA,MN,MK'],
+  'a296.a': ['x:ABD h:EBD *ABC BD ED v:BAC 1:BA,BE g1:ABD,CBD'],
+  'a296.b': ['*ABC BD EK AK AE v:BAC 1:BA,BE g2:KAD,ADB,AKD,BDE !2:DA,DE,DK'],
+  'a110.a': ['x:ABM h:NDM *ABC BD DE v:BAC v:DNA 1:MB,MD !g2:AMB,NMD'],
+  'a110.b': ['*ABC BD !DE !BE v:BAC v:DNA 1:MB,MD !g1:ABM,CBM,NDM'],
+  'a110.c': ['x:HME h:NME *ABC BD DE MH !HN !AH ME v:BAC v:DNA v:MHB 1:MB,MD 2:MH,MN,MA'],
+  'a165.a': ['x:ABD h:EBD *ABC BD DE v:BAC v:DEB g1:ABD,CBD'],
+  'a165.b': ['*ABC !BD DE AE v:BAC v:DEB !v:AIB 1:BA,BE 2:DA,DE'],
+  'a165.c': ['*ABC BD DE AE EF !AK !FI !ED v:BAC v:DEB v:AEF 1:KE,KF 2:IA,IE 3:DA,DE,DF'],
+  'a211.a': ['x:AHD h:AED *ABC AD AH DE v:BAC v:AHB v:DEA 1:AH,AE'],
+  'a211.b': ['*ABC AD DE AH !DH !DC v:BAC v:AHB v:DEA 1:AH,AE 2:DH,DE'],
+  'a211.c': ['x:DHK h:DEC *ABC EK AK !DK !DC CK v:BAC v:AHB v:DEA 1:AH,AE 2:DH,DE'],
+  'a211.d': ['*ABC EK CK !AD !DM AK v:BAC v:AHB v:DEA 1:AH,AE 2:MK,MC 4:DK,DC 3:HK,EC'],
+  'a342.a': ['*ABC AH AD !AB !BD v:BAC v:AHB g1:HAD,CAD g2:BAD,BDA'],
+  'a342.b': ['x:KAE h:DEA *ABC AH !AD DE AK !KE v:BAC v:AHB v:DEA v:KAE g1:HAD,CAD 1:AK,HD,DE'],
+  'a342.c': ['*ABC AD AH DE AK KE HK ~HE ~FE !1:FH,FK,FE 2:AH,AE 3:DH,DE v:HEK'],
+  'a372.a': ['x:ADM h:AHM *ABC AH AM !DM v:BAC v:AHB !v:ADM 1:AD,AH g1:BAM,HAM'],
+  'a372.b': ['*ABC AH AN !BA !BN v:BAC v:AHB g2:HAN,CAN'],
+  'a372.c': ['*ABC AH AM AN !MN v:AHB g1:BAM,HAM g2:CAM,CMA'],
+  'a372.d': ['*ABC AH AM AN BK CI !OM !ON ~OA v:AHB v:AKB v:AIC 2:IA,IM 3:KA,KN !1:OA,OM,ON'],
+  'a320.a': ['x:ABD h:AED *ABC AD DE 1:AB,AE g1:BAD,CAD'],
+  'a320.b': ['*ABC AD DE !BE 1:AB,AE !2:DB,DE g1:BAD,CAD'],
+  'a320.c': ['*ABC AG !BE BQ !CQ ~QE v:AGC 1:AB,AE g1:BAD,CAD !2:BQ,EC', ({ A, D, C, Q }) => ({ G: gl(A, D, C, Q) })],
+  'a214.a': ['x:ABD h:AMD *ABC AD DM 1:AB,AM g1:BAD,CAD'],
+  'a214.b': ['x:BDN h:MDC *ABC AD MN BN 1:AB,AM !2:BN,MC 3:DB,DM !g2:BDN,MDC'],
+  'a214.c': ['*ABC AD MN BN CN !AD !NC 1:AB,AM 2:BN,MC 3:DN,DC'],
+  'a214.d': ['*ABC AD DM !BD !DC 1:AB,AM g1:BAD,CAD !2:DB,DM'],
+  'a228b.a': ['x:ABM h:NBM *ABC BM MN v:BAC v:MNB g1:ABM,CBM !g2:AMB,NMB'],
+  'a228b.b': ['*ABC BM MN NK v:BAC v:MNB g1:ABM,CBM !g2:AMB,BMN,MNK,MKN'],
+  'a228b.c': ['*ABC BM MN AN NK v:BAC v:MNB !v:AHB !v:ANK 1:BA,BN 2:MA,MN', ({ A, N, B, M }) => ({ H: gl(A, N, B, M) })],
+  'a228b.d': ['x:CNM h:CNP *ABC BM MN NK ~NP ~CP v:BAC v:MNB g1:ABM,CBM !1:KM,KC,MN,NP', B60],
+}

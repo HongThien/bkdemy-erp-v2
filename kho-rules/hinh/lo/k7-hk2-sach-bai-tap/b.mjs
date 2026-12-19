@@ -4,7 +4,7 @@ const R='r A B C 3 4.2; D=cpg A B C A C; '
 nhom('B1')
 B('a011','B1.1|B1.3|B1.4',R+'E=chan D B C','ABC BD DE #BAC #DEB ^ABD,CBD',{sua:[['Rồi từ đó so sánh $AD$ và $DC$?','Từ đó so sánh $AD$ và $DC$.'],['So sánh $BA$, $BD$, $BC$?','So sánh $BA$, $BD$, $BC$.']]})
 B('a141','B1.1|B1.3|B1.4*',R+'H=chan D B C','ABC BD DH #BAC #DHB ^ABD,CBD')
-B('a022','B1.1|B1.1|~B1.4|~B1.1*',R+'E=tren B C B A; K=giua B E; M=dx A K; Q=dx M E','ABC BD DE AM MQ =BA,BE =KA,KM #BAC ^ABD,CBD',{sua:[['Chứng minh: $B,D,Q$ thẳng hàng','Chứng minh ba điểm $B,D,Q$ thẳng hàng']],cao:300})
+B('a022','B1.1|B1.1|~B1.4|~B1.1*',R+'E=tren B C B A; K=giua B E; M=dx A K; Q=dx M E','ABC BD DE AM MQ =BA,BE =KA,KM #BAC ^ABD,CBD',{sua:[['tia đối của tia $ME$','tia đối của tia $EM$'],['Chứng minh: $B,D,Q$ thẳng hàng','Chứng minh ba điểm $B,D,Q$ thẳng hàng']],cao:300})
 nhom('B2')
 B('a330','B1.1|B2.1|B2.3','r A B C 3 4.2; E=cpg A B C A C; H=chan E B C; K=cat B A E H','ABC BE HK AK CK AH #BAC #EHB ^ABE,CBE')
 B('a278','B1.1|B2.1|B2.2|B2.8*','r A B C 3 4.2; D=tren B C A B; E=cvg D B C A C; F=cat A B D E','ABC BE DF AF CF #BAC #EDB =BA,BD',{sua:[['và đường $DE$','và đường thẳng $DE$'],['Chứng minh tam giác $ABE$ bằng tam giác $DBE$','Chứng minh $\\triangle ABE=\\triangle DBE$']]})

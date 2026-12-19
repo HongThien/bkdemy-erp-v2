@@ -295,7 +295,7 @@
   "co_san": [
    "HHC024631"
   ],
-  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, $H$ là trung điểm $BC$. Kẻ $HM\\perp AB$ ($M\\in AB$), $HN\\perp AC$ ($N\\in AC$).",
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$ ($\\widehat{A}<90^\\circ$), $H$ là trung điểm $BC$. Kẻ $HM\\perp AB$ ($M\\in AB$), $HN\\perp AC$ ($N\\in AC$).",
   "y": [
    {
     "nhan": "a",
@@ -1719,7 +1719,7 @@
    },
    {
     "nhan": "d",
-    "hoi": "Gọi $K$ là trung điểm của $BE$. Trên tia đối của tia $KA$ lấy điểm $M$ sao cho $MK=AK$. Trên tia đối của tia $ME$ lấy điểm $Q$ sao cho $ME=EQ$. Chứng minh ba điểm $B$, $D$, $Q$ thẳng hàng.",
+    "hoi": "Gọi $K$ là trung điểm của $BE$. Trên tia đối của tia $KA$ lấy điểm $M$ sao cho $MK=AK$. Trên tia đối của tia $EM$ lấy điểm $Q$ sao cho $ME=EQ$. Chứng minh ba điểm $B$, $D$, $Q$ thẳng hàng.",
     "nang_cao": true,
     "cau_so_tay": [
      "~B1.1"
@@ -3432,7 +3432,7 @@
   "co_san": [
    "HHC024911"
   ],
-  "loi_dan": "Cho $\\triangle DEF$ có $I$ là trung điểm của $EF$. Kẻ $EH$ vuông góc $DI$ tại $H$, kẻ $FK$ vuông góc $DI$ tại $K$.",
+  "loi_dan": "Cho $\\triangle DEF$ có $DE<DF$, $I$ là trung điểm của $EF$. Kẻ $EH$ vuông góc $DI$ tại $H$, kẻ $FK$ vuông góc $DI$ tại $K$.",
   "y": [
    {
     "nhan": "a",
@@ -4730,7 +4730,7 @@
   "nhom": "H1",
   "nguon": "Học sinh giỏi, THCS Quảng Chính (Thanh Hóa) 2023–2024",
   "co_san": null,
-  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Trên cạnh $BC$ lấy điểm $D$ ($D$ khác $B$, $C$). Trên tia đối của tia $CB$, lấy điểm $E$ sao cho $CE=BD$. Đường vuông góc với $BC$ kẻ từ $D$ cắt $AB$ tại $M$. Đường vuông góc với $BC$ kẻ từ $E$ cắt đường thẳng $AC$ tại $N$, $MN$ cắt $BC$ tại $I$.",
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Trên cạnh $BC$ lấy điểm $D$ ($D$ khác $B$, $C$). Trên tia đối của tia $CB$, lấy điểm $E$ sao cho $CE=BD$. Đường vuông góc với $BC$ kẻ từ $D$ cắt đường thẳng $AB$ tại $M$. Đường vuông góc với $BC$ kẻ từ $E$ cắt đường thẳng $AC$ tại $N$, $MN$ cắt $BC$ tại $I$.",
   "y": [
    {
     "nhan": "a",

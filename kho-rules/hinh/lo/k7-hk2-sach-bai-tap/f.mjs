@@ -3,7 +3,7 @@ import {nhom,B} from './cong-cu.mjs'
 const T='tg A B C 1.2 2.9 4.4; ',R='r A B C 3 4.6; '
 nhom('F1')
 B('a226','F1.1|F1.1|F1.3',T+'M=giua B C; D=dx A M','ABC AD BD CD =MB,MC =MA,MD')
-B('a225','F1.7|F1.7|F1.2','tg D E F 1 2.9 4.4; I=giua E F; H=chan E D I; K=chan F D I','DEF DI DH DK EH FK HF EK =IE,IF #EHD #FKD')
+B('a225','F1.7|F1.7|F1.2','tg D E F 1 2.9 4.4; I=giua E F; H=chan E D I; K=chan F D I','DEF DI DH DK EH FK HF EK =IE,IF #EHD #FKD',{sua:[['có $I$ là trung điểm','có $DE<DF$, $I$ là trung điểm']]})
 B('a171','F1.1|F1.4|~F1.4','tg A B C 1.5 3 4.4; M=giua B C; N=dx A M; K=giua A C; a=ss A B C; I=cat M K A a; H=cat I N M C','ABC AN CN MI AI NI =MB,MC =MA,MN =KA,KC',{sua:[['Đoạn thẳng $NK$ cắt đoạn thẳng $MC$ tại $O$; đoạn thẳng $IN$','Đoạn thẳng $IN$']],nghi:'ý c có thêm điểm $O$ không dùng đến, đã bỏ'})
 B('a004','=So sánh góc và cạnh|F1.1,F1.2|F1.5*','gg A B C 60 40 4.6; M=giua B C; D=dx A M; N=giua C D; K=cat A N B C','ABC AD CD AN =MB,MC =MA,MD =NC,ND',{sua:[['$BC=3\\cdot CK$','$BC=3CK$']]})
 B('a040','F1.1|F1.4|F1.6*','tg A B C 1.4 3 4.4; D=giua B C; M=dx A D; N=giua A C; K=cat N D M B; I=giua A K; E=giua A B','ABC AM BM NK AK NI CE =DB,DC =DA,DM =NA,NC',{cao:300})

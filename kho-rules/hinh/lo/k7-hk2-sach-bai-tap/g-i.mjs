@@ -25,7 +25,7 @@ B('a233','~E1.6|G3.1|-*|~G3.1','r A B C 2.4 2.4*sqrt(3); H=giua A C; D=cvg H A C
 B('a193','~B1.1|~B1.1|B4.2|~G3.1','E=0,0; F=2.6,0; D=1.3,1.3*sqrt(3); M=giua D F; n=vg D D E; N=cat D n E M; P=cat D n E F; Q=giua N F; I=css Q E P N E','DEF EN DP FP FN QI #EDP ^DEM,FEM =QN,QF',{sua:[['$d$ cắt $NE$ tại $M$. Chứng minh rằng: $M$ cách đều','$d$ cắt $NE$ tại $I$. Chứng minh rằng: $I$ cách đều']],nghi:'ý d dùng lại tên M, đổi thành I'})
 B('a185','G3.1|G3.1|G3.2|G3.2*','gg A B C 64 56 4.4; D=giua A B; E=giua A C; u=vg D A B; v=vg E A C; O=cat D u E v; M=cat D u B C; N=cat E v B C','ABC DM EN AO AM AN CM #ODA #OEA =DA,DB =EA,EC')
 nhom('A8')
-B('a345','A8.1|A8.2,A8.3|A8.4,A8.5*','can A B C 2 3; D=giua B C .29; E=ss C B D; M=cvg D B C A B; N=cvg E B C A C; I=cat M N B C; h=giua B C; O=cvg I M N A h','ABC CE CN DM EN MN AO IO #MDC #NEC #OIM =BD,CE',{nghi:'ý c mất kí hiệu, hiểu là hai tam giác bằng nhau',cao:300})
+B('a345','A8.1|A8.2,A8.3|A8.4,A8.5*','can A B C 2 3; D=giua B C .29; E=ss C B D; M=cvg D B C A B; N=cvg E B C A C; I=cat M N B C; h=giua B C; O=cvg I M N A h','ABC CE CN DM EN MN AO IO #MDC #NEC #OIM =BD,CE',{sua:[['cắt $AB$ tại','cắt đường thẳng $AB$ tại']],nghi:'ý c mất kí hiệu, hiểu là hai tam giác bằng nhau',cao:300})
 nhom('C3')
 const CC='tg A B C 1.7 2.9 5; p=pg B A C; q=pg A C B; '
 B('a321','C3.1|C3.1,C3.2|C3.3*',CC+'I=cat A p C q; D=chan I B C; E=chan I A C; M=tren D C A E; K=cat A M D E; N=css M A C D E; H=chan I A B','ABC AI CI ID IE DE AM MN IH #IDC #IEC #IHB =DM,AE ^BAI,CAI ^ACI,BCI')

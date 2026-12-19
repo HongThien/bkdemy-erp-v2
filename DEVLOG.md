@@ -85431,3 +85431,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy chốt mốc:** "3 tháng lâu quá, tầm 1 tháng có legend là đẹp" (thay ước tính 3 tháng ở mục v15).
 - **Đổi:** vé Huyền thoại gặp 60% (cũ 30%), hụt hai vé liền thì vé thứ ba chắc gặp (cũ ba vé); `batGoc` Huyền thoại 0,03 (cũ 0,016) ⇒ gặp rồi bắt được 26–43%, vẫn khó hơn Sử thi 35–53%.
 - **Mô phỏng 20.000 em, mỗi tuần 1 vé Huyền thoại:** trung bình 4,3 tuần với em chơi khá, 3,6 tuần em giỏi, 5,9 tuần em vụng; cứ 10 em chơi khá thì 1 em phải chờ từ 9 tuần. Vé Sử thi giữ nguyên.
+
+## 19/12 — Hình 7 HK2: giải xong sách bài tập, ghi kho chờ duyệt (bước 8)
+
+- **Thùy:** "Giải luôn". Đã giải 131 bài, 453 ý; mỗi ý một lời giải và một hình riêng, ghi vào `hinh_hoc_cau_hoi.loi_giai` + `anh_dap_an`. Tất cả vẫn chờ duyệt. Ba bài kho đã có lời giải từ trước thì giữ nguyên.
+- **Kiểm:** máy thử số 6726 khẳng định trên hình in và 1250 hình khác dáng, sai 0. Mười trạm đọc độc lập từng ý; phần lớn chỗ sửa là dùng vị trí điểm theo hình mà chưa nêu lí do (nằm giữa, cùng phía, khác phía trước khi nói so le trong). Đọc lại kho sau khi ghi: 453 lời giải khớp chữ, 453 hình tải về đúng tệp.
+- **Bốn đề in sai hoặc thiếu điều kiện, đã sửa ở sách và ở bản của lô này trong kho:** a022 ý d (tia đối của tia ME → tia EM) · dc25.4 (thêm góc A < 90°, góc A tù thì ý d sai) · a225 (thêm DE < DF, bằng nhau thì H, K, I trùng nhau) · a345 (cắt đường thẳng AB). Câu cũ HHC026223 trong kho vẫn mang chữ sai của a022, chưa sửa.
+- **Công cụ:** `kho-rules/hinh/lo/k7-hk2-giai/` — `brief.md` · `brief-kiem.md` · `goc.mjs` (đề + hình gốc + hình khác dáng) · `may-lg.mjs` (máy vẽ) · `kiem.mjs` · `sua-de.mjs` · `ghi.mjs` · `xem.mjs`. Trang đọc `reports/hinh-7-hk2-loi-giai.html` nặng 12 MB nên không đưa vào git; dựng lại bằng `node kho-rules/hinh/lo/k7-hk2-giai/xem.mjs`.

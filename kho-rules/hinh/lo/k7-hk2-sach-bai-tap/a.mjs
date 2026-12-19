@@ -10,7 +10,7 @@ B('a166','A1.1|A1.3|A1.6',C1+'M=giua B C; E=chan M A B; F=chan M A C; b=vg B A B
 B('a308','A1.6|A1.6|A1.6',C1+'b=vg B A B; c=vg C A C; M=cat B b C c; I=giua B C; x=giua B M 1.3; y=giua C M 1.3','ABC Bx Cy AM #ABM #ACM =AB,AC +x +y')
 B('a210','A1.1|A1.3|A1.9|~A1.9*','can A B C 2.6 3.4; H=giua B C; M=chan H A B; N=chan H A C; P=dx N H; K=cat M P B C; D=cat N K M H','ABC AH HM HN HP MP MN NK DP #AHB #HMA #HNA =HN,HP')
 B('a001','A1.1|~A1.2|~A1.4*','can A B C 2.4 3.4; D=giua B C; M=chan D A B; N=tren A C A M; K=giua N C; E=dx D K','ABC AD DM DN DE MN NE #DMA =AB,AC =DB,DC')
-B('dc25.4','A1.1|A1.2|A1.4|~A1.5*',C1+'H=giua B C; M=chan H A B; N=chan H A C; E=cat A B H N; F=cat A C H M; I=cat A H E F','ABC AI HM HN MN HE HF BE CF EF #HMA #HNA =HB,HC',{sua:[['giao điểm của $AB$ và $HN$','giao điểm của đường thẳng $AB$ và đường thẳng $HN$'],['giao điểm của $AC$ và $HM$','giao điểm của đường thẳng $AC$ và đường thẳng $HM$'],['cách đều ba cạnh $\\triangle MNI$','cách đều ba cạnh của $\\triangle MNI$']],cao:300})
+B('dc25.4','A1.1|A1.2|A1.4|~A1.5*',C1+'H=giua B C; M=chan H A B; N=chan H A C; E=cat A B H N; F=cat A C H M; I=cat A H E F','ABC AI HM HN MN HE HF BE CF EF #HMA #HNA =HB,HC',{sua:[['cân tại $A$','cân tại $A$ ($\\widehat{A}<90^\\circ$)'],['giao điểm của $AB$ và $HN$','giao điểm của đường thẳng $AB$ và đường thẳng $HN$'],['giao điểm của $AC$ và $HM$','giao điểm của đường thẳng $AC$ và đường thẳng $HM$'],['cách đều ba cạnh $\\triangle MNI$','cách đều ba cạnh của $\\triangle MNI$']],cao:300})
 nhom('A2')
 const C2='can A B C 2 3.3; '
 B('a228c','A1.1|A1.8|A2.3',C2+'H=giua B C; M=chan H A B; N=chan H A C; D=css H A C A B','ABC AH HM HN HD #AHB #HMA #HNA')

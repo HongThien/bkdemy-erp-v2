@@ -42,6 +42,6 @@ export function B(id,nhan,lenh,net,o={}){
   const hien=[...Object.keys(P).filter(n=>/^[A-Z]$/.test(n)),...lay(/^\+/).map(bo)],hg=Object.fromEntries((o.huong||'').split(' ').filter(Boolean).map(x=>x.split(':')))
   m.hinh('b-'+id,P,hien.map(n=>hg[n]?n+':'+hg[n]:n).join(' '),{tam:tam.join(' '),doan:lay(/^[A-Za-z][A-Za-z]$/).join(' '),vuong:lay(/^#/).map(bo).join(' '),gach:lay(/^=/).map(x=>bo(x).replace(/,/g,' ')),goc:lay(/^\^/).map(x=>bo(x).replace(/,/g,' ')),cao:o.cao??270,rong:o.rong??300,r:o.r??20})
   const rieng=Object.fromEntries(Object.entries(o.rieng??{}).map(([e,d0])=>[e,co(dung(d0+lenh.slice(lenh.indexOf(';'))),o.tl)]))
-  g.bai.push({id,k,gt,P,tam:tam[0],rieng,nghi:o.nghi,hinh:'b-'+id,y:y.map((chu,i)=>({ten:'abcdefgh'[i],chu:chu.trim(),sao:t[i].includes('*'),nhan:t[i].replace('*','').split(',').map(x=>x.trim()).filter(Boolean)}))})
+  g.bai.push({id,k,gt,P,tam:tam[0],rieng,lenh,net,tl:o.tl,huong:o.huong,rg:o.rieng,nghi:o.nghi,hinh:'b-'+id,y:y.map((chu,i)=>({ten:'abcdefgh'[i],chu:chu.trim(),sao:t[i].includes('*'),nhan:t[i].replace('*','').split(',').map(x=>x.trim()).filter(Boolean)}))})
   }catch(e){loi.push(`${id}: ${e.message}`)}
 }
