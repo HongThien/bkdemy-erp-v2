@@ -85288,3 +85288,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai / sửa:** đỉnh nhọn có pháp tuyến bằng 0 làm chóp băng đen kịt ⇒ sửa ở `luoi.ts` · ảnh hoa văn hết chỗ ⇒ linh thú dùng ảnh gấp đôi · đường đua thu nhỏ theo sải cánh ⇒ đặt cỡ riêng từng linh thú · ba con có cánh sẵn thì không đeo thêm cánh.
 - **Đo:** mỗi con một lệnh vẽ, 4,8–6,6 nghìn tam giác (Nhẹ), 10–16 nghìn (Đẹp); cả cảnh bắt 22–26 lệnh vẽ, khoảng 54 nghìn tam giác (Nhẹ). CHƯA đo trên iPad gen 7.
 - Mã: repo BatThu nhánh `ban-thu-hinh` (`thu/loai-4.ts`, `choi/linh-thu.ts`, `choi/bat-thu.ts`, `choi/luat-bat.ts`). Trang thử: https://hongthien.github.io/ban-thu-hinh/ban-thu-choi.html?cl=nhe&v=12
+
+## 19/12 — Sổ tay Hình 7 HK2: rút gọn phần thẳng hàng, bỏ chú thích thừa
+- **Thùy:** mỗi trường hợp một ví dụ là đủ, lấy ví dụ phía sau — học rồi, chỉ để nhìn lại form trình bày chuẩn · không nên dài dòng · bỏ các khung kiểu "Gặp trong Phần 3", sách học tránh chú thích linh tinh · muốn có dòng đó thì ghi "Bài tập áp dụng".
+- **Làm:** phần thẳng hàng còn 4 ví dụ (tia phân giác, trung trực, cộng góc, Euclid), chữ xung quanh rút gọn; bỏ khung "Ba phần của sổ tay", "Gặp trong Phần 3", các dòng "Trong lời giải ở Phần 3 ghi gọn…", "Chứng minh ở Bổ đề…". Thêm khung "Bài tập áp dụng" chỉ ghi số câu ở mục 1.4, 1.5, 1.6, 1.10 và cả bảy bổ đề.
+- Máy thử số toàn sổ: 208 lời giải, 0 sai. Chưa PDF, chưa ghi ERP.

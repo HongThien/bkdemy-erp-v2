@@ -42,8 +42,9 @@ Từ (1), (2) và (3) suy ra $\widehat{ADE}=\widehat{ABC}$.
 Mà hai góc này ở vị trí so le trong nên $DE\parallel BC$.
 Vậy $DE\parallel BC$.
 
-##NX Gặp trong Phần 3
-Trường hợp 1: câu @A4.3, @A6.2, @A7.4, @B2.3, @D2.1, @D2.3, @G2.4. Trường hợp 2: câu @E1.6.
+##NX Bài tập áp dụng
+Trường hợp 1: câu @A4.3, @A6.2, @A7.4, @B2.3, @D2.1, @D2.3, @G2.4.
+Trường hợp 2: câu @E1.6.
 
 ### 2.2. Bổ đề 2 — Hai điểm cách đều hai đầu đoạn thẳng thì nối thành đường trung trực
 
@@ -52,7 +53,6 @@ Trường hợp 1: câu @A4.3, @A6.2, @A7.4, @B2.3, @D2.1, @D2.3, @G2.4. Trườ
 ##TC Nội dung
 Nếu $MA=MB$ thì $M$ thuộc đường trung trực của $AB$.
 Nếu $MA=MB$ và $NA=NB$ thì $M$ và $N$ cùng thuộc đường trung trực của $AB$, nên $MN$ là đường trung trực của $AB$. Khi đó $MN\perp AB$ và $MN$ đi qua trung điểm của $AB$.
-Trong lời giải ở Phần 3 ghi gọn lí do là (cách đều hai đầu).
 
 [HÌNH: nen-c1]
 
@@ -71,8 +71,8 @@ nên $\widehat{MIA}=\widehat{MIB}=90^\circ$. Do đó $MI\perp AB$.
 Đường thẳng $MI$ vuông góc với $AB$ tại trung điểm $I$ của $AB$ nên $MI$ là đường trung trực của $AB$.
 Vậy $M$ thuộc đường trung trực của $AB$.
 
-##NX Gặp trong Phần 3
-Có ở hầu hết các nhóm của mô hình A, B, C. Mẫu: câu @A1.3, @B1.2, @C1.2.
+##NX Bài tập áp dụng
+Câu @A1.3, @B1.2, @C1.2.
 
 ### 2.3. Bổ đề 3 — Bốn đường trùng nhau trong tam giác cân
 
@@ -81,7 +81,6 @@ Có ở hầu hết các nhóm của mô hình A, B, C. Mẫu: câu @A1.3, @B1.2
 ##TC Nội dung
 Trong $\triangle ABC$ cân tại $A$, bốn đường sau trùng nhau: đường trung tuyến kẻ từ $A$, đường phân giác kẻ từ $A$, đường cao kẻ từ $A$ và đường trung trực của $BC$.
 Vì vậy, biết $AM$ là một trong bốn đường đó thì suy ra $AM$ cũng là ba đường còn lại.
-Trong lời giải ở Phần 3 ghi gọn lí do là (tam giác cân).
 
 [HÌNH: nen-c2]
 
@@ -150,6 +149,9 @@ Do đó $\triangle MBE=\triangle MCF$ (cạnh huyền – cạnh góc vuông).
 Suy ra $\widehat{MBE}=\widehat{MCF}$ (hai góc tương ứng), tức là $\widehat{ABC}=\widehat{ACB}$.
 Vậy $\triangle ABC$ cân tại $A$.
 
+##NX Bài tập áp dụng
+Câu @A3.1, @A7.2, @B4.2.
+
 ### 2.4. Bổ đề 4 — Điểm trên tia phân giác cách đều hai cạnh
 
 [HÌNH: bd-4]
@@ -187,8 +189,8 @@ Suy ra $\widehat{AOM}=\widehat{BOM}$ (hai góc tương ứng).
 Mà $M$ nằm trong $\widehat{xOy}$ nên tia $OM$ nằm giữa hai tia $Ox$ và $Oy$.
 Vậy $OM$ là tia phân giác của $\widehat{xOy}$.
 
-##NX Gặp trong Phần 3
-Hình gốc của mô hình B (câu @B1.1, @B1.2) và nhóm {C2}.
+##NX Bài tập áp dụng
+Câu @B1.1, @B1.2, @C2.1, @C2.2.
 
 ### 2.5. Bổ đề 5 — Kéo dài trung tuyến một đoạn bằng chính nó
 
@@ -216,8 +218,8 @@ Vậy $AB=CD$ và $AB\parallel CD$.
 ##CY
 Chứng minh $AC=BD$ và $AC\parallel BD$ làm tương tự, xét $\triangle AMC$ và $\triangle DMB$.
 
-##NX Gặp trong Phần 3
-Các nhóm {A5}, {F1}, {F4}, {F6}, {F2}. Đề cho trung tuyến mà chưa có gì để nối thì thử kéo dài nó một đoạn bằng chính nó.
+##NX Bài tập áp dụng
+Câu @A5.1, @F1.1, @F4.1, @F6.1, @F2.1.
 
 ### 2.6. Bổ đề 6 — Trung tuyến ứng với cạnh huyền
 
@@ -265,8 +267,9 @@ Xét $\triangle ABC$ có $\widehat{BAC}+\widehat{ABC}+\widehat{ACB}=180^\circ$ (
 Suy ra $2\widehat{BAC}=180^\circ$, do đó $\widehat{BAC}=90^\circ$.
 Vậy $\triangle ABC$ vuông tại $A$.
 
-##NX Gặp trong Phần 3
-Chiều thuận: câu @F6.2. Cách cộng góc của chiều ngược: câu @A5.6.
+##NX Bài tập áp dụng
+Chiều thuận: câu @F6.2.
+Chiều ngược: câu @A5.6.
 
 ### 2.7. Bổ đề 7 — Tam giác vuông có góc 60°
 
@@ -295,5 +298,5 @@ Suy ra $BC=BD$.
 Vì $A$ nằm giữa $B$ và $D$, $AB=AD$ nên $BD=2AB$.
 Vậy $BC=2AB$.
 
-##NX Gặp trong Phần 3
-Câu @B4.2 (có sẵn tia phân giác nên không cần kẻ thêm), câu @E1.6. Hình kéo dài $BA$ một đoạn bằng chính nó là hình gốc của mô hình D.
+##NX Bài tập áp dụng
+Câu @B4.2, @E1.6.
