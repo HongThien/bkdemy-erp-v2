@@ -47,7 +47,7 @@ for(const f of readdirSync(O).filter(f=>/\.md$/.test(f)&&f!=='brief.md'))if(!cho
     const an=[...chu].filter(c=>!HIEN[ma].has(c));if(an.length)thieu.push(`${ma}: điểm có trong bài, không có trên hình: ${an.join(' ')}`)
     for(const dong of k.split('\n').slice(1))thu(ma,dong,P,HIEN[ma].tam)
     if((k.split('Bài giải:')[0].match(/hứng minh/g)||[]).length>1&&!/^##VD \S/.test(k))thieu.push(ma+': đề có hai lệnh chứng minh')
-    const g=k.split('Bài giải:')[1]?.trim().split('\n')||[];if(!g.some(x=>/^Bước 1:/.test(x)))thieu.push(ma+': thiếu Bước 1');if(!/^(Vậy|Do đó)/.test(g.at(-1)||''))thieu.push(ma+': dòng cuối không phải Vậy …')
+    const g=k.split('Bài giải:')[1]?.trim().split('\n')||[];if(!/^##VD \S/.test(k)&&!g.some(x=>/^Bước 1:/.test(x)))thieu.push(ma+': thiếu Bước 1');if(!/^(Vậy|Do đó)/.test(g.at(-1)||''))thieu.push(ma+': dòng cuối không phải Vậy …')
     const b=g.filter(x=>/^Bước/.test(x)).map(x=>+x.match(/\d+/)[0]);if(b.some((x,i)=>x!==i+1))thieu.push(ma+': số Bước không liên tục')
     for(const[c,ten]of[[/Pytago|Pythag/i,'Pytago'],[/hình bình hành|hình chữ nhật|hình thoi|hình thang|đường trung bình|Tha-?l[eè]s|Ta-?l[eé]t|đồng dạng|\\backsim|\\sqrt|\\sin|\\cos/i,'kiến thức lớp 8'],[/mathrm|\\cdot/,'dấu nhân hoặc kí hiệu lạ']])if(c.test(k))thieu.push(ma+': dùng '+ten)
   }}

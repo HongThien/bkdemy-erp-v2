@@ -85259,3 +85259,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - Bỏ khung Hệ quả ở Phần 1; thay bằng định lí "DE ∥ BC thì △ADE ∽ △ABC" (cả trường hợp phần kéo dài) và khung "Cách viết trong bài làm". Mọi dòng dùng hệ quả, kể cả dùng ngầm không ghi tên, ở bổ đề và mô hình đều viết lại thành `∥ ⇒ △ ∽ △ ⇒ tỉ số`. H1 câu 5 trước dùng Thalès đảo cho hai đoạn cắt nhau, đổi sang cặp tam giác đồng dạng (c.g.c).
   - Sửa kèm: `scripts/so-tay/xem.mjs` đặt `overflow-y:hidden` cho `p, li` làm chân phân số bị cắt vài điểm ảnh; cuốn này đệm thêm 6px trong `dung-ca-cuon.mjs`. File chung chưa sửa, sổ tay khác có thể còn bị.
   - Kiểm: `thu.mjs` 1.916 khẳng định, 0 sai; trang không còn chữ "hệ quả", không còn dòng bị cắt. Chưa sửa: `spec-giai-bai.md` (tên lí do chung và mục Khối 8) vẫn cho dùng "hệ quả của định lí Thalès", chờ Thùy.
+
+## 19/12 — Sổ tay Hình 7 HK2: lý thuyết trình bày đầy đủ, không tóm tắt
+- **Thùy:** *"Cái chỗ thẳng hàng trình bày formal chi tiết — học sinh lớp 7 vừa học hình logic không vững như 8–9. Phần lý thuyết không phải tóm tắt mà là trình bày thật luôn."*
+- **Làm:** viết lại toàn bộ Phần 1 và Phần 2. Mỗi mục có định nghĩa, định lí (giả thiết – kết luận), ví dụ giải mẫu; lời giải viết thành câu như bài làm trong vở ("Xét … có:", mỗi điều kiện một dòng kèm lí do, "Do đó", "Suy ra", "Từ (1) và (2)"), không gạch đầu dòng, không mũi tên. Ba cách thẳng hàng: cơ sở → trình bày theo từng ý → ví dụ; thêm ví dụ cộng góc dễ và hình phản ví dụ "cùng phía". Bổ đề 3, 4, 6 chứng minh đủ cả chiều ngược.
+- **Công cụ:** `scripts/so-tay/xem.mjs` thêm tuỳ chọn `thutDieuKien` (thụt dòng điều kiện sau "Xét … có:"), mặc định tắt nên sổ khác không đổi. `kiem-loi.mjs` của sổ 7: khung có tên không bắt chia Bước.
+- **Phần 3 chưa đổi:** 178 câu vẫn theo khuôn Bước gọn.
+- Máy thử số toàn sổ: 209 lời giải, 0 sai. Chưa PDF, chưa ghi ERP.

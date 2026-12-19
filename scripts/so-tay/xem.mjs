@@ -10,6 +10,7 @@
 //   title, biaTieuDe, biaPhu,
 //   hinh: { id: '<svg…>' }, hình vẽ bằng code, gọi bằng [HÌNH: id]
 //   anh:  { khoá: { url, w, h } }, ảnh có sẵn (ảnh đề trong kho), gọi bằng [ẢNH: khoá] — ảnh dẹt (rộng ≥ 2,2 × cao) nằm full dòng trong khung câu
+//   thutDieuKien: true,    Thụt các dòng điều kiện sau "Xét … có:" trong lời giải không chia Bước
 //   phanGon(tenPhan),       Phần nào dùng khuôn "gọn" (hình nhỏ 27%) — mặc định không Phần nào
 //   sangTrang(tenMuc),      mục nào (trong Phần gọn) phải sang trang mới khi in
 //   mucLuc: true,           chèn MỤC LỤC ngay sau bìa (trang 2 khi in) — liệt kê Phần + mục, bấm vào là nhảy tới (Thùy 11/12)
@@ -219,7 +220,16 @@ function ngatBang(l) {
 const dongNgat = (manh) => manh.map((m, k) => (k === 0 ? esc(m) : `<span class="tiep">${esc(m)}</span>`)).join('')
 
 function dungLoiGiai(dong) {
-  if (!dong.some((l) => /^Bước\s*\d+\s*:/.test(l))) return dong.map((l) => `<p>${dongNgat(ngatBang(l))}</p>`).join('')
+  if (!dong.some((l) => /^Bước\s*\d+\s*:/.test(l))) {
+    // ch.thutDieuKien (19/12, sổ Hình 7 HK2): các dòng điều kiện giữa "Xét … có:" và "Do đó …" thụt vào. Không bật ⇒ như cũ.
+    let dk = false
+    return dong.map((l) => {
+      if (dk && /^(Do đó|Suy ra|Vậy|Nên)\s/.test(l)) dk = false
+      const p = `<p${dk ? ' class="dk"' : ''}>${dongNgat(ngatBang(l))}</p>`
+      if (ch.thutDieuKien && /^Xét\s.*có:$/.test(l)) dk = true
+      return p
+    }).join('')
+  }
   let out = '', ul = false, trongBuoc = false
   const dongUl = () => { if (ul) { out += '</ul>'; ul = false } }
   const dongBuoc = () => { dongUl(); if (trongBuoc) { out += '</div>'; trongBuoc = false } }
@@ -317,7 +327,7 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 ul.gach{list-style:none;margin:2px 0 4px;padding-left:7px}ul.gach li{position:relative;margin:5px 0;padding-left:15px}
 ol.co-buoc{list-style:none;padding-left:0}ol.co-buoc b{color:#1f5f8b}.ct-ngan{white-space:nowrap}ul.gach li.bang::before{display:none}ul.gach li.bang{margin:6px 0}.tiep{display:block;padding-left:1.4em}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
 .buoc ul.gach{padding-left:15px}
-p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
+p.dk{margin-left:30px}p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
 p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
 .hinh{text-align:center;margin:8px 0}.thieu{background:#ffe3e6}
 /* Hình phải – chữ trái (Thùy 05/12). Màn hẹp (điện thoại) thì xếp chồng: hình trên, chữ dưới. */
