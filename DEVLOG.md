@@ -85418,3 +85418,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thưởng đua:** 10 · 8 · 6 · 5 · 4 · 3 điểm, mỗi ngày một lần (cũ 60–25).
 - Bản thử không trả xu ở đâu; nguồn xu trên app thật chưa đụng tới.
 - Luật nằm ở `src/ban-thu/choi/ve-bat.ts` + `luat-bat.ts`. Bản thật: máy chủ phải giữ số vé và quay gặp, quay bắt.
+
+## 19/12 — Hình 8 HK2: lô mẫu lời giải 10 bài (bước 8, chờ Thùy duyệt cách trình bày)
+
+- **Làm:** giải 10 bài, 33 ý theo lối sổ tay đã duyệt, rải mô hình A3 · B1 · C5 · D2 · E3 · E4 · F2 · G1 · H3 · I1; mỗi ý một hình. Trang xem `reports/hinh-8-hk2-loi-giai-mau.html`. CHƯA ghi vào kho.
+- **Công cụ:** `kho-rules/hinh/lo/k8-hk2-giai/` — `brief.md` (khuôn) · `bai.mjs` (đề + dựng hình theo tham số, có sẵn vài bộ hình khác dáng) · `giai/mau.md` · `hinh/mau.mjs` · `kiem.mjs` · `xem.mjs`.
+- **Kiểm:** máy thử số 414 khẳng định trên hình in, thêm 81 lượt trên hình khác dáng, sai 0. Một lượt đọc độc lập: 33 ý đúng toán, 2 chỗ ghi thiếu căn cứ và các lỗi hình đã sửa.
+- **Rút ra cho lô sau (đã ghi vào brief):** tên bước là điều đạt được, không phải thao tác · giả thiết thì nêu giả thiết, không ghi "ý b" · vạch bằng nhau không đặt trên đoạn có điểm khác nằm trong · hai tam giác gối nhau thì tô cả hai.
