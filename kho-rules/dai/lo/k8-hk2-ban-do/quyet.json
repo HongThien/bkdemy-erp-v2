@@ -1,0 +1,317 @@
+{
+ "hoi": [
+  {
+   "ten": "Mục 3: câu hỏi về cách thu thập dữ liệu",
+   "dang": "Có 6 câu, chưa có dạng.",
+   "sua": "Không mở dạng mới. Đưa vào dạng “Phân loại dữ liệu”, đổi tên thành **“Thu thập, phân loại dữ liệu”**.",
+   "cau": [
+    {
+     "ma": "T1080000003848",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000004382",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000004069",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000005109",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000002922",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000002923",
+     "nhan": [
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Mục 12: các dạng quá ít câu",
+   "dang": "Toán số học (chữ số, số tự nhiên) (2) · Toán tuổi (3) · Nhận biết hàm số (2) · So sánh chi phí hai phương án bằng hàm số (2) · Tính xác suất: chọn hai đối tượng (4) · Tìm số thêm hoặc bớt để xác suất bằng giá trị cho trước (3) · Tìm số lấy ít nhất để chắc chắn có đủ số lượng (1).",
+   "sua": "Gom lại còn bốn chỗ:\n• Tìm số và tuổi thành một dạng **“Toán tìm số, tìm tuổi”** (5 câu).\n• Nhận biết hàm số vào chung với nhận biết hàm số bậc nhất (11 câu).\n• So sánh chi phí hai phương án vào “Tính giá trị trong bài toán hàm số thực tế” (14 câu).\n• Ba dạng xác suất lẻ thành một dạng **“Các bài toán xác suất khác”** (8 câu).",
+   "cau": [
+    {
+     "ma": "T1080000004532",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000004666",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000003679",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000004660",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000004427",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000005006",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000005007",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000003932",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000004082",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000003845",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000003132",
+     "nhan": [
+      "b"
+     ]
+    },
+    {
+     "ma": "T1080000003946",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000002931",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000004218",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000004019",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "X-GK25-NgocLam-T802-9",
+     "nhan": [
+      null
+     ]
+    },
+    {
+     "ma": "T1080000002911",
+     "nhan": [
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Ghi bản đồ mới lên ERP",
+   "dang": "ERP vẫn là bản đồ cũ. Chưa ghi gì.",
+   "sua": "Ghi các thay đổi ở bảng “Đã sửa theo câu trả lời” và hai mục trên nếu đồng ý:\n• Thêm 4 dạng: phương trình dạng phân thức đặt nhân tử chung, phương trình chứa ẩn ở mẫu, tìm $m$ khi biết giao điểm, các bài toán nâng cao khác.\n• Đổi tên 6 dạng (mục 10, 14, 15, 20, 21), xếp lại thứ tự nhóm lập phương trình, sửa mô tả.\n• Xoá 3 dạng sau khi dồn sang dạng khác: `NDB03838` và `NDB03841` dồn vào `NDB03842`, `NDB03913` dồn vào `NDB03912`. Ba dạng này chưa có câu nào được gán, chỉ có 4 đề xuất của máy, sẽ chuyển theo. Mục 12 nếu đồng ý thì xoá thêm 5 dạng sau khi dồn, 1 câu đã gán ở `NDB03898` chuyển theo.",
+   "cau": []
+  }
+ ],
+ "xong": [
+  [
+   1,
+   "Dùng đúng tên “Lập biểu thức đại số” `NDB01370` đã có ở học kì 1, không thêm dạng. Sách học kì 2 học lại ngay đầu nhóm lập phương trình.",
+   19
+  ],
+  [
+   2,
+   "Thêm dạng “Phương trình bậc nhất dạng phân thức – đặt nhân tử chung”.",
+   19
+  ],
+  [
+   3,
+   "Chưa chọn, hỏi lại ở trên.",
+   ""
+  ],
+  [
+   4,
+   "Gom nhận biết phân thức, hai phân thức bằng nhau, đổi dấu, phân thức đối, nghịch đảo vào một dạng “Tính chất cơ bản của phân thức”.",
+   33
+  ],
+  [
+   5,
+   "Câu cộng trừ điểm vào dạng “Biết tổng số lượng và tổng giá trị của hai loại”.",
+   9
+  ],
+  [
+   6,
+   "Thêm dạng “Phương trình chứa ẩn ở mẫu”, có trong sách.",
+   12
+  ],
+  [
+   7,
+   "Bỏ qua phương trình có dấu giá trị tuyệt đối.",
+   4
+  ],
+  [
+   8,
+   "Vay và lãi vào “Toán lãi suất”, trộn dung dịch và giảm giá vào “Toán phần trăm”, chia tổ vào “Toán năng suất”, vận chuyển vào “hai loại”. Bài khó còn lại vào “Các bài toán nâng cao khác”.",
+   ""
+  ],
+  [
+   9,
+   "Giữ cả hai dạng. Ý lập công thức ở `NDB03887`, ý tính ở `NDB03888`, bài có cả hai ý nằm ở cả hai dạng.",
+   "9 và 12"
+  ],
+  [
+   10,
+   "Mọi bài đồ vật thật vào một dạng “Diện tích, thể tích hình khối thực tế”. Diện tích chóp tứ giác hình thuần tuý (`NDB03909`, `NDB03910`) không có câu nào nên không đưa vào sách.",
+   18
+  ],
+  [
+   11,
+   "Giữ dạng “Tính xác suất từ biểu đồ”. Tính theo ý thì dạng này đã có câu.",
+   5
+  ],
+  [
+   12,
+   "Chưa chọn, hỏi lại ở trên.",
+   ""
+  ],
+  [
+   13,
+   "Tách dạng “Tìm $m$ để đường thẳng cắt trục hoặc đường khác tại điểm cho trước”.",
+   20
+  ],
+  [
+   14,
+   "Tách lại: hai loại biết tổng `NDB03868`, phần trăm `NDB03867`.",
+   "9 và 17"
+  ],
+  [
+   15,
+   "Đặt tên “Toán công việc chung, riêng”.",
+   5
+  ],
+  [
+   16,
+   "Bài nhiều ý tính theo từng ý, ba ý ba dạng thì bài nằm ở cả ba.",
+   ""
+  ],
+  [
+   17,
+   "Không mở dạng. Cho vào “Các bài toán nâng cao khác”, cùng các ý xét dấu, bất đẳng thức.",
+   22
+  ],
+  [
+   18,
+   "Sách có phần ôn ba kiểu bài học kì 1.",
+   ""
+  ],
+  [
+   19,
+   "Nhóm lập phương trình xếp từ dễ đến khó, ba dạng chuyển động ở cuối.",
+   ""
+  ],
+  [
+   20,
+   "Đặt tên “Toán chuyển động: cùng chiều, ngược chiều”.",
+   20
+  ],
+  [
+   21,
+   "Đổi tên `NDB03892`, `NDB03895`.",
+   "47 và 39"
+  ],
+  [
+   22,
+   "Cho bằng lời vào `NDB03899`, cho bằng bảng vào `NDB03902`.",
+   "39 và 23"
+  ],
+  [
+   23,
+   "Bỏ ghi chú “gặp nhiều nhất” khỏi mô tả.",
+   ""
+  ]
+ ],
+ "doi": [
+  {
+   "id": "NDB03848",
+   "ten": "Rút gọn biểu thức phân thức",
+   "cu": 157,
+   "moi": 160
+  },
+  {
+   "id": "NDB03849",
+   "ten": "Tìm x để biểu thức bằng giá trị cho trước",
+   "cu": 9,
+   "moi": 81
+  },
+  {
+   "id": "NDB03850",
+   "ten": "Tìm x nguyên để biểu thức nhận giá trị nguyên",
+   "cu": 7,
+   "moi": 86
+  },
+  {
+   "id": "NDB03851",
+   "ten": "Tìm giá trị lớn nhất, nhỏ nhất của biểu thức phân thức",
+   "cu": 27,
+   "moi": 46
+  },
+  {
+   "id": "NDB03840",
+   "ten": "Tính giá trị phân thức tại giá trị cho trước",
+   "cu": 10,
+   "moi": 134
+  },
+  {
+   "id": "NDB03877",
+   "ten": "Vẽ đồ thị y = ax + b",
+   "cu": 13,
+   "moi": 58
+  }
+ ]
+}

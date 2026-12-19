@@ -1,0 +1,803 @@
+[
+ {
+  "ma_cau": "T1080000004446",
+  "loai": "tu_luan",
+  "dan": "Một hộp có $20$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $4$; $5$; ...; $20$; hai thẻ khác nhau thì ghi số khác nhau.\nRút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "“Số xuất hiện trên thẻ được rút ra là số có chữ số tận cùng là $2$”;"
+   },
+   {
+    "nhan": "b",
+    "hoi": "“Số xuất hiện trên thẻ được rút ra là số có hai chữ số với tích các chữ số bằng $4$”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003633",
+  "loai": "tu_luan",
+  "dan": "Viết ngẫu nhiên một số có hai chữ số. Tính xác suất của biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số được chọn chứa chữ số $5$;"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số được chọn có hai chữ số giống nhau;"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số được chọn lớn hơn $70$;"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Số được chọn chia $5$ dư $1$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003812",
+  "loai": "tu_luan",
+  "dan": "Một túi đựng $20$ quả bóng giống nhau được ghi số $1;2;3;\\dots;20$. Bạn Mai lấy ngẫu nhiên một quả bóng từ trong túi. Tính xác suất của biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "\"Lấy được quả bóng ghi số lẻ\""
+   },
+   {
+    "nhan": "b",
+    "hoi": "\"Lấy được quả bóng ghi số không phải là số nguyên tố\""
+   },
+   {
+    "nhan": "c",
+    "hoi": "\"Lấy được quả bóng ghi số chia hết cho $4$\""
+   },
+   {
+    "nhan": "d",
+    "hoi": "\"Lấy được quả bóng ghi số chia cho $4$ dư $2$\""
+   },
+   {
+    "nhan": "e",
+    "hoi": "\"Lấy được quả bóng ghi số là số chính phương\""
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004217",
+  "loai": "tu_luan",
+  "dan": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn $200$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có bao nhiêu cách viết ngẫu nhiên một số tự nhiên như vậy?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của mỗi biến cố sau:\n– “Số tự nhiên được viết ra là số chia hết cho $2$ và $5$”\n– “Số tự nhiên được viết ra là số tròn trăm”\n– “Số tự nhiên được viết ra là bình phương của một số tự nhiên”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005259",
+  "loai": "tu_luan",
+  "dan": "Trong một chiếc hộp có $12$ tấm thẻ giống nhau được đánh số $1;\\ 2;\\ 3;\\ \\ldots;\\ 12$. Bạn Bình rút ngẫu nhiên $1$ tấm thẻ từ trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có bao nhiêu kết quả có thể?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất để bạn Bình rút được tấm thẻ ghi số nguyên tố."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003184",
+  "loai": "tu_luan",
+  "dan": "Một hộp có $10$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $11;12;13;14;15;\\ldots;20$, hai thẻ khác nhau thì ghi số khác nhau.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tất cả các kết quả có thể xảy ra khi rút ngẫu nhiên một thẻ trong hộp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của mỗi biến cố sau:\n“Số xuất hiện trên thẻ được rút ra là số chia hết cho $4$”;\n“Số xuất hiện trên thẻ được rút ra là số nguyên tố”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003261",
+  "loai": "tu_luan",
+  "dan": "Một hộp có $25$ tấm thẻ cùng loại được đánh số lần lượt là $1;2;3;\\ldots;25$. Hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra là số có hai chữ số có tổng bằng $5$\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004077",
+  "loai": "tu_luan",
+  "dan": "Viết ngẫu nhiên một số tự nhiên lớn hơn $9$ và nhỏ hơn $200$. Tính xác suất của mỗi biến cố sau:",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "\"Số tự nhiên được viết ra là số chia hết cho $2$ và $5$\""
+   },
+   {
+    "nhan": "2",
+    "hoi": "\"Số tự nhiên được viết ra là bình phương của một số tự nhiên\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004028",
+  "loai": "tu_luan",
+  "dan": "Một cái hộp có $36$ chiếc thẻ cùng loại, mỗi thẻ ghi một trong các số $1;2;3;4;\\ldots;36$; hai thẻ khác nhau thì ghi hai số khác nhau. Lấy ngẫu nhiên một thẻ trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất của biến cố: \"Số xuất hiện trên thẻ là số chia hết cho $5$\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố: \"Số xuất hiện trên thẻ là số chia $6$ dư $1$\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005114",
+  "loai": "tu_luan",
+  "dan": "Viết ngẫu nhiên một số tự nhiên có hai chữ số lớn hơn $20$ và nhỏ hơn $30$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Gọi $A$ là tập hợp gồm các kết quả có thể xảy ra đối với số tự nhiên có hai chữ số lớn hơn $20$ và nhỏ hơn $30$. Tính số phần tử của tập hợp $A$?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố: “Số tự nhiên được viết ra là số nguyên tố”"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-7",
+  "loai": "tu_luan",
+  "dan": "Một hộp có 20 quả bóng cùng loại, mỗi quả bóng được ghi một trong các số 21; 22; 23; 24; 25; …; 40 hai quả bóng khác nhau thì ghi số khác nhau.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp M tất cả các kết quả có thể xảy ra đối với số được ghi trên quả bóng khi lấy ngẫu nhiên một quả bóng trong hộp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của mỗi biến cố sau:\nA: “Số xuất hiện trên quả bóng được lấy ra là số chia hết cho 3”\nB: “Số xuất hiện trên quả bóng được lấy ra là số nguyên tố”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-9",
+  "loai": "tu_luan",
+  "dan": "Danh sách tham dự kì thi “Hùng biện về bạo lực học đường” của lớp 8A có 10 bạn được xếp theo thứ tự từ 1 đến 10. Bạn Hùng đứng ở vị trí thứ 8 trong danh sách đó. Cô giáo chọn ngẫu nhiên 1 bạn làm đội trưởng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất của biến cố “Số thứ tự của học sinh được chọn ra làm đội trưởng là số chia hết cho 3”"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố “Số thứ tự của học sinh được chọn ra làm đội trưởng là số lớn hơn số thứ tự của bạn Hùng."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-9",
+  "loai": "tu_luan",
+  "dan": "Một chiếc hộp có 10 tấm thẻ cùng loại được đánh số từ 1 đến 10. Chọn ngẫu nhiên 1 thẻ trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất của biến cố “Số trên thẻ được rút ra là số chia hết cho 2”"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Có bao nhiêu phần trăm rút được thẻ ghi số là lập phương của một số tự nhiên?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003806",
+  "loai": "tu_luan",
+  "dan": "Gieo một con xúc xắc cân đối. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$: “Số chấm xuất hiện trên con xúc xắc khác 6”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B$: “Số chấm xuất hiện trên con xúc xắc bé hơn 3”."
+   },
+   {
+    "nhan": "c",
+    "hoi": "$C$: “Số chấm xuất hiện trên con xúc xắc lớn hơn 2”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003482",
+  "loai": "tu_luan",
+  "dan": "Gieo đồng thời $2$ con xúc xắc, tính xác suất của mỗi biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tổng số chấm xuất hiện trên $2$ con xúc xắc từ $10$ trở lên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổng số chấm xuất hiện trên $2$ con xúc xắc chia hết cho $3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tổng số chấm xuất hiện trên $2$ con xúc xắc là một số nguyên tố."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Hiệu số chấm xuất hiện trên $2$ con xúc xắc lớn hơn $4$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004390",
+  "loai": "tu_luan",
+  "dan": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "\"Mặt xuất hiện của xúc xắc có số chấm là hợp số\"."
+   },
+   {
+    "nhan": "2",
+    "hoi": "\"Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho $2$\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004399",
+  "loai": "tu_luan",
+  "dan": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "\"Mặt xuất hiện của xúc xắc có số chấm là số nhỏ hơn $4$\"."
+   },
+   {
+    "nhan": "2",
+    "hoi": "\"Mặt xuất hiện của xúc xắc có số chấm là số chẵn\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003955",
+  "loai": "tu_luan",
+  "dan": "Gieo ngẫu nhiên một con xúc xắc cân đối và đồng chất. Hãy tính:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất của biến cố \"Mặt xuất hiện của xúc xắc có số chấm nhỏ hơn $5$\""
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố \"Mặt xuất hiện của xúc xắc có số chấm chia cho $3$ dư $1$\""
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003805",
+  "loai": "tu_luan",
+  "dan": "Một tấm bìa cứng hình tròn được chia thành 12 hình quạt bằng nhau và đánh số $1,2,3,\\ldots,11,12$. Được gắn vào trục quay có mũi tên cố định ở tâm. Quay tấm bìa xem mũi tên chỉ vào hình quạt nào khi tấm bìa dừng lại. Tính xác suất của các biến cố sau.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$: “Mũi tên chỉ vào hình quạt ghi số nguyên tố”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B$: “Mũi tên chỉ vào hình quạt ghi số chính phương”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003559",
+  "loai": "tu_luan",
+  "dan": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số nhỏ hơn 6.\""
+   },
+   {
+    "nhan": "b",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số chia 4 dư 2.\""
+   },
+   {
+    "nhan": "c",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số là bội của 3.\""
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003423",
+  "loai": "tu_luan",
+  "dan": "Một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số nhỏ hơn 3\";"
+   },
+   {
+    "nhan": "b",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số nhỏ hơn 5\";"
+   },
+   {
+    "nhan": "c",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số là ước của 6\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003936",
+  "loai": "tu_luan",
+  "dan": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần ngẫu nhiên, giả sử kim chỉ dừng lại khi quay vào $1$ trong các ô chứa số.\nTính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số nhỏ hơn $3$\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số nguyên tố\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số là ước của $8$\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002909",
+  "loai": "tu_luan",
+  "dan": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1;2;3;4;5;6;7;8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Tính xác suất của mỗi biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$: “Mũi tên chỉ vào hình quạt ghi số nhỏ hơn $3$”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B$: “Mũi tên chỉ vào hình quạt ghi số nguyên tố”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004017",
+  "loai": "tu_luan",
+  "dan": "Hình vẽ dưới đây mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố $B$: \"Chiếc kim chỉ vào hình quạt ghi số chẵn\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất của biến cố $C$: \"Chiếc kim chỉ vào hình quạt ghi số chia cho $3$ dư $1$\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003970",
+  "loai": "tu_luan",
+  "dan": "Một đĩa tròn bằng bìa cứng được chia làm mười phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm xác suất ngẫu nhiên cho biến cố \"Chiếc kim chỉ vào hình quạt ghi số chẵn\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm xác suất ngẫu nhiên cho biến cố \"Chiếc kim chỉ vào hình quạt ghi số nguyên tố\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002971",
+  "loai": "tu_luan",
+  "dan": "Hình 5 mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố $B$: \"Chiếc kim chỉ vào hình quạt ghi số nhỏ hơn $3$\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất của biến cố $C$: \"Chiếc kim chỉ vào hình quạt ghi số là ước của $8$\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002935",
+  "loai": "tu_luan",
+  "dan": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần ngẫu nhiên.\nTính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số lớn hơn $3$\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số nguyên tố\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "\"Mũi tên chỉ vào hình quạt ghi số là ước của $10$\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-7",
+  "loai": "tu_luan",
+  "dan": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp M gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố A: “Chiếc kim chỉ vào hình quạt ghi số lẻ”."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất của biến cố B: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho 3”.\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau ghi các số 1 đến 8 theo chiều kim đồng hồ bắt đầu từ quạt phía trên bên phải; kim gắn ở tâm.]"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-9",
+  "loai": "tu_luan",
+  "dan": "Một đĩa hình tròn bằng bìa cứng được chưa thành 8 phần bằng nhau và ghi các số: 1; 2; 3;...; 8. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay tròn một lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất của biến cố: “Mũi tên chỉ vào hình quạt ghi số chia hết cho 3”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố: “Số xuất hiện trên thẻ là số chia 3 dư 2”.\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau ghi các số 1 đến 8 theo chiều kim đồng hồ bắt đầu từ quạt phía trên bên phải; kim gắn ở tâm.]"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-7",
+  "loai": "tu_luan",
+  "dan": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp M gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố B: “Chiếc kim chỉ vào hình quạt ghi số lớn hơn 5”."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất của biến cố C: “Chiếc kim chỉ vào hình quạt ghi số là ước của 6”.\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau ghi các số 1 đến 8 theo chiều kim đồng hồ bắt đầu từ quạt phía trên bên phải (1, 2, 3, 4, 5, 6, 7, 8); kim gắn ở tâm.]"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003479",
+  "loai": "tu_luan",
+  "dan": "Một túi đựng các quả cầu có kích cỡ giống nhau, khác nhau về màu, trong đó có $25$ quả màu đỏ, $40$ quả màu tím, $12$ quả màu vàng, $10$ quả màu trắng và $15$ quả màu đen. Lấy ngẫu nhiên một quả cầu trong túi. Tính xác suất để:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lấy được quả màu đỏ."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lấy được quả màu tím hoặc vàng."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lấy được quả không phải màu đen."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003480",
+  "loai": "tu_luan",
+  "dan": "Trong một nhóm đi cắm trại có $16$ học sinh lớp 8A ($10$ nam, $6$ nữ) và $14$ học sinh lớp 8B ($7$ nam, $7$ nữ). Chọn ngẫu nhiên một học sinh trong nhóm. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$: \"Chọn được học sinh nữ\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B$: \"Chọn được học sinh nam lớp 8A\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "$C$: \"Chọn được học sinh nữ lớp 8B\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004448",
+  "loai": "tu_luan",
+  "dan": "Bác Hà còn một miếng đất trống để trồng cây gồm có $8$ loại cây cho bác trồng: Cây ngô; Cây chè; Cây cao cao; Cây cao su; Cây sắn; Cây cà phê; Cây điều; Cây củ cải đường. Mảnh đất này chỉ trồng đúng $1$ loại cây. Chọn ra ngẫu nhiên một cây trong các cây trên.\nTính xác suất mỗi biến cố sau :",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "“Cây được chọn ra là cây lương thực”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "“Cây được chọn ra là cây công nghiệp”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003628",
+  "loai": "tu_luan",
+  "dan": "Nhà Điệp ở Ninh Bình có nuôi một đàn dê. Trong đàn 45 con gồm 15 con dê đen, 18 con dê xám, còn lại là dê nâu. Mỗi buổi sáng, Điệp thường ra của chuồng để lùa dê ra trang trại. Điệp mở một cánh cửa để dễ kiểm đếm từng con dê đi ra khỏi chuồng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất của biến cố: \"Con dê đi ra đầu tiên là màu đen\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của biến cố: \"Con dê đi ra đầu tiên là màu xám\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất của biến cố: \"Con dê đi ra đầu tiên không phải là màu xám\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003629",
+  "loai": "tu_luan",
+  "dan": "Một trung tâm du học xuất khẩu ra nước ngoài gồm có 60 học sinh, trong đó có 25 học sinh học tiếng Trung, 25 học sinh học tiếng Nhật, 10 học sinh học tiếng Hàn. Chọn ngẫu nhiên một học sinh từ trung tâm đó. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "\"Học sinh được chọn học tiếng Trung\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "\"Học sinh được chọn học tiếng Nhật\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "\"Học sinh được chọn học tiếng Hàn\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003630",
+  "loai": "tu_luan",
+  "dan": "Phút thứ 40 trong một trận bóng đá của trường, đội bóng lớp 10A được hưởng một quả đá penalty do cầu thủ đội bạn để bóng chạm tay trong vòng cấm địa. Đang có 11 người thi đấu trên sân với 2 tiền đạo, 4 tiền vệ, 4 hậu vệ và 1 thủ môn. Huấn luyện viên lựa chọn ngẫu nhiên một cầu thủ để thực hiện sút phạt. Tính xác suất để:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Cầu thủ được chọn là một hậu vệ."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cầu thủ được chọn là một tiền đạo."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cầu thủ được chọn không phải là thủ môn và hậu vệ."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003814",
+  "loai": "tu_luan",
+  "dan": "Trong một lớp học có $15$ bạn học sinh lớp $8A$ (gồm $8$ nam và $7$ nữ) và $12$ bạn học sinh lớp $8B$ (gồm $5$ nam và $7$ nữ). Chọn ngẫu nhiên một học sinh trong phòng làm nhiệm vụ trực nhật. Tính xác suất của biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "\"Chọn được một học sinh nữ\""
+   },
+   {
+    "nhan": "b",
+    "hoi": "\"Chọn được một học sinh nam\""
+   },
+   {
+    "nhan": "c",
+    "hoi": "\"Chọn được một học sinh nam lớp $8B$\""
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003706",
+  "loai": "tu_luan",
+  "dan": "Lớp $8A$ có $44$ học sinh, trong đó có $32$ bạn học lực giỏi, $8$ bạn học lực khá còn lại là đạt. Cô giáo gọi ngẫu nhiên một bạn lên bảng làm bài. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "A: \"Bạn được gọi là bạn có học lực giỏi\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "B: \"Bạn được gọi là bạn có học lực đạt\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003707",
+  "loai": "tu_luan",
+  "dan": "Một hộp phấn màu có $10$ viên phấn cùng kích thước trong đó có $3$ viên màu vàng, $3$ viên màu đỏ, $2$ viên màu xanh dương và $2$ viên màu xanh lá. Cô giáo lấy ngẫu nhiên một viên phấn trong hộp. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Cô giáo lấy được viên phấn màu vàng."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cô giáo lấy được viên phấn màu đỏ hoặc màu xanh dương."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cô giáo không lấy được viên phấn màu xanh lá."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003920",
+  "loai": "tu_luan",
+  "dan": "Câu lạc bộ tiếng Anh có tổng số thành viên là 35 người. Tỉ lệ thành viên nữ của câu lạc bộ là 60%.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Gặp ngẫu nhiên 1 thành viên của câu lạc bộ, tính xác suất để thành viên đó là nữ."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Em có nhận xét gì về tỉ lệ thành viên nữ và xác suất trên?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003175",
+  "loai": "tu_luan",
+  "dan": "Một hộp chứa $52$ viên bi gồm: $12$ viên bi xanh, $18$ viên bi đỏ và $22$ viên bi vàng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên $1$ viên bi từ hộp. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$: \"Viên bi lấy ra có màu đỏ\""
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B$: \"Viên bi lấy ra có màu xanh hoặc vàng\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003142",
+  "loai": "tu_luan",
+  "dan": "Một chiếc hộp kín chứa $50$ quả bóng có cùng kích thước và khối lượng, trong đó có $15$ quả bóng màu đỏ, $25$ quả bóng màu xanh, phần còn lại là quả bóng màu vàng. Lấy ngẫu nhiên một quả bóng từ trong hộp. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$: “Quả bóng lấy ra có màu xanh”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B$: “Quả bóng lấy ra có màu vàng”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-8",
+  "loai": "tu_luan",
+  "dan": "Một hộp chứa 36 viên bi gồm: 12 viên bi xanh, 6 viên bi đỏ và 18 viên bi vàng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên 1 viên bi từ hộp. Tính xác suất của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$: “Viên bi lấy ra có màu xanh”"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B$: “Viên bi lấy ra có màu đỏ hoặc vàng”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003132",
+  "loai": "tu_luan",
+  "dan": "Ban tổ chức của một giải đấu bóng đá quốc tế phân loại các câu lạc bộ bóng đá tham gia theo quốc gia. Kết quả được ghi lại trong bảng sau (mỗi dòng ghi quốc gia và tên các câu lạc bộ của quốc gia đó):\nAnh: Manchester United; Watford; Reading.\nPháp: Marseille; AS Monaco.\nTây Ban Nha: Valencia; Mallorca; Sevilla.\nMỹ: LA Galaxy; Inter Miami.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chọn ngẫu nhiên một câu lạc bộ trong số các câu lạc bộ tham gia giải đấu. Tính xác suất của biến cố “Câu lạc bộ được chọn đến từ Tây Ban Nha”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chọn ngẫu nhiên hai câu lạc bộ trong số các câu lạc bộ tham gia giải đấu để tạo thành một cặp đấu. Tính xác suất của biến cố “Hai câu lạc bộ được chọn đến từ hai quốc gia khác nhau”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003631",
+  "loai": "tu_luan",
+  "dan": "Thành phố A đã thống kê lại số phương tiện gây tai nạn giao thông như sau: ô tô gây $43$ vụ, xe máy gây $187$ vụ, xe đạp gây $11$ vụ, phương tiện khác gây $9$ vụ.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của phương tiện gây ra là xe máy."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của phương tiện gây ra không phải ô tô."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004691",
+  "loai": "tu_luan",
+  "dan": "Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của đồng xu là mặt N\" trong mỗi trường hợp sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tung một đồng xu $25$ lần liên tiếp, có $10$ lần xuất hiện mặt N."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tung một đồng xu $60$ lần liên tiếp có $33$ lần xuất hiện mặt S."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004692",
+  "loai": "tu_luan",
+  "dan": "",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Gieo một con xúc xắc $45$ lần liên tiếp, có $15$ lần xuất hiện mặt $1$ chấm. Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của xúc xắc là mặt $1$ chấm\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gieo một con xúc xắc $28$ lần liên tiếp, có $16$ lần xuất hiện mặt $4$ chấm. Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của xúc xắc là mặt $4$ chấm\"."
+   }
+  ]
+ }
+]

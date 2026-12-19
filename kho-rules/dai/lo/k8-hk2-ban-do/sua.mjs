@@ -1,3 +1,4 @@
+// LỊCH SỬ: 23 mục của lượt 1, chạy với cay.json bản cũ (commit 0e1de5fe). Lượt 2 dùng quyet.mjs.
 // Danh sách chỗ nên sửa của bản đồ Đại 8 HK2 (Claude viết) ⇒ sua.json. Số câu, số đề trong "căn cứ" ({n}, {d}) đếm từ danh sách mã, không gõ tay.
 import { readFileSync, writeFileSync } from 'node:fs'
 const J = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), 'utf8')), C = new Map(J('../k8-hk2-loc-trung/cau-loc.json').map((c) => [c.ma_cau, c]))

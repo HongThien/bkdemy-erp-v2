@@ -1,0 +1,819 @@
+[
+ {
+  "ma_cau": "T1080000003160",
+  "loai": "tu_luan",
+  "dan": "Trong các phương trình sau, phương trình nào là phương trình bậc nhất?",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$x+2=0$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$0x-3=0$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "$4-x=0$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004459",
+  "loai": "tu_luan",
+  "dan": "Kiểm tra xem $x=3$ có là nghiệm của mỗi phương trình bậc nhất sau hay không?",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$-3x+9=0$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$8x-16=0$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "$x+3=0$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-8",
+  "loai": "tu_luan",
+  "dan": "Giải các phương trình sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$3x - 1 = 5$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$x(x+5) - 3x = (x+4)(x-4)$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-8",
+  "loai": "tu_luan",
+  "dan": "Giải các phương trình sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$3 + 5x = x - 7$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$1 - (11x + 7) = 2(8 - 3x)$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "$\\dfrac{2x+1}{3} - \\dfrac{x-4}{15} = \\dfrac{x+7}{5}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-7",
+  "loai": "tu_luan",
+  "dan": "Giải các phương trình sau",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$3x - 36 = 0$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$3(x-2) = 6(2x-1) + 54$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "$\\dfrac{x+2}{3} = \\dfrac{3x-1}{4} - 1$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-2",
+  "loai": "tu_luan",
+  "dan": "Giải các phương trình sau.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$4x - 7 = 0$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$x^2 + 5x - 6 = x(x+2)$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "$\\dfrac{x-2}{6} + \\dfrac{x+3}{18} = \\dfrac{5+2x}{3}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-6",
+  "loai": "tu_luan",
+  "dan": "Giải phương trình :",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$3(x-1) + 2 = x + 5$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$\\dfrac{2x-1}{4} - \\dfrac{x-2}{3} = \\dfrac{x+5}{12}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004481",
+  "loai": "tu_luan",
+  "dan": "Cho phương trình $(m^2+2m+3)x-6=0$ ($m$ là tham số)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm giá trị của $m$ để phương trình có nghiệm duy nhất, tìm nghiệm duy nhất theo $m$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm giá trị của $m$ để phương trình nhận $x=2$ là một nghiệm."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giá trị của $m$ để phương trình có nghiệm $x$ duy nhất đạt giá trị lớn nhất."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005023",
+  "loai": "tu_luan",
+  "dan": "Một người đi xe máy từ $A$ đến $B$ với vận tốc $50$ km/h. Lúc đi từ $B$ về $A$, người đó đi với vận tốc $40$ km/h. Biết thời gian về nhiều hơn thời gian đi là $1$ giờ. Tính quãng đường từ $A$ đến $B$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Gọi quãng đường từ $A$ đến $B$ là $x$ (km). Điều kiện $x>0$. Hãy viết biểu thức biểu thị thời gian xe máy đi từ $A$ đến $B$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hãy viết biểu thức biểu thị thời gian xe máy đi từ $B$ về $A$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Viết phương trình biểu diễn mối quan hệ về thời gian xe máy đi từ $A$ đến $B$ và thời gian xe máy đi từ $B$ về $A$, giải phương trình và kết luận."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De3-3",
+  "loai": "tu_luan",
+  "dan": "Một người dự định xe máy từ A đến B với vận tốc x km/h. Lúc về, do thời tiết xấu nên người đó đã đi với vận tốc kém hơn lúc đi là 10 km/h, nên thời gian lúc về nhiều hơn thời gian lúc đi là 30 phút. Nếu gọi vận lúc về mà người đó đã di chuyển là y km/h.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Hãy biểu diễn y theo x ?"
+   },
+   {
+    "nhan": "2",
+    "hoi": "Nếu lúc đi người đó di chuyển với vận tốc 50 km/h, khi đó hãy tính độ dài quãng đường s từ A đến B ?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003522",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số: $y=f(x)=-2x+3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính $f(0)$; $f\\left(\\dfrac{1}{2}\\right)$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị của hàm số trên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003744",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=f(x)=5-2x$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính $f(2)$; $f(-1)$; $f(0)$; $f(3)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm giá trị của $x$ khi $f(x)=5$; $f(x)=3$; $f(x)=-1$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005010",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số: $y=f(x)=2x+3$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của hàm số trên tại $x=1$; $x=-2$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị hàm số $y=f(x)=2x+3$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003796",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=(m-1)x+2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Với những giá trị nào của $m$ thì hàm số đã cho là hàm số bậc nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$, biết đồ thị hàm số đã cho đi qua điểm $(1;-2)$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Với giá trị $m$ tìm được ở câu b, hãy vẽ đồ thị của hàm số đã cho."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003801",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=(3-m)x+2m-3$. Tìm các giá trị của $m$ để đồ thị của hàm số đã cho là:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đường thẳng đi qua điểm $N(-1;2)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường thẳng cắt đường thẳng $y=x+2$ tại một điểm nằm trên trục tung."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003540",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=(m-3)x+5$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác định giá trị của $m$ để hàm số đi qua điểm $A(1;2)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xác định giá trị của $m$ để đồ thị của hàm số đi qua điểm $B(-1;2)$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Vẽ đồ thị của hai hàm số ứng với giá trị của $m$ tìm được ở câu a), b) trên cùng một mặt phẳng toạ độ $Oxy$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003517",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=(2m-1)x-m+2$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm $m$ để đồ thị hàm số đi qua điểm $A(1;-1)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Với $m$ tìm được ở câu a, vẽ đồ thị hàm số."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004506",
+  "loai": "tu_luan",
+  "dan": "",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Biết đồ thị hàm số $y=ax+3$ đi qua $M(2;11)$. Tìm hệ số $a$ ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết khi $x=3$ thì hàm số $y=2x+b$ có giá trị bằng $8$. Tìm hệ số $b$?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004507",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=(m-2)x+3$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm $m$ để đồ thị hàm số đi qua điểm $A(1;2)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$ để đồ thị hàm số song song với đường thẳng: $y=x$. Vẽ đồ thị với $m$ tìm được."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm tọa độ giao điểm của đồ thị vừa vẽ ở câu b với đường thẳng $y=2x+1$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004519",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=(m+2)x+3$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm $m$ để đồ thị hàm số đi qua điểm $A(1;2)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$ để đồ thị hàm số song song với đường thẳng: $y=4x$. Vẽ đồ thị với $m$ tìm được."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003595",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=(m-3)x+5$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác định giá trị của $m$ để hàm số đi qua điểm $A(1;2)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị của hàm số ứng với giá trị của $m$ tìm được ở câu trên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004328",
+  "loai": "tu_luan",
+  "dan": "Trong mặt phẳng tọa độ $Oxy$, cho hàm số $y=2x-1$ có đồ thị là đường thẳng $(d)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Trong các điểm: $A(-2;-5)$, $B(0;1)$, $C\\left(\\dfrac{-3}{2};2\\right)$, điểm nào thuộc đồ thị của hàm số đã cho?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường thẳng $(d)$ đi qua điểm $M$ có hoành độ là $-1$. Tìm tung độ của điểm $M$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đường thẳng $(d)$ đi qua điểm $N$ có tung độ là $3$. Tìm hoành độ của điểm $N$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm tọa độ điểm $P(a;b)$ thuộc đường thẳng $(d)$, biết $|a-1|=2$ và $P$ nằm bên phải trục tung."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003204",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $(d)$: $y=(m+1)x-1$ có đồ thị là đường thẳng $(d)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm $m$ để đường thẳng $(d)$ đi qua điểm $A(2;3)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị của hàm số với $m$ tìm được ở câu a."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003212",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất có đồ thị là đường thẳng $(d)$: $y=(2m-1)x+3$ với $m\\ne\\dfrac{1}{2}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm giá trị của $m$ biết đường thẳng $(d)$ đi qua điểm $A(1;4)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Với giá trị $m$ vừa tìm được ở câu a, hãy vẽ đồ thị hàm số đó."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003014",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=(m-2)x+1-2m$, trong đó $m$ là tham số.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm $m$ để đồ thị hàm số đi qua điểm $A(1;-2)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị hàm số với $m$ vừa tìm được."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-3",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất có đồ thị là đường thẳng $(d): y = (2m-3)x + 2$ với $m \\ne \\dfrac{3}{2}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm giá trị của $m$ biết đường thẳng $(d)$ đi qua điểm $M(1;3)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Với giá trị m vừa tìm được ở câu a, hãy vẽ đồ thị hàm số đó."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003797",
+  "loai": "tu_luan",
+  "dan": "Cho các đường thẳng:\n$(d_1)$: $y=2x-4$; $(d_2)$: $y=-2x+1$; $(d_3)$: $y=-2x+2$; $(d_4)$: $y=-x$; $(d_5)$: $y=3+2(x-1)$; $(d_6)$: $y=4x-5(x+2)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy chỉ ra các cặp đường thẳng song song với nhau và các cặp đường thẳng cắt nhau trong các đường thẳng trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ các cặp đồ thị hàm số song song trên cùng một mặt phẳng toạ độ."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003915",
+  "loai": "tu_luan",
+  "dan": "Hãy chỉ ra các cặp đường thẳng song song với nhau và các cặp đường thẳng cắt nhau trong các đường thẳng sau.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$y=2x-4$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$y=-2x+1$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "$y=-2x+2$"
+   },
+   {
+    "nhan": "d",
+    "hoi": "$y=-x$"
+   },
+   {
+    "nhan": "e",
+    "hoi": "$y=3+2(x-1)$"
+   },
+   {
+    "nhan": "g",
+    "hoi": "$y=4x-5(x+2)$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003798",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=mx-5$ ($m\\ne0$) và $y=(2m+1)x+3$ ($m\\ne-\\dfrac{1}{2}$). Tìm các giá trị của $m$ để đồ thị của hai hàm số là:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hai đường thẳng song song với nhau."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hai đường thẳng cắt nhau."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003536",
+  "loai": "tu_luan",
+  "dan": "Cho hai đường thẳng $y=2x+3m$ và $y=(2m+1)x+2m-3$. Tìm điều kiện của $m$ để:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hai đường thẳng cắt nhau."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hai đường thẳng song song với nhau."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hai đường thẳng trùng nhau."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003560",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=(m-1)x-2m+3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ đồ thị hàm số với $m=2$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$ để đồ thị hàm số song song với đường thẳng $y=2x+3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $m$ để đồ thị hàm số cắt đường thẳng $y=2x+3$ tại điểm có hoành độ bằng $-1$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003387",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=x+2$ có đồ thị là $(d_1)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ đồ thị $(d_1)$ của hàm số trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi đồ thị của hàm số bậc nhất $y=(3-2m)x+1$ là $(d_2)$. Xác định $m$ để $(d_2)\\parallel(d_1)$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $m$ để giao điểm của đường thẳng $(d_1)$ và $(d_2)$ thuộc đường thẳng $y=5x-2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003390",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=(m+2)x+3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm $m$ để đồ thị của hàm số song song với đường thẳng $y=-x$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị hàm số với giá trị $m$ vừa tìm được ở câu a."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giao điểm $A$ của đồ thị hàm số tìm được ở câu a và đồ thị hàm số $y=x+1$. Tính diện tích của $\\triangle OAB$ trong đó $B$ là giao điểm của đồ thị hàm số $y=x+1$ với trục $Ox$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003601",
+  "loai": "tu_luan",
+  "dan": "Cho hai đường thẳng $y=3x+m-1$ và $y=(m^2-1)x+2m-3$. Tìm điều kiện của $m$ để:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hai đường thẳng cắt nhau."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hai đường thẳng song song với nhau."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hai đường thẳng trùng nhau."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003750",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=(m+2)x+3$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm $m$ để đồ thị của hàm số song song với đường thẳng $y=-x$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị hàm số với giá trị $m$ vừa tìm được ở câu a."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004330",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=(2m-1)x+3-m$ có đồ thị là đường thẳng $d$. Xác định giá trị của $m$ để đường thẳng $d$ thỏa mãn điều kiện sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đi qua gốc tọa độ."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Song song với đường thẳng $y=2x+1$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cắt đường thẳng $(d_1)$: $y=3-2x$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Cắt trục hoành tại điểm $A$ có hoành độ là $2$."
+   },
+   {
+    "nhan": "e",
+    "hoi": "Cắt đường thẳng $(d_2)$: $y=x-1$ tại điểm $B$ có hoành độ là $-1$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003258",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=2x+4$ có đồ thị là đường thẳng $(d)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ đồ thị hàm số."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xác định đường thẳng $(d_1)$: $y=ax+5$ biết $(d)$ và $(d_1)$ là hai đường thẳng song song."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003945",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=x+3$ có đồ thị là đường thẳng $(d)$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Vẽ đồ thị $(d)$ của hàm số đã cho."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Xác định $m$ để đường thẳng $(d')$: $y=(3-2m)x+2$ song song với đường thẳng $(d)$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Với giá trị $m$ vừa tìm được, gọi $A$ và $B$ là giao điểm của $(d')$ với các trục $Ox$, $Oy$. Khi đó $\\triangle OAB$ là tam giác gì? Vì sao?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004035",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $(d)$: $y=x+2$.\nCho hàm số $(d')$: $y=(2m+1)x-2$ $\\left(m\\ne-\\dfrac{1}{2}\\right)$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Vẽ đồ thị hàm số $(d)$: $y=x+2$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Tìm $m$ để $(d')$ song song với $(d)$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004059",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $(d)$: $y=x+3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ đồ thị hàm số $(d)$: $y=x+3$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$ để $(d')$: $y=(m+1)x-2$, $(m\\ne-1)$ song song với $(d)$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm hệ số $a$, $b$ của hàm số $y=ax+b$ $(a\\ne0)$ biết đồ thị hàm số có hệ số góc bằng $2$ và đi qua điểm $A(1;5)$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-9",
+  "loai": "tu_luan",
+  "dan": "",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ đồ thị của hàm số $y = x + 3$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$ để đường thẳng $y = (m-3)x + 5$ song song với đường thẳng $y = x + 3$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-7",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số (d): $y=x+5$\nCho hàm số (d’): $y=(3m+1)x-2\\ \\left(m\\ne \\dfrac{-1}{3}\\right)$",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Vẽ đồ thị hàm số (d): $y=x+5$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Tìm $m$ để (d’) song song với (d)"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-7",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số (d): $y=x+6$\nCho hàm số (d’): $y=(3m-5)x-2\\ \\left(m\\ne \\dfrac{5}{3}\\right)$",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Vẽ đồ thị hàm số (d): $y=x+6$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Tìm $m$ để (d’) song song với (d)"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-2",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số (d): $y=x+2$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ đồ thị hàm số (d): $y=x+2$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$ để (d’): $y=(m+3)x-5,\\ (m\\ne -3)$ song song với (d)"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm hệ số $a, b$ của hàm số $y=ax+b\\ (a\\ne 0)$ biết đồ thị hàm số có hệ số góc bằng 5 và đi qua điểm $A(-1;3)$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-TM12848-1",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=2x-1$ có đồ thị là đường thẳng $d$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Trong các điểm $A(-2;-3)$, $B(0;-1)$, $C(-1;3)$, điểm nào thuộc đồ thị của hàm số?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị hàm số trên."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi đường thẳng $d'$ là đồ thị của hàm bậc nhất $y=(1-m)x+2$. Xác định $m$ để đường thẳng $d$ song song với đường thẳng $d'$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003558",
+  "loai": "tu_luan",
+  "dan": "Cho các hàm số bậc nhất $(d_1)$: $y=(m-1)x+n-3$ và $(d_2)$: $y=2x-1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác định hàm số $(d_1)$, biết đường thẳng $(d_1)$ song song với đường thẳng $(d_2)$ và đi qua điểm $A(1;3)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đồ thị hàm số $(d_1)$ và $(d_2)$ trên cùng một hệ trục toạ độ $Oxy$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003512",
+  "loai": "tu_luan",
+  "dan": "Cho đồ thị hàm số bậc nhất $(d)$: $y=mx+2m-1$ ($m\\ne0$)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ đường thẳng $(d)$ trên mặt phẳng tọa độ với $m=-1$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$ để đường thẳng $(d)$ đi qua điểm $B(1;2)$ và song song với đường thẳng $(d_1)$: $y=x+3$."
+   }
+  ]
+ }
+]

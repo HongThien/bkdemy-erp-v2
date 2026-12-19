@@ -109,6 +109,7 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 
 - Bản đồ đã dựng và đang dùng thật, nên việc này là **soát để sửa**, không dựng lại. Đọc bản đồ từ DB (`dai_bdm_*`); các tệp `kho-rules/dai/ban-do-moi-k*-hk2-de-xuat.md` chỉ là lịch sử.
 - Xếp từng câu vào dạng bằng **sổ phân dạng, hai bước chủ đề → dạng** (`spec-ban-do-toan.md` §3.4, §3.4b; sổ bốn khối đều đủ dạng, `kiem.mjs` sạch 19/12). Trộn câu đã có người gán để đo trạm xếp đúng bao nhiêu. Kết quả để ở tệp, chưa ghi DB.
+- ✅ **Bài nhiều ý xếp dạng theo TỪNG Ý** (Thùy 19/12: *"3 ý thì 3 dạng. Bài này sẽ thuộc kho cả 3"*): bài có mặt và được đếm ở dạng của mọi ý, không gộp cả bài về một dạng. Công cụ mẫu: `kho-rules/dai/lo/k8-hk2-ban-do/tach-y.mjs`, `brief-y.md`, `kiem-y.mjs`. Câu khó không có dạng hợp thì cho vào "Các bài toán nâng cao khác", không mở dạng riêng cho vài câu.
 - Trang đề xuất có: cây bốn tầng kèm số câu Hà Nội từng dạng (giữa kì, cuối kì, đề cương) và một câu thật mỗi dạng; rồi **danh sách chỗ nên sửa**, mỗi dòng ghi đang thế nào · sửa thành gì · căn cứ mấy câu · nút đồng ý / không:
   1. câu thật chưa có dạng ⇒ thêm dạng, nhóm hoặc chủ đề;
   2. dạng không có câu Hà Nội nào ⇒ giữ làm bước đệm để dạy, hay bỏ khỏi sách;

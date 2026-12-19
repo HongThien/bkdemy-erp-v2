@@ -1,0 +1,752 @@
+[
+ {
+  "ma_cau": "T1080000003632",
+  "loai": "tu_luan",
+  "dan": "Một hộp có 10 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số nguyên dương không vượt quá 10, hai thẻ khác nhau thì ghi hai số khác nhau. Lấy ngẫu nhiên một chiếc thẻ từ trong hộp, ghi lại số của thẻ lấy ra và bỏ lại thẻ đó vào hộp. Sau 48 lần lấy thẻ liên tiếp, thẻ ghi số 1 được lấy ra 12 lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của biến cố \"Thẻ lấy ra ghi số 1\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nêu mối liên hệ giữa xác suất thực nghiệm của biến cố \"Thẻ rút ra ghi số là hợp số\" với xác suất của biến cố đó khi số lần rút thẻ ngày càng lớn."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003243",
+  "loai": "tu_luan",
+  "dan": "Một hộp có $1$ quả bóng màu xanh, $1$ quả bóng màu đỏ, $1$ quả bóng màu vàng; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Hùng lấy ngẫu nhiên $1$ quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Trong $40$ lần lấy bóng liên tiếp, quả bóng màu xanh xuất hiện $12$ lần, quả bóng màu đỏ xuất hiện $17$ lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của biến cố: “Quả bóng lấy ra là quả bóng màu vàng”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Khi số lần lấy ra ngẫu nhiên một quả bóng ngày càng lớn thì xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu vàng” ngày càng gần với số thực nào?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-7",
+  "loai": "tu_luan",
+  "dan": "Một hộp có 1 quả bóng màu xanh, 1 quả bóng màu đỏ, 1 quả bóng màu vàng; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Hùng lấy ngẫu nhiên 1 quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Trong 45 lần lấy bóng liên tiếp, quả bóng màu xanh xuất hiện 13 lần, quả bóng màu vàng xuất hiện 18 lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của biến cố: “Quả bóng lấy ra là quả bóng màu đỏ”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Khi số lần lấy ra ngẫu nhiên một quả bóng ngày càng lớn thì xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu đỏ” ngày càng gần với số thực nào?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003477",
+  "loai": "tu_luan",
+  "dan": "Một cỗ máy gieo một xúc xắc cân đối, đồng chất $30$ lần liên tiếp, $5$ lần xuất hiện mặt $4$ chấm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của biến cố $A$: \"Mặt xuất hiện của xúc xắc là mặt $4$ chấm\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giả sử cỗ máy gieo xúc xắc $12000$ lần liên tiếp. Dự đoán số lần xuất hiện mặt $4$ chấm."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003553",
+  "loai": "tu_luan",
+  "dan": "Liên quan đến kỳ thi tuyển sinh vào lớp $10$ tại thành phố Hà Nội, Vnexpress.net đã lấy ý kiến độc giả cho câu hỏi \"Bạn muốn kỳ thi vào lớp $10$ có bao nhiêu môn?\" (thời gian từ $18/2$) và thu được kết quả như sau:\nBa môn (Toán, Văn, Ngoại ngữ): $82\\%$, $1485$ phiếu\nBốn môn (Toán, Văn, Ngoại ngữ và một môn thứ tư): $5\\%$, $90$ phiếu\nBốn môn (Toán, Văn, Ngoại ngữ và môn Tổ hợp): $13\\%$, $227$ phiếu",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất biến cố người cho ý kiến thi $4$ môn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Theo thống kê của Sở Giáo dục và Đào tạo Hà Nội, tính đến học kỳ II năm học $2021$-$2022$, toàn thành phố có $659$ trường trung học cơ sở với hơn $522000$ học sinh. Hãy ước tính số học sinh cho ý kiến thi $3$ môn trong đợt thi tuyển sinh vào $10$ dựa vào tỉ lệ trên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003422",
+  "loai": "tu_luan",
+  "dan": "Một công ty chế biến hạt điều đã thống kê các loại hạt điều thu hoạch được như sau:\nLoại hạt điều: Loại 1; Loại 2; Loại 3\nKhối lượng thu hoạch được: 1450; 2230; 1860",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy tính xác suất thực nghiệm của các biến cố sau (làm tròn kết quả đến chữ số thập phân thứ tư):\nA: \"Hạt điều đạt loại 1\";\nB: \"Hạt điều đạt loại 2 và loại 3\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Công ty lấy ngẫu nhiên 100 kg hạt điều chưa phân loại và tiến hành phân loại. Em hãy dự đoán xem có bao nhiêu kilôgam hạt điều loại 1?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003813",
+  "loai": "tu_luan",
+  "dan": "Một xạ thủ bắn $250$ viên đạn vào một mục tiêu và thấy có $155$ viên trúng đích.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của biến cố \"Xạ thủ bắn trúng mục tiêu\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giả sử xạ thủ chỉ bắn $200$ viên đạn, dự đoán xem xạ thủ bắn trúng bao nhiêu viên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003709",
+  "loai": "tu_luan",
+  "dan": "Bạn An làm thí nghiệm gieo $100$ hạt đậu và theo dõi số hạt nảy mầm sau $1$ ngày, $2$ ngày, $3$ ngày, $4$ ngày, $5$ ngày. Kết quả thu được như sau:\nSố ngày: $1$; $2$; $3$; $4$; $5$.\nSố hạt nảy mầm: $15$; $29$; $32$; $13$; $11$.\nNếu bạn An gieo $450$ hạt đậu, hãy dự đoán:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số hạt đậu sẽ nảy mầm sau $1$ ngày."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số hạt đậu sẽ nảy mầm sau ít nhất $3$ ngày."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số hạt đậu sẽ nảy mầm trong vòng $4$ ngày sau khi gieo hạt."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004365",
+  "loai": "tu_luan",
+  "dan": "Một xạ thủ bắn $200$ viên đạn vào một mục tiêu và thấy có $148$ viên trúng đích.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của biến cố \"Xạ thủ bắn trúng mục tiêu\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giả sử xạ thủ chỉ bắn $80$ viên đạn. Dự đoán xem xạ thủ bắn trúng bao nhiêu viên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003005",
+  "loai": "tu_luan",
+  "dan": "Hàng năm cứ đến dịp Tết, trường Lương Thế Vinh tổ chức chương trình Tết sẻ chia và trong đó có hoạt động gói bánh chưng truyền thống. Nhà trường muốn chọn một số học sinh tham gia gói bánh chưng cùng với các thầy cô giáo nên đã làm một cuộc khảo sát kỹ năng gói bánh chưng đối với $150$ học sinh của các lớp và thu được kết quả như sau:\nKỹ năng gói bánh | Thành thạo | Biết gói cơ bản | Không biết gói\nSố học sinh | 35 | 60 | 55\nChọn ngẫu nhiên một học sinh và gọi $A$ là biến cố: \"Học sinh đó biết gói bánh chưng (gói thành thạo hoặc gói cơ bản)\".",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số kết quả thuận lợi cho biến cố $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của biến cố $A$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Nếu khảo sát với $1400$ học sinh trong trường thì em dự đoán có khoảng bao nhiêu học sinh biết gói bánh chưng?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003992",
+  "loai": "tu_luan",
+  "dan": "Hàng năm cứ vào dịp cuối tháng 3, trường THCS & THPT Lương Thế Vinh tổ chức chương trình Đại hội Thể Thao. Nhà trường muốn chọn một số học sinh tham gia đội nòng cốt cho câu lạc bộ bóng rổ nên đã làm một cuộc khảo sát kỹ năng chơi bóng rổ đối với $150$ học sinh của các khối lớp và thu được kết quả như sau:\n$\\begin{array}{|c|c|c|c|}\\hline \\text{Kỹ năng chơi bóng} & \\text{Năng khiếu} & \\text{Chơi tốt} & \\text{Mới tập chơi} \\\\ \\hline \\text{Số học sinh} & 35 & 55 & 60 \\\\ \\hline\\end{array}$\nChọn ngẫu nhiên một học sinh và gọi $A$ là biến cố: \"Học sinh đó có kỹ năng chơi bóng rổ từ mức tốt trở lên (Năng khiếu hoặc chơi tốt)\".",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của biến cố $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nếu khảo sát với $1200$ học sinh trong trường thì em dự đoán có khoảng bao nhiêu học sinh có kỹ năng chơi bóng rổ từ mức tốt trở lên?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003551",
+  "loai": "tu_luan",
+  "dan": "Thống kê thời gian của $80$ chương trình quảng cáo trên đài truyền hình tỉnh $C$ cho kết quả như sau:\nTừ $0-19$ giây: $12$ chương trình\nTừ $20-39$ giây: $40$ chương trình\nTừ $40-59$ giây: $24$ chương trình\nTrên $60$ giây: $4$ chương trình\nTính xác suất thực nghiệm của các biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$: \"Chương trình quảng cáo của đài truyền hình tỉnh $C$ kéo dài trên $1$ phút\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B$: \"Chương trình quảng cáo của đài truyền hình tỉnh $C$ kéo dài trong khoảng từ $20$ đến $59$ giây\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003554",
+  "loai": "tu_luan",
+  "dan": "Thống kê số vụ tai nạn giao thông của tháng $9$ của một thành phố $A$ thu được kết quả như bảng sau:\nSố vụ tai nạn giao thông trong $1$ ngày: số ngày\n$0$ vụ: $4$ ngày\n$1$ vụ: $7$ ngày\n$2$ vụ: $9$ ngày\n$3$ vụ: $6$ ngày\n$4$ vụ: $2$ ngày\nTrên $4$ vụ: $2$ ngày",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất biến cố một ngày có ít hơn $3$ vụ tai nạn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất một ngày có nhiều hơn $3$ vụ tai nạn."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hãy dự đoán xem trong $3$ tháng $10$, $11$, $12$ tại thành phố $A$:\n- Có bao nhiêu ngày có nhiều nhất $3$ vụ tai nạn giao thông?\n- Có bao nhiêu ngày không xảy ra tai nạn giao thông?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003708",
+  "loai": "tu_luan",
+  "dan": "Đội cờ đỏ theo dõi và thống kê số học sinh đi học muộn mỗi ngày. Sau $2$ tháng theo dõi, kết quả thu được như sau:\nSố học sinh đi muộn: $0$; $1$; $2$; $3$; $4$; $5$; $6$.\nSố ngày tương ứng: $4$; $15$; $12$; $11$; $8$; $7$; $3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của biến cố A: \"Trong một ngày chỉ có $2$ học sinh đi học muộn\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của biến cố B: \"Trong một ngày có nhiều hơn $3$ học sinh đi học muộn\"."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm của biến cố C: \"Trong một ngày có nhiều nhất $2$ học sinh đi học muộn\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002919",
+  "loai": "tu_luan",
+  "dan": "Bạn An gieo một con xúc xắc $50$ lần liên tiếp và thống kê kết quả các lần gieo ở bảng sau:\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Mặt} & \\text{1 chấm} & \\text{2 chấm} & \\text{3 chấm} & \\text{4 chấm} & \\text{5 chấm} & \\text{6 chấm} \\\\ \\hline \\text{Số lần xuất hiện} & 10 & 8 & 6 & 12 & 4 & 10 \\\\ \\hline\\end{array}$\nTính xác suất thực nghiệm của biến cố:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "“Mặt xuất hiện của xúc xắc là mặt có số chấm là số lẻ”"
+   },
+   {
+    "nhan": "b",
+    "hoi": "“Mặt xuất hiện của xúc xắc là mặt có số chấm là số nguyên tố”"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002930",
+  "loai": "tu_luan",
+  "dan": "Gieo một con xúc xắc $6$ mặt $100$ lần được kết quả như sau:\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Mặt} & \\text{1 chấm} & \\text{2 chấm} & \\text{3 chấm} & \\text{4 chấm} & \\text{5 chấm} & \\text{6 chấm} \\\\ \\hline \\text{Số lần xuất hiện} & 16 & 14 & 17 & 15 & 19 & 19 \\\\ \\hline\\end{array}$\nHãy tính xác suất thực nghiệm của mỗi biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "“Gieo được mặt có $3$ chấm”"
+   },
+   {
+    "nhan": "b",
+    "hoi": "“Gieo được mặt có số lẻ chấm”."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-9",
+  "loai": "tu_luan",
+  "dan": "Bác bảo vệ theo dõi số khách đến cơ quan mỗi ngày trong một tháng. Kết quả thu được như bảng sau:\n\n| Số khách | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| Số ngày | 3 | 6 | 5 | 9 | 3 | 2 | 1 | 1 |",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Gọi $A$ là biến cố “Trong một ngày có từ 3 khách trở lên đến cơ quan”. Hỏi có bao nhiêu ngày biến cố $A$ xảy ra?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của biến cố $A$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-8",
+  "loai": "tu_luan",
+  "dan": "Bạn An gieo một con xúc xắc 40 lần liên tiếp và thống kê kết quả các lần gieo ở bảng sau:\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần xuất hiện | 8 | 10 | 6 | 2 | 4 | 10 |\n\nTính xác suất thực nghiệm của biến cố:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "“Mặt xuất hiện của xúc xắc là mặt có số chấm là số lẻ”"
+   },
+   {
+    "nhan": "b",
+    "hoi": "“Mặt xuất hiện của xúc xắc là mặt có số chấm là số nguyên tố”"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-9",
+  "loai": "tu_luan",
+  "dan": "Gieo một con xúc xắc 6 mặt 100 lần được kết quả như sau:\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần xuất hiện | 16 | 14 | 19 | 15 | 17 | 19 |\n\nHãy tính xác suất thực nghiệm của mỗi biến cố sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "“Gieo được mặt có 3 chấm”"
+   },
+   {
+    "nhan": "b",
+    "hoi": "“Gieo được mặt có số chẵn chấm."
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-TM13008-2",
+  "loai": "tu_luan",
+  "dan": "Trong một hộp đựng các viên bi giống hệt nhau, chỉ khác màu, trong đó có 8 viên bi vàng, 7 viên bi xanh và 10 viên bi đỏ.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Bạn Thái lấy ngẫu nhiên một viên bi trong hộp. Hãy tính xác suất của biến cố \"Thái lấy được viên bi màu đỏ\"."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Bạn Thái lấy ngẫu nhiên một viên bi trong hộp, ghi lại màu của viên bi lấy ra và bỏ lại viên bi vào trong hộp đó. Sau 30 lần lấy bi liên tiếp, Thái đã ghi lại được bảng sau:\n| Màu viên bi | Vàng | Xanh | Đỏ |\n|---|---|---|---|\n| Số lần lấy được | 7 | 10 | 13 |\nHãy tính xác suất thực nghiệm của biến cố \"Thái lấy được viên bi không phải màu xanh\"."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003807",
+  "loai": "tu_luan",
+  "dan": "Quan sát hình chóp tam giác đều $S.ABC$, trong đó $O$ là tâm của tam giác đều $ABC$, $H$ và $I$ lần lượt là trung điểm của $AB$ và $BC$. Cho biết:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đỉnh, mặt đáy và các mặt bên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường cao và trung đoạn của hình chóp đó."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003926",
+  "loai": "tu_luan",
+  "dan": "Quan sát hình chóp tam giác đều $S.ABC$ và cho biết:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đỉnh, mặt đáy và các mặt bên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường cao và trung đoạn của hình chóp đó."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003424",
+  "loai": "tu_luan",
+  "dan": "Một khối rubik có dạng hình chóp tam giác đều (các mặt của khối rubik là các tam giác đều bằng nhau), có chu vi đáy bằng $C=234$ mm, đường cao của mặt bên hình chóp là $67{,}5$ mm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích xung quanh của khối rubik đó."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết chiều cao của khối rubik là $63{,}7$ mm. Tính thể tích của khối rubik đó."
+   }
+  ]
+ },
+ {
+  "ma_cau": "HHC025241",
+  "loai": "tu_luan",
+  "dan": "1. Bạn Minh muốn dùng giấy kirigami (một loại giấy nghệ thuật của Nhật Bản) để trang trí xung quanh chiếc chụp đèn có dạng hình chóp tam giác đều, độ dài cạnh đáy $18cm$, độ dài trung đoạn là $25cm$. Tính diện tích giấy bạn Minh cần dùng (mép dán không đáng kể).\n2. Cho $\\triangle ABC$ có ba đường cao $AD$, $BF$ và $CE$ cắt nhau tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle BHE \\backsim \\triangle CHF$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AE\\cdot AB=AH\\cdot AD$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $\\triangle AEF \\backsim \\triangle ACB$, từ đó chứng minh $\\triangle EDF$ vuông khi $\\left(\\dfrac{AF}{AB}\\right)^2=\\dfrac{1}{2}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003140",
+  "loai": "tu_luan",
+  "dan": "Một vật trang trí có dạng hình chóp tứ giác đều (hình vẽ). Biết cạnh đáy là $6$ cm và trung đoạn của hình chóp là $5$ cm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính chu vi đáy của vật trang trí hình chóp tứ giác đều trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Người ta sơn các mặt xung quanh của vật trang trí trên (không sơn đáy). Giá sơn là $500$ đồng cho mỗi $cm^2$. Hãy tính tiền sơn dùng để sơn vật trang trí trên theo yêu cầu."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004474",
+  "loai": "tu_luan",
+  "dan": "Giả sử bên đĩa cân thứ nhất có một hộp nặng $90g$; đĩa cân thứ hai có một hộp nặng $30g$, mỗi viên bi đặt trên đĩa cân ở hình bên đều có khối lượng là $x$ ($g$). Hai đĩa cân thăng bằng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết phương trình biểu thị sự thăng bằng của cân."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giải phương trình vừa tìm được ở câu a."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003563",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số bậc nhất $y=2x+4$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ đồ thị hàm số."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $m$ để đồ thị hàm số $y=(m-1)x+m+2$ cắt đồ thị hàm số $y=2x+4$ tại một điểm thuộc trục tung."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004433",
+  "loai": "tu_luan",
+  "dan": "Một cửa hàng điện thoại thống kê số lượng các loại điện thoại bán được trong một năm vừa qua như sau:\n(bảng ở hình)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác suất thực nghiệm của biến cố $E$ “Chiếc điện thoại loại $A$ được bán ra trong năm của cửa hàng” $\\approx 25\\%$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xác suất thực nghiệm của biến cố $M$ “Chiếc điện thoại loại $B$ không được bán ra trong năm của cửa hàng” $=65\\%$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Xác suất thực nghiệm của biến cố $B$ “Chiếc điện thoại loại $C$ được bán ra trong năm của cửa hàng” $\\approx 38\\%$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Xác suất thực nghiệm của biến cố $N$ “Chiếc điện thoại loại $A$ không được bán ra trong năm của cửa hàng” $\\approx 75\\%$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004434",
+  "loai": "tu_luan",
+  "dan": "Trong một thí nghiệm gieo một con xúc xắc cân đối $100$ lần, số lần xuất hiện mặt số $6$ là $18$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác suất thực nghiệm của biến cố “xuất hiện mặt số $6$” là $0,18$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xác suất lý thuyết của biến cố “xuất hiện mặt số $6$” là $0,16$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Khi số lần thí nghiệm tăng lên, xác suất thực nghiệm sẽ tiến gần đến xác suất lý thuyết."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Nếu tiếp tục gieo thêm $100$ lần nữa, chắc chắn số lần xuất hiện mặt số $6$ sẽ là $18$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004435",
+  "loai": "tu_luan",
+  "dan": "Một nhà nghiên cứu quan sát $5000$ cây con và thấy rằng có $1250$ cây phát triển tốt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác suất thực nghiệm để một cây con phát triển tốt là $0,25$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xác suất thực nghiệm này có thể được sử dụng để ước lượng xác suất lý thuyết của biến cố “cây con phát triển tốt”."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Nếu quan sát thêm $5000$ cây con nữa, chắc chắn sẽ có đúng $1250$ cây phát triển tốt."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Xác suất thực nghiệm luôn bằng xác suất lý thuyết trong mọi trường hợp."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004436",
+  "loai": "tu_luan",
+  "dan": "Một công ty sản xuất bóng đèn tiến hành kiểm tra $10000$ bóng đèn và ghi nhận có $150$ bóng bị lỗi.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác suất thực nghiệm của biến cố “chọn ngẫu nhiên một bóng đèn bị lỗi” là $0,015$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nếu sản xuất thêm $10000$ bóng đèn, chắc chắn có đúng $150$ bóng bị lỗi."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Xác suất thực nghiệm luôn bằng xác suất lý thuyết nếu số lần kiểm tra đủ lớn."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Nếu xác suất thực nghiệm của một sản phẩm bị lỗi nhỏ hơn $0,02$, có thể kết luận sản phẩm đạt tiêu chuẩn chất lượng cao."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004437",
+  "loai": "tu_luan",
+  "dan": "Một trung tâm dự báo thời tiết quan sát trong $200$ ngày gần nhất và thấy rằng có $120$ ngày trời có mưa.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác suất thực nghiệm của biến cố “một ngày bất kỳ có mưa” là $0,6$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xác suất thực nghiệm này có thể thay đổi nếu xem xét một khoảng thời gian khác."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Xác suất thực nghiệm này có thể thay đổi nếu xem xét một khoảng thời gian khác."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Xác suất thực nghiệm của một biến cố sẽ không thay đổi nếu thực hiện thêm nhiều thí nghiệm hơn."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003678",
+  "loai": "tu_luan",
+  "dan": "Một công ty vận chuyển nhận hai đơn vận chuyển tại hai kho hàng. Tại kho A, công ty điều động 18 xe loại I và 24 xe loại II. Tại kho B, công ty điều động 12 xe loại I và 34 xe loại II. Biết xe loại II tải trọng 3 tấn, khối lượng hàng vận chuyển ở hai kho là như nhau và tất cả các chuyến xe đều chở tối đa theo tải trọng của xe.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Gọi x (tấn) (x > 0) là tải trọng của xe loại I. Viết phương trình biểu thị khối lượng vận chuyển ở hai kho là như nhau."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giải phương trình nhận được ở câu a để tìm tải trọng của xe loại I."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003831",
+  "loai": "tu_luan",
+  "dan": "Hiện tại (năm $2026$), ông Năm có $1$ tỷ đồng tiền mặt. Ông đã gửi tiết kiệm toàn bộ $1$ tỷ đồng vào ngân hàng với lãi suất $8{,}9\\%$/năm, lãi nhập gốc hằng năm (lãi kép). Dự kiến sau $3$ năm, vào năm $2029$, ông sẽ rút toàn bộ tiền để mua một mảnh đất nhỏ, hiện tại mảnh đất đó đang có giá $1$ tỷ $200$ triệu đồng.\nHỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Sau $3$ năm gửi ngân hàng, tổng số tiền (cả gốc và lãi) ông Năm nhận được là bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tại thời điểm $3$ năm sau, giá của mảnh đất đó là bao nhiêu? (Giả định: Trong $3$ năm tới, do lạm phát và thị trường biến động, giá bất động sản dự kiến tăng trung bình $7\\%$/năm)"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Khi ấy ông Năm có đủ tiền mua mảnh đất đó không? Nếu không, ông cần lãi suất ngân hàng tối thiểu là bao nhiêu mỗi năm để có đủ tiền mua mảnh đất sau $3$ năm?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004557",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x}{2x-4}-\\dfrac{x-2}{2x+4}+\\dfrac{8}{x^2-4}$, xét tính đúng sai của các mệnh đề sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Điều kiện xác định của phân thức $A$ là $x\\ne 2$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $A$ ta được kết quả là $A=\\dfrac{-x+10}{(x-2)(x+2)}$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Khi $x=1$ thì giá trị của biểu thức $A=-3$"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Khi $x<2$ thì biểu thức $A<0$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004558",
+  "loai": "tu_luan",
+  "dan": "Cho phân thức $A=\\dfrac{x^3-3x^2+3x-1}{x-1}$, xét tính đúng sai của các mệnh đề sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Điều kiện xác định của phân thức $A$ là $x\\ne 1$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn phân thức ta được kết quả là $A=x-1$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Khi $x=-1$ thì giá trị của biểu thức $A=4$"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Biểu thức $A>0$ với mọi giá trị của $x$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004559",
+  "loai": "tu_luan",
+  "dan": "Cho các phân thức $\\dfrac{3x}{x^2-4}$, $\\dfrac{2}{x-2}$ và $\\dfrac{3}{x+2}$, xét tính đúng sai của các mệnh đề sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Các phân thức $\\dfrac{3x}{x^2-4}$, $\\dfrac{2}{x-2}$ và $\\dfrac{3}{x+2}$ có mẫu thức chung là $(x+2)(x-2)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổng của các phân thức $\\dfrac{3x}{x^2-4}$, $\\dfrac{2}{x-2}$ và $\\dfrac{3}{x+2}$ là $\\dfrac{8x-2}{(x-2)(x+2)}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kết quả của phép tính $\\dfrac{3x}{x^2-4}-\\dfrac{2}{x-2}+\\dfrac{3}{x+2}$ là $\\dfrac{4x-2}{(x-2)(x+2)}$"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Phân thức $\\dfrac{3}{x+2}$ bằng $0$ khi $x=-2$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004560",
+  "loai": "tu_luan",
+  "dan": "Kết quả của phép tính sau là, xét tính đúng sai của các mệnh đề sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$\\dfrac{4x^2-3x+5}{x^3-1}-\\dfrac{1-2x}{x^2+x+1}-\\dfrac{6}{x-1}=-\\dfrac{12x}{x^3-1}$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$\\dfrac{4x^2-3x+5}{x^3-1}-\\dfrac{1-2x}{x^2+x+1}-\\dfrac{6}{x-1}=\\dfrac{12x}{x^3-1}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "$\\dfrac{4x^2-3x+5}{x^3-1}-\\dfrac{1-2x}{x^2+x+1}-\\dfrac{6}{x-1}=-\\dfrac{x}{x^3-1}$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "$\\dfrac{4x^2-3x+5}{x^3-1}-\\dfrac{1-2x}{x^2+x+1}-\\dfrac{6}{x-1}=-\\dfrac{12x}{x-1}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004561",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $P=\\dfrac{10x}{x^2+3x-4}-\\dfrac{2x-3}{x+4}+\\dfrac{x+1}{1-x}$, xét tính đúng sai của các mệnh đề sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Điều kiện xác định của biểu thức $P$ là $x\\ne 1$; $x\\ne -4$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn $P$ ta được: $P=\\dfrac{-3x+7}{x+4}$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Giá trị của $P=-\\dfrac{10}{3}$ khi $x=-1$"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Để $P+1\\in Z$ thì $x\\in\\{-25;-5;-3\\}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004562",
+  "loai": "tu_luan",
+  "dan": "Xét tính đúng sai của các mệnh đề sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Mẫu thức chung của các phân thức $\\dfrac{x+2}{5(x-2)(x+3)}$, $\\dfrac{1}{x(x+3)}$ là $5x(x-2)(x+3)$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Mẫu thức chung của các phân thức $\\dfrac{1}{2x^2y}$, $\\dfrac{1}{3xy^3}$, $\\dfrac{1}{6y}$ là $6x^2y^3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Mẫu thức chung của các phân thức $\\dfrac{x+1}{x-1}$, $\\dfrac{1}{x+1}$, $\\dfrac{x-2}{x^2-1}$ là $x^2-1$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Mẫu thức chung của các phân thức $\\dfrac{x}{(x-2)^2}$, $\\dfrac{5}{(x+2)^2}$, $\\dfrac{x+1}{(x-2)^3}$ là $(x+2)^2(x-2)^2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005355",
+  "loai": "tu_luan",
+  "dan": "Các khẳng định sau đúng hay sai? Chọn đáp án thích hợp:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Một thửa đất hình chữ nhật có chu vi là $56$ m. Gọi $x$ là chiều rộng, biểu thức biểu thị diện tích thửa đất hình chữ nhật là: $x(28-x)$ $(m^2)$. …"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nếu $\\triangle RSK$ và $\\triangle PQM$ có $\\dfrac{RS}{PQ}=\\dfrac{SK}{PM}=\\dfrac{RK}{QM}$ thì $\\triangle RSK\\backsim\\triangle PQM$. …\nTrả lời: a) …… b) ……"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003158",
+  "loai": "tu_luan",
+  "dan": "Cho hàm số $y=(2m-1)x+1$ ($m$ là tham số) (1)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hàm số (1) là hàm số bậc nhất khi $m=\\dfrac{1}{2}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đồ thị hàm số (1) đi qua điểm $A(1;2)$ khi $m=1$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Khi $m=2$ thì đồ thị hàm số (1) song song với đường thẳng $y=3x+1$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Với $m=5$ thì hệ số góc của đường thẳng là $5$."
+   }
+  ]
+ }
+]

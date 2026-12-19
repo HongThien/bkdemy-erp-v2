@@ -85511,3 +85511,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 
 - (19/12) **Bài giới thiệu cập nhật: sửa theo Thùy** ("bỏ thẻ đi. vẫn có thông tin nông trại như cũ. Và thêm 1 câu là Event bí mật giáng sinh và năm mới"). Bỏ thẻ "Săn lùng Quái Vật" ở ô Trò chơi (trùng game mới) + đổi dòng nhắc nó trong Hướng dẫn chơi. Thẻ Nông trại BK giữ nguyên; bài thêm câu "Nông trại em đang chơi vẫn giữ nguyên như cũ" ⇒ **lúc ra game mới phải giữ nông trại cũ của các em**. Thêm mục "Event bí mật Giáng sinh và Năm mới" (không nêu nội dung, ngày).
   - (19/12, Thùy: "Sửa ghi chú") Thẻ Nông trại BK: bỏ dòng cũ "lưu trên thiết bị này, chưa nối với xu", thay bằng "Vườn lưu theo tài khoản của em, đổi máy vẫn còn nguyên. Chơi đều mỗi ngày được nhận xu thật." (đối chiếu `nt_luu` + `fn_nt_xu_dong_bo`).
+
+## 19/12 — Đại 8 HK2, lượt 2: sửa bản đồ theo 23 câu trả lời của Thùy, đếm lại theo từng ý
+
+- **Làm:** áp 21 mục Thùy đã trả lời vào bản đồ đề xuất (tệp, chưa ghi DB). Thêm 4 dạng (phương trình dạng phân thức đặt nhân tử chung 19 câu · phương trình chứa ẩn ở mẫu 12 · tìm m khi biết giao điểm 20 · các bài toán nâng cao khác 22), dồn `NDB03838`, `NDB03841` vào `NDB03842` và `NDB03913` vào `NDB03912`, đổi tên 6 dạng, xếp lại nhóm lập phương trình. Còn 84 dạng, 1.642 trong 1.768 câu có dạng.
+- **Sai / sửa:** lượt 1 xếp cả bài nhiều ý vào một dạng, trái luật Thùy đã nói: 3 ý thì 3 dạng, bài thuộc kho cả 3. Tách 418 bài thành 1.214 ý và xếp lại từng ý. Tìm x từ 9 lên 81 câu, tìm x nguyên từ 7 lên 86, tính xác suất từ biểu đồ từ 0 lên 5. Luật ghi vào `spec-so-tay-kien-thuc.md` §2b.4 cho cả bốn khối.
+- **Quy ước của Claude:** ý rút gọn trong bài còn hỏi tiếp vẫn ở `NDB03848` dù chỉ có cộng trừ (theo ranh giới chốt 07/12). Ý xét dấu, bất đẳng thức vào "Các bài toán nâng cao khác".
+- **Đo:** kiểm mù 120 ý, trùng 117.
+- **Chờ Thùy:** hai mục chưa chọn (câu thu thập dữ liệu; các dạng quá ít câu) và cho phép ghi bản đồ lên ERP, trong đó xoá 3 dạng đã dồn. Trang: `reports/ban-do-dai-8-hk2.html`.
+- **Dựng lại:** `kho-rules/dai/lo/k8-hk2-ban-do/`: `tach-y.mjs` → (trạm xếp ý theo `brief-y.md`) → `gom.mjs` → `quyet.mjs` → `trang.mjs`; thay đổi bản đồ ở `ban-do-moi.mjs`, ý sửa tay ở `y-tay.json`.

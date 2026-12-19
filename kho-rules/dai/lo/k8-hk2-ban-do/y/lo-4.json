@@ -1,0 +1,935 @@
+[
+ {
+  "ma_cau": "T1080000004372",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức: $A=\\dfrac{x^2+3}{x-2}$ và $B=\\dfrac{x+3}{x-2}-\\dfrac{3x+6}{x^2-4}$ với $x\\ne\\pm 2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=25$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh biểu thức $\\dfrac{A}{B}$ với $3$ với $x$ âm."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004244",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $A=\\left(\\dfrac{x+2}{x^2+2x+1}-\\dfrac{x-2}{x^2-1}\\right):\\dfrac{2x^2+x}{x^3+x^2-x-1}$",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Rút gọn biểu thức $A$ và tìm điều kiện của $x$ để giá trị của $A$ được xác định."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x=-3$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x$ thoả mãn $\\left|x\\right|-\\dfrac{1}{2}=0$."
+   },
+   {
+    "nhan": "4",
+    "hoi": "Tìm giá trị của $x$ để $A=3$."
+   },
+   {
+    "nhan": "5",
+    "hoi": "Tìm giá trị của $x$ để $A=\\dfrac{2}{3}$."
+   },
+   {
+    "nhan": "6",
+    "hoi": "Tìm giá trị của $x$ để $A>0$.\n7) Tìm giá trị của $x$ để $A>2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004245",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $D=\\dfrac{1}{x+4}+\\dfrac{x}{x-4}+\\dfrac{24-x^2}{x^2-16}$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tìm điều kiện xác định của biểu thức $D$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Chứng minh $D=\\dfrac{5}{x-4}$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Tính giá trị của biểu thức $D$ tại $x=10$."
+   },
+   {
+    "nhan": "4",
+    "hoi": "Tìm các số nguyên $x$ để giá trị của biểu thức $D$ là số nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004168",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{2x^2}{x^2-4}+\\dfrac{2}{x-2}-\\dfrac{x}{x+2}$; $B=\\dfrac{4}{x+2}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện xác định của biểu thức $A$ rồi rút gọn $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cho $P=A\\cdot B$. Tìm các giá trị nguyên của $x$ để $P$ có giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004169",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $D=\\dfrac{1}{x+4}+\\dfrac{x}{x-4}+\\dfrac{24-x^2}{x^2-16}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết điều kiện xác định của biểu thức $D$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $D=\\dfrac{5}{x-4}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính giá trị của biểu thức $D$ tại $x=10$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm các số nguyên $x$ để giá trị của biểu thức $D$ là số nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004170",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $P=\\dfrac{x^2-6x+9}{9-x^2}+\\dfrac{4x+8}{x+3}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn $P$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của $P$ khi $x=7$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm các giá trị nguyên của $x$ để $P$ có giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004171",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $P=\\dfrac{x^3}{x^2-4}-\\dfrac{x}{x-2}-\\dfrac{2}{x+2}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện để giá trị của biểu thức $P$ xác định."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng: $P=x-1$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính giá trị của biểu thức $P$ khi $x=-1$"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm $x$ để $P=x^2-4x+3$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004172",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x^2}{x+3}$ và $B=\\dfrac{3x}{x-1}-\\dfrac{2x}{x+1}+\\dfrac{x-3}{1-x^2}$ (với $x\\ne\\pm1$; $x\\ne-3$)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=3$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $P=A\\cdot B$. Tìm $x$ để $P=4$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004186",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{2x^2}{x^2-4}+\\dfrac{2}{x-2}-\\dfrac{x}{x+2}$; $B=\\dfrac{4}{x+2}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện xác định của biểu thức $A$ rồi rút gọn $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của biểu thức $B$ biết $x=5$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $P=A\\cdot B$. Tìm các giá trị nguyên của $x$ để $P$ có giá trị nguyên"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004318",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{1}{x-1}+\\dfrac{2x}{1-x^2}-\\dfrac{1}{x+1}$ với $x\\ne\\pm1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x=2$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $A=1$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm các số nguyên $x$ để biểu thức $A$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004319",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{2x}{x+3}+\\dfrac{x+1}{x-3}+\\dfrac{3-11x}{9-x^2}$ và $B=\\dfrac{x-3}{x+1}$ với $x\\ne\\pm3$; $x\\ne-1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị biểu thức $B$ khi $x=4$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Với $P=A\\cdot B$. Tìm $x$ để $P=\\dfrac{9}{2}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004320",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x-2}{x^2+1}$ và $B=\\dfrac{3}{x-2}+\\dfrac{6-5x}{4-x^2}+\\dfrac{2x}{x+2}$ với $x\\ne\\pm2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x=\\dfrac{1}{2}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $B=\\dfrac{2x}{x-2}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $P=A\\cdot B$. Tìm $x$ để $P=1$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm các số nguyên $x$ để biểu thức $\\dfrac{2}{P}$ nhận giá trị nguyên."
+   },
+   {
+    "nhan": "e",
+    "hoi": "Tìm giá trị nhỏ nhất của biểu thức $\\dfrac{1}{P}$ khi $x>0$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004136",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $P=\\left(\\dfrac{x+1}{x-1}-\\dfrac{x-1}{x+1}+\\dfrac{x^2-3x}{x^2-1}\\right)\\cdot\\dfrac{x+4}{x}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết điều kiện xác định của biểu thức $P$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $P$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm số nguyên $x$ để $P$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005256",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x-3}{x+1}$ và $B=\\dfrac{3}{x-3}-\\dfrac{6x}{9-x^2}+\\dfrac{x}{x+3}$ với $x\\ne\\pm 3,\\ x\\ne -1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x=0$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng $B=\\dfrac{x+3}{x-3}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm các số nguyên $x$ để biểu thức $Q=A\\cdot B$ nhận giá trị là số nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003201",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{4}{x-4}$ và $B=\\dfrac{2}{x-3}+\\dfrac{2x-18}{x^2-9}$ với $x\\ne\\pm3$; $x\\ne4$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x=-2$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $B=\\dfrac{4}{x+3}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $P=A:B$. Tìm các giá trị $x$ nguyên dương để $P$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003229",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x}{x+5}$ và $B=\\dfrac{x^2-2}{x^2+2x}-\\dfrac{1}{x}+\\dfrac{1}{x+2}$ với $x\\ne0$; $x\\ne-2$; $x\\ne-5$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=3$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Chứng minh $B=\\dfrac{x-2}{x}$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Đặt $P=A\\cdot B$. Tìm $x$ nguyên nhỏ nhất để $P$ có giá trị là số nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003138",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{8}{x+2}$ và $B=\\dfrac{x+3}{x}+\\dfrac{2x+9}{x^2-3x}$ với $x\\ne0$; $x\\ne3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=10$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $B=\\dfrac{x+2}{x-3}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $P=A\\cdot B$. Tìm $x$ nguyên lớn nhất để $P$ là số nguyên âm."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003255",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x^2+2}{x+1}$ và $B=\\dfrac{2}{x}+\\dfrac{2x^2+2}{x^2-x}+\\dfrac{x+1}{1-x}$ với $x\\ne\\pm1$, $x\\ne0$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x=2$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho biểu thức $P=A\\cdot B$. Chứng minh rằng: Khi $x$ là số tự nhiên thì biểu thức $P$ luôn nhận giá trị dương."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003208",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x-3}{x+1}$ và $B=\\dfrac{3}{x-3}+\\dfrac{6x}{x^2-9}+\\dfrac{x}{x+3}$ với $x\\ne\\pm3$, $x\\ne-1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x=0$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng $B=\\dfrac{x+3}{x-3}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $Q=A\\cdot B$, tìm $x$ để $Q=\\dfrac{2}{3}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003222",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{1}{x+2}-\\dfrac{2x}{4-x^2}+\\dfrac{3}{x-2}$; $B=\\dfrac{x+2}{3x+2}$ với $x\\ne2$; $x\\ne-2$; $x\\ne-\\dfrac{2}{3}$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tính giá trị của biểu thức $B$ khi $x=-3$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Rút gọn biểu thức $M=A\\cdot B$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Tìm giá trị nhỏ nhất của biểu thức $N=M\\cdot(x^3-x^2-2x)$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003262",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x}{x+3}-\\dfrac{2x-1}{3-x}-\\dfrac{2x^2-x-3}{x^2-9}$ với $x\\ne\\pm3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $A=\\dfrac{x}{x-3}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x^2-3x=0$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003289",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x+3}{x+5}$ và $B=\\dfrac{x^2+4x-1}{x^2+2x-3}+\\dfrac{1}{1-x}+\\dfrac{-3}{x+3}$, với $x\\ne-5$; $x\\ne-3$; $x\\ne1$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x=-2$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Tìm tất cả giá trị nguyên của $x$ để biểu thức $P=A\\cdot B$ đạt giá trị nguyên âm."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003938",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức: $A=\\dfrac{x+5}{x-3}$ và $B=\\dfrac{3x}{x-5}+\\dfrac{-30x}{x^2-25}$ với $x\\ne5$; $x\\ne-5$; $x\\ne3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=9$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $P=A\\cdot B$. Tìm $x$ để $P=2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003939",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức: $A=\\dfrac{x+1}{x+2}$ và $B=\\dfrac{x}{x-1}-\\dfrac{3}{x+1}-\\dfrac{x-3}{1-x^2}$ với $x\\ne\\pm1$; $x\\ne-2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=-5$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $C=A\\cdot B$, tìm các giá trị nguyên của $x$ để biểu thức $C$ có giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004075",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{2}{x-3}$ và $B=\\dfrac{x}{x+3}+\\dfrac{2x}{3-x}+\\dfrac{2x^2+12x}{x^2-9}$ $(x\\ne3,x\\ne-3)$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x=5$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Chứng minh $B=\\dfrac{x}{x-3}$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Tìm $x$ nguyên để biểu thức $P=A+B$ có giá trị là số nguyên."
+   },
+   {
+    "nhan": "4",
+    "hoi": "Tìm GTNN của $Q$ với $Q=B\\cdot\\left(2x^2-6x\\right)+5x-2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005077",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{-5x}{x+3}$ và $B=\\dfrac{1}{x+3}+\\dfrac{1}{x-3}-\\dfrac{6}{x^2-9}$; với $x\\neq\\pm 3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x=5$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $B=\\dfrac{2}{x+3}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $P=A:B$. Tìm giá trị của $x$ để $P=2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005022",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x}{x+4}$ và $B=\\dfrac{x^2+1}{x^2-x}-\\dfrac{2}{x-1}$ với $x\\neq 0$; $x\\neq 1$; $x\\neq -4$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của phân thức $A$ khi $x=8$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $B=\\dfrac{x-1}{x}$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $P=A\\cdot B$. Tìm giá trị nguyên của $x$ để giá trị của biểu thức $P$ là số nguyên âm."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004993",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x^2}{x+1}+\\dfrac{2(x-1)}{x}+\\dfrac{x+2}{x^2+x}$ và $B=\\dfrac{x+1}{2x^2}$ với $x\\neq -1$; $x\\neq 0$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của $B$ biết $x=1$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $A=x+1$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $P=A\\cdot B$. Tìm các giá trị của $x$ để $P=2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003984",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\left(\\dfrac{x-3}{x}-\\dfrac{x}{x-3}+\\dfrac{3}{x^2-3x}\\right):\\dfrac{2x-4}{x}$ với $x\\ne0$; $x\\ne3$; $x\\ne2$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x=-2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004063",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $P=\\dfrac{x^3-3}{x^2-2x-3}-\\dfrac{2(x-3)}{x+1}+\\dfrac{x+3}{3-x}$ với $x\\ne-1$; $x\\ne3$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Rút gọn biểu thức $P$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Tính giá trị biểu thức $P$ khi $x=x_0$, biết rằng $\\left|x_0-2\\right|=1$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Với số thực $x$ thỏa mãn $x>-1$, $x\\ne3$, chứng minh rằng $P\\ge4$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003006",
+  "loai": "tu_luan",
+  "dan": "Cho hai phân thức $A=\\dfrac{3x+11}{x-3}$, $B=\\dfrac{x-1}{x+3}+\\dfrac{6}{x-3}-\\dfrac{2x-18}{9-x^2}$, với $x\\neq\\pm3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x$ thỏa mãn $\\left|x+2\\right|=1$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $x$ để $A$ nhận giá trị là số nguyên âm lớn nhất."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh rằng $B=\\dfrac{x+1}{x-3}$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Với $x\\neq-1$ đặt $P=A:B$, tìm các số nguyên $x$ để giá trị của biểu thức $P$ là số nguyên tố."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005052",
+  "loai": "tu_luan",
+  "dan": "Cho các biểu thức $A=\\dfrac{x+3}{x-2}$ và $B=\\dfrac{x-1}{x+2}+\\dfrac{5x-2}{x^2-4}$ với $x\\neq\\pm 2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=3$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng tỏ rằng: $B=\\dfrac{x}{x-2}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Với $M=\\dfrac{B}{A}$. Tìm các số tự nhiên $x$ để $M$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004083",
+  "loai": "tu_luan",
+  "dan": "Cho các biểu thức $A=\\dfrac{6}{x^2-9}$ và $B=\\dfrac{3x+15}{x^2-9}+\\dfrac{1}{x+3}+\\dfrac{2}{3-x}$ với $x\\ne\\pm3$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Tìm giá trị của $x$ để $B=3$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Cho $P=\\dfrac{A}{B}$. Tìm các giá trị nguyên của $x$ để $P$ nhận giá trị nguyên âm."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004089",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\left(\\dfrac{2}{x+1}-\\dfrac{1}{x-1}+\\dfrac{5}{x^2-1}\\right):\\dfrac{2x+1}{x^2-1}$ với $x\\ne1$; $x\\ne-1$; $x\\ne\\dfrac{-1}{2}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $A=\\dfrac{x+2}{2x+1}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm giá trị của $x$ để $A=3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giá trị nguyên của $x$ để $\\dfrac{1}{A}$ có giá trị nguyên dương."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004096",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x+1}{x-1}+\\dfrac{x-2}{x+1}-\\dfrac{2x^2+x+1}{x^2-1}$ và $B=\\dfrac{2}{5-x}$ với $x\\ne\\pm1$; $x\\ne5$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của $B$ tại $x=4$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $A=\\dfrac{-2}{x+1}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giá trị nguyên của $x$ để biểu thức $P=B:A$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003991",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{3x+2}{x-2}$ và $B=\\dfrac{x-3}{x-2}+\\dfrac{2}{x+2}-\\dfrac{8}{4-x^2}$ với $x\\ne\\pm2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x$ thỏa mãn $|x-1|=1$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng $B=\\dfrac{x-1}{x-2}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm các giá trị của $x$ để $A=B$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Với $x\\ne1$, đặt $P=A:B$. Tìm các số nguyên $x$ để giá trị của biểu thức $P$ là số nguyên dương."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004044",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x+4}{x-3}$ và $B=\\dfrac{x-1}{x+3}+\\dfrac{6}{x-3}-\\dfrac{2x-18}{9-x^2}$ ($x\\ne3$; $x\\ne-3$).",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tính $A$ khi $x=2$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Chứng minh $B=\\dfrac{x+1}{x-3}$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Với $x\\ne-1$. Tìm các giá trị nguyên của $x$ để $P=A:B$ nhận giá trị nguyên âm."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002956",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x+4}{x-2}$ và $B=\\dfrac{2x}{x-4}+\\dfrac{-16x}{x^2-16}$ với $x\\neq 4$; $x\\neq -4$; $x\\neq 2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=6$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $P=A\\cdot B$. Tìm $x$ để $P=-2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004079",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x+1}{x^2-2x}$ và $B=\\dfrac{x+2}{x-2}-\\dfrac{x-2}{x+2}-\\dfrac{16}{4-x^2}$ với $x\\ne\\pm2$; $x\\ne0$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tính giá trị của $A$ khi $\\left|x-3\\right|=1$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Đặt $P=B:A$. Tìm $x$ nguyên dương để $P$ là số tự nhiên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002961",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x+1}{x+2}$ và $B=\\dfrac{x}{x-2}-\\dfrac{6}{x+2}+\\dfrac{8}{4-x^2}$ với $x\\neq 2$; $x\\neq -2$.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=-3$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Chứng minh $B=\\dfrac{x-2}{x+2}$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Xét biểu thức $P=A:B$. Tìm $x$ để $P=\\dfrac{-3x-4}{8}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004055",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{7}{x+2}$ và $B=\\dfrac{x}{x+2}+\\dfrac{6x+4}{x^2-4}$ với $x\\ne\\pm2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của $A$ tại $x=4$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Biết $P=A\\cdot B$. Tìm tất cả các giá trị nguyên của $x$ để $P$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004004",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x-3}{x+1}$ và $B=\\dfrac{x}{x-3}+\\dfrac{x-3}{x+3}+\\dfrac{9x-9}{x^2-9}$ (với $x\\ne\\pm3$, $x\\ne-1$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=4$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $P=A\\cdot B$. Tìm $x$ nguyên để $P$ nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002976",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức: $M=\\dfrac{x-1}{x+3}+\\dfrac{2}{x-3}+\\dfrac{x^2+3}{9-x^2}$ và $N=\\dfrac{-2}{x+6}$, với $x\\neq\\pm3$; $x\\neq-6$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $N$ khi $x=6$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $M=\\dfrac{-2}{x+3}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $A=M:N$. Tìm $x$ nguyên để biểu thức $A$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002984",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x+5}{x-3}$ và $B=\\dfrac{x}{x+3}-\\dfrac{3}{x-3}-\\dfrac{18}{9-x^2}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện xác định của $A$ rồi tính giá trị của $A$ khi $x=7$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$ với $x\\neq3$; $x\\neq-3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $B=\\dfrac{1}{2}$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm tất cả các giá trị nguyên của $x$ để $M=A\\cdot B$ là số nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002990",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $P=\\dfrac{x}{x-5}+\\dfrac{1}{x+5}+\\dfrac{35-x^2}{x^2-25}$ với $x\\neq\\pm5$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $P=\\dfrac{6}{x-5}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của biểu thức $P$ khi $x=2$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $P=\\dfrac{1}{2}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004008",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{-5}{x+1}$ và $B=\\dfrac{1+2x}{x+2}-\\dfrac{x^2+8}{x^2-4}+\\dfrac{x}{2-x}$ ($x\\ne-1$; $x\\ne\\pm2$).",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=5$."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Chứng minh: $B=\\dfrac{-5}{x-2}$."
+   },
+   {
+    "nhan": "3",
+    "hoi": "Biết $P=B:A$. Tìm giá trị nguyên nhỏ nhất của $x$ để $P$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004058",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{5}{x+3}$ và $B=\\dfrac{3}{x-3}-\\dfrac{6x}{9-x^2}+\\dfrac{x}{x+3}$ với $x\\ne\\pm3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của $A$ tại $x=4$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng $B=\\dfrac{x+3}{x-3}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm các số nguyên $x$ sao cho biểu thức $Q=A\\cdot B$ có giá trị là số nguyên."
+   }
+  ]
+ }
+]

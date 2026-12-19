@@ -1,0 +1,812 @@
+[
+ {
+  "ma_cau": "T1080000004429",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03832"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03902",
+    "nghi": "bảng ở hình, xác suất thực nghiệm; theo C#3 bảng => 03902"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003168",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03833",
+    "nghi": "tách sai: danh sách dữ liệu, câu hỏi nằm ở ý cuối"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03833",
+    "nghi": "tách sai: danh sách dữ liệu, câu hỏi nằm ở ý cuối"
+   },
+   {
+    "nhan": "3",
+    "dang": "NDB03833",
+    "nghi": "tách sai: danh sách dữ liệu, câu hỏi nằm ở ý cuối"
+   },
+   {
+    "nhan": "4",
+    "dang": "NDB03833",
+    "nghi": "tách sai: danh sách dữ liệu, câu hỏi nằm ở ý cuối"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003635",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003636",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003136",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003183",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003249",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03903",
+    "nghi": "tách sai: ý 2 (xác suất từ biểu đồ) dính trong ý b; hai việc ngang nhau nên lấy dạng sau"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003260",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003944",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "3",
+    "dang": "NDB03903"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002918",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004061",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002941",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "3",
+    "dang": "NDB03903"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-6",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-7",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-4",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003418",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003420",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004207",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836",
+    "nghi": "lập bảng và vẽ bảng vào giấy, không phải vẽ biểu đồ"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03903"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004208",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03832"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004688",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "e",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "f",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004689",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004690",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "e",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004323",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004324",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004325",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004366",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002910",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004389",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004398",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003131",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003141",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003935",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004076",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "3",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004018",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004027",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003969",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005113",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004037",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002929",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002972",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002950",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000002934",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-8",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03903"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-10",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-8",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-8",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-8",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ }
+]

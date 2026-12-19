@@ -1,0 +1,821 @@
+[
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-8",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-9",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-9",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-8",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003417",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03835"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03836"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03837"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003419",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03837"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004379",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03837"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03835"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004629",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03839"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03839"
+   },
+   {
+    "nhan": "3",
+    "dang": "NDB03839"
+   },
+   {
+    "nhan": "4",
+    "dang": "NDB03839"
+   },
+   {
+    "nhan": "5",
+    "dang": "NDB03839"
+   },
+   {
+    "nhan": "6",
+    "dang": "NDB03839",
+    "nghi": "tách sai: nhãn 6 chứa luôn các câu 7-10, cùng là tìm ĐKXĐ"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004231",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03839"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004630",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03840"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004632",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03843"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03843"
+   },
+   {
+    "nhan": "3",
+    "dang": "NDB03843"
+   },
+   {
+    "nhan": "4",
+    "dang": "NDB03843"
+   },
+   {
+    "nhan": "5",
+    "dang": "NDB03843"
+   },
+   {
+    "nhan": "6",
+    "dang": "NDB03843",
+    "nghi": "tách sai: nhãn 6 chứa luôn các câu 7-16, cùng là rút gọn một phân thức"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005008",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03843"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03843"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004633",
+  "y": [
+   {
+    "nhan": "1",
+    "dang": "NDB03844"
+   },
+   {
+    "nhan": "2",
+    "dang": "NDB03844"
+   },
+   {
+    "nhan": "3",
+    "dang": "NDB03844"
+   },
+   {
+    "nhan": "4",
+    "dang": "NDB03844"
+   },
+   {
+    "nhan": "5",
+    "dang": "NDB03844"
+   },
+   {
+    "nhan": "6",
+    "dang": "NDB03844",
+    "nghi": "tách sai: nhãn 6 chứa luôn các câu 7-9, cùng là quy đồng"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005009",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03856"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003526",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003527",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003528",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003529",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03850"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003530",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03849"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03840",
+    "nghi": "x thoả pt bậc hai, giải ra rồi thay"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003531",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003532",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003533",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003534",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003535",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003496",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003501",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003562",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003511",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003516",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003568",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003374",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003375",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003376",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03839"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003377",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03839"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003378",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "XET_DAU"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003379",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003380",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003381",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03851",
+    "nghi": "B=A/(1-x) sau rút gọn là phân thức, tìm GTLN"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003382",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03851"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003383",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03847",
+    "nghi": "B:A, cả hai đã gọn, chỉ có phép chia nên theo 03847"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03851"
+   },
+   {
+    "nhan": "e",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004482",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03850"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004483",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03850"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004484",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   },
+   {
+    "nhan": "d",
+    "dang": "NDB03850"
+   },
+   {
+    "nhan": "e",
+    "dang": "NDB03851"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004485",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849",
+    "nghi": "P=M/N rồi giải P=6/7"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004515",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03845"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03849"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004438",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03851",
+    "nghi": "N=M·(đa thức) rút gọn ra đa thức rồi tìm GTNN"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004439",
+  "y": [
+   {
+    "nhan": "a",
+    "dang": "NDB03848"
+   },
+   {
+    "nhan": "b",
+    "dang": "NDB03840"
+   },
+   {
+    "nhan": "c",
+    "dang": "NDB03850"
+   }
+  ]
+ }
+]

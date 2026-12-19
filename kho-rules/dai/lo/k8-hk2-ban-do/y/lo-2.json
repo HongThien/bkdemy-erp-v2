@@ -1,0 +1,907 @@
+[
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-8",
+  "loai": "tu_luan",
+  "dan": "Thống kê tổng số giờ nắng của các tháng trong năm 2022 tại trạm quan trắc Nam Định từ tháng 1 đến tháng 12 lần lượt là:\n34,4; 27,5; 49,4; 108,2; 88,8; 186,6; 190,7; 151,7; 133,2; 165,0; 126,2; 102,1\n(đơn vị: giờ) (Nguồn: Tổng cục thống kê).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng số liệu thống kê số giờ nắng của các tháng trong năm 2022 tại trạm quan trắc Nam Định theo mẫu sau:\n\n| Tháng | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Tổng số giờ nắng (h) | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng nào cao nhất? Thấp nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Một bài báo có nêu thông tin: “So với tháng 9, tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng 10 tăng lên xấp xỉ 14%”. Thông tin của bài báo đó có chính xác không? Vì sao?"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-9",
+  "loai": "tu_luan",
+  "dan": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của 120 học sinh khối 8 theo mỗi loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số học sinh 8A yêu thích từng loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt theo mẫu sau:\n\n| Loại trái cây | Quả chuối | Quả cam | Quả lê | Quả măng cụt |\n|---|---|---|---|---|\n| Số học sinh | ? | ? | ? | ? |"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh yêu thích quả lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?\n[Hình: Biểu đồ hình quạt tròn: Măng cụt 30%, Chuối 20%, Cam 20%, Lê 30%.]"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-9",
+  "loai": "tu_luan",
+  "dan": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của 150 học sinh khối 8 theo mỗi loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số học sinh 8A yêu thích từng loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt theo mẫu sau:\n\n| Loại trái cây | Quả chuối | Quả cam | Quả lê | Quả măng cụt |\n|---|---|---|---|---|\n| Số học sinh | ? | ? | ? | ? |"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh yêu thích quả lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?\n[Hình: Biểu đồ hình quạt tròn: Măng cụt 30%, Chuối 20%, Cam 20%, Lê 30%.]"
+   }
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-8",
+  "loai": "tu_luan",
+  "dan": "Biểu đồ dưới đây cho thông tin về số li trà sữa đã bán được vào các ngày trong một tuần (từ thứ Hai đến Chủ nhật) tại tiệm Trân Châu:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số li trà sữa bán ra trong các ngày theo mẫu sau:\n\n| Thứ | Chủ nhật | Thứ hai | Thứ ba | Thứ tư | Thứ năm | Thứ sáu | Thứ bảy |\n|---|---|---|---|---|---|---|---|\n| Số li (li) | | | | | | | |"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chênh lệch giữa ngày bán được nhiều nhất so với ngày ít nhất là bao nhiêu li?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm của số li bán được trong ngày thứ sáu và số li bán được trong ngày thứ tư ."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Theo tính toán, nếu trong tuần trung bình mỗi ngày bán được trên 39 li thì việc kinh doanh sẽ có lãi. Cửa hàng trưởng thông báo: “ Trong tuần việc kinh doanh của cửa hàng có lãi”. Theo em thông báo của cửa hàng trưởng đó đúng hay sai?\n[Hình: Biểu đồ đoạn thẳng \"Số li trà sữa bán được trong tuần của tiệm Trân Châu\": Chủ nhật 50; Thứ Hai 42; Thứ Ba 35; Thứ Tư 20; Thứ Năm 35; Thứ Sáu 48; Thứ Bảy 62.]"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003417",
+  "loai": "tu_luan",
+  "dan": "Biểu đồ hình quạt tròn cho biết tỉ lệ mỗi loại quả bán được của một cửa hàng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Loại quả nào được bán nhiều nhất? Loại quả nào được bán ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giả sử cửa hàng bán được 300 kg quả các loại. Lập bảng thống kê cho biết khối lượng mỗi loại quả cửa hàng bán được."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Vẽ biểu đồ cột biểu diễn bảng thống kê này."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003419",
+  "loai": "tu_luan",
+  "dan": "Bảng thống kê dưới đây biểu diễn chiều cao của một bạn nam từ năm 10 tuổi đến năm 15 tuổi:\nTuổi: 10; 11; 12; 13; 14; 15\nChiều cao (cm): 138; 143; 149; 157; 163; 170",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Vẽ biểu đồ cột biểu diễn dữ liệu này."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chiều cao của bạn nam năm 11 tuổi tăng bao nhiêu phần trăm so với năm 10 tuổi? (làm tròn kết quả đến hàng đơn vị)."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004379",
+  "loai": "tu_luan",
+  "dan": "Biểu đồ dưới đây thể hiện số lượng học sinh tham gia đăng kí hai câu lạc bộ cầu lông và cờ vua của trường.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê cho biểu đồ trên và vẽ biểu đồ phù hợp khác để biểu diễn số học sinh tham gia đăng kí hai câu lạc bộ trên của trường."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết lớp $8A1$ có số lượng học sinh tham gia câu lạc bộ cầu lông chiếm $25\\%$ tổng số học sinh cả lớp. Hỏi lớp $8A1$ có bao nhiêu học sinh? Cho biết sự khác nhau về việc tham gia đăng kí hai câu lạc bộ cầu lông và cờ vua của hai lớp $8A3$ và $8A4$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004629",
+  "loai": "tu_luan",
+  "dan": "Tìm điều kiện xác định của các phân thức sau",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "$\\dfrac{2}{x+2}$"
+   },
+   {
+    "nhan": "2",
+    "hoi": "$\\dfrac{3}{2x-4}$"
+   },
+   {
+    "nhan": "3",
+    "hoi": "$\\dfrac{x}{3x+1}$"
+   },
+   {
+    "nhan": "4",
+    "hoi": "$\\dfrac{4}{x^2-9}$"
+   },
+   {
+    "nhan": "5",
+    "hoi": "$\\dfrac{x-1}{x^2-1}$"
+   },
+   {
+    "nhan": "6",
+    "hoi": "$\\dfrac{x-3}{(x-1)^2}$\n7) $\\dfrac{x}{(3+x)^2}$\n8) $\\dfrac{-5}{4x^2-4x+1}$\n9) $\\dfrac{(x-2)^2}{4x^2-1}$\n10) $\\dfrac{x}{x^2+x+1}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004231",
+  "loai": "tu_luan",
+  "dan": "Cho phân thức: $A=\\dfrac{2x-1}{x^2-x}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện để giá trị của phân thức $A$ được xác định."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của phân thức khi $x=0$ và khi $x=3$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004630",
+  "loai": "tu_luan",
+  "dan": "Tính giá trị của các phân thức",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "$\\dfrac{3x^2-x}{x+1}$ tại $x=-2$"
+   },
+   {
+    "nhan": "2",
+    "hoi": "$\\dfrac{1}{x^2-4x}$ tại $x=-3$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004632",
+  "loai": "tu_luan",
+  "dan": "Rút gọn các phân thức sau:",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "$\\dfrac{3xy}{9y}$"
+   },
+   {
+    "nhan": "2",
+    "hoi": "$\\dfrac{6x^2y^2}{8xy^5}$"
+   },
+   {
+    "nhan": "3",
+    "hoi": "$\\dfrac{12x^3y^2}{18xy^5}$"
+   },
+   {
+    "nhan": "4",
+    "hoi": "$\\dfrac{15x^2y^3}{9x^3y^3}$"
+   },
+   {
+    "nhan": "5",
+    "hoi": "$\\dfrac{x(x+2)}{x^2(2+x)}$"
+   },
+   {
+    "nhan": "6",
+    "hoi": "$\\dfrac{15x(x+5)^3}{20x^2(x+5)}$\n7) $\\dfrac{45x(3-x)}{15x(x-3)^2}$\n8) $\\dfrac{4x(3x-1)^3}{8x^3(1-3x)}$\n9) $\\dfrac{5x+10}{25x^2+50}$\n10) $\\dfrac{(x^2-1)^2}{(x+1)(x^3+1)}$\n11) $\\dfrac{7x^5y(x-y)^2}{14xy^3(x-y)}$\n12) $\\dfrac{10xy^2(x+y)}{15xy(x+y)^3}$\n13) $\\dfrac{x^2+2x+1}{5x^3+5x^2}$\n14) $\\dfrac{x^2-6x+9}{4x^2-12x}$\n15) $\\dfrac{x^2+5x+6}{x^2+4x+4}$\n16) $\\dfrac{3x^2+5x-2}{x^2-3x-10}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005008",
+  "loai": "tu_luan",
+  "dan": "Rút gọn các phân thức sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$\\dfrac{2x^2y^5}{3x^4y^2}$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$\\dfrac{9x-18}{3\\cdot(x^2-4)}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004633",
+  "loai": "tu_luan",
+  "dan": "Quy đồng mẫu các phân thức sau",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "$\\dfrac{2}{x^2y}$ và $\\dfrac{3}{xy^2}$"
+   },
+   {
+    "nhan": "2",
+    "hoi": "$\\dfrac{2}{3x^3y^2}$ và $\\dfrac{3}{4x^2y}$"
+   },
+   {
+    "nhan": "3",
+    "hoi": "$\\dfrac{3}{2x+4}$ và $\\dfrac{x+1}{x^2-4}$"
+   },
+   {
+    "nhan": "4",
+    "hoi": "$\\dfrac{5}{2x+6}$ và $\\dfrac{3}{x^2-9}$"
+   },
+   {
+    "nhan": "5",
+    "hoi": "$\\dfrac{1}{x+2}$ và $\\dfrac{8}{2x-x^2}$"
+   },
+   {
+    "nhan": "6",
+    "hoi": "$\\dfrac{1}{x^3-8}$ và $\\dfrac{3}{4-2x}$\n7) $\\dfrac{x}{x^2-1}$ và $\\dfrac{1}{x^2+2x+1}$\n8) $\\dfrac{1}{x+2};\\ \\dfrac{x+1}{x^2-4};\\ \\dfrac{5}{2-x}$\n9) $\\dfrac{1}{x+3};\\ \\dfrac{2x}{x^2+x-6};\\ \\dfrac{x}{x-2}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000005009",
+  "loai": "tu_luan",
+  "dan": "",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Giải phương trình: $4-2x=7$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng $A=\\dfrac{2x^2-xy}{x-y}+\\dfrac{3xy-2y^2}{y-x}$ (với $x\\neq y$)"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003526",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x+1}{x-1}+\\dfrac{x-1}{x+1}-\\dfrac{3x+1}{x^2-1}$ với $x\\geq 0$, $x\\neq 1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của $A$ khi $x=3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giá trị của $x$ để $A=\\dfrac{1}{2}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003527",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $E=\\dfrac{x^2+x}{x^2-2x+1}:\\left(\\dfrac{x+1}{x}-\\dfrac{1}{1-x}+\\dfrac{2-x^2}{x^2-x}\\right)$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $E$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính $E$ tại $\\left|2x+1\\right|=5$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $E=\\dfrac{9}{2}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003528",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $B=\\left(\\dfrac{x}{x+3}-\\dfrac{2}{x-3}+\\dfrac{x^2-1}{9-x^2}\\right):\\left(2-\\dfrac{x+5}{3+x}\\right)$ với $x\\neq 3$; $x\\neq -3$; $x\\neq -1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $B$;"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của biểu thức $B$ biết $\\left|x\\right|=1$;"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm các giá trị của $x$ để biểu thức $B=\\dfrac{3x-2}{5-x}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003529",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $P=\\dfrac{2x-9}{x^2-5x+6}-\\dfrac{x+3}{x-2}-\\dfrac{2x+1}{3-x}$ với $x\\neq 2$; $x\\neq 3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn $P$;"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $x\\in\\mathbb{Z}$ để $P$ nhận giá trị nguyên;"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính giá trị của $P$ khi $\\left|x+1\\right|=3$;"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm $x$ để $P=\\dfrac{1}{x-2}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003530",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $M=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$ với $x\\neq -3$; $x\\neq 2$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $M=\\dfrac{x-4}{x-2}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $x$ biết $M=-3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính giá trị của $M$ biết $x^2+2x+1=(3x-5)^2$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003531",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $Q=\\left(1-\\dfrac{x-11}{x+1}\\right):\\left(\\dfrac{3+x}{x-3}-\\dfrac{36}{9-x^2}-\\dfrac{x-3}{x+3}\\right)$ với $x\\neq 3$; $x\\neq -3$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn $Q$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của $Q$ biết $2x^2+6x=0$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $Q=-x$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003532",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $P=\\left(\\dfrac{2+x}{2-x}-\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{2+x}\\right):\\dfrac{x^2-3x}{2x^2-x^3}$ với $x\\neq -2$; $x\\neq 0$; $x\\neq 2$; $x\\neq 3$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn $P$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của $P$ biết $\\left|x-5\\right|=2$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ thỏa mãn $P=-8$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003533",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $P=\\left(\\dfrac{x-1}{x^2-2x}+\\dfrac{x+1}{x^2+2x}-\\dfrac{4}{x^3-4x}\\right):\\left(1-\\dfrac{2}{x}\\right)$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện xác định và rút gọn biểu thức $P$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của biểu thức $P$ biết $x$ là số thực thỏa mãn điều kiện $\\left|2x-1\\right|=5$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003534",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $P=\\left(\\dfrac{x+1}{x}-\\dfrac{1}{1-x}+\\dfrac{2-x^2}{x^2-x}\\right):\\dfrac{x}{x-1}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện của $x$ để giá trị của $P$ xác định và chứng minh $P=\\dfrac{x+1}{x^2}$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của $P$ với $x$ thỏa mãn $\\left|2x-1\\right|=3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $P=\\dfrac{3}{x+2}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003535",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $P=\\dfrac{x^2-3x+2}{x^2-6x+9}:\\left(\\dfrac{x-1}{x-2}-\\dfrac{1}{3-x}+\\dfrac{-x^2+4x-2}{x^2-5x+6}\\right)$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn $P$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của $P$ khi $x^2-2x=3$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $P=6$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003496",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x+2}{x^2-4x+3}+\\dfrac{x}{3-x}+\\dfrac{x}{x-1}$ ($x\\ne1;3$)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x^2-9=0$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $A=\\dfrac{-2}{3}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003501",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $M=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$ với $x\\ne-3;x\\ne2$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $M=\\dfrac{x-4}{x-2}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $x$ để $M=-1$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003562",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\left(\\dfrac{2+x}{2-x}-\\dfrac{2-x}{2+x}-\\dfrac{4x^2}{x^2-4}\\right):\\dfrac{x^2-6x+9}{(2-x)(x-3)}$ với $x\\ne\\pm2$; $x\\ne3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $x$ nguyên để $A\\vdots4$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003511",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\left(\\dfrac{x}{x+1}+\\dfrac{2x-1}{1-x^2}-\\dfrac{x+1}{x-1}\\right):\\dfrac{2x}{x^2-1}$ ($x\\ne\\pm1;x\\ne0$)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm tất cả các số thực $x$ để $A=7$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003516",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức: $A=\\dfrac{x-1}{2x+1}+\\dfrac{2x+2}{2x-1}-\\dfrac{3}{4x^2-1}$ và $B=\\dfrac{2x-1}{x+1}$ với $x\\ne-1;x\\ne-\\dfrac{1}{2};x\\ne\\dfrac{1}{2}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của $B$ khi biết $|x+3|=2$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $M=A\\cdot B$. Tìm $x$ nguyên để $M$ nhận giá trị nguyên dương."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003568",
+  "loai": "tu_luan",
+  "dan": "Cho các biểu thức: $A=\\dfrac{x-3}{x^2-x+1}-\\dfrac{1}{x+1}+\\dfrac{4x+4}{x^3+1}$ và $B=\\dfrac{1}{x+1}$ ($x\\ne-1$)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của biểu thức $B$ khi $|x+2|=1$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003374",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{3x-2}{x}-\\dfrac{x-7}{x-5}-\\dfrac{10}{x^2-5x}$ $(x\\neq0;\\ x\\neq5)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm các giá trị nguyên của $x$ để $B=A\\cdot\\dfrac{x+1}{x-1}$ có giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003375",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức: $A=\\dfrac{4}{x+1}-1$ và $B=\\dfrac{9-x^2}{x^2+2x+1}$ với $(x\\neq\\pm3,\\ x\\neq-1)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=1$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $P=\\dfrac{A}{B}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ nguyên để $P$ nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003376",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $P=\\dfrac{x^2+2x}{2x+10}+\\dfrac{x-5}{x}+\\dfrac{50-5x}{2x(x+5)}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện xác định của $P$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $P$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giá trị của $x$ để $P=0$; $P=\\dfrac{1}{4}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003377",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức: $P=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện xác định của $P$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $P$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ để $P=-\\dfrac{3}{4}$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm các giá trị nguyên của $x$ để biểu thức $P$ có giá trị nguyên dương."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003378",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x-1}{x^2}$ và $B=\\dfrac{1}{x}-\\dfrac{x}{2x+1}+\\dfrac{2x^2-3x-1}{x(2x+1)}$ với $x\\neq0$; $x\\neq-\\dfrac{1}{2}$; $x\\neq1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ tại $x=3$;"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$;"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $C=A:B$. Chứng minh: $C\\ge-1$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003379",
+  "loai": "tu_luan",
+  "dan": "Cho các biểu thức $A=\\dfrac{x}{x-4}$ và $B=\\dfrac{2x-1}{x+1}-\\dfrac{x+1}{x-1}-\\dfrac{4}{1-x^2}$ với $x\\neq1$; $x\\neq-1$; $x\\neq4$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $A$ khi $x=2$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh biểu thức $B=\\dfrac{x-4}{x+1}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm các giá trị nguyên của $x$ để biểu thức $P=A\\cdot B$ có giá trị là số nguyên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003380",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x+1}{x-2}+\\dfrac{x-1}{x+2}+\\dfrac{x^2+4x}{4-x^2}$ với $x\\neq\\pm2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$;"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x=4$;"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giá trị nguyên của $x$ để biểu thức $A$ nhận giá trị nguyên dương."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003381",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\left(\\dfrac{2x}{x^3+x-x^2-1}-\\dfrac{1}{x-1}\\right):\\left(1+\\dfrac{x}{x^2+1}\\right)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm giá trị lớn nhất của biểu thức $B=\\dfrac{A}{1-x}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003382",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $P=\\dfrac{x^2+x}{x+3}$ và $Q=\\dfrac{1}{x-1}+\\dfrac{1}{x+1}-\\dfrac{3-x}{x^2-1}$ với $x\\neq\\pm1$, $x\\neq-3$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của biểu thức $P$ khi $x=2$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $Q$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $M=P\\cdot Q$. Tìm các giá trị của $x$ để $\\left|M\\right|=\\dfrac{3}{2}$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm giá trị nhỏ nhất của $M$ với $x\\in\\mathbb{Z}$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000003383",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\dfrac{x+1}{x^2-2x}$ và $B=\\dfrac{x+2}{x-2}-\\dfrac{x-2}{x+2}-\\dfrac{16}{4-x^2}$ với $x\\neq\\pm2$; $x\\neq-1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị của $A$ khi $\\left|x-2\\right|=1$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $B=\\dfrac{8}{x-2}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đặt $P=B:A$. Rút gọn biểu thức $P$."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm $x$ nguyên âm để $P$ nhận giá trị lớn nhất."
+   },
+   {
+    "nhan": "e",
+    "hoi": "Tìm $x$ nguyên dương để $P$ là số tự nhiên."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004482",
+  "loai": "tu_luan",
+  "dan": "Cho $A=\\dfrac{2+x}{2-x}-\\dfrac{2-x}{2+x}-\\dfrac{4x^2}{x^2-4}$; $B=\\dfrac{x-3}{2-x}$ với $x\\ne \\pm 2$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính $B$ khi $(x-2)(x+3)=0$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn $A$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ nguyên để $M=A:B$ nguyên"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004483",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\left(\\dfrac{6}{x^2-9}-\\dfrac{5x}{3x-x^2}+\\dfrac{1}{x+3}\\right):\\dfrac{2x-1}{x^2-3x}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của $A$ biết $x=\\dfrac{1}{3}$; $|x|=2$;"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ nguyên để $A$ nhận giá trị nguyên."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm $x$ biết $A=\\dfrac{-2}{3}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004484",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x^3+2}{x-2}$ và $B=\\dfrac{x-1}{x+2}+\\dfrac{2-5x}{4-x^2}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính $A$ khi $x=5$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn $B$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ biết $B=\\dfrac{-3}{4}$"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm $x$ nguyên để biểu thức $B$ có giá trị nguyên"
+   },
+   {
+    "nhan": "e",
+    "hoi": "Tìm $x$ để biểu thức $P=A-5B$ đạt GTNN."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004485",
+  "loai": "tu_luan",
+  "dan": "Cho các biểu thức $M=\\dfrac{x-3}{x^2-x+1}-\\dfrac{1}{x+1}+\\dfrac{4x+4}{x^3+1}$ và $N=\\dfrac{1}{x+1}$ với $x\\ne -1$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Rút gọn biểu thức $M$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của biểu thức $N$ khi $|x+2|=1$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho biểu thức $P=\\dfrac{M}{N}$. Tìm $x$ biết $P=\\dfrac{6}{7}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004515",
+  "loai": "tu_luan",
+  "dan": "Cho hai biểu thức $A=\\dfrac{x+3}{x^2}$ và $B=\\dfrac{x-6}{x^2-4}+\\dfrac{3}{x-2}+\\dfrac{x}{x+2}$ với $x\\ne \\pm 2$, $x\\ne 0$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị biểu thức $A$ khi $x=5$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $B$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho biểu thức $P=A\\cdot B$, tìm tất cả các giá trị của $x$ để $P=\\dfrac{1}{x+2}$"
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004438",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\left(\\dfrac{1}{x+2}-\\dfrac{2x}{4-x^2}+\\dfrac{3}{x-2}\\right)$ và $B=\\dfrac{x+2}{3x+2}$ với $x\\ne \\pm 2$; $x\\ne \\dfrac{-2}{3}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính giá trị biểu thức $B$ khi $x=-3$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Rút gọn biểu thức $M=A\\cdot B$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giá trị nhỏ nhất của biểu thức $N=M\\cdot(x^3-x^2-2x)$."
+   }
+  ]
+ },
+ {
+  "ma_cau": "T1080000004439",
+  "loai": "tu_luan",
+  "dan": "Cho biểu thức $A=\\left(\\dfrac{x}{x^2-4}+\\dfrac{1}{x+2}-\\dfrac{2}{x-2}\\right):\\left(1-\\dfrac{x}{x+2}\\right)$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện xác định của $A$ và rút gọn $A$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính giá trị của $A$ khi $x=-4$"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm giá trị nguyên của $x$ để $A$ đạt giá trị nguyên."
+   }
+  ]
+ }
+]
