@@ -172,7 +172,7 @@ Dùng ở: B1 câu 2, 5 · C2 câu 3 · C3 câu 5 · C6 câu 3 · D1 câu 4, 6 �
 
 ##TC Bổ đề 9 — Hai tam giác chung một góc
 Cho △ABC, D thuộc AB, E thuộc AC sao cho AD·AB = AE·AC.
-Khi đó △ADE ∽ △ACB và △ABE ∽ △ACD. Do đó ∠ADE = ∠ACB, ∠ABE = ∠ACD.
+Khi đó △ADE ∽ △ACB, △ABE ∽ △ACD, ∠ADE = ∠ACB, ∠ABE = ∠ACD.
 
 [HÌNH: bd-9]
 
@@ -189,7 +189,7 @@ Vậy △ADE ∽ △ACB và △ABE ∽ △ACD.
 
 ##TC Bổ đề 10 — Hai đoạn thẳng cắt nhau
 Cho hai đoạn thẳng AC và BD cắt nhau tại I sao cho △IAB ∽ △IDC.
-Khi đó IA·IC = IB·ID và △IAD ∽ △IBC. Do đó ∠IAD = ∠IBC, ∠IDA = ∠ICB.
+Khi đó IA·IC = IB·ID, △IAD ∽ △IBC, ∠IAD = ∠IBC, ∠IDA = ∠ICB.
 
 [HÌNH: bd-10]
 

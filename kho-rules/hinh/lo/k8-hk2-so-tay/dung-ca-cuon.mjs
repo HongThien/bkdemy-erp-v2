@@ -10,6 +10,7 @@ import { MAU } from './hinh-mau.mjs'
 import { HINH as H2, chu, loi } from './cong-cu.mjs'
 import './hinh.mjs'
 import './hinh-nen.mjs'
+import { luoi, ve, CSS, dem as demLuoi } from './luoi-he-thuc.mjs'
 const DAY = dirname(fileURLToPath(import.meta.url)), CU = ['C1', 'C4', 'E1'], BO = ['A4', 'A5', 'G1', 'G2', 'C9', 'C10'] // BO: Thùy duyệt 19/12 — chỉ để ở sách bài tập
 const HINH = { ...MAU, ...H2 }, dung_ = new Set(); let soCau = 0, soBt = 0
 const doc = (id) => {
@@ -19,7 +20,7 @@ const doc = (id) => {
 }
 const MO_HINH = [...PHAN_1, ...PHAN_2].map((m) => ({ ...m, bt: m.bt.filter((b) => !BO.includes(b.id)) })).filter((m) => m.bt.length)
 const nen = ['ly-thuyet.md', 'bo-de.md'].map((f) => readFileSync(join(DAY, f), 'utf8').replace(/\r\n/g, '\n').trim().split('\n').map((l) => (/^(#|\[|$)/.test(l) && !/^##(TC|VD|CY|NX)/.test(l) ? l : chu(l))).join('\n')).join('\n\n')
-const phan = nen + '\n\n' + MO_HINH.map((m, i) => `# PHẦN ${i + 3}. MÔ HÌNH ${m.id} — ${m.ten.replace(/ \(mô hình mở đầu\)/, '').toUpperCase()}\n\n` + m.bt.map((b, j) => `### ${i + 3}.${j + 1}. Bài toán ${b.id} — ${b.ten}\n\n[ĐẾM CÂU LẠI]\n\n${doc(b.id)}`).join('\n\n')).join('\n\n')
+const phan = luoi(nen + '\n\n' + MO_HINH.map((m, i) => `# PHẦN ${i + 3}. MÔ HÌNH ${m.id} — ${m.ten.replace(/ \(mô hình mở đầu\)/, '').toUpperCase()}\n\n` + m.bt.map((b, j) => `### ${i + 3}.${j + 1}. Bài toán ${b.id} — ${b.ten}\n\n[ĐẾM CÂU LẠI]\n\n${doc(b.id)}`).join('\n\n')).join('\n\n'))
 for (const m of phan.matchAll(/\[HÌNH: ([^\]]+)\]/g)) { dung_.add(m[1]); if (!HINH[m[1]]) loi.push('thiếu hình ' + m[1]) }
 for (const id of dung_) { const l = kiemSvg(HINH[id] ?? ''); if (l.length) loi.push(`${id}: ${JSON.stringify(l).slice(0, 160)}`) }
 dungSoTay({
@@ -28,6 +29,6 @@ dungSoTay({
   title: 'Sổ tay Hình 8 học kì 2', biaTieuDe: 'SỔ TAY HÌNH 8 — HỌC KÌ 2', biaPhu: 'Toán 8 · Tam giác đồng dạng và định lí Pythagore', hinh: HINH, mucLuc: true,
 })
 // Phân số ở hai dòng liền nhau: giãn thêm cho khỏi chạm; đệm dưới 6px vì p, li có overflow-y:hidden cắt chân phân số
-for (const f of [join(DAY, 'so-tay-hinh-8-hk2.html'), join(DAY, '../../../../reports/so-tay-hinh-8-hk2.html')]) writeFileSync(f, readFileSync(f, 'utf8').replace('</head>', '<style>ul.gach li{margin:9px 0 3px;padding-bottom:6px}.tiep{margin-top:7px}.khoi p{padding-bottom:6px;margin-bottom:-2px}</style></head>'))
-console.log(`${soBt} bài toán · ${soCau} câu · ${dung_.size} hình`)
+for (const f of [join(DAY, 'so-tay-hinh-8-hk2.html'), join(DAY, '../../../../reports/so-tay-hinh-8-hk2.html')]) writeFileSync(f, ve(readFileSync(f, 'utf8')).replace('</head>', () => `<style>${CSS}</style></head>`).replace('</head>', '<style>ul.gach li{margin:9px 0 3px;padding-bottom:6px}.tiep{margin-top:7px}.khoi p{padding-bottom:6px;margin-bottom:-2px}</style></head>'))
+console.log(`${soBt} bài toán · ${soCau} câu · ${dung_.size} hình · ${demLuoi.luoi} chỗ kẻ lưới, ${demLuoi.dam} chỗ in đậm`)
 console.log(loi.length ? '⚠ LỖI:\n' + loi.join('\n') : 'hình và công thức: 0 lỗi')

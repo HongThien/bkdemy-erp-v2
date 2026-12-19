@@ -85268,3 +85268,6 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - Máy thử số toàn sổ: 209 lời giải, 0 sai. Chưa PDF, chưa ghi ERP.
 
 - (19/12) **Hình có ba phần** (Thùy: "Hình học - là bài học. cái này ko đánh giá chỉ để dạy - Phần 2 là các dạng bài Hình - phần 3 là Hình luyện mới là mô hình"). Sửa `spec-hinh.md` A2–A12 + dòng trỏ ở CLAUDE.md; bỏ luật 18/12 "Hình không dùng chữ dạng". Soạn danh sách 20 dạng bài hình K9 kì 2 chờ Thùy duyệt: `reports/dang-bai-hinh-9-hk2.html` (nguồn `kho-rules/hinh/lo/k9-hk2-dang-bai/`). Số ý mỗi dạng do máy xếp thử theo câu hỏi + lí do trong lời giải (747 ý), đọc tay chỉ các câu ví dụ, có câu xếp sai ⇒ không dùng để gán nhãn. Chưa đụng DB.
+- (19/12) **Sổ tay Hình 8 học kì 2: danh sách hệ thức trình bày dạng lưới không viền, in đậm** (Thùy: mỗi hệ thức một dòng thì trống, "chia kiểu bảng - nhưng ko có viền bảng", "4 cái hệ thức 4 góc", "nên in đậm").
+  - `luoi-he-thuc.mjs` (mới): tự nhận danh sách sau "Khi đó / Chứng minh / Tính chất / Vậy" lúc dựng, không phải đánh dấu trong file `.md`. 2 hoặc 4 hệ thức = 2 cột, 3 = một hàng 3 cột; một điều duy nhất thì in đậm tại chỗ. Dòng "Vậy" chỉ kẻ lưới khi có từ 3 hệ thức. 99 chỗ kẻ lưới, 101 chỗ in đậm.
+  - Kiểm: không tràn ở máy tính và điện thoại 375px, thử số 0 sai. Mới áp cho cuốn này; chưa đưa vào `scripts/so-tay/xem.mjs` nên sổ tay Hình 7, Hình 9 chưa có.

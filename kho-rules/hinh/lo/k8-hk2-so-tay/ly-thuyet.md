@@ -24,7 +24,7 @@ Hai đường cao BE, CF cắt nhau tại H thì H là trực tâm, do đó AH �
 [HÌNH: lt-2]
 
 ##TC Hình bình hành
-Tính chất: AB ∥ CD, AD ∥ BC; AB = CD, AD = BC; ∠ABC = ∠ADC; OA = OC, OB = OD.
+Tính chất: AB ∥ CD, AD ∥ BC, AB = CD, AD = BC, ∠ABC = ∠ADC, ∠BAD = ∠BCD, OA = OC, OB = OD.
 Dấu hiệu nhận biết tứ giác là hình bình hành: các cạnh đối song song; hoặc các cạnh đối bằng nhau; hoặc một cặp cạnh đối song song và bằng nhau; hoặc hai đường chéo cắt nhau tại trung điểm mỗi đường.
 
 [HÌNH: lt-3]
@@ -54,7 +54,8 @@ Nếu có một trong các tỉ lệ thức AD/AB = AE/AC, AD/DB = AE/EC, DB/AB 
 
 ##TC Đường trung bình
 Đường trung bình là đoạn thẳng nối trung điểm hai cạnh của tam giác.
-M, N là trung điểm của AB, AC thì MN ∥ BC và MN = ½BC.
+Cho △ABC, M là trung điểm của AB, N là trung điểm của AC.
+Khi đó MN ∥ BC và MN = ½BC.
 
 ### 1.5. Tính chất đường phân giác của tam giác
 
