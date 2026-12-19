@@ -85403,3 +85403,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai rồi sửa:** lúc viết, Claude lỡ đổi cả thưởng đua, quà lúc đầu, trần kinh nghiệm mỗi ngày (chưa được duyệt) ⇒ đã trả về như cũ. Lỗi cũ từ bản bắt thú: khung shop và thẻ máu trong trận trùng tên kiểu `.ben` nên khung shop bị co lại ⇒ đổi tên thành `.phia`.
 - **Còn lệch mốc 2 tuần, chờ Thùy:** thưởng đua bản thử vẫn 60–25 điểm mỗi ngày; đi bắt thú không giới hạn lượt và cũng cho kinh nghiệm nên lên cấp nhanh hơn 1 cấp/ngày.
 - BatThu `be4a987` (nhánh `ban-thu-hinh`), trang thử v14.
+
+- (19/12) **Sửa hai đề Hình 9 sai trong kho** (Thùy đồng ý), kèm lời giải; cả hai vẫn chờ duyệt. Lệnh: `kho-rules/hinh/lo/k9-hk2-giai/va-hai-de.mjs`. Thử số: đúng.
+  - HHC023989 (ý c): bỏ "tìm vị trí M để diện tích BNC lớn nhất" (không đạt giá trị lớn nhất) ⇒ "chứng minh diện tích tam giác BNC nhỏ hơn R²/2".
+  - HHC023845 (ý b): thêm "Giả sử tam giác ABC nhọn"; ý c của bài (HHC023846) tự nhận thêm câu này trong phần giả thiết, kết quả không đổi.
+  - Tệp đề gốc trong `k9-hk2-vao-kho-2/` giữ nguyên như bản in; kho là bản đúng.
