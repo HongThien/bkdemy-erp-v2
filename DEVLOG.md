@@ -85466,3 +85466,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Hai bài ít ý hơn câu gốc:** d01-9 (HHC024877) và d05-3 (HHC024763), sách bỏ ý d nên bản tách ý chỉ có a, b, c. Ý d còn ở câu gốc, chưa có lời giải.
 - **Kiểm:** chạy lại máy kiểm 10 trạm, 0 lỗi; đọc lại kho: 433 lời giải khớp chữ, 549 hình tải về khớp từng byte, 14286 công thức dựng được, 116/116 câu gốc còn nguyên. Chưa mở trên app (cần đăng nhập).
 - **Công cụ:** `kho-rules/hinh/lo/k8-hk2-giai/` — `de-kho.mjs` · `ghi.mjs` · `xuat-hinh.mjs` · `kiem-lai.mjs`.
+
+- (19/12) **Đại HK2: kiểm lại ERP trước khi lên mạng** (Thùy: "trong ERP có đủ đề thi và đề cương kì 2 của 4 lớp rồi… check trước"). So từng đề: lớp 8 đủ, lớp 7 gần đủ, lớp 9 đủ đề thi nhưng chưa có đề cương kì 2, lớp 6 chỉ có 7 đề giữa kì. Lớp 6 còn 13 đề và 13 đề cương giữa kì đã gõ trong repo (B082, B085, B086) mà chưa ghi ERP; lượt đo đầu tôi bỏ sót vì chỉ đếm trong ERP theo tên. Bảng ở `spec-so-tay-kien-thuc.md` §2b.2. Chỉ đọc DB.

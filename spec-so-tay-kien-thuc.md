@@ -77,6 +77,7 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 - ✅ **Chỉ lấy đề của Hà Nội:** giữa kì 2, cuối kì 2, đề cương; lớp 9 thêm đề vào 10 của Hà Nội, đề thi thử và khảo sát của các trường, phường, xã Hà Nội. Đề tỉnh khác chỉ dùng khi một dạng trong bản đồ không có câu Hà Nội nào, và phải ghi rõ tỉnh cạnh câu.
 - 📝 Mốc năm: lớp 6, 7, 8 từ năm học 2023–2024; lớp 9 từ 2024–2025 (năm đầu học sách mới).
 - **Thứ tự lấy:** ① Kho đề thi trên ERP (đọc DB, chỉ đọc) ② tệp soạn `.soan.md` trong `kho-rules/dai/lo/toanmath/batch/` và `kho-rules/dai/lo/dot-1219-hk2/` ③ PDF, Word trên máy: `Downloads/GKII` · `CKII` · `Đề cương/GKII` · `Đề cương/CKII` · `C:/Users/Admin/bk-kho-lam-viec/` ④ mạng: bảng nguồn ở `spec-hinh.md` §A6b.1 (mã mục toanmath, trang nào cấm máy). Sổ các bài đã tải: `kho-rules/dai/lo/toanmath/hang-doi.json`.
+- ✅ **Kiểm ERP trước, thiếu mới lên mạng** (Thùy 19/12). So từng đề theo loại · kì · năm · trường, không chỉ đếm theo tên; rồi tìm ở tệp soạn ② (có đề đã gõ xong mà chưa ghi ERP); chỉ phần còn thiếu thật mới tìm trên mạng hoặc nhờ người tải.
 - Trang cấm máy tải tệp thì không lách: lập danh sách nhờ người tải, kèm link từng đề (mẫu `reports/de-hk2-can-nguoi-tai.html`).
 - Lấy **mọi câu Đại của học kì 2** trong một lượt, gồm cả trắc nghiệm, đúng sai, trả lời ngắn, tự luận. Câu Hình bỏ qua (`spec-hinh.md`). Câu của học kì 1 nằm trong đề giữa kì 2 thì ghi vào danh sách riêng, không đưa vào sách.
 - Câu đã có trong kho giữ nguyên `ma_cau`, không chép bản thứ hai.
@@ -89,6 +90,15 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 | 7 | 40 + 26 | 40 + 26 | 86 tài liệu, 1.401 câu Đại, 960 câu đã có dạng |
 | 8 | 52 + 33 | 52 + 33 | 62 tài liệu, 938 câu Đại, 119 câu đã có dạng |
 | 9 | 67 + 24 | 0 (đề cương không có PDF trên máy này) | 66 đề, 383 câu Đại, 179 câu đã có dạng; chưa tính đề vào 10 |
+
+**Đối chiếu từng đề với ERP 19/12** (khớp tên máy, có thể lệch vài đề; Hà Nội, 2024–2026):
+
+| Khối | Đề thi giữa kì 2 · cuối kì 2 | Đề cương kì 2 |
+|---|---|---|
+| 6 | giữa kì: 7 đề ở ERP, thêm 13 đề đã gõ ở `batch/B082` chưa ghi ERP · **cuối kì: chưa có đề nào** | ERP chưa có; 13 đề cương giữa kì đã gõ ở `batch/B085`, `B086` chưa ghi ERP · cuối kì: chưa có |
+| 7 | gần đủ, nghi thiếu 7 đề | nghi thiếu 5 |
+| 8 | đủ | đủ |
+| 9 | gần đủ (70 đề ở ERP), nghi thiếu 8 | **ERP chưa có đề cương kì 2 nào**, cũng chưa gõ |
 
 ### 2b.3 Lọc trùng (bước 3)
 
