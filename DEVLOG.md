@@ -85177,3 +85177,15 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai / sửa:** thử toạ độ đạt hết nhưng danh sách "có trong đề" xếp theo trí nhớ sai khoảng 25 chỗ, một câu khác điều đề hỏi, ba ghi chú chê đề in sai mà đề in đúng. Chỉ lộ ra khi đọc lại từng bài cạnh câu đã xếp.
 - **Bài học:** phép thử toạ độ chỉ kiểm câu toán, không kiểm chữ của câu và không kiểm mã đề. Muốn nói "đề in sai" thì phải thử đúng câu đề in.
 - **Còn thiếu:** 103 bài đăng toanmath chưa có PDF trên máy; bản chép chưa so từng chữ với bản gốc (làm ở bước 7).
+
+## 2026-12-19 — Hình 8 học kì 2: bản thử sổ tay để duyệt mô hình
+- **Vì sao:** trang đề xuất chỉ có bảng chữ, Thùy bảo "làm thử html mới đủ insight để duyệt".
+- **Làm:** `reports/so-tay-hinh-8-hk2-thu.html`: cả 9 mô hình theo thứ tự thật, mỗi bài toán có hình; soạn đủ lời giải và hình ba bài toán C1, C4, E1 (24 câu); sáu đề thật chỉ rõ ý nào ứng với câu nào. Nguồn: `kho-rules/hinh/lo/k8-hk2-so-tay/`. 59 hình, mọi kết luận và bước trung gian của 24 câu đã thử bằng số.
+- **Bài học:** đề xuất mô hình Hình nên kèm ngay hình vẽ và vài bài toán soạn mẫu; bảng chữ không đủ để quyết.
+
+## 2026-12-19 — Nghe nhóm Zalo phụ huynh: bản thử chỉ đọc (spec-cham-soc-ph.md)
+- **Quyết định:** đi đường nick phụ + `zca-js` (không chính thức). Nhóm Zalo OA có sự kiện tin nhắn nhưng phải lập nhóm mới; Zalo Bot chỉ nhận tin có tag.
+- **Làm:** mig `202612190139` (12 bảng `zl_*`, hàm `fn_zl_*`, app không gọi được) · `scripts/zalo/`: máy nghe, máy đọc (Claude 0 công cụ), trang xem 127.0.0.1, README.
+- **Sai / sửa:** định chặn xoá `zl_tin` bằng `revoke` từ `service_role` nhưng không có tác dụng, vì `service_role` là thành viên của `claude_build` (chủ bảng) ⇒ chặn bằng trigger. **Bài học:** với bảng do `claude_build` tạo, revoke quyền của `service_role` là vô nghĩa.
+- **Đã kiểm:** hàm DB bằng dữ liệu giả rồi hoàn tác · 10 phép kiểm code · trang xem với dữ liệu giả · lời nhắc thử qua trợ lý phụ với 9 tin giả.
+- **CHƯA kiểm:** đăng nhập và nhận tin Zalo thật (chờ nick phụ) · lệnh `claude -p` thật (login Claude Code trên máy hết hạn, 401).
