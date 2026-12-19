@@ -85797,3 +85797,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai đã sửa:** 3 công thức dài của sổ tay gãy dòng ⇒ tách hai dòng trong nguồn · hình rơi sang trang khác chữ ⇒ buộc hình với các dòng đầu lời giải · dấu "(" đứng một mình cuối dòng trước công thức ⇒ đưa vào trong công thức · CSS `@media (max-width)` ăn cả khi in ⇒ phải viết `@media screen and` · xuất hai quyển cùng lúc làm quyển dài quá hạn chờ ⇒ xuất lần lượt.
 - **Chạy lại:** `xuat-pdf.mjs` trong `k7-hk2-so-tay/`, `k7-hk2-sach-bai-tap/`, `k7-hk2-giai/` của `kho-rules/hinh/lo/`.
 - **Kiểm:** mục lục đúng trang 75/75, 43/43, 41/41; 10 ý viết thêm qua máy kiểm khẳng định; đã xem ảnh các trang của cả ba quyển ở cỡ thu nhỏ. Câu Hình 7 trong kho vẫn chờ duyệt.
+
+## 2026-12-19 · Đại 6, 7, 8, 9 học kì 2: Thùy duyệt lần 1, tổng kết vào spec
+- **Thùy:** "duyệt lần 1 tất cả 6 7 8 9 ròi. mai t sẽ phản biện sau phải họp đã, giờ tổng kết spec cả 6789 để mai làm tiếp".
+- **Làm:** `spec-so-tay-kien-thuc.md` thêm §2c (đang có gì, tệp và lệnh dựng lại, chỗ bốn khối lệch nhau, việc còn nợ, câu sai trong kho) và sửa §2b theo các luật Thùy chốt trong ngày: cùng lĩnh vực một dạng, khoảng 30 câu một nhóm, viết cho lớp S trước, không dùng S, P. Chỉ sửa tài liệu, không ghi DB.
+- **Thấy khi đối chiếu DB (chỉ đọc):** bản đồ Đại 7 học kì 2 trên ERP vẫn là bản cũ, 12 dạng trong sổ tay chưa có hoặc khác tên. Ba khối kia đã ghi.

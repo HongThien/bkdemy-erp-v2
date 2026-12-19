@@ -7,7 +7,11 @@
 
 ---
 
-## 0. Trạng thái (07/12)
+> **⭐ Đang làm sổ tay + sách bài tập Đại 6, 7, 8, 9 học kì 2 ⇒ đọc §2c trước** (có gì rồi, sửa ở đâu, việc còn chờ Thùy), rồi §2b (luật).
+
+---
+
+## 0. Trạng thái bản Toán 9 học kì 1 (07/12)
 
 - **Bản HTML + PDF là bản chuẩn.** Mọi luật trình bày ở §3–§5 đã có trong bản xem thử / bản in.
 - **ERP CHƯA đồng bộ** (Thùy 06/12: *"tạm thời không sửa trên ERP, sửa HTML đã, khi nào chốt xong rồi sửa ERP sau"*). DB đang giữ bản 05/12
@@ -83,7 +87,7 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 - Lấy **mọi câu Đại của học kì 2** trong một lượt, gồm cả trắc nghiệm, đúng sai, trả lời ngắn, tự luận. Câu Hình bỏ qua (`spec-hinh.md`). Câu của học kì 1 nằm trong đề giữa kì 2 thì ghi vào danh sách riêng, không đưa vào sách.
 - Câu đã có trong kho giữ nguyên `ma_cau`, không chép bản thứ hai.
 
-**Số đo 19/12** (Hà Nội, năm học 2024–2025 và 2025–2026):
+**Số đo lúc BẮT ĐẦU, sáng 19/12** (Hà Nội, năm học 2024–2025 và 2025–2026; nay đã gom thêm, số mới ở §2c.1):
 
 | Khối | Đề + đề cương trong sổ tải | Có PDF ở Downloads | Đã ở Kho đề thi (đếm theo tên có "Hà Nội") |
 |---|---|---|---|
@@ -92,7 +96,7 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 | 8 | 52 + 33 | 52 + 33 | 62 tài liệu, 938 câu Đại, 119 câu đã có dạng |
 | 9 | 67 + 24 | 0 (đề cương không có PDF trên máy này) | 66 đề, 383 câu Đại, 179 câu đã có dạng; chưa tính đề vào 10 |
 
-**Đối chiếu từng đề với ERP 19/12** (khớp tên máy, có thể lệch vài đề; Hà Nội, 2024–2026):
+**Đối chiếu từng đề với ERP lúc bắt đầu 19/12** (khớp tên máy, có thể lệch vài đề; Hà Nội, 2024–2026):
 
 | Khối | Đề thi giữa kì 2 · cuối kì 2 | Đề cương kì 2 |
 |---|---|---|
@@ -104,6 +108,7 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 ### 2b.3 Lọc trùng (bước 3)
 
 - Trùng hẳn (cùng đề, cùng số) ⇒ một câu, ghi đủ các trường. Lưới máy: `scripts/kho/trung/kiem-trung.mjs`; câu nghi thì trạm đọc rồi điều phối đọc lại (`spec-kho-cau-hoi.md` §20).
+- So chữ để sót (gặp ở cả bốn khối): "thứ hai" và "thứ 2", câu trắc nghiệm đảo thứ tự đáp án, `\ne` và `\neq`, cùng số mà đổi lời kể. Phải quét lại lần hai trong từng dạng, theo bộ số và theo cả tập đáp án.
 - **Khác Hình:** câu Đại cùng khuôn chỉ khác số KHÔNG phải trùng, vẫn giữ và đếm. Số câu cùng khuôn chính là số đo "đề hay hỏi dạng này".
 
 ### 2b.4 Dò lại bản đồ (bước 4)
@@ -111,6 +116,7 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 - Bản đồ đã dựng và đang dùng thật, nên việc này là **soát để sửa**, không dựng lại. Đọc bản đồ từ DB (`dai_bdm_*`); các tệp `kho-rules/dai/ban-do-moi-k*-hk2-de-xuat.md` chỉ là lịch sử.
 - Xếp từng câu vào dạng bằng **sổ phân dạng, hai bước chủ đề → dạng** (`spec-ban-do-toan.md` §3.4, §3.4b; sổ bốn khối đều đủ dạng, `kiem.mjs` sạch 19/12). Trộn câu đã có người gán để đo trạm xếp đúng bao nhiêu. Kết quả để ở tệp, chưa ghi DB.
 - ✅ **Bài nhiều ý xếp dạng theo TỪNG Ý** (Thùy 19/12: *"3 ý thì 3 dạng. Bài này sẽ thuộc kho cả 3"*): bài có mặt và được đếm ở dạng của mọi ý, không gộp cả bài về một dạng. Công cụ mẫu: `kho-rules/dai/lo/k8-hk2-ban-do/tach-y.mjs`, `brief-y.md`, `kiem-y.mjs`. Câu khó không có dạng hợp thì cho vào "Các bài toán nâng cao khác", không mở dạng riêng cho vài câu.
+- ✅ **Cùng một lĩnh vực thì MỘT dạng** (Thùy 19/12: *"cùng 1 lĩnh vực thì 1 dạng thôi: bài toán lãi suất, bài toán dung dịch… chứ còn chia nhỏ hơn thì bao nhiêu dạng cho vừa"*). Chỉ tách khi kiến thức dùng khác hẳn. Phần quá dễ (dữ liệu, biểu đồ, xác suất lớp 6) gộp còn 2–3 dạng. Dạng không có kiến thức riêng thì nhập vào dạng cổ điển. Phần nền tảng (bất đẳng thức lớp 9) vẫn giữ dù đề không hỏi thẳng. Tự soát trước khi đưa Thùy.
 - Trang đề xuất có: cây bốn tầng kèm số câu Hà Nội từng dạng (giữa kì, cuối kì, đề cương) và một câu thật mỗi dạng; rồi **danh sách chỗ nên sửa**, mỗi dòng ghi đang thế nào · sửa thành gì · căn cứ mấy câu · nút đồng ý / không:
   1. câu thật chưa có dạng ⇒ thêm dạng, nhóm hoặc chủ đề;
   2. dạng không có câu Hà Nội nào ⇒ giữ làm bước đệm để dạy, hay bỏ khỏi sách;
@@ -119,19 +125,26 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
   5. tên hoặc mô tả nhận biết khó hiểu;
   6. nhóm hoặc dạng thiếu lý thuyết, thiếu ví dụ.
 - **Không sửa bản đồ trong DB khi Thùy chưa duyệt từng dòng.** Duyệt xong mới ghi, theo `spec-ban-do-toan.md` §2, §3.3 (mã không đổi, chuyển bằng RPC, xoá theo Luật xoá), rồi viết lại sổ phân dạng của đúng chủ đề vừa sửa.
+- **Trước khi xin xoá một dạng phải đếm cả lịch sử, không chỉ đếm câu kho:** `bai_test_cau`, `gami_session_problems`, `bo_tro_yeu_dang`, `tu_luyen_dang_lan`, `buoi_danh_gia_dang`, `mastery_luu_san`, và giáo trình trỏ bằng chữ ở `tai_lieu_phan.ref_ma`. Không bảng nào có khoá ngoại nên xoá là mồ côi âm thầm. Mẫu ghi có sao lưu và tự dừng khi dạng còn bị trỏ: `k9-hk2-ban-do/ghi-db.mjs`, `ghi-db-2.mjs` (chuyển lịch sử theo câu).
 
 ### 2b.5 Sổ tay (bước 5)
 
 - ✅ Đi đúng bốn tầng của bản đồ, đúng thứ tự, **tên lấy nguyên văn từ bản đồ, không tự đặt** (Thùy 14/12). 📝 Phần = chủ đề · trong Phần chia chuyên đề · mỗi **nhóm bài** một mục, mở bằng lý thuyết và phương pháp chung · trong mục, mỗi **dạng** một đề mục nhỏ: dấu hiệu nhận ra, các bước làm, 1–3 câu mẫu có lời giải.
 - 📝 Sổ tay học kì 2 gồm **cả cơ bản lẫn nâng cao**: chuyên đề nâng cao của bản đồ đặt sau chuyên đề cơ bản cùng chủ đề. Luật "sổ tay Đại chỉ lấy bài nâng cao, không lấy toán thực tế" (14/12, §6) là của quyển nâng cao học kì 1 lớp 8, không áp ở đây.
 - Câu mẫu lấy từ đề Hà Nội, ghi trường và năm. Lý thuyết lấy từ bản đồ nếu đã có, viết lại theo khung ngắn (§5b mục 8, 9). Bỏ phần "Bổ đề" và "Các dạng câu hỏi chính" của sổ Hình: Đại không có; chỗ của chúng là lý thuyết nhóm và các bước làm của dạng.
+- ✅ **Viết cho lớp S trước**, đủ cả phần nâng cao, không ghi "không bắt buộc"; bản ABC cắt ra sau (Thùy 19/12).
+- ✅ **Lý thuyết viết bằng chính biểu thức trong đề, không qua chữ đặt tắt.** Viète: viết `x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂`, không dùng S, P (Thùy 19/12). `k9-hk2-so-tay/xem.mjs` tự dừng nếu còn S, P.
 - Lời giải theo §3; lập phương trình, hệ phương trình theo ba bước cố định (§3.4). Chỉ dùng kiến thức đã học tới bài đó. **Mọi đáp số thử lại bằng máy.** Biểu đồ, đồ thị vẽ bằng code.
 - Công cụ dựng: `scripts/so-tay/xem.mjs`, `kiem-html.mjs`. Mẫu cấu hình: `kho-rules/dai/lo/k8-so-tay-dai/xem.mjs`, `kho-rules/dai/lo/k7-so-tay-hk1/`. Dải màu đầu Phần: `kho-rules/hinh/lo/k8-hk2-so-tay/dau-phan.mjs`.
 - **Bốn khối một khuôn:** khối nào được Thùy duyệt bước 5a trước thì khuôn đó là khuôn chung, ghi vào mục 2b.8; khối sau theo.
 
 ### 2b.6 Sách bài tập (bước 6)
 
-- Xếp đúng thứ tự sổ tay. **Mọi dạng của sổ tay đều có bài**; 📝 mỗi dạng 3–8 câu, dạng đề hay hỏi thì nhiều hơn, xếp dễ trước khó sau, không lấy hai câu chỉ khác số quá hai lần. Đầu mỗi nhóm in bảng phủ: dạng nào · bài nào · đề Hà Nội hỏi mấy lần.
+- Xếp đúng thứ tự sổ tay. **Mọi dạng của sổ tay đều có bài**, xếp dễ trước khó sau, không lấy hai câu chỉ khác số quá hai lần. Đầu mỗi nhóm in bảng phủ: dạng nào · bài nào · đề Hà Nội hỏi mấy lần.
+- ✅ **Đếm theo NHÓM, mỗi nhóm khoảng 30 câu** (Thùy 19/12: *"1 buổi trên lớp phải 10 -15 câu, về nhà cũng thế, xong còn ôn tập thì phải tầm 30 câu chứ"*; thay mức 3–8 câu mỗi dạng). Chỉ áp cho Đại. Nhóm thiếu thì lấy thêm đề Hà Nội; hết câu thì báo tên nhóm và hỏi Thùy có soạn thêm không (lớp 7 đã được "Soạn thêm").
+- Câu soạn thêm: đổi số, đổi bối cảnh từ câu đề Hà Nội cùng dạng, ghi rõ là tự soạn ở chỗ trường và năm, máy tính lại đáp số từ chính đề.
+- **Không lấy lại câu mẫu của sổ tay**, trừ dạng chỉ còn đúng câu đó. Câu đề sai, mơ hồ, có hai đáp số thì loại và ghi mã; không tự sửa số liệu rồi vẫn ghi tên trường.
+- **Mỗi câu phải giải ra đáp số trước khi đưa vào**, tốt nhất là viết phép thử bằng máy độc lập với cách giải tay (mẫu brief cho trạm: `k9-hk2-sach-bai-tap/brief.md`).
 - 📝 Cuối mỗi chủ đề một mục tổng hợp: câu kéo qua nhiều dạng (bài rút gọn nhiều ý, bài 0,5 điểm cuối đề).
 - Giữ dạng câu như đề gốc (trắc nghiệm vẫn là trắc nghiệm), in nguồn "(trường, năm học)". Bài nhiều ý in trọn một khối, đặt ở dạng học sau cùng.
 - Bản cho Thùy duyệt ghi mã dạng cạnh từng ý, bản học sinh ẩn đi. Không dòng kẻ (§5b). **Khác Hình:** biểu đồ, bảng số liệu, đồ thị là dữ kiện của đề nên in ngay cạnh đề, không dồn cuối sách.
@@ -148,7 +161,7 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 - Mỗi phiên chạy cùng lúc không quá 3 trạm con, vì bốn phiên dùng chung máy và chung DB.
 - **✅ Khuôn chung đã duyệt (Thùy 19/12, sổ Đại 8 — "Chốt, soạn tiếp"):** mẫu `kho-rules/dai/lo/k8-hk2-so-tay/` (`xem.mjs`, `p1-phan-thuc.md`). Phần = chủ đề, dải màu riêng · nhóm bài = tiêu đề lớn gạch chân, mở bằng khung lý thuyết ngắn · **tên dạng trong card bo tròn cùng màu với Phần** (Thùy: "tên dạng theo t nên đặt trong 1 cái card bo tròn") · "Dấu hiệu nhận ra" một dòng, không đóng khung · Phương pháp ghi "Bước N:" · Chú ý nếu cần · câu mẫu ghi trường, loại đề, năm.
 
-**Riêng từng khối** (đọc DB 19/12):
+**Riêng từng khối** (đọc DB sáng 19/12, TRƯỚC khi sửa bản đồ; số dạng nay ở §2c.1):
 
 | Khối | Chủ đề học kì 2 đã có trên bản đồ | Cần để ý |
 |---|---|---|
@@ -156,6 +169,100 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 | 7 | `NCD00273` Tỉ lệ thức (10 nhóm, 27 dạng) · `NCD00286` Biểu thức đại số và đa thức một biến (12, 46) · `NCD00287` Biến cố và xác suất (4, 17) | Đa thức và xác suất: chưa nhóm nào có lý thuyết chung. Thống kê chỉ có một dạng `NDB01349` nằm ở Số hữu tỉ |
 | 8 | `NCD00280` Phân thức (3, 16) · `NCD00281` Phương trình và hàm số bậc nhất (5, 36) · `NCD00282` Xác suất (2, 14) · `NCD00283` Hình chóp (3, 10) · `NCD00279` Dữ liệu và biểu đồ (2, 6; sách tập 1 nhưng đề giữa kì 2 vẫn hỏi) | Hầu hết câu của đề cuối kì 2 và đề cương chưa có dạng. Hình chóp nằm ở bản đồ Đại và sổ tay Hình 8 học kì 2 không có (kiểm 19/12) ⇒ 📝 đưa vào sách Đại, đặt cuối |
 | 9 | `NCD00161` Hàm số bậc hai, định lý Viète (8, 23) · `NCD00162` Tần số (2, 6) · `NCD00163` Xác suất (1, 3) · phần dùng phương trình bậc hai ở `NCD00159`, `NCD00165`, `NCD00192` | Ba chủ đề đầu chưa nhóm nào có lý thuyết chung. Câu cuối kì 2 chưa câu nào có dạng. Đề vào 10 hỏi cả năm: chỉ lấy câu thuộc học kì 2 |
+
+---
+
+## 2c. Đại 6, 7, 8, 9 học kì 2: đang ở đâu, mai làm tiếp từ đâu (tổng kết 19/12)
+
+> **Thùy 19/12: "duyệt lần 1 tất cả 6 7 8 9 rồi. mai t sẽ phản biện sau".** Cả tám cuốn là **bản 1**: khung và nội dung được đi tiếp, chưa phải bản cuối.
+> Bước 1–6 của §2b xong ở cả bốn khối. **Bước 7 (ghi kho) và bước 8 (giải) chưa khối nào làm, và chưa làm khi Thùy chưa phản biện xong**: sửa câu sau khi đã ghi kho hoặc đã giải là làm hai lần.
+
+### 2c.1 Đã có gì
+
+| Khối | Sổ tay | Sách bài tập | Câu đã gom (lọc trùng) | Bản đồ trên ERP |
+|---|---|---|---|---|
+| 6 | 3 Phần, 93 dạng, 213 câu mẫu, 129 trang | 1.205 bài, 156 trang | 3.661 | ✅ đã ghi bản mới |
+| 7 | 4 Phần, 91 dạng, 174 câu mẫu, 120 trang | 1.235 bài, 171 trang | 2.377 | ❌ **vẫn là bản cũ**: 12 dạng của sổ chưa có trên ERP (§2c.4) |
+| 8 | 5 Phần, 75 dạng, 171 câu mẫu, 130 trang | 916 bài, 174 trang | 1.768 | ✅ đã ghi bản mới |
+| 9 | 6 Phần, 80 dạng, 173 câu mẫu, 147 trang | 889 bài, 160 trang | 1.860 | ✅ đã ghi bản mới |
+| Cộng | 339 dạng, 731 câu mẫu | 4.245 bài | | |
+
+Các Phần, theo thứ tự in:
+- **6:** Phân số · Số thập phân · Dữ liệu và xác suất thực nghiệm.
+- **7:** Tỉ lệ thức · Biểu thức đại số và đa thức một biến · Biến cố và xác suất · Dữ liệu và biểu đồ.
+- **8:** Phân thức đại số · Phương trình bậc nhất và hàm số bậc nhất · Xác suất · Hình chóp · Dữ liệu và biểu đồ.
+- **9:** Hàm số y = ax², phương trình bậc hai, định lí Viète · Giải bài toán bằng cách lập phương trình · Tần số · Xác suất · Bất đẳng thức, giá trị lớn nhất và nhỏ nhất · Bài toán thực tế.
+
+Sách chưa có lời giải và chưa in đáp số. Sổ tay thì câu mẫu nào cũng có lời giải.
+
+### 2c.2 Tệp ở đâu, sửa rồi dựng lại thế nào
+
+| Thứ | Đường dẫn (`<k>` = 6, 7, 8, 9) |
+|---|---|
+| Trang xem | `reports/so-tay-dai-<k>-hk2.html` · `reports/sach-bai-tap-dai-<k>-hk2.html` (nút Bản duyệt / Bản học sinh) · `reports/ban-do-dai-<k>-hk2.html` |
+| Bản in | `reports/So-tay-Dai-so-<k>-hoc-ki-2.pdf` · `reports/Sach-bai-tap-Dai-so-<k>-hoc-ki-2.pdf` |
+| Bìa in riêng | `reports/bia-so-tay/Bia-…-Dai-so-<k>-Hoc-ki-2*.pdf` |
+| Nguồn sổ tay | `kho-rules/dai/lo/k<k>-hk2-so-tay/p*.md` |
+| Nguồn sách | `kho-rules/dai/lo/k<k>-hk2-sach-bai-tap/` |
+
+**Không sửa tay tệp HTML, chỉ sửa nguồn rồi dựng lại:**
+```
+node kho-rules/dai/lo/k<k>-hk2-so-tay/thu.mjs            # thử lại đáp số câu mẫu
+node kho-rules/dai/lo/k<k>-hk2-so-tay/xem.mjs            # dựng trang
+node kho-rules/dai/lo/k<k>-hk2-so-tay/xuat-pdf.mjs
+node kho-rules/dai/lo/k<k>-hk2-sach-bai-tap/xem.mjs      # dựng sách, tự kiểm trùng câu và thứ tự dạng
+node kho-rules/dai/lo/k<k>-hk2-sach-bai-tap/xuat-pdf.mjs
+```
+- Câu chọn cho sách: khối 6 `chon.mjs` · khối 7 `chon.mjs` + `them.mjs` + `tu-soan.mjs` · khối 8 `chon.mjs` + `them.mjs` · khối 9 `chon-p*.json`, `chon-p5.mjs`, `them.mjs`. Đề viết lại và biểu đồ ở `sua.mjs` (khối 9 thêm `ve-p*.mjs`).
+- Đổi số bài thì đổi cả bìa (bìa khối 9 in "889 bài"). Thêm, bớt, đổi câu mẫu của sổ tay thì dựng lại cả sách vì sách tránh câu mẫu.
+- Bìa: `scripts/so-tay/xuat-bia.mjs` **luôn truyền `--khoi`, `--loai`, `--ten`**. Công cụ không có `--help`, thiếu tham số là nó xuất đè toàn bộ bìa cũ.
+- Xuất từng PDF một, không chạy hai cuốn cùng lúc (quá hạn chờ).
+
+### 2c.3 Chỗ bốn khối đang LỆCH nhau, chờ Thùy chọn một cách chung
+
+| # | Việc | Đang thế nào |
+|---|---|---|
+| 1 | Nhóm thiếu câu thì có soạn thêm không | Khối 7 đã soạn 147 câu · khối 9 đã soạn 88 câu và lấy 126 câu kho BKdemy · khối 6, 8 chưa soạn câu nào |
+| 2 | Cách ghi câu soạn thêm | Khối 7 "(Tự soạn)" · khối 9 "(BKdemy soạn thêm)", câu kho ghi "(BKdemy)" |
+| 3 | Bìa | Sách khối 7 chưa có bìa · sổ tay khối 7, 9 đang có hai mẫu cơ bản và nâng cao, cần chọn một · khối 6, 8 đủ |
+| 4 | Một bài có được chia sang trang sau không | Luật §5b mục 7 cho chia. Sổ 7 và sách 8 giữ trọn bài nên có trang trống 6–10 cm ở cuối |
+| 5 | Đáp số ở cuối sách | Chưa cuốn nào có |
+| 6 | Ô Góp ý trên trang xem | Chỉ hai trang khối 6 có |
+
+**Mức kiểm đáp số của sách cũng khác nhau** (câu mẫu của sổ tay: khối 6, 9 máy tính lại đủ từng câu, khối 8 130 trên 171, khối 7 100 trên 174): khối 9 máy tính lại từng câu (câu chứng minh chỉ thử bằng số) · khối 7 máy chỉ tính lại 147 câu tự soạn, còn lại nhẩm tay · khối 6, 8 chủ yếu nhẩm tay. Vì vậy khả năng còn câu đề sai ở sách 6, 7, 8 cao hơn sách 9.
+
+**Nhóm còn ít câu** (mức mong muốn khoảng 30):
+- **6:** 1.9 18 · 1.13 21 · 1.15 24 · 1.18 15 · 1.21 1 · 2.2 23 · 2.3 26 · 2.5 15 · 2.9 15 · 2.12 13.
+- **7:** bảy nhóm từng thiếu đã đủ sau khi soạn thêm.
+- **8:** 2.5 10 · 4.1 6 · 4.2 4 · 4.3 15 · 5.1 25. Hai dạng 4.2.3, 4.2.4 (diện tích xung quanh, toàn phần hình chóp tứ giác đều) chưa có câu nào.
+- **9:** mười ba nhóm dưới 20 bài: 2.3 19 · 2.4 18 · 2.7 19 · 5.3 19 · 6.1 13 · 6.2 10 · 6.3 8 · 6.4 14 · 6.5 13 · 6.6 13 · 6.7 9 · 6.8 7 · 6.10 16. Câu thực tế trong kho gần như chỉ đổi số nên muốn đủ thì phải soạn mới. Dạng 1.7.6 mới 3 bài.
+
+**Sổ 9 dùng câu ngoài đề học kì 2:** phần Bất đẳng thức có 23 câu mẫu ghi "Câu của BKdemy", sách có 57 bài đề học kì 1 và lớp 8, vì đề học kì 2 không hỏi riêng phần này.
+
+**Chưa cuốn nào có:** chương X lớp 7 (hình hộp chữ nhật, lập phương, lăng trụ đứng), không ở sổ Đại lẫn sổ Hình 7. Hình trụ, nón, cầu lớp 9 có chủ đề riêng, Thùy đã chốt không vào sách Đại.
+
+### 2c.4 Việc còn nợ, theo thứ tự nên làm
+
+1. **Thùy phản biện** tám cuốn và chọn sáu mục ở §2c.3 ⇒ sửa nguồn, dựng lại, xuất lại bản in.
+2. **Bản đồ lớp 7 lên ERP** (chưa có lệnh ghi, mẫu `k9-hk2-ban-do/ghi-db.mjs`). Mười hai dạng có trong sổ mà ERP chưa có hoặc khác tên: 1.2.1 · 1.2.3 · 1.6.1 · 1.8.1 · 1.8.2 · 1.9.3 · 2.4.2 · 2.4.4 · 2.10.2 · 4.1.1 · 4.1.2 · 4.1.3 (Phần 4 là chủ đề mới). Câu 5794 đang gán nhầm, đúng là 3.3.3 rút thẻ. Ghi xong thì viết lại sổ phân dạng lớp 7.
+3. **Lý thuyết trong sổ tay chưa đưa lên ERP.** Đọc DB 19/12, số dạng còn trống lý thuyết: khối 6 41 dạng (cả hai chủ đề mới) · khối 7 15 · khối 8 4 · khối 9 18. Nhóm còn trống lý thuyết chung: khối 6 16 · khối 7 20 · khối 8 0 · khối 9 27. Số khối 9 đếm cả sáu chủ đề có dính học kì 2 (94 dạng), gồm cả dạng học kì 1 không có trong sổ.
+4. **Bước 7, ghi câu mới vào kho** chờ duyệt, theo §2b.7. Cần Thùy cho phép từng khối.
+5. **Bước 8, giải sách bài tập:** mỗi khối một lô mẫu cho Thùy xem trước. Chỉ khối 9 và phần tự soạn của khối 7 có sẵn đáp số viết ra để đối chiếu; các câu còn lại phải giải và kiểm độc lập. Gặp câu đề sai thì bỏ khỏi sách, đánh số lại, sửa số bài trên bìa.
+6. **Sửa câu sai trong kho** (§2c.5).
+7. **Bản ABC** cắt từ bản này, sau khi bản S chốt.
+8. Đổi tên `NDB03695` trên ERP: còn chữ "theo S, P", sổ in "Tính biểu thức đối xứng của hai nghiệm". Chờ Thùy.
+
+### 2c.5 Câu sai tìm thấy khi làm sách (đã loại khỏi sách, CHƯA sửa trong kho)
+
+- **6** (mã ở `k6-hk2-nguon`): n21.98 · pt001.101 · c097.17 · n28.14 · d017.5 · g061.4 · vNL02.3 · c093.8.
+- **7:** 5779 · gt24-036 · 3377 · 3085 · tc23dc-070 · 2950 · 3198 · hht23dc-018 · nl23c-024 · hht23dc-001 · 3375 · tc23dc-076 · 4426 · kt25-001.
+- **8:** HHC025240 · 4207 · 3752 · 4329 · 3560c · 4653 · 3670 · X-TM13656-1 · 4476 · 4452 · 4430 · 3905 · 4436d · 4428 · 3600 · 4513 · 3861 · 4151 · 4537b · 4659 · 4236 · 4175 · 3636 · 3904.
+- **9:** mục `bo` trong `k9-hk2-sach-bai-tap/chon-p*.json`, có lý do từng câu. Đáp án kho sai: `T109080102032` (x² − 2x + 8 trên [1; 5]) ghi 18 và 7, đúng là 23 và 7.
+- Khối 6, 7, 8 mới ghi lý do cho một số câu (`DEVLOG.md`, các mục 19/12), chưa đủ. Trước khi sửa kho phải mở từng câu đọc lại đề gốc, không sửa theo danh sách này.
+
+### 2c.6 Hình học kì 2 (để biết, luật và việc ở `spec-hinh.md`)
+
+Cùng ngày đã có bản in: **7** sổ tay 169 trang, sách 61 trang, lời giải 231 trang · **8** sổ tay dạng bài 93 trang, sách 76 trang · **9** sổ tay 201 trang, sách 115 trang. Tệp: `reports/` tên có "Hinh", nguồn `kho-rules/hinh/lo/k<k>-hk2-*`. Khối 6 chưa có sổ Hình học kì 2.
 
 ---
 
@@ -300,6 +407,8 @@ Sổ tay lớp 9 · Sổ tay nâng cao 9 · Sổ tay toán 12 — dựng lại s
 | Sổ tay **Hình học kì 2 — Toán 9** — 16/12, 241 câu; 19/12 xuất PDF 201 trang và sách bài tập 283 bài ở `kho-rules/hinh/lo/k9-hk2-sach-bai-tap/` (chưa ghi ERP) | `kho-rules/hinh/lo/k9-hk2-so-tay/` (`bo-de.md` + `a1 a2 b1 b2 c d ef .md`, `hinh-*.mjs`, `xem.mjs`; dựng: `node kho-rules/hinh/lo/k9-hk2-so-tay/xem.mjs [nhóm]` → `reports/so-tay-hinh-9-hk2.html`). Nội dung = 6 mô hình A–F của đề xuất `kho-rules/hinh/lo/k9-hk2-mo-hinh/de-xuat.html` (Thùy "OK" 16/12), 28 bài toán, 241 câu, mỗi câu một hình (19/12 thêm 33 câu: bài toán A7, B7, C6, D3 — `a7 b7 c6 d3 .md`, hình ở `hinh-them.mjs`). **⭐ Phần 1 "Các bổ đề hay dùng" (Thùy 16/12: "phải tổng kết các Bổ đề hay dùng — kiến thức dùng ở mọi bài")**: 11 bổ đề, mỗi bổ đề = `##TC Bổ đề k` (phát biểu) + `##NX Nhận ra khi nào` + hình + `##VD Chứng minh` (không đếm câu); lời giải các Phần sau trích bổ đề bằng TÊN trong ngoặc — "(phương tích)", "(mẹ con)", "(tam giác xoay)", "(cặp trung điểm)"… — không chứng minh lại (bảng tên trích ở `brief-tram.md`). Trỏ câu viết `@A1.3` (câu thứ 3 của Bài toán A1), `xem.mjs` đổi ra số câu lúc dựng ⇒ soạn song song nhiều trạm không phải biết số câu toàn cuốn. Đầu vào mỗi bài toán cho trạm: `vao/<id>.md` (từ `xuat-vao.mjs`) |
 | Công cụ chung — thêm 16/12 | `scripts/so-tay/xem.mjs`: **`##VD <nhãn>`** (vd `##VD Chứng minh`) ⇒ khung mang nhãn đó, KHÔNG đếm làm Câu (`##VD` trơn như cũ — mọi sổ tay cũ dựng ra không đổi). `scripts/so-tay/ve-hinh.mjs`: `.tron(O, r)` · `.cung(O, r, độ0, độ1)` · `.tronNet(I, r)` (đường tròn kẻ thêm, đứt đỏ) + `vien(O, r)` (đưa vào `them` để khung chứa trọn đường tròn) — sổ tay Hình có đường tròn dùng bộ vẽ chung, không viết bộ vẽ riêng như `hinh-m9.mjs` |
 | Công cụ chung — thêm 19/12 | `scripts/so-tay/xem.mjs`: dòng `kí hiệu :: nghĩa` trong khung `##TC`, `##CY`, `##NX` (chưa có ở `##PP`) ⇒ hai cột thẳng hàng, cột trái in đậm (§5b mục 8; dòng không có ` :: ` như cũ) · `rongHinhGon: 36` ⇒ bề rộng hình (%) ở khuôn gọn, mặc định 27 · `thutDieuKien: true` ⇒ thụt các dòng điều kiện sau "Xét … có:". Mẫu: `kho-rules/hinh/lo/k7-hk2-so-tay/` |
+| Công cụ chung cho sổ tay ĐẠI học kì 2 — 19/12 | `scripts/so-tay/khuon-dai.mjs`: khuôn đã duyệt ở §2b.8 (card tên dạng, dòng nguồn câu, dấu hiệu nhận ra, mục lục bốn tầng). Mới có lớp 9 dùng; lớp 6, 7, 8 còn khuôn riêng trong `xem.mjs` của mình ⇒ **đổi khuôn chung phải sửa cả bốn chỗ** · `xuat-pdf.mjs` thêm `mocCuoi: true` (sổ dùng `khuon-dai` phải bật, không thì mục lục lệch trang) và `nhanSo` (số trên khung đầu Phần) · `xuat-bia.mjs` thêm `--tua --nhan --mota --cua --ten` (bìa sách bài tập) · soát mục lục khớp trang thật: `kho-rules/dai/lo/k7-hk2-so-tay/soat-muc-luc.mjs` · biểu đồ, đồ thị vẽ bằng code: `bieu-do.mjs`, `hinh.mjs` trong thư mục sổ tay từng khối |
+| Bẫy khi dựng và in — gặp 19/12 | `[HÌNH: id]` viết liền `##VD` là cả câu bị nuốt ⇒ `xem.mjs` phải so số câu nguồn với số câu trên trang · CSS cho điện thoại phải là `@media screen and (max-width…)`, thiếu `screen` là ăn vào bản in · trang có sẵn `@page` thì in ra hai số trang · số thập phân trong công thức viết `2{,}5`, viết "2,5" là hở chữ · đơn vị cm, km/h phải để chữ đứng · trường `nam` của đề: kiểm là năm đầu hay năm cuối của năm học trước khi in nguồn |
 
 Lệnh (K9):
 ```
