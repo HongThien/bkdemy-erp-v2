@@ -85408,3 +85408,13 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - HHC023989 (ý c): bỏ "tìm vị trí M để diện tích BNC lớn nhất" (không đạt giá trị lớn nhất) ⇒ "chứng minh diện tích tam giác BNC nhỏ hơn R²/2".
   - HHC023845 (ý b): thêm "Giả sử tam giác ABC nhọn"; ý c của bài (HHC023846) tự nhận thêm câu này trong phần giả thiết, kết quả không đổi.
   - Tệp đề gốc trong `k9-hk2-vao-kho-2/` giữ nguyên như bản in; kho là bản đúng.
+
+## 19/12 — Game nuôi thú: bắt thú phải có VÉ, linh thú khó bắt, hạ thưởng đua (bản thử v15)
+
+- **Thùy chốt:** đi bắt phải mua vé · vé Hiếm chỉ gặp thú thường và Hiếm · vé Sử thi có cơ hội gặp Sử thi · vé Huyền thoại có cơ hội gặp Huyền thoại · mỗi tuần bán 2 vé Sử thi + 1 vé Huyền thoại · bắt có tỉ lệ thành công, bậc càng cao càng khó, "không để học sinh dễ dàng sở hữu pet legend" · đua thưởng ít; xu chỉ là một phần, học sinh không chơi để cày xu.
+- **Số Claude đặt tạm, chờ Thùy:** vé Hiếm 15 điểm (không giới hạn) · Sử thi 30 điểm hoặc 1 xu · Huyền thoại 60 điểm hoặc 2 xu. Gặp: vé Sử thi 35%, vé Huyền thoại 30% (không gặp thì còn 35% gặp Sử thi); hụt ba vé liền thì vé thứ tư chắc gặp.
+- **Độ khó bắt (mô phỏng 20.000 trận mỗi mức, em chơi vụng → giỏi):** bản cũ bắt được Sử thi 89–99%, Huyền thoại 58–90% vì ném được tới 10 bóng vào một con. Nay `batGoc` 0,3 · 0,12 · 0,04 · 0,016 và hụt 3 lần thì linh thú bỏ đi (Hiếm 4 lần) ⇒ Sử thi 35–53%, Huyền thoại 15–25%.
+- **Ước tính khi mua đủ vé mỗi tuần:** khoảng 2 tuần một linh thú Sử thi, khoảng 3 tháng một Huyền thoại.
+- **Thưởng đua:** 10 · 8 · 6 · 5 · 4 · 3 điểm, mỗi ngày một lần (cũ 60–25).
+- Bản thử không trả xu ở đâu; nguồn xu trên app thật chưa đụng tới.
+- Luật nằm ở `src/ban-thu/choi/ve-bat.ts` + `luat-bat.ts`. Bản thật: máy chủ phải giữ số vé và quay gặp, quay bắt.
