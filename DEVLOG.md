@@ -85171,3 +85171,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Làm:** mốc đề đổi về 2023–2024 (Thùy). Chép 486 bài Hình từ 337 đề (tailieumontoan, toanmath, đề + đề cương Hà Nội), lọc trùng còn **415 bài**; xếp từng ý vào 9 mô hình, 36 nhóm, 194 câu. Trang duyệt: `reports/mo-hinh-hinh-7-hk2.html`, dữ liệu ở `kho-rules/hinh/lo/k7-hk2-mo-hinh/`. Chưa viết lời giải, chưa ghi kho ERP.
 - **Sai / sửa:** lớp chữ PDF hay mất dấu < và >, trạm chép đoán ngược ở 3 bài (a111, a112, a149); lộ ra nhờ thử toạ độ, xem ảnh trang gốc thì a111, a112 đúng là in ">". Máy so chữ gộp nhầm 3 bài và bỏ sót 12 cặp trùng, đọc tay mới thấy.
 - **Bài học:** chép đề từ lớp chữ PDF thì mọi bất đẳng thức phải thử số hoặc xem ảnh trang, không tin dấu trong chữ.
+
+## 2026-12-19 — Hình 8 học kì 2 bước 2–4: gom bài, lọc trùng, đề xuất mô hình (chờ Thùy duyệt)
+- **Làm:** chép 349 bài Hình (toanmath, tailieumontoan, kho ERP), bỏ 2 bài năm 2023–2024, gộp trùng còn **290 bài**; xếp vào 9 mô hình, 35 bài toán, 222 câu. Trang duyệt: `reports/de-xuat-mo-hinh-hinh-8-hk2.html`, dữ liệu ở `kho-rules/hinh/lo/k8-hk2-{nguon,loc-trung,mo-hinh}/`. Chưa viết lời giải, chưa ghi kho ERP.
+- **Sai / sửa:** thử toạ độ đạt hết nhưng danh sách "có trong đề" xếp theo trí nhớ sai khoảng 25 chỗ, một câu khác điều đề hỏi, ba ghi chú chê đề in sai mà đề in đúng. Chỉ lộ ra khi đọc lại từng bài cạnh câu đã xếp.
+- **Bài học:** phép thử toạ độ chỉ kiểm câu toán, không kiểm chữ của câu và không kiểm mã đề. Muốn nói "đề in sai" thì phải thử đúng câu đề in.
+- **Còn thiếu:** 103 bài đăng toanmath chưa có PDF trên máy; bản chép chưa so từng chữ với bản gốc (làm ở bước 7).

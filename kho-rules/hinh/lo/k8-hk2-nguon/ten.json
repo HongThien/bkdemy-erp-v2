@@ -1,0 +1,294 @@
+{
+ "c01": {
+  "ten": "de-cuoi-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-ly-son-ha-noi",
+  "loai": "ck2"
+ },
+ "c02": {
+  "ten": "de-cuoi-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-phuc-loi-ha-noi",
+  "loai": "ck2"
+ },
+ "c03": {
+  "ten": "de-cuoi-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-chuc-son-ha-noi",
+  "loai": "ck2"
+ },
+ "c04": {
+  "ten": "de-cuoi-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-phuc-dong-ha-noi",
+  "loai": "ck2"
+ },
+ "c05": {
+  "ten": "de-cuoi-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi",
+  "loai": "ck2"
+ },
+ "c06": {
+  "ten": "de-cuoi-ki-2-toan-8-nam-2024-2025-truong-thcs-phuc-dong-ha-noi",
+  "loai": "ck2"
+ },
+ "c07": {
+  "ten": "de-cuoi-ki-2-toan-8-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi",
+  "loai": "ck2"
+ },
+ "c08": {
+  "ten": "de-cuoi-ky-2-toan-8-nam-2024-2025-phong-gddt-phu-xuyen-ha-noi",
+  "loai": "ck2"
+ },
+ "c09": {
+  "ten": "de-cuoi-ky-2-toan-8-nam-2024-2025-truong-thcs-cau-dien-ha-noi",
+  "loai": "ck2"
+ },
+ "c10": {
+  "ten": "de-cuoi-ky-2-toan-8-nam-2025-2026-truong-thcs-da-ton-ha-noi",
+  "loai": "ck2"
+ },
+ "c11": {
+  "ten": "de-cuoi-ky-2-toan-8-nam-2025-2026-truong-thcs-tam-hung-ha-noi",
+  "loai": "ck2"
+ },
+ "c12": {
+  "ten": "de-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-nghia-tan-ha-noi",
+  "loai": "ck2"
+ },
+ "c13": {
+  "ten": "de-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi",
+  "loai": "ck2"
+ },
+ "c14": {
+  "ten": "de-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-chuong-duong-ha-noi",
+  "loai": "ck2"
+ },
+ "c15": {
+  "ten": "de-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi",
+  "loai": "ck2"
+ },
+ "c16": {
+  "ten": "de-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-xuan-la-ha-noi",
+  "loai": "ck2"
+ },
+ "c17": {
+  "ten": "de-hoc-ky-2-toan-8-nam-2024-2025-phong-gddt-hai-ba-trung-ha-noi",
+  "loai": "ck2"
+ },
+ "c18": {
+  "ten": "de-hoc-ky-2-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi",
+  "loai": "ck2"
+ },
+ "c19": {
+  "ten": "de-hoc-ky-2-toan-8-nam-2025-2026-truong-thpt-chuyen-ha-noi-amsterdam",
+  "loai": "ck2"
+ },
+ "q01": {
+  "ten": "de-cuong-cuoi-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-tho-loc-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q02": {
+  "ten": "de-cuong-cuoi-ki-2-toan-8-nam-2024-2025-truong-thcs-phu-thi-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q03": {
+  "ten": "de-cuong-cuoi-ki-2-toan-8-nam-2024-2025-truong-thcs-tho-loc-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q04": {
+  "ten": "de-cuong-hoc-ki-2-toan-8-nam-2024-2025-he-thong-gd-archimedes-school-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q05": {
+  "ten": "de-cuong-hoc-ki-2-toan-8-nam-2024-2025-truong-archimedes-dong-anh-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q06": {
+  "ten": "de-cuong-hoc-ki-2-toan-8-nam-2025-2026-he-thong-gd-archimedes-school-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q07": {
+  "ten": "de-cuong-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q08": {
+  "ten": "de-cuong-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q09": {
+  "ten": "on-tap-cuoi-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-thanh-cong-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q10": {
+  "ten": "on-tap-cuoi-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q11": {
+  "ten": "on-tap-cuoi-ki-2-toan-8-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q12": {
+  "ten": "on-tap-cuoi-ki-2-toan-8-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q13": {
+  "ten": "on-tap-cuoi-ky-2-toan-8-nam-2024-2025-truong-thcs-gia-thuy-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q14": {
+  "ten": "on-tap-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-ba-dinh-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "q15": {
+  "ten": "on-tap-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-thanh-cong-ha-noi",
+  "loai": "dc_ck2"
+ },
+ "d01": {
+  "ten": "de-cuong-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-nghia-tan-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d02": {
+  "ten": "de-cuong-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-le-quy-don-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d03": {
+  "ten": "de-cuong-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-tho-loc-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d04": {
+  "ten": "de-cuong-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-tho-loc-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d05": {
+  "ten": "de-cuong-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-tay-mo-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d06": {
+  "ten": "de-cuong-giua-ky-2-toan-8-nam-2024-2025-truong-thcs-nguyen-binh-khiem-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d07": {
+  "ten": "de-cuong-giua-ky-2-toan-8-nam-2024-2025-truong-thcs-thang-long-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d08": {
+  "ten": "de-cuong-giua-ky-2-toan-8-nam-2024-2025-truong-tran-quoc-tuan-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d09": {
+  "ten": "de-cuong-giua-ky-2-toan-8-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d10": {
+  "ten": "de-cuong-giua-ky-2-toan-8-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d11": {
+  "ten": "de-cuong-giua-ky-2-toan-8-nam-2025-2026-truong-thcs-thanh-cong-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d12": {
+  "ten": "on-tap-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-chu-van-an-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d13": {
+  "ten": "on-tap-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d14": {
+  "ten": "on-tap-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-thanh-cong-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d15": {
+  "ten": "on-tap-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-chu-van-an-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d16": {
+  "ten": "on-tap-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-ngoc-thuy-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d17": {
+  "ten": "on-tap-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "d18": {
+  "ten": "phieu-on-tap-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-my-dinh-2-ha-noi",
+  "loai": "dc_gk2"
+ },
+ "g01": {
+  "ten": "de-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-ban-mai-school-ha-noi",
+  "loai": "gk2"
+ },
+ "g02": {
+  "ten": "de-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-chuong-duong-ha-noi",
+  "loai": "gk2"
+ },
+ "g03": {
+  "ten": "de-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-nguyen-binh-khiem-ha-noi",
+  "loai": "gk2"
+ },
+ "g04": {
+  "ten": "de-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-thanh-my-ha-noi",
+  "loai": "gk2"
+ },
+ "g05": {
+  "ten": "de-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-uy-no-ha-noi",
+  "loai": "gk2"
+ },
+ "g06": {
+  "ten": "de-giua-hoc-ky-2-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi",
+  "loai": "gk2"
+ },
+ "g07": {
+  "ten": "de-giua-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-nguyen-khe-ha-noi",
+  "loai": "gk2"
+ },
+ "g08": {
+  "ten": "de-giua-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-van-yen-ha-noi",
+  "loai": "gk2"
+ },
+ "g09": {
+  "ten": "de-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi",
+  "loai": "gk2"
+ },
+ "g10": {
+  "ten": "de-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-phuc-dong-ha-noi",
+  "loai": "gk2"
+ },
+ "g11": {
+  "ten": "de-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-viet-hung-ha-noi",
+  "loai": "gk2"
+ },
+ "g12": {
+  "ten": "de-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-duc-giang-ha-noi",
+  "loai": "gk2"
+ },
+ "g13": {
+  "ten": "de-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-nguyen-cong-tru-ha-noi",
+  "loai": "gk2"
+ },
+ "g14": {
+  "ten": "de-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-viet-hung-ha-noi",
+  "loai": "gk2"
+ },
+ "g15": {
+  "ten": "de-giua-ky-2-toan-8-nam-2024-2025-truong-thpt-chuyen-ha-noi-amsterdam",
+  "loai": "gk2"
+ },
+ "g16": {
+  "ten": "de-luyen-tap-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-ai-mo-ha-noi",
+  "loai": "gk2"
+ },
+ "g17": {
+  "ten": "de-minh-hoa-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-nghia-tan-ha-noi",
+  "loai": "gk2"
+ },
+ "g18": {
+  "ten": "de-on-tap-gk2-toan-8-nam-2024-2025-truong-luong-the-vinh-ha-noi",
+  "loai": "gk2"
+ },
+ "t01": {
+  "nhieu_de": true,
+  "loai": "gk2"
+ },
+ "t02": {
+  "nhieu_de": true,
+  "loai": "ck2"
+ },
+ "t03": {
+  "nhieu_de": true,
+  "loai": "hsg"
+ }
+}

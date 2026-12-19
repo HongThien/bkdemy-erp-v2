@@ -1,0 +1,274 @@
+[
+ {
+  "id": "e01",
+  "erp": "HHC019064",
+  "ma": "HHC019064",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội",
+  "de": "",
+  "gt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB=6$ cm, $BC=10$ cm, đường cao $AH$. Đường phân giác của góc $\\widehat{ABC}$ cắt $AH$ và $AC$ lần lượt tại $D$ và $E$.",
+  "y": [
+   "a) Chứng minh $\\triangle ABC\\backsim\\triangle HBA$ suy ra $\\dfrac{AB}{HB}=\\dfrac{BC}{AB}$.",
+   "b) Tính $BH$ và $CH$.",
+   "c) Chứng minh $DH\\cdot EC=EA\\cdot DA$.",
+   "d) Gọi $I$, $K$ lần lượt là trung điểm của đoạn thẳng $AH$ và $HC$. Chứng minh $BI$ vuông góc với $AK$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e02",
+  "erp": "HHC019028",
+  "ma": "HHC019028",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Lý Sơn, quận Long Biên, Hà Nội (mã đề T801)",
+  "de": "",
+  "gt": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$), lấy $M$, $N$ lần lượt là trung điểm của $AB$, $AC$.",
+  "y": [
+   "a) Cho biết $BC=20$ cm. Tính $MN$.",
+   "b) Gọi $K$ là điểm đối xứng của $M$ qua $B$, nối $KN$ cắt $BC$ tại $F$. Chứng minh: $F$ là trung điểm của $KN$.",
+   "c) Chứng minh: $FC=3FB$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e03",
+  "erp": "HHC019050",
+  "ma": "HHC019050",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)",
+  "de": "",
+  "gt": "Cho tam giác $ABC$ nhọn có $AB<AC$, đường cao $AD$, kẻ $DE\\perp AB$ ($E\\in AB$).",
+  "y": [
+   "a) Chứng minh $\\triangle ADE\\backsim\\triangle ABD$ và $AD^2=AB\\cdot AE$.",
+   "b) Kẻ $DF\\perp AC$ ($F\\in AC$). Chứng minh $AD^2=AF\\cdot AC$ và $\\triangle AEF\\backsim\\triangle ACB$.",
+   "c) Gọi $I$ là giao điểm của $EF$ và $BC$. Gọi $H$ là trực tâm của $\\triangle ABC$. $BH$ cắt $EF$ tại $K$. Chứng minh $ID^2=IE\\cdot IF$ và $DK\\perp BH$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e04",
+  "erp": "HHC019068",
+  "ma": "HHC019068",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2024-2025 — Trường THCS & THPT Lương Thế Vinh, Hà Nội",
+  "de": "",
+  "gt": "Cho tam giác $ABC$ có ba góc nhọn, $AB<AC$. Kẻ các đường cao $AD$, $BE$ và $CF$ của tam giác $ABC$ cắt nhau tại $H$.",
+  "y": [
+   "a) Chứng minh $\\widehat{DAC}=\\widehat{EBC}$ và $\\triangle BDH\\backsim\\triangle ADC$.",
+   "b) Chứng minh $DH\\cdot DA=DB\\cdot DC$, cho $AB=17$ cm, $AC=25$ cm, $AD=15$ cm, tính độ dài $BD$ và $HD$.",
+   "c) Lấy điểm $K$ sao cho $D$ là trung điểm của $HK$. Chứng minh $\\triangle ABD$ đồng dạng với $\\triangle CKD$ và $\\widehat{BAC}+\\widehat{BKC}=180^\\circ$.",
+   "d) Gọi $M$, $N$ lần lượt là trung điểm của $ED$ và $KC$. Chứng minh $BM$ vuông góc với $MN$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e05",
+  "erp": "HHC019058",
+  "ma": "HHC019058",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội",
+  "de": "",
+  "gt": "Cho tam giác $ABC$ vuông tại $A$, $D$ là điểm bất kì trên $AB$ ($D$ khác $A$ và $B$).",
+  "y": [
+   "a) Giả sử $AB=8$ cm; $AC=6$ cm. Tính độ dài cạnh $BC$.",
+   "b) Kẻ $BE$ vuông góc với tia $CD$ tại $E$. Chứng minh: $\\triangle ACD\\backsim\\triangle EBD$ và $\\widehat{EAD}=\\widehat{BCD}$.",
+   "c) Kẻ $AH$ là đường cao của tam giác $ABC$, các đường thẳng $AH$ và $BE$ cắt nhau tại $G$, trên tia đối của tia $EC$ lấy điểm $M$ sao cho $AB=BM$. Tính số đo $\\widehat{BMG}$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e06",
+  "erp": "HHC019060",
+  "ma": "HHC019060",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Đình Giót, phường Thanh Xuân, Hà Nội",
+  "de": "",
+  "gt": "Cho $\\triangle ABC$ vuông tại $A$, đường cao $AH$ ($H\\in BC$), $AB<AC$.",
+  "y": [
+   "a) Chứng minh $AB^2=BH\\cdot BC$.",
+   "b) Trên cạnh $BC$ lấy điểm $M$ sao cho $H$ là trung điểm của $BM$, đường thẳng qua $C$ vuông góc với tia $AM$ tại $K$ và cắt tia $AH$ tại $I$. Chứng minh: $\\triangle ABH$ đồng dạng với $\\triangle CMK$.",
+   "c) Chứng minh: $BM\\cdot AC=2MA\\cdot HK$ và $CK\\cdot CI+AH\\cdot AI=AC^2$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e07",
+  "erp": "HHC019015",
+  "ma": "HHC019015",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Gia Quất, Hà Nội (mã đề T801)",
+  "de": "",
+  "gt": "Cho tam giác $MNP$, trung tuyến $MQ$, đường phân giác của $\\widehat{MQN}$ cắt $MN$ ở $K$, đường phân giác của $\\widehat{MQP}$ cắt $MP$ ở $H$.",
+  "y": [
+   "a) Cho $MQ=5$ cm, $NQ=4$ cm, $NK=3$ cm. Tính độ dài $KM$.",
+   "b) Chứng minh rằng $KM\\cdot HP=KN\\cdot HM$ và $KH\\parallel NP$.",
+   "c) $\\triangle MNP$ phải có thêm điều kiện gì để $KH$ là đường trung bình của tam giác đó?"
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e08",
+  "erp": "HHC019056",
+  "ma": "HHC019056",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)",
+  "de": "",
+  "gt": "Cho $\\triangle ABC$ vuông tại $A$, $AB=12$ cm, $AC=16$ cm, $BD$ là phân giác $\\widehat{ABC}$ ($D\\in AC$).",
+  "y": [
+   "a) Tính độ dài $BC$, $AD$ và $CD$.",
+   "b) Gọi $M$, $N$ theo thứ tự là trung điểm của $BD$, $BC$. Chứng minh: $MN\\cdot BD=BM\\cdot CD$.",
+   "c) Gọi $H$ là giao điểm của $MN$ và $AB$. Chứng minh: $\\dfrac{BH}{BN}=\\dfrac{DA}{DC}$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e09",
+  "erp": "HHC019032",
+  "ma": "HHC019032",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa kì II Toán 8 năm 2024-2025 — THCS Phúc Lợi, quận Long Biên, Hà Nội (Đề số 1)",
+  "de": "",
+  "gt": "Cho tam giác $ABC$. Trên cạnh $AB$ lấy điểm $M$ sao cho $\\dfrac{AM}{AB}=\\dfrac{1}{3}$. Qua $M$ kẻ một đường thẳng $d$ song song với $BC$ và cắt cạnh $AC$ của tam giác đó tại $N$.",
+  "y": [
+   "a) Chứng minh rằng $AC=3AN$.",
+   "b) Biết $AN+AC=16$ cm. Tính $AN$.",
+   "c) Kẻ $MK$ vuông góc với $BC$ ($K$ không thuộc tia đối của tia $CB$), lấy $F$ là trung điểm của $NC$. Chứng minh rằng: $\\widehat{NMF}=\\widehat{CKF}$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e10",
+  "erp": "HHC019052",
+  "ma": "HHC019052",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội",
+  "de": "",
+  "gt": "Cho tam giác $ABC$ có $AB<AC$, phân giác $AD$ ($D$ thuộc cạnh $BC$).",
+  "y": [
+   "a) Biết rằng $AB=5$ cm, $AC=8$ cm, $BD=4$ cm. Tính độ dài $CD$.",
+   "b) Qua $D$ kẻ đường thẳng song song với đường thẳng $AB$ cắt $AC$ tại $M$. Chứng minh tam giác $AMD$ cân và $\\dfrac{DB}{DC}=\\dfrac{MD}{MC}$.",
+   "c) Gọi $I$ là trung điểm của $AB$, $O$ và $K$ lần lượt là giao điểm của $CI$ với $DA$ và $DM$. Chứng minh $K$ là trung điểm của $DM$ và ba điểm $B$, $O$, $M$ thẳng hàng."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e11",
+  "erp": "HHC019038",
+  "ma": "HHC019038",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — THCS Chương Dương, phường Hồng Hà, Hà Nội",
+  "de": "",
+  "gt": "Cho $\\triangle ABC$, hai đường trung tuyến $BM$ và $CN$ cắt nhau tại $G$ ($M\\in AC$, $N\\in AB$).",
+  "y": [
+   "a) Chứng minh $MN$ là đường trung bình của tam giác $ABC$ và $MN\\parallel BC$.",
+   "b) Gọi $D$ là trung điểm của $BG$. Qua $D$ kẻ đường thẳng song song với $BC$, đường thẳng này cắt $GC$ tại $E$. Chứng minh tứ giác $NDME$ là hình bình hành.",
+   "c) Giả sử $BM\\perp CN$ tại $G$. Chứng minh $AB^2+AC^2=5BC^2$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e12",
+  "erp": "HHC019036",
+  "ma": "HHC019036",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)",
+  "de": "",
+  "gt": "Cho $\\triangle ABC$ vuông tại $A$ ($AB<AC$). Gọi $M$, $N$ lần lượt là trung điểm của $BC$ và $AC$.",
+  "y": [
+   "a) Chứng minh $MN\\parallel AB$, từ đó suy ra $MN\\perp AC$.",
+   "b) Qua $A$ vẽ đường thẳng song song với $BC$, cắt tia $MN$ tại $D$. Chứng minh tứ giác $AMCD$ là hình thoi.",
+   "c) Gọi $K$ là trung điểm của $AM$. Chứng minh ba điểm $B$, $K$, $D$ thẳng hàng."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e13",
+  "erp": "HHC019074",
+  "ma": "HHC019074",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2024-2025 — Trường THCS Cầu Giấy, quận Cầu Giấy, Hà Nội",
+  "de": "",
+  "gt": "Cho $\\triangle MNP$ có $MI$ là đường trung tuyến. Đường phân giác của $\\widehat{MIN}$ cắt $MN$ tại $H$. Đường phân giác của $\\widehat{MIP}$ cắt $MP$ tại $K$.",
+  "y": [
+   "a) Chứng minh: $HM\\cdot IN=HN\\cdot IM$ và $HK\\parallel NP$.",
+   "b) Gọi $O$ là giao điểm của $MI$ và $HK$. Chứng minh: $O$ là trung điểm của $HK$.",
+   "c) Tính độ dài $HK$, biết $NP=30$ cm, $MI=10$ cm."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e14",
+  "erp": "HHC019044",
+  "ma": "HHC019044",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — THCS Khương Thượng, Hà Nội",
+  "de": "",
+  "gt": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$). Gọi $M$, $N$ lần lượt là trung điểm của $BC$ và $AC$.",
+  "y": [
+   "a) Chứng minh $MN\\parallel AB$, từ đó suy ra $MN\\perp AC$.",
+   "b) Qua $A$ vẽ đường thẳng song song với $BC$, cắt tia $MN$ tại $D$. Chứng minh tứ giác $AMCD$ là hình thoi.",
+   "c) Tia $BN$ cắt cạnh $DC$ tại $K$. Chứng minh $AD=3DK$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ },
+ {
+  "id": "e15",
+  "erp": "HHC019062",
+  "ma": "HHC019062",
+  "trang": "ERP",
+  "vt": "",
+  "tram": "ERP",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phương Liệt, phường Tương Mai, Hà Nội (Đề 01)",
+  "de": "",
+  "gt": "Cho tam giác $ABC$ vuông tại $A$ có $AB<AC$. Kẻ đường cao $AH$ ($H\\in BC$); $AM$ là tia phân giác của góc $A$ ($M\\in BC$). Từ $M$ kẻ $ME$ vuông góc với $AB$ tại $E$.",
+  "y": [
+   "a) Biết $AB=3$ cm, $BC=5$ cm. Tính $AC$.",
+   "b) Chứng minh $AB\\cdot BE=MB\\cdot BH$ và $\\widehat{BME}=\\widehat{BAH}$.",
+   "c) Chứng minh $HE$ là tia phân giác của $\\widehat{AHB}$."
+  ],
+  "ghi": "",
+  "loai": "gk2"
+ }
+]
