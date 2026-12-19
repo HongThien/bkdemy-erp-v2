@@ -85692,3 +85692,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Quyết định:** viền sáng suốt, không tắt theo "đã đọc" — bài tự mở một lần nên gần như em nào cũng đã "đọc", tắt thì hết nổi bật. Chưa đọc chỉ thêm chữ "Mới".
 - **Kiểm:** 8 khổ màn × style (PC, iPad ngang / dọc, điện thoại 390 và 360; rpg, khối, lofi, đáng yêu, tối giản, halloween); học sinh giả: em cũ, em đã đọc ⇒ có dải, bấm mở được, đóng về màn chính; ô Trò chơi khoá ⇒ không có dải. Cổng kiểm chỉ còn nợ cũ.
 - **Thấy thêm, chưa sửa:** trên điện thoại, em có huy hiệu Rank cạnh avatar thì nút ⋯ bị đẩy ra ngoài mép phải 27–43 px (bỏ dải đi vẫn vậy, lỗi có từ trước).
+
+### 19/12 — Sổ tay Đại 6 học kì 2: soạn xong cả cuốn, chờ duyệt (chưa ghi DB)
+- **Thùy:** "Viết sổ tay" (sau khi bản đồ Đại 6 HK2 đã ghi lên ERP).
+- **Làm:** `kho-rules/dai/lo/k6-hk2-so-tay/` → `reports/so-tay-dai-6-hk2.html`: 3 phần, 93 dạng theo đúng bản đồ, 213 câu mẫu đề Hà Nội ghi trường + năm. Nguồn viết gọn ở bốn tệp `p*.md`, `ghep.mjs` lấy tên dạng từ bản đồ và đề từ câu gốc nên đề không bị chép sai.
+- **Kiểm:** `thu.mjs` so đề với bản gốc (khớp), thử 863 phép so sánh trong lời giải bằng số, tính lại đáp số cả 213 câu: đều đúng; 42 chỗ máy không thử được đã đọc bằng mắt. Không tràn ở 1000, 900, 760, 375 px.
+- **Viết lại đề 5 câu** vì đề gốc kèm ảnh hoặc bảng (phần dữ liệu), biểu đồ vẽ lại bằng code, số liệu so khớp bản gốc.
+- **Trang duyệt có nút "Góp ý" ở từng dạng** + nút chép hết ý kiến (Thùy từng dặn trang HTML phải có chỗ ghi); bản trong thư mục làm PDF thì không có.
+- **Câu đề sai, không dùng, chưa sửa trong kho:** vNL02.3 (hai phương án cùng đúng) · c093.8 (hỏi màu không có trong hộp).
+- **Chưa làm:** ghi DB, PDF, lý thuyết cho 41 dạng mới trên ERP, sách bài tập.
