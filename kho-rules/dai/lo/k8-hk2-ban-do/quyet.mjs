@@ -1,11 +1,8 @@
-// Lượt 3 (sau câu trả lời của Thùy 19/12 chiều): một việc còn hỏi (xoá 4 dạng đã trống) + việc đã làm ⇒ quyet.json. Số đếm từ cay.json, sách từ sach.json.
+// Lượt 3 (sau câu trả lời của Thùy 19/12 chiều): việc còn hỏi + việc đã làm ⇒ quyet.json. Số đếm từ cay.json, sách từ sach.json.
 import { readFileSync, writeFileSync } from 'node:fs'
 const J = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), 'utf8')), cay = J('cay.json'), sach = J('sach.json')
 const D = new Map(cay.chu_de.flatMap((c) => c.chuyen_de).flatMap((h) => h.nhom).flatMap((n) => n.dang).map((d) => [d.id, d])), n = (i) => D.get(i).tong
-const HOI = process.argv.includes('--da-xoa') ? [] : [
-  { ten: 'Xoá 4 dạng đã trống trên ERP', dang: '4 dạng này đã gộp sang dạng khác, câu và lý thuyết đã chuyển hết. Chúng vẫn hiện trên bản đồ vì lần trước Thùy chưa thấy tên 4 dạng này trong danh sách xoá.',
-    sua: 'Xoá hẳn 4 dạng:\n• `NDB03866` Toán số học (chữ số, số tự nhiên) → đã sang “Bài toán cổ điển”.\n• `NDB03833` Nhận biết số liệu không hợp lí → đã sang “Thu thập, phân loại dữ liệu, chọn biểu đồ”.\n• `NDB03834` Chọn biểu đồ phù hợp → đã sang “Thu thập, phân loại dữ liệu, chọn biểu đồ”.\n• `NDB03837` Vẽ biểu đồ từ bảng số liệu → đã sang “Lập bảng thống kê, vẽ biểu đồ”.', cau: [] },
-]
+const HOI = [] // 4 dạng trống đã xoá 19/12 (Thùy gật); thêm mục hỏi mới vào đây
 const XONG = [
   ['Dữ liệu', 'Gộp “Phân loại dữ liệu”, “Nhận biết số liệu không hợp lí”, “Chọn biểu đồ phù hợp” và câu hỏi về cách thu thập thành **“Thu thập, phân loại dữ liệu, chọn biểu đồ”**.', n('NDB03832')],
   ['Dữ liệu', 'Gộp “Lập bảng thống kê” và “Vẽ biểu đồ” thành **“Lập bảng thống kê, vẽ biểu đồ”**.', n('NDB03836')],
@@ -13,7 +10,7 @@ const XONG = [
   ['Hàm số', 'Gộp nhận biết hàm số với nhận biết hàm số bậc nhất.', n('NDB03875')],
   ['Hàm số', 'Gộp so sánh hai phương án vào “Tính giá trị trong bài toán hàm số thực tế”.', n('NDB03888')],
   ['Xác suất', 'Gộp ba dạng lẻ thành **“Các bài toán xác suất khác”**.', n('NDB03896')],
-  ['ERP', 'Đã ghi bản đồ mới: thêm 4 dạng, đổi tên 11 dạng, sắp lại thứ tự, xoá 8 dạng trống đã nêu ở lượt trước. 139 câu đã gán và 235 đề xuất của máy còn nguyên, chuyển theo dạng mới.', ''],
+  ['ERP', 'Đã ghi bản đồ mới: thêm 4 dạng, đổi tên 11 dạng, sắp lại thứ tự, xoá 12 dạng trống sau khi gộp. 139 câu đã gán và 235 đề xuất của máy còn nguyên, chuyển theo dạng mới.', ''],
   ['ERP', 'Sổ phân dạng của 5 chủ đề đã viết lại theo bản đồ mới, kiểm đạt.', ''],
 ]
 const dem = (s) => sach.de.filter((x) => x.sach === s).length, truong = (s) => [...new Set(sach.de.filter((x) => x.sach === s).map((x) => x.ten.normalize('NFC').match(/(?:THCS ?(?:&|và) ?THPT|THCS|THPT chuyên|[Pp]hòng (?:GD&ĐT|Giáo dục và Đào tạo)|UBND) ?(?:(?:Thị trấn|quận|huyện) )?([^,(–:]+?)(?= – Hà Nội| – H|,| \(|$)/)?.[1]?.trim().replace('Bình Khiêm', 'Bỉnh Khiêm')).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'vi'))

@@ -1,12 +1,5 @@
 {
- "hoi": [
-  {
-   "ten": "Xoá 4 dạng đã trống trên ERP",
-   "dang": "4 dạng này đã gộp sang dạng khác, câu và lý thuyết đã chuyển hết. Chúng vẫn hiện trên bản đồ vì lần trước Thùy chưa thấy tên 4 dạng này trong danh sách xoá.",
-   "sua": "Xoá hẳn 4 dạng:\n• `NDB03866` Toán số học (chữ số, số tự nhiên) → đã sang “Bài toán cổ điển”.\n• `NDB03833` Nhận biết số liệu không hợp lí → đã sang “Thu thập, phân loại dữ liệu, chọn biểu đồ”.\n• `NDB03834` Chọn biểu đồ phù hợp → đã sang “Thu thập, phân loại dữ liệu, chọn biểu đồ”.\n• `NDB03837` Vẽ biểu đồ từ bảng số liệu → đã sang “Lập bảng thống kê, vẽ biểu đồ”.",
-   "cau": []
-  }
- ],
+ "hoi": [],
  "xong": [
   [
    "Dữ liệu",
@@ -40,7 +33,7 @@
   ],
   [
    "ERP",
-   "Đã ghi bản đồ mới: thêm 4 dạng, đổi tên 11 dạng, sắp lại thứ tự, xoá 8 dạng trống đã nêu ở lượt trước. 139 câu đã gán và 235 đề xuất của máy còn nguyên, chuyển theo dạng mới.",
+   "Đã ghi bản đồ mới: thêm 4 dạng, đổi tên 11 dạng, sắp lại thứ tự, xoá 12 dạng trống sau khi gộp. 139 câu đã gán và 235 đề xuất của máy còn nguyên, chuyển theo dạng mới.",
    ""
   ],
   [
