@@ -1,0 +1,92 @@
+
+## A1 Tứ giác nội tiếp từ chân đường cao
+ĐỀ: Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$.
+A1.1 Chứng minh các tứ giác $BCEF$, $ABDE$ và $ACDF$ nội tiếp.
+A1.2 Chứng minh các tứ giác $AEHF$, $BDHF$ và $CDHE$ nội tiếp.
+A1.3 Chứng minh: a) Đỉnh $A$: $AE\cdot AC=AF\cdot AB=AH\cdot AD$. b) Đỉnh $B$: $BF\cdot BA=BD\cdot BC=BH\cdot BE$. c) Đỉnh $C$: $CD\cdot CB=CE\cdot CA=CH\cdot CF$.
+A1.4 Chứng minh $HA\cdot HD=HB\cdot HE=HC\cdot HF$.
+A1.5 Chứng minh: a) Chân đường cao $D$: $DB\cdot DC=DA\cdot DH$. b) Chân đường cao $E$: $EA\cdot EC=EB\cdot EH$. c) Chân đường cao $F$: $FA\cdot FB=FC\cdot FH$.
+A1.6 Chứng minh: a) Đỉnh $A$: $\triangle AEF\backsim\triangle ABC$ và $\triangle HEF\backsim\triangle HCB$. b) Đỉnh $B$: $\triangle BDF\backsim\triangle BAC$ và $\triangle HDF\backsim\triangle HCA$. c) Đỉnh $C$: $\triangle CDE\backsim\triangle CAB$ và $\triangle HDE\backsim\triangle HBA$.
+A1.7 Chứng minh $DA$, $EB$, $FC$ lần lượt là tia phân giác của $\widehat{EDF}$, $\widehat{DEF}$, $\widehat{DFE}$, từ đó suy ra $H$ là tâm đường tròn nội tiếp $\triangle DEF$.
+A1.8 Chứng minh: a) Đỉnh $A$: $OA\perp EF$. b) Đỉnh $B$: $OB\perp DF$. c) Đỉnh $C$: $OC\perp DE$.
+A1.9 Cho $BE$, $CF$ cắt $(O)$ lần thứ hai tại $P$, $Q$. Chứng minh $EF\parallel PQ$ và $OA\perp PQ$ ($A$ là điểm chính giữa cung $\overset\frown{PQ}$).
+     ( Cách cho khác Đề hỏi cùng ý ở đỉnh $C$: $AD$, $BE$ cắt $(O)$ lần thứ hai tại $P'$, $Q'$ thì $P'Q'\parallel DE$ và $OC\perp P'Q'$ — làm hệt như trên (đổi $A\to C$).)
+A1.10 Gọi $M$ là trung điểm của $BC$. Chứng minh $ME=MF$ và $\widehat{FEM}=\widehat{BAC}$.
+A1.11 Chứng minh $ME$, $MF$ là tiếp tuyến của đường tròn $(AEHF)$.
+A1.12 Cho $BC=R\sqrt3$. Tính $AH$ theo $R$.
+A1.13 (Nâng cao) Cho $BC=R\sqrt3$ cố định, $A$ chạy trên cung lớn $BC$ sao cho $\triangle ABC$ nhọn. Tìm vị trí của $A$ để diện tích $\triangle AEH$ lớn nhất.
+A1.14 (Nâng cao) Cho $BC=R\sqrt3$ cố định, $A$ chạy trên cung lớn $BC$ sao cho $\triangle ABC$ nhọn. Tìm vị trí của $A$ để $DH\cdot DA$ lớn nhất.
+A1.15 (Nâng cao) Tia phân giác của $\widehat{FHB}$ cắt $AB$, $AC$ lần lượt tại $U$, $V$. Gọi $I$ là trung điểm của $UV$, $J$ là trung điểm của $AH$. Chứng minh $\triangle AUV$ cân tại $A$, tứ giác $AFHI$ nội tiếp và $IJ\parallel AO$.
+A1.16 (Nâng cao) Cho dây $BC$ của $(O;R)$ cố định, $A$ chạy trên cung lớn $BC$ sao cho $\triangle ABC$ nhọn. Gọi $M$ là trung điểm của $BC$. Chứng minh đường tròn ngoại tiếp $\triangle DEF$ luôn đi qua điểm $M$ cố định.
+A1.17 (Nâng cao) Tính $\dfrac{AH}{AD}+\dfrac{BH}{BE}+\dfrac{CH}{CF}$.
+A1.18 (Nâng cao) Cho $BE$, $CF$ cắt $(O)$ lần thứ hai tại $P$, $Q$. Chứng minh $\dfrac{PQ}{AH}<2$.
+A1.19 (Nâng cao) Gọi $J$ là trung điểm của $AH$. Đường thẳng vuông góc với $BJ$ tại $J$ cắt $AC$ tại $G$. Chứng minh $\widehat{JGB}=\widehat{ECB}$.
+A1.20 (Nâng cao) Kẻ đường kính $BL$ của $(O)$. Chứng minh $GL=GC$ ($G$ là điểm ở câu @A1.19).
+A1.21 (Nâng cao) Tiếp tuyến tại $B$, $C$ của $(O)$ cắt nhau tại $S$; $SO$ cắt $BC$ tại $M$. Gọi $J$ là trung điểm của $AH$, $JM$ cắt $EF$ tại $N$. Chứng minh $A$, $N$, $S$ thẳng hàng.
+A1.22 (Nâng cao) Qua $S$ kẻ đường thẳng song song với $EF$ cắt $AC$ tại $T$. Chứng minh $\triangle TSC$ cân tại $S$.
+
+## A2 Thêm đường kính $AK$
+ĐỀ: Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$. Kẻ đường kính $AK$ của $(O)$. Gọi $M$ là trung điểm của $BC$.
+A2.1 Chứng minh $\triangle ADB\backsim\triangle ACK$, từ đó suy ra $AB\cdot AC=AD\cdot AK=2R\cdot AD$.
+A2.2 Chứng minh $\widehat{BAD}=\widehat{OAC}$, từ đó suy ra $\widehat{ABO}=\widehat{DAC}$.
+A2.3 Chứng minh $AE\cdot AK=AB\cdot AH$.
+A2.4 Chứng minh $BHCK$ là hình bình hành, ba điểm $H$, $M$, $K$ thẳng hàng và $AH=2\,OM$.
+A2.5 (Nâng cao) Gọi $P$ là giao điểm của $EF$ và $AD$, $I$ là giao điểm của $AK$ và $BC$. Chứng minh $\triangle APE\backsim\triangle AIB$ và $PI\parallel HK$.
+A2.6 (Nâng cao) Gọi $N$ là trung điểm của $EF$. Chứng minh $R=\dfrac{AM\cdot OM}{AN}$.
+
+## A3 Hình chiếu $F$ của $B$ trên $AK$ và ba điểm $E$, $F$, $M$ thẳng hàng
+ĐỀ: Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O;R)$. Kẻ hai đường cao $AD$, $BE$. Kẻ đường kính $AK$ của $(O)$. Gọi $F$ là hình chiếu của $B$ trên $AK$ và $M$ là trung điểm của $BC$.
+A3.1 Chứng minh năm điểm $A$, $B$, $D$, $E$, $F$ cùng thuộc đường tròn đường kính $AB$.
+A3.2 Chứng minh $AB\cdot AC=AD\cdot AK$.
+A3.3 Chứng minh $DF\parallel CK$, từ đó suy ra $DF\perp AC$ và $DF\parallel BE$.
+A3.4 Chứng minh tứ giác $BOFM$ nội tiếp và $MD=MF$.
+A3.5 (Nâng cao) Chứng minh ba điểm $E$, $F$, $M$ thẳng hàng.
+A3.6 (Nâng cao) Gọi $G$ là hình chiếu của $C$ trên $AK$. Chứng minh khi $A$ chạy trên cung lớn $BC$ thì tâm đường tròn ngoại tiếp $\triangle DFG$ là một điểm cố định.
+A3.7 (Nâng cao) Gọi $N$ là trung điểm của $AB$, $I$ là giao điểm của $NM$ và $DF$. Chứng minh $AB\cdot FI=AF\cdot FM$.
+
+## A4 EF cắt BC tại T
+ĐỀ: Cho $\triangle ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$. Gọi $M$ là trung điểm của $BC$. Đường thẳng $EF$ cắt $BC$ tại $T$. Đường thẳng $AT$ cắt $(O)$ tại điểm thứ hai $N$.
+A4.1 Chứng minh $TB\cdot TC=TE\cdot TF$.
+A4.2 Chứng minh $TE\cdot TF=TA\cdot TN$ và $\triangle TNF\backsim\triangle TEA$.
+A4.3 Chứng minh năm điểm $A$, $N$, $F$, $H$, $E$ cùng thuộc một đường tròn.
+A4.4 (Nâng cao) Chứng minh $N$, $H$, $M$ thẳng hàng.
+A4.5 Chứng minh $FB$ là tia phân giác của $\widehat{DFT}$.
+A4.6 Chứng minh $TD\cdot TM=TE\cdot TF$.
+A4.7 (Nâng cao) Qua $D$ kẻ đường thẳng song song với $EF$, cắt $AB$, $AC$ lần lượt tại $P$, $Q$. Chứng minh $\triangle DFP$ cân tại $D$.
+A4.8 (Nâng cao) Cho $BC$ cố định, $A$ di động trên cung lớn $BC$. Qua $D$ kẻ đường thẳng song song với $EF$, cắt $AB$, $AC$ lần lượt tại $P$, $Q$. Chứng minh đường tròn ngoại tiếp $\triangle TPQ$ luôn đi qua một điểm cố định.
+A4.9 (Nâng cao) Chứng minh $MF$ là tiếp tuyến của đường tròn ngoại tiếp $\triangle TDF$.
+A4.10 (Nâng cao) Đường thẳng qua $A$ song song với $BC$ cắt $(O)$ tại $G$ ($G\ne A$). $GD$ cắt $(O)$ tại $U$ ($U\ne G$). $TU$ cắt $(O)$ tại $V$ ($V\ne U$). Chứng minh $A$, $M$, $V$ thẳng hàng.
+
+## A5 Không cho $(O)$: đường tròn đường kính $BC$ cắt $AB$, $AC$
+ĐỀ: Cho $\triangle ABC$ nhọn ($AB<AC$). Đường tròn $(M)$ đường kính $BC$ cắt $AB$, $AC$ lần lượt tại $F$, $E$. $BE$ cắt $CF$ tại $H$. $AH$ cắt $BC$ tại $D$. Gọi $I$ là trung điểm của $AH$.
+A5.1 Chứng minh tứ giác $AFHE$ nội tiếp đường tròn tâm $I$.
+A5.2 Chứng minh $AH\perp BC$.
+A5.3 Chứng minh $AB\cdot AF=AC\cdot AE$.
+A5.4 Chứng minh $BF\cdot BA=BD\cdot BC$.
+A5.5 Chứng minh $BF\cdot BA+CE\cdot CA=BC^2$.
+A5.6 Chứng minh $\triangle BHD\backsim\triangle ACD$.
+A5.7 (Nâng cao) Đường thẳng $DE$ cắt $(M)$ tại điểm thứ hai $X$ ($X\ne E$). Chứng minh $BX=BF$.
+A5.8 (Nâng cao) Biết $AH=BC$. Tính số đo $\widehat{BAC}$.
+A5.9 Chứng minh $IE$, $IF$ là tiếp tuyến của $(M)$.
+A5.10 (Nâng cao) Từ $A$ kẻ hai tiếp tuyến $AP$, $AQ$ tới $(M)$ ($P$, $Q$ là các tiếp điểm). Chứng minh $P$, $H$, $Q$ thẳng hàng.
+
+## A6 $AD$ cắt $(O)$ tại $G$ (điểm đối xứng của $H$ qua $BC$)
+ĐỀ: Cho $\triangle ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$. Đường thẳng $AD$ cắt $(O)$ tại điểm thứ hai $G$. Đường thẳng $AO$ cắt $BC$ tại $S$.
+A6.1 Chứng minh $D$ là trung điểm của $HG$.
+A6.2 Kẻ đường kính $AK$ của $(O)$. Chứng minh $GK\parallel BC$.
+A6.3 Gọi $L$ là chân đường vuông góc hạ từ $G$ xuống $AB$. Chứng minh $G$, $D$, $B$, $L$ cùng thuộc một đường tròn.
+A6.4 Gọi $L$ là chân đường vuông góc hạ từ $G$ xuống $AB$. Chứng minh $GA$ là tia phân giác của $\widehat{CGL}$.
+A6.5 Chứng minh $AB\cdot AC=AG\cdot AS$.
+A6.6 (Nâng cao) Gọi $I$ là trung điểm của $AB$, $L$ là chân đường vuông góc hạ từ $G$ xuống $AB$. Chứng minh $SI\perp HL$.
+
+## A7 Thêm các tính chất của trực tâm và đường thẳng $EF$
+ĐỀ: Cho $\triangle ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O;R)$. Các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$. Gọi $M$ là trung điểm của $BC$.
+A7.1 Chứng minh: a) Đỉnh $A$: $AH^2+BC^2=4R^2$. b) Đỉnh $B$: $BH^2+CA^2=4R^2$. c) Đỉnh $C$: $CH^2+AB^2=4R^2$.
+A7.2 Chứng minh đường tròn ngoại tiếp các tam giác $HBC$, $HCA$, $HAB$ đều có bán kính $R$.
+A7.3 Gọi $G$ là trọng tâm của $\triangle ABC$. Chứng minh $H$, $G$, $O$ thẳng hàng và $GH=2\,GO$.
+A7.4 Đường thẳng $EF$ cắt $(O)$ tại $P$, $Q$ ($F$ nằm giữa $P$ và $E$). Chứng minh $AP=AQ$ và $AP^2=AF\cdot AB=AH\cdot AD$.
+A7.5 Đường thẳng $EF$ cắt $BC$ tại $T$. Chứng minh $MB^2=MD\cdot MT$ và $TB\cdot DC=TC\cdot DB$.
+     ( Cách hỏi khác Viết dạng tỉ số: $\dfrac{TB}{TC}=\dfrac{DB}{DC}$.)
+A7.6 (Nâng cao) Đường thẳng $EF$ cắt $BC$ tại $T$. Chứng minh $TH\perp AM$.
+A7.7 (Nâng cao) Đường thẳng qua $H$ vuông góc với $HM$ cắt $AB$, $AC$ lần lượt tại $X$, $Y$. Chứng minh $H$ là trung điểm của $XY$.
+A7.8 (Nâng cao) $AD$ cắt $(O)$ tại điểm thứ hai $L$, $LE$ cắt $(O)$ tại điểm thứ hai $V$. Chứng minh $BV$ đi qua trung điểm của $EF$.

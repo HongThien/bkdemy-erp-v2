@@ -1,0 +1,43 @@
+
+## D1 Chuỗi gốc: đường kính $BD$ và cát tuyến $MED$
+ĐỀ: Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $M$ kẻ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là các tiếp điểm). Kẻ đường kính $BD$ của $(O)$. Đường thẳng $MD$ cắt $(O)$ tại điểm thứ hai $E$. $MO$ cắt $AB$ tại $H$.
+D1.1 Chứng minh tứ giác $MAOB$ nội tiếp và $OM\parallel AD$.
+     ( Cách cho khác Đề hay cho nửa đường tròn đường kính $BD$, điểm $A$ thuộc nửa đường tròn, hai tiếp tuyến tại $B$ và $A$ cắt nhau tại $M$ (cùng mô hình, $MD$ cắt nửa đường tròn tại $E$).)
+D1.2 Chứng minh $MB^2=ME\cdot MD=MH\cdot MO$ và tứ giác $HEDO$ nội tiếp.
+D1.3 Chứng minh $\widehat{MHE}=\widehat{ODE}$ và $\widehat{HDO}=\widehat{HBE}$.
+D1.4 (Nâng cao) Kẻ $AK\perp BD$ tại $K$. Chứng minh $AK\cdot OA=MA\cdot KD$.
+D1.5 (Nâng cao) Kẻ $AK\perp BD$ tại $K$; $I$ là giao điểm của $MD$ và $AK$. Chứng minh $I$ là trung điểm của $AK$.
+D1.6 (Nâng cao) Kẻ $AK\perp BD$ tại $K$; $I$ là giao điểm của $MD$ và $AK$. Chứng minh $HI\perp MB$.
+D1.7 (Nâng cao) Qua $O$ kẻ đường thẳng vuông góc với $BD$, cắt đường thẳng $AD$ tại $N$. Chứng minh $MNDO$ là hình bình hành.
+D1.8 (Nâng cao) Đường thẳng $EH$ cắt $(O)$ tại điểm thứ hai $X$. Chứng minh $A$, $O$, $X$ thẳng hàng.
+D1.9 (Nâng cao) Tia $OM$ cắt $(O)$ tại $P$. Chứng minh $PH\cdot PO=PM\cdot OH$.
+D1.10 (Nâng cao) Lấy $S$ thuộc tia đối của tia $AB$; $L$ là chân đường vuông góc hạ từ $S$ xuống $MB$. Chứng minh $BE$ đi qua trung điểm của $SL$.
+     ( Cách cho khác Đề tuyển sinh vào 10 Hà Nội 2024 cho cùng hình, điểm $S$ thuộc tia đối của tia $AB$ và $L$ là chân đường vuông góc hạ từ $S$ xuống $MB$; hỏi $BE$ đi qua trung điểm $SL$.)
+D1.11 (Nâng cao) $BE$ cắt $MO$ tại $F$; $G$ là hình chiếu của $F$ trên $BD$. Chứng minh $\widehat{BHG}=\widehat{BFG}$ và $HG\perp HD$.
+D1.12 Gọi $J$ là giao điểm của $MD$ và $AB$; $T$ là trung điểm của $EB$; $OT$ cắt $AB$ tại $Q$. Chứng minh $OT\parallel ED$ và $Q$ là trung điểm của $JB$.
+D1.13 (Nâng cao) Gọi $J$ là giao điểm của $MD$ và $AB$; $T$ là trung điểm của $EB$; $OT$ cắt $AB$ tại $Q$. Qua $J$ kẻ đường thẳng vuông góc với $MD$ cắt $BD$ tại $U$; $F$ là giao điểm của $BE$ và $MO$. Chứng minh $F$, $Q$, $U$ thẳng hàng.
+D1.14 (Nâng cao) Gọi $W$ là trung điểm của $MH$; $BW$ cắt $(O)$ tại $Z$ ($Z\ne B$). Chứng minh $DH\perp BZ$.
+D1.15 (Nâng cao) Dây $AV$ vuông góc với $BD$ tại $K$. Kẻ $VI\perp DH$ tại $I$, $KC\perp DA$ tại $C$. Chứng minh $C$, $I$, $V$ thẳng hàng.
+
+## D2 Ba tiếp tuyến: hai đầu đường kính và điểm $M$
+ĐỀ: Cho nửa đường tròn $(O)$ đường kính $AB=2R$. Vẽ các tiếp tuyến $Ax$, $By$ của nửa đường tròn (cùng nằm về một phía của $AB$ với nửa đường tròn). Điểm $M$ thuộc nửa đường tròn ($M\ne A,B$); tiếp tuyến tại $M$ cắt $Ax$, $By$ lần lượt tại $C$, $D$. Kẻ $MH\perp AB$ ($H\in AB$).
+D2.1 Chứng minh các tứ giác $ACMO$, $BDMO$ nội tiếp.
+D2.2 Chứng minh $\widehat{COD}=90^\circ$ và $AC\cdot BD=R^2$.
+D2.3 Chứng minh $\widehat{CAM}=\widehat{ODM}$.
+D2.4 Gọi $P$ là giao điểm của $CD$ và $AB$. Chứng minh $PA\cdot PO=PC\cdot PM$.
+D2.5 (Nâng cao) Gọi $P$ là giao điểm của $CD$ và $AB$; $E=AM\cap By$, $F=BM\cap Ax$. Chứng minh $E$, $F$, $P$ thẳng hàng.
+D2.6 (Nâng cao) $BC$ cắt $MH$ tại $I$. Chứng minh $I$ là trung điểm của $MH$.
+     ( Cách cho khác Đảo: cho $I$ là trung điểm của $MH$, tiếp tuyến $Ax$ cắt $BI$ tại $E$ thì $E$, $M$, $D$ thẳng hàng. Theo câu này, $BC$ đi qua trung điểm $I$ của $MH$ nên $BI$ trùng $BC$, $E\equiv C$, mà $C$, $M$, $D$ thẳng hàng.)
+
+## D3 Nửa đường tròn với hai tiếp tuyến $Ax$, $By$: chuỗi mở rộng
+ĐỀ: Cho nửa đường tròn $(O)$ đường kính $AB=2R$. Vẽ các tiếp tuyến $Ax$, $By$ của nửa đường tròn (cùng nằm về một phía của $AB$ với nửa đường tròn). Điểm $M$ thuộc nửa đường tròn ($M\ne A,B$); tiếp tuyến tại $M$ cắt $Ax$, $By$ lần lượt tại $C$, $D$. Gọi $E$ là giao điểm của $OC$ và $AM$, $F$ là giao điểm của $OD$ và $BM$. Kẻ $MH\perp AB$ ($H\in AB$).
+D3.1 Chứng minh $CD=AC+BD$ và $OC\perp AM$ tại trung điểm $E$ của $AM$, $OD\perp BM$ tại trung điểm $F$ của $BM$.
+D3.2 Chứng minh tứ giác $OEMF$ là hình chữ nhật, $EF\parallel AB$ và $EF=R$.
+D3.3 Chứng minh năm điểm $O$, $E$, $M$, $F$, $H$ cùng thuộc một đường tròn.
+D3.4 Chứng minh đường tròn đường kính $CD$ tiếp xúc với $AB$ tại $O$.
+D3.5 Chứng minh $MH\cdot CD=2R^2$.
+D3.6 (Nâng cao) Chứng minh $HM$ là tia phân giác của $\widehat{CHD}$.
+D3.7 (Nâng cao) Gọi $N$ là giao điểm của $AD$ và $BC$. Chứng minh $N$ là trung điểm của $MH$ và $\dfrac1{AC}+\dfrac1{BD}=\dfrac2{MH}$.
+D3.8 (Nâng cao) $BC$, $AD$ cắt nửa đường tròn lần lượt tại $T$, $U$ ($T\ne B$, $U\ne A$). Chứng minh $AT$, $BU$, $MH$ đồng quy.
+D3.9 (Nâng cao) Tìm vị trí của $M$ trên nửa đường tròn để diện tích tứ giác $ACDB$ nhỏ nhất.
+     ( Cách hỏi khác Diện tích $\triangle COD$ nhỏ nhất: $S_{COD}=\dfrac{CD\cdot OM}{2}\ge R^2$, cũng tại điểm $M$ này.)

@@ -1,0 +1,100 @@
+
+##### C2
+
+[k163|C2] {Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2025-2026 — Phần III Hình học – Bài 30 ; Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2024-2025}
+Cho đường tròn tâm (O; R) và dây BC cố định. Trên tia đối của tia BC lấy điểm A. Kẻ các tiếp tuyến AM, AN với đường tròn (O) (M và N là các tiếp điểm, N thuộc cung nhỏ BC). Gọi H là trung điểm của dây BC.
+a) Chứng minh bốn điểm A, M, O, H cùng thuộc một đường tròn.
+b) MN cắt OA tại điểm I. Chứng minh AI·AO = AM².
+c) Tia MH cắt đường tròn (O) tại điểm thứ hai D. Giả sử 3 điểm A, B, C cố định, đường tròn (O) di động. Chứng minh ND ∥ AC và đường thẳng MN luôn đi qua một điểm cố định.
+
+[k128|C2] {Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025 — Dạng 5 Hình học phẳng – Bài 41}
+Cho đường tròn (O) và điểm A nằm bên ngoài đường tròn. Từ A kẻ các tiếp tuyến AM, AN với đường tròn (O) (M, N là các tiếp điểm). Một đường thẳng đi qua A cắt đường tròn (O) tại hai điểm P, Q sao cho P nằm giữa A và Q, dây cung PQ không đi qua tâm O. Gọi I là trung điểm của đoạn PQ, J là giao điểm của hai đường thẳng AQ và MN.
+a) Năm điểm A, M, O, I, N cùng nằm trên một đường tròn và ∠JIM = ∠JIN.
+b) Tam giác AMP đồng dạng với tam giác AQM. Và AP·AQ = AI·AJ.
+
+[k119|C2] {Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025 — III. Hình học – Bài 38 ; Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 ; Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf)}
+Cho tam giác ABC có ba góc nhọn (AB < AC), nội tiếp đường tròn (O). Tiếp tuyến tại điểm A của đường tròn (O) cắt đường thẳng BC tại điểm S. Gọi I là chân đường vuông góc kẻ từ điểm O đến đường thẳng BC.
+a) Chứng minh tứ giác SAOI là tứ giác nội tiếp.
+b) Gọi H và D lần lượt là chân các đường vuông góc kẻ từ điểm A đến các đường thẳng SC. Chứng minh ∠OAH = ∠IAD.
+c) Vẽ đường cao CE của tam giác ABC. Gọi Q là trung điểm của đoạn thẳng BE. Đường thẳng QD cắt đường thẳng AH tại điểm K. Chứng minh BQ·BA = BD·BI.
+
+[k192|C2] {Cuối kì II 2025-2026 – THCS Lê Hồng Phong (Hà Nội) — Bài V.2}
+Cho tam giác ABC nhọn, nội tiếp đường tròn (O) và có đường cao AD. Tiếp tuyến tại điểm A của đường tròn (O) cắt đường thẳng BC tại điểm E. Gọi M là chân đường vuông góc hạ từ điểm O đến đường thẳng BC.
+a) Chứng minh tứ giác AOME nội tiếp đường tròn.
+b) Kẻ đường cao BF của tam giác ABC và đường cao AH của tam giác OAE. Gọi I là trung điểm của đoạn thẳng CF. Chứng minh ∠OAM = ∠HAD và CA·CI = CD·CM.
+c) Gọi P là chân đường vuông góc hạ từ điểm B đến đường thẳng AH. Chứng minh ba điểm I, D, P là ba điểm thẳng hàng.
+
+##### C3
+
+[k142|C3] {Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025 — Dạng 2 Bài tập tổng hợp – Bài 12 ; Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)}
+Cho đường tròn (O; R) cố định và một điểm M cố định nằm ngoài đường tròn. Từ M kẻ các tiếp tuyến MA, MB với đường tròn (A, B là các tiếp điểm). Qua M kẻ đường thẳng d bất kì sao cho d cắt đường tròn (O; R) tại hai điểm D, E (D thuộc cung nhỏ AB). Vẽ dây cung AC song song với đường thẳng d. Gọi I, K lần lượt là giao điểm của đường thẳng d với AB và CB.
+1) Chứng minh tứ giác MAOB nội tiếp.
+2) Chứng minh ΔMAI ∽ ΔBKI và ID/IM = IK/IE.
+3) Tìm điều kiện của đường thẳng d để diện tích của tam giác AKB lớn nhất.
+
+[k159|C3] {Đề cương ôn tập giữa HK II Toán 9 – THCS & THPT Nguyễn Tất Thành 2024-2025 — Phần III Tự luận – Bài 13}
+Cho tam giác ABC nhọn (AB < AC) nội tiếp đường tròn (O; R). Các tiếp tuyến của (O; R) tại B, C cắt nhau tại M. Từ M kẻ đường thẳng song song với AB, đường thẳng này cắt đường tròn (O; R) tại D và E (D thuộc cung nhỏ BC), cắt BC tại F, cắt AC tại I.
+a) Chứng minh rằng 5 điểm B, O, I, C, M cùng thuộc một đường tròn.
+b) Chứng minh rằng FI/FD = FE/FM.
+c) Đường thẳng OI cắt đường tròn (O; R) tại P, Q (P thuộc cung nhỏ AB). Chứng minh rằng F là trực tâm của tam giác MPQ.
+
+[k6|C3] {Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 06 – THCS Huy Văn — Bài III.3 (đề đánh số Bài III, 4 điểm)}
+Cho đường tròn (O) và một điểm A cố định nằm ngoài đường tròn. Từ A ta kẻ hai tiếp tuyến AB và AC. Lấy điểm E bất kì thuộc cung nhỏ BC, đường thẳng AE cắt đường tròn (O) tại điểm thứ 2 là F. Gọi I là trung điểm của dây EF.
+a. Chứng minh 5 điểm A, B, I, O, C cùng thuộc một đường tròn.
+b. Gọi K là giao điểm thứ hai của đường thẳng CI với đường tròn. Chứng minh ∠AOC = ∠BKC. Từ đó chứng minh BK ∥ EF.
+c. Xác định vị trí điểm E trên cung nhỏ BC để diện tích tam giác AKF lớn nhất.
+
+##### C4
+
+[w1|C4] {Tuyển sinh 10 Hà Nội 2018-2019 (Câu IV)}
+(O;R), dây AB không qua tâm; S bất kì trên tia đối tia AB (S≠A); từ S kẻ hai tiếp tuyến SC, SD (C, D là tiếp điểm, C thuộc cung nhỏ AB); H là trung điểm AB
+1) CM năm điểm C, D, H, O, S thuộc đường tròn đường kính SO
+2) Khi SO = 2R: tính SD theo R và số đo ∠SCD
+3) Đường thẳng qua A song song SC cắt đoạn CD tại K. CM ADHK nội tiếp và BK đi qua trung điểm SC
+4) E là trung điểm BD, F là hình chiếu của E trên AD. CM khi S thay đổi trên tia đối tia AB thì F luôn thuộc một đường tròn cố định
+
+[w14|C4] {CK2 Toán 9 Trường THCS Trưng Vương}
+M ngoài (O); kẻ tiếp tuyến MA (A là tiếp điểm) và cát tuyến MBC (MB<MC) sao cho tia MB nằm giữa MA và MO; H là chân đường vuông góc từ A lên OM; K là trung điểm dây BC
+1) CM MOKA nội tiếp
+2) CM MB·MC = MA² = MH·MO và HA là phân giác ∠BHC
+3) Từ B kẻ đường song song AM, cắt đoạn AH, AC lần lượt tại N, P. CM N là trung điểm BP
+
+[w18|C4] {CK2 Toán 9 Trường THCS Nguyễn Trường Tộ}
+(O;R), đường thẳng d cắt (O) tại C, D; M trên d, ngoài (O), MC>MD; kẻ tiếp tuyến MA, MB (A, B là tiếp điểm); H là trung điểm CD
+a) CM A, B, M, O, H cùng thuộc một đường tròn
+b) CM MA² = MC·MD và HM là tia phân giác ∠AHB
+c) Vẽ DK // AM (K∈AB). CM HK // AC
+
+##### C5
+
+[k108|C5] {Ôn tập cuối HK II Toán 9 – THCS Văn Yên (Hà Nội) 2024-2025 — Phần II Hình học – Dạng 2, Bài 3 ; Ôn tập cuối HK II Toán 9 – THCS Văn Yên 2024-2025 (bản .docx, nội dung trùng tệp .pdf)}
+Cho đường tròn (O; R), lấy điểm A nằm bên ngoài đường tròn. Kẻ đường thẳng d vuông góc với OA tại A. Lấy điểm M ∈ d, kẻ tiếp tuyến MB, MC với (O) (B, C là tiếp điểm), dây BC cắt OM, OA thứ tự tại H, K.
+a) Chứng minh năm điểm A, B, O, C, M cùng thuộc 1 đường tròn.
+b) Chứng minh: OH·OM = R²; OK·OA = OH·OM.
+c) Tìm vị trí của M để diện tích tam giác OHK max.
+
+[k206|C5] {Cuối kì II 2025-2026 – THCS Mai Dịch (Từ Liêm, Hà Nội) — Bài 4.2}
+Cho (O; R) và điểm H cố định nằm ngoài đường tròn. Qua H kẻ một đường thẳng d vuông góc với OH. Từ điểm M nằm trên đường thẳng d (M ≠ H), kẻ tiếp tuyến MA, MB với (O) (A, B là tiếp điểm). Gọi I, K lần lượt là giao điểm của AB với OM, OH.
+a) Chứng minh: 4 điểm M, H, O, A cùng thuộc một đường tròn.
+b) Chứng minh: △OIA ∽ △OAM và OH·OK = R².
+c) Vẽ đường thẳng đi qua điểm O, vuông góc với OM, cắt MA, MB lần lượt tại P, Q. Tìm vị trí điểm M để diện tích tam giác MPQ nhỏ nhất?
+
+[b26|C5] {Đề kiểm tra khảo sát lần 1 – Phòng GD&ĐT quận Đống Đa (2024-2025) — Bài 4}
+Cho (O; R), đường thẳng d cố định nằm ngoài (O). Từ điểm M tùy ý thuộc đường thẳng d, kẻ tiếp tuyến MP, MQ tới (O). Đường thẳng vuông góc với OQ tại O cắt MP tại N.
+a) Chứng minh bốn điểm M, P, O, Q cùng thuộc một đường tròn.
+b) Kẻ OH ⊥ d tại H, dây PQ cắt OH, OM lần lượt tại I và K. Chứng minh: ON = MN và IO·OH = OK·OM
+c) Chứng minh: PQ luôn đi qua điểm cố định khi M di động trên d.
+
+[k138|C5] {Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025 — Dạng 2 Bài tập tổng hợp – Bài 7 ; Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)}
+Cho đường tròn (O; R) và điểm A cố định nằm ngoài (O). Vẽ đường thẳng d ⊥ OA tại A. Trên d lấy điểm M. Qua M kẻ hai tiếp tuyến ME, MF. FE cắt OA tại B.
+a) Chứng minh tứ giác MEOF nội tiếp.
+b) Chứng minh OM ⊥ EF và OA·OB = OH·OM.
+c) Gọi MO cắt (O) tại H. Tìm vị trí điểm M để diện tích ABHO lớn nhất.
+
+##### C6
+
+[b13|C6] {Đề kiểm tra khảo sát (21/1/2025) – UBND huyện Thanh Trì, Phòng GD&ĐT (2024-2025) — Bài IV.2}
+Cho (O; R) và điểm H cố định nằm ngoài đường tròn. Qua H kẻ một đường thẳng d vuông góc với OH. Từ điểm M nằm trên đường thẳng d, kẻ tiếp tuyến MA, MB với (O) (A, B là tiếp điểm). Gọi I, K lần lượt là giao điểm của AB với OM, OH.
+a) Chứng minh: 4 điểm M, H, O, A cùng thuộc một đường tròn.
+b) Chứng minh: OM vuông góc với AB và OH·OK = R².
+c) Vẽ đường thẳng đi qua điểm O, vuông góc với OM, cắt MA, MB lần lượt tại P, Q. Tìm vị trí điểm M để diện tích tam giác MPQ nhỏ nhất?

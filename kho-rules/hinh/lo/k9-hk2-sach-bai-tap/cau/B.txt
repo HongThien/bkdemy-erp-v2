@@ -1,0 +1,85 @@
+
+## B1 Tứ giác HKEB nội tiếp và hệ thức AK·AE = AC²
+ĐỀ: Cho đường tròn $(O;R)$ đường kính $AB$, dây $CD$ vuông góc với $AB$ tại $H$. Lấy điểm $E$ trên cung nhỏ $BC$; $AE$ cắt $CD$ tại $K$.
+B1.1 Chứng minh tứ giác $HKEB$ nội tiếp.
+B1.2 Chứng minh $AK\cdot AE=AH\cdot AB=AC^2$.
+B1.3 Chứng minh $EA$ là tia phân giác của $\widehat{CED}$.
+     ( Cách cho khác Đề có thể hỏi: "$MA$ là phân giác của $\widehat{CMD}$" với $M$ là điểm bất kì trên cung lớn $CD$; lời giải y hệt.)
+B1.4 Chứng minh $\triangle ACK\backsim\triangle AEC$ và $AC$ là tiếp tuyến của đường tròn ngoại tiếp $\triangle CKE$.
+B1.5 Cho $H$ là trung điểm của $OA$. Chứng minh $AK\cdot AE=R^2$ và $\widehat{CBD}=60^\circ$.
+B1.6 (Nâng cao) Cho $H$ là trung điểm của $OA$. Tìm vị trí của $E$ trên cung nhỏ $BC$ để tổng $EC+ED+EB$ lớn nhất.
+
+## B2 Trực tâm ẩn: $BE$ cắt $CD$ tại $P$
+ĐỀ: Cho đường tròn $(O;R)$ đường kính $AB$, dây $CD$ vuông góc với $AB$ tại $H$. Lấy điểm $E$ trên cung nhỏ $BC$; $AE$ cắt $CD$ tại $K$. Tia $BE$ cắt tia $DC$ tại $P$; $AP$ cắt $BK$ tại $Q$; $I$ là trung điểm của $KP$.
+B2.1 Chứng minh bốn điểm $A$, $H$, $E$, $P$ cùng thuộc một đường tròn và $HA\cdot HB=HK\cdot HP$.
+B2.2 Chứng minh $K$ là trực tâm của $\triangle ABP$, suy ra $BK\perp AP$.
+B2.3 Chứng minh $Q$ thuộc $(O)$ và $PQ\cdot PA=PE\cdot PB$.
+B2.4 (Nâng cao) Chứng minh $HK$ là tia phân giác của $\widehat{EHQ}$.
+B2.5 (Nâng cao) Chứng minh $IE$, $IQ$ là tiếp tuyến của $(O)$.
+B2.6 (Nâng cao) Chứng minh $KC\cdot PD=KD\cdot PC$.
+B2.7 (Nâng cao) Cho $E$ chạy trên cung $CBD$ (cung $CD$ chứa $B$, $E\ne C$, $E\ne D$). Tìm vị trí của $E$ để tích $KA\cdot KE$ lớn nhất.
+     ( Cách cho khác Nếu giữ đúng giả thiết "$E$ trên cung nhỏ $BC$" ($E\ne B$) thì $KA\cdot KE<HC^2$ và không có vị trí nào cho tích lớn nhất. Đề gốc cho $E$ chạy trên cả cung lớn $CD$ nên mới có đáp số $E\equiv B$.)
+B2.8 (Nâng cao) Chứng minh khi $E$ thay đổi, tâm đường tròn ngoại tiếp $\triangle AKP$ luôn thuộc một đường thẳng cố định.
+B2.9 (Nâng cao) Tiếp tuyến tại $E$ của $(O)$ cắt $CD$ tại $X$. Chứng minh $XE=XK$.
+     ( Cách cho khác $X$ chính là trung điểm $I$ của $KP$: $IE$ là tiếp tuyến của $(O)$ (câu @B2.5) nên đề có thể cho "$X$ là trung điểm $KP$" và hỏi $XE$ là tiếp tuyến.)
+B2.10 (Nâng cao) Cho $C$, $D$, $P$ cố định ($P$ thuộc tia $DC$, ngoài đoạn $CD$). Đường tròn $(O)$ thay đổi nhưng luôn đi qua $C$ và $D$, $AB$ là đường kính vuông góc với $CD$, $PB$ cắt $(O)$ tại $E$, $AE$ cắt $CD$ tại $K$. Chứng minh đường thẳng $AE$ luôn đi qua một điểm cố định.
+
+## B3 Hạ vuông góc từ $C$ xuống $AE$
+ĐỀ: Cho đường tròn $(O;R)$ đường kính $AB$, dây $CD$ vuông góc với $AB$ tại $H$. Lấy điểm $E$ trên cung nhỏ $BC$; $AE$ cắt $CD$ tại $K$. Kẻ $CN\perp AE$ tại $N$.
+B3.1 Chứng minh tứ giác $AHNC$ nội tiếp và $\widehat{NCH}=\widehat{ECB}$.
+B3.2 (Nâng cao) Gọi $S$ là giao điểm của $CN$ và $HE$. Chứng minh $KS\parallel CE$.
+B3.3 (Nâng cao) Kẻ $DM\perp AC$ tại $M$, $DL\perp BC$ tại $L$. Chứng minh ba đường thẳng $ML$, $AB$, $CD$ đồng quy.
+
+## B4 Hai dây từ hai đầu đường kính cắt nhau
+ĐỀ: Cho đường tròn $(O;R)$ đường kính $AB$. Lấy hai điểm $C$, $D$ trên cùng một nửa đường tròn sao cho $AC$ cắt $BD$ tại $E$ ($E$ nằm trong đường tròn). Kẻ $EH\perp AB$ tại $H$.
+B4.1 Chứng minh các tứ giác $AHED$, $BHEC$ nội tiếp và $AE\cdot AC=AH\cdot AB$.
+B4.2 Chứng minh $AE\cdot AC+BE\cdot BD=AB^2=4R^2$.
+B4.3 Chứng minh $E$ là tâm đường tròn nội tiếp $\triangle HCD$ ($DB$ là phân giác của $\widehat{CDH}$).
+B4.4 (Nâng cao) Tia $DH$ cắt $(O)$ tại $F$ ($F\ne D$). Chứng minh $EH\parallel CF$.
+B4.5 (Nâng cao) Tia $DH$ cắt $(O)$ tại $F$ ($F\ne D$). Cho $AC=R$. Chứng minh $\triangle BCF$ đều.
+B4.6 (Nâng cao) Tia $DH$ cắt $(O)$ tại $F$ ($F\ne D$). Gọi $P$, $Q$ lần lượt là hình chiếu của $F$ trên $DA$, $DB$. Chứng minh $PQ\parallel DC$.
+B4.7 (Nâng cao) Tia $DH$ cắt $(O)$ tại $F$ ($F\ne D$). Gọi $P$, $Q$ lần lượt là hình chiếu của $F$ trên $DA$, $DB$. Chứng minh $AB$, $CF$, $PQ$ đồng quy.
+B4.8 Cho điểm $S$ nằm ngoài $(O)$ sao cho $SA$, $SB$ cắt $(O)$ lần lượt tại $M$, $N$ (khác $A$, $B$). Gọi $K$ là giao điểm của $AN$ và $BM$. Chứng minh $SK\perp AB$.
+B4.9 Cho điểm $S$ nằm ngoài $(O)$ sao cho $SA$, $SB$ cắt $(O)$ lần lượt tại $M$, $N$ (khác $A$, $B$). Gọi $K$ là giao điểm của $AN$ và $BM$. Chứng minh tiếp tuyến tại $M$ của $(O)$ đi qua trung điểm $I$ của $SK$.
+
+## B5 Hai đường kính vuông góc
+ĐỀ: Cho đường tròn $(O;R)$ có hai đường kính $AB\perp CD$. Điểm $M$ thuộc cung nhỏ $BC$ ($M\ne B$, $M\ne C$). $AM$ cắt $CD$ tại $E$, $MD$ cắt $AB$ tại $F$, $CM$ cắt $AB$ tại $S$.
+B5.1 Chứng minh các tứ giác $OEMB$, $OCMF$ nội tiếp.
+B5.2 Chứng minh $AE\cdot AM=2R^2$.
+     ( Cách cho khác Cho $I$ là trung điểm của $OB$, tia $CI$ cắt $(O)$ tại $M$, $AM$ cắt $CD$ tại $E$: vẫn có $\triangle AOE\backsim\triangle AMB$ nên $AE\cdot AM=2R^2$ (chứng minh như trên), và thêm ý $OA=3\cdot OE$.)
+B5.3 Tiếp tuyến tại $D$ của $(O)$ cắt $BM$ tại $N$. Chứng minh bốn điểm $M$, $N$, $D$, $E$ cùng thuộc một đường tròn và $EN\parallel CB$.
+B5.4 Tiếp tuyến tại $D$ của $(O)$ cắt $BM$ tại $N$. Chứng minh $AM\cdot BN=2R^2$.
+B5.5 $CF$ cắt $(O)$ tại $K$ ($K\ne C$). Chứng minh ba điểm $S$, $K$, $D$ thẳng hàng và $SF\cdot SO=SK\cdot SD$.
+B5.6 (Nâng cao) Chứng minh $CB$ là tiếp tuyến của đường tròn ngoại tiếp $\triangle MBS$.
+B5.7 (Nâng cao) Tiếp tuyến tại $D$ của $(O)$ cắt $BM$ tại $N$. Chứng minh $S_{BNC}=\dfrac{R\cdot CE}{2}$ và $S_{BNC}<\dfrac{R^2}{2}$ (không có vị trí $M$ nào cho diện tích lớn nhất).
+B5.8 (Nâng cao) Gọi $I$ là trung điểm của $OB$, tia $CI$ cắt $(O)$ tại $G$ ($G\ne C$). Gọi $V$ là hình chiếu của $O$ trên $BD$, $Q$ là giao điểm của $AD$ và $BG$. Chứng minh $Q$, $V$, $I$ thẳng hàng.
+B5.9 Kẻ $CH\perp AM$ ($H\in AM$). Chứng minh bốn điểm $A$, $C$, $H$, $O$ cùng thuộc một đường tròn.
+B5.10 Kẻ $CH\perp AM$ ($H\in AM$). Chứng minh $OH\parallel DM$ và $OH$ là tia phân giác của $\widehat{COM}$.
+B5.11 $MD$ cắt $BC$ tại $X$. Chứng minh tứ giác $CEXM$ nội tiếp và $EX\parallel AB$.
+B5.12 Trên tia đối của tia $CA$ lấy điểm $P$; kẻ $CL\perp BP$ ($L\in BP$). Chứng minh tứ giác $BOCL$ nội tiếp.
+B5.13 Trên tia đối của tia $CA$ lấy điểm $P$; kẻ $CL\perp BP$ ($L\in BP$). Chứng minh $LO$ là tia phân giác của $\widehat{BLC}$.
+B5.14 Trên tia đối của tia $CA$ lấy điểm $P$; kẻ $CL\perp BP$ ($L\in BP$). Gọi $Y$ là giao điểm của $CB$ và $OL$. Chứng minh $CY\cdot CL=LP\cdot YB$.
+B5.15 (Nâng cao) Trên tia đối của tia $CA$ lấy điểm $P$; kẻ $CL\perp BP$ ($L\in BP$). Gọi $Y$ là giao điểm của $CB$ và $OL$; đường tròn ngoại tiếp $\triangle PLC$ cắt $(O)$ tại $Z$ ($Z\ne C$). Chứng minh $Y$, $Z$, $P$ thẳng hàng.
+
+## B6 Điểm chính giữa cung (đường kính vuông góc với dây đi qua nó)
+ĐỀ: Cho tam giác $ABC$ nội tiếp đường tròn $(O)$, $AB<AC$. Gọi $K$ là điểm chính giữa của cung $BC$ không chứa $A$. Đường kính $KS$ cắt $BC$ tại $M$, $AK$ cắt $BC$ tại $D$.
+B6.1 Chứng minh $AK$ là phân giác của $\widehat{BAC}$ và $OK\perp BC$ tại trung điểm $M$ của $BC$.
+B6.2 Chứng minh tứ giác $ADMS$ nội tiếp.
+B6.3 Chứng minh $KB^2=KD\cdot KA$ và $KB$ là tiếp tuyến của đường tròn ngoại tiếp $\triangle ABD$.
+B6.4 Chứng minh $AB\cdot AC=AD\cdot AK$.
+B6.5 Lấy $I$ trên đoạn $AK$ sao cho $KI=KB$. Chứng minh $KB=KC=KI$ và $I$ là tâm đường tròn nội tiếp $\triangle ABC$.
+     ( Cách hỏi khác Cho $I$ là tâm đường tròn nội tiếp $\triangle ABC$, tia $AI$ cắt $(O)$ tại $K$: chứng minh $KB=KC=KI$, nghĩa là $K$ là tâm đường tròn ngoại tiếp $\triangle BIC$.)
+B6.6 Lấy hai điểm $X$, $Y$ trên cung lớn $BC$ (cung chứa $A$). $KX$, $KY$ cắt $BC$ lần lượt tại $X'$, $Y'$. Chứng minh tứ giác $X'Y'YX$ nội tiếp.
+B6.7 (Nâng cao) Tia phân giác của $\widehat{AOC}$ cắt đường thẳng $AS$ tại $Q$. Chứng minh $\triangle AOQ\backsim\triangle DBA$.
+B6.8 (Nâng cao) Tia phân giác của $\widehat{AOC}$ cắt đường thẳng $AS$ tại $Q$, $T$ là trung điểm của $AD$. Chứng minh $CT\perp QK$.
+
+## B7 Điểm chính giữa cung: tiếp tuyến tại $A$ và tổng $AB+AC$
+ĐỀ: Cho tam giác $ABC$ nội tiếp đường tròn $(O;R)$, $AB<AC$. Gọi $K$ là điểm chính giữa của cung $BC$ không chứa $A$. Đường kính $KS$ cắt $BC$ tại $M$, $AK$ cắt $BC$ tại $D$.
+B7.1 Kẻ đường cao $AH$ của $\triangle ABC$. Chứng minh $AK$ là tia phân giác của $\widehat{HAO}$.
+B7.2 Tiếp tuyến tại $A$ của $(O)$ cắt đường thẳng $BC$ tại $T$. Chứng minh $TA=TD$ và $TD^2=TB\cdot TC$.
+B7.3 Chứng minh $AD^2=AB\cdot AC-DB\cdot DC$.
+B7.4 (Nâng cao) Chứng minh $(AB+AC)\cdot KB=AK\cdot BC$.
+B7.5 (Nâng cao) Cho dây $BC$ cố định, $A$ chạy trên cung lớn $BC$. Tìm vị trí của $A$ để $AB+AC$ lớn nhất.
+B7.6 (Nâng cao) Gọi $X$, $Y$ lần lượt là hình chiếu của $K$ trên các đường thẳng $AB$, $AC$. Chứng minh $AX=AY=\dfrac{AB+AC}{2}$.
+     ( Cách hỏi khác Ba điểm $X$, $M$, $Y$ thẳng hàng: là câu @E3.7 khi lấy $P$ trùng $K$.)
+B7.7 (Nâng cao) Cho dây $BC$ cố định, $A$ chạy trên cung lớn $BC$. Gọi $O_1$, $O_2$ lần lượt là tâm đường tròn ngoại tiếp các tam giác $ABD$, $ACD$. Chứng minh $O_1$, $O_2$ lần lượt thuộc hai đường thẳng cố định.

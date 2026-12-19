@@ -1,0 +1,49 @@
+=== t17037 | C1
+Cho đường tròn tâm $O$ có dây $BC$ cố định ($BC$ không phải đường kính), điểm $A$ thay đổi trên cung lớn $BC$ của đường tròn $(O)$ sao cho $ABC$ là tam giác nhọn và $AB$ khác $AC$. Gọi $I$ là trung điểm của cạnh $BC$, $K$ là giao điểm của hai tiếp tuyến tại $B$ và $C$ của đường tròn $(O)$. Đoạn thẳng $AK$ cắt $BC$ tại $E$ và cắt đường tròn $(O)$ tại $D$ ($D$ khác $A$), gọi $F$ là trung điểm của đoạn thẳng $AD$. Kẻ $KM$ vuông góc với $AB$ tại $M$ và $KN$ vuông góc với $AC$ tại $N$.
+a) Chứng minh tia $FK$ là tia phân giác của $\widehat{BFC}$.
+b) Chứng minh $KA\cdot KD=KE\cdot KF$.
+c) Chứng minh khi điểm $A$ thay đổi trên cung lớn $BC$ của đường tròn $(O)$ thì đường thẳng $MN$ luôn đi qua một điểm cố định.
+
+=== t16696 | C1
+Cho tam giác nhọn $ABC$ ($AB<AC$) nội tiếp đường tròn $(O)$, đường cao $AH$. Các tiếp tuyến tại $B$ và $C$ của đường tròn $(O)$ cắt nhau tại $T$. Gọi $D$ là giao điểm thứ hai của đường thẳng $AT$ và đường tròn $(O)$; $M$ là trung điểm của $BC$.
+a) Chứng minh ba điểm $O$, $M$, $T$ thẳng hàng và $\widehat{BAH}=\widehat{OCA}$.
+b) Gọi $K$ là hình chiếu vuông góc của $O$ lên đường thẳng $AT$. Chứng minh tam giác $BKD$ đồng dạng với tam giác $BAC$ và $AB\cdot AC=2AK\cdot AM$.
+c) Gọi $P$ là hình chiếu vuông góc của $O$ lên $AM$. Chứng minh tứ giác $HKPM$ là hình thang cân.
+
+=== t16084 | C1
+Cho đường tròn $(O;R)$. Từ điểm $M$ nằm ngoài đường tròn vẽ hai tiếp tuyến $MC$ và $MD$ ($C$, $D$ là tiếp điểm), $OM$ cắt $CD$ tại $H$.
+a) Chứng minh rằng tứ giác $MCOD$ nội tiếp.
+b) Đường thẳng $MO$ cắt đường tròn tại hai điểm $E$ và $F$ ($E$ nằm giữa $M$ và $F$). Chứng minh rằng $EH\cdot FM=EM\cdot FH$.
+
+=== l184527 | C1
+Từ điểm $A$ ở ngoài đường tròn $(O;R)$, kẻ hai tiếp tuyến $AB$, $AC$ đến $(O)$ ($B$, $C$ là tiếp điểm). Gọi $H$ là giao điểm của $OA$ và $BC$.
+a) Chứng minh $OA$ là đường trung trực của $BC$ và tứ giác $OBAC$ nội tiếp.
+b) Chứng minh $OH\cdot OA=R^2$.
+c) Trên đoạn $AH$ lấy điểm $D$ sao cho $HB=HD$, qua $D$ kẻ $DE$ vuông góc với $OA$ ($E\in AB$), gọi $I$ là trung điểm của $OE$, cho $R=5\text{ cm}$. Tính số đo $\widehat{IHB}$ và độ dài cạnh $BE$.
+
+=== v23 | C1
+Cho đường tròn $(O;R)$ và điểm $A$ nằm ngoài đường tròn sao cho $OA=3R$. Kẻ hai tiếp tuyến $AM$, $AN$ với $(O;R)$ ($M$, $N$ là hai tiếp điểm). Gọi $H$ là giao điểm của $MN$ và $OA$.
+a) Chứng minh tứ giác $AMON$ là tứ giác nội tiếp.
+b) Tính độ dài đoạn thẳng $AH$ theo $R$.
+c) Qua $A$ kẻ đường thẳng $d$ cắt đường tròn $(O;R)$ tại hai điểm phân biệt $E$, $F$ ($E$ nằm giữa $A$ và $F$). Khi đường thẳng $d$ thay đổi, tìm diện tích lớn nhất của tứ giác $AMFN$ theo $R$.
+
+=== v36 | C1
+Cho tam giác $ABC$ nhọn ($AB>AC$), nội tiếp đường tròn $(O;R)$. Các tiếp tuyến tại $B$ và $C$ cắt nhau tại $M$. Gọi $H$ là giao điểm của $OM$ và $BC$. Từ $M$ kẻ đường thẳng song song với $AC$, đường thẳng này cắt $(O)$ tại $E$ và $F$ ($E$ thuộc cung nhỏ $BC$).
+a) Chứng minh $MO\perp BC$.
+b) Chứng minh $ME\cdot MF=MH\cdot MO$.
+
+=== v39 | C1
+Cho tam giác $ABC$ cân tại $A$ ($\widehat{BAC}<90^\circ$) nội tiếp đường tròn $(O)$. Các tiếp tuyến với đường tròn $(O)$ tại điểm $A$, điểm $B$ cắt nhau tại điểm $M$. Gọi $N$ là trung điểm của đoạn thẳng $AC$. Hai đường thẳng $MO$ và $AB$ cắt nhau tại điểm $P$.
+a) Chứng minh rằng bốn điểm $A$, $P$, $O$, $N$ cùng thuộc một đường tròn.
+b) Gọi $K$ là trung điểm của đoạn thẳng $AM$. Chứng minh rằng $BM\cdot BN=CA\cdot BK$.
+
+=== v48 | C1
+Cho đường tròn $(O)$ và điểm $A$ nằm ngoài đường tròn $(O)$, từ điểm $A$ kẻ các tiếp tuyến $AM$, $AN$ với đường tròn $(O)$ ($M$, $N$ là các tiếp điểm). Đường thẳng $AO$ cắt đường tròn $(O)$ tại hai điểm phân biệt $P$ và $Q$ ($P$ nằm giữa $A$ và $Q$).
+a) Chứng minh bốn điểm $A$, $M$, $O$, $N$ cùng thuộc một đường tròn.
+b) Gọi $H$ là giao điểm của $MN$ với $OA$, $I$ là trung điểm của $AH$. Đường thẳng $MI$ cắt $(O)$ tại điểm $J$ ($J$ khác $M$). Chứng minh $AP\cdot AQ=AM^2$ và $HJ$ vuông góc với $MI$.
+
+=== s44 | C1
+Từ điểm $M$ nằm ngoài đường tròn $(O;R)$ vẽ hai tiếp tuyến $MA$, $MB$ tới đường tròn với $A$, $B$ là các tiếp điểm. Gọi $H$ là giao điểm của $AB$ và $MO$. Gọi $I$ và $S$ lần lượt là các giao điểm của đường thẳng vuông góc với $OA$ tại $O$ với các đường thẳng $AB$, $MB$.
+a) Chứng minh tứ giác $MAOB$ nội tiếp.
+b) Chứng minh rằng $SO=SM$.
+c) Lấy $G$ đối xứng với $O$ qua $S$, gọi $E$ là giao điểm của $MO$ và $AG$. Chứng minh rằng $EG^2>EH\cdot EO$.

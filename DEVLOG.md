@@ -85777,3 +85777,14 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Chạy lại:** trong `kho-rules/hinh/lo/k8-hk2-dang-bai/`: `xem.mjs` (sổ tay), `sach-xem.mjs` (sách), rồi `xuat-pdf.mjs so-tay|sach`.
 - **Sai đã sửa:** trang đầu phần hình trống (khối hình không cho ngắt trang) · phân số đầu trang bị cắt nét trên (khoảng cách lề bị bỏ ở đầu trang ⇒ dùng đệm trong) · dòng "Cách làm" dạng 6.3 tràn khung · bìa không ghi "Đề Hà Nội" vì có đề tỉnh khác.
 - **Kiểm:** mục lục 37 dòng đúng trang ở cả hai cuốn, 303/303 bài đúng thứ tự, 0 công thức tràn khung; đã xem ảnh từng trang.
+
+## 2026-12-19 · Sách bài tập Hình 9 học kì 2 + xuất PDF in cả cặp (chưa ghi DB)
+- **Thùy:** "Làm sách bài tập và xuất file pdf đi".
+- **Làm:** sách bài tập 283 bài, 855 ý, 28 nhóm theo sổ tay (mô hình A–F). Mỗi câu trong 241 câu của sổ tay có ít nhất một ý hỏi lại: 127 câu từ 2 lần, 114 câu 1 lần. Bản học sinh không in hình cạnh đề, hình của từng bài ở cuối sách. PDF: sách 115 trang, sổ tay 201 trang, hai bìa riêng ở `reports/bia-so-tay/`.
+- **Nguồn:** chủ yếu đề từ năm học 2024–2025. Câu nào hai năm gần đây không có đề hỏi thì lấy 9 bài đề cũ hơn (bài 84, 87, 91, 113, 162, 182, 221, 267, 268) và tự soạn 15 bài ghi "BK biên soạn". 12 bài nguồn không ghi năm.
+- **Đề sửa vì sai hoặc thiếu:** bài 129 ý c (không có vị trí M cho diện tích lớn nhất), 137 ý c, 164, 186, 225 ý a; ghi ở dòng `> đã sửa` trong `de/p*.md`.
+- **Bỏ khỏi sách 20 bài** (`bo.txt`): 6 bài trùng, 5 bài không hỏi câu nào của sổ tay, 9 bài D1 chỉ hỏi lại câu đầu.
+- **Sai đã sửa:** 45 hình mô hình A mất đường tròn (O) vì hai bộ vẽ hiểu kí hiệu `(O)` khác nhau ⇒ bài lô trực tâm vẽ bằng `k9-hk2-vao-kho/hinh.mjs` · sổ tay: 20 công thức dài gãy dòng ⇒ ngắt trước dấu bằng; tiêu đề mục bị tách hai trang; hình rơi sang trang sau khung câu ⇒ câu ngắn đi trọn một trang.
+- **Sổ tay:** bỏ "hệ quả Thalès", viết tỉ số qua cặp tam giác đồng dạng (theo lệ của lớp 8).
+- **Chạy lại:** `kho-rules/hinh/lo/k9-hk2-sach-bai-tap/`: `bai.mjs` (bảng phủ), `xem.mjs`, `xuat-pdf.mjs`; sổ tay: `kho-rules/hinh/lo/k9-hk2-so-tay/` `xem.mjs`, `xuat-pdf.mjs`.
+- **Kiểm:** thử số mọi kết luận của các bài gõ thêm, 0 công thức gãy dòng, đã xem ảnh dàn trang cả hai cuốn. Máy soát mục lục của sách báo lệch một dòng (Phần 2) là báo nhầm: mục lục in 29, đúng trang 29. 855 ý trong sách chưa có lời giải đi kèm.

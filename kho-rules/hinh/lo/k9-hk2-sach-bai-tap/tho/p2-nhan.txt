@@ -1,0 +1,40 @@
+=== t19619 | B5
+Cho nửa đường tròn tâm $O$, đường kính $AB=2R$. Đường thẳng qua $O$ và vuông góc với $AB$ cắt cung $AB$ tại $C$. Gọi $E$ là trung điểm của đoạn thẳng $BC$, $AE$ cắt nửa đường tròn tâm $O$ tại $F$ ($F$ khác $A$). Đường thẳng qua điểm $C$ và vuông góc với $AF$ tại $G$ cắt $AB$ tại $H$.
+a) Chứng minh bốn điểm $A$, $C$, $G$, $O$ cùng nằm trên một đường tròn.
+b) Chứng minh $HO\cdot HA=HG\cdot HC$.
+c) Tính diện tích tam giác $FAB$ theo $R$.
+
+=== t15735 | B4
+Cho tứ giác $ABCD$ nội tiếp đường tròn đường kính $AD$. Hai đường chéo $AC$ và $BD$ cắt nhau tại $E$. Kẻ $EF$ vuông góc với $AD$ tại $F$.
+a) Chứng minh tứ giác $ABEF$ nội tiếp.
+b) Chứng minh tia $BD$ là tia phân giác của $\widehat{CBF}$.
+
+=== l185728 | B5
+Cho đường tròn $(O;R)$ có hai đường kính $AB$ và $CD$ vuông góc với nhau. Lấy điểm $M$ thuộc cung nhỏ $BC$ ($M$ khác $B$ và $M$ khác $C$). Đoạn thẳng $MD$ cắt đoạn thẳng $OB$ tại $I$, đoạn thẳng $OC$ cắt đoạn thẳng $AM$ tại $K$.
+a) Chứng minh tứ giác $OBMK$ nội tiếp.
+b) Chứng minh rằng $DI\cdot DM=2R^2$.
+c) Tia phân giác của $\widehat{IOM}$ cắt $MI$ tại điểm $E$. Chứng minh rằng $\tan\widehat{ODI}=\dfrac{EI}{EM}$.
+d) Cho $IB=2IO$. Tính tỉ số $\dfrac{MB}{MC}$.
+
+=== l186950 | B5
+Cho nửa đường tròn tâm $O$ đường kính $AB$. Tại điểm $O$, kẻ đường thẳng vuông góc với $AB$ cắt nửa đường tròn tâm $O$ tại điểm $M$. Lấy điểm $E$ bất kỳ trên cung $AM$ ($E$ khác $A$ và $M$). Gọi $K$ là giao điểm của $MO$ và $BE$.
+a) Bốn điểm $A$, $E$, $K$, $O$ có cùng thuộc một đường tròn không? Vì sao?
+b) Chứng minh rằng tam giác $AMB$ vuông cân.
+c) Hai đường thẳng $AE$ và $OM$ cắt nhau tại $D$. Chứng minh rằng $MK\cdot ED=MD\cdot EK$.
+
+=== l194482 | B5
+Cho đường tròn $(O;R)$ có hai đường kính $AB$, $CD$ vuông góc với nhau. Lấy điểm $M$ trên cung nhỏ $BC$ ($M$ khác $B$ và $C$). Đường thẳng $AM$ cắt đường thẳng $CD$ tại $K$.
+a) Chứng minh tứ giác $OKMB$ nội tiếp và $\widehat{MBK}=2\widehat{MAC}$.
+b) Tiếp tuyến của $(O;R)$ tại $D$ cắt đường thẳng $MB$ tại $N$. Biết diện tích tam giác $CNK$ bằng $\dfrac{4R^2}{9}$. Tính giá trị biểu thức $T=MA^2+3MB\cdot MN$ theo $R$.
+
+=== s08 | B5
+Cho đường tròn $(O;R)$ có đường kính $AB$. Kẻ đường kính $CD$ vuông góc với $AB$. Lấy điểm $M$ thuộc cung nhỏ $BC$, gọi $E$ là giao điểm của $AM$ và $CD$. Tiếp tuyến của đường tròn $(O)$ tại $D$ cắt đường thẳng $BM$ tại $N$.
+a) Chứng minh bốn điểm $M$, $N$, $D$, $E$ cùng thuộc một đường tròn.
+b) Chứng minh $EN\parallel CB$.
+c) Chứng minh $AM\cdot BN=2R^2$ và tìm vị trí điểm $M$ trên cung nhỏ $BC$ để tam giác $BNC$ có diện tích lớn nhất.
+
+=== s25 | B4
+Cho nửa đường tròn tâm $O$, đường kính $MN$. Trên đoạn thẳng $MO$ lấy điểm $P$ ($P$ khác $M$ và $O$). Đường thẳng $d$ đi qua $P$ và vuông góc với $MN$ cắt nửa đường tròn $(O)$ tại $Q$. Trên tia $PQ$ lấy điểm $F$ sao cho $F$ nằm ngoài nửa đường tròn $(O)$. Kẻ $FN$ cắt nửa đường tròn $(O)$ tại $A$. Đường thẳng $MA$ cắt đường thẳng $d$ tại $E$. Đường thẳng $NE$ cắt nửa đường tròn $(O)$ tại điểm thứ hai là $K$.
+a) Chứng minh tứ giác $NAEP$ là tứ giác nội tiếp.
+b) Chứng minh $\widehat{APE}=\widehat{AMK}$ và $PM\cdot PN=PE\cdot PF$.
+c) Kẻ đường thẳng $AK$ cắt đường thẳng $MN$ tại $S$. Chứng minh $PE$ là tia phân giác của $\widehat{KPA}$ và $SE\perp FO$.

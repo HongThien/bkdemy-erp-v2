@@ -106,8 +106,8 @@ Kết quả vẫn đúng khi $M$, $N$ nằm trên tia đối của tia $AB$, $AC
 Chứng minh $EM=EN$.
 Bài giải:
 Bước 1: $\dfrac{EM}{DB}=\dfrac{EN}{DC}$
-- $EM\parallel DB$ $\Rightarrow\dfrac{EM}{DB}=\dfrac{AE}{AD}$ (hệ quả Thales)
-- $EN\parallel DC$ $\Rightarrow\dfrac{EN}{DC}=\dfrac{AE}{AD}$ (hệ quả Thales)
+- $EM\parallel DB$ $\Rightarrow\triangle AEM\backsim\triangle ADB$ $\Rightarrow\dfrac{EM}{DB}=\dfrac{AE}{AD}$
+- $EN\parallel DC$ $\Rightarrow\triangle AEN\backsim\triangle ADC$ $\Rightarrow\dfrac{EN}{DC}=\dfrac{AE}{AD}$
 - $\Rightarrow\dfrac{EM}{DB}=\dfrac{EN}{DC}$
 Bước 2: $EM=EN$
 - $DB=DC$ $\Rightarrow EM=EN$
@@ -162,12 +162,12 @@ Khi đó $M$, $N$ lần lượt là trung điểm của $AB$, $CD$.
 Chứng minh $MA=MB$ và $NC=ND$.
 Bài giải:
 Bước 1: $\dfrac{AM}{DN}=\dfrac{BM}{CN}$
-- $AM\parallel DN$ $\Rightarrow\dfrac{AM}{DN}=\dfrac{IM}{IN}$ (hệ quả Thales)
-- $BM\parallel CN$ $\Rightarrow\dfrac{BM}{CN}=\dfrac{IM}{IN}$ (hệ quả Thales)
+- $AM\parallel DN$ $\Rightarrow\triangle IAM\backsim\triangle IDN$ $\Rightarrow\dfrac{AM}{DN}=\dfrac{IM}{IN}$
+- $BM\parallel CN$ $\Rightarrow\triangle IBM\backsim\triangle ICN$ $\Rightarrow\dfrac{BM}{CN}=\dfrac{IM}{IN}$
 - $\Rightarrow\dfrac{AM}{DN}=\dfrac{BM}{CN}$
 Bước 2: $\dfrac{AM}{CN}=\dfrac{BM}{DN}$
-- $AM\parallel CN$ $\Rightarrow\dfrac{AM}{CN}=\dfrac{OM}{ON}$ (hệ quả Thales)
-- $BM\parallel DN$ $\Rightarrow\dfrac{BM}{DN}=\dfrac{OM}{ON}$ (hệ quả Thales)
+- $AM\parallel CN$ $\Rightarrow\triangle OAM\backsim\triangle OCN$ $\Rightarrow\dfrac{AM}{CN}=\dfrac{OM}{ON}$
+- $BM\parallel DN$ $\Rightarrow\triangle OBM\backsim\triangle ODN$ $\Rightarrow\dfrac{BM}{DN}=\dfrac{OM}{ON}$
 - $\Rightarrow\dfrac{AM}{CN}=\dfrac{BM}{DN}$
 Bước 3: $DN=CN$ và $AM=BM$
 - Chia vế theo vế hai đẳng thức ở bước 1 và bước 2 $\Rightarrow\dfrac{CN}{DN}=\dfrac{DN}{CN}$
@@ -226,11 +226,11 @@ Qua $C$ kẻ đường thẳng song song với $AB$, cắt $AD$, $AE$ lần lư�
 Bước 1: $\dfrac{DB}{DC}=\dfrac{AB}{AC}$
 - $\widehat{AKC}=\widehat{BAK}$ (so le trong), $\widehat{BAK}=\widehat{KAC}$ (phân giác) $\Rightarrow\triangle ACK$ cân tại $C$
 - $\Rightarrow CK=CA$
-- $CK\parallel AB$ $\Rightarrow\dfrac{DB}{DC}=\dfrac{AB}{CK}=\dfrac{AB}{AC}$ (hệ quả Thales)
+- $CK\parallel AB$ $\Rightarrow\triangle DAB\backsim\triangle DKC$ $\Rightarrow\dfrac{DB}{DC}=\dfrac{AB}{CK}=\dfrac{AB}{AC}$
 Bước 2: $\dfrac{EB}{EC}=\dfrac{AB}{AC}$
 - $AK\perp AL$ (phân giác của hai góc kề bù) $\Rightarrow\triangle AKL$ vuông tại $A$
 - $C$ thuộc $KL$, $\triangle CAK$ cân tại $C$ $\Rightarrow C$ là trung điểm của $KL$ (bổ đề 1.4) $\Rightarrow CL=CA$
-- $CL\parallel AB$ $\Rightarrow\dfrac{EB}{EC}=\dfrac{AB}{CL}=\dfrac{AB}{AC}$ (hệ quả Thales)
+- $CL\parallel AB$ $\Rightarrow\triangle EAB\backsim\triangle ELC$ $\Rightarrow\dfrac{EB}{EC}=\dfrac{AB}{CL}=\dfrac{AB}{AC}$
 Vậy $\dfrac{DB}{DC}=\dfrac{EB}{EC}=\dfrac{AB}{AC}$.
 
 ##TC Bổ đề 4.2 — Dấu hiệu phân giác

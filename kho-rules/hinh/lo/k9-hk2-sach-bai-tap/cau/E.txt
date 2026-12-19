@@ -1,0 +1,42 @@
+
+## E1 Chuỗi gốc
+ĐỀ: Cho $\triangle ABC$ nhọn nội tiếp $(O;R)$, đường cao $AD$. Gọi $M$, $N$ lần lượt là hình chiếu của $D$ trên $AB$, $AC$.
+E1.1 Chứng minh tứ giác $AMDN$ nội tiếp.
+E1.2 Chứng minh $AM\cdot AB=AD^2=AN\cdot AC$.
+E1.3 Chứng minh tứ giác $BMNC$ nội tiếp.
+E1.4 Chứng minh $\triangle AMN\backsim\triangle ACB$ và $\widehat{ANM}=\widehat{ABC}$.
+E1.5 Chứng minh $OA\perp MN$.
+E1.6 (Nâng cao) Cho $AD=R\sqrt2$. Chứng minh $M$, $O$, $N$ thẳng hàng.
+E1.7 (Nâng cao) Kẻ thêm đường cao $CF$ ($F\in AB$); $I$ là trung điểm của $DF$. Chứng minh $M$, $I$, $N$ thẳng hàng.
+E1.8 (Nâng cao) Chứng minh $\widehat{DMN}=\widehat{DAN}$.
+E1.9 (Nâng cao) Đường thẳng qua $D$ song song với $AB$ cắt $MN$ tại $X$. Chứng minh $DM\cdot DC=DX\cdot DA$.
+E1.10 (Nâng cao) Đường thẳng qua $D$ song song với $AB$ cắt $MN$ tại $X$. Chứng minh $CX\perp AB$.
+E1.11 (Nâng cao) Tia $MN$ cắt $(O)$ tại $K$. Chứng minh $AK=AD$.
+
+## E2 Biến thể tam giác vuông (nửa đường tròn)
+ĐỀ: Cho nửa đường tròn $(O)$ đường kính $AB=2R$. Lấy điểm $C$ thuộc nửa đường tròn ($C\ne A, B$). Kẻ $CH\perp AB$ ($H\in AB$), $HM\perp AC$ ($M\in AC$), $HN\perp BC$ ($N\in BC$). Gọi $I$, $K$ lần lượt là trung điểm của $AH$, $HB$.
+E2.1 Chứng minh $C$, $M$, $H$, $N$ cùng thuộc một đường tròn.
+E2.2 Chứng minh $\triangle NMC\backsim\triangle ABC$.
+E2.3 Khi $\widehat{CAB}=60^\circ$, tính diện tích tam giác $NMC$ theo $R$.
+E2.4 (Nâng cao) Chứng minh $IM$, $KN$ là tiếp tuyến của đường tròn $(CMHN)$.
+E2.5 (Nâng cao) Gọi $P$ là giao điểm của $MK$ và $IN$. Chứng minh $HP\perp MN$.
+E2.6 (Nâng cao) Tìm vị trí của $C$ để $MK^2+NI^2$ lớn nhất.
+E2.7 (Nâng cao) Chứng minh tứ giác $AMNB$ nội tiếp.
+E2.8 (Nâng cao) Chứng minh $CO\perp MN$.
+E2.9 (Nâng cao) Cho $C$ không là điểm chính giữa của nửa đường tròn. Gọi $S$ là giao điểm thứ hai của $(O)$ với đường tròn $(CMHN)$, $Q$ là giao điểm của $MN$ và $AB$. Chứng minh $C$, $S$, $Q$ thẳng hàng.
+E2.10 Chứng minh $CM\cdot CA=CN\cdot CB=MN^2$.
+     ( Cách cho khác Đề hay cho: các nửa đường tròn đường kính $AH$, $HB$ (cùng phía $C$) cắt $CA$, $CB$ tại $M$, $N$. Vì $\widehat{AMH}=\widehat{HNB}=90^\circ$ nên $M$, $N$ vẫn là hình chiếu của $H$ trên $CA$, $CB$.)
+E2.11 Chứng minh $MN$ là tiếp tuyến chung của hai nửa đường tròn đường kính $AH$ và $HB$.
+
+## E3 Hình chiếu của một điểm khác
+ĐỀ: Cho $\triangle ABC$ nhọn ($AB>AC$) nội tiếp đường tròn $(O)$. Gọi $M$ là trung điểm của $BC$; $E$, $F$ lần lượt là chân đường vuông góc kẻ từ $M$ đến $AB$, $AC$.
+E3.1 Chứng minh tứ giác $AEMF$ nội tiếp.
+E3.2 Gọi $K$ là giao điểm thứ hai của $AM$ với $(O)$. Chứng minh $\widehat{KBC}=\widehat{MEF}$.
+E3.3 Gọi $K$ là giao điểm thứ hai của $AM$ với $(O)$. Chứng minh $BC\cdot ME=EF\cdot BK$.
+E3.4 (Nâng cao) Gọi $K$ là giao điểm thứ hai của $AM$ với $(O)$; $AO$ cắt $BC$ tại $D$; $S$ là trung điểm của $EF$. Chứng minh $AD\parallel SM$.
+E3.5 Lấy điểm $P$ trên cung nhỏ $BC$ của $(O)$. Gọi $X$, $Y$, $Z$ lần lượt là hình chiếu của $P$ trên $BC$, $AB$, $AC$. Chứng minh các tứ giác $PXBY$ và $PXCZ$ nội tiếp.
+E3.6 Lấy điểm $P$ trên cung nhỏ $BC$ của $(O)$. Gọi $X$, $Y$, $Z$ lần lượt là hình chiếu của $P$ trên $BC$, $AB$, $AC$. Chứng minh $PY\cdot PC=PZ\cdot PB$.
+E3.7 Lấy điểm $P$ trên cung nhỏ $BC$ của $(O)$. Gọi $X$, $Y$, $Z$ lần lượt là hình chiếu của $P$ trên $BC$, $AB$, $AC$. Chứng minh $X$, $Y$, $Z$ thẳng hàng (đường thẳng Simson).
+E3.8 Gọi $U$, $V$, $W$ lần lượt là hình chiếu của $A$ trên $BC$ và trên hai tiếp tuyến của $(O)$ tại $B$, $C$. Chứng minh tứ giác $AUBV$ nội tiếp.
+E3.9 Gọi $U$, $V$, $W$ lần lượt là hình chiếu của $A$ trên $BC$ và trên hai tiếp tuyến của $(O)$ tại $B$, $C$. Chứng minh $\widehat{AUW}=\widehat{ABC}$.
+E3.10 Gọi $U$, $V$, $W$ lần lượt là hình chiếu của $A$ trên $BC$ và trên hai tiếp tuyến của $(O)$ tại $B$, $C$. Chứng minh $AU^2=AV\cdot AW$.

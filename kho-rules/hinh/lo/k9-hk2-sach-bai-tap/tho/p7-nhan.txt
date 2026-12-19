@@ -1,0 +1,44 @@
+=== l186407 | F2
+Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$). Gọi $D$, $E$ lần lượt là trung điểm của cạnh $AC$ và $AB$. Đường tròn đường kính $AC$ cắt cạnh $BC$ tại $F$.
+a) Chứng minh $A$, $E$, $F$, $D$ cùng thuộc một đường tròn.
+
+=== l185719 | F1
+Cho tam giác $ABC$ vuông tại $A$ có $I$ là trung điểm của $AC$. Vẽ đường tròn tâm $O$ đường kính $IC$. Gọi $D$ là giao điểm khác $I$ của $BI$ với $(O)$.
+a) Chứng minh $ABCD$ là tứ giác nội tiếp.
+b) Chứng minh $IA\cdot IC=IB\cdot ID$.
+c) Cho $AB=3\text{ cm}$, $AC=4\text{ cm}$, $K$ là giao điểm của hai đường thẳng $AB$ và $CD$. Tính độ dài đoạn thẳng $IK$.
+
+=== v45 | F2
+Cho đường tròn $(O)$ đường kính $AB$. Trên tiếp tuyến của $(O)$ tại $A$, lấy điểm $C$ (với $C$ khác $A$). Kẻ $CB$ cắt đường tròn $(O)$ tại điểm $D$, kẻ $AH\perp CO$ (với $H\in CO$).
+a) Chứng minh rằng $ACDH$ là tứ giác nội tiếp.
+b) Chứng minh rằng $\widehat{ADH}=\widehat{BAH}$ và $\triangle ADH\backsim\triangle BAH$.
+
+=== s56 | F2
+Cho đường tròn $(O;R)$ đường kính $AC$, lấy $D$ thuộc đường tròn ($AD>DC$). Tiếp tuyến tại $C$ của $(O)$ cắt $AD$ tại $B$. Kẻ $CE$ vuông góc với $OB$ tại $E$.
+a) Chứng minh tứ giác $BDEC$ là tứ giác nội tiếp.
+b) $DE$ cắt đường tròn tại điểm thứ hai $K$. Kẻ đường kính $KH$. Chứng minh $\widehat{ECO}=\widehat{CDE}$ và $C$, $E$, $H$ thẳng hàng.
+c) Qua $O$ kẻ đường thẳng vuông góc với $AD$ tại $F$ và cắt $CH$ tại $I$. Chứng minh $EK\parallel HF$.
+
+=== t17021 | E2
+Cho nửa đường tròn $(O)$ đường kính $AB$. Lấy điểm $C$ trên đường tròn $(O)$ sao cho $AC>BC$. Kẻ $CH$ vuông góc với $AB$ ($H$ thuộc $AB$), $HE$ vuông góc với $AC$ ($E$ thuộc $AC$) và $HF$ vuông góc với $BC$ ($F$ thuộc $BC$).
+a) Chứng minh $CEHF$ là hình chữ nhật và $OC\perp EF$.
+b) Đường thẳng $EF$ cắt đường tròn $(O)$ tại $M$ và $N$ ($E$ nằm giữa $M$ và $F$). Chứng minh $CM^2=CE\cdot CA$.
+c) Gọi $D$ là giao điểm của $MN$ và $AB$, $K$ là giao điểm của $CD$ và đường tròn $(O)$ ($K$ khác $C$). Chứng minh tam giác $EFK$ là tam giác vuông.
+
+=== t16307 | E2
+Cho điểm $A$ di động trên nửa đường tròn đường kính $BC$ tâm $O$. Gọi $H$ là hình chiếu của $A$ lên $BC$, dựng đường tròn tâm $I$ đường kính $AH$ cắt $AB$, $AC$ lần lượt tại $M$, $N$. Gọi $D$ là giao điểm của $MN$ và $OA$.
+a) Chứng minh tứ giác $HIDO$ nội tiếp và $\dfrac{1}{AD}=\dfrac{1}{HB}+\dfrac{1}{HC}$.
+b) Khi $AB<AC$, gọi $P$ là giao điểm của $BC$ và $MN$, $K$ là giao điểm thứ hai khác $A$ của đường tròn đường kính $BC$ và đường tròn đường kính $AH$. Chứng minh $A$, $K$, $P$ thẳng hàng.
+c) Gọi $E$, $F$ lần lượt là tâm đường tròn nội tiếp các tam giác $ACH$ và $ABH$. Xác định vị trí điểm $A$ để chu vi tam giác $EFH$ lớn nhất.
+
+=== s67 | E2
+Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$), đường cao $AH$. Vẽ đường tròn tâm $K$ đường kính $AH$ cắt $AB$ và $AC$ lần lượt tại $D$, $E$.
+a) Chứng minh $ADHE$ là hình chữ nhật và $AD\cdot AB=AE\cdot AC$.
+b) Gọi $O$ là trung điểm $BC$, $T$ là giao điểm của $AO$ và $DE$, $S$ là giao điểm của $OK$ và $HT$. Chứng minh $SK\cdot SO=ST\cdot SH$.
+c) Giả sử $AB=15\text{ cm}$, $AC=20\text{ cm}$. Đường trung trực của $DE$ và đường trung trực của $BC$ cắt nhau tại $I$. Tính bán kính đường tròn ngoại tiếp tứ giác $BDEC$ (làm tròn đến chữ số thập phân thứ hai).
+
+=== s61 | E2
+Cho nửa đường tròn $(O)$ đường kính $AB=2R$, lấy điểm $C$ thuộc nửa đường tròn. Kẻ $CH$ vuông góc với $AB$ tại $H$, gọi $M$, $N$ lần lượt là hình chiếu của $H$ trên $AC$, $BC$.
+a) Chứng minh tứ giác $CMHN$ nội tiếp đường tròn.
+b) Vẽ các điểm $I$, $K$ lần lượt là trung điểm của $AH$, $HB$. Gọi $P$ là giao điểm của $IN$ và $KM$. Chứng minh $\triangle NMC\backsim\triangle ABC$ và $HP\perp MN$.
+c) Xác định vị trí điểm $C$ trên nửa đường tròn $(O)$ để $MK^2+NI^2$ đạt giá trị lớn nhất.

@@ -1,0 +1,59 @@
+
+## C1 Chuỗi hệ thức gốc
+ĐỀ: Từ điểm $M$ nằm ngoài đường tròn $(O;R)$ kẻ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là các tiếp điểm) và cát tuyến $MCD$ ($C$ nằm giữa $M$ và $D$, cát tuyến nằm giữa $MA$ và $MO$). $MO$ cắt $AB$ tại $H$.
+C1.1 Chứng minh tứ giác $MAOB$ nội tiếp.
+C1.2 Chứng minh $MA^2=MC\cdot MD$.
+C1.3 Chứng minh $MH\cdot MO=MC\cdot MD$, suy ra tứ giác $CHOD$ nội tiếp.
+C1.4 Chứng minh $\widehat{MHC}=\widehat{ODC}$ và $HA$ là tia phân giác của $\widehat{CHD}$.
+C1.5 Gọi $J$ là giao điểm của đoạn $MO$ với $(O)$. Chứng minh $J$ là tâm đường tròn nội tiếp tam giác $MAB$.
+C1.6 (Nâng cao) Chứng minh $OH\cdot OM+MC\cdot MD=MO^2$.
+C1.7 (Nâng cao) Gọi $I$ là trung điểm của $AH$. Đường thẳng qua $I$ vuông góc với $OI$ cắt các tia $MA$, $MB$ lần lượt tại $P$, $Q$. Chứng minh tam giác $OPQ$ cân và $Q$ là trung điểm của $MB$.
+     ( Cách cho khác Đề gốc gọi hai giao điểm là $D$, $F$; ở đây đổi thành $P$, $Q$ để không trùng điểm $D$ của cát tuyến.)
+
+## C2 Trung điểm I của dây CD
+ĐỀ: Từ điểm $M$ nằm ngoài đường tròn $(O;R)$ kẻ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là các tiếp điểm) và cát tuyến $MCD$ ($C$ nằm giữa $M$ và $D$, cát tuyến nằm giữa $MA$ và $MO$). $MO$ cắt $AB$ tại $H$. Gọi $I$ là trung điểm của $CD$; $AB$ cắt $CD$ tại $E$.
+C2.1 Chứng minh năm điểm $M$, $A$, $I$, $O$, $B$ cùng thuộc một đường tròn và $IM$ là tia phân giác của $\widehat{AIB}$.
+C2.2 Cho $MO=2R$. Tính $MA$ theo $R$ và số đo $\widehat{MAB}$.
+C2.3 Chứng minh $ME\cdot MI=MC\cdot MD=MH\cdot MO$.
+C2.4 (Nâng cao) Chứng minh $\dfrac1{MC}+\dfrac1{MD}=\dfrac2{ME}$.
+C2.5 (Nâng cao) Gọi $X$ là chân đường vuông góc hạ từ $A$ xuống $CD$. Chứng minh $\widehat{OAH}=\widehat{IAX}$.
+C2.6 (Nâng cao) Đường tròn ngoại tiếp tam giác $AIC$ cắt $AB$ tại $N$ ($N\ne A$). Chứng minh $DN$ đi qua trung điểm của $MB$.
+     ( Cách cho khác Đề gốc gọi $K$ là chân đường vuông góc hạ từ $O$ xuống $CD$ rồi lấy đường tròn $(AKC)$; $K$ chính là $I$ vì $OI\perp CD$.)
+C2.7 (Nâng cao) Cho ba điểm $M$, $C$, $D$ cố định thẳng hàng ($C$ nằm giữa $M$ và $D$). Đường tròn $(O)$ thay đổi nhưng luôn đi qua $C$, $D$. Từ $M$ kẻ hai tiếp tuyến $MA$, $MB$ tới $(O)$. Chứng minh đường thẳng $AB$ luôn đi qua một điểm cố định.
+
+## C3 Dây song song với cát tuyến
+ĐỀ: Từ điểm $M$ nằm ngoài đường tròn $(O;R)$ kẻ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là các tiếp điểm) và cát tuyến $MCD$ ($C$ nằm giữa $M$ và $D$, cát tuyến nằm giữa $MA$ và $MO$). $MO$ cắt $AB$ tại $H$. Kẻ dây $AN$ song song với cát tuyến $MCD$ ($N$ thuộc $(O)$). $AB$ cắt $CD$ tại $E$, $I$ là trung điểm của $CD$.
+C3.1 Chứng minh $\triangle EAC\backsim\triangle EDB$.
+C3.2 Chứng minh $\widehat{MOB}=\widehat{MIB}$, suy ra $\widehat{ANB}=\widehat{MIB}$ và $N$, $I$, $B$ thẳng hàng.
+C3.3 (Nâng cao) Chứng minh $\dfrac{EC}{EM}=\dfrac{EI}{ED}$.
+     ( Cách cho khác Đề gốc gọi $K=CD\cap BN$ rồi chứng minh $\dfrac{EC}{EM}=\dfrac{EK}{ED}$; theo câu @C3.2, $K$ trùng $I$.)
+C3.4 (Nâng cao) Tìm vị trí của cát tuyến $MCD$ để diện tích tam giác $ABD$ lớn nhất.
+
+## C4 Đường qua C song song với tiếp tuyến
+ĐỀ: Từ điểm $M$ nằm ngoài đường tròn $(O;R)$ kẻ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là các tiếp điểm) và cát tuyến $MCD$ ($C$ nằm giữa $M$ và $D$, cát tuyến nằm giữa $MA$ và $MO$). $MO$ cắt $AB$ tại $H$. Qua $C$ kẻ đường thẳng song song với $MA$, cắt $AB$ tại $N$ và cắt $AD$ tại $P$. $I$ là trung điểm của $CD$.
+C4.1 Chứng minh $B$, $C$, $I$, $N$ cùng thuộc một đường tròn.
+C4.2 Chứng minh $IN\parallel AD$.
+C4.3 Chứng minh $N$ là trung điểm của $CP$.
+C4.4 (Nâng cao) Chứng minh $DN$ đi qua trung điểm của $MA$.
+C4.5 (Nâng cao) Qua $C$ kẻ đường thẳng song song với $MB$, cắt $AB$ tại $X$. $DX$ cắt $MB$ tại $Y$. Chứng minh $Y$ là trung điểm của $MB$.
+
+## C5 M chạy trên đường thẳng cố định
+ĐỀ: Cho đường tròn $(O;R)$ và điểm $F$ cố định nằm ngoài $(O)$. Đường thẳng $d$ vuông góc với $OF$ tại $F$. Điểm $M$ chạy trên $d$; từ $M$ kẻ hai tiếp tuyến $MA$, $MB$ tới $(O)$ ($A$, $B$ là các tiếp điểm). $AB$ cắt $OM$ tại $H$, cắt $OF$ tại $K$.
+C5.1 Chứng minh năm điểm $F$, $A$, $B$, $O$, $M$ cùng thuộc một đường tròn.
+     ( Cách cho khác Đề gốc gọi điểm cố định là $A$ và hai tiếp điểm là $B$, $C$; ở đây đổi điểm cố định thành $F$ để tiếp điểm vẫn là $A$, $B$ như cả mô hình.)
+C5.2 Chứng minh $OH\cdot OM=R^2$.
+C5.3 Chứng minh $OK\cdot OF=OH\cdot OM=R^2$, suy ra $K$ cố định và $AB$ luôn đi qua $K$.
+C5.4 (Nâng cao) Tìm vị trí của $M$ trên $d$ để diện tích tam giác $OHK$ lớn nhất.
+
+## C6 Tiếp tuyến tại hai đầu cát tuyến
+ĐỀ: Từ điểm $M$ nằm ngoài đường tròn $(O;R)$ kẻ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là các tiếp điểm) và cát tuyến $MCD$ ($C$ nằm giữa $M$ và $D$, cát tuyến nằm giữa $MA$ và $MO$). $MO$ cắt $AB$ tại $H$. Tiếp tuyến tại $C$ của $(O)$ cắt $MA$, $MB$ lần lượt tại $P$, $Q$.
+C6.1 Chứng minh chu vi $\triangle MPQ$ bằng $2\,MA$.
+C6.2 Chứng minh $\widehat{POQ}=\dfrac12\widehat{AOB}=\widehat{AOM}$.
+C6.3 (Nâng cao) $OP$, $OQ$ cắt $AB$ lần lượt tại $X$, $Y$. Chứng minh $QX\perp OP$.
+     ( Cách hỏi khác Tương tự $PY\perp OQ$, nên $P$, $Q$, $X$, $Y$ cùng thuộc đường tròn đường kính $PQ$.)
+C6.4 (Nâng cao) Đường thẳng qua $O$ vuông góc với $OM$ cắt $MA$, $MB$ lần lượt tại $E$, $F$. Chứng minh $EP\cdot FQ=OE^2$.
+C6.5 (Nâng cao) Cho $M$ cố định, $C$ chạy trên cung nhỏ $AB$. Tìm vị trí của $C$ để $PQ$ ngắn nhất.
+C6.6 Chứng minh $AC\cdot BD=AD\cdot BC$.
+C6.7 $AB$ cắt $CD$ tại $K$, $I$ là trung điểm của $CD$. Chứng minh $IC^2=IK\cdot IM$ và $MC\cdot KD=MD\cdot KC$.
+C6.8 (Nâng cao) Tiếp tuyến tại $C$ và tại $D$ của $(O)$ cắt nhau tại $T$. Chứng minh $T$, $A$, $B$ thẳng hàng.
+C6.9 (Nâng cao) Tiếp tuyến tại $C$ và tại $D$ của $(O)$ cắt nhau tại $T$, $AB$ cắt $CD$ tại $K$. Chứng minh $OK\perp MT$.

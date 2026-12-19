@@ -1,0 +1,59 @@
+=== t20121 | C2
+Cho đường tròn $(O;R)$ và một điểm $A$ nằm ngoài đường tròn. Kẻ hai tiếp tuyến $AB$, $AC$ với đường tròn $(O)$ ($B$, $C$ là các tiếp điểm). Vẽ cát tuyến $ADE$ của $(O)$ sao cho $D$ nằm giữa $A$ và $E$, đồng thời tia $AE$ nằm giữa hai tia $AB$ và $AO$. Gọi $H$ là giao điểm của $AO$ và $BC$, $K$ là trung điểm của đoạn thẳng $DE$.
+a) Chứng minh năm điểm $A$, $B$, $O$, $C$, $K$ cùng thuộc một đường tròn.
+b) Gọi $I$ là giao điểm của hai đường thẳng $AE$ và $BC$. Chứng minh $AH\cdot AO=AI\cdot AK$.
+c) Đường thẳng $CK$ cắt đường tròn $(O)$ tại điểm thứ hai là $F$. Chứng minh đường thẳng $BF$ song song với đường thẳng $AE$.
+
+=== t20048 | C2
+Cho đường tròn $(O)$ có $AB$ là một dây cung không đi qua tâm của đường tròn. Hai tiếp tuyến của đường tròn tại các điểm $A$, $B$ cắt nhau tại điểm $M$. Kẻ tia $Mx$ nằm giữa hai tia $MA$, $MO$. Gọi $C$ và $D$ là giao điểm của tia $Mx$ với đường tròn $(O)$ sao cho điểm $C$ nằm giữa hai điểm $M$ và $D$. Gọi $E$ là trung điểm của đoạn thẳng $CD$.
+a) Chứng minh rằng năm điểm $M$, $A$, $E$, $O$, $B$ cùng thuộc một đường tròn và $EM$ là tia phân giác của $\widehat{AEB}$.
+b) Gọi $H$ là giao điểm của hai đường thẳng $AB$ và $MO$. Đường thẳng $CH$ cắt đường tròn $(O)$ tại điểm $F$ ($F\neq C$). Chứng minh rằng $MC\cdot MD=MH\cdot MO$ và đường thẳng $DF$ song song với đường thẳng $AB$.
+c) Đường thẳng $DF$ cắt các tia $MA$, $MB$ tương ứng tại các điểm $P$, $Q$. Gọi $I$ là giao điểm của hai đường thẳng $EP$ và $AD$; $J$ là giao điểm của hai đường thẳng $EQ$ và $BD$. Gọi $K$ là trung điểm của đoạn thẳng $IJ$. Chứng minh rằng ba điểm $H$, $K$, $D$ thẳng hàng.
+
+=== t16999 | C5
+Cho đường tròn $(O;R)$ và đường thẳng $d$ cố định, $d$ và $(O)$ không có điểm chung. Điểm $M$ di động trên $d$. Vẽ hai tiếp tuyến $MA$, $MB$ với $(O)$ ($A$, $B$ là các tiếp điểm), đoạn thẳng $MO$ cắt $AB$ tại $H$. Đường thẳng $a$ đi qua $M$ cắt $(O)$ tại $C$, $D$ ($MC<MD$).
+a) Chứng minh $MH\cdot MO=MC\cdot MD$.
+b) Chứng minh điểm $H$ luôn nằm trên một đường tròn cố định khi $M$ di động trên $d$.
+c) Vẽ đường thẳng $b$ (khác $a$) đi qua $M$, cắt $(O)$ tại $E$, $F$ ($ME<MF$). Chứng minh rằng $DE$, $CF$, $AB$ đồng quy.
+
+=== t16776 | C2
+Cho đường tròn tâm $O$ và đường thẳng $d$ cố định cắt đường tròn $(O)$ tại hai điểm $B$ và $C$. Trên tia đối của tia $BC$ lấy điểm $A$. Qua $A$ kẻ hai tiếp tuyến $AM$, $AN$ với đường tròn $(O)$ ($M$, $N$ là tiếp điểm). Gọi $I$ là trung điểm của $BC$.
+a) Chứng minh tứ giác $OMAN$ nội tiếp được trong đường tròn.
+b) Kẻ đường thẳng đi qua $B$ và song song với $MA$ cắt $MN$ tại điểm $E$. Chứng minh $\widehat{EBI}=\widehat{ENI}$.
+c) Khi thay đổi $A$ thì trọng tâm $G$ của tam giác $MBC$ chạy trên đường nào? Vì sao?
+
+=== t16375 | C2
+Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài đường tròn. Từ $M$ vẽ các tiếp tuyến $MA$, $MB$ với đường tròn ($A$, $B$ là các tiếp điểm). Đường thẳng $d$ đi qua $M$ cắt đường tròn $(O;R)$ tại hai điểm $E$, $F$ ($E$ nằm giữa $M$ và $F$; $d$ không đi qua $O$). Gọi $I$ là trung điểm của $FE$.
+a) Chứng minh rằng $AB$ vuông góc với $MO$.
+b) Gọi $H$ là giao điểm của hai đường thẳng $AB$ và $MO$, $K$ là giao điểm của hai đường thẳng $AB$ và $OI$. Chứng minh rằng tứ giác $MHIK$ nội tiếp và $OI\cdot OK=R^2$.
+
+=== l183544 | C2
+Từ điểm $M$ nằm ngoài đường tròn $(O)$, vẽ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là hai tiếp điểm). Gọi $H$ là giao điểm của $OM$ và $AB$. Vẽ cát tuyến $MDC$ với $(O)$, $D$ nằm giữa $M$ và $C$. Gọi $N$ là trung điểm $CD$.
+a) Chứng minh $MO\perp AB$ và $MA^2=MO\cdot MH$.
+b) Chứng minh $O$, $A$, $M$, $B$, $N$ cùng thuộc đường tròn đường kính $OM$ và $MN$ là tia phân giác của $\widehat{ANB}$.
+c) Giả sử $OA=R$, $OM=2R$. Tính tỉ số diện tích tam giác $BHM$ trên diện tích tam giác $OBM$.
+
+=== v27 | C2
+Cho đường tròn $(O;R)$ và điểm $M$ nằm ngoài $(O)$. Từ điểm $M$ kẻ hai tiếp tuyến $MA$, $MB$ với $(O)$ ($A$, $B$ là hai tiếp điểm). Xét điểm $D$ thuộc cung lớn $AB$ ($D$ không nằm chính giữa cung $AB$), đường thẳng $MD$ cắt $(O)$ tại điểm $C$. Gọi $E$ là trung điểm của dây $CD$, tia $BE$ cắt đường tròn $(O)$ tại điểm $F$.
+a) Chứng minh bốn điểm $M$, $A$, $O$, $B$ cùng thuộc một đường tròn.
+b) Chứng minh hai tam giác $EBC$ và $EDF$ đồng dạng.
+c) Chứng minh $EM$ là tia phân giác của $\widehat{AEB}$.
+d) Khi $D$ thay đổi trên cung lớn $AB$, tìm vị trí của $D$ để diện tích tam giác $MDF$ lớn nhất.
+
+=== s15 | C2
+Cho đường tròn $(O)$, từ điểm $M$ nằm ngoài đường tròn, vẽ hai tiếp tuyến $MA$ và $MB$ với đường tròn $(O)$ ($A$, $B$ là các tiếp điểm). Lấy điểm $C$ bất kì thuộc cung nhỏ $AB$ sao cho $AC<CB$. Tia $MC$ cắt đường tròn $(O)$ tại điểm thứ hai $D$. Vẽ $ON\perp CD$ tại $N$.
+a) Chứng minh năm điểm $M$, $A$, $N$, $O$, $B$ cùng thuộc một đường tròn và $NM$ là tia phân giác của $\widehat{ANB}$.
+b) Tia $AN$ cắt đường tròn $(O)$ tại $E$. $I$ là giao điểm của $MD$ và $AB$. Chứng minh $NI\cdot NM=NA\cdot NB=ND^2$.
+c) Qua $C$ vẽ đường thẳng vuông góc với $AO$ và cắt $AN$ tại $K$. Chứng minh $IK\parallel AC$.
+
+=== s82 | C2
+Cho đường tròn $(O;R)$ và điểm $S$ nằm ngoài đường tròn $(O)$ sao cho $SO>2R$. Từ $S$ vẽ hai tiếp tuyến $SA$, $SB$ với đường tròn $(O)$ ($A$, $B$ là các tiếp điểm). Gọi $H$ là giao điểm của $AB$ và $SO$.
+a) Chứng minh bốn điểm $S$, $A$, $O$, $B$ cùng thuộc một đường tròn.
+b) Chứng minh $SO$ vuông góc với $AB$ tại $H$ và $OA^2=OH\cdot OS$.
+c) Lấy $J$ thuộc đoạn thẳng $AH$ sao cho $AJ>JH$. Tia $SJ$ cắt $(O)$ tại $C$ ($J$ nằm giữa $S$ và $C$). Vẽ đường kính $CD$ của đường tròn $(O)$. Đường thẳng qua $B$ vuông góc với $SC$ tại $M$ cắt $DO$ tại $K$. Chứng minh $\widehat{OCH}=\widehat{HBK}$ và đường thẳng $HK$ song song với đường thẳng $AD$.
+
+=== s23 | C2
+Cho đường tròn $(O;R)$. Từ điểm $A$ nằm ngoài $(O)$ vẽ tiếp tuyến $AB$ ($B$ là tiếp điểm). Kẻ đường kính $BC$ của đường tròn $(O)$. Trên $OC$ lấy điểm $I$ bất kì. Đường thẳng $AI$ cắt $(O)$ tại $D$ và $E$ ($AD<AE$). Đường thẳng qua $E$ song song với $OA$ cắt $BC$ tại $K$. Gọi $H$ là trung điểm của $DE$.
+a) Chứng minh tứ giác $ABOH$ nội tiếp.
+b) Chứng minh $HK\parallel DC$.
+c) $CD$ cắt $AO$ tại $P$, $EO$ cắt $BP$ tại $F$. Chứng minh tam giác $EHB$ đồng dạng với tam giác $COP$ và $F$ thuộc đường tròn $(O)$.

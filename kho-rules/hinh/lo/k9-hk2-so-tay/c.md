@@ -344,9 +344,9 @@ Vậy $N$ là trung điểm của $CP$.
 Bài giải:
 Gọi $S$ là giao điểm của $DN$ và $MA$.
 Bước 1: $\dfrac{CN}{MS}=\dfrac{DC}{DM}$
-- $CN\parallel MS$ $\Rightarrow\triangle DCN\backsim\triangle DMS$ $\Rightarrow\dfrac{CN}{MS}=\dfrac{DC}{DM}$ (Thales)
+- $CN\parallel MS$ $\Rightarrow\triangle DCN\backsim\triangle DMS$ $\Rightarrow\dfrac{CN}{MS}=\dfrac{DC}{DM}$
 Bước 2: $\dfrac{CP}{MA}=\dfrac{DC}{DM}$
-- $CP\parallel MA$ $\Rightarrow\triangle DCP\backsim\triangle DMA$ $\Rightarrow\dfrac{CP}{MA}=\dfrac{DC}{DM}$ (Thales)
+- $CP\parallel MA$ $\Rightarrow\triangle DCP\backsim\triangle DMA$ $\Rightarrow\dfrac{CP}{MA}=\dfrac{DC}{DM}$
 Bước 3: $MS=\dfrac{MA}{2}$
 - $\dfrac{CN}{MS}=\dfrac{CP}{MA}$
 - $CN=\dfrac{CP}{2}$ (câu @C4.3) $\Rightarrow MS=\dfrac{MA}{2}$
@@ -370,8 +370,8 @@ Bước 2: $IX\parallel BD$
 Bước 3: $X$ là trung điểm của $CQ$
 - $I$ là trung điểm của $CD$, $IX\parallel DQ$ $\Rightarrow X$ là trung điểm của $CQ$ (đường trung bình $\triangle CDQ$)
 Bước 4: $Y$ là trung điểm của $MB$
-- $CX\parallel MY$ $\Rightarrow\triangle DCX\backsim\triangle DMY$ $\Rightarrow\dfrac{CX}{MY}=\dfrac{DC}{DM}$ (Thales)
-- $CQ\parallel MB$ $\Rightarrow\triangle DCQ\backsim\triangle DMB$ $\Rightarrow\dfrac{CQ}{MB}=\dfrac{DC}{DM}$ (Thales)
+- $CX\parallel MY$ $\Rightarrow\triangle DCX\backsim\triangle DMY$ $\Rightarrow\dfrac{CX}{MY}=\dfrac{DC}{DM}$
+- $CQ\parallel MB$ $\Rightarrow\triangle DCQ\backsim\triangle DMB$ $\Rightarrow\dfrac{CQ}{MB}=\dfrac{DC}{DM}$
 - $CX=\dfrac{CQ}{2}$ $\Rightarrow MY=\dfrac{MB}{2}$
 Vậy $Y$ là trung điểm của $MB$.
 

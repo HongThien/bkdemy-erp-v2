@@ -1,0 +1,20 @@
+s08 trùng w33 (w33 đã sửa ý c)
+b13 trùng k206
+b49 trùng g42
+k11 trùng k112
+s61 trùng k62
+t13537 trùng k147
+v39 không hỏi câu nào của sổ tay
+l186377 không hỏi câu nào của sổ tay
+l186407 không hỏi câu nào của sổ tay
+s68 không hỏi câu nào của sổ tay
+s76 không hỏi câu nào của sổ tay
+v24 D1 đủ bài, chỉ hỏi D1.1
+s93 D1 đủ bài, chỉ hỏi D1.1
+s12 D1 đủ bài, chỉ hỏi D1.1
+l194268 D1 đủ bài, chỉ hỏi D1.1
+l194460 D1 đủ bài, chỉ hỏi D1.1
+l182986 D1 đủ bài, chỉ hỏi D1.1
+l188291 D1 đủ bài, chỉ hỏi D1.1
+t18736 D1 đủ bài, chỉ hỏi D1.1
+t16377 D1 đủ bài, chỉ hỏi D1.1

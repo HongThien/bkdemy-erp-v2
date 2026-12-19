@@ -81,7 +81,7 @@ Vậy $AK\cdot OA=MA\cdot KD$.
 Bài giải:
 Bước 1: $\dfrac{IK}{MB}=\dfrac{DK}{DB}$
 - $AK\perp BD$, $MB\perp BD$ $\Rightarrow IK\parallel MB$
-- $\Rightarrow\triangle DIK\backsim\triangle DMB$ $\Rightarrow\dfrac{IK}{MB}=\dfrac{DK}{DB}$ (Thales)
+- $\Rightarrow\triangle DIK\backsim\triangle DMB$ $\Rightarrow\dfrac{IK}{MB}=\dfrac{DK}{DB}$
 Bước 2: $IK=\dfrac{AK}{2}$
 - $DB=2\,OB$ $\Rightarrow IK=\dfrac{MB\cdot DK}{2\,OB}$
 - $MB\cdot DK=AK\cdot OB$ (câu @D1.4) $\Rightarrow IK=\dfrac{AK}{2}$
@@ -252,7 +252,7 @@ Bước 1: $\widehat{DKI}=\widehat{ABD}-\widehat{BDH}$
 - $\widehat{DKV}=\widehat{DIV}=90^\circ$ $\Rightarrow D,K,V,I$ cùng thuộc đường tròn đường kính $DV$ (trung tuyến ứng với cạnh huyền)
 - $\Rightarrow\widehat{DKI}=\widehat{DVI}$ (góc nội tiếp cùng chắn $\overset\frown{DI}$)
 - $BD\perp AV$ tại trung điểm $K$ (đường kính vuông góc với dây) $\Rightarrow\widehat{VDB}=\widehat{ADB}$
-- $\Rightarrow\widehat{DVI}=90^\circ-\widehat{VDB}-\widehat{BDH}=\widehat{ABD}-\widehat{BDH}$ ($\triangle ABD$ vuông tại $A$)
+- $\Rightarrow\widehat{DVI}=90^\circ-\widehat{VDB}-\widehat{BDH}$ $=\widehat{ABD}-\widehat{BDH}$ ($\triangle ABD$ vuông tại $A$)
 Bước 2: $\widehat{DHK}=\widehat{ABD}-\widehat{BDH}$
 - $H$ là trung điểm của $AB$, $\widehat{AKB}=90^\circ$ $\Rightarrow HK=HB$ (trung tuyến ứng với cạnh huyền)
 - $\Rightarrow\widehat{HKB}=\widehat{HBK}=\widehat{ABD}$ $\Rightarrow\widehat{DKH}=180^\circ-\widehat{ABD}$
@@ -337,13 +337,13 @@ Bài giải:
 Bước 1: $C$, $D$ là trung điểm của $AF$, $BE$
 - $\widehat{AMF}=90^\circ$ (kề bù với $\widehat{AMB}=90^\circ$, góc nội tiếp chắn nửa đường tròn)
 - $CA=CM$ (hai tiếp tuyến cắt nhau) $\Rightarrow\widehat{CAM}=\widehat{CMA}$
-- $\triangle AMF$ vuông tại $M$ $\Rightarrow\widehat{CFM}=90^\circ-\widehat{CAM}=90^\circ-\widehat{CMA}=\widehat{CMF}$
+- $\triangle AMF$ vuông tại $M$ $\Rightarrow\widehat{CFM}=90^\circ-\widehat{CAM}$ $=90^\circ-\widehat{CMA}$ $=\widehat{CMF}$
 - $\Rightarrow CF=CM=CA$ $\Rightarrow C$ là trung điểm của $AF$
 - Tương tự: $DM=DB$, $\triangle BME$ vuông tại $M$ $\Rightarrow D$ là trung điểm của $BE$
 Bước 2: $\dfrac{PB}{PA}=\dfrac{BD}{AC}$
-- $BD\parallel AC$ (cùng $\perp AB$) $\Rightarrow\triangle PBD\backsim\triangle PAC$ $\Rightarrow\dfrac{PB}{PA}=\dfrac{BD}{AC}$ (Thales)
+- $BD\parallel AC$ (cùng $\perp AB$) $\Rightarrow\triangle PBD\backsim\triangle PAC$ $\Rightarrow\dfrac{PB}{PA}=\dfrac{BD}{AC}$
 Bước 3: Gọi $P'$ là giao điểm của $EF$ và $AB$; $\dfrac{P'B}{P'A}=\dfrac{BD}{AC}$
-- $BE\parallel AF$ $\Rightarrow\dfrac{P'B}{P'A}=\dfrac{BE}{AF}$ (Thales)
+- $BE\parallel AF$ $\Rightarrow\triangle P'BE\backsim\triangle P'AF$ $\Rightarrow\dfrac{P'B}{P'A}=\dfrac{BE}{AF}$
 - $BE=2\,BD$, $AF=2\,AC$ (bước 1) $\Rightarrow\dfrac{P'B}{P'A}=\dfrac{BD}{AC}$
 Bước 4: $P'\equiv P$
 - $P$, $P'$ cùng nằm trên $AB$, ngoài đoạn $AB$, cùng chia $AB$ theo tỉ số $\dfrac{BD}{AC}$ $\Rightarrow P'\equiv P$
@@ -359,10 +359,10 @@ Bước 1: $\dfrac{CM}{CD}=\dfrac{AH}{AB}$ và $AC\cdot HB=BD\cdot AH$
 - $CM=AC$, $MD=BD$ $\Rightarrow\dfrac{AC}{BD}=\dfrac{AH}{HB}$ $\Rightarrow AC\cdot HB=BD\cdot AH$
 - $\dfrac{CM}{MD}=\dfrac{AH}{HB}$ $\Rightarrow\dfrac{CM}{CD}=\dfrac{AH}{AB}$
 Bước 2: $IM=\dfrac{BD\cdot AH}{AB}$
-- $IM\parallel BD$ $\Rightarrow\triangle CMI\backsim\triangle CDB$ $\Rightarrow\dfrac{IM}{BD}=\dfrac{CM}{CD}$ (Thales)
+- $IM\parallel BD$ $\Rightarrow\triangle CMI\backsim\triangle CDB$ $\Rightarrow\dfrac{IM}{BD}=\dfrac{CM}{CD}$
 - $\dfrac{CM}{CD}=\dfrac{AH}{AB}$ (bước 1) $\Rightarrow IM=\dfrac{BD\cdot AH}{AB}$
 Bước 3: $IH=\dfrac{AC\cdot HB}{AB}$
-- $IH\parallel AC$ $\Rightarrow\triangle BHI\backsim\triangle BAC$ $\Rightarrow\dfrac{IH}{AC}=\dfrac{BH}{BA}$ (Thales)
+- $IH\parallel AC$ $\Rightarrow\triangle BHI\backsim\triangle BAC$ $\Rightarrow\dfrac{IH}{AC}=\dfrac{BH}{BA}$
 - $\Rightarrow IH=\dfrac{AC\cdot HB}{AB}$
 Bước 4: $IM=IH$
 - $AC\cdot HB=BD\cdot AH$ (bước 1) $\Rightarrow IM=IH$

@@ -1,0 +1,518 @@
+[
+ {
+  "id": "bk11",
+  "nguon": "BK biên soạn",
+  "nhom": "A1",
+  "loi_dan": "Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O)$. Hai đường cao $BE$, $CF$ cắt nhau tại $H$. Các tiếp tuyến của đường tròn $(O)$ tại $B$ và $C$ cắt nhau tại $S$, $SO$ cắt $BC$ tại $M$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $BCEF$ nội tiếp và $M$ là tâm đường tròn ngoại tiếp tứ giác đó.",
+    "cau": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Qua $S$ kẻ đường thẳng song song với $EF$, cắt đường thẳng $AC$ tại $T$. Chứng minh tam giác $TSC$ cân tại $S$.",
+    "cau": [
+     "A1.22"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $J$ là trung điểm của $AH$, $N$ là giao điểm của $JM$ và $EF$. Chứng minh ba điểm $A$, $N$, $S$ thẳng hàng.",
+    "cau": [
+     "A1.21"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "t1131",
+  "nguon": "Thi thử vào 10, trường Hồng Hà (Hà Nội) 2019–2020",
+  "nhom": "B2",
+  "loi_dan": "Cho đường tròn $(O)$ và dây $AB$ khác đường kính. Vẽ đường kính $CD$ vuông góc với $AB$ tại $K$ ($D$ thuộc cung nhỏ $AB$). Lấy điểm $M$ thuộc cung nhỏ $BC$ sao cho cung nhỏ $MC$ nhỏ hơn cung nhỏ $MB$. Dây $DM$ cắt $AB$ tại $F$. Tia $CM$ cắt đường thẳng $AB$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $DKME$ nội tiếp.",
+    "cau": [
+     "B2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $KE\\cdot KF=KC\\cdot KD$.",
+    "cau": [
+     "B2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tiếp tuyến tại $M$ của $(O)$ cắt $AB$ tại $I$. Chứng minh tam giác $IMF$ cân, từ đó suy ra $IE=IF$.",
+    "cau": [
+     "B2.9"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $\\dfrac{FB}{EB}=\\dfrac{KA}{EK}$.",
+    "cau": [
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk12",
+  "nguon": "BK biên soạn",
+  "nhom": "B4",
+  "loi_dan": "Cho đường tròn $(O;R)$ đường kính $AB$ và điểm $C$ thuộc đường tròn sao cho $AC=R$. Lấy điểm $D$ thuộc cung nhỏ $BC$ ($D$ khác $B$, $C$), $AD$ cắt $BC$ tại $E$. Kẻ $EH$ vuông góc với $AB$ tại $H$, tia $DH$ cắt đường tròn $(O)$ tại điểm thứ hai là $F$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $BDEH$ nội tiếp.",
+    "cau": [
+     "B4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $EH\\parallel CF$.",
+    "cau": [
+     "B4.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh tam giác $BCF$ đều.",
+    "cau": [
+     "B4.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "t10657",
+  "nguon": "Tuyển sinh 10 Cần Thơ 2023–2024",
+  "nhom": "B7",
+  "loi_dan": "Cho tam giác $ABC$ ($AB<AC$) có ba góc nhọn, nội tiếp đường tròn tâm $O$. Tiếp tuyến tại $A$ của đường tròn $(O)$ cắt đường thẳng $BC$ tại $K$. Từ $O$ kẻ $OD$ vuông góc với $BC$ tại $D$, tia $OD$ cắt đường tròn $(O)$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $KDOA$ nội tiếp.",
+    "cau": [
+     "C2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường thẳng $AE$ cắt $BC$ tại $N$. Chứng minh tam giác $KNA$ cân và $KN^2=KB\\cdot KC$.",
+    "cau": [
+     "B7.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ tiếp tuyến $KM$ của đường tròn $(O)$ ($M$ là tiếp điểm, $M$ khác $A$). Chứng minh tia $MN$ và tia $ED$ cắt nhau tại một điểm thuộc đường tròn $(O)$.",
+    "cau": [
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk13",
+  "nguon": "BK biên soạn",
+  "nhom": "B7",
+  "loi_dan": "Cho tam giác $MNP$ nhọn ($MN<MP$) nội tiếp đường tròn $(O)$, đường cao $MH$. Tia phân giác của $\\widehat{NMP}$ cắt $NP$ tại $D$ và cắt đường tròn $(O)$ tại điểm thứ hai là $K$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $MK$ là tia phân giác của $\\widehat{HMO}$.",
+    "cau": [
+     "B7.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $MD^2=MN\\cdot MP-DN\\cdot DP$.",
+    "cau": [
+     "B7.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $(MN+MP)\\cdot KN=MK\\cdot NP$.",
+    "cau": [
+     "B7.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk14",
+  "nguon": "BK biên soạn",
+  "nhom": "B7",
+  "loi_dan": "Cho đường tròn $(O;R)$ và dây $BC$ cố định không đi qua $O$. Điểm $A$ chạy trên cung lớn $BC$ ($A$ khác $B$, $C$ và $AB<AC$). Gọi $K$ là điểm chính giữa của cung nhỏ $BC$; $X$, $Y$ lần lượt là hình chiếu của $K$ trên các đường thẳng $AB$, $AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tứ giác $AXKY$ nội tiếp và $KX=KY$.",
+    "cau": [
+     "~B7.6"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AX=AY=\\dfrac{AB+AC}{2}$.",
+    "cau": [
+     "B7.6"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Bỏ điều kiện $AB<AC$. Tìm vị trí của điểm $A$ trên cung lớn $BC$ để $AB+AC$ lớn nhất.",
+    "cau": [
+     "B7.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk15",
+  "nguon": "BK biên soạn",
+  "nhom": "B7",
+  "loi_dan": "Cho đường tròn $(O)$ và dây $MN$ cố định không đi qua $O$. Điểm $P$ chạy trên cung lớn $MN$ sao cho $PM<PN$. Gọi $K$ là điểm chính giữa của cung nhỏ $MN$, $PK$ cắt $MN$ tại $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $KM^2=KD\\cdot KP$.",
+    "cau": [
+     "B6.3"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $KM$ là tiếp tuyến của đường tròn ngoại tiếp tam giác $PMD$.",
+    "cau": [
+     "~B7.7"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$, $J$ lần lượt là tâm đường tròn ngoại tiếp các tam giác $PMD$, $PND$. Chứng minh $I$, $J$ lần lượt thuộc hai đường thẳng cố định.",
+    "cau": [
+     "B7.7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk16",
+  "nguon": "BK biên soạn",
+  "nhom": "C3",
+  "loi_dan": "Từ điểm $S$ nằm ngoài đường tròn $(O)$ kẻ hai tiếp tuyến $SA$, $SB$ ($A$, $B$ là các tiếp điểm) và cát tuyến $SCD$ ($C$ nằm giữa $S$ và $D$, tia $SC$ nằm giữa hai tia $SA$ và $SO$). Gọi $E$ là giao điểm của $AB$ và $CD$. Kẻ dây $AN$ song song với $CD$, $BN$ cắt $CD$ tại $I$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle EAC\\backsim\\triangle EDB$.",
+    "cau": [
+     "C3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\widehat{SIB}=\\widehat{SOB}$ và $I$ là trung điểm của $CD$.",
+    "cau": [
+     "C3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $S$ cố định, cát tuyến $SCD$ quay quanh $S$ (có thể đi qua $O$). Tìm vị trí của điểm $D$ trên đường tròn $(O)$ để diện tích tam giác $ABD$ lớn nhất.",
+    "cau": [
+     "C3.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk17",
+  "nguon": "BK biên soạn",
+  "nhom": "C6",
+  "loi_dan": "Từ điểm $S$ nằm ngoài đường tròn $(O;R)$ kẻ hai tiếp tuyến $SA$, $SB$ ($A$, $B$ là các tiếp điểm). Lấy điểm $M$ thuộc cung nhỏ $AB$. Tiếp tuyến tại $M$ của đường tròn $(O)$ cắt $SA$, $SB$ lần lượt tại $E$, $F$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh chu vi tam giác $SEF$ bằng $2\\,SA$.",
+    "cau": [
+     "C6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\widehat{EOF}=\\dfrac12\\widehat{AOB}$.",
+    "cau": [
+     "C6.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho $S$ cố định, $M$ chạy trên cung nhỏ $AB$. Tìm vị trí của $M$ để $EF$ ngắn nhất.",
+    "cau": [
+     "C6.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk18",
+  "nguon": "BK biên soạn",
+  "nhom": "C6",
+  "loi_dan": "Từ điểm $S$ nằm ngoài đường tròn $(O)$ kẻ hai tiếp tuyến $SA$, $SB$ ($A$, $B$ là các tiếp điểm). Lấy điểm $M$ thuộc cung nhỏ $AB$ ($M$ không thuộc $SO$). Tiếp tuyến tại $M$ của đường tròn $(O)$ cắt $SA$, $SB$ lần lượt tại $E$, $F$; $OE$ cắt $AB$ tại $I$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\widehat{EOF}=\\widehat{AOS}$.",
+    "cau": [
+     "C6.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh tứ giác $OIFB$ nội tiếp và $FI\\perp OE$.",
+    "cau": [
+     "C6.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đường thẳng qua $O$ vuông góc với $SO$ cắt $SA$, $SB$ lần lượt tại $P$, $Q$. Chứng minh $PE\\cdot QF=OP^2$.",
+    "cau": [
+     "C6.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk19",
+  "nguon": "BK biên soạn",
+  "nhom": "C6",
+  "loi_dan": "Từ điểm $S$ nằm ngoài đường tròn $(O)$ kẻ hai tiếp tuyến $SA$, $SB$ ($A$, $B$ là các tiếp điểm) và cát tuyến $SCD$ không đi qua $O$ ($C$ nằm giữa $S$ và $D$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AC\\cdot BD=AD\\cdot BC$.",
+    "cau": [
+     "C6.6"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Các tiếp tuyến tại $C$ và $D$ của đường tròn $(O)$ cắt nhau tại $T$. Chứng minh ba điểm $T$, $A$, $B$ thẳng hàng.",
+    "cau": [
+     "C6.8"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $K$ là giao điểm của $AB$ và $CD$. Chứng minh $OK\\perp ST$.",
+    "cau": [
+     "C6.9"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "t7311",
+  "nguon": "Tuyển sinh 10 Quảng Trị 2022–2023",
+  "nhom": "D1",
+  "loi_dan": "Cho đường tròn $(O)$ bán kính $R$, đường kính $AB$, tiếp tuyến $Ax$. Trên $Ax$ lấy điểm $P$ sao cho $AP>R$. Gọi $M$ là tiếp điểm của tiếp tuyến thứ hai kẻ từ $P$ của đường tròn $(O)$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AOMP$ là tứ giác nội tiếp.",
+    "cau": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $BM\\parallel OP$.",
+    "cau": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đường thẳng qua $O$ vuông góc với $AB$ cắt $BM$ tại $N$. Chứng minh $AONP$ là hình chữ nhật.",
+    "cau": [
+     "D1.7"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "$OM$ cắt $PN$ tại $J$. Gọi $K$ là tâm của hình chữ nhật $AONP$, $I$ là giao điểm của $PM$ và $ON$. Chứng minh $I$, $J$, $K$ thẳng hàng.",
+    "cau": [
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d011502",
+  "nguon": "Đề cương ôn tập Toán 9, THCS Ngọc Lâm (Hà Nội)",
+  "nhom": "D3",
+  "loi_dan": "Cho nửa đường tròn $(O)$ đường kính $AB=2R$. Vẽ các tiếp tuyến $Ax$ và $By$ của nửa đường tròn (cùng phía với nửa đường tròn đối với $AB$). Từ một điểm $M$ trên nửa đường tròn ($M$ khác $A$, $B$) kẻ tiếp tuyến thứ ba, cắt $Ax$ và $By$ theo thứ tự tại $C$ và $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AC+BD=CD$ và $\\widehat{COD}=90^\\circ$.",
+    "cau": [
+     "D3.1",
+     "D2.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi giao điểm của $MA$ với $OC$ là $I$, của $MB$ với $OD$ là $K$. Chứng minh $MO=IK$ và $IK\\parallel AB$.",
+    "cau": [
+     "D3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AB$ là tiếp tuyến của đường tròn đường kính $CD$.",
+    "cau": [
+     "D3.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $S$ là giao điểm của $AD$ và $BC$, $MS$ cắt $AB$ tại $Q$. Chứng minh $MS=SQ$ và $MS\\perp AB$.",
+    "cau": [
+     "D3.7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk20",
+  "nguon": "BK biên soạn",
+  "nhom": "D3",
+  "loi_dan": "Cho nửa đường tròn $(O;R)$ đường kính $EF$, các tiếp tuyến $Ex$, $Fy$ cùng phía với nửa đường tròn đối với $EF$. Lấy điểm $M$ thuộc nửa đường tròn ($M$ khác $E$, $F$). Tiếp tuyến tại $M$ cắt $Ex$, $Fy$ lần lượt tại $P$, $Q$. Gọi $I$ là giao điểm của $OP$ và $EM$, $K$ là giao điểm của $OQ$ và $FM$, $H$ là chân đường vuông góc kẻ từ $M$ đến $EF$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh năm điểm $O$, $I$, $M$, $K$, $H$ cùng thuộc một đường tròn.",
+    "cau": [
+     "D3.3"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $MH\\cdot PQ=2R^2$.",
+    "cau": [
+     "D3.5"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $HM$ là tia phân giác của $\\widehat{PHQ}$.",
+    "cau": [
+     "D3.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk21",
+  "nguon": "BK biên soạn",
+  "nhom": "D3",
+  "loi_dan": "Cho nửa đường tròn $(O;R)$ đường kính $AB$, các tiếp tuyến $Ax$, $By$ cùng phía với nửa đường tròn đối với $AB$. Điểm $M$ chạy trên nửa đường tròn ($M$ khác $A$, $B$). Tiếp tuyến tại $M$ cắt $Ax$, $By$ lần lượt tại $C$, $D$. Kẻ $MH$ vuông góc với $AB$ tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tích $AC\\cdot BD$ không đổi khi $M$ chạy trên nửa đường tròn.",
+    "cau": [
+     "D2.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm vị trí của $M$ để diện tích tứ giác $ACDB$ nhỏ nhất.",
+    "cau": [
+     "D3.9"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "$BC$ và $AD$ cắt nửa đường tròn lần lượt tại $T$ và $U$ ($T$ khác $B$, $U$ khác $A$). Chứng minh ba đường thẳng $AT$, $BU$, $MH$ đồng quy.",
+    "cau": [
+     "D3.8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk22",
+  "nguon": "BK biên soạn",
+  "nhom": "E2",
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $C$ ($CA<CB$), đường cao $CH$. Gọi $M$, $N$ lần lượt là hình chiếu của $H$ trên $CA$, $CB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh bốn điểm $C$, $M$, $H$, $N$ cùng thuộc đường tròn đường kính $CH$.",
+    "cau": [
+     "E2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $CM\\cdot CA=CN\\cdot CB$ và tứ giác $AMNB$ nội tiếp.",
+    "cau": [
+     "E2.10",
+     "E2.7"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$, $K$ lần lượt là trung điểm của $AH$, $HB$. Chứng minh $IM$ và $KN$ là tiếp tuyến của đường tròn đường kính $CH$.",
+    "cau": [
+     "E2.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk23",
+  "nguon": "BK biên soạn",
+  "nhom": "F1",
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$). Lấy điểm $M$ trên cạnh $AC$ ($M$ khác $A$, $C$). Đường tròn đường kính $MC$ cắt $BC$ tại $E$ ($E$ khác $C$) và cắt đường thẳng $BM$ tại $D$ ($D$ khác $M$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh các tứ giác $ABCD$ và $ABEM$ nội tiếp.",
+    "cau": [
+     "F1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AC$ là tia phân giác của $\\widehat{DAE}$ và $M$ là tâm đường tròn nội tiếp tam giác $ADE$.",
+    "cau": [
+     "F1.7"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tiếp tuyến tại $C$ của đường tròn đường kính $MC$ cắt các đường thẳng $AD$, $AE$ lần lượt tại $P$, $Q$. Chứng minh $C$ là trung điểm của $PQ$.",
+    "cau": [
+     "F1.9"
+    ]
+   }
+  ]
+ }
+]

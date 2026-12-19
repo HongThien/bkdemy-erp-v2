@@ -1,0 +1,69 @@
+=== t15879 | D2
+Cho đường tròn $(O)$, bán kính $R$, đường kính $AB$. Gọi $d_1$, $d_2$ là các đường thẳng lần lượt qua $A$, $B$ và cùng vuông góc với đường kính $AB$. Qua điểm $H$ bất kì thuộc nửa đường tròn kẻ tiếp tuyến thứ ba cắt các tiếp tuyến qua $A$, $B$ tại $M$, $N$; $OM$, $ON$ cắt đường tròn lần lượt tại $E$, $F$. Gọi giao điểm của $ON$ và $HB$ là $G$; $OM$ và $HA$ là $K$, kẻ $HJ$ vuông góc với $AB$ ($J$ thuộc $AB$).
+a) Chứng minh tứ giác $AOHM$ nội tiếp.
+b) Chứng minh $JG^2+JK^2=R^2$. Xác định vị trí của $M$, $N$ để diện tích tam giác $MON$ đạt giá trị nhỏ nhất.
+
+=== t7471 | D2
+Cho đường tròn tâm $O$ và điểm $A$ nằm ngoài đường tròn, từ $A$ kẻ các tiếp tuyến $AM$, $AN$ với đường tròn ($M$, $N$ là các tiếp điểm). Lấy điểm $K$ thuộc cung nhỏ $MN$, kẻ tiếp tuyến với đường tròn $(O)$ tại $K$ cắt $AM$, $AN$ theo thứ tự tại $E$ và $F$. Gọi giao điểm của $OE$, $OF$ với $MN$ theo thứ tự là $P$ và $Q$.
+a) Chứng minh rằng tứ giác $AMON$ là tứ giác nội tiếp.
+b) Chứng minh rằng $\widehat{EOF}=\dfrac12\widehat{MON}$.
+c) Chứng minh rằng $ME\cdot OF=OE\cdot MP$.
+d) Chứng minh rằng $OK$, $EQ$, $FP$ đồng quy.
+
+=== l194518 | D2
+Cho đường tròn tâm $O$ bán kính $R$, đường kính $AB$ cố định. Một điểm $M$ thay đổi trên đường tròn $(O)$ ($M$ khác $A$ và $B$). Tiếp tuyến tại $M$ của đường tròn $(O)$ cắt các tiếp tuyến tại $A$, tại $B$ của đường tròn $(O)$ lần lượt tại $C$ và $D$.
+a) Chứng minh rằng bốn điểm $A$, $C$, $M$, $O$ cùng thuộc một đường tròn.
+b) Đường thẳng $BC$ cắt $OD$, $OM$ lần lượt tại $K$, $N$. Đường thẳng $OC$ cắt $AN$ tại $H$. Hai đường thẳng $AC$ và $OD$ cắt nhau tại $E$. Chứng minh rằng $\dfrac{HN}{HA}=\dfrac{ON}{OA}$ và $EH$ vuông góc với $CK$.
+c) Đường thẳng $EH$ cắt $AB$, $BC$ lần lượt tại $T$, $S$. Tính độ dài $AM$ theo $R$ khi diện tích tam giác $BST$ đạt giá trị lớn nhất.
+
+=== s27 | D2
+Cho nửa đường tròn $(O)$, đường kính $AB$. Kẻ tiếp tuyến $Bx$ với $(O)$. Lấy điểm $M$ trên tia $Bx$ ($M\neq B$), $AM$ cắt nửa đường tròn $(O)$ tại điểm $N$ ($N\neq A$). Kẻ $OE$ vuông góc với $AN$ tại $E$.
+a) Chứng minh bốn điểm $E$, $O$, $B$, $M$ cùng thuộc một đường tròn.
+b) Tiếp tuyến của nửa đường tròn $(O)$ tại $N$ cắt tia $OE$ tại $K$ và cắt $MB$ tại $D$. Chứng minh $KA$ là tiếp tuyến của $(O)$ và $\widehat{EBO}=\widehat{DOM}$.
+c) Kẻ $NH$ vuông góc với $AB$ ($H\in AB$). Đường thẳng $NH$ cắt đường thẳng $KO$ tại $P$, cắt $OD$ tại $Q$. Đường thẳng $AQ$ cắt đường thẳng $PB$ tại $S$. Chứng minh $K$, $N$, $S$ thẳng hàng.
+
+=== s94 | D2
+Cho đường tròn $(O)$, đường kính $AB$. Điểm $M$ nằm trên đường tròn ($M\neq A$, $M\neq B$, $MA<MB$). Từ điểm $A$ kẻ tia $Ax$ vuông góc với $AB$, từ điểm $B$ kẻ tia $By$ vuông góc với $AB$ (điểm $M$, tia $Ax$ và $By$ nằm cùng phía với $AB$). Qua $M$ kẻ đường thẳng vuông góc với $MO$ cắt tia $Ax$, $By$ lần lượt tại $C$, $D$.
+a) Chứng minh bốn điểm $A$, $C$, $M$, $O$ cùng thuộc một đường tròn.
+b) Gọi $E$ là giao điểm của đường thẳng $AM$ và đường thẳng $BD$. Chứng minh $MB^2=MA\cdot ME$ và $\triangle OMB\backsim\triangle DME$.
+c) Gọi $F$ là giao điểm của đường thẳng $AC$ và đường thẳng $BM$, $P$ là giao điểm của đường thẳng $CD$ và đường thẳng $AB$. Chứng minh $D$ là trung điểm của đoạn thẳng $BE$ và ba điểm $P$, $F$, $E$ thẳng hàng.
+
+=== s95 | D2
+Cho đường tròn $(O;R)$ đường kính $AB$. Vẽ tiếp tuyến $Ax$ của đường tròn $(O)$. Lấy điểm $C$ bất kì trên đường tròn $(O)$ sao cho $AC<BC$. Tiếp tuyến tại $C$ của đường tròn $(O)$ cắt $Ax$ tại $D$.
+a) Chứng minh bốn điểm $O$, $A$, $D$, $C$ cùng thuộc một đường tròn.
+b) Đường thẳng qua $O$ và vuông góc với $BC$ tại $M$ cắt đường thẳng $DC$ tại $E$. Chứng minh rằng $OM\cdot OE=R^2$ và $BE$ là tiếp tuyến của đường tròn $(O)$.
+c) $AM$ cắt đường tròn $(O)$ tại điểm thứ hai là $N$ ($N$ khác $A$). Gọi $K$ là trung điểm của $EM$. Chứng minh rằng $B$, $N$, $K$ thẳng hàng.
+
+=== t20024 | E1
+Cho tam giác $ABC$ ($AB<AC$) nhọn, nội tiếp đường tròn $(O)$ và có đường cao $AD$. Gọi $E$, $F$ lần lượt là hình chiếu vuông góc của $D$ lên các đường thẳng $AB$, $AC$.
+a) Chứng minh rằng tứ giác $BCFE$ nội tiếp.
+b) Kẻ đường kính $AG$ của đường tròn $(O)$ và gọi $I$ là trung điểm đoạn thẳng $GD$. Chứng minh rằng $IE=IF$.
+c) Gọi $R$ là giao điểm của đường tròn $(O)$ và đường thẳng $AD$ ($R\neq A$), đường thẳng $EF$ cắt đường tròn $(O)$ tại hai điểm $P$, $Q$. Chứng minh rằng $D$ là tâm đường tròn nội tiếp tam giác $PQR$.
+
+=== l186411 | E1
+Cho tam giác nhọn $ABC$ ($AB<AC$), đường cao $AH$. Kẻ $HD$, $HE$ lần lượt vuông góc với $AB$, $AC$ ($D\in AB$, $E\in AC$).
+a) Chứng minh $ADHE$ là tứ giác nội tiếp.
+b) Trên tia đối của tia $DH$ lấy điểm $F$ ($F\neq D$). Đường thẳng qua $F$ vuông góc với $FB$ cắt đường thẳng $AH$ tại $G$. Kẻ $GI$ vuông góc với $HF$ ($I\in HF$). Chứng minh tam giác $IFG$ đồng dạng với tam giác $HBG$ và $IF=DH$.
+c) Tia phân giác của $\widehat{HEC}$ cắt $CH$ tại $K$. Kẻ $KM$, $KN$ lần lượt vuông góc với $EH$, $EC$ ($M\in EH$, $N\in EC$). Hai đoạn thẳng $CM$ và $HN$ cắt nhau tại $T$. Gọi $P$ là giao điểm của $HN$ và $KM$, $Q$ là giao điểm của $CM$ và $KN$. Chứng minh $ET\perp PQ$.
+
+=== l185530 | E1
+Cho tam giác $ABC$ nhọn, có đường cao $AH$. Đường tròn $(O)$ ngoại tiếp tam giác $ABC$. Kẻ $HD$ vuông góc với $AB$ và $HE$ vuông góc với $AC$ ($D\in AB$, $E\in AC$).
+a) Chứng minh tứ giác $ADHE$ là tứ giác nội tiếp.
+b) Tính số đo $\widehat{EDB}$, biết $\widehat{ACB}=40^\circ$.
+c) Đường thẳng đi qua $E$ và vuông góc với $AB$ cắt tia $AO$ tại $M$. Chứng minh $DM\perp AE$.
+
+=== v38 | E1
+Cho tam giác nhọn $ABC$ ($AB>AC$) nội tiếp đường tròn $(O)$. Kẻ đường cao $AH$ của tam giác $ABC$ ($H\in BC$). Từ $H$ kẻ $HK$, $HI$ lần lượt vuông góc với $AB$, $AC$ ($K\in AB$, $I\in AC$).
+a) Chứng minh tứ giác $AKHI$ nội tiếp.
+b) Kẻ đường kính $AD$ của $(O)$, gọi $M$ là giao điểm của $AD$ với $IK$. Chứng minh rằng $\widehat{AHM}=\widehat{ADH}$.
+
+=== v55 | E1
+Cho tam giác $ABC$ nhọn ($AB<AC$) nội tiếp đường tròn $(O)$. Kẻ đường cao $AD$ của tam giác $ABC$. Qua điểm $D$ kẻ $DE$ vuông góc với $AB$ và $DF$ vuông góc với $AC$ ($E$ thuộc $AB$, $F$ thuộc $AC$).
+a) Chứng minh bốn điểm $A$, $E$, $D$, $F$ cùng thuộc một đường tròn.
+b) Chứng minh $AE\cdot AB=AF\cdot AC$.
+c) Kẻ đường kính $AI$ của đường tròn $(O)$. Gọi $J$ là trung điểm của $DI$. Chứng minh $JE=JF$.
+
+=== s48 | E1
+Cho tam giác $ABC$ nhọn, $AB<AC$ nội tiếp đường tròn $(O;R)$. Gọi $H$ là hình chiếu của $A$ lên cạnh $BC$; $M$, $N$ lần lượt là hình chiếu của $H$ lên các cạnh $AB$ và $AC$. Kẻ đường kính $AD$ của đường tròn $(O)$.
+a) Chứng minh tứ giác $AMHN$ nội tiếp và $\widehat{ANM}=\widehat{ADC}$.
+b) Biết $AH=R\sqrt2$. Chứng minh ba điểm $M$, $O$, $N$ thẳng hàng.

@@ -1,0 +1,76 @@
+
+##### D1
+
+[w7|D1] {Tuyển sinh 10 Hà Nội 2024-2025 (Câu IV)}
+Từ A ngoài (O) kẻ hai tiếp tuyến AB, AC (B, C là tiếp điểm)
+1) CM ABOC nội tiếp
+2) Vẽ đường kính BD; E là giao điểm thứ hai của AD với (O); BC cắt AO tại H. CM AB² = AE·AD = AH·AO và ∠HDO = ∠HBE
+3) M thuộc tia đối tia CB; N là chân đường vuông góc từ M đến AB. CM BE đi qua trung điểm MN
+
+[g69|D1] {Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Hà Đông (phường Hà Đông, Hà Nội) (lần 2)}
+Cho đường tròn $(O)$ đường kính $AB$ và điểm $C$ thuộc đường tròn $(O)$ ($C$ khác $A$, $B$) sao cho $AC>BC$. Qua $O$ vẽ đường thẳng vuông góc với dây cung $AC$ tại $H$. Tiếp tuyến tại $A$ của đường tròn $(O)$ cắt tia $OH$ tại $D$. Đoạn thẳng $DB$ cắt đường tròn $(O)$ tại $E$.
+a) Chứng minh tứ giác $ADCO$ nội tiếp.
+b) Chứng minh: $DH\cdot DO=DE\cdot DB$ và $\widehat{DHE}=\widehat{OBE}$.
+c) Vẽ dây $CM$ vuông góc với $AB$ tại $K$. Từ $M$ kẻ $MI\perp BH$ tại $I$, từ $K$ kẻ $KF\perp BC$ tại $F$. Chứng minh $F$, $I$, $M$ thẳng hàng.
+
+[g48|D1] {Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nghĩa Tân (phường Nghĩa Đô, Hà Nội)}
+Cho đường tròn $(O;R)$ và một điểm $S$ nằm ngoài đường tròn sao cho $SO<2R$. Từ điểm $S$, vẽ hai tiếp tuyến $SA$ và $SB$ với đường tròn $(O)$ ($A$, $B$ là các tiếp điểm). Vẽ đường kính $BD$ của đường tròn $(O)$. Gọi $E$ và $J$ lần lượt là giao điểm của đoạn thẳng $SD$ với đường tròn $(O)$ và $AB$.
+a) Chứng minh $SAOB$ là tứ giác nội tiếp.
+b) Gọi $T$ là trung điểm của $EB$. Đường thẳng $OT$ cắt $AB$ tại điểm $Q$. Chứng minh $OT\parallel ED$ và $Q$ là trung điểm của $JB$.
+c) Qua $J$ vẽ đường thẳng vuông góc với $ED$ cắt $BD$ tại điểm $M$. Gọi $I$ là giao điểm của $EB$ và $SO$. Chứng minh $I$, $Q$, $M$ thẳng hàng.
+
+[k78|D1] {Thi thử tuyển sinh vào 10 – Liên trường THPT Sóc Sơn – Trung Giã 2026 — Câu IV.2}
+Cho đường tròn (O) đường kính AB. Trên đường tròn (O) lấy điểm C không trùng với B sao cho CA > CB. Các tiếp tuyến của đường tròn (O) tại A và C cắt nhau tại D.
+a) Chứng minh rằng bốn điểm O, A, D, C cùng nằm trên một đường tròn.
+b) Gọi H là hình chiếu vuông góc của C trên AB. Chứng minh rằng OD song song với BC và ∠ACH = ½∠AOC.
+c) Gọi M là giao điểm của hai đường thẳng BD và CH, E là giao điểm của AC và OD. Chứng minh rằng OC/EM − EO/ED = 1.
+
+[k121|D1] {Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025 — III. Hình học – Bài 40}
+Cho đường tròn (O; R) và một điểm S nằm ngoài đường tròn. Từ điểm S vẽ hai tiếp tuyến SA, SB với (O) (A, B là các tiếp điểm).
+a) Chứng minh OASB là tứ giác nội tiếp.
+b) Kẻ đường kính BD của (O). Đường thẳng SD cắt (O) tại C (C khác D). Chứng minh SA·SB = SC·SD.
+c) Gọi I là giao điểm của hai đoạn thẳng SO và AB. Tia CI cắt đường tròn (O) tại điểm thứ hai là M. Chứng minh ΔSCI ∽ ΔSOD và ba điểm A, O, M thẳng hàng.
+
+[k196|D1] {Cuối kì II 2024-2025 – THCS Thị trấn Văn Điển (Thanh Trì, Hà Nội) — Bài IV.2}
+Cho nửa đường tròn (O); đường kính AB, D là điểm thuộc nửa đường tròn sao cho AD < BD. Vẽ tiếp tuyến Bx của nửa đường tròn (O). Kẻ tiếp tuyến của (O) tại D, tiếp tuyến này cắt Bx tại C.
+a) Chứng minh bốn điểm O, C, D, B cùng thuộc một đường tròn.
+b) AC cắt (O) tại M (M ≠ A). Chứng minh AM·AC = AB².
+c) OC cắt BD tại K. Gọi E là trung điểm của CK; BE cắt (O) tại H (H ≠ B). Chứng minh AK ⊥ BE.
+
+[g9|D1] {Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Nghĩa Tân (quận Cầu Giấy, Hà Nội)}
+Cho nửa đường tròn tâm $O$, đường kính $AB$. Lấy điểm $C$ thuộc nửa đường tròn sao cho $AC>CB$. Hai tiếp tuyến tại $A$ và $C$ của nửa đường tròn $(O)$ cắt nhau tại $M$. Gọi $H$ là giao điểm của $MO$ và $AC$.
+a) Chứng minh bốn điểm $M$, $A$, $O$, $C$ cùng thuộc một đường tròn.
+b) Chứng minh $\triangle OAH\backsim\triangle OMA$ và $OB^2=OH\cdot OM$.
+c) Gọi $E$ là giao điểm của đoạn thẳng $MB$ và nửa đường tròn $(O)$. Đường thẳng $AE$ cắt $MO$ tại $F$. Gọi $K$ là hình chiếu vuông góc của $F$ trên $AB$. Chứng minh $\widehat{AHK}=\widehat{AFK}$ và $HK\perp HB$.
+
+[d003257|D1] {Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Nguyễn Trường Tộ (phường Ô Chợ Dừa), 120 phút}
+Từ điểm $A$ ở ngoài đường tròn $(O;R)$ kẻ hai tiếp tuyến $AB$, $AC$ (với $B$ và $C$ là hai tiếp điểm). Gọi $H$ là giao điểm của $OA$ và $BC$.
+1) Chứng minh bốn điểm $A$, $B$, $O$, $C$ cùng thuộc một đường tròn.
+2) Chứng minh $OA\perp BC$ và $OA \cdot OH=R^2$.
+3) Tia $AO$ cắt đường tròn $(O)$ tại $M$, $N$ ($M$ nằm giữa $A$ và $N$). Chứng minh $AM \cdot AN=AH \cdot AO$.
+4) Kẻ đường kính $BD$. Gọi $E$ là chân đường vuông góc kẻ từ $C$ đến $BD$, $K$ là giao điểm của $AD$ và $CE$. Chứng minh $K$ là trung điểm của $CE$.
+
+[k157|D1] {Đề cương ôn tập giữa HK II Toán 9 – THCS & THPT Nguyễn Tất Thành 2024-2025 — Phần III Tự luận – Bài 11}
+Cho đường tròn (O; R) và điểm M nằm ngoài đường tròn. Qua M kẻ hai tiếp tuyến MA, MB với đường tròn (O; R) (A, B là tiếp điểm). Đoạn thẳng OM cắt đường thẳng AB tại điểm H và cắt đường tròn (O; R) tại điểm I.
+a) Chứng minh bốn điểm M, A, B, O cùng thuộc một đường tròn.
+b) Kẻ đường kính AD của đường tròn (O; R). Đoạn thẳng MD cắt đường tròn (O; R) tại điểm C khác D. Chứng minh: MA² = MH·MO = MC·MD.
+c) Chứng minh: IH·IO = IM·OH.
+
+[k162|D1] {Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2025-2026 — Phần III Hình học – Bài 28 ; Đề cương giữa HK II Toán 9 – THCS Lê Quý Đôn (Hà Nội) 2024-2025}
+Cho đường tròn (O; R), đường kính AB. Trên tia đối của tia BA lấy điểm C (C không trùng với B). Kẻ tiếp tuyến CD với đường tròn (O) (D là tiếp điểm), tiếp tuyến tại A của đường tròn (O) cắt đường thẳng CD tại E. Gọi H là giao điểm của AD và OE, K là giao điểm của BE với đường tròn (O) (K không trùng với B).
+a) Chứng minh tứ giác AEDB nội tiếp.
+b) Chứng minh ΔEHK ∽ ΔEBO.
+c) Cho BC = 4 cm, CD = √32 cm. Tính bán kính của đường tròn (O).
+d) Đường thẳng vuông góc với AB tại O cắt CE tại M. Chứng minh AE/EM − EM/CM = 1.
+
+[g67|D1] {Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Thọ Lộc (huyện Phúc Thọ, Hà Nội) (lần 2)}
+Cho đường tròn $(O;R)$ và một điểm $A$ nằm ngoài đường tròn. Từ $A$ kẻ hai tiếp tuyến $AB$ và $AC$ với đường tròn $(O)$ ($B$, $C$ là các tiếp điểm).
+a) Chứng minh bốn điểm $A$, $B$, $O$, $C$ cùng thuộc một đường tròn.
+b) Kẻ đường kính $BD$ của đường tròn $(O)$. Gọi $H$ là giao điểm của $AO$ và $BC$. Chứng minh $HO\parallel CD$.
+c) Kẻ $CK$ vuông góc với $BD$ tại $K$. Gọi $I$ là giao điểm của $AD$ và $CK$. Chứng minh $CK\cdot OC=AC\cdot KD$ và $HI\perp AB$.
+
+[k23|D1] {Khảo sát kiến thức thi vào 10 THPT năm 2026 – Chuyên Sơn Tây – môn Toán (đề chung) — Bài IV.2}
+Cho đường tròn tâm (O) bán kính R, đường kính AB. Vẽ tia Ax vuông góc với AB, trên tia Ax lấy điểm M sao cho AM > R. Từ M kẻ tiếp tuyến MN tới đường tròn (O) (N là tiếp điểm, N khác A).
+a) Chứng minh bốn điểm A, M, N, O cùng thuộc một đường tròn.
+b) Gọi C là giao điểm thứ hai của MB với đường tròn (O). Qua O kẻ đường thẳng song song với AC cắt BC và AN lần lượt tại I, E. Chứng minh IC là tia phân giác của ∠AIN và EB vuông góc với AB.
+c) Gọi F là giao điểm của AC và NB. Chứng minh M, E, F thẳng hàng.

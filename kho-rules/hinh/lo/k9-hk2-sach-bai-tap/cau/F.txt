@@ -1,0 +1,22 @@
+
+## F1 Chuỗi gốc
+ĐỀ: Cho $\triangle ABC$ vuông tại $A$. Lấy điểm $M$ trên cạnh $AC$ ($M$ khác $A$, $C$). Đường tròn $(O)$ đường kính $MC$ cắt $BC$ tại $E$, cắt đường thẳng $BM$ tại $D$ ($E\ne C$, $D\ne M$).
+F1.1 Chứng minh tứ giác $ABCD$ nội tiếp.
+F1.2 Chứng minh $\triangle BDE\backsim\triangle BCM$.
+F1.3 Chứng minh $\widehat{ABD}=\widehat{MED}$.
+F1.4 Chứng minh ba đường thẳng $AB$, $EM$, $CD$ đồng quy.
+F1.5 Đường thẳng $AD$ cắt $(O)$ tại $S$ ($S\ne D$). Chứng minh $AC$ là tia phân giác của $\widehat{SCB}$.
+F1.6 (Nâng cao) Chứng minh $DM$ là tia phân giác của $\widehat{ADE}$.
+F1.7 (Nâng cao) Chứng minh $M$ là tâm đường tròn nội tiếp $\triangle ADE$.
+F1.8 (Nâng cao) Đường thẳng $AD$ cắt $(O)$ tại $S$ ($S\ne D$). $MD$ cắt $CS$ tại $K$, $MS$ cắt $CD$ tại $H$. Chứng minh $KH\parallel SE$.
+F1.9 (Nâng cao) Tiếp tuyến tại $C$ của $(O)$ cắt $AD$, $AE$ lần lượt tại $X$, $Y$. Chứng minh $C$ là trung điểm của $XY$.
+
+## F2 Đường tròn đường kính $AB$, $AH\perp OC$
+ĐỀ: Cho $\triangle ABC$ vuông tại $A$. Đường tròn $(O)$ đường kính $AB$ cắt $BC$ tại $D$ ($D\ne B$). Kẻ $AH\perp OC$ tại $H$; $AH$ cắt $BC$ tại $M$.
+F2.1 Chứng minh tứ giác $ACDH$ nội tiếp và $\widehat{CHD}=\widehat{ABC}$.
+F2.2 Chứng minh $OH\cdot OC=R^2$ và $\triangle OHB\backsim\triangle OBC$.
+F2.3 Chứng minh $CA^2=CH\cdot CO=CD\cdot CB$.
+F2.4 (Nâng cao) Chứng minh $HM$ là tia phân giác của $\widehat{BHD}$.
+F2.5 (Nâng cao) Gọi $K$ là trung điểm của $BD$. Chứng minh $MB\cdot MD=MK\cdot MC$.
+F2.6 (Nâng cao) $AH$ cắt $(O)$ tại điểm thứ hai $E$. Chứng minh $CE$ là tiếp tuyến của $(O)$.
+F2.7 (Nâng cao) $AH$ cắt $(O)$ tại điểm thứ hai $E$. Chứng minh $EH^2=DE^2+DH^2$.

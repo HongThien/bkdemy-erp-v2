@@ -1,0 +1,105 @@
+
+##### D2
+
+[k13|D2] {Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 13 – THCS Tam Khương — Bài IV.2}
+Cho nửa đường tròn (O) đường kính AB. Điểm M nằm trên nửa đường tròn (M ≠ A; B). Tiếp tuyến tại M cắt tiếp tuyến tại A và B của đường tròn (O) lần lượt tại C và D.
+a) Chứng minh rằng: tứ giác ACMO nội tiếp.
+b) Gọi P là giao điểm CD và AB. Chứng minh: ∠CAM = ∠ODM và PA·PO = PC·PM.
+c) Gọi E là giao điểm của AM và BD; F là giao điểm của AC và BM. Chứng minh: E, F, P thẳng hàng.
+
+[b6|D2] {Đề khảo sát tháng 5 lần 2 – THCS Chương Dương, Hoàn Kiếm, 30/5/2025 (2024-2025) — Bài IV.2}
+Cho đường tròn (O) đường kính CD, vẽ tiếp tuyến Cx của đường tròn (O) (C là tiếp điểm). Lấy điểm E thuộc đường tròn (O) (E ≠ C và D). Qua O kẻ đường thẳng vuông góc với CE cắt Cx tại A.
+a) Chứng minh: AE là tiếp tuyến của đường tròn (O).
+b) Qua D kẻ tiếp tuyến với đường tròn (O), tiếp tuyến này cắt AE tại B. Chứng minh: AC + BD = AB và ΔAOB vuông tại O.
+c) Kẻ EH ⊥ CD tại H. Chứng minh rằng AD và BC cắt nhau tại trung điểm của EH.
+
+[b54|D2] {Đề khảo sát chất lượng lớp 9 – UBND quận Ba Đình / Phòng GD&ĐT, 14/5/2025 (2024-2025) — Bài IV.2}
+Cho nửa đường tròn (O; R) đường kính AB và điểm M bất kì thuộc nửa đường tròn (M khác A, B). Kẻ tiếp tuyến Ax và By của nửa đường tròn (A, B là tiếp điểm). Tiếp tuyến tại M của nửa đường tròn cắt Ax, By lần lượt tại D, E. Gọi N là giao điểm của BM và Ax.
+a) Chứng minh bốn điểm A, D, M, O cùng thuộc một đường tròn.
+b) Chứng minh ∠DOE = 90° và tích AD·BE không thay đổi khi điểm M di chuyển trên nửa đường tròn.
+c) Đường thẳng vuông góc với AB tại O cắt đường thẳng BM tại I. Gọi giao điểm của AI và BD là K. Chứng minh ba điểm N, K, O thẳng hàng.
+
+[k19|D2] {Khảo sát kiến thức thi vào 10 THPT năm 2026 – Chuyên Sơn Tây – môn Toán (chuyên Toán) — Câu IV (3,0 điểm)}
+Cho tam giác ABC vuông tại A (AB < AC) và nội tiếp đường tròn tâm O. Gọi các điểm M, N lần lượt là trung điểm của các đoạn thẳng AB và đoạn thẳng AC. Tiếp tuyến của đường tròn (O) tại A cắt các tiếp tuyến của đường tròn (O) tại các điểm B, C lần lượt tại D và E.
+1) Chứng minh các đường thẳng MN, BE và CD cùng đi qua một điểm.
+2) Gọi G là giao điểm của BE và AC. Chứng minh GA/GC = BA²/BC².
+3) Gọi K là giao điểm của AB và CD, trung điểm của các đoạn thẳng BG, CK lần lượt là X và Y. Chứng minh ∠XCB = ∠YBC.
+
+[b40|D2] {Đề khảo sát chất lượng môn Toán 9 – UBND huyện Hoài Đức / Phòng GD&ĐT (in năm học 2025-2026) — Bài IV.2}
+Cho nửa đường tròn (O; R) đường kính AB và điểm M bất kì thuộc nửa đường tròn (M ≠ A, B). Kẻ tiếp tuyến Ax và By với nửa đường tròn (O) (A, B là tiếp điểm). Kẻ tiếp tuyến tại M của nửa (O) cắt Ax, By lần lượt tại D, E. Gọi N là giao điểm của BM và Ax.
+a. Chứng minh: Bốn điểm A, D, M, O cùng thuộc một đường tròn.
+b. Chứng minh: AD·BE = R²
+c. Chứng minh: D là trung điểm của NA.
+
+[b9|D2] {Đề khảo sát tháng 12 + tháng 1 – Phòng GD&ĐT Long Biên, THCS Ngọc Lâm, 07/01/2025 (2024-2025) — Bài IV.2}
+Cho nửa đường tròn (O), đường kính AB, lấy điểm C nằm trên nửa đường tròn (O) (C khác A và B). Gọi K là hình chiếu của O trên dây cung BC (K thuộc BC). Qua B dựng tiếp tuyến với nửa đường tròn (O) và cắt OK tại D. Kẻ CH ⊥ AB tại H.
+a) Chứng minh: 4 điểm O, H, C, K cùng thuộc một đường tròn.
+b) Chứng minh: CD là tiếp tuyến của nửa đường tròn (O).
+c) Gọi I là trung điểm của CH. Tiếp tuyến tại A của nửa đường tròn (O) cắt BI tại E. Chứng minh ba điểm E, C, D thẳng hàng.
+
+##### D3
+
+[b47|D3] {Đề thi khảo sát tháng 5 (đáp án ghi tháng 2) – UBND quận Long Biên, THCS Ngọc Thụy (2024-2025) — Bài IV.2}
+Cho đường tròn (O) đường kính AB. Kẻ tiếp tuyến Ax, By của đường tròn (O), lấy điểm C thuộc tiếp tuyến Ax, từ C kẻ tiếp tuyến CE với đường tròn (O) (E là tiếp điểm, E khác A).
+a) Chứng minh bốn điểm C, A, O, E thuộc một đường tròn.
+b) Tiếp tuyến CE cắt tiếp tuyến By tại K. Chứng minh ∠COK = 90° và CA·KB = R².
+c) Kẻ EH ⊥ AB tại H, EH cắt CB tại G, AE cắt OC tại I. Chứng minh IG ∥ AB.
+
+[l49573b|D3] {Đề số 21 - Đề thi vào lớp 10 môn Toán}
+Cho nửa đường tròn tâm O đường kính AB, M là một điểm bất kỳ thuộc nửa đường tròn (M khác A, B). Tiếp tuyến tại M cắt các tiếp tuyến Ax và By của nửa đường tròn đó lần lượt tại C và D. a) Chứng minh: ∠COD = 90° b) Gọi K là giao điểm của BM với Ax. Chứng minh: △KMO ∽ △AMD c) Tìm giá trị nhỏ nhất của tổng diện tích hai tam giác ACM và BDM.
+
+[k72|D3] {Thi thử vào 10 – THCS Thái Thịnh, năm học 2026-2027 — Câu IV.2}
+Cho nửa đường tròn (O; R) đường kính AB. Qua A kẻ tia tiếp tuyến Ax với nửa đường tròn (tia Ax cùng phía với nửa đường tròn đối với AB). Trên tia Ax lấy điểm D. Từ D kẻ tiếp tuyến DC với nửa đường tròn (O) (C là tiếp điểm, C khác A).
+a) Chứng minh bốn điểm A, O, C, D cùng thuộc một đường tròn.
+b) Đoạn thẳng BD cắt nửa đường tròn (O) tại điểm thứ hai là F. Chứng minh AD² = DF·DB và ∠DCF = ∠DBC (cung trong đề).
+c) Kẻ CH vuông góc với AB tại H, CH cắt BD tại K. Chứng minh K là trung điểm CH.
+
+[k3|D3] {Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 03 – THCS Cát Linh — Bài IV.2 ; KSCL Toán thi vào lớp 10 năm 2026-2027 lần 1 – phường Hà Đông}
+Cho nửa đường tròn (O;R), đường kính AB. Từ điểm M bất kì trên tiếp tuyến Ax của nửa đường tròn (O) vẽ tiếp tuyến thứ hai MC (C là tiếp điểm). Gọi I là giao điểm của OM và AC.
+1) Chứng minh bốn điểm A, M, C, O cùng thuộc một đường tròn.
+2) Chứng minh: OI·OM = R² và OM ∥ BC.
+3) Gọi H là chân đường vuông góc kẻ từ C đến AB, MB cắt đường tròn (O) tại D và cắt CH tại K. Chứng minh K là trung điểm của CH.
+
+##### E1
+
+[k112|E1] {Ôn tập cuối HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026 — Đề minh họa số 01 – Bài IV.2 ; Ôn tập cuối HK II Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2025-2026 ; Cuối kì II 2025-2026 – THCS Ngô Gia Tự (Việt Hưng, Long Biên), đề số 2 ; Cuối kì II 2025-2026 – THCS Ngô Gia Tự (Việt Hưng, Long Biên), đề số 2 ; Cuối kì II 2024-2025 – THCS Ngọc Thụy (Long Biên), đề 1}
+Cho tam giác ABC có ba góc nhọn nội tiếp đường tròn tâm O bán kính R và AH là đường cao của tam giác ABC. Gọi M, N lần lượt là chân đường vuông góc kẻ từ H đến AB và AC.
+a) Chứng minh bốn điểm A, M, H, N cùng thuộc một đường tròn.
+b) Chứng minh AH² = AM·AB và ∠ANM = ∠ABC.
+c) Cho biết AH = R√2. Chứng minh M, O, N thẳng hàng.
+
+[k147|E1] {Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 — Dạng 4 Hình học – Câu 39 ; Đề cương giữa HK II Toán 9 – THCS Nghĩa Tân 2024-2025 (bản .docx, nội dung trùng .pdf) ; Đề cương giữa kì 2 Toán 9 – THCS Thăng Long (Hà Nội) 2024-2025}
+Cho tam giác ABC có 3 góc nhọn (AB < AC) nội tiếp đường tròn (O; R). Vẽ AH vuông góc với BC, từ H vẽ HM vuông góc với AB và HN vuông góc với AC (H ∈ BC, M ∈ AB, N ∈ AC). Vẽ đường kính AE cắt MN tại I, tia MN cắt đường tròn (O; R) tại K (với K nằm trên cung nhỏ AC).
+a) Chứng minh tứ giác AMHN nội tiếp;
+b) Chứng minh AM·AB = AN·AC;
+c) Chứng minh AE vuông góc với MN và AH = AK.
+
+[b49|E1] {Đề khảo sát chất lượng lớp 9 (tháng 5) – UBND huyện Thạch Thất / Phòng GD&ĐT (2024-2025) — Câu IV.2}
+Cho tam giác ABC có ba góc nhọn nội tiếp đường tròn (O), kẻ đường cao BE của ΔABC. Gọi H và K lần lượt là chân các đường vuông góc kẻ từ E đến AB và BC.
+a) Chứng minh tứ giác BHEK là tứ giác nội tiếp.
+b) Chứng minh: BH·BA = BK·BC.
+c) Kẻ đường cao CF của tam giác ABC (F ∈ AB) và I là trung điểm của EF. Chứng minh ba điểm H, I, K thẳng hàng.
+
+[k217|E1] {Cuối kì II 2024-2025 – Phòng GD&ĐT Cầu Giấy (Hà Nội) — Câu IV.2}
+Cho tam giác nhọn ABC (AB < AC) có đường cao AD. Gọi N, T lần lượt là chân đường vuông góc kẻ từ D đến AB, AC.
+a) Chứng minh bốn điểm A, N, D, T cùng thuộc một đường tròn.
+b) Đường thẳng qua D song song với AB cắt NT tại E. Chứng minh ∠DNT = ∠DAT và DN·DC = DE·DA.
+c) Chứng minh CE vuông góc với AB.
+
+[b58|E1] {Đề khảo sát chất lượng tháng 5 – UBND quận Hoàn Kiếm, THCS Trưng Vương, 17/5/2025 (2024-2025) — Bài IV.2}
+Cho tam giác ABC nhọn (AB < AC) nội tiếp (O). Kẻ đường cao AH (H ∈ BC). Gọi E, F là hình chiếu vuông góc của H trên AB và AC.
+a) Chứng minh tứ giác AEHF nội tiếp.
+b) Chứng minh tam giác AEF đồng dạng với tam giác ACB.
+c) Đường thẳng EF cắt (O) tại M, N. Chứng minh A là điểm chính giữa cung MN từ đó chứng minh A là tâm đường tròn ngoại tiếp tam giác HMN.
+
+[k11|E1] {Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 11 – THCS Phương Mai — Bài IV.2}
+Cho ΔABC có ba góc nhọn nội tiếp đường tròn tâm O bán kính R và AH là đường cao của ΔABC. Gọi M, N thứ tự là hình chiếu của H trên AB, AC.
+a) Chứng minh AMHN là tứ giác nội tiếp.
+b) Chứng minh ∠ABC = ∠ANM và OA ⊥ MN.
+c) Chứng minh ba điểm M, O, N thẳng hàng. Biết AH = R√2 (?).
+
+[g42|E1] {Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Lê Hồng Phong (phường Hà Đông, Hà Nội)}
+Cho $\triangle ABC$ có ba góc nhọn, nội tiếp đường tròn $(O)$, kẻ đường cao $BE$ của $\triangle ABC$. Gọi $H$ và $K$ lần lượt là chân các đường vuông góc kẻ từ $E$ đến $AB$ và $BC$.
+a) Chứng minh: Tứ giác $BHEK$ là tứ giác nội tiếp.
+b) Chứng minh: $BH\cdot BA=BE^2$ và $\triangle BAC\backsim\triangle BKH$.
+c) Kẻ đường cao $CF$ của $\triangle ABC$ ($F\in AB$) và $I$ là trung điểm của $EF$. Chứng minh: Ba điểm $H$, $I$, $K$ thẳng hàng.

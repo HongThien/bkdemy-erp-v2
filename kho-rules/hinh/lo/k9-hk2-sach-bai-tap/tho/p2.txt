@@ -1,0 +1,114 @@
+
+##### B4
+
+[k80|B4] {Thi thử vào 10 tháng 5/2026 – Liên trường THCS Hà Nội — Bài IV.2}
+Cho tam giác ABC nội tiếp (O) đường kính AB (AC < BC). Trên dây BC lấy điểm H khác B và C, tia AH cắt đường tròn (O) tại điểm thứ hai là D. Kẻ HE vuông góc với AB (E ∈ AB). Tia CE cắt đường tròn (O) tại điểm thứ hai F.
+a) Chứng minh: tứ giác ACHE nội tiếp.
+b) Chứng minh: EH là tia phân giác của ∠CED (cung trong đề) từ đó suy ra DF ∥ HE.
+c) Gọi M, N lần lượt là chân đường vuông góc kẻ từ F xuống AC, BC. Chứng minh: MN, AB, DF đồng quy.
+
+[k199|B4] {Cuối kì II 2025-2026 – THCS Ngô Gia Tự (Việt Hưng, Long Biên), đề số 01 — Đề 1 Bài 4.2 ; Cuối kì II 2025-2026 – THCS Ngô Gia Tự (Việt Hưng, Long Biên), đề số 01}
+Cho nửa đường tròn (O), đường kính AB. Lấy điểm D thuộc nửa đường tròn, điểm C thuộc cung AD; AC cắt BD tại E, AD cắt BC tại H.
+a) Chứng minh tứ giác CHDE nội tiếp.
+b) Chứng minh ∠DAB = ∠DEH.
+c) Vẽ tiếp tuyến của (O) tại D, cắt EH tại I. Chứng minh I là trung điểm của EH.
+
+[k105|B4] {Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025 — Đề ôn 05 – Bài 4.2}
+Cho tứ giác ABCD nội tiếp đường tròn tâm O, đường kính AD (B thuộc cung nhỏ AC). Gọi giao điểm hai đường chéo AC, BD là H. Kẻ HK ⊥ AD tại K. Tia BK cắt (O) tại điểm thứ hai là F.
+a) Chứng minh rằng bốn điểm A, B, H, K cùng thuộc một đường tròn.
+b) Chứng minh rằng AD ⊥ CF.
+c) Gọi P, Q lần lượt là hình chiếu vuông góc của F trên các đường thẳng AB, BD. Chứng minh rằng PQ ∥ BC và ba đường thẳng PQ, AD, CF đồng quy.
+
+[k135|B4] {Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025 — Dạng 2 Bài tập tổng hợp – Bài 4 ; Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)}
+Trên nửa đường tròn đường kính AB, lấy hai điểm P, Q sao cho P thuộc cung AQ. Gọi C là giao điểm của tia AP và tia BQ; H là giao điểm của hai dây cung AQ và BP.
+a) Chứng minh tứ giác CPHQ nội tiếp đường tròn.
+b) Chứng minh ΔCBP ∽ ΔHAP.
+c) Biết AB = 2R, tính theo R giá trị của biểu thức: S = AP·AC + BQ·BC.
+
+[k28|B4] {Đề tham khảo vào lớp 10 môn Toán 2025-2026 – Nguyễn Tất Thành (mã đề 101) — Câu 9 (2,5 điểm)}
+Cho nửa đường tròn tâm O đường kính AB = 2R có dây cung CD = R (C và D không trùng với A và B, C thuộc cung nhỏ BD). Hai đường thẳng AD và BC cắt nhau tại E, hai đường thẳng AC và BD cắt nhau tại H. Đường tròn tâm T ngoại tiếp tam giác OCD cắt AE tại F và cắt AB tại K (F không trùng với D và K không trùng với O).
+1) Chứng minh DECH là tứ giác nội tiếp.
+2) Chứng minh ED·EA = EC·EB và tam giác CEF đều.
+3) Chứng minh ba điểm E, H, K thẳng hàng.
+
+[k186|B4] {Ôn tập giữa kì 2 Toán 9 – THCS Ngọc Thụy (Bồ Đề) 2024-2025 — Dạng 4 Đường tròn – Bài 2}
+Cho ΔABC (AB < AC) nội tiếp (O; R) đường kính BC, trên cung nhỏ AC lấy điểm D, BD cắt AC tại E, từ E vẽ EF ⊥ BC tại F.
+a) Chứng minh tứ giác BAEF nội tiếp đường tròn.
+b) Chứng minh DB là phân giác góc ADF.
+c) Gọi M là trung điểm EC. Chứng minh DM·CA = CF·CO.
+
+[k109|B4] {Ôn tập cuối HK II Toán 9 – THCS Văn Yên (Hà Nội) 2024-2025 — Phần II Hình học – Dạng 2, Bài 4 ; Ôn tập cuối HK II Toán 9 – THCS Văn Yên 2024-2025 (bản .docx, nội dung trùng tệp .pdf)}
+Cho (O; R), đường kính AB, bán kính OC ⊥ AB, M thuộc cung AC nhỏ, BM cắt AC tại H, K là hình chiếu của H trên AB, trên đoạn BM lấy E sao cho BE = AM.
+a) Tứ giác CBKH nội tiếp.
+b) cung ACM = cung ACK (∠ACM = ∠ACK, dấu cung trong ảnh).
+c) ΔECM vuông cân.
+d) AH·AC + BH·BM = 4R²
+
+[k47|B4] {Thi thử vào lớp 10 lần 2 – Phòng GD&ĐT Thanh Oai (22/4/2025) — Bài IV.2}
+Cho đường tròn (O; R) đường kính AB. Lấy điểm C (khác A, B) thuộc đường tròn sao cho AC = R. Trên cung nhỏ BC lấy điểm D (D khác B, C); AC cắt BD tại E; hạ EH vuông góc với AB tại H, EH cắt AD tại I. Tia DH cắt (O; R) tại điểm thứ hai là F.
+a) Chứng minh tứ giác AHDE là tứ giác nội tiếp
+b) Chứng minh EH ∥ CF và ΔBCF là tam giác đều.
+c) Xác định vị trí của D để chu vi tứ giác ABDC đạt giá trị lớn nhất.
+
+[k130|B4] {Đề cương giữa HK II Toán 9 – THCS Ngô Sĩ Liên 2024-2025 — Dạng 5 Hình học phẳng – Bài 44 ; Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025 ; Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf) ; Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2025-2026 ; Đề cương ôn tập giữa HK II Toán 9 – THCS Thọ Lộc (Phúc Thọ) 2024-2025 ; Hướng dẫn ôn tập giữa kì II Toán 9 –}
+Cho đường tròn (O) đường kính AB. Dây cung MN vuông góc với AB (AM < BM). Hai đường thẳng BM và NA cắt nhau tại K. Gọi H là chân đường vuông góc kẻ từ K đến đường thẳng AB.
+a) Chứng minh tứ giác AHKM nội tiếp trong một đường tròn.
+b) Chứng minh rằng NB·HK = AN·HB.
+c) Chứng minh HM là tiếp tuyến của đường tròn (O).
+
+##### B5
+
+[k38|B5] {Thi thử Toán vào 10 lần 5 – Phòng GD&ĐT Chương Mỹ — Bài IV.2}
+Cho đường tròn (O; R), hai đường kính AB và CD vuông góc với nhau. Điểm M bất kì trên cung nhỏ BC (M khác B và C). Tia CM cắt tia AB ở S, MD cắt AB ở F, CF cắt (O) ở K
+a) Chứng minh tứ giác OCMF nội tiếp.
+b) Chứng minh ba điểm S, K, D thẳng hàng và SF·SO = SK·SD;
+c) Gọi O' là tâm đường tròn ngoại tiếp ΔMBS. Chứng minh CB là tiếp tuyến của đường tròn (O').
+
+[g61|B5] {Đề kiểm tra giữa học kì 2 Toán 9 năm 2025–2026 — THCS Ngọc Lâm (Bồ Đề) (T901)}
+Cho đường tròn $(O;R)$ có hai đường kính $AB$ và $CD$ vuông góc với nhau tại $O$. Gọi $I$ là trung điểm của $OB$. Tia $CI$ cắt đường tròn $(O)$ tại $E$.
+a) Chứng minh $OIED$ là tứ giác nội tiếp.
+b) Gọi $H$ là giao điểm của $AE$ và $CD$. Chứng minh: $AH\cdot AE=2R^2$ và $OA=3\cdot OH$.
+c) Gọi $K$ là hình chiếu của $O$ trên $BD$, $Q$ là giao điểm của $AD$ và $BE$. Chứng minh $Q$, $K$, $I$ thẳng hàng.
+
+[k124|B5] {Hướng dẫn ôn tập HK II Toán 9 – THCS Ba Đình 2024-2025 — III. Hình học – Bài 43}
+Cho đường tròn (O; R), đường kính AB và CD vuông góc với nhau. Điểm M di động trên cung nhỏ BC. Gọi N, E lần lượt là giao điểm của AM với CD, CB. Tia CM cắt AB tại S, MD cắt AB tại F. Kẻ CH vuông góc với AM tại H.
+a) Chứng minh A, C, H, O cùng thuộc một đường tròn.
+b) Chứng minh SA·SB = SO·SF.
+c) Chứng minh OH ∥ DM và OH là tia phân giác của góc COM.
+d) Chứng minh diện tích tứ giác ANFD không phụ thuộc vào vị trí điểm M di động trên cung nhỏ BC.
+
+[k32|B5] {KSCL Toán thi vào lớp 10 năm 2026-2027 lần 2 – phường Hà Đông — Bài IV.2}
+Cho đường tròn (O) có hai đường kính AB và MN vuông góc với nhau. Trên tia đối của tia MA lấy điểm C khác điểm M. Kẻ MH vuông góc với BC (H thuộc BC).
+a. Chứng minh 4 điểm B, O, M, H cùng thuộc một đường tròn.
+b. MB cắt OH tại E. Chứng minh HO là tia phân giác của ∠MHB và ME·MB = EB·MC.
+c. Gọi giao điểm của đường tròn (O) với đường tròn ngoại tiếp ΔMHC là K. Chứng minh ba điểm C, K, E thẳng hàng.
+
+[k14|B5] {Bộ đề minh họa tuyển sinh 10 Đống Đa – Đề 14 – THCS Thái Thịnh — Câu IV.2}
+Cho đường tròn (O;R) có hai đường kính AB, CD vuông góc với nhau. Gọi I là trung điểm của OB. Tia CI cắt đường tròn (O;R) tại E. Nối AE cắt CD tại H; nối BD cắt AE tại K.
+a) Chứng minh bốn điểm O, E, I, D cùng thuộc một đường tròn.
+b) Chứng minh AH·AE = 2R² và tính OH/OA.
+c) Gọi M là trung điểm của AC. Chứng minh K, O, M thẳng hàng.
+
+[k133|B5] {Đề cương giữa HK II Toán 9 – THCS Đa Tốn (Gia Lâm) 2024-2025 — Dạng 2 Bài tập tổng hợp – Bài 2 ; Đề cương giữa HK II Toán 9 – THCS Đa Tốn 2024-2025 (bản .docx, nội dung trùng .pdf)}
+Cho đường tròn tâm O có hai đường kính AB và CD vuông góc với nhau. Lấy điểm M bất kì trên cung nhỏ CB (M khác B và C), kẻ AM cắt CD tại N.
+a) Tính ∠AMB và chứng minh: tứ giác MNOB nội tiếp.
+b) Đoạn thẳng MD cắt BC ở H. Tính ∠NCH và chứng minh: tứ giác CNHM nội tiếp.
+c) Chứng minh: NH song song với AB.
+
+[k101|B5] {Đề cương học kì 2 Toán 9 – THCS Archimedes (Đông Anh) 2024-2025 — Đề ôn 01 – Bài IV.2}
+Cho đường tròn (O) có hai đường kính AB và MN vuông góc với nhau. Trên tia đối của tia MA lấy điểm C khác điểm M. Gọi H là chân đường vuông góc kẻ từ điểm M đến đường thẳng BC.
+a) Chứng minh bốn điểm O, M, H, B cùng thuộc một đường tròn.
+b) Hai đường thẳng MB và OH cắt nhau tại E. Chứng minh ∠MHO = ∠MNA và ME·MH = BE·HC.
+c) Gọi P là giao điểm thứ hai của đường tròn (O) và đường tròn ngoại tiếp tam giác MHC. Chứng minh ba điểm C, P, E thẳng hàng.
+
+[k183|B5] {Ôn tập giữa kì 2 Toán 9 – THCS Mỹ Đình 2 (Hà Nội) 2024-2025 — Dạng 6 Hình học – Bài 27}
+Cho đường tròn (O; R) có hai đường kính AB và CD vuông góc với nhau. Lấy điểm M trên cung nhỏ AC (M khác A và C). Gọi P, Q lần lượt là giao điểm của AB với MC và MD.
+a) Chứng minh rằng tứ giác OMPD nội tiếp.
+b) Gọi I, J lần lượt là giao điểm của MB với CA và CD. Chứng minh rằng BJ·BM = 2R².
+c) Biết QI ∥ CO, xác định vị trí điểm M để tam giác MQJ có diện tích lớn nhất.
+
+[w33|B5] {Kiểm tra Toán 9 thi vào 10 đợt 2 – Phòng GD&ĐT Ứng Hòa (Câu IV)}
+(O;R), hai đường kính AB ⊥ CD; M thuộc cung nhỏ BC; AM cắt CD tại E; tiếp tuyến tại D cắt BM tại N; P là hình chiếu của B trên DN
+1) CM M, N, D, E cùng thuộc một đường tròn
+2) CM EN // CB
+3) CM AM·BN = 2R² và tìm vị trí M trên cung nhỏ BC để S(△BNC) lớn nhất

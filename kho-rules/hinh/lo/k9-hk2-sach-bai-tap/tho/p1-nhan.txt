@@ -1,0 +1,62 @@
+=== t20054 | B2
+Cho nửa đường tròn $(O)$, đường kính $AB$. Gọi $C$ là điểm cố định thuộc đoạn thẳng $OB$ ($C$ khác $O$ và $B$). Đường thẳng $d$ vuông góc với $AB$ tại điểm $C$ cắt nửa đường tròn $(O)$ tại điểm $M$. Trên cung nhỏ $MB$ lấy điểm $N$ bất kỳ ($N$ khác $M$ và $B$), tia $AN$ cắt đường thẳng $d$ tại điểm $F$, tia $BN$ cắt đường thẳng $d$ tại điểm $E$. Đường thẳng $AE$ cắt nửa đường tròn $(O)$ tại điểm $D$ ($D$ khác $A$).
+a) Chứng minh $EN\cdot AB=EA\cdot ND$.
+b) Chứng minh $F$ là tâm đường tròn nội tiếp tam giác $CDN$.
+c) Gọi $I$ là tâm đường tròn ngoại tiếp tam giác $AEF$. Chứng minh rằng điểm $I$ luôn nằm trên một đường thẳng cố định khi điểm $N$ thay đổi.
+
+=== t19764 | B1
+Cho đường tròn tâm $O$ đường kính $BC$. Trên đường tròn đã cho lấy điểm $A$ cố định ($A$ khác $B$ và $C$) và lấy điểm $D$ thay đổi trên cung nhỏ $AC$ ($D$ khác $A$ và $C$). Kẻ $AH$ vuông góc với $BC$ ($H$ thuộc $BC$). Hai đường thẳng $BD$ và $AH$ cắt nhau tại $I$.
+a) Chứng minh rằng tứ giác $IHCD$ là tứ giác nội tiếp.
+b) Chứng minh rằng $AB^2=BI\cdot BD$.
+c) Lấy điểm $M$ trên đoạn thẳng $BC$ sao cho $BM=AB$. Chứng minh rằng tâm đường tròn ngoại tiếp tam giác $MID$ luôn nằm trên một đường thẳng cố định khi $D$ thay đổi trên cung nhỏ $AC$.
+
+=== t17001 | B2
+Cho đường tròn $(O)$ và dây cung $AB$ khác đường kính. Điểm $C$ nằm trên đường thẳng $AB$ sao cho $A$ nằm giữa $B$ và $C$. Vẽ đường kính $DE$ của $(O)$ vuông góc với dây cung $AB$ tại $K$ ($D$ nằm trên cung lớn $AB$). Tia $CD$ cắt $(O)$ tại $I$ ($I$ khác $D$). Các dây $AB$ và $EI$ cắt nhau tại $H$.
+a) Chứng minh tứ giác $DIHK$ nội tiếp đường tròn.
+b) Chứng minh $CI\cdot CD=CH\cdot CK$ và $HA\cdot IB=HB\cdot IA$.
+c) Vẽ $DT$ vuông góc với đường thẳng $AI$ tại $T$, đường tròn đường kính $CK$ cắt đoạn thẳng $CD$ tại $G$ ($G$ khác $C$). Chứng minh $K$, $G$, $T$ thẳng hàng.
+
+=== t16943 | B3
+Cho đường tròn $(O)$ đường kính $AB$. Gọi $H$ là điểm nằm giữa $O$ và $B$. Kẻ dây $CD$ vuông góc với $AB$ tại $H$. Trên cung nhỏ $AC$ lấy điểm $E$ bất kỳ ($E$ khác $A$ và $C$). Kẻ $CK$ vuông góc với $AE$ tại $K$. Đường thẳng $DE$ cắt $CK$ tại $F$.
+a) Chứng minh tứ giác $AHCK$ là tứ giác nội tiếp.
+b) Chứng minh $K$ là trung điểm $CF$.
+c) Tìm vị trí của điểm $E$ để diện tích tam giác $ADF$ lớn nhất.
+
+=== t16305 | B1
+Cho đường tròn tâm $O$ đường kính $AB$. Vẽ dây cung $CD$ vuông góc với $AB$ tại $I$ ($I$ nằm giữa $A$ và $O$). Lấy điểm $E$ trên cung nhỏ $BC$ ($E$ khác $B$ và $C$), $AE$ cắt $CD$ tại $F$.
+a) Chứng minh tứ giác $BEFI$ nội tiếp đường tròn.
+b) Chứng minh $IA\cdot IB=IC\cdot ID$ và $AE\cdot AF=AC^2$.
+c) Khi $E$ chạy trên cung nhỏ $BC$, chứng minh tâm đường tròn ngoại tiếp tam giác $CEF$ luôn thuộc một đường thẳng cố định.
+
+=== t15131 | B1
+Cho đường tròn $(O)$ đường kính $AB=2R$. Dây $MN$ vuông góc với $AB$ tại $I$, với $IA<IB$. Trên đoạn $MI$ lấy điểm $E$ ($E$ khác $M$ và $I$). Tia $AE$ cắt đường tròn $(O)$ tại điểm thứ hai là $K$.
+a) Chứng minh rằng tứ giác $IEKB$ nội tiếp một đường tròn.
+b) Chứng minh rằng tam giác $AME$ đồng dạng với tam giác $AKM$ và $AE\cdot AK+BI\cdot BA=4R^2$.
+c) Tính độ dài đoạn thẳng $OI$ theo $R$ khi chu vi tam giác $MIO$ đạt giá trị lớn nhất.
+
+=== l194290 | B1
+Trên nửa đường tròn tâm $O$ đường kính $AB=2R$, lấy điểm $C$ ($C$ khác $A$ và $B$), từ $C$ kẻ $CH$ vuông góc với $AB$ ($H$ thuộc $AB$). Gọi $D$ là điểm bất kì trên đoạn $CH$ ($D$ khác $C$ và $H$), đường thẳng $AD$ cắt nửa đường tròn đã cho tại điểm thứ hai $E$.
+a) Chứng minh bốn điểm $B$, $H$, $D$, $E$ nằm trên một đường tròn.
+b) Chứng minh tam giác $ADH$ đồng dạng với tam giác $ABE$ và tính theo $R$ giá trị của biểu thức $AD\cdot AE+BH\cdot BA$.
+c) Khi điểm $C$ di động trên nửa đường tròn đã cho, $C$ khác $A$ và $\widehat{AOC}<90^\circ$, tính giá trị nhỏ nhất của $T=\dfrac{1}{CH+R}+\dfrac{1}{HB}$ theo $R$.
+
+=== l186377 | B3
+Cho đường tròn $(O)$, đường kính $AB$. Trên đoạn thẳng $OB$ lấy điểm $M$ bất kì ($M$ không trùng với $O$ và $B$). Gọi $H$ là trung điểm của đoạn thẳng $AM$. Qua $H$ kẻ dây cung $CD$ vuông góc với $AM$. Kẻ $ME$ vuông góc với $BC$ tại $E$.
+a) Chứng minh $MHCE$ là tứ giác nội tiếp.
+b) Chứng minh tứ giác $ACMD$ là hình thoi và ba điểm $E$, $M$, $D$ thẳng hàng.
+
+=== v26 | B1
+Cho nửa đường tròn tâm $O$, đường kính $AB$. Trên nửa đường tròn $(O)$ lấy điểm $C$ sao cho $CA<CB$, kẻ $CD$ vuông góc với $AB$, $D$ thuộc $AB$. Gọi $F$ là một điểm trên đoạn $CD$ ($F$ khác $C$ và $D$), tia $AF$ cắt nửa đường tròn $(O)$ tại $E$.
+a) Chứng minh tứ giác $DFEB$ là tứ giác nội tiếp.
+b) Gọi $M$, $N$ lần lượt là chân đường vuông góc kẻ từ $O$ xuống $AE$ và $BF$; $H$ là giao điểm của $BE$ và $DF$; $I$ là trung điểm của $HF$. Chứng minh $OI$ đi qua trung điểm của $MN$.
+
+=== v33 | B1
+Cho đường tròn tâm $O$, đường kính $AB$. Gọi $H$ là trung điểm của đoạn thẳng $AO$, dây cung $MN$ vuông góc với $AO$ tại $H$.
+a) Chứng minh $MA=MO$ và tam giác $AMO$ đều.
+b) Trên tia $OA$ lấy điểm $C$ sao cho $A$ là trung điểm của đoạn thẳng $OC$. Qua $C$ vẽ đường thẳng cắt đoạn thẳng $MH$ tại $K$ ($K$ khác hai điểm $M$ và $H$), cắt đường tròn đã cho tại hai điểm $E$, $F$ ($E$ nằm giữa $C$ và $F$). Gọi $I$ là trung điểm của đoạn thẳng $EF$. Chứng minh tứ giác $CMIO$ nội tiếp và $CM^2=CI\cdot CK$.
+
+=== v54 | B1
+Cho đường tròn $(O)$ đường kính $AB=2R$, $C$ là trung điểm của đoạn $OA$ và dây $MN$ vuông góc với $OA$ tại $C$. Gọi $K$ là điểm tùy ý trên cung nhỏ $MB$, $H$ là giao điểm của $AK$ và $MN$.
+a) Chứng minh tứ giác $BCHK$ nội tiếp.
+b) Chứng minh $AK\cdot AH=AC\cdot AB$ và $AMON$ là hình thoi.
+c) Trên $KN$ lấy $I$ sao cho $KI=KM$. Chứng minh $NI=KB$ và tìm vị trí điểm $K$ để chu vi tam giác $MKB$ lớn nhất.

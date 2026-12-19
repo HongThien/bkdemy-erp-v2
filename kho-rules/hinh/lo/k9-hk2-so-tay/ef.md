@@ -171,7 +171,7 @@ Bước 1: $GM=GN=GC=GH$
 - $\widehat{CNH}=90^\circ$ ($HN\perp BC$) $\Rightarrow GN=\dfrac{CH}{2}$ (trung tuyến ứng với cạnh huyền)
 Bước 2: $CMHN$ là hình chữ nhật
 - $\widehat{ACB}=90^\circ$ (góc nội tiếp chắn nửa đường tròn), $\widehat{CMH}=\widehat{CNH}=90^\circ$
-- $\Rightarrow\widehat{MHN}=360^\circ-3\cdot90^\circ=90^\circ$ (tổng bốn góc của tứ giác)
+- $\Rightarrow\widehat{MHN}=360^\circ-3\cdot90^\circ$ $=90^\circ$ (tổng bốn góc của tứ giác)
 - $CMHN$ có bốn góc vuông $\Rightarrow CMHN$ là hình chữ nhật $\Rightarrow MN=CH$, $G$ là trung điểm của $MN$
 Vậy $C, M, H, N\in(G)$, $MN$ là đường kính của $(G)$.
 
@@ -432,7 +432,7 @@ Bước 1: $\widehat{PXY}=\widehat{PBY}$
 Bước 2: $\widehat{PXZ}=180^\circ-\widehat{PCZ}$
 - $PXCZ$ nội tiếp (câu @E3.5), $X$ và $C$ ở hai phía của $PZ$ $\Rightarrow\widehat{PXZ}+\widehat{PCZ}=180^\circ$ (tứ giác nội tiếp)
 Bước 3: Thẳng hàng
-- $\widehat{PBY}=\widehat{PCZ}$ (câu @E3.6) $\Rightarrow\widehat{PXY}+\widehat{PXZ}=\widehat{PBY}+180^\circ-\widehat{PCZ}=180^\circ$
+- $\widehat{PBY}=\widehat{PCZ}$ (câu @E3.6) $\Rightarrow\widehat{PXY}+\widehat{PXZ}=\widehat{PBY}+180^\circ-\widehat{PCZ}$ $=180^\circ$
 - hai góc kề bù $\Rightarrow Y, X, Z$ thẳng hàng
 Vậy $X, Y, Z$ thẳng hàng.
 
