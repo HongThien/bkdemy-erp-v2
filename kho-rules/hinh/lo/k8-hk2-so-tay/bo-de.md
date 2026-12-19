@@ -76,13 +76,13 @@ Khi đó AD là tia phân giác của ∠BAC.
 ##VD Chứng minh
 Chứng minh AD là tia phân giác của ∠BAC.
 Bài giải:
-Gọi K là giao điểm của BC và tia phân giác của ∠BAC.
-Bước 1: KB/KC = DB/DC
-- AK là phân giác ⇒ KB/KC = AB/AC
-- DB/DC = AB/AC ⇒ KB/KC = DB/DC
-Bước 2: K trùng với D
-- KB/KC = DB/DC ⇒ KB/BC = DB/BC ⇒ KB = DB
-- K và D cùng thuộc đoạn BC ⇒ K trùng với D
+Gọi D' là giao điểm của BC và tia phân giác của ∠BAC.
+Bước 1: D'B/D'C = DB/DC
+- AD' là phân giác ⇒ D'B/D'C = AB/AC
+- DB/DC = AB/AC ⇒ D'B/D'C = DB/DC
+Bước 2: D' trùng với D
+- D'B/D'C = DB/DC ⇒ D'B/BC = DB/BC ⇒ D'B = DB
+- D' và D cùng thuộc đoạn BC ⇒ D' trùng với D
 Vậy AD là tia phân giác của ∠BAC.
 
 ### 3.4. Cặp trung điểm
@@ -117,10 +117,10 @@ Khi đó A, K, M thẳng hàng.
 ##VD Chứng minh
 Chứng minh A, K, M thẳng hàng.
 Bài giải:
-Gọi T là giao điểm của AM và DE.
-Bước 1: T trùng với K
-- DE ∥ BC, MB = MC ⇒ T là trung điểm của DE (bổ đề 5)
-- K cũng là trung điểm của DE ⇒ T trùng với K
+Gọi K' là giao điểm của AM và DE.
+Bước 1: K' trùng với K
+- DE ∥ BC, MB = MC ⇒ K' là trung điểm của DE (bổ đề 5)
+- K cũng là trung điểm của DE ⇒ K' trùng với K
 Vậy K thuộc AM, tức A, K, M thẳng hàng.
 
 ### 3.5. Hình thang

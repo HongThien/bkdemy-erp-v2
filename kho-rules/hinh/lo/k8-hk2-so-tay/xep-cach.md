@@ -5,12 +5,13 @@ Xếp theo lập luận cuối cùng đưa ra kết luận. Ý chỉ hỏi "tứ
 Cách bổ sung về sau (Thùy): giải bài mới, ý nào không xếp được vào cách nào thì đó là cách mới ⇒ thêm vào mục 4.1, 4.2, 4.3 của sổ tay.
 
 ## Thẳng hàng, đồng quy: 26 ý
-- Cộng góc, 11: c12-1.3, q04-10.4, q07-15.3, q14-7.3, q15-3.4, q01-4.4, d09-4.4, t03-2.3, t02-2.3, w02.3, e10.3
+- Cộng góc, 10: c12-1.3, q04-10.4, q07-15.3, q14-7.3, q15-3.4, q01-4.4, d09-4.4, t02-2.3, w02.3, e10.3
 - Hai đường chéo hình bình hành, 5: c09-1.3, q07-8.3, d11-1.4, g16-4.3, e12.3
 - Tiên đề Euclid, 4: d11-3.4, d12-3.3, t03-15.3, t02-16.3
 - Cùng đường trung trực, 2: c15-1.3, t03-1.2
-- Ba đường trong tam giác, 2: q09-1.3 (đường cao), t03-17.3 (trọng tâm)
-- Trung điểm hai đoạn song song, 2: q10-1.3, g17-5.3
+- Ba đường trong tam giác, 1: t03-17.3 (trọng tâm)
+- Hai góc trùng nhau, 3: q09-1.3, t03-2.3, q10-1.3 (bài này làm theo cách 7 cũng được)
+- Chuyển thành bài toán khác (gọi I', chứng minh I' trùng I), 1: g17-5.3 (trung điểm của hai đoạn song song là bài toán, không phải phương pháp)
 
 ## Vuông góc: 40 ý
 - Trực tâm, 14: c07-1.3, q04-1.4, q04-5.3, q08-1.4, q09-2.3, g06-1.3, d02-2.4, g14-1.3, t03-9.2, t01-1.3, t01-2.3, t02-6.3, e01.4, q11-6.1

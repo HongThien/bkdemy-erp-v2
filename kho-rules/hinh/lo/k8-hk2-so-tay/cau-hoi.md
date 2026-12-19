@@ -2,7 +2,7 @@
 
 ### 4.1. Đề hỏi ba điểm thẳng hàng
 
-##TC Sáu cách chứng minh
+##TC Bảy cách chứng minh
 @@ Hình | Cách làm
 @@ th-1 | Cách 1. Cùng một đường
 Khi đề có :: ba điểm cách đều B và C, hoặc cùng nằm trên một tia phân giác
@@ -19,20 +19,43 @@ Câu :: H1 câu 5
 @@ th-4 | Cách 4. Ba đường trong tam giác
 Khi đề có :: giao điểm của hai trung tuyến, hai đường cao hoặc hai phân giác
 Viết :: BN và CP là trung tuyến cắt nhau tại G ⇒ G là trọng tâm ⇒ trung tuyến AM đi qua G ⇒ A, G, M thẳng hàng
-Câu :: ví dụ ngay sau bảng
+Câu :: ví dụ 2 sau bảng
 @@ th-5 | Cách 5. Hai đường chéo của hình bình hành
 Khi đề có :: một hình bình hành và trung điểm của một đường chéo
 Viết :: ABCD là hình bình hành, O là trung điểm của AC ⇒ O là trung điểm của BD ⇒ B, O, D thẳng hàng
 Câu :: E3 câu 1
-@@ th-6 | Cách 6. Trung điểm của hai đoạn song song
-Khi đề có :: DE ∥ BC, trung điểm của DE và trung điểm của BC
-Viết :: Gọi T là giao điểm của AM và DE ⇒ T là trung điểm của DE ⇒ T trùng với K ⇒ A, K, M thẳng hàng (bổ đề 6)
-Câu :: bổ đề 6, bổ đề 7
+@@ th-6 | Cách 6. Hai góc trùng nhau
+Khi đề có :: góc bằng nhau lấy từ tam giác đồng dạng, hoặc tia phân giác
+Viết :: ∠BAI = ∠BAM, I và M cùng phía đối với AB ⇒ hai tia AI và AM trùng nhau ⇒ A, I, M thẳng hàng
+Câu :: ví dụ 1 sau bảng · E2 câu 5 (cách hỏi khác)
+@@ th-7 | Cách 7. Chuyển thành bài toán khác
+Khi đề có :: I là điểm đã biết trên một đoạn thẳng: trung điểm, chân đường vuông góc, chân đường phân giác
+Đề hỏi :: A, I, M thẳng hàng, với I là trung điểm của DE
+Đổi thành :: gọi I' là giao điểm của AM và DE, chứng minh I' là trung điểm của DE
+Viết :: I'D = I'E ⇒ I' trùng với I ⇒ A, I, M thẳng hàng
+Câu :: bổ đề 6
 @@
+
+[HÌNH: lt-18]
+
+##VD Ví dụ 1: hai góc trùng nhau
+Cho △ABC, D thuộc AB, E thuộc AC, DE ∥ BC. Gọi I là trung điểm của DE, M là trung điểm của BC. Chứng minh A, I, M thẳng hàng.
+Bài giải:
+Bước 1: △ADI ∽ △ABM
+- DE ∥ BC ⇒ △ADE ∽ △ABC ⇒ AD/AB = DE/BC
+- DE = 2·DI, BC = 2·BM ⇒ AD/AB = DI/BM
+- ∠ADI = ∠ABM (đồng vị) ⇒ △ADI ∽ △ABM (c.g.c)
+Bước 2: Hai tia AI và AM trùng nhau
+- △ADI ∽ △ABM ⇒ ∠BAI = ∠BAM
+- I và M cùng phía đối với AB ⇒ hai tia AI và AM trùng nhau
+Vậy A, I, M thẳng hàng.
+
+##CY Cùng bài này làm theo cách 7
+Gọi I' là giao điểm của AM và DE, chứng minh I' là trung điểm của DE rồi suy ra I' trùng với I. Lời giải đầy đủ ở bổ đề 6.
 
 [HÌNH: lt-3]
 
-##VD Ví dụ: dùng trọng tâm
+##VD Ví dụ 2: dùng trọng tâm
 Cho △ABC, D là trung điểm của BC, N là trung điểm của AC, AD cắt BN tại G. Gọi O là trung điểm của DN. Chứng minh C, O, G thẳng hàng.
 Bài giải:
 Gọi P là giao điểm của CO và AB.
@@ -47,7 +70,7 @@ Bước 2: CP đi qua G
 Vậy C, O, G thẳng hàng.
 
 ##CY Ba đường thẳng đồng quy
-Gọi J là giao điểm của hai đường, rồi chứng minh đường thứ ba đi qua J bằng một trong sáu cách trên (H3 câu 4).
+Gọi J là giao điểm của hai đường, rồi chứng minh đường thứ ba đi qua J bằng một trong bảy cách trên (H3 câu 4).
 
 ### 4.2. Đề hỏi hai đường thẳng vuông góc
 

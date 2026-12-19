@@ -22,6 +22,7 @@ bai('lt', { ...P, D, E, M }, T, [
   ['#ABC', V], ['#ABC #MNP', W, S2],
   ['-BE !CD #EBC #\'DBC', { D: F, E: E1 }, { d: 'D:150 E:40' }],
   ['-AH #HAC #\'ABC', { A: [9, 12], B: [0, 0], C: [25, 0], H: [9, 0] }, { d: 'H:-90' }],
+  ['-DE !AM -AI |BM |MC 2|ID 2|IE <\'ABM/34', { I: mid(D, E) }, { d: 'I:35 M:-90 D:150 E:40' }],
 ])
 const A2 = tren(A, B, 0.4), O10 = { I: [4.4, 3], A: [1.4, 5.2] }, K = mid(D, E), tp = (a, b, k) => tren(a, b, k), DH = chan(A, B, C)
 // bd-10: I, A, C, B, D với IA·IC = IB·ID mà không có cặp cạnh nào song song
@@ -35,9 +36,9 @@ bai('bd', { ...P, D, E, M, K }, T, [
   ['-AD -DE <ABD/24 <ADE/28 <\'DAE/24 |\'EA |\'ED', { D: pD, E: giao(pD, ss(pD, A, B), A, C) }, { d: 'D:-90 E:40' }],
   ['-AM ~MD ~BD ~CD #ABC |BM |MC 2|AM 2|MD', { ...V, M: [5, 0], D: dx(V.A, [5, 0]) }, { d: 'M:30 D:-90', cao: 300 }],
   ['-AM |BM |MC |AM <\'BAM/24 <\'AMB/24 2<\'CAM/30 2<\'ACM/20', { ...V, M: [5, 0] }, { d: 'M:-90' }],
-  ['-AD <\'ABD/24 <\'ADC/28', { D: pD, K: pD }, { d: 'D:-90' }],
+  ['-AD <\'ABD/24 <\'ADC/28', { D: pD, K: pD }, { d: 'D:-90', ten: { D: "D ≡ D'" } }],
   ['-AM -DE |BM |MC 2|\'KD 2|\'KE', {}, { d: 'K:40 M:-90 D:150 E:40' }],
-  ['!AM -DE |BM |MC 2|KD 2|KE', {}, { d: 'K:40 M:-90 D:150 E:40' }],
+  ['!AM -DE |BM |MC 2|KD 2|KE', {}, { d: 'K:-35 M:-90 D:150 E:40', ten: { K: ["K ≡ K'", 5, 24] } }],
   ['=AB =BC =CD =DA -AC -BD -AI -BI -IN |\'AM |\'MB 2|\'ND 2|\'NC', { ...ht, I: It, O: Ot, M: mid(ht.A, ht.B), N: mid(ht.C, ht.D) }, { nen: '.O', md: { A: 160, B: 20, C: -45, D: 225 }, d: 'I:90 M:50 N:-90 O:0', cao: 300 }],
   ['-AM @BAM <ABM/24 <CAB/30 !BA', { M: Mm }, { d: 'M:-90' }],
   ['-AM @BAM <\'ABM/24 <\'CAB/30', { M: Mm }, { d: 'M:-90' }],
@@ -65,7 +66,8 @@ bai('th', {}, '', [
   ['=BC -AB -AC !DE', { ...day, A: [2.8, 3], D: [-0.4, 3], E: [7.2, 3] }, nho('D:90 E:90')],
   ['=AB =BC =CA -BN -CP !AM |AP |PB 2|AN 2|NC 3|BM 3|MC', { ...t1, N: mid(t1.A, t1.C), P: mid(t1.A, t1.B), M: [3.5, 0], G: [9.4 / 3, 1.4] }, { ...nho('N:40 P:150 M:-90 G:20'), nen: '.G' }],
   ['=AB =BC =CD =DA -AC !BD |OA |OC', bh, { ...nho('O:90'), md: h4 }],
-  ['=AB =BC =CA -DE !AM |BM |MC 2|KD 2|KE', { ...t1, D: tren(t1.A, t1.B, 0.5), E: tren(t1.A, t1.C, 0.5), K: mid(tren(t1.A, t1.B, 0.5), tren(t1.A, t1.C, 0.5)), M: [3.5, 0], T: mid(tren(t1.A, t1.B, 0.5), tren(t1.A, t1.C, 0.5)) }, nho('D:150 E:40 K:30 M:-90')],
+  ['=AB -BI -BM !AM <\'ABM/30', { B: [0, 0], A: [1.2, 4], M: [7.4, 1.2], I: tren([1.2, 4], [7.4, 1.2], 0.5) }, nho('A:90 B:200 I:60 M:0')],
+  ['=AB =BC =CA -DE !AM |BM |MC 2|ID 2|IE', { ...t1, D: tren(t1.A, t1.B, 0.5), E: tren(t1.A, t1.C, 0.5), I: mid(tren(t1.A, t1.B, 0.5), tren(t1.A, t1.C, 0.5)), M: [3.5, 0] }, nho('D:150 E:40 I:-35 M:-90', { ten: { I: ["I ≡ I'", 5, 25] } })],
 ])
 const tE = chan(t1.B, t1.A, t1.C), tF = chan(t1.C, t1.A, t1.B), tH = giao(t1.B, tE, t1.C, tF), v3 = { A: [2.52, 3.36], ...day }, pM = [3, 0], gM = Math.atan2(3.6, -0.8) / 2, gN = (Math.atan2(3.6, -0.8) + Math.PI) / 2
 bai('vg', {}, '', [

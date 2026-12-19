@@ -14,7 +14,7 @@ export const bai = (ma, P0, nen, ds) => ds.forEach(([s, them = {}, o = {}], i) =
   const tk = `${o.nen ?? nen} ${s}`.trim().split(/\s+/).map((x) => { const m = x.match(/^(\d?)([=\-!~#<|@%.])('?)([A-Z]+)(?:\/(\d+))?$/); if (!m) throw new Error(`${id}: mã lạ ${x}`); return { n: +(m[1] || 1), k: m[2], m: m[3] ? DO : XANH, p: m[4], r: +(m[5] ?? 0) } })
   const ten = [...new Set(tk.map((t) => t.p).join(''))], P = {}
   for (const t of ten) { if (!P1[t]) throw new Error(`${id}: thiếu điểm ${t}`); P[t] = P1[t] }
-  VE[id] = { ten: new Set(ten.filter((t) => t !== 'X')), doan: tk.filter((t) => '=-!~'.includes(t.k)).map((t) => [P[t.p[0]], P[t.p[1]]]), P: P1 } // X = điểm phụ để kẻ góc vuông, không ghi tên
+  VE[id] = { ten: new Set([...ten, ...Object.values(o.ten ?? {}).map((x) => [x].flat()[0]).join('').replace(/[^A-Z]/g, '')].filter((t) => t !== 'X')), doan: tk.filter((t) => '=-!~'.includes(t.k)).map((t) => [P[t.p[0]], P[t.p[1]]]), P: P1 } // X = điểm phụ để kẻ góc vuông, không ghi tên
   const b = ve(P, { cao: o.cao ?? 270, rong: 290 }), q = (t) => [...t.p].map((x) => P[x])
   const L = (k) => tk.filter((t) => t.k === k)
   L('@').forEach((t) => b.vung(q(t), LAM)); L('%').forEach((t) => b.vung(q(t), HONG))
@@ -27,19 +27,20 @@ export const bai = (ma, P0, nen, ds) => ds.forEach(([s, them = {}, o = {}], i) =
   L('|').forEach((t) => { const [x, y] = q(t), g = d(x, y), z = t.n + t.m; b.gach(x, y, t.n, t.m); if (nhomD[z] != null && !gan(nhomD[z], g)) loi.push(`${id}: đoạn ${t.p} đánh dấu bằng nhau nhưng ${g.toFixed(3)} ≠ ${nhomD[z].toFixed(3)}`); nhomD[z] = g })
   const md = { A: 90, B: 200, C: -20, ...(o.md ?? {}) }; for (const x of (o.d ?? '').split(' ').filter(Boolean)) { const [t, g] = x.split(':'); md[t] = g }
   HINH[id] = b.diem(ten.filter((t) => t !== 'X').map((t) => md[t] != null ? `${t}:${md[t]}` : t).join(' ')).xong()
+  for (const [t, moi] of Object.entries(o.ten ?? {})) { const [chuMoi, dx = 0, dy = 0] = [moi].flat(); HINH[id] = HINH[id].replace(new RegExp(`x="([\\d.]+)" y="([\\d.]+)"([^>]*)>${t}</text>`), (m, x, y, k) => `x="${+x + dx}" y="${+y + dy}"${k}>${chuMoi}</text>`) } // hai điểm trùng nhau: ghi cả hai tên, vd I ≡ I'
 })
 
 // ── (2) Chữ thường → công thức
 const MU = { '²': '^2', '³': '^3', '⁴': '^4' }, OP = /^[=+−·/∽∥⊥≤≥<>∈⇒≠-]+$/
-const laToan = (w) => /^[(]*[△∠½\dA-Z√(][△∠½\dA-Z√²³⁴°·/+−=().]*[.,;:)]*$/.test(w) || OP.test(w)
-const TD = '(?:S_\\{[A-Z]+\\}|\\\\widehat\\{[A-Z]+\\}|[A-Z]+(?:\\^\\d)?|\\d+(?:\\{,\\}\\d+)?(?:\\^\\d)?|\\([^()]*\\)(?:\\^\\d)?)'
+const laToan = (w) => /^[(]*[△∠½\dA-Z√(][△∠½\dA-Z√²³⁴°·/+−=().']*[.,;:)]*$/.test(w) || OP.test(w)
+const TD = '(?:S_\\{[A-Z]+\\}|\\\\widehat\\{[A-Z]+\\}|(?:[A-Z]\'?)+(?:\\^\\d)?|\\d+(?:\\{,\\}\\d+)?(?:\\^\\d)?|\\([^()]*\\)(?:\\^\\d)?)'
 const ct = (x) => {
   let y = x.replace(/(\d)\.(\d)/g, '$1{,}$2').replace(/S\(([A-Z]+)\)/g, 'S_{$1}').replace(/∠([A-Z]+)/g, '\\widehat{$1}').replace(/[²³⁴]/g, (c) => MU[c]).replace(/½/g, '\\dfrac12 ')
   const bo = (s) => /^\([^()]*\)$/.test(s) ? s.slice(1, -1) : s
   for (let i = 0; i < 4; i++) y = y.replace(new RegExp(`(${TD})/(${TD})`, 'g'), (m, a, b) => `\\dfrac{${bo(a)}}{${bo(b)}}`)
   if (y.includes('/')) loi.push('phân số chưa đổi: ' + x)
   y = y.replace(/\(([^()]*\\dfrac[^()]*)\)/g, '\\left($1\\right)')
-  return '$' + y.replace(/√(\d+|[A-Z]+)/g, '\\sqrt{$1}').replace(/⇒\s*/g, '\\Rightarrow ').replace(/△/g, '\\triangle ').replace(/∽/g, '\\backsim ').replace(/∥/g, '\\parallel ').replace(/⊥/g, '\\perp ').replace(/·/g, '\\cdot ').replace(/−/g, '-').replace(/≤/g, '\\le ').replace(/≥/g, '\\ge ').replace(/∈/g, '\\in ').replace(/≠/g, '\\ne ').replace(/°/g, '^\\circ ').trim() + '$'
+  return '$' + y.replace(/(?<=[A-Z])'/g, "\\text{'}").replace(/√(\d+|[A-Z]+)/g, '\\sqrt{$1}').replace(/⇒\s*/g, '\\Rightarrow ').replace(/△/g, '\\triangle ').replace(/∽/g, '\\backsim ').replace(/∥/g, '\\parallel ').replace(/⊥/g, '\\perp ').replace(/·/g, '\\cdot ').replace(/−/g, '-').replace(/≤/g, '\\le ').replace(/≥/g, '\\ge ').replace(/∈/g, '\\in ').replace(/≠/g, '\\ne ').replace(/°/g, '^\\circ ').trim() + '$'
 }
 export const chu = (dong) => {
   if (/^(##|\[)/.test(dong)) return dong
@@ -67,7 +68,9 @@ const tinh = (bt, P) => {
   return Function('P', 'd', 'goc', 'dt', `return ${s}`)(P, d, goc, dt)
 }
 const gocD = (a, b, c, e) => { const u = [b[0] - a[0], b[1] - a[1]], v = [e[0] - c[0], e[1] - c[1]], n = Math.hypot(...u) * Math.hypot(...v); return [(u[0] * v[1] - u[1] * v[0]) / n, (u[0] * v[0] + u[1] * v[1]) / n] }
+const boPhay = (dong) => dong.map((x) => x.replace(/(?<=[A-Z])'/g, '')) // I' trùng I nên thử số như I
 export const thuLoi = (id, dong) => {
+  dong = boPhay(dong)
   const P = DIEM[id]; if (!P) { loi.push(`${id}: chưa có hình`); return }
   for (const cau of dong) {
     const nhom = []; let g = []; const w = cau.replace(/^(- |Bước \d+: )/, '').split(/ +/)
@@ -90,7 +93,7 @@ export const thuLoi = (id, dong) => {
 // (4) Điểm và đoạn mà câu hỏi + lời giải nhắc tới nhưng hình không có
 const tren_ = (p, [a, b]) => Math.abs(d(a, p) + d(p, b) - d(a, b)) < 1e-6
 export const soHinh = (id, dong) => {
-  const v = VE[id]; if (!v) return []; const x = dong.join(' ').replace(/Bước|Câu|Trong|Thalès|Pythagore|Biết|Gọi|Kẻ|Chu vi/g, ''), thieu = []
+  const v = VE[id]; if (!v) return []; const x = boPhay(dong).join(' ').replace(/Bước|Câu|Trong|Thalès|Pythagore|Biết|Gọi|Kẻ|Chu vi/g, ''), thieu = []
   const hoa = [...x.matchAll(/(?<![A-Za-zÀ-ỹ])[A-Z]+(?![a-zà-ỹ])/g)].map((m) => m[0]), diem = new Set(hoa.join('').replace(/[^A-Z]/g, ''))
   for (const c of hoa.filter((c) => /^[A-I]$/.test(c))) if (!v.P[c]) diem.delete(c)
   for (const c of diem) if (v.P[c] ? !v.ten.has(c) : c !== 'S') thieu.push(c)
