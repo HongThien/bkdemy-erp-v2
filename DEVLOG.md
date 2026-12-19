@@ -85658,3 +85658,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Kiểm:** máy tính lại từ số liệu của đề 130/130 đáp số đúng; 0 công thức lỗi, 0 dòng tràn; xem từng trang bản in và bản điện thoại.
 - **Đề sai trong kho, không dùng làm mẫu:** `HHC025240` (lều đáy 4,5 m, trung đoạn 2 m: trung đoạn ngắn hơn nửa cạnh đáy, không có hình chóp như vậy). Chưa sửa trong kho.
 - **Thiếu câu đề:** diện tích xung quanh và diện tích toàn phần hình chóp tứ giác đều chưa có câu đề Hà Nội dùng được, sổ dùng 3 ví dụ tự soạn.
+
+### 19/12 — Sách bài tập Đại 7 HK2: dựng xong bản chờ duyệt (chưa ghi DB)
+- **Thùy:** "Duyệt sổ tay" ⇒ bước 5 xong, làm bước 6. Trang: `reports/sach-bai-tap-dai-7-hk2.html` (nút Bản duyệt / Bản học sinh).
+- **Làm:** 523 bài đề Hà Nội từ 2023–2024, xếp theo 91 dạng của sổ tay (Phần 1: 149 · Phần 2: 269 · Phần 3: 78 · Phần 4: 27), trong đó 24 bài tổng hợp, 199 câu trắc nghiệm, 17 biểu đồ vẽ lại bằng code. Tệp ở `kho-rules/dai/lo/k7-hk2-sach-bai-tap/`: `dang-so.mjs` nối câu kho với dạng của sổ · `chon.mjs` câu đã chọn · `sua.mjs` bảng và biểu đồ kẻ lại · `chuan.mjs` sửa chữ nhỏ · `xem.mjs` dựng trang và tự kiểm.
+- **Thiếu câu:** dạng 1.2.4 không có câu Hà Nội nào (Thùy đã duyệt là bước đệm) nên không có bài. 2.9.3, 2.12.4, 3.3.7, 3.4.3 chỉ có một câu và câu đó đã là câu mẫu, sách in lại. 15 dạng khác chỉ có 1 hoặc 2 bài.
+- **Kiểm:** 0 trùng câu, 0 câu nghi, 0 công thức lỗi, không tràn ở 900, 760 và 375 px. Đáp số mới nhẩm tay khi chọn, chưa kiểm bằng máy (bước 8 giải đủ).
+- **Câu đề sai trong kho, không dùng, chưa sửa:** 5779 · gt24-036 · 3377 · 3085 · tc23dc-070 · 2950 có hai đáp số (tỉ số chung bằng 1 hoặc −1) · 5794 gán nhầm dạng, đúng là 3.3.3 rút thẻ.
