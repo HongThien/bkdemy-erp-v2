@@ -1,6 +1,6 @@
-# PHẦN 2. BỔ ĐỀ
+# PHẦN 3. BỔ ĐỀ HÌNH HỌC
 
-### 2.1. Bổ đề 1 — Tam giác cân trong tam giác cân thì hai đáy song song
+### 3.1. Bổ đề 1 — Tam giác cân trong tam giác cân thì hai đáy song song
 
 [HÌNH: bd-1a]
 
@@ -43,7 +43,7 @@ Vậy $DE\parallel BC$.
 Trường hợp 1: câu @A4.3, @A6.2, @A7.4, @B2.3, @D2.1, @D2.3, @G2.4.
 Trường hợp 2: câu @E1.6.
 
-### 2.2. Bổ đề 2 — Hai điểm cách đều hai đầu đoạn thẳng thì nối thành đường trung trực
+### 3.2. Bổ đề 2 — Hai điểm cách đều hai đầu đoạn thẳng thì nối thành đường trung trực
 
 [HÌNH: bd-2]
 
@@ -71,7 +71,7 @@ Vậy $M$ thuộc đường trung trực của $AB$.
 ##NX Bài tập áp dụng
 Câu @A1.3, @B1.2, @C1.2.
 
-### 2.3. Bổ đề 3 — Bốn đường trùng nhau trong tam giác cân
+### 3.3. Bổ đề 3 — Bốn đường trùng nhau trong tam giác cân
 
 [HÌNH: bd-3]
 
@@ -151,7 +151,7 @@ Vậy $\triangle ABC$ cân tại $A$.
 ##NX Bài tập áp dụng
 Câu @A3.1, @A7.2, @B4.2.
 
-### 2.4. Bổ đề 4 — Điểm trên tia phân giác cách đều hai cạnh
+### 3.4. Bổ đề 4 — Điểm trên tia phân giác cách đều hai cạnh
 
 [HÌNH: bd-4]
 
@@ -191,7 +191,7 @@ Vậy $OM$ là tia phân giác của $\widehat{xOy}$.
 ##NX Bài tập áp dụng
 Câu @B1.1, @B1.2, @C2.1, @C2.2.
 
-### 2.5. Bổ đề 5 — Kéo dài trung tuyến một đoạn bằng chính nó
+### 3.5. Bổ đề 5 — Kéo dài trung tuyến một đoạn bằng chính nó
 
 [HÌNH: bd-5]
 
@@ -217,7 +217,7 @@ Vậy $AB=CD$ và $AB\parallel CD$.
 ##NX Bài tập áp dụng
 Câu @A5.1, @F1.1, @F4.1, @F6.1, @F2.1.
 
-### 2.6. Bổ đề 6 — Trung tuyến ứng với cạnh huyền
+### 3.6. Bổ đề 6 — Trung tuyến ứng với cạnh huyền
 
 [HÌNH: bd-6]
 
@@ -268,7 +268,7 @@ Vậy $\triangle ABC$ vuông tại $A$.
 Chiều thuận: câu @F6.2.
 Chiều ngược: câu @A5.6.
 
-### 2.7. Bổ đề 7 — Tam giác vuông có góc 60°
+### 3.7. Bổ đề 7 — Tam giác vuông có góc 60°
 
 [HÌNH: bd-7]
 

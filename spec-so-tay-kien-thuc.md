@@ -25,6 +25,9 @@
 | **Khung** | Thẻ nội dung trong mục | `##PP` Phương pháp · `##TC` Kiến thức cần nhớ · `##CY` Chú ý · `##NX` Nhận xét · `##VD` Câu (đề + lời giải) |
 
 - **Thứ tự Phần:** Đại cơ bản → Hình cơ bản (nếu có) → Đại nâng cao → Hình nâng cao. Phần Hình nâng cao chia theo **mô hình** (một đề bài gốc, nhiều câu hỏi).
+- **⭐ Sổ tay HÌNH: bốn phần lý thuyết RIÊNG, không lẫn vào nhau** (Thùy 19/12: *"là các phần riêng đừng lẫn lộn… mỗi phần này có đề mục và header nổi bật"*): Phần 1 Kiến thức đã học · Phần 2 Kiến thức mới học · Phần 3 Bổ đề hình học · Phần 4 Các dạng câu hỏi chính · từ Phần 5, mỗi mô hình một Phần. "Cách dùng sổ tay" đứng trước Phần 1. Mỗi phần một dải tiêu đề màu, đề mục con và mục lục cùng màu.
+  - Phần 4 xếp theo câu đề hỏi (thẳng hàng, song song, vuông góc, trung điểm…); mỗi cách một hàng: hình nhỏ · khi đề có · viết · số câu để luyện. Lý thuyết ở Phần 1, 2 không nhắc lại cách chứng minh đã có ở Phần 4.
+  - Máy dùng chung cho mọi khối: `kho-rules/hinh/lo/k8-hk2-so-tay/dau-phan.mjs` (dải màu) và `bang.mjs` (bảng hình – cách làm); khối khác `import`, không chép.
 - **Khung lý thuyết viết ngắn, nhìn là hiểu; trỏ câu để luyện thì dùng khung "Bài tập áp dụng"** — luật ở §5b mục 8, 9 (Thùy 19/12).
 - **Lý thuyết không chứa ví dụ** (`spec-ban-do-toan.md`): ví dụ luôn là khung `##VD` riêng.
 - **Đánh số câu:** khung `##VD` hiện "Câu N". **Đại và Hình đếm RIÊNG** — Phần Hình đầu tiên bắt đầu lại từ Câu 1 (Thùy 06/12; dòng `[ĐẾM CÂU LẠI]` ngay dưới tiêu đề Phần đó). *Thay luật "đếm nối tiếp cả tài liệu" 05/12 ở `spec-builder.md` §7c — ERP chưa theo, xem §7.*

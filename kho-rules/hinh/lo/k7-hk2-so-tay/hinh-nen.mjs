@@ -6,7 +6,6 @@ const R=Math.PI/180
 {const A=[0,2.2],B=[-1.1,0],C=[1.1,0];hinh('lt-can0',{A,B,C},'A B C',{tam:'ABC',gach:['AB AC'],goc:['ABC ACB'],cao:220})}
 {const h=2*Math.tan(40*R),A=[0,2],B=[-h,0],C=[h,0];hinh('lt-can3',{A,B,C},'A B C',{tam:'ABC',gach:['AB AC'],goc:['ABC ACB'],gocDo:['BAC'],soGoc:[['BAC','80°',.5],['ABC','50°',.62],['ACB','50°',.62]],r:20,cao:230})}
 {const B=[-1.2,0],C=[1.2,0],A=[0,1.2*Math.sqrt(3)];hinh('lt-deu',{A,B,C},'A B C',{tam:'ABC',gach:['AB AC BC'],goc:['BAC ABC ACB'],soGoc:[['BAC','60°',.62],['ABC','60°',.62],['ACB','60°',.62]],cao:210})}
-{const A=[0,2.4],B=[-1.2,0],C=[1.2,0],D=giua(A,B,.55),E=giua(A,C,.55);hinh('lt-can2',{A,B,C,D,E},'A B C D E',{tam:'ABC',do:'DE BC',gach:['AD AE'],goc:['ADE AED ABC ACB'],cao:240})}
 // 1.3 thẳng hàng
 {const A=[0,2.6],B=[-1.5,0],C=[1.5,0],D=[0,0],I=[0,1],P={A,B,C,D,I}
  hinh('lt-th1',P,'A B C I D',{doan:'AB AC',do:'AD',gocDo:['BAI CAI'],cao:230,r:24})
