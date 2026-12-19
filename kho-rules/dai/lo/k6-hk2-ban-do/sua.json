@@ -238,5 +238,149 @@
  "g061.8": {
   "dang": "DL-A5.2",
   "vi": "chỉ tính trung bình cộng"
+ },
+ "n22.69": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n28.16": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n30.45": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n31.58": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n19.32": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n19.55": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n20.51": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n21.45": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n21.102": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n21.124": {
+  "dang": "PSX-10",
+  "vi": "tổng dãy cùng cơ số, sổ giao trạm chưa có dạng này"
+ },
+ "n21.16": {
+  "dang": "STP-B3.2",
+  "vi": "nhóm thừa số chung"
+ },
+ "n21.19": {
+  "dang": "STP-B3.1",
+  "vi": "nhóm cặp số hạng"
+ },
+ "n21.20": {
+  "dang": "STP-B3.1",
+  "vi": "nhóm cặp số hạng"
+ },
+ "n34.60": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "n34.61": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "n36.8": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "n36.11": {
+  "dang": "PSX-11",
+  "vi": "đổi đơn vị ra phân số, hỗn số"
+ },
+ "n36.12": {
+  "dang": "PSX-11",
+  "vi": "đổi đơn vị ra phân số, hỗn số"
+ },
+ "n36.13": {
+  "dang": "PSX-11",
+  "vi": "đổi đơn vị ra phân số, hỗn số"
+ },
+ "n36.14": {
+  "dang": "PSX-11",
+  "vi": "đổi đơn vị ra phân số, hỗn số"
+ },
+ "n04.7": {
+  "dang": "PSX-11",
+  "vi": "đổi đơn vị ra phân số, hỗn số"
+ },
+ "B086-02.084": {
+  "dang": "PSX-13",
+  "vi": "cộng thêm 1 vào mỗi phân số"
+ },
+ "n28.45": {
+  "dang": "PSX-13",
+  "vi": "cộng thêm 1 vào mỗi phân số"
+ },
+ "pt001.100": {
+  "dang": "PSX-13",
+  "vi": "cộng thêm 1 vào mỗi phân số"
+ },
+ "pt001.101": {
+  "dang": "PSX-13",
+  "vi": "cộng thêm 1 vào mỗi phân số"
+ },
+ "n17.4": {
+  "dang": "PSX-13",
+  "vi": "cộng thêm 1 vào mỗi phân số"
+ },
+ "n21.66": {
+  "dang": "PSX-13",
+  "vi": "cộng thêm 1 vào mỗi phân số"
+ },
+ "n26.56": {
+  "dang": "PSX-14",
+  "vi": "bội chung của mẫu, ước chung của tử"
+ },
+ "n32.53": {
+  "dang": "PSX-14",
+  "vi": "bội chung của mẫu, ước chung của tử"
+ },
+ "pt001.99": {
+  "dang": "PSX-14",
+  "vi": "bội chung của mẫu, ước chung của tử"
+ },
+ "B081-07.018": {
+  "dang": "PSX-K",
+  "vi": "bài khó không có dạng hợp, Thùy 19/12"
+ },
+ "B082-02.019": {
+  "dang": "PSX-K",
+  "vi": "bài khó không có dạng hợp, Thùy 19/12"
+ },
+ "B082-04.021": {
+  "dang": "PSX-K",
+  "vi": "bài khó không có dạng hợp, Thùy 19/12"
+ },
+ "n35.33": {
+  "dang": "PSX-K",
+  "vi": "bài khó không có dạng hợp, Thùy 19/12"
+ },
+ "n36.42": {
+  "dang": "PSX-K",
+  "vi": "bài khó không có dạng hợp, Thùy 19/12"
+ },
+ "n20.40": {
+  "dang": "PSX-K",
+  "vi": "bài khó không có dạng hợp, Thùy 19/12"
  }
 }

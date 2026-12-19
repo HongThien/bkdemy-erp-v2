@@ -1,0 +1,717 @@
+{
+ "B081-06": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 2 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "B081-07": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B081-08": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B081-09": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 5 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "B081-10": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B081-11": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "B081-12": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 2 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "B082-01": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 1 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "B082-02": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B082-03": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B082-04": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 6 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "B082-05": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 2 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "B082-06": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B082-07": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 2 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "B082-08": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 4 câu xác suất",
+  "bac": 2
+ },
+ "B082-09": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "B082-10": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "B082-11": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 2 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "B082-12": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "B082-13": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 6 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "B085-04": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B085-05": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 6 câu dữ liệu, 9 câu xác suất",
+  "bac": 2
+ },
+ "B085-06": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B085-07": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B085-08": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 8 câu dữ liệu, 7 câu xác suất",
+  "bac": 2
+ },
+ "B086-01": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B086-02": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B086-03": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B086-04": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 7 câu dữ liệu, 4 câu xác suất",
+  "bac": 2
+ },
+ "B086-05": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B086-06": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "B086-07": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 19 câu dữ liệu, 10 câu xác suất",
+  "bac": 2
+ },
+ "B086-08": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 8 câu dữ liệu, 9 câu xác suất",
+  "bac": 2
+ },
+ "n27": {
+  "sach": "Kết nối",
+  "vi": "đề cương liệt kê tên bài đúng sách Kết nối",
+  "bac": 1
+ },
+ "n29": {
+  "sach": "Kết nối",
+  "vi": "đề cương liệt kê tên bài đúng sách Kết nối",
+  "bac": 1
+ },
+ "n34": {
+  "sach": "Cánh Diều",
+  "vi": "đề cương ghi đúng tên chương IV sách Cánh Diều",
+  "bac": 1
+ },
+ "n35": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "n36": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "n37": {
+  "sach": "Kết nối",
+  "vi": "đề cương ghi \"SGK Toán 6 bộ Kết nối tri thức với cuộc sống\"",
+  "bac": 1
+ },
+ "n38": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "n39": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 12 câu dữ liệu, 15 câu xác suất",
+  "bac": 2
+ },
+ "n40": {
+  "sach": "Kết nối",
+  "vi": "đề cương ghi chương VI, VII là phân số, số thập phân",
+  "bac": 1
+ },
+ "g002": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 2 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "g007": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 1 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "g010": {
+  "sach": "Cánh Diều",
+  "vi": "tên đề ghi Cánh Diều",
+  "bac": 1
+ },
+ "g014": {
+  "sach": "Cánh Diều",
+  "vi": "tên đề ghi Cánh Diều",
+  "bac": 1
+ },
+ "g029": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 5 câu dữ liệu, 5 câu xác suất",
+  "bac": 2
+ },
+ "g042": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g046": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g055": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 4 câu dữ liệu, 1 câu xác suất",
+  "bac": 2
+ },
+ "g061": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 5 câu dữ liệu, 4 câu xác suất",
+  "bac": 2
+ },
+ "g075": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 0 câu dữ liệu, 9 câu xác suất",
+  "bac": 2
+ },
+ "g083": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "g092": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 2 câu xác suất",
+  "bac": 2
+ },
+ "g102": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "g107": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 1 câu dữ liệu, 4 câu xác suất",
+  "bac": 2
+ },
+ "g117": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 1 câu xác suất",
+  "bac": 2
+ },
+ "g127": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 3 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "g135": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g147": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g162": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g168": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g181": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g187": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g195": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g200": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g210": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g221": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g228": {
+  "sach": "chưa rõ",
+  "vi": "giữa kì 2 có 3 câu dữ liệu, 0 câu xác suất",
+  "bac": 0
+ },
+ "g233": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g239": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g250": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "g257": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "n01": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 4 câu dữ liệu, 4 câu xác suất",
+  "bac": 2
+ },
+ "n02": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 5 câu dữ liệu, 3 câu xác suất",
+  "bac": 2
+ },
+ "n03": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "n04": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "n05": {
+  "sach": "Cánh Diều",
+  "vi": "giữa kì 2 đã hỏi 5 câu dữ liệu, 4 câu xác suất",
+  "bac": 2
+ },
+ "n06": {
+  "sach": "Kết nối",
+  "vi": "giữa kì 2 chỉ hỏi phân số, số thập phân",
+  "bac": 2
+ },
+ "n07": {
+  "sach": "Kết nối",
+  "vi": "ma trận ghi tên bài đúng sách Kết nối",
+  "bac": 1
+ },
+ "n11": {
+  "sach": "Kết nối",
+  "vi": "ma trận ghi tên chương đúng sách Kết nối",
+  "bac": 1
+ },
+ "n19": {
+  "sach": "Kết nối",
+  "vi": "đề cương ghi chương VI đến IX đúng sách Kết nối",
+  "bac": 1
+ },
+ "n25": {
+  "sach": "Kết nối",
+  "vi": "đề cương ghi chương VI đến IX đúng sách Kết nối",
+  "bac": 1
+ },
+ "c002": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B081-06, B081-12, g002",
+  "bac": 3
+ },
+ "c013": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c017": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c023": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-11, g075",
+  "bac": 3
+ },
+ "c032": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c038": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c050": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: g117",
+  "bac": 3
+ },
+ "c059": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c066": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c080": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: B085-04, g135",
+  "bac": 3
+ },
+ "c089": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c093": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c097": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "m018": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "m031": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "m038": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: B081-07, B082-02, g046",
+  "bac": 3
+ },
+ "n22": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-05, B082-10, n02",
+  "bac": 3
+ },
+ "n23": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n26": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-04, B085-05, n39",
+  "bac": 3
+ },
+ "n28": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: B086-02, B086-05, n38, n19, n25",
+  "bac": 3
+ },
+ "n30": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n31": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-05, B082-10, n02",
+  "bac": 3
+ },
+ "n32": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n33": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c109": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c124": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: g162",
+  "bac": 3
+ },
+ "c129": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: B081-10, B082-03, g168",
+  "bac": 3
+ },
+ "c134": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: g187",
+  "bac": 3
+ },
+ "c139": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c153": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c160": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c165": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "c172": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B086-04, B086-07",
+  "bac": 3
+ },
+ "d011": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: g107",
+  "bac": 3
+ },
+ "d017": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "d146": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: B081-10, B082-03, g168",
+  "bac": 3
+ },
+ "vVH02": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-12, B082-13",
+  "bac": 3
+ },
+ "vLTV02": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "vLS02": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "vPD02": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-11, g075",
+  "bac": 3
+ },
+ "vNL02": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-05, B082-10, n02",
+  "bac": 3
+ },
+ "vPX02": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "vPT02": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "vNBK02": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-08, B085-08, B086-08, n05",
+  "bac": 3
+ },
+ "vNTT02": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "pt001": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "nt001": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-04, B085-05, n39",
+  "bac": 3
+ },
+ "n08": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n09": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-11, g075",
+  "bac": 3
+ },
+ "n10": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n13": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: n04",
+  "bac": 3
+ },
+ "n14": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B082-05, B082-10, n02",
+  "bac": 3
+ },
+ "n15": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n16": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n17": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n41": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ },
+ "n18": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: B085-06, B085-07",
+  "bac": 3
+ },
+ "n24": {
+  "sach": "Kết nối",
+  "vi": "theo tài liệu khác cùng trường: B085-06, B085-07",
+  "bac": 3
+ },
+ "n20": {
+  "sach": "Cánh Diều",
+  "vi": "theo tài liệu khác cùng trường: B086-04, B086-07",
+  "bac": 3
+ },
+ "n21": {
+  "sach": "chưa rõ",
+  "vi": "đề cuối kì, không có chữ ghi sách, chưa có đề khác cùng trường",
+  "bac": 0
+ }
+}

@@ -2,7 +2,7 @@
 // node kho-rules/dai/lo/k6-hk2-loc-trung/loc.mjs
 import fs from 'node:fs'; import { khoaChu, khoaToan, khoaKhuon } from '../../../../scripts/kho/sach/loc-trung.mjs'
 const D = new URL('.', import.meta.url), cau = JSON.parse(fs.readFileSync(new URL('../k6-hk2-nguon/cau.json', D), 'utf8'))
-const gon = s => s.replace(/\\l?dots|\.{3,}|…/g, '…').replace(/\\times|\\cdot/g, '.').replace(/chứng (tỏ|minh)( rằng)?/gi, 'chứng minh').replace(/lý/g, 'lí').replace(/(^|\s)[a-h][.)]\s/g, '$1').replace(/mathbb\{N\}/g, 'N').replace(/\\%/g, '%').replace(/\$?(\d+(?:,\d+)?%)\$?/g, '$1').replace(/(^|[\s])(\d+)\/(\d+)(?=[\s.,])/g, '$1$\\dfrac{$2}{$3}$$')
+const gon = s => s.replace(/\(HS chỉ cần viết câu trả lời\)\s*/g, '').replace(/(^|\s)([A-D])\)\s/g, '$1$2. ').replace(/(các |mỗi |)phân số sau( đây|)/g, 'phân số sau').replace(/\\[dl]?dots\b|\\cdots/g, '…').replace(/,? biết( rằng)?/g, ' biết').replace(/\$(-?\d+)\$/g, '$1').replace(/\\neq/g, '\\ne').replace(/\((Dùng|Cùng) [^)]*[Cc]âu[^)]*\)\s*/g, '').replace(/-\s*\\dfrac\{(\d+)\}/g, '\\dfrac{-$1}').replace(/\\l?dots|\.{3,}|…/g, '…').replace(/\\times|\\cdot/g, '.').replace(/chứng (tỏ|minh)( rằng)?/gi, 'chứng minh').replace(/lý/g, 'lí').replace(/(^|\s)[a-h][.)]\s/g, '$1').replace(/mathbb\{N\}/g, 'N').replace(/\\%/g, '%').replace(/\$?(\d+(?:,\d+)?%)\$?/g, '$1').replace(/(^|[\s])(\d+)\/(\d+)(?=[\s.,])/g, '$1$\\dfrac{$2}{$3}$$')
 const cha = new Map(cau.map(q => [q.id, q.id])), goc = i => { while (cha.get(i) !== i) i = cha.get(i); return i }
 const thuTu = new Map(cau.map((q, i) => [q.id, i])), noi = (a, b) => { a = goc(a); b = goc(b); if (a !== b) thuTu.get(a) < thuTu.get(b) ? cha.set(b, a) : cha.set(a, b) }
 const tn = q => q.kieu === 'trac_nghiem' || q.kieu === 'dung_sai' ? q.kieu : 'tu_lam'

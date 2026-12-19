@@ -1,0 +1,5502 @@
+[
+ {
+  "id": "n21.81",
+  "dan": "An đun nước và đo nhiệt độ của nước tại một số thời điểm sau khi bắt đầu đun được kết quả như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "An đã thu được dữ liệu trên bằng cách nào: quan sát, làm thí nghiệm hay lập bảng hỏi?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm các giá trị không hợp lí (nếu có) trong dữ liệu về nhiệt độ của nước mà An đo được. Giải thích."
+   }
+  ]
+ },
+ {
+  "id": "B086-04.001",
+  "dan": "Thời gian giải Toán (tính bằng phút) của 20 học sinh được ghi lại như sau:\n4; 9; 5; 6; 10; 6; 7; 4; 8; 9;\n8; 9; 6; 8; 9; 5; 7; 6; 5; 10.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đối tượng thống kê là gì? Tiêu chí thống kê là gì?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lập bảng số liệu theo mẫu sau:"
+   }
+  ]
+ },
+ {
+  "id": "B086-04.002",
+  "dan": "Học sinh ghi nhanh số xe máy có trong gia đình của từng bạn trong tổ vào bảng như sau:\n3; 2; 2; 1; 1; 3;\n4; 2; 1; 1; 2; 2.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đối tượng thống kê là gì? Tiêu chí thống kê là gì?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lập bảng số liệu theo mẫu sau:"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.021",
+  "dan": "Thời gian giải Toán (tính bằng phút) của $20$ học sinh được ghi lại như sau:\n$5$; $10$; $4$; $8$; $9$; $6$; $7$; $10$; $8$; $9$\n$7$; $9$; $7$; $8$; $5$; $5$; $8$; $6$; $6$; $10$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đối tượng thống kê là gì? Tiêu chí thống kê là gì?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lập bảng số liệu theo mẫu sau:\nThời gian (phút): $4$; $5$; $6$; $7$; $8$; $9$; $10$\nSố học sinh: ?; ?; ?; ?; ?; ?; ?"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.022",
+  "dan": "Một học sinh ghi nhanh số xe máy có trong gia đình của từng bạn trong tổ vào bảng như sau:\n$2$; $4$; $1$; $1$; $2$; $1$\n$3$; $2$; $2$; $2$; $1$; $3$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đối tượng thống kê là gì? Tiêu chí thống kê là gì?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lập bảng số liệu theo mẫu sau:\nSố xe máy: $1$; $2$; $3$; $4$\nSố gia đình: ?; ?; ?; ?"
+   }
+  ]
+ },
+ {
+  "id": "n34.2",
+  "dan": "Thời gian làm một bài tập Toán (tính bằng phút) của 20 học sinh lớp 6A được ghi lại trong bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy gọi tên bảng dữ liệu trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hãy lập bảng thống kê tương ứng."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hãy cho biết đối tượng thống kê và tiêu chí thống kê."
+   }
+  ]
+ },
+ {
+  "id": "n34.1",
+  "dan": "Bạn Cúc muốn điều tra về các môn thể thao được yêu thích của các bạn trong lớp. Mỗi bạn chỉ nêu một môn thể thao yêu thích nhất và không có ai không tham gia trả lời phiếu điều tra của bạn Cúc. Em hãy giúp Cúc hoàn thành công việc bằng cách điền vào cột số 3 trong bảng rồi trả lời các câu hỏi sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê mà bạn Cúc quan tâm?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Môn thể thao nào được các bạn trong lớp của Cúc yêu thích nhất."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Có bao nhiêu học sinh trong lớp của bạn Cúc?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Có bao nhiêu bạn thích bóng đá hơn bóng chuyền?"
+   }
+  ]
+ },
+ {
+  "id": "g007.14",
+  "dan": "Thống kê số lượng các cỡ áo đã bán của một cửa hàng trong tháng 5 như bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số áo bán được của cửa hàng đó trong tháng 5?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cửa hàng trên nên nhập về nhiều hơn những cỡ áo nào để bán trong tháng tiếp theo?"
+   }
+  ]
+ },
+ {
+  "id": "n02.12",
+  "dan": "Thống kê số lượng các loại giày thể thao nam đã bán của một cửa hàng bán giày trong tháng 5 như bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số giày bán được của cửa hàng đó trong tháng 5?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cửa hàng trên nên nhập về nhiều hơn những cỡ nào để bán trong tháng tiếp theo?"
+   }
+  ]
+ },
+ {
+  "id": "n07.10",
+  "dan": "Khi điều tra về hình thức biểu diễn dự thi văn nghệ ngày 20/11 của các bạn lớp 6A, lớp trưởng thu được bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hình thức biểu diễn diễn kịch được các bạn học sinh lớp 6A chọn nhiều gấp 3 lần hình thức biểu diễn múa."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đa số các bạn học sinh lớp 6A chọn hình thức biểu diễn là hát."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hình thức biểu diễn được các bạn học sinh lớp 6A chọn ít nhất là nhảy."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Hình thức biểu diễn được các bạn học sinh lớp 6A chọn nhiều nhất là diễn kịch."
+   }
+  ]
+ },
+ {
+  "id": "n20.36",
+  "dan": "Điểm kiểm tra môn Toán của học sinh lớp 6A được cho ở bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lớp 6A có bao nhiêu học sinh?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Điểm số nào có số bạn đạt được nhiều nhất? ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số bạn đạt điểm 4 gấp mấy lần số bạn đạt điểm 3?"
+   }
+  ]
+ },
+ {
+  "id": "B082-13.014",
+  "dan": "Biểu đồ tranh ở hình dưới cho biết số ô tô bán được của một cửa hàng trong 4 tháng cuối năm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tháng nào cửa hàng bán được nhiều xe nhất ? Tháng nào cửa hàng bán được ít xe nhất ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tháng 11 cửa hàng bán được nhiều hơn tháng 10 bao nhiêu chiếc xe ?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số xe cửa hàng bán được trong 4 tháng cuối năm ?"
+   }
+  ]
+ },
+ {
+  "id": "B086-04.004",
+  "dan": "Đọc biểu đồ tranh biểu diễn số máy cày của 5 xã và trả lời các câu hỏi sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xã A có bao nhiêu máy cày?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xã nào có ít máy cày nhất? Xã nào có nhiều máy cày nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính chênh lệch số máy cày giữa xã C và xã D."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tổng số máy cày của 5 xã."
+   }
+  ]
+ },
+ {
+  "id": "B086-04.048",
+  "dan": "Biểu đồ tranh dưới đây cho biết về loại quả yêu thích của các bạn học sinh khối 6.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Loại quả nào được các bạn yêu thích nhiều nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Có bao nhiêu bạn yêu thích quả cam?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số bạn yêu thích quả dưa hấu nhiều hơn số bạn yêu thích quả táo là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.024",
+  "dan": "Đọc biểu đồ tranh biểu diễn số máy cày của $5$ xã và trả lời các câu hỏi sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xã D có bao nhiêu máy cày?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xã nào có ít máy cày nhất? Xã nào có nhiều máy cày nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính chênh lệch số máy cày giữa xã A và xã C."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tổng số máy cày của $5$ xã."
+   }
+  ]
+ },
+ {
+  "id": "n27.12",
+  "dan": "Biểu đồ tranh sau đây biểu diễn số sách giáo khoa lớp 6 các môn được bán tại một hiệu sách trong ngày Chủ nhật vừa qua.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đối tượng thống kê và tiêu chí thống kê là gì?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Loại sách nào bán được nhiều nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tổng số cuốn sách bán được trong cả ngày Chủ nhật vừa qua là bao nhiêu cuốn?"
+   }
+  ]
+ },
+ {
+  "id": "n28.50",
+  "dan": "Kết quả trồng cây xanh hưởng ứng phong trào \"Tết trồng cây xuân Quý Mão 2023\" của trường THCS Thành Công được ghi lại trong biểu đồ tranh sau",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số cây mà mỗi khối đã trồng được."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Khối nào trồng được nhiều cây nhất? Khối nào trồng được ít cây nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số cây đã trồng trong phong trào \"Tết trồng cây xuân Quý Mão năm 2023\"."
+   }
+  ]
+ },
+ {
+  "id": "n29.23",
+  "dan": "Biểu đồ tranh sau đây biểu diễn số lượng học sinh lớp 6A sử dụng các phương tiện khác nhau để đi đến trường.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có bao nhiêu học sinh đến trường bằng xe đạp?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lớp 6A có tất cả bao nhiêu học sinh?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lập bảng thống kê số lượng học sinh đến trường bằng các phương tiện."
+   }
+  ]
+ },
+ {
+  "id": "n29.43",
+  "dan": "Cửa hàng hoa quả sạch thống kê số lượng cam bán được trong 4 tháng đầu năm 2022 như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tháng 1 cửa hàng bán được bao nhiêu kg cam?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tháng nào cửa hàng bán được nhiều cam nhất? Và bán được bao nhiêu kg cam?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lập bảng thống kê số kg cam cửa hàng bán được trong bốn tháng đầu năm."
+   }
+  ]
+ },
+ {
+  "id": "n32.40",
+  "dan": "Biểu đồ tranh dưới đây cho biết số lượng bó hoa mỗi loại đã bán được của một cửa hàng trong đợt kỉ niệm ngày Quốc tế phụ nữ 8/3 vừa rồi.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số lượng hoa hồng bán được nhiều hơn số lượng hoa hướng dương là bao nhiêu bó?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Sắp xếp các loại hoa bán được của cửa hàng theo thứ tự tăng dần."
+   }
+  ]
+ },
+ {
+  "id": "n33.78",
+  "dan": "Biểu đồ tranh bên cho biết số vải trắng và số vải xanh bán được trong 4 tuần của tháng 5.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số lượng loại vải nào bán được nhiều nhất? Tuần nào trong tháng bán được nhiều vải nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết vải trắng có giá x đồng một mét, vải xanh có giá y đồng một mét. Viết biểu thức biểu thị tổng số tiền bán được số vải trắng và vải xanh trong tháng 5."
+   }
+  ]
+ },
+ {
+  "id": "n33.123",
+  "dan": "Một phân xưởng thống kê số lượng đồng hồ lắp ráp được kết quả như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tổng số đồng hồ lắp ráp được trong thứ 6 là bao nhiêu chiếc?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Ngày thứ 5 phân xưởng lắp ráp được nhiều hơn thứ 2 bao nhiêu chiếc đồng hồ?"
+   }
+  ]
+ },
+ {
+  "id": "n34.3",
+  "dan": "Biểu đồ tranh dưới đây cho ta thông tin về loại quả yêu thích của các bạn học sinh khối lớp 6. Hãy đọc biểu đồ trên và trả lời các câu hỏi sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Loại quả nào được học sinh khối lớp 6 yêu thích nhiều nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Loại quả nào được học sinh khối lớp 6 yêu thích ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Em hãy đọc số lượng học sinh yêu thích đối với từng loại quả."
+   }
+  ]
+ },
+ {
+  "id": "vPT02.51",
+  "dan": "Dạng 4. Dữ liệu và các loại biểu đồ. Biểu đồ tranh bên cho biết số vải trắng và số vải xanh bán được trong 4 tuần của tháng 5.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số lượng loại vải nào bán được nhiều nhất? Tuần nào trong tháng bán được nhiều vải nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết vải trắng có giá x đồng một mét, vải xanh có giá y đồng một mét. Viết biểu thức biểu thị tổng số tiền bán được vải trắng và vải xanh trong tháng 5."
+   }
+  ]
+ },
+ {
+  "id": "vNTT02.47",
+  "dan": "Biểu đồ tranh dưới đây cho biết số lượng sách giáo khoa lớp 6 - bộ Kết nối tri thức với cuộc sống bán được tại một hiệu sách trong ngày Chủ nhật vừa qua.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số sách giáo khoa mà hiệu sách đã bán được trong ngày Chủ nhật vừa qua?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Môn học nào có số sách bán được nhiều nhất? Nhiều hơn bao nhiêu quyển so với môn học bán được ít sách nhất?"
+   }
+  ]
+ },
+ {
+  "id": "g102.9",
+  "dan": "Biểu đồ tranh ở hình dưới biểu diễn số quả bóng của học sinh mỗi khối ở trường THCS Chu Tiến Xuân.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số quả bóng của toàn trường."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Khối nào có ít quả bóng nhất? Khối nào có nhiều quả bóng nhất?"
+   }
+  ]
+ },
+ {
+  "id": "g127.15",
+  "dan": "Vào dịp tết Nguyên đán, do nhu cầu sử dụng tăng cao nên số lượng khách đến cửa hàng mua điện thoại nhiều hơn. Biểu đồ tranh dưới đây thể hiện số lượng điện thoại bán ra ở bốn cửa hàng, em hãy quan sát biểu đồ và trả lời các câu hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Cửa hàng bán được ít điện thoại nhất trong dịp tết Nguyên đán là của hàng nào? Cửa hàng đó đã bán được bao nhiêu cái?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cửa hàng A bán được nhiều hơn cửa hàng C bao nhiêu cái điện thoại?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cả bốn cửa hàng bán được bao nhiêu cái điện thoại?"
+   }
+  ]
+ },
+ {
+  "id": "n19.22",
+  "dan": "Biểu đồ tranh sau đây cho biết số lượng xe đạp bán được trong 3 tháng đầu năm 2026 tại một cửa hàng:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số xe đạp bán được mỗi tháng của cửa hàng"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tháng nào cửa hàng bán được nhiều xe nhất, ít xe nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số xe mà cửa hàng đã bán được trong 3 tháng đầu năm 2026."
+   }
+  ]
+ },
+ {
+  "id": "n20.71",
+  "dan": "Biểu đồ sau đây biểu diễn số lượng bí ngô thu hoạch được của những người dân trong làng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi ai thu hoạch được nhiều bí ngô nhất, ai thu hoạch được ít bí ngô nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Bác Ngân thu hoạch được nhiều hơn bác Thu bao nhiêu quả bí ngô?"
+   }
+  ]
+ },
+ {
+  "id": "n21.108",
+  "dan": "Biểu đồ tranh sau đây biểu diễn số lượng học sinh lớp 6A sử dụng các phương tiện khác nhau để đến trường. (Mỗi biểu tượng mặt cười ứng với 2 học sinh).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy lập bảng thống kê tương ứng với bảng dữ liệu trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Phương tiện nào được nhiều học sinh lớp 6A sử dụng nhất?"
+   }
+  ]
+ },
+ {
+  "id": "c050.13",
+  "dan": "Biểu đồ cột dưới đây cho biết thông tin về kết quả học lực của học sinh khối 6 của một trường THCS",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Học sinh khối 6 trường đó xếp loại học lực nào là đông nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trường có bao nhiêu học sinh khối 6 có học lực từ trung bình trở lên?"
+   }
+  ]
+ },
+ {
+  "id": "n22.19",
+  "dan": "Biểu đồ trên đây cho biết môn thể thao yêu thích nhất của các bạn học sinh khối 6 một trường THCS.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn thể thao được yêu thích nhất là môn nào?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh thích môn cầu lông?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số HS thích bóng đá nhiều hơn số HS thích bóng rổ là bao nhiêu bạn?"
+   }
+  ]
+ },
+ {
+  "id": "n33.99",
+  "dan": "Kết quả điều tra về phương tiện đi học của các em học sinh lớp 6B được biểu diễn trong biểu đồ sau",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có bao nhiêu phần trăm học sinh đi xe buýt?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tỉ lệ học sinh lớp 6B đi bằng phương tiện nào cao nhất? Chiếm bao nhiêu phần trăm?"
+   }
+  ]
+ },
+ {
+  "id": "vLTV02.13",
+  "dan": "Số vé bán được trong một buổi biểu diễn ca nhạc được biểu diễn bởi biểu đồ cột ở hình bên.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Loại vé có giá bao nhiêu tiền bán được nhiều nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số tiền thu được trong buổi biểu diễn ca nhạc."
+   }
+  ]
+ },
+ {
+  "id": "g055.6",
+  "dan": "Điền vào chỗ trống để hoàn thành các câu sau: Nam quan sát để thu thập dữ liệu về hoạt động của các bạn lớp mình trong giờ ra chơi và biểu diễn dưới dạng biểu đồ cột như sau.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tổng số học sinh của lớp là ........ bạn"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hoạt động nào thu hút nhiều bạn tham gia nhất: ........"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hoạt động cờ vua có ít hơn hoạt động nhảy dây ........ bạn."
+   }
+  ]
+ },
+ {
+  "id": "n10.15",
+  "dan": "Biểu đồ sau đây cho biết môn thể thao yêu thích của các bạn học sinh khối 6 tại một trường THCS.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Kể tên 2 môn thể thao được học sinh khối 6 yêu thích nhất."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng số học sinh khối 6 của trường THCS đó."
+   }
+  ]
+ },
+ {
+  "id": "n20.49",
+  "dan": "Biểu đồ cột dưới đây biểu diễn số học sinh chọn các môn thể thao năng khiếu của lớp 6A, mỗi học sinh chỉ chọn một môn thể thao.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn thể thao nào được các bạn học sinh chọn nhiều nhất? Ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Có bao nhiêu học sinh chọn môn cầu lông?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Bình nói rằng: “Lớp 6A có tất cả 30 học sinh”. Theo em, Bình nói đúng hay sai?"
+   }
+  ]
+ },
+ {
+  "id": "B081-06.014",
+  "dan": "Biểu đồ cột kép ở hình dưới đây cho biết số học sinh nam và nữ của 3 lớp 6A, 6B, 6C của một trường.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lớp 6A có bao nhiêu học sinh nam, bao nhiêu học sinh nữ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lớp nào có số học sinh nam nhiều hơn số học sinh nữ ? Nhiều hơn bao nhiêu bạn?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số học sinh nam, tổng số học sinh nữ của cả 3 lớp 6A, 6B, 6C và cho biết số học sinh nam nhiều hay ít hơn số học sinh nữ bao nhiêu bạn?"
+   }
+  ]
+ },
+ {
+  "id": "B081-09.011",
+  "dan": "Một cửa hàng bán 3 loại nước uống: nước suối, trà sữa và nước cam. Biểu đồ cột kép dưới đây thể hiện số lượng khách nam và khách nữ đã chọn mua từng loại nước uống trong một ngày. Dựa vào biểu đồ, hãy trả lời các câu hỏi sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xác định đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Loại nước uống nào được khách hàng yêu thích nhất? Số người mua trà sữa nhiều hơn nước suối là bao nhiêu?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số khách hàng đã mua nước tại cửa hàng trong ngày hôm đó."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Biết rằng giá của mỗi loại nước uống như sau: nước suối: 10000 đồng/chai; trà sữa: 25000 đồng/cốc; nước cam: 20000 đồng/ly. Tính tổng số tiền cửa hàng thu được từ việc bán nước trong ngày hôm đó."
+   }
+  ]
+ },
+ {
+  "id": "B082-01.004",
+  "dan": "Trong ngày hội thể thao chào mừng ngày thành lập Đoàn Thanh Niên Cộng sản Hồ Chí Minh 26/3, hai đội A và đội B đã giành được một số huy chương Vàng, Bạc, Đồng được biểu diễn bằng biểu đồ cột kép như hình dưới đây.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số huy chương Vàng của đội A nhiều hơn số huy chương Vàng của đội B là 1."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổng số huy chương của đội B là 21 huy chương."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cứ mỗi huy chương Vàng được tính 5 điểm, mỗi huy chương Bạc được tính 4 điểm, mỗi huy chương Đồng được tính 3 điểm thì số điểm của đội A là 100 điểm."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Đối tượng thống kê là huy chương Vàng, Bạc, Đồng."
+   }
+  ]
+ },
+ {
+  "id": "B082-05.009",
+  "dan": "Sea Games 33 năm 2025 được tổ chức tại Thái Lan. Hai đoàn thể thao Việt Nam và Malaysia đã giành được một số huy chương Vàng, Bạc, Đồng. Số huy chương của mỗi đoàn được biểu diễn bằng biểu đồ cột kép như hình sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số huy chương (Vàng, Bạc, Đồng) của mỗi đoàn thể thao Việt Nam và Malaysia."
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh số huy chương Vàng của hai đoàn. Đoàn nào nhiều hơn và nhiều hơn bao nhiêu huy chương?"
+   }
+  ]
+ },
+ {
+  "id": "B082-09.018",
+  "dan": "Biểu đồ cột kép dưới đây biểu diễn số lượng Tivi và Tủ lạnh bán ra trong ba tháng 4, 5, 6 của siêu thị Điện máy Xanh.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số lượng Tivi bán được trong ba tháng 4, 5, 6?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số lượng Tủ lạnh bán trong tháng 5 ít hơn số lượng Tủ lạnh bán trong tháng 4 là bao nhiêu chiếc?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số lượng Tivi bán trong tháng 6 nhiều hơn số lượng Tivi bán trong tháng 4 là bao nhiêu chiếc?"
+   }
+  ]
+ },
+ {
+  "id": "B082-10.009",
+  "dan": "Trong đợt tặng sách các bạn nhỏ vùng cao, hai lớp 6A, 6B đã quyên tặng được các loại sách: sách giáo khoa, sách tham khảo, truyện được biểu diễn bằng biểu đồ cột kép như hình sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số sách, truyện mỗi lớp đã tặng."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Sách tham khảo quyên tặng của lớp nào nhiều hơn và nhiều hơn bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "B085-05.046",
+  "dan": "Biểu đồ cột kép dưới đây cho biết tuổi thọ trung bình của nam giới và nữ giới ở một số quốc gia (số liệu năm 2017).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hoàn thành bảng số liệu sau:\nQuốc gia: Việt Nam; Nhật Bản; Thụy Sĩ; Hồng Kông.\nTuổi thọ trung bình của Nam: …; …; …; ….\nTuổi thọ trung bình của Nữ: …; …; …; …."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trong 4 quốc gia trên, cho biết quốc gia có tuổi thọ trung bình thấp nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trong 4 quốc gia trên, cho biết quốc gia có tuổi thọ trung bình của nữ giới cao nhất?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Trong 4 quốc gia trên, cho biết quốc gia có độ chênh lệch về tuổi thọ trung bình giữa nam giới và nữ giới nhiều nhất?"
+   }
+  ]
+ },
+ {
+  "id": "B085-08.018",
+  "dan": "Biểu đồ cột kép sau đây biểu diễn tình hình sĩ số học sinh khối 6 của một trường THCS. Dựa vào biểu đồ, hãy cho biết :",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lớp nào có sĩ số tăng?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lớp nào có sĩ số giảm?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lớp nào có sĩ số không đổi?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Lớp nào có số học sinh thay đổi nhiều nhất?"
+   }
+  ]
+ },
+ {
+  "id": "c059.14",
+  "dan": "Hưởng ứng phong trào \"Quyên vở yêu thương\" do Hội đồng Đội huyện Chương Mỹ phát động quyên góp vở ủng hộ các bạn học sinh miền núi đầu năm 2024, một Liên đội có số vở quyên góp trong hai đợt của các bạn đội viên của bốn khối 6; 7; 8; 9 được thống kê như hình bên:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Trong đợt 1, khối nào ủng hộ được nhiều vở nhất? Ủng hộ được bao nhiêu quyển?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng số vở quyên góp được trong mỗi đợt của cả Liên đội."
+   }
+  ]
+ },
+ {
+  "id": "n22.20",
+  "dan": "Trong ngày hội thể thao chào mừng ngày thành lập Đoàn Thanh Niên Cộng sản Hồ Chí Minh, hai đội A và B đã giành được một số huy chương Vàng, Bạc, Đồng được biểu diễn bằng biểu đồ kép như hình sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số huy chương các loại (Vàng, Bạc, Đồng) của mỗi đội A và B."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cứ mỗi huy chương Vàng được tính 5 điểm, mỗi huy chương Bạc được tính 4 điểm, mỗi huy chương Đồng được tính 3 điểm. So sánh tổng số điểm đạt được của đội A và đội B."
+   }
+  ]
+ },
+ {
+  "id": "n27.13",
+  "dan": "Một cửa hàng điện lạnh thống kê số máy điều hòa và quạt hơi nước bán được trong ba tháng 6, 7, 8 bằng biểu đồ cột kép dưới đây",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tổng số máy điều hòa bán được trong 3 tháng là bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số quạt hơi nước bán được trong tháng 7 nhiều hơn tháng 8 là bao nhiêu?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tháng nào có tổng số lượng máy điều hòa và quạt hơi nước bán được nhiều nhất trong 3 tháng trên?"
+   }
+  ]
+ },
+ {
+  "id": "n33.133",
+  "dan": "Cho biểu đồ cột kép sau. Em hãy:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "So sánh số học sinh giỏi của hai lớp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh số học sinh yếu của hai lớp."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số học sinh của mỗi lớp."
+   }
+  ]
+ },
+ {
+  "id": "n34.4",
+  "dan": "Biểu đồ cột kép sau đây biểu diễn số xe ô tô bán được của mẫu xe X và Y trong các năm từ 2012 đến 2015 của một Showroom ô tô.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Năm nào mẫu xe X bán được nhiều nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Những năm nào mẫu xe X bán được nhiều hơn mẫu xe Y? Trong các năm đó mẫu xe X bán được nhiều hơn mẫu xe Y là bao nhiêu?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng lượng xe của mẫu xe X bán được trong 4 năm?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tổng lượng xe của mẫu xe Y bán được trong 4 năm?"
+   }
+  ]
+ },
+ {
+  "id": "g002.13",
+  "dan": "Hưởng ứng phong trào \"Lá lành đùm lá rách\" trường THCS Ban Mai phát động phong trào quyên góp vở ủng hộ các bạn học sinh miền núi. Số vở quyên góp trong hai đợt của các bạn đội viên các khối 6, 7, 8, 9 được thống kê trong biểu đồ sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tổng số vở các bạn học sinh quyên góp trong đợt một là bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trong hai đợt quyên góp, khối nào ủng hộ được nhiều vở nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số vở quyên góp của trường THCS Ban Mai ở đợt hai tăng so với số vở quyên góp đợt một là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "g083.8",
+  "dan": "Biểu đồ cột kép dưới đây biểu diễn số xe máy bán được của hai mẫu xe Lead và Vision trong các năm 2012 đến 2015 của một cửa hàng xe máy.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Năm nào xe Vision bán được nhiều chiếc nhất và bán được bao nhiêu chiếc?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng lượng xe của mẫu xe Lead bán được trong 4 năm?"
+   }
+  ]
+ },
+ {
+  "id": "n02.11",
+  "dan": "Trong ngày hội thể thao chào mừng ngày thành lập Đoàn Thanh Niên Cộng sản Hồ Chí Minh 26/3, hai đội A và B đã giành được một số huy chương Vàng, Bạc, Đồng được biểu diễn bằng biểu đồ cột kép như hình sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số huy chương các loại (Vàng, Bạc, Đồng) của mỗi đội A và B?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cứ mỗi huy chương Vàng được tính 5 điểm, mỗi huy chương Bạc được tính 4 điểm, mỗi huy cương Đồng được tính 3 điểm. So sánh tổng số điểm đạt được của đội A và đội B?"
+   }
+  ]
+ },
+ {
+  "id": "n18.92",
+  "dan": "Đọc biểu đồ cột kép sau và trả lời các câu hỏi bên dưới",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Biểu đồ cột kép trên cho em biết những thông tin gì?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Môn học nào được nhiều học sinh lớp 6A yêu thích nhất? Môn học nào ít học sinh lớp 6A yêu thích nhất?\nMôn học nào được nhiều học sinh lớp 6B yêu thích nhất? Môn nào ít học sinh lớp 6B yêu thích nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh số lượng học sinh yêu thích môn Vật lý của lớp 6A và lớp 6B? So sánh số lượng học sinh yêu thích môn Toán của lớp 6A và lớp 6B"
+   }
+  ]
+ },
+ {
+  "id": "n18.93",
+  "dan": "Biểu đồ cột kép dưới đây cho biết số học sinh nam và số học sinh nữ yêu thích các môn thể thao của lớp 6A",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn thể thao nào có nhiều học sinh trong lớp yêu thích nhất? Môn thể thao nào có ít học sinh trong lớp yêu thích nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Môn thể thao nào được nhiều học sinh nam yêu thích nhất? Môn thể thao nào được nhiều học sinh nữ yêu thích nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh số học sinh nam và số học sinh nữ yêu thích môn Cầu lông? So sánh số học sinh nam và số học sinh nữ yêu thích môn Bóng rổ?\nSo sánh số học sinh nam yêu thích môn bóng đá với số học sinh nam yêu thích môn bóng rổ?\nSo sánh số học sinh nữ yêu thích môn bóng đá và số học sinh nữ yêu thích môn cầu lông?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính số học sinh của lớp 6A yêu thích môn cầu lông?\nTính tổng số học sinh của lớp 6A yêu thích môn đá cầu?"
+   }
+  ]
+ },
+ {
+  "id": "n18.94",
+  "dan": "Đọc biểu đồ cột kép dưới đây và trả lời các câu hỏi bên dưới",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Biểu đồ cột kép trên cho em biết những thông tin gì?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Học sinh 2 lớp đạt học lực nào nhiều nhất? Học lực nào ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh số học sinh đạt học lực giỏi của lớp 6A và 6B\nSo sánh số học sinh đạt học lực trung bình của lớp 6A và 6B"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tổng số học sinh đạt học lực giỏi của cả 2 lớp\nTính tổng số học sinh đạt học lực khá của 2 cả lớp\nTính tổng số học sinh đạt học lực trung bình của cả 2 lớp\nTính tổng số học sinh đạt học lực yếu của cả 2 lớp"
+   },
+   {
+    "nhan": "e",
+    "hoi": "Tính tổng số học sinh lớp 6A\nTính tổng số học sinh lớp 6B"
+   }
+  ]
+ },
+ {
+  "id": "n20.35",
+  "dan": "Cho biểu đồ thống kê số máy điều hòa và quạt hơi nước cửa hàng bán ra trong 3 tháng hè. Dựa vào biểu đồ, hãy cho biết:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tổng số điều hòa đã bán ra trong ba tháng 6, 7, 8 của cửa hàng."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổng số quạt hơi nước đã bán ra trong ba tháng 6, 7, 8 của cửa hàng."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Theo em, để chuẩn bị cho cùng kì năm sau, cửa hàng nên nhập bao nhiêu điều hòa, bao nhiêu quạt hơi nước? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "n21.86",
+  "dan": "Biểu đồ cột kép dưới đây cho biết tuổi thọ trung bình của nam và nữ ở một số quốc gia Châu Á (số liệu năm 2017)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Trong các quốc gia trên, quốc gia nào có tuổi thọ trung bình thấp nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trong các quốc gia trên, quốc gia nào có tuổi thọ trung bình của nữ giới cao nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trong các quốc gia trên, quốc gia nào có độ chênh lệch về tuổi thọ trung bình giữa nam và nữ nhiều nhất?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Trong các quốc gia trên, quốc gia nào có độ chênh lệch về tuổi thọ trung bình giữa nam và nữ ít nhất?"
+   }
+  ]
+ },
+ {
+  "id": "B086-04.005",
+  "dan": "Biểu đồ dưới đây cho biết thông tin về thời gian tập thể dục tại nhà của Mai trong một tuần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Dựa vào biểu đồ, hãy lập bảng thống kê thời gian tập thể dục tại nhà của Mai trong một tuần."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vào ngày Thứ Bảy thời gian tập thể dục tại nhà của Mai là bao nhiêu?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Ngày nào trong tuần Mai dành thời gian tập thể dục tại nhà nhiều nhất? Ngày nào trong tuần Mai dành thời gian tập thể dục tại nhà ít nhất?"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.025",
+  "dan": "Biểu đồ dưới đây cho biết thông tin về thời gian tập thể dục tại nhà của Mai trong một tuần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Dựa vào biểu đồ, hãy lập bảng thống kê thời gian tập thể dục tại nhà của Mai trong một tuần."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vào ngày thứ tư thời gian tập thể dục tại nhà của Mai là bao nhiêu?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Ngày nào trong tuần Mai dành thời gian tập thể dục tại nhà nhiều nhất? Ngày nào trong tuần Mai dành thời gian tập thể dục tại nhà ít nhất?"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.091",
+  "dan": "Biểu đồ dưới đây cho biết ước tính dân số Việt Nam qua các thập niên.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Dựa vào biểu đồ, hãy lập bảng thống kê dân số Việt Nam qua các thập niên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Từ thập niên 1979 – thập niên 2019, dân số Việt Nam có xu hướng tăng hay giảm?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Thập niên 2009 ước tính dân số Việt Nam là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "c038.15",
+  "dan": "Biểu đồ cột ở hình dưới đây thể hiện số lượng các bạn học sinh tham gia các hoạt động trong \"Giờ ra chơi trải nghiệm\"",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hoạt động nào thu hút được nhiều bạn tham gia nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hoạt động nào thu hút được ít bạn tham gia nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lập bảng thống kê cho biểu đồ ở hình trên?"
+   }
+  ]
+ },
+ {
+  "id": "c066.12",
+  "dan": "Bảng sau cho biết số điểm 10 môn Toán của học sinh lớp 6A đạt được trong một tuần. Trong đó ★ ứng với một điểm 10.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Em hãy lập bảng thống kê từ bảng trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ biểu đồ cột biểu diễn bảng thống kê đó và nhận xét."
+   }
+  ]
+ },
+ {
+  "id": "n28.14",
+  "dan": "Biểu đồ cột dưới đây cho biết số tiền lãi của một cửa hàng Mixue 6 tháng cuối năm 2023.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số tiền lãi của cửa hàng đó trong 6 tháng cuối năm 2023."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tháng nào cửa hàng thu được tiền lãi cao nhất? thấp nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng doanh thu của cửa hàng trong 6 tháng cuối năm 2023."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Em hãy đưa ra một vài giải pháp giúp cửa hàng thu hút khách hàng hơn."
+   }
+  ]
+ },
+ {
+  "id": "n28.30",
+  "dan": "Biểu đồ cột kép sau cho biết số lượng học sinh lớp 6A tham gia các câu lạc bộ thể thao của nhà trường",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số học sinh tham gia các câu lạc bộ thể thao của nhà trường."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Có bao nhiêu học sinh lớp 6A tham gia câu lạc bộ môn bóng rổ?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số học sinh tham gia bộ môn nào đông nhất? ít nhất?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Em hãy nêu một vài tác dụng của việc thường xuyên tập luyện thể dục thể thao đối với các bạn học sinh?"
+   }
+  ]
+ },
+ {
+  "id": "n29.24",
+  "dan": "Cho biểu đồ sau",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Ngày nào trong tuần An dành thời gian tự học ở nhà nhiều nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Ngày nào trong tuần An không tự học ở nhà?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tổng thời gian trong tuần An tự học ở nhà là bao nhiêu phút?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Hoàn thiện biểu đồ nếu ngày chủ nhật An dành 50 phút tự học ở nhà."
+   },
+   {
+    "nhan": "e",
+    "hoi": "Lập bảng thống kê thể hiện thời gian tự học ở nhà của An vào các ngày trong tuần."
+   }
+  ]
+ },
+ {
+  "id": "n33.80",
+  "dan": "Cho biểu đồ sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Ngày nào trong tuần An dành thời gian tự học ở nhà nhiều nhất ? Ngày nào An không tự học ở nhà ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổng thời gian trong tuần An tự học ở nhà là bao nhiêu phút ?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lập bảng thống kê thời gian tự học ở nhà của An vào các ngày trong tuần."
+   }
+  ]
+ },
+ {
+  "id": "n33.146",
+  "dan": "Một cuộc khảo sát phương tiện đi làm trong toàn thể nhân viên của một công ty được thống kê trong bảng sau",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Công ty này có tất cả bao nhiêu nhân viên?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Phương tiện nào được nhân viên công ty sử dụng nhiều nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Vẽ biểu đồ cột biểu diễn số lượng nhân viên sử dụng mỗi loại phương tiện đi làm?"
+   }
+  ]
+ },
+ {
+  "id": "c129.15",
+  "dan": "Biểu đồ tranh dưới đây biểu diễn số lượng điểm tốt của 4 tổ lớp 6A trong 1 tuần. Từ biểu đồ tranh đã cho, hãy:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số lượng điểm tốt của 4 tổ lớp 6A trong 1 tuần."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ biểu đồ cột về số lượng điểm tốt của 4 tổ lớp 6A trong 1 tuần."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tổ nào có nhiều điểm tốt nhất, tổ nào có ít điểm tốt nhất?"
+   }
+  ]
+ },
+ {
+  "id": "g014.9",
+  "dan": "Cho biểu đồ dưới đây: Lượng mưa trung bình các tháng tại Thành phố Hồ Chí Minh năm 2023.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê biểu diễn lượng mưa trung bình các tháng tại Thành phố Hồ Chí Minh năm 2023."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Theo em, 6 tháng mùa mưa ở Thành phố Hồ Chí Minh là những tháng nào?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng lượng mưa (mm) trung bình các tháng trong năm 2023?"
+   }
+  ]
+ },
+ {
+  "id": "xBT.2",
+  "dan": "Điểm kiểm tra Toán của học sinh lớp 6A được cho trong bảng dưới đây:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy vẽ biểu đồ cột biểu diễn bảng thống kê trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lớp 6A có bao nhiêu học sinh?"
+   }
+  ]
+ },
+ {
+  "id": "n18.90",
+  "dan": "Biểu đồ dưới đây cho biết số lượng các loại sách trong thư viện của trường THCS",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Biểu đồ trên biểu diễn những thông tin gì?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Loại sách nào có số lượng nhiều nhất trong thư viện? Loại sách nào có số lượng ít nhất trong thư viện?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Những loại sách nào có số lượng nhỏ hơn 300?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Từ biểu đồ trên, hãy lập bảng thống kê số lượng các loại sách trong thư viện trường THCS."
+   }
+  ]
+ },
+ {
+  "id": "n18.91",
+  "dan": "Biểu đồ dưới đây cho biết số lượng học sinh tham gia thi học sinh giỏi cấp Thành phố ở các môn học của một trường THCS",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn học nào có số học sinh tham gia thi nhiều nhất? Môn học nào có số học sinh tham gia thi ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh số học sinh tham gia thi môn Ngữ văn và số học sinh tham gia thi môn Tiếng Anh"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số học sinh tham gia thi môn Vật lý và Hóa học"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Từ biểu đồ trên, hãy lập bảng thống kê số lượng học sinh tham gia thi học sinh giỏi cấp thành phố các môn học."
+   }
+  ]
+ },
+ {
+  "id": "n19.23",
+  "dan": "Biểu đồ cột dưới đây cho biết số tiền lãi của một cửa hàng đồ uống trong 7 tháng cuối năm 2025.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số tiền lãi của cửa hàng đó trong 7 tháng cuối năm 2025."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tháng nào cửa hàng thu được tiền lãi cao nhất, thấp nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng doanh thu của cửa hàng trong 7 tháng cuối năm 2025."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Em hãy đưa ra một vài giải pháp giúp cửa hàng thu hút khách hàng hơn."
+   }
+  ]
+ },
+ {
+  "id": "n19.53",
+  "dan": "Biểu đồ cột dưới đây biểu diễn số sản phẩm sản xuất trong 1 ngày của 5 đội.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số sản phẩm sản xuất trong 1 ngày của 5 đội."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đội nào sản xuất được nhiều sản phẩm trong 1 ngày?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng sản phẩm của 5 đội trong 1 ngày."
+   }
+  ]
+ },
+ {
+  "id": "n21.82",
+  "dan": "Điểm kiểm tra môn Toán của các học sinh tổ 1 lớp 6B được ghi lại như sau: 7; 8; 6; 9; 10; 8; 7; 5; 8; 9; 7; 8",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy lập bảng thống kê cho dãy số liệu trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổ 1 có bao nhiêu học sinh?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Vẽ biểu đồ cột biểu diễn bảng thống kê ở câu a."
+   }
+  ]
+ },
+ {
+  "id": "n21.83",
+  "dan": "Để chuẩn bị cho liên hoan cuối năm, lớp trưởng lớp 6C kiểm đếm món tráng miệng yêu thích của các bạn:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số học sinh yêu thích mỗi loại món tráng miệng."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Món nào được các bạn yêu thích nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số học sinh đã tham gia cuộc khảo sát này."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Vẽ biểu đồ cột cho bảng thống kê trên."
+   }
+  ]
+ },
+ {
+  "id": "n21.91",
+  "dan": "Bảng sau thống kê lượng xăng (tính bằng lít) bán được của một cửa hàng trong 5 ngày.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy vẽ biểu đồ cột biểu diễn bảng thống kê trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Ngày thứ mấy số lượng xăng bán ra là nhiều nhất? Ngày thứ mấy số lượng xăng bán ra là ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Biết giá xăng hiện nay là 29 000 đồng/lít. Tính tổng số tiền bán xăng trong 5 ngày đó."
+   }
+  ]
+ },
+ {
+  "id": "n21.119",
+  "dan": "Doanh thu sáu tháng đầu năm của một cửa hàng bán quần áo được biểu diễn bằng biểu đồ cột như hình bên dưới.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê doanh thu sáu tháng đầu năm của cửa hàng. Tháng nào cửa hàng có doanh thu cao nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Sự chênh lệch doanh thu giữa tháng có doanh thu cao nhất và tháng có doanh thu thấp nhất là bao nhiêu triệu đồng?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng doanh thu của cửa hàng đó trong sáu tháng đầu năm."
+   }
+  ]
+ },
+ {
+  "id": "n21.130",
+  "dan": "Để hưởng ứng phong trào kế hoạch nhỏ, các bạn học sinh tổ 1 và tổ 2 lớp 6A của 1 trường THCS đã trồng được số cây với số lượng được cho trong bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Em hãy cho biết tổng số cây mỗi loại của 2 tổ trồng được là bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ biểu đồ cột kép biểu diễn số cây trồng của cả 2 tổ trên."
+   }
+  ]
+ },
+ {
+  "id": "n25.1",
+  "dan": "Biểu đồ cột dưới đây cho biết số tiền lãi của cửa hàng trà sữa những tháng cuối năm 2024.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số tiền lãi của cửa hàng đó trong 6 tháng cuối năm 2024."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tháng nào cửa hàng thu được tiền lãi cao nhất? thấp nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng doanh thu của cửa hàng trong 6 tháng cuối năm 2024."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Em hãy đưa ra một vài giải pháp giúp cửa hàng thu hút khách hàng hơn."
+   }
+  ]
+ },
+ {
+  "id": "B081-11.009",
+  "dan": "Cho biểu đồ cột kép biểu diễn số học sinh giỏi môn Toán và số học sinh giỏi môn Ngữ Văn của các lớp 6A, 6B, 6C, 6D và 6E của một trường THCS như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Cô giáo thống kê số học sinh giỏi của khối 6 và thấy có 90 bạn học sinh giỏi môn Ngữ Văn. Thống kê đó của cô giáo có đúng không? Vì sao?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hoàn thành bảng số liệu sau (bảng gồm các cột 6A, 6B, 6C, 6D, 6E và hai hàng: Số học sinh giỏi Toán, Số học sinh giỏi Ngữ văn):"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỷ số giữa học sinh giỏi Ngữ văn của lớp 6C và số học sinh giỏi Ngữ văn của lớp 6A."
+   }
+  ]
+ },
+ {
+  "id": "B081-12.015",
+  "dan": "Biểu đồ cột kép ở hình dưới đây biểu diễn số học sinh nam và số học sinh nữ của lớp 6A có sở thích chơi một số môn thể thao: bóng đá, bóng rổ và bơi. Biết rằng mỗi học sinh chỉ nêu một môn thể thao yêu thích nhất.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng số học sinh lớp 6A."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Môn thể thao nào có nhiều học sinh thích chơi nhất? Tính tỉ số phần trăm số lượng học sinh thích chơi môn thể thao đó so với tổng số học sinh lớp 6A."
+   }
+  ]
+ },
+ {
+  "id": "B082-07.016",
+  "dan": "Cho biểu đồ tranh số gạo xuất khẩu của Việt Nam qua các năm. Mỗi biểu tượng hình tròn đầy ứng với $1$ triệu tấn gạo và mỗi biểu tượng nửa hình tròn ứng với nửa triệu tấn gạo.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Năm nào Việt Nam có số lượng gạo xuất khẩu đạt nhiều nhất? Và năm đó, Việt Nam xuất khẩu gạo nhiều hơn năm $2021$ là bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số của số lượng gạo xuất khẩu năm $2024$ và tổng số lượng gạo xuất khẩu của cả $5$ năm."
+   }
+  ]
+ },
+ {
+  "id": "B082-08.009",
+  "dan": "Biểu đồ tranh sau đây cho biết phương tiện học sinh khối 6 đi đến trường.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Phương tiện nào được nhiều học sinh lựa chọn đi đến trường nhất? Có bao nhiêu học sinh sử dụng phương tiện đó?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính số học sinh khối 6 tham gia khảo sát."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số giữa số học sinh đi bộ và tổng số học sinh khối 6."
+   }
+  ]
+ },
+ {
+  "id": "B082-12.012",
+  "dan": "Biểu đồ cột kép dưới đây biểu diễn số học sinh giỏi hai môn Toán và Khoa học tự nhiên (KHTN) của các lớp 6A, 6B, 6C, 6D và 6E.\nDựa vào biểu đồ trên em hãy cho biết:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh giỏi Toán ở lớp nào nhiều nhất? Ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số học sinh giỏi Toán của $5$ lớp 6A, 6B, 6C, 6D, 6E."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số giữa số học sinh giỏi KHTN của lớp 6C và số học sinh giỏi KHTN của lớp 6E."
+   }
+  ]
+ },
+ {
+  "id": "B085-08.015",
+  "dan": "Kết quả kiểm tra môn Toán của học sinh lớp 6A được thống kê trong bảng số liệu như sau:\nBảng: điểm $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$, $10$ có số học sinh lần lượt là $0$, $0$, $1$, $2$, $8$, $9$, $8$, $4$, $7$, $1$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Quan sát bảng số liệu và cho biết lớp 6A có tất cả bao nhiêu học sinh."
+   },
+   {
+    "nhan": "b",
+    "hoi": "So với cả lớp 6A, tỉ lệ học sinh có điểm dưới trung bình là bao nhiêu phần trăm? ( Điểm dưới trung bình là điểm nhỏ hơn 5)"
+   }
+  ]
+ },
+ {
+  "id": "B085-08.016",
+  "dan": "Biểu đồ tranh dưới đây cho biết số ti vi (TV) bán được qua các năm của siêu thị điện máy A.\nEm hãy cho biết:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Năm nào cửa hàng bán được ít TV nhất ? Số lượng TV bán ra của năm đó là bao nhiêu ?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tổng số TV cửa hàng đó bán được từ năm 2016 đến năm 2020 là bao nhiêu chiếc ?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số của lượng TV bán ra trong năm 2019 và tổng số TV bán ra trong 4 năm"
+   }
+  ]
+ },
+ {
+  "id": "B085-08.017",
+  "dan": "Biểu đồ dưới đây biểu diễn số lượng vé bán được với các mức giá khác nhau tại một buổi hòa nhạc",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Giá vé nào bán được nhiều nhất? bao nhiêu vé?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giá vé nào bán được ít nhất? bao nhiêu vé?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số vé bán được."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Số vé với mức giá 100 nghìn đồng bán được là chiếm bao nhiêu so với tổng số vé bán được?"
+   }
+  ]
+ },
+ {
+  "id": "B086-04.006",
+  "dan": "Cho biểu đồ cột kép sau về số học sinh giỏi Toán và Khoa học tự nhiên của năm lớp 6.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số học sinh giỏi Toán của lớp nào nhiều nhất? Số học sinh giỏi Toán của lớp nào ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh giỏi Khoa học tự nhiên của lớp nào nhiều nhất? Số học sinh giỏi Khoa học tự nhiên của lớp nào ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số học sinh giỏi môn Toán của lớp 6C chiếm bao nhiêu phần trăm trong tổng số học sinh giỏi môn Toán của cả 5 lớp?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Số học sinh giỏi môn Khoa học tự nhiên của lớp 6A chiếm bao nhiêu phần trăm tổng số học sinh giỏi môn Khoa học tự nhiên của cả 5 lớp?"
+   },
+   {
+    "nhan": "e",
+    "hoi": "Bạn Hoa nói sĩ số lớp 6E là 30 học sinh. Theo em, bạn Hoa nói đúng không? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "B086-04.040",
+  "dan": "Cho biểu đồ cột kép sau biểu diễn các môn thể thao yêu thích của một số bạn học sinh.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn thể thao nào được các bạn học sinh nữ thích nhiều nhất? Môn thể thao nào được các bạn học sinh nữ thích ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh nam thích môn cờ vua chiếm bao nhiêu phần trăm tổng số học sinh nam?"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.026",
+  "dan": "Cho biểu đồ cột kép về số học sinh giỏi Toán và Khoa học tự nhiên của năm lớp $6$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số học sinh giỏi Toán của lớp nào nhiều nhất? Số học sinh giỏi Toán của lớp nào ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh giỏi Khoa học tự nhiên của lớp nào nhiều nhất? Số học sinh giỏi Khoa học tự nhiên của lớp nào ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số học sinh giỏi môn Toán của lớp 6A chiếm bao nhiêu phần trăm trong tổng số học sinh giỏi môn Toán của cả $5$ lớp?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Số học sinh giỏi môn Khoa học tự nhiên của lớp 6D chiếm bao nhiêu phần trăm tổng số học sinh giỏi môn Khoa học tự nhiên của cả $5$ lớp?"
+   },
+   {
+    "nhan": "e",
+    "hoi": "Bạn Hoa nói sĩ số lớp 6C là $30$ học sinh. Theo em, bạn Hoa nói đúng không? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.073",
+  "dan": "Cho biểu đồ cột kép về môn thể thao được học sinh nam và học sinh nữ yêu thích.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn thể thao nào được các bạn học sinh nam thích nhiều nhất? Môn thể thao nào được các bạn học sinh nam thích ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Môn thể thao nào được các bạn học sinh nữ thích nhiều nhất? Môn thể thao nào được các bạn học sinh nữ thích ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số học sinh nam thích môn cờ vua chiếm bao nhiêu phần trăm tổng số học sinh nam?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Số học sinh nữ thích môn bóng đá chiếm bao nhiêu phần trăm tổng số học sinh nữ?"
+   }
+  ]
+ },
+ {
+  "id": "B086-08.009",
+  "dan": "Biểu đồ tranh (hình bên) biểu diễn số học sinh lớp 6A thích chơi các môn thể thao.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lớp 6A có bao nhiêu học sinh thích chơi đá bóng?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lớp 6A có tất cả bao nhiêu học sinh?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số của số học sinh thích chơi cầu lông và tổng số học sinh cả lớp 6A?"
+   },
+   {
+    "nhan": "e",
+    "hoi": "Số học sinh chơi nhảy dây chiếm bao nhiêu phần trăm tổng số học sinh cả lớp 6A?"
+   }
+  ]
+ },
+ {
+  "id": "B086-08.024",
+  "dan": "Biểu đồ tranh sau đây cho biết phương tiện học sinh khối 6 đi đến trường.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Phương tiện nào được nhiều học sinh lựa chọn đi đến trường nhất? Có bao nhiêu học sinh sử dụng phương tiện đó?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính số học sinh khối 6 tham gia khảo sát."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số giữa số học sinh đi xe đạp và tổng số học sinh khối 6."
+   },
+   {
+    "nhan": "e",
+    "hoi": "Số học sinh đi bộ chiếm bao nhiêu phần trăm tổng số học sinh khối 6."
+   }
+  ]
+ },
+ {
+  "id": "c080.16",
+  "dan": "Biểu đồ cột kép sau đây biểu diễn số học sinh lớp 6B sử dụng phương tiện khác nhau để đến trường.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Phương tiện nào được các bạn nam sử dụng nhiều nhất ? Phương tiện nào được các bạn nữ sử dụng ít nhất ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng số học sinh lớp 6B ? Tính tỉ số phần trăm số học sinh nam sử dụng xe đạp điện với tổng số học sinh lớp 6B ?"
+   }
+  ]
+ },
+ {
+  "id": "n28.44",
+  "dan": "Cho biểu đồ cột về môn thể thao yêu thích của các bạn học sinh khối 6 của một trường THCS:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn thể thao được yêu thích nhất là môn nào?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh thích bóng đá nhiều hơn số học sinh thích bóng rổ là bao nhiêu em?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số học sinh thích môn cờ vua so với số học sinh thích môn cầu lông."
+   }
+  ]
+ },
+ {
+  "id": "n28.61",
+  "dan": "Biểu đồ tranh dưới đây biểu diễn số áo bán được của một cửa hàng vào các ngày trong một tuần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số áo bán được của cửa hàng vào các ngày trong một tuần."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cửa hàng đã bán được tất cả bao nhiêu cái áo trong các ngày trên."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm số áo bán được trong thứ Tư với tổng số áo bán được trong tuần?"
+   }
+  ]
+ },
+ {
+  "id": "n29.22",
+  "dan": "Biểu đồ cột kép dưới đây biểu diễn số học sinh giỏi hai môn Toán và Ngữ văn của các lớp 6A, 6B, 6C, 6D và 6E.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số học sinh giỏi Toán của lớp nào nhiều nhất? ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh giỏi Ngữ văn của lớp 6C nhiều hơn lớp 6B bao nhiêu em?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số học sinh giỏi Toán của lớp 6E chiếm bao nhiêu phần trăm trong tổng số học sinh giỏi môn Toán của cả 5 lớp?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Bạn Nam nói lớp 6D có sĩ số là 34 học sinh. Theo em, bạn Nam nói đúng không? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "n30.41",
+  "dan": "Để viết một bài báo thể thao về môn bóng đá, bạn Nam đã lấy ý kiến thăm dò đối với 150 học sinh lớp 6 và lập được một biểu đồ tranh dưới đây. Mỗi biểu tượng quả bóng ứng với 10 người.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có bao nhiêu bạn yêu thích Câu lạc bộ Manchester City?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số bạn yêu thích Câu lạc bộ Liverpool chiếm bao nhiêu phần trăm so với tổng số 150 học sinh?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Cho bảng giá và tỉ lệ lãi khi bán áo của các câu lạc bộ trong bảng dưới đây. Giả sử mỗi học sinh đều mua 1 áo của câu lạc bộ mà mình yêu thích. Hỏi số tiền lãi khi bán áo của CLB nào nhiều hơn?"
+   }
+  ]
+ },
+ {
+  "id": "n30.42",
+  "dan": "Biểu đồ tranh dưới đây cho biết số thành viên mới của Câu lạc bộ Toán trong mỗi quý của một trường năm 2024. Trong đó mỗi ngôi sao = 5 thành viên.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Trong các quý của năm 2024 thì quý nào ít thành viên mới nhất và quý nào nhiều thành viên mới nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số thành viên mới của quý I nhiều thành viên mới hơn quý IV bao nhiêu người?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số % số thành viên mới của quý I và quý II?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tỉnh tỉ số % số thành viên mới của quý IV và tổng số các thành viên của cả năm?"
+   },
+   {
+    "nhan": "e",
+    "hoi": "Ở quý IV, người ta tặng cho mỗi thành viên mới một huy hiệu \"Tân chiến binh\". Giá một huy hiệu là 15 nghìn đồng. Số tiền mua các huy hiệu này chiếm 3% kinh phí hoạt động của Câu lạc bộ. Tính kinh phí hoạt động của Câu lạc bộ?"
+   }
+  ]
+ },
+ {
+  "id": "n33.79",
+  "dan": "Biểu đồ cột dưới đây biểu diễn điểm kiểm tra giữa kì 2 môn toán của HS lớp 6A.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lớp 6A có bao nhiêu học sinh (Nếu tất cả học sinh đều làm bài kiểm tra) ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Có bao nhiêu bạn đạt điểm giỏi (điểm từ 8 trở lên) ?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Có bao nhiêu % các bạn đạt điểm từ trung bình trở lên ?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Lập bảng thống kê điểm kiểm tra giữa kì 2 môn Toán của học sinh lớp 6A."
+   }
+  ]
+ },
+ {
+  "id": "n33.81",
+  "dan": "Biểu đồ dưới đây cho biết số lượng quạt trần và quạt cây bán được tại một cửa hàng điện máy trong năm 2018.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Liệt kê ba tháng cửa hàng bán được nhiều quạt trần nhất ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng số lượng quạt mỗi loại bán được trong năm ?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tổng số quạt bán được trong ba tháng 5, 6, 7 chiếm bao nhiêu phần trăm tổng số quạt bán cả năm ?"
+   }
+  ]
+ },
+ {
+  "id": "n33.111",
+  "dan": "Cho biểu đồ hình cột biểu diễn số trẻ em được sinh ra trong các năm từ 1998 đến 2002 ở một huyện.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy cho biết năm 2002 có bao nhiêu trẻ em được sinh ra?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Năm nào số trẻ em sinh ra được nhiều nhất? Ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số trẻ em sinh ra năm 2002 và số trẻ em sinh ra năm 2001?"
+   }
+  ]
+ },
+ {
+  "id": "c124.12",
+  "dan": "Cho biểu đồ cột biểu diễn số trẻ em được sinh ra trong các năm từ 1998 đến 2002 ở một huyện.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Năm nào có ít trẻ em sinh ra nhất? Năm nào có nhiều trẻ em sinh ra nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Dựa vào biểu đồ trên em hãy vẽ bảng thống kê số trẻ em được sinh ra trong các năm từ 1998 đến 2002 ở huyện đó."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm số trẻ em sinh ra năm 2002 so với tổng số trẻ em sinh ra từ 1998 đến 2002? (Làm tròn đến chữ số thập phân thứ nhất)."
+   }
+  ]
+ },
+ {
+  "id": "c139.14",
+  "dan": "Xếp loại thi đua bốn tổ lao động của một đội sản xuất được thống kê như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Mỗi tổ lao động có bao nhiêu người?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số lao động Giỏi ở cả đội so với số người ở cả đội?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đội trưởng thông báo rằng tỉ số phần trăm của số lao động Đạt ở cả đội so với số người ở cả đội nhỏ hơn $13\\%$. Thông báo đó của đội trưởng có đúng không? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "c160.12",
+  "dan": "Bảng thống kê dưới đây thể hiện kết quả xếp loại học lực cuối năm của học sinh lớp 6A của một trường THCS.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số học sinh khá nhiều hơn số học sinh giỏi là bao nhiêu em?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh giỏi chiếm bao nhiêu phần trăm so với học sinh cả lớp?"
+   }
+  ]
+ },
+ {
+  "id": "vLS02.7",
+  "dan": "Biểu đồ cột kép trong hình bên biểu diễn số học sinh giỏi hai môn Ngữ Văn và Toán của bốn lớp khối 6 gồm: 6A1; 6A2; 6A3; 6A4.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh giỏi Toán của bốn lớp khối 6?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất học sinh giỏi Toán của lớp 6A1 so với số học sinh giỏi Toán của bốn lớp khối 6? (Làm tròn kết quả đến hàng phần mười)"
+   }
+  ]
+ },
+ {
+  "id": "vNTT02.45",
+  "dan": "Biểu đồ cột sau biểu diễn lượng vé bán được với các mức giá khác nhau của một buổi hoà nhạc.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tổng số vé bán được là bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổng số tiền bán vé thu được là bao nhiêu?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Nếu nhà hát có 2500 ghế thì số vé bán được chiếm bao nhiêu phần trăm?"
+   }
+  ]
+ },
+ {
+  "id": "vNTT02.46",
+  "dan": "Biểu đồ cột kép dưới đây biểu diễn số học sinh giỏi môn Toán và Văn của các lớp 6A, 6B, 6C, 6D, 6E.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số học sinh giỏi Toán của lớp nào nhiều nhất? Ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh giỏi Văn của lớp nào nhiều nhất? Ít nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số học sinh giỏi Toán của lớp 6E chiếm bao nhiêu phần trăm tổng số học sinh giỏi môn Toán của cả 5 lớp?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số phần trăm số học sinh giỏi Văn lớp 6A so với số học sinh giỏi Văn lớp 6C?"
+   }
+  ]
+ },
+ {
+  "id": "pt001.27",
+  "dan": "Biểu đồ tranh dưới đây biểu diễn số lượng đôi giày thể thao bán được của một cửa hàng trong 4 năm gần đây: (Mỗi [biểu tượng giày] ứng với 100 đôi)",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hãy lập bảng thống kê số đôi giày thể thao bán được của cửa hàng trong 4 năm?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trong 4 năm, cửa hàng bán được bao nhiêu đôi giày thể thao?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số phần trăm của số lượng đôi giày thể thao bán được năm 2023 với tổng số giày bán được của cửa hàng trong bốn năm?"
+   }
+  ]
+ },
+ {
+  "id": "pt001.29",
+  "dan": "Biểu đồ cột kép cho biết số học sinh nam và số học sinh nữ đăng kí tham gia mỗi bộ môn thể thao.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Môn nào được đăng kí tham gia nhiều nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số giữa số lượng học sinh nam đăng kí môn cầu lông so với số lượng học sinh nữ đăng kí môn cầu lông."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Số lượng học sinh đăng kí tham gia môn cầu lông ít hơn số lượng học sinh tham gia đăng kí môn chạy là bao nhiêu em?"
+   }
+  ]
+ },
+ {
+  "id": "pt001.30",
+  "dan": "Biểu đồ cột kép cho biết số lượng điều hòa và quạt hơi nước được bán ra trong 3 tháng 6, 7, 8 tại một cửa hàng như sau. Dùng thông tin ở biểu đồ trên để trả lời câu hỏi.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tháng nào bán được nhiều điều hòa nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tháng 8 bán được tất cả bao nhiêu sản phẩm?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỷ lệ điều hòa và quạt hơi nước bán được trong cả ba tháng."
+   }
+  ]
+ },
+ {
+  "id": "g029.11",
+  "dan": "Đọc biểu đồ tranh biểu diễn số xe đạp một cửa hàng đã bán được (theo màu sơn trong tháng sau đây).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng số xe mà cửa hàng đã bán được?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số của số xe đạp màu vàng bán được so với tổng số xe mà cửa hàng đã bán?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Biết rằng giá trung bình một chiếc xe đạp có giá là 2 500 000 đồng. Tính doanh thu của cửa hàng trong tháng đó?"
+   }
+  ]
+ },
+ {
+  "id": "g092.7",
+  "dan": "Điểm kiểm tra toán của học sinh lớp 6A được ghi lại như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lớp 6A có bao nhiêu học sinh?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hãy lập bảng thống kê điểm kiểm tra toán của các bạn học sinh lớp 6A theo mẫu sau:"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Có bao nhiêu học sinh lớp 6A đạt điểm giỏi (điểm giỏi là điểm từ 8 trở lên)."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số số học sinh đạt điểm giỏi so với số học sinh cả lớp của lớp 6A."
+   }
+  ]
+ },
+ {
+  "id": "xNBK.1",
+  "dan": "Biểu đồ tranh sau đây cho biết số lượt ô tô gửi tại một bãi đỗ xe vào các ngày trong một tuần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tổng số lượt gửi ô tô của bãi đỗ xe từ thứ hai đến thứ sáu là bao nhiêu lượt?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trung bình mỗi ngày trong tuần có bao nhiêu lượt gửi ô tô?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số lượt gửi xe ô tô vào thứ ba so với tổng số lượt gửi từ thứ hai đến thứ sáu."
+   }
+  ]
+ },
+ {
+  "id": "n01.8",
+  "dan": "Biểu đồ cột kép dưới đây biểu diễn số học sinh giỏi hai môn Toán và Khoa học tự nhiên (KHTN) của các lớp 6A, 6B, 6C, 6D và 6E. Dựa vào biểu đồ trên em hãy cho biết:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lập bảng theo mẫu: (bảng có hàng \"Lớp\": 6A, 6B, 6C, 6D, 6E; hàng \"Số học sinh giỏi Toán\" và \"Số học sinh giỏi KHTN\" để trống)"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng số học sinh giỏi Toán của 5 lớp 6A, 6B, 6C, 6C, 6E."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số giữa số học sinh giỏi KHTN của lớp 6C và số học sinh giỏi KHTN lớp 6E."
+   }
+  ]
+ },
+ {
+  "id": "n21.84",
+  "dan": "Biểu đồ tranh dưới đây cho ta thông tin về loại quả yêu thích của các bạn học sinh khối lớp 6.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số học sinh yêu thích từng loại quả."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Loại quả nào được học sinh khối lớp 6 yêu thích nhiều nhất? Có bao nhiêu học sinh yêu thích loại quả đó?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Loại quả nào được học sinh khối lớp 6 yêu thích ít nhất?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tỉ số phần trăm số học sinh yêu thích Táo so với số học sinh yêu thích Cam (làm tròn đến hàng đơn vị)"
+   },
+   {
+    "nhan": "e",
+    "hoi": "Biết số học sinh khối 6 bằng $\\dfrac{1}{5}$ số học sinh toàn trường. Hỏi số học sinh toàn trường là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "n21.85",
+  "dan": "Biểu đồ cột kép biểu diễn số lượng điện thoại bán được của hai hãng Samsung và iPhone tại một cửa hàng từ năm 2021 đến 2022:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Năm nào hãng iPhone bán được nhiều hơn hãng Samsung?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng số điện thoại Samsung bán được trong cả 2 năm."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trung bình mỗi năm cửa hàng bán được bao nhiêu chiếc iPhone?"
+   }
+  ]
+ },
+ {
+  "id": "n21.87",
+  "dan": "Biểu đồ cột kép sau đây biểu diễn số xe ô tô bán được của mẫu xe X và Y trong các năm từ 2012 đến 2015 của một Showroom ô tô.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Năm nào mẫu xe X bán được nhiều nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Những năm nào mẫu xe X bán được nhiều hơn mẫu xe Y? Trong các năm đó mẫu xe X bán được nhiều hơn mẫu xe Y là bao nhiêu xe?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tổng lượng xe của mẫu xe X bán được trong 4 năm?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tổng lượng xe của mẫu xe Y bán được trong 4 năm?"
+   },
+   {
+    "nhan": "e",
+    "hoi": "Từ năm 2012 đến năm 2015 trung bình mỗi năm Showroom bán được bao nhiêu mẫu xe X, bao nhiêu mẫu xe Y?"
+   }
+  ]
+ },
+ {
+  "id": "n21.88",
+  "dan": "Cho biểu đồ biểu diễn điểm giữa học kì 2 môn Toán của học sinh lớp 6A như bảng dưới đây.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê từ biểu đồ trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh tổng số học sinh đạt điểm giỏi (lớn hơn hoặc bằng 8) so với học sinh đạt điểm dưới 8."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm số học sinh đạt điểm giỏi so với tổng số học sinh cả lớp. (Làm tròn đến hàng phần mười)."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính điểm trung bình của môn Toán của học sinh lớp 6A. (Làm tròn đến hàng phần trăm)"
+   }
+  ]
+ },
+ {
+  "id": "n21.89",
+  "dan": "Cho biểu đồ biểu diễn dân số Việt Nam từ năm 1979 đến năm 2019.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Từ biểu đồ trên, em hãy lập bảng thống kê dân số Việt Nam từ năm 1979 đến năm 2019."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Dân số Việt Nam từ năm 1979 đến năm 2019 có xu hướng tăng hay giảm?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Năm 1999, dân số Việt Nam tăng thêm bao nhiêu triệu người so với năm 1979."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Năm 2019, dân số Việt Nam tăng bao nhiêu phần trăm so với năm 2009? (Làm tròn đến hàng phần mười)"
+   }
+  ]
+ },
+ {
+  "id": "n21.90",
+  "dan": "Biểu đồ sau biểu diễn số lượng học sinh tham gia các câu lạc bộ ngoại khóa của một trường trung học cơ sở",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số lượng học sinh tham gia vào các câu lạc bộ ngoại khóa."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Câu lạc bộ nào có nhiều học sinh tham gia nhất? Câu lạc bộ nào ít học sinh tham gia nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh số học sinh tham gia các câu lạc bộ thể thao với số học sinh tham gia các câu lạc bộ nghệ thuật."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Số học sinh tham gia các câu lạc bộ thể thao chiếm bao nhiêu phần trăm tổng số học sinh tham gia các câu lạc bộ? (Làm tròn đến hàng đơn vị)"
+   }
+  ]
+ },
+ {
+  "id": "n21.141",
+  "dan": "Biểu đồ cột kép dưới đây cho biết điểm trung bình (ĐTB) một số môn học trong học kì I và học kì II của bạn Minh như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn học nào bạn Minh có điểm cao nhất học kì I."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Môn học nào bạn Minh có tiến bộ nhiều nhất."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính điểm trung bình cả năm của môn Toán biết ĐTB cả năm $=(\\text{ĐTB HK I}+2.\\text{ĐTB HK II}):3$"
+   }
+  ]
+ },
+ {
+  "id": "pt001.28",
+  "dan": "Biểu đồ kép sau đây biểu diễn số điểm của Tuấn và Lan:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Bạn Tuấn và Lan đạt điểm môn nào cao nhất, môn nào thấp nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Điểm trung bình 6 môn của bạn nào cao hơn và cao hơn bao nhiêu điểm?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Bạn Tuấn có bao nhiêu điểm đạt điểm giỏi (Biết điểm giỏi là điểm $\\geq 8$)"
+   }
+  ]
+ },
+ {
+  "id": "g010.7",
+  "dan": "Biểu đồ dưới đây cho biết số cây xanh trồng được của bốn khối ở một trường THCS trong đợt phát động \"Tết trồng cây\".",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Khối nào trồng được nhiều cây xanh nhất? Khối nào trồng được ít cây xanh nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số cây xanh khối 6 đã trồng được."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trung bình mỗi khối đã trồng được bao nhiêu cây xanh?"
+   }
+  ]
+ },
+ {
+  "id": "g061.8",
+  "dan": "Biểu đồ tranh ở hình dưới cho biết số ô tô bán được của một cửa hàng trong 4 tháng cuối năm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu đối tượng thống kê và tiêu chí thống kê."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tháng nào cửa hàng bán được nhiều xe nhất? Tháng nào cửa hàng bán được ít xe nhất?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tháng 10 cửa hàng bán được nhiều hơn tháng 11 bao nhiêu chiếc xe?"
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính tổng số xe cửa hàng bán được trong 4 tháng cuối năm? Tính số xe trung bình cửa hàng bán được trong 4 tháng cuối năm?"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.105",
+  "dan": "Một hộp có chứa $1$ bút bi xanh, $1$ bút bi đen và $1$ bút bi đỏ. Lấy ngẫu nhiên một chiếc bút trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu các kết quả có thể xảy ra đối với màu của chiếc bút lấy ra."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Viết tập hợp các kết quả có thể xảy ra đối với màu của chiếc bút lấy ra."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Nêu hai điều cần chú ý trong mô hình xác suất của trò chơi trên."
+   }
+  ]
+ },
+ {
+  "id": "n20.37",
+  "dan": "Một hộp chứa năm chiếc thẻ cùng loại được đánh số 1; 2; 3; 4; 5. Lấy ngẫu nhiên một chiếc thẻ trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được lấy ra."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Viết tập hợp các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được lấy ra."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Nêu hai điều cần chú ý trong mô hình xác suất của trò chơi trên."
+   }
+  ]
+ },
+ {
+  "id": "n20.50",
+  "dan": "Một hộp chứa 4 quả bóng, trong đó có 1 bóng xanh, 1 bóng đỏ, 1 bóng tím và 1 bóng vàng; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu các kết quả có thể xảy ra đối với màu của quả bóng được lấy ra."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Viết tập hợp các kết quả có thể xảy ra đối với màu của quả bóng được lấy ra."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Nêu hai điều cần chú ý trong mô hình xác suất của trò chơi trên."
+   }
+  ]
+ },
+ {
+  "id": "B082-10.010",
+  "dan": "Trong hộp có một số bút xanh, bút vàng và bút đỏ có kích thước và hình dạng giống nhau. Lấy ngẫu nhiên 1 bút từ trong hộp, xem màu gì rồi trả lại. Bạn An lấy ngẫu nhiên 40 lần được kết quả như sau:\nMàu bút: Bút đỏ; Bút xanh; Bút vàng\nSố lần: 16; 10; 14",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu những kết quả có thể xảy ra đối với màu của chiếc bút được lấy ra?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Viết tập hợp A gồm các kết quả xảy ra đối với màu của chiếc bút được lấy ra?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm lấy được bút màu xanh?"
+   }
+  ]
+ },
+ {
+  "id": "n22.21",
+  "dan": "Trong hộp có 20 viên bi gồm 10 viên bi xanh, 6 viên bi đỏ và 4 viên bi vàng. Lấy ngẫu nhiên 1 viên bi. Tính xác suất thực nghiệm lấy được viên bi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Màu xanh"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Màu đỏ"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Màu vàng"
+   }
+  ]
+ },
+ {
+  "id": "g010.8",
+  "dan": "Một hộp có 10 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;10$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu những kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nêu hai điều cần chú ý trong mô hình xác suất của trò chơi trên."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Mỗi lần rút ngẫu nhiên một thẻ trong hộp, ghi lại số của thẻ rút được và bỏ lại thẻ đó vào hộp. Sau 30 lần rút thẻ liên tiếp có 5 lần xuất hiện số ghi trên thẻ là số 1 thì xác suất thực nghiệm xuất hiện số 1 bằng bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "g029.12",
+  "dan": "Trong hộp có một số bút xanh, bút vàng và bút đỏ có kích thước và hình dạng giống nhau. Lấy ngẫu nhiên 1 bút từ trong hộp, xem màu gì rồi trả lại. Bạn An lấy ngẫu nhiên 40 lần được kết quả như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu những kết quả có thể xảy ra đối với màu của chiếc bút được lấy ra?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nêu 2 điều cần chú ý trong mô hình xác suất của trò chơi trên?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm lấy được bút màu xanh?"
+   }
+  ]
+ },
+ {
+  "id": "n20.38",
+  "dan": "Nếu gieo một con xúc xắc 6 mặt 20 lần liên tiếp, có 5 lần xuất hiện mặt 3 chấm, 8 lần xuất hiện mặt 5 chấm. Tính xác suất thực nghiệm:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xuất hiện mặt 3 chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xuất hiện mặt 5 chấm."
+   }
+  ]
+ },
+ {
+  "id": "n20.61",
+  "dan": "Tung hai đồng xu cân đối 50 lần ra được kết quả như sau: Tính xác suất thực nghiệm của sự kiện:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "“Hai đồng xu đều mặt sấp”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "“Hai đồng xu đều mặt ngửa”."
+   },
+   {
+    "nhan": "c",
+    "hoi": "“Có một đồng xu sấp, một đồng xu ngửa”."
+   }
+  ]
+ },
+ {
+  "id": "B082-05.010",
+  "dan": "Trong hộp có một số bóng cùng loại màu Xanh, màu Đỏ và màu Trắng. Bạn An lấy ngẫu nhiên một quả bóng ra, xem màu rồi trả lại. An lặp lại hoạt động $20$ lần và thấy có $8$ lần xuất hiện bóng Xanh và số lần xuất hiện bóng màu Đỏ và màu Trắng là như nhau.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu những kết quả có thể xảy ra đối với màu của quả bóng được lấy ra."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hãy tính số lần xuất hiện của sự kiện xuất hiện bóng màu Đỏ."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện lấy được bóng màu Trắng."
+   }
+  ]
+ },
+ {
+  "id": "B082-12.013",
+  "dan": "Bạn Mai và Hoa tiến hành gieo một đồng xu nhiều lần, kết quả thu được như sau:\nBạn Mai: gieo $60$ lần, mặt $N$ xuất hiện $40$ lần.\nBạn Hoa: gieo $100$ lần, mặt $N$ xuất hiện $55$ lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt $N$ trong các lần gieo của bạn Mai."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt $S$ trong các lần gieo của bạn Hoa."
+   }
+  ]
+ },
+ {
+  "id": "B082-13.015",
+  "dan": "",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nếu gieo một con xúc sắc 16 lần liên tiếp, có 3 lần xuất hiện mặt 2 chấm thì xác suất thực nghiệm xuất hiện mặt 2 chấm bằng bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nếu tung đồng xu 30 lần liên tiếp, có 14 lần xuất hiện mặt S (sấp) thì xác suất thực nghiệm xuất hiện mặt N (ngửa) bằng bao nhiêu ?"
+   }
+  ]
+ },
+ {
+  "id": "g055.14",
+  "dan": "Trong một hộp có ba quả bóng: màu đỏ, màu vàng, màu xanh. Bạn Mai lấy ngẫu nhiên một quả bóng từ hộp, ghi lại kết màu xuất hiện rồi trả lại hộp. Lặp lại hành động trên 15 lần, bạn Mai thấy quả bóng đỏ xuất hiện 4 lần, quả bóng vàng xuất hiện 3 lần.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Nêu tập hợp các kết quả có thể xảy ra khi lấy ngẫu nhiên bóng trong hộp."
+   },
+   {
+    "nhan": "2",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện quả bóng màu xanh."
+   }
+  ]
+ },
+ {
+  "id": "xCK.2",
+  "dan": "Trong hộp có 5 quả bóng, mỗi quả bóng được ghi một trong các số $1; 2; 3; 4; 5$. Các quả bóng có kích thước và khối lượng như nhau. Hai quả bóng khác nhau ghi hai số khác nhau. Lấy ngẫu nhiên một quả bóng trong hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy liệt kê các kết quả có thể xảy ra với số xuất hiện trên quả bóng được lấy ra."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nêu hai điều cần chú ý trong mô hình xác suất của trò chơi trên."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Nếu lấy liên tiếp 30 lần, có 3 lần xuất hiện số 1; 10 lần xuất hiện số 5; 3 lần xuất hiện số 2; 4 lần xuất hiện số 4. Tính xác suất thực nghiệm xuất hiện quả bóng có ghi số 3."
+   }
+  ]
+ },
+ {
+  "id": "xNBK.2",
+  "dan": "Một hộp kín có chứa 1 quả bóng xanh, 1 quả bóng đỏ và 1 quả bóng màu tím. Mỗi lần bạn Hiền lấy ngẫu nhiên 1 quả bóng, ghi lại màu của quả bóng được lấy ra rồi bỏ lại quả bóng vào hộp. Trong 20 lần lấy bóng liên tiếp, có 5 lần xuất hiện màu xanh, 8 lần xuất hiện màu đỏ, còn lại là xuất hiện màu tím.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu các kết quả có thể xảy ra đối với màu của quả bóng được lấy ra."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện màu xanh."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện màu đỏ."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện màu tím."
+   }
+  ]
+ },
+ {
+  "id": "n19.25",
+  "dan": "Trong túi có một số viên bi màu đen và một số viên bi màu đỏ có cùng kích thước. Thực hiện lấy ngẫu nhiên một viên bi từ túi, xem viên bi màu gì rồi trả lại viên bi vào túi. An thực hiện thí nghiệm 30 lần. Số lần lấy được viên bi màu đỏ là 13.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện “An lấy được viên bi màu đỏ”"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện “An lấy được viên bi màu đen”"
+   }
+  ]
+ },
+ {
+  "id": "n19.26",
+  "dan": "Đồng xu có 2 mặt, 1 mặt sấp (S) và một mặt ngửa (N). Bình tung 1 đồng xu 20 lần liên tiếp. Kết quả thu được có 8 lần xuất hiện mặt N.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện “đồng xu xuất hiện mặt N”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện “đồng xu xuất hiện mặt S”."
+   }
+  ]
+ },
+ {
+  "id": "n19.27",
+  "dan": "Nam và Bách chơi một trò chơi như sau: Họ quay một tấm bìa có gắn một mũi tên ở tâm (như hình vẽ). Nếu mũi tên chỉ vào số chẵn thì Nam thắng, nếu mũi tên chỉ vào số lẻ thì Bách thắng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nam và Bách đã chơi 30 ván thì Nam thắng 17 ván. Tính xác suất thực nghiệm của sự kiện “Bách thắng”."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ biểu đồ cột biểu diễn số ván thắng của Nam và Bách."
+   }
+  ]
+ },
+ {
+  "id": "B085-08.019",
+  "dan": "Tung một đồng xu 10 lần liên tiếp, bạn Nam có kết quả thống kê như sau:\nBảng: các lần tung $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$, $10$ lần lượt xuất hiện mặt $S$, $S$, $N$, $S$, $N$, $N$, $S$, $N$, $S$, $S$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy kiểm đếm số lần xuất hiện mặt N, số lần xuất hiện mặt S."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt N."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt S."
+   }
+  ]
+ },
+ {
+  "id": "B085-08.020",
+  "dan": "Một hộp kín đựng các quả bóng xanh và bóng đỏ có cùng kích thước. Bạn Minh lấy ngẫu nhiên ra một quả bóng từ hộp",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có bao nhiêu kết quả có thể xảy ra đối với màu của quả bóng được lấy ra? Viết tập hợp các kết quả có thể xảy ra đối với màu của quả bóng được lấy."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Minh quan sát và ghi lại màu của quả bóng đó rồi trả lại vào hộp. Màu của các quả bóng trong mỗi lượt lấy được Minh ghi lại như sau:\nX X Đ X Đ X Đ Đ X Đ (X: xanh, Đ: đỏ).\nTính xác suất thực nghiệm xuất hiện màu xanh."
+   }
+  ]
+ },
+ {
+  "id": "c153.11",
+  "dan": "Biểu đồ tranh dưới đây biểu diễn số lượng buổi học bạn Hùng sử dụng các phương tiện khác nhau để đi đến trường trong tháng tư.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Trong tháng tư, Hùng đi học nhiều nhất bằng phương tiện nào ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Có bao nhiêu buổi học bạn Hùng đi xe đạp ?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất bạn Hùng đến trường bằng xe đạp ?"
+   }
+  ]
+ },
+ {
+  "id": "g127.16",
+  "dan": "Trong hộp có một số bút bi xanh và một số bút bi đỏ. Lấy ngẫu nhiên 1 bút từ hộp, xem màu rồi trả lại. Lặp lại hoạt động trên 10 lần, ta được kết quả như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy kiểm đếm số lần xuất hiện bút bi xanh; số lần xuất hiện bút bi đỏ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm số lần xuất hiện bút bi xanh?"
+   }
+  ]
+ },
+ {
+  "id": "xTO.2",
+  "dan": "Biểu đồ cột ở hình dưới đây thể hiện số lượng các bạn học sinh tham gia các hoạt động trong \"Giờ ra chơi trải nghiệm\".",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hoạt động nào thu hút được nhiều bạn tham gia nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lập bảng thống kê cho biểu đồ ở hình trên?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm học sinh tham gia chơi cầu lông?"
+   }
+  ]
+ },
+ {
+  "id": "n11.12",
+  "dan": "Biểu đồ cột ở hình dưới đây thể hiện số lượng các học sinh thích các môn học.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Môn học nào có nhiều học sinh thích nhất? Số học sinh thích môn Toán nhiều hơn số học sinh thích môn Tin học là bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lập bảng thống kê cho biểu đồ ở hình trên?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm học sinh thích học môn Khoa học."
+   }
+  ]
+ },
+ {
+  "id": "n14.10",
+  "dan": "Biểu đồ tranh sau đây biểu diễn số lượng buổi học bạn An sử dụng các phương tiện khác nhau để đi đến trường trong tháng 3.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có bao nhiêu buổi học bạn An đi xe máy (bố mẹ chở)?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất bạn An đến trường bằng xe bus? (Làm tròn kết quả đến chữ số thập phân thứ nhất)."
+   }
+  ]
+ },
+ {
+  "id": "n18.96",
+  "dan": "Trong một hộp có chứa nhiều bút bi xanh (X), đen (Đ), và tím (T). An nhắm mặt trộn đều hộp rồi chọn từ đó một cái bút, ghi lại màu bút, rồi trả lại hộp. Lặp lại các bước trên 30 lần, An được bảng kết quả sau:\nHãy tính xác suất thực nghiệm của sự kiện:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "An lấy được bút màu xanh."
+   },
+   {
+    "nhan": "b",
+    "hoi": "An lấy được bút màu đen."
+   },
+   {
+    "nhan": "c",
+    "hoi": "An lấy được bút màu tím."
+   }
+  ]
+ },
+ {
+  "id": "n18.98",
+  "dan": "An và Bình cùng chơi trò cá ngựa:\nBiết rằng để được cắm ngựa và di chuyển thì phải đổ súc sắc được số chấm là 6. Bảng sau ghi lại số chấm trên mặt súc sắc mà các bạn đổ được 10 lần liên tiếp:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Bạn nào được cắm ngựa đi trước?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất của sự kiện 2 bạn cùng cắm ngựa đi cùng lúc?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất của sự kiện số chấm trên súc sắc của Bình hơn của An 1 đơn vị?"
+   }
+  ]
+ },
+ {
+  "id": "n20.60",
+  "dan": "Bảng thống kê sau cho biết thể loại sách truyện yêu thích của lớp 6A.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Thể loại truyện nào được các bạn học sinh yêu thích nhất? Ít nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lớp 6A có bao nhiêu học sinh?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện học sinh chọn thể loại truyện phiêu lưu."
+   }
+  ]
+ },
+ {
+  "id": "B081-09.012",
+  "dan": "Một hộp kín chứa 12 thẻ, mỗi thẻ được đánh số từ 1 đến 12. Mỗi lần chơi, một người sẽ rút ngẫu nhiên một thẻ, ghi lại số trên thẻ rồi bỏ thẻ lại vào hộp. Trò chơi được thực hiện và thu được kết quả như bảng bên dưới.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số lần rút thẻ người chơi đã thực hiện."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện số 8."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện số không vượt quá 5."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện số chia hết cho 4."
+   }
+  ]
+ },
+ {
+  "id": "B081-11.013",
+  "dan": "Gieo một con xúc xắc 100 lần ta được kết quả như sau:\nSố lần xuất hiện của từng mặt: mặt 1 chấm: 14 lần; mặt 2 chấm: 20 lần; mặt 3 chấm: 15 lần; mặt 4 chấm: 15 lần; mặt 5 chấm: 17 lần; mặt 6 chấm: 19 lần.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp các kết quả có thể xảy ra đối với mặt xuất hiện của xúc xắc ở mỗi lần gieo."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt 2 chấm."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt có số chấm là số nguyên tố."
+   }
+  ]
+ },
+ {
+  "id": "B082-01.011",
+  "dan": "Bạn An gieo một con xúc xắc 60 lần và ghi lại kết quả thống kê như sau (bảng dưới đây).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu các kết quả có thể xảy ra đối với mặt xuất hiện của con xúc xắc?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt có số chấm là số chẵn;"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt có số chấm là số nguyên tố."
+   }
+  ]
+ },
+ {
+  "id": "B082-09.013",
+  "dan": "Một chiếc hộp kín đựng một số quả bóng màu xanh, đỏ, tím, vàng có cùng kích thước. Trong một trò chơi, người chơi lấy ngẫu nhiên một quả bóng, ghi lại màu rồi trả lại bóng vào hộp, thực hiện $60$ lần và được kết quả như bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện quả bóng màu xanh?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện quả bóng không phải màu tím?"
+   }
+  ]
+ },
+ {
+  "id": "B082-11.013",
+  "dan": "An gieo một con xúc xắc $100$ lần và ghi lại số chấm xuất hiện ở mỗi lần gieo được kết quả sau:\nSố chấm xuất hiện: $1$; $2$; $3$; $4$; $5$; $6$\nSố lần: $15$; $22$; $20$; $19$; $10$; $14$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số chấm nào xuất hiện nhiều nhất."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện số chấm xuất hiện lớn hơn $3$."
+   }
+  ]
+ },
+ {
+  "id": "B086-04.003",
+  "dan": "Bạn An gieo một xúc xắc 10 lần liên tiếp có kết quả như sau:\nLần gieo 1: 3 chấm; lần gieo 2: 2 chấm; lần gieo 3: 5 chấm; lần gieo 4: 6 chấm; lần gieo 5: 2 chấm; lần gieo 6: 1 chấm; lần gieo 7: 3 chấm; lần gieo 8: 3 chấm; lần gieo 9: 5 chấm; lần gieo 10: 6 chấm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện xuất hiện mặt 3 chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện xuất hiện mặt có số chấm là số chẵn."
+   }
+  ]
+ },
+ {
+  "id": "B086-04.041",
+  "dan": "Đạt gieo một con xúc xắc 6 mặt 7 lần và số chấm xuất hiện ở mỗi lần gieo như sau:\nLần 1: 1 chấm; lần 2: 1 chấm; lần 3: 5 chấm; lần 4: 6 chấm; lần 5: 3 chấm; lần 6: 3 chấm; lần 7: 4 chấm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện xuất hiện mặt có 3 chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện xuất hiện mặt có số chấm là số nguyên tố."
+   }
+  ]
+ },
+ {
+  "id": "B086-07.023",
+  "dan": "Bạn An gieo một xúc xắc $10$ lần liên tiếp có kết quả như sau:\nLần gieo: $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$; $10$\nSố chấm: $2$; $1$; $6$; $4$; $4$; $5$; $3$; $5$; $1$; $1$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện xuất hiện mặt $1$ chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện xuất hiện mặt có số chấm là số lẻ."
+   }
+  ]
+ },
+ {
+  "id": "B086-07.074",
+  "dan": "Đạt gieo một xúc xắc $7$ lần liên tiếp và số chấm xuất hiện ở mỗi lần gieo như sau:\nLần: Lần 1; Lần 2; Lần 3; Lần 4; Lần 5; Lần 6; Lần 7\nSố chấm: $1$; $1$; $5$; $6$; $3$; $3$; $4$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện xuất hiện mặt có $3$ chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện xuất hiện mặt có số chấm là số nguyên tố."
+   }
+  ]
+ },
+ {
+  "id": "B086-08.010",
+  "dan": "Gieo một xúc xắc 40 lần liên tiếp, ta được kết quả ở bảng sau?",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp các kết quả có thể xảy ra đối với mặt xuất hiện của xúc xắc ở mỗi lần gieo."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt 6 chấm."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt 3 chấm."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính xác suất thực nghiệm xuất hiện mặt có số chấm là số nguyên tố."
+   }
+  ]
+ },
+ {
+  "id": "c032.12",
+  "dan": "Gieo một xúc xắc 6 mặt 100 lần liên tiếp, ta được kết quả như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy tính xác suất thực nghiệm xuất hiện mặt 4 chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hãy tính xác suất thực nghiệm xuất hiện được mặt có số chấm lẻ."
+   }
+  ]
+ },
+ {
+  "id": "c093.8",
+  "dan": "Trong một hộp có chứa hiều bút bi xanh (X), đen (Đ), và tím (T). An nhắm mặt trộn đều hộp rồi chọn từ đó một cái bút, ghi lại màu bút, rồi trả lại hộp. Lặp lại các bước trên 20 lần, An được bảng kết quả sau",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lập bảng thống kê số lần lấy ra các màu mà bạn An thực hiện."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện An lấy ra màu xanh."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện An không lấy ra màu đỏ."
+   }
+  ]
+ },
+ {
+  "id": "n22.22",
+  "dan": "Bạn An gieo một con xúc xắc 100 lần và ghi lại số chấm xuất hiện ở mỗi lần gieo được như sau. Hãy tính xác suất thực nghiệm:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xuất hiện mặt là số chẵn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xuất hiện mặt là số lớn hơn 2."
+   }
+  ]
+ },
+ {
+  "id": "n32.38",
+  "dan": "Gieo con súc sắc có 6 mặt 100 lần, kết quả thu được ghi ở bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy tìm xác suất của thực nghiệm của các sự kiện gieo được mặt có 6 chấm"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hãy tìm xác suất của thực nghiệm của các sự kiện gieo được mặt có chấm chẵn"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hãy tìm xác suất của thực nghiệm của các sự kiện gieo được mặt có chấm lẻ"
+   }
+  ]
+ },
+ {
+  "id": "n32.39",
+  "dan": "Trong một hộp kín có một số quả bóng màu xanh, màu đỏ, màu tím, vàng. Trong một trò chơi, người chơi được lấy ngẫu nhiên mộ quả bóng, ghi lại màu rồi trả lại bóng vào thùng. Bình thực hiện 100 lần và được kết quả sau. Hãy tìm xác suất của thực nghiệm của các sự kiện sau",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Bình lấy được quả bóng màu xanh"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Quả bóng được lấy ra không là màu đỏ"
+   }
+  ]
+ },
+ {
+  "id": "n34.10",
+  "dan": "Minh gieo một con xúc xắc 100 lần và ghi lại số chấm xuất hiện ở mỗi lần gieo được kết quả như sau. Tính xác suất thực nghiệm của các sự kiện sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số chấm xuất hiện là số chẵn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số chấm xuất hiện lớn hơn 4."
+   }
+  ]
+ },
+ {
+  "id": "g014.10",
+  "dan": "Bạn Minh gieo một con xúc xắc 6 mặt cân đối 100 lần liên tiếp và thống kê lại số lần xuất hiện số chấm trong bảng sau:\nHãy tính xác suất thực nghiệm:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Mặt xuất hiện của con xúc xắc là mặt 3 chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Mặt xuất hiện của con xúc xắc là số chẵn."
+   }
+  ]
+ },
+ {
+  "id": "g061.9",
+  "dan": "Một chiếc thùng kín chứa một số quả bóng xanh, đỏ, tím, vàng.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Trong một trò chơi, người chơi lấy ngẫu nhiên một quả bóng, ghi lại màu rồi bỏ quả bóng vào thùng. Hỏi có bao nhiêu kết quả có thể xảy ra với màu của quả bóng có thể lấy ra?"
+   },
+   {
+    "nhan": "2",
+    "hoi": "Bạn Bình thực hiện trò chơi và được kết quả như bảng sau:\na, Bình đã lấy bóng bao nhiêu lần ?\nb, Tính xác suất thực nghiệm Bình lấy được bóng màu Xanh.\nc, Tính xác suất thực nghiệm Bình không lấy được bóng Xanh và bóng Đỏ."
+   }
+  ]
+ },
+ {
+  "id": "g075.15",
+  "dan": "Trong thùng có một số quả bóng màu đỏ, màu xanh, màu vàng và màu cam cùng kích thước. Bạn Lan lấy ngẫu nhiên một quả bóng trong thùng, ghi lại màu rồi trả lại quả bóng vào thùng. Sau 100 lần thực hiện, bạn Lan thu được kết quả như bảng sau. Hãy tính xác suất thực nghiệm của sự kiện sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lan lấy được quả bóng màu đỏ."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lan lấy được quả bóng không phải màu cam."
+   }
+  ]
+ },
+ {
+  "id": "g102.10",
+  "dan": "Gieo một xúc xắc 6 mặt 100 lần liên tiếp, ta được kết quả như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy tính xác suất thực nghiệm xuất hiện mặt 6 chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hãy tính xác suất thực nghiệm xuất hiện được mặt có số chấm lẻ."
+   }
+  ]
+ },
+ {
+  "id": "g107.10",
+  "dan": "Gieo một con xúc xắc 6 mặt 100 lần ta được kết quả như sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tập hợp các kết quả có thể xảy ra đối với mặt xuất hiện của xúc xắc ở mỗi lần gieo."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện gieo được mặt có 2 chấm."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện gieo được mặt có số chấm là số nguyên tố."
+   }
+  ]
+ },
+ {
+  "id": "n18.95",
+  "dan": "Trong hộp có 2 viên bi vàng, 3 viên bi xanh lá, 2 viên bi đỏ và 3 viên bi màu xanh da trời. An thực hiện lấy 1 viên bi trong hộp rồi ghi lại màu sắc rồi lại bỏ vào.\nSau khi thực hiện việc đó khoảng 60 lần, An được 1 bảng như sau:\nTrong đó: V: bi màu vàng; Đ: bi màu đỏ; XL: bi màu xanh lá; XT: bi màu xanh da trời",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất của sự kiện An lấy được bi màu xanh lá."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác xuất của sự kiện An lấy được bi không phải màu xanh"
+   }
+  ]
+ },
+ {
+  "id": "n18.97",
+  "dan": "Gieo một con xúc xắc 6 mặt 100 lần ta được kết quả như sau:\nHãy tính xác suất thực nghiệm của sự kiện",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Gieo được mặt có 2 chấm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gieo được mặt có số lẻ chấm."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gieo được mặt có số chấm không vượt quá 3."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gieo được mặt có số chấm là số nguyên tố."
+   }
+  ]
+ },
+ {
+  "id": "n18.99",
+  "dan": "Một xạ thủ bắn 20 mũi tên vào một tấm bia. Điểm số của các lần bắn cho ở bảng sau\nHãy tính xác suất thực nghiệm của các sự kiện sau mỗi lần bắn:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Xạ thủ bắn được 10 điểm."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xạ thủ bắn được ít nhất 9 điểm."
+   }
+  ]
+ },
+ {
+  "id": "n18.100",
+  "dan": "An và Bình cùng chơi một trò chơi như sau\nAn và Bình cùng quay một tấm bìa như hình bên. Nếu mũi tên chỉ vào số chẵn thì An thắng, nếu mũi tên chỉ vào số lẻ thì Bình thắng. Hai bạn cùng quay 30 lượt và số điểm mỗi lần được thể hiện trong bảng sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính xác suất thực nghiệm của sự kiện \"An thắng\"; \"Bình thắng\""
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ biểu đồ cột biểu diễn số ván thắng của An, Bình"
+   }
+  ]
+ },
+ {
+  "id": "B082-08.010",
+  "dan": "Một hộp kín có chứa 1 quả bóng xanh, 1 quả bóng đỏ, 1 quả bóng vàng, 1 quả bóng màu tím. Mỗi lần bạn An lấy ngẫu nhiên 1 quả bóng, ghi lại màu của quả bóng được lấy ra rồi bỏ lại quả bóng vào hộp. Kết quả được ghi lại trong bảng sau.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nêu các kết quả có thể xảy ra đối với màu của quả bóng được lấy ra."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính xác suất thực nghiệm lấy được bóng màu xanh."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính xác suất thực nghiệm lấy được bóng màu đỏ."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Nếu xác suất thực nghiệm lấy được bóng màu tím là $\\dfrac{1}{5}$ thì bóng tím phải được lấy ra bao nhiêu lần?"
+   }
+  ]
+ },
+ {
+  "id": "B086-06.053",
+  "dan": "Cho $n$ là số nguyên dương. Chứng tỏ rằng các phân số sau đây là phân số tối giản:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A=\\dfrac{n+1}{3n+4}$;"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$B=\\dfrac{3n+2}{5n+3}$."
+   }
+  ]
+ },
+ {
+  "id": "n31.59",
+  "dan": "Cho phân số $B=\\dfrac{2m+3}{m+1}$ $(m \\in \\mathbb{Z})$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Với giá trị nào của m thì B nguyên"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh B là phân số tối giản"
+   }
+  ]
+ },
+ {
+  "id": "B086-03.028",
+  "dan": "Cho $A=\\dfrac{3x+5}{x-1}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện của $x$ để $A$ là phân số."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $x$ nguyên để $A$ có giá trị là số nguyên."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm $x$ nguyên dương để $A$ nhận giá trị nguyên nhỏ nhất."
+   }
+  ]
+ },
+ {
+  "id": "n26.48",
+  "dan": "Cho $A=\\dfrac{2x-1}{x+2}$ với $x\\ne-2$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm x nguyên để A nguyên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm x nguyên để A là số tự nhiên."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm x là số tự nhiên để A nguyên."
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm x nguyên lớn nhất để A nhận giá trị nguyên."
+   }
+  ]
+ },
+ {
+  "id": "B086-07.048",
+  "dan": "Viết và đọc mỗi phân số trong các trường hợp sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tử số là $12$, mẫu số là $-37$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tử số là $-5$, mẫu số là $19$."
+   }
+  ]
+ },
+ {
+  "id": "B086-07.072",
+  "dan": "Viết và đọc mỗi phân số trong các trường hợp sau:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tử số là $7$, mẫu số là $-13$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tử số là $-22$, mẫu số là $23$."
+   }
+  ]
+ },
+ {
+  "id": "n36.17",
+  "dan": "Theo một cuộc khảo sát lấy ý kiến bình chọn Quốc hoa được công bố vào tháng 01/2011, có $\\dfrac{62}{100}$ số người chọn hoa sen, có $\\dfrac{3}{20}$ số người chọn hoa mai và có $\\dfrac{4}{25}$ số người chọn hoa đào.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy sắp xếp các phân số trên theo thứ tự giảm dần."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Loài hoa nào đã được bình chọn nhiều nhất?"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.049",
+  "dan": "Các cặp phân số sau có bằng nhau không? Vì sao?",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$\\dfrac{-1}{6}$ và $\\dfrac{3}{18}$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$\\dfrac{2}{-7}$ và $\\dfrac{-18}{63}$"
+   }
+  ]
+ },
+ {
+  "id": "B086-07.103",
+  "dan": "Các cặp phân số sau có bằng nhau không? Vì sao?",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$\\dfrac{-5}{-7}$ và $\\dfrac{10}{14}$"
+   },
+   {
+    "nhan": "b",
+    "hoi": "$\\dfrac{-1}{12}$ và $\\dfrac{3}{-24}$"
+   }
+  ]
+ },
+ {
+  "id": "B082-01.012",
+  "dan": "Để chuẩn bị làm những tấm thiệp chúc mừng tặng bà và mẹ nhân ngày Quốc tế Phụ nữ 8/3, bạn Lan đã sử dụng một tờ giấy màu lớn. Trong đó, Lan dùng $\\dfrac{1}{3}$ tờ giấy để cắt trái tim, dùng $\\dfrac{2}{5}$ tờ giấy để cắt những bông hoa nhỏ, phần giấy còn lại dùng để viết lời chúc.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi trong ba hoạt động trên, hoạt động nào sử dụng nhiều giấy nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hỏi tổng phần giấy bạn Lan đã dùng để cắt hình trái tim và cắt hoa chiếm bao nhiêu phần của tờ giấy màu?"
+   }
+  ]
+ },
+ {
+  "id": "B082-04.018",
+  "dan": "Trong ngày hội thể thao \"Hội khỏe Phù Đổng\" cấp trường, số học sinh lớp 6A tham gia các môn bóng đá, cầu lông và kéo co. Biết môn bóng đá chiếm $\\dfrac{1}{3}$ số học sinh cả lớp, môn cầu lông chiếm $\\dfrac{2}{9}$ số học sinh cả lớp và số học sinh còn lại thì tham gia môn kéo co.",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Số học sinh tham gia môn kéo co chiếm bao nhiêu phần số học sinh cả lớp?"
+   },
+   {
+    "nhan": "2",
+    "hoi": "Môn thi đấu nào có số học sinh tham gia ít nhất?"
+   }
+  ]
+ },
+ {
+  "id": "B086-03.018",
+  "dan": "Bạn Mai gấp được 12 con hạc giấy trong 10 phút. Bạn Hoa gấp được 8 con hạc giấy trong 7 phút. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Trung bình, bạn nào gấp một con hạc nhanh hơn?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trong 30 phút, bạn Mai gấp được bao nhiêu con hạc giấy?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Bạn Mai bắt đầu gấp hạc lúc 8 giờ. Đến 8 giờ 30 phút, bạn Hoa cùng gấp hạc với bạn Mai. Hỏi cả hai bạn sẽ hoàn thành xong 200 con hạc giấy vào lúc mấy giờ? (biết tốc độ gấp hạc của hai bạn là không đổi)."
+   }
+  ]
+ },
+ {
+  "id": "B086-03.019",
+  "dan": "Từ một thùng chứa 166 lít dung dịch nước rửa chén, một cửa hàng đóng thành các chai nước rửa chén có dung tích $\\dfrac{3}{4}$ lít.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có thể đóng được nhiều nhất bao nhiêu chai nước rửa chén như vậy?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết một chai nước rửa chén có giá 14 nghìn đồng. Hỏi cửa hàng thu về được bao nhiêu tiền (đơn vị: triệu đồng) nếu bán hết số chai nước rửa chén đó? (Làm tròn kết quả đến hàng đơn vị)."
+   }
+  ]
+ },
+ {
+  "id": "B086-06.049",
+  "dan": "Từ một thùng chứa $164\\dfrac{1}{2}$ lít dung dịch nước rửa chén, một cửa hàng đóng thành các chai nước rửa chén có dung tích $\\dfrac{3}{4}$ lít.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có thể đóng được nhiều nhất bao nhiêu chai nước rửa chén như vậy?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết một chai nước rửa chén có giá $13{,}5$ nghìn đồng. Hỏi số chai nước rửa chén tính được ở câu a) sẽ đem lại cho cửa hàng doanh thu là bao nhiêu (đơn vị: triệu đồng)? Làm tròn kết quả đến hàng đơn vị."
+   }
+  ]
+ },
+ {
+  "id": "g055.15",
+  "dan": "Tuấn đọc một quyển sách trong 3 ngày. Ngày thứ nhất Tuấn đọc được $\\dfrac{2}{9}$ quyển sách. Ngày thứ hai Tuấn đọc $\\dfrac{1}{5}$ quyển sách. Hỏi:",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "Ngày thứ Ba, bạn Tuấn đã đọc được bao nhiêu phần quyển sách?"
+   },
+   {
+    "nhan": "2",
+    "hoi": "Trong ba ngày, ngày nào bạn Tuấn đọc được nhiều trang sách nhất? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "B085-06.101",
+  "dan": "Mẹ mua cho chị em Lan 54 hộp sữa, chị em Lan đã uống $\\dfrac{7}{9}$ số hộp sữa. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chị em Lan đã uống bao nhiêu hộp sữa?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chị em Lan còn lại bao nhiêu hộp sữa?"
+   }
+  ]
+ },
+ {
+  "id": "B085-06.102",
+  "dan": "Nhà Lan cách trường học 18 km. Hàng ngày Lan đi học bằng xe buýt, quãng đường từ nhà Lan đến bến xe buýt bằng $\\dfrac{1}{9}$ quãng đường từ nhà Lan đến trường học. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Độ dài quãng đường từ nhà Lan đến bến xe buýt?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Độ dài quãng đường từ bến xe buýt đến trường học?"
+   }
+  ]
+ },
+ {
+  "id": "B085-06.103",
+  "dan": "Một cửa hàng bán 75 cái bánh bông lan trứng muối 1 ngày, buổi sáng cửa hàng bán được $\\dfrac{7}{15}$ số bánh. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Buổi sáng cửa hàng bán được bao nhiêu cái bánh?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cửa hàng còn lại bao nhiêu cái bánh để bán vào các buổi còn lại trong ngày?"
+   }
+  ]
+ },
+ {
+  "id": "B086-02.045",
+  "dan": "Tuấn có $21$ viên bi. Tuấn cho Dũng $\\dfrac{3}{7}$ số bi của mình. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Dũng được Tuấn cho bao nhiêu viên bi?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tuấn còn lại bao nhiêu viên bi?"
+   }
+  ]
+ },
+ {
+  "id": "n27.42",
+  "dan": "Mẹ mua cho An một hộp sữa tươi loại 1000 ml. Ngày đầu An uống $\\dfrac{1}{4}$ hộp, ngày tiếp theo An uống tiếp $\\dfrac{1}{5}$ hộp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi sau 2 ngày hộp sữa tươi còn lại bao nhiêu phần?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính lượng sữa tươi còn lại sau 2 ngày."
+   }
+  ]
+ },
+ {
+  "id": "n36.40",
+  "dan": "An có 21 chiếc kẹo. An cho Dũng $\\dfrac{3}{7}$ số kẹo của mình. Hỏi",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "An cho Dũng bao nhiêu chiếc kẹo?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "An còn bao nhiêu chiếc kẹo?"
+   }
+  ]
+ },
+ {
+  "id": "B081-07.015",
+  "dan": "Phòng Kinh doanh của một công ty đạt doanh thu 120 triệu đồng một ngày. Biết rằng phòng Kinh doanh có ba nhóm, doanh thu của nhóm I chiếm $\\dfrac{2}{5}$ tổng doanh thu của phòng, doanh thu của nhóm II bằng $\\dfrac{2}{3}$ doanh thu của nhóm I.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính doanh thu của từng nhóm I, II, III."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Xếp hạng thứ tự doanh thu của các nhóm từ cao đến thấp. Từ đó chỉ ra nhóm có doanh thu cao nhất ở phòng Kinh doanh."
+   }
+  ]
+ },
+ {
+  "id": "B081-10.020",
+  "dan": "Nhà bạn Đức bán hết $120$ quả trứng trong ba ngày. Ngày thứ nhất bán được $\\dfrac{7}{15}$ số trứng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số trứng ngày thứ nhất bán được."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết rằng số trứng ngày thứ nhất bán được bằng $\\dfrac{7}{2}$ số trứng bán được trong ngày thứ hai. Tính số trứng bán được trong ngày thứ hai và ngày thứ ba?"
+   }
+  ]
+ },
+ {
+  "id": "B082-02.015",
+  "dan": "Trong ngày hội Xuân Bính Ngọ, lớp 6A bán các mặt hàng là trà sữa, thiệp handmade và hoa quả dầm. Tiền lãi thu được là 420 nghìn đồng, trong đó, số tiền lãi bán trà sữa bằng $\\dfrac{1}{3}$ tổng số tiền lãi, đồng thời số tiền lãi bán trà sữa bằng $\\dfrac{7}{9}$ số tiền lãi bán thiệp handmade, còn lại là số tiền lãi bán hoa quả dầm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số tiền lãi bán trà sữa."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Mặt hàng nào lãi nhiều nhất? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "B082-03.020",
+  "dan": "Lớp 6B có $40$ học sinh, học lực cuối học kì II được xếp thành ba loại: tốt, khá và đạt. Số học sinh xếp loại tốt chiếm $\\dfrac{2}{5}$ số học sinh cả lớp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh xếp loại tốt trong lớp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh xếp loại tốt bằng $\\dfrac{4}{5}$ số học sinh xếp loại khá. Còn lại là học sinh xếp loại đạt. Tính số học sinh xếp loại khá và đạt của lớp 6B."
+   }
+  ]
+ },
+ {
+  "id": "B085-06.104",
+  "dan": "Cửa hàng bác Tâm bán 90 mét vải hoa, chị An mua $\\dfrac{2}{9}$ số vải, chị Bình mua $\\dfrac{1}{6}$ số vải. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chị An đã mua bao nhiêu mét vải? Chị Bình đã mua bao nhiêu mét vải?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cửa hàng còn lại bao nhiêu mét vải?"
+   }
+  ]
+ },
+ {
+  "id": "B085-06.105",
+  "dan": "Nhà ông Sơn nuôi gà, vịt và ngan để lấy trứng. Gà đẻ được 150 quả trứng. Số trứng gà bằng $\\dfrac{5}{6}$ số trứng vịt. Số trứng vịt bằng $\\dfrac{9}{7}$ số trứng ngan.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số trứng vịt và số trứng ngan."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Ông Sơn đem $\\dfrac{2}{5}$ số trứng vịt và $\\dfrac{3}{7}$ số trứng ngan đi biếu họ hàng. Hỏi tổng số trứng ông Sơn đem đi biếu họ hàng là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "B085-06.109",
+  "dan": "Bạn An đọc hết một cuốn sách hết 3 ngày, ngày thứ nhất đọc $\\dfrac{1}{3}$ số trang, ngày thứ hai đọc $\\dfrac{5}{8}$ số trang còn lại, ngày thứ ba đọc hết 30 trang.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi quyển sách có bao nhiêu trang?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số trang đọc được của ngày thứ nhất? ngày thứ hai?"
+   }
+  ]
+ },
+ {
+  "id": "B085-07.148",
+  "dan": "Hà vừa đi làm thêm nhân dịp nghỉ Tết. Hà quyết định chi $\\dfrac{2}{5}$ số tiền lương đầu tiên mình nhận được là 800000 đồng để mua quà cho bố mẹ. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số tiền lương Hà nhận được là bao nhiêu?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hà còn lại bao nhiêu tiền sau khi mua quà cho bố mẹ?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hà định dùng $\\dfrac{2}{3}$ số tiền còn lại để lì xì các em. Hỏi Hà số tiền Hà định lì xì các em là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "B085-07.151",
+  "dan": "Hoa gấp 1000 con hạc giấy. Trong đó: $\\dfrac{2}{5}$ số hạc giấy có màu hồng, $\\dfrac{3}{8}$ số hạc giấy có màu xanh, số hạc giấy còn lại có màu tím.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số hạc giấy màu tím chiếm bao nhiêu phần tổng số hạc giấy?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số hạc giấy màu tím."
+   }
+  ]
+ },
+ {
+  "id": "B086-01.098",
+  "dan": "Một mảnh vườn hình chữ nhật có chiều dài $80\\ m$, chiều rộng bằng $\\dfrac{3}{4}$ chiều dài.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích của mảnh vườn hình chữ nhật"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Người ta dùng $\\dfrac{1}{6}$ diện tích mảnh vườn để trồng rau. Tính diện tích phần trồng rau."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Ở một góc mảnh vườn người ta đào ao thả cá, biết $\\dfrac{5}{7}$ diện tích đào ao thả cá bằng diện tích trồng rau. Tính diện tích phần đào ao thả cá."
+   }
+  ]
+ },
+ {
+  "id": "c017.15",
+  "dan": "Bạn An tham gia đội hoạt động tình nguyện thu gom và phân loại rác thải trong xóm. Hết ngày, An thu được $9\\,kg$ rác khó phân hủy và $12\\,kg$ rác dễ phân hủy.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "An đem $\\dfrac{3}{4}$ rác dễ phân hủy đi đổi cây, biết cứ $3\\,kg$ rác dễ phân hủy đổi được một cây sen đá. Vậy An nhận được bao nhiêu cây sen đá?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số rác khó phân hủy bạn An thu được bằng $\\dfrac{3}{20}$ số rác khó phân hủy cả đội thu được. Đội của An thu được tất cả bao nhiêu $kg$ rác khó phân hủy?"
+   }
+  ]
+ },
+ {
+  "id": "c089.14",
+  "dan": "Một người mang 120 quả thanh long đi bán. Ngày thứ nhất bán được $\\dfrac{2}{3}$ tổng số quả thanh long. Ngày thứ hai bán được $\\dfrac{1}{5}$ tổng số quả thanh long.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số phần thanh long người đó bán trong ngày thứ nhất và ngày thứ hai."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số quả thanh long còn lại sau ngày thứ hai."
+   }
+  ]
+ },
+ {
+  "id": "c097.15",
+  "dan": "Chương trình \"Run for the Earth\" - Chạy vì môi trường với thông điệp chính là \"Mỗi km chạy, một cây xanh ươm mầm\". Ban tổ chức đã tiến hành trao giải đồng đội cho các đơn vị gồm các giải Nhất, Nhì, Ba. Số đơn vị đạt giải Nhì là 54 đơn vị. Số đơn vị đạt giải Nhất bằng $\\dfrac{5}{6}$ số đơn vị đạt giải Nhì. Số đơn vị đạt giải Ba bằng $\\dfrac{3}{2}$ số đơn vị đạt giải Nhì.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số đơn vị đạt giải Nhất."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết số đơn vị đạt giải Ba bằng $\\dfrac{9}{20}$ tổng số đơn vị đạt giải. Tính tổng số đơn vị đạt giải."
+   }
+  ]
+ },
+ {
+  "id": "n27.41",
+  "dan": "Một đám đất hình chữ nhật có chiều rộng là 30m và bằng $\\dfrac{3}{5}$ chiều dài.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích đám đất đó."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Người ta để $\\dfrac{1}{15}$ diện tích đám đất đó trồng cây, $\\dfrac{1}{5}$ diện tích còn lại đào ao thả cá. Tính diện tích ao?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hỏi diện tích ao bằng bao nhiêu phần diện tích cả đám đất?"
+   }
+  ]
+ },
+ {
+  "id": "n33.76",
+  "dan": "Bạn Nga đọc một cuốn sách trong 3 ngày. Ngày (I) bạn đọc được $\\dfrac{1}{5}$ số trang sách. Ngày (II) bạn đọc được $\\dfrac{2}{3}$ số trang sách còn lại. Ngày (III) bạn đọc nốt 200 trang.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Cuốn sách đó dày bao nhiêu trang?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số trang sách bạn Nga đọc được trong ngày (I); ngày (II)?"
+   }
+  ]
+ },
+ {
+  "id": "n37.34",
+  "dan": "Người ta xây nhà trên một khu đất. Biết diện tích xây nhà chiếm $\\dfrac{1}{3}$ khu đất, diện tích vườn cây chiếm $\\dfrac{3}{7}$ khu đất, còn lại là diện tích bể bơi.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi diện tích bể bơi chiếm bao nhiêu phần diện tích khu đất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nếu người ta dùng $60\\ m^2$ để xây bể bơi thì diện tích xây nhà là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "n38.42",
+  "dan": "Một lớp có 48 học sinh, $\\dfrac{1}{2}$ số học sinh của lớp có học lực khá, số học sinh có học lực giỏi bằng $\\dfrac{5}{6}$ số học sinh có học lực khá, còn lại là học sinh Đạt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh có học lực giỏi, học lực khá và học sinh Đạt."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cuối năm học, nhà trường tặng thưởng vở cho học sinh có học lực giỏi và khá như sau: có 1 học sinh nhất lớp được 10 quyển vở, mỗi học sinh đạt loại giỏi được 5 quyển vở và mỗi học sinh đạt loại khá được 3 quyển vở. Hỏi lớp đó nhận được bao nhiêu quyển vở?"
+   }
+  ]
+ },
+ {
+  "id": "n38.56",
+  "dan": "Trong đợt quyên góp ủng hộ đồ dùng học tập cho học sinh có hoàn cảnh khó khăn ở vùng cao, học sinh ba khối 6, 7, 8 của một trường đã tham gia ủng hộ 1500 bộ đồ dùng học tập. Biết rằng khối 6 làm được $\\dfrac{4}{15}$ số bộ đồ dùng học tập của cả ba khối.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi khối 6 làm ủng hộ được bao nhiêu bộ đồ dùng học tập?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết rằng $\\dfrac{5}{7}$ số bộ đồ dùng học tập của khối 7 là 450 bộ. Số bộ đồ dùng học tập còn lại là của khối 8. Tính số bộ đồ dùng học tập của mỗi khối 7 và khối 8."
+   }
+  ]
+ },
+ {
+  "id": "n38.70",
+  "dan": "Chiều dài của mảnh vườn hình chữ nhật là 60m, chiều rộng bằng $\\dfrac{2}{3}$ chiều dài.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích mảnh vườn hình chữ nhật"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Người ta lấy một phần đất để trồng hoa. Biết $\\dfrac{3}{5}$ diện tích trồng hoa là $240\\text{m}^2$. Tính diện tích đất trồng hoa."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Phần diện tích còn lại người ta trồng cây ăn quả. Hỏi diện tích trồng hoa bằng bao nhiêu phần diện tích trồng cây ăn quả?"
+   }
+  ]
+ },
+ {
+  "id": "n40.72",
+  "dan": "Cuối học kì 1 lớp 6A có $\\dfrac{1}{8}$ số học sinh đạt học sinh giỏi, $\\dfrac{1}{2}$ số học sinh đạt học sinh khá. Còn lại là học sinh trung bình. Biết số học sinh khá nhiều hơn số học sinh trung bình là 5 em.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh lớp 6A"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số học sinh mỗi loại."
+   }
+  ]
+ },
+ {
+  "id": "g046.12",
+  "dan": "Có 56 học sinh tham gia học bồi dưỡng câu lạc bộ học sinh giỏi các môn Toán, Văn, Anh, mỗi học sinh chỉ tham gia học 1 môn. Số học sinh học môn Toán bằng $\\dfrac{3}{8}$ tổng số bạn tham gia. Số bạn học môn Văn bằng $\\dfrac{6}{7}$ số học sinh học môn Toán. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Có bao nhiêu bạn tham gia học môn Văn?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trong 3 môn Toán, Văn, Anh, môn nào có số học sinh tham gia học ít nhất? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "g135.16",
+  "dan": "Một xí nghiệp sản xuất được 12 000 chiếc khẩu trang phòng chống dịch Covid-19 trong ba tháng đầu của năm 2023. Tháng thứ nhất, xí nghiệp đã hoàn thành $\\dfrac{2}{5}$ tổng số khẩu trang. Biết $\\dfrac{3}{4}$ số khẩu trang của tháng thứ hai là 2400 chiếc. Số khẩu trang còn lại được sản xuất trong tháng thứ ba.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số khẩu trang xí nghiệp sản xuất trong tháng thứ nhất"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số khẩu trang xí nghiệp sản xuất trong tháng thứ hai"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính số khẩu trang xí nghiệp sản xuất trong tháng thứ ba"
+   }
+  ]
+ },
+ {
+  "id": "g168.16",
+  "dan": "Một khu vườn hình chữ nhật có chiều dài là $40m$, chiều rộng bằng $\\dfrac{3}{5}$ chiều dài.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích khu vườn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết $\\dfrac{5}{8}$ diện tích trồng cam trong khu vườn là $250m^2$. Tính diện tích trồng cam."
+   }
+  ]
+ },
+ {
+  "id": "g233.15",
+  "dan": "Trong giờ sinh hoạt lớp 6A, cô giáo khảo sát địa điểm dã ngoại em yêu thích với 3 địa điểm là Quảng Ninh gate, Đảo Ngọc Xanh, Glory farm. Lớp 6A có $\\dfrac{1}{3}$ số học sinh lựa chọn đi Đảo Ngọc Xanh. Biết số học sinh lớp 6A là 48 em.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh lớp 6A chọn đi Đảo Ngọc Xanh."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết $\\dfrac{1}{2}$ số học sinh chọn đi Quảng Ninh gate là 10 em. Hỏi địa điểm nào được nhiều học sinh lựa chọn nhất?"
+   }
+  ]
+ },
+ {
+  "id": "g257.15",
+  "dan": "Bạn An có 45 quả bóng màu xanh, màu đỏ và màu vàng. Số bóng xanh bằng $\\dfrac{1}{3}$ tổng số bóng. Số bóng đỏ bằng $\\dfrac{6}{5}$ số bóng xanh. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "An có bao nhiêu quả bóng xanh?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trong 3 loại bóng nói trên, An có bóng màu nào nhiều nhất?"
+   }
+  ]
+ },
+ {
+  "id": "B086-01.081",
+  "dan": "Cho biểu thức: $B=\\dfrac{5n+2}{3n-3}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm điều kiện của $n$ để $B$ là phân số."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm $n$ để $B$ là số nguyên."
+   }
+  ]
+ },
+ {
+  "id": "n26.49",
+  "dan": "Cho $B=\\dfrac{4x+1}{2x+3}$",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm x nguyên để B đạt giá trị nhỏ nhất."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tìm giá trị nhỏ nhất của B với $x\\in N^*$"
+   }
+  ]
+ },
+ {
+  "id": "n29.30",
+  "dan": "Cho $A=\\dfrac{12n}{3n+3}$. Tìm giá trị của $n$ để:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$A$ là một phân số."
+   },
+   {
+    "nhan": "b",
+    "hoi": "$A$ là một số nguyên."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tìm số tự nhiên $n$ để $A$ có giá trị nhỏ nhất và giá trị nhỏ nhất đó bằng bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "n32.45",
+  "dan": "Cho $A=\\dfrac{12n}{3n+3}$. Tìm giá trị của $n$ để:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "A là một phân số."
+   },
+   {
+    "nhan": "b",
+    "hoi": "A là một số nguyên dương nhỏ nhất với n là số nguyên"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Với giá trị nào của số tự nhiên $n$ thì $A$ có giá trị nhỏ nhất và giá trị nhỏ nhất đó bằng bao nhiêu?."
+   }
+  ]
+ },
+ {
+  "id": "B086-03.020",
+  "dan": "Hai người cùng làm chung một công việc. Nếu làm riêng, để xong công việc, người thứ nhất phải mất 4 giờ, người thứ hai phải mất 6 giờ. Hỏi nếu làm chung thì:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Một giờ cả hai người làm được mấy phần công việc? Ai làm nhanh hơn?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Sau bao lâu thì cả hai người hoàn thành công việc đó?"
+   }
+  ]
+ },
+ {
+  "id": "B086-06.050",
+  "dan": "Hai người cùng làm chung một công việc. Nếu làm riêng, người thứ nhất phải mất $4$ giờ, người thứ hai phải mất $7$ giờ mới xong công việc. Hỏi nếu làm chung thì:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Một giờ cả hai người làm được mấy phần công việc?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Sau bao lâu thì hoàn thành công việc đó?"
+   }
+  ]
+ },
+ {
+  "id": "B085-07.193",
+  "dan": "Cho hình thang $ABCD$ có: $AB=2{,}8$ cm, $BC=2{,}1$ cm, $CD=4{,}5$ cm, $AD=1{,}6$ cm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính chu vi hình thang trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết đường cao $AH=1{,}4$ cm, tính diện tích hình thang $ABCD$."
+   }
+  ]
+ },
+ {
+  "id": "B085-07.194",
+  "dan": "Cho hình thang $MNPQ$ có: $MN=3{,}8$ cm, $NP=2{,}2$ cm, $PQ=5{,}4$ cm, $QM=2{,}9$ cm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính chu vi hình thang trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết đường cao $MH=1{,}9$ cm, tính diện tích hình thang $MNPQ$."
+   }
+  ]
+ },
+ {
+  "id": "B085-07.195",
+  "dan": "Cho hình bình hành $ABCD$ có: $AB=2{,}8$ cm, $BC=1{,}9AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính chu vi hình bình hành trên."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết đường cao $AH=4{,}7$ cm, tính diện tích hình bình hành $ABCD$."
+   }
+  ]
+ },
+ {
+  "id": "B086-06.051",
+  "dan": "Tổng diện tích gieo cấy lúa vụ hè thu năm 2019 của cả nước đạt $2{,}01$ triệu ha, giảm $43{,}4$ nghìn ha so với vụ hè thu năm 2018 và giảm $100$ nghìn ha so với vụ hè thu năm 2017.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích gieo cấy vụ hè thu trong năm 2018 (đơn vị: triệu ha)."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng diện tích gieo cấy vụ hè thu trong ba năm 2017, 2018, 2019 của cả nước (đơn vị: triệu ha). Làm tròn kết quả đến hàng phần mười."
+   }
+  ]
+ },
+ {
+  "id": "n26.41",
+  "dan": "Trường THCS Kim Đồng xây một bể bơi có dạng hình hộp chữ nhật trong khuôn viên nhà trường. Biết rằng bể bơi có dạng hình hộp chữ nhật với chiều dài 25,5m, chiều rộng 16,8m và sâu 1,8m.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Biết rằng xung quanh bể và đáy được lát gạch. Tính diện tích gạch cần lát. (Biết diện tích mạch vữa không đáng kể)"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết chi phí nhân công lát gạch là 120.000đ/$1\\text{m}^2$. Tính số tiền phải trả cho nhân công lát gạch."
+   }
+  ]
+ },
+ {
+  "id": "n33.73",
+  "dan": "Trong vòng 3 giờ của một buổi tối, bạn Nam dự định dành $\\dfrac{1}{3}$ thời gian để giúp mẹ dọn dẹp nhà cửa và 1,25 giờ để làm bài tập, thời gian còn lại, Nam định dành để xem một chương trình ti vi yêu thích kéo dài 30 phút.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính thời gian Nam định giúp mẹ dọn dẹp nhà cửa."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hôm đó Nam có đủ thời gian để xem hết chương trình ti vi như dự định không? Vì sao?"
+   }
+  ]
+ },
+ {
+  "id": "n35.95",
+  "dan": "Bạn Nam cao 1,57m, bạn Linh cao 1,53m và bạn Loan cao 1,49 m.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Trong ba bạn đó, bạn nào cao nhất? bạn nào thấp nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chiều cao của bạn cao nhất hơn hơn thấp nhất là bao nhiêu m?"
+   }
+  ]
+ },
+ {
+  "id": "n37.35",
+  "dan": "Để làm món thịt kho dừa thì lượng cùi dừa phải bằng $\\dfrac{2}{3}$ lượng thịt ba chỉ.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nếu có $0{,}4$ kg cùi dừa thì ta cần chuẩn bị bao nhiêu kilogam thịt ba chỉ."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết rằng sau khi nấu xong lượng cùi dừa và thịt ba chỉ ở câu a, khối lượng của món ăn thành phẩm thu được sẽ giảm $\\dfrac{1}{4}$ so với tổng khối lượng các nguyên liệu ban đầu (bỏ qua khối lượng của gia vị). Tính khối lượng thịt kho dừa thành phẩm sau khi nấu."
+   }
+  ]
+ },
+ {
+  "id": "vLS02.14",
+  "dan": "Có ba sợi dây, sợi thứ nhất dài 12,6m, sợi thứ hai dài bằng $\\dfrac{3}{5}$ sợi thứ nhất, sợi thứ ba dài gấp 1,5 lần sợi thứ hai.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Sợi dây thứ hai và sợi dây thứ ba dài bao nhiêu mét?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trung bình mỗi sợi dây dài bao nhiêu mét?"
+   }
+  ]
+ },
+ {
+  "id": "vNBK02.62",
+  "dan": "Trường THCS Nguyễn Bình Khiêm dự định xây một bể bơi có dạng hình hộp chữ nhật trong khuôn viên nhà trường. Biết rằng bể bơi có dạng hình hộp chữ nhật với chiều dài 25,5m, chiều rộng 16,8m và sâu 1,8m.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Biết rằng xung quanh bể và đáy được lát gạch. Tính diện tích gạch cần lát. (Biết diện tích mạch vữa không đáng kể)"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết chi phí nhân công lát gạch là 120.000đ/1m². Tính số tiền phải trả cho nhân công lát gạch."
+   }
+  ]
+ },
+ {
+  "id": "g162.13",
+  "dan": "Bạn An đọc một cuốn sách dày 160 trang trong 4 ngày. Ngày thứ nhất đọc được $\\dfrac{3}{10}$ tổng số trang. Ngày thứ hai, An đọc được $\\dfrac{1}{4}$ số trang còn lại. Số trang An đọc trong ngày thứ ba bằng $\\dfrac{4}{3}$ số trang đọc trong ngày thứ tư.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số trang sách An đọc trong ngày thứ ba."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giả sử mỗi trang An đọc trong 2,5 phút thì ngày thứ tư An dành ra bao nhiêu thời gian để đọc sách."
+   }
+  ]
+ },
+ {
+  "id": "xPLo.1",
+  "dan": "Tổng diện tích gieo cấy lúa vụ hè thu năm 2017 của cả nước đạt $2{,}01$ triệu ha, giảm $0{,}43$ triệu ha so với vụ hè thu năm 2016.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích gieo cấy lúa vụ hè thu năm 2016."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng diện tích cấy lúa vụ hè thu của hai năm 2016 và năm 2017."
+   }
+  ]
+ },
+ {
+  "id": "vNBK02.48",
+  "dan": "Tìm x biết: $\\dfrac{1}{3}(x -",
+  "y": [
+   {
+    "nhan": "1",
+    "hoi": "+ \\dfrac{1}{2}(x +"
+   },
+   {
+    "nhan": "2",
+    "hoi": "= 0{,}25$"
+   }
+  ]
+ },
+ {
+  "id": "n35.101",
+  "dan": "Khoai lang là thực phẩm bổ dưỡng, giàu chất xơ và rất tốt cho sức khỏe. Theo Viện Dinh dưỡng Quốc gia, trong 200 gam khoai lang có chứa khoảng 57 gam chất bột đường và 2,6 gam chất xơ.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Viết tỉ số khối lượng chất bột đường và khối lượng của khoai lang."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Viết tỉ số khối lượng chất xơ và khối lượng của khoai lang."
+   }
+  ]
+ },
+ {
+  "id": "B085-04.174",
+  "dan": "Lớp 6A có $48$ học sinh khi xếp loại học lực cuối học kì I chỉ gồm ba loại: Giỏi, Khá và Đạt. Số học sinh Giỏi chiếm $\\dfrac{1}{4}$ số học sinh cả lớp; số học sinh Đạt chiếm $\\dfrac{5}{9}$ số học sinh còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh Giỏi, số học sinh Đạt của lớp 6A."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm giữa số học sinh Khá và học sinh Giỏi của lớp 6A."
+   }
+  ]
+ },
+ {
+  "id": "B086-02.052",
+  "dan": "Một vườn cây có $1000$ cây, trong đó có $540$ cây lấy gỗ còn lại là cây ăn quả.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Số cây lấy gỗ chiếm bao nhiêu phần trăm số cây trong vườn?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tỉ số phần trăm của số cây ăn quả và số cây trong vườn là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "n28.51",
+  "dan": "Lớp 6A có 45 học sinh. Số học sinh nam chiếm 60% số học sinh cả lớp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh nam, số học sinh nữ của lớp 6A."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm giữa số học sinh nam so với số học sinh nữ của lớp 6A."
+   }
+  ]
+ },
+ {
+  "id": "n33.134",
+  "dan": "Lớp 6A có 40 học sinh cả nam và nữ. Số học sinh nam chiếm $45\\%$ số học sinh cả lớp",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh nữ của lớp 6A."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số học sinh nữ và nam của lớp 6A."
+   }
+  ]
+ },
+ {
+  "id": "g147.16",
+  "dan": "(đề in \"Bài 4: Bài 3. (1 điểm)\") Một thửa ruộng hình chữ nhật có chiều dài 20 m. Chiều rộng của thửa ruộng bằng $\\dfrac{9}{10}$ chiều dài",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính chiều rộng và diện tích của thửa ruộng"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết mỗi mét vuông đất thu hoạch được 0,75 kg thóc và khi đem xay thành gạo thì tỉ lệ đạt $70\\%$. Hỏi thửa ruộng trên thu hoạch được bao nhiêu kilôgam gạo ?"
+   }
+  ]
+ },
+ {
+  "id": "B085-04.101",
+  "dan": "Lớp 6A có $28$ học sinh Khá. Số học sinh Giỏi bằng $\\dfrac{5}{14}$ số học sinh Khá.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh Giỏi của lớp 6A."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết số học sinh Khá chiếm $70\\%$ số học sinh cả lớp. Hỏi lớp 6A có bao nhiêu học sinh."
+   }
+  ]
+ },
+ {
+  "id": "d011.7",
+  "dan": "Các khẳng định sau đúng hay sai? (chỉ ghi câu trả lời)\n9.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "$24\\%$ của một số bằng 12. Số đó là 50 — Đúng / Sai\n9."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Nếu $m=2$ thì phân số $\\dfrac{m+19}{70}$ là phân số thập phân — Đúng / Sai"
+   }
+  ]
+ },
+ {
+  "id": "B082-06.009",
+  "dan": "Một trường THCS có 1200 học sinh. Trong đó số học sinh khối 9 bằng $\\dfrac{7}{25}$ số học sinh toàn trường, số học sinh khối 8 bằng $\\dfrac{1}{5}$ số học sinh toàn trường, số học sinh khối 7 là 249 học sinh và còn lại là học sinh khối 6.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh khối 9 và tính số học sinh khối 8."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số học sinh khối 6 so với số học sinh toàn trường."
+   }
+  ]
+ },
+ {
+  "id": "B085-04.151",
+  "dan": "Trong học kì 1, lớp 6B có $52$ học sinh gồm ba loại giỏi, khá và trung bình. Số học sinh giỏi bằng $25\\%$ số học sinh cả lớp, số học sinh khá bằng $\\dfrac{2}{3}$ số học sinh còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại của lớp 6B?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trong học kì 2 số học sinh giỏi của lớp 6B bằng $\\dfrac{5}{13}$ số học sinh cả lớp. Hỏi trong học kì 2 lớp 6B tăng bao nhiêu học sinh giỏi?"
+   }
+  ]
+ },
+ {
+  "id": "B085-06.107",
+  "dan": "Một lớp học có 50 học sinh xếp theo học lực gồm ba loại: Học sinh học lực giỏi, học lực khá và học lực trung bình. Biết học sinh học lực trung bình chiếm $\\dfrac{3}{10}$ số học sinh cả lớp. Số học sinh khá bằng $40\\%$ số học sinh còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại của lớp đó xếp theo học lực."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của học sinh Giỏi so với học sinh cả lớp"
+   }
+  ]
+ },
+ {
+  "id": "c002.16",
+  "dan": "Để phục vụ công tác phòng chống dịch Covid – 19. Ba đội công nhân của một xưởng may phải sản xuất 1400 chiếc khẩu trang trong một ngày. Mỗi ngày đội thứ nhất sản xuất được $\\dfrac{2}{5}$ tổng số khẩu trang. Mỗi ngày đội thứ hai sản xuất được $60\\%$ số khẩu trang còn lại. Còn lại là sản phẩm của đội thứ ba sản xuất trong một ngày.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi trong một ngày mỗi đội sản xuất được bao nhiêu chiếc khẩu trang?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số khẩu trang Đội một sản xuất so với số khẩu trang Đội hai sản xuất (làm tròn đến hàng phần mười)."
+   }
+  ]
+ },
+ {
+  "id": "c013.15",
+  "dan": "Bạn Mai đọc một cuốn sách dày 320 trang. Ngày đầu Mai đọc được $40\\%$ số trang. Ngày thứ hai Mai đọc được $\\dfrac{5}{8}$ số trang còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số trang sách Mai đọc được trong ngày thứ nhất."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số trang sách Mai đọc được trong ngày thứ hai."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm của số trang sách còn lại sau hai ngày đọc so với số trang của cuốn sách."
+   }
+  ]
+ },
+ {
+  "id": "c023.13",
+  "dan": "Một lớp có 40 học sinh gồm 3 loại: giỏi, khá, trung bình. Số học sinh giỏi bằng $\\dfrac{1}{2}$ số học sinh cả lớp. Số học sinh trung bình bằng $\\dfrac{1}{5}$ số học sinh giỏi, còn lại là khá. Tính số học sinh khá?",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh xếp loại giỏi, loại khá, loại trung bình?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số học sinh trung bình so với học sinh cả lớp?"
+   }
+  ]
+ },
+ {
+  "id": "c059.13",
+  "dan": "Lớp 6A có 42 học sinh. Kết quả thi cuối học kì 2 môn Toán lớp 6A có $\\dfrac{1}{3}$ số học sinh của cả lớp đạt loại Giỏi, số học sinh đạt loại Khá bằng $150\\%$ số học sinh đạt loại Giỏi, còn lại là số học sinh xếp loại Đạt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số học sinh xếp loại Khá so với số học sinh của cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "c080.15",
+  "dan": "Một kho hàng có 60 tạ hàng. Ngày thứ nhất kho xuất $\\dfrac{1}{3}$ số hàng, ngày thứ hai kho xuất $25\\%$ số hàng còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số hàng kho xuất ngày thứ nhất ?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số hàng còn lại trong kho sau hai ngày xuất hàng ?"
+   }
+  ]
+ },
+ {
+  "id": "c093.7",
+  "dan": "Bạn Nam đọc một cuốn sách 200 trang trong 3 ngày. Ngày thứ nhất Nam đọc được $25\\%$ số trang sách. Ngày thứ hai đọc được $\\dfrac{3}{5}$ số trang sách còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Mỗi ngày Nam đọc được bao nhiêu trang sách?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số trang sách Nam đọc được ngày thứ hai với ngày thứ ba."
+   }
+  ]
+ },
+ {
+  "id": "m018.15",
+  "dan": "Kết quả kiểm tra môn Toán giữa kì II của lớp 6A gồm 40 bài được xếp thành 3 loại: giỏi, khá và đạt. Trong đó số bài được điểm giỏi chiếm $\\dfrac{1}{4}$ tổng số bài. Số bài được điểm khá bằng $\\dfrac{2}{3}$ số bài còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số bài được điểm giỏi."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số bài đạt điểm khá và tỉ số phần trăm số bài được điểm đạt so với tổng số bài."
+   }
+  ]
+ },
+ {
+  "id": "m031.13",
+  "dan": "Lớp 6A có 45 học sinh. Tổng kết cuối năm xếp loại học lực của học sinh lớp 6A gồm ba loại: giỏi, khá và đạt. Biết số học sinh giỏi bằng $\\dfrac{1}{3}$ số học sinh cả lớp. Số học sinh khá bằng $\\dfrac{6}{5}$ số học sinh giỏi, còn lại là học sinh xếp loại đạt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số học sinh khá và số học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "m038.11",
+  "dan": "Hưởng ứng ngày Hội sách, bạn Hoa đã đọc một cuốn sách dày 200 trang trong 3 ngày. Ngày thứ nhất, Hoa đọc được $40\\%$ quyển sách. Số trang sách Hoa đọc được trong ngày thứ nhất bằng $\\dfrac{5}{6}$ số trang sách Hoa đã đọc trong ngày thứ hai.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi mỗi ngày Hoa đọc bao nhiêu trang sách."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm giữa số trang sách Hoa đọc ngày thứ ba so với ngày thứ nhất?"
+   }
+  ]
+ },
+ {
+  "id": "n23.27",
+  "dan": "Chị Mai đi siêu thị mua hoa quả, sữa, bánh kẹo và rau hết tất cả 600 nghìn đồng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Biết số tiền mua hoa quả chiếm $\\dfrac{1}{5}$ tổng số tiền. Tính số tiền mua hoa quả."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số tiền mua sữa, biết số tiền mua hoa quả và sữa bằng $0{,}6$ tổng số tiền."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Biết số tiền mua sữa bằng $120\\%$ số tiền mua bánh kẹo. Tính tỉ số của số tiền mua bánh kẹo và số tiền mua rau."
+   }
+  ]
+ },
+ {
+  "id": "n23.28",
+  "dan": "Bác Hoa thu hoạch được 120kg Thanh long. Ngày thứ nhất bác Hoa đã bán được $\\dfrac{3}{5}$ số Thanh long mà bác đã thu hoạch được, ngày thứ hai bán được $25\\%$ số Thanh long mà bác đã bán được trong ngày đầu.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính khối lượng Thanh long bác Hoa bán trong ngày thứ nhất, ngày thứ hai."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết $\\dfrac{6}{5}$ số Thanh long bán được trong ngày thứ ba là 18kg. Hỏi sau ba ngày đầu đi bán, bác Hoa còn lại bao nhiêu kilogam Thanh long?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Hỏi số tiền bác Hoa đã thu được sau khi bán Thanh long trong ba ngày đầu, biết giá mỗi kg Thanh long là 15 000 đồng?"
+   }
+  ]
+ },
+ {
+  "id": "n26.43",
+  "dan": "Xếp loại học lực cuối năm lớp 6A có 50 học sinh xếp thành 3 loại: giỏi, khá, trung bình. Số học sinh giỏi chiếm $\\dfrac{1}{5}$ số học sinh của cả lớp, số học sinh trung bình chiếm $\\dfrac{2}{5}$ số học sinh còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh xếp loại giỏi, khá, trung bình."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh khá chiếm bao nhiêu phần trăm số học sinh của cả lớp?"
+   }
+  ]
+ },
+ {
+  "id": "n26.45",
+  "dan": "Lớp 6A có 40 học sinh được xếp thành ba loại: học sinh giỏi, học sinh tiên tiến và học sinh trung bình. Số học sinh giỏi chiếm $\\dfrac{1}{4}$ số học sinh cả lớp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh giỏi của lớp 6A."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết $\\dfrac{2}{5}$ số học sinh tiên tiến của lớp 6A là 8 bạn. Tính số học sinh tiên tiến."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm của số học sinh trung bình so với tổng số học sinh của lớp 6A."
+   }
+  ]
+ },
+ {
+  "id": "n26.46",
+  "dan": "Một mảnh đất hình chữ nhật chiều dài là 80m, chiều rộng bằng $\\dfrac{2}{5}$ chiều dài.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích mảnh vườn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Người ta đào ao $\\dfrac{1}{8}$ diện tích mảnh vườn, $50\\%$ diện tích còn lại để trồng cây ăn quả; Tính diện tích trồng cây ăn quả."
+   }
+  ]
+ },
+ {
+  "id": "n26.47",
+  "dan": "Một người mang ra chợ bán 120 quả trứng, có ba người mua hết chỗ trứng. Người thứ nhất mua $\\dfrac{1}{3}$ số trứng, người thứ hai mua $\\dfrac{3}{4}$ số quả trứng còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi ba người, mỗi người mua bao nhiêu quả trứng?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số trứng bán cho người thứ hai bằng bao nhiêu phần trăm tổng số trứng?"
+   }
+  ]
+ },
+ {
+  "id": "n29.19",
+  "dan": "Một lớp có 40 học sinh được chia làm ba loại : Tốt, Khá, Đạt. Số học sinh xếp loại tốt chiếm 50% số học sinh cả lớp ; số học sinh khá bằng $\\dfrac{3}{4}$ số học sinh tốt, còn lại là số học sinh xếp loại đạt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số học sinh khá so với cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "n29.20",
+  "dan": "Một đội công nhân phải sửa toàn bộ quãng đường AB dài 360m. Ngày đầu sửa được 30% quãng đường. Ngày thứ hai sửa được $\\dfrac{1}{4}$ quãng đường còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính chiều dài quãng đường sửa được trong ngày thứ hai."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Quãng đường sửa được trong ngày thứ hai bằng $\\dfrac{7}{10}$ quãng đường sửa được trong ngày thứ 3. Tính chiều dài quãng đường sửa được trong ngày thứ 3."
+   }
+  ]
+ },
+ {
+  "id": "n29.21",
+  "dan": "Một cửa hàng bán một số mét vải trong ba ngày. Ngày thứ nhất bán được 60% số mét vải. Ngày thứ hai bán được $\\dfrac{2}{7}$ số mét vải còn lại. Ngày thứ 3 bán nốt 40 m vải.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số mét vải cửa hàng đã bán?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số mét vải ngày thứ nhất cửa hàng đã bán được so với tổng số mét vải bán trong ngày thứ hai và ngày thứ ba ?"
+   }
+  ]
+ },
+ {
+  "id": "n29.42",
+  "dan": "Trong đợt phát động phong trào thu gom giấy vụn làm kế hoạch nhỏ của lớp 6A, ban tổ chức tổng kết như sau: Tổng số giấy vụn thu được là 40kg, trong đó số giấy vụn tổ một thu được bằng 30% số giấy vụn của cả lớp, số giấy vụn của tổ hai bằng $\\dfrac{2}{3}$ số giấy vụn của tổ một, còn lại là của tổ ba và tổ bốn thu được.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số kg giấy vụn của tổ ba và tổ bốn thu được"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số kg giấy vụn tổ hai thu được so với tổng số kg giấy vụn của cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "n32.32",
+  "dan": "Một lớp có 40 học sinh, số học sinh giỏi chiếm $50\\%$ số học sinh cả lớp. Số học sinh khá bằng $\\dfrac{3}{4}$ số học sinh giỏi, còn lại là học sinh trung bình.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh khá và số học sinh trung bình."
+   }
+  ]
+ },
+ {
+  "id": "n32.33",
+  "dan": "Lớp 6A có 40 học sinh gồm ba loại: Giỏi, Khá và Trung bình. Số học sinh giỏi bằng số $\\dfrac{1}{2}$ số học sinh cả lớp. Số học sinh khá bằng $\\dfrac{3}{5}$ số học sinh còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số học sinh trung bình và số học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "n32.35",
+  "dan": "Một giỏ có chứa 1 số quả gồm các loại quả: cam, quýt và táo. Số cam bằng $40\\%$ tổng số quả, số quýt bằng $\\dfrac{1}{2}$ số quả cam, còn lại là 20 quả táo.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số quả mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số quả quýt và số quả táo."
+   }
+  ]
+ },
+ {
+  "id": "n33.74",
+  "dan": "Khu vườn nhà ông Năm trồng 250 cây ăn trái gồm ba loại: xoài, cam và nhãn. Trong đó số cây xoài chiếm $20\\%$ tổng số cây của vườn và số cây cam bằng $\\dfrac{3}{2}$ số cây xoài.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số cây mỗi loại có trong khu vườn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số cây cam so với tổng số cây trong khu vườn."
+   }
+  ]
+ },
+ {
+  "id": "n33.98",
+  "dan": "Một lớp học có 40 học sinh. Số học sinh giỏi chiếm $25\\%$ số học sinh cả lớp. Số học sinh trung bình bằng $\\dfrac{2}{5}$ số học sinh giỏi, còn lại là học sinh khá.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại của cả lớp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh khá so với học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "n33.110",
+  "dan": "Hưởng ứng phong trào \"Ủng hộ học sinh khó khăn ở vùng sâu vùng xa\", học sinh ba lớp 6A, 6B, 6C của một trường trung học cơ sở đã quyên góp được 200 quyển sách. Trong đó, lớp 6A quyên góp được $\\dfrac{1}{5}$ tổng số sách; số sách của lớp 6B bằng $150\\%$ số sách của lớp 6A.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tìm số sách của mỗi lớp đã quyên góp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số sách đã quyên góp của lớp 6A và 6C."
+   }
+  ]
+ },
+ {
+  "id": "n33.122",
+  "dan": "Lớp 6A có 40 học sinh gồm 3 loại: giỏi, khá và trung bình. Số học sinh trung bình chiếm $20\\%$ cả lớp. Số học sinh khá bằng $\\dfrac{5}{8}$ số học sinh còn lại. Còn lại là học sinh giỏi.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh giỏi so với cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "n35.105",
+  "dan": "Lớp 6B có 50 học sinh, số học sinh giỏi bằng $16\\%$ số học sinh cả lớp, số học sinh khá bằng $175\\%$ số học sinh giỏi, còn lại là học sinh trung bình",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại lớp 6B."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính ti số % số học sinh trung bình so với học sinh khá và học sinh cả lớp"
+   }
+  ]
+ },
+ {
+  "id": "c124.11",
+  "dan": "Một khu vườn hình chữ nhật có chiều rộng $30m$, chiều rộng bằng $\\dfrac{3}{5}$ chiều dài. Người ta dành $75\\%$ diện tích khu vườn để trồng rau sạch. Phần diện tích còn lại dùng để trồng cây ăn quả và hoa, biết diện tích trồng hoa bằng $\\dfrac{2}{3}$ phần diện tích trồng cây ăn quả.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích khu vườn."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính diện tích trồng cây ăn quả."
+   }
+  ]
+ },
+ {
+  "id": "c129.14",
+  "dan": "Trong một khu vườn có 50 cây ăn quả bao gồm các loại: cam, xoài, bưởi. Trong đó, số cây cam chiếm $\\dfrac{1}{5}$ tổng số cây trong khu vườn, số cây xoài chiếm $30\\%$ tổng số cây trong khu vườn.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số cây mỗi loại có trong khu vườn?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số cây bưởi chiếm bao nhiêu phần trăm so với tổng số cây trong khu vườn?"
+   }
+  ]
+ },
+ {
+  "id": "c134.18",
+  "dan": "Một khu vườn hình chữ nhật có chiều dài $15\\,m$, chiều rộng bằng $\\dfrac{3}{5}$ chiều dài.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích khu vườn đó."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết diện tích trồng hoa Huệ bằng $60\\%$ diện tích khu vườn. Tính diện tích trồng hoa Huệ."
+   }
+  ]
+ },
+ {
+  "id": "c153.12",
+  "dan": "Lớp 6A có 40 học sinh. Biết số học sinh giỏi chiếm $30\\%$ số học sinh cả lớp. Số học sinh khá bằng $\\dfrac{5}{3}$ số học sinh giỏi, còn lại là học sinh trung bình.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm giữa số học sinh đạt loại khá so với học sinh cả lớp?"
+   }
+  ]
+ },
+ {
+  "id": "c165.16",
+  "dan": "Một lớp học có 40 học sinh gồm 3 loại: Tốt, Khá và Đạt. Số học sinh xếp loại Tốt chiếm $25\\%$ số học sinh cả lớp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh xếp loại Tốt."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết $\\dfrac{1}{4}$ số học sinh xếp loại Khá là 6 học sinh. Tính số học sinh xếp loại Đạt."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm của số học sinh xếp loại Khá và số học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "c172.16",
+  "dan": "Lớp 6A có 40 học sinh xếp loại học lực học kỳ II bao gồm ba loại: giỏi, khá và đạt. Số học sinh giỏi chiếm $\\dfrac{1}{2}$ số học sinh cả lớp. Số học sinh khá bằng $\\dfrac{3}{4}$ số học sinh giỏi. Còn lại là học sinh xếp loại đạt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh xếp loại học lực giỏi."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số học sinh xếp loại học lực đạt."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm của số học sinh xếp loại học lực đạt so với số học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "d011.14",
+  "dan": "Hưởng ứng chương trình \"Vỏ xinh được tái sinh\" của công ty sữa Vinamilk, học sinh lớp 6A thu gom được 512 chiếc vỏ hộp sữa đã sử dụng để đổi thành quà tặng, tặng những bạn có thành tích trong các đợt thi đua của lớp. Biết cứ 96 vỏ hộp sữa đổi được một Capybara móc khóa hoặc một ly sứ vàng Vinamilk (hình bên).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Lớp trưởng đã đem $\\dfrac{3}{4}$ số vỏ hộp đổi Capybara móc khóa. Hỏi bạn lớp trưởng nhận được mấy Capybara móc khóa?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số vỏ hộp còn lại các bạn dự định sẽ thu gom thêm để đem đổi hai ly sứ vàng Vinamilk. Tính tỉ số phần trăm số vỏ hộp sữa còn lại so với tổng số vỏ hộp cần để đổi được hai ly sứ vàng? (làm tròn kết quả đến hàng phần mười)."
+   }
+  ]
+ },
+ {
+  "id": "d017.14",
+  "dan": "Một trường THCS có 1800 học sinh gồm khối 6, khối 7, khối 8 và khối 9. Số học sinh của khối 6 bằng $25\\%$ số học sinh toàn trường. Số học sinh khối 7 bằng $\\dfrac{3}{10}$ số học sinh toàn trường và bằng $120\\%$ số học sinh khối 8.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh khối 6."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh khối 8 so với số học sinh khối 9?"
+   }
+  ]
+ },
+ {
+  "id": "d146.13",
+  "dan": "Lớp 6A có 48 học sinh có xếp loại học lực gồm ba loại: giỏi, khá, trung bình. Số học sinh giỏi chiếm $25\\%$ số học sinh cả lớp.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh giỏi của lớp 6A."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số học sinh còn lại bằng $\\dfrac{9}{4}$ số học sinh trung bình. Tính số học sinh trung bình của lớp 6A."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm giữa số học sinh giỏi so với số học sinh khá."
+   }
+  ]
+ },
+ {
+  "id": "vLTV02.12",
+  "dan": "Mảnh đất hình chữ nhật có chiều dài là 40 m, chiều rộng bằng $75\\%$ chiều dài. Người ta dành một phần đất để đào ao nuôi cá, phần còn lại để trồng cây. Biết $\\dfrac{5}{6}$ diện tích ao cá là $200\\ m^2$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích mảnh đất."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Hỏi diện tích ao cá bằng bao nhiêu phần trăm diện tích trồng cây?"
+   }
+  ]
+ },
+ {
+  "id": "vNL02.13",
+  "dan": "Khối 6 của một trường có 280 học sinh. Tổng hợp kết quả học lực cuối năm có ba loại Giỏi, Khá và Đạt. Số học sinh giỏi chiếm $\\dfrac{3}{5}$ tổng số học sinh của khối, số học sinh khá chiếm $\\dfrac{5}{7}$ tổng số học sinh còn lại. Số học sinh còn lại là loại Đạt.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại của khối 6?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh Giỏi với tổng số học sinh của khối 6."
+   }
+  ]
+ },
+ {
+  "id": "pt001.75",
+  "dan": "Dạng 3: Bài toán có lời văn. Một lớp có 40 học sinh, số học sinh giỏi chiếm 50% số học sinh cả lớp. Số học sinh khá bằng $\\dfrac{3}{4}$ số học sinh giỏi, còn lại là học sinh trung bình.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh khá và số học sinh trung bình."
+   }
+  ]
+ },
+ {
+  "id": "pt001.83",
+  "dan": "Lớp 6A có 40 học sinh. Kết quả xếp loại học lực cuối năm gồm 3 loại: Giỏi, Khá, Trung bình. Trong đó, số học sinh loại giỏi chiếm 25% học sinh cả lớp, số học sinh trung bình bằng $\\dfrac{2}{5}$ số học sinh giỏi và còn lại là học sinh khá.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số lượng học sinh được xếp loại giỏi, trung bình và khá."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỷ số phần trăm số học sinh khá so với số học sinh của cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "pt001.85",
+  "dan": "Trong đợt hội thu kế hoạch nhỏ năm học vừa qua, lớp 6A thu được tổng cộng 140 kg giấy vụn. Lớp 6B thu được lượng giấy gấp $\\dfrac{8}{7}$ lượng giấy của lớp 6A. Lớp 6C thu được số giấy bằng trung bình cộng của hai lớp 6A và 6B.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số kg giấy thu được của lớp 6B và 6C."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm giữa số kg giấy của lớp 6C so với số kg giấy cả ba lớp (Làm tròn đến hàng phần trăm)"
+   }
+  ]
+ },
+ {
+  "id": "g187.18",
+  "dan": "Chi đội lớp 6A có 45 học sinh. Trong đó có $\\dfrac{2}{3}$ số học sinh tham gia Đại hội thể dục thể thao.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh tham gia Đại hội thể dục thể thao."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết $\\dfrac{3}{5}$ số học sinh tham gia đạt giải. Tính số học sinh đạt giải đó."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm số học sinh đạt giải so với số học sinh tham gia Đại hội thể dục thể thao."
+   }
+  ]
+ },
+ {
+  "id": "g210.16",
+  "dan": "Một lớp học có 40 học sinh. Số học sinh giỏi chiếm $\\dfrac{1}{4}$ số học sinh cả lớp. Số học sinh trung bình bằng $\\dfrac{2}{5}$ số học sinh giỏi, còn lại là học sinh khá.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại của cả lớp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh khá so với học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "xPL.1",
+  "dan": "Một vườn cây ăn quả gồm có 3 loại cây: Cam, Táo, Ổi. Biết rằng trong vườn có 40 cây cam.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi trong vườn có bao nhiêu cây táo, biết số cây táo bằng $\\dfrac{7}{5}$ số cây cam."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết số cây ổi bằng $160\\%$ số cây cam. Tính tổng số cây ăn quả trong vườn."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm số cây ổi so với tổng số cây ăn quả trong vườn."
+   }
+  ]
+ },
+ {
+  "id": "xVP.3",
+  "dan": "Một khối có 50 học sinh đi thi giải cầu lông cấp Huyện. Trong đó số học sinh đạt giải nhất chiếm $\\dfrac{1}{2}$ tổng số học sinh, số học sinh đạt giải nhì bằng $80\\%$ số học sinh đạt giải nhất, còn lại là học sinh đạt giải ba.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh đạt giải mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm học sinh đạt giải nhì và học sinh cả khối."
+   }
+  ]
+ },
+ {
+  "id": "xTO.1",
+  "dan": "Bạn Liên đọc một cuốn sách dày 120 trang trong 4 ngày. Ngày đầu bạn đọc được $20\\%$ số trang. Ngày thứ hai bạn đọc được $\\dfrac{1}{3}$ tổng số trang. Ngày thứ ba bạn đọc bằng $\\dfrac{3}{4}$ số trang đọc trong ngày thứ hai.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số trang sách bạn Liên đọc trong ngày thứ nhất và số trang bạn đọc trong ngày thứ hai."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số $\\%$ số trang sách đọc ngày thứ tư so với số trang sách đọc ngày thứ hai."
+   }
+  ]
+ },
+ {
+  "id": "n07.15",
+  "dan": "Thực hiện phép tính (hợp lý nếu có thể)\nMột lớp học có 40 học sinh. Số học sinh Tốt chiếm 25% số học sinh cả lớp. Số học sinh Đạt bằng $\\dfrac{4}{5}$ số học sinh giỏi, còn lại là học sinh Khá.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại của cả lớp."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh khá so với học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "n09.13",
+  "dan": "Một phân xưởng được giao làm 480 chi tiết máy trong 3 ngày. Ngày đầu phân xưởng làm được $\\dfrac{1}{3}$ số chi tiết máy. Ngày thứ 2 làm được 60% số chi tiết máy còn lại",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số chi tiết máy phân xưởng làm được trong ngày thứ nhất."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số chi tiết máy phân xưởng làm được trong ngày thứ hai."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số của số chi tiết máy còn lại sau hai ngày mà phân xưởng làm được so với tổng số chi tiết máy được giao ban đầu."
+   }
+  ]
+ },
+ {
+  "id": "n10.14",
+  "dan": "Bạn An đọc hết một cuốn sách dày 120 trang trong 3 ngày. Ngày thứ nhất bạn An đọc được $\\dfrac{1}{3}$ tổng số trang của quyển sách đó. Ngày thứ hai bạn An đọc được 40% số trang sách còn lại. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Ngày thứ ba bạn An đọc được bao nhiêu trang sách."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tỉ số phần trăm giữa số trang sách bạn An đọc được trong ngày thứ ba và tổng số trang của quyển sách đó là bao nhiêu."
+   }
+  ]
+ },
+ {
+  "id": "n14.15",
+  "dan": "Một lớp 6 có 40 học sinh, cuối học kỳ 1 được xếp loại học tập ở 3 mức: Tốt, Khá và Đạt. Số học sinh xếp loại Tốt chiếm $\\dfrac{3}{5}$ số học sinh cả lớp. Số học sinh xếp loại Đạt bằng $\\dfrac{1}{4}$ số học sinh còn lại, còn lại là học sinh xếp loại Khá.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại của lớp?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh xếp loại Khá so với học sinh cả lớp?"
+   }
+  ]
+ },
+ {
+  "id": "n41.7",
+  "dan": "Lớp 6A có 45 học sinh. Trong giờ sinh hoạt lớp, để chuẩn bị cho buổi dã ngoại tổng kết năm học, cô giáo chủ nhiệm đã khảo sát địa điểm dã ngoại em yêu thích với ba khu du lịch sinh thái: Đầm Long, Khoang Xanh, Đảo Ngọc Xanh. Kết quả thu được như sau: $\\dfrac{1}{3}$ số học sinh cả lớp lựa chọn đi Đầm Long, số học sinh lựa chọn đi Khoang Xanh bằng $\\dfrac{2}{3}$ số học sinh còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Địa điểm nào được các bạn học sinh lớp 6A lựa chọn đi đông nhất?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số học sinh chọn đi Đảo Ngọc Xanh so với số học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "n18.73",
+  "dan": "Khảo sát trên 300 sinh viên sau một năm tốt nghiệp tại một trường đại học, có $51\\%$ sinh viên sau khi tốt nghiệp làm việc đúng ngành học, $32\\%$ sinh viên làm việc trái ngành học, 42 sinh viên tiếp tục học lên cao hơn, còn một số sinh viên chưa được tìm được công việc.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi số sinh viên sau khi tốt nghiệp làm việc đúng ngành học là bao nhiêu? Bao nhiêu sinh viên làm việc trái ngành học?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Số sinh viên chưa tìm được việc chiếm bao nhiêu phần trăm?"
+   }
+  ]
+ },
+ {
+  "id": "n19.19",
+  "dan": "Lớp 6A có 40 học sinh. Xếp loại học lực cuối HKI của lớp 6A gồm 3 loại: Giỏi, Khá, Trung bình. Số học sinh xếp loại Giỏi chiếm $\\dfrac{11}{20}$ số học sinh cả lớp. Số học sinh xếp loại Khá bằng $\\dfrac{5}{6}$ số học sinh còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số học sinh mỗi loại so với số học sinh cả lớp."
+   }
+  ]
+ },
+ {
+  "id": "n19.20",
+  "dan": "Một cửa hàng bán hết một tấm vải trong 3 ngày. Ngày thứ nhất, họ bán $\\dfrac{2}{5}$ tấm vải. Ngày thứ hai, họ bán $\\dfrac{1}{4}$ tấm vải. Ngày thứ ba, họ bán nốt 21 mét. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tấm vải ban đầu dài bao nhiêu mét?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Khi bán được 1m vải họ lãi 50 000 đồng. Hỏi ngày thứ nhất, họ lãi bao nhiêu tiền?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm của số vải bán được ngày thứ nhất so với ngày thứ hai."
+   }
+  ]
+ },
+ {
+  "id": "n21.71",
+  "dan": "Kết quả bài kiểm tra giữa học kỳ II môn Toán của lớp 6A được chia thành 3 loại: giỏi, khá và trung bình. Trong đó, số học sinh làm bài đạt loại giỏi chiếm 50% tổng số bài, số học sinh làm bài đạt loại khá bằng $\\dfrac{2}{5}$ tổng số bài. Còn lại là các học sinh làm bài đạt loại trung bình.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số học sinh tham gia làm bài kiểm tra của lớp 6A, biết rằng có 25 bạn làm bài kiểm tra đạt loại giỏi."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lớp 6A có bao nhiêu bạn làm bài kiểm tra đạt loại trung bình?"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm của số học sinh làm bài đạt loại trung bình so với số học sinh đạt loại giỏi của lớp 6A?"
+   }
+  ]
+ },
+ {
+  "id": "n21.72",
+  "dan": "Một đội công nhân được giao nhiệm vụ phải hoàn thành 280 sản phẩm trong ba ngày. Trong ngày thứ nhất, đội chỉ làm được 25% số sản phẩm được giao. Trong ngày thứ hai, đội đã cố gắng nhưng cũng chỉ hoàn thành được $\\dfrac{3}{7}$ số sản phẩm còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi trong ngày thứ ba, đội cần phải hoàn thành thêm bao nhiêu sản phẩm nữa?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số sản phẩm đội đã làm được trong ngày thứ ba với tổng số sản phẩm được giao (làm tròn đến chữ số thập phân thứ nhất)?"
+   }
+  ]
+ },
+ {
+  "id": "n21.73",
+  "dan": "Bạn An đọc một quyển sách có 120 trang trong ba ngày thì xong. Ngày thứ nhất bạn An đọc được $\\dfrac{1}{3}$ tổng số trang và bằng $\\dfrac{2}{3}$ ngày thứ hai.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hỏi mỗi ngày bạn An đọc được bao nhiêu trang sách?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm giữa số trang sách đọc trong ngày thứ nhất so với số trang sách đọc trong ngày thứ ba."
+   }
+  ]
+ },
+ {
+  "id": "n21.74",
+  "dan": "Một tổ sản xuất phải làm xong một số sản phẩm trong 3 ngày. Ngày thứ nhất làm được $\\dfrac{1}{3}$ số sản phẩm. Ngày thứ hai làm được $\\dfrac{2}{3}$ số sản phẩm còn lại. Ngày thứ ba chỉ làm được 107 sản phẩm vì vậy so với kế hoạch còn thiếu 13 sản phẩm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Hãy tính số sản phẩm của tổ cần làm theo kế hoạch?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số sản phẩm hai ngày đầu làm được so với ngày thứ ba. (Làm tròn đến số thập phân thứ nhất)"
+   }
+  ]
+ },
+ {
+  "id": "n21.75",
+  "dan": "Một ô tô chạy từ Hà Nội đến Hải Phòng trong 3 giờ. Giờ đầu chạy được $\\dfrac{2}{5}$ quãng đường. Giờ thứ hai chạy được 40% quãng đường còn lại và thêm 4km. Giờ thứ ba chạy nốt được 50km cuối.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính chiều dài quãng đường mà ô tô chạy từ Hà Nội đến Hải Phòng."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết lúc về ô tô đi với vận tốc 60km/h. Tính thời gian ô tô chạy từ Hải Phòng về Hà Nội."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số thời gian về so với thời gian đi. Làm tròn đến số thập phân thứ hai."
+   }
+  ]
+ },
+ {
+  "id": "n21.77",
+  "dan": "Trong đợt tổng kết cuối năm học, lớp 6A có $\\dfrac{1}{2}$ số học sinh đạt loại giỏi và số học sinh khá bằng 75% số học sinh giỏi, còn lại 4 học sinh trung bình và không có học sinh yếu.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh lớp 6A."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số học sinh giỏi và số học sinh khá của lớp 6A."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm giữa số học sinh đạt loại trung bình với tổng số học sinh đạt loại giỏi và khá. (Làm tròn đến chữ số thập phân thứ nhất.)"
+   }
+  ]
+ },
+ {
+  "id": "n21.80",
+  "dan": "Học sinh khối 6 tham gia hội thao 4 môn: bơi lội, cầu lông, bóng rổ và cờ vua. Biết rằng số học sinh tham gia bơi lội chiếm 30% tổng số học sinh tham gia, số học sinh tham gia cầu lông chiếm $\\dfrac{1}{4}$ tổng số học sinh tham gia. Số học sinh tham gia 2 môn bóng rổ và cờ vua hơn số học sinh tham gia bơi là 18 học sinh.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số học sinh khối 6 tham gia hội thao."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số học sinh tham gia các môn, biết số học sinh tham gia bóng rổ bằng $\\dfrac{7}{2}$ số học sinh tham gia cờ vua."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Số học sinh tham gia môn cờ vua chiếm bao nhiêu phần trăm tổng số học sinh khối 6 tham gia hội thao."
+   }
+  ]
+ },
+ {
+  "id": "n21.118",
+  "dan": "Một người bán cam, buổi sáng bán được 60% số cam, buổi chiều bán được $\\dfrac{13}{18}$ số cam còn lại. Lúc về người đó còn 20 quả.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số cam người đó mang đi lúc đầu."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số cam bán được buổi sáng so với tổng số cam bán được trong ngày."
+   }
+  ]
+ },
+ {
+  "id": "n21.129",
+  "dan": "Một đội thợ lát một số viên gạch đá hoa trong bốn ngày. Ngày thứ nhất, họ lát được số gạch bằng $\\dfrac{1}{3}$ tổng số gạch của ba ngày sau đó. Ngày thứ hai, họ lát được 50% số gạch ngày 1. Biết số gạch 2 ngày còn lại là 1200 viên.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số gạch mà đội thợ lát."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Biết 75% số gạch lát ngày 3 là 363 viên. Tính số gạch ngày 4 mà đội lát được."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm số gạch lát ngày 1 và ngày 3. Kết quả làm tròn đến chữ số thập phân thứ hai."
+   }
+  ]
+ },
+ {
+  "id": "n21.140",
+  "dan": "Số học sinh của một trường THCS trong khoảng từ 600 đến 700 học sinh. Kết quả xếp loại học lực cuối năm của trường đó gồm bốn loại: Tốt, Khá, Đạt, Chưa đạt. Biết rằng có $\\dfrac{1}{3}$ số học sinh của trường xếp loại Tốt, $\\dfrac{1}{9}$ số học sinh của trường xếp loại Đạt, $\\dfrac{1}{42}$ số học sinh của trường xếp loại Chưa đạt, còn lại xếp loại Khá.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Bao nhiêu phần số học sinh của trường xếp loại Khá?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số học sinh của trường."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính tỉ số phần trăm giữa số học sinh xếp loại Đạt và số học sinh xếp loại Tốt (làm tròn đến hàng phần trăm)."
+   }
+  ]
+ },
+ {
+  "id": "c032.13",
+  "dan": "Ông Ba muốn lát gạch và trồng cỏ cho sân vườn rộng $45m^2$. Diện tích phần trồng cỏ bằng $\\dfrac{1}{5}$ diện tích sân vườn.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích trồng cỏ."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giá $1m^2$ cỏ là 50 000 đồng, nhưng khi mua ông được giảm giá $5\\%$. Vậy số tiền cần mua cỏ là bao nhiêu?"
+   }
+  ]
+ },
+ {
+  "id": "pt001.84",
+  "dan": "Sắp đến hè, để giúp Bình tập luyện môn cầu lông, bố của Bình muốn mua cho Bình một cây vợt cầu lông và một túi cầu có 20 quả cầu hết tất cả 990000 đồng. Trong đó cây vợt có giá 560000 đồng (chưa bao gồm thuế VAT). Bố của Bình mua ở siêu thị nên tất cả các mặt hàng đều giải trả thêm thuế giá trị gia tăng VAT là 10%. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Bố của Bình phải trả bao nhiêu tiền cho cây vợt bao gồm cả thuế VAT?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Khi chưa tính thuế VAT mỗi quả cầu có giá bao nhiêu tiền?"
+   }
+  ]
+ },
+ {
+  "id": "n21.107",
+  "dan": "Đầu năm, chú Hùng dùng 850.000.000 đồng để đầu cơ vàng với kỳ vọng kiếm lời từ sự biến động của thị trường. Tại thời điểm mua, cửa hàng niêm yết bảng giá như sau:\n- Giá Mua vào (Tiệm mua từ khách): 168.000.000 đồng/lượng.\n- Giá Bán ra (Tiệm bán cho khách): 170.000.000 đồng/lượng.\nCâu hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Với số tiền trên, chú Hùng mua được bao nhiêu lượng vàng? (Biết rằng người đi mua phải mua theo giá Bán ra của cửa hàng)."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Ngay sau khi mua xong, nếu chú Hùng cần tiền và bán lại ngay cho cửa hàng, chú sẽ bị lỗ bao nhiêu tiền? Tính tỉ số phần trăm của số tiền lỗ \"tức thì\" này so với số vốn ban đầu. (Kết quả làm tròn đến hàng phần trăm)."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Sau hai tháng, giá vàng biến động mạnh đúng như dự tính. Cửa hàng thay đổi bảng giá mới:\n- Giá Mua vào: 187.000.000 đồng/lượng.\n- Giá Bán ra: 190.000.000 đồng/lượng.\nChú Hùng quyết định bán hết số vàng vào lúc này để \"chốt lời\". Sau đó, chú trích ra $\\dfrac{1}{5}$ số tiền lãi để tái đầu tư vào cổ phiếu. Tính số tiền chú dùng để mua cổ phiếu."
+   }
+  ]
+ },
+ {
+  "id": "n21.76",
+  "dan": "Một người vay ngân hàng một khoản tiền để kinh doanh và định trả hết khoản vay trong ba kỳ. Chỉ tính riêng phần gốc, người đó định trả $\\dfrac{1}{3}$ khoản vay trong kỳ đầu tiên; Kỳ thứ hai người đó trả $\\dfrac{2}{3}$ số tiền còn lại. Tính ra trong kỳ cuối, người đó còn phải trả ít hơn kỳ đầu là 50 triệu đồng tiền gốc. Hỏi:",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Người đó đã vay bao nhiêu tiền?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số tiền phải trả ở kỳ hai và tổng số tiền vay. (Làm tròn đến chữ số thập phân thứ hai)"
+   },
+   {
+    "nhan": "c",
+    "hoi": "Theo dự định, ở kỳ cuối người đó phải trả số tiền lãi là 8,5% số tiền còn vay. Thực tế, người đó phải trả thêm 900 000 đồng so với số tiền lãi dự định. Hỏi lãi suất người đó phải trả thực tế ở kỳ cuối là bao nhiêu %?"
+   }
+  ]
+ },
+ {
+  "id": "c109.17",
+  "dan": "Cô Hoa muốn mua xoài để làm mứt sấy dẻo. Cô tìm được 2 điểm bán xoài ưng ý A và B đều có cùng mức giá 25 000 đồng một ki-lô-gam, nhưng có chương trình khuyến mãi khác nhau:\n- Điểm bán A: khuyến mãi giảm $10\\%$ trên tổng số tiền mua hàng;\n- Điểm bán B: khuyến mãi khi mua theo túi: mỗi túi là 5kg, giá mỗi túi là 110 000 đồng.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Nếu cô Hoa mua 20 kg xoài tại cửa hàng A thì phải trả bao nhiêu tiền?"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Cô Hoa nên mua 20 kg xoài tại điểm bán nào thì tổng số tiền phải trả sẽ ít hơn? Tại sao?"
+   }
+  ]
+ },
+ {
+  "id": "n21.78",
+  "dan": "Ở lớp 6B, số học sinh đạt loại giỏi kì I bằng $\\dfrac{2}{7}$ số học sinh còn lại. Cuối năm có thêm 5 học sinh đạt loại giỏi nên số học sinh giỏi bằng $\\dfrac{1}{2}$ số học sinh còn lại.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số học sinh lớp 6B"
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số học sinh giỏi ở học kì I và cuối năm của lớp 6B."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trong năm tới, lớp cần phải phấn đấu có thêm bao nhiêu học sinh đạt loại giỏi nữa để số học sinh giỏi đạt tỉ lệ 60% số học sinh cả lớp biết rằng số học sinh của lớp không thay đổi."
+   }
+  ]
+ },
+ {
+  "id": "n21.79",
+  "dan": "Một mảnh vườn trồng rau hình chữ nhật có chu vi bằng 120m, chiều rộng mảnh vườn bằng $\\dfrac{2}{5}$ nửa chu vi.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính diện tích của mảnh vườn hình chữ nhật đó."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Để mở rộng quy mô sản xuất, người ta dự định tăng chiều rộng mảnh vườn thêm 12,5% và chiều dài thêm 15%. Hãy tính diện tích mảnh vườn lúc đó."
+   }
+  ]
+ },
+ {
+  "id": "n32.36",
+  "dan": "Lớp 6A chia làm ba tổ trồng được một số cây. Sô cây tổ 1 trồng được bằng $\\dfrac{1}{3}$ số cây cả lớp trồng được. Tổ 2 trồng được $\\dfrac{5}{12}$ số cây cả lớp trồng được. Tổ 3 trồng được 30 cây.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số cây mỗi tổ trồng được."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm số cây tổ 1 trồng và số cây tổ 2 trồng được."
+   }
+  ]
+ },
+ {
+  "id": "pt001.78",
+  "dan": "Một giỏ có chứa 1 số quả gồm các loại quả: cam, quýt và táo. Số cam bằng $\\dfrac{2}{5}$ tổng số quả, số quýt bằng $\\dfrac{1}{2}$ số quả cam, còn lại là 20 quả táo.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số quả mỗi loại."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tỉ số phần trăm của số quả quýt và số quả táo."
+   }
+  ]
+ },
+ {
+  "id": "pt001.86",
+  "dan": "Ban tổ chức dự định bán vé buổi biểu diễn ca nhạc có sự tham gia của ca sĩ Sơn Tùng trong ba ngày. Ngày thứ nhất bán được $\\dfrac{3}{5}$ tổng số vé, ngày thứ hai bán được 15% tổng số vé. Số vé còn lại được bán trong ngày thứ ba.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính tổng số vé đã bán, biết 15% tổng số vé đã bán là 3000 vé."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính số vé bán được trong ngày thứ nhất và ngày thứ 3."
+   }
+  ]
+ },
+ {
+  "id": "xBT.1",
+  "dan": "Bạn Bình trong kì nghỉ hè đã cùng mẹ bán hoa quả. Biết rằng thùng hoa quả bao gồm táo, lê và roi. Số táo trong thùng là 30 quả. Số quả lê bằng $60\\%$ số quả táo.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số quả lê trong thùng."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tính tổng số quả trong thùng biết số quả táo chiếm $30\\%$ tổng số quả."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tính số quả roi."
+   }
+  ]
+ }
+]

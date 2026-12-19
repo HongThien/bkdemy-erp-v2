@@ -85546,3 +85546,14 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Nhãn sách từng đề** (`hinh-de.mjs` → `sach.mjs` → `sach.json`): 58 Kết nối, 49 Cánh Diều, 26 chưa rõ. Dấu hiệu lớp 8: giữa kì 2 hỏi phân thức và tam giác đồng dạng là Kết nối; hỏi dữ liệu, xác suất, Thalès, đường trung bình là Cánh Diều. Hình chóp chỉ có ở đề Kết nối, dữ liệu gần như chỉ ở Cánh Diều. Nhãn của đề cuối kì phần lớn suy theo trường.
 - **Chờ Thùy:** cho xoá 4 dạng đã dồn hết nội dung (`NDB03866`, `NDB03833`, `NDB03834`, `NDB03837`): `ghi-db.mjs --xoa-4 --ghi` → `nguon.mjs 8` → `cap-nhat-so.mjs --xoa-4` → `kiem.mjs 8` → `quyet.mjs --da-xoa` → `trang.mjs`.
 - **Còn thiếu:** 44 tệp Toán 8 năm 2023–2024, thư mục tải về mới có khối 6, 7, 9. Bốn dạng mới chưa có lý thuyết, ví dụ, soạn cùng sổ tay. ERP mỗi câu chỉ giữ được một dạng, nên bài nhiều ý chỉ có mặt ở nhiều dạng trong sách, chưa có trên ERP.
+
+## 19/12 — Đại 6 HK2, lượt 2: thêm 40 tài liệu Thùy tải, tách số theo sách, xếp bài nhiều ý theo từng ý, gộp dạng nhỏ (chưa ghi DB)
+
+- **Làm:** đọc 40 tệp mới. Nay có 143 tài liệu Hà Nội (102 đề, 41 đề cương), 4.467 câu học kì 2, lọc trùng còn 3.661. Phân số 2.219 câu, Số thập phân 908, Dữ liệu và xác suất 586. Trang duyệt còn 76 dòng: 32 chỗ nên sửa, 44 dạng của hai chủ đề mới.
+- **Nhãn sách** (`k6-hk2-nguon/sach.mjs` → `sach.json`): 54 Kết nối, 54 Cánh Diều, 35 chưa rõ (hầu hết đề cuối kì). Giữa kì 2: Cánh Diều 31/31 đề hỏi dữ liệu, xác suất và 0 đề hỏi số thập phân; Kết nối 0/25 đề hỏi dữ liệu, 19/25 đề hỏi số thập phân. Mỗi dạng có số câu, số đề riêng cho từng sách.
+- **Sai / sửa:** lượt 1 xếp cả bài nhiều ý vào một dạng, trái luật "3 ý thì 3 dạng" (`spec-so-tay-kien-thuc.md` §2b.4). Tách 334 bài thành 884 ý, xếp lại từng ý; 248 bài thuộc từ hai dạng trở lên. "Tỉ số phần trăm của hai số" từ 24 lên 84 câu.
+- **Gộp theo lời Thùy với lớp 8:** hai chủ đề mới từ 58 còn 44 dạng; bốn kiểu bài khó ít câu của Phân số gom vào "Các bài toán nâng cao khác" (26 câu). Bảng gộp: `GOP` trong `cay-moi.mjs`.
+- **Đo:** kiểm mù 110 ý, trùng 106. Nhãn cả bài so với nhãn đã có ở ERP: 57/59.
+- **Bẫy:** import một script của khối khác là chạy luôn phần chính của nó nếu tệp gọi trùng tên (`k8-hk2-ban-do/tach-y.mjs` kiểm bằng đuôi tên tệp). Bản khối 6 đặt tên `y-tach.mjs`.
+- **Còn thiếu:** 1 đề, cuối kì 2 năm 2024–2025 THCS Phúc Lợi (`reports/de-dai-6-hk2-can-nguoi-tai.html`). Chờ Thùy duyệt `reports/ban-do-dai-6-hk2.html`.
+- **Dựng lại:** `k6-hk2-nguon/gop.mjs` → `sach.mjs` → `k6-hk2-loc-trung/loc.mjs` → `k6-hk2-ban-do/y-gom.mjs` → `tong.mjs` → `trang.mjs`. Ý sửa tay ở `y-sua.json`.
