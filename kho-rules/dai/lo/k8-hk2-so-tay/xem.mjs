@@ -14,7 +14,8 @@ const noiRa = (so) => {
   const truong = d.ten.split(' — ').pop().replace(/\s*\(.*?\)/g, '').replace(/, (quận|phường|Long Biên|Hà Nội|Phòng).*$/, '').replace(/^Trường (?=THCS|THPT)/, '').trim()
   return `${truong} — ${d.loai.startsWith('dc') ? 'đề cương' : 'đề'} ${d.loai.endsWith('gk2') ? 'giữa' : 'cuối'} kì 2, ${d.ten.match(/(20\d\d)\s*[-–]\s*(20\d\d)/).slice(1).join(' – ')}`
 }
-const nguon = (s) => {
+const nguon = (tho) => {
+  const s = tho.replace(/\r\n/g, '\n')
   const stt = {}; let n = 0
   for (const m of s.matchAll(/^##VD\n@nguồn (\d{4})/gm)) { n++; stt[m[1]] ??= n }
   return s.replace(/^#### /gm, '### ').replace(/^> (.*)$/gm, '##NX Dấu hiệu nhận ra\n$1')

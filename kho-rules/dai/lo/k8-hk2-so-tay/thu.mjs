@@ -18,7 +18,7 @@ const raJs = (t) => {
 const tach = (c) => { const o = []; let d = 0, b = 0; [...c].forEach((k, i) => { if ('{([('.includes(k)) d++; else if ('})]'.includes(k)) d--; else if (k === '=' && d === 0) { o.push(c.slice(b, i)); b = i + 1 } }); o.push(c.slice(b)); return o }
 const BIEN = 'abcxyzk'
 const tinh = (js, tt, dn, sau = 0) => { if (sau > 5) return NaN; const t = js.replace(/[A-Za-z]/g, (v) => (v in tt ? `(${tt[v]})` : dn[v] ? `(${tinh(dn[v], tt, dn, sau + 1)})` : 'NaN')); try { return Function('return ' + t)() } catch { return NaN } }
-const s = readFileSync(join(DAY, 'p1-phan-thuc.md'), 'utf8'); let so = 0, dung = 0; const doc = []
+const s = readFileSync(join(DAY, 'p1-phan-thuc.md'), 'utf8').replace(/\r\n/g, '\n'); let so = 0, dung = 0; const doc = []
 for (const khoi of s.split(/\n\s*\n/).filter((k) => k.startsWith('##VD'))) {
   so++; const [de, giai] = khoi.split('Bài giải:'), dn = {}
   for (const m of de.matchAll(/\$([A-Z])=([^$]*)\$/g)) { const j = raJs(m[2]); if (j) dn[m[1]] ??= j }
