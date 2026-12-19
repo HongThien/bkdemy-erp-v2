@@ -97,12 +97,14 @@ function ManChinh({ p, skin, toi, onHinhNen, nutRef }: { p: HomeProps; skin: Ski
     <div className="relative mx-auto flex min-h-[100dvh] max-w-[430px] flex-col gap-3 px-4 pb-[calc(20px+env(safe-area-inset-bottom))] pt-[calc(12px+env(safe-area-inset-top))] md:max-w-[820px] md:gap-4 md:px-8">
       <div className="flex items-center gap-2.5">
         <AnhDaiDien p={p} size={44} />
-        <HuyHieuBac p={p} />
+        <span className="hidden md:contents"><HuyHieuBac p={p} /></span>
         <span className="flex-1" />
         <CumNut p={p} onHinhNen={onHinhNen} nutRef={nutRef} />
       </div>
 
-      <div className="leading-tight">
+      <div className="relative leading-tight">
+        {/* điện thoại: huy hiệu bậc đứng cạnh chữ "Chào" — để ở hàng trên thì nút ⋯ bị đẩy ra ngoài màn (Thùy 19/12) */}
+        {p.rank && <span className="absolute -top-1.5 right-0 md:hidden"><HuyHieuBac p={p} /></span>}
         <h1 className="text-[37.5px] font-bold leading-[1.05] md:text-[55px]" style={{ ...HEAD, textShadow: bong }}>Chào<br />{tenNgan}!</h1>
         <p className="mt-1 text-[14.5px] md:text-[16.5px]" style={{ color: 'var(--sk-muted)', textShadow: bong }}>{p.maHS.toUpperCase()}{p.lopMon ? ` · ${p.lopMon}` : ''}</p>
       </div>

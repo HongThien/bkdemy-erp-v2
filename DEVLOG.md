@@ -85709,3 +85709,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Câu đề sai, không dùng, chưa sửa trong kho:** HHC025240 · 4207 · 3752 · 4329 · 3560c · 4653 · 3670 · X-TM13656-1 · 4476 · 4452 · 4430 · 3905 · 4436d · 4428 · 3600 · 4513 · 3861 · 4151 · 4537b · 4659 · 4236 · 4175 · 3636 · 3904. (4094, 3743 đề đúng nhưng phải giải bậc hai.)
 - **Sửa tin cũ:** sổ tay Đại 8 có **75 dạng**, các mục trước ghi 74 là sai.
 - **Chưa làm:** ghi câu mới vào kho, lời giải, PDF.
+
+### 19/12 — App HS: nút ⋯ hết bị đẩy ra ngoài màn trên điện thoại
+- **Thùy:** "Sửa luôn nút ⋯". Em có huy hiệu Rank thì hàng nút đầu màn chính dài hơn màn điện thoại, nút ⋯ (Đổi mật khẩu, Thoát) lọt ra ngoài.
+- **Làm:** `HomeHS912.tsx` `ManChinh` — trên điện thoại huy hiệu Rank chuyển xuống cạnh chữ "Chào"; từ iPad trở lên giữ chỗ cũ. Giữ chữ "Hình nền" trên nút vì hướng dẫn lần đầu gọi tên nút này.
+- **Kiểm:** 48 ca (6 style × 2 bậc × rộng 320, 360, 390, 430): nút ⋯ cách mép phải 16 px, không tràn ngang, huy hiệu không đè chữ; menu mở ra nằm trọn trong màn; iPad dọc và ngang không đổi. Cổng kiểm chỉ còn nợ cũ.
