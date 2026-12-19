@@ -1,0 +1,53 @@
+B003-04 Bài IV.2a ~ HHC020678 | đề ghi K là chân vuông góc đến AC, kho đến BC (đề gõ/in nhầm; nếu sửa AC→BC thì là cùng câu)
+B003-04 Bài IV.2b ~ HHC018745 / HHC020679 | kho đòi thêm =BE² / kho hỏi BE² và đồng dạng; đề còn lệch AC–BC
+B003-04 Bài IV.2c ~ HHC020680 | như ý a: lệch AC–BC; nếu sửa đề thì là cùng câu
+B003-05 Câu IV.2a ~ HHC023905 | E, F đổi chỗ (đề: CE, BF; kho: BE, CF); HHC023838 hỏi tứ giác khác
+B003-06 Câu IV.2b ~ HHC020608 | kho hỏi DF ∥ BE, đề hỏi DF ⊥ AC; HHC020613, HHC020614 mỗi câu chỉ một yêu cầu
+B003-06 Câu IV.2c ~ HHC020609 | cùng kết luận, nhưng kho cho sẵn "năm điểm cùng đường tròn (ý a)" và "DF ∥ BE (ý b)" không phải ý a, b của đề này
+B003-09 Bài IV.2b, 2c ~ HHB002592 | yêu cầu khác hẳn
+B004-01 Bài 4.2b ~ HHC020550 | kho đòi thêm AE·AQ = AB·AH
+B004-01 Bài 4.2c ~ HHC020551 | kho chỉ hỏi PI ∥ HQ, đề đòi thêm hai tam giác đồng dạng
+B004-02 Bài IV.2a ~ HHC022750 | khác tên điểm (F, I ↔ E, H)
+B004-03 Bài IV.2a–c ~ HHB001436 | kho là tam giác vuông tại A
+B004-05 Câu IV.2a ~ HHC020678 | như B003-04: đề ghi AC, kho ghi BC
+B004-05 Câu IV.2b ~ HHC018745 | kho đòi thêm =BE²; đề lệch AC–BC
+B004-05 Câu IV.2c ~ HHC020680 | như B003-04
+B004-15 Bài IV.2b ~ HHC018100 / HHC018232 | kho: AM·AN = AH·AO / AH·AO = AB²; đề: AM·AN = AB²
+B004-15 Bài IV.2c ~ HHC018101 | bài khác (K khác định nghĩa)
+B111-05 Bài IV.2a ~ HHC018237 | khác tên tiếp điểm (N ↔ C)
+B111-05 Bài IV.2b, 2c ~ HHB001291 | yêu cầu khác
+B111-12 Bài IV.2a ~ HHC024175 | điểm OM∩AC tên I ở đề, E ở kho; HHC018237 là cả đường tròn và có MA>R
+B111-12 Bài IV.2b ~ HHC024176 | yêu cầu khác
+B111-12 Bài IV.2c ~ HHC024177 | kho hỏi MB đi qua trung điểm CH, không có K; tên E ↔ I
+B111-18 Bài IV.2a ~ HHC022822 | kho có thêm AB<AC và không có đường cao AF, O, I
+B111-18 Bài IV.2b, 2c ~ HHB002177 | yêu cầu khác
+B111-19 Bài IV.2a–c ~ HHC021288 | cùng bài trọn vẹn nhưng kho để cả a, b, c trong MỘT câu chưa tách ý
+B111-20 Bài IV.2a–c ~ HHB002586, HHB002589 | khác hình, khác tứ giác
+B112-03 Bài IV.2a–c ~ HHC021288 | như B111-19: kho chưa tách ý
+B112-06 Câu IV.2b ~ HHC020585 | khác tên điểm (M ↔ K)
+B112-06 Câu IV.2c ~ HHC020652 / HHC023855 | khác tên điểm, khác yêu cầu
+B112-11 Câu 4a ~ HHC018687 | yêu cầu khác
+B112-11 Câu 4b ~ HHC024148 | mệnh đề đảo: đề cho tiếp tuyến tại D, kho chứng minh ED là tiếp tuyến
+B112-14 Câu 15b, 15c ~ HHB001907, HHB002562, HHB002554 | yêu cầu khác
+B113-06 Bài IV.2b ~ HHC021290 (phần b) | kho chưa tách ý; Q định nghĩa khác (AP∩(O) ↔ AP∩BK)
+B113-06 Bài IV.2c ~ HHC021290 (phần c) | kho hỏi JE là tiếp tuyến của (O), đề hỏi OQ là tiếp tuyến của (PQE); chưa tách ý
+B113-07 Bài 4.2b ~ HHC020585 / HHC022745 | khác tên điểm (M ↔ K) / kho đòi thêm MD ∥ BK
+B113-07 Bài 4.2c ~ HHC020551 | khác tên điểm, khác yêu cầu
+B113-12 Câu IV.2a ~ HHC018676 / HHC018237 | khác tên điểm
+B113-12 Câu IV.2b, 2c ~ HHB001438, HHB001291 | yêu cầu khác
+B113-13 Bài 4.2b ~ HHC022739 | kho tên M, P thay K, N; yêu cầu khác (ABD ~ AMC)
+B113-13 Bài 4.2c ~ HHC022740 | cấu hình đảo và khác tên điểm
+B113-16 Bài IV.2b ~ HHC022730 | khác tên điểm (Q ↔ K)
+B113-16 Bài IV.2c ~ HHC022752 / HHC017768 | khác tên điểm (Q ↔ T)
+B113-17 Câu IV.2a ~ HHC024178 | kho AC<BC, đề CA>CB (ngược)
+B113-17 Câu IV.2b, 2c ~ HHB002663 | yêu cầu khác
+B113-18 Bài IV.2b ~ HHC024065 | yêu cầu khác
+B113-18 Bài IV.2c ~ HHB002622 | yêu cầu khác
+B113-20 Bài 4.2a ~ HHC022705 | kho đòi thêm góc ACB = AHM; AB<AC ↔ AB>AC
+B113-20 Bài 4.2b ~ HHC022688 | kho chỉ hỏi phân giác; AB<AC ↔ AB>AC
+B113-20 Bài 4.2c ~ HHC022689 | khác tên điểm (P, Q ↔ I, J); AB<AC ↔ AB>AC
+B114-01 Bài IV.2a ~ HHC018078 | kho đòi thêm xác định tâm I
+B114-01 Bài IV.2b ~ HHC018079 | kho đòi thêm góc ADE = ABC
+B114-01 Bài IV.2c ~ HHB001235, HHB002178 | yêu cầu khác
+B114-04 Câu IV.2b, 2c ~ HHC021291 | cùng bài trọn vẹn nhưng kho để cả a, b, c trong MỘT câu chưa tách ý
+B003-11b Bài 4.2a–c ~ HHB001916 | khác tên điểm, khác yêu cầu

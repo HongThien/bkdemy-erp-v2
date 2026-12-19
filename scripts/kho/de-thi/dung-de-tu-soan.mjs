@@ -185,6 +185,8 @@ for (const kp of khoiPhan) {
       else if (kv.chac !== 'vua') loi.push(`${nhan}: dang2 chỉ dùng khi phân vân — chac= phải là vua (gặp «${kv.chac ?? ''}»)`)
       else if (laDS) chuDe2 = kv.dang2; else dangBai2 = kv.dang2
     }
+    // ⭐ 19/12 (Thùy — kho không có hai bản của cùng một bài): `co_san=HHC…` = ý này ĐÃ CÓ trong kho Hình ⇒ ghi.mjs trỏ về câu đó, không chèn câu mới.
+    if (kv.co_san && (kv.kho !== 'hinh_hoc' || !/^HHC\d{6}$/.test(kv.co_san))) loi.push(`${nhan}: co_san= chỉ dùng cho kho=hinh_hoc và phải là mã HHC… (gặp «${kv.co_san}»)`)
     const than = kc.slice(kc.indexOf('\n') + 1)
     // ⭐ 14/11 (Thùy): câu Hình chứng minh có thể thay Phần 1 bằng "**Sơ đồ tư duy**" — lưu RIÊNG (bảng hinh_hoc_cau_so_do), không vào lời giải;
     //   lời giải = Phần 2, chia khúc theo sơ đồ xuôi, mỗi khúc mở bằng dòng `[[so-do:<k>]]`. Xem docSoDo() dưới.
@@ -276,7 +278,7 @@ for (const kp of khoiPhan) {
     let lyDo2 = null
     { const i = canhBao.findIndex((x) => /^dang2\s*:/i.test(x)); if (i >= 0) { const t = canhBao[i].replace(/^dang2\s*:\s*/i, '').trim(); if (dangBai2 || chuDe2) { lyDo2 = t; canhBao.splice(i, 1) } else nhac.push(`${nhan}: có ghi chú «dang2: …» mà dòng câu không có trường dang2= — ghi chú giữ nguyên, không thành đề xuất`) } }
     if ((dangBai2 || chuDe2) && !lyDo2) lyDo2 = `ứng viên thứ hai ở tệp soạn ${basename(tep)}`
-    cau.push({ phan: thuTu, so: ++so, nhan: chuanNhan(mc[1].trim()), kho: kv.kho, loai_cau: kv.loai, noi_dung: nd, lua_chon: lc, dap_an: kv.loai === 'dung_sai' ? null : dapAn, dap_an_nguon: CHI_DE ? null : 'claude_giai',
+    cau.push({ phan: thuTu, so: ++so, nhan: chuanNhan(mc[1].trim()), ...(kv.co_san ? { co_san: kv.co_san } : {}), kho: kv.kho, loai_cau: kv.loai, noi_dung: nd, lua_chon: lc, dap_an: kv.loai === 'dung_sai' ? null : dapAn, dap_an_nguon: CHI_DE ? null : 'claude_giai',
       menh_de: kv.loai === 'dung_sai' ? menh.map((t, i) => ({ noi_dung: t, dap_an: dapAn?.[i], dang: null, loi_giai: null })) : null, loi_giai: loiGiai, ...(soDo ? { so_do: soDo } : {}), anh, anh_nguon: anhNguon, anh_giai: anhGiai, dang: String(KHOI) === '9' && kv.kho === 'hinh_hoc' ? DANG_HINH_K9 : null,
       ...(dangBai ? { dang_bai: dangBai, dang_bai_chac: dangChac, dang_bai_ly_do: `phân dạng ở tệp soạn ${basename(tep)}`, ...(dangBai2 ? { dang_bai_2: dangBai2, dang_bai_ly_do_2: lyDo2 } : {}) } : {}),
       ...(chuDe ? { chu_de: chuDe, chu_de_chac: chuDeChac, chu_de_ly_do: `phân chủ đề ở tệp soạn ${basename(tep)}`, ...(chuDe2 ? { chu_de_2: chuDe2, chu_de_ly_do_2: lyDo2 } : {}) } : {}), canh_bao: canhBao, ...(kv.diem != null && kv.diem !== '' && kv.diem !== '—' ? { diem: docDiem(kv.diem, nhan) } : {}) })

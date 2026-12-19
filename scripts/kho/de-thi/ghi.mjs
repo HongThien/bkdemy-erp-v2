@@ -117,6 +117,7 @@ try {
   const canhBaoThem = new Map() // q → [..]
   const anhCua = new Map()
   for (const q of de.cau) {
+    if (q.co_san) { anhCua.set(q, [null, null]); continue } // câu đã có trong kho ⇒ dùng hình của câu cũ
     const nhan = `p${q.phan}c${q.so}`
     const a = q.anh.filter(laAnhDuoc), g = q.anh_giai.filter(laAnhDuoc)
     const cb = []
@@ -141,7 +142,13 @@ try {
   const maCua = new Map() // q → { ma_cau, kho, trung }
   const tk = { moi: 0, trung: 0, dang_cho: 0, menh_de_cho: 0, de_xuat: 0, gan: 0, kho_ds: 0, ds_de_xuat: 0, doi_dang_cu: 0 }
   for (const kho of ['dai', 'hgt', 'hinh_hoc']) { // hinh_hoc = hình phẳng THCS (K8 10/10), mã câu do DB cấp
-    const grp = de.cau.filter((q) => q.kho === kho)
+    // ⭐ 19/12: câu khai `co_san=HHC…` ⇒ trỏ thẳng về câu Hình đã có (kho mỗi bài một bản, nhiều nguồn); mã không còn ⇒ dừng cả đề
+    for (const q of de.cau.filter((x) => x.kho === kho && x.co_san)) {
+      const { rows } = await c.query(`select 1 from hinh_hoc_cau_hoi where ma_cau = $1 and xoa_at is null`, [q.co_san])
+      if (!rows.length) throw new Error(`co_san=${q.co_san} không có trong kho Hình`)
+      maCua.set(q, { ma_cau: q.co_san, kho, trung: true }); tk.trung++
+    }
+    const grp = de.cau.filter((q) => q.kho === kho && !q.co_san)
     if (!grp.length) continue
     const cauList = grp.map((q) => {
       const [anhDe, anhGiai] = anhCua.get(q)

@@ -85307,3 +85307,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - 17 bổ đề đánh số lại theo thứ tự học; bổ đề 17 cũ thành bổ đề 1 "Phân giác và song song tạo ra tam giác cân". Bổ đề 4 (cũ 16) đổi cách chứng minh, chỉ dùng tính chất phân giác. Chỗ dẫn trong a2, c2, c7, d2, d3, e3 đã đổi theo.
   - `bang.mjs` (mới): cú pháp `@@ mã-hình | tên` trong `.md` ra bảng hình – chữ; `thu.mjs` thử số cả các dòng trong bảng. Thử số 0 sai.
 - (19/12) **Sổ tay Hình 8 học kì 2: tách bốn phần riêng, tiêu đề nổi bật** (Thùy góp ý). Phần 1 Kiến thức đã học · Phần 2 Kiến thức mới học · Phần 3 Bổ đề hình học · Phần 4 Các dạng câu hỏi chính (tệp mới `cau-hoi.md`) · Phần 5–12 mô hình · Phần 13 đề thật; "Cách dùng sổ tay" đưa ra trước Phần 1. `dau-phan.mjs` (mới): dải màu cho tiêu đề Phần, đề mục con và mục lục cùng màu; in giấy thì mỗi Phần sang trang mới (chưa thử bằng PDF). Nội dung, số bổ đề, mã bài toán giữ nguyên. Thử số 0 sai.
+
+## 19/12 — Đưa 236 đề / đề cương học kì 2 (lớp 7, 8, 9) và thi vào 10 vào Kho đề thi, chỉ ĐỀ BÀI
+- **Thùy:** *"cái gì dùng được thì lưu vào kho đi. Sau này dùng hết để làm sách phần khác nữa mà."* Làm bước 1 của quy trình 3 bước (`spec-giai-bai.md` §C0): không giải, không đáp án, không phân dạng, câu chờ duyệt.
+- **Đã ghi:** lớp 7: 46 · lớp 8: 70 · lớp 9: 120 (có bộ 18 đề Đống Đa). 5.301 câu, trong đó 1.560 câu trùng trỏ về câu đã có. Đọc lại DB: không câu nào mất, đề nào cũng có PDF, không đề nào trùng đề đã có.
+- **Loại:** đề cương K7 nghi Cánh Diều / Chân trời; đề đã có trong ERP dưới tên khác (B066).
+- **Công cụ:** tệp soạn nhận `co_san=HHC…` ở dòng câu ⇒ `ghi.mjs` trỏ về câu Hình cũ, không chèn bản thứ hai. Bộ chạy cả đợt ở `kho-rules/dai/lo/dot-1219-hk2/` (`ghi-dot.mjs` chạy lại an toàn).
+- **Sai / sửa:** tách bộ Đống Đa bằng `pdfseparate` làm mỗi trang kéo theo mọi ảnh của bộ (35–57 MB một đề); dựng lại bằng `pdftocairo` còn 1–2 MB, thay 17 tệp trên Storage tại đúng đường dẫn cũ · sổ `TINH-TRANG.md` phải chạy với `BK_LV=C:/Users/Admin/bk-kho-lam-viec` trên máy này, không thì mọi đề hiện "chờ soạn"; 20 đề ghi từ máy công ty chưa có dấu theo git, đã đối chiếu DB rồi bổ sung.
+- **Còn:** 189 đề cần người tải (`reports/de-hk2-can-nguoi-tai.html`) · 24 đề cương K9 không có PDF trên máy này · 19 tuyển tập tailieumontoan K7, K8 chưa tách · đề cương cùng trường khác năm còn câu gần giống, để bước kiểm trùng §20 xử.
