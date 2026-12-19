@@ -85625,3 +85625,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy chốt:** "Thêm vào cuối sổ". Một nhóm, ba dạng theo mục 2 trang duyệt, 11 câu mẫu (Câu 164–174). Cả sổ: 4 Phần, 26 nhóm, 91 dạng, 174 câu mẫu.
 - **Biểu đồ vẽ bằng code** (`k7-hk2-so-tay/bieu-do.mjs`, gọi bằng `[[BĐ:ten]]`) từ số liệu ghi trong đề: cột, cột kép, đoạn thẳng, quạt tròn. Đề chép trong kho kể số liệu trong ngoặc vì không có hình ⇒ sổ bỏ phần ngoặc, thay bằng biểu đồ. Không phải hình gốc của đề.
 - **Kiểm:** 100/100 đáp số tính lại đúng, 0 công thức lỗi, không tràn ở 900, 760, 375 px.
+
+## 19/12 — Đại 6 HK2, lượt 3: sửa bản đồ theo câu trả lời của Thùy (chưa ghi DB)
+
+- **Thùy trả lời 76 dòng.** Chính: dữ liệu và xác suất "siêu dễ, gộp còn 2-3 dạng" · dãy phân số gọi theo tên bình phương, luỹ thừa cùng cơ số tử không đổi, tổng tử mẫu không đổi, tích sóng đôi · làm chung, vòi nước, chuyển động vào Toán thực tế tổng hợp · nhận biết, số đối, nghịch đảo gộp vào một dạng tính chất cơ bản (cả bên số thập phân) · tỉ số và tỉ số phần trăm một dạng · không tách cộng trừ cùng mẫu, khác mẫu · "Phân số có giá trị nguyên" phải có ở cả chủ đề học kì 1 và học kì 2 · sách làm cho lớp S trước, sau này cắt bớt thành ABC.
+- **Làm:** `k6-hk2-ban-do/ban-do-moi.mjs` là bản đồ Phân số mới (63 dạng: thêm 11, đổi tên 7, bỏ `NDB04042`, `NDB04046`, `NDB04051`) kèm danh sách câu đổi chỗ; `cay-moi.mjs` còn Số thập phân 27 dạng, Dữ liệu và xác suất 3 dạng (trước 13). 3.661 câu đều còn dạng, 6 câu để ngoài như cũ.
+- **Claude tự quyết, chờ Thùy xem (6 dòng C trên trang):** thêm "Dãy phân số có mẫu liên tiếp" (21 câu Thùy gọi chung là bình phương nhưng không có bình phương) · dãy luỹ thừa tử thay đổi vào nâng cao khác · tỉ số hai dãy hiệu - tích về dạng hiệu - tích · số đối, nghịch đảo không chuyển sang Tính toán (S25 trái S17) · lời văn một bước về phần trăm vào dạng Toán thực tế · nhóm đổi tên "Dãy phân số".
+- **Khi ghi DB:** ba dạng sắp bỏ không có câu, đề xuất hay lịch sử nào (soát 146 cột tên có chữ "dang", `ref_ma`, `nut`). 3 câu kho và 1 đề xuất của `NDB04082` phải đọc lại để chia sang dạng mới.
+- **Dựng lại:** `tong.mjs` → `trang.mjs`.

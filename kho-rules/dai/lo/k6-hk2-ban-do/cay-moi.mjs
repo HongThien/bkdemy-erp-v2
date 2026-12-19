@@ -1,11 +1,10 @@
-// ĐỀ XUẤT cây bốn tầng cho hai chủ đề lớp 6 HK2 chưa có trong bản đồ. Mã là MÃ TẠM (STP…, DL…), DB cấp mã thật khi Thùy duyệt.
+// Cây bốn tầng hai chủ đề lớp 6 HK2 chưa có trong bản đồ, ĐÃ SỬA theo câu trả lời của Thùy 19/12. Mã là MÃ TẠM (STP…, DL…), DB cấp mã thật lúc ghi. Phân số: ban-do-moi.mjs.
 // Mỗi dạng: [mã, tên, nhận biết (sẽ là mo_ta), ranh giới với dạng khác]
 export const CHU_DE = [
 { ma: 'STP', ten: 'Số thập phân', sgk: 'Chương VII', sau: 'Phân số', chuyen_de: [
   { ten: 'Số thập phân và thứ tự', nhom: [
     { ma: 'STP-A1', ten: 'Nhận biết số thập phân', dang: [
-      ['STP-A1.1', 'Đổi qua lại giữa phân số, số thập phân, phần trăm', 'Viết phân số, hỗn số thành số thập phân hoặc ngược lại; viết phần trăm thành phân số, số thập phân hoặc ngược lại ($25\\%=\\dfrac14=0{,}25$), kể cả số âm. Chỉ đổi cách viết, không có phép tính.', 'Tính tỉ số phần trăm của hai số cho trước thì ở STP-D1.3.'],
-      ['STP-A1.4', 'Số đối của số thập phân, phần nguyên, phần thập phân', 'Hỏi số đối của một số thập phân, số thập phân âm hay dương, phần nguyên, phần thập phân, chữ số ở một hàng.', ''] ] },
+      ['STP-A1.1', 'Tính chất cơ bản của số thập phân', 'Đổi qua lại giữa phân số, hỗn số, số thập phân, phần trăm ($25\\%=\\dfrac14=0{,}25$); số đối của số thập phân, số thập phân âm hay dương; phần nguyên, phần thập phân, chữ số ở một hàng. Không có phép tính.', ''] ] },
     { ma: 'STP-A2', ten: 'So sánh số thập phân', dang: [
       ['STP-A2.1', 'So sánh hai số thập phân', 'So sánh hai số thập phân, chọn khẳng định so sánh đúng hoặc sai; tìm chữ số, số nguyên nằm giữa hai số thập phân cho trước ($-1{,}5<x<3{,}2$); kể cả số âm.', ''],
       ['STP-A2.2', 'Sắp xếp, tìm số lớn nhất, nhỏ nhất', 'Cho từ ba số thập phân trở lên (có thể lẫn phân số, số nguyên), sắp theo thứ tự hoặc chọn số lớn nhất, nhỏ nhất; kể cả lời văn so thành tích, nhiệt độ.', ''] ] },
@@ -19,12 +18,10 @@ export const CHU_DE = [
     { ma: 'STP-B2', ten: 'Thứ tự thực hiện phép tính', dang: [
       ['STP-B2.1', 'Thứ tự thực hiện phép tính số thập phân', 'Phối hợp nhân chia với cộng trừ, có hoặc không có ngoặc, toàn số thập phân và số nguyên, có thể có luỹ thừa.', 'Bỏ ngoặc để nhóm ra số tròn thì ở STP-B3.1.'] ] },
     { ma: 'STP-B3', ten: 'Tính thuận tiện', dang: [
-      ['STP-B3.1', 'Nhóm số hạng có tổng, hiệu tròn', 'Tổng, hiệu nhiều số thập phân, nhóm (có thể phải bỏ ngoặc) để được số tròn hoặc bằng $0$.', ''],
-      ['STP-B3.2', 'Đặt thừa số chung', 'Tổng hoặc hiệu các tích có thừa số thập phân chung, kể cả thừa số chung ẩn ($4{,}7$ và $-4{,}7$, $2{,}5$ và $25$).', ''],
-      ['STP-B3.3', 'Nhóm thừa số có tích tròn', 'Tích nhiều thừa số, nhóm cặp $4 . 0{,}25$; $8 . 0{,}125$; $2 . 0{,}5$… để được số tròn.', ''] ] },
-    { ma: 'STP-B4', ten: 'Biểu thức lẫn phân số, số thập phân, phần trăm', dang: [
-      ['STP-B4.1', 'Đổi về cùng một dạng số rồi tính', 'Biểu thức có số thập phân hoặc phần trăm đi cùng phân số, hỗn số; phải đổi về cùng dạng rồi tính theo thứ tự.', 'Chỉ có phân số, hỗn số, số nguyên thì ở chủ đề Phân số.'],
-      ['STP-B4.2', 'Đổi rồi tính thuận tiện', 'Như STP-B4.1 nhưng sau khi đổi thì nhóm được các số cùng mẫu, số tròn hoặc có thừa số chung ($0{,}75=\\dfrac34=75\\%$).', ''] ] },
+      ['STP-B3.1', 'Tính thuận tiện dạng tổng', 'Tổng, hiệu nhiều số thập phân, nhóm (có thể phải bỏ ngoặc) để được số tròn hoặc bằng $0$.', ''],
+      ['STP-B3.3', 'Tính thuận tiện dạng tích', 'Tích nhiều thừa số, nhóm cặp $4 . 0{,}25$; $8 . 0{,}125$; $2 . 0{,}5$… để được số tròn.', ''],
+      ['STP-B3.2', 'Tính thuận tiện dạng tổng - tích', 'Tổng hoặc hiệu các tích có thừa số thập phân chung, kể cả thừa số chung ẩn ($4{,}7$ và $-4{,}7$, $2{,}5$ và $25$): đặt thừa số chung.', ''],
+      ['STP-B4.1', 'Tính thuận tiện với biểu thức hỗn hợp', 'Biểu thức có số thập phân, phần trăm đi cùng phân số, hỗn số: đổi về cùng một dạng số, rồi tính theo thứ tự hoặc nhóm số tròn, đặt thừa số chung ($0{,}75=\\dfrac34=75\\%$).', 'Chỉ có phân số, hỗn số, số nguyên thì ở chủ đề Phân số.'] ] },
     { ma: 'STP-B5', ten: 'Toán thực tế', dang: [
       ['STP-B5.1', 'Toán thực tế với phép tính số thập phân', 'Lời văn mà dữ kiện là số thập phân, chỉ cần cộng, trừ, nhân, chia (tiền hàng, khối lượng, độ dài, chu vi, diện tích, quãng đường); không có tỉ số hay phần trăm.', 'Trọng tâm là làm tròn thì ở nhóm STP-A3.'] ] } ] },
   { ten: 'Tìm x số thập phân', nhom: [
@@ -39,42 +36,24 @@ export const CHU_DE = [
       ['STP-C3.2', 'x xuất hiện nhiều lần, đưa x ra làm thừa số chung', '$x$ có ở từ hai số hạng: $x+25\\%.x=10$; $0{,}6x-0{,}2x=…$.', ''] ] } ] },
   { ten: 'Tỉ số và tỉ số phần trăm', nhom: [
     { ma: 'STP-D1', ten: 'Tỉ số, tỉ số phần trăm của hai số', dang: [
-      ['STP-D1.1', 'Tỉ số của hai số', 'Viết hoặc tính tỉ số của hai số hoặc hai số lượng đã cùng đơn vị.', ''],
-      ['STP-D1.2', 'Tỉ số của hai đại lượng khác đơn vị đo, tỉ lệ xích', 'Phải đổi hai đại lượng về cùng đơn vị ($\\dfrac35$ giờ và $48$ phút) rồi mới lập tỉ số, kể cả tỉ số phần trăm; tỉ lệ xích của bản đồ, khoảng cách thật, khoảng cách trên bản đồ.', ''],
-      ['STP-D1.3', 'Tỉ số phần trăm của hai số', 'Biết hai số (hoặc tính được ngay hai số), tìm $a$ bằng bao nhiêu phần trăm của $b$; kể cả lời văn.', 'Lấy số liệu từ bảng, biểu đồ thì ở DL-A5.1.'] ] },
+      ['STP-D1.1', 'Bài toán cơ bản về tỉ số, tỉ số phần trăm', 'Tìm tỉ số hoặc tỉ số phần trăm của hai số, hai số lượng; kể cả phải đổi về cùng đơn vị ($\\dfrac35$ giờ và $48$ phút), tỉ lệ xích của bản đồ, lời văn hỏi $a$ bằng bao nhiêu phần trăm của $b$.', 'Lấy số liệu từ bảng, biểu đồ thì ở chủ đề Dữ liệu.'] ] },
     { ma: 'STP-D2', ten: 'Hai bài toán về tỉ số phần trăm', dang: [
-      ['STP-D2.1', 'Tìm giá trị phần trăm của một số', 'Biết cả, tìm $m\\%$ của nó (phép nhân); một bước, kể cả lời văn một bước.', ''],
-      ['STP-D2.2', 'Tìm một số khi biết giá trị phần trăm của nó', 'Biết $m\\%$ của một số bằng $a$, tìm số đó (phép chia); một bước, kể cả lời văn một bước.', ''] ] },
+      ['STP-D2.1', 'Tìm giá trị phần trăm của một số', 'Đề hỏi thẳng $m\\%$ của một số (phép nhân), không có lời văn thực tế.', ''],
+      ['STP-D2.2', 'Tìm một số khi biết giá trị phần trăm của nó', 'Biết $m\\%$ của một số bằng $a$, tìm số đó (phép chia), không có lời văn thực tế.', ''] ] },
     { ma: 'STP-D3', ten: 'Toán thực tế về phần trăm', dang: [
-      ['STP-D3.1', 'Chia nhóm, phần còn lại có phần trăm', 'Đã biết cả tổng, chia thành các phần theo phân số, phần trăm; hỏi từng phần, phần còn lại, tỉ số phần trăm giữa các phần.', 'Chỉ có phân số, không hỏi phần trăm thì ở Phân số NDB04082.'],
-      ['STP-D3.7', 'Biết một phần, tìm cả rồi tính các phần khác', 'Chưa biết tổng: cho số lượng của một phần, phần trăm hoặc phân số của các phần, phải tìm tổng trước.', 'Một bước tìm cả thì ở STP-D2.2.'],
+      ['STP-D3.1', 'Toán thực tế tìm giá trị phần trăm của một số', 'Lời văn đã biết cả tổng: tính một phần theo phần trăm, hoặc chia thành các phần theo phân số, phần trăm rồi hỏi từng phần, phần còn lại, tỉ số phần trăm giữa các phần.', 'Chỉ có phân số, không hỏi phần trăm thì ở chủ đề Phân số.'],
+      ['STP-D3.7', 'Toán thực tế tìm một số khi biết giá trị phần trăm của nó', 'Lời văn chưa biết tổng: cho số lượng của một phần và phần trăm ứng với phần đó, tìm tổng, có thể hỏi tiếp các phần khác.', ''],
       ['STP-D3.2', 'Mua bán: giảm giá, tăng giá, thuế, lãi, lỗ', 'Mua bán có giảm giá, khuyến mại, tăng giá, thuế; hoặc có giá vốn và giá bán: tính số tiền phải trả, giá gốc, tiền lãi, phần trăm lãi.', ''],
       ['STP-D3.4', 'Lãi suất gửi tiết kiệm', 'Gửi hoặc vay ngân hàng theo lãi suất: tính tiền lãi, cả vốn lẫn lãi, lãi suất.', ''],
       ['STP-D3.6', 'Bài toán phần trăm khó khác', 'Tăng giảm phần trăm liên tiếp, số học sinh chuyển đi đến làm tỉ số đổi, so hai cách mua xem cách nào lợi hơn, nồng độ, phơi khô.', ''] ] } ] } ] },
 { ma: 'DL', ten: 'Dữ liệu và xác suất thực nghiệm', sgk: 'Chương IX', sau: 'Số thập phân', chuyen_de: [
-  { ten: 'Thu thập và biểu diễn dữ liệu', nhom: [
-    { ma: 'DL-A1', ten: 'Thu thập và phân loại dữ liệu', dang: [
-      ['DL-A1.1', 'Thu thập, phân loại dữ liệu, dữ liệu không hợp lí', 'Dữ liệu là số liệu hay không phải số liệu, chọn cách thu thập (quan sát, hỏi, làm thí nghiệm), nêu đối tượng và tiêu chí thống kê, chỉ ra dữ liệu không hợp lí trong một danh sách hoặc bảng.', ''] ] },
-    { ma: 'DL-A2', ten: 'Bảng thống kê', dang: [
-      ['DL-A2.2', 'Đọc bảng thống kê', 'Cho sẵn bảng số liệu, trả lời: nhiều nhất, ít nhất, tổng, hơn kém.', ''] ] },
-    { ma: 'DL-A3', ten: 'Biểu đồ tranh', dang: [
-      ['DL-A3.1', 'Đọc biểu đồ tranh', 'Cho biểu đồ tranh kèm chú giải mỗi biểu tượng ứng với bao nhiêu, đọc số liệu, tính tổng, hơn kém.', ''] ] },
-    { ma: 'DL-A4', ten: 'Biểu đồ cột, biểu đồ cột kép', dang: [
-      ['DL-A4.1', 'Đọc biểu đồ cột', 'Cho biểu đồ cột (mỗi mục một cột), đọc số liệu, so sánh, tính tổng, hơn kém.', ''],
-      ['DL-A4.2', 'Đọc biểu đồ cột kép', 'Cho biểu đồ cột kép (mỗi mục hai cột), đọc, so sánh từng loại, tính tổng, chênh lệch.', ''] ] },
-    { ma: 'DL-A6', ten: 'Lập bảng, vẽ biểu đồ', dang: [
-      ['DL-A6.1', 'Lập bảng thống kê, vẽ biểu đồ', 'Lập bảng thống kê từ dãy dữ liệu hoặc từ biểu đồ; vẽ hoặc điền tiếp biểu đồ tranh, biểu đồ cột, cột kép từ bảng số liệu.', ''] ] },
-    { ma: 'DL-A5', ten: 'Phân tích số liệu', dang: [
-      ['DL-A5.1', 'Tính tỉ số, phần trăm, trung bình từ bảng hoặc biểu đồ', 'Đọc số liệu trong bảng hay biểu đồ rồi tính tỉ số, tỉ số phần trăm, hoặc trung bình cộng.', ''] ] } ] },
+  { ten: 'Dữ liệu và biểu đồ', nhom: [
+    { ma: 'DL-A', ten: 'Dữ liệu và biểu đồ', dang: [
+      ['DL-1', 'Thu thập dữ liệu, lập bảng, vẽ biểu đồ', 'Dữ liệu là số liệu hay không phải số liệu, cách thu thập, đối tượng và tiêu chí thống kê, dữ liệu không hợp lí; lập bảng thống kê; vẽ hoặc điền tiếp biểu đồ tranh, biểu đồ cột, cột kép.', ''],
+      ['DL-2', 'Đọc bảng thống kê, biểu đồ', 'Cho sẵn bảng, biểu đồ tranh, biểu đồ cột hoặc cột kép: đọc số liệu, nhiều nhất, ít nhất, tổng, hơn kém; tính tỉ số, tỉ số phần trăm, trung bình cộng từ số liệu đó.', ''] ] } ] },
   { ten: 'Xác suất thực nghiệm', nhom: [
-    { ma: 'DL-B1', ten: 'Kết quả có thể và sự kiện', dang: [
-      ['DL-B1.1', 'Liệt kê, đếm kết quả có thể', 'Tung đồng xu, gieo xúc xắc, lấy bóng, rút thẻ, kể cả làm hai hành động (tung hai đồng xu): viết tập hợp hoặc đếm các kết quả có thể xảy ra.', ''],
-      ['DL-B1.3', 'Sự kiện có xảy ra hay không', 'Cho một kết quả, hỏi sự kiện có xảy ra không; sự kiện chắc chắn, không thể, có thể xảy ra; liệt kê các kết quả để sự kiện xảy ra.', ''] ] },
-    { ma: 'DL-B2', ten: 'Tính xác suất thực nghiệm', dang: [
-      ['DL-B2.1', 'Biết ngay số lần xảy ra và tổng số lần', 'Đề cho sẵn số lần sự kiện xảy ra và tổng số lần thực hiện, chỉ lập tỉ số. Kể cả bảng có sẵn số lần mà sự kiện ứng với đúng một ô và tổng đã cho; kể cả bài ngược, cho xác suất tìm số lần.', ''],
-      ['DL-B2.2', 'Phải trừ để ra số lần xảy ra', 'Đề cho số lần của kết quả kia, phải lấy tổng trừ đi (tung đồng xu biết số lần sấp, hỏi mặt ngửa; ném không trúng; màu còn lại).', ''],
-      ['DL-B2.3', 'Phải kiểm đếm hoặc cộng để ra tổng số lần', 'Kết quả ghi thành dãy từng lần phải tự đếm, hoặc bảng không cho tổng số lần nên phải cộng các ô.', ''],
-      ['DL-B2.4', 'Sự kiện gồm nhiều kết quả', 'Sự kiện gộp nhiều ô trong bảng: số chấm chẵn, lẻ, nguyên tố, lớn hơn $3$, không phải màu đỏ… phải cộng số lần của các kết quả đó.', ''] ] } ] } ] } ]
+    { ma: 'DL-B', ten: 'Xác suất thực nghiệm', dang: [
+      ['DL-3', 'Xác suất thực nghiệm', 'Liệt kê, đếm kết quả có thể, sự kiện có xảy ra hay không; tính xác suất thực nghiệm: số lần xảy ra cho sẵn, phải trừ, phải kiểm đếm, phải cộng nhiều kết quả (số chấm chẵn, không phải màu đỏ).', ''] ] } ] } ] } ]
 
 // Kiểu câu Phân số mà bản đồ chưa có dạng (mã tạm để trạm ghi cho thống nhất)
 export const PS_THIEU = [
@@ -96,8 +75,10 @@ export const PS_THIEU = [
 ]
 export const DANG = CHU_DE.flatMap(c => c.chuyen_de.flatMap(h => h.nhom.flatMap(n => n.dang.map(d => ({ ma: d[0], ten: d[1], nhan: d[2], khac: d[3], nhom: n.ten, ma_nhom: n.ma, chuyen_de: h.ten, chu_de: c.ten, ma_cd: c.ma })))))
 // Gộp dạng nhỏ (Thùy 19/12: dữ liệu quá dễ thì gộp dạng nhỏ lại; câu khó không có dạng hợp thì vào "Các bài toán nâng cao khác", không mở dạng riêng cho vài câu). Mã cũ trạm đã ghi ⇒ mã đang dùng.
+// Dòng cuối: gộp theo câu trả lời của Thùy 19/12 ("biểu đồ và xác suất siêu dễ, gộp thành 2-3 dạng").
 export const GOP = {
   'STP-A1.2': 'STP-A1.1', 'STP-A1.3': 'STP-A1.1', 'STP-A2.3': 'STP-A2.1', 'STP-A3.3': 'STP-A3.2', 'STP-B2.2': 'STP-B2.1', 'STP-D1.4': 'STP-D1.2', 'STP-D3.3': 'STP-D3.2', 'STP-D3.5': 'STP-D3.6',
-  'DL-A1.2': 'DL-A1.1', 'DL-A2.1': 'DL-A6.1', 'DL-A3.2': 'DL-A6.1', 'DL-A4.3': 'DL-A6.1', 'DL-A5.2': 'DL-A5.1', 'DL-B1.2': 'DL-B1.1', 'DL-B2.5': 'DL-B2.1',
   'PSX-3': 'PSX-K', 'PSX-4': 'PSX-K', 'PSX-13': 'PSX-K', 'PSX-14': 'PSX-K', 'PSX-9': 'NDB04061',
+  'STP-A1.4': 'STP-A1.1', 'STP-B4.2': 'STP-B4.1', 'STP-D1.2': 'STP-D1.1', 'STP-D1.3': 'STP-D1.1',
+  ...Object.fromEntries([['DL-1', 'DL-A1.1 DL-A1.2 DL-A2.1 DL-A3.2 DL-A4.3 DL-A6.1'], ['DL-2', 'DL-A2.2 DL-A3.1 DL-A4.1 DL-A4.2 DL-A5.1 DL-A5.2'], ['DL-3', 'DL-B1.1 DL-B1.2 DL-B1.3 DL-B2.1 DL-B2.2 DL-B2.3 DL-B2.4 DL-B2.5']].flatMap(([m, a]) => a.split(' ').map(x => [x, m]))),
 }
