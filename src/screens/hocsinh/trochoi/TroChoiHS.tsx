@@ -17,15 +17,16 @@ function Anh({ g }: { g: GameHS }) {
         style={{ ...HEAD, background: 'var(--sk-surface2)', color: MAU.muted, border: '1.5px dashed var(--sk-line)' }}>?</span>
 }
 
-export default function TroChoiHS({ onBack, onChoi, sapRa }: { onBack: () => void; onChoi: (id: string) => void; sapRa?: Record<string, boolean> }) {
+export default function TroChoiHS({ onBack, onChoi, onGioiThieu, sapRa }: { onBack: () => void; onChoi: (id: string) => void; onGioiThieu?: () => void; sapRa?: Record<string, boolean> }) {
   return (
     <ManHS>
       <DauTrangHS tieuDe="Trò chơi" phu="Giải lao sau giờ học" onBack={onBack} />
       <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
         {DS_GAME.map((g) => {
           const san = g.trangThai === 'san_sang' && !sapRa?.[g.id]   // sapRa = công tắc tính năng của game đang đóng
+          const xem = !san && g.gioiThieu ? onGioiThieu : undefined
           return (
-            <TheHS key={g.id} onClick={san ? () => onChoi(g.id) : undefined} tat={!san} className="flex gap-4 p-4">
+            <TheHS key={g.id} onClick={san ? () => onChoi(g.id) : xem} tat={!san && !xem} className="flex gap-4 p-4">
               <Anh g={g} />
               <span className="flex min-w-0 flex-1 flex-col gap-1.5">
                 <span className="flex flex-wrap items-center gap-2">
@@ -35,6 +36,7 @@ export default function TroChoiHS({ onBack, onChoi, sapRa }: { onBack: () => voi
                 <span className="text-[15px] leading-snug" style={{ color: MAU.ink }}>{g.moTa}</span>
                 {g.ghiChu && san && <span className="text-[13px] leading-snug" style={{ color: MAU.muted }}>{g.ghiChu}</span>}
                 {san && <span className="mt-auto pt-1 text-[15px] font-bold" style={{ color: MAU.acc }}>Chơi ngay ›</span>}
+                {xem && <span className="mt-auto pt-1 text-[15px] font-bold" style={{ color: MAU.acc }}>Xem trước ›</span>}
               </span>
             </TheHS>
           )

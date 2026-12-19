@@ -266,7 +266,12 @@ const XEM_TRO_CHOI = typeof location !== 'undefined' && new URLSearchParams(loca
 const XemLuyenYeu = lazy(() => import('./screens/hocsinh/luyen/XemLuyenYeu'))
 const XEM_LUYEN_YEU = typeof location !== 'undefined' && new URLSearchParams(location.search).get('xem') === 'luyen_yeu'
 
+// BÀI GIỚI THIỆU CẬP NHẬT (hs.html?xem=cap_nhat · &gd=<skin>): không cần đăng nhập (Thùy 19/12).
+const XemCapNhat = lazy(() => import('./screens/hocsinh/capnhat/XemCapNhat'))
+const XEM_CAP_NHAT = typeof location !== 'undefined' && new URLSearchParams(location.search).get('xem') === 'cap_nhat'
+
 export default function AppHS() {
+  if (XEM_CAP_NHAT) return <Suspense fallback={null}><XemCapNhat /></Suspense>
   if (XEM_LUYEN_YEU) return <Suspense fallback={null}><XemLuyenYeu /></Suspense>
   if (XEM_TRO_CHOI) return <Suspense fallback={null}><XemTroChoi /></Suspense>
   if (XEM_HUONG_DAN) return <Suspense fallback={null}><XemHuongDan /></Suspense>

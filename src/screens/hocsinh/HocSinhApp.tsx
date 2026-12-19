@@ -92,6 +92,8 @@ import { LocMoi } from './tutorial/LocMoi'
 import { LocMoGame } from './tutorial/LocMoGame'
 import { NutBaoLoiCau } from './gopy/BaoLoiCau'
 import { datMan, EVT_MO_GOP_Y } from './gopy/manHienTai'
+import BaiCapNhatHS from './capnhat/BaiCapNhatHS'
+import { BAI_GAME_THU, TU_MO } from './capnhat/noiDungCapNhat'
 import { chuongMo, CHUONG_LOI, CHUONG_TIN_MOI, NGUOI_DAN_LOC, type DichThu } from './tutorial/noiDungTutorial'
 import { tutorialGhi } from '../../lib/tutorial_hs'
 import AlbumHS from './AlbumHS'
@@ -471,7 +473,8 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
   const [doiMK, setDoiMK] = useState(false)
   const [khu, setKhu] = useState<KhuId | null>(null) // null = màn chính, có ô
   const [tutChuong, setTutChuong] = useState<string | null | undefined>(undefined) // Hướng dẫn chơi → tutorial: id chặng · null = cả hành trình · undefined = không mở
-  const [direct, setDirect] = useState<'phieu_luu' | 'tu_luyen' | 'tu_luyen_chon' | 'thu_thach' | 'doi_nhan_vat' | 'dau_truong_bk' | 'chinh_phuc_bk' | 'giai_vo_dich' | 'rank' | 'nhiem_vu' | 'album' | 'ho_so' | 'tu_luyen_chu_de_ds' | 'thong_tin' | 'muc_tieu' | 'xep_hang' | 'bo_tro' | 'duoi_lo_trinh' | 'bu_ca' | 'lich_bo_tro' | 'retest' | 'hop_thu' | 'may_man' | 'thanh_tuu' | 'bai_tap_giao' | 'so_tay' | 'vi_xu' | 'the_gioi' | 'thu_vien' | 'huong_dan' | 'tutorial' | 'gop_y' | 'tro_choi' | 'nong_trai' | 'htd_chu_de' | 'htd_chuyen_de' | 'htd_dang' | 'htd_ly_thuyet' | 'htd_luyen' | 'htd_test' | 'on_thi' | 'on_thi_luyen' | 'on_thi_thi' | null>(null)
+  const [direct, setDirect] = useState<'phieu_luu' | 'tu_luyen' | 'tu_luyen_chon' | 'thu_thach' | 'doi_nhan_vat' | 'dau_truong_bk' | 'chinh_phuc_bk' | 'giai_vo_dich' | 'rank' | 'nhiem_vu' | 'album' | 'ho_so' | 'tu_luyen_chu_de_ds' | 'thong_tin' | 'muc_tieu' | 'xep_hang' | 'bo_tro' | 'duoi_lo_trinh' | 'bu_ca' | 'lich_bo_tro' | 'retest' | 'hop_thu' | 'may_man' | 'thanh_tuu' | 'bai_tap_giao' | 'so_tay' | 'vi_xu' | 'the_gioi' | 'thu_vien' | 'huong_dan' | 'tutorial' | 'gop_y' | 'tro_choi' | 'nong_trai' | 'htd_chu_de' | 'htd_chuyen_de' | 'htd_dang' | 'htd_ly_thuyet' | 'htd_luyen' | 'htd_test' | 'on_thi' | 'on_thi_luyen' | 'on_thi_thi' | 'cap_nhat' | null>(null)
+  const [capNhatTu, setCapNhatTu] = useState<null | 'tro_choi' | 'thu_vien'>(null) // bài giới thiệu cập nhật mở từ đâu ⇒ đóng thì về đó (null = màn chính)
   const [yeuVao, setYeuVao] = useState(false) // Luyện dạng yếu: đã qua màn giới thiệu chưa (reset mỗi lần thoát)
   const [tuHoSo, setTuHoSo] = useState(false) // Rank/Album mở từ Hồ sơ ⇒ "Quay lại" về Hồ sơ
   const [tuThuVien, setTuThuVien] = useState(false) // Rank mở từ Thư viện BK ⇒ "Quay lại" về Thư viện (03/10)
@@ -576,6 +579,8 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
   useEffect(() => {
     if (direct !== null || daTuMoTut.current || !tutXong || tn === undefined) return
     if (tutXong.size === 0 && chuongMo(moTN, CHUONG_LOI).length > 0) { daTuMoTut.current = true; tutLanDau.current = true; setTutDs([...CHUONG_LOI]); setDirect('tutorial') }
+    // BÀI GIỚI THIỆU CẬP NHẬT (Thùy 19/12): tự mở MỘT lần cho em đã qua hành trình đầu và đang có ô Trò chơi. Em mới tinh thì hành trình đầu đi trước.
+    else if (TU_MO && tutXong.size > 0 && !tutXong.has(TU_MO.id) && moTN('tro_choi')) { daTuMoTut.current = true; setCapNhatTu(null); setDirect('cap_nhat') }
     // TIN MỚI (Thùy 03/11): em đã qua hành trình đầu mà chưa xem chặng báo thay đổi ⇒ Lộc tự mở đúng chặng đó MỘT lần (xem hoặc bỏ qua đều ghi hs_tutorial)
     else if (tutXong.size > 0) { const moi = CHUONG_TIN_MOI.filter((id) => !tutXong.has(id)); if (moi.length) { daTuMoTut.current = true; tutLanDau.current = false; setTutDs([...moi]); setDirect('tutorial') } }
   }) // eslint-disable-line react-hooks/exhaustive-deps
@@ -777,6 +782,9 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
       id: 'huong_dan', ten: 'Hướng dẫn chơi', icon: '📖', moTa: 'Mọi chức năng của app và cách vận hành: nhiệm vụ, chuỗi, huy hiệu, xu…', trangThai: null,
       onClick: () => setDirect('huong_dan'),
     }, {
+      id: 'cap_nhat', ten: 'Có gì mới', icon: '✨', moTa: 'Những thay đổi sắp có trong app, kèm hình xem trước.', trangThai: BAI_GAME_THU.tieuDe,
+      onClick: () => { setCapNhatTu('thu_vien'); setDirect('cap_nhat') },
+    }, {
       id: 'rank', ten: 'Rank', icon: '🛡️', moTa: 'Cấp bậc chiến binh của em theo từng môn — làm Thử thách để leo bậc.',
       anh: (r ? anhBac(r.bac, 'bieu_tuong') : null) ?? laySkin((giaoDien ?? gdMacDinh).skin).anhO?.rank ?? null,
       trangThai: rankHome === undefined ? undefined : r ? `${monChon ?? ''} · ${r.ten_bac}${r.sao ? ` ${'★'.repeat(r.sao)}` : ''} · hạng ${r.hang_khoi}/${r.so_em_khoi}` : 'Chưa có điểm mùa này',
@@ -787,10 +795,15 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
   // Nông trại BK: công tắc riêng `nong_trai` (khoá tạm 12/10 — bản thử chưa lưu theo tài khoản). Đóng ⇒ trong ô Trò chơi hiện "Sắp ra mắt", không vào được.
   if (direct === 'nong_trai' && moTN('nong_trai') && !ntBaoTri) return <GameNongTraiHS hoTen={hoTen} onBack={() => setDirect('tro_choi')} />
   if (direct === 'tro_choi' || direct === 'nong_trai') return <>
-    <TroChoiHS onBack={() => setDirect(null)} sapRa={{ nong_trai: !moTN('nong_trai') }}
+    <TroChoiHS onBack={() => setDirect(null)} onGioiThieu={() => { setCapNhatTu('tro_choi'); setDirect('cap_nhat') }} sapRa={{ nong_trai: !moTN('nong_trai') }}
       onChoi={(id) => { if (id === 'nong_trai' && moTN('nong_trai')) { if (ntBaoTri) setBaoTriNT(true); else setDirect('nong_trai') } }} />
     {(baoTriNT || (direct === 'nong_trai' && ntBaoTri)) && <BaoTriNongTraiHS onDong={() => { setBaoTriNT(false); setDirect('tro_choi') }} />}
   </>
+  // BÀI GIỚI THIỆU CẬP NHẬT (Thùy 19/12): tự mở một lần khi vào app, xem lại ở Trò chơi + Thư viện. Đóng ⇒ ghi hs_tutorial theo tài khoản, không tự mở lại.
+  if (direct === 'cap_nhat') return <BaiCapNhatHS bai={BAI_GAME_THU} onDong={(daHet) => {
+    void tutorialGhi([BAI_GAME_THU.id], daHet ? 'xem' : 'bo_qua').catch(() => {})
+    setTutXong((s) => new Set([...(s ?? []), BAI_GAME_THU.id])); setDirect(capNhatTu)
+  }} />
   // HƯỚNG DẪN CHƠI (Thùy 03/10): gallery giải thích mọi chức năng — vào từ Thư viện BK.
   if (direct === 'tutorial') {
     const dsT = tutDs ? chuongMo(moTN, tutDs) : undefined

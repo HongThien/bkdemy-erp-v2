@@ -10,5 +10,5 @@ export default function XemTroChoi() {
   const [vao, setVao] = useState<string | null>(q.get('vao'))
   const baoTri = q.has('bao_tri')
   if (vao === 'nong_trai' && !baoTri) return <GameNongTraiHS onBack={() => setVao(null)} />
-  return <><TroChoiHS onBack={() => history.back()} onChoi={setVao} />{baoTri && vao === 'nong_trai' && <BaoTriNongTraiHS onDong={() => setVao(null)} />}</>
+  return <><TroChoiHS onBack={() => history.back()} onChoi={setVao} onGioiThieu={() => { location.search = '?xem=cap_nhat' }} />{baoTri && vao === 'nong_trai' && <BaoTriNongTraiHS onDong={() => setVao(null)} />}</>
 }
