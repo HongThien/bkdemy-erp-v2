@@ -1,0 +1,27 @@
+// Ghi bai.json vào ERP: mỗi bài 1 dòng hinh_hoc_bai_y + mỗi ý 1 dòng hinh_hoc_cau_hoi, bài đích HH08000000 (chưa phân dạng), CHỜ DUYỆT, KHÔNG lời giải (Thùy 19/12: "Ghi 9 bài").
+// Mặc định chạy thử (hoàn lại). --ghi: ghi thật + lưu ma.json.  node --env-file=.env kho-rules/hinh/lo/k8-hk2-vao-kho/nhap.mjs [--ghi]
+import fs from 'node:fs'
+import pg from 'pg'
+const DAY = new URL('./', import.meta.url), GHI = process.argv.includes('--ghi'), DICH = 'HH08000000'
+const B = JSON.parse(fs.readFileSync(new URL('bai.json', DAY), 'utf8')), TEP = new URL('ma.json', DAY)
+if (GHI && fs.existsSync(TEP)) { console.error('❌ đã có ma.json — lô này đã ghi rồi'); process.exit(1) }
+const c = new pg.Client({ connectionString: process.env.DATABASE_URL, statement_timeout: 50000 }); await c.connect()
+await c.query('begin')
+try {
+  const trung = (await c.query('select ma_bai_y, loi_dan from hinh_hoc_bai_y where xoa_at is null and loi_dan = any($1)', [B.map((b) => b.loi_dan)])).rows
+  for (const r of trung) console.log('· lời dẫn giống hệt bài đã có:', r.ma_bai_y, '—', B.filter((b) => b.loi_dan === r.loi_dan).map((b) => b.id).join(','))
+  let tt = (await c.query('select coalesce(max(thu_tu),0)::int n from hinh_hoc_bai_y where dang_chinh=$1', [DICH])).rows[0].n
+  const ma = []
+  for (const b of B) {
+    const by = (await c.query('insert into hinh_hoc_bai_y (dang_chinh, loi_dan, thu_tu) values ($1,$2,$3) returning ma_bai_y', [DICH, b.loi_dan, ++tt])).rows[0].ma_bai_y, y = {}
+    for (const [i, v] of b.y.entries()) y[v.nhan] = (await c.query(`insert into hinh_hoc_cau_hoi (dang_chinh, bai_y, nhan_y, cau_hoi_y, da_biet, noi_dung, thu_tu, loai_cau, nguon, nguon_giai, da_duyet)
+      values ($1,$2,$3,$4,$5,$4,$6,'tu_luan','de_thi','ai',false) returning ma_cau`, [DICH, by, v.nhan, v.hoi, v.da_biet ?? null, i + 1])).rows[0].ma_cau
+    ma.push({ id: b.id, bai: by, nhom: b.nhom, nguon: b.nguon, y })
+  }
+  const r = (await c.query('select c.*, b.loi_dan from hinh_hoc_cau_hoi c join hinh_hoc_bai_y b on b.ma_bai_y=c.bai_y where b.ma_bai_y = any($1) order by c.bai_y, c.thu_tu', [ma.map((m) => m.bai)])).rows
+  const loi = r.filter((x) => x.da_duyet || x.loi_giai || x.dap_an || x.dang_chinh !== DICH || !x.noi_dung.includes(x.loi_dan) || !x.noi_dung.includes(x.cau_hoi_y)).map((x) => x.ma_cau), can = B.reduce((s, b) => s + b.y.length, 0)
+  if (loi.length || r.length !== can) throw new Error(`đọc lại lệch: ${r.length}/${can} ý, sai: ${loi.join(',')}`)
+  if (process.argv.includes('--xem')) for (const x of r) console.log(`[${ma.find((m) => m.bai === x.bai_y).id} ${x.nhan_y}] ${x.noi_dung.replace(/\n/g, ' ⏎ ')}`)
+  if (GHI) { await c.query('commit'); fs.writeFileSync(TEP, JSON.stringify(ma, null, 1)) } else await c.query('rollback')
+  console.log(`${GHI ? 'ĐÃ GHI' : 'CHẠY THỬ (đã hoàn lại)'}: ${ma.length} bài, ${r.length} ý → ${DICH}`)
+} catch (e) { await c.query('rollback'); console.error('❌', e.message); process.exitCode = 1 } finally { await c.end() }

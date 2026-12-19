@@ -85383,3 +85383,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thay số ở mục trên:** 93 bài có sẵn, 41 bài mới; đã ghi 131 bài, 453 ý. Ngoài a272 không bài mới nào trùng hẳn bài trong kho, trong sách cũng không có hai bài trùng nhau.
 - **Bản trùng cũ trong kho:** 21 bài, thừa 23 câu (thêm dg34.4 ~ HHC024946, a254 ~ HHC024947, dg35.7 ~ HHC024949). Đều nằm trong đề ở Kho đề thi nên không xoá; chưa đánh dấu được vì `kho_cau_trung` chưa nhận câu Hình.
 - **Gần giống, giữ cả hai:** a001 ~ HHC021986 (ý b hỏi thêm hai tam giác bằng nhau) · dg40.4 ~ HHB001546 (thêm BE = CD, thiếu O, A, I thẳng hàng) · a283 ~ HHB001554 (đề kia cho thừa EB = AB) · a016 ~ HHC024942 (góc A < 60° thay vì = 60°) · a189 ~ HHC024581, HHC024615 (thiếu ý f) · a014 ~ HHC025793, HHC026090 (thiếu BC + BD > BE). Ba cặp đầu bản kia đã có lời giải, lúc giải đọc lại để viết khớp.
+
+## 19/12 — Sách bài tập Hình 8 HK2: 9 bài mới đã vào kho ERP, chờ duyệt, chưa giải (Thùy: "Ghi 9 bài")
+
+- **Ghi:** 9 bài, 27 ý vào `HH08000000` (chưa phân dạng), mã HHB003106–HHB003114, HHC028030–HHC028056, `da_duyet = false`, không lời giải, không đáp án. Mỗi bài một hình đề. Đọc lại DB: khớp chữ, ảnh khớp từng byte.
+- **Đề:** số liệu chỉ của một ý ("Biết AB = 6 cm…") viết sau câu hỏi ("Tính AC, biết AB = 6 cm…"), nếu không trigger ghép đề sẽ kéo số liệu đó xuống các ý sau.
+- **Hình:** thử số mọi ý trên chính hình đó. Sách dùng hai hình cho w09 và g17-4; kho chỉ nhận một hình cho cả bài nên đã gộp thành một.
+- **Nhãn hình `ve_moi`:** `gan_hinh.mjs --bang baiy` không ghi nhãn vào `kho_hinh_nguon` cho từng ý; lô này ghi bổ sung bằng `doc-lai.mjs --nhan`. Bài HHB002140 (lô Hình 9) cũng chưa có nhãn; chưa soát cả hai lô Hình 9.
+- **Bảng mã:** `kho-rules/hinh/lo/k8-hk2-vao-kho/ma.json`.
+- **Chưa làm:** bước 8 (giải theo sổ tay); 12 mã sai đề trong kho (`de-sai-trong-kho.json`), trong đó 6 mã là mã chính của bài trong sách.

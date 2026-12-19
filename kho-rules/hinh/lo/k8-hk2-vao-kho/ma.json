@@ -1,0 +1,101 @@
+[
+ {
+  "id": "w02",
+  "bai": "HHB003106",
+  "nhom": "C5",
+  "nguon": "Giữa HK2, THCS Trần Bích San (Ninh Bình) 2025–2026",
+  "y": {
+   "a": "HHC028030",
+   "b": "HHC028031",
+   "c": "HHC028032"
+  }
+ },
+ {
+  "id": "w05",
+  "bai": "HHB003107",
+  "nhom": "A3",
+  "nguon": "Giữa HK2, THCS Đặng Tấn Tài (TP.HCM) 2025–2026",
+  "y": {
+   "a": "HHC028033",
+   "b": "HHC028034",
+   "c": "HHC028035"
+  }
+ },
+ {
+  "id": "w08",
+  "bai": "HHB003108",
+  "nhom": "B1",
+  "nguon": "Giữa HK2, THCS Quảng Hải (Thanh Hóa) 2024–2025",
+  "y": {
+   "a": "HHC028036",
+   "b": "HHC028037",
+   "c": "HHC028038"
+  }
+ },
+ {
+  "id": "w09",
+  "bai": "HHB003109",
+  "nhom": "E4",
+  "nguon": "Giữa HK2, Phòng GD&ĐT Xuân Trường (Nam Định) 2024–2025",
+  "y": {
+   "a": "HHC028039",
+   "b": "HHC028040",
+   "c": "HHC028041"
+  }
+ },
+ {
+  "id": "w10",
+  "bai": "HHB003110",
+  "nhom": "C3",
+  "nguon": "Giữa HK2, Phòng GD&ĐT TP Bắc Ninh 2024–2025",
+  "y": {
+   "a": "HHC028042",
+   "b": "HHC028043",
+   "c": "HHC028044"
+  }
+ },
+ {
+  "id": "w11",
+  "bai": "HHB003111",
+  "nhom": "D1",
+  "nguon": "Cuối HK2, THCS Nguyễn Thị Thập (TP.HCM) 2025–2026",
+  "y": {
+   "a": "HHC028045",
+   "b": "HHC028046",
+   "c": "HHC028047"
+  }
+ },
+ {
+  "id": "c06-4",
+  "bai": "HHB003112",
+  "nhom": "D2",
+  "nguon": "Cuối HK2, THCS Phúc Đồng 2024–2025",
+  "y": {
+   "a": "HHC028048",
+   "b": "HHC028049",
+   "c": "HHC028050"
+  }
+ },
+ {
+  "id": "c07-2",
+  "bai": "HHB003113",
+  "nhom": "C3",
+  "nguon": "Cuối HK2, THCS Ngô Gia Tự 2025–2026",
+  "y": {
+   "a": "HHC028051",
+   "b": "HHC028052",
+   "c": "HHC028053"
+  }
+ },
+ {
+  "id": "g17-4",
+  "bai": "HHB003114",
+  "nhom": "D2",
+  "nguon": "Giữa HK2, THCS Nghĩa Tân 2025–2026",
+  "y": {
+   "a": "HHC028054",
+   "b": "HHC028055",
+   "c": "HHC028056"
+  }
+ }
+]

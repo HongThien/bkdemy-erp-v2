@@ -1,0 +1,182 @@
+[
+ {
+  "id": "w02",
+  "nhom": "C5",
+  "nguon": "Giữa HK2, THCS Trần Bích San (Ninh Bình) 2025–2026",
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$, đường cao $AH$ ($H\\in BC$). Từ $H$ kẻ $HM$ vuông góc với $AC$ tại $M$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AHM\\backsim\\triangle ACH$ và $AH^2=AM\\cdot AC$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $I$ là trung điểm của đoạn thẳng $HM$. Đường thẳng $CI$ cắt $AH$ và $AB$ lần lượt tại $E$ và $K$. Chứng minh $\\dfrac{AK}{AB}=\\dfrac{1}{2}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh ba điểm $B$, $E$, $M$ thẳng hàng."
+   }
+  ]
+ },
+ {
+  "id": "w05",
+  "nhom": "A3",
+  "nguon": "Giữa HK2, THCS Đặng Tấn Tài (TP.HCM) 2025–2026",
+  "loi_dan": "Cho tam giác $MNP$ nhọn có $MN<MP$. Gọi $A$, $B$ lần lượt là trung điểm của $MP$ và $NP$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính $MN$, biết $AB=7{,}5\\text{ cm}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tia phân giác của góc $P$ cắt $MN$ tại $C$. Chứng minh $CM\\cdot PB=CN\\cdot PA$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đường thẳng qua $C$ song song với $NA$ cắt $MP$ tại $G$. Gọi $I$ là giao điểm của $NA$ và $CP$. Chứng minh $\\dfrac{IP}{IC}=1+\\dfrac{MP}{NP}$."
+   }
+  ]
+ },
+ {
+  "id": "w08",
+  "nhom": "B1",
+  "nguon": "Giữa HK2, THCS Quảng Hải (Thanh Hóa) 2024–2025",
+  "loi_dan": "Cho tam giác $ABC$ và các điểm $M$, $N$ lần lượt nằm trên các cạnh $AB$, $AC$ sao cho $\\widehat{AMN}=\\widehat{ACB}$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AMN\\backsim\\triangle ACB$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle ABN\\backsim\\triangle ACM$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $O$ là giao điểm của $BN$ và $CM$. Chứng minh $\\triangle OMN\\backsim\\triangle OBC$."
+   }
+  ]
+ },
+ {
+  "id": "w09",
+  "nhom": "E4",
+  "nguon": "Giữa HK2, Phòng GD&ĐT Xuân Trường (Nam Định) 2024–2025",
+  "loi_dan": "Cho tam giác $ABC$ nhọn có hai đường cao $BM$ và $CN$ cắt nhau tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tam giác $ABM$ đồng dạng với tam giác $ACN$ và $AM\\cdot AC=AN\\cdot AB$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Phân giác của góc $BAC$ cắt $MN$ và $BC$ lần lượt tại $E$ và $F$. Chứng minh $\\dfrac{EN}{FC}=\\dfrac{EM}{FB}$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên hai đường cao $BM$ và $CN$ lần lượt lấy các điểm $P$ và $Q$ sao cho $\\widehat{APC}=\\widehat{AQB}=90^\\circ$. Chứng minh tam giác $APQ$ cân."
+   }
+  ]
+ },
+ {
+  "id": "w10",
+  "nhom": "C3",
+  "nguon": "Giữa HK2, Phòng GD&ĐT TP Bắc Ninh 2024–2025",
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$, đường cao $AH$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính $AC$, biết $AB=6\\text{ cm}$, $BC=10\\text{ cm}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $M$, $N$ lần lượt là trung điểm của $AH$ và $HC$. Chứng minh $\\triangle HMN\\backsim\\triangle ABC$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "$BM$ cắt $AN$ tại $K$. Chứng minh $4MB\\cdot MK=AH^2$."
+   }
+  ]
+ },
+ {
+  "id": "w11",
+  "nhom": "D1",
+  "nguon": "Cuối HK2, THCS Nguyễn Thị Thập (TP.HCM) 2025–2026",
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ ($AB<AC$). Kẻ $AH$ vuông góc với cạnh $BC$ tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABC\\backsim\\triangle HAC$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AH^2=HB\\cdot HC$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$ là trung điểm của $AC$. Kẻ $IN$ vuông góc với $BC$ tại $N$. Chứng minh $AB^2=NB^2-NC^2$."
+   }
+  ]
+ },
+ {
+  "id": "c06-4",
+  "nhom": "D2",
+  "nguon": "Cuối HK2, THCS Phúc Đồng 2024–2025",
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$, đường phân giác $BD$ ($D\\in AC$). Kẻ $CK$ vuông góc với đường thẳng $BD$ tại $K$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ADB\\backsim\\triangle KDC$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $DA\\cdot DC=DB\\cdot DK$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$ là giao điểm của $AB$ và $CK$. Chứng minh $AB\\cdot BI+AC\\cdot DC=BC^2$."
+   }
+  ]
+ },
+ {
+  "id": "c07-2",
+  "nhom": "C3",
+  "nguon": "Cuối HK2, THCS Ngô Gia Tự 2025–2026",
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$, đường cao $AH$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle BAH\\backsim\\triangle BCA$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AH^2=BH\\cdot CH$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $M$, $N$ lần lượt là trung điểm của $AH$ và $BH$. Chứng minh $\\triangle ANB\\backsim\\triangle CMA$."
+   }
+  ]
+ },
+ {
+  "id": "g17-4",
+  "nhom": "D2",
+  "nguon": "Giữa HK2, THCS Nghĩa Tân 2025–2026",
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$. Kẻ tia phân giác góc $ABC$ cắt $AC$ tại $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính $BC$ và $DC$, biết $AC=8\\text{ cm}$, $AB=6\\text{ cm}$."
+   },
+   {
+    "nhan": "b",
+    "hoi": "Qua $D$ kẻ $DH$ vuông góc với $BC$ tại $H$. Vẽ $AE$ vuông góc với $BC$ tại $E$. Chứng minh $\\dfrac{CH}{HE}=\\dfrac{CD}{DA}$ và $CH\\cdot AB=HE\\cdot BC$."
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi giao điểm của $BD$ và $AH$ là $O$. Qua $B$ kẻ đường thẳng song song với $AH$ cắt các tia $CO$ và $CA$ lần lượt tại $M$ và $N$. Chứng minh $M$ là trung điểm của $BN$."
+   }
+  ]
+ }
+]
