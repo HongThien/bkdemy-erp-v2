@@ -1,0 +1,36 @@
+// Phần B – tam giác vuông tại A, phân giác BD, DE vuông góc với BC
+import {nhom,B} from './cong-cu.mjs'
+const R='r A B C 3 4.2; D=cpg A B C A C; '
+nhom('B1')
+B('a011','B1.1|B1.3|B1.4',R+'E=chan D B C','ABC BD DE #BAC #DEB ^ABD,CBD',{sua:[['Rồi từ đó so sánh $AD$ và $DC$?','Từ đó so sánh $AD$ và $DC$.'],['So sánh $BA$, $BD$, $BC$?','So sánh $BA$, $BD$, $BC$.']]})
+B('a141','B1.1|B1.3|B1.4*',R+'H=chan D B C','ABC BD DH #BAC #DHB ^ABD,CBD')
+B('a022','B1.1|B1.1|~B1.4|~B1.1*',R+'E=tren B C B A; K=giua B E; M=dx A K; Q=dx M E','ABC BD DE AM MQ =BA,BE =KA,KM #BAC ^ABD,CBD',{sua:[['Chứng minh: $B,D,Q$ thẳng hàng','Chứng minh ba điểm $B,D,Q$ thẳng hàng']],cao:300})
+nhom('B2')
+B('a330','B1.1|B2.1|B2.3','r A B C 3 4.2; E=cpg A B C A C; H=chan E B C; K=cat B A E H','ABC BE HK AK CK AH #BAC #EHB ^ABE,CBE')
+B('a278','B1.1|B2.1|B2.2|B2.8*','r A B C 3 4.2; D=tren B C A B; E=cvg D B C A C; F=cat A B D E','ABC BE DF AF CF #BAC #EDB =BA,BD',{sua:[['và đường $DE$','và đường thẳng $DE$'],['Chứng minh tam giác $ABE$ bằng tam giác $DBE$','Chứng minh $\\triangle ABE=\\triangle DBE$']]})
+B('a283','B1.1|B2.1,B2.6|B2.4',R+'E=chan D B C; F=cat E D B A; M=giua F C','ABC BD EF AF CF #BAC #DEB =MF,MC ^ABD,CBD')
+B('a221','B1.1|B1.2|B2.6|B2.4','r A B C 3 4.2; E=cpg A B C A C; H=chan E B C; K=cat B A H E','ABC BE AH HK AK CK #BAC #EHB ^ABE,CBE')
+B('dg32.3','B1.1|B1.3|B2.4|B2.3|B2.5','r B A C 3 4; D=cpg B A C B C; I=chan D A C; E=tren A B A C; K=cat E C A D','ABC AK DI BI BE CE DE #ABC #DIA =AE,AC ^BAD,CAD')
+B('a154','B1.1|B1.3|~B2.4*',R+'E=chan D B C; M=cat E D B A; K=giua B C; G=cat M K B D','ABC BD EM AM MK CM #BAC #DEB =KB,KC ^ABD,CBD')
+nhom('B3')
+const R3='r A B C 3 4.6; '
+B('a130','B1.1|B3.1|B2.2',R3+'H=chan A B C; D=cpg A B C A C; E=tren B C A B; F=cat D E A B','ABC BD AH EF AF CF #BAC #AHB =BA,BE ^ABD,CBD',{sua:[['Chứng tỏ rằng tam giác $ABD$ và tam giác $EBD$ bằng nhau','Chứng minh $\\triangle ABD=\\triangle EBD$'],['Chứng tỏ rằng $AH$ song song với $DE$','Chứng minh $AH$ song song với $DE$']]})
+B('a170','B1.2|B3.2|B3.4',R3+'D=cpg A B C A C; E=chan A B D; K=cat A E B C; H=chan A B C; I=cat A H B D','ABC BD AK DK AH IK #BAC #AEB #AHB ^ABD,CBD',{sua:[['Cho $H$ là chân','Gọi $H$ là chân']]})
+B('a119','B1.1|B3.6a|B3.6b|~B3.6b*',R3+'D=cpg A B C A C; E=chan D B C; H=chan A B C; I=dx A H; M=cat B D A E; F=cat I M B C','ABC BD DE AI EI AE IM #BAC #DEB #AHB =HA,HI ^ABD,CBD')
+B('a150','B1.1|B3.2|~B3.4,~B3.5*',R3+'M=cpg A B C A C; K=chan M B C; D=chan A B C; E=chan C A K; H=cat C E A D; I=cat A D B M','ABC BM MK AH AE CH HK IK #BAC #MKB #ADB #AEC ^ABM,CBM',{y:['Chứng minh: $\\triangle ABM=\\triangle KBM$ và $\\triangle ABK$ cân.','Kẻ đường cao $AD$ của $\\triangle ABC$ ($D\\in BC$). Chứng minh $AK$ là tia phân giác của $\\widehat{DAC}$.','Kẻ $CE\\perp AK$ tại $E$, $CE$ cắt đường thẳng $AD$ tại $H$. Gọi $I$ là giao điểm của $AD$ và $BM$. Tính số đo $\\widehat{IKH}$ và chứng minh $AI<MC$.'],cao:300})
+nhom('B4')
+B('a242','B4.1|B3.3|B3.2|B3.5|B3.5*','r A B C 2.4 2.4*sqrt(3); D=tren B C A B; E=cvg D B C A C; H=chan A B C; N=cat A H B E','ABC BE DE AD AH #BAC #EDB #AHB =BA,BD')
+const R4='r C A B 2.2 2.2*sqrt(3); '
+B('a252','B1.1,B1.3|B4.2|B4.3|B4.4',R4+'K=tren A B A C; E=cvg K A B C B; D=chan B A E; G=cat A C B D','ABC AD KE BG CG #ACB #EKA #ADB =AK,AC')
+B('a184','B1.1,B1.2|B4.2|B4.3|B4.4|~B4.4*',R4+'E=cpg C A B C B; K=chan E A B; D=chan B A E; M=dx A C','ABC AD EK BD CK CM #ACB #EKA #ADB =CA,CM ^CAE,BAE',{y:['Chứng minh $AC=AK$ và $AE\\perp CK$.','Chứng minh $KA=KB$.','Chứng minh $EB>AC$.','Chứng minh ba đường thẳng $AC$, $BD$, $KE$ cùng đi qua một điểm.','Chứng minh ba điểm $K$, $E$, $M$ thẳng hàng.']})
+nhom('B5')
+B('a144','B1.1|B1.2|B5.1','r A B C 3 4.2; M=cpg A B C A C; N=chan M B C; H=cat A N B M; K=cvg N A N A C','ABC BM MN AN NK #BAC #MNB #ANK ^ABM,CBM')
+B('a228b','B1.1|B5.1|B5.1|~B5.2a*','r A B C 3 4.2; M=cpg A B C A C; N=chan M B C; K=css N B M A C','ABC BM MN AN NK #BAC #MNB ^ABM,CBM',{sua:[['$AN\\perp AK$','$AN\\perp NK$']],nghi:'ý c in AN ⊥ AK, sửa thành AN ⊥ NK'})
+B('a296','B1.1|B5.2b',R+'E=tren B C B A; K=css A B D E D','ABC BD EK AK #BAC =BA,BE ^ABD,CBD')
+B('a110','B5.4|B5.4|B5.4*','r A B C 3 4.6; M=cpg A B C A C; D=dx B M; N=chan D A C; E=cat D N B C; H=chan M B C','ABC BD DE MH HN AH ME #BAC #DNA #MHB =MB,MD ^ABM,CBM')
+B('a165','B1.1|B1.2|B5.3,B5.2a*',R+'E=chan D B C; F=cvg E A E A C; I=cat B D A E; K=giua E F','ABC BD DE AE EF AK FI #BAC #DEB #AEF =KE,KF ^ABD,CBD')
+nhom('B6')
+const R6='A=0,3; B=-2,0; C=4.5,0; H=0,0; '
+B('a211','B6.1|B6.2|B6.3|B6.4',R6+'E=tren A C A H; D=cvg E A C B C; K=cat D E A H; M=giua K C','ABC AD EK AK CK #BAC #AHB #DEA =AH,AE =MK,MC')
+B('a342','B6.5|~B6.1|~B6.1*',R6+'D=cpg H A C B C; K=keo B A H D; E=chan D A C; F=cat H K A D','ABC AH AD DE AK KE HK #BAC #AHB #DEA ^HAD,CAD =AK,HD',{sua:[['giao điểm của $HK$ với $AD$, chứng minh','giao điểm của $HK$ với $AD$. Chứng minh']]})
+B('a372','~B6.1|B6.5|B6.6|~B6.5*',R6+'M=cpg B A H B C; N=cpg H A C B C; D=tren A B A H; K=chan B A N; I=chan C A M; O=cat B K C I','ABC AH AM AN DM BK CI OM ON #BAC #AHB ^BAM,HAM ^HAN,CAN =AD,AH')

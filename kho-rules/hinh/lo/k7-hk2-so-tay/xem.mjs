@@ -7,20 +7,12 @@ import {fileURLToPath,pathToFileURL} from 'node:url'
 import {kiemSvg} from '../../../../scripts/anh/nhan_khong_de.mjs'
 import {dungSoTay} from '../../../../scripts/so-tay/xem.mjs'
 import {HINH} from './may.mjs'
+import {PHAN,MOI} from './nhom.mjs'
+export {PHAN,MOI}
 // Dải màu đầu Phần và bảng hình – cách làm: dùng chung với sổ tay Hình 8 học kì 2 (chưa chuyển vào scripts/so-tay).
 import {dauPhan,CSS_PHAN} from '../k8-hk2-so-tay/dau-phan.mjs'
 import {bang,veBang,MA,CSS_BANG} from '../k8-hk2-so-tay/bang.mjs'
 const DAY=dirname(fileURLToPath(import.meta.url))
-export const PHAN=[
-['A','TAM GIÁC CÂN TẠI A','a1 a2 a3 a4 a5 a6 a7'],
-['B','TAM GIÁC VUÔNG TẠI A, PHÂN GIÁC BD, KẺ DE VUÔNG GÓC VỚI BC','b1 b2 b3 b4 b5 b6'],
-['C','TAM GIÁC THƯỜNG CÓ ĐƯỜNG PHÂN GIÁC','c1'],
-['D','TAM GIÁC VUÔNG TẠI A, KÉO DÀI BA MỘT ĐOẠN BẰNG CHÍNH NÓ','d1 d2'],
-['E','TAM GIÁC VUÔNG TẠI A, ĐƯỜNG CAO AH, ĐIỂM ĐỐI XỨNG QUA H','e1 e2'],
-['F','KÉO DÀI ĐƯỜNG TRUNG TUYẾN','f1 f4 f5 f6'],
-['G','MÔ HÌNH KHÁC','c2 f2 f3 g1 g2 g3'],
-['H','HỌC SINH GIỎI','a8 c3 i1 i2 i3']]
-export const MOI={};for(const[p,,n]of PHAN)n.split(' ').forEach((g,i)=>MOI[g.toUpperCase()]=p+(i+1))
 const chon=process.argv[2]?.split(','),co=g=>(!chon||chon.includes(g))&&existsSync(join(DAY,g+'.md'))
 const nguon=[],loi=[],so=new Map()
 for(const g of['nen','bode','dang',...PHAN.flatMap(p=>p[2].split(' '))])if(co(g)){nguon.push(g+'.md');if(existsSync(join(DAY,`hinh-${g}.mjs`)))await import(pathToFileURL(join(DAY,`hinh-${g}.mjs`)).href);else loi.push('thiếu hinh-'+g)}else if(!chon)loi.push('chưa có '+g+'.md')

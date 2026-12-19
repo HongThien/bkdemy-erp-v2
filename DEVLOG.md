@@ -85333,3 +85333,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - Còn: chưa so từng chữ với đề gốc, chưa thử bản in, chưa giải, chưa ghi kho.
 - (19/12) **Sách bài tập Hình 8 học kì 2: bản học sinh có hai kiểu để Thùy chọn** (Thùy: có hình thì đề trái hình phải; đang phân vân có in hình sẵn không). "Có hình": hình trôi bên phải đề, in 61 trang. "Không hình": đề không hình, hình dồn về phần "Hình để đối chiếu" cuối sách, in 58 trang (đề 50 + hình 8). Mở thẳng bằng `?ban=hinh` / `?ban=khong`.
   - Khi in, mỗi bài giữ trọn trên một trang; trước đó hình của bài cuối trang rơi sang trang sau (kiểm bằng PDF thật). Chưa chốt dùng kiểu nào.
+
+- (19/12) **Sách bài tập Hình 7 học kì 2: bản HTML chờ Thùy duyệt** (bước 6 của `spec-hinh.md` §A6b; sổ tay đã được duyệt cùng ngày). `reports/sach-bai-tap-hinh-7-hk2.html`, dựng bằng `kho-rules/hinh/lo/k7-hk2-sach-bai-tap/xem.mjs`: 134 bài, 463 ý, 33 nhóm đúng thứ tự và số câu của sổ tay; khuôn trang theo sách lớp 8 (bản duyệt, học sinh có hình, học sinh không hình). Cuối sách có bảng thẳng hàng, đồng quy theo từng cách.
+  - Phủ 178 câu sổ tay: 92 câu hỏi từ 2 lần, 83 câu 1 lần, 3 câu (28, 154, 167) chỉ có ý làm được từ câu đó vì 415 bài nguồn không có bài hỏi đúng.
+  - Thử số 962 điều, 0 sai; 44 ý loại "So sánh", "Tính", "Tìm điều kiện" máy không thử được. Đã xem bằng mắt 134 hình. Chỗ đề gốc mất dấu hoặc in sai ghi ngay ở từng bài trong bản duyệt.
+  - Tách dùng chung cho sổ tay và sách: `k7-hk2-so-tay/nhom.mjs` (nhóm, số câu), `thu-cau.mjs` (thử số); dựng lại sổ tay ra đúng bản cũ.
+  - Còn: chưa thử bản in, chưa giải, chưa ghi kho. Thẳng hàng bằng ba đường trung trực chưa có bài luyện (nguồn không có).
