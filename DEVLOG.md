@@ -85326,3 +85326,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - 7 nhà · 11 cây (4 sẵn + 7 mới) · 7 ao · 7 luống, bậc Thường → Huyền thoại. Kiểu là trường `kieu` của từng món (`nong-trai/kieu.ts`), món giữ nguyên ô; cất kho rồi lấy ra vẫn đúng kiểu. Chạm kiểu chưa mua = mặc thử, đóng khung là trả lại. Mua một lần dùng cho mọi món cùng loại; 24 kiểu chia hai shop, giá tạm.
   - Số đo (1080×810, cả vườn toàn kiểu nặng nhất, 12 cây vì vườn hết chỗ) so với cùng số cây kiểu gốc: Nhẹ 54 → 71 nghìn tam giác (khung vẽ lại bóng 83 → 116), Đẹp 93 → 121 nghìn (174 → 230); lệnh vẽ 7 → 9. Mọi món gộp vào 5 lưới nên lệnh vẽ không tăng theo số món; hạt phát sáng tối đa 8 món.
   - Chưa đo: khung/giây trên iPad gen 7 (đo trong khung trình duyệt của Claude không dùng được, bị hãm).
+
+- (19/12) **Sách bài tập Hình 8 học kì 2: bản HTML chờ Thùy duyệt** (bước 6 của `spec-hinh.md` §A6b). `reports/sach-bai-tap-hinh-8-hk2.html`, dựng bằng `kho-rules/hinh/lo/k8-hk2-sach-bai-tap/xem.mjs`: 140 bài, 481 ý, 35 nhóm theo thứ tự sổ tay; đầu nhóm có bảng phủ (câu nào, ý nào hỏi lại, mấy lần); nút "Xem bản học sinh" ẩn phần duyệt.
+  - Phủ đủ 152 câu của sổ tay: 103 câu hỏi từ 2 lần, 49 câu 1 lần. 6 nhóm A4, A5, C9, C10, G1, G2 không có trong sổ tay (Thùy đã duyệt để ở sách).
+  - Thử số 859 điều, 0 sai; khoảng 41 ý loại "Tính…", "tìm vị trí…" máy không thử được. Xem bằng mắt cả 152 hình. Sửa 10 chỗ đề gốc in sai hoặc thiếu, bỏ 2 ý; từng chỗ ghi ngay ở bài trong bản duyệt.
+  - Còn: chưa so từng chữ với đề gốc, chưa thử bản in, chưa giải, chưa ghi kho.
