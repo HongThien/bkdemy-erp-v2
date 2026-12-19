@@ -85645,3 +85645,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy:** "chỗ này phải viết biểu thức tổng tích chứ SP ko quan trọng ai nhớ SP làm đéo gì đâu".
 - **Làm:** đổi hết trong `p1-viete.md` (lý thuyết, các bước, lời giải) sang x₁ + x₂ và x₁x₂. `xem.mjs` dừng nếu còn chữ S, P đứng riêng.
 - **Còn:** tên dạng `NDB03695` trên ERP vẫn là "Tính giá trị biểu thức đối xứng theo S, P"; trong sổ in là "Tính biểu thức đối xứng của hai nghiệm". Đổi trên ERP chờ Thùy.
+
+### 19/12 — Đại 6 HK2, lượt 4: ghi bản đồ lên ERP (ĐÃ GHI DB)
+- **Thùy:** "Ghi lên ERP", gồm cả xoá ba dạng trống.
+- **Ghi (`k6-hk2-ban-do/ghi-db.mjs --ghi`, một giao dịch, sao lưu ở `db-truoc.json`, mã thật ở `ma-moi.json`):** Phân số `NCD00288` 55 → 63 dạng (thêm 11, đổi tên 7, xoá `NDB04042`, `NDB04046`, `NDB04051`, xếp lại nhóm) · chủ đề mới `NCD00292` Số thập phân 27 dạng · `NCD00293` Dữ liệu và xác suất thực nghiệm 3 dạng. Không câu nào đổi dạng.
+- **Sổ phân dạng K6 (`cap-nhat-so.mjs`, chạy một lần):** viết lại sổ Phân số, thêm hai sổ mới, sửa chỗ giáp ranh. Phân số có giá trị nguyên và phân số tối giản có ở cả hai học kì: câu học kì 1 vào `NDB01328`, `NDB00391`, `NDB00392`; học kì 2 hoặc không rõ kì vào `NDB04091`, `NDB04499`. Sổ Số nguyên bổ sung `NDB04156` (dạng có trên ERP mà sổ cũ chưa có). `kiem.mjs 6` đạt 8/8.
+- **Còn:** 41 dạng mới chưa có lý thuyết và ví dụ, viết cùng sổ tay. Hai câu kho nên chuyển dạng, chưa chuyển: `T1060000005224` (đang `NDB04074`, có 0,3 nên về `NDB04519`) · đề xuất của `T106020701004` (đang `NDB04082`, nên về `NDB04501`). Chưa mở màn bản đồ trên app bằng tài khoản thật.

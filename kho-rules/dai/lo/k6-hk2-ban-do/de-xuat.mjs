@@ -35,7 +35,7 @@ export const TU_QUYET = [
 const yy = kq.filter(q => q.y)
 export const CAU_MAU = { 'DL-2': 'c089.8', 'DL-3': 'c153.3', NDB04088: 'B082-05.019', 'PSX-2': 'vNL02.14', 'PSX-8': 'vLTV02.14', 'PSX-10': 'g187.19' }
 export const MO_DAU = S => [
-  `Bản đồ đã sửa theo câu trả lời của Thùy ngày 19/12: Phân số ${S.nps} dạng, Số thập phân ${S.ntp} dạng, Dữ liệu và xác suất ${S.ndl} dạng. Chưa ghi gì vào ERP.`,
+  `Bản đồ theo câu trả lời của Thùy: Phân số ${S.nps} dạng, Số thập phân ${S.ntp} dạng, Dữ liệu và xác suất ${S.ndl} dạng. Đã ghi lên ERP ngày 19/12; chỗ nào chưa ưng vẫn ghi ý kiến được, Claude sửa lại.`,
   `Nguồn: ${S.de + S.dc} tài liệu Hà Nội (${S.de} đề thi, ${S.dc} đề cương) từ năm học 2023–2024, ${S.loc.toLocaleString('vi')} câu sau khi bỏ câu trùng. Phân số ${S.ps.toLocaleString('vi')} câu, Số thập phân ${S.tp} câu, Dữ liệu và xác suất ${S.dl} câu; ${n('THIEU', 'HK1')} câu đố và câu học kì 1 để ngoài.`,
   `Bài nhiều ý xếp theo từng ý (${yy.length} bài), nên cộng số câu các dạng lại sẽ lớn hơn tổng số câu.`,
 ]
