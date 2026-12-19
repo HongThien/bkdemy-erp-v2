@@ -10,7 +10,7 @@
 > **Hai thứ của Hình không nằm ở đây:** luật **giải · trình bày · tách ý · vẽ hình** ở `spec-giai-bai.md` Phần B (máy `scripts/kho/cat-luat.mjs` cắt luật phát cho trạm giải đọc thẳng file đó) · Hình **giải tích** (vectơ, toạ độ, lượng giác) đi theo khuôn Đại, ở `spec-ban-do-toan.md`. Các mẩu khác: bảng §F1.
 
 ## MỤC LỤC
-- **Phần A — Kiến trúc mới:** A1 vì sao · A2 từ dùng · A3 luật lõi · A4 bài học · A5 kho · **A5b chuỗi nhóm bài (lý thuyết) và kho bài tập** · A6 soạn tài liệu · A7 đánh giá · **A7b bổ trợ Hình riêng** · A8 bài nhiều ý của Đại · A9 dữ liệu · A10 thứ tự làm · A11 luật cũ sẽ bị thay · A12 chờ Thùy
+- **Phần A — Kiến trúc mới:** A1 vì sao · A2 từ dùng · A3 luật lõi · A4 bài học · A5 kho · **A5b chuỗi nhóm bài (lý thuyết) và kho bài tập** · A6 soạn tài liệu · **A6b quy trình làm sổ tay + kho bài tập** · A7 đánh giá · **A7b bổ trợ Hình riêng** · A8 bài nhiều ý của Đại · A9 dữ liệu · A10 thứ tự làm · A11 luật cũ sẽ bị thay · A12 chờ Thùy
 - **Phần B — Bản đồ và kho đang chạy:** B7 vùng chung · B9 Hình–Học · B10 Hình–Luyện (cây mô hình) · B12b việc chờ lệnh
 - **Phần C — Đánh giá đang chạy** · **Phần D — Mô hình trong bổ trợ yếu** · **Phần E — Duyệt câu Hình trên màn đề** · **Phần F — Luật Hình còn ở file khác**
 
@@ -153,6 +153,75 @@ Số đo từ sổ tay K9 kì 2 (18/12): 6 mô hình · 24 nhóm · 211 bài, m�
 - Các ý cùng bài trong một tài liệu luôn đứng thành **một khối**: đề dẫn và hình in một lần, dòng kẻ chung sau ý cuối (luật 14/12, đã chạy).
 - 📝 **Gợi ý tự động:** giáo viên chọn nhóm bài hoặc bài học, máy đề xuất bài có ý mang nhãn đó, tick sẵn ý đó cùng các ý đứng trước; giáo viên thêm bớt. Thay luật "gợi ý nguyên bài đủ mọi ý" (16/11).
 - 📝 **Báo trùng theo BÀI:** bài đã có trong tài liệu (dù được chọn từ nhóm bài hay bài học khác) ⇒ hiện dấu "đã có ý a, b", không chèn bài lần hai.
+
+## A6b. Quy trình làm SỔ TAY + KHO BÀI TẬP Hình cho một khối, một học kì (lệnh Thùy 19/12)
+
+> Thùy: *"tóm tắt lại thành quy trình: từ bước lên mạng search trang nào, tải về như nào, xong gom phân mô hình rồi duyệt, rồi vẽ hình và giải."*
+> Rút từ Hình 9 kì 2 (16–19/12). **Bản mẫu để chép công cụ:** `kho-rules/hinh/lo/k9-hk2-*`. Khối khác mở thư mục riêng `k<khối>-hk<kì>-*`, không sửa thư mục k9.
+> Ra hai thứ: **sổ tay** (chuỗi nhóm bài, có lời giải, để học) và **sách bài tập** (bài thi thật, để luyện). Cả hai: HTML trước cho Thùy duyệt, PDF chỉ khi Thùy bảo.
+
+**Đi đúng thứ tự. 🛑 = dừng, chờ Thùy duyệt mới đi tiếp.**
+
+| Bước | Làm gì | Ra gì | Mẫu k9 |
+|---|---|---|---|
+| 1 | Chốt phạm vi: phần Hình của học kì, kiến thức được dùng (`spec-giai-bai.md` Phần B của khối), chỉ lấy đề từ năm học 2024–2025 | một đoạn ngắn 🛑 | |
+| 2 | **Gom đủ nguồn TRƯỚC**, xong mới làm bước sau | `bai.json` + bảng phủ | `-toanmath` · `-nguon-them` |
+| 3 | Lọc trùng | mỗi bài một bản, ghi đủ nguồn | `-loc-trung` |
+| 4 | Gom thành mô hình → nhóm bài → chuỗi câu | trang đề xuất 🛑 | `-mo-hinh` |
+| 5 | Soạn sổ tay: lời giải + hình từng câu | trang sổ tay 🛑 | `-so-tay` |
+| 6 | Chọn bài cho sách bài tập, phủ hết chuỗi câu | trang sách bài tập 🛑 | `-quyen-bai-tap` |
+| 7 | Gõ lại đề, tách ý, vẽ hình đề, thử số → ghi kho chờ duyệt | `HHB…` / `HHC…` + trang xem | `-vao-kho` · `-vao-kho-2` |
+| 8 | Giải theo sổ tay đã duyệt, hình lời giải từng ý → ghi kho, vẫn chờ duyệt | lời giải trong kho | `-giai` |
+
+### A6b.1 Nguồn và cách lấy (bước 2)
+
+Đọc `robots.txt` của trang trước; trang cấm máy thì bỏ qua, không lách.
+
+| Nguồn | Lấy gì | Cách lấy |
+|---|---|---|
+| **Kho ERP + kho đề trên máy** | đề, đề cương đã nhập | đọc DB (chỉ đọc) + thư mục đề; làm trước tiên để khỏi lấy lại |
+| **thcs.toanmath.com** (nguồn chính) | phần trích đề trên trang, dạng chữ | API công khai `…/wp-json/wp/v2/posts?categories=<mã>&per_page=100&page=<n>`. Mã mục: K7 giữa kì 2 `65` · cuối kì 2 `18` · đề cương `85` · K8 `66` · `17` · `82` · K9 `67` · `16` · `79` · tuyển sinh 10 `13` · khảo sát K7 `7`, K8 `4`, K9 `6` · HSG K7 `40`, K8 `35`. **Cấm máy tải thư mục PDF / Word** ⇒ đề chỉ có PDF thì lập danh sách nhờ người tải |
+| **loigiaihay.com** | trang đề có chữ + công thức | đọc trang đề |
+| **vietjack.com** | đề dạng ảnh | tải ảnh đề, trạm Sonnet đọc và chép phần Hình; chỗ mờ ghi `[?]` |
+| Không dùng | thuvienhoclieu, hocmai (cấm máy) · hoatieu, giaitoan (nội dung nằm trong ảnh / file tải) | |
+
+- **Lấy mọi mô hình trong một lượt**, không lọc trước theo mô hình đang cần (19/12 chỉ bóc trực tâm, phải làm lại).
+- Cơ cấu nguồn: đề giữa kì + cuối kì + đề cương (K9 thêm đề vào 10 các tỉnh và thi thử) + một ít bài chuyên / học sinh giỏi đặt ở **cuối chuỗi**.
+- ⚠️ **K7, K8 phần trích trên toanmath rất mỏng** (đo 19/12: 60 đề mới nhất mỗi mục chỉ 8–16 đề có bài Hình chứng minh) ⇒ phải dựa nhiều vào kho ERP, loigiaihay, vietjack và danh sách PDF nhờ người tải.
+- **Chỉ qua bước 3 khi có bảng phủ** (loại đề × năm: đã có / chỉ có PDF / chưa thấy) và thêm nguồn không làm đổi khung mô hình nữa. Tài liệu đã in mà thêm bài sau là phải in lại.
+
+### A6b.2 Lọc trùng (bước 3)
+
+- Một bài ở hai đề ⇒ kho giữ **một bài, ghi cả hai nguồn**. Trùng hẳn = cùng giả thiết và mọi ý hỏi cùng điều, kể cả khi đổi tên điểm. **Gần giống thì giữ** (học sinh cần luyện lại).
+- Máy so chữ chỉ là lưới đầu (`so.mjs`): bài đổi tên điểm cho điểm giống rất thấp. Phải có trạm **đọc trọn từng mô hình**, rồi điều phối đọc lại mọi nhóm.
+- So cả với bài đã có trong ERP. Không xoá câu nào trong kho.
+
+### A6b.3 Phân mô hình và sổ tay (bước 4, 5)
+
+- Xếp bằng **đọc từng bài**, không bằng từ khoá (thử trên K9: từ khoá chỉ đúng 212 / 293). Trộn bài đã biết đáp án vào để đo trạm xếp đúng bao nhiêu.
+- Mỗi nhóm = **một chuỗi câu dạy liền**, câu sau dùng câu trước (§A5b.3). Câu không còn đề nào từ 2024–2025 hỏi ⇒ đề xuất bỏ.
+- **Câu gốc và bổ đề phát biểu đủ mọi vai như nhau** (ba đỉnh, ba đường cao…), chứng minh kĩ **một** vai, còn lại "chứng minh tương tự" kèm cặp tam giác / tứ giác. Câu đã kẻ thêm điểm thì làm một vai.
+- **Các kết luận cùng loại gộp một câu** (sáu tứ giác nội tiếp ⇒ hai câu theo hai kiểu góc vuông, không phải ba).
+- Chỉ dùng kiến thức sách giáo khoa hiện hành (bảng cấm → cách thay: `k9-hk2-so-tay/brief-tram.md` cho K9; K7, K8 theo Phần B của khối). Trình bày theo `spec-so-tay-kien-thuc.md`.
+- Mọi kết luận trong sổ tay phải **thử bằng toạ độ**.
+
+### A6b.4 Sách bài tập (bước 6)
+
+- **Mỗi câu của chuỗi được hỏi lại ít nhất 1–2 lần.** Đầu nhóm in bảng phủ: câu nào · ý nào hỏi lại · mấy lần. Số bài do chuỗi quyết, có giới hạn, không in hết kho.
+- Nhóm xếp đúng thứ tự sổ tay; bài kéo qua nhiều nhóm đặt ở nhóm học sau cùng; bài chuyên ở cuối chuỗi.
+- Bản cho Thùy duyệt ghi số câu sổ tay cạnh từng ý; bản học sinh ẩn phần đó.
+
+### A6b.5 Gõ đề, vẽ hình, ghi kho (bước 7)
+
+- Gõ lại đủ công thức; lời dẫn chỉ có giả thiết, mỗi ý một câu; điểm sinh ra ở ý trước mà ý sau dùng thì ghi `da_biet`. Brief trạm: `k9-hk2-vao-kho-2/brief.md`.
+- Hình dựng bằng toạ độ (`may.mjs`), **thử số kết luận của mọi ý trên chính hình đó** — cách này bắt được 4 đề in sai ở lô 2. Máy phải tự báo khi đánh dấu vuông sai chỗ. Hình đề không lộ điều phải chứng minh. Xong phải mở từng hình xem bằng mắt.
+- Ghi `da_duyet = false`, bài đích = bài chờ của khối, hình nhãn `ve_moi`. `nhap.mjs` chạy thử trước rồi mới `--ghi`; ghi xong **đọc lại DB** so chữ và ảnh. Bảng mã bài ↔ `HHB`/`HHC` ↔ nhóm nằm ở `ma.json` (DB chưa có bảng nhóm bài, §A9).
+
+### A6b.6 Giải (bước 8)
+
+- Chỉ giải **sau khi sổ tay đã được duyệt**: lời giải theo đúng lối của sổ tay, cùng tên lí do, cùng mức kiến thức.
+- Khuôn và luật giải: `spec-giai-bai.md` §A6b / §A6c + mục Hình của khối. Câu nào có trong chuỗi sổ tay thì theo cách của sổ tay, nhưng **viết đủ trong lời giải** — không trỏ "câu 5 sổ tay" vì câu trong kho phải tự đứng.
+- Làm lô mẫu vài bài trước, soát kĩ, rồi mới chia trạm. Người kiểm đọc độc lập: đúng toán · đúng phạm vi · đúng khuôn · hình khớp ý. Ghi vào kho vẫn **chờ trưởng khối duyệt**.
 
 ## A7. Đánh giá
 
