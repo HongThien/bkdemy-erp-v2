@@ -146,7 +146,7 @@ Trang xem đặt ở `reports/`: `ban-do-dai-<khối>-hk2.html` · `so-tay-dai-<
 - Mỗi khối một phiên, chung một thư mục repo. Phiên chỉ sửa tệp trong `kho-rules/dai/lo/k<khối>-hk2-*`, tệp `reports/` của khối mình, và thêm mục mới ở cuối `DEVLOG.md`. Commit đúng tệp của mình trong một lệnh; không `git add -A`, không đổi nhánh, không tạo worktree.
 - Sửa công cụ chung (`scripts/so-tay/`, `scripts/kho/`) hoặc spec này: sửa nhỏ, thêm tuỳ chọn mới chứ không đổi cách chạy cũ, đọc lại tệp ngay trước khi sửa, commit ngay.
 - Mỗi phiên chạy cùng lúc không quá 3 trạm con, vì bốn phiên dùng chung máy và chung DB.
-- **Khuôn chung đã duyệt:** chưa có.
+- **✅ Khuôn chung đã duyệt (Thùy 19/12, sổ Đại 8 — "Chốt, soạn tiếp"):** mẫu `kho-rules/dai/lo/k8-hk2-so-tay/` (`xem.mjs`, `p1-phan-thuc.md`). Phần = chủ đề, dải màu riêng · nhóm bài = tiêu đề lớn gạch chân, mở bằng khung lý thuyết ngắn · **tên dạng trong card bo tròn cùng màu với Phần** (Thùy: "tên dạng theo t nên đặt trong 1 cái card bo tròn") · "Dấu hiệu nhận ra" một dòng, không đóng khung · Phương pháp ghi "Bước N:" · Chú ý nếu cần · câu mẫu ghi trường, loại đề, năm.
 
 **Riêng từng khối** (đọc DB 19/12):
 
