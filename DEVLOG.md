@@ -85714,3 +85714,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy:** "Sửa luôn nút ⋯". Em có huy hiệu Rank thì hàng nút đầu màn chính dài hơn màn điện thoại, nút ⋯ (Đổi mật khẩu, Thoát) lọt ra ngoài.
 - **Làm:** `HomeHS912.tsx` `ManChinh` — trên điện thoại huy hiệu Rank chuyển xuống cạnh chữ "Chào"; từ iPad trở lên giữ chỗ cũ. Giữ chữ "Hình nền" trên nút vì hướng dẫn lần đầu gọi tên nút này.
 - **Kiểm:** 48 ca (6 style × 2 bậc × rộng 320, 360, 390, 430): nút ⋯ cách mép phải 16 px, không tràn ngang, huy hiệu không đè chữ; menu mở ra nằm trọn trong màn; iPad dọc và ngang không đổi. Cổng kiểm chỉ còn nợ cũ.
+
+### 19/12 — Sách bài tập Đại 7 học kì 2: thêm 147 câu tự soạn cho 7 nhóm thiếu, nay 1.235 bài, chờ duyệt (chưa ghi DB)
+- **Thùy:** "Soạn thêm" (7 nhóm mà đề Hà Nội đã hết câu dùng được).
+- **Làm:** `kho-rules/dai/lo/k7-hk2-sach-bai-tap/tu-soan.mjs` — câu đổi số, đổi bối cảnh từ câu đề Hà Nội cùng dạng; trên sách ghi "(Tự soạn)" thay chỗ trường và năm, mã `ts-…`. Số câu: 1.3 31 · 1.6 30 · 1.8 31 · 2.8 31 · 2.11 31 · 2.12 31 · 3.4 32.
+- **Kiểm:** `kiem-tu-soan.mjs` tính lại cả 147 câu từ số liệu của đề: đều khớp (quét đủ nghiệm, liệt kê đủ kết quả có thể, thử đẳng thức bằng số; câu chứng minh chỉ thử số, chưa viết lời giải). Không trùng đề có sẵn. Không tràn ở 900, 760, 375 px.
+- **Sửa thêm trên trang:** điện thoại không còn dấu ngoặc kép rơi xuống dòng riêng; hai dòng có phân số không còn chạm nhau.
+- **Chưa làm:** ghi câu vào kho, lời giải, PDF.

@@ -1,5 +1,6 @@
 import { CAU, dai } from './dang-so.mjs'
 import { CHON } from './chon.mjs'
+import { TU } from './tu-soan.mjs'
 // Câu lấy thêm 19/12 theo lời Thùy: một buổi cần 10–15 câu trên lớp, 10–15 câu về nhà, còn ôn tập ⇒ mỗi nhóm khoảng 30 câu.
 // Đã đọc đề và nhẩm đáp số từng câu. xem.mjs trộn vào danh sách ở chon.mjs: trắc nghiệm trước, rồi dễ đến khó.
 export const THEM = {
@@ -34,6 +35,6 @@ export const THEM = {
   '4.1.1': '2315 2642 2707 2280 2323 2719 2296 2715 btl23c-001 nt24-022', '4.1.2': '2711 nl23g-025 th23c-001 nl23g-016 2685 cd23g-006 nt24-021 vh23dg-004',
 }
 // Trộn hai danh sách đã xếp dễ → khó: trắc nghiệm trước, trong mỗi loại đề ngắn đứng trước; thứ tự riêng của từng danh sách giữ nguyên.
-const M = new Map(CAU.map((x) => [x.id, x])), dai2 = (m) => M.get(dai(m)).de.replace(/\\[a-zA-Z]+|[${}\\]/g, '').length
+const M = new Map([...CAU, ...TU].map((x) => [x.id, x])), dai2 = (m) => M.get(dai(m)).de.replace(/\\[a-zA-Z]+|[${}\\]/g, '').length
 const tron = (a, b) => { const r = [], x = [...a], y = [...b]; while (x.length && y.length) r.push(dai2(y[0]) < dai2(x[0]) ? y.shift() : x.shift()); return [...r, ...x, ...y] }
-export const SACH = Object.fromEntries(Object.entries(CHON).map(([d, v]) => { const a = v.split(' ').filter(Boolean), b = (THEM[d] ?? '').split(' ').filter(Boolean), tn = (m) => !!M.get(dai(m)).lua_chon; return [d, [...tron(a.filter(tn), b.filter(tn)), ...tron(a.filter((m) => !tn(m)), b.filter((m) => !tn(m)))]] }))
+export const SACH = Object.fromEntries(Object.entries(CHON).map(([d, v]) => { const a = v.split(' ').filter(Boolean), b = (THEM[d] ?? '').split(' ').filter(Boolean), c = TU.filter((x) => x.d === d).map((x) => x.id), tn = (m) => !!M.get(dai(m)).lua_chon, ba = (f) => tron(tron(a.filter(f), b.filter(f)), c.filter(f)); return [d, [...ba(tn), ...ba((m) => !tn(m))]] }))

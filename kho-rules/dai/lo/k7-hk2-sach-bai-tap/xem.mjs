@@ -5,17 +5,18 @@ import katex from 'katex'
 import { CAU, CAY, DEM, TEN, MAU as CAU_MAU, dai, ngan } from './dang-so.mjs'
 import { TONG, IN_LAI } from './chon.mjs'
 import { SACH } from './them.mjs'
+import { TU } from './tu-soan.mjs'
 import { SUA, BD } from './sua.mjs'
 import { chuan } from './chuan.mjs'
 import { sachCua } from '../k7-hk2-nguon/bo-sach.mjs'
-const M = new Map(CAU.map((x) => [x.id, x])), MAU = { 1: '#2f7d5b', 2: '#1f6fa8', 3: '#a03468', 4: '#b8650f' }, loi = []
+const M = new Map([...CAU, ...TU].map((x) => [x.id, x])), MAU = { 1: '#2f7d5b', 2: '#1f6fa8', 3: '#a03468', 4: '#b8650f' }, loi = []
 const tach = (s) => s.split(' ').filter(Boolean)
 // ── Xếp bài, đánh số liên tục
 let so = 0; const BAI = []
 const them = (m, d, p) => { const x = M.get(dai(m)); if (!x) throw Error('không có câu ' + m); const b = { so: ++so, m, x, d, p }; BAI.push(b); return b }
 const phan = CAY.map((p) => ({ ...p, muc: p.muc.map((k) => (k.loai === 'dang' ? { ...k, bai: (SACH[k.so] ?? (loi.push('thiếu dạng ' + k.so), [])).map((m) => them(m, k.so, p.so)) } : k)), tong: tach(TONG[p.so]).map((m) => them(m, null, p.so)) }))
 // ── Nguồn: ưu tiên đề thi, rồi trường không dùng Cánh Diều (như sổ tay)
-const noiRa = (c) => { const h = (n) => (n.loai === 'DC' ? 2 : 0) + (sachCua(n.truong).s === 'CD' ? 1 : 0), n = [...c.nguon].sort((a, b) => h(a) - h(b))[0]; return `${n.truong.replace(/\s*\(.*?\)/g, '').replace(/^Trường (?=THCS|THPT|TH&)/, '').split(',')[0].trim()}, ${n.nam} – ${n.nam + 1}` }
+const noiRa = (c) => { if (c.tu) return 'Tự soạn'; const h = (n) => (n.loai === 'DC' ? 2 : 0) + (sachCua(n.truong).s === 'CD' ? 1 : 0), n = [...c.nguon].sort((a, b) => h(a) - h(b))[0]; return `${n.truong.replace(/\s*\(.*?\)/g, '').replace(/^Trường (?=THCS|THPT|TH&)/, '').split(',')[0].trim()}, ${n.nam} – ${n.nam + 1}` }
 // ── Chữ và công thức
 const e = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const gian = (p) => p.replace(/\\cdot|\\times/g, '.').replace(/\{,\}/g, ',').replace(/(?<=\d),(?=\d)/g, '{,}').replace(/\\frac/g, '\\dfrac').replace(/(?<=[\w)}\]])\s*\.\s*(?=[\w(\\[{])/g, '{\\,.\\,}').replace(/\\ldots|\\dots/g, '...')
@@ -55,13 +56,13 @@ const q = (f) => BAI.filter(f).length
 const bangTong = `<table class="tong"><tr><th>Nhóm</th><th></th><th class="n">Số dạng</th><th>Bài</th></tr>${phan.map((p) => `<tr class="mh" style="--m:${MAU[p.so]}"><td>${p.so}</td><td colspan="2"><a href="#p${p.so}">${e(p.ten)}</a></td><td>${khoang(BAI.filter((b) => b.p === p.so))}</td></tr>${p.muc.filter((k) => k.loai === 'nhom').map((k) => `<tr><td>${k.so}</td><td><a href="#n${k.so.replace('.', '-')}">${t(k.ten)}</a></td><td class="n">${k.ds.length}</td><td>${khoang(k.ds.flatMap((d) => d.bai))}</td></tr>`).join('')}${p.tong.length ? `<tr><td></td><td><a href="#th${p.so}">Bài tổng hợp</a></td><td></td><td>${khoang(p.tong)}</td></tr>` : ''}`).join('')}</table>`
 const KD = 'node_modules/katex/dist/', css = fs.readFileSync(KD + 'katex.min.css', 'utf8').replace(/src:url\((fonts\/[^)]+\.woff2)\)[^;}]*/g, (_, f) => `src:url(data:font/woff2;base64,${fs.readFileSync(KD + f).toString('base64')}) format("woff2")`)
 const nDang = Object.keys(DEM).length
-const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sách bài tập Đại số 7 học kì 2</title><style>${css}${fs.readFileSync('kho-rules/dai/lo/k7-hk2-sach-bai-tap/trang.css', 'utf8')}</style></head><body><h1 class="bia">SÁCH BÀI TẬP ĐẠI SỐ 7 — HỌC KÌ 2</h1><p class="phu">${so} bài · ${nDang} dạng, xếp đúng thứ tự sổ tay · đề Hà Nội từ năm học 2023 – 2024</p>
+const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sách bài tập Đại số 7 học kì 2</title><style>${css}${fs.readFileSync('kho-rules/dai/lo/k7-hk2-sach-bai-tap/trang.css', 'utf8')}</style></head><body><h1 class="bia">SÁCH BÀI TẬP ĐẠI SỐ 7 — HỌC KÌ 2</h1><p class="phu">${so} bài · ${nDang} dạng, xếp đúng thứ tự sổ tay · ${so - q((b) => b.x.tu)} bài đề Hà Nội từ năm học 2023 – 2024, ${q((b) => b.x.tu)} bài tự soạn</p>
 <p class="nut"><button type="button" data-ban="" class="on">Bản duyệt</button><button type="button" data-ban="hs">Bản học sinh</button></p><script>{const ds=[...document.querySelectorAll('.nut button')],doi=b=>{document.body.className=b.dataset.ban;ds.forEach(x=>x.classList.toggle('on',x===b))};ds.forEach(b=>b.onclick=()=>doi(b));if(new URLSearchParams(location.search).get('ban'))addEventListener('DOMContentLoaded',()=>doi(ds[1]))}</script>
-${bangTong}<p class="chu d">Góc phải mỗi bài là mã dạng và mã câu trong kho; bài hỏi nhiều dạng được đặt ở dạng học sau cùng. Bảng đầu mỗi nhóm đếm số lần đề giữa kì, cuối kì và đề cương của Hà Nội hỏi từng dạng.</p>
+${bangTong}<p class="chu d">Góc phải mỗi bài là mã dạng và mã câu trong kho; bài hỏi nhiều dạng được đặt ở dạng học sau cùng. Bảng đầu mỗi nhóm đếm số lần đề giữa kì, cuối kì và đề cương của Hà Nội hỏi từng dạng. Bài ghi “Tự soạn” là bài đổi số từ câu đề Hà Nội cùng dạng.</p>
 ${than1}</body></html>`
 // ── Kiểm
 const th = new Map(); for (const b of BAI) { if (th.has(b.x.id)) loi.push('trùng câu ' + b.m); th.set(b.x.id, 1); if (b.x.nghi) loi.push('câu nghi ' + b.m); if (CAU_MAU.has(b.x.id) && !IN_LAI.has(b.m)) loi.push('đã là câu mẫu ' + b.m); if (b.x.co_hinh && !BD[b.m]) loi.push('câu có hình ' + b.m); if (b.d && b.x.so.at(-1) !== b.d) loi.push(`${b.m} đặt ở ${b.d}, dạng cuối ${b.x.so.at(-1)}`) }
 fs.writeFileSync('reports/sach-bai-tap-dai-7-hk2.html', html)
 const it = phan.flatMap((p) => p.muc.filter((k) => k.loai === 'dang' && k.bai.length < 3).map((k) => `${k.so}:${k.bai.length}/${DEM[k.so].cau}`))
-console.log(`${so} bài · ${nDang} dạng · trắc nghiệm ${q((b) => b.x.lua_chon)} · biểu đồ ${q((b) => BD[b.m])} · mỗi Phần ${phan.map((p) => q((b) => b.p === p.so)).join(' / ')} · tổng hợp ${phan.map((p) => p.tong.length).join(' / ')}`)
+console.log(`${so} bài · ${nDang} dạng · trắc nghiệm ${q((b) => b.x.lua_chon)} · tự soạn ${q((b) => b.x.tu)} · biểu đồ ${q((b) => BD[b.m])} · mỗi Phần ${phan.map((p) => q((b) => b.p === p.so)).join(' / ')} · tổng hợp ${phan.map((p) => p.tong.length).join(' / ')}`)
 console.log('Dạng dưới 3 bài (đã chọn/có trong đề):', it.join(' ')); console.log(loi.length ? '⚠ ' + loi.join('\n⚠ ') : 'Không lỗi')
