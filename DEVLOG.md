@@ -85331,3 +85331,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - Phủ đủ 152 câu của sổ tay: 103 câu hỏi từ 2 lần, 49 câu 1 lần. 6 nhóm A4, A5, C9, C10, G1, G2 không có trong sổ tay (Thùy đã duyệt để ở sách).
   - Thử số 859 điều, 0 sai; khoảng 41 ý loại "Tính…", "tìm vị trí…" máy không thử được. Xem bằng mắt cả 152 hình. Sửa 10 chỗ đề gốc in sai hoặc thiếu, bỏ 2 ý; từng chỗ ghi ngay ở bài trong bản duyệt.
   - Còn: chưa so từng chữ với đề gốc, chưa thử bản in, chưa giải, chưa ghi kho.
+- (19/12) **Sách bài tập Hình 8 học kì 2: bản học sinh có hai kiểu để Thùy chọn** (Thùy: có hình thì đề trái hình phải; đang phân vân có in hình sẵn không). "Có hình": hình trôi bên phải đề, in 61 trang. "Không hình": đề không hình, hình dồn về phần "Hình để đối chiếu" cuối sách, in 58 trang (đề 50 + hình 8). Mở thẳng bằng `?ban=hinh` / `?ban=khong`.
+  - Khi in, mỗi bài giữ trọn trên một trang; trước đó hình của bài cuối trang rơi sang trang sau (kiểm bằng PDF thật). Chưa chốt dùng kiểu nào.
