@@ -85166,3 +85166,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Giao diện:** trang trí là khung bên phải (máy dọc: nửa dưới), đảo hiện trọn bên cạnh, có ghim bấm vào từng chỗ; nút － ↺ ＋ trên màn, máy quay mặc định lùi xa.
 - **Sai / sửa khi thử:** sân chơi hở mép đất trên điện thoại dọc ⇒ kéo dài sân; thú đớp bong bóng quá nhanh, em không làm gì cũng có điểm ⇒ 2,6 giây một lần; loài dài làm máy quay lùi quá xa ⇒ đặt trần.
 - **Đã kiểm:** chơi hết cả 4 trò tới bảng kết, tắm đủ 3 bước, ăn tới no căng, mua + đặt thử + bỏ không mua, sổ của bản trước (đồ đang dùng tính là đã mua), 1080×810 · 810×1080 · 844×390 · 390×800, ngựa / cá / rồng mây / rùa đeo đồ Huyền thoại, trang đua, trang thật. **Chưa đo iPad gen 7.**
+
+## 2026-12-19 — Hình 7 học kì 2 bước 2–4: gom bài, lọc trùng, đề xuất mô hình (chờ Thùy duyệt)
+- **Làm:** mốc đề đổi về 2023–2024 (Thùy). Chép 486 bài Hình từ 337 đề (tailieumontoan, toanmath, đề + đề cương Hà Nội), lọc trùng còn **415 bài**; xếp từng ý vào 9 mô hình, 36 nhóm, 194 câu. Trang duyệt: `reports/mo-hinh-hinh-7-hk2.html`, dữ liệu ở `kho-rules/hinh/lo/k7-hk2-mo-hinh/`. Chưa viết lời giải, chưa ghi kho ERP.
+- **Sai / sửa:** lớp chữ PDF hay mất dấu < và >, trạm chép đoán ngược ở 3 bài (a111, a112, a149); lộ ra nhờ thử toạ độ, xem ảnh trang gốc thì a111, a112 đúng là in ">". Máy so chữ gộp nhầm 3 bài và bỏ sót 12 cặp trùng, đọc tay mới thấy.
+- **Bài học:** chép đề từ lớp chữ PDF thì mọi bất đẳng thức phải thử số hoặc xem ảnh trang, không tin dấu trong chữ.

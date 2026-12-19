@@ -1,0 +1,9 @@
+// Tìm bài trùng: (1) cùng dãy câu sau khi xếp nhóm ⇒ ứng viên trùng dù đổi tên điểm; (2) so với kho ERP (kho.json).  node k7-hk2-loc-trung/so.mjs
+import fs from 'node:fs';import {B,X} from '../k7-hk2-mo-hinh/kiem-xep.mjs'
+const gon=s=>s.replace(/\\triangle\s*/g,'△').replace(/\\widehat\{?([A-Za-z]+)\}?/g,'∠$1').replace(/\\perp/g,'⊥').replace(/\\parallel/g,'∥').replace(/\\in/g,'∈').replace(/\^\\circ/g,'°').replace(/[${}]/g,'').replace(/tam giác/g,'△').replace(/Chứng minh( rằng)?|chứng minh( rằng)?/g,'cm').replace(/\s+/g,' ')
+const M=new Map();for(const b of B){const x=(X.get(b.id)||[]);const k=x.flatMap(o=>o.split('+')).join(' ');if(/X|\?/.test(k)&&!process.argv[2])continue;const s=[...new Set(k.split(' '))].sort().join(' ');if(!M.has(s))M.set(s,[]);M.get(s).push(b)}
+for(const [k,v] of M)if(v.length>1){console.log('\n## '+k);for(const b of v)console.log(b.id,gon(b.gt+' | '+b.y.join(' ')).slice(0,520))}
+const K=JSON.parse(fs.readFileSync(new URL('../k7-hk2-nguon/kho.json',import.meta.url))),H=new Map();for(const c of K){const k=c.bai_y||c.ma_cau;H.set(k,(H.get(k)||(c.loi_dan||''))+' '+(c.cau_hoi_y||c.noi_dung))}
+const gr=s=>{const m=new Map(),w=s.replace(/\\(triangle|Delta)/g,' tam giác ').replace(/\\perp/g,' vuông góc ').replace(/\\widehat/g,' góc ').replace(/\\[a-z]+/g,' ').split(/[^\p{L}]+/u).filter(Boolean).map(x=>/^[A-ZĐ]+$/.test(x)?[...x].map(c=>{if(!m.has(c))m.set(c,m.size);return String.fromCharCode(65+m.get(c))}).join(''):x.toLowerCase()),o=new Set();for(let i=0;i+1<w.length;i++)o.add(w[i]+' '+w[i+1]);return o}
+const E=[...H].map(([k,t])=>[k,gr(t),t]),out={};for(const b of B){const g=gr(b.gt+' '+b.y.join(' '));const t=E.map(([k,h,s])=>{let c=0;for(const w of g)if(h.has(w))c++;return[c/(g.size+h.size-c),k,s]}).sort((a,b)=>b[0]-a[0])[0];if(t[0]>=.55)out[b.id]=[t[1],+t[0].toFixed(2)]}
+console.log('\n=== GẦN BÀI TRONG ERP',Object.keys(out).length,JSON.stringify(out))
