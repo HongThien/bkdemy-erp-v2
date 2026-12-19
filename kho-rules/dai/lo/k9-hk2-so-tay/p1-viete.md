@@ -6,24 +6,24 @@
 
 ##TC Định lí Viète
 Có sẵn :: $ax^2+bx+c=0$ ($a\ne0$) có hai nghiệm $x_1$, $x_2$
-$S=x_1+x_2$ :: $=-\dfrac{b}{a}$
-$P=x_1\cdot x_2$ :: $=\dfrac{c}{a}$
+$x_1+x_2$ :: $=-\dfrac{b}{a}$
+$x_1x_2$ :: $=\dfrac{c}{a}$
 
 ##TC Nhẩm nghiệm
 $a+b+c=0$ :: $x_1=1$, $x_2=\dfrac{c}{a}$
 $a-b+c=0$ :: $x_1=-1$, $x_2=-\dfrac{c}{a}$
 
 ##TC Tìm hai số
-$u+v=S$, $u\cdot v=P$ :: $u$, $v$ là hai nghiệm của $x^2-Sx+P=0$
-$S^2-4P<0$ :: không có hai số nào
+Biết tổng $u+v$ và tích $uv$ :: $u$, $v$ là hai nghiệm của $x^2-(u+v)x+uv=0$
+$(u+v)^2-4uv<0$ :: không có hai số nào
 
 #### NDB03692
 
 > đề cho biết một nghiệm, hỏi nghiệm còn lại, hỏi $m$ hoặc giá trị một biểu thức.
 
 ##PP
-Bước 1: Xem hệ số nào không chứa tham số. Biết $b$ thì dùng $S$, biết $c$ thì dùng $P$.
-Bước 2: Tính nghiệm còn lại: $x_2=S-x_1$ hoặc $x_2=\dfrac{P}{x_1}$.
+Bước 1: Xem hệ số nào không chứa tham số. Biết $b$ thì dùng $x_1+x_2=-\dfrac{b}{a}$, biết $c$ thì dùng $x_1x_2=\dfrac{c}{a}$.
+Bước 2: Thay nghiệm đã biết vào để tính nghiệm còn lại.
 Bước 3: Thay hai nghiệm vào biểu thức đề hỏi.
 
 ##VD
@@ -65,8 +65,8 @@ Vậy $A=-9$.
 > đề cho tổng và tích của hai số · cho hai nghiệm rồi bắt lập phương trình.
 
 ##PP
-Bước 1: Tính tổng $S$ và tích $P$ của hai số.
-Bước 2: Viết phương trình $x^2-Sx+P=0$.
+Bước 1: Tính tổng và tích của hai số.
+Bước 2: Viết phương trình $x^2-(\text{tổng})x+\text{tích}=0$.
 Bước 3: Giải phương trình. Hai nghiệm là hai số cần tìm.
 
 ##CY Đưa về tổng và tích
@@ -103,23 +103,23 @@ Vậy hai số cần tìm là $5$ và $-3$, hoặc $3$ và $-5$.
 @nguồn T1090000004224
 Lập phương trình bậc hai có hai nghiệm là $\sqrt{5}+1$ và $\sqrt{5}-1$.
 Bài giải:
-$S=(\sqrt{5}+1)+(\sqrt{5}-1)=2\sqrt{5}$.
-$P=(\sqrt{5}+1)(\sqrt{5}-1)=5-1=4$.
+$(\sqrt{5}+1)+(\sqrt{5}-1)=2\sqrt{5}$.
+$(\sqrt{5}+1)(\sqrt{5}-1)=5-1=4$.
 Vậy phương trình cần lập là $x^2-2\sqrt{5}x+4=0$.
 
 ### Biểu thức của hai nghiệm
 
-##TC Đổi về $S$ và $P$
-$x_1^2+x_2^2$ :: $=S^2-2P$
-$(x_1-x_2)^2$ :: $=S^2-4P$
-$x_1^3+x_2^3$ :: $=S^3-3PS$
-$\dfrac{1}{x_1}+\dfrac{1}{x_2}$ :: $=\dfrac{S}{P}$
-$\dfrac{x_1}{x_2}+\dfrac{x_2}{x_1}$ :: $=\dfrac{S^2-2P}{P}$
+##TC Đổi về tổng và tích hai nghiệm
+$x_1^2+x_2^2$ :: $=(x_1+x_2)^2-2x_1x_2$
+$(x_1-x_2)^2$ :: $=(x_1+x_2)^2-4x_1x_2$
+$x_1^3+x_2^3$ :: $=(x_1+x_2)^3-3x_1x_2(x_1+x_2)$
+$\dfrac{1}{x_1}+\dfrac{1}{x_2}$ :: $=\dfrac{x_1+x_2}{x_1x_2}$
+$\dfrac{x_1}{x_2}+\dfrac{x_2}{x_1}$ :: $=\dfrac{(x_1+x_2)^2-2x_1x_2}{x_1x_2}$
 
 ##TC Có căn, có giá trị tuyệt đối
-$T=\sqrt{x_1}+\sqrt{x_2}$ :: $T^2=S+2\sqrt{P}$, cần $x_1\ge0$, $x_2\ge0$
-$T=|x_1-x_2|$ :: $T^2=S^2-4P$
-$T=|x_1|+|x_2|$ :: $T^2=S^2-2P+2|P|$
+$\left(\sqrt{x_1}+\sqrt{x_2}\right)^2$ :: $=x_1+x_2+2\sqrt{x_1x_2}$, cần $x_1\ge0$, $x_2\ge0$
+$|x_1-x_2|^2$ :: $=(x_1+x_2)^2-4x_1x_2$
+$\left(|x_1|+|x_2|\right)^2$ :: $=(x_1+x_2)^2-2x_1x_2+2|x_1x_2|$
 
 #### NDB03695
 
@@ -127,8 +127,8 @@ $T=|x_1|+|x_2|$ :: $T^2=S^2-2P+2|P|$
 
 ##PP
 Bước 1: Chứng tỏ phương trình có hai nghiệm: tính $\Delta$, hoặc chỉ ra $a$ và $c$ trái dấu.
-Bước 2: Viết $S=x_1+x_2$, $P=x_1x_2$ theo định lí Viète.
-Bước 3: Biến đổi biểu thức về $S$ và $P$ rồi thay số.
+Bước 2: Viết $x_1+x_2$ và $x_1x_2$ theo định lí Viète.
+Bước 3: Biến đổi biểu thức cho tới khi chỉ còn $x_1+x_2$ và $x_1x_2$ rồi thay số.
 
 ##VD
 @nguồn T1090000003529
@@ -175,7 +175,7 @@ Vậy $T=\dfrac{8}{74}=\dfrac{4}{37}$.
 > đổi chỗ $x_1$ và $x_2$ thì biểu thức thay đổi, ví dụ $x_1^2+3x_2$, $x_1^3+10x_2$.
 
 ##PP
-Bước 1: Viết $S$ và $P$ theo định lí Viète.
+Bước 1: Viết $x_1+x_2$ và $x_1x_2$ theo định lí Viète.
 Bước 2: $x_1$ là nghiệm nên thay vào phương trình, rút $x_1^2$ theo $x_1$.
 Bước 3: Hạ bậc biểu thức cho tới khi chỉ còn $x_1+x_2$ và $x_1x_2$.
 
@@ -218,8 +218,8 @@ Vậy $A=13$.
 
 ##PP
 Bước 1: Viết $x_1+x_2$ và $x_1x_2$ của phương trình đã cho.
-Bước 2: Tính tổng $S'$ và tích $P'$ của hai nghiệm mới.
-Bước 3: Phương trình cần lập là $x^2-S'x+P'=0$.
+Bước 2: Tính tổng và tích của hai nghiệm mới.
+Bước 3: Phương trình cần lập là $x^2-(\text{tổng mới})x+\text{tích mới}=0$.
 
 ##VD
 @nguồn dc10.44
@@ -250,8 +250,8 @@ $a$ và $c$ trái dấu :: luôn có hai nghiệm phân biệt, không cần tí
 Tìm được $m$ :: so lại với điều kiện vừa tìm rồi mới kết luận
 
 ##TC Nhìn hệ thức để chọn cách làm
-Đổi chỗ $x_1$, $x_2$ mà không đổi :: thay bằng $S$ và $P$
-Đổi chỗ thì khác đi :: ghép với $x_1+x_2=S$ để tính riêng từng nghiệm
+Đổi chỗ $x_1$, $x_2$ mà không đổi :: đưa về $x_1+x_2$ và $x_1x_2$
+Đổi chỗ thì khác đi :: ghép với $x_1+x_2$ để tính riêng từng nghiệm
 $\Delta$ là bình phương của một biểu thức :: tính hẳn hai nghiệm theo $m$
 
 #### NDB03697
@@ -309,7 +309,7 @@ Vậy $x_1^3+x_2^3=1^3+4^3=65$.
 ##PP
 Bước 1: Tìm điều kiện của $m$ để phương trình có hai nghiệm.
 Bước 2: Viết $x_1+x_2$ và $x_1x_2$.
-Bước 3: Hệ thức bậc nhất thì ghép với $x_1+x_2$ để tính $x_1$, $x_2$. Hệ thức có $x_1^2$ thì thay $x_2=S-x_1$, hoặc rút $x_1^2$ từ phương trình.
+Bước 3: Hệ thức bậc nhất thì ghép với $x_1+x_2$ để tính $x_1$, $x_2$. Hệ thức có $x_1^2$ thì rút $x_2$ từ tổng rồi thế vào, hoặc rút $x_1^2$ từ phương trình.
 Bước 4: Thay hai nghiệm vào $x_1x_2$ để tìm $m$, đối chiếu điều kiện.
 
 ##VD
@@ -416,10 +416,10 @@ Vậy $-15<m\le1$.
 > đề hỏi hai nghiệm trái dấu · cùng dấu · cùng dương · cùng âm.
 
 ##TC Dấu của hai nghiệm
-Trái dấu :: $P<0$
-Cùng dấu :: $\Delta\ge0$, $P>0$
-Cùng dương :: $\Delta\ge0$, $P>0$, $S>0$
-Cùng âm :: $\Delta\ge0$, $P>0$, $S<0$
+Trái dấu :: $x_1x_2<0$
+Cùng dấu :: $\Delta\ge0$, $x_1x_2>0$
+Cùng dương :: $\Delta\ge0$, $x_1x_2>0$, $x_1+x_2>0$
+Cùng âm :: $\Delta\ge0$, $x_1x_2>0$, $x_1+x_2<0$
 Hai nghiệm phân biệt :: thay $\Delta\ge0$ bằng $\Delta>0$
 
 ##VD
@@ -443,20 +443,20 @@ b) $x^2-2(m-3)x+5-2m=0$ có hai nghiệm phân biệt âm
 c) $x^2-6x+2m+1=0$ có hai nghiệm phân biệt cùng dương
 d) $x^2-2(m-1)x-3-m=0$ có đúng một nghiệm dương
 Bài giải:
-a) Phương trình có hai nghiệm trái dấu khi $P<0$.
+a) Phương trình có hai nghiệm trái dấu khi $x_1x_2<0$.
 $2m-3<0$ nên $m<\dfrac{3}{2}$.
 Vậy $m<\dfrac{3}{2}$.
 b) $\Delta'=(m-3)^2-(5-2m)=m^2-4m+4=(m-2)^2$.
-Phương trình có hai nghiệm phân biệt âm khi $\Delta'>0$, $P>0$ và $S<0$.
+Phương trình có hai nghiệm phân biệt âm khi $\Delta'>0$, $x_1x_2>0$ và $x_1+x_2<0$.
 $\Delta'>0$ khi $m\ne2$.
-$P=5-2m>0$ khi $m<\dfrac{5}{2}$.
-$S=2(m-3)<0$ khi $m<3$.
+$x_1x_2=5-2m>0$ khi $m<\dfrac{5}{2}$.
+$x_1+x_2=2(m-3)<0$ khi $m<3$.
 Vậy $m<\dfrac{5}{2}$ và $m\ne2$.
 c) $\Delta'=(-3)^2-(2m+1)=8-2m$.
-Phương trình có hai nghiệm phân biệt cùng dương khi $\Delta'>0$, $P>0$ và $S>0$.
+Phương trình có hai nghiệm phân biệt cùng dương khi $\Delta'>0$, $x_1x_2>0$ và $x_1+x_2>0$.
 $\Delta'=8-2m>0$ khi $m<4$.
-$P=2m+1>0$ khi $m>-\dfrac{1}{2}$.
-$S=6>0$ luôn đúng.
+$x_1x_2=2m+1>0$ khi $m>-\dfrac{1}{2}$.
+$x_1+x_2=6>0$ luôn đúng.
 Vậy $-\dfrac{1}{2}<m<4$.
 d) $\Delta'=(m-1)^2-(-3-m)=m^2-m+4=\left(m-\dfrac{1}{2}\right)^2+\dfrac{15}{4}>0$ với mọi $m$.
 Phương trình luôn có hai nghiệm phân biệt nên có đúng một nghiệm dương khi nghiệm còn lại âm hoặc bằng $0$.
@@ -468,11 +468,11 @@ Vậy $m>-3$.
 
 > đề hỏi nghiệm nguyên · $x_1<2<x_2$ · hai nghiệm là độ dài hai cạnh của tam giác.
 
-##TC Đổi điều kiện ra $S$ và $P$
+##TC Đổi điều kiện ra tổng và tích hai nghiệm
 $x_1<k<x_2$ :: $(x_1-k)(x_2-k)<0$
 $k<x_1<x_2$ :: $\Delta>0$, $(x_1-k)+(x_2-k)>0$, $(x_1-k)(x_2-k)>0$
-Hai nghiệm nguyên, $P$ là số :: $x_1$, $x_2$ là ước của $P$
-Hai cạnh góc vuông, cạnh huyền $d$ :: $S>0$, $P>0$, $x_1^2+x_2^2=d^2$
+Hai nghiệm nguyên, tích $x_1x_2$ là một số :: $x_1$, $x_2$ là ước của số đó
+Hai cạnh góc vuông, cạnh huyền $d$ :: $x_1+x_2>0$, $x_1x_2>0$, $x_1^2+x_2^2=d^2$
 
 ##VD
 @nguồn T1090000004164
@@ -529,8 +529,8 @@ Vậy $m>\dfrac{1}{2}$.
 
 ##PP
 Bước 1: Tìm điều kiện để phương trình có hai nghiệm.
-Bước 2: Viết $S$ và $P$ theo $m$.
-Bước 3: Nhân $S$, $P$ với số thích hợp rồi cộng, trừ để mất $m$.
+Bước 2: Viết $x_1+x_2$ và $x_1x_2$ theo $m$.
+Bước 3: Nhân tổng, tích với số thích hợp rồi cộng, trừ để mất $m$.
 
 ##VD
 @nguồn dc03.23
@@ -562,7 +562,7 @@ Vậy $A=10$ với mọi $m$, không phụ thuộc vào $m$.
 
 ##PP
 Bước 1: Tìm điều kiện của $m$ để phương trình có hai nghiệm.
-Bước 2: Viết biểu thức theo $S$, $P$ rồi theo $m$.
+Bước 2: Viết biểu thức theo $x_1+x_2$ và $x_1x_2$, rồi theo $m$.
 Bước 3: Đưa về bình phương cộng một số.
 Bước 4: Tìm $m$ để dấu "$=$" xảy ra, đối chiếu với điều kiện.
 

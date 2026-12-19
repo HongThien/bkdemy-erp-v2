@@ -85640,3 +85640,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Kiểm:** 43/43 đáp số khớp, đề trong sổ khớp đề gốc, trang không dòng tràn ở 900 và 760 px, đã nhìn bản điện thoại.
 - **Sai rồi sửa:** `[HÌNH: id]` phải cách khung `##VD` một dòng trống, viết liền là cả câu bị nuốt mà không báo lỗi (trang còn 39 câu); `xem.mjs` nay đếm số câu nguồn với số câu trên trang, lệch là dừng.
 - **Còn:** số mục là số tạm, sẽ lùi khi thêm hai chuyên đề đứng trước. Thùy duyệt mới soạn hết sổ.
+
+### 19/12 — Sổ tay Đại 9 HK2: bỏ chữ S, P, viết thẳng tổng và tích hai nghiệm
+- **Thùy:** "chỗ này phải viết biểu thức tổng tích chứ SP ko quan trọng ai nhớ SP làm đéo gì đâu".
+- **Làm:** đổi hết trong `p1-viete.md` (lý thuyết, các bước, lời giải) sang x₁ + x₂ và x₁x₂. `xem.mjs` dừng nếu còn chữ S, P đứng riêng.
+- **Còn:** tên dạng `NDB03695` trên ERP vẫn là "Tính giá trị biểu thức đối xứng theo S, P"; trong sổ in là "Tính biểu thức đối xứng của hai nghiệm". Đổi trên ERP chờ Thùy.

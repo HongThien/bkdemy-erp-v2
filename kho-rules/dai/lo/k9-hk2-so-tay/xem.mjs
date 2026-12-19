@@ -11,6 +11,8 @@ import { HINH } from './hinh.mjs'
 const DAY = dirname(fileURLToPath(import.meta.url)), doc = (f) => JSON.parse(readFileSync(join(DAY, f), 'utf8'))
 const CAU = new Map(doc('../k9-hk2-loc-trung/chinh.json').map((c) => [c.id, c])), SACH = new Map(doc('../k9-hk2-nguon/sach.json').tai_lieu.map((t) => [t.ten, t.sach]))
 const NHOM = doc('../k9-hk2-ban-do/cay.json').phan.flatMap((p) => p.chuyen_de).flatMap((c) => c.nhom), TEN = new Map(NHOM.flatMap((n) => n.dang.map((d) => [d.ndb, { ten: d.ten, nhom: n.ten }])))
+// Thùy 19/12: trong sổ viết thẳng x₁ + x₂ và x₁x₂, KHÔNG đặt chữ S, P. Tên dạng này trên ERP còn chữ S, P, sổ in tên khác tới khi ERP đổi.
+const TEN_SO = { NDB03695: 'Tính biểu thức đối xứng của hai nghiệm' }
 const noiRa = (ma, y) => {
   const c = CAU.get(ma); if (!c) throw new Error('không có câu ' + ma)
   const hang = (n) => (n.loai === 'dc' ? 2 : 0) + (/Cánh/.test(SACH.get(n.ten) ?? '') ? 1 : 0), n = [...c.nguon].sort((a, b) => hang(a) - hang(b))[0] // ưu tiên đề thi, rồi trường không dùng Cánh Diều
@@ -20,11 +22,12 @@ const noiRa = (ma, y) => {
   return `${truong} — ${loai}, ${nam.join(' – ')}${y ? ` (${y})` : ''}`
 }
 const nguon = (tho) => {
+  const sp = tho.match(/^.*(?<![A-Za-z(\\])[SP](?![A-Za-z_)]).*$/gm)?.filter((l) => !l.startsWith('# ')); if (sp?.length) throw new Error('còn chữ S, P: ' + sp.join(' | '))
   let P = 0, n = 0, d = 0, nhom = ''; const co = new Set()
   return tho.replace(/\r\n/g, '\n').replace(/^(#{1,4}) ([^\n]+)$/gm, (m, c, t) => {
     if (c === '#') { P++; n = 0; return m } if (c === '##') return '### [CĐ] ' + t
     if (c === '###') { if (!NHOM.some((x) => x.ten === t)) throw new Error('không có nhóm ' + t); n++; d = 0; nhom = t; return `### ${P}.${n}. ${t}` }
-    const x = TEN.get(t); if (!x || x.nhom !== nhom || co.has(t)) throw new Error('dạng sai chỗ ' + t); co.add(t); d++; return `### ${P}.${n}.${d}. ${x.ten}`
+    const x = TEN.get(t); if (!x || x.nhom !== nhom || co.has(t)) throw new Error('dạng sai chỗ ' + t); co.add(t); d++; return `### ${P}.${n}.${d}. ${TEN_SO[t] ?? x.ten}`
   }).replace(/^> (.*)$/gm, '##NX Dấu hiệu nhận ra\n$1').replace(/^##VD\n@nguồn (\S+)(?: (ý \S+))?\n/gm, (m, k, y) => `##VD\n[[${noiRa(k, y)}]]\n`)
 }
 const RA = 'so-tay-dai-9-hk2.html'
