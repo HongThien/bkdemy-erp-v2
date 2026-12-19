@@ -85392,3 +85392,14 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Nhãn hình `ve_moi`:** `gan_hinh.mjs --bang baiy` không ghi nhãn vào `kho_hinh_nguon` cho từng ý; lô này ghi bổ sung bằng `doc-lai.mjs --nhan`. Bài HHB002140 (lô Hình 9) cũng chưa có nhãn; chưa soát cả hai lô Hình 9.
 - **Bảng mã:** `kho-rules/hinh/lo/k8-hk2-vao-kho/ma.json`.
 - **Chưa làm:** bước 8 (giải theo sổ tay); 12 mã sai đề trong kho (`de-sai-trong-kho.json`), trong đó 6 mã là mã chính của bài trong sách.
+
+## 19/12 — Game nuôi thú: bảng giá + mức cấp thú vào bản thử v14 (Thùy: "Đưa vào bản thử")
+
+- **Thùy chốt nguyên tắc giá:** khoảng HAI TUẦN mua được một món Huyền thoại, cả xu lẫn điểm học tập ("10–20 xu là đắt rồi", "có bao nhiêu đồ phải sắm mà"). Giá đầu của Claude (Huyền thoại 80 xu) bị bác vì quá đắt.
+- **Bảng giá (Hiếm · Sử thi · Huyền thoại):** món lớn (chuồng, nhà, cánh, hiệu ứng đuôi) 4 · 8 · 15 xu hoặc 120 · 250 · 500 điểm; món nhỏ (phụ kiện, đồ bày, cây, ao, luống) và mỗi ô trang bị đua 2 · 5 · 10 xu hoặc 60 · 150 · 350 điểm; trang bị Thường 25 điểm; thú thường 4 xu hoặc 120 điểm. Mỗi món chỉ bán ở một shop.
+- **Mức cấp:** Sử thi cần thú cấp 5, Huyền thoại cần cấp 12, tính theo con cao cấp nhất đang nuôi; chặn ngay trong hàm mua nên shop và khung đổi kiểu nông trại chung một luật.
+- **Số đo ví thật (chỉ đọc DB):** 351 em, kiếm giữa ~41 xu/tháng, ví giữa 75 xu; chỉ ~1/3 số em có điểm học tập mỗi tháng ⇒ shop học tập phải mở cùng bài test chung hằng ngày.
+- **Thú thường:** con đầu chọn 1 trong 8 và được tặng; 8 loài bán (mỗi shop 4), 8 loài còn lại chỉ đi bắt. Cách chia 4 · 4 · 8 là Claude tự xếp. Sổ chơi cũ giữ những con đã chăm, đã đeo đồ hoặc đã bắt.
+- **Sai rồi sửa:** lúc viết, Claude lỡ đổi cả thưởng đua, quà lúc đầu, trần kinh nghiệm mỗi ngày (chưa được duyệt) ⇒ đã trả về như cũ. Lỗi cũ từ bản bắt thú: khung shop và thẻ máu trong trận trùng tên kiểu `.ben` nên khung shop bị co lại ⇒ đổi tên thành `.phia`.
+- **Còn lệch mốc 2 tuần, chờ Thùy:** thưởng đua bản thử vẫn 60–25 điểm mỗi ngày; đi bắt thú không giới hạn lượt và cũng cho kinh nghiệm nên lên cấp nhanh hơn 1 cấp/ngày.
+- BatThu `be4a987` (nhánh `ban-thu-hinh`), trang thử v14.
