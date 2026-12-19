@@ -48,21 +48,9 @@ Khi đó AD/AB = AE/AC, AD/DB = AE/EC, DB/AB = EC/AC.
 Cho △ABC, D thuộc AB, E thuộc AC.
 Nếu có một trong các tỉ lệ thức AD/AB = AE/AC, AD/DB = AE/EC, DB/AB = EC/AC thì DE ∥ BC.
 
-[HÌNH: lt-6]
-
-##TC Hệ quả của định lí Thalès
-Cho △ABC, D thuộc AB, E thuộc AC, DE ∥ BC.
-Khi đó AD/AB = AE/AC = DE/BC.
-
-[HÌNH: lt-7]
-
-##CY Trường hợp D, E nằm trên phần kéo dài
-Hệ quả vẫn đúng khi đường thẳng song song với BC cắt phần kéo dài của hai cạnh AB, AC.
-DE ∥ BC thì AD/AB = AE/AC = DE/BC.
-
 ### 1.4. Đường trung bình của tam giác
 
-[HÌNH: lt-8]
+[HÌNH: lt-6]
 
 ##TC Đường trung bình
 Đường trung bình là đoạn thẳng nối trung điểm hai cạnh của tam giác.
@@ -70,7 +58,7 @@ M, N là trung điểm của AB, AC thì MN ∥ BC và MN = ½BC.
 
 ### 1.5. Tính chất đường phân giác của tam giác
 
-[HÌNH: lt-9]
+[HÌNH: lt-7]
 
 ##TC Tính chất đường phân giác
 Cho △ABC, AD là đường phân giác (D thuộc BC).
@@ -81,7 +69,7 @@ Biết ba cạnh, tính DB và DC: viết DB/AB = DC/AC = BC/(AB + AC) rồi tha
 
 ### 1.6. Hai tam giác đồng dạng
 
-[HÌNH: lt-10]
+[HÌNH: lt-8]
 
 ##TC Định nghĩa
 △ABC ∽ △MNP khi ∠BAC = ∠NMP, ∠ABC = ∠MNP, ∠ACB = ∠MPN và AB/MN = BC/NP = AC/MP.
@@ -90,30 +78,41 @@ Tỉ số các cạnh tương ứng gọi là tỉ số đồng dạng.
 ##CY Thứ tự đỉnh
 Viết đúng thứ tự các đỉnh tương ứng thì đọc được ngay cặp góc bằng nhau và dãy tỉ số cạnh.
 
+[HÌNH: lt-9]
+
+##TC Đường thẳng song song với một cạnh của tam giác
+Cho △ABC, D thuộc AB, E thuộc AC.
+Nếu DE ∥ BC thì △ADE ∽ △ABC. Do đó AD/AB = AE/AC = DE/BC.
+
+[HÌNH: lt-10]
+
+##TC Trường hợp D, E nằm trên phần kéo dài
+Đường thẳng song song với BC cắt phần kéo dài của hai cạnh AB, AC tại D, E.
+Khi đó vẫn có △ADE ∽ △ABC. Do đó AD/AB = AE/AC = DE/BC.
+
+##CY Cách viết trong bài làm
+Cần tỉ số có hai cạnh song song thì viết qua tam giác đồng dạng: DE ∥ BC ⇒ △ADE ∽ △ABC ⇒ DE/BC = AD/AB.
+Tỉ số của các đoạn chỉ nằm trên AB, AC thì dùng thẳng định lí Thalès.
+
 [HÌNH: lt-11]
-
-##TC Đường thẳng song song với một cạnh
-Cho △ABC, D thuộc AB, E thuộc AC. Nếu DE ∥ BC thì △ADE ∽ △ABC.
-
-[HÌNH: lt-12]
 
 ##TC Trường hợp cạnh – cạnh – cạnh (c.c.c)
 Nếu AB/MN = BC/NP = AC/MP thì △ABC ∽ △MNP.
 
-[HÌNH: lt-13]
+[HÌNH: lt-12]
 
 ##TC Trường hợp cạnh – góc – cạnh (c.g.c)
 Nếu AB/MN = AC/MP và ∠BAC = ∠NMP thì △ABC ∽ △MNP.
 Góc bằng nhau phải là góc xen giữa hai cặp cạnh tỉ lệ.
 
-[HÌNH: lt-14]
+[HÌNH: lt-13]
 
 ##TC Trường hợp góc – góc (g.g)
 Nếu ∠ABC = ∠MNP và ∠ACB = ∠MPN thì △ABC ∽ △MNP.
 
 ### 1.7. Định lí Pythagore
 
-[HÌNH: lt-15]
+[HÌNH: lt-14]
 
 ##TC Định lí Pythagore
 △ABC vuông tại A thì BC² = AB² + AC².
@@ -123,7 +122,7 @@ Nếu △ABC có BC² = AB² + AC² thì △ABC vuông tại A.
 
 ### 1.8. Hai tam giác vuông đồng dạng
 
-[HÌNH: lt-16]
+[HÌNH: lt-15]
 
 ##TC Ba dấu hiệu
 Cho △ABC vuông tại A và △MNP vuông tại M. Hai tam giác đồng dạng khi có một trong các điều sau.

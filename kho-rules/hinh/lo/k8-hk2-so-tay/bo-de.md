@@ -58,8 +58,8 @@ Khi đó K là trung điểm của DE.
 Chứng minh KD = KE.
 Bài giải:
 Bước 1: KD/MB = KE/MC
-- KD ∥ MB ⇒ KD/MB = AK/AM (hệ quả Thalès)
-- KE ∥ MC ⇒ KE/MC = AK/AM (hệ quả Thalès) ⇒ KD/MB = KE/MC
+- KD ∥ MB ⇒ △AKD ∽ △AMB ⇒ KD/MB = AK/AM
+- KE ∥ MC ⇒ △AKE ∽ △AMC ⇒ KE/MC = AK/AM ⇒ KD/MB = KE/MC
 Bước 2: KD = KE
 - MB = MC ⇒ KD = KE
 Vậy K là trung điểm của DE.
@@ -96,11 +96,11 @@ Khi đó M là trung điểm của AB, N là trung điểm của CD.
 Chứng minh MA = MB và NC = ND.
 Bài giải:
 Bước 1: MA/ND = MB/NC
-- AM ∥ DN ⇒ MA/ND = IM/IN (hệ quả Thalès)
-- MB ∥ NC ⇒ MB/NC = IM/IN (hệ quả Thalès) ⇒ MA/ND = MB/NC
+- AM ∥ DN ⇒ △IAM ∽ △IDN ⇒ MA/ND = IM/IN
+- MB ∥ NC ⇒ △IMB ∽ △INC ⇒ MB/NC = IM/IN ⇒ MA/ND = MB/NC
 Bước 2: MA/NC = MB/ND
-- AM ∥ NC ⇒ MA/NC = OM/ON (hệ quả Thalès)
-- MB ∥ DN ⇒ MB/ND = OM/ON (hệ quả Thalès) ⇒ MA/NC = MB/ND
+- AM ∥ NC ⇒ △OAM ∽ △OCN ⇒ MA/NC = OM/ON
+- MB ∥ DN ⇒ △OMB ∽ △OND ⇒ MB/ND = OM/ON ⇒ MA/NC = MB/ND
 Bước 3: MA = MB và NC = ND
 - MA·NC = MB·ND (bước 1), MA·ND = MB·NC (bước 2)
 - Nhân hai đẳng thức ⇒ MA² = MB² ⇒ MA = MB ⇒ NC = ND
@@ -310,7 +310,7 @@ Chứng minh AD là tia phân giác của ∠BAC.
 Bài giải:
 Qua C kẻ đường thẳng song song với AB, cắt đường thẳng AD tại E.
 Bước 1: CE = CA
-- CE ∥ AB ⇒ DB/DC = AB/CE (hệ quả Thalès)
+- CE ∥ AB ⇒ △DAB ∽ △DEC ⇒ DB/DC = AB/CE
 - DB/DC = AB/AC ⇒ CE = CA
 Bước 2: ∠BAD = ∠CAD
 - CE = CA ⇒ ∠CAE = ∠CEA

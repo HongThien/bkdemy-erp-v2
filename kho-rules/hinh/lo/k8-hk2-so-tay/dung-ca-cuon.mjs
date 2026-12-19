@@ -27,7 +27,7 @@ dungSoTay({
   ra: 'so-tay-hinh-8-hk2.html', canh: 'so-tay-hinh-8-hk2.html',
   title: 'Sổ tay Hình 8 học kì 2', biaTieuDe: 'SỔ TAY HÌNH 8 — HỌC KÌ 2', biaPhu: 'Toán 8 · Tam giác đồng dạng và định lí Pythagore', hinh: HINH, mucLuc: true,
 })
-// Phân số ở hai dòng liền nhau: giãn thêm cho khỏi chạm
-for (const f of [join(DAY, 'so-tay-hinh-8-hk2.html'), join(DAY, '../../../../reports/so-tay-hinh-8-hk2.html')]) writeFileSync(f, readFileSync(f, 'utf8').replace('</head>', '<style>ul.gach li{margin:9px 0}.tiep{margin-top:7px}</style></head>'))
+// Phân số ở hai dòng liền nhau: giãn thêm cho khỏi chạm; đệm dưới 6px vì p, li có overflow-y:hidden cắt chân phân số
+for (const f of [join(DAY, 'so-tay-hinh-8-hk2.html'), join(DAY, '../../../../reports/so-tay-hinh-8-hk2.html')]) writeFileSync(f, readFileSync(f, 'utf8').replace('</head>', '<style>ul.gach li{margin:9px 0 3px;padding-bottom:6px}.tiep{margin-top:7px}.khoi p{padding-bottom:6px;margin-bottom:-2px}</style></head>'))
 console.log(`${soBt} bài toán · ${soCau} câu · ${dung_.size} hình`)
 console.log(loi.length ? '⚠ LỖI:\n' + loi.join('\n') : 'hình và công thức: 0 lỗi')
