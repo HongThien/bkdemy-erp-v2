@@ -85442,3 +85442,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - (19/12) **Sửa hai chỗ của đợt tuyển tập** (Thùy đồng ý; `dot-1219-tuyentap/va-me-nam.mjs`): HHC026223 ý d "tia đối của tia ME" ⇒ "tia EM" (bản in sai chữ, đã thử số) · đề ôn tập Ngôi Sao Hà Nội (Đề 01) in "tháng 02 năm 2023" ⇒ năm học 2022-2023. HHC025901 bị báo sai nhưng đúng: ảnh đề gốc ghi góc A < 60°, bản gõ lại trong tuyển tập ghi = 60°.
 
 - (19/12) **Đính chính, Hình 7 HK2:** câu kho HHC025901 đúng, lô Hình 7 báo sai nhầm vì đối chiếu bản gõ lại, không mở ảnh đề giấy; không sửa câu này. HHC026223 đã được phiên đề thi sửa. Rút ra: nói "kho sai so với đề in" thì phải mở đúng tệp gốc của chính câu đó.
+
+## 19/12 — Hình 8 HK2: giải xong sách bài tập, CHƯA ghi kho (bước 8)
+
+- **Thùy:** "Duyệt, giải tiếp" (sau lô mẫu 10 bài). Đã giải thêm 115 bài, cộng lô mẫu là 125 bài, 433 ý; mỗi ý một lời giải và một hình riêng. 15 bài kho đã có lời giải từ trước thì không giải lại. Chưa ghi gì vào kho, chờ Thùy cho phép.
+- **Kiểm:** máy thử số 6099 khẳng định trên hình in và 800 hình khác dáng, sai 0; 13 chỗ máy không hiểu (biểu thức có x, y, k) đã đọc tay. Chín trạm đọc độc lập từng ý trong 400 ý mới: sửa 142 ý, trong đó 31 ý có lỗi toán, gần hết là dùng vị trí điểm theo hình mà chưa nêu lí do (nằm giữa, cùng phía, tia nằm giữa hai tia). Soát lại cả 400 hình mới bằng mắt.
+- **Đề không ghi tam giác nhọn** (q14-10, q07-8, c09-1): hiểu đường cao là đoạn thẳng, các đoạn cắt nhau tại H nên tam giác nhọn. q07-4.c giải cho cả AB > AD và AB < AD. q14-2 (không xét góc B tù) và q02-9 (không xét đường thẳng nằm ngoài góc BAD) theo hình trong sách.
+- **Công cụ:** `kho-rules/hinh/lo/k8-hk2-giai/` — `brief.md` · `brief-kiem.md` · `chia.mjs` · `kiem.mjs` · `may-lg.mjs` · `xem.mjs` · `bien-ban/`. Trang đọc `reports/hinh-8-hk2-loi-giai.html` nặng 13,6 MB nên không đưa vào git; dựng lại bằng `node kho-rules/hinh/lo/k8-hk2-giai/xem.mjs hinh-8-hk2-loi-giai.html`.

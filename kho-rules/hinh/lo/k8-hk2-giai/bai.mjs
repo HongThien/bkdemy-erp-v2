@@ -1,6 +1,7 @@
 // 10 bài lô mẫu giải Hình 8 HK2. P(tham số) dựng hình từ giả thiết; ts = các bộ tham số: bộ đầu là hình in, các bộ sau chỉ để thử lời giải trên hình khác dáng.
 // ts riêng của một ý (giả thiết chỉ có ở ý đó) đặt ở rieng.
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
+import { SACH } from './sach.mjs'
 import { mid, ch, gl, tren, song, vg, pg, d } from './may-lg.mjs'
 import { DE } from '../k8-hk2-vao-kho/de.mjs'
 const J = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), 'utf8')), MA = J('../k8-hk2-vao-kho/ma.json'), CO = J('../k8-hk2-vao-kho/co-san.json')
@@ -9,7 +10,7 @@ const vu = (c, b) => { const P = tg(c, b, Math.hypot(c, b)); return { ...P, H: c
 const phan = (a, b, c) => gl(b, pg(a, b, c), a, c)                                                                        // chân phân giác góc abc trên ac
 const tg3 = [[6, 8, 8.4], [6, 7, 5.5], [8, 6, 7], [7, 7.5, 10]], vu3 = [[6, 8], [5, 9], [8, 6], [4, 9]]
 export const BAI = {
-  w05: { nhom: 'A3', ts: [[7, 7.6, 12], [6, 7, 5], [5, 9, 10]], P: (c, b, a) => { const t = tg(c, b, a), M = t.A, N = t.B, P = t.C, A = mid(M, P), B = mid(N, P), C = phan(M, P, N), G = gl(C, song(C, N, A), M, P); return { M, N, P, A, B, C, G, I: gl(N, A, C, P) } }, huong: 'M:90 N:200 P:-20 A:40 B:-90 C:160 G:40 I:80' },
+  w05: { nhom: 'A3', ts: [[6.2, 8.6, 9], [6, 7, 5], [5, 9, 10]], rieng: { a: [[15, 20.8, 21.8]] }, P: (c, b, a) => { const t = tg(c, b, a), M = t.A, N = t.B, P = t.C, A = mid(M, P), B = mid(N, P), C = phan(M, P, N), G = gl(C, song(C, N, A), M, P); return { M, N, P, A, B, C, G, I: gl(N, A, C, P) } }, huong: 'M:90 N:200 P:-20 A:40 B:-90 C:160 G:40 I:80' },
   w08: { nhom: 'B1', ts: [[7, 6.4, 7, 0.45], [6, 8, 8, 0.8], [8, 6, 9, 0.3]], P: (c, b, a, t) => { const { A, B, C } = tg(c, b, a), M = tren(A, B, t), N = tren(A, C, t * c * c / b / b); return { A, B, C, M, N, O: gl(B, N, C, M) } }, huong: 'M:150>-5,-2 N:20 O:-90 A:90 B:200 C:-20' },
   w02: { nhom: 'C5', ts: vu3, P: (c, b) => { const { A, B, C, H } = vu(c, b), M = ch(H, A, C), I = mid(H, M); return { A, B, C, H, M, I, K: gl(C, I, A, B), E: gl(C, I, A, H) } }, huong: 'A:90 B:200 C:-20 H:-90 M:50 I:-60 K:160 E:30' },
   'c06-4': { nhom: 'D2', ts: vu3, P: (c, b) => { const { A, B, C } = vu(c, b), D = phan(A, B, C), K = ch(C, B, D); return { A, B, C, D, K, I: gl(A, B, C, K) } }, huong: 'A:160 B:200 C:-20 D:-90 K:30 I:90' },
@@ -25,4 +26,7 @@ export const BAI = {
   'd03-2': { nhom: 'I1', ts: [[3.2, 8.4118, 0.6], [-3, 5, 0.4], [1, 7, 0.75]], rieng: { c: [[3.2, 8.4118, 0.6]] }, P: (x, y0, t) => { const y = x === 3.2 ? Math.sqrt(81 - 3.2 * 3.2) : y0, A = [0, 0], B = [10, 0], C = [10 + x, -y], D = [x, -y], M = tren(A, B, t); return { A, B, C, D, M, K: gl(D, M, A, C), N: gl(D, M, B, C) } }, huong: 'A:160 B:30 C:-40 D:-130 M:120>-5,0 K:-100 N:90',
     dan: 'Cho hình bình hành $ABCD$ ($AB>BC$), điểm $M\\in AB$. Đường thẳng $DM$ cắt $AC$ ở $K$, cắt $BC$ ở $N$.', y: ['Chứng minh $\\triangle ADK\\backsim\\triangle CNK$.', 'Chứng minh $\\dfrac{KM}{KD}=\\dfrac{KA}{KC}$. Từ đó suy ra $KD^2=KM\\cdot KN$.', 'Cho $AB=10\\text{ cm}$, $AD=9\\text{ cm}$, $AM=6\\text{ cm}$. Tính $CN$.'] },
 }
+// Các trạm: dung/<trạm>.mjs xuất DUNG = { '<mã>': { ts, P, rieng?, huong } }; đề và mô hình lấy từ sách.
+export const LOI_DUNG = []
+for (const f of readdirSync(new URL('dung/', import.meta.url)).filter((x) => x.endsWith('.mjs'))) try { for (const [id, b] of Object.entries((await import('./dung/' + f)).DUNG)) { if (!SACH[id]) throw new Error('không có bài ' + id); BAI[id] = { nhom: SACH[id].nhom, dan: SACH[id].dan, y: SACH[id].y, huong: '', ...b } } } catch (e) { LOI_DUNG.push(f + ': ' + e.message) }
 for (const [id, b] of Object.entries(BAI)) { b.id = id; if (DE[id]) { b.dan = DE[id].dan; b.y = DE[id].y } b.ma = MA.find((m) => m.id === id)?.bai ?? CO[id].chinh; b.bo = (y) => b.rieng?.[y] ?? b.ts; b.hinh = (y, i = 0) => b.P(...b.bo(y)[i]) }

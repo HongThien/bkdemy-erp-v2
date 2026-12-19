@@ -1,0 +1,16 @@
+import { mid, ch, gl, tren, song, vg, pg, dx, d } from '../may-lg.mjs'
+const tg = (c, b, a) => { const x = (c * c + a * a - b * b) / 2 / a; return { B: [0, 0], C: [a, 0], A: [x, Math.sqrt(c * c - x * x)] } }   // AB = c, AC = b, BC = a
+const nhon = [[6.2, 8, 7.5], [7, 6, 6.5], [9, 8, 9], [8, 6.4, 7.2]]
+const can = (c, a) => tg(c, c, a)
+export const DUNG = {
+  'q06-3': { ts: nhon, P: (c, b, a) => { const { A, B, C } = tg(c, b, a), D = ch(A, B, C), E = ch(B, A, C), F = ch(C, A, B), H = gl(A, D, B, E); return { A, B, C, D, E, F, H, G: gl(E, F, A, D), M: ch(D, C, F), N: ch(D, B, E) } }, huong: 'A:90 B:200 C:-20 D:-90 E:50 F:160 H:20 G:30 M:60 N:130' },
+  'q11-6': { ts: [[6, 8, 8.2], [7, 6.6, 6.5], [5, 8, 7], [9, 8, 9]], P: (c, b, a) => { const t = tg(c, b, a), M = t.A, N = t.B, P = t.C, K = ch(M, N, P), I = ch(N, M, P), H = gl(M, K, N, I); return { M, N, P, K, I, H, A: ch(P, M, N), B: ch(K, M, N), C: ch(K, M, P) } }, huong: 'M:90 N:200 P:-20 K:-90 I:40 H:20 A:160 B:170 C:30' },
+  'q13-3': { ts: nhon, P: (c, b, a) => { const { A, B, C } = tg(c, b, a), F = ch(B, A, C), E = ch(C, A, B), H = gl(B, F, C, E), D = gl(A, H, B, C); return { A, B, C, D, E, F, H, M: ch(D, A, B), N: ch(D, A, C) } }, huong: 'A:90 B:200 C:-20 D:-90 E:160 F:50 H:20 M:170 N:20' },
+  't03-15': { ts: nhon, P: (c, b, a) => { const { A, B, C } = tg(c, b, a), D = ch(A, B, C), E = ch(B, A, C), F = ch(C, A, B), H = gl(A, D, B, E); return { A, B, C, D, E, F, H, M: ch(H, E, F), N: ch(H, E, D), I: ch(F, A, C), J: ch(F, A, D), Q: ch(F, B, E), K: ch(F, B, C) } }, huong: 'A:90 B:200 C:-20 D:-90 E:40 F:160 H:-160 M:110 N:20 I:40 J:20 Q:20 K:-90' },
+  'q14-9': { ts: [[10, 8], [7, 6], [8, 9], [6, 5]], rieng: { e: [[10, 8]] }, P: (c, a) => { const { A, B, C } = can(c, a), E = ch(B, A, C), F = ch(C, A, B), H = gl(B, E, C, F); return { A, B, C, E, F, H, K: gl(A, H, B, C) } }, huong: 'A:90 B:200 C:-20 E:40 F:160 H:40 K:-90' },
+  'q01-3': { ts: [[7, 8], [9, 6], [6, 11]], P: (c, a) => { const { A, B, C } = can(c, a), H = mid(B, C), I = ch(H, A, C); return { A, B, C, H, I, O: mid(H, I) } }, huong: 'A:90 B:200 C:-20 H:-90 I:40 O:-30' },
+  'g09-1': { ts: [[10, 12], [8, 10], [7, 6], [9, 14]], rieng: { a: [[10, 12]], b: [[10, 12]] }, P: (c, a) => { const { A, B, C } = can(c, a), H = mid(B, C), O = gl(B, pg(A, B, H), A, H), l = song(O, B, C); return { A, B, C, H, O, E: gl(B, pg(A, B, C), A, C), F: gl(C, pg(B, C, A), A, B), G: gl(O, l, A, B), I: gl(O, l, A, C) } }, huong: 'A:90 B:200 C:-20 H:-90 O:60 E:30 F:160 G:180 I:0' },
+  'q14-6': { ts: [[5, 6], [7, 8], [6, 5], [8, 9]], rieng: { a: [[5, 6]] }, P: (c, a) => { const { A, B, C } = can(c, a), H = mid(B, C), I = ch(B, A, C), O = gl(A, H, B, I); return { A, B, C, H, I, O, M: gl(B, I, A, song(A, B, C)) } }, huong: 'A:90 B:200 C:-20 H:-90 I:-60 O:-40 M:20' },
+  'q14-2': { ts: [[6, 8, 8.2], [7, 7.8, 6.5], [5, 8, 7], [5, 7, 10]], P: (c, b, a) => { const { A, B, C } = tg(c, b, a), H = ch(A, B, C), M = ch(H, A, B), N = ch(H, A, C); return { A, B, C, H, M, N, I: gl(A, H, M, N), S: gl(M, N, B, C) } }, huong: 'A:90 B:200 C:-20 H:-90 M:150 N:50 I:30 S:200' },
+  'q11-7': { ts: [[6, 7, 8.8], [6, 8, 8.2], [7, 6.6, 6.5], [5, 8, 7]], P: (c, b, a) => { const t = tg(c, b, a), M = t.A, N = t.B, P = t.C, H = ch(M, N, P); return { M, N, P, H, D: ch(H, M, N), E: ch(H, M, P) } }, huong: 'M:90 N:200 P:-20 H:-90 D:160 E:50' },
+}
