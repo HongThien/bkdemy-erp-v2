@@ -1,0 +1,8 @@
+[
+{"so":"Bài 1","trang":1,"loai":"tu_luan","de":"Cho hai đa thức\n$f(x)=3x(1-3x+2x^{3})-2x^{2}(-4+3x^{2}-x)$ và $g(x)=-4(x^{4}+x^{2}+1)+x^{3}(4x+2)+4$.\n1) Thu gọn, sắp xếp các đa thức theo luỹ thừa giảm dần của biến.\nTìm bậc, hệ số cao nhất và hệ số tự do của đa thức $g(x)$.\n2) Tìm đa thức $h(x)$ biết $f(x)=g(x)+h(x)$.\n3) Tìm nghiệm của đa thức $h(x)$."},
+{"so":"Bài 2.1","trang":1,"loai":"tu_luan","de":"Tìm $x$ biết $(x-1)(6x+1)-(2x+1)(3x-5)=-10$."},
+{"so":"Bài 2.2","trang":1,"loai":"tu_luan","de":"Tìm đa thức $A(x)$ biết rằng $4x^{4}+7x^{2}-2=(2x-1)\\cdot A(x)$."},
+{"so":"Bài 2.3","trang":1,"loai":"tu_luan","de":"Nhà bạn Nam dùng mật khẩu để mở cửa nhà. Do đãng trí nên Nam đi học về và quên mật khẩu, chỉ nhớ mật khẩu là số có 3 chữ số và các chữ số này đều là số lẻ. Tính xác suất Nam bấm 1 lần mở được cửa."},
+{"so":"Bài 3","trang":1,"loai":"tu_luan","de":"Ba đội máy cày tổng cộng có 52 máy (với cùng năng suất) làm việc trên 3 cánh đồng có cùng diện tích. Đội thứ nhất hoàn thành công việc trong 2 ngày, đội thứ hai làm xong công việc trong 3 ngày, đội thứ ba hoàn thành công việc trong 4 ngày. Hỏi mỗi đội có bao nhiêu máy cày?"},
+{"so":"Bài 5","trang":1,"loai":"tu_luan","de":"Chứng minh rằng không tồn tại 3 số thực $a,b,c$ đôi một phân biệt thỏa mãn\n$\\dfrac{a}{a^{2}+9}=\\dfrac{b}{b^{2}+9}=\\dfrac{c}{c^{2}+9}$."}
+]

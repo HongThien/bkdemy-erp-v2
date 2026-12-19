@@ -1,0 +1,13 @@
+[
+{"so":"Câu 1","trang":1,"loai":"trac_nghiem","de":"Cho đa thức $A(x)=-2x^{3}+4x+5$. Hệ số cao nhất của $A(x)$ là:","lua_chon":["$-2$","$5$","$3$","Đáp án khác"]},
+{"so":"Câu 2","trang":1,"loai":"trac_nghiem","de":"Biểu thức đại số nào sau đây biểu thị chu vi hình chữ nhật có chiều dài bằng $7$(cm) và chiều rộng bằng $x$ (cm)","lua_chon":["$7x$","$7+x$","$(7+x).2$","$(7+x):2$"]},
+{"so":"Câu 3","trang":1,"loai":"trac_nghiem","de":"Kết quả thu gọn của đa thức $5x^{2}-4x+3-4x^{2}-4x-3$ là:","lua_chon":["$9x^{2}-8x$","$x^{2}-8x$","$x^{2}+6$","$9x^{2}-8x+6$"]},
+{"so":"Câu 4","trang":1,"loai":"trac_nghiem","de":"Giá trị $x=4$ là nghiệm của đa thức nào sau đây ?","lua_chon":["$P(x)=x^{2}-4$","$H(x)=4x-10$","$Q(x)=2x-8$","$A(x)=16-2x$"]},
+{"so":"Câu 5","trang":1,"loai":"trac_nghiem","de":"Biến cố “Khi gieo đồng xu thì được mặt ngửa” là:","lua_chon":["Biến cố không thể","Biến cố chắc chắn","Biến cố ngẫu nhiên","Các đáp án trên đều đúng"]},
+{"so":"Bài 1","trang":1,"loai":"tu_luan","de":"Cho đa thức $A(x)=-5x^{4}+3x^{3}+2x^{2}-2x^{3}-4x^{2}+1$ và $B(x)=5x^{4}+2x^{2}-28$\na) Thu gọn và sắp xếp đa thức $A(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $B(2)$\nc) Tìm nghiệm của $A(x)+B(x)$"},
+{"so":"Bài 2a","trang":2,"loai":"tu_luan","de":"Tìm $x$, biết: $x(x+1)-x^{2}+15=0$"},
+{"so":"Bài 2b","trang":2,"loai":"tu_luan","de":"Chứng minh giá trị của đa thức $P(x)=(x+1)(x-2)-x(x+2)+3x$ không phụ thuộc biến."},
+{"so":"Bài 2c","trang":2,"loai":"tu_luan","de":"Thực hiện phép tính: $(6x^{4}-4x^{3}+3x-2):(3x-2)$","nghi":"Đề ghi $-4x^{3}$ nhưng bài giải ở hướng dẫn chấm dùng $6x^{4}-4x^{2}+3x-2$; có thể đề in nhầm."},
+{"so":"Bài 3","trang":2,"loai":"tu_luan","de":"Một hộp có 10 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ 1 đến 10. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Liệt kê các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút. Có bao nhiêu kết quả có thể xảy ra.\nb) Tính xác suất của biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn”."},
+{"so":"Bài 5","trang":2,"loai":"tu_luan","de":"Tính giá trị biểu thức:\n$C=x^{14}-10x^{13}+10x^{12}-10x^{11}+\\cdots+10x^{2}-10x+10$ tại $x=9$."}
+]

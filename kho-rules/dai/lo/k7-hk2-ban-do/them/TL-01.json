@@ -1,0 +1,599 @@
+[
+ {
+  "ma_cau": "cd23g-005",
+  "loai": "tu_luan",
+  "de": "Ba tổ công nhân được giao ba khối lượng công việc như nhau. Tổ thứ nhất hoàn thành công việc trong 5 ngày, tổ thứ hai hoàn thành công việc trong 6 ngày, tổ thứ ba hoàn thành công việc trong 4 ngày. Hỏi số công nhân của mỗi tổ, biết tổ thứ nhất nhiều hơn tổ thứ hai là 2 người (năng suất lao động của các công nhân là như nhau trong suốt quá trình làm việc)."
+ },
+ {
+  "ma_cau": "bt23g-001",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $3.(-30)=(-9).10$ , ta có thể lập được tỉ lệ thức nào?",
+  "lua_chon": [
+   "$\\dfrac{3}{-30}=\\dfrac{-9}{10}$.",
+   "$\\dfrac{3}{10}=\\dfrac{-30}{-9}$.",
+   "$\\dfrac{3}{-9}=\\dfrac{10}{-30}$.",
+   "$\\dfrac{3}{9}=\\dfrac{-30}{10}$."
+  ]
+ },
+ {
+  "ma_cau": "bt23g-002",
+  "loai": "trac_nghiem",
+  "de": "Các tỉ số nào sau đây KHÔNG lập thành tỉ lệ thức?",
+  "lua_chon": [
+   "$\\dfrac{4}{5}$ và $\\dfrac{6}{7}$.",
+   "$\\dfrac{6}{7}$ và $\\dfrac{12}{14}$.",
+   "$\\dfrac{4}{5}$ và $\\dfrac{24}{30}$.",
+   "$\\dfrac{24}{30}$ và $\\dfrac{8}{10}$"
+  ]
+ },
+ {
+  "ma_cau": "bt23g-003",
+  "loai": "trac_nghiem",
+  "de": "Từ dãy tỉ số $\\dfrac{a}{5}=\\dfrac{b}{3}=\\dfrac{c}{7}$, ta có thể viết",
+  "lua_chon": [
+   "$a:3=b:5=c:7$.",
+   "$a:5=b:3=c:7$.",
+   "$a:7=b:5=c:3$.",
+   "$a:3=b:7=c:5$."
+  ]
+ },
+ {
+  "ma_cau": "bt23g-004",
+  "loai": "trac_nghiem",
+  "de": "Cho $x,y$ là hai đại lượng tỉ lệ nghịch với nhau, biết $x_1,y_1$ và $x_2,y_2$ là các cặp giá trị tương ứng của chúng. Khẳng định nào sau đây là SAI ?",
+  "lua_chon": [
+   "$\\dfrac{y_1}{x_1}=\\dfrac{y_2}{x_2}$.",
+   "$\\dfrac{x_2}{x_1}=\\dfrac{y_1}{y_2}$",
+   "$x_1y_1=x_2y_2$.",
+   "$\\dfrac{x_1}{x_2}=\\dfrac{y_2}{y_1}$."
+  ]
+ },
+ {
+  "ma_cau": "bt23g-006",
+  "loai": "trac_nghiem",
+  "de": "Cho biết x và y là hai đại lượng tỉ lệ nghịch với nhau. Khi $x=\\dfrac{-1}{2}$ và y = 8. Khi đó hệ số tỉ lệ a của y và x là:",
+  "lua_chon": [
+   "a = 4;",
+   "a = 8;",
+   "a = -16;",
+   "a = - 4;"
+  ]
+ },
+ {
+  "ma_cau": "bt23g-007",
+  "loai": "tu_luan",
+  "de": "Tìm x, y biết:\n$\\dfrac{x}{-18}=\\dfrac{20}{36}$"
+ },
+ {
+  "ma_cau": "bt23g-008",
+  "loai": "tu_luan",
+  "de": "Tìm x, y biết:\n$\\dfrac{x}{9}=\\dfrac{y}{8}$ và $x+y=-85$"
+ },
+ {
+  "ma_cau": "bt23g-009",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết: x, y, z tỉ lệ với 3; 5; 6 và $3x+2y-z=-52$"
+ },
+ {
+  "ma_cau": "bt23g-010",
+  "loai": "tu_luan",
+  "de": "Cho x và y là hai đại lượng tỉ lệ thuận, biết $x=3$ thì $y=-6$\na) Tìm công thức biểu diễn y theo x\nb) Tính y khi $x=\\dfrac{-2}{3}$"
+ },
+ {
+  "ma_cau": "bt23g-011",
+  "loai": "tu_luan",
+  "de": "Ba đội y tế tiêm ngừa vaccine Covid-19 tại 3 xã trên địa bàn một Huyện có cùng số lượng người đăng ký tiêm chủng như nhau. Đội thứ nhất tiêm xong trong 3 ngày, đội thứ hai tiêm xong trong 5 ngày và đội thứ ba tiêm xong trong 4 ngày. Hỏi mỗi đội có bao nhiêu cán bộ y tế, biết cả ba đội y tế có tất cả có 47 cán bộ y tế ? (Năng suất làm việc của các cán bộ y tế là như nhau)."
+ },
+ {
+  "ma_cau": "bt23g-012",
+  "loai": "trac_nghiem",
+  "de": "Từ tỉ lệ thức $\\dfrac{-2}{5}=\\dfrac{-4}{10}$ suy ra được tỉ lệ thức nào dưới đây",
+  "lua_chon": [
+   "$\\dfrac{-2}{10}=\\dfrac{-4}{5}$.",
+   "$\\dfrac{-2}{-4}=\\dfrac{10}{5}$.",
+   "$\\dfrac{5}{-2}=\\dfrac{10}{-4}$.",
+   "$\\dfrac{-2}{5}=\\dfrac{10}{-4}$."
+  ]
+ },
+ {
+  "ma_cau": "bt23g-013",
+  "loai": "trac_nghiem",
+  "de": "Các tỉ số sau đây có lập thành tỉ lệ thức?",
+  "lua_chon": [
+   "$\\dfrac{3}{4}$ và $\\dfrac{5}{6}$.",
+   "$\\dfrac{3}{4}$ và $\\dfrac{7}{5}$.",
+   "$\\dfrac{7}{5}$ và $\\dfrac{14}{10}$.",
+   "$\\dfrac{14}{10}$ và $\\dfrac{5}{6}$."
+  ]
+ },
+ {
+  "ma_cau": "bt23g-014",
+  "loai": "trac_nghiem",
+  "de": "Cho ba số $a;b;c$ tỉ lệ với $x;y;z$. Ta có",
+  "lua_chon": [
+   "$ax=by=cz$.",
+   "$\\dfrac{a}{y}=\\dfrac{b}{x}=\\dfrac{c}{z}$.",
+   "$\\dfrac{a}{z}=\\dfrac{b}{y}=\\dfrac{c}{x}$.",
+   "$\\dfrac{a}{x}=\\dfrac{b}{y}=\\dfrac{c}{z}$."
+  ]
+ },
+ {
+  "ma_cau": "bt23g-015",
+  "loai": "trac_nghiem",
+  "de": "Cho $x,y$ là hai đại lượng tỉ lệ thuận với nhau, biết $x_1,y_1$ và $x_2,y_2$ là các cặp giá trị tương ứng của chúng. Khẳng định nào sau đây là SAI ?",
+  "lua_chon": [
+   "$\\dfrac{y_1}{x_1}=\\dfrac{y_2}{x_2}$.",
+   "$\\dfrac{x_1}{y_1}=\\dfrac{x_2}{y_2}$",
+   "$x_1y_1=x_2y_2$.",
+   "$x_1.y_2=x_2.y_1$"
+  ]
+ },
+ {
+  "ma_cau": "bt23g-016",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ $k=-3$. Công thức liên hệ của $y$ và $x$ là:",
+  "lua_chon": [
+   "$xy=3$.",
+   "$y=-3x$.",
+   "$y=\\dfrac{x}{-3}$.",
+   "$y=\\dfrac{-3}{x}$."
+  ]
+ },
+ {
+  "ma_cau": "bt23g-017",
+  "loai": "trac_nghiem",
+  "de": "Cho biết x và y là hai đại lượng tỉ lệ thuận với nhau. Khi $x=\\dfrac{-1}{2}$ và y = 8. Khi đó y tỉ lệ thuận với x theo hệ số tỉ lệ a là:",
+  "lua_chon": [
+   "a = - 4;",
+   "a = 4;",
+   "a = -16;",
+   "a = 16;"
+  ]
+ },
+ {
+  "ma_cau": "bt23g-018",
+  "loai": "tu_luan",
+  "de": "Tìm x, y biết:\n$\\dfrac{18}{x}=\\dfrac{15}{-35}$"
+ },
+ {
+  "ma_cau": "bt23g-019",
+  "loai": "tu_luan",
+  "de": "Tìm x, y biết:\n$\\dfrac{x}{17}=\\dfrac{y}{10}$ và $x-y=-56$"
+ },
+ {
+  "ma_cau": "bt23g-020",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết: x, y, z tỉ lệ với 2; 4; 5 và $2x-y+3z=-45$"
+ },
+ {
+  "ma_cau": "bt23g-021",
+  "loai": "tu_luan",
+  "de": "Cho x và y là hai đại lượng tỉ lệ thuận, biết $x=4$ thì $y=-8$\na) Tìm công thức biểu diễn y theo x\nb) Tính y khi $x=\\dfrac{-4}{3}$"
+ },
+ {
+  "ma_cau": "bt23g-022",
+  "loai": "tu_luan",
+  "de": "Ba đội y tế tiêm ngừa vaccine Covid-19 tại 3 xã trên địa bàn một Huyện có cùng số lượng người đăng ký tiêm chủng như nhau. Đội thứ nhất tiêm xong trong 6 ngày, đội thứ hai tiêm xong trong 12 ngày và đội thứ ba tiêm xong trong 8 ngày. Hỏi mỗi đội có bao nhiêu cán bộ y tế, biết cả ba đội y tế có tất cả có 36 cán bộ y tế ? (Năng suất làm việc của các cán bộ y tế là như nhau)."
+ },
+ {
+  "ma_cau": "ns23g-001",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\dfrac{12}{x}=\\dfrac{4}{9}$. Giá trị của x là:",
+  "lua_chon": [
+   "$x=3$",
+   "$x=27$",
+   "$x=-27$",
+   "$x=-3$"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-002",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu giá trị x thỏa mãn $\\dfrac{16}{x}=\\dfrac{x}{25}$.",
+  "lua_chon": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-003",
+  "loai": "trac_nghiem",
+  "de": "Cho bốn số $-3;7;x;y$ với $y\\ne 0$ và $-3x=7y$, một tỉ lệ thức đúng được thiết lập từ bốn số trên là:",
+  "lua_chon": [
+   "$\\dfrac{-3}{y}=\\dfrac{x}{7}$",
+   "$\\dfrac{-3}{x}=\\dfrac{7}{y}$",
+   "$\\dfrac{7}{-3}=\\dfrac{x}{y}$",
+   "$\\dfrac{y}{7}=\\dfrac{-3}{x}$"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-004",
+  "loai": "trac_nghiem",
+  "de": "Cho biết x và y là 2 đại lượng tỉ lệ thuận, cách viết nào sau đây đúng ?",
+  "lua_chon": [
+   "$\\dfrac{y_2}{x_2}=\\dfrac{x_1}{y_1}$",
+   "$\\dfrac{x_1}{y_2}=\\dfrac{y_1}{x_2}$",
+   "$\\dfrac{x_1}{x_2}=\\dfrac{y_1}{y_2}$",
+   "$\\dfrac{x_2}{x_1}=\\dfrac{y_1}{y_2}$"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-005",
+  "loai": "trac_nghiem",
+  "de": "Trong kì thi chọn học sinh giỏi người ta thấy rằng cứ 5 bạn thì có hai bạn gái còn lại là trai. Hỏi trong kì thi đó có bao nhiêu bạn gái, biết rằng có 240 bạn trai tham gia?",
+  "lua_chon": [
+   "400",
+   "360",
+   "120",
+   "160"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-006",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết :\n$\\dfrac{3}{4}-\\left(x-\\dfrac{2}{3}\\right)=\\dfrac{5}{6}$"
+ },
+ {
+  "ma_cau": "ns23g-007",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết :\n$\\dfrac{x-2}{x-1}=\\dfrac{x+4}{x+7}$"
+ },
+ {
+  "ma_cau": "ns23g-008",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết :\n$x=\\dfrac{y}{6}=\\dfrac{z}{3}$ và $2x-3y+4z=24$"
+ },
+ {
+  "ma_cau": "ns23g-010",
+  "loai": "tu_luan",
+  "de": "Lớp 7A0 làm câu 5b, các lớp còn lại chọn một trong hai câu 5a hoặc 5b\na) Cho a, b, c là độ dài ba cạnh của một tam giác.\nChứng minh rằng: $2(ab+bc+ca)>a^2+b^2+c^2$."
+ },
+ {
+  "ma_cau": "ns23g-011",
+  "loai": "tu_luan",
+  "de": "Lớp 7A0 làm câu 5b, các lớp còn lại chọn một trong hai câu 5a hoặc 5b\nb) Tìm tất cả số tự nhiên n sao cho $n^2-14n-256$ là một số chính phương."
+ },
+ {
+  "ma_cau": "ns23g-012",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\dfrac{18}{x}=\\dfrac{9}{4}$. Giá trị của x là:",
+  "lua_chon": [
+   "$x=-8$",
+   "$x=16$",
+   "$x=-16$",
+   "$x=8$"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-013",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu giá trị x thỏa mãn $\\dfrac{9}{x}=\\dfrac{x}{16}$.",
+  "lua_chon": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-014",
+  "loai": "trac_nghiem",
+  "de": "Cho bốn số $-2;5;x;y$ với $y\\ne 0$ và $-2x=5y$, một tỉ lệ thức đúng được thiết lập từ bốn số trên là:",
+  "lua_chon": [
+   "$\\dfrac{-2}{y}=\\dfrac{x}{5}$",
+   "$\\dfrac{-2}{x}=\\dfrac{5}{y}$",
+   "$\\dfrac{y}{5}=\\dfrac{-2}{x}$",
+   "$\\dfrac{5}{-2}=\\dfrac{x}{y}$"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-015",
+  "loai": "trac_nghiem",
+  "de": "Cho biết a và b là 2 đại lượng tỉ lệ thuận, cách viết nào sau đây đúng ?",
+  "lua_chon": [
+   "$\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}$",
+   "$\\dfrac{a_1}{b_2}=\\dfrac{b_1}{a_2}$",
+   "$\\dfrac{b_2}{a_2}=\\dfrac{a_1}{b_1}$",
+   "$\\dfrac{a_2}{a_1}=\\dfrac{b_1}{b_2}$"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-016",
+  "loai": "trac_nghiem",
+  "de": "Trong kì thi chọn học sinh giỏi người ta thấy rằng cứ 5 bạn thì có hai bạn gái còn lại là trai. Hỏi trong kì thi đó có bao nhiêu bạn gái, biết rằng có 270 bạn trai tham gia?",
+  "lua_chon": [
+   "150",
+   "300",
+   "180",
+   "160"
+  ]
+ },
+ {
+  "ma_cau": "ns23g-017",
+  "loai": "tu_luan",
+  "de": "Tìm a, b, c biết:\n$\\dfrac{2}{5}-\\left(a-\\dfrac{1}{4}\\right)=\\dfrac{9}{10}$"
+ },
+ {
+  "ma_cau": "ns23g-018",
+  "loai": "tu_luan",
+  "de": "Tìm a, b, c biết:\n$\\dfrac{a-3}{a-2}=\\dfrac{a+4}{a+6}$"
+ },
+ {
+  "ma_cau": "ns23g-019",
+  "loai": "tu_luan",
+  "de": "Tìm a, b, c biết:\n$a=\\dfrac{b}{6}=\\dfrac{c}{3}$ và $2a-3b+4c=48$"
+ },
+ {
+  "ma_cau": "ns23g-020",
+  "loai": "tu_luan",
+  "de": "Ba đội máy cày, cày ba cánh đồng cùng diện tích. Đội thứ nhất cày trong 6 ngày, đội thứ hai cày trong 3 ngày và đội thứ ba cày trong 5 ngày. Hỏi mỗi đội có bao nhiêu máy cày, biết rằng ba đội có tất cả 42 máy? (Năng suất các máy như nhau)."
+ },
+ {
+  "ma_cau": "gv23g-001",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{a}{b}=\\dfrac{c}{d}$ thì đẳng thức nào sau đây là đúng?",
+  "lua_chon": [
+   "$a.d=b.c$",
+   "$a.c=b.d$",
+   "$a.b=c.d$",
+   "$a=c$"
+  ]
+ },
+ {
+  "ma_cau": "gv23g-002",
+  "loai": "trac_nghiem",
+  "de": "Cho ba số $x,y,z$ thỏa mãn $\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}$. Trong các khẳng định sau, khẳng định nào là sai?",
+  "lua_chon": [
+   "$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}=\\dfrac{x+y+z}{3+2+5}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}=\\dfrac{x-y-z}{3-2-5}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}=\\dfrac{x-z}{5-3}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}=\\dfrac{z-y}{5-2}$"
+  ]
+ },
+ {
+  "ma_cau": "gv23g-003",
+  "loai": "trac_nghiem",
+  "de": "Trong các công thức sau, công thức nào cho biết đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ là 7 ?",
+  "lua_chon": [
+   "$y=7+x$",
+   "$x.y=7$.",
+   "$y=\\dfrac{7}{x}$",
+   "$y=7x$."
+  ]
+ },
+ {
+  "ma_cau": "gv23g-005",
+  "loai": "tu_luan",
+  "de": "Tìm số $x$ trong tỉ lệ thức sau: $\\dfrac{x}{1{,}2}=\\dfrac{-3}{4}$."
+ },
+ {
+  "ma_cau": "gv23g-006",
+  "loai": "tu_luan",
+  "de": "Tìm các số $a,b,c$ biết: $\\dfrac{a}{5}=\\dfrac{b}{3}=\\dfrac{c}{7}$ và $a-b+2c=48$."
+ },
+ {
+  "ma_cau": "gv23g-007",
+  "loai": "tu_luan",
+  "de": "Hai số $x$ và $y$ có tổng là 14. Tìm hai số ấy, biết $x$ và $y$ tỉ lệ nghịch với 3 và 4."
+ },
+ {
+  "ma_cau": "gv23g-008",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng “Tuần lễ học tập suốt đời”, ba lớp 7A, 7B, 7C của một trường Trung học cơ sở đóng góp vào tủ sách của thư viện trường được tất cả 180 quyển sách tham khảo. Hỏi mỗi lớp đã đóng góp được bao nhiêu quyển sách, biết rằng số sách đóng góp của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với 3; 4; 5."
+ },
+ {
+  "ma_cau": "vp23c-010",
+  "loai": "tu_luan",
+  "de": "Ba chi đội 7A, 7B, 7C tham gia làm kế hoạch nhỏ và thu tổng cộng được 120kg giấy vụn. Tính số ki-lô-gam giấy của mỗi chi đội, biết số giấy mỗi chi đội thu được lần lượt tỉ lệ với 7; 8; 9."
+ },
+ {
+  "ma_cau": "dt23c-002",
+  "loai": "trac_nghiem",
+  "de": "Trong các công thức sau, công thức nào phát biểu: Đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $2$?",
+  "lua_chon": [
+   "$y=x+2$.",
+   "$y=\\dfrac{2}{x}$.",
+   "$y=2x$.",
+   "$y=x^{2}$."
+  ]
+ },
+ {
+  "ma_cau": "dt23c-007",
+  "loai": "trac_nghiem",
+  "de": "Một hộp bút màu có các màu: màu xanh, màu vàng, màu đỏ, màu đen, màu hồng, màu cam. Hỏi nếu rút bất kỳ một cây bút màu thì có thể xảy ra mấy kết quả?",
+  "lua_chon": [
+   "3.",
+   "4.",
+   "5.",
+   "6."
+  ]
+ },
+ {
+  "ma_cau": "dt23c-012",
+  "loai": "tu_luan",
+  "de": "Trong đợt tham gia hội trại kỉ niệm ngày thành lập Đoàn do liên đội trường THCS Đa Tốn tổ chức, ba lớp 7A, 7B, 7C có tham gia làm gian hàng. Sau buổi bán hàng mỗi lớp đã lãi được một số tiền. Biết số tiền lãi của ba lớp 7A, 7B, 7C tỉ lệ với 4, 5 và 2 và số tiền lãi của lớp 7A nhiều hơn lớp 7C là 150 nghìn đồng. Hãy tính số tiền lãi mà ba lớp đã nhận được."
+ },
+ {
+  "ma_cau": "dt23c-016",
+  "loai": "trac_nghiem",
+  "de": "Nếu $y=\\dfrac{-3}{x}$ thì ta nói đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ là:",
+  "lua_chon": [
+   "$x$",
+   "$-3$",
+   "$3$",
+   "$-1$"
+  ]
+ },
+ {
+  "ma_cau": "dt23c-026",
+  "loai": "tu_luan",
+  "de": "Trong đợt tham gia hội trại kỉ niệm ngày thành lập Đoàn do liên đội trường THCS Đa Tốn tổ chức, ba lớp 7D, 7E, 7G có tham gia làm gian hàng. Sau buổi bán hàng mỗi lớp đã lãi được một số tiền. Biết số tiền lãi của ba lớp 7D, 7E, 7G tỉ lệ với 5, 4 và 3 và số tiền lãi của lớp 7D nhiều hơn lớp 7G là 100 nghìn đồng. Hãy tính số tiền lãi mà ba lớp đã nhận được."
+ },
+ {
+  "ma_cau": "ams23c-005",
+  "loai": "tu_luan",
+  "de": "Ba đội máy cày tổng cộng có 52 máy (với cùng năng suất) làm việc trên 3 cánh đồng có cùng diện tích. Đội thứ nhất hoàn thành công việc trong 2 ngày, đội thứ hai làm xong công việc trong 3 ngày, đội thứ ba hoàn thành công việc trong 4 ngày. Hỏi mỗi đội có bao nhiêu máy cày?"
+ },
+ {
+  "ma_cau": "ams23c-006",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng không tồn tại 3 số thực $a,b,c$ đôi một phân biệt thỏa mãn\n$\\dfrac{a}{a^{2}+9}=\\dfrac{b}{b^{2}+9}=\\dfrac{c}{c^{2}+9}$."
+ },
+ {
+  "ma_cau": "btl23c-010",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{x}{5}=\\dfrac{-3}{35}$"
+ },
+ {
+  "ma_cau": "ns23dc-001",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$ và $y$ là 2 đại lượng tỉ lệ thuận. Biết $x=3$ thì $y=-6$, nếu $y=4$ thì $x$ bằng",
+  "lua_chon": [
+   "$-2$.",
+   "$2$.",
+   "$-8$.",
+   "$8$."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-002",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$ và $y$ là 2 đại lượng tỉ lệ nghịch. Biết khi $x=0{,}4$ thì $y=15$. Khi $x=6$ thì $y$ bằng",
+  "lua_chon": [
+   "1.",
+   "0.",
+   "6.",
+   "$0{,}6$"
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-003",
+  "loai": "trac_nghiem",
+  "de": "Cho tỉ lệ thức $\\dfrac{3x-y}{x+y}=\\dfrac{3}{4}$. Giá trị của tỉ số $\\dfrac{x}{y}$ bằng",
+  "lua_chon": [
+   "$\\dfrac{3}{4}$.",
+   "$\\dfrac{2}{9}$.",
+   "$\\dfrac{-15}{4}$.",
+   "$\\dfrac{7}{9}$."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-004",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\dfrac{x}{-7}=\\dfrac{y}{4}=\\dfrac{z}{3}$ và $x+y-z=-12$. Số lớn nhất trong 3 số $x,y,z$ là",
+  "lua_chon": [
+   "$-14$.",
+   "14.",
+   "8.",
+   "$-6$."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-005",
+  "loai": "trac_nghiem",
+  "de": "Một người đi xe máy với vận tốc $40km/h$ trong $x$ giờ, sau đó tăng vận tốc thêm $5km/h$ trong $y$ giờ. Tổng quãng đường người đó đi được (tính theo $km$) là",
+  "lua_chon": [
+   "$40x+5y$.",
+   "$40(x+y)+45y$.",
+   "$40x+45(x+y)$.",
+   "$40x+45y$."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-042",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng nếu $2(x+y)=5(y+z)=3(z+x)$ thì $\\dfrac{x-y}{4}=\\dfrac{y-z}{5}$."
+ },
+ {
+  "ma_cau": "cva23dc-001",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết:\n$\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{5}$ và $x+y+z=30$;"
+ },
+ {
+  "ma_cau": "cva23dc-002",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết:\n$\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{5}$ và $x-2y+3z=38$;"
+ },
+ {
+  "ma_cau": "cva23dc-003",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết:\n$\\dfrac{x}{3}=\\dfrac{y}{4};\\ \\dfrac{y}{5}=\\dfrac{z}{6}$ và $x+z=78$."
+ },
+ {
+  "ma_cau": "cva23dc-004",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết:\n$\\dfrac{x}{5}=\\dfrac{y}{6}=\\dfrac{z}{7}$ và $x-y+z=36$"
+ },
+ {
+  "ma_cau": "cva23dc-005",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết:\n$\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{2}$ và $x^3-y^3+z^3=-29$"
+ },
+ {
+  "ma_cau": "cva23dc-006",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết:\n$\\dfrac{x}{5}=\\dfrac{y}{2}=\\dfrac{z}{-3}$ và $xyz=240$"
+ },
+ {
+  "ma_cau": "cva23dc-036",
+  "loai": "tu_luan",
+  "de": "Cho các số: $a,b,c,d,x,y,z$ khác 0 thỏa mãn điều kiện: $\\dfrac{bz-cy}{a}=\\dfrac{cx-az}{b}=\\dfrac{ay-bx}{c}$\nChứng minh rằng: $\\dfrac{a}{x}=\\dfrac{b}{y}=\\dfrac{c}{z}$"
+ },
+ {
+  "ma_cau": "cva23dc-037",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng: Nếu $a(y+z)=b(z+x)=c(x+y)$ trong đó $a,b,c\\neq 0$\nthì: $\\dfrac{y-z}{a(b-c)}=\\dfrac{z-x}{b(c-a)}=\\dfrac{x-y}{c(a-b)}$"
+ },
+ {
+  "ma_cau": "vp23dc-020",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong các tỉ lệ thức sau:\n$\\dfrac{x}{-6}=\\dfrac{-8}{15}$"
+ },
+ {
+  "ma_cau": "vp23dc-021",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong các tỉ lệ thức sau:\n$\\dfrac{-3}{x-2}=\\dfrac{4}{5}$"
+ },
+ {
+  "ma_cau": "vp23dc-022",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong các tỉ lệ thức sau:\n$\\dfrac{3x}{20}=\\dfrac{-3}{4}$"
+ },
+ {
+  "ma_cau": "vp23dc-023",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong các tỉ lệ thức sau:\n$\\dfrac{x-1}{x+5}=\\dfrac{6}{7}$"
+ },
+ {
+  "ma_cau": "vp23dc-026",
+  "loai": "tu_luan",
+  "de": "Số học sinh Giỏi, Khá, Trung bình của khối 7 lần lượt tỉ lệ thuận với 2; 3; 5. Tính số học sinh Giỏi, Khá, Trung bình của khối 7 biết tổng số học sinh Khá và Trung bình là 128 em."
+ },
+ {
+  "ma_cau": "vp23dc-027",
+  "loai": "tu_luan",
+  "de": "$\\Delta ABC$ có số đo các góc $A,B,C$ lần lượt tỉ lệ thuận với 1; 2; 3. Tìm số đo mỗi góc của $\\Delta ABC$."
+ },
+ {
+  "ma_cau": "vp23dc-028",
+  "loai": "tu_luan",
+  "de": "Tính độ dài các cạnh của $\\Delta ABC$ biết các cạnh tỉ lệ thuận với 4; 5; 6 và chu vi của $\\Delta ABC$ là $30cm$."
+ },
+ {
+  "ma_cau": "vp23dc-029",
+  "loai": "tu_luan",
+  "de": "Bốn đội máy cày có 36 máy làm việc trên 4 cánh đồng có diện tích bằng nhau, đội thứ nhất hoàn thành công việc trong 4 ngày, đội thứ hai trong 6 ngày, đội thứ 3 trong 10 ngày và đội thứ 4 trong 12 ngày. Hỏi mỗi đội có mấy máy cày?"
+ },
+ {
+  "ma_cau": "vp23dc-030",
+  "loai": "tu_luan",
+  "de": "Ba tổ sản xuất cùng làm một sản phẩm như nhau. Tổ một làm trong 3 giờ, tổ hai làm trong 4 giờ, tổ ba làm trong 6 giờ thì hoàn thành công việc. Hỏi mỗi tổ có bao nhiêu người? Biết tổ một nhiều hơn tổ ba là 10 người và năng suất lao động của mỗi người là như nhau."
+ },
+ {
+  "ma_cau": "vp23dc-031",
+  "loai": "tu_luan",
+  "de": "Ba lớp $7A;7B;7C$ đi lao động trồng cây. Biết số cây trồng được của 3 lớp $7A;7B;7C$ lần lượt tỉ lệ với 3; 4; 5 và tổng số cây của lớp $7A$ và $7C$ là 48 cây. Tính số cây trồng được của mỗi lớp?"
+ }
+]

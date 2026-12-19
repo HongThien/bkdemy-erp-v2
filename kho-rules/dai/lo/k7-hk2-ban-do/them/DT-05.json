@@ -1,0 +1,460 @@
+[
+ {
+  "ma_cau": "tc23dc-061",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau:\n$(x^2-4x+3):(x-3)$"
+ },
+ {
+  "ma_cau": "tc23dc-062",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau:\n$(x^2+5x-6):(x-1)$"
+ },
+ {
+  "ma_cau": "tc23dc-063",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau:\n$(x^2+4x-7):(x-2)$"
+ },
+ {
+  "ma_cau": "tc23dc-065",
+  "loai": "tu_luan",
+  "de": "Bài toán về biểu thức đại số:\n[Hình: hình thang cân, đáy trên $8x$, hai cạnh bên $4x+1$ và $4x+1$, đáy dưới $15x-6$]\nViết biểu thức A biểu thị chu vi của hình thang cân trong hình sau:",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tc23dc-066",
+  "loai": "tu_luan",
+  "de": "Bài toán về biểu thức đại số:\n[Hình: tam giác có hai cạnh $3t+8$ và $4t-7$, cạnh còn lại là dấu ?]\nCho tam giác có chu vi bằng $12t-3$. Tìm cạnh chưa biết của tam giác đó.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tc23dc-067",
+  "loai": "tu_luan",
+  "de": "Bài toán về biểu thức đại số:\n[Hình: hình vuông cạnh $2x$, bên trong có hình chữ nhật hai cạnh $x$ và $3$ được bỏ trắng, phần còn lại tô màu]\nCho hình vuông cạnh $2x$ và bên trong là hình chữ nhật có độ dài hai cạnh là $x$ và 3 như hình sau. Tìm đa thức B theo theo biến $x$ biểu thị diện tích của phần được tô màu.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tc23dc-068",
+  "loai": "tu_luan",
+  "de": "Bài toán về biểu thức đại số:\n[Hình: hình chữ nhật lớn hai cạnh $2x+4$ và $3x+2$, bên trong có hình chữ nhật nhỏ hai cạnh $x$ và $x+1$ không tô màu, phần còn lại tô màu]\nCho hai hình chữ nhật như hình sau. Tìm đa thức C theo biến $x$ biểu thị diện tích của phần được tô màu.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tc23dc-069",
+  "loai": "tu_luan",
+  "de": "Bài toán về biểu thức đại số:\nTính chiều dài của một hình chữ nhật có diện tích bằng $(4y^2+4y-3)cm^2$ và chiều rộng bằng $(2x-1)cm$."
+ },
+ {
+  "ma_cau": "tc23dc-070",
+  "loai": "tu_luan",
+  "de": "Bài toán về biểu thức đại số:\nCho hình chữ nhật có thể tích bằng $(3x^3+8x^2-45x-40)cm^3$, chiều dài bằng $(x+5)cm$ và chiều cao bằng $(x+1)cm$. Hãy tính chiều rộng của hình hộp chữ nhật đó."
+ },
+ {
+  "ma_cau": "tc23dc-071",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm.\n$P(x)=3x^2+2$"
+ },
+ {
+  "ma_cau": "tc23dc-072",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm.\n$Q(x)=2x^4+3x^2+5$"
+ },
+ {
+  "ma_cau": "tc23dc-073",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm.\n$K(y)=y^{2022}+y^{2024}+2024$"
+ },
+ {
+  "ma_cau": "tc23dc-075",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị của các đa thức sau:\n$B(x)=\\left(x^{2024}+7x^{2023}+1\\right)^{2024}$ biết x = -7."
+ },
+ {
+  "ma_cau": "tc23dc-076",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=ax^2+bx+c$ (a, b, c là các hệ số; x là biến).\na) Hãy tính A(-1), biết a - b = 12 – c.\nb) Tìm a, b, c, biết A(0) = 1; A(1) = 0.\nc) Biết 8a + 2c = 0. Chứng tỏ rằng: A(2). A(−2) ≤ 0"
+ },
+ {
+  "ma_cau": "tc23dc-077",
+  "loai": "tu_luan",
+  "de": "Xác định a để nghiệm của đa thức $f(x)=2x-4$ cũng là nghiệm của đa thức $g(x)=x^2-ax+2$"
+ },
+ {
+  "ma_cau": "tc23dc-078",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=ax^3+bx^2+cx+d$, trong đó a, b, c, d là hằng số và thỏa mãn: $b=3a+c$.\nChứng tỏ rằng: f(1) = f(-2)"
+ },
+ {
+  "ma_cau": "tc23dc-081",
+  "loai": "tu_luan",
+  "de": "Tìm hệ số a của đa thức $M(x)=ax^2+5x-3$, biết rằng đa thức này có một nghiệm là $\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "tc23dc-082",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của đa thức $B(x)$ tại $x=2$, biết $3B(x)+B(-1)=6x-22$."
+ },
+ {
+  "ma_cau": "pda23dg-006",
+  "loai": "tu_luan",
+  "de": "Tìm x; y; z thỏa mãn:\n$5x=7y$ và $y-x=18$"
+ },
+ {
+  "ma_cau": "pda23dg-012",
+  "loai": "tu_luan",
+  "de": "Một ô tô chạy từ A đến B với vận tốc 72 km/h thì mất 5 giờ. Hỏi ô tô đó chạy từ A đến B với vận tốc 60 km/h thì mất bao nhiêu thời gian?"
+ },
+ {
+  "ma_cau": "pda23dg-013",
+  "loai": "tu_luan",
+  "de": "Với số tiền mua 75m vải loại một có thể mua được bao nhiêu mét vải loại hai? Biết rằng giá tiền vải loại hai bằng 75% giá tiền vải loại một."
+ },
+ {
+  "ma_cau": "pda23dg-018",
+  "loai": "tu_luan",
+  "de": "Bác Trung bán được 120 bộ quần áo trẻ em gồm 3 loại. Loại I giá 150 nghìn đồng một bộ, loại II giá 120 nghìn đồng một bộ, loại III giá 100 nghìn đồng một bộ. Hỏi bác Trung bán mỗi loại bao nhiêu bộ quần áo trẻ em, biết số tiền bác Trung bán được mỗi loại là như nhau."
+ },
+ {
+  "ma_cau": "pda23dg-019",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức đại số sau:\n$A=2x-3y+4z^2$ tại $x=|-2|;y=-1,z=-1$"
+ },
+ {
+  "ma_cau": "pda23dg-020",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức đại số sau:\n$B=5xy-10+3y$ tại $x=2,y=-3$"
+ },
+ {
+  "ma_cau": "pda23dg-021",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức đại số sau:\n$C=\\dfrac{1}{16}x^4+3x^2-\\dfrac{5}{4}x+5$ tại $x=4$."
+ },
+ {
+  "ma_cau": "pda23dg-022",
+  "loai": "tu_luan",
+  "de": "Trong các biểu thức sau, biểu thức nào là đơn thức một biến? Với mỗi đơn thức một biến hãy xác định biến, tìm bậc và hệ số:\na) $-2+2x^2y$  b) $\\dfrac{1}{3}$  c) $3x^5$  d) $-\\dfrac{1}{4}x^3$  e) $-7x$  g) $-\\dfrac{1}{3}x^3y^2$"
+ },
+ {
+  "ma_cau": "pda23dg-023",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $M=2x^3-3x^2+1-x^3+5x^2-2$.\na) Thu gọn M.\nb) Tìm bậc của M.\nc) Tính giá trị của M tại $x=2$."
+ },
+ {
+  "ma_cau": "pda23dg-024",
+  "loai": "tu_luan",
+  "de": "Thu gọn và sắp xếp các hạng tử của đa thức theo lũy thừa giảm dần của biến:\n$P(x)=3x^4-3x^2+12-3x^4+x^3-2x+3x-15$"
+ },
+ {
+  "ma_cau": "pda23dg-025",
+  "loai": "tu_luan",
+  "de": "Thu gọn và sắp xếp các hạng tử của đa thức theo lũy thừa giảm dần của biến:\n$Q(x)=x^6-\\dfrac{1}{2}x^2+3x^3-x^5+2+\\dfrac{3}{2}x^2-2x^3-x^6+x^5$"
+ },
+ {
+  "ma_cau": "pda23dg-026",
+  "loai": "tu_luan",
+  "de": "Thu gọn và sắp xếp các hạng tử của đa thức theo lũy thừa tăng dần của biến:\n$P(x)=2x^5-3x^4+2x+5-x-2x^5+4x^4-x$"
+ },
+ {
+  "ma_cau": "pda23dg-027",
+  "loai": "tu_luan",
+  "de": "Thu gọn và sắp xếp các hạng tử của đa thức theo lũy thừa tăng dần của biến:\n$Q(x)=-x^3-5x^4-2x+3x^2+2+5x^4-12x-3-x^2$"
+ },
+ {
+  "ma_cau": "pda23dg-028",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=3x^5-x^2-x-1-3x^5-2x^2+3x+9$.\na) Thu gọn và sắp xếp các hạng tử của $P(x)$ theo lũy thừa giảm dần của biến.\nb) Chỉ ra các hệ số khác 0 của $P(x)$."
+ },
+ {
+  "ma_cau": "pda23dg-030",
+  "loai": "tu_luan",
+  "de": "Cho a, b, c là ba số dương, thỏa mãn điều kiện: $\\dfrac{a+b-c}{c}=\\dfrac{b+c-a}{a}=\\dfrac{c+a-b}{b}$.\nHãy tính giá trị của biểu thức $B=\\left(1+\\dfrac{b}{a}\\right)\\left(1+\\dfrac{a}{c}\\right)\\left(1+\\dfrac{c}{b}\\right)$."
+ },
+ {
+  "ma_cau": "yh23dg-004",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $3x^2-1$ tại $x=-\\dfrac{1}{3}$ là:",
+  "lua_chon": [
+   "$-\\dfrac{4}{3}$",
+   "$-\\dfrac{1}{3}$",
+   "$-\\dfrac{2}{3}$",
+   "$-\\dfrac{1}{2}$"
+  ]
+ },
+ {
+  "ma_cau": "yh23dg-005",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $x+2x^2y-y^2$ tại $x=-1;y=-1$ là:",
+  "lua_chon": [
+   "$-\\dfrac{4}{3}$",
+   "$-\\dfrac{1}{3}$",
+   "$-\\dfrac{2}{3}$",
+   "$-\\dfrac{1}{2}$"
+  ]
+ },
+ {
+  "ma_cau": "yh23dg-006",
+  "loai": "trac_nghiem",
+  "de": "Hệ số của đơn thức $-6x^2y^3$ là:",
+  "lua_chon": [
+   "−6",
+   "5",
+   "3",
+   "6"
+  ]
+ },
+ {
+  "ma_cau": "yh23dg-007",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây biểu thị chu vi hình chữ nhật có chiều dài 5(cm) và chiều rộng x (cm)",
+  "lua_chon": [
+   "$5x$",
+   "$5+x$",
+   "$(5+x).2$",
+   "$(5+x):2$"
+  ]
+ },
+ {
+  "ma_cau": "yh23dg-008",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây là đa thức một biến?",
+  "lua_chon": [
+   "$x^2+\\dfrac{x^3}{4}+x$",
+   "$xyz+x^2y+3x$",
+   "$x^3+3z$",
+   "$3xy^2+xy$"
+  ]
+ },
+ {
+  "ma_cau": "yh23dg-009",
+  "loai": "trac_nghiem",
+  "de": "Đa thức một biến $A(x)=100x-5+2x^3$ có bậc là:",
+  "lua_chon": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "ma_cau": "yh23dg-010",
+  "loai": "trac_nghiem",
+  "de": "Đa thức một biến $B(x)=-7$ có bậc là:",
+  "lua_chon": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "ma_cau": "yh23dg-011",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây có bậc 3 ?",
+  "lua_chon": [
+   "$x^2+2x+1$",
+   "$x^3+2x^2+x$",
+   "$x^3+x^4$",
+   "$x^3-x^4$"
+  ]
+ },
+ {
+  "ma_cau": "yh23dg-014",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị của $x,y$ biết\n$4x=5y$ và $x^2-y^2=2{,}25$"
+ },
+ {
+  "ma_cau": "yh23dg-019",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị của $x,y,z$ biết\n$2x=3y=5z$ và $xy=1{,}5$"
+ },
+ {
+  "ma_cau": "yh23dg-020",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị của $x,y,z$ biết\n$3x=4y;3y=5z$ và $xz=45$"
+ },
+ {
+  "ma_cau": "yh23dg-022",
+  "loai": "tu_luan",
+  "de": "Biết rằng 17 lít dầu hỏa nặng 13,6kg. Hỏi 12kg dầu hỏa có chứa được hết vào chiếc can 16 lít không?"
+ },
+ {
+  "ma_cau": "yh23dg-027",
+  "loai": "tu_luan",
+  "de": "Hai ô tô đi từ tỉnh A đến tỉnh B. Xe thứ nhất đi hết 2 giờ, xe thứ hai đi hết 1 giờ 45 phút. Tính vận tốc trung bình của mỗi xe và quãng đường AB. Biết rằng trong một giờ cả hai xe đã đi được 150 km."
+ },
+ {
+  "ma_cau": "yh23dg-030",
+  "loai": "tu_luan",
+  "de": "Tính rồi tìm hệ số, bậc của các đơn thức nhận được\n$\\left(-\\dfrac{1}{8}x^2\\right).12x^5$"
+ },
+ {
+  "ma_cau": "yh23dg-031",
+  "loai": "tu_luan",
+  "de": "Tính rồi tìm hệ số, bậc của các đơn thức nhận được\n$\\dfrac{2}{3}x^2.(-3x)^2$"
+ },
+ {
+  "ma_cau": "yh23dg-032",
+  "loai": "tu_luan",
+  "de": "Tính rồi tìm hệ số, bậc của các đơn thức nhận được\n$-x^4.\\dfrac{x}{6}.\\left(-\\dfrac{3}{4}x^2\\right)$"
+ },
+ {
+  "ma_cau": "yh23dg-033",
+  "loai": "tu_luan",
+  "de": "Tính rồi tìm hệ số, bậc của các đơn thức nhận được\n$\\left(1\\dfrac{1}{2}x^3\\right)^3.4x^2$"
+ },
+ {
+  "ma_cau": "yh23dg-034",
+  "loai": "tu_luan",
+  "de": "Tính rồi tìm hệ số, bậc của các đơn thức nhận được\n$(-0{,}25x).(8x^2).\\left(-\\dfrac{1}{2}x\\right)$"
+ },
+ {
+  "ma_cau": "yh23dg-035",
+  "loai": "tu_luan",
+  "de": "Tính rồi tìm hệ số, bậc của các đơn thức nhận được\n$(-0{,}5x^2)^3.(-x^3)^4.\\left(-3\\dfrac{1}{3}x\\right)$"
+ },
+ {
+  "ma_cau": "yh23dg-036",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức:\n$A(x)=3x^4-x^2+5-x+2x^2+\\dfrac{1}{3}x^3+x^4-2$ ; $B(x)=-2x^2+5x^5-x^4+4+3x^2+2x^4+x^3-5x^5$\n$C(x)=6x^4+7x^3-2x+\\dfrac{1}{2}x+3-5x^3-0{,}5x$ ; $D(x)=2x^3-(5+2x^4-x^2)+3x^3-2x^2-x^4+1$\na) Thu gọn và sắp xếp các đa thức trên theo lũy thừa giảm của biến.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của từng đa thức"
+ },
+ {
+  "ma_cau": "yh23dg-037",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=-2x^2-3+5x+3x^2-7x$\na) Thu gọn và sắp xếp đa thức theo lũy thừa giảm của biến.\nb) Tính $A(-2)$; $A\\left(\\dfrac{2}{3}\\right)$\nc) Chứng minh x = 1,5 không phải là nghiệm của đa thức A(x)\nd) Chứng minh x = − 1 là nghiệm của đa thức A(x)"
+ },
+ {
+  "ma_cau": "yh23dg-039",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$B(x)=-3x+\\dfrac{3}{4}$"
+ },
+ {
+  "ma_cau": "yh23dg-040",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$C(x)=3x^2-\\dfrac{4}{27}$"
+ },
+ {
+  "ma_cau": "yh23dg-041",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$D(x)=4x-3x^2$"
+ },
+ {
+  "ma_cau": "yh23dg-042",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$E(x)=2x^3+6x$"
+ },
+ {
+  "ma_cau": "yh23dg-043",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$F(x)=x^2-5x+4$"
+ },
+ {
+  "ma_cau": "yh23dg-049",
+  "loai": "tu_luan",
+  "de": "Cho các số $a,b,c\\neq 0$ và thỏa mãn $\\dfrac{ab}{a+b}=\\dfrac{bc}{b+c}=\\dfrac{ca}{c+a}$.\nTính giá trị biểu thức $Q=\\dfrac{(a^2+b^2+c^2)(a+b+c)}{a^3+b^3+c^3}$."
+ },
+ {
+  "ma_cau": "yh23dg-050",
+  "loai": "tu_luan",
+  "de": "Cho $x,y,z$ là các số dương thoả mãn $\\dfrac{2y+z-x}{x}=\\dfrac{2z-y+x}{y}=\\dfrac{2x+y-z}{z}$.\nTính giá trị biểu thức $P=\\dfrac{(3x-2y)(3y-2z)(3z-2x)}{(3x-z)(3y-x)(3z-y)}$."
+ },
+ {
+  "ma_cau": "yh23dg-051",
+  "loai": "tu_luan",
+  "de": "Cho $x+y+1=0$. Tính giá trị của biểu thức:\n$N=x^2(x+y)-y^2(x+y)+x^2-y^2+2(x+y)+3$."
+ },
+ {
+  "ma_cau": "tc23dg-042",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $M(t)=t+\\dfrac{1}{3}t^4$\na) Tìm bậc và hệ số của $M(t)$.\nb) Tính giá trị của $M(t)$ khi $t=4$."
+ },
+ {
+  "ma_cau": "tc23dg-043",
+  "loai": "tu_luan",
+  "de": "Thu gọn và sắp xếp mỗi đa thức sau đây theo lũy thừa giảm của biến rồi tìm bậc, hệ số cao nhất, hệ số tự do của mỗi đa thức đó\n$A(x)=-4x^3+1-3x+3x^3-x^2-3$"
+ },
+ {
+  "ma_cau": "tc23dg-044",
+  "loai": "tu_luan",
+  "de": "Thu gọn và sắp xếp mỗi đa thức sau đây theo lũy thừa giảm của biến rồi tìm bậc, hệ số cao nhất, hệ số tự do của mỗi đa thức đó\n$B(x)=-2+6x^5-x^3-6x^5+2x+3$"
+ },
+ {
+  "ma_cau": "tc23dg-051",
+  "loai": "tu_luan",
+  "de": "Cho các số a, b, c, d thỏa mãn $a+b+c\\neq 0$ và $\\dfrac{a+b-c}{c}=\\dfrac{a+c-b}{b}=\\dfrac{b+c-a}{a}$.\nTính giá trị biểu thức: $M=\\dfrac{(a+b)(b+c)(c+a)}{abc}$."
+ },
+ {
+  "ma_cau": "dtd23dg-003",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $x$ thỏa mãn $(x+1):15=8:10$ là:",
+  "lua_chon": [
+   "$x=10$.",
+   "$x=11$.",
+   "$x=12$.",
+   "$x=13$."
+  ]
+ },
+ {
+  "ma_cau": "dtd23dg-004",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $x$ thỏa mãn $0{,}2:x=x:1{,}8$ là:",
+  "lua_chon": [
+   "$x=6$.",
+   "$x=0{,}6$.",
+   "$x=\\pm 0{,}6$.",
+   "$x=\\pm 6$."
+  ]
+ },
+ {
+  "ma_cau": "dtd23dg-007",
+  "loai": "trac_nghiem",
+  "de": "Tìm hai số a, b biết: 5a = 7b và b − a = −12.",
+  "lua_chon": [
+   "$a=7;b=-5$.",
+   "$a=42;b=30$.",
+   "$a=14;b=2$.",
+   "$a=20;b=8$."
+  ]
+ },
+ {
+  "ma_cau": "dtd23dg-008",
+  "loai": "trac_nghiem",
+  "de": "Nếu $x:y=4:5$ và $2y-x=12$ thì giá trị của biểu thức $M=xy$ bằng:",
+  "lua_chon": [
+   "80.",
+   "120.",
+   "90.",
+   "100."
+  ]
+ },
+ {
+  "ma_cau": "dtd23dg-013",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{x}{2}=\\dfrac{y}{3}$ và $2x+y=21$ thì biểu thức $M=y^2-x^2$ có giá trị:",
+  "lua_chon": [
+   "$M=-45$.",
+   "$M=45$.",
+   "$M=-117$.",
+   "$M=78$."
+  ]
+ },
+ {
+  "ma_cau": "dtd23dg-018",
+  "loai": "trac_nghiem",
+  "de": "Biết cứ xay 100kg thóc thì thu được 60kg gạo. Hỏi muốn thu được 3 tạ gạo thì cần xay bao nhiêu kg thóc?",
+  "lua_chon": [
+   "$300kg$.",
+   "$400kg$.",
+   "$500kg$.",
+   "$600kg$."
+  ]
+ },
+ {
+  "ma_cau": "dtd23dg-032",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{-4}=\\dfrac{y}{-7}=\\dfrac{z}{3}$. Tính giá trị biểu thức $A=\\dfrac{-2x+y+5z}{2x-3y-6z}$ ($x,y,z\\neq 0$ và $2x-3y-6z\\neq 0$)"
+ },
+ {
+  "ma_cau": "dtd23dg-047",
+  "loai": "tu_luan",
+  "de": "Cho 3 số dương a, b, c với $0\\le a\\le b\\le c\\le 1$. Chứng minh rằng: $\\dfrac{a}{bc+1}+\\dfrac{b}{ac+1}+\\dfrac{c}{ab+1}\\le 2$"
+ }
+]

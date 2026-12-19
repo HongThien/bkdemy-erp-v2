@@ -29,6 +29,16 @@ for (const [ma, [tr, nam, ki]] of Object.entries(CHEP)) {
   if (!fs.existsSync(O + `chep/${ma}.json`)) { thieu.push(ma); continue }
   doc(O + `chep/${ma}.json`).forEach((x, i) => { const k = String(i + 1).padStart(3, '0'), sua = ma === 'tl24' && SUA[k]; ra.push({ id: `${ma}-${k}`, tl: ma, loai_tl: 'DC', ki, nam, truong: tr + ', Hà Nội', so: x.so, loai: x.loai, de: sua ? 'Thực hiện phép tính: $' + sua + '$' : x.de, lua_chon: x.lua_chon, co_hinh: x.co_hinh, hk1: x.hk1, nghi: x.nghi }) })
 }
-for (const x of trich) ra.push({ id: x.id, tl: 'tm23-' + x.truong + x.ki, loai_tl: x.ki, ki: x.ki, nam: 2023, truong: (/Phòng|Amsterdam/.test(x.truong) ? '' : 'THCS ') + x.truong + ', Hà Nội', loai: x.loai, de: x.de, lua_chon: x.lua_chon, co_hinh: x.co_hinh, trich: true })
+// 31 tài liệu 2023–2024 người tải 19/12: có bản chép đủ thì thôi dùng phần trích trên trang
+const VE = doc(O + 'tai-ve-2023.json'), coBan = new Set()
+for (const v of VE) {
+  if (!fs.existsSync(O + `chep/${v.ma}.json`)) { thieu.push(v.ma); continue }
+  coBan.add(v.ma)
+  doc(O + `chep/${v.ma}.json`).forEach((x, i) => ra.push({ id: `${v.ma}-${String(i + 1).padStart(3, '0')}`, tl: v.ma, loai_tl: v.loai, ki: v.ki, nam: 2023, truong: v.truong + ', Hà Nội', so: x.so, loai: x.loai, de: x.de, lua_chon: x.lua_chon, co_hinh: x.co_hinh, hk1: x.hk1, nghi: x.nghi }))
+}
+const truongVe = (t) => VE.find((v) => v.truong.replace(/^TH&THCS |^THCS /, '').replace('Bỉnh', 'Bình') === t.truong && v.ki === t.ki && v.loai === t.ki)?.ma ?? (/Amsterdam/.test(t.truong) ? 'ams23c' : null)
+for (const x of trich) if (!coBan.has(truongVe(x))) ra.push({ id: x.id, tl: 'tm23-' + x.truong + x.ki, loai_tl: x.ki, ki: x.ki, nam: 2023, truong: (/Phòng|Amsterdam/.test(x.truong) ? '' : 'THCS ') + x.truong + ', Hà Nội', loai: x.loai, de: x.de, lua_chon: x.lua_chon, co_hinh: x.co_hinh, trich: true })
+// bỏ số điểm và lời chia lớp đứng đầu câu, không phải đề toán
+for (const x of ra) x.de = x.de?.replace(/^\(?\d+([.,]\d+)?\s*(?:điểm|đ)\)?[.:]*\s*/i, '').replace(/^Lớp 7A0 làm câu 5b[^\n]*?[ab]\)\s*/, '')
 fs.writeFileSync(O + 'cau-tho.json', JSON.stringify(ra, null, 1))
 console.log(`${ra.length} lượt câu · ${new Set(ra.map((x) => x.tl)).size} tài liệu${thieu.length ? ' · CHƯA CÓ: ' + thieu.join(' ') : ''}`)

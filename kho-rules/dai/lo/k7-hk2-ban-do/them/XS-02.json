@@ -1,0 +1,549 @@
+[
+ {
+  "ma_cau": "pd23c-019",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn ở Hình 6 biểu diễn khối lượng tham gia phương tiện giao thông (tính theo tỉ số phần trăm).\nTrong năm 2021, Việt Nam có khối lượng phương tiện tham gia xe đạp nhiều hơn xe máy là bao nhiêu phần trăm?\n[Hình: biểu đồ hình quạt tròn: Xe đạp 45%; Đi bộ 30%; Xe máy 15%; Ô tô 10%]",
+  "lua_chon": [
+   "$45\\%$.",
+   "$20\\%$.",
+   "$30\\%$.",
+   "$40\\%$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "pd23c-020",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 7 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn loại hoa quả được khách hàng ưa thích nhất trong bốn loại quả: Cam, Quýt, Bưởi, Táo một cửa hàng tại Hà Nội.\n[Hình: biểu đồ hình quạt tròn: Cam 7%; Quýt 35,5%; Bưởi 20%; Táo 17,5%]\nHỏi có bao nhiêu phần trăm khách hàng ưa thích quả Cam nhất?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "pd23c-021",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc 1 lần. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số chẵn\".\nNêu những kết quả thuận lợi cho biến cố. Tính xác suất của biến cố trên."
+ },
+ {
+  "ma_cau": "pd23c-023",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào biểu đồ sau đây (Hình 1) em hãy cho biết sản lượng khai thác thủy sản của nước ta vào năm 2010 là bao nhiêu nghìn tấn?\n[Hình: biểu đồ cột \"Sản lượng khai thác thủy sản giai đoạn 2000 – 2016\" (nghìn tấn): 2000: 1660,9; 2005: 1987,9; 2010: 2414,4; 2016: 3226,1]",
+  "lua_chon": [
+   "$1660{,}9$.",
+   "$1987{,}9$.",
+   "$2414{,}4$.",
+   "$3226{,}1$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "pd23c-024",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng trong Hình 2 biểu diễn doanh thu trong 12 tháng của của hàng $A$. Nhận xét nào sau đây là đúng?\n[Hình: biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A (triệu đồng)\": tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85]",
+  "lua_chon": [
+   "Doanh thu tháng 1 cao hơn doanh thu tháng 3.",
+   "Doanh thu tháng 4 cao hơn doanh thu tháng 11",
+   "Doanh thu tháng 10 là thấp nhất.",
+   "Doanh thu tháng 12 là cao nhất."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "pd23c-025",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 6 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; 5; 6. Rút ngẫu nhiên một thẻ trong hộp số khả năng xảy ra là bao nhiêu?",
+  "lua_chon": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "ma_cau": "pd23c-028",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc 1 lần. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số nguyên tố\".\nNêu những kết quả thuận lợi cho biến cố. Tính xác suất của biến cố trên."
+ },
+ {
+  "ma_cau": "nl23c-001",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 10 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,...,10, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố “Số xuất hiện trên thẻ rút ra là số 9”.",
+  "lua_chon": [
+   "0.",
+   "$\\dfrac{9}{10}$.",
+   "$\\dfrac{1}{10}$.",
+   "$\\dfrac{10}{9}$."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-002",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần, kết quả có thể xảy ra đối với mặt xuất hiện là mặt 1 chấm, 2 chấm, 3 chấm, 4 chấm, 5 chấm, 6 chấm. Xét biến cố “Mặt xuất hiện của xúc xắc có số chấm lớn hơn 2” thì số kết quả thuận lợi của biến cố này là:",
+  "lua_chon": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "ma_cau": "nl23c-008",
+  "loai": "trac_nghiem",
+  "de": "Tổ 2 của lớp 7B có 6 học sinh nam và 6 học sinh nữ. Chọn ra ngẫu nhiên một bạn học sinh trong tổ 2 của lớp 7B. Xác suất của biến cố “Chọn được một học sinh nữ” là:",
+  "lua_chon": [
+   "6.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{3}$.",
+   "1."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-013",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 10 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,...,10, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố “Số xuất hiện trên thẻ rút ra là số 7”.",
+  "lua_chon": [
+   "0.",
+   "$\\dfrac{1}{10}$.",
+   "$\\dfrac{7}{10}$.",
+   "$\\dfrac{10}{7}$."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-014",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần, kết quả có thể xảy ra đối với mặt xuất hiện là mặt 1 chấm, 2 chấm, 3 chấm, 4 chấm, 5 chấm, 6 chấm. Xét biến cố “Mặt xuất hiện của xúc xắc có số chấm nhỏ hơn 4” thì số kết quả thuận lợi của biến cố này là:",
+  "lua_chon": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "ma_cau": "nl23c-020",
+  "loai": "trac_nghiem",
+  "de": "Tổ 1 của lớp 7A có 9 học sinh nam và 3 học sinh nữ. Chọn ra ngẫu nhiên một bạn học sinh trong tổ 1 của lớp 7A. Xác suất của biến cố “Chọn được một học sinh nữ” là:",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{4}$.",
+   "1."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-028",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,...,20, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố “Số xuất hiện trên thẻ rút ra là số 20”.",
+  "lua_chon": [
+   "1.",
+   "$\\dfrac{1}{20}$.",
+   "$\\dfrac{19}{20}$.",
+   "$\\dfrac{20}{19}$."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-032",
+  "loai": "trac_nghiem",
+  "de": "Tổ 1 của lớp 7A có 4 học sinh nam và 8 học sinh nữ. Chọn ra ngẫu nhiên một bạn học sinh trong tổ 1 lớp 7A. Xác suất của biến cố “Chọn được một học sinh nam” là:",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{4}$.",
+   "1."
+  ]
+ },
+ {
+  "ma_cau": "hbt23c-005",
+  "loai": "trac_nghiem",
+  "de": "Biến cố “Khi gieo đồng xu thì được mặt ngửa” là:",
+  "lua_chon": [
+   "Biến cố không thể",
+   "Biến cố chắc chắn",
+   "Biến cố ngẫu nhiên",
+   "Các đáp án trên đều đúng"
+  ]
+ },
+ {
+  "ma_cau": "hbt23c-010",
+  "loai": "tu_luan",
+  "de": "Một hộp có 10 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ 1 đến 10. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Liệt kê các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút. Có bao nhiêu kết quả có thể xảy ra.\nb) Tính xác suất của biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn”."
+ },
+ {
+  "ma_cau": "bv23c-001",
+  "loai": "trac_nghiem",
+  "de": "Năm 2020, Việt Nam xuất khẩu (ước đạt) 6,15 triệu tấn gạo, thu được 3,07 tỉ đô la Mỹ. Biểu đồ hình quạt tròn ở hình vẽ biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong tổng số gạo xuất khẩu (tính theo tỉ số phần trăm). Khối lượng gạo trắng xuất khẩu chiếm bao nhiêu phần trăm?\n[Hình: biểu đồ hình quạt tròn: Gạo trắng 45,2%; Gạo thơm 26,8%; Gạo khác 19%; Gạo nếp 9%]",
+  "lua_chon": [
+   "$9\\%$",
+   "$19\\%$",
+   "$26{,}8\\%$",
+   "$45{,}2\\%$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "bv23c-002",
+  "loai": "trac_nghiem",
+  "de": "Rút ngẫu nhiên một thẻ từ hộp đựng 10 thẻ được đánh số từ 1 đến 10. Xác suất của biến cố “Số trên tấm thẻ được rút ra là số nguyên tố” là",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{2}{5}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{5}$"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-003",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên một xúc xắc cân đối và đồng chất một lần. Xác suất của biến cố “Mặt xuất hiện là mặt 5 chấm” bằng bao nhiêu?",
+  "lua_chon": [
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{5}{6}$",
+   "$\\dfrac{1}{5}$",
+   "$1$"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-012",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn 20. Tìm số phần tử của tập hợp $M$ gồm các kết quả có thể xảy ra đối với số tự nhiên được viết ra. Sau đó, hãy tính xác suất của mỗi biến cố sau.\na) “Số tự nhiên được viết ra là số chia hết cho 3”\nb) “Số tự nhiên được viết ra là số có tổng các chữ số bằng 7”"
+ },
+ {
+  "ma_cau": "cd23c-001",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên con xúc xắc đồng chất, cân đối một lần. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho 2\". Xác suất của biến cố này là:",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{5}$."
+  ]
+ },
+ {
+  "ma_cau": "cd23c-002",
+  "loai": "trac_nghiem",
+  "de": "Viết ngẫu nhiên một số tự nhiên nhỏ hơn 20. Xét biến cố \"Số được viết ra là số nguyên tố\". Có bao nhiêu kết quả thuận lợi cho biến cố đó?",
+  "lua_chon": [
+   "6.",
+   "7.",
+   "8.",
+   "9."
+  ]
+ },
+ {
+  "ma_cau": "dt23c-008",
+  "loai": "trac_nghiem",
+  "de": "Trong các biến cố sau, biến cố nào là biến cố chắc chắn?",
+  "lua_chon": [
+   "“Trong điều kiện thường, nước đun đến $100^{0}$C sẽ sôi”",
+   "“Tháng hai dương lịch năm sau có 31 ngày”",
+   "“Khi gieo hai con xúc xắc thì tổng số chấm xuất hiện trên hai con xúc xắc là 8”",
+   "“Ngày 19/5/2023 tại thị xã Hoàng Mai sẽ có mưa”."
+  ]
+ },
+ {
+  "ma_cau": "ams23c-004",
+  "loai": "tu_luan",
+  "de": "Nhà bạn Nam dùng mật khẩu để mở cửa nhà. Do đãng trí nên Nam đi học về và quên mật khẩu, chỉ nhớ mật khẩu là số có 3 chữ số và các chữ số này đều là số lẻ. Tính xác suất Nam bấm 1 lần mở được cửa."
+ },
+ {
+  "ma_cau": "btl23c-001",
+  "loai": "trac_nghiem",
+  "de": "Cho các dãy dữ liệu:\n(1) Tên của mỗi bạn học sinh trong lớp 7A.\n(2) Số lượng học sinh lớp 7A đạt điểm 10 môn Toán trong kì thi giữa học kì II.\n(3) Cân nặng của mỗi bạn học sinh lớp 7A.\n(4) Số lượng nhóm nhạc yêu thích của mỗi bạn học sinh trong lớp 7A.\nTrong các dãy dữ liệu trên, dãy dữ liệu không phải là số là:",
+  "lua_chon": [
+   "(1)",
+   "(2)",
+   "(3)",
+   "(4)."
+  ]
+ },
+ {
+  "ma_cau": "btl23c-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ dưới đây cho biết tỉ lệ các loại gạo của Việt Nam được xuất khẩu năm 2020. Loại gạo được xuất khẩu nhiều nhất là:\n[Hình: biểu đồ hình quạt tròn \"Biểu đồ xuất khẩu gạo của Việt Nam năm 2020\": Gạo trắng 45%; Gạo nếp 27%; Gạo khác 19%; Gạo thơm 9%]",
+  "lua_chon": [
+   "Gạo thơm",
+   "Gạo nếp",
+   "Gạo trắng",
+   "Gạo khác"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "btl23c-003",
+  "loai": "trac_nghiem",
+  "de": "Một chiếc bình thủy tinh đựng 1 ngôi sao giấy màu tím, 1 ngôi sao giấy màu xanh, 1 ngôi sao giấy màu vàng, 1 ngôi sao giấy màu đỏ. Các ngôi sao có kích thước và khối lượng như nhau. Lấy ngẫu nhiên 1 ngôi sao từ trong bình. Cho biến cố A: “Lấy được 1 ngôi sao màu tím”. Xác suất của biến cố A là:",
+  "lua_chon": [
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{5}$",
+   "$1$."
+  ]
+ },
+ {
+  "ma_cau": "btl23c-009",
+  "loai": "trac_nghiem",
+  "de": "Trong các biến cố sau, biến cố ngẫu nhiên là:",
+  "lua_chon": [
+   "“Trong điều kiện thường, nước đun đến $100^{0}$C sẽ sôi”.",
+   "“Tháng hai dương lịch năm sau có 31 ngày”.",
+   "“Khi gieo hai con xúc xắc thì tổng số chấm xuất hiện trên hai con xúc xắc là 6”.",
+   "“Mặt trời mọc ở phía tây”."
+  ]
+ },
+ {
+  "ma_cau": "btl23c-012",
+  "loai": "tu_luan",
+  "de": "Một chiếc hộp có 10 chiếc thẻ cùng loại, mỗi thẻ được ghi các số $1;2;3;\\ldots;10$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Tìm số phần tử của tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố $A$: “Số xuất hiện trên thẻ được rút ra nhỏ hơn 5”. Tính xác suất của biến cố $A$."
+ },
+ {
+  "ma_cau": "th23c-001",
+  "loai": "trac_nghiem",
+  "de": "Điểm kiểm tra môn toán của học sinh trong tổ 1 và tổ 2 của lớp 7A được liệt kê ở bảng sau:\n| 8 | 9 | 7 | 10 | 5 | 7 | 8 | 7 | 9 | 8 |\n|---|---|---|---|---|---|---|---|---|---|\n| 6 | 7 | 9 | 6 | 4 | 10 | 7 | 9 | 7 | 8 |\nSố học sinh của hai tổ đó là:",
+  "lua_chon": [
+   "20 học sinh ;",
+   "15 học sinh;",
+   "10 học sinh;",
+   "4 học sinh."
+  ]
+ },
+ {
+  "ma_cau": "th23c-002",
+  "loai": "trac_nghiem",
+  "de": "Từ các số $1;\\ 2;\\ 4;\\ 6;\\ 8;\\ 9$ ta lấy ngẫu nhiên một số. Xác suất để lấy được một số chẵn là:",
+  "lua_chon": [
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{2}{3}$"
+  ]
+ },
+ {
+  "ma_cau": "th23c-007",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn tổng sản phẩm quốc nội (GDP) của nước ta trong giai đoạn từ năm 2014 đến năm 2019.\n[Hình: biểu đồ đoạn thẳng, trục ngang là năm, trục dọc là GDP (tỉ đô la): 2014: 186.2; 2015: 193.2; 2016: 205.2; 2017: 223.8; 2018: 245.2; 2019: 261]\na) GDP năm 2016 là bao nhiêu?\nb) So với năm 2014, GDP năm 2019 đã tăng bao nhiêu tỉ đô la.\nc) GDP năm 2017 đã tăng bao nhiêu phần trăm so với năm 2015.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "th23c-008",
+  "loai": "tu_luan",
+  "de": "Một hộp có 100 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ 1 đến 100, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố\na) $A$: “Số xuất hiện trên thẻ được rút ra là số có một chữ số”.\nb) $B$: “Số xuất hiện trên thẻ được rút ra là số tròn chục”.\nc) $C$: “Số xuất hiện trên thẻ được rút ra là số có tổng các chữ số bằng 10”."
+ },
+ {
+  "ma_cau": "pt23dc-009",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau:\n“Mặt xuất hiện của xúc xắc có số chấm là ước của 5”"
+ },
+ {
+  "ma_cau": "pt23dc-010",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau:\n“Mặt xuất hiện của xúc xắc có số chấm là số chẵn không chia hết cho 4”"
+ },
+ {
+  "ma_cau": "pt23dc-011",
+  "loai": "tu_luan",
+  "de": "Một hộp có 50 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,…,49, 50; hai thẻ khác nhau ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố sau:\n“Số xuất hiện trên thẻ được rút ra là số lớn hơn 24”"
+ },
+ {
+  "ma_cau": "pt23dc-012",
+  "loai": "tu_luan",
+  "de": "Một hộp có 50 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,…,49, 50; hai thẻ khác nhau ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố sau:\n“Số xuất hiện trên thẻ được rút ra là số có chứa chữ số 3”"
+ },
+ {
+  "ma_cau": "pt23dc-013",
+  "loai": "tu_luan",
+  "de": "Một hộp có 50 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,…,49, 50; hai thẻ khác nhau ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố sau:\n“Số xuất hiện trên thẻ được rút ra là số khi chia cho 11 dư 2 và chia cho 5 dư 3”"
+ },
+ {
+  "ma_cau": "pt23dc-014",
+  "loai": "tu_luan",
+  "de": "Một hộp có 30 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 2,…, 29, 30. Hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp A gồm các kết quả có thể xay ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố “Số Xuất hiện trên thẻ được rút ra là số nguyên có hai chữ số”. Nêu những kết quả thuận lợi cho biến cố đó.\nc) Xét biến cố “Số xuất hiện trên thẻ được rút ra là số khi chia cho 2 và cho 7 đều có số dư là 1”. Nêu những kết quả thuận lợi cho biến cố đó."
+ },
+ {
+  "ma_cau": "pt23dc-015",
+  "loai": "tu_luan",
+  "de": "Gieo xúc xắc ngẫu nhiên một lần\na) Viết tập hợp A gồm các kết quả có thể xảy ra đối với mặt xuất hiện của xúc xắc.\nb) Tính xác suất của biến cố “Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho 2”\nc) Tính xác suất của biến cố “Mặt xuất hiện của xúc xắc có số chấm là ước của 6”\nd) Tính xác suất của biến cố “Mặt xuất hiện của xúc xắc có số chấm không lớn hơn 5”"
+ },
+ {
+  "ma_cau": "pt23dc-016",
+  "loai": "tu_luan",
+  "de": "Một túi đựng sáu tấm thẻ ghi các số 5; 7; 10; 11; 12; 13. Rút ngẫu nhiên một tấm thẻ trong túi. Tính xác suất để:\nRút được tấm thẻ ghi số chia hết cho 5."
+ },
+ {
+  "ma_cau": "pt23dc-017",
+  "loai": "tu_luan",
+  "de": "Một túi đựng sáu tấm thẻ ghi các số 5; 7; 10; 11; 12; 13. Rút ngẫu nhiên một tấm thẻ trong túi. Tính xác suất để:\nRút được tấm thẻ ghi số lớn hơn 4."
+ },
+ {
+  "ma_cau": "ns23dc-013",
+  "loai": "trac_nghiem",
+  "de": "Một thùng kín đựng 7 quả bóng màu đỏ, 12 quả bóng màu xanh, 18 quả bóng màu vàng, 15 quả bóng màu trắng có cùng kích thước. Nam lấy ngẫu nhiên một quả bóng trong thùng. Hỏi khả năng Nam lấy được quả bóng màu gì lớn nhất?",
+  "lua_chon": [
+   "Đỏ.",
+   "Xanh.",
+   "Vàng.",
+   "Trắng."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-014",
+  "loai": "trac_nghiem",
+  "de": "Có hai chiếc hộp, mỗi hộp đựng 6 tấm thẻ ghi các số $1;2;3;4;5;6$. Rút ngẫu nhiên một tấm thẻ từ mỗi hộp. Biến cố “Chênh lệch giữa hai số ghi trên hai tấm thẻ bằng 6” là",
+  "lua_chon": [
+   "Biến cố ngẫu nhiên.",
+   "Biến cố chắc chắn.",
+   "Biến cố không thể.",
+   "Biến cố có thể."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-015",
+  "loai": "trac_nghiem",
+  "de": "Một túi đựng các tấm thẻ được ghi các số $0;4;8;12;16;20$. Rút ngẫu nhiên một tấm thẻ trong túi. Hỏi trong các biến cố dưới đây, biến cố nào là biến cố chắc chắn?\nBiến cố A: “Rút được thẻ ghi số là số chia hết cho 4”\nBiến cố B: “Rút được thẻ ghi số là số nguyên dương”\nBiến cố C: “Rút được thẻ ghi số nhỏ hơn 30”.",
+  "lua_chon": [
+   "B.",
+   "A.",
+   "A và B.",
+   "A và C."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-016",
+  "loai": "trac_nghiem",
+  "de": "Đáp án đúng nhất khi nói về giá trị của xác suất $P$ của một biến cố?",
+  "lua_chon": [
+   "$0<P<1$.",
+   "$0<P\\le 1$.",
+   "$0\\le P\\le 1$.",
+   "$0\\le P<1$."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-017",
+  "loai": "trac_nghiem",
+  "de": "Xác suất của biến cố “Tháng 5 dương lịch có 31 ngày” bằng",
+  "lua_chon": [
+   "0%.",
+   "50%.",
+   "100%.",
+   "8,33%."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-018",
+  "loai": "trac_nghiem",
+  "de": "Gieo một con xúc xắc cân đối. Xác suất của biến cố “Số chấm xuất hiện là số chẵn” là",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{6}$.",
+   "0."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-019",
+  "loai": "trac_nghiem",
+  "de": "Tổ I lớp 7A có 5 học sinh nữ và 5 học sinh nam. Chọn ngẫu nhiên một học sinh trong tổ I lớp 7A. Xác suất của biến cố “Học sinh được chọn là học sinh nữ” là",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{5}$.",
+   "$\\dfrac{1}{10}$.",
+   "$\\dfrac{1}{25}$."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-020",
+  "loai": "trac_nghiem",
+  "de": "Một chuyến xe khách có 28 hành khách nam và 31 hành khách nữ. Đến một bến xe, có một số hành khách nữ xuống xe. Chọn ngẫu nhiên một hành khách trong các hành khách còn lại trên xe. Biết rằng, xác suất để chọn được hành khách nữ là $\\dfrac{1}{2}$. Hỏi có bao nhiêu hành khách nữ đã xuống xe?",
+  "lua_chon": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-040",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=ax^2+bx+c$ $(a\\neq 0)$ và $|f(x)|\\le 1$ với mọi $x$ thỏa mãn $|x|\\le 1$. Chứng minh rằng: $|a|\\le 2$."
+ },
+ {
+  "ma_cau": "cva23dc-029",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên một con xúc xắc cân đối một lần. Tính xác suất của mỗi biến cố sau:\na) A: “Mặt xuất hiện của xúc xắc có số chấm là số lẻ”\nb) B: “Mặt xuất hiện của xúc xắc có số chấm là ước của 4”\nc) C: “Mặt xuất hiện của xúc xắc có số chấm chia hết cho 3”"
+ },
+ {
+  "ma_cau": "cva23dc-030",
+  "loai": "tu_luan",
+  "de": "Một hộp có 24 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1,2,3,…,24 hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\na) “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5”\nb) “Số xuất hiện trên thẻ có tổng các chữ số bằng 3”\nc) “Số xuất hiện trên thẻ là số có hai chữ số”"
+ },
+ {
+  "ma_cau": "cva23dc-031",
+  "loai": "tu_luan",
+  "de": "Một hộp kín đựng 20 quả bóng cùng kích cỡ, khối lượng bao gồm 10 quả bóng màu xanh và 10 quả bóng màu vàng. Chọn ngẫu nhiên một quả bóng từ hộp. Tìm xác suất của các biến cố:\nA: “Chọn được quả bóng màu vàng hoặc màu xanh”\nB: “Chọn được quả bóng màu xanh”\nC: “Chọn được quả bóng màu vàng”"
+ },
+ {
+  "ma_cau": "tc23dc-019",
+  "loai": "trac_nghiem",
+  "de": "Lớp 7A có 35 học sinh gồm 16 bạn nam và 17 bạn nữ, chọn ngẫu nhiên một bạn nam và một bạn nữ để làm lớp trưởng và lớp phó học tập, trong các biến cố sau đây biến cố nào là biến cố chắc chắn?",
+  "lua_chon": [
+   "“Bạn nam làm lớp trưởng và bạn nữ làm lớp phó”.",
+   "“Bạn nam làm lớp phó và bạn nữ làm lớp trưởng”.",
+   "“Bạn nam hoặc bạn nữ sẽ làm lớp trưởng”.",
+   "“Không có bạn nam nào làm lớp trưởng cả”."
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-021",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần, xác suất của biến cố “Mặt xuất hiện của xúc xắc có số chấm là bội của 3” là:",
+  "lua_chon": [
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{2}{3}$."
+  ]
+ },
+ {
+  "ma_cau": "vh23dg-001",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột sau biểu diễn số lượt khách du lịch (ước đạt) đến Ninh Bình trong các năm 2016, 2017, 2018.\n[Hình: biểu đồ cột, trục đứng \"Số lượt khách du lịch (triệu lượt)\", trục ngang năm: 2016 cột 6,44; 2017 cột 7,06; 2018 cột 7,3]\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Lập bảng số liệu thống kê lượt khách du lịch đến Ninh Bình theo mẫu sau:\n| Năm | 2016 | 2017 | 2018 |\n|---|---|---|---|\n| Số lượt khách | ? | ? | ? |\nc) Tính số lượt khách du lịch chênh lệch giữa các năm. Năm nào có nhiều lượt khách du lịch nhất? Năm nào có ít khách du lịch nhất?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "vh23dg-002",
+  "loai": "tu_luan",
+  "de": "Để bố trí đội ngũ nhân viên, phục vụ, số sản phẩm quản lí của một nhà hàng đã tiến hành đếm số khách đến cửa hàng đó vào một số thời điểm trong ngày và được biểu diễn bằng biểu đồ đoạn thẳng sau:\n[Hình: biểu đồ đoạn thẳng, trục đứng \"Số lượt khách\", trục ngang \"Thời điểm (h)\": 9 giờ 40; 11 giờ 50; 13 giờ 20; 15 giờ 35; 17 giờ 45]\na) Lập bảng thống kê số lượt khách hàng đến nhà hàng theo mẫu sau:\n| Thời điểm (h) | 9 | 11 | 13 | 15 | 17 |\n|---|---|---|---|---|---|\n| Số lượt khách | ? | ? | ? | ? | ? |\nb) Trong các thời điểm này, thời điểm nào có nhiều khách hàng nhất? Thời điểm nào có ít khách hàng nhất?\nc) Tính tổng số lượt khách trong cả 5 thời điểm của cửa hàng?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "vh23dg-003",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng ở hình vẽ sau biểu diễn số đôi giày cửa hàng Thành Phát đã bán trong một tuần.\n[Hình: biểu đồ đoạn thẳng \"Số đôi giày cửa hàng Thành Phát đã bán trong một tuần\", trục ngang Thứ: 2 là 100; 3 là 130; 4 là 120; 5 là 150; 6 là 150; 7 là 250; Chủ nhật là 300]\na) Lập bảng số liệu thống kê số đôi giày cửa hàng Thành Phát đã bán trong một tuần theo mẫu sau:\n| Thứ | 2 | 3 | 4 | 5 | 6 | 7 | Chủ nhật |\n|---|---|---|---|---|---|---|---|\n| Số đôi giày | ? | ? | ? | ? | ? | ? | ? |\nb) Tính tổng số đôi giày cửa hàng Thành Phát đã bán trong một tuần?\nc) Tính tỉ số phần trăm số đôi giày cửa hàng Thành Phát đã bán trong ngày chủ nhật so với số đôi giày cửa hàng đã bán trong một tuần?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "vh23dg-004",
+  "loai": "tu_luan",
+  "de": "Số truyện đóng góp được trong một tuần lễ của các bạn học sinh lớp 7A về thư viện trường cho trong bảng thống kê sau:\n| Ngày | Số truyện đóng góp được |\n|---|---|\n| Thứ Hai | 50 |\n| Thứ Ba | 45 |\n| Thứ Tư | 19 |\n| Thứ Năm | 17 |\n| Thứ Sáu | 13 |\n| Thứ Bảy | 8 |\na) Vẽ biểu đồ đoạn thẳng biểu diễn dữ liệu trong bảng thống kê trên.\nb) Cho biết xu hướng tăng, giảm về số sách góp được trong tuần.\nc) Ngày nào trong tuần các bạn học sinh đóng góp được nhiều truyện nhất?\nd) Số truyện đóng góp được vào ngày thứ Năm và thứ Sáu chiếm bao nhiêu phần trăm tổng số truyện đã quyên góp được trong tuần?"
+ },
+ {
+  "ma_cau": "vh23dg-005",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở Hình 24 biểu diễn kim ngạch xuất nhập khẩu của Việt Nam với Indonesia trong các năm 2016, 2017, 2018, 2019, 2020.\n[Hình: biểu đồ cột kép (triệu đô la Mỹ), nhập khẩu / xuất khẩu: 2016: 2 990,6 / 2 617,9; 2017: 3 660,4 / 2 862,6; 2018: 4 936,8 / 3 533,7; 2019: 5 720,3 / 3 369,2; 2020: 5 381,8 / 2 826,1]\na) Lập bảng số liệu thống kê kim ngạch xuất nhập khẩu của Việt Nam với Indonesia theo mẫu sau:\n| Năm | 2016 | 2017 | 2018 | 2019 | 2020 |\n|---|---|---|---|---|---|\n| Kim ngạch nhập khẩu (triệu đô la Mỹ) | ? | ? | ? | ? | ? |\n| Kim ngạch xuất khẩu (triệu đô la Mỹ) | ? | ? | ? | ? | ? |\nb) Trong năm 2020, kim ngạch nhập khẩu của Việt Nam từ Indonesia gấp bao nhiêu lần kim ngạch xuất khẩu của Việt Nam sang Indonesia (làm tròn kết quả đến hàng đơn vị)?\nc) Hãy cho biết tổng kim ngạch xuất khẩu của Việt Nam sang Indonesia trong giai đoạn từ năm 2016 đến năm 2020 bằng bao nhiêu phần trăm tổng kim ngạch nhập khẩu của Việt Nam từ Indonesia trong giai đoạn từ năm 2016 đến năm 2020 (làm tròn kết quả đến hàng đơn vị)?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "vh23dg-006",
+  "loai": "tu_luan",
+  "de": "Khối lượng các loại quả siêu thị T nhập về bán được thể hiện bằng biểu đồ sau:\n[Hình: biểu đồ hình quạt tròn: Xoài 17,5%; Nhãn 20%; Vải thiều 27,5%; Các loại cây ăn quả khác (phần còn lại)]\na) Tính tỉ số phần trăm khối lượng các loại quả khác mà siêu thị T nhập về bán.\nb) Biết siêu thị T nhập về 44kg vải thiều. Hỏi siêu thị T nhập bao nhiêu ki-lô-gam xoài, bao nhiêu ki-lô-gam nhãn?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "vh23dg-011",
+  "loai": "tu_luan",
+  "de": "Một hộp có 20 chiếc thẻ, mỗi thẻ được ghi một trong các số 1, 2, 3, ..., 20; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Tìm số phần tử của tập hợp A gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra?\nb) Tính xác suất của biến cố “Số xuất hiện trên thẻ được rút ra chia hết cho 3”?"
+ },
+ {
+  "ma_cau": "vh23dg-012",
+  "loai": "tu_luan",
+  "de": "Một hộp có 100 chiếc thẻ cùng loại, mỗi thẻ được ghi một số trong các số 1,2,3,...,99,100 (hai thẻ khác nhau ghi hai số khác nhau). Rút ngẫu nhiên một thẻ trong hộp. Tìm số phần tử của tập hợp C gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra. Sau đó, hãy tính xác suất của mỗi biến cố sau:\na) “Số xuất hiện trên thẻ được rút ra là số chia hết cho 3”.\nb) “Số xuất hiện trên thẻ được rút ra là số khi chia cho 2 và 5 đều dư 1”.\nc) “Số xuất hiện trên thẻ được rút ra là số có tổng các chữ số bằng 6”."
+ }
+]

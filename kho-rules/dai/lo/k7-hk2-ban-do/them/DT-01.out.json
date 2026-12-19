@@ -1,0 +1,505 @@
+[
+ {
+  "ma_cau": "gv23g-004",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "tỉ lệ nghịch vận tốc–thời gian, tích bằng nhau"
+ },
+ {
+  "ma_cau": "gv23g-009",
+  "dang": "NDB03748",
+  "chac": "vua",
+  "ly_do": "tử hiệu tích chéo; (c) C#10 chưa chốt"
+ },
+ {
+  "ma_cau": "dp23c-002",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn biểu thức không là đa thức một biến"
+ },
+ {
+  "ma_cau": "dp23c-003",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "cho sẵn số để thử nghiệm"
+ },
+ {
+  "ma_cau": "dp23c-004",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức diện tích"
+ },
+ {
+  "ma_cau": "dp23c-007",
+  "dang": "NDB03995",
+  "chac": "cao",
+  "ly_do": "ý chính c cộng hai đa thức",
+  "y": [
+   "NDB03989",
+   "NDB03985",
+   "NDB03995"
+  ]
+ },
+ {
+  "ma_cau": "dp23c-008",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tính giá trị biểu thức phân thức hai biến theo điều kiện a−b=7, cách giải: viết 7=a−b vào mẫu, rút gọn từng phân thức"
+ },
+ {
+  "ma_cau": "pd23c-015",
+  "dang": "NDB03978",
+  "chac": "vua",
+  "ly_do": "(e) biểu thức số không chữ, gần 03978"
+ },
+ {
+  "ma_cau": "pd23c-016",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "dịch lời thành biểu thức"
+ },
+ {
+  "ma_cau": "pd23c-017",
+  "dang": "NDB03977",
+  "chac": "cao",
+  "ly_do": "nhận biết biểu thức số"
+ },
+ {
+  "ma_cau": "pd23c-018",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn không là đa thức một biến"
+ },
+ {
+  "ma_cau": "pd23c-022",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "ý chính b: tổng và hiệu hai đa thức",
+  "y": [
+   "NDB03986",
+   "NDB03996",
+   "NDB03990"
+  ]
+ },
+ {
+  "ma_cau": "pd23c-026",
+  "dang": "NDB03978",
+  "chac": "vua",
+  "ly_do": "(e) biểu thức số không chữ, gần 03978"
+ },
+ {
+  "ma_cau": "pd23c-027",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "dịch lời thành biểu thức"
+ },
+ {
+  "ma_cau": "pd23c-029",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "ý chính b: tổng và hiệu hai đa thức",
+  "y": [
+   "NDB03986",
+   "NDB03996",
+   "NDB03990"
+  ]
+ },
+ {
+  "ma_cau": "nl23c-003",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức quãng đường"
+ },
+ {
+  "ma_cau": "nl23c-004",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số tự do"
+ },
+ {
+  "ma_cau": "nl23c-005",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn không là đa thức một biến"
+ },
+ {
+  "ma_cau": "nl23c-006",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "cho sẵn các số để thử nghiệm"
+ },
+ {
+  "ma_cau": "nl23c-007",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc"
+ },
+ {
+  "ma_cau": "nl23c-009",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức hai biến"
+ },
+ {
+  "ma_cau": "nl23c-010",
+  "dang": "NDB03985",
+  "chac": "cao",
+  "ly_do": "thu gọn và sắp xếp"
+ },
+ {
+  "ma_cau": "nl23c-011",
+  "dang": "NDB03992",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: cộng–trừ và tìm nghiệm; M=x²−9",
+  "y": [
+   "NDB03995",
+   "NDB03996",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "nl23c-012",
+  "dang": "NDB04014",
+  "chac": "cao",
+  "ly_do": "quan hệ hệ số, chứng minh tích ≤ 0"
+ },
+ {
+  "ma_cau": "nl23c-015",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức quãng đường"
+ },
+ {
+  "ma_cau": "nl23c-016",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số tự do"
+ },
+ {
+  "ma_cau": "nl23c-017",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn không là đa thức một biến"
+ },
+ {
+  "ma_cau": "nl23c-018",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "cho sẵn các số để thử nghiệm"
+ },
+ {
+  "ma_cau": "nl23c-019",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc, hạng tử bậc cao triệt tiêu"
+ },
+ {
+  "ma_cau": "nl23c-021",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức hai biến"
+ },
+ {
+  "ma_cau": "nl23c-022",
+  "dang": "NDB03985",
+  "chac": "cao",
+  "ly_do": "thu gọn và sắp xếp (đề ghi Q rồi gọi P, lỗi chữ)"
+ },
+ {
+  "ma_cau": "nl23c-023",
+  "dang": "NDB03992",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: cộng–trừ và tìm nghiệm; A=x²−4",
+  "y": [
+   "NDB03995",
+   "NDB03996",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "nl23c-024",
+  "dang": "NDB04014",
+  "chac": "cao",
+  "ly_do": "quan hệ hệ số, chứng minh tích ≤ 0"
+ },
+ {
+  "ma_cau": "nl23c-026",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức số tiền"
+ },
+ {
+  "ma_cau": "nl23c-027",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc"
+ },
+ {
+  "ma_cau": "nl23c-029",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn không là đa thức một biến"
+ },
+ {
+  "ma_cau": "nl23c-030",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "cho sẵn các số để thử nghiệm"
+ },
+ {
+  "ma_cau": "nl23c-031",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số cao nhất"
+ },
+ {
+  "ma_cau": "nl23c-033",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức hai biến"
+ },
+ {
+  "ma_cau": "nl23c-034",
+  "dang": "NDB03985",
+  "chac": "cao",
+  "ly_do": "thu gọn và sắp xếp (đề ghi B rồi gọi P, lỗi chữ)"
+ },
+ {
+  "ma_cau": "nl23c-035",
+  "dang": "NDB03992",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: cộng–trừ và tìm nghiệm; M=x²−6",
+  "y": [
+   "NDB03995",
+   "NDB03996",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "hbt23c-001",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số cao nhất"
+ },
+ {
+  "ma_cau": "hbt23c-002",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức chu vi"
+ },
+ {
+  "ma_cau": "hbt23c-003",
+  "dang": "NDB03985",
+  "chac": "cao",
+  "ly_do": "kết quả thu gọn"
+ },
+ {
+  "ma_cau": "hbt23c-004",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "cho x=4 thử vào bốn đa thức"
+ },
+ {
+  "ma_cau": "hbt23c-006",
+  "dang": "NDB03992",
+  "chac": "cao",
+  "ly_do": "ý chính c: A+B=x³−27, x³=k",
+  "y": [
+   "NDB03985",
+   "NDB03989",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "hbt23c-007",
+  "dang": "NDB04002",
+  "chac": "cao",
+  "ly_do": "nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "hbt23c-008",
+  "dang": "NDB04001",
+  "chac": "cao",
+  "ly_do": "chứng minh không phụ thuộc biến"
+ },
+ {
+  "ma_cau": "hbt23c-009",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "hbt23c-011",
+  "dang": "NDB04013",
+  "chac": "cao",
+  "ly_do": "hệ số quy luật, thay x=9"
+ },
+ {
+  "ma_cau": "ns23dc-007",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức"
+ },
+ {
+  "ma_cau": "vp23c-002",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức diện tích"
+ },
+ {
+  "ma_cau": "vp23c-003",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số tự do"
+ },
+ {
+  "ma_cau": "vp23c-004",
+  "dang": "NDB03990",
+  "chac": "vua",
+  "ly_do": "(a) suy luận nghiệm từ P(1)=0, không có số để thử"
+ },
+ {
+  "ma_cau": "vp23c-005",
+  "dang": "NDB03989",
+  "chac": "cao",
+  "ly_do": "chỉ còn ý phụ, ý sau cùng là P(−1)",
+  "y": [
+   "NDB03985",
+   "NDB03988",
+   "NDB03989"
+  ]
+ },
+ {
+  "ma_cau": "vp23c-006",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "tổng và hiệu hai đa thức",
+  "y": [
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "vp23c-007",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "vp23c-008",
+  "dang": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ },
+ {
+  "ma_cau": "vp23c-011",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tính giá trị hàm từ hệ thức f(x)−2f(1/x)=x−1, cách giải: thay x bằng 1/x lập hệ hai ẩn f(x), f(1/x)"
+ },
+ {
+  "ma_cau": "bv23c-004",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "dịch lời thành biểu thức"
+ },
+ {
+  "ma_cau": "bv23c-005",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn không là đa thức một biến"
+ },
+ {
+  "ma_cau": "bv23c-006",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số cao nhất"
+ },
+ {
+  "ma_cau": "bv23c-007",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc"
+ },
+ {
+  "ma_cau": "bv23c-008",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "x³+x đặt nhân tử chung"
+ },
+ {
+  "ma_cau": "bv23c-009",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức hai biến"
+ },
+ {
+  "ma_cau": "bv23c-010",
+  "dang": "NDB03989",
+  "chac": "cao",
+  "ly_do": "tính Q(1), Q(−3)",
+  "y": [
+   "NDB03989"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-011",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "tổng và hiệu hai đa thức",
+  "y": [
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-013",
+  "dang": "NDB04010",
+  "chac": "cao",
+  "ly_do": "P nhận 1 và −1 làm nghiệm"
+ },
+ {
+  "ma_cau": "cd23c-003",
+  "dang": "NDB04007",
+  "chac": "vua",
+  "ly_do": "(c) nhân a×(a−3) nên 04007; một ý, dễ lẫn 03978"
+ },
+ {
+  "ma_cau": "cd23c-004",
+  "dang": "NDB03989",
+  "chac": "cao",
+  "ly_do": "ý chính còn lại là P(−2)",
+  "y": [
+   "NDB03985",
+   "NDB03988",
+   "NDB03989"
+  ]
+ },
+ {
+  "ma_cau": "cd23c-005",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "tổng và hiệu hai đa thức",
+  "y": [
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "cd23c-006",
+  "dang": "NDB03991",
+  "chac": "cao",
+  "ly_do": "nghiệm bậc nhất"
+ },
+ {
+  "ma_cau": "cd23c-007",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đa thức đã là tích"
+ },
+ {
+  "ma_cau": "dt23c-003",
+  "dang": "NDB03986",
+  "chac": "cao",
+  "ly_do": "sắp xếp giảm dần"
+ }
+]

@@ -1,0 +1,316 @@
+[
+ {
+  "so": "Đề 1 - Câu 1",
+  "trang": 5,
+  "loai": "trac_nghiem",
+  "de": "Dựa vào biểu đồ sau đây (Hình 1) em hãy cho biết tổng doanh thu của ngành công nghiệp ICT ở Việt Nam năm 2019 đạt bao nhiêu triệu USD?\n[Hình: biểu đồ cột \"Tổng doanh thu của ngành công nghiệp ICT ở Việt Nam\", trục dọc triệu USD: 2016: 3,038; 2017: 3,779; 2018: 4,447; 2019: 4,932; 2020: 5,439]",
+  "lua_chon": [
+   "$3{,}038$.",
+   "$3{,}779$.",
+   "$4{,}447$.",
+   "$4{,}932$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "so": "Đề 1 - Câu 2",
+  "trang": 5,
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng trong Hình 2 biểu diễn doanh thu trong 12 tháng của của hàng $A$. Nhận xét nào sau đây là sai?\n[Hình: biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A (triệu đồng)\": tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85]",
+  "lua_chon": [
+   "Doanh thu tháng 1 thấp hơn doanh thu tháng 3.",
+   "Doanh thu tháng 4 cao hơn doanh thu tháng 8.",
+   "Doanh thu tháng 5 là thấp nhất.",
+   "Doanh thu tháng 12 là cao nhất."
+  ],
+  "co_hinh": true
+ },
+ {
+  "so": "Đề 1 - Câu 3",
+  "trang": 5,
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 4 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, 4. Rút ngẫu nhiên một thẻ trong hộp số khả năng xảy ra là bao nhiêu?",
+  "lua_chon": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ },
+ {
+  "so": "Đề 1 - Câu 4",
+  "trang": 5,
+  "loai": "trac_nghiem",
+  "de": "Một hình chữ nhật có chiều dài là $6$cm, chiều rộng là $4$cm. Biểu thức nào sau đây dùng để biểu thị chu vi hình chữ nhật đó?",
+  "lua_chon": [
+   "$6.4$(cm).",
+   "$2.(6-4)$(cm).",
+   "$6+4$(cm).",
+   "$2.(6+4)$(cm)."
+  ]
+ },
+ {
+  "so": "Đề 1 - Câu 7",
+  "trang": 6,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị tổng của $x$ và $y$?",
+  "lua_chon": [
+   "$x+y$.",
+   "$x-y$.",
+   "$x.y$.",
+   "$x-2y$."
+  ]
+ },
+ {
+  "so": "Đề 1 - Câu 9",
+  "trang": 6,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là biểu thức số?",
+  "lua_chon": [
+   "$20-4:2$.",
+   "$x^{3}$.",
+   "$2+y$.",
+   "$3(2a+b)$."
+  ]
+ },
+ {
+  "so": "Đề 1 - Câu 10",
+  "trang": 6,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là đa thức một biến?",
+  "lua_chon": [
+   "$2x+\\dfrac{1}{x}$.",
+   "$3x+y$.",
+   "$x^{2}+9$.",
+   "$\\dfrac{2}{x^{2}}+x+1$"
+  ]
+ },
+ {
+  "so": "Đề 1 - Câu 12",
+  "trang": 6,
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn ở Hình 6 biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong tổng số gạo xuất khẩu (tính theo tỉ số phần trăm).\nTrong năm 2020, Việt Nam xuất khẩu khối lượng gạo trắng nhiều hơn khối lượng gạo thơm là bao nhiêu phần trăm?\n[Hình: biểu đồ hình quạt tròn: Gạo khác 19%; Gạo nếp 9%; Gạo thơm 26,8%; Gạo trắng 45,2%]",
+  "lua_chon": [
+   "$18{,}4\\%$.",
+   "$26{,}2\\%$.",
+   "$26{,}8\\%$.",
+   "$45{,}2\\%$."
+  ],
+  "co_hinh": true,
+  "nghi": "Ảnh biểu đồ mờ, số liệu Gạo nếp 9% đọc chưa chắc 100%."
+ },
+ {
+  "so": "Đề 1 - Tự luận Câu 1",
+  "trang": 7,
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 7 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn môn thể thao ưa thích nhất trong bốn môn: bóng đá, cầu lông, bóng rổ, bóng chuyền của 180 học sinh khối 7 ở một trường Trung học cơ sở.\n[Hình: biểu đồ hình quạt tròn: Bóng chuyền 20%; Bóng rổ 25%; Cầu lông 15%; Bóng đá (không ghi số)]\nHỏi có bao nhiêu phần trăm học sinh ưa thích tham gia môn bóng đá?",
+  "co_hinh": true
+ },
+ {
+  "so": "Đề 1 - Tự luận Câu 2",
+  "trang": 7,
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc 1 lần. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số lẻ\".\nNêu những kết quả thuận lợi cho biến cố. Tính xác suất của biến cố trên."
+ },
+ {
+  "so": "Đề 1 - Tự luận Câu 3",
+  "trang": 7,
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=x-3+2x^{2}$ và $Q(x)=-2x^{2}-5+3x$.\na. Sắp xếp các đa thức theo luỹ thừa giảm dần của biến, xác định bậc của đa thức, hạng tử tự do, hạng tử cao nhất.\nb. Tính $P(x)+Q(x)$ và $Q(x)-P(x)$.\nc. Chứng minh $x=2$ là nghiệm của đa thức $P(x)+Q(x)$"
+ },
+ {
+  "so": "Đề 2 - Câu 1",
+  "trang": 11,
+  "loai": "trac_nghiem",
+  "de": "Dựa vào biểu đồ sau đây (Hình 1) em hãy cho biết sản lượng lương thực của Liên Bang Nga năm 2001 giai đoạn 1995-2005 ?\n[Hình: biểu đồ cột \"Sản lượng lương thực của Liên Bang Nga giai đoạn 1995 - 2005\" (triệu tấn): 1995: 62,0; [?]: 48,9; [?]: 53,8; 2000: 64,3; 2001: 83,6; 2002: 92,0; 2005: 78,2]",
+  "lua_chon": [
+   "$62{,}0$.",
+   "$83{,}6$.",
+   "$78{,}2$.",
+   "$64{,}3$."
+  ],
+  "co_hinh": true,
+  "nghi": "Nhãn năm của hai cột thứ 2 và 3 và các số 48,9; 53,8 đọc chưa rõ."
+ },
+ {
+  "so": "Đề 2 - Câu 2",
+  "trang": 11,
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng trong Hình 2 biểu diễn tốc độ tăng GDP của Nhật Bản giai đoạn 1990-2005. Nhận xét nào sau đây là sai?\n[Hình: biểu đồ đoạn thẳng \"Tốc độ tăng GDP của Nhật Bản giai đoạn 1990 - 2005\" (%): 1990: 5,1; 1995: 1,5; 1997: 1,9; 1999: [?]0,3; 2001: [?]0,4; 2003: 2,7; 2005: 2,5]",
+  "lua_chon": [
+   "Tốc độ giảm trong khoảng thời gian $1990-1995$.",
+   "Tốc độ tăng trong khoảng thời gian $1995-1997$.",
+   "Tốc độ tăng trong khoảng thời gian $1997-1999$.",
+   "Tốc độ giảm trong khoảng thời gian $2003-2005$."
+  ],
+  "co_hinh": true,
+  "nghi": "Số trên biểu đồ ở các năm 1999, 2001 đọc chưa rõ."
+ },
+ {
+  "so": "Đề 2 - Câu 3",
+  "trang": 11,
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $6$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1, 2, 3, 4, 5, 6$. Rút ngẫu nhiên một thẻ trong hộp số khả năng xảy ra là:",
+  "lua_chon": [
+   "6.",
+   "2.",
+   "5.",
+   "4."
+  ]
+ },
+ {
+  "so": "Đề 2 - Câu 4",
+  "trang": 11,
+  "loai": "trac_nghiem",
+  "de": "Một hình chữ nhật có chiều dài là $5$cm, chiều rộng là $3$cm. Biểu thức nào sau đây dùng để biểu thị chu vi hình chữ nhật đó?",
+  "lua_chon": [
+   "$5.3$(cm).",
+   "$2.(5+3)$(cm).",
+   "$5+3$(cm).",
+   "$2.5+3$(cm)."
+  ]
+ },
+ {
+  "so": "Đề 2 - Câu 7",
+  "trang": 12,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị tổng của $a^{2}$ và $3b$ ?",
+  "lua_chon": [
+   "$a^{2}+3b$.",
+   "$a^{2}.3b$.",
+   "$a^{2}-3b$.",
+   "$a^{2}+b$."
+  ]
+ },
+ {
+  "so": "Đề 2 - Câu 9",
+  "trang": 12,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là biểu thức số?",
+  "lua_chon": [
+   "$2.(2a+3)$.",
+   "$2a^{2}+1$.",
+   "$x$.",
+   "$16.2+5.3^{7}$."
+  ]
+ },
+ {
+  "so": "Đề 2 - Câu 10",
+  "trang": 12,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là đa thức một biến?",
+  "lua_chon": [
+   "$2x^{2}+\\dfrac{1}{2}$.",
+   "$x-y$.",
+   "$y+y^{2}$.",
+   "$16x^{3}+x^{2}-3$"
+  ]
+ },
+ {
+  "so": "Đề 2 - Câu 12",
+  "trang": 12,
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn ở Hình 6 biểu diễn khối lượng tham gia phương tiện giao thông (tính theo tỉ số phần trăm).\nTrong năm 2021, Việt Nam có khối lượng phương tiện tham gia xe đạp nhiều hơn xe máy là bao nhiêu phần trăm?\n[Hình: biểu đồ hình quạt tròn: Xe đạp 45%; Đi bộ 30%; Xe máy 15%; Ô tô 10%]",
+  "lua_chon": [
+   "$45\\%$.",
+   "$20\\%$.",
+   "$30\\%$.",
+   "$40\\%$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "so": "Đề 2 - Tự luận Câu 1",
+  "trang": 13,
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 7 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn loại hoa quả được khách hàng ưa thích nhất trong bốn loại quả: Cam, Quýt, Bưởi, Táo một cửa hàng tại Hà Nội.\n[Hình: biểu đồ hình quạt tròn: Cam 7%; Quýt 35,5%; Bưởi 20%; Táo 17,5%]\nHỏi có bao nhiêu phần trăm khách hàng ưa thích quả Cam nhất?",
+  "co_hinh": true,
+  "nghi": "Hình in nhãn Cam là \"7%\" (có thể mờ mất chữ số đầu); hướng dẫn chấm tính 100-35,5-20-17,5=27%."
+ },
+ {
+  "so": "Đề 2 - Tự luận Câu 2",
+  "trang": 13,
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc 1 lần. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số chẵn\".\nNêu những kết quả thuận lợi cho biến cố. Tính xác suất của biến cố trên."
+ },
+ {
+  "so": "Đề 2 - Tự luận Câu 3",
+  "trang": 13,
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=3x-1+5x^{2}$ và $Q(x)=-5x^{2}-4+2x$.\na. Sắp xếp các đa thức theo luỹ thừa giảm dần của biến, xác định bậc của đa thức, hạng tử tự do, hạng tử cao nhất.\nb. Tính $P(x)+Q(x)$ và $Q(x)-P(x)$.\nc. Chứng minh $x=1$ là nghiệm của đa thức $P(x)+Q(x)$"
+ },
+ {
+  "so": "Đề 3 - Câu 1",
+  "trang": 17,
+  "loai": "trac_nghiem",
+  "de": "Dựa vào biểu đồ sau đây (Hình 1) em hãy cho biết sản lượng khai thác thủy sản của nước ta vào năm 2010 là bao nhiêu nghìn tấn?\n[Hình: biểu đồ cột \"Sản lượng khai thác thủy sản giai đoạn 2000 – 2016\" (nghìn tấn): 2000: 1660,9; 2005: 1987,9; 2010: 2414,4; 2016: 3226,1]",
+  "lua_chon": [
+   "$1660{,}9$.",
+   "$1987{,}9$.",
+   "$2414{,}4$.",
+   "$3226{,}1$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "so": "Đề 3 - Câu 2",
+  "trang": 17,
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng trong Hình 2 biểu diễn doanh thu trong 12 tháng của của hàng $A$. Nhận xét nào sau đây là đúng?\n[Hình: biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A (triệu đồng)\": tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85]",
+  "lua_chon": [
+   "Doanh thu tháng 1 cao hơn doanh thu tháng 3.",
+   "Doanh thu tháng 4 cao hơn doanh thu tháng 11",
+   "Doanh thu tháng 10 là thấp nhất.",
+   "Doanh thu tháng 12 là cao nhất."
+  ],
+  "co_hinh": true
+ },
+ {
+  "so": "Đề 3 - Câu 3",
+  "trang": 17,
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 6 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; 5; 6. Rút ngẫu nhiên một thẻ trong hộp số khả năng xảy ra là bao nhiêu?",
+  "lua_chon": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "so": "Đề 3 - Câu 4",
+  "trang": 17,
+  "loai": "trac_nghiem",
+  "de": "Một hình chữ nhật có chiều dài là $5$cm, chiều rộng là $4$cm. Biểu thức nào sau đây dùng để biểu thị chu vi hình chữ nhật đó?",
+  "lua_chon": [
+   "$5.4$(cm).",
+   "$2.(5-4)$(cm).",
+   "$5+4$(cm).",
+   "$2.(5+4)$(cm)."
+  ]
+ },
+ {
+  "so": "Đề 3 - Câu 7",
+  "trang": 18,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị tích của $x$ và $y$ ?",
+  "lua_chon": [
+   "$x+y$.",
+   "$x-y$.",
+   "$x.y$.",
+   "$x-2y$."
+  ]
+ },
+ {
+  "so": "Đề 3 - Tự luận Câu 2",
+  "trang": 19,
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc 1 lần. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số nguyên tố\".\nNêu những kết quả thuận lợi cho biến cố. Tính xác suất của biến cố trên."
+ },
+ {
+  "so": "Đề 3 - Tự luận Câu 3",
+  "trang": 19,
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $A(x)=4x-5+3x^{2}$ và $B(x)=2x+x^{2}+1$.\na. Sắp xếp các đa thức theo luỹ thừa giảm dần của biến, xác định bậc của đa thức, hạng tử tự do, hạng tử cao nhất.\nb. Tính $A(x)+B(x)$ và $A(x)-B(x)$.\nc. Chứng minh $x=-2$ là nghiệm của đa thức $A(x)+B(x)$"
+ }
+]

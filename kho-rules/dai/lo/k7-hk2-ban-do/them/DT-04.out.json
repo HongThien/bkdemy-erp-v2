@@ -1,0 +1,539 @@
+[
+ {
+  "ma_cau": "vp23dc-005",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc"
+ },
+ {
+  "ma_cau": "vp23dc-006",
+  "dang": "NDB03987",
+  "chac": "vua",
+  "ly_do": "phải nhân ra rồi tìm bậc; gần NDB03998"
+ },
+ {
+  "ma_cau": "vp23dc-007",
+  "dang": "NDB03996",
+  "chac": "vua",
+  "ly_do": "trừ hai đa thức rồi đọc hệ số cao nhất; gần NDB03988"
+ },
+ {
+  "ma_cau": "vp23dc-008",
+  "dang": "NDB03995",
+  "chac": "vua",
+  "ly_do": "cộng hai đa thức rồi đọc hệ số tự do; gần NDB03988"
+ },
+ {
+  "ma_cau": "vp23dc-009",
+  "dang": "NDB03995",
+  "chac": "vua",
+  "ly_do": "cộng hai đa thức rồi đọc hệ số tự do; gần NDB03988"
+ },
+ {
+  "ma_cau": "vp23dc-010",
+  "dang": "NDB04004",
+  "chac": "vua",
+  "ly_do": "chia đa thức cho đơn thức rồi tìm bậc; gần NDB03987"
+ },
+ {
+  "ma_cau": "tc23dc-010",
+  "dang": "NDB03991",
+  "chac": "cao",
+  "ly_do": "tìm nghiệm bậc nhất"
+ },
+ {
+  "ma_cau": "vp23dc-012",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "x^2+4 không có nghiệm"
+ },
+ {
+  "ma_cau": "vp23dc-013",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "thử số có là nghiệm không"
+ },
+ {
+  "ma_cau": "vp23dc-014",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "cho sẵn số 3, chọn đa thức nhận 3 làm nghiệm"
+ },
+ {
+  "ma_cau": "vp23dc-016",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "vp23dc-017",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đơn thức"
+ },
+ {
+  "ma_cau": "vp23dc-019",
+  "dang": "NDB04004",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "vp23dc-024",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "lời văn tỉ lệ thuận thóc – gạo, lập thương bằng nhau (NCD00273)"
+ },
+ {
+  "ma_cau": "vp23dc-025",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "vận tốc tỉ lệ nghịch thời gian, cùng quãng đường (NCD00273)"
+ },
+ {
+  "ma_cau": "vp23dc-032",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức chu vi"
+ },
+ {
+  "ma_cau": "vp23dc-033",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức cạnh từ diện tích"
+ },
+ {
+  "ma_cau": "vp23dc-034",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức quãng đường"
+ },
+ {
+  "ma_cau": "vp23dc-035",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức"
+ },
+ {
+  "ma_cau": "vp23dc-036",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức"
+ },
+ {
+  "ma_cau": "vp23dc-038",
+  "dang": "NDB03979",
+  "chac": "vua",
+  "ly_do": "thay |x|=2 phải xét x=±2; gần NDB04013"
+ },
+ {
+  "ma_cau": "vp23dc-039",
+  "dang": "NDB03985",
+  "chac": "vua",
+  "ly_do": "gộp hạng tử đồng dạng, lệnh không ghi \"thu gọn\"; gần NDB03982"
+ },
+ {
+  "ma_cau": "vp23dc-040",
+  "dang": "NDB03985",
+  "chac": "vua",
+  "ly_do": "gộp hạng tử đồng dạng, lệnh không ghi \"thu gọn\"; gần NDB03982"
+ },
+ {
+  "ma_cau": "vp23dc-041",
+  "dang": "NDB03985",
+  "chac": "vua",
+  "ly_do": "gộp hạng tử đồng dạng, lệnh không ghi \"thu gọn\"; gần NDB03982"
+ },
+ {
+  "ma_cau": "vp23dc-042",
+  "dang": "NDB03983",
+  "chac": "cao",
+  "ly_do": "nhân hai đơn thức"
+ },
+ {
+  "ma_cau": "vp23dc-043",
+  "dang": "NDB03983",
+  "chac": "cao",
+  "ly_do": "nhân hai đơn thức"
+ },
+ {
+  "ma_cau": "vp23dc-045",
+  "dang": "NDB04003",
+  "chac": "cao",
+  "ly_do": "chia hai đơn thức"
+ },
+ {
+  "ma_cau": "vp23dc-047",
+  "dang": "NDB04003",
+  "chac": "cao",
+  "ly_do": "chia hai đơn thức"
+ },
+ {
+  "ma_cau": "vp23dc-057",
+  "dang": "NDB03999",
+  "chac": "cao",
+  "ly_do": "nhân đa thức với đa thức"
+ },
+ {
+  "ma_cau": "vp23dc-059",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "tích trừ hạng tử khác"
+ },
+ {
+  "ma_cau": "vp23dc-060",
+  "dang": "NDB04004",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "vp23dc-061",
+  "dang": "NDB04004",
+  "chac": "cao",
+  "ly_do": "đa thức chia đơn thức"
+ },
+ {
+  "ma_cau": "vp23dc-062",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "đa thức chia đa thức"
+ },
+ {
+  "ma_cau": "vp23dc-063",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "đa thức chia đa thức"
+ },
+ {
+  "ma_cau": "vp23dc-064",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-065",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-066",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-067",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-068",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-069",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-070",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-071",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-072",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-073",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-074",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "thu gọn, bậc, hệ số: không ý chính, lấy dạng sau (C#1 đề xuất)",
+  "y": [
+   "NDB03985",
+   "NDB03987",
+   "NDB03988",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-076",
+  "dang": "NDB03991",
+  "chac": "cao",
+  "ly_do": "tìm nghiệm bậc nhất"
+ },
+ {
+  "ma_cau": "vp23dc-077",
+  "dang": "NDB03991",
+  "chac": "cao",
+  "ly_do": "tìm nghiệm bậc nhất"
+ },
+ {
+  "ma_cau": "vp23dc-078",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đa thức đã là tích"
+ },
+ {
+  "ma_cau": "vp23dc-079",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đa thức đã là tích, thừa số x^2+2 vô nghiệm"
+ },
+ {
+  "ma_cau": "vp23dc-081",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đặt nhân tử chung"
+ },
+ {
+  "ma_cau": "vp23dc-082",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "ý chính cộng và trừ; ý a thay số là ý phụ",
+  "y": [
+   "NDB03989",
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-084",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "ý chính cộng và trừ; sắp xếp là ý phụ",
+  "y": [
+   "NDB03986",
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-085",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "ý chính cộng và trừ; ý c kiểm tra nghiệm là ý phụ",
+  "y": [
+   "NDB03995",
+   "NDB03996",
+   "NDB03990"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-086",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "cộng và trừ hai đa thức",
+  "y": [
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-088",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tính tổng dãy phân số mẫu R(n)=n(n-2), tách mỗi số hạng thành hiệu rồi khử liên tiếp; gần NCD00151 dãy phân số"
+ },
+ {
+  "ma_cau": "vp23dc-090",
+  "dang": "NDB04013",
+  "chac": "vua",
+  "ly_do": "f(1/x)=f(x)/x^5 nhờ hệ số đối xứng; tính giá trị theo điều kiện; kiểu bài lạ"
+ },
+ {
+  "ma_cau": "tc23dc-001",
+  "dang": "NDB03981",
+  "chac": "cao",
+  "ly_do": "nhận biết đơn thức một biến"
+ },
+ {
+  "ma_cau": "tc23dc-002",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "nhận biết đa thức một biến"
+ },
+ {
+  "ma_cau": "tc23dc-003",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: đọc biểu thức đại số n(n+1)(n+2) thành lời phát biểu; gần NDB03978 (chiều ngược lại)"
+ },
+ {
+  "ma_cau": "tc23dc-004",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức tích hai số chẵn liên tiếp"
+ },
+ {
+  "ma_cau": "tc23dc-005",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "bậc, bẫy hạng tử bậc 3 triệt tiêu"
+ },
+ {
+  "ma_cau": "tc23dc-006",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "hệ số cao nhất sau khi thu gọn"
+ },
+ {
+  "ma_cau": "tc23dc-009",
+  "dang": "NDB03989",
+  "chac": "cao",
+  "ly_do": "đề gọi đa thức, thay x=-2"
+ },
+ {
+  "ma_cau": "tc23dc-011",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "chọn đa thức nhận 0 và -2 làm nghiệm"
+ },
+ {
+  "ma_cau": "tc23dc-012",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "đa thức không có nghiệm"
+ },
+ {
+  "ma_cau": "tc23dc-013",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "bậc, hệ số cao nhất, hệ số tự do",
+  "y": [
+   "NDB03987",
+   "NDB03988"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-014",
+  "dang": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm tham số để chia hết cho x+2"
+ },
+ {
+  "ma_cau": "tc23dc-015",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức số tiền"
+ },
+ {
+  "ma_cau": "tc23dc-016",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức chu vi"
+ },
+ {
+  "ma_cau": "tc23dc-017",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức chiều cao"
+ },
+ {
+  "ma_cau": "tc23dc-025",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "cộng ba đa thức rồi trừ",
+  "y": [
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-043",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "tc23dc-046",
+  "dang": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ },
+ {
+  "ma_cau": "tc23dc-049",
+  "dang": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ }
+]

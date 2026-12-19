@@ -130,5 +130,138 @@
   "dang": null,
   "y": null,
   "ly_do": "NGOAI: lời văn số hữu tỉ, học kì 1"
+ },
+ "bt23g-003": {
+  "dang": "NDB03724",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "viết dãy tỉ số, nhận ra tính chất; chờ dạng mới"
+ },
+ "bt23g-014": {
+  "dang": "NDB03724",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "viết dãy tỉ số, nhận ra tính chất; chờ dạng mới"
+ },
+ "gv23g-002": {
+  "dang": "NDB03724",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "viết dãy tỉ số, nhận ra tính chất; chờ dạng mới"
+ },
+ "tl23dg-002": {
+  "dang": "NDB03724",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "viết dãy tỉ số, nhận ra tính chất; chờ dạng mới"
+ },
+ "tl23dg-003": {
+  "dang": "NDB03724",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "viết dãy tỉ số, nhận ra tính chất; chờ dạng mới"
+ },
+ "bt23g-015": {
+  "dang": "NDB03732",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "nhận ra tính chất của hai đại lượng tỉ lệ thuận"
+ },
+ "ns23g-004": {
+  "dang": "NDB03732",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "nhận ra tính chất của hai đại lượng tỉ lệ thuận"
+ },
+ "ns23g-015": {
+  "dang": "NDB03732",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "nhận ra tính chất của hai đại lượng tỉ lệ thuận"
+ },
+ "bt23g-004": {
+  "dang": "NDB03736",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "nhận ra tính chất của hai đại lượng tỉ lệ nghịch"
+ },
+ "hht23dc-036": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: tìm nghiệm đa thức ax³+c; x³=k"
+ },
+ "hbt23c-006": {
+  "dang": "NDB03995",
+  "y": [
+   "NDB03985",
+   "NDB03989",
+   "NDB03995"
+  ],
+  "chac": "vua",
+  "ly_do": "ý c nghiệm x³−27, x³=k, chưa có dạng"
+ },
+ "dt23c-013": {
+  "dang": "NDB04000",
+  "y": [
+   "NDB03985",
+   "NDB03988",
+   "NDB03989",
+   "NDB03995",
+   "NDB04000"
+  ],
+  "chac": "vua",
+  "ly_do": "ý cuối nghiệm x³−1, x³=k, chưa có dạng"
+ },
+ "dt23c-027": {
+  "dang": "NDB04000",
+  "y": [
+   "NDB03985",
+   "NDB03988",
+   "NDB03989",
+   "NDB03995",
+   "NDB04000"
+  ],
+  "chac": "vua",
+  "ly_do": "ý cuối nghiệm x³−1, x³=k, chưa có dạng"
+ },
+ "pt23dc-031": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: tìm nghiệm tam thức phải tách hạng tử"
+ },
+ "pt23dc-007": {
+  "dang": "NDB03993",
+  "y": [
+   "NDB03993",
+   "NDB03979"
+  ],
+  "ly_do": "tích bằng 0 rồi thay vào tính"
+ },
+ "tc23dc-003": {
+  "dang": "NDB03978",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "đọc biểu thức thành lời, chiều ngược của viết biểu thức"
+ },
+ "vp23c-011": {
+  "dang": "NDB04018",
+  "y": null,
+  "chac": "vua",
+  "ly_do": "thay x và 1/x vào hệ thức rồi giải"
+ },
+ "vp23dc-088": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "dtd23dg-047": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "cva23dc-038": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
  }
 }

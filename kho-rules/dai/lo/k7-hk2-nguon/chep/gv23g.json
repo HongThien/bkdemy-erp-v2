@@ -1,0 +1,11 @@
+[
+{"so":"Câu 1","trang":1,"loai":"trac_nghiem","de":"Nếu $\\dfrac{a}{b}=\\dfrac{c}{d}$ thì đẳng thức nào sau đây là đúng?","lua_chon":["$a.d=b.c$","$a.c=b.d$","$a.b=c.d$","$a=c$"]},
+{"so":"Câu 2","trang":1,"loai":"trac_nghiem","de":"Cho ba số $x,y,z$ thỏa mãn $\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}$. Trong các khẳng định sau, khẳng định nào là sai?","lua_chon":["$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}=\\dfrac{x+y+z}{3+2+5}$","$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}=\\dfrac{x-y-z}{3-2-5}$","$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}=\\dfrac{x-z}{5-3}$","$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{5}=\\dfrac{z-y}{5-2}$"]},
+{"so":"Câu 3","trang":1,"loai":"trac_nghiem","de":"Trong các công thức sau, công thức nào cho biết đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ là 7 ?","lua_chon":["$y=7+x$","$x.y=7$.","$y=\\dfrac{7}{x}$","$y=7x$."]},
+{"so":"Câu 4","trang":1,"loai":"trac_nghiem","de":"Một ô tô chạy từ A đến B với vận tốc trung bình 60 km/h thì hết 2,5 giờ. Lúc từ B về A, nếu xe vẫn chạy trên con đường đó với vận tốc trung bình 50 km/h, thì mất bao lâu?","lua_chon":["3 giờ","3,5 giờ","4 giờ","4,5 giờ"]},
+{"so":"Bài 1a","trang":2,"loai":"tu_luan","de":"(2,5 điểm)\nTìm số $x$ trong tỉ lệ thức sau: $\\dfrac{x}{1{,}2}=\\dfrac{-3}{4}$."},
+{"so":"Bài 1b","trang":2,"loai":"tu_luan","de":"(2,5 điểm)\nTìm các số $a,b,c$ biết: $\\dfrac{a}{5}=\\dfrac{b}{3}=\\dfrac{c}{7}$ và $a-b+2c=48$."},
+{"so":"Bài 1c","trang":2,"loai":"tu_luan","de":"(2,5 điểm)\nHai số $x$ và $y$ có tổng là 14. Tìm hai số ấy, biết $x$ và $y$ tỉ lệ nghịch với 3 và 4."},
+{"so":"Bài 2","trang":2,"loai":"tu_luan","de":"(2,0 điểm)\nHưởng ứng “Tuần lễ học tập suốt đời”, ba lớp 7A, 7B, 7C của một trường Trung học cơ sở đóng góp vào tủ sách của thư viện trường được tất cả 180 quyển sách tham khảo. Hỏi mỗi lớp đã đóng góp được bao nhiêu quyển sách, biết rằng số sách đóng góp của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với 3; 4; 5."},
+{"so":"Bài 4","trang":2,"loai":"tu_luan","de":"(0,5 điểm) Cho 3 số $x,y,z$ và $x\\ne 0$ thỏa mãn: $\\dfrac{7z-4y}{5}=\\dfrac{4x-5z}{7}=\\dfrac{5y-7x}{4}$.\nTính giá trị của biểu thức $A=\\dfrac{x-y+z}{x}$."}
+]

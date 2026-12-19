@@ -1,0 +1,9 @@
+[
+{"so":"Câu 1","trang":1,"loai":"trac_nghiem","de":"Gieo ngẫu nhiên con xúc xắc đồng chất, cân đối một lần. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho 2\". Xác suất của biến cố này là:","lua_chon":["$\\dfrac{1}{2}$.","$\\dfrac{1}{4}$.","$\\dfrac{1}{3}$.","$\\dfrac{1}{5}$."]},
+{"so":"Câu 2","trang":1,"loai":"trac_nghiem","de":"Viết ngẫu nhiên một số tự nhiên nhỏ hơn 20. Xét biến cố \"Số được viết ra là số nguyên tố\". Có bao nhiêu kết quả thuận lợi cho biến cố đó?","lua_chon":["6.","7.","8.","9."]},
+{"so":"Câu 3","trang":1,"loai":"trac_nghiem","de":"Một khu vườn hình chữ nhật có chiều dài là $a$ (m), chiều rộng ngắn hơn chiều dài 3m. Biểu thức đại số biểu thị diện tích khu vườn là:","lua_chon":["$a(a+3)$.","$a(a-3)$.","$2[a+(a-3)]$.","$3a$."]},
+{"so":"Bài 1","trang":1,"loai":"tu_luan","de":"(2,0 điểm). Cho đa thức: $P(x)=2x^4-2x^2-4x^3-3x+5x^2+8-2x^4+3x-15$\na) Thu gọn và sắp xếp đa thức $P(x)$ với số mũ giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức $P(x)$.\nc) Tính giá trị của đa thức $P(x)$ tại $x=-2$."},
+{"so":"Bài 2","trang":1,"loai":"tu_luan","de":"(2,0 điểm). Cho các đa thức sau:\n$P(x)=3x^3-9+3x^4-6x+5x^2$ và $Q(x)=-4x^4-3x^3+6x+6x^2+9$\na) Tính $P(x)+Q(x)$\nb) Tính $P(x)-Q(x)$"},
+{"so":"Bài 3a","trang":1,"loai":"tu_luan","de":"(1,5 điểm). Tìm nghiệm của các đa thức sau:\n$F(x)=2+4x$"},
+{"so":"Bài 3b","trang":1,"loai":"tu_luan","de":"(1,5 điểm). Tìm nghiệm của các đa thức sau:\n$G(x)=(x^2-9)(x^4+5)$"}
+]

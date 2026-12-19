@@ -85557,3 +85557,13 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Bẫy:** import một script của khối khác là chạy luôn phần chính của nó nếu tệp gọi trùng tên (`k8-hk2-ban-do/tach-y.mjs` kiểm bằng đuôi tên tệp). Bản khối 6 đặt tên `y-tach.mjs`.
 - **Còn thiếu:** 1 đề, cuối kì 2 năm 2024–2025 THCS Phúc Lợi (`reports/de-dai-6-hk2-can-nguoi-tai.html`). Chờ Thùy duyệt `reports/ban-do-dai-6-hk2.html`.
 - **Dựng lại:** `k6-hk2-nguon/gop.mjs` → `sach.mjs` → `k6-hk2-loc-trung/loc.mjs` → `k6-hk2-ban-do/y-gom.mjs` → `tong.mjs` → `trang.mjs`. Ý sửa tay ở `y-sua.json`.
+
+## 19/12 — Đại 7 HK2, lượt 2: thêm 31 tài liệu 2023–2024 Thùy tải, phân biệt đề Kết nối và Cánh Diều (chưa ghi DB)
+
+- **Làm:** chép câu Đại của 31 tài liệu mới (`k7-hk2-nguon/chep/`), nay có 138 tài liệu (99 đề thi, 39 đề cương), 2.887 lượt câu, lọc trùng còn 2.377. Xếp dạng 661 câu mới (`k7-hk2-ban-do/them/`). 2.290 câu có dạng, 28 câu chưa có dạng, 56 câu ngoài phạm vi. Trang duyệt `reports/ban-do-dai-7-hk2.html` có 23 mục, có số đề riêng cho từng bộ sách.
+- **Nhãn sách** (`k7-hk2-nguon/bo-sach.mjs` → `bo-sach.json`): 51 tài liệu Cánh Diều, 81 Kết nối, 6 chưa rõ. Giữa kì 2: Kết nối 31/31 đề hỏi tỉ lệ thức, 0/31 hỏi thống kê; Cánh Diều 20/20 đề hỏi thống kê. Luật chung cho mọi khối ghi ở `spec-so-tay-kien-thuc.md` §2b.2.
+- **Sai / sửa:** lượt 1 đề xuất đặt Thống kê trước Tỉ lệ thức cho mọi trường, trong khi 32/33 đề có hỏi là đề Cánh Diều. Nay để thành chủ đề cuối, ghi rõ sách nào học ở kì nào, gộp 7 kiểu câu còn 3 dạng theo lời Thùy dặn với lớp 8.
+- **Đo:** so với câu người đã gán 52/56, so với máy mức cao 88/90.
+- **Bẫy:** so tên trường bằng cả chuỗi là dính tên quận ("THCS Lê Ngọc Hân, Hai Bà Trưng"); chỉ so phần trước dấu phẩy. Hai câu chỉ khác `\ne` với `\neq` vẫn lọt lọc trùng, phải đọc.
+- **Chưa chắc:** 36 câu gõ từ PDF in lỗi hoặc ảnh mờ, còn cờ `nghi` trong `cau.json`, đối chiếu lại trước khi dùng. Câu chép từ ảnh mới đối chiếu một phần.
+- **Dựng lại:** `k7-hk2-nguon/ghep.mjs` → `k7-hk2-loc-trung/loc.mjs` → `k7-hk2-nguon/phu.mjs` → `k7-hk2-ban-do/dem.mjs` → `dung.mjs`. Câu sửa tay ở `sua-tay.json`.

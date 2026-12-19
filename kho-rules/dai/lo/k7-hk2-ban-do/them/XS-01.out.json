@@ -1,0 +1,468 @@
+[
+ {
+  "ma_cau": "ck23g-002",
+  "dang": "NDB04023",
+  "chac": "cao",
+  "ly_do": "viết tập hợp màu có thể xảy ra"
+ },
+ {
+  "ma_cau": "ck23g-003",
+  "dang": "TK3",
+  "chac": "cao",
+  "ly_do": "nhận ra loại biểu đồ"
+ },
+ {
+  "ma_cau": "ck23g-004",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột kép"
+ },
+ {
+  "ma_cau": "ck23g-005",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột kép, hiệu hai cột"
+ },
+ {
+  "ma_cau": "ck23g-006",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": "dãy không phải số liệu"
+ },
+ {
+  "ma_cau": "ck23g-007",
+  "dang": "TK3",
+  "chac": "cao",
+  "ly_do": "nhận ra biểu đồ đoạn thẳng"
+ },
+ {
+  "ma_cau": "ck23g-009",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột kép"
+ },
+ {
+  "ma_cau": "ck23g-010",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng, hiệu hai giá trị"
+ },
+ {
+  "ma_cau": "ck23g-011",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK7",
+   "TK4D",
+   "TK5",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "ck23g-012",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "chuỗi tập kết quả, kết quả thuận lợi, xác suất",
+  "y": [
+   "NDB04024",
+   "NDB04025",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "ck23g-013",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "ý b nêu tai nạn, biện pháp phòng tránh là câu mở, không có dạng",
+  "y": [
+   "TK4Q",
+   null
+  ]
+ },
+ {
+  "ma_cau": "nl23g-001",
+  "dang": "TK3",
+  "chac": "cao",
+  "ly_do": "nhận ra loại biểu đồ"
+ },
+ {
+  "ma_cau": "nl23g-002",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": "dãy số liệu"
+ },
+ {
+  "ma_cau": "nl23g-003",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt"
+ },
+ {
+  "ma_cau": "nl23g-004",
+  "dang": "NDB04025",
+  "chac": "cao",
+  "ly_do": "nêu kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "nl23g-005",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột, tính tổng"
+ },
+ {
+  "ma_cau": "nl23g-006",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột, tỉ số phần trăm"
+ },
+ {
+  "ma_cau": "nl23g-007",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt"
+ },
+ {
+  "ma_cau": "nl23g-008",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng"
+ },
+ {
+  "ma_cau": "nl23g-009",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nl23g-010",
+  "dang": "NDB04025",
+  "chac": "cao",
+  "ly_do": "viết tập hợp, nêu kết quả thuận lợi",
+  "y": [
+   "NDB04023",
+   "NDB04025",
+   "NDB04025"
+  ]
+ },
+ {
+  "ma_cau": "nl23g-011",
+  "dang": "TK3",
+  "chac": "cao",
+  "ly_do": "nhận ra loại biểu đồ"
+ },
+ {
+  "ma_cau": "nl23g-012",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng"
+ },
+ {
+  "ma_cau": "nl23g-013",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng, hiệu hai thứ hạng"
+ },
+ {
+  "ma_cau": "nl23g-014",
+  "dang": "NDB04025",
+  "chac": "cao",
+  "ly_do": "nêu kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "nl23g-015",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": "dãy số liệu"
+ },
+ {
+  "ma_cau": "nl23g-016",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc bảng số liệu, tính phần trăm"
+ },
+ {
+  "ma_cau": "nl23g-017",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt"
+ },
+ {
+  "ma_cau": "nl23g-018",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, tính tỉ số"
+ },
+ {
+  "ma_cau": "nl23g-019",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nl23g-020",
+  "dang": "NDB04025",
+  "chac": "cao",
+  "ly_do": "viết tập hợp, nêu kết quả thuận lợi",
+  "y": [
+   "NDB04023",
+   "NDB04025",
+   "NDB04025"
+  ]
+ },
+ {
+  "ma_cau": "nl23g-022",
+  "dang": "NDB04025",
+  "chac": "cao",
+  "ly_do": "nêu kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "nl23g-023",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt"
+ },
+ {
+  "ma_cau": "nl23g-024",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": "dãy số liệu"
+ },
+ {
+  "ma_cau": "nl23g-025",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc bảng số liệu phần trăm"
+ },
+ {
+  "ma_cau": "nl23g-026",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng; đề ghi nhầm \"biểu đồ cột ở Hình 3\""
+ },
+ {
+  "ma_cau": "nl23g-027",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng, hiệu hai năm"
+ },
+ {
+  "ma_cau": "nl23g-028",
+  "dang": "TK4Q",
+  "chac": "vua",
+  "ly_do": "NGHI ĐỀ SAI: chú giải ghi nhóm A hai lần, hỏi nhóm C không có"
+ },
+ {
+  "ma_cau": "nl23g-029",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nl23g-030",
+  "dang": "NDB04025",
+  "chac": "cao",
+  "ly_do": "viết tập hợp, nêu kết quả thuận lợi",
+  "y": [
+   "NDB04023",
+   "NDB04025",
+   "NDB04025"
+  ]
+ },
+ {
+  "ma_cau": "cd23g-001",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": "đếm dữ liệu là số liệu"
+ },
+ {
+  "ma_cau": "cd23g-002",
+  "dang": "TK7",
+  "chac": "cao",
+  "ly_do": "tiêu chí thống kê"
+ },
+ {
+  "ma_cau": "cd23g-003",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng"
+ },
+ {
+  "ma_cau": "cd23g-004",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, phần xoài còn lại 20%"
+ },
+ {
+  "ma_cau": "cd23g-006",
+  "dang": "TK6",
+  "chac": "cao",
+  "ly_do": "vẽ biểu đồ; nghi đề: dữ liệu màu sắc không hợp biểu đồ đoạn thẳng"
+ },
+ {
+  "ma_cau": "cd23g-007",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột kép, tổng và phần trăm",
+  "y": [
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nbk23g-003",
+  "dang": "NDB04023",
+  "chac": "cao",
+  "ly_do": "viết tập hợp kết quả xúc xắc"
+ },
+ {
+  "ma_cau": "nbk23g-004",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng"
+ },
+ {
+  "ma_cau": "nbk23g-005",
+  "dang": "NDB04026",
+  "chac": "cao",
+  "ly_do": "đếm kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "nbk23g-006",
+  "dang": "NDB04030",
+  "chac": "cao",
+  "ly_do": "xác suất biến cố không thể"
+ },
+ {
+  "ma_cau": "nbk23g-007",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "xác suất xúc xắc"
+ },
+ {
+  "ma_cau": "nbk23g-008",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK3",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nbk23g-009",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "viết tập hợp, xác suất chọn số",
+  "y": [
+   "NDB04023",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "dp23c-001",
+  "dang": "TK3",
+  "chac": "cao",
+  "ly_do": "chọn loại biểu đồ"
+ },
+ {
+  "ma_cau": "dp23c-005",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "viết tập hợp, xác suất khoảng số",
+  "y": [
+   "NDB04023",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "dp23c-006",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, tính phần trăm, số tiền",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "pd23c-001",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột"
+ },
+ {
+  "ma_cau": "pd23c-002",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng, chọn nhận xét sai"
+ },
+ {
+  "ma_cau": "pd23c-003",
+  "dang": "NDB04024",
+  "chac": "cao",
+  "ly_do": "đếm số kết quả có thể"
+ },
+ {
+  "ma_cau": "pd23c-008",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, hiệu hai phần trăm"
+ },
+ {
+  "ma_cau": "pd23c-009",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, phần còn lại"
+ },
+ {
+  "ma_cau": "pd23c-010",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "nêu kết quả thuận lợi rồi tính xác suất",
+  "y": [
+   "NDB04025",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "pd23c-012",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột"
+ },
+ {
+  "ma_cau": "pd23c-013",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng, chọn nhận xét sai"
+ },
+ {
+  "ma_cau": "pd23c-014",
+  "dang": "NDB04024",
+  "chac": "cao",
+  "ly_do": "đếm số kết quả có thể"
+ }
+]

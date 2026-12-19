@@ -1,0 +1,405 @@
+[
+ {
+  "so": "Trắc nghiệm Câu 1",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Gieo một xúc xắc đồng chất ngẫu nhiên một lần. Xác suất của biến cố “Mặt xuất hiện ba chấm của xúc xắc” là:",
+  "lua_chon": [
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{1}{4}$.",
+   "1.",
+   "$\\dfrac{1}{3}$."
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 2",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Một hộp có các thẻ được ghi số 2, 3, 4, 6, 9, 15, lấy ngẫu nhiên một thẻ. Xác suất để lấy được một số nguyên tố là:",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{1}{4}$",
+   "0"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 3",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=-x^2-1$ tại $x=-1$ là:",
+  "lua_chon": [
+   "0",
+   "- 2",
+   "1",
+   "$-1$"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 4",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau, đâu là đơn thức một biến?",
+  "lua_chon": [
+   "2x.",
+   "2xy.",
+   "$x^2+1$.",
+   "$t^2+t$."
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 5",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức biểu thị quãng đường ô tô chạy trong 5 (h), với vận tốc x km/h là:",
+  "lua_chon": [
+   "25x.",
+   "2,5x.",
+   "5x.",
+   "1,25x."
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 6",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Sắp xếp đa thức $P(x)=4x+5x^3-x^2+3x^4$ theo lũy thừa giảm dần của biến x",
+  "lua_chon": [
+   "$P(x)=3x^4-x^2+5x^3+4x$",
+   "$P(x)=4x+3x^4-x^2+5x^3$",
+   "$P(x)=3x^4-5x^3+x^2+4x$",
+   "$P(x)=3x^4+5x^3-x^2+4x$"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 7",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Giá trị nào sau đây là nghiệm của đa thức $A=4-x^2$",
+  "lua_chon": [
+   "2.",
+   "$-2$.",
+   "0.",
+   "Cả A và B."
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 8",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $H(x)=126x^3+512x-20x^4-1$ là:",
+  "lua_chon": [
+   "3",
+   "4",
+   "1",
+   "0"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 9",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất và hệ số tự do của đa thức $P(x)=8x+2x^5+3x^4-7x^2-2$ là:",
+  "lua_chon": [
+   "8 và $-2$",
+   "3 và $-7$",
+   "$-2$ và 2",
+   "2 và $-2$"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 10",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Đa thức sau $Q(x)=\\dfrac{2}{5}x-\\dfrac{1}{2}x^3+x-2x$ có hệ số tự do là bao nhiêu?",
+  "lua_chon": [
+   "$-\\dfrac{1}{2}$.",
+   "$-\\dfrac{3}{5}$.",
+   "1.",
+   "0."
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 11",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Trong các số $-2;\\ -\\dfrac{1}{2};\\ 1;\\ 2$, số không là nghiệm của $P(x)=x^3-x^2-4x+4$ là:",
+  "lua_chon": [
+   "$-2$",
+   "$-\\dfrac{1}{2}$",
+   "1",
+   "2"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 12",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị cho tổng các bình phương của $x$ và $y$ là:",
+  "lua_chon": [
+   "$x^2+y^2$",
+   "$x+y^2$",
+   "$x^2+y$",
+   "$(x+y)^2$"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 13",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Tích $3x(x-1)$ có kết quả bằng",
+  "lua_chon": [
+   "$3x^2-3$.",
+   "$3x^2-1$.",
+   "$3x^2-3x$.",
+   "$3x-3$."
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 14",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Cho hai đa thức $P(x)$ và $Q(x)$ dưới đây, cặp đa thức nào thỏa mãn $P(x)+Q(x)=x^2+1$",
+  "lua_chon": [
+   "$P(x)=x^2$; $Q(x)=x+1$",
+   "$P(x)=x^2+x$; $Q(x)=x+1$",
+   "$P(x)=x^2$; $Q(x)=-x+1$",
+   "$P(x)=x^2-x$; $Q(x)=x+1$"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 15",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $P(x)=4x^5-5x^3+7x^3+2ax^5$. $P(x)$ có bậc là 3 thì $a$ có giá trị là:",
+  "lua_chon": [
+   "2",
+   "0",
+   "$-2$",
+   "1"
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 16",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Giá trị $x$ thỏa mãn $x(x+1)-x^2+8=0$ là",
+  "lua_chon": [
+   "2.",
+   "4.",
+   "$-8$.",
+   "8."
+  ]
+ },
+ {
+  "so": "Trắc nghiệm Câu 17",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Tích của đa thức $(x-1)$ với đa thức $(x^3+x^2+x+1)$ là",
+  "lua_chon": [
+   "$x^4-1$.",
+   "$x^4+1$.",
+   "$1-x^4$.",
+   "$x^3-1$."
+  ]
+ },
+ {
+  "so": "Bài 1a",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Viết biểu thức biểu thị :\nQuãng đường đi được sau x(h) của một người đi xe đạp với vận tốc 15 (km/h);"
+ },
+ {
+  "so": "Bài 1b",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Viết biểu thức biểu thị :\nTổng quãng đường đi được của một người biết rằng người đó đi xe đạp trong x(h) với vận tốc 15(km/h) sau đó đi bộ với vận tốc 6(km/h) trong y(h)."
+ },
+ {
+  "so": "Bài 2",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Lan có 150 nghìn đồng tiết kiệm. Lan mua một bộ dụng cụ học tập hết 45 nghìn đồng và 10 quyển vở giá $x$ nghìn đồng.\na) Hãy viết biểu thức biểu thị số tiền Lan mua một bộ dụng cụ học tập và 10 quyển vở ( đơn vị: nghìn đồng).\nb) Sau khi mua một bộ dụng cụ học tập và 10 quyển vở thì Lan còn dư 5 nghìn đồng. Tính giá tiền của mỗi quyển vở?"
+ },
+ {
+  "so": "Bài 3a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức $A=2x-3y^2+2$ với $x=-4$ và $y=2$;"
+ },
+ {
+  "so": "Bài 3b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức $A=2x-3y^2+2$ với $x=0,5$ và $y=-3$"
+ },
+ {
+  "so": "Bài 4",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Cho các đa thức:\n$A(x)=x^5+x^4-3x+7-2x^4-x^5$\n$B(x)=3x^2-2x+7+2x-3x^2-6$\n$C(x)=2x^3+5-7x^4-6x^3+3x^2-x^5$\n$D(x)=2+5x^2-3x^3+4x^2-2x-x^3$\na) Thu gọn các đa thức và sắp xếp theo lũy thừa giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất, hệ số tự do của mỗi đa thức."
+ },
+ {
+  "so": "Bài 5",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=-2x^3-3x^2-x+7+2x^3+x^2$ và $B(x)=-2x-x^2+4x^3+3x^2+4-x-5$\na) Thu gọn và sắp xếp đa thức $A(x)$ và $B(x)$.\nb) Tính $A(x)+B(x)$\nc) Tính $B(x)-A(x)$"
+ },
+ {
+  "so": "Bài 6a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm đa thức $f(x)$, biết:\n$f(x)+(3x^2-5x)=2x^2-4x$."
+ },
+ {
+  "so": "Bài 6b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm đa thức $f(x)$, biết:\n$(2x^2-3x-4)-f(x)=3x^2+4x-5$."
+ },
+ {
+  "so": "Bài 7",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=5x^3+3x-4x^4-2x^3+6+4x^2$ và $Q(x)=2x^4-x+3x^2-2x^3+\\dfrac{1}{4}-x^5$\na) Sắp xếp các đa thức M(x), N(x) theo lũy thừa giảm dần của biến.\nb) Tính P(x) - Q(x).\nc) Chứng tỏ x = -1 là nghiệm của P(x) nhưng không là nghiệm của Q(x).\nd) Tính giá trị của P(x) - Q(x) tại x = -1.",
+  "nghi": "Ý a) in là đa thức M(x), N(x) nhưng đề cho P(x), Q(x)"
+ },
+ {
+  "so": "Bài 8.1a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Chứng tỏ $x=-1$ là nghiệm của các đa thức sau:\n$f(x)=x^2-1$"
+ },
+ {
+  "so": "Bài 8.1b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Chứng tỏ $x=-1$ là nghiệm của các đa thức sau:\n$g(x)=1+x^3$"
+ },
+ {
+  "so": "Bài 8.1c",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Chứng tỏ $x=-1$ là nghiệm của các đa thức sau:\n$h(x)=x^3+3x^2+3x+1$"
+ },
+ {
+  "so": "Bài 8.2a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$A(x)=2x-1$"
+ },
+ {
+  "so": "Bài 8.2b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$B(x)=3x-\\dfrac{5}{6}$."
+ },
+ {
+  "so": "Bài 8.2c",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$C(x)=5x-6-(x+2)$."
+ },
+ {
+  "so": "Bài 8.2d",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$D(x)=x^2-9$."
+ },
+ {
+  "so": "Bài 8.2e",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$E(x)=x^3+8$"
+ },
+ {
+  "so": "Bài 8.2f",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$F(x)=x^3+5x$"
+ },
+ {
+  "so": "Bài 8.3a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm:\n$f(x)=x^2+7$"
+ },
+ {
+  "so": "Bài 8.3b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm:\n$g(x)=(x-4)^2+\\dfrac{2}{5}$"
+ },
+ {
+  "so": "Bài 8.3c",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm:\n$h(x)=(x-1)^2+x^4+2024$"
+ },
+ {
+  "so": "Bài 9a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính\n$x(2x^2-3)$"
+ },
+ {
+  "so": "Bài 9b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính\n$-5x(4x^3+2x-1)$"
+ },
+ {
+  "so": "Bài 9c",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính\n$\\dfrac{2}{3}x.(6x^2-x+1)$"
+ },
+ {
+  "so": "Bài 9d",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính\n$(4-3x)(x^2+2x)$"
+ },
+ {
+  "so": "Bài 9e",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính\n$(1-x)(x^2+2x)$"
+ },
+ {
+  "so": "Bài 9f",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính\n$(5x+2)(-x^2+2x+1)$."
+ },
+ {
+  "so": "Bài 10a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng giá trị các biểu thức sau không phụ thuộc vào biến:\n$(x-5)(2x+3)-2x(x-3)+(x+7)$"
+ },
+ {
+  "so": "Bài 10b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng giá trị các biểu thức sau không phụ thuộc vào biến:\n$(x^2-5x+7)(x-2)-(x^2-3x)(x-4)-5(x-2)$"
+ },
+ {
+  "so": "Bài 16",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$. Biết $7a+b=0$. Chứng tỏ rằng $f(10).f(-3)$ không nhận giá trị âm."
+ },
+ {
+  "so": "Bài 17",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho đa thức $H(x)=ax^2+bx+c$. Chứng minh rằng nếu $H(x)$ nhận 1 và $-1$ là nghiệm thì $a$ và $c$ là 2 số đối nhau."
+ },
+ {
+  "so": "Bài 18",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P(x)=(x^2-1)(x^2-2)(x^2-3)\\ldots(x^2-2023)$. Tính giá trị của $P(x)$ tại $x$ thỏa mãn $(x^2+2022)(x-10)=0$."
+ }
+]

@@ -1,0 +1,657 @@
+[
+ {
+  "so": "Câu 1",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Xác định biến số trong biểu thức đại số sau “$3x^2-\\dfrac{1}{2}xyz+z^2$”",
+  "lua_chon": [
+   "$x;y$",
+   "$x^2;z^2$",
+   "$x;y;z$",
+   "$x;z$"
+  ]
+ },
+ {
+  "so": "Câu 2",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị diện tích hình thang có đáy lớn là $a$, đáy nhỏ là $b$, đường cao $h$ là",
+  "lua_chon": [
+   "$(a+b)h$",
+   "$(a-b)h$",
+   "$\\dfrac{1}{2}(a-b)h$",
+   "$\\dfrac{1}{2}(a+b)h$"
+  ]
+ },
+ {
+  "so": "Câu 3",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Với $x=-3;y=-1;z=2$ thì giá trị biểu thức $D=2x^3+3y^2-8z+5$ là:",
+  "lua_chon": [
+   "$D=-26$.",
+   "$D=37$.",
+   "$D=-37$.",
+   "$D=-62$."
+  ]
+ },
+ {
+  "so": "Câu 4",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $xy+x^2y^2-x^4y$ tại $x=y=-2$.",
+  "lua_chon": [
+   "52.",
+   "$-52$.",
+   "$-25$.",
+   "25."
+  ]
+ },
+ {
+  "so": "Câu 5",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $x^4+4x^3-2x^5+1$ là:",
+  "lua_chon": [
+   "5.",
+   "4.",
+   "3.",
+   "2."
+  ]
+ },
+ {
+  "so": "Câu 6",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $2x+x^2-3x^3(x^4+x^5)$ là:",
+  "lua_chon": [
+   "$-3$.",
+   "5.",
+   "7.",
+   "8."
+  ]
+ },
+ {
+  "so": "Câu 7",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Đa thức $(2x^2+x-3)-(3x^2+2x+1)$ có hệ số cao nhất là:",
+  "lua_chon": [
+   "1.",
+   "2.",
+   "-1",
+   "4."
+  ]
+ },
+ {
+  "so": "Câu 8",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Đa thức $(4x^3-3x^4+11)+(3x^4-5x^3+x-2)$ có hệ số tự do là:",
+  "lua_chon": [
+   "3.",
+   "8.",
+   "9.",
+   "2."
+  ]
+ },
+ {
+  "so": "Câu 9",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Đa thức $(6x-7x^3+x^4)+(5x^2-x^4)$ có hệ số tự do là:",
+  "lua_chon": [
+   "3.",
+   "4.",
+   "1.",
+   "0."
+  ]
+ },
+ {
+  "so": "Câu 10",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Đa thức $(28x^6+41x^5-11x^4+x^3):x^2$ có bậc là:",
+  "lua_chon": [
+   "4.",
+   "41.",
+   "5.",
+   "6."
+  ]
+ },
+ {
+  "so": "Câu 11",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $P(x)=4x-6$ là:",
+  "lua_chon": [
+   "$\\dfrac{-3}{2}$.",
+   "$\\dfrac{3}{2}$.",
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{-2}{3}$."
+  ]
+ },
+ {
+  "so": "Câu 12",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Đa thức $x^2+4$ là một đa thức:",
+  "lua_chon": [
+   "Không có nghiệm.",
+   "Có nghiệm là $x=-2$.",
+   "Có nghiệm là $x=2$.",
+   "Có 2 nghiệm."
+  ]
+ },
+ {
+  "so": "Câu 13",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Phát biểu nào sau đây là đúng.",
+  "lua_chon": [
+   "$x=2$ là một nghiệm của đa thức $P(x)=x^2-6x+8$.",
+   "$x=-2$ là một nghiệm của đa thức $P(x)=x^2-6x+8$.",
+   "$x=4$ không là nghiệm của đa thức $P(x)=x^2-6x+8$.",
+   "$x=-4$ là một nghiệm của đa thức $P(x)=x^2-6x+8$."
+  ]
+ },
+ {
+  "so": "Câu 14",
+  "trang": 1,
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào trong các đa thức sau có nghiệm là $3$?",
+  "lua_chon": [
+   "$P(x)=x^2+3x$.",
+   "$Q(x)=-2x-6$.",
+   "$M(x)=x^2-9$.",
+   "$N(x)=5x+3$."
+  ]
+ },
+ {
+  "so": "Câu 15",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Cho $P(1)=0$ và $P(-1)\\neq 0$. Đa thức $P(x)$ là một đa thức:",
+  "lua_chon": [
+   "Không có nghiệm.",
+   "Có nghiệm là $x=-1$.",
+   "Có nghiệm là $x=1$.",
+   "Có nghiệm khác 1."
+  ]
+ },
+ {
+  "so": "Câu 16",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép tính nhân $x^2(3x^3-2x-1)$ ta được kết quả",
+  "lua_chon": [
+   "$3x^6-2x^3-x^2$.",
+   "$3x^5-2x^3-x^2$.",
+   "$3x^5-2x^3-1$.",
+   "$3x^6-2x^2-x^2$."
+  ]
+ },
+ {
+  "so": "Câu 17",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép nhân $(3x^2+3).\\left(-\\dfrac{1}{3}x\\right)$ là",
+  "lua_chon": [
+   "$x^3-x$.",
+   "$-x^2-\\dfrac{1}{3}x$.",
+   "$-x^3-\\dfrac{1}{3}x$.",
+   "$-x^3-x$."
+  ]
+ },
+ {
+  "so": "Câu 18",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Tích của đa thức $x+2$ và đa thức $x+5$ là đa thức",
+  "lua_chon": [
+   "$x^2+10$.",
+   "$x^2+7x+10$.",
+   "$x^2-7x+10$.",
+   "$x^2-3x+10$."
+  ]
+ },
+ {
+  "so": "Câu 19",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Kết quả phép chia $(2x^3-3x^4+12x^2):x$ là",
+  "lua_chon": [
+   "$2x^2-3x^4+12x^2$.",
+   "$2x^2-3x^3+12x^2$.",
+   "$2x^2-3x^3+12x$.",
+   "$2x^2-3x^4+12x$."
+  ]
+ },
+ {
+  "so": "Dạng 1 - Bài 1.1",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong các tỉ lệ thức sau:\n$\\dfrac{x}{-6}=\\dfrac{-8}{15}$"
+ },
+ {
+  "so": "Dạng 1 - Bài 1.2",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong các tỉ lệ thức sau:\n$\\dfrac{-3}{x-2}=\\dfrac{4}{5}$"
+ },
+ {
+  "so": "Dạng 1 - Bài 1.3",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong các tỉ lệ thức sau:\n$\\dfrac{3x}{20}=\\dfrac{-3}{4}$"
+ },
+ {
+  "so": "Dạng 1 - Bài 1.4",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong các tỉ lệ thức sau:\n$\\dfrac{x-1}{x+5}=\\dfrac{6}{7}$"
+ },
+ {
+  "so": "Dạng 1 - Bài 2",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Cứ $100kg$ thóc thì cho $60kg$ gạo. Hỏi 3 thùng thóc thì cho bao nhiêu $kg$ gạo, biết rằng mỗi thùng có $150kg$ thóc?"
+ },
+ {
+  "so": "Dạng 1 - Bài 3",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Hai ô tô cùng khởi hành 1 lúc từ $A$ đến $B$ với vận tốc theo thứ tự là $45km/h$ và $60km/h$. Biết ô tô thứ hai đến trước ô tô thứ nhất là $40$ phút. Tính quãng đường $AB$."
+ },
+ {
+  "so": "Dạng 1 - Bài 4",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Số học sinh Giỏi, Khá, Trung bình của khối 7 lần lượt tỉ lệ thuận với 2; 3; 5. Tính số học sinh Giỏi, Khá, Trung bình của khối 7 biết tổng số học sinh Khá và Trung bình là 128 em."
+ },
+ {
+  "so": "Dạng 1 - Bài 5",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "$\\Delta ABC$ có số đo các góc $A,B,C$ lần lượt tỉ lệ thuận với 1; 2; 3. Tìm số đo mỗi góc của $\\Delta ABC$."
+ },
+ {
+  "so": "Dạng 1 - Bài 6",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính độ dài các cạnh của $\\Delta ABC$ biết các cạnh tỉ lệ thuận với 4; 5; 6 và chu vi của $\\Delta ABC$ là $30cm$."
+ },
+ {
+  "so": "Dạng 1 - Bài 7",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Bốn đội máy cày có 36 máy làm việc trên 4 cánh đồng có diện tích bằng nhau, đội thứ nhất hoàn thành công việc trong 4 ngày, đội thứ hai trong 6 ngày, đội thứ 3 trong 10 ngày và đội thứ 4 trong 12 ngày. Hỏi mỗi đội có mấy máy cày?"
+ },
+ {
+  "so": "Dạng 1 - Bài 8",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Ba tổ sản xuất cùng làm một sản phẩm như nhau. Tổ một làm trong 3 giờ, tổ hai làm trong 4 giờ, tổ ba làm trong 6 giờ thì hoàn thành công việc. Hỏi mỗi tổ có bao nhiêu người? Biết tổ một nhiều hơn tổ ba là 10 người và năng suất lao động của mỗi người là như nhau."
+ },
+ {
+  "so": "Dạng 1 - Bài 9",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Ba lớp $7A;7B;7C$ đi lao động trồng cây. Biết số cây trồng được của 3 lớp $7A;7B;7C$ lần lượt tỉ lệ với 3; 4; 5 và tổng số cây của lớp $7A$ và $7C$ là 48 cây. Tính số cây trồng được của mỗi lớp?"
+ },
+ {
+  "so": "Dạng 2 - Bài 1.1",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Viết các biểu thức đại số tính\nChu vi hình vuông có cạnh là x"
+ },
+ {
+  "so": "Dạng 2 - Bài 1.2",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Viết các biểu thức đại số tính\nCạnh của hình chữ nhật có diện tích S và có cạnh còn lại là 5cm."
+ },
+ {
+  "so": "Dạng 2 - Bài 1.3",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Viết các biểu thức đại số tính\nQuãng đường đi được trong t giờ với vận tốc không đổi $15km/h$"
+ },
+ {
+  "so": "Dạng 2 - Bài 2.1",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức sau:\n$A=-x^2-1$ tại $x=-1$"
+ },
+ {
+  "so": "Dạng 2 - Bài 2.2",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức sau:\n$B=3a^2-\\dfrac{1}{2}a+1$ tại $a=\\dfrac{1}{2}$"
+ },
+ {
+  "so": "Dạng 2 - Bài 2.3",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức sau:\n$C=-3x+4y-25$ tại $x=3;y=-4$"
+ },
+ {
+  "so": "Dạng 2 - Bài 2.4",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức sau:\n$D=4x^3-8x+7$ tại $|x|=2$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.1",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$3x^4-5x^2+7x^2$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.2",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$-x^5-6x^2-7x^5$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.3",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$\\dfrac{3}{4}x^3-\\dfrac{4}{3}x^2+\\dfrac{1}{2}x^3$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.4",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$2x^3.(-6x^6)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.5",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$\\dfrac{-2}{3}x^3.\\dfrac{-1}{4}x^2$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.6",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$\\dfrac{-4}{7}x^3.\\dfrac{21}{8}x^5$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.7",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$18x^6:2x^6$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.8",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$-6x^8:\\left(\\dfrac{3}{7}x^4\\right)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 3.9",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$-30x^6:\\dfrac{3}{4}x^5$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.1",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$3x.(5x^2-2x-1)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.2",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$5x.(3x^2-4x+5)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.3",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$3x^2.(2x^2-5x-4)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.4",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$3x.(2x^3-3x^2+5)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.5",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$-2x^3.(-x^3+5x-1)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.6",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$-5x.(3x^2-4x+1)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.7",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(x-1).(x-2)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.8",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(x-3).(2x+5)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.9",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(x+1)(-x+2)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.10",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(x-5).(x^2-2x+3)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.11",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$x^3-5x^2-x^2.(x^2+x-5)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.12",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(2x-3)(2x+3)-4x^2$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.13",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(5x^4-3x^3+x^2):3x^2$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.14",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(-6x^8+14x^6-20x^4):(-4x^4)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.15",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(2x^2+3x-2):(2x-1)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 4.16",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(2x^3-5x^2+4x-1):(2x-1)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.1",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=1-6x^7+5x^4-2+13x^5-8x^7$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.2",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x^2+3x-x^4+5+3x^2-4x$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.3",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=3x^2+7x^3-3x^3+6x^3-3x^2$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.4",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x^2-5x+11+2x^2+x^3$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.5",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=2x^3+5-7x^4-6x^3+3x^2-x^5$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.6",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x-x^2+4x^3+3x^2+4-x-5$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.7",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=4x^5+3x-2x^2-x^5+4x^2-8$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.8",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x^3-3x^2-3x^3-x+7+5x^3$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.9",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=2+5x^2-3x^3+4x^2-2x-x^3$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.10",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=3x^2-5x+x^3-x^2-7$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.11",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=-6x^4+2x^3+x+5x^4-2x+3x^3$"
+ },
+ {
+  "so": "Dạng 2 - Bài 5.12",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x^2+3x-x^4+5+3x^2-4x$"
+ },
+ {
+  "so": "Dạng 2 - Bài 6.1",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$C(x)=3x+5$"
+ },
+ {
+  "so": "Dạng 2 - Bài 6.2",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$C(x)=5x+\\dfrac{10}{3}$"
+ },
+ {
+  "so": "Dạng 2 - Bài 6.3",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$D(x)=(x-3)(4-5x)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 6.4",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$E(x)=\\left(x-\\dfrac{2}{3}\\right)(x^2+2)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 6.5",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$F(x)=x^2+5x$"
+ },
+ {
+  "so": "Dạng 2 - Bài 6.6",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$F(x)=2x^3-8x$"
+ },
+ {
+  "so": "Dạng 2 - Bài 7",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=x^3+2x^2-5x-7$ và $B(x)=x^3-5x+11$\na) Tính $A(2)$ và $B(-1)$\nb) Tính $A(x)+B(x)$\nc) Tính $A(x)-B(x)$"
+ },
+ {
+  "so": "Dạng 2 - Bài 8",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=5x-x^3-15+4x^2$ và $B(x)=4x^2+2x^3+17+5x$\na) Hãy sắp xếp các đa thức $A(x),B(x)$ theo lũy thừa giảm dần của biến.\nb) Tính $A(x)+B(x)$ và $A(x)-B(x)$."
+ },
+ {
+  "so": "Dạng 2 - Bài 9",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho $P(x)=2x^3+2x-3x^2+1$ và $Q(x)=2x^2+3x^2-x-5$\na) Sắp xếp các đa thức $P(x)$ và $Q(x)$ theo lũy thừa giảm dần của biến.\nb) Tính $P(x)+Q(x)$\nc) Tính $P(x)-Q(x)$",
+  "nghi": "Q(x) trên ảnh là 2x^2+3x^2-x-5 (hai số hạng cùng bậc x^2, có thể đề in sai); chép đúng như ảnh"
+ },
+ {
+  "so": "Dạng 2 - Bài 10",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$\na) Tính $A(x)+B(x)$\nb) Tính $A(x)-B(x)$\nc) Chứng minh rằng x = 1 là nghiệm của đa thức B(x)"
+ },
+ {
+  "so": "Dạng 2 - Bài 11",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=-5x^3-\\dfrac{1}{3}+8x^4+x^2$ và $B(x)=x^2-5x-2x^3+x^4-\\dfrac{2}{3}$.\na) Tính $A(x)+B(x)$\nb) Tính $B(x)-A(x)$"
+ },
+ {
+  "so": "Dạng 4 - Bài 1",
+  "trang": 8,
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=x+x^2+x^3+\\dots+x^{99}+x^{100}$\na) Chứng minh rằng x = -1 là nghiệm của đa thức A(x)\nb) Tính giá trị của đa thức tại $x=\\dfrac{1}{2}$"
+ },
+ {
+  "so": "Dạng 4 - Bài 2",
+  "trang": 8,
+  "loai": "tu_luan",
+  "de": "Cho đa thức $R(x)=x^2-2x$. Tính giá trị của biểu thức $S=\\dfrac{1}{R(3)}+\\dfrac{1}{R(4)}+\\dfrac{1}{R(5)}+\\dots+\\dfrac{1}{R(2023)}+\\dfrac{1}{2.2023}$."
+ },
+ {
+  "so": "Dạng 4 - Bài 3",
+  "trang": 8,
+  "loai": "tu_luan",
+  "de": "Tìm đa thức M biết rằng: $M+(5x^2-2xy)=6x^2+9xy-y^2$. Tính giá trị của M khi x, y thỏa mãn: $(2x-5)^{2018}+(3y+4)^{2020}\\le 0$."
+ },
+ {
+  "so": "Dạng 4 - Bài 4",
+  "trang": 8,
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^5+bx^3+bx^2+a$. Biết $f(2021)=2021$; hãy tính $f\\left(\\dfrac{1}{2021}\\right)$."
+ }
+]

@@ -1,0 +1,471 @@
+[
+ {
+  "ma_cau": "ns23dc-037",
+  "dang": "NDB04010",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: tìm hệ số theo nghiệm và tìm nghiệm còn lại",
+  "y": [
+   "NDB04010",
+   "NDB03993"
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-038",
+  "dang": "NDB04017",
+  "chac": "cao",
+  "ly_do": "hệ thức hàm, chứng minh có ít nhất k nghiệm"
+ },
+ {
+  "ma_cau": "ns23dc-041",
+  "dang": "NDB04019",
+  "chac": "vua",
+  "ly_do": "(a) điều kiện 2a, a+b, c nguyên chứ không cho f(−1),f(0),f(1)"
+ },
+ {
+  "ma_cau": "hht23dc-001",
+  "dang": "NDB03994",
+  "chac": "vua",
+  "ly_do": "(e) nghi đề sai: P=x⁴+4x²−1 có nghiệm thực; ý d chứng tỏ không có nghiệm",
+  "y": [
+   "NDB03985",
+   "NDB03988",
+   "NDB03989",
+   "NDB03994"
+  ]
+ },
+ {
+  "ma_cau": "hht23dc-003",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "hht23dc-005",
+  "dang": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ },
+ {
+  "ma_cau": "hht23dc-006",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đơn thức"
+ },
+ {
+  "ma_cau": "hht23dc-008",
+  "dang": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ },
+ {
+  "ma_cau": "hht23dc-009",
+  "dang": "NDB04004",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đơn thức"
+ },
+ {
+  "ma_cau": "hht23dc-010",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "hht23dc-011",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "hht23dc-012",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "hht23dc-013",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức, có dư"
+ },
+ {
+  "ma_cau": "hht23dc-014",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức, có dư"
+ },
+ {
+  "ma_cau": "hht23dc-015",
+  "dang": null,
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ có số và x, bỏ ngoặc chuyển vế (kiến thức học kì 1)"
+ },
+ {
+  "ma_cau": "hht23dc-016",
+  "dang": null,
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ có số và x, bỏ ngoặc chuyển vế (kiến thức học kì 1)"
+ },
+ {
+  "ma_cau": "hht23dc-017",
+  "dang": "NDB03991",
+  "chac": "vua",
+  "ly_do": "(a) x² triệt tiêu còn bậc nhất, gần NGOAI chuyển vế"
+ },
+ {
+  "ma_cau": "hht23dc-018",
+  "dang": "NDB04002",
+  "chac": "cao",
+  "ly_do": "nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "hht23dc-019",
+  "dang": "NDB04002",
+  "chac": "cao",
+  "ly_do": "nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "hht23dc-020",
+  "dang": "NDB04002",
+  "chac": "cao",
+  "ly_do": "nhân đa thức, bậc ba triệt tiêu"
+ },
+ {
+  "ma_cau": "hht23dc-021",
+  "dang": "NDB04021",
+  "chac": "cao",
+  "ly_do": "tìm x nguyên để chia hết"
+ },
+ {
+  "ma_cau": "hht23dc-022",
+  "dang": "NDB04021",
+  "chac": "cao",
+  "ly_do": "tìm x nguyên để chia hết"
+ },
+ {
+  "ma_cau": "hht23dc-023",
+  "dang": "NDB04021",
+  "chac": "cao",
+  "ly_do": "tìm x nguyên để chia hết"
+ },
+ {
+  "ma_cau": "hht23dc-024",
+  "dang": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm hệ số để chia hết cho x−2"
+ },
+ {
+  "ma_cau": "hht23dc-025",
+  "dang": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm hệ số để chia hết cho x²+x+1"
+ },
+ {
+  "ma_cau": "hht23dc-027",
+  "dang": "NDB04010",
+  "chac": "cao",
+  "ly_do": "đa thức có nghiệm 2, tìm hệ số"
+ },
+ {
+  "ma_cau": "hht23dc-029",
+  "dang": "NDB04010",
+  "chac": "cao",
+  "ly_do": "đa thức có nghiệm −1, tìm hệ số"
+ },
+ {
+  "ma_cau": "hht23dc-030",
+  "dang": "NDB04014",
+  "chac": "cao",
+  "ly_do": "quan hệ hệ số, chứng minh tích ≤ 0"
+ },
+ {
+  "ma_cau": "hht23dc-031",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức"
+ },
+ {
+  "ma_cau": "hht23dc-032",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số tự do"
+ },
+ {
+  "ma_cau": "hht23dc-033",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "hiệu hai đa thức"
+ },
+ {
+  "ma_cau": "hht23dc-034",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức số tiền"
+ },
+ {
+  "ma_cau": "hht23dc-035",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc"
+ },
+ {
+  "ma_cau": "hht23dc-036",
+  "dang": "NDB03992",
+  "chac": "cao",
+  "ly_do": "x³+8=0, dạng x³=k"
+ },
+ {
+  "ma_cau": "hht23dc-037",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "ý chính: tổng và hiệu hai đa thức",
+  "y": [
+   "NDB03986",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "hht23dc-038",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "hht23dc-039",
+  "dang": "NDB04006",
+  "chac": "cao",
+  "ly_do": "có phép chia đa thức trừ hạng tử khác"
+ },
+ {
+  "ma_cau": "hht23dc-040",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "tích trừ hạng tử khác"
+ },
+ {
+  "ma_cau": "hht23dc-041",
+  "dang": null,
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ có số và x (kiến thức học kì 1)"
+ },
+ {
+  "ma_cau": "hht23dc-042",
+  "dang": "NDB04002",
+  "chac": "cao",
+  "ly_do": "nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "hht23dc-043",
+  "dang": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm số a để chia hết cho x+1"
+ },
+ {
+  "ma_cau": "hht23dc-044",
+  "dang": "NDB04020",
+  "chac": "cao",
+  "ly_do": "hệ số nguyên, xét hiệu hai giá trị chia hết cho hiệu hai số"
+ },
+ {
+  "ma_cau": "nl23dc-020",
+  "dang": "NDB03980",
+  "chac": "vua",
+  "ly_do": "(f) ý b là tìm x lập phương trình, không thay số",
+  "y": [
+   "NDB03978",
+   "NDB00891"
+  ]
+ },
+ {
+  "ma_cau": "nl23dc-028",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "chứng tỏ cho sẵn x=−1 là nghiệm"
+ },
+ {
+  "ma_cau": "nl23dc-029",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "chứng tỏ cho sẵn x=−1 là nghiệm"
+ },
+ {
+  "ma_cau": "nl23dc-030",
+  "dang": "NDB03990",
+  "chac": "cao",
+  "ly_do": "chứng tỏ cho sẵn x=−1 là nghiệm"
+ },
+ {
+  "ma_cau": "nl23dc-037",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "chứng minh không có nghiệm"
+ },
+ {
+  "ma_cau": "nl23dc-038",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "chứng minh không có nghiệm"
+ },
+ {
+  "ma_cau": "nl23dc-039",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "chứng minh không có nghiệm"
+ },
+ {
+  "ma_cau": "nl23dc-046",
+  "dang": "NDB04001",
+  "chac": "cao",
+  "ly_do": "chứng tỏ không phụ thuộc biến"
+ },
+ {
+  "ma_cau": "nl23dc-047",
+  "dang": "NDB04001",
+  "chac": "cao",
+  "ly_do": "chứng tỏ không phụ thuộc biến"
+ },
+ {
+  "ma_cau": "cva23dc-012",
+  "dang": "NDB03996",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: cộng–trừ và tìm nghiệm; H=9x−6",
+  "y": [
+   "NDB03985",
+   "NDB03996",
+   "NDB03988",
+   "NDB03989",
+   "NDB03991"
+  ]
+ },
+ {
+  "ma_cau": "cva23dc-014",
+  "dang": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ },
+ {
+  "ma_cau": "cva23dc-015",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "tích trừ hạng tử khác"
+ },
+ {
+  "ma_cau": "cva23dc-016",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "nhiều tích cộng trừ"
+ },
+ {
+  "ma_cau": "cva23dc-017",
+  "dang": "NDB04004",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đơn thức"
+ },
+ {
+  "ma_cau": "cva23dc-018",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "cva23dc-019",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "cva23dc-021",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "cva23dc-022",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "cva23dc-023",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "cva23dc-024",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức, có dư"
+ },
+ {
+  "ma_cau": "cva23dc-025",
+  "dang": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm a để chia hết cho x+2"
+ },
+ {
+  "ma_cau": "cva23dc-026",
+  "dang": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm a,b để chia hết cho x²−9"
+ },
+ {
+  "ma_cau": "cva23dc-027",
+  "dang": "NDB04021",
+  "chac": "cao",
+  "ly_do": "tìm n nguyên để chia hết"
+ },
+ {
+  "ma_cau": "cva23dc-032",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "chứng minh vô nghiệm"
+ },
+ {
+  "ma_cau": "cva23dc-033",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "chứng minh vô nghiệm"
+ },
+ {
+  "ma_cau": "cva23dc-034",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "chứng minh vô nghiệm, tách (x−1)²+1"
+ },
+ {
+  "ma_cau": "cva23dc-035",
+  "dang": "NDB04009",
+  "chac": "cao",
+  "ly_do": "cho giá trị tại điểm, tìm hệ số a,b"
+ },
+ {
+  "ma_cau": "cva23dc-038",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: chứng minh tổng ba phân thức không nguyên, cách giải: a/(a+b+c)<a/(a+b), kẹp 1<A<2"
+ },
+ {
+  "ma_cau": "vp23dc-001",
+  "dang": "NDB03977",
+  "chac": "vua",
+  "ly_do": "(a) xác định biến số của biểu thức đại số, gần 03977"
+ },
+ {
+  "ma_cau": "vp23dc-002",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức diện tích hình thang"
+ },
+ {
+  "ma_cau": "vp23dc-003",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức ba biến"
+ },
+ {
+  "ma_cau": "vp23dc-004",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức hai biến"
+ }
+]

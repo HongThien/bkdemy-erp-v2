@@ -7,7 +7,9 @@ const ht = (l) => (l === 'tu_luan' || l === 'tra_loi_ngan' ? 'tl' : l)
 const boSo = (t) => (String(t ?? '').replace(/\\[ ,;!]/g, ' ').replaceAll('{,}', ',').replace(/\$/g, '').match(/\d+(?:[.,]\d+)*/g) ?? []).sort().join('|')
 // lời dẫn vô nghĩa ở đầu câu không làm hai câu khác nhau
 const boTu = /(?<!\p{L})(sau đây|dưới đây|sau|hãy|rằng|lần lượt|các số|hai số|ba số|là|được|và|đáp số)(?!\p{L})/gu
-const gon = (s) => khoaChu(String(s).normalize('NFC').toLowerCase().replace(/\[hình:[^\]]*\]/g, '').replaceAll('luỹ', 'lũy').replace(/\\(left|right|cdot|ldots|dots)(?![a-z])/g, '').replace(/\\neq?(?![a-z])/g, '≠').replace(/\\dfrac\{-/g, '-\\dfrac{').replace(/trong hình (bên|sau|dưới)/g, '').replace(boTu, '').replace(/[…"“”;:.,?!$|()\\]/g, ' ')).replace(/^(bài\d+|câu\d+)/, '')
+// cùng một ý tách ra từ hai danh sách, lời dẫn viết khác nhau: "Thực hiện các phép nhân sau: …" và "Thực hiện phép tính: …"
+const dan = (s) => s.replace(/^thực hiện (các )?phép (nhân|chia|tính)( sau)?/, 'tính').replace(/^tìm nghiệm (của )?(các )?đa thức( sau)?:?\s*\$[a-z]\s*\((x|y|t)\)\s*=/, 'tìm nghiệm $').replace(/^tìm nghiệm (của )?(các )?đa thức( sau)?/, 'tìm nghiệm').replace('trong các tỉ lệ thức', 'trong tỉ lệ thức').replace('(hoặc x; y; z) ', '').replace(/^tính giá trị (của )?(các )?biểu thức( sau)?/, 'tính giá trị')
+const gon = (s) => khoaChu(dan(String(s).normalize('NFC').toLowerCase().replace(/^tính:/, 'thực hiện phép tính:')).replace(/\[hình:[^\]]*\]/g, '').replaceAll('luỹ', 'lũy').replace(/\\(left|right|cdot|ldots|dots)(?![a-z])/g, '').replace(/\\neq?(?![a-z])/g, '≠').replace(/\\dfrac\{-/g, '-\\dfrac{').replace(/trong hình (bên|sau|dưới)/g, '').replace(boTu, '').replace(/[…"“”;:.,?!$|()\\]/g, ' ')).replace(/^(bài\d+|câu\d+)/, '')
 const pa = (x) => Array.isArray(x.lua_chon) ? x.lua_chon.map((o) => khoaChu(String(o).replace(/[$.,;\\ ]/g, '')) + '#' + boSo(o)).sort().join('¦') : ''
 const QD = fs.existsSync(O + 'k7-hk2-loc-trung/quyet.json') ? doc(O + 'k7-hk2-loc-trung/quyet.json') : []   // cặp người đọc kết luận là trùng [[id, id], …]
 const cha = new Map(), tim = (x) => { while (cha.get(x) !== x) x = cha.get(x); return x }, noi = (a, b) => { const p = tim(a), q = tim(b); if (p !== q) cha.set(q, p) }
@@ -17,7 +19,7 @@ const k = new Map(); for (const x of theo.values()) { const key = ht(x.loai) + '
 for (const [a, b] of QD) if (cha.has(a) && cha.has(b)) noi(a, b)
 const nhom = new Map(); for (const x of tho) { const g = tim(x.id); if (!nhom.has(g)) nhom.set(g, []); nhom.get(g).push(x) }
 const ra = [...nhom.values()].map((ds) => {
-  const goc = [...ds].sort((a, b) => (b.kho ?? 0) - (a.kho ?? 0) || (a.id < b.id ? -1 : 1))[0]
+  const goc = [...ds].sort((a, b) => (b.kho ?? 0) - (a.kho ?? 0) || !!a.nghi - !!b.nghi || (a.id < b.id ? -1 : 1))[0]
   const { tl, loai_tl, ki, nam, truong, so, ...x } = goc
   const ng = new Map(); for (const d of ds) if (!ng.has(d.tl)) ng.set(d.tl, { tl: d.tl, loai: d.loai_tl, ki: d.ki, nam: d.nam, truong: d.truong, so: d.so })
   const m = (f) => ds.map((d) => d[f]).find(Boolean)

@@ -1,0 +1,521 @@
+[
+ {
+  "ma_cau": "dt23c-004",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn đa thức một biến"
+ },
+ {
+  "ma_cau": "dt23c-006",
+  "dang": "NDB03991",
+  "chac": "cao",
+  "ly_do": "nghiệm bậc nhất"
+ },
+ {
+  "ma_cau": "dt23c-010",
+  "dang": "NDB04004",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đơn thức"
+ },
+ {
+  "ma_cau": "dt23c-011",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "nhân đa thức trừ hạng tử khác"
+ },
+ {
+  "ma_cau": "dt23c-013",
+  "dang": "NDB04000",
+  "chac": "vua",
+  "ly_do": "rải ba nhóm: cộng, nhân, nghiệm; D=x³−1",
+  "y": [
+   "NDB03985",
+   "NDB03989",
+   "NDB03995",
+   "NDB04000",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "dt23c-017",
+  "dang": "NDB03986",
+  "chac": "cao",
+  "ly_do": "sắp xếp tăng dần"
+ },
+ {
+  "ma_cau": "dt23c-019",
+  "dang": "NDB03983",
+  "chac": "cao",
+  "ly_do": "nhân hai đơn thức"
+ },
+ {
+  "ma_cau": "dt23c-020",
+  "dang": "NDB03991",
+  "chac": "cao",
+  "ly_do": "nghiệm bậc nhất"
+ },
+ {
+  "ma_cau": "dt23c-021",
+  "dang": "NDB04024",
+  "chac": "cao",
+  "ly_do": "đếm số kết quả có thể (xác suất)"
+ },
+ {
+  "ma_cau": "dt23c-023",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "dt23c-024",
+  "dang": "NDB04004",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đơn thức"
+ },
+ {
+  "ma_cau": "dt23c-025",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "nhân đa thức trừ hạng tử khác"
+ },
+ {
+  "ma_cau": "dt23c-027",
+  "dang": "NDB04000",
+  "chac": "vua",
+  "ly_do": "rải ba nhóm: cộng, nhân, nghiệm; D=x³−1",
+  "y": [
+   "NDB03985",
+   "NDB03989",
+   "NDB03995",
+   "NDB04000",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "ams23c-001",
+  "dang": "NDB03993",
+  "chac": "vua",
+  "ly_do": "rải ba nhóm; nghiệm h=3x²+3x đặt nhân tử chung",
+  "y": [
+   "NDB03985",
+   "NDB03988",
+   "NDB03997",
+   "NDB03993"
+  ]
+ },
+ {
+  "ma_cau": "ams23c-002",
+  "dang": "NDB04002",
+  "chac": "cao",
+  "ly_do": "nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "ams23c-003",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "tìm A biết tích (2x−1)·A"
+ },
+ {
+  "ma_cau": "btl23c-004",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn đa thức một biến"
+ },
+ {
+  "ma_cau": "btl23c-005",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số cao nhất"
+ },
+ {
+  "ma_cau": "btl23c-006",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức quãng đường"
+ },
+ {
+  "ma_cau": "btl23c-007",
+  "dang": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số tự do"
+ },
+ {
+  "ma_cau": "btl23c-008",
+  "dang": "NDB03993",
+  "chac": "vua",
+  "ly_do": "(b) tam thức x²−2x+1 phải tách, đề có sẵn số thử nên gần 03990"
+ },
+ {
+  "ma_cau": "btl23c-011",
+  "dang": "NDB04002",
+  "chac": "cao",
+  "ly_do": "nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "btl23c-013",
+  "dang": "NDB03999",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: cộng và nhân; ý c nhân (2x+1)H",
+  "y": [
+   "NDB03989",
+   "NDB03995",
+   "NDB03999"
+  ]
+ },
+ {
+  "ma_cau": "btl23c-014",
+  "dang": "NDB04013",
+  "chac": "cao",
+  "ly_do": "hệ số quy luật, thay x=100"
+ },
+ {
+  "ma_cau": "th23c-003",
+  "dang": "NDB03978",
+  "chac": "cao",
+  "ly_do": "biểu thức chu vi"
+ },
+ {
+  "ma_cau": "th23c-004",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức"
+ },
+ {
+  "ma_cau": "th23c-005",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc"
+ },
+ {
+  "ma_cau": "th23c-006",
+  "dang": "NDB03981",
+  "chac": "cao",
+  "ly_do": "nhận biết đơn thức một biến"
+ },
+ {
+  "ma_cau": "th23c-009",
+  "dang": "NDB03992",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: cộng–trừ và tìm nghiệm; A=4x²−16",
+  "y": [
+   "NDB03996",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-005",
+  "dang": "NDB03990",
+  "chac": "vua",
+  "ly_do": "(a) lí thuyết định nghĩa nghiệm f(a)=0, không có đa thức cụ thể"
+ },
+ {
+  "ma_cau": "pt23dc-006",
+  "dang": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc, hạng tử bậc cao triệt tiêu"
+ },
+ {
+  "ma_cau": "pt23dc-007",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm x từ tích có sẵn =0 (nhân tử vô nghiệm) rồi tính giá trị biểu thức, cách giải: x=−2 rồi thay"
+ },
+ {
+  "ma_cau": "pt23dc-018",
+  "dang": "NDB03989",
+  "chac": "cao",
+  "ly_do": "chỉ còn ý phụ, ý sau cùng là A(3)",
+  "y": [
+   "NDB03986",
+   "NDB03988",
+   "NDB03989"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-019",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "tổng và hiệu hai đa thức",
+  "y": [
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-020",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "ý chính: tổng và hiệu",
+  "y": [
+   "NDB03986",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-021",
+  "dang": "NDB03997",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: cộng–trừ và tìm nghiệm; C=−3x−5",
+  "y": [
+   "NDB03995",
+   "NDB03991",
+   "NDB03997"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-022",
+  "dang": "NDB03996",
+  "chac": "cao",
+  "ly_do": "cộng trừ hai đa thức",
+  "y": [
+   "NDB03995",
+   "NDB03996",
+   "NDB03996",
+   "NDB03995"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-023",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức hai biến"
+ },
+ {
+  "ma_cau": "pt23dc-024",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức hai biến"
+ },
+ {
+  "ma_cau": "pt23dc-025",
+  "dang": "NDB03979",
+  "chac": "cao",
+  "ly_do": "thay số vào biểu thức hai biến"
+ },
+ {
+  "ma_cau": "pt23dc-026",
+  "dang": "NDB03983",
+  "chac": "vua",
+  "ly_do": "tích hai đơn thức rồi thay số (gần 03979)"
+ },
+ {
+  "ma_cau": "pt23dc-029",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đa thức đã là tích"
+ },
+ {
+  "ma_cau": "pt23dc-030",
+  "dang": "NDB00935",
+  "chac": "vua",
+  "ly_do": "đa thức có GTTĐ |3x+1|=5, giải bằng GTTĐ, chủ đề Số thực"
+ },
+ {
+  "ma_cau": "pt23dc-031",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "tam thức tách hạng tử (brief: 03993)"
+ },
+ {
+  "ma_cau": "pt23dc-032",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đặt nhân tử chung x"
+ },
+ {
+  "ma_cau": "pt23dc-033",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đặt nhân tử chung x²"
+ },
+ {
+  "ma_cau": "pt23dc-034",
+  "dang": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đặt nhân tử chung x^2020"
+ },
+ {
+  "ma_cau": "pt23dc-035",
+  "dang": "NDB03994",
+  "chac": "cao",
+  "ly_do": "ý chính b, c cùng nhóm nghiệm; c vô nghiệm",
+  "y": [
+   "NDB03989",
+   "NDB03993",
+   "NDB03994"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-036",
+  "dang": "NDB00461",
+  "chac": "cao",
+  "ly_do": "GTNN chứa một loại bình phương"
+ },
+ {
+  "ma_cau": "pt23dc-037",
+  "dang": "NDB00461",
+  "chac": "cao",
+  "ly_do": "GTNN chứa một loại GTTĐ"
+ },
+ {
+  "ma_cau": "pt23dc-038",
+  "dang": "NDB00461",
+  "chac": "cao",
+  "ly_do": "GTLN chứa một loại luỹ thừa chẵn"
+ },
+ {
+  "ma_cau": "pt23dc-039",
+  "dang": "NDB00461",
+  "chac": "cao",
+  "ly_do": "GTLN chứa một loại bình phương, hai biến"
+ },
+ {
+  "ma_cau": "ns23dc-006",
+  "dang": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn đa thức một biến"
+ },
+ {
+  "ma_cau": "ns23dc-008",
+  "dang": "NDB03995",
+  "chac": "cao",
+  "ly_do": "cộng hai đa thức rồi đọc bậc, hệ số"
+ },
+ {
+  "ma_cau": "ns23dc-009",
+  "dang": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ },
+ {
+  "ma_cau": "ns23dc-010",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức, tìm dư"
+ },
+ {
+  "ma_cau": "ns23dc-011",
+  "dang": "NDB03992",
+  "chac": "cao",
+  "ly_do": "3−x² có hai nghiệm, dạng ax²+c"
+ },
+ {
+  "ma_cau": "ns23dc-012",
+  "dang": "NDB04013",
+  "chac": "cao",
+  "ly_do": "tổng luỹ thừa lẻ quy luật, thay x=−1"
+ },
+ {
+  "ma_cau": "ns23dc-021",
+  "dang": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "ns23dc-022",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "tích trừ hạng tử khác"
+ },
+ {
+  "ma_cau": "ns23dc-023",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "nhiều tích cộng trừ"
+ },
+ {
+  "ma_cau": "ns23dc-024",
+  "dang": "NDB04000",
+  "chac": "cao",
+  "ly_do": "nhiều tích cộng trừ"
+ },
+ {
+  "ma_cau": "ns23dc-025",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "ns23dc-026",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "ns23dc-027",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "ns23dc-028",
+  "dang": "NDB04005",
+  "chac": "cao",
+  "ly_do": "chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "ns23dc-029",
+  "dang": "NDB03993",
+  "chac": "vua",
+  "ly_do": "rải ba nhóm; k=9x³+5x=x(9x²+5)",
+  "y": [
+   "NDB03985",
+   "NDB03996",
+   "NDB03989",
+   "NDB03993"
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-030",
+  "dang": "NDB04005",
+  "chac": "vua",
+  "ly_do": "rải ba nhóm: cộng–trừ, nghiệm, chia; h=x²+3x",
+  "y": [
+   "NDB03985",
+   "NDB03997",
+   "NDB03993",
+   "NDB04005"
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-031",
+  "dang": "NDB04005",
+  "chac": "vua",
+  "ly_do": "rải hai nhóm: nghiệm và chia; A=4x²−3x",
+  "y": [
+   "NDB03993",
+   "NDB03989",
+   "NDB04005"
+  ]
+ },
+ {
+  "ma_cau": "ns23dc-032",
+  "dang": "NDB04010",
+  "chac": "cao",
+  "ly_do": "có nghiệm x=−2, tìm hệ số"
+ },
+ {
+  "ma_cau": "ns23dc-033",
+  "dang": "NDB04010",
+  "chac": "vua",
+  "ly_do": "(c) điều kiện trộn g(0)=2 và nghiệm, C#6 chưa chốt"
+ },
+ {
+  "ma_cau": "ns23dc-034",
+  "dang": "NDB04012",
+  "chac": "cao",
+  "ly_do": "chia hết cho x+1, tìm hệ số"
+ },
+ {
+  "ma_cau": "ns23dc-035",
+  "dang": "NDB04021",
+  "chac": "cao",
+  "ly_do": "tìm x nguyên để giá trị chia hết"
+ },
+ {
+  "ma_cau": "ns23dc-036",
+  "dang": "NDB04019",
+  "chac": "vua",
+  "ly_do": "(a) ngược chiều với 04019: f(x) chia hết 3 thì a,b,c chia hết 3"
+ }
+]

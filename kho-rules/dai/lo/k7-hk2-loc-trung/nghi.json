@@ -1,10 +1,17 @@
 [
  {
-  "a": "T1070000003214",
-  "b": "T1070000003512",
-  "giong": 0.6,
-  "de_a": "Thực hiện phép tính: $3x.\\left(5x^2-2x-1\\right)$",
-  "de_b": "Thực hiện phép nhân: $-3x\\left(5x^2-2x-1\\right)$"
+  "a": "T1070000003125",
+  "b": "gv23g-008",
+  "giong": 0.94,
+  "de_a": "Hưởng ứng \"Tuần lễ học tập suốt đời\", ba lớp 7A, 7B, 7C của một trường Trung học cơ sở đóng góp vào tủ sách của thư viện trường được tất cả $180$ quyển sách tham khảo. Hỏi mỗi lớp đã góp được bao nhiêu quyển sách, biết rằng số sách đóng góp của ba lớp 7A, 7B, 7C tương ứng tỉ lệ với $3$; $4$; $5$.",
+  "de_b": "Hưởng ứng “Tuần lễ học tập suốt đời”, ba lớp 7A, 7B, 7C của một trường Trung học cơ sở đóng góp vào tủ sách của thư viện trường được tất cả 180 quyển sách tham khảo. Hỏi mỗi lớp đã đóng góp được bao nhiêu quyển sách, biết rằng số sách đóng góp của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với 3; 4; 5."
+ },
+ {
+  "a": "T1070000003209",
+  "b": "vp23dc-086",
+  "giong": 0.8,
+  "de_a": "Cho $A(x)=-5x^3-\\dfrac{1}{3}+8x^4+x^2$ và $B(x)=x^2-5x-2x^3+x^4-\\dfrac{2}{3}$.\na) Tính $A(x)+B(x)$\nb) Tính $A(x)-B(x)$",
+  "de_b": "Cho $A(x)=-5x^3-\\dfrac{1}{3}+8x^4+x^2$ và $B(x)=x^2-5x-2x^3+x^4-\\dfrac{2}{3}$.\na) Tính $A(x)+B(x)$\nb) Tính $B(x)-A(x)$"
  },
  {
   "a": "T1070000004292",
@@ -12,13 +19,6 @@
   "giong": 0.62,
   "de_a": "Cho $2$ đa thức $A=x^3+x^2-5x+m$ và $B=x-1$. Tìm $m$ để đa thức $A$ chia hết cho đa thức $B$.",
   "de_b": "Cho hai đa thức: $A(x)=x^3+ax^2+bx-5$ và $B(x)=x^2+x+1$. Tìm $a$ và $b$ để đa thức $A(x)$ chia hết cho đa thức $B(x)$."
- },
- {
-  "a": "T1070000003512",
-  "b": "T1070000003517",
-  "giong": 0.6,
-  "de_a": "Thực hiện phép nhân: $-3x\\left(5x^2-2x-1\\right)$",
-  "de_b": "Thực hiện phép nhân: $(5x+2)\\left(-x^2+3x+1\\right)$"
  },
  {
   "a": "T1070000003232",
@@ -104,6 +104,20 @@
   ]
  },
  {
+  "a": "T1070000003275",
+  "b": "yh23dg-026",
+  "giong": 0.7,
+  "de_a": "Ba đội máy cày làm việc trên 3 cánh đồng có diện tích bằng nhau. Đội I hoàn thành công việc trong 4 ngày, đội II trong 6 ngày, đội III trong 5 ngày. Biết rằng đội III có ít hơn đội I ba máy. Hỏi mỗi đội có bao nhiêu máy? (Giả thiết năng suất mỗi máy như nhau và mỗi ngày làm cùng một thời gian).",
+  "de_b": "Ba đội máy cày làm việc trên cánh đồng có cùng diện tích. Đội thứ nhất hoàn thành công việc trong 4 ngày, đội thứ hai trong 6 ngày, đội thứ ba trong 5 ngày. Biết rằng đội thứ ba có ít hơn đội thứ nhất là 3 máy. Hỏi mỗi đội có bao nhiêu máy? (Giả sử năng suất mỗi máy như nhau)"
+ },
+ {
+  "a": "T1070000003286",
+  "b": "nl23c-012",
+  "giong": 1,
+  "de_a": "Cho $P(x)=ax^2+bx+c$. Biết rằng $5a+b+2c=0$. Chứng minh $P(2).P(-1)\\le 0$.",
+  "de_b": "Cho $Q(x)=ax^2+bx+c$. Biết $5a+b+2c=0$.\nChứng minh rằng: $Q(2).Q(-1)\\le 0$"
+ },
+ {
   "a": "T1070000004055",
   "b": "T1070000004052",
   "giong": 0.84,
@@ -156,6 +170,20 @@
   ]
  },
  {
+  "a": "gt24-026",
+  "b": "pt23dc-030",
+  "giong": 0.6,
+  "de_a": "Tìm nghiệm của các đa thức sau:\n$5x-\\dfrac{1}{3}$",
+  "de_b": "Tìm nghiệm của đa thức sau:\n$D(x)=|3x+1|-5$"
+ },
+ {
+  "a": "T1070000005776",
+  "b": "pt23dc-033",
+  "giong": 0.75,
+  "de_a": "Tìm nghiệm của đa thức sau: $C(x)=27x^5+x^2$.",
+  "de_b": "Tìm nghiệm của đa thức sau:\n$D(x)=x^5-27x^2$"
+ },
+ {
   "a": "T1070000002936",
   "b": "T1070000002828",
   "giong": 0.75,
@@ -168,6 +196,27 @@
   "giong": 0.71,
   "de_a": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$. Tính $A(x)+B(x)$.",
   "de_b": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$. Tính $A(x)-B(x)$."
+ },
+ {
+  "a": "T1070000002945",
+  "b": "pt23dc-019",
+  "giong": 0.86,
+  "de_a": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$. Tính $A(x)+B(x)$.",
+  "de_b": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$\na) Tính $A(x)+B(x)$\nb) Tính $A(x)-B(x)$"
+ },
+ {
+  "a": "T1070000002946",
+  "b": "pt23dc-019",
+  "giong": 0.86,
+  "de_a": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$. Tính $A(x)-B(x)$.",
+  "de_b": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$\na) Tính $A(x)+B(x)$\nb) Tính $A(x)-B(x)$"
+ },
+ {
+  "a": "T1070000002947",
+  "b": "pt23dc-020",
+  "giong": 0.76,
+  "de_a": "Cho $A(x)=5x-x^3-15+4x^2$ và $B(x)=4x^2+2x^3+17+5x$. Hãy sắp xếp các đa thức $A(x)$, $B(x)$ theo luỹ thừa giảm dần của biến.",
+  "de_b": "Cho $A(x)=5x-x^3-15+4x^2$ và $B(x)=4x^2+2x^3+17+5x$\na) Hãy sắp xếp các đa thức $A(x)$, $B(x)$ theo lũy thừa giảm dần của biến.\nb) Tính $A(x)+B(x)$ và $A(x)-B(x)$."
  },
  {
   "a": "T1070000002974",
@@ -207,6 +256,25 @@
    "$\\dfrac{6}{10}$.",
    "$\\dfrac{2}{5}$.",
    "$\\dfrac{7}{10}$."
+  ]
+ },
+ {
+  "a": "T1070000003129",
+  "b": "nl23c-014",
+  "giong": 0.82,
+  "de_a": "Gieo ngẫu nhiên xúc xắc một lần, kết quả có thể xảy ra đối với mặt xuất hiện là mặt $1$ chấm, $2$ chấm, $3$ chấm, $4$ chấm, $5$ chấm, $6$ chấm. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm lớn hơn $4$\" thì xác suất của biến cố này là:",
+  "de_b": "Gieo ngẫu nhiên xúc xắc một lần, kết quả có thể xảy ra đối với mặt xuất hiện là mặt 1 chấm, 2 chấm, 3 chấm, 4 chấm, 5 chấm, 6 chấm. Xét biến cố “Mặt xuất hiện của xúc xắc có số chấm nhỏ hơn 4” thì số kết quả thuận lợi của biến cố này là:",
+  "lc_a": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{5}{10}$"
+  ],
+  "lc_b": [
+   "3",
+   "4",
+   "5",
+   "6"
   ]
  },
  {
@@ -286,11 +354,49 @@
   ]
  },
  {
+  "a": "T1070000004976",
+  "b": "nl23c-019",
+  "giong": 0.71,
+  "de_a": "Bậc của đa thức $P(x)=4x^3-5x^2+7-4x^3$ là",
+  "de_b": "Bậc của đa thức $A(x)=x^4-5x^3-7x^2-x^4+3$ là:",
+  "lc_a": [
+   "$4$.",
+   "$5$.",
+   "$7$.",
+   "$2$."
+  ],
+  "lc_b": [
+   "4.",
+   "3.",
+   "2.",
+   "1."
+  ]
+ },
+ {
   "a": "T1070000005796",
   "b": "T1070000002730",
   "giong": 0.75,
   "de_a": "Tìm $x$ biết: $\\dfrac{x}{6}=\\dfrac{-3}{4}$.",
   "de_b": "Tìm $x$ biết: $\\dfrac{x}{6}=\\dfrac{3}{4}$."
+ },
+ {
+  "a": "bt23g-004",
+  "b": "bt23g-015",
+  "giong": 0.94,
+  "de_a": "Cho $x,y$ là hai đại lượng tỉ lệ nghịch với nhau, biết $x_1,y_1$ và $x_2,y_2$ là các cặp giá trị tương ứng của chúng. Khẳng định nào sau đây là SAI ?",
+  "de_b": "Cho $x,y$ là hai đại lượng tỉ lệ thuận với nhau, biết $x_1,y_1$ và $x_2,y_2$ là các cặp giá trị tương ứng của chúng. Khẳng định nào sau đây là SAI ?",
+  "lc_a": [
+   "$\\dfrac{y_1}{x_1}=\\dfrac{y_2}{x_2}$.",
+   "$\\dfrac{x_2}{x_1}=\\dfrac{y_1}{y_2}$",
+   "$x_1y_1=x_2y_2$.",
+   "$\\dfrac{x_1}{x_2}=\\dfrac{y_2}{y_1}$."
+  ],
+  "lc_b": [
+   "$\\dfrac{y_1}{x_1}=\\dfrac{y_2}{x_2}$.",
+   "$\\dfrac{x_1}{y_1}=\\dfrac{x_2}{y_2}$",
+   "$x_1y_1=x_2y_2$.",
+   "$x_1.y_2=x_2.y_1$"
+  ]
  },
  {
   "a": "T1070000004127",
@@ -308,10 +414,10 @@
  },
  {
   "a": "T1070000004444",
-  "b": "kt25-011",
+  "b": "hht23dc-002",
   "giong": 0.67,
   "de_a": "Cho hai đa thức: $P(x)=x^2-2x+5$ và $Q(x)=x^2-9x+5$\na) Tính $M(x)=P(x)+Q(x)$\nb) Tính $N(x)=P(x)-Q(x)$",
-  "de_b": "Cho hai đa thức: $P(x)=x^2+2x-5$ và $Q(x)=x^2-9x+5$\na) Tính $M(x)=P(x)+Q(x)$; $N(x)=P(x)-Q(x)$\nb) Tìm nghiệm của $M(x)$ và $N(x)$."
+  "de_b": "Cho hai đa thức $P(x)=x^2+2x-5$ và $Q(x)=x^2-9x+5$\na) Tính $M(x)=P(x)+Q(x);\\ N(x)=P(x)-Q(x)$.\nb) Tìm nghiệm của $M(x);\\ N(x)$."
  },
  {
   "a": "T1070000004023",
@@ -321,6 +427,51 @@
   "de_b": "Số cân nặng của $20$ học sinh (làm tròn đến kilogam) trong một lớp được ghi lại như sau:\n\n| Số cân nặng (kg) | 28 | 30 | 31 | 32 | 36 | 45 |\n|---|---|---|---|---|---|---|\n| Số người | 3 | 3 | 5 | 6 | 2 | 1 |\n\na) Số cân nặng lớn nhất là bao nhiêu? Số cân ít nhất là bao nhiêu? Số người có cân nặng $31$ kg là bao nhiêu?\nb) Tính cân nặng trung bình của $20$ học sinh."
  },
  {
+  "a": "T1070000002722",
+  "b": "ck23g-002",
+  "giong": 0.74,
+  "de_a": "Một hộp có 5 chiếc thẻ cùng loại, trong đó có 1 thẻ màu xanh; 2 thẻ màu vàng và 2 thẻ màu trắng. Rút ngẫu nhiên một thẻ trong hộp. Số kết quả có thể xảy ra đối với màu của thẻ được lấy ra là:",
+  "de_b": "Một hộp có 5 chiếc thẻ cùng loại, trong đó có 1 thẻ màu xanh; 2 thẻ màu vàng và 2 thẻ màu trắng; Rút ngẫu nhiên một thẻ trong hộp. Viết tập hợp A gồm các kết quả có thể xảy ra đối với màu của thẻ.",
+  "lc_a": [
+   "$1$",
+   "$3$",
+   "$2$",
+   "$5$"
+  ],
+  "lc_b": [
+   "A = {màu xanh; màu vàng; màu đỏ}",
+   "A = {màu xanh, màu vàng, màu đỏ}",
+   "A = {màu xanh; màu vàng; màu trắng}",
+   "A = {màu xanh, màu vàng}"
+  ]
+ },
+ {
+  "a": "T1070000003388",
+  "b": "ns23dc-007",
+  "giong": 0.8,
+  "de_a": "Giá trị của biểu thức $A=-x^2-1$ tại $x=-1$ là:",
+  "de_b": "Giá trị của biểu thức $A=-x^2+1$ tại $x=-1$ là",
+  "lc_a": [
+   "$0$.",
+   "$-2$.",
+   "$1$.",
+   "$-1$."
+  ],
+  "lc_b": [
+   "2.",
+   "0.",
+   "1.",
+   "$-1$."
+  ]
+ },
+ {
+  "a": "vp23dc-065",
+  "b": "vp23dc-069",
+  "giong": 0.89,
+  "de_a": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x^2+3x-x^4+5+3x^2-4x$",
+  "de_b": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x-x^2+4x^3+3x^2+4-x-5$"
+ },
+ {
   "a": "T1070000003416",
   "b": "tl24-036",
   "giong": 0.6,
@@ -328,11 +479,94 @@
   "de_b": "Tìm nghiệm của các đa thức sau:\n$B(x)=3-\\dfrac{5}{6}x$"
  },
  {
+  "a": "T1070000004240",
+  "b": "cva23dc-014",
+  "giong": 0.71,
+  "de_a": "Thực hiện phép tính: $(x+4)(x^2-6x+5)$",
+  "de_b": "Thực hiện phép tính\n$(x+4)(-x^2+6x+5)$"
+ },
+ {
+  "a": "nbk25-005",
+  "b": "nbk23g-005",
+  "giong": 0.91,
+  "de_a": "Có $5$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;4;5$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xét sự kiện \"Số trên thẻ là số nguyên tố\", số kết quả thuận lợi cho biến cố trên là:",
+  "de_b": "Có 5 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1;2;3;4;5, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xét sự kiện “Số trên thẻ là số chẵn”, số kết quả thuận lợi cho biến cố trên là:",
+  "lc_a": [
+   "1",
+   "5",
+   "2",
+   "3."
+  ],
+  "lc_b": [
+   "1.",
+   "5.",
+   "2.",
+   "3."
+  ]
+ },
+ {
+  "a": "T1070000002273",
+  "b": "bt23g-006",
+  "giong": 0.82,
+  "de_a": "Cho $x$ và $y$ là hai đại lượng tỉ lệ thuận với nhau. Khi $x=\\dfrac{-1}{2}$ và $y=8$. Khi đó hệ số tỉ lệ $a$ của $y$ và $x$ là:",
+  "de_b": "Cho biết x và y là hai đại lượng tỉ lệ nghịch với nhau. Khi $x=\\dfrac{-1}{2}$ và y = 8. Khi đó hệ số tỉ lệ a của y và x là:",
+  "lc_a": [
+   "$a=4$.",
+   "$a=8$.",
+   "$a=-16$.",
+   "$a=-4$."
+  ],
+  "lc_b": [
+   "a = 4;",
+   "a = 8;",
+   "a = -16;",
+   "a = - 4;"
+  ]
+ },
+ {
+  "a": "T1070000002273",
+  "b": "bt23g-017",
+  "giong": 0.82,
+  "de_a": "Cho $x$ và $y$ là hai đại lượng tỉ lệ thuận với nhau. Khi $x=\\dfrac{-1}{2}$ và $y=8$. Khi đó hệ số tỉ lệ $a$ của $y$ và $x$ là:",
+  "de_b": "Cho biết x và y là hai đại lượng tỉ lệ thuận với nhau. Khi $x=\\dfrac{-1}{2}$ và y = 8. Khi đó y tỉ lệ thuận với x theo hệ số tỉ lệ a là:",
+  "lc_a": [
+   "$a=4$.",
+   "$a=8$.",
+   "$a=-16$.",
+   "$a=-4$."
+  ],
+  "lc_b": [
+   "a = - 4;",
+   "a = 4;",
+   "a = -16;",
+   "a = 16;"
+  ]
+ },
+ {
+  "a": "bt23g-006",
+  "b": "bt23g-017",
+  "giong": 0.82,
+  "de_a": "Cho biết x và y là hai đại lượng tỉ lệ nghịch với nhau. Khi $x=\\dfrac{-1}{2}$ và y = 8. Khi đó hệ số tỉ lệ a của y và x là:",
+  "de_b": "Cho biết x và y là hai đại lượng tỉ lệ thuận với nhau. Khi $x=\\dfrac{-1}{2}$ và y = 8. Khi đó y tỉ lệ thuận với x theo hệ số tỉ lệ a là:",
+  "lc_a": [
+   "a = 4;",
+   "a = 8;",
+   "a = -16;",
+   "a = - 4;"
+  ],
+  "lc_b": [
+   "a = - 4;",
+   "a = 4;",
+   "a = -16;",
+   "a = 16;"
+  ]
+ },
+ {
   "a": "T1070000005740",
-  "b": "tm23-17",
-  "giong": 0.68,
+  "b": "vp23c-010",
+  "giong": 0.61,
   "de_a": "Hưởng ứng phong trào kế hoạch nhỏ của Liên đội, ba Chi đội $7A$, $7B$, $7C$ đã thu được tổng cộng $120$ kg giấy vụn. Biết rằng số giấy vụn thu được của ba Chi đội lần lượt tỉ lệ với $9$; $7$; $8$. Hãy tính số giấy vụn mỗi Chi đội thu được.",
-  "de_b": "Ba chi đội 7A, 7B, 7C tham gia làm kế hoạch nhỏ và thu tổng cộng được $120$ kg giấy vụn. Tính số ki-lô-gam giấy của mỗi chi đội, biết số giấy mỗi chi đội thu được lần lượt tỉ lệ với $7;8;9$."
+  "de_b": "Ba chi đội 7A, 7B, 7C tham gia làm kế hoạch nhỏ và thu tổng cộng được 120kg giấy vụn. Tính số ki-lô-gam giấy của mỗi chi đội, biết số giấy mỗi chi đội thu được lần lượt tỉ lệ với 7; 8; 9."
  },
  {
   "a": "T1070000004329",
@@ -347,6 +581,13 @@
   "giong": 0.7,
   "de_a": "Ba lớp $7A$, $7B$, $7C$ gom được tất cả $80$ kg giấy vụn. Biết số kilogam giấy vụn ba lớp thu gom được lần lượt tỉ lệ với $2$; $3$; $5$. Tính số kilogam giấy vụn của mỗi lớp thu gom được?",
   "de_b": "Ba lớp $7A$, $7B$, $7C$ trồng được tất cả $80$ cây. Biết số cây ba lớp trồng được lần lượt tỉ lệ với $2$; $3$; $5$. Tính số cây của mỗi lớp trồng được?"
+ },
+ {
+  "a": "T1070000003126",
+  "b": "cva23dc-031",
+  "giong": 0.85,
+  "de_a": "Một hộp kín đựng $20$ quả bóng cùng kích cỡ và khối lượng, bao gồm $10$ quả bóng màu xanh và $10$ quả bóng màu vàng. Chọn ngẫu nhiên một quả bóng từ hộp. Hãy tính xác suất của biến cố $A$: \"Chọn được quả bóng màu xanh\".",
+  "de_b": "Một hộp kín đựng 20 quả bóng cùng kích cỡ, khối lượng bao gồm 10 quả bóng màu xanh và 10 quả bóng màu vàng. Chọn ngẫu nhiên một quả bóng từ hộp. Tìm xác suất của các biến cố:\nA: “Chọn được quả bóng màu vàng hoặc màu xanh”\nB: “Chọn được quả bóng màu xanh”\nC: “Chọn được quả bóng màu vàng”"
  },
  {
   "a": "T1070000002895",
@@ -702,6 +943,13 @@
   "de_b": "Cho ba đa thức $P(x)=2x^3-x-2+2x^2$; $Q(x)=x^2-2x-x^3+1$ và $H(x)=x^3-2x^2+1$. Tính: $P(x)-Q(x)-H(x)$."
  },
  {
+  "a": "kt25-019",
+  "b": "vp23dc-081",
+  "giong": 0.6,
+  "de_a": "Tìm nghiệm của đa thức sau: $(x-3)(2x+8)$",
+  "de_b": "Tìm nghiệm của các đa thức sau\n$F(x)=2x^3-8x$"
+ },
+ {
   "a": "cva25-015",
   "b": "cva25-016",
   "giong": 1,
@@ -751,6 +999,32 @@
   "de_b": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhân dịp lễ, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng tiền mặt. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó."
  },
  {
+  "a": "nt25-034",
+  "b": "pt23dc-012",
+  "giong": 0.61,
+  "de_a": "Một hộp có 50 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,..., 49, 50; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp C gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn”. Tính xác suất của biến cố trên\nc) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn và chia hết 3”. Tính xác suất của biến cố trên",
+  "de_b": "Một hộp có 50 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,…,49, 50; hai thẻ khác nhau ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố sau:\n“Số xuất hiện trên thẻ được rút ra là số có chứa chữ số 3”"
+ },
+ {
+  "a": "nbk25-006",
+  "b": "nbk23g-006",
+  "giong": 0.97,
+  "de_a": "Trong hộp có $100$ viên bi có kích thước và trọng lượng bằng nhau, trong đó có $1$ viên màu đỏ và $99$ viên màu trắng. Lấy ra ngẫu nhiên $1$ bi từ hộp. Tính xác suất của biến cố viên bi lấy ra màu trắng?",
+  "de_b": "Trong hộp có 100 viên bi có kích thước và trọng lượng bằng nhau, trong đó có 1 viên màu đỏ và 99 viên màu trắng. Lấy ra ngẫu nhiên 1 bi từ hộp. Tính xác suất của biến cố viên bi lấy ra màu xanh.",
+  "lc_a": [
+   "$100$.",
+   "$\\dfrac{99}{100}$.",
+   "$0$.",
+   "$\\dfrac{1}{100}$."
+  ],
+  "lc_b": [
+   "100.",
+   "99.",
+   "0.",
+   "$\\dfrac{1}{100}$."
+  ]
+ },
+ {
   "a": "tl25-018",
   "b": "tl25-019",
   "giong": 0.82,
@@ -763,5 +1037,140 @@
   "giong": 0.82,
   "de_a": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2=-x^5-5x^3+4x+2$. Tìm đa thức $h(x)$ sao cho:\n$f(x)+h(x)=g(x)$",
   "de_b": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2=-x^5-5x^3+4x+2$. Tìm đa thức $h(x)$ sao cho:\n$g(x)+h(x)=f(x)$"
+ },
+ {
+  "a": "nl23g-003",
+  "b": "nl23g-023",
+  "giong": 0.95,
+  "de_a": "Biểu đồ hình quạt ở Hình 2 cho biết tỉ số phần trăm các phương tiện được sử dụng để đến trường của các em học sinh của một trường học. Loại phương tiện nào được sử dụng nhiều nhất là:\n[Hình: biểu đồ hình quạt: Ô tô 10%; Đi bộ 30%; Xe đạp 45%; Xe máy 15%]",
+  "de_b": "Biểu đồ hình quạt ở Hình 2 cho biết tỉ số phần trăm các phương tiện được sử dụng để đến trường của các em học sinh của một trường học. Loại phương tiện nào được sử dụng ít nhất là:\n[Hình: biểu đồ hình quạt: Ô tô 10%; Đi bộ 30%; Xe đạp 45%; Xe máy 15%]",
+  "lc_a": [
+   "Xe máy.",
+   "Ô tô.",
+   "Xe đạp.",
+   "Đi bộ."
+  ],
+  "lc_b": [
+   "Xe máy.",
+   "Ô tô.",
+   "Xe đạp.",
+   "Đi bộ."
+  ]
+ },
+ {
+  "a": "nl23g-007",
+  "b": "nl23g-028",
+  "giong": 0.93,
+  "de_a": "Biểu đồ hình quạt tròn (Hình 4) biểu diễn kết quả thống kê nhóm máu của các học sinh trong lớp 7A ở một trường THCS (tính theo tỉ lệ phần trăm). Tỉ lệ phần trăm học sinh nhóm máu O và A lần lượt là:\n[Hình: biểu đồ hình quạt: 10% (nhóm máu O, gạch chéo); 30% (nhóm máu B, gạch tường); 15% (nhóm máu A, chấm); 45% (nhóm máu AB, trắng)]",
+  "de_b": "Biểu đồ hình quạt tròn Hình 4 biểu diễn kết quả thống kê nhóm máu của các học sinh trong lớp 7A ở một trường THCS (tính theo tỉ lệ phần trăm). Tỉ lệ phần trăm học sinh nhóm máu B và C lần lượt là:\n[Hình: biểu đồ hình quạt: 10% (gạch chéo, chú giải Nhóm máu O); 30% (gạch tường, chú giải Nhóm máu B); 15% (chấm, chú giải Nhóm máu A); 45% (trắng, chú giải Nhóm máu A)]",
+  "lc_a": [
+   "10% và 30%",
+   "10% và 15%",
+   "10% và 45%",
+   "30% và 15%"
+  ],
+  "lc_b": [
+   "10% và 30%",
+   "10% và 15%",
+   "10% và 45%",
+   "30% và 10%"
+  ]
+ },
+ {
+  "a": "pd23c-002",
+  "b": "pd23c-024",
+  "giong": 0.95,
+  "de_a": "Biểu đồ đoạn thẳng trong Hình 2 biểu diễn doanh thu trong 12 tháng của của hàng $A$. Nhận xét nào sau đây là sai?\n[Hình: biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A (triệu đồng)\": tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85]",
+  "de_b": "Biểu đồ đoạn thẳng trong Hình 2 biểu diễn doanh thu trong 12 tháng của của hàng $A$. Nhận xét nào sau đây là đúng?\n[Hình: biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A (triệu đồng)\": tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85]",
+  "lc_a": [
+   "Doanh thu tháng 1 thấp hơn doanh thu tháng 3.",
+   "Doanh thu tháng 4 cao hơn doanh thu tháng 8.",
+   "Doanh thu tháng 5 là thấp nhất.",
+   "Doanh thu tháng 12 là cao nhất."
+  ],
+  "lc_b": [
+   "Doanh thu tháng 1 cao hơn doanh thu tháng 3.",
+   "Doanh thu tháng 4 cao hơn doanh thu tháng 11",
+   "Doanh thu tháng 10 là thấp nhất.",
+   "Doanh thu tháng 12 là cao nhất."
+  ]
+ },
+ {
+  "a": "pd23c-014",
+  "b": "pd23c-025",
+  "giong": 0.91,
+  "de_a": "Một hộp có $6$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1, 2, 3, 4, 5, 6$. Rút ngẫu nhiên một thẻ trong hộp số khả năng xảy ra là:",
+  "de_b": "Một hộp có 6 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; 5; 6. Rút ngẫu nhiên một thẻ trong hộp số khả năng xảy ra là bao nhiêu?",
+  "lc_a": [
+   "6.",
+   "2.",
+   "5.",
+   "4."
+  ],
+  "lc_b": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "a": "nl23c-006",
+  "b": "nl23c-030",
+  "giong": 0.83,
+  "de_a": "Trong các số $-1;0;1;2$ số nào là nghiệm của đa thức $P(x)=x^2+2x+1$?",
+  "de_b": "Trong các số $-1;0;1;2$ số nào là nghiệm của đa thức $P(x)=x^2-2x+1$?",
+  "lc_a": [
+   "-1",
+   "0.",
+   "1.",
+   "2."
+  ],
+  "lc_b": [
+   "-1",
+   "0.",
+   "1.",
+   "2."
+  ]
+ },
+ {
+  "a": "nl23c-009",
+  "b": "nl23c-033",
+  "giong": 0.64,
+  "de_a": "Tính giá trị biểu thức: $A=3x^2y-2xy+1$ tại $x=1;\\ y=-2$.",
+  "de_b": "Tính giá trị biểu thức: $A=3x^2y-2xy+1$ tại $x=-2;\\ y=1$."
+ },
+ {
+  "a": "nl23c-009",
+  "b": "pt23dc-025",
+  "giong": 0.64,
+  "de_a": "Tính giá trị biểu thức: $A=3x^2y-2xy+1$ tại $x=1;\\ y=-2$.",
+  "de_b": "Tính giá trị biểu thức:\n$P=2x^2+3xy+y^2$ tại $x=1;y=-1$"
+ },
+ {
+  "a": "tc23dc-005",
+  "b": "tc23dc-006",
+  "giong": 0.62,
+  "de_a": "Cho đa thức $A(x)=\\dfrac{1}{3}x^3+2x^2-\\dfrac{1}{3}x^3+2x-x^2-5$.\nBậc của đa thức A(x) là:",
+  "de_b": "Cho đa thức $A(x)=\\dfrac{1}{3}x^3+2x^2-\\dfrac{1}{3}x^3+2x-x^2-5$.\nHệ số cao nhất của đa thức A(x) là:",
+  "lc_a": [
+   "0.",
+   "1.",
+   "2.",
+   "3."
+  ],
+  "lc_b": [
+   "$\\dfrac{1}{3}$.",
+   "1.",
+   "2.",
+   "$-\\dfrac{1}{3}$."
+  ]
+ },
+ {
+  "a": "yh23dg-045",
+  "b": "dtd23dg-035",
+  "giong": 0.9,
+  "de_a": "Chứng minh nếu $\\dfrac{a}{b}=\\dfrac{c}{d}$ thì\n$\\dfrac{7a^2+3ab}{7c^2+3cd}=\\dfrac{11a^2-8b^2}{11c^2-8d^2}$",
+  "de_b": "Chứng minh rằng nếu $\\dfrac{a}{b}=\\dfrac{c}{d}$ thì\n$\\dfrac{7a^2+3ab}{11a^2-8b^2}=\\dfrac{7c^2+3cd}{11c^2-8d^2}$"
  }
 ]

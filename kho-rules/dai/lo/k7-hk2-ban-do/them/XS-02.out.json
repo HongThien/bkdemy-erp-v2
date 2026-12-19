@@ -1,0 +1,487 @@
+[
+ {
+  "ma_cau": "pd23c-019",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc quạt tròn, hiệu hai phần trăm"
+ },
+ {
+  "ma_cau": "pd23c-020",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc quạt tròn"
+ },
+ {
+  "ma_cau": "pd23c-021",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc: nêu thuận lợi rồi xác suất",
+  "y": [
+   "NDB04025",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "pd23c-023",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột"
+ },
+ {
+  "ma_cau": "pd23c-024",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng, chọn nhận xét"
+ },
+ {
+  "ma_cau": "pd23c-025",
+  "dang": "NDB04024",
+  "chac": "cao",
+  "ly_do": "đếm số kết quả có thể"
+ },
+ {
+  "ma_cau": "pd23c-028",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc: nêu thuận lợi rồi xác suất",
+  "y": [
+   "NDB04025",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "nl23c-001",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số, xác suất một số"
+ },
+ {
+  "ma_cau": "nl23c-002",
+  "dang": "NDB04026",
+  "chac": "cao",
+  "ly_do": "đếm số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "nl23c-008",
+  "dang": "NDB04033",
+  "chac": "cao",
+  "ly_do": "chọn người theo nhóm nam nữ"
+ },
+ {
+  "ma_cau": "nl23c-013",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số, xác suất một số"
+ },
+ {
+  "ma_cau": "nl23c-014",
+  "dang": "NDB04026",
+  "chac": "cao",
+  "ly_do": "đếm số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "nl23c-020",
+  "dang": "NDB04033",
+  "chac": "cao",
+  "ly_do": "chọn người theo nhóm nam nữ"
+ },
+ {
+  "ma_cau": "nl23c-028",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số, xác suất một số"
+ },
+ {
+  "ma_cau": "nl23c-032",
+  "dang": "NDB04033",
+  "chac": "cao",
+  "ly_do": "chọn người theo nhóm nam nữ"
+ },
+ {
+  "ma_cau": "hbt23c-005",
+  "dang": "NDB04027",
+  "chac": "vua",
+  "ly_do": "loại biến cố một lần tung đồng xu"
+ },
+ {
+  "ma_cau": "hbt23c-010",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..10: liệt kê và đếm kết quả, rồi xác suất số chẵn",
+  "y": [
+   "NDB04024",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-001",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc quạt tròn"
+ },
+ {
+  "ma_cau": "bv23c-002",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số, xác suất số nguyên tố"
+ },
+ {
+  "ma_cau": "bv23c-003",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, xác suất một mặt"
+ },
+ {
+  "ma_cau": "bv23c-012",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số 10..19 liệt kê được; kèm đếm số phần tử M",
+  "y": [
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "cd23c-001",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, xác suất chia hết 2"
+ },
+ {
+  "ma_cau": "cd23c-002",
+  "dang": "NDB04026",
+  "chac": "cao",
+  "ly_do": "đếm số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "dt23c-008",
+  "dang": "NDB04028",
+  "chac": "cao",
+  "ly_do": "phương án đúng là sự kiện đời sống (nước sôi)"
+ },
+ {
+  "ma_cau": "ams23c-004",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: xác suất mật khẩu số có 3 chữ số đều lẻ; đếm bằng quy tắc nhân 5·5·5 trên tập các số 3 chữ số"
+ },
+ {
+  "ma_cau": "btl23c-001",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": "dãy dữ liệu không phải là số"
+ },
+ {
+  "ma_cau": "btl23c-002",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "đọc quạt tròn, loại lớn nhất"
+ },
+ {
+  "ma_cau": "btl23c-003",
+  "dang": "NDB04033",
+  "chac": "cao",
+  "ly_do": "lấy một vật theo màu"
+ },
+ {
+  "ma_cau": "btl23c-009",
+  "dang": "NDB04029",
+  "chac": "vua",
+  "ly_do": "phương án đúng là gieo hai xúc xắc, tổng số chấm; có thể 04028"
+ },
+ {
+  "ma_cau": "btl23c-012",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..10: đếm kết quả rồi xác suất nhỏ hơn 5",
+  "y": [
+   "NDB04024",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "th23c-001",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "đếm số học sinh từ bảng số liệu điểm"
+ },
+ {
+  "ma_cau": "th23c-002",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "chọn số trong tập cho sẵn, xác suất số chẵn"
+ },
+ {
+  "ma_cau": "th23c-007",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ đoạn thẳng, hiệu và phần trăm",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "th23c-008",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..100, ba biến cố liệt kê được",
+  "y": [
+   "NDB04032",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-009",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, ước của 5"
+ },
+ {
+  "ma_cau": "pt23dc-010",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, chẵn không chia hết cho 4"
+ },
+ {
+  "ma_cau": "pt23dc-011",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..50, số lớn hơn 24"
+ },
+ {
+  "ma_cau": "pt23dc-012",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..50, số chứa chữ số 3"
+ },
+ {
+  "ma_cau": "pt23dc-013",
+  "dang": "NDB04032",
+  "chac": "vua",
+  "ly_do": "thẻ 1..50, chia 11 dư 2 và 5 dư 3, chỉ liệt kê được; có thể 04035"
+ },
+ {
+  "ma_cau": "pt23dc-014",
+  "dang": "NDB04025",
+  "chac": "cao",
+  "ly_do": "viết tập kết quả rồi nêu thuận lợi hai biến cố",
+  "y": [
+   "NDB04023",
+   "NDB04025",
+   "NDB04025"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-015",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc: viết tập kết quả, rồi ba xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04031",
+   "NDB04031",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "pt23dc-016",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "túi thẻ số, xác suất chia hết cho 5"
+ },
+ {
+  "ma_cau": "pt23dc-017",
+  "dang": "NDB04030",
+  "chac": "cao",
+  "ly_do": "mọi thẻ đều lớn hơn 4, xác suất bằng 1"
+ },
+ {
+  "ma_cau": "ns23dc-013",
+  "dang": "NDB04033",
+  "chac": "vua",
+  "ly_do": "so sánh khả năng các màu bóng theo số lượng; có thể 04036"
+ },
+ {
+  "ma_cau": "ns23dc-014",
+  "dang": "NDB04029",
+  "chac": "cao",
+  "ly_do": "chọn mỗi hộp một thẻ, loại biến cố chênh lệch bằng 6"
+ },
+ {
+  "ma_cau": "ns23dc-015",
+  "dang": "NDB04027",
+  "chac": "cao",
+  "ly_do": "một lần rút thẻ, biến cố chắc chắn"
+ },
+ {
+  "ma_cau": "ns23dc-016",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: nhận biết khoảng giá trị của xác suất 0 ≤ P ≤ 1 (lý thuyết, chọn đáp án)"
+ },
+ {
+  "ma_cau": "ns23dc-017",
+  "dang": "NDB04030",
+  "chac": "cao",
+  "ly_do": "xác suất biến cố chắc chắn (tháng 5 có 31 ngày)"
+ },
+ {
+  "ma_cau": "ns23dc-018",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số chẵn"
+ },
+ {
+  "ma_cau": "ns23dc-019",
+  "dang": "NDB04033",
+  "chac": "cao",
+  "ly_do": "chọn người theo nhóm nam nữ"
+ },
+ {
+  "ma_cau": "ns23dc-020",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm số người rời đi để xác suất chọn nữ bằng 1/2; đặt ẩn, lập tỉ số bằng 1/2 rồi giải"
+ },
+ {
+  "ma_cau": "ns23dc-040",
+  "dang": null,
+  "chac": null,
+  "ly_do": "NGOAI: bất đẳng thức hàm bậc hai với giá trị tuyệt đối"
+ },
+ {
+  "ma_cau": "cva23dc-029",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, ba xác suất",
+  "y": [
+   "NDB04031",
+   "NDB04031",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "cva23dc-030",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..24, ba biến cố liệt kê được",
+  "y": [
+   "NDB04032",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "cva23dc-031",
+  "dang": "NDB04033",
+  "chac": "cao",
+  "ly_do": "lấy bóng theo màu; biến cố A xác suất 1, B và C là 1/2",
+  "y": [
+   "NDB04033",
+   "NDB04033",
+   "NDB04033"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-019",
+  "dang": "NDB04029",
+  "chac": "vua",
+  "ly_do": "chọn một nam một nữ, biến cố chắc chắn; có thể 04028"
+ },
+ {
+  "ma_cau": "tc23dc-021",
+  "dang": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, bội của 3"
+ },
+ {
+  "ma_cau": "vh23dg-001",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột, chênh lệch, lớn nhất nhỏ nhất",
+  "y": [
+   "TK7",
+   "TK5",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "vh23dg-002",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc đoạn thẳng, tìm lớn nhỏ, tổng",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "vh23dg-003",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "đọc đoạn thẳng, tổng, phần trăm",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "vh23dg-004",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "bảng số liệu: vẽ biểu đồ, xu hướng, nhiều nhất, phần trăm",
+  "y": [
+   "TK6",
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "vh23dg-005",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "đọc cột kép, gấp bao nhiêu lần, phần trăm",
+  "y": [
+   "TK5",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "vh23dg-006",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "quạt tròn: phần trăm còn lại, quy ra khối lượng",
+  "y": [
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "vh23dg-011",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20: đếm kết quả rồi xác suất chia hết 3",
+  "y": [
+   "NDB04024",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "vh23dg-012",
+  "dang": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..100, ba biến cố liệt kê được; kèm đếm tập C",
+  "y": [
+   "NDB04032",
+   "NDB04032",
+   "NDB04032"
+  ]
+ }
+]

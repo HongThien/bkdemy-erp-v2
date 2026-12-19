@@ -1,0 +1,432 @@
+[
+ {
+  "ma_cau": "ns23dc-037",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=x^3-ax^2-9x+b$.\na) Tìm $a$ và $b$ để đa thức có hai nghiệm là 1 và 3.\nb) Với hai giá trị $a$ và $b$ tìm được của câu a, hãy tìm nghiệm còn lại của đa thức $f(x)$."
+ },
+ {
+  "ma_cau": "ns23dc-038",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ thỏa mãn $(x^2-4x+3)f(x+1)=(x-2)f(x-1)$. Chứng tỏ rằng đa thức $f(x)$ có ít nhất 3 nghiệm."
+ },
+ {
+  "ma_cau": "ns23dc-041",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$ có $2a;a+b$ và $c$ là các số nguyên. Chứng minh $f(x)$ nhận giá trị nguyên với mọi số nguyên $x$."
+ },
+ {
+  "ma_cau": "hht23dc-001",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $P(x)=7x^3+3x^4-x^2+5x^2-2024-6x^3-2x^4+2023-x^3$\na) Thu gọn và sắp xếp các hạng tử của đa thức trên theo lũy thừa giảm dần của biến.\nb) Nêu rõ hệ số cao nhất, hệ số tự do và bậc của $P(x)$.\nc) Tính $P(1);P(-2)$.\nd) Chứng tỏ đa thức P(x) không có nghiệm."
+ },
+ {
+  "ma_cau": "hht23dc-003",
+  "loai": "tu_luan",
+  "de": "Tính: $3x(x^2-4x+5)$"
+ },
+ {
+  "ma_cau": "hht23dc-005",
+  "loai": "tu_luan",
+  "de": "Tính: $(3x-4)(-2x^2+7x+4)$"
+ },
+ {
+  "ma_cau": "hht23dc-006",
+  "loai": "tu_luan",
+  "de": "Tính: $\\left(2x^2-3x+\\dfrac{1}{5}\\right)5x^4$"
+ },
+ {
+  "ma_cau": "hht23dc-008",
+  "loai": "tu_luan",
+  "de": "Tính: $(4x^2-2x+1)(-2x^2+5x+3)$"
+ },
+ {
+  "ma_cau": "hht23dc-009",
+  "loai": "tu_luan",
+  "de": "Tính: $(64y^2-16y^4+8y^5):4y$"
+ },
+ {
+  "ma_cau": "hht23dc-010",
+  "loai": "tu_luan",
+  "de": "Tính: $(x^4+6x^2+8):(x^2+2)$"
+ },
+ {
+  "ma_cau": "hht23dc-011",
+  "loai": "tu_luan",
+  "de": "Tính: $(2x^2-7x+4):(x-2)$"
+ },
+ {
+  "ma_cau": "hht23dc-012",
+  "loai": "tu_luan",
+  "de": "Tính: $(5t^2-8t+3):(t-1)$"
+ },
+ {
+  "ma_cau": "hht23dc-013",
+  "loai": "tu_luan",
+  "de": "Tính: $(3x^3-2x^2+3x-2):(x^2+1)$"
+ },
+ {
+  "ma_cau": "hht23dc-014",
+  "loai": "tu_luan",
+  "de": "Tính: $(2x^3+3x^2+3x+4):(x^2+2)$"
+ },
+ {
+  "ma_cau": "hht23dc-015",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$(5x+3)-(x-1)=1$"
+ },
+ {
+  "ma_cau": "hht23dc-016",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$3(x-1)+2(-x+3)=5x$"
+ },
+ {
+  "ma_cau": "hht23dc-017",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$(x^2-4x+5)-(x^2-2x+1)=3$"
+ },
+ {
+  "ma_cau": "hht23dc-018",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$(2x-1)(3x+1)+(3x+4)(3-2x)=-2$"
+ },
+ {
+  "ma_cau": "hht23dc-019",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$5x(2x-7)+2x(8-5x)=5$"
+ },
+ {
+  "ma_cau": "hht23dc-020",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$(x-3x^2)(x+6)+x(3x^2+17x)=24$"
+ },
+ {
+  "ma_cau": "hht23dc-021",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên x để giá trị của f(x) chia hết cho giá trị của g(x) biết\n$f(x)=2x^2-x+2;\\ g(x)=x+1$"
+ },
+ {
+  "ma_cau": "hht23dc-022",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên x để giá trị của f(x) chia hết cho giá trị của g(x) biết\n$f(x)=3x^2-4x+6;\\ g(x)=3x-1$"
+ },
+ {
+  "ma_cau": "hht23dc-023",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên x để giá trị của f(x) chia hết cho giá trị của g(x) biết\n$f(x)=-2x^3-7x^2-5x+5;\\ g(x)=x+2$"
+ },
+ {
+  "ma_cau": "hht23dc-024",
+  "loai": "tu_luan",
+  "de": "Tìm số a để đa thức $2x^3+x^2-13x+a$ chia hết cho đa thức $x-2$."
+ },
+ {
+  "ma_cau": "hht23dc-025",
+  "loai": "tu_luan",
+  "de": "Tìm a, b để đa thức $x^3+2x^2+ax+b$ chia hết cho đa thức $x^2+x+1$"
+ },
+ {
+  "ma_cau": "hht23dc-027",
+  "loai": "tu_luan",
+  "de": "Tìm hệ số a của đa thức $P(x)=ax^3+4x^2-1$ biết rằng đa thức này có một nghiệm là 2."
+ },
+ {
+  "ma_cau": "hht23dc-029",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=mx^2+2mx-3$ có nghiệm $x=-1$. Tìm $m$."
+ },
+ {
+  "ma_cau": "hht23dc-030",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=ax^2+bx+c$. Chứng tỏ rằng $P(-1).P(-2)\\le 0$ biết rằng $5a-3b+2c=0$"
+ },
+ {
+  "ma_cau": "hht23dc-031",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=-x^3+3$ tại $x=1$ là:",
+  "lua_chon": [
+   "1",
+   "2",
+   "3",
+   "$-2$"
+  ]
+ },
+ {
+  "ma_cau": "hht23dc-032",
+  "loai": "trac_nghiem",
+  "de": "Đa thức sau $P(x)=\\dfrac{2}{5}x^2-\\dfrac{1}{2}x^3+x+1$ có hệ số tự do là bao nhiêu?",
+  "lua_chon": [
+   "0",
+   "1",
+   "$\\dfrac{2}{5}$",
+   "$-\\dfrac{1}{2}$"
+  ]
+ },
+ {
+  "ma_cau": "hht23dc-033",
+  "loai": "trac_nghiem",
+  "de": "Hiệu của hai đa thức $7y^2+2y$ và $4y+7y^2$ là:",
+  "lua_chon": [
+   "$14y^2+6y$",
+   "$14y^2$",
+   "$-2y$",
+   "$14y^2-6y$"
+  ]
+ },
+ {
+  "ma_cau": "hht23dc-034",
+  "loai": "trac_nghiem",
+  "de": "Giá tiền 1 que kem là $x$ đồng. Số tiền phải trả khi mua 7 que kem là:",
+  "lua_chon": [
+   "$7+x$ (đồng)",
+   "$7-x$ (đồng)",
+   "$7x$ (đồng)",
+   "$7:x$ (đồng)"
+  ]
+ },
+ {
+  "ma_cau": "hht23dc-035",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức là: $P(x)=x^4-2x^2+3x^3+x-2023$",
+  "lua_chon": [
+   "4",
+   "3",
+   "2",
+   "2023"
+  ]
+ },
+ {
+  "ma_cau": "hht23dc-036",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $8+x^3$ là:",
+  "lua_chon": [
+   "0",
+   "$-8$",
+   "8",
+   "$-2$"
+  ]
+ },
+ {
+  "ma_cau": "hht23dc-037",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $M(x)=3x+2x^2-2$ và $P(x)=-8+4x-2x^2$\nSắp xếp hai đa thức trên theo lũy thừa giảm dần của biến.\nTính $M(x)+P(x);\\ M(x)-P(x)$"
+ },
+ {
+  "ma_cau": "hht23dc-038",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$2x(x+4x^2-3)$"
+ },
+ {
+  "ma_cau": "hht23dc-039",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(4x-9x^3):(-3x)-3x^2$"
+ },
+ {
+  "ma_cau": "hht23dc-040",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$4(x^2+7x-1)-(x+1)(4x-3)$"
+ },
+ {
+  "ma_cau": "hht23dc-041",
+  "loai": "tu_luan",
+  "de": "Tìm x biết\n$7(x+1)+3x=27$"
+ },
+ {
+  "ma_cau": "hht23dc-042",
+  "loai": "tu_luan",
+  "de": "Tìm x biết\n$(x+2)(3-2x)+x=2x^2-3$"
+ },
+ {
+  "ma_cau": "hht23dc-043",
+  "loai": "tu_luan",
+  "de": "Tìm số a để đa thức $4x^3+3x-a$ chia hết cho đa thức $x+1$."
+ },
+ {
+  "ma_cau": "hht23dc-044",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=2ax^3+3bx-5cx+4d$ với các hệ số $a,b,c,d$ là các số nguyên. Chứng tỏ không thể đồng thời tồn tại $A(5)=42$ và $A(-7)=67$."
+ },
+ {
+  "ma_cau": "nl23dc-020",
+  "loai": "tu_luan",
+  "de": "Lan có 150 nghìn đồng tiết kiệm. Lan mua một bộ dụng cụ học tập hết 45 nghìn đồng và 10 quyển vở giá $x$ nghìn đồng.\na) Hãy viết biểu thức biểu thị số tiền Lan mua một bộ dụng cụ học tập và 10 quyển vở ( đơn vị: nghìn đồng).\nb) Sau khi mua một bộ dụng cụ học tập và 10 quyển vở thì Lan còn dư 5 nghìn đồng. Tính giá tiền của mỗi quyển vở?"
+ },
+ {
+  "ma_cau": "nl23dc-028",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ $x=-1$ là nghiệm của các đa thức sau:\n$f(x)=x^2-1$"
+ },
+ {
+  "ma_cau": "nl23dc-029",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ $x=-1$ là nghiệm của các đa thức sau:\n$g(x)=1+x^3$"
+ },
+ {
+  "ma_cau": "nl23dc-030",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ $x=-1$ là nghiệm của các đa thức sau:\n$h(x)=x^3+3x^2+3x+1$"
+ },
+ {
+  "ma_cau": "nl23dc-037",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm:\n$f(x)=x^2+7$"
+ },
+ {
+  "ma_cau": "nl23dc-038",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm:\n$g(x)=(x-4)^2+\\dfrac{2}{5}$"
+ },
+ {
+  "ma_cau": "nl23dc-039",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm:\n$h(x)=(x-1)^2+x^4+2024$"
+ },
+ {
+  "ma_cau": "nl23dc-046",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng giá trị các biểu thức sau không phụ thuộc vào biến:\n$(x-5)(2x+3)-2x(x-3)+(x+7)$"
+ },
+ {
+  "ma_cau": "nl23dc-047",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng giá trị các biểu thức sau không phụ thuộc vào biến:\n$(x^2-5x+7)(x-2)-(x^2-3x)(x-4)-5(x-2)$"
+ },
+ {
+  "ma_cau": "cva23dc-012",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức\n$M(x)=-5x^4+3x^5+x(x^2+5)+14x^4-6x^5-x^3+x-1$\n$N(x)=x^4(x-5)-3x^3+3x+2x^5-4x^4+3x^3-5$\na) Thu gọn và sắp xếp hai đa thức trên theo lũy thừa giảm dần của biến\nb) Tính $H(x)=M(x)+N(x);G(x)=M(x)-N(x)$\nc) Tìm hệ số cao nhất và hệ số tự do của H(x) và G(x)\nd) Tính H(-1); H(1); G(1); G(0)\ne) Tìm nghiệm của đa thức H(x)"
+ },
+ {
+  "ma_cau": "cva23dc-014",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(x+4)(-x^2+6x+5)$"
+ },
+ {
+  "ma_cau": "cva23dc-015",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(3x-1)(3x+5)-7(x^2+2)$"
+ },
+ {
+  "ma_cau": "cva23dc-016",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$5x^2-(2x+1)(x-2)-3x(x+1)+7$"
+ },
+ {
+  "ma_cau": "cva23dc-017",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau\n$(5x^5+2x^4-1/3x^3):(1/2x^3)$"
+ },
+ {
+  "ma_cau": "cva23dc-018",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau\n$(3x^2+7x+9):(x-1)$"
+ },
+ {
+  "ma_cau": "cva23dc-019",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau\n$(16x^2-9):(4x+3)$"
+ },
+ {
+  "ma_cau": "cva23dc-021",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau\n$(x^4+x^3-6x^2-5x+5):(x^2+x-1)$"
+ },
+ {
+  "ma_cau": "cva23dc-022",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau\n$(6x^2+x^3-3+2x):(5x-3+x^2)$"
+ },
+ {
+  "ma_cau": "cva23dc-023",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau\n$(3x^3+10x^2-5):(3x+1)$"
+ },
+ {
+  "ma_cau": "cva23dc-024",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép chia sau\n$(x^3-4x+7):(x^2-2x+1)$"
+ },
+ {
+  "ma_cau": "cva23dc-025",
+  "loai": "tu_luan",
+  "de": "Tìm số $a$ để $f(x)=2x^3-3x^2+x+a\\ \\vdots\\ (x+2)$."
+ },
+ {
+  "ma_cau": "cva23dc-026",
+  "loai": "tu_luan",
+  "de": "Xác định a; b sao cho $(3x^3+ax^2+bx+9)\\ \\vdots\\ (x^2-9)$"
+ },
+ {
+  "ma_cau": "cva23dc-027",
+  "loai": "tu_luan",
+  "de": "Tìm n nguyên sao cho $(10n^2+n-10)\\ \\vdots\\ (n-1)$"
+ },
+ {
+  "ma_cau": "cva23dc-032",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau vô nghiệm:\n$x^2+1$"
+ },
+ {
+  "ma_cau": "cva23dc-033",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau vô nghiệm:\n$x^{2024}+(x-1)^4+10$"
+ },
+ {
+  "ma_cau": "cva23dc-034",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau vô nghiệm:\n$x^2-2x+2$"
+ },
+ {
+  "ma_cau": "cva23dc-035",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $f(x)=ax+b;g(x)=x^2-x+1$\nHãy xác định $a,b$ biết: $f(1)=g(2)$ và $f(-2)=g(1)$"
+ },
+ {
+  "ma_cau": "cva23dc-038",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên dương $a,b,c$ thỏa mãn $a+b+c=2016$. Chứng minh rằng giá trị biểu thức sau không phải là một số nguyên:\n$A=\\dfrac{a}{2016-c}+\\dfrac{b}{2016-a}+\\dfrac{c}{2016-b}$"
+ },
+ {
+  "ma_cau": "vp23dc-001",
+  "loai": "trac_nghiem",
+  "de": "Xác định biến số trong biểu thức đại số sau “$3x^2-\\dfrac{1}{2}xyz+z^2$”",
+  "lua_chon": [
+   "$x;y$",
+   "$x^2;z^2$",
+   "$x;y;z$",
+   "$x;z$"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị diện tích hình thang có đáy lớn là $a$, đáy nhỏ là $b$, đường cao $h$ là",
+  "lua_chon": [
+   "$(a+b)h$",
+   "$(a-b)h$",
+   "$\\dfrac{1}{2}(a-b)h$",
+   "$\\dfrac{1}{2}(a+b)h$"
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-003",
+  "loai": "trac_nghiem",
+  "de": "Với $x=-3;y=-1;z=2$ thì giá trị biểu thức $D=2x^3+3y^2-8z+5$ là:",
+  "lua_chon": [
+   "$D=-26$.",
+   "$D=37$.",
+   "$D=-37$.",
+   "$D=-62$."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-004",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $xy+x^2y^2-x^4y$ tại $x=y=-2$.",
+  "lua_chon": [
+   "52.",
+   "$-52$.",
+   "$-25$.",
+   "25."
+  ]
+ }
+]

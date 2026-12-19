@@ -1,0 +1,494 @@
+[
+ {
+  "ma_cau": "tl23dg-002",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: nhận ra tính chất của tỉ lệ thức (chọn khẳng định đúng/sai)"
+ },
+ {
+  "ma_cau": "tl23dg-003",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: viết dãy tỉ số, nhận ra tính chất"
+ },
+ {
+  "ma_cau": "tl23dg-004",
+  "dang": "NDB03733",
+  "chac": "cao",
+  "ly_do": "tìm hệ số tỉ lệ thuận từ một cặp"
+ },
+ {
+  "ma_cau": "tl23dg-005",
+  "dang": "NDB03736",
+  "chac": "cao",
+  "ly_do": "nhận biết công thức tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "tl23dg-006",
+  "dang": "NDB03737",
+  "chac": "cao",
+  "ly_do": "tìm hệ số tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "tl23dg-021",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "tỉ lệ 3;5;7 kèm hiệu"
+ },
+ {
+  "ma_cau": "tl23dg-022",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "số người – thời gian tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "tc23dg-049",
+  "dang": "NDB03745",
+  "chac": "cao",
+  "ly_do": "từ a/b=c/d chứng minh tỉ lệ thức bậc nhất"
+ },
+ {
+  "ma_cau": "tc23dg-050",
+  "dang": "NDB03743",
+  "chac": "cao",
+  "ly_do": "từ a/b=c/d chứng minh đẳng thức bậc hai"
+ },
+ {
+  "ma_cau": "tl23dg-032",
+  "dang": "NDB03743",
+  "chac": "cao",
+  "ly_do": "từ a/b=c/d chứng minh đẳng thức bậc hai"
+ },
+ {
+  "ma_cau": "pda23dg-001",
+  "dang": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tìm x trong TLT"
+ },
+ {
+  "ma_cau": "pda23dg-002",
+  "dang": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tìm x trong TLT"
+ },
+ {
+  "ma_cau": "pda23dg-003",
+  "dang": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tìm x trong TLT"
+ },
+ {
+  "ma_cau": "pda23dg-004",
+  "dang": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tìm x, hai vế đều là tỉ số"
+ },
+ {
+  "ma_cau": "pda23dg-005",
+  "dang": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm tổng"
+ },
+ {
+  "ma_cau": "pda23dg-007",
+  "dang": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm biểu thức"
+ },
+ {
+  "ma_cau": "pda23dg-008",
+  "dang": "NDB03730",
+  "chac": "cao",
+  "ly_do": "dãy kèm tích xy"
+ },
+ {
+  "ma_cau": "pda23dg-009",
+  "dang": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm tổng"
+ },
+ {
+  "ma_cau": "pda23dg-010",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "cạnh tỉ lệ 3;5;7 kèm tổng hai cạnh"
+ },
+ {
+  "ma_cau": "pda23dg-011",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "số công nhân – ngày tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "pda23dg-014",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia lãi tỉ lệ 3;5;7 kèm tổng"
+ },
+ {
+  "ma_cau": "pda23dg-015",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "cùng công việc, ngày × số máy, kèm hiệu"
+ },
+ {
+  "ma_cau": "pda23dg-016",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "tỉ lệ 3;5;6 kèm hiệu"
+ },
+ {
+  "ma_cau": "pda23dg-017",
+  "dang": "NDB03741",
+  "chac": "vua",
+  "ly_do": "phải tính số trang mỗi người trước rồi chia tiền tỉ lệ"
+ },
+ {
+  "ma_cau": "pda23dg-029",
+  "dang": "NDB03743",
+  "chac": "cao",
+  "ly_do": "dãy hằng số, đặt k chứng minh đẳng thức bậc hai"
+ },
+ {
+  "ma_cau": "pda23dg-031",
+  "dang": "NDB03748",
+  "chac": "vua",
+  "ly_do": "tử là hiệu tích chéo; đề ghi y/b có thể sai (nghi đề, phải là b/y)"
+ },
+ {
+  "ma_cau": "pda23dg-032",
+  "dang": "NDB03731",
+  "chac": "cao",
+  "ly_do": "dãy tích hai ẩn kèm hiệu bình phương"
+ },
+ {
+  "ma_cau": "pda23dg-033",
+  "dang": "NDB03726",
+  "chac": "vua",
+  "ly_do": "dãy thương, tìm x từ 2x³-1=15 rồi tìm y,z; có thể thiếu dạng"
+ },
+ {
+  "ma_cau": "yh23dg-001",
+  "dang": "NDB03732",
+  "chac": "cao",
+  "ly_do": "chọn công thức tỉ lệ thuận, chưa cho hệ số"
+ },
+ {
+  "ma_cau": "yh23dg-002",
+  "dang": "NDB03737",
+  "chac": "cao",
+  "ly_do": "tìm hệ số tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "yh23dg-003",
+  "dang": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ TLT suy các TLT hoán vị"
+ },
+ {
+  "ma_cau": "yh23dg-012",
+  "dang": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm hiệu"
+ },
+ {
+  "ma_cau": "yh23dg-013",
+  "dang": "NDB03726",
+  "chac": "vua",
+  "ly_do": "x/y=3/5 chuyển về dãy thương kèm biểu thức"
+ },
+ {
+  "ma_cau": "yh23dg-015",
+  "dang": "NDB03730",
+  "chac": "vua",
+  "ly_do": "dãy dạng tích hai ẩn kèm tích xy"
+ },
+ {
+  "ma_cau": "yh23dg-016",
+  "dang": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm tổng hai ẩn"
+ },
+ {
+  "ma_cau": "yh23dg-017",
+  "dang": "NDB03728",
+  "chac": "cao",
+  "ly_do": "hai dãy thương chung ẩn y, xây cầu"
+ },
+ {
+  "ma_cau": "yh23dg-018",
+  "dang": "NDB03729",
+  "chac": "cao",
+  "ly_do": "dãy các tích bằng nhau kèm biểu thức"
+ },
+ {
+  "ma_cau": "yh23dg-021",
+  "dang": "NDB03749",
+  "chac": "vua",
+  "ly_do": "dãy phải biến đổi để ra quan hệ y,z; có thể 03731"
+ },
+ {
+  "ma_cau": "yh23dg-023",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "số công nhân – giờ tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "yh23dg-025",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "cạnh tỉ lệ 3;4;5 kèm hiệu"
+ },
+ {
+  "ma_cau": "yh23dg-026",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "cùng diện tích, ngày × số máy, kèm hiệu"
+ },
+ {
+  "ma_cau": "yh23dg-028",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "tỉ lệ 6;3;4 kèm biểu thức tổng-hiệu"
+ },
+ {
+  "ma_cau": "yh23dg-029",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "tỉ lệ 4;5;8 kèm biểu thức"
+ },
+ {
+  "ma_cau": "dtd23dg-034",
+  "dang": "NDB03745",
+  "chac": "cao",
+  "ly_do": "từ a/b=c/d chứng minh tỉ lệ thức bậc nhất"
+ },
+ {
+  "ma_cau": "yh23dg-045",
+  "dang": "NDB03743",
+  "chac": "cao",
+  "ly_do": "từ a/b=c/d chứng minh đẳng thức bậc hai"
+ },
+ {
+  "ma_cau": "yh23dg-046",
+  "dang": "NDB03747",
+  "chac": "vua",
+  "ly_do": "dãy đối xứng, cộng tử mẫu xét x+y+z; có 1/(x+y+z)"
+ },
+ {
+  "ma_cau": "yh23dg-047",
+  "dang": "NDB03747",
+  "chac": "vua",
+  "ly_do": "dãy đối xứng, cộng tử mẫu xét x+y+z"
+ },
+ {
+  "ma_cau": "yh23dg-048",
+  "dang": "NDB03749",
+  "chac": "cao",
+  "ly_do": "tử là tích, lấy nghịch đảo"
+ },
+ {
+  "ma_cau": "tc23dg-007",
+  "dang": "NDB03724",
+  "chac": "vua",
+  "ly_do": "x/5=y/7 tính x/y (C#1 chưa chốt)"
+ },
+ {
+  "ma_cau": "tc23dg-009",
+  "dang": "NDB03733",
+  "chac": "vua",
+  "ly_do": "biểu diễn y theo x với hệ số a; có thể 03732"
+ },
+ {
+  "ma_cau": "tc23dg-034",
+  "dang": "NDB03738",
+  "chac": "cao",
+  "ly_do": "bảng tỉ lệ nghịch nhiều ô trống kèm công thức",
+  "y": [
+   "NDB03737",
+   "NDB03738"
+  ]
+ },
+ {
+  "ma_cau": "tc23dg-035",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "tỉ số cam:xoài và hiệu, tìm hai số"
+ },
+ {
+  "ma_cau": "dtd23dg-001",
+  "dang": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tìm x trong TLT"
+ },
+ {
+  "ma_cau": "dtd23dg-002",
+  "dang": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tìm y trong TLT"
+ },
+ {
+  "ma_cau": "dtd23dg-005",
+  "dang": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ đẳng thức tích 4x=5y suy TLT"
+ },
+ {
+  "ma_cau": "dtd23dg-006",
+  "dang": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm tổng"
+ },
+ {
+  "ma_cau": "dtd23dg-009",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "góc tỉ lệ 1;2;6, tổng 180°"
+ },
+ {
+  "ma_cau": "dtd23dg-010",
+  "dang": "NDB03726",
+  "chac": "vua",
+  "ly_do": "\"tỉ lệ với\" thuần đại số, kèm biểu thức"
+ },
+ {
+  "ma_cau": "dtd23dg-011",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "tỉ lệ 8;9;12 kèm tổng"
+ },
+ {
+  "ma_cau": "dtd23dg-012",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "cạnh HCN tỉ lệ 2 và 5 kèm hiệu"
+ },
+ {
+  "ma_cau": "dtd23dg-014",
+  "dang": "NDB03733",
+  "chac": "cao",
+  "ly_do": "tìm hệ số tỉ lệ thuận từ một cặp"
+ },
+ {
+  "ma_cau": "dtd23dg-015",
+  "dang": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số, tính y khi biết x"
+ },
+ {
+  "ma_cau": "dtd23dg-016",
+  "dang": "NDB03735",
+  "chac": "cao",
+  "ly_do": "hai trường hợp, tìm x1"
+ },
+ {
+  "ma_cau": "dtd23dg-019",
+  "dang": "NDB03737",
+  "chac": "cao",
+  "ly_do": "tìm hệ số tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "dtd23dg-020",
+  "dang": "NDB03739",
+  "chac": "cao",
+  "ly_do": "tỉ lệ nghịch, một cặp, tìm x ở y khác"
+ },
+ {
+  "ma_cau": "dtd23dg-021",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "số công nhân – giờ tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "dtd23dg-026",
+  "dang": "NDB03731",
+  "chac": "cao",
+  "ly_do": "dãy kèm tổng hiệu bình phương"
+ },
+ {
+  "ma_cau": "dtd23dg-030",
+  "dang": "NDB03744",
+  "chac": "cao",
+  "ly_do": "dãy vòng kín a/3b=b/3c=c/3d=d/3a"
+ },
+ {
+  "ma_cau": "dtd23dg-031",
+  "dang": "NDB03746",
+  "chac": "vua",
+  "ly_do": "từ a²=bc suy tỉ lệ thức hai chữ mỗi tỉ số (chiều đảo); có thể 03745"
+ },
+ {
+  "ma_cau": "dtd23dg-033",
+  "dang": "NDB03747",
+  "chac": "vua",
+  "ly_do": "dãy đối xứng, xét a+b+c=0 và khác 0"
+ },
+ {
+  "ma_cau": "dtd23dg-035",
+  "dang": "NDB03743",
+  "chac": "cao",
+  "ly_do": "từ a/b=c/d chứng minh đẳng thức bậc hai"
+ },
+ {
+  "ma_cau": "dtd23dg-036",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "tỉ lệ 3;4;5 kèm hiệu"
+ },
+ {
+  "ma_cau": "dtd23dg-037",
+  "dang": "NDB03741",
+  "chac": "vua",
+  "ly_do": "phân số của một số ghép thành dãy tỉ số rồi chia tổng"
+ },
+ {
+  "ma_cau": "dtd23dg-038",
+  "dang": "NDB03741",
+  "chac": "cao",
+  "ly_do": "cạnh tỉ lệ 3;5;7 kèm chu vi, kèm hiệu",
+  "y": [
+   "NDB03741",
+   "NDB03741"
+  ]
+ },
+ {
+  "ma_cau": "dtd23dg-040",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "diện tích như nhau ⇒ chiều dài tỉ lệ nghịch khổ rộng"
+ },
+ {
+  "ma_cau": "dtd23dg-042",
+  "dang": "NDB03742",
+  "chac": "cao",
+  "ly_do": "cùng công việc, ngày × số người, kèm quan hệ tổng"
+ },
+ {
+  "ma_cau": "dtd23dg-043",
+  "dang": "NDB03746",
+  "chac": "cao",
+  "ly_do": "mỗi tỉ số hai chữ trở lên, suy ra a/b=c/d"
+ },
+ {
+  "ma_cau": "dtd23dg-044",
+  "dang": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cạnh tam giác tỉ lệ nghịch đường cao; từ dãy tổng hai đường cao tìm từng đường cao rồi tỉ số cạnh"
+ },
+ {
+  "ma_cau": "dtd23dg-045",
+  "dang": "NDB03744",
+  "chac": "cao",
+  "ly_do": "dãy nối đuôi b²=ac, c²=bd, đặt k",
+  "y": [
+   "NDB03744",
+   "NDB03744"
+  ]
+ },
+ {
+  "ma_cau": "dtd23dg-046",
+  "dang": "NDB03746",
+  "chac": "cao",
+  "ly_do": "mỗi tỉ số hai chữ, hoán vị suy a²=bc"
+ }
+]

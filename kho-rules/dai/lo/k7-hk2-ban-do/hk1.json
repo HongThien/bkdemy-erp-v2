@@ -34,6 +34,29 @@
   ]
  },
  {
+  "id": "dt23c-001",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{a}{b}=\\dfrac{c}{d}$ thì",
+  "lua_chon": [
+   "$a.b=c.d$.",
+   "$a.c=b.d$.",
+   "$a.d=b.c$.",
+   "$b=d$."
+  ],
+  "hk1": true,
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "dt23c",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Đa Tốn, Hà Nội",
+    "so": "Câu 1"
+   }
+  ]
+ },
+ {
   "id": "T1070000002302",
   "kho": 1,
   "loai": "tu_luan",
@@ -386,7 +409,8 @@
   "gan": "NDB00686",
   "gan_nguon": "ai",
   "ban": [
-   "T108000000669"
+   "T108000000669",
+   "tc23dc-050"
   ],
   "nguon": [
    {
@@ -404,6 +428,14 @@
     "nam": 2024,
     "truong": "THCS Thành Công, Hà Nội",
     "so": 6
+   },
+   {
+    "tl": "tc23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Thành Công, Hà Nội",
+    "so": "Bài 8a"
    }
   ],
   "dang": null,
@@ -428,7 +460,8 @@
   "gan": "NDB00686",
   "gan_nguon": "ai",
   "ban": [
-   "T108000000574"
+   "T108000000574",
+   "tc23dc-052"
   ],
   "nguon": [
    {
@@ -446,6 +479,14 @@
     "nam": 2024,
     "truong": "THCS Thành Công, Hà Nội",
     "so": 45
+   },
+   {
+    "tl": "tc23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Thành Công, Hà Nội",
+    "so": "Bài 8c"
    }
   ],
   "dang": null,
@@ -1162,7 +1203,9 @@
   "id": "tl25-035",
   "loai": "tu_luan",
   "de": "Tìm đa thức M biết rằng: $M+(5x^2-2xy)=6x^2+9xy-y^2$. Tính giá trị của M khi x, y thỏa mãn: $(2x-5)^{2018}+(3y+4)^{2020}\\le0$.",
-  "ban": [],
+  "ban": [
+   "vp23dc-089"
+  ],
   "nguon": [
    {
     "tl": "tl25",
@@ -1171,6 +1214,14 @@
     "nam": 2025,
     "truong": "THCS Thọ Lộc, Hà Nội",
     "so": "Nâng cao Bài 2"
+   },
+   {
+    "tl": "vp23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Vạn Phúc, Hà Nội",
+    "so": "Dạng 4 - Bài 3"
    }
   ],
   "dang": null,
@@ -1179,6 +1230,406 @@
   "ngoai": [],
   "chac": null,
   "ly_do": "NGOAI: đa thức hai biến, lớp 8",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "ns23g-006",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết :\n$\\dfrac{3}{4}-\\left(x-\\dfrac{2}{3}\\right)=\\dfrac{5}{6}$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "ns23g",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2023,
+    "truong": "TH&THCS Ngôi Sao, Hà Nội",
+    "so": "Mã 01 - Bài 1a"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ có số (học kì 1)",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "ns23g-010",
+  "loai": "tu_luan",
+  "de": "Lớp 7A0 làm câu 5b, các lớp còn lại chọn một trong hai câu 5a hoặc 5b\na) Cho a, b, c là độ dài ba cạnh của một tam giác.\nChứng minh rằng: $2(ab+bc+ca)>a^2+b^2+c^2$.",
+  "nghi": "Đề in 'Bài 4' nhưng chỉ dẫn ghi 'câu 5a/5b'",
+  "ban": [
+   "ns23g-021"
+  ],
+  "nguon": [
+   {
+    "tl": "ns23g",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2023,
+    "truong": "TH&THCS Ngôi Sao, Hà Nội",
+    "so": "Mã 01 - Bài 4a"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bất đẳng thức cạnh tam giác",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "ns23g-011",
+  "loai": "tu_luan",
+  "de": "Lớp 7A0 làm câu 5b, các lớp còn lại chọn một trong hai câu 5a hoặc 5b\nb) Tìm tất cả số tự nhiên n sao cho $n^2-14n-256$ là một số chính phương.",
+  "nghi": "Đề in 'Bài 4' nhưng chỉ dẫn ghi 'câu 5a/5b'",
+  "ban": [
+   "ns23g-022"
+  ],
+  "nguon": [
+   {
+    "tl": "ns23g",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2023,
+    "truong": "TH&THCS Ngôi Sao, Hà Nội",
+    "so": "Mã 01 - Bài 4b"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: số chính phương, số học ngoài chương trình",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "ns23g-017",
+  "loai": "tu_luan",
+  "de": "Tìm a, b, c biết:\n$\\dfrac{2}{5}-\\left(a-\\dfrac{1}{4}\\right)=\\dfrac{9}{10}$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "ns23g",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2023,
+    "truong": "TH&THCS Ngôi Sao, Hà Nội",
+    "so": "Mã 02 - Bài 1a"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ có số (học kì 1)",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "pt23dc-030",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau:\n$D(x)=|3x+1|-5$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "pt23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Phú Thượng, Hà Nội",
+    "so": "Bài 11d"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00935"
+  ],
+  "chac": "vua",
+  "ly_do": "đa thức có GTTĐ |3x+1|=5, giải bằng GTTĐ, chủ đề Số thực",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "pt23dc-036",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức sau:\n$A=(x-5)^2+1$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "pt23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Phú Thượng, Hà Nội",
+    "so": "Bài 13a"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00461"
+  ],
+  "chac": "cao",
+  "ly_do": "GTNN chứa một loại bình phương",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "pt23dc-037",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức sau:\n$D=|3x+1|-5$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "pt23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Phú Thượng, Hà Nội",
+    "so": "Bài 13b"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00461"
+  ],
+  "chac": "cao",
+  "ly_do": "GTNN chứa một loại GTTĐ",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "pt23dc-038",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức sau:\n$F=8-(2x-1)^4$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "pt23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Phú Thượng, Hà Nội",
+    "so": "Bài 13c"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00461"
+  ],
+  "chac": "cao",
+  "ly_do": "GTLN chứa một loại luỹ thừa chẵn",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "pt23dc-039",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức sau:\n$P=-3(x-3)^2-(y-1)^2-2021$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "pt23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Phú Thượng, Hà Nội",
+    "so": "Bài 13d"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00461"
+  ],
+  "chac": "cao",
+  "ly_do": "GTLN chứa một loại bình phương, hai biến",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "ns23dc-040",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=ax^2+bx+c$ $(a\\neq 0)$ và $|f(x)|\\le 1$ với mọi $x$ thỏa mãn $|x|\\le 1$. Chứng minh rằng: $|a|\\le 2$.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "ns23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "TH&THCS Ngôi Sao, Hà Nội",
+    "so": "Bài 12"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bất đẳng thức hàm bậc hai với giá trị tuyệt đối",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "hht23dc-015",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$(5x+3)-(x-1)=1$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "hht23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Hoàng Hoa Thám, Hà Nội",
+    "so": "Bài 5a"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ có số và x, bỏ ngoặc chuyển vế (kiến thức học kì 1)",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "hht23dc-016",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$3(x-1)+2(-x+3)=5x$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "hht23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Hoàng Hoa Thám, Hà Nội",
+    "so": "Bài 5b"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ có số và x, bỏ ngoặc chuyển vế (kiến thức học kì 1)",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "hht23dc-041",
+  "loai": "tu_luan",
+  "de": "Tìm x biết\n$7(x+1)+3x=27$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "hht23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Hoàng Hoa Thám, Hà Nội",
+    "so": "Bài 3a (đề minh họa)"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ có số và x (kiến thức học kì 1)",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "cva23dc-038",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên dương $a,b,c$ thỏa mãn $a+b+c=2016$. Chứng minh rằng giá trị biểu thức sau không phải là một số nguyên:\n$A=\\dfrac{a}{2016-c}+\\dfrac{b}{2016-a}+\\dfrac{c}{2016-b}$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "cva23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Chu Văn An (đề cương 2023–2024), Hà Nội",
+    "so": "Nâng cao - Bài 5"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "vp23dc-088",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $R(x)=x^2-2x$. Tính giá trị của biểu thức $S=\\dfrac{1}{R(3)}+\\dfrac{1}{R(4)}+\\dfrac{1}{R(5)}+\\dots+\\dfrac{1}{R(2023)}+\\dfrac{1}{2.2023}$.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "vp23dc",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Vạn Phúc, Hà Nội",
+    "so": "Dạng 4 - Bài 2"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "dtd23dg-047",
+  "loai": "tu_luan",
+  "de": "Cho 3 số dương a, b, c với $0\\le a\\le b\\le c\\le 1$. Chứng minh rằng: $\\dfrac{a}{bc+1}+\\dfrac{b}{ac+1}+\\dfrac{c}{ab+1}\\le 2$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "dtd23dg",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2023,
+    "truong": "THCS Đoàn Thị Điểm, Hà Nội",
+    "so": "Dạng 4 - Bài 25"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
   "nhan": "NGOAI",
   "nguoi": false
  }

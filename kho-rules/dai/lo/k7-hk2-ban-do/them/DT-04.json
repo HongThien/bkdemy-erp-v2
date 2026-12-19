@@ -1,0 +1,534 @@
+[
+ {
+  "ma_cau": "vp23dc-005",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $x^4+4x^3-2x^5+1$ là:",
+  "lua_chon": [
+   "5.",
+   "4.",
+   "3.",
+   "2."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-006",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $2x+x^2-3x^3(x^4+x^5)$ là:",
+  "lua_chon": [
+   "$-3$.",
+   "5.",
+   "7.",
+   "8."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-007",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $(2x^2+x-3)-(3x^2+2x+1)$ có hệ số cao nhất là:",
+  "lua_chon": [
+   "1.",
+   "2.",
+   "-1",
+   "4."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-008",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $(4x^3-3x^4+11)+(3x^4-5x^3+x-2)$ có hệ số tự do là:",
+  "lua_chon": [
+   "3.",
+   "8.",
+   "9.",
+   "2."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-009",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $(6x-7x^3+x^4)+(5x^2-x^4)$ có hệ số tự do là:",
+  "lua_chon": [
+   "3.",
+   "4.",
+   "1.",
+   "0."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-010",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $(28x^6+41x^5-11x^4+x^3):x^2$ có bậc là:",
+  "lua_chon": [
+   "4.",
+   "41.",
+   "5.",
+   "6."
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-010",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $P(x)=4x-6$ là:",
+  "lua_chon": [
+   "$\\dfrac{-3}{2}$.",
+   "$\\dfrac{3}{2}$.",
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{-2}{3}$."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-012",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $x^2+4$ là một đa thức:",
+  "lua_chon": [
+   "Không có nghiệm.",
+   "Có nghiệm là $x=-2$.",
+   "Có nghiệm là $x=2$.",
+   "Có 2 nghiệm."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-013",
+  "loai": "trac_nghiem",
+  "de": "Phát biểu nào sau đây là đúng.",
+  "lua_chon": [
+   "$x=2$ là một nghiệm của đa thức $P(x)=x^2-6x+8$.",
+   "$x=-2$ là một nghiệm của đa thức $P(x)=x^2-6x+8$.",
+   "$x=4$ không là nghiệm của đa thức $P(x)=x^2-6x+8$.",
+   "$x=-4$ là một nghiệm của đa thức $P(x)=x^2-6x+8$."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-014",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào trong các đa thức sau có nghiệm là $3$?",
+  "lua_chon": [
+   "$P(x)=x^2+3x$.",
+   "$Q(x)=-2x-6$.",
+   "$M(x)=x^2-9$.",
+   "$N(x)=5x+3$."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-016",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép tính nhân $x^2(3x^3-2x-1)$ ta được kết quả",
+  "lua_chon": [
+   "$3x^6-2x^3-x^2$.",
+   "$3x^5-2x^3-x^2$.",
+   "$3x^5-2x^3-1$.",
+   "$3x^6-2x^2-x^2$."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-017",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép nhân $(3x^2+3).\\left(-\\dfrac{1}{3}x\\right)$ là",
+  "lua_chon": [
+   "$x^3-x$.",
+   "$-x^2-\\dfrac{1}{3}x$.",
+   "$-x^3-\\dfrac{1}{3}x$.",
+   "$-x^3-x$."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-019",
+  "loai": "trac_nghiem",
+  "de": "Kết quả phép chia $(2x^3-3x^4+12x^2):x$ là",
+  "lua_chon": [
+   "$2x^2-3x^4+12x^2$.",
+   "$2x^2-3x^3+12x^2$.",
+   "$2x^2-3x^3+12x$.",
+   "$2x^2-3x^4+12x$."
+  ]
+ },
+ {
+  "ma_cau": "vp23dc-024",
+  "loai": "tu_luan",
+  "de": "Cứ $100kg$ thóc thì cho $60kg$ gạo. Hỏi 3 thùng thóc thì cho bao nhiêu $kg$ gạo, biết rằng mỗi thùng có $150kg$ thóc?"
+ },
+ {
+  "ma_cau": "vp23dc-025",
+  "loai": "tu_luan",
+  "de": "Hai ô tô cùng khởi hành 1 lúc từ $A$ đến $B$ với vận tốc theo thứ tự là $45km/h$ và $60km/h$. Biết ô tô thứ hai đến trước ô tô thứ nhất là $40$ phút. Tính quãng đường $AB$."
+ },
+ {
+  "ma_cau": "vp23dc-032",
+  "loai": "tu_luan",
+  "de": "Viết các biểu thức đại số tính\nChu vi hình vuông có cạnh là x"
+ },
+ {
+  "ma_cau": "vp23dc-033",
+  "loai": "tu_luan",
+  "de": "Viết các biểu thức đại số tính\nCạnh của hình chữ nhật có diện tích S và có cạnh còn lại là 5cm."
+ },
+ {
+  "ma_cau": "vp23dc-034",
+  "loai": "tu_luan",
+  "de": "Viết các biểu thức đại số tính\nQuãng đường đi được trong t giờ với vận tốc không đổi $15km/h$"
+ },
+ {
+  "ma_cau": "vp23dc-035",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức sau:\n$A=-x^2-1$ tại $x=-1$"
+ },
+ {
+  "ma_cau": "vp23dc-036",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức sau:\n$B=3a^2-\\dfrac{1}{2}a+1$ tại $a=\\dfrac{1}{2}$"
+ },
+ {
+  "ma_cau": "vp23dc-038",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của các biểu thức sau:\n$D=4x^3-8x+7$ tại $|x|=2$"
+ },
+ {
+  "ma_cau": "vp23dc-039",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$3x^4-5x^2+7x^2$"
+ },
+ {
+  "ma_cau": "vp23dc-040",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$-x^5-6x^2-7x^5$"
+ },
+ {
+  "ma_cau": "vp23dc-041",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$\\dfrac{3}{4}x^3-\\dfrac{4}{3}x^2+\\dfrac{1}{2}x^3$"
+ },
+ {
+  "ma_cau": "vp23dc-042",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$2x^3.(-6x^6)$"
+ },
+ {
+  "ma_cau": "vp23dc-043",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$\\dfrac{-2}{3}x^3.\\dfrac{-1}{4}x^2$"
+ },
+ {
+  "ma_cau": "vp23dc-045",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$18x^6:2x^6$"
+ },
+ {
+  "ma_cau": "vp23dc-047",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$-30x^6:\\dfrac{3}{4}x^5$"
+ },
+ {
+  "ma_cau": "vp23dc-057",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(x-5).(x^2-2x+3)$"
+ },
+ {
+  "ma_cau": "vp23dc-059",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(2x-3)(2x+3)-4x^2$"
+ },
+ {
+  "ma_cau": "vp23dc-060",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(5x^4-3x^3+x^2):3x^2$"
+ },
+ {
+  "ma_cau": "vp23dc-061",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(-6x^8+14x^6-20x^4):(-4x^4)$"
+ },
+ {
+  "ma_cau": "vp23dc-062",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(2x^2+3x-2):(2x-1)$"
+ },
+ {
+  "ma_cau": "vp23dc-063",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính\n$(2x^3-5x^2+4x-1):(2x-1)$"
+ },
+ {
+  "ma_cau": "vp23dc-064",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=1-6x^7+5x^4-2+13x^5-8x^7$"
+ },
+ {
+  "ma_cau": "vp23dc-065",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x^2+3x-x^4+5+3x^2-4x$"
+ },
+ {
+  "ma_cau": "vp23dc-066",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=3x^2+7x^3-3x^3+6x^3-3x^2$"
+ },
+ {
+  "ma_cau": "vp23dc-067",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x^2-5x+11+2x^2+x^3$"
+ },
+ {
+  "ma_cau": "vp23dc-068",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=2x^3+5-7x^4-6x^3+3x^2-x^5$"
+ },
+ {
+  "ma_cau": "vp23dc-069",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x-x^2+4x^3+3x^2+4-x-5$"
+ },
+ {
+  "ma_cau": "vp23dc-070",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=4x^5+3x-2x^2-x^5+4x^2-8$"
+ },
+ {
+  "ma_cau": "vp23dc-071",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=-2x^3-3x^2-3x^3-x+7+5x^3$"
+ },
+ {
+  "ma_cau": "vp23dc-072",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=2+5x^2-3x^3+4x^2-2x-x^3$"
+ },
+ {
+  "ma_cau": "vp23dc-073",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$B(x)=3x^2-5x+x^3-x^2-7$"
+ },
+ {
+  "ma_cau": "vp23dc-074",
+  "loai": "tu_luan",
+  "de": "Thu gọn, tìm bậc, hệ số cao nhất và hệ số tự do của các đa thức sau\n$A(x)=-6x^4+2x^3+x+5x^4-2x+3x^3$"
+ },
+ {
+  "ma_cau": "vp23dc-076",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$C(x)=3x+5$"
+ },
+ {
+  "ma_cau": "vp23dc-077",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$C(x)=5x+\\dfrac{10}{3}$"
+ },
+ {
+  "ma_cau": "vp23dc-078",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$D(x)=(x-3)(4-5x)$"
+ },
+ {
+  "ma_cau": "vp23dc-079",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$E(x)=\\left(x-\\dfrac{2}{3}\\right)(x^2+2)$"
+ },
+ {
+  "ma_cau": "vp23dc-081",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau\n$F(x)=2x^3-8x$"
+ },
+ {
+  "ma_cau": "vp23dc-082",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=x^3+2x^2-5x-7$ và $B(x)=x^3-5x+11$\na) Tính $A(2)$ và $B(-1)$\nb) Tính $A(x)+B(x)$\nc) Tính $A(x)-B(x)$"
+ },
+ {
+  "ma_cau": "vp23dc-084",
+  "loai": "tu_luan",
+  "de": "Cho $P(x)=2x^3+2x-3x^2+1$ và $Q(x)=2x^2+3x^2-x-5$\na) Sắp xếp các đa thức $P(x)$ và $Q(x)$ theo lũy thừa giảm dần của biến.\nb) Tính $P(x)+Q(x)$\nc) Tính $P(x)-Q(x)$"
+ },
+ {
+  "ma_cau": "vp23dc-085",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$\na) Tính $A(x)+B(x)$\nb) Tính $A(x)-B(x)$\nc) Chứng minh rằng x = 1 là nghiệm của đa thức B(x)"
+ },
+ {
+  "ma_cau": "vp23dc-086",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=-5x^3-\\dfrac{1}{3}+8x^4+x^2$ và $B(x)=x^2-5x-2x^3+x^4-\\dfrac{2}{3}$.\na) Tính $A(x)+B(x)$\nb) Tính $B(x)-A(x)$"
+ },
+ {
+  "ma_cau": "vp23dc-088",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $R(x)=x^2-2x$. Tính giá trị của biểu thức $S=\\dfrac{1}{R(3)}+\\dfrac{1}{R(4)}+\\dfrac{1}{R(5)}+\\dots+\\dfrac{1}{R(2023)}+\\dfrac{1}{2.2023}$."
+ },
+ {
+  "ma_cau": "vp23dc-090",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^5+bx^3+bx^2+a$. Biết $f(2021)=2021$; hãy tính $f\\left(\\dfrac{1}{2021}\\right)$."
+ },
+ {
+  "ma_cau": "tc23dc-001",
+  "loai": "trac_nghiem",
+  "de": "Hãy cho biết biểu thức nào sau đây là đơn thức một biến:",
+  "lua_chon": [
+   "$5x^3$",
+   "$3y+5$",
+   "7,8",
+   "$23xy^2$"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-002",
+  "loai": "trac_nghiem",
+  "de": "Hãy cho biết biểu thức nào sau đây là đa thức một biến.",
+  "lua_chon": [
+   "$A=-32$",
+   "$M=15-2t^3+8t$",
+   "$N=(4-3y)5x$",
+   "$Q=\\dfrac{5x-1}{3x^2+2}$"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-003",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức $n(n+1)(n+2)$ với n là số nguyên, được phát biểu là:",
+  "lua_chon": [
+   "Tích của ba số nguyên",
+   "Tích của ba số nguyên liên tiếp",
+   "Tích của ba số chẵn",
+   "Tích của ba số lẻ"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-004",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị tích của hai số tự nhiên chẵn liên tiếp là:",
+  "lua_chon": [
+   "$n.(n+1)$ với $n\\in\\mathbb{N}$.",
+   "$2k.(k+2)$ với $k\\in\\mathbb{N}$.",
+   "$n(n+2)$ với $n=2k,k\\in\\mathbb{N}$.",
+   "$n.(n-2)$ với $n\\in\\mathbb{N}$."
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-005",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A(x)=\\dfrac{1}{3}x^3+2x^2-\\dfrac{1}{3}x^3+2x-x^2-5$.\nBậc của đa thức A(x) là:",
+  "lua_chon": [
+   "0.",
+   "1.",
+   "2.",
+   "3."
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-006",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A(x)=\\dfrac{1}{3}x^3+2x^2-\\dfrac{1}{3}x^3+2x-x^2-5$.\nHệ số cao nhất của đa thức A(x) là:",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$.",
+   "1.",
+   "2.",
+   "$-\\dfrac{1}{3}$."
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-009",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A=x^4-4x^3+x-x^4+1$. Tính giá trị của A tại $x=-2$",
+  "lua_chon": [
+   "$-35$",
+   "53",
+   "33",
+   "31"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-011",
+  "loai": "trac_nghiem",
+  "de": "Đa thức có hai nghiệm $x=0$ và $x=-2$ là:",
+  "lua_chon": [
+   "$P(x)=x^2+2x$.",
+   "$Q(x)=2x^2-4$.",
+   "$M(x)=4x+8$.",
+   "$N(x)=x^2-2x$."
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-012",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào trong các đa thức sau không có nghiệm?",
+  "lua_chon": [
+   "$P(x)=x^2-2x$.",
+   "$Q(x)=-7x-1$.",
+   "$M(x)=x^2+9$.",
+   "$N(x)=\\dfrac{5}{2}x+3$."
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-013",
+  "loai": "trac_nghiem",
+  "de": "Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức $-x^5+2x^2-x+3$",
+  "lua_chon": [
+   "Đa thức bậc 5, hệ số cao nhất là 3, hệ số tự do là −1.",
+   "Đa thức bậc 5, hệ số cao nhất là 3, hệ số tự do là 3.",
+   "Đa thức bậc 5, hệ số cao nhất là −1, hệ số tự do là 3.",
+   "Đa thức bậc 5, hệ số cao nhất là 2, hệ số tự do là 3."
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-014",
+  "loai": "trac_nghiem",
+  "de": "Tìm số m sao cho đa thức $P(x)=2x^3-3x^2+x+m$ chia hết cho đa thức $x+2$.",
+  "lua_chon": [
+   "10",
+   "30",
+   "20",
+   "15"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-015",
+  "loai": "trac_nghiem",
+  "de": "Nam mua 10 quyển vở, mỗi quyển giá x đồng và hai bút bi, mỗi chiếc giá y đồng. Biểu thức biểu thị số tiền Nam phải trả là:",
+  "lua_chon": [
+   "2x – 10y (đồng)",
+   "10x – 2y (đồng)",
+   "2x + 10y (đồng)",
+   "10x + 2y (đồng)"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-016",
+  "loai": "trac_nghiem",
+  "de": "Lập biểu thức tính chu vi hình chữ nhật có chiều dài là a (cm), chiều rộng là b(cm).",
+  "lua_chon": [
+   "a + b (cm)",
+   "2a + b (cm)",
+   "a + 2b (cm)",
+   "2(a + b) (cm)"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-017",
+  "loai": "trac_nghiem",
+  "de": "Viết biểu thức đại số tính chiều cao h của một tam giác có diện tích là S (cm²) và cạnh đáy tương ứng là a (cm).",
+  "lua_chon": [
+   "$h=\\dfrac{S.a}{2}(cm)$",
+   "$h=\\dfrac{2S}{a}(cm)$",
+   "$h=\\dfrac{S}{2a}(cm)$",
+   "$h=\\dfrac{2a}{S}(cm)$"
+  ]
+ },
+ {
+  "ma_cau": "tc23dc-025",
+  "loai": "tu_luan",
+  "de": "Cho ba đa thức $P(x)=4x^5-5x^3+3x-2$\n$Q(x)=-4x^4+9x^3+2x-5$\n$R(x)=4x^4+7x^3+6x^2-12$\nTính: a) $P(x)+Q(x)+R(x)$\nb) $P(x)-Q(x)-R(x)$."
+ },
+ {
+  "ma_cau": "tc23dc-043",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép nhân sau:\n$-\\dfrac{5}{6}x\\left(\\dfrac{2}{3}x^4+\\dfrac{3}{14}x^3-\\dfrac{2}{3}x^2\\right)$"
+ },
+ {
+  "ma_cau": "tc23dc-046",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép nhân sau:\n$(2x^3-7x+4)(-13x^2+6x+5)$"
+ },
+ {
+  "ma_cau": "tc23dc-049",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép nhân sau:\n$-(x+2)(x^2+2x+2)$"
+ }
+]

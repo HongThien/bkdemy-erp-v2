@@ -11,10 +11,13 @@ for (const cd of fs.readdirSync(D).filter((x) => /^NCD\d+$/.test(x))) for (const
   thu.set(r.ma_cau, { cd, y: r.y ?? null })
   if (cd === 'NCD00151') kq.set(r.ma_cau, { dang: r.dang, chac: r.chac, ly_do: r.ly_do, cd })
 }
+// lượt 2 (31 tài liệu 2023–2024): them/*.out.json, cùng khuôn {ma_cau, dang, chac, y, ly_do}; dang nhận cả NDB… và TK…
+for (const f of fs.existsSync(D + 'them') ? fs.readdirSync(D + 'them').filter((x) => /\.out\.json$/.test(x)) : []) for (const r of doc(D + 'them/' + f)) { kq.set(r.ma_cau, { dang: r.dang, chac: r.chac, ly_do: r.ly_do, cd: f }); thu.set(r.ma_cau, { cd: f, y: r.y ?? null }) }
 const THK = (m) => (/^TK/.test(m ?? '') ? 'NDB01349' : m)
 const ra = cau.filter((x) => !x.hk1).map((x) => {
-  const k = kq.get(x.id), n = nguoi[x.id], s = sua[x.id]
-  let dang = k ? k.dang : x.dx, chac = k ? k.chac : 'cao', ly = k?.ly_do ?? '', y = thu.get(x.id)?.y ?? null
+  const ma = [x.id, ...(x.ban ?? [])], lay = (f) => ma.map(f).find((v) => v !== undefined)   // nhóm trùng có thể đổi mã đại diện khi thêm nguồn
+  const k = lay((i) => kq.get(i)), n = lay((i) => nguoi[i]), s = lay((i) => sua[i])
+  let dang = k ? k.dang : x.dx, chac = k ? k.chac : 'cao', ly = k?.ly_do ?? '', y = lay((i) => thu.get(i))?.y ?? null
   if (/^(NCD|THIEU|KHAC)/.test(dang ?? '')) dang = null
   if (n) { if (THK(dang) !== n) dang = n; chac = 'cao' } // giữ TK… của trạm khi cùng là NDB01349
   if (s) { if ('dang' in s) dang = s.dang; if ('y' in s) y = s.y; chac = s.chac ?? 'cao'; ly = s.ly_do ?? ly }

@@ -1,0 +1,612 @@
+[
+ {
+  "ma_cau": "gv23g-004",
+  "loai": "trac_nghiem",
+  "de": "Một ô tô chạy từ A đến B với vận tốc trung bình 60 km/h thì hết 2,5 giờ. Lúc từ B về A, nếu xe vẫn chạy trên con đường đó với vận tốc trung bình 50 km/h, thì mất bao lâu?",
+  "lua_chon": [
+   "3 giờ",
+   "3,5 giờ",
+   "4 giờ",
+   "4,5 giờ"
+  ]
+ },
+ {
+  "ma_cau": "gv23g-009",
+  "loai": "tu_luan",
+  "de": "Cho 3 số $x,y,z$ và $x\\ne 0$ thỏa mãn: $\\dfrac{7z-4y}{5}=\\dfrac{4x-5z}{7}=\\dfrac{5y-7x}{4}$.\nTính giá trị của biểu thức $A=\\dfrac{x-y+z}{x}$."
+ },
+ {
+  "ma_cau": "dp23c-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là đa thức một biến?",
+  "lua_chon": [
+   "$6x^{4}+x^{2}-3$",
+   "$4$",
+   "$8y^{5}+3y-1$",
+   "$x^{3}+\\dfrac{2}{x^{2}}-1$"
+  ]
+ },
+ {
+  "ma_cau": "dp23c-003",
+  "loai": "trac_nghiem",
+  "de": "Số nào sau đây là nghiệm của đa thức $P(x)=3x+9$ ?",
+  "lua_chon": [
+   "$-9$",
+   "$-3$",
+   "$9$",
+   "$3$"
+  ]
+ },
+ {
+  "ma_cau": "dp23c-004",
+  "loai": "trac_nghiem",
+  "de": "Diện tích hình chữ nhật có chiều dài $a$(cm) và chiều rộng $5$(cm) là:",
+  "lua_chon": [
+   "$5a$(cm)",
+   "$2(a+5)$(cm)",
+   "$5a\\ (\\text{cm}^{2})$",
+   "$2(a+5)\\ (\\text{cm}^{2})$"
+  ]
+ },
+ {
+  "ma_cau": "dp23c-007",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $P(x)=5x^{3}+x^{2}-4x+6$\n$Q(x)=3x^{4}+4x^{2}-1+x^{3}-2x-x^{2}-3x^{4}$\na) Tính giá trị của $P(x)$ tại $x=2$\nb) Thu gọn và sắp xếp đa thức $Q(x)$ theo số mũ giảm dần của biến. Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức $Q(x)$.\nc) Tính $P(x)+Q(x)$."
+ },
+ {
+  "ma_cau": "dp23c-008",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{3a-b}{2a+7}+\\dfrac{3b-a}{2b-7}$ với $(a\\neq -3{,}5;\\ b\\neq 3{,}5)$\nTính giá trị của biểu thức $P$ biết $a-b=7$."
+ },
+ {
+  "ma_cau": "pd23c-015",
+  "loai": "trac_nghiem",
+  "de": "Một hình chữ nhật có chiều dài là $5$cm, chiều rộng là $3$cm. Biểu thức nào sau đây dùng để biểu thị chu vi hình chữ nhật đó?",
+  "lua_chon": [
+   "$5.3$(cm).",
+   "$2.(5+3)$(cm).",
+   "$5+3$(cm).",
+   "$2.5+3$(cm)."
+  ]
+ },
+ {
+  "ma_cau": "pd23c-016",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị tổng của $a^{2}$ và $3b$ ?",
+  "lua_chon": [
+   "$a^{2}+3b$.",
+   "$a^{2}.3b$.",
+   "$a^{2}-3b$.",
+   "$a^{2}+b$."
+  ]
+ },
+ {
+  "ma_cau": "pd23c-017",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là biểu thức số?",
+  "lua_chon": [
+   "$2.(2a+3)$.",
+   "$2a^{2}+1$.",
+   "$x$.",
+   "$16.2+5.3^{7}$."
+  ]
+ },
+ {
+  "ma_cau": "pd23c-018",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là đa thức một biến?",
+  "lua_chon": [
+   "$2x^{2}+\\dfrac{1}{2}$.",
+   "$x-y$.",
+   "$y+y^{2}$.",
+   "$16x^{3}+x^{2}-3$"
+  ]
+ },
+ {
+  "ma_cau": "pd23c-022",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=3x-1+5x^{2}$ và $Q(x)=-5x^{2}-4+2x$.\na. Sắp xếp các đa thức theo luỹ thừa giảm dần của biến, xác định bậc của đa thức, hạng tử tự do, hạng tử cao nhất.\nb. Tính $P(x)+Q(x)$ và $Q(x)-P(x)$.\nc. Chứng minh $x=1$ là nghiệm của đa thức $P(x)+Q(x)$"
+ },
+ {
+  "ma_cau": "pd23c-026",
+  "loai": "trac_nghiem",
+  "de": "Một hình chữ nhật có chiều dài là $5$cm, chiều rộng là $4$cm. Biểu thức nào sau đây dùng để biểu thị chu vi hình chữ nhật đó?",
+  "lua_chon": [
+   "$5.4$(cm).",
+   "$2.(5-4)$(cm).",
+   "$5+4$(cm).",
+   "$2.(5+4)$(cm)."
+  ]
+ },
+ {
+  "ma_cau": "pd23c-027",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị tích của $x$ và $y$ ?",
+  "lua_chon": [
+   "$x+y$.",
+   "$x-y$.",
+   "$x.y$.",
+   "$x-2y$."
+  ]
+ },
+ {
+  "ma_cau": "pd23c-029",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $A(x)=4x-5+3x^{2}$ và $B(x)=2x+x^{2}+1$.\na. Sắp xếp các đa thức theo luỹ thừa giảm dần của biến, xác định bậc của đa thức, hạng tử tự do, hạng tử cao nhất.\nb. Tính $A(x)+B(x)$ và $A(x)-B(x)$.\nc. Chứng minh $x=-2$ là nghiệm của đa thức $A(x)+B(x)$"
+ },
+ {
+  "ma_cau": "nl23c-003",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị quãng đường mà ô tô đi được với tốc độ 60 km/h, trong thời gian $x$ (h) là:",
+  "lua_chon": [
+   "$x+60$ (km).",
+   "$\\dfrac{60}{x}$ (km)",
+   "$\\dfrac{x}{60}$ (km).",
+   "$60x$ (km)."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-004",
+  "loai": "trac_nghiem",
+  "de": "Hệ số tự do của đa thức là: $P(x)=x^4+2x+3$ :",
+  "lua_chon": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-005",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây không là đa thức một biến?",
+  "lua_chon": [
+   "2024.",
+   "$\\dfrac{x^2-2x-1}{x^4+9}$.",
+   "$x^3-3x-11$.",
+   "$\\dfrac{y^2}{22}-\\dfrac{y}{23}+\\dfrac{5}{24}$."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-006",
+  "loai": "trac_nghiem",
+  "de": "Trong các số $-1;0;1;2$ số nào là nghiệm của đa thức $P(x)=x^2+2x+1$?",
+  "lua_chon": [
+   "-1",
+   "0.",
+   "1.",
+   "2."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-007",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $A(x)=x^5-4x^2-3x+2$ là:",
+  "lua_chon": [
+   "5.",
+   "4.",
+   "3.",
+   "2."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-009",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức: $A=3x^2y-2xy+1$ tại $x=1;\\ y=-2$."
+ },
+ {
+  "ma_cau": "nl23c-010",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=5x-4x^2-1+9x^3-3x+7x^2-9x^3$. Thu gọn và sắp xếp đa thức $P(x)$ theo lũy thừa giảm dần của biến."
+ },
+ {
+  "ma_cau": "nl23c-011",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$A(x)=2x^3-4x^2+8x-7$ và $B(x)=-2x^3+5x^2-8x-2$\na) Tìm đa thức $M(x)=A(x)+B(x)$;\nb) Tìm đa thức $N(x)=A(x)-B(x)$.\nc) Tìm nghiệm của đa thức $M(x)$."
+ },
+ {
+  "ma_cau": "nl23c-012",
+  "loai": "tu_luan",
+  "de": "Cho $Q(x)=ax^2+bx+c$. Biết $5a+b+2c=0$.\nChứng minh rằng: $Q(2).Q(-1)\\le 0$"
+ },
+ {
+  "ma_cau": "nl23c-015",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị quãng đường mà ô tô đi được với tốc độ 45 km/h, trong thời gian $y$ (h) là:",
+  "lua_chon": [
+   "$45y$ (km).",
+   "$\\dfrac{45}{y}$ (km)",
+   "$\\dfrac{y}{45}$ (km).",
+   "$45+y$ (km)."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-016",
+  "loai": "trac_nghiem",
+  "de": "Hệ số tự do của đa thức là: $P(x)=3x^2+4x+5$:",
+  "lua_chon": [
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-017",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây không là đa thức một biến?",
+  "lua_chon": [
+   "$5x^2-x+1$.",
+   "$\\dfrac{y^2}{20}-\\dfrac{y}{24}+\\dfrac{11}{26}$.",
+   "2025.",
+   "$\\dfrac{x^2+x+1}{x^2+7}$."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-018",
+  "loai": "trac_nghiem",
+  "de": "Trong các số $-1;0;1;2$ số nào là nghiệm của đa thức $P(x)=x^2+4x+1$?",
+  "lua_chon": [
+   "$-1$",
+   "0.",
+   "$-2$.",
+   "2."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-019",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $A(x)=x^4-5x^3-7x^2-x^4+3$ là:",
+  "lua_chon": [
+   "4.",
+   "3.",
+   "2.",
+   "1."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-021",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức: $B=2x^2y-3xy+3$ tại $x=2;\\ y=-1$."
+ },
+ {
+  "ma_cau": "nl23c-022",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $Q(x)=11x^3-5-3x^2-1-11x^3-3x+8x^2$. Thu gọn và sắp xếp đa thức $P(x)$ theo lũy thừa giảm dần của biến."
+ },
+ {
+  "ma_cau": "nl23c-023",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$M(x)=3x^3-5x^2+7x-1$ và $N(x)=-3x^3+6x^2-7x-3$\na) Tìm đa thức $A(x)=M(x)+N(x)$;\nb) Tìm đa thức $B(x)=M(x)-N(x)$.\nc) Tìm nghiệm của đa thức $A(x)$."
+ },
+ {
+  "ma_cau": "nl23c-024",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=ax^2+bx+c$. Biết $5a-b+2c=0$.\nChứng minh rằng: $A(-3).A(2)\\le 0$"
+ },
+ {
+  "ma_cau": "nl23c-026",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức biểu thị số tiền khi mua $x$ (kg) táo với giá mỗi kg táo 90 000 đồng là:",
+  "lua_chon": [
+   "$90\\,000x$ đồng",
+   "$\\dfrac{x}{90000}$ đồng",
+   "$\\dfrac{90000}{x}$ đồng",
+   "$x+90\\,000$ đồng."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-027",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức: $P(x)=x^4+2x+3$ :",
+  "lua_chon": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-029",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây không là đa thức một biến?",
+  "lua_chon": [
+   "$x+5$.",
+   "$x^3-\\dfrac{2}{3}x+11$.",
+   "$\\dfrac{x^3-7x-3}{x^2+1}$.",
+   "2025."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-030",
+  "loai": "trac_nghiem",
+  "de": "Trong các số $-1;0;1;2$ số nào là nghiệm của đa thức $P(x)=x^2-2x+1$?",
+  "lua_chon": [
+   "-1",
+   "0.",
+   "1.",
+   "2."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-031",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $A(x)=x^5-4x^2-3x+2$ là:",
+  "lua_chon": [
+   "5.",
+   "-4.",
+   "2.",
+   "1."
+  ]
+ },
+ {
+  "ma_cau": "nl23c-033",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức: $A=3x^2y-2xy+1$ tại $x=-2;\\ y=1$."
+ },
+ {
+  "ma_cau": "nl23c-034",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $B(x)=2x^3-3x+7x^2-2x^3+5x-4x^2-11$. Thu gọn và sắp xếp đa thức $P(x)$ theo lũy thừa giảm dần của biến."
+ },
+ {
+  "ma_cau": "nl23c-035",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=-8x^3+5x^2-7x-1$ và $Q(x)=8x^3-4x^2+7x-5$\na) Tìm đa thức $M(x)=P(x)+Q(x)$;\nb) Tìm đa thức $N(x)=P(x)-Q(x)$.\nc) Tìm nghiệm của đa thức $M(x)$."
+ },
+ {
+  "ma_cau": "hbt23c-001",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A(x)=-2x^{3}+4x+5$. Hệ số cao nhất của $A(x)$ là:",
+  "lua_chon": [
+   "$-2$",
+   "$5$",
+   "$3$",
+   "Đáp án khác"
+  ]
+ },
+ {
+  "ma_cau": "hbt23c-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị chu vi hình chữ nhật có chiều dài bằng $7$(cm) và chiều rộng bằng $x$ (cm)",
+  "lua_chon": [
+   "$7x$",
+   "$7+x$",
+   "$(7+x).2$",
+   "$(7+x):2$"
+  ]
+ },
+ {
+  "ma_cau": "hbt23c-003",
+  "loai": "trac_nghiem",
+  "de": "Kết quả thu gọn của đa thức $5x^{2}-4x+3-4x^{2}-4x-3$ là:",
+  "lua_chon": [
+   "$9x^{2}-8x$",
+   "$x^{2}-8x$",
+   "$x^{2}+6$",
+   "$9x^{2}-8x+6$"
+  ]
+ },
+ {
+  "ma_cau": "hbt23c-004",
+  "loai": "trac_nghiem",
+  "de": "Giá trị $x=4$ là nghiệm của đa thức nào sau đây ?",
+  "lua_chon": [
+   "$P(x)=x^{2}-4$",
+   "$H(x)=4x-10$",
+   "$Q(x)=2x-8$",
+   "$A(x)=16-2x$"
+  ]
+ },
+ {
+  "ma_cau": "hbt23c-006",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=-5x^{4}+3x^{3}+2x^{2}-2x^{3}-4x^{2}+1$ và $B(x)=5x^{4}+2x^{2}-28$\na) Thu gọn và sắp xếp đa thức $A(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $B(2)$\nc) Tìm nghiệm của $A(x)+B(x)$"
+ },
+ {
+  "ma_cau": "hbt23c-007",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x(x+1)-x^{2}+15=0$"
+ },
+ {
+  "ma_cau": "hbt23c-008",
+  "loai": "tu_luan",
+  "de": "Chứng minh giá trị của đa thức $P(x)=(x+1)(x-2)-x(x+2)+3x$ không phụ thuộc biến."
+ },
+ {
+  "ma_cau": "hbt23c-009",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(6x^{4}-4x^{3}+3x-2):(3x-2)$"
+ },
+ {
+  "ma_cau": "hbt23c-011",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$C=x^{14}-10x^{13}+10x^{12}-10x^{11}+\\cdots+10x^{2}-10x+10$ tại $x=9$."
+ },
+ {
+  "ma_cau": "ns23dc-007",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=-x^2+1$ tại $x=-1$ là",
+  "lua_chon": [
+   "2.",
+   "0.",
+   "1.",
+   "$-1$."
+  ]
+ },
+ {
+  "ma_cau": "vp23c-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị diện tích hình chữ nhật có chiều dài bằng $a$(cm) và chiều rộng bằng $6$(cm)",
+  "lua_chon": [
+   "$6+a$",
+   "$6.a$",
+   "$(a+6).2$",
+   "$(a+6):2$"
+  ]
+ },
+ {
+  "ma_cau": "vp23c-003",
+  "loai": "trac_nghiem",
+  "de": "Hệ số tự do của đa thức $3x^{2}+4x-15x^{7}+8$ là:",
+  "lua_chon": [
+   "$3$",
+   "$4$",
+   "$-15$",
+   "$8$"
+  ]
+ },
+ {
+  "ma_cau": "vp23c-004",
+  "loai": "trac_nghiem",
+  "de": "Cho $P(1)=0$ và $P(-1)\\neq 0$. Đa thức $P(x)$ là một đa thức:",
+  "lua_chon": [
+   "Không có nghiệm",
+   "Có nghiệm là $x=-1$",
+   "Có nghiệm là $x=1$",
+   "Có nghiệm khác $1$"
+  ]
+ },
+ {
+  "ma_cau": "vp23c-005",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $P(x)=-2x^{5}-3x^{4}+x^{3}+2x^{5}-3x^{3}+2x-5$\na) Thu gọn và sắp xếp các hạng tử của đa thức sau theo luỹ thừa giảm của biến\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của $P(x)$\nc) Tính $P(-1)$"
+ },
+ {
+  "ma_cau": "vp23c-006",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức sau: $A(x)=4x^{3}-7x^{2}+3x-12$\n$B(x)=-2x^{3}+7x^{2}-9x+12$\na) Tính $A(x)+B(x)$\nb) Tính $B(x)-A(x)$"
+ },
+ {
+  "ma_cau": "vp23c-007",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép nhân: $5x^{2}.(2x^{2}-3x+4)$"
+ },
+ {
+  "ma_cau": "vp23c-008",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép nhân: $(x-1)(x^{2}+x-3)$"
+ },
+ {
+  "ma_cau": "vp23c-011",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=f(x)$ xác thực với mọi số thực $x$ khác $0$. Biết rằng với mọi giá trị $x$ khác $0$ ta đều có: $f(x)-2f\\left(\\dfrac{1}{x}\\right)=x-1$. Tính $f(7)$"
+ },
+ {
+  "ma_cau": "bv23c-004",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị tích của tổng $x$ và $y$ với hiệu của $x$ và $y$ là:",
+  "lua_chon": [
+   "$x+y.x-y$",
+   "$(x+y).x-y$",
+   "$(x+y).(x-y)$",
+   "$xy.(x+y).(x-y)$"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-005",
+  "loai": "trac_nghiem",
+  "de": "Trong các đa thức sau, đa thức nào không là đa thức một biến:",
+  "lua_chon": [
+   "$-x^{2}+2x$",
+   "$x^{2}y^{2}+2xy-2$",
+   "$3x^{2}+x-1$",
+   "$x^{2}-2x+1$"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-006",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $P(x)=2x^{3}-5x^{2}+3x-1$. Hệ số cao nhất của đa thức $P(x)$ là:",
+  "lua_chon": [
+   "$-1$",
+   "$-5$",
+   "$2$",
+   "$3$"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-007",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $Q(x)=5x^{4}+3x^{3}-4x^{2}-x+2$ là bao nhiêu?",
+  "lua_chon": [
+   "$4$",
+   "$3$",
+   "$5$",
+   "$2$"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-008",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $P(x)=x^{3}+x$ là:",
+  "lua_chon": [
+   "$x=1$",
+   "$x=-1$",
+   "$x=2$",
+   "$x=0$"
+  ]
+ },
+ {
+  "ma_cau": "bv23c-009",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức $P=x^{2}y^{2}+3xy+x$ tại $x=1;\\ y=2$"
+ },
+ {
+  "ma_cau": "bv23c-010",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $Q(x)=x^{2}-4x+3$. Tính $Q(1)$ và $Q(-3)$"
+ },
+ {
+  "ma_cau": "bv23c-011",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức\n$M(x)=5x^{4}+4x^{3}-7x^{2}+5x+10$ và $N(x)=2x^{4}+3x^{3}+5x^{2}+2x+6$\nTính $M(x)+N(x)$ và $M(x)-N(x)$"
+ },
+ {
+  "ma_cau": "bv23c-013",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=ax^{2}+bx+c\\ (a\\neq 0)$. Chứng minh nếu $P(x)$ nhận $x=1$ và $x=-1$ là nghiệm thì $a+c=0$"
+ },
+ {
+  "ma_cau": "cd23c-003",
+  "loai": "trac_nghiem",
+  "de": "Một khu vườn hình chữ nhật có chiều dài là $a$ (m), chiều rộng ngắn hơn chiều dài 3m. Biểu thức đại số biểu thị diện tích khu vườn là:",
+  "lua_chon": [
+   "$a(a+3)$.",
+   "$a(a-3)$.",
+   "$2[a+(a-3)]$.",
+   "$3a$."
+  ]
+ },
+ {
+  "ma_cau": "cd23c-004",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $P(x)=2x^4-2x^2-4x^3-3x+5x^2+8-2x^4+3x-15$\na) Thu gọn và sắp xếp đa thức $P(x)$ với số mũ giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức $P(x)$.\nc) Tính giá trị của đa thức $P(x)$ tại $x=-2$."
+ },
+ {
+  "ma_cau": "cd23c-005",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức sau:\n$P(x)=3x^3-9+3x^4-6x+5x^2$ và $Q(x)=-4x^4-3x^3+6x+6x^2+9$\na) Tính $P(x)+Q(x)$\nb) Tính $P(x)-Q(x)$"
+ },
+ {
+  "ma_cau": "cd23c-006",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$F(x)=2+4x$"
+ },
+ {
+  "ma_cau": "cd23c-007",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$G(x)=(x^2-9)(x^4+5)$"
+ },
+ {
+  "ma_cau": "dt23c-003",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $6x^{3}+5x^{4}-3x^{2}+4$ sắp xếp theo luỹ thừa giảm dần của biến là:",
+  "lua_chon": [
+   "$6x^{3}+5x^{4}-3x^{2}+4$",
+   "$5x^{4}-3x^{2}+4+6x^{3}$",
+   "$5x^{4}+6x^{3}+4-3x^{2}$",
+   "$5x^{4}+6x^{3}-3x^{2}+4$"
+  ]
+ }
+]
