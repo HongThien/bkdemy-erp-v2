@@ -1,17 +1,37 @@
 # PHẦN 2. CÁC BỔ ĐỀ HAY DÙNG
 
-### 2.1. Trung tuyến và cạnh huyền
+### 2.1. Phân giác và đường song song
 
 ##NX Nhận ra khi nào
-Đề có tam giác vuông và trung điểm của cạnh huyền ⇒ có ngay ba đoạn bằng nhau và hai tam giác cân (bổ đề 1).
-Biết một trung tuyến bằng nửa cạnh tương ứng ⇒ tam giác vuông (bổ đề 2).
+Đề có phân giác và đường song song với một cạnh của góc ⇒ có ngay tam giác cân (bổ đề 1).
+Dùng ở: A3 câu 2.
+
+##TC Bổ đề 1 — Phân giác và song song tạo ra tam giác cân
+Cho △ABC, đường phân giác AD. Đường thẳng qua D song song với AB cắt AC tại E.
+Khi đó △EAD cân tại E.
+
+[HÌNH: bd-1]
+
+##VD Chứng minh
+Chứng minh △EAD cân tại E.
+Bài giải:
+Bước 1: ∠EAD = ∠EDA
+- DE ∥ AB ⇒ ∠EDA = ∠BAD (so le trong)
+- ∠BAD = ∠EAD (AD là phân giác) ⇒ ∠EAD = ∠EDA
+Vậy △EAD cân tại E.
+
+### 2.2. Trung tuyến và cạnh huyền
+
+##NX Nhận ra khi nào
+Đề có tam giác vuông và trung điểm của cạnh huyền ⇒ có ngay ba đoạn bằng nhau và hai tam giác cân (bổ đề 2).
+Biết một trung tuyến bằng nửa cạnh tương ứng ⇒ tam giác vuông (bổ đề 3).
 Dùng ở: A2 câu 4 · C2 câu 6 · D2 câu 8 · D3 câu 4 · E3 câu 2, 3, 5.
 
-##TC Bổ đề 1 — Trung tuyến ứng với cạnh huyền
+##TC Bổ đề 2 — Trung tuyến ứng với cạnh huyền
 Cho △ABC vuông tại A, M là trung điểm của BC.
 Khi đó MA = MB = MC = ½BC.
 
-[HÌNH: bd-1]
+[HÌNH: bd-2]
 
 ##VD Chứng minh
 Chứng minh MA = ½BC.
@@ -24,11 +44,11 @@ Bước 2: MA = ½BC
 - AD = BC (hai đường chéo của hình chữ nhật), MA = ½AD ⇒ MA = ½BC
 Vậy MA = MB = MC = ½BC.
 
-##TC Bổ đề 2 — Trung tuyến bằng nửa cạnh
+##TC Bổ đề 3 — Trung tuyến bằng nửa cạnh
 Cho △ABC có trung tuyến AM và AM = ½BC.
 Khi đó △ABC vuông tại A.
 
-[HÌNH: bd-2]
+[HÌNH: bd-3]
 
 ##VD Chứng minh
 Chứng minh ∠BAC = 90°.
@@ -41,18 +61,42 @@ Bước 2: ∠BAC = 90°
 - ∠BAC + ∠ABC + ∠ACB = 180° ⇒ 2·∠BAC = 180°
 Vậy △ABC vuông tại A.
 
-### 2.2. Cặp trung điểm
+### 2.3. Nhận biết đường phân giác
+
+##NX Nhận ra khi nào
+Cần chứng minh một đường là phân giác mà khó so sánh góc ⇒ chỉ ra tỉ số hai đoạn bằng tỉ số hai cạnh kề (bổ đề 4).
+Dùng ở: C7 câu 3.
+
+##TC Bổ đề 4 — Nhận biết đường phân giác bằng tỉ số
+Cho △ABC, điểm D thuộc cạnh BC sao cho DB/DC = AB/AC.
+Khi đó AD là tia phân giác của ∠BAC.
+
+[HÌNH: bd-4]
+
+##VD Chứng minh
+Chứng minh AD là tia phân giác của ∠BAC.
+Bài giải:
+Gọi K là giao điểm của BC và tia phân giác của ∠BAC.
+Bước 1: KB/KC = DB/DC
+- AK là phân giác ⇒ KB/KC = AB/AC
+- DB/DC = AB/AC ⇒ KB/KC = DB/DC
+Bước 2: K trùng với D
+- KB/KC = DB/DC ⇒ KB/BC = DB/BC ⇒ KB = DB
+- K và D cùng thuộc đoạn BC ⇒ K trùng với D
+Vậy AD là tia phân giác của ∠BAC.
+
+### 2.4. Cặp trung điểm
 
 ##NX Nhận ra khi nào
 Đề có một đoạn song song với đáy của tam giác và trung điểm của một trong hai đoạn đó.
 Đường nối đỉnh với trung điểm của đáy đi qua trung điểm của mọi đoạn song song với đáy ⇒ dùng để chứng minh trung điểm, thẳng hàng.
 Dùng ở: A1 câu 3 · A2 câu 4 · A3 câu 3 · C5 câu 2 · H3 câu 3.
 
-##TC Bổ đề 3 — Trung tuyến chia đôi đoạn song song với đáy
+##TC Bổ đề 5 — Trung tuyến chia đôi đoạn song song với đáy
 Cho △ABC, D thuộc AB, E thuộc AC, DE ∥ BC. M là trung điểm của BC, AM cắt DE tại K.
 Khi đó K là trung điểm của DE.
 
-[HÌNH: bd-3]
+[HÌNH: bd-5]
 
 ##VD Chứng minh
 Chứng minh KD = KE.
@@ -64,33 +108,33 @@ Bước 2: KD = KE
 - MB = MC ⇒ KD = KE
 Vậy K là trung điểm của DE.
 
-##TC Bổ đề 4 — Đỉnh và hai trung điểm thẳng hàng
+##TC Bổ đề 6 — Đỉnh và hai trung điểm thẳng hàng
 Cho △ABC, D thuộc AB, E thuộc AC, DE ∥ BC. K là trung điểm của DE, M là trung điểm của BC.
 Khi đó A, K, M thẳng hàng.
 
-[HÌNH: bd-4]
+[HÌNH: bd-6]
 
 ##VD Chứng minh
 Chứng minh A, K, M thẳng hàng.
 Bài giải:
 Gọi T là giao điểm của AM và DE.
 Bước 1: T trùng với K
-- DE ∥ BC, MB = MC ⇒ T là trung điểm của DE (bổ đề 3)
+- DE ∥ BC, MB = MC ⇒ T là trung điểm của DE (bổ đề 5)
 - K cũng là trung điểm của DE ⇒ T trùng với K
 Vậy K thuộc AM, tức A, K, M thẳng hàng.
 
-### 2.3. Hình thang
+### 2.5. Hình thang
 
 ##NX Nhận ra khi nào
 Đề có hai đoạn thẳng song song không bằng nhau, hai đường chéo cắt nhau, hai cạnh bên kéo dài cắt nhau, trung điểm hai đáy.
 Bốn điểm đó cùng nằm trên một đường thẳng ⇒ dùng cho câu thẳng hàng, đồng quy.
 Dùng ở: C5 câu 3 · H3 câu 4.
 
-##TC Bổ đề 5 — Bốn điểm thẳng hàng trong hình thang
+##TC Bổ đề 7 — Bốn điểm thẳng hàng trong hình thang
 Cho hình thang ABCD (AB ∥ CD, AB < CD), AC cắt BD tại O, AD cắt BC tại I. Đường thẳng IO cắt AB tại M, cắt CD tại N.
 Khi đó M là trung điểm của AB, N là trung điểm của CD.
 
-[HÌNH: bd-5]
+[HÌNH: bd-7]
 
 ##VD Chứng minh
 Chứng minh MA = MB và NC = ND.
@@ -106,18 +150,17 @@ Bước 3: MA = MB và NC = ND
 - Nhân hai đẳng thức ⇒ MA² = MB² ⇒ MA = MB ⇒ NC = ND
 Vậy M, N lần lượt là trung điểm của AB, CD.
 
-### 2.4. Mẹ con và hệ thức lượng trong tam giác vuông
+### 2.6. Hai tam giác mẹ con
 
 ##NX Nhận ra khi nào
 Cần chứng minh hệ thức dạng BA² = BM·BC với B, M, C thẳng hàng ⇒ tìm hai tam giác chung góc B: tam giác "mẹ" BCA chứa tam giác "con" BAM.
-Tam giác vuông có đường cao là ba cặp mẹ con cùng lúc (bổ đề 8).
-Dùng ở: C1 câu 1, 2, 3 · C2 câu 2 · C5 câu 1 · D2 câu 4, 6 · E4 câu 3 · F1 câu 2, 5 · H1 câu 2 · H2 câu 4.
+Dùng ở: D2 câu 4 · F1 câu 5. Trường hợp tam giác vuông: bổ đề 17.
 
-##TC Bổ đề 6 — Mẹ con: từ góc ra hệ thức
+##TC Bổ đề 8 — Mẹ con: từ góc ra hệ thức
 Cho △ABC, điểm M thuộc cạnh BC sao cho ∠BAM = ∠ACB.
 Khi đó △BAM ∽ △BCA và BA² = BM·BC.
 
-[HÌNH: bd-6]
+[HÌNH: bd-8]
 
 ##VD Chứng minh
 Chứng minh △BAM ∽ △BCA và BA² = BM·BC.
@@ -128,11 +171,11 @@ Bước 2: BA² = BM·BC
 - △BAM ∽ △BCA ⇒ BA/BC = BM/BA ⇒ BA² = BM·BC
 Vậy △BAM ∽ △BCA và BA² = BM·BC.
 
-##TC Bổ đề 7 — Mẹ con: từ hệ thức ra góc
+##TC Bổ đề 9 — Mẹ con: từ hệ thức ra góc
 Cho △ABC, điểm M thuộc cạnh BC sao cho BA² = BM·BC.
 Khi đó △BAM ∽ △BCA và ∠BAM = ∠ACB.
 
-[HÌNH: bd-7]
+[HÌNH: bd-9]
 
 ##VD Chứng minh
 Chứng minh ∠BAM = ∠ACB.
@@ -142,39 +185,18 @@ Bước 1: △BAM ∽ △BCA
 - Chung ∠ABC ⇒ △BAM ∽ △BCA (c.g.c)
 Vậy ∠BAM = ∠ACB.
 
-##TC Bổ đề 8 — Hệ thức lượng trong tam giác vuông
-Cho △ABC vuông tại A, đường cao AH.
-Khi đó AB² = BH·BC, AC² = CH·BC, AH² = HB·HC, AB·AC = AH·BC.
-
-[HÌNH: bd-8]
-
-##VD Chứng minh
-Chứng minh bốn hệ thức trên.
-Bài giải:
-Bước 1: AB² = BH·BC và AC² = CH·BC
-- ∠BHA = ∠BAC = 90°, chung ∠ABC ⇒ △HBA ∽ △ABC (g.g) ⇒ HB/AB = AB/BC ⇒ AB² = BH·BC
-- ∠CHA = ∠BAC = 90°, chung ∠ACB ⇒ △HAC ∽ △ABC (g.g) ⇒ HC/AC = AC/BC ⇒ AC² = CH·BC
-Bước 2: AH² = HB·HC
-- △HBA ∽ △ABC, △HAC ∽ △ABC ⇒ △HBA ∽ △HAC ⇒ HB/HA = HA/HC ⇒ AH² = HB·HC
-Bước 3: AB·AC = AH·BC
-- AB·AC = AH·BC (cùng bằng hai lần diện tích △ABC)
-Vậy cả bốn hệ thức được chứng minh.
-
-##CY Khi làm bài thi
-Bốn hệ thức này không được dùng thẳng ở lớp 8, phải chứng minh qua tam giác đồng dạng như trên. Bài toán C1 tập riêng phần này.
-
-### 2.5. Một cặp tam giác đồng dạng cho thêm cặp thứ hai
+### 2.7. Một cặp tam giác đồng dạng cho thêm cặp thứ hai
 
 ##NX Nhận ra khi nào
 Cần chứng minh hai góc bằng nhau mà không có sẵn cặp tam giác (g.g) ⇒ đi đường vòng: cặp (g.g) đầu tiên cho một hệ thức tích, hệ thức đó cho cặp (c.g.c) thứ hai.
-Hai tam giác chung một góc ⇒ bổ đề 9; hai đoạn thẳng cắt nhau ⇒ bổ đề 10; hai tam giác vuông chung góc nhọn ⇒ bổ đề 11.
+Hai tam giác chung một góc ⇒ bổ đề 10; hai đoạn thẳng cắt nhau ⇒ bổ đề 11.
 Dùng ở: B1 câu 2, 5 · C2 câu 3 · C3 câu 5 · C6 câu 3 · D1 câu 4, 6 · D2 câu 5 · D3 câu 2 · E1 câu 2, 4 · E2 câu 4, 8 · F1 câu 3, 5 · F2 câu 1.
 
-##TC Bổ đề 9 — Hai tam giác chung một góc
+##TC Bổ đề 10 — Hai tam giác chung một góc
 Cho △ABC, D thuộc AB, E thuộc AC sao cho AD·AB = AE·AC.
 Khi đó △ADE ∽ △ACB, △ABE ∽ △ACD, ∠ADE = ∠ACB, ∠ABE = ∠ACD.
 
-[HÌNH: bd-9]
+[HÌNH: bd-10]
 
 ##VD Chứng minh
 Chứng minh △ADE ∽ △ACB và △ABE ∽ △ACD.
@@ -187,11 +209,11 @@ Bước 2: △ABE ∽ △ACD
 - Chung ∠BAC ⇒ △ABE ∽ △ACD (c.g.c)
 Vậy △ADE ∽ △ACB và △ABE ∽ △ACD.
 
-##TC Bổ đề 10 — Hai đoạn thẳng cắt nhau
+##TC Bổ đề 11 — Hai đoạn thẳng cắt nhau
 Cho hai đoạn thẳng AC và BD cắt nhau tại I sao cho △IAB ∽ △IDC.
 Khi đó IA·IC = IB·ID, △IAD ∽ △IBC, ∠IAD = ∠IBC, ∠IDA = ∠ICB.
 
-[HÌNH: bd-10]
+[HÌNH: bd-11]
 
 ##VD Chứng minh
 Chứng minh IA·IC = IB·ID và △IAD ∽ △IBC.
@@ -203,27 +225,7 @@ Bước 2: △IAD ∽ △IBC
 - ∠AID = ∠BIC (đối đỉnh) ⇒ △IAD ∽ △IBC (c.g.c)
 Vậy IA·IC = IB·ID và △IAD ∽ △IBC.
 
-##TC Bổ đề 11 — Hai tam giác vuông chung góc nhọn
-Cho △ABC vuông tại A, điểm D thuộc cạnh AC. Kẻ DE ⊥ BC tại E.
-Khi đó △CED ∽ △CAB và CD·CA = CE·CB.
-
-[HÌNH: bd-11]
-
-##VD Chứng minh
-Chứng minh △CED ∽ △CAB và CD·CA = CE·CB.
-Bài giải:
-Bước 1: △CED ∽ △CAB
-- ∠CED = ∠CAB = 90°, chung ∠ACB ⇒ △CED ∽ △CAB (g.g)
-Bước 2: CD·CA = CE·CB
-- △CED ∽ △CAB ⇒ CE/CA = CD/CB ⇒ CD·CA = CE·CB
-Vậy △CED ∽ △CAB và CD·CA = CE·CB.
-
-##CY Tổng hai tích bằng bình phương một cạnh
-Gặp câu "chứng minh tổng hai tích bằng BC²": tìm điểm E trên cạnh BC, dùng bổ đề 11 hai lần để đưa một tích về BE·BC, tích kia về CE·CB.
-Cộng lại: BE·BC + CE·CB = BC·(BE + CE) = BC².
-Dùng ở: D1 câu 5 · D2 câu 7 · D3 câu 3 · E2 câu 6, 7.
-
-### 2.6. Các đường tương ứng và tỉ số diện tích
+### 2.8. Các đường tương ứng và tỉ số diện tích
 
 ##NX Nhận ra khi nào
 Đã có hai tam giác đồng dạng, đề hỏi về đường cao, trung tuyến, phân giác hoặc diện tích của chúng.
@@ -292,41 +294,51 @@ Bước 2: Thay bằng tỉ số đồng dạng
 - AD/MH = AB/MN (bổ đề 12), BC/NP = AB/MN
 Vậy S(ABC)/S(MNP) = AB²/MN².
 
-### 2.7. Phân giác
+### 2.9. Tam giác vuông: góc nhọn chung và hệ thức lượng
 
 ##NX Nhận ra khi nào
-Cần chứng minh một đường là phân giác mà khó so sánh góc ⇒ chỉ ra tỉ số hai đoạn bằng tỉ số hai cạnh kề (bổ đề 16).
-Đề có phân giác và đường song song với một cạnh của góc ⇒ có ngay tam giác cân (bổ đề 17).
-Dùng ở: A3 câu 2 · C7 câu 3.
+Hai tam giác vuông có chung một góc nhọn ⇒ đồng dạng ngay, cho một hệ thức tích (bổ đề 16).
+Tam giác vuông có đường cao là ba cặp mẹ con cùng lúc (bổ đề 17).
+Bổ đề 16 dùng ở: D1 câu 2, 5 · D2 câu 7 · D3 câu 3 · E2 câu 6, 7.
+Bổ đề 17 dùng ở: C1 câu 1, 2, 3 · C2 câu 2 · C5 câu 1 · D2 câu 6 · E4 câu 3 · F1 câu 2 · H1 câu 2 · H2 câu 4.
 
-##TC Bổ đề 16 — Nhận biết đường phân giác bằng tỉ số
-Cho △ABC, điểm D thuộc cạnh BC sao cho DB/DC = AB/AC.
-Khi đó AD là tia phân giác của ∠BAC.
+##TC Bổ đề 16 — Hai tam giác vuông chung góc nhọn
+Cho △ABC vuông tại A, điểm D thuộc cạnh AC. Kẻ DE ⊥ BC tại E.
+Khi đó △CED ∽ △CAB và CD·CA = CE·CB.
 
 [HÌNH: bd-16]
 
 ##VD Chứng minh
-Chứng minh AD là tia phân giác của ∠BAC.
+Chứng minh △CED ∽ △CAB và CD·CA = CE·CB.
 Bài giải:
-Qua C kẻ đường thẳng song song với AB, cắt đường thẳng AD tại E.
-Bước 1: CE = CA
-- CE ∥ AB ⇒ △DAB ∽ △DEC ⇒ DB/DC = AB/CE
-- DB/DC = AB/AC ⇒ CE = CA
-Bước 2: ∠BAD = ∠CAD
-- CE = CA ⇒ ∠CAE = ∠CEA
-- ∠BAE = ∠CEA (so le trong) ⇒ ∠BAD = ∠CAD
-Vậy AD là tia phân giác của ∠BAC.
+Bước 1: △CED ∽ △CAB
+- ∠CED = ∠CAB = 90°, chung ∠ACB ⇒ △CED ∽ △CAB (g.g)
+Bước 2: CD·CA = CE·CB
+- △CED ∽ △CAB ⇒ CE/CA = CD/CB ⇒ CD·CA = CE·CB
+Vậy △CED ∽ △CAB và CD·CA = CE·CB.
 
-##TC Bổ đề 17 — Phân giác và đường song song
-Cho △ABC, đường phân giác AD. Đường thẳng qua D song song với AB cắt AC tại E.
-Khi đó EA = ED.
+##CY Tổng hai tích bằng bình phương một cạnh
+Gặp câu "chứng minh tổng hai tích bằng BC²": tìm điểm E trên cạnh BC, dùng bổ đề 16 hai lần để đưa một tích về BE·BC, tích kia về CE·CB.
+Cộng lại: BE·BC + CE·CB = BC·(BE + CE) = BC².
+Dùng ở: D1 câu 5 · D2 câu 7 · D3 câu 3 · E2 câu 6, 7.
+
+##TC Bổ đề 17 — Hệ thức lượng trong tam giác vuông
+Cho △ABC vuông tại A, đường cao AH.
+Khi đó AB² = BH·BC, AC² = CH·BC, AH² = HB·HC, AB·AC = AH·BC.
 
 [HÌNH: bd-17]
 
 ##VD Chứng minh
-Chứng minh EA = ED.
+Chứng minh bốn hệ thức trên.
 Bài giải:
-Bước 1: ∠EAD = ∠EDA
-- DE ∥ AB ⇒ ∠EDA = ∠BAD (so le trong)
-- ∠BAD = ∠EAD (AD là phân giác) ⇒ ∠EAD = ∠EDA
-Vậy EA = ED.
+Bước 1: AB² = BH·BC và AC² = CH·BC
+- ∠BHA = ∠BAC = 90°, chung ∠ABC ⇒ △HBA ∽ △ABC (g.g) ⇒ HB/AB = AB/BC ⇒ AB² = BH·BC
+- ∠CHA = ∠BAC = 90°, chung ∠ACB ⇒ △HAC ∽ △ABC (g.g) ⇒ HC/AC = AC/BC ⇒ AC² = CH·BC
+Bước 2: AH² = HB·HC
+- △HBA ∽ △ABC, △HAC ∽ △ABC ⇒ △HBA ∽ △HAC ⇒ HB/HA = HA/HC ⇒ AH² = HB·HC
+Bước 3: AB·AC = AH·BC
+- AB·AC = AH·BC (cùng bằng hai lần diện tích △ABC)
+Vậy cả bốn hệ thức được chứng minh.
+
+##CY Khi làm bài thi
+Bốn hệ thức này không được dùng thẳng ở lớp 8, phải chứng minh qua tam giác đồng dạng như trên. Bài toán C1 tập riêng phần này.

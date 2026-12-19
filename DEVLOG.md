@@ -85300,3 +85300,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Công cụ chung** `scripts/so-tay/xem.mjs`: dòng `kí hiệu :: nghĩa` thành hai cột, thêm `rongHinhGon`; không dùng thì sổ tay khác như cũ.
 - **Luật:** `spec-so-tay-kien-thuc.md` §5b mục 8 (khung lý thuyết ngắn) và mục 9 (Bài tập áp dụng), áp mọi sổ tay. Sổ tay Hình 8, Hình 9 học kì 2 chưa sửa theo.
 - Máy thử số: 208 lời giải, 0 sai; trang không tràn. Chưa PDF, chưa ghi ERP.
+- (19/12) **Sổ tay Hình 8 học kì 2: thêm ba mục phân tích câu hỏi, xếp lại bổ đề** (Thùy góp ý).
+  - Nhắc lại kiến thức: bỏ khung hai đường thẳng song song, thêm trọng tâm; tứ giác thành bảng hai cột hình – tính chất (5 hình), không còn dấu hiệu nhận biết.
+  - Mục 1.9 thẳng hàng (6 cách), 1.10 vuông góc (9 cách), 1.11 song song (6 cách): mỗi cách có hình, khi đề có gì, viết thế nào, câu nào trong sổ tay dùng. Ba ví dụ giải đủ cho cách chưa có câu trong phần mô hình: trọng tâm, đồng dạng với tam giác vuông, Pythagore đảo.
+  - Rà 231 bài thật: 26 ý thẳng hàng, 40 ý vuông góc, 38 ý song song, xếp hết vào các cách (`xep-cach.md`). Cách thêm so với danh sách Thùy nêu: đường chéo hình bình hành, trung điểm hai đoạn song song; tam giác cân, trung trực, phân giác hai góc kề bù, trung tuyến bằng nửa cạnh; cùng vuông góc, hình bình hành, cùng song song với đường thứ ba.
+  - 17 bổ đề đánh số lại theo thứ tự học; bổ đề 17 cũ thành bổ đề 1 "Phân giác và song song tạo ra tam giác cân". Bổ đề 4 (cũ 16) đổi cách chứng minh, chỉ dùng tính chất phân giác. Chỗ dẫn trong a2, c2, c7, d2, d3, e3 đã đổi theo.
+  - `bang.mjs` (mới): cú pháp `@@ mã-hình | tên` trong `.md` ra bảng hình – chữ; `thu.mjs` thử số cả các dòng trong bảng. Thử số 0 sai.
