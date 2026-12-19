@@ -16,7 +16,7 @@ B5:['EK và BD cùng vuông góc với AE nên song song. Từ đó DA = DE = DK
 B6:['Xét △AHC vuông tại H có phân giác AD: đây đúng là hình của nhóm B2. Chỉ câu 5 và câu 6 là mới.','a211'],
 C1:['Lấy AE = AB trên cạnh dài để biến tia phân giác thành trục đối xứng. Tam giác không vuông nên dùng (c.g.c), không dùng (ch - gn).','a214'],
 C2:['Điểm trên tia phân giác cách đều hai cạnh. Phần sau giống B2: kéo dài hai đường vuông góc, được tam giác cân ODE.','a250'],
-C3:['I cách đều ba cạnh. Ba cặp đoạn tiếp tuyến bằng nhau là công cụ cho câu nâng cao.','a373'],
+C3:['I cách đều ba cạnh. Ba cặp đoạn bằng nhau kẻ từ ba đỉnh (như CD = CE) là công cụ cho câu nâng cao.','a373'],
 D1:['CA và BM là hai trung tuyến của △BCD, nên G là trọng tâm. Nhìn ra △BCD là xong bài.','a014'],
 D2:['CA là phân giác của góc BCD. Mọi điểm trên CA cách đều CB và CD, nên các tam giác tạo bởi chân đường vuông góc đều cân.','a237'],
 E1:['AH là trục của △ABD cân. D là giao hai đường cao của △ACK, nên KD ⊥ AC và KD ∥ AB.','a198'],

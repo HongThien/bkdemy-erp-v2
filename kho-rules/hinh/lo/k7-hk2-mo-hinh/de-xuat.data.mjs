@@ -1,5 +1,6 @@
 // Dữ liệu trang đề xuất mô hình Hình 7 HK2. Sửa ở đây rồi chạy dung.mjs. Bài nguồn của từng câu KHÔNG ghi ở đây: lấy từ xep.txt.
 // nhóm: [mã, tên, đề đầy đủ, [[câu, dựng thêm, công cụ, cờ?]...], cách cho khác?]
+// Chỉ tính bài từ 3 ý trở lên (Thùy 19/12). dung.mjs (trang cũ) chỉ chạy với bản dữ liệu ở commit b3a0b057.
 // cờ: 'nc' = nâng cao cuối chuỗi · 'le' = chỉ một bài hỏi, đề xuất chuyển sang sách bài tập
 export const MO_HINH=[
 {id:'A',ten:'Tam giác cân tại A',nhom:[
@@ -119,8 +120,6 @@ export const MO_HINH=[
 ['N là trung điểm của DE: O, M, N thẳng hàng.','N','cùng thuộc trung trực của DE']],'Cho tam giác ABC, phân giác AD, hai hình chiếu của D.'],
 ['C3','Giao điểm ba đường phân giác','Cho △ABC, các tia phân giác của góc A và góc C cắt nhau tại I. Kẻ ID ⊥ BC, IE ⊥ AC, IF ⊥ AB.',[
 ['ID = IE = IF; CD = CE; BI là tia phân giác góc B.','D, E, F','điểm cách đều hai cạnh'],
-['Góc AIC = 90° + (góc B)/2.','','tổng ba góc của tam giác'],
-['Qua I kẻ đường thẳng song song với BC, cắt AB, AC tại M, N: MN = BM + CN.','M, N','góc so le trong, tam giác cân'],
 ['Khi AB < AC < BC: trên đoạn DC lấy P sao cho DP = AE, AP cắt DE tại K. Chứng minh K là trung điểm của AP.','P, K','kẻ qua P đường song song với AC','nc'],
 ['B, I, K thẳng hàng.','','BA = BP','nc']]]]},
 {id:'D',ten:'Tam giác vuông tại A, lấy D trên tia đối của tia AB với AD = AB',nhom:[
@@ -164,7 +163,7 @@ export const MO_HINH=[
 ['AP = BC, AQ = BC; AP ∥ BC, AQ ∥ BC.','P, Q','(c.g.c)'],
 ['P, A, Q thẳng hàng; A là trung điểm của PQ.','','hai đường cùng đi qua A và song song với BC'],
 ['BQ ∥ AC, CP ∥ AB. PC cắt QB tại R: AR, BP, CQ đồng quy.','R','trọng tâm'],
-['D là trung điểm của BC. Trên tia đối của tia DG lấy K, trên tia đối của tia EG lấy H sao cho DK = DG, EH = EG: G là trung điểm của AK; AH = BK, AH ∥ BK.','D, K, H','AG = 2GD']]],
+['D là trung điểm của BC. Trên tia đối của tia DG lấy K, trên tia đối của tia EG lấy H sao cho DK = DG, EH = EG: G là trung điểm của AK; AH = BK, AH ∥ BK.','D, K, H','AG = 2GD','le']]],
 ['F3','Kẻ hai đường song song để dựng lại trung tuyến','Cho △ABC, trung tuyến AD. Qua D kẻ đường thẳng song song với AB, qua B kẻ đường thẳng song song với AD, hai đường này cắt nhau tại E. AE cắt BD tại I.',[
 ['△ABD = △EDB; DE = AB.','E','(g.c.g)'],
 ['I là trung điểm của AE và BD.','I','(g.c.g)'],
@@ -201,13 +200,31 @@ export const MO_HINH=[
 ['Nếu AD = BE thì △ABC cân tại C.','','(ch - cgv)'],
 ['Khi đó CH là đường trung trực của AB.','','tam giác cân'],
 ['Khi đó DE ∥ AB.','','hai góc đồng vị'],
-['Chứng minh ba đường thẳng đồng quy bằng cách nhận ra ba đường cao của một tam giác.','','ba đường cao đồng quy'],
-['K đối xứng với H qua AB: góc KAB = góc KCB.','K','△AKH cân','le']]],
+['Chứng minh ba đường thẳng đồng quy bằng cách nhận ra ba đường cao của một tam giác.','','ba đường cao đồng quy']]],
 ['G3','Giao điểm các đường trung trực','Cho △ABC có góc A tù. Đường trung trực của AB và của AC cắt nhau tại O, lần lượt cắt BC tại M, N.',[
 ['OA = OB = OC.','O','tính chất đường trung trực'],
-['AO là tia phân giác góc MAN; tính góc MAN theo góc A.','M, N','△OAM = △OBM (c.c.c), △OBC cân'],
-['Bài thực tế: tìm vị trí cách đều hai hoặc ba địa điểm.','','tính chất đường trung trực']]]]},
-{id:'H',ten:'So sánh góc, cạnh, đường xiên; bất đẳng thức tam giác (nền, học trước)',nhom:[
+['AO là tia phân giác góc MAN; tính góc MAN theo góc A.','M, N','△OAM = △OBM (c.c.c), △OBC cân']]]]},
+{id:'I',ten:'Học sinh giỏi: tam giác vuông cân và góc gấp đôi',nhom:[
+['I1','Vẽ ra ngoài hai tam giác vuông cân','Cho △ABC nhọn. Vẽ ra phía ngoài △ABD vuông cân tại A và △ACE vuông cân tại A. Gọi M là trung điểm của BC, AH là đường cao.',[
+['CD = BE.','D, E','△ADC = △ABE (c.g.c)','nc'],
+['CD ⊥ BE.','','hai tam giác có một cặp góc bằng nhau, một cặp góc đối đỉnh','nc'],
+['DE = 2AM; AM ⊥ DE.','M','kéo dài AM một đoạn bằng chính nó','nc'],
+['AH đi qua trung điểm của DE.','','kẻ DP, EQ vuông góc với AH','nc'],
+['Vẽ △ABE vuông cân tại B ra phía ngoài. Trên tia đối của tia AH lấy F sao cho AF = BC: BF = CE, BF ⊥ CE.','E, F','(c.g.c)','le']]],
+['I2','Tam giác vuông cân, hai hình chiếu bằng nhau','Cho △ABC vuông cân tại A, M là trung điểm của BC. D là một điểm trên BC. Kẻ BH ⊥ AD, CK ⊥ AD.',[
+['△AMB vuông cân; MA = MB = MC.','','tam giác vuông cân'],
+['BH = AK.','H, K','△ABH = △CAK (ch - gn)'],
+['MH = MK; △MHK vuông cân.','','△MBH = △MAK (c.g.c)','nc'],
+['Đường vuông góc với AD tại A cắt đường vuông góc với BC tại B và C ở E, F: △DEF vuông cân; EF ≥ BC.','E, F','(g.c.g) · hình chiếu','nc'],
+['P trên AB, Q trên AC, MP ⊥ MQ: MP + MQ ≥ AP + AQ.','P, Q','△BMP = △AMQ, đường vuông góc ngắn nhất','nc']]],
+['I3','Góc B gấp đôi góc C','Cho △ABC nhọn có góc B = 2·góc C, đường cao AH. Trên tia đối của tia BA lấy M sao cho BM = BH. MH cắt AC tại D.',[
+['△BHM cân; góc AMH = góc ACB; △DHC cân.','M, D','góc ngoài','nc'],
+['D là trung điểm của AC.','','△DAH cân','nc'],
+['AM = HC.','','lấy điểm đối xứng với B qua H','nc'],
+['BD < (AB + BC)/2.','','kéo dài trung tuyến BD','nc'],
+['Phân giác góc A cắt BC tại I: AC = AB + BI.','I','lấy E trên AC với AE = AB','nc']]]]}]
+// Thùy 19/12: chỉ tính bài Hình từ 3 ý. Nhóm H không còn là nhóm của sổ tay (chỉ còn xuất hiện như ý mở đầu của bài dài), giữ lại để dịch mã H trong xep.txt
+export const MO_DAU={id:'H',ten:'So sánh góc, cạnh, đường xiên; bất đẳng thức tam giác (nền, học trước)',nhom:[
 ['H1','Góc và cạnh đối diện','Cho tam giác biết số đo góc hoặc độ dài cạnh.',[
 ['Biết hai góc, so sánh ba cạnh.','','tổng ba góc · cạnh đối diện góc lớn hơn'],
 ['Biết ba cạnh, so sánh ba góc.','','góc đối diện cạnh lớn hơn'],
@@ -221,26 +238,7 @@ export const MO_HINH=[
 ['Biết hai cạnh, cạnh thứ ba là số nguyên: tìm cạnh thứ ba.','','hiệu < cạnh < tổng'],
 ['Tam giác cân biết hai độ dài: tìm cạnh bên, tính chu vi.','','xét hai trường hợp'],
 ['O nằm trong △ABC: OA + OC < AB + BC.','kéo dài AO','bất đẳng thức tam giác hai lần','nc'],
-['Tìm điểm trên đường thẳng để tổng hai khoảng cách nhỏ nhất.','điểm đối xứng','trung trực · bất đẳng thức tam giác','nc']]]]},
-{id:'I',ten:'Học sinh giỏi: tam giác vuông cân và góc gấp đôi',nhom:[
-['I1','Vẽ ra ngoài hai tam giác vuông cân','Cho △ABC nhọn. Vẽ ra phía ngoài △ABD vuông cân tại A và △ACE vuông cân tại A. Gọi M là trung điểm của BC, AH là đường cao.',[
-['CD = BE.','D, E','△ADC = △ABE (c.g.c)','nc'],
-['CD ⊥ BE.','','hai tam giác có một cặp góc bằng nhau, một cặp góc đối đỉnh','nc'],
-['DE = 2AM; AM ⊥ DE.','M','kéo dài AM một đoạn bằng chính nó','nc'],
-['AH đi qua trung điểm của DE.','','kẻ DP, EQ vuông góc với AH','nc'],
-['Vẽ △ABE vuông cân tại B ra phía ngoài. Trên tia đối của tia AH lấy F sao cho AF = BC: BF = CE, BF ⊥ CE.','E, F','(c.g.c)','nc']]],
-['I2','Tam giác vuông cân, hai hình chiếu bằng nhau','Cho △ABC vuông cân tại A, M là trung điểm của BC. D là một điểm trên BC. Kẻ BH ⊥ AD, CK ⊥ AD.',[
-['△AMB vuông cân; MA = MB = MC.','','tam giác vuông cân'],
-['BH = AK.','H, K','△ABH = △CAK (ch - gn)'],
-['MH = MK; △MHK vuông cân.','','△MBH = △MAK (c.g.c)','nc'],
-['Đường vuông góc với AD tại A cắt đường vuông góc với BC tại B và C ở E, F: △DEF vuông cân; EF ≥ BC.','E, F','(g.c.g) · hình chiếu','nc'],
-['P trên AB, Q trên AC, MP ⊥ MQ: MP + MQ ≥ AP + AQ.','P, Q','△BMP = △AMQ, đường vuông góc ngắn nhất','nc']]],
-['I3','Góc B gấp đôi góc C','Cho △ABC nhọn có góc B = 2·góc C, đường cao AH. Trên tia đối của tia BA lấy M sao cho BM = BH. MH cắt AC tại D.',[
-['△BHM cân; góc AMH = góc ACB; △DHC cân.','M, D','góc ngoài','nc'],
-['D là trung điểm của AC.','','△DAH cân','nc'],
-['AM = HC.','','lấy điểm đối xứng với B qua H','nc'],
-['BD < (AB + BC)/2.','','kéo dài trung tuyến BD','nc'],
-['Phân giác góc A cắt BC tại I: AC = AB + BI.','I','lấy E trên AC với AE = AB','nc']]]]}]
+['Tìm điểm trên đường thẳng để tổng hai khoảng cách nhỏ nhất.','điểm đối xứng','trung trực · bất đẳng thức tam giác','nc']]]]}
 export const HOI=[
 ['Chín mô hình (A đến I) và các nhóm bên dưới đã đúng ý chưa?','Đề xuất: giữ nguyên.'],
 ['Chín câu nhãn "chuyển sách bài tập" (mỗi câu chỉ một bài hỏi, không câu nào sau dùng lại) có bỏ khỏi sổ tay không?','Đề xuất: bỏ khỏi sổ tay, bài gốc vẫn nằm trong sách bài tập.'],

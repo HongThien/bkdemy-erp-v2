@@ -85202,3 +85202,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sửa hình đề t16999** (HHB002611): hình cũ để d vuông góc với OM, là trường hợp đặc biệt làm hai điểm trùng nhau.
 - **Đề có vấn đề, chờ Thùy:** s08 ý c (HHB002593, đề tham khảo Phú Thọ / Hà Nội): không có vị trí M cho diện tích tam giác BNC lớn nhất. l181829 ý b (HHB002543, tham khảo TP.HCM): thiếu giả thiết tam giác ABC nhọn. k184 ý c, k146 ý c: ngầm cần góc BAC > 45°.
 - **Bài học:** máy thử số chỉ kiểm trên MỘT hình; lỗi "đúng theo hình vẽ" chỉ lộ khi thử thêm vài tam giác khác dáng, kể cả AB > AC.
+
+## 2026-12-19 — Hình 7 học kì 2: chỉ tính bài Hình từ 3 ý trở lên (Thùy)
+- **Quyết định (Thùy):** chỉ tính bài Hình thật, 3–4 ý; không tính bài 1 ý và trắc nghiệm. Bài 2 ý cũng bỏ theo mốc này.
+- **Làm:** 415 bài còn 329. Mô hình H (so sánh góc, cạnh, đường xiên, bất đẳng thức tam giác) không còn bài riêng nên rời khỏi nhóm bài, đề xuất thành trang nhắc kiến thức đầu sổ. Bỏ thêm 4 câu hết bài hỏi. Còn 8 mô hình, 33 nhóm, 179 câu; phủ trọn 141/169 đề kì, Hà Nội 46/51.
+- 86 bài bị lọc vẫn giữ trong `bai-chot.json`, không xoá.
