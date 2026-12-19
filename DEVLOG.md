@@ -85366,3 +85366,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Bản trùng có sẵn trong kho:** 20 bài có hai câu cả bài (đề cương Archimedes 2024–2025 và 2025–2026…), liệt kê ở `co-san.json` (bản đứng sau). Chưa đụng.
 - **Trang sách:** còn hai nút Bản duyệt, Bản học sinh (hình dồn cuối sách), như sách lớp 8.
 - **Công cụ:** `kho-rules/hinh/lo/k7-hk2-vao-kho/` (`chuan-bi.mjs` → `nhap.mjs` → `kiem-lai.mjs`; mã ở `ma.json`).
+
+## 19/12 — Sách bài tập Hình 8 HK2: lọc trùng với kho (Thùy: "lọc trùng đã"; chỉ đọc DB)
+
+- **Kết quả (thay số "47 bài nhiều bản, 197 bản" ở mục trên, số đó đếm lẫn bản tách ý và bài gần giống):** 131 bài có sẵn ứng với 175 mã. 31 bài có bản trùng hẳn, thừa 44 bản. 16 bài còn có bài gần giống (khác số liệu, khác điều hỏi, thừa / thiếu ý) ⇒ giữ nguyên, không tính trùng.
+- **Không phải trùng:** 16 mã `HHB…` là bản tách ý của chính `HHC…` gốc (`ma_cau_goc`, gốc đã `rut_khoi_kho`).
+- **Trong sách:** không có hai bài trùng nhau. 9 bài mới đọc lại với mọi bài gần nhất trong kho: không bài nào trùng (w08, w10, w11 có bài gần giống, khác ý hỏi).
+- **Mã chính mỗi bài:** `kho-rules/hinh/lo/k8-hk2-vao-kho/co-san.json` (`chinh` · `trung` · `gan_giong` · `ban_tach_y`); ưu tiên đề đúng → đã duyệt → đã tách ý → có lời giải → có hình → mã nhỏ.
+- **Chưa đánh dấu được trên ERP:** `kho_cau_trung` chỉ nhận `dai` / `hgt` (CHECK), câu Hình chưa có nhãn "Câu này đã có trong kho"; muốn có phải thêm migration. Không xoá bản thừa vì hầu hết đang nằm trong đề ở Kho đề thi.
+- **Cả kho Hình 8 (đếm bằng máy, chỉ trùng từng chữ):** 664 bài nhiều ý, 34 nhóm trùng, 45 bản thừa.
