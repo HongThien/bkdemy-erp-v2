@@ -1,0 +1,50 @@
+{
+ "HHC019038": [
+  "e11",
+  "ý b: tứ giác NDME → NDEM"
+ ],
+ "HHB001689": [
+  "e11",
+  "ý b: tứ giác NDME → NDEM"
+ ],
+ "HHC026016": [
+  "t02-5",
+  "ý c: N là trung điểm của AC → BC"
+ ],
+ "HHC024453": [
+  "q08-3",
+  "ý f: diện tích AIHK → BIKC"
+ ],
+ "HHC025745": [
+  "t03-23",
+  "bỏ điều kiện AB < AC (mâu thuẫn với ý vuông cân)"
+ ],
+ "HHC024763": [
+  "d05-3",
+  "ý d: tính diện tích HDE nhưng đề không cho độ dài nào"
+ ],
+ "HHC024388": [
+  "q04-1",
+  "ý d: EH ⊥ NB → EM ⊥ NB (HHC024400, HHC024412 đã đúng)"
+ ],
+ "HHC025330": [
+  "d14-14",
+  "ý cuối: CM·MB → CM·CB"
+ ],
+ "HHC025209": [
+  "q01-3",
+  "HI ⊥ AC: H thuộc AC → I thuộc AC"
+ ],
+ "HHC025354": [
+  "d13-4",
+  "I trên cạnh AB → AD (HHC024843 đã đúng)"
+ ],
+ "HHC025235": [
+  "q07-8",
+  "ý b: AE·CB = AC·EF → AB·EF (HHC024441 đã đúng)"
+ ],
+ "HHC025493": [
+  "t01-3",
+  "ý cuối: CH·HB → CH·CB (HHC025640 đã đúng)"
+ ]
+}

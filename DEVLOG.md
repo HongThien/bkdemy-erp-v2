@@ -85347,3 +85347,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - 18 đề học sinh giỏi lớp 8 in thang 20 mà `ghi.mjs` mặc định 10 ⇒ sửa bằng `thang-20.mjs`. 6 đề tổng điểm khác 10 do bản in (8,5 đến 10,25), giữ như in.
   - Bỏ 3788, 3893 (Cánh Diều lớp 7). Chưa làm 5 sách chuyên đề: 4093 (lớp 7), 3424, 3433, 3503, 3506 (lớp 8).
   - Khi ghi sách bài tập Hình 7, 8 vào kho: câu đã nằm trong các đề này ⇒ trỏ `co_san`, không tạo câu mới.
+
+## 19/12 — Sách bài tập Hình 8 HK2: Thùy duyệt sách; so đề gốc và dò trùng kho trước bước 7 (chỉ đọc DB, chưa ghi gì)
+
+- **So từng chữ 140 bài:** 118 bài so với bản chép độc lập trong kho (phiên khác chép từ cùng đề) · 13 bài nguồn ERP so với trang đề gốc (PDF ở Downloads) · 3 bài so với ảnh trang đề · 6 bài trích toanmath so với chữ của trang. Chỗ chép sai: 0. Mọi chỗ sách khác đề gốc đều là chỗ cố ý sửa (`k8-hk2-sach-bai-tap/ghi.mjs`) hoặc chỉnh chữ.
+- **Dò kho (mọi khối trừ 11, cả `hinh_bai` và `hinh_baitoan`):** 131 bài ĐÃ có trong kho (47 bài có từ 2 bản trở lên, tổng 197 bản), 9 bài mới: w02, w05, w08, w09, w10, w11, c06-4, c07-2, g17-4. Trong 131 bài: 2 bài đã duyệt, 15 bài có lời giải, 99 bài có hình.
+- **12 mã trong kho đang có đề sai** (11 bài): danh sách và cách sửa ở `kho-rules/hinh/lo/k8-hk2-vao-kho/de-sai-trong-kho.json`. Chưa sửa, chờ Thùy.
+- **Bảng mã:** `kho-rules/hinh/lo/k8-hk2-vao-kho/co-san.json` (mã bài sách → các mã kho, bản khớp nhất đứng đầu), `moi.json`.
