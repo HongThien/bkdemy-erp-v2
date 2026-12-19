@@ -85440,3 +85440,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Công cụ:** `kho-rules/hinh/lo/k7-hk2-giai/` — `brief.md` · `brief-kiem.md` · `goc.mjs` (đề + hình gốc + hình khác dáng) · `may-lg.mjs` (máy vẽ) · `kiem.mjs` · `sua-de.mjs` · `ghi.mjs` · `xem.mjs`. Trang đọc `reports/hinh-7-hk2-loi-giai.html` nặng 12 MB nên không đưa vào git; dựng lại bằng `node kho-rules/hinh/lo/k7-hk2-giai/xem.mjs`.
 
 - (19/12) **Sửa hai chỗ của đợt tuyển tập** (Thùy đồng ý; `dot-1219-tuyentap/va-me-nam.mjs`): HHC026223 ý d "tia đối của tia ME" ⇒ "tia EM" (bản in sai chữ, đã thử số) · đề ôn tập Ngôi Sao Hà Nội (Đề 01) in "tháng 02 năm 2023" ⇒ năm học 2022-2023. HHC025901 bị báo sai nhưng đúng: ảnh đề gốc ghi góc A < 60°, bản gõ lại trong tuyển tập ghi = 60°.
+
+- (19/12) **Đính chính, Hình 7 HK2:** câu kho HHC025901 đúng, lô Hình 7 báo sai nhầm vì đối chiếu bản gõ lại, không mở ảnh đề giấy; không sửa câu này. HHC026223 đã được phiên đề thi sửa. Rút ra: nói "kho sai so với đề in" thì phải mở đúng tệp gốc của chính câu đó.
