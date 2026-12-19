@@ -85457,3 +85457,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Làm:** `spec-so-tay-kien-thuc.md` §2b (8 bước, nguồn, cách dò bản đồ, bố cục sổ tay, sách bài tập, luật chạy song song, điểm riêng từng khối). Chưa đụng DB, chưa soạn nội dung.
 - **Đo (chỉ đọc):** bản đồ K7, K8, K9 đủ chủ đề học kì 2; K6 mới có Phân số, thiếu Số thập phân và Dữ liệu – xác suất thực nghiệm. Đề Hà Nội ở kho: K6 chỉ 7 trên 58 bài trong sổ tải, tệp PDF không có trên máy này.
 - **Claude đặt tạm, chờ Thùy sửa nếu khác ý:** sổ tay gồm cả cơ bản lẫn nâng cao; K6–K8 lấy đề từ 2023–2024, K9 từ 2024–2025; hình chóp lớp 8 đưa vào sách Đại; soạn thử một chuyên đề cho duyệt khuôn trước khi soạn hết.
+
+## 19/12 — Hình 8 HK2: đã ghi lời giải và hình của 125 bài vào kho, chờ duyệt (bước 8)
+
+- **Thùy:** "Ghi vào kho". 433 ý, mỗi ý một lời giải (`hinh_hoc_cau_hoi.loi_giai`) và một hình (`anh_dap_an`), bài chờ `HH08000000`, `da_duyet = false`. 15 bài kho đã có lời giải từ trước không đụng tới.
+- **Cách ghi:** 9 bài mới đã tách ý từ trước thì điền thẳng vào từng ý. 116 bài nằm trong đề thi là một câu gộp mọi ý ⇒ dựng bài nhiều ý trỏ về câu đó (`ma_cau_goc`), mỗi ý một câu, cùng cách với Hình 7; câu gốc không sửa. Mã HHB003463 trở đi, liệt kê ở `ma-tach.json`. Hình đề của 116 bài lấy từ sách bài tập (8 bài sách vẽ nhiều hình thì ghép thành một ảnh).
+- **Đề từng ý:** đọc hết 406 ý sau khi ghép, chỉnh chữ 14 bài ở `de-sua.json`, phần lớn là đưa số liệu của riêng một ý ra sau câu hỏi để máy không chuyển xuống ý sau. 12 bài kho chép sai đề: bản tách ý dùng đề đã sửa của sách, câu gốc vẫn giữ chữ sai.
+- **Hai bài ít ý hơn câu gốc:** d01-9 (HHC024877) và d05-3 (HHC024763), sách bỏ ý d nên bản tách ý chỉ có a, b, c. Ý d còn ở câu gốc, chưa có lời giải.
+- **Kiểm:** chạy lại máy kiểm 10 trạm, 0 lỗi; đọc lại kho: 433 lời giải khớp chữ, 549 hình tải về khớp từng byte, 14286 công thức dựng được, 116/116 câu gốc còn nguyên. Chưa mở trên app (cần đăng nhập).
+- **Công cụ:** `kho-rules/hinh/lo/k8-hk2-giai/` — `de-kho.mjs` · `ghi.mjs` · `xuat-hinh.mjs` · `kiem-lai.mjs`.
