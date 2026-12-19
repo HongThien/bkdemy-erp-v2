@@ -85153,3 +85153,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Làm:** đo nguồn, viết đề xuất ở `kho-rules/hinh/lo/k7-hk2-nguon/pham-vi.md`. Chưa soạn gì, không ghi DB.
 - **Thấy:** nguồn chính không phải toanmath mà là đề đã tải sẵn ở `Downloads/GKII`, `CKII`, `Đề cương` (40 đề + 26 đề cương Toán 7, 2024–2026). Kho ERP gần như chưa có bài Hình 7 kì 2.
 - **Sai / sửa:** `pdftotext` không có `-enc UTF-8` ra chữ hỏng, phép đếm báo nhầm cả 40 đề là bản quét; chạy lại còn 14.
+
+## 19/12 — Hình 7 học kì 2: soát lại toanmath, thêm nguồn tailieumontoan
+- **Thấy:** bộ 2.988 bài toanmath đã tải có đủ đề Hà Nội kì 2 lớp 7; còn thiếu 81 đề tỉnh khác. Nói "không tải được" là sai: đúng ra trang ghi cấm máy tự tải, còn kĩ thuật thì tải được.
+- **Làm:** tải 53 tài liệu Toán 7 của tailieumontoan về `bk-kho-lam-viec/de-thi/tailieumontoan/k7-hk2` (ngoài git), ghi lượt xem ở `kho-rules/hinh/lo/k7-hk2-nguon/tailieumontoan.json`.
+- **Bài học:** https của trang lỗi 502 nhưng http chạy — lần trước dừng ở 502 nên bỏ sót cả nguồn. Lượt xem cao nhất rơi vào bộ cũ 2010–2022, phải đọc năm học trong tệp.

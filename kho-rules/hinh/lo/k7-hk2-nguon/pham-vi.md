@@ -22,3 +22,13 @@ Quy trình: `spec-hinh.md` §A6b. Mốc kiến thức: `spec-giai-bai.md` Khối
 - Hình khối: 3 / 10 đề cuối kì đọc được chữ có hình khối; đề cương cuối kì 6 / 8.
 - `pdftotext` phải thêm `-enc UTF-8`; đường dẫn có chữ Đ phải chép tệp ra thư mục khác trước.
 - Đo lại kho ERP: `node --env-file=.env kho-rules/hinh/lo/k7-hk2-nguon/do-kho.mjs` (chỉ đọc).
+
+## Bổ sung nguồn (Thùy 19/12: "check kĩ lại toanmath", "quy trình phải có tailieumontoan, chọn tài liệu nhiều lượt tải nhất")
+**toanmath.** Bộ 2.988 bài đã tải (sổ `kho-rules/dai/lo/toanmath/hang-doi.json`) có đủ mọi đề kì 2 lớp 7 của Hà Nội: 23 giữa kì, 17 cuối kì, 26 đề cương, chính là các tệp trong Downloads. Trên trang còn 81 đề của tỉnh khác (46 giữa kì, 35 cuối kì) và 23 đề cương chưa có tệp. `robots.txt` 19/12 cấm máy tải `/thcs-pdf/`, `/thcs-word/`; về kĩ thuật vẫn tải được.
+
+**tailieumontoan.com.** `robots.txt` cho phép; https lỗi 502, dùng http. Trang chỉ ghi lượt XEM, không ghi lượt tải. PDF miễn phí qua Google Drive. Đã tải 53 tài liệu Toán 7 (kì 2 + chuyên đề Hình) về `C:/Users/Admin/bk-kho-lam-viec/de-thi/tailieumontoan/k7-hk2`; danh sách + lượt xem: `tailieumontoan.json`.
+- Xem nhiều nhất là bộ CŨ (năm học 2010–2022, có dùng Pytago): 3154 (66.625), 2523, 1844, 2525.
+- 2024–2025: 4168 giữa kì 2 (13.152) · 4262 cuối kì 2 (9.839).
+- 2023–2024: 3784 (22.542) · 3853 (16.739) · 3755 (16.315) · 3756 (16.005) · 3893 (14.108) · 3788 (15.776, lẫn năm cũ).
+- Chuyên đề sách mới: 4093 (15.553, năm học 2025–2026).
+- Lớp 7 học sách mới từ 2022–2023, nên đề 2023–2024 vẫn đúng chương trình ⇒ đề xuất 5: lấy từ năm học 2023–2024.
