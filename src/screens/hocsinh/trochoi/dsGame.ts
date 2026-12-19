@@ -22,7 +22,7 @@ export const DS_GAME: GameHS[] = [
   {
     id: 'nong_trai', ten: 'Nông trại BK', trangThai: 'san_sang', anh: '/games/nong-trai/icons/icon-512.png',
     moTa: 'Trồng cây, nuôi gà và bò, sang vườn bạn bè. Mỗi ngày vào một lần, mười đến mười lăm phút là đủ.',
-    ghiChu: 'Bản thử: tiến độ lưu trên thiết bị này, chưa nối với xu hay việc học.',
+    ghiChu: 'Vườn lưu theo tài khoản của em, đổi máy vẫn còn nguyên. Chơi đều mỗi ngày được nhận xu thật.',
   },
   {
     id: 'nuoi_thu_bat_thu', ten: 'Nuôi thú và bắt thú', trangThai: 'sap_ra_mat', gioiThieu: true, anh: '/bk-ui/hs/cap-nhat/game-thu/o-thu.jpg',
