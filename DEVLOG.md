@@ -85760,5 +85760,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy:** gửi tài liệu mô hình ôn vào 10 của một thầy trường chuyên để tham khảo · "Bổ sung".
 - **Làm:** đối chiếu thấy sổ tay thiếu nhiều nhất ở nửa đường tròn với hai tiếp tuyến Ax, By và điểm chính giữa cung ⇒ thêm A7 (8 câu: trực tâm, đường thẳng EF) · B7 (7 câu: điểm chính giữa cung, AB + AC) · C6 (9 câu: tiếp tuyến tại hai đầu cát tuyến) · D3 (9 câu: nửa đường tròn Ax, By). Đề, lời giải, hình đều tự viết; tài liệu chỉ đọc trên trang xem, không lưu bản nào (chủ file khoá tải về).
 - **Không lấy:** đường tròn bàng tiếp, đường thẳng Steiner, hai đường tròn (học kì 1).
-- **Kiểm:** mọi điều phải chứng minh thử số trên 300 hình ngẫu nhiên mỗi bài toán, đều đúng; 0 công thức lỗi, 0 hình lỗi, 41 chỗ trỏ câu đúng câu đích; đã xem mắt 33 hình.
+- **Kiểm:** mọi điều phải chứng minh thử số trên 300 hình ngẫu nhiên mỗi bài toán, đều đúng; 0 công thức lỗi, 0 hình lỗi, 43 chỗ trỏ câu đúng câu đích; đã xem mắt 33 hình.
 - **Lưu ý:** số câu từ mô hình B trở đi dịch lên (A7 chen trước B); quyển bài tập trực tâm chỉ dùng A1–A6 nên không đổi số. Câu mới CHƯA vào kho Hình–Luyện (`k9-hk2-mo-hinh-vao-kho/ghi.mjs` chỉ đọc bảy tệp cũ).
