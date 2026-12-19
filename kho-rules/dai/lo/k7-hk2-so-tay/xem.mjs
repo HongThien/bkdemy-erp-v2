@@ -17,8 +17,8 @@ const noiRa = (ma) => {
   const truong = n.truong.replace(/\s*\(.*?\)/g, '').replace(/^Trường (?=THCS|THPT)/, '').split(',')[0].trim()
   return `${truong} — ${n.loai === 'DC' ? 'đề cương' : 'đề'} ${n.ki === 'GK2' ? 'giữa' : 'cuối'} kì 2, ${n.nam} – ${n.nam + 1}` // nam = năm đầu của năm học
 }
-// dấu nhân của lớp 7 là dấu chấm: thêm khe mỏng hai bên cho khỏi lẫn với số thập phân (chỉ lúc hiển thị, nguồn .md giữ nguyên)
-const gianNhan = (s) => s.replace(/\$([^$]+)\$/g, (m, t) => '$' + t.replace(/(?<=[\w)}\]])\.(?=[\w(\\[{])/g, '{\\,.\\,}') + '$')
+// dấu nhân của lớp 7 là dấu chấm: thêm khe mỏng hai bên cho khỏi lẫn với số thập phân (chỉ lúc hiển thị, nguồn .md giữ nguyên); số thập phân 0,25 không để khe sau dấu phẩy
+const gianNhan = (s) => s.replace(/\$([^$]+)\$/g, (m, t) => '$' + t.replace(/(?<![\d,])(\d+),(\d+)(?![\d,])/g, '$1{,}$2').replace(/(?<=[\w)}\]])\.(?=[\w(\\[{])/g, '{\\,.\\,}') + '$')
 const nguon = (tho) => gianNhan(tho.replace(/\r\n/g, '\n').replace(/^## ([^\n]+)$/gm, '### [CĐ] $1').replace(/^#### /gm, '### ').replace(/^> (.*)$/gm, '##NX Dấu hiệu nhận ra\n$1')
   .replace(/^##VD\n@nguồn (\S+)\n/gm, (m, k) => `##VD\n[[${noiRa(k)}]]\n`))
 dungSoTay({ thuMuc: DAY, nguon: ['p1-ti-le-thuc.md', 'p2-da-thuc.md', 'p3-xac-suat.md', 'p4-thong-ke.md'], suaNguon: (...p) => nguon(p.join('\n\n')), ra: 'so-tay-dai-7-hk2.html', canh: 'so-tay-dai-7-hk2.html', title: 'Sổ tay Đại số 7 học kì 2', biaTieuDe: 'SỔ TAY ĐẠI SỐ 7 — HỌC KÌ 2', biaPhu: 'Toán 7 · Tỉ lệ thức · Đa thức một biến · Xác suất · Thống kê', mucLuc: true })

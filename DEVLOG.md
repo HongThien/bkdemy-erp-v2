@@ -85721,3 +85721,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Kiểm:** `kiem-tu-soan.mjs` tính lại cả 147 câu từ số liệu của đề: đều khớp (quét đủ nghiệm, liệt kê đủ kết quả có thể, thử đẳng thức bằng số; câu chứng minh chỉ thử số, chưa viết lời giải). Không trùng đề có sẵn. Không tràn ở 900, 760, 375 px.
 - **Sửa thêm trên trang:** điện thoại không còn dấu ngoặc kép rơi xuống dòng riêng; hai dòng có phân số không còn chạm nhau.
 - **Chưa làm:** ghi câu vào kho, lời giải, PDF.
+
+### 19/12 — Đại 7 học kì 2: xuất PDF in sổ tay (120 trang) và sách bài tập (171 trang)
+- **Thùy:** "làm pdf cả 2 đi".
+- **Làm:** `reports/So-tay-Dai-so-7-hoc-ki-2.pdf` · `reports/Sach-bai-tap-Dai-so-7-hoc-ki-2.pdf` (bản học sinh: không mã dạng, mã câu, bảng phủ; 1.235 bài; có mục lục) · bìa riêng của sổ tay ở `reports/bia-so-tay/` (cơ bản, nâng cao). Lệnh: `xuat-pdf.mjs` trong `k7-hk2-so-tay/` và `k7-hk2-sach-bai-tap/`, dùng công cụ chung `scripts/so-tay/xuat-pdf.mjs` (không sửa).
+- **Sai rồi sửa:** trang HTML của sách có sẵn số trang ở `@page` nên bản in ra hai số trang ⇒ bỏ `@page` khi in. Số thập phân trong sổ tay bị hở sau dấu phẩy ("0, 5") ⇒ sửa ở `k7-hk2-so-tay/xem.mjs`, dựng lại cả HTML.
+- **Kiểm:** số trang ở mục lục khớp trang thật (127 và 34 dòng), không công thức gãy dòng, đủ 1.235 bài, đã xem mẫu 18 trang mỗi cuốn.
+- **Chưa có:** bìa cho sách bài tập.
