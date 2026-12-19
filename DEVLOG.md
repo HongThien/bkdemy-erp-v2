@@ -85266,3 +85266,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Công cụ:** `scripts/so-tay/xem.mjs` thêm tuỳ chọn `thutDieuKien` (thụt dòng điều kiện sau "Xét … có:"), mặc định tắt nên sổ khác không đổi. `kiem-loi.mjs` của sổ 7: khung có tên không bắt chia Bước.
 - **Phần 3 chưa đổi:** 178 câu vẫn theo khuôn Bước gọn.
 - Máy thử số toàn sổ: 209 lời giải, 0 sai. Chưa PDF, chưa ghi ERP.
+
+- (19/12) **Hình có ba phần** (Thùy: "Hình học - là bài học. cái này ko đánh giá chỉ để dạy - Phần 2 là các dạng bài Hình - phần 3 là Hình luyện mới là mô hình"). Sửa `spec-hinh.md` A2–A12 + dòng trỏ ở CLAUDE.md; bỏ luật 18/12 "Hình không dùng chữ dạng". Soạn danh sách 20 dạng bài hình K9 kì 2 chờ Thùy duyệt: `reports/dang-bai-hinh-9-hk2.html` (nguồn `kho-rules/hinh/lo/k9-hk2-dang-bai/`). Số ý mỗi dạng do máy xếp thử theo câu hỏi + lí do trong lời giải (747 ý), đọc tay chỉ các câu ví dụ, có câu xếp sai ⇒ không dùng để gán nhãn. Chưa đụng DB.
