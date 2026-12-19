@@ -1,0 +1,358 @@
+[
+ {
+  "ma_cau": "T1090000003926",
+  "loai": "tu_luan",
+  "de": "Đầu năm $2025$, một công ty du lịch phỏng vấn $800$ người về số lần đi du lịch trong năm $2024$, kết quả phỏng vấn được biểu diễn ở biểu đồ cột trong hình bên.\na) Có bao nhiêu người đã đi du lịch ít nhất $2$ lần?\nb) Chọn ngẫu nhiên một người. Xác suất của biến cố người được chọn đã đi du lịch đúng một lần trong năm $2024$ là bao nhiêu?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002595",
+  "loai": "tu_luan",
+  "de": "Cô giáo đã ghi lại điểm thi môn Toán của học sinh lớp $9A$ trong bảng dưới đây:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Điểm} & 7 & 8 & 9 & 10 \\\\ \\hline \\text{Số học sinh} & 6 & 14 & 16 & 4 \\\\ \\hline\\end{array}$\na) Lớp $9A$ có bao nhiêu học sinh?\nb) Lập bảng tần số tương đối của mẫu số liệu thống kê đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cỡ mẫu bằng tổng các tần số; tần số tương đối của một giá trị là tỉ số giữa tần số của giá trị đó và cỡ mẫu, viết dưới dạng phần trăm.\n\n**Bước 1.** Ý a: cộng số học sinh ở từng mức điểm để có số học sinh của cả lớp, đó chính là cỡ mẫu.\n\n**Bước 2.** Ý b: lấy tần số của từng mức điểm chia cho cỡ mẫu rồi nhân với $100\\%$.\n\n**Bước 3.** Ý b: viết kết quả thành bảng hai hàng (điểm và tần số tương đối) và kiểm tra tổng các tần số tương đối.\n\n**Chú ý:** tổng các tần số tương đối của một bảng đầy đủ luôn bằng $100\\%$, dùng để tự kiểm tra lại phép tính.\n\n**Phần 2. Trình bày**\n\na) Số học sinh của lớp $9A$ là:\n\n$6+14+16+4=40$ (học sinh).\n\nVậy lớp $9A$ có $40$ học sinh.\n\nb) Cỡ mẫu là $N=40$.\n\nTần số tương đối của điểm $7$ là $\\dfrac{6}{40}\\cdot100\\%=15\\%$.\n\nTần số tương đối của điểm $8$ là $\\dfrac{14}{40}\\cdot100\\%=35\\%$.\n\nTần số tương đối của điểm $9$ là $\\dfrac{16}{40}\\cdot100\\%=40\\%$.\n\nTần số tương đối của điểm $10$ là $\\dfrac{4}{40}\\cdot100\\%=10\\%$.\n\nTa có bảng tần số tương đối:\n\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Điểm} & 7 & 8 & 9 & 10 \\\\ \\hline \\text{Tần số tương đối} & 15\\% & 35\\% & 40\\% & 10\\% \\\\ \\hline\\end{array}$\n\nKiểm tra: $15\\%+35\\%+40\\%+10\\%=100\\%$."
+ },
+ {
+  "ma_cau": "T1090000004159",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho biết số lượng các loại xe ô tô của một đại lí bán được trong quý I năm $2026$.\na) Tính số lượng xe ô tô đại lí đó đã bán được trong quý I năm $2026$.\nb) Lập bảng tần số tương đối cho dữ liệu được biểu diễn trên biểu đồ (kết quả làm tròn đến chữ số thập phân thứ nhất).",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003844",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép dưới đây cho biết thời gian tự luyện tập piano ở nhà các ngày trong tuần của $2$ bạn Trang và Huy.\na) Hỏi sau một tuần, thời gian luyện tập Piano của bạn nào nhiều hơn và nhiều hơn bao nhiêu phút?\nb) Tính tỉ số phần trăm giữa tổng thời gian luyện tập piano ở nhà cả tuần của bạn Huy với tổng thời gian luyện tập piano ở nhà cả tuần của bạn Trang (Làm tròn đến chữ số thập phân thứ $2$).",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003585",
+  "loai": "tu_luan",
+  "de": "Sau khi điều tra về chiều cao (đơn vị: $cm$) của toàn bộ các học sinh lớp $9A$, người ta có được biểu đồ tần số ghép nhóm dưới đây:\na) Lập bảng tần số ghép nhóm từ biểu đồ trên. Hỏi lớp $9A$ có bao nhiêu học sinh?\nb) Tính tần số tương đối ghép nhóm của nhóm $[160;170)$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks15843.1",
+  "loai": "trich",
+  "de": "Bảng dưới đây thống kê số lần giáo viên sử dụng trí tuệ nhân tạo (AI) trong tháng 1/2025 tại một trường THCS. Tính tổng số giáo viên trong trường đã sử dụng AI ít nhất 1 lần? Có bao nhiêu giáo viên đã sử dụng AI 5 lần trong tháng đó?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003887",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng trà sữa thống kê số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua trà sữa ở cửa hàng đó trong một ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm dưới đây:\na) Theo thống kê trên, số lượng khách hàng nhiều nhất dành tiền mua trà sữa trong khoảng nào?\nb) Tìm tần số tương đối ghép nhóm của nhóm $[40;60)$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004212",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê độ dài (đơn vị: centimét) của $50$ lá dương xỉ trưởng thành, người ta có biểu đồ tần số ghép nhóm dưới đây:\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[30;40)$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks19639.1",
+  "loai": "trich",
+  "de": "Tỉ lệ học sinh bình chọn cho danh hiệu cầu thủ xuất sắc nhất trong giải bóng đá của trường được cho trong bảng sau: Cầu thủ: Tuấn; Trường; An; Linh – Tỉ lệ học sinh bình chọn: 30%; 25%; 10%; 35%. Biết rằng có 500 học sinh tham gia bình chọn, hãy lập bảng tần số học sinh bình chọn cho danh hiệu cầu thủ xuất sắc nhất trong giải bóng đá của trường.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19886.1",
+  "loai": "trich",
+  "de": "Biểu đồ hình cột dưới đây biểu diễn tỉ lệ phần trăm số học sinh tham gia các câu lạc bộ (CLB) kỹ năng của một trường THCS dựa trên thời gian luyện tập mỗi tuần. Biết rằng có 48 học sinh luyện tập từ 2 giờ đến dưới 4 giờ mỗi tuần. 1) Có tất cả bao nhiêu học sinh tham gia CLB kỹ năng của trường? Lập bảng tần số tương đối ghép nhóm cho dữ liệu trên. 2) Chọn ngẫu nhiên một số tự nhiên nhỏ hơn 10. Tính xác suất của biến cố: “Số tự nhiên được chọn là số nguyên tố”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003871",
+  "loai": "tu_luan",
+  "de": "Trong bài thơ \"Gọi mẹ\", nhà thơ Lưu Quang Vũ ($1948-1988$) day dứt vì những lỗi lầm ngày thơ bé (bài thơ được viết vào năm $1969$, khi tác giả đang tại ngũ) như sau:\n\"Mẹ ơi nếu con được sống lại tuổi thơ\nCon sẽ chẳng bao giờ mải chơi trốn học\nĐứa con trai nhiều lỗi lầm ương nghạnh\nSẽ không lần nào làm mẹ xót xa.\"\nMẫu dữ liệu thống kê các chữ cái $B$, $H$, $I$, $S$ xuất hiện trong đoạn thơ trên được mô tả ở bảng sau:\nLập bảng tần số của mẫu dữ liệu thống kê đã cho ở bảng trên.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004014",
+  "loai": "tu_luan",
+  "de": "Giáo viên ghi lại thời gian (phút) hoàn thành một bài tập của các học sinh $9A$ và cho kết quả như sau:\nTính tần số tương đối ghép nhóm của nhóm $[19;22)$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003464",
+  "loai": "tu_luan",
+  "de": "Một ngân hàng thống kê số tiền (đơn vị: triệu đồng) mà $80$ hộ gia đình vay để phát triển sản xuất. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm ở hình dưới đây:\nLập bảng tần số ghép nhóm của mẫu số liệu được ghép nhóm đó.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks18756.1",
+  "loai": "trich",
+  "de": "Sau khi thống kê sản lượng sản xuất than ở tỉnh Quảng Ninh trong các năm 2017; 2018; 2019; 2020 người ta có biểu đồ cột dưới đây: Sản lượng sản xuất than ở Quảng Ninh (Nguồn: Báo cáo của Bộ Công Thương từ năm 2017 đến năm 2020). a) Sản lượng sản xuất than của năm 2019 chiếm bao nhiêu phần trăm so với tổng sản lượng của 4 năm 2017; 2018; 2019; 2020? b) Sản lượng than năm 2020 so với năm 2017 là tăng hay giảm, bao nhiêu phần trăm? (Làm tròn các kết quả đến hàng phần mười).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002631",
+  "loai": "tu_luan",
+  "de": "Khảo sát về chiều cao của $40$ học sinh được bảng tần số ghép nhóm sau:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Nhóm chiều cao (cm)} & [140;148) & [148;156) & [156;164) & [164;172) \\\\ \\hline \\text{Số học sinh} & 5 & 15 & 12 & 8 \\\\ \\hline\\end{array}$\na) Tính tần số tương đối ghép nhóm của các nhóm trên.\nb) Bạn Hà nói có $30\\%$ học sinh trên có chiều cao từ $156\\ \\text{cm}$ trở lên. Bạn Hà nói đúng không? Tại sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tần số tương đối của một nhóm là tần số nhóm đó chia cho tổng số học sinh rồi viết theo phần trăm; tỉ lệ học sinh có chiều cao từ một ngưỡng trở lên là tổng của các nhóm nằm từ ngưỡng đó.\n\n**Bước 1.** Ý a: xác định tổng số học sinh khảo sát để làm mẫu số chung cho mọi nhóm.\n\n**Bước 2.** Ý a: lấy tần số của từng nhóm chia cho tổng rồi nhân với $100\\%$, mỗi nhóm viết một phép tính.\n\n**Bước 3.** Ý b: xác định các nhóm có chiều cao từ ngưỡng đã cho trở lên, chú ý ngưỡng trùng đầu mút trái của một nhóm.\n\n**Bước 4.** Ý b: cộng tần số của các nhóm đó rồi chia cho tổng số học sinh để được tỉ lệ thật.\n\n**Bước 5.** Ý b: so sánh tỉ lệ vừa tính với tỉ lệ bạn Hà nói, kết luận đúng hay sai và giải thích.\n\n**Chú ý:** nhóm $[a;b)$ lấy giá trị $a$ nhưng không lấy giá trị $b$, nên một học sinh cao đúng bằng đầu mút phải thuộc nhóm bắt đầu bằng đầu mút đó.\n\n**Phần 2. Trình bày**\n\na) Tổng số học sinh khảo sát là $40$.\n\nTần số tương đối của nhóm $[140;148)$ là $\\dfrac{5}{40}\\cdot100\\%=12{,}5\\%$.\n\nTần số tương đối của nhóm $[148;156)$ là $\\dfrac{15}{40}\\cdot100\\%=37{,}5\\%$.\n\nTần số tương đối của nhóm $[156;164)$ là $\\dfrac{12}{40}\\cdot100\\%=30\\%$.\n\nTần số tương đối của nhóm $[164;172)$ là $\\dfrac{8}{40}\\cdot100\\%=20\\%$.\n\nVậy tần số tương đối của bốn nhóm lần lượt là $12{,}5\\%$; $37{,}5\\%$; $30\\%$; $20\\%$.\n\nb) Các học sinh có chiều cao từ $156\\ \\text{cm}$ trở lên thuộc hai nhóm $[156;164)$ và $[164;172)$.\n\nSố học sinh đó là $12+8=20$ (học sinh).\n\nTỉ lệ học sinh "
+ },
+ {
+  "ma_cau": "T1090000004111",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép dưới đây biểu diễn số lượng học sinh đạt điểm Giỏi môn toán của hai lớp $9A$ và $9B$ trong $4$ lần kiểm tra định kỳ đầu năm học.\na) Dựa vào biểu đồ, em hãy cho biết trong lần kiểm tra thứ $2$, mỗi lớp có bao nhiêu học sinh đạt điểm giỏi?\nb) Tính tỉ số phần trăm giữa tổng số lượt học sinh đạt điểm Giỏi của lớp $9B$ so với lớp $9A$ (làm tròn đến hàng phần trăm).",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003716",
+  "loai": "tu_luan",
+  "de": "Bạn An gieo một con xúc xắc cân đối, đồng chất và ghi lại số lần xuất hiện các mặt của con xúc xắc. An đem xóa số lần xuất hiện mặt $3$ chấm và mặt $4$ chấm (như bảng).\nAn nói với Bình rằng “Đố bạn điền được đúng số vào hai chỗ trống tớ đã xóa. Biết rằng, xác suất thực nghiệm của biến cố ‘xúc xắc ra mặt lẻ’ bằng $\\dfrac{3}{5}$ và tổng số lần gieo xúc xắc của tớ lớn hơn $10$ và bé hơn $20$”. Bạn hãy giúp bạn Bình điền số vào chỗ trống?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks16947.1",
+  "loai": "trich",
+  "de": "Tại một trại hè thanh thiếu niên quốc tế, người ta tìm hiểu xem mỗi đại biểu tham dự có thể sử dụng được bao nhiêu ngoại ngữ. Kết quả được biểu diễn như bảng sau: Số ngoại ngữ 1 2 3 4 5. Số đại biểu 84 64 24 16 12. a) Hãy cho biết có tất cả bao nhiêu đại biểu tham dự trại hè thanh thiếu niên quốc tế? b) Tính tần số tương đối cho số đại biểu chỉ sử dụng được 2 ngoại ngữ.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004013",
+  "loai": "tu_luan",
+  "de": "Giáo viên ghi lại thời gian (phút) hoàn thành một bài tập của các học sinh $9A$ và cho kết quả như sau:\nHỏi lớp $9A$ có tất cả bao nhiêu học sinh?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003495",
+  "loai": "tu_luan",
+  "de": "Một bác thợ đóng giày thống kê lại độ dài bàn chân (đơn vị: cm) của $40$ khách hàng ở bảng tần số ghép nhóm như sau:\nĐộ dài (cm): $[27;28)$; $[28;29)$; $[29;30)$; $[30;31)$; $[31;32)$\nTần số: $2$; $8$; $20$; (ô trống); $4$\nTính tần số tương đối ghép nhóm của nhóm $[30;31)$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16395.1",
+  "loai": "trich",
+  "de": "Kết quả khảo sát chất lượng giữa học kỳ II môn Toán của 40 học sinh lớp 9A được thống kê bởi bảng sau. 1. Lập bảng tần số của mẫu số liệu thống kê trên. 2. Tính xác suất của biến cố A: “Điểm khảo sát chất lượng lớn hơn 8”. 3. Tính tỉ lệ phần trăm số học sinh có điểm khảo sát chất lượng dưới 7 với tổng số học sinh lớp 9A.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003950",
+  "loai": "trac_nghiem",
+  "de": "Một trường THCS cho $4$ lớp $6$ đăng kí tham gia câu lạc bộ ngoại khóa. Bảng $1$ thống kê số lượng học sinh đăng kí tham gia câu lạc bộ ngoại khóa của từng lớp. Do lỗi đánh máy nhầm nên có một số liệu không hợp lí.\nSố lượng không hợp lí là số liệu của lớp nào?",
+  "lua_chon": [
+   "Lớp $6A$.",
+   "Lớp $6B$.",
+   "Lớp $6C$.",
+   "Lớp $6D$."
+  ],
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003858",
+  "loai": "tu_luan",
+  "de": "Trong đợt thi đua dịp kỉ niệm $94$ năm thành lập đoàn TNCS Hồ Chí Minh, Liên đội phát động thu gom kế hoạch nhỏ. Số vỏ lon các lớp khối $9$ của nhà trường được biểu diễn trên biểu đồ:\na) Tính tổng số vỏ lon khối $9$ đã thu gom được.\nb) Tính tỉ số phần trăm số vỏ lon thu gom được của lớp $9B$ so với số vỏ lon thu gom được của cả khối $9$. (Kết quả làm tròn đến chữ số thập phân thứ $2$).",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003457",
+  "loai": "tu_luan",
+  "de": "Sau khi khảo sát về số học sinh trong một lớp học của $200$ lớp (đơn vị: học sinh), người ta có biểu đồ tần số tương đối ghép nhóm như hình bên.\nTìm tần số tương đối ghép nhóm của nhóm $[35;40)$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003520",
+  "loai": "tu_luan",
+  "de": "Một xã thống kê khối lượng ngô (đơn vị: tạ) mà $60$ hộ gia đình trong xã thu hoạch được năm $2023$. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau:\na) Khối lượng ngô (đơn vị: tạ) mà $60$ hộ gia đình trong xã thu hoạch được năm $2023$ nhiều nhất ở nhóm nào?\nb) Tính tần số tương đối ghép nhóm của nhóm $[60;70)$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004173",
+  "loai": "tu_luan",
+  "de": "Sau khi điều tra về số học sinh trong $100$ lớp học (đơn vị: học sinh), người ta có bảng tần số ghép nhóm như ở bảng sau:\na) Tìm tần số tương đối của mỗi nhóm.\nb) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003770",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị may đồng phục cho học sinh, người ta đo chiều cao của $36$ học sinh trong một lớp học và thu được các số liệu ghi lại trong bảng sau (chiều cao của $36$ học sinh, đơn vị: cm):\nNhằm xác định hợp lí số lượng quần áo cần may cho mỗi kích cỡ, người ta chia ra các kích cỡ như sau: size S: Chiều cao từ $150$ cm đến dưới $156$ cm; size M: chiều cao từ $156$ cm đến dưới $162$ cm; size L: chiều cao từ $162$ cm đến dưới $168$ cm; size XL: chiều cao từ $168$ cm đến dưới $174$ cm.\na) Lập bảng thống kê theo kích cỡ cho số liệu được nêu trong bảng trên.\nb) Tính tỉ lệ phần trăm học sinh mặc quần áo size M trong tổng số học sinh của lớp. (Kết quả làm tròn đến hàng phần mười).",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003536",
+  "loai": "tu_luan",
+  "de": "Thời gian đi từ nhà đến trường (đơn vị: phút) của $16$ bạn học sinh được ghi lại ở bảng sau:\nLập bảng tần số của mẫu số liệu thống kê trên. Hãy cho biết, trong $16$ bạn học sinh trên, có bao nhiêu bạn học sinh dành thời gian để đi đến trường nhiều hơn $10$ phút?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002481",
+  "loai": "tu_luan",
+  "de": "Đánh giá kết quả học tập trong Học kì I của học sinh lớp 8A ở một trường trung học cơ sở được thống kê trong bảng dưới đây:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Mức} & \\text{Tốt} & \\text{Khá} & \\text{Đạt} & \\text{Chưa đạt} \\\\ \\hline \\text{Số học sinh} & 16 & 11 & 10 & 3 \\\\ \\hline\\end{array}$\n1) Lập bảng tần số tương đối của mẫu số liệu thống kê trên.\n2) Vẽ biểu đồ hình quạt tròn biểu diễn các số liệu thống kê đó.\n3) Trong buổi sơ kết cuối Học kì I, giáo viên chủ nhiệm lớp 8A thông báo: Tỉ lệ học sinh đạt kết quả học tập Học kì I được đánh giá ở mức Tốt và Khá so với cả lớp là trên $67\\%$. Thông báo đó của giáo viên chủ nhiệm có đúng không?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tần số tương đối của một mức là tỉ số giữa số học sinh của mức đó và tổng số học sinh, viết dưới dạng phần trăm; biểu đồ hình quạt chia hình tròn theo đúng các tỉ lệ ấy.\n\n**Bước 1.** Cộng bốn tần số trong bảng để tìm tổng số học sinh của lớp 8A, đây là mẫu số chung của mọi tỉ lệ.\n\n**Bước 2.** Lấy tần số của từng mức chia cho tổng số học sinh rồi đổi sang phần trăm, sau đó kiểm tra tổng các tần số tương đối.\n\n**Bước 3.** Đổi mỗi tỉ lệ phần trăm thành số đo góc ở tâm của hình quạt tương ứng, rồi chia hình tròn thành các hình quạt theo các góc đó.\n\n**Bước 4.** Cộng tỉ lệ của hai mức Tốt và Khá rồi so sánh với mức $67\\%$ giáo viên đã thông báo để kết luận.\n\n**Chú ý:** tổng các tần số tương đối phải bằng $100\\%$ và tổng các góc ở tâm phải bằng $360^\\circ$, dùng hai điều này để tự kiểm tra bảng và biểu đồ.\n\n**Phần 2. Trình bày**\n\n1)\n\nTổng số học sinh của lớp 8A là $16+11+10+3=40$ (học sinh).\n\nTần số tương đối của mức Tốt là $\\dfrac{16}{40}\\cdot100\\%=40\\%$.\n\nTần số tương đối của mức Khá là $\\dfrac{11}{40}\\cdot100\\%=27{,}5\\%$.\n\nTần số tương đối của mức Đạt là $\\dfrac{10}{40}\\cdot100\\%=25\\%$.\n\nTần số tương đối của mức Chưa đạt là $\\dfrac{3}{40}\\cdot100\\%=7{,}5\\%$.\n\nTa có bảng tần số tương đối:\n\n$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Mức} & \\text{Tốt} & \\text{Khá} & \\text{Đạt} & \\text{Chưa đạt} & \\text{Cộng} \\\\ \\hline \\text{Tần số tương đối} & 40\\% & 27{,}5\\% & 25\\% & 7{,}5\\% & 100\\% \\\\ \\hline\\end{array}$\n\n2)\n\nSố đo góc ở tâm của hình quạt biểu d"
+ },
+ {
+  "ma_cau": "T1090000002543",
+  "loai": "tu_luan",
+  "de": "Đo chiều cao (đơn vị là cm) của $40$ học sinh lớp 9A cho kết quả như sau:\n$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\\hline 156 & 157 & 164 & 166 & 166 & 165 & 157 & 155 & 155 & 158 \\\\ \\hline 160 & 163 & 163 & 161 & 162 & 159 & 159 & 160 & 160 & 160 \\\\ \\hline 159 & 158 & 160 & 160 & 158 & 163 & 162 & 162 & 162 & 161 \\\\ \\hline 162 & 161 & 163 & 161 & 163 & 161 & 164 & 166 & 165 & 165 \\\\ \\hline\\end{array}$\na) Hãy lập bảng tần số ghép nhóm với các nhóm $[155;158)$, $[158;161)$, $[161;164)$, $[164;167)$.\nb) Tính tần số tương đối của nhóm $[161;164)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn lập bảng tần số ghép nhóm thì đếm xem mỗi số liệu rơi vào nhóm nào; tần số tương đối của một nhóm là tỉ số giữa tần số của nhóm đó và cỡ mẫu.\n\n**Bước 1.** Ý a: nhận ra nhóm $[a;b)$ chứa các giá trị từ $a$ đến dưới $b$ nên giá trị bằng $b$ thuộc nhóm kế tiếp.\n\n**Bước 2.** Ý a: đếm số lần xuất hiện của từng giá trị trong bảng đã cho rồi cộng lại theo từng nhóm.\n\n**Bước 3.** Ý a: kiểm tra tổng các tần số có bằng số học sinh được đo hay không rồi mới lập bảng.\n\n**Bước 4.** Ý b: lấy tần số của nhóm cần tìm chia cho cỡ mẫu rồi nhân với $100\\%$.\n\n**Chú ý:** các giá trị $158$, $161$, $164$ thuộc nhóm bên phải đầu mút, không thuộc nhóm bên trái.\n\n**Phần 2. Trình bày**\n\na)\n\nNhóm $[155;158)$ gồm các giá trị $155$, $156$, $157$ nên có $2+1+2=5$ học sinh.\n\nNhóm $[158;161)$ gồm các giá trị $158$, $159$, $160$ nên có $3+3+6=12$ học sinh.\n\nNhóm $[161;164)$ gồm các giá trị $161$, $162$, $163$ nên có $5+5+5=15$ học sinh.\n\nNhóm $[164;167)$ gồm các giá trị $164$, $165$, $166$ nên có $2+3+3=8$ học sinh.\n\nKiểm tra: $5+12+15+8=40$ (đúng bằng số học sinh được đo).\n\nBảng tần số ghép nhóm:\n\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Chiều cao (cm)} & [155;158) & [158;161) & [161;164) & [164;167) \\\\ \\hline \\text{Số học sinh} & 5 & 12 & 15 & 8 \\\\ \\hline\\end{array}$\n\nb)\n\nTần số tương đối của nhóm $[161;164)$ là:\n\n$\\dfrac{15}{40}\\cdot100\\%=37{,}5\\%$\n\nVậy tần số tương đối của nhóm $[161;164)$ là $37{,}5\\%$."
+ },
+ {
+  "ma_cau": "T1090000003571",
+  "loai": "tu_luan",
+  "de": "Trong bài thơ \"Một khúc ca xuân\" của nhà thơ, nhà hoạt động cách mạng Tố Hữu có đoạn thơ sau:\n\"Nếu là con chim, chiếc lá\nThì con chim phải hót, chiếc lá phải xanh\nLẽ nào vay mà không có trả\nSống là cho, đâu chỉ nhận riêng mình?\"\nSố lần xuất hiện của mỗi loại dấu (thanh) trong đoạn thơ được ghi lại trong bảng tần số dưới đây:\na) Tìm tần số của dấu sắc trong đoạn thơ trên.\nb) Tính tần số tương đối của dấu huyền (làm tròn kết quả đến hàng đơn vị).",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks19902.1",
+  "loai": "trich",
+  "de": "Điểm khảo sát chất lượng môn Toán của 40 học sinh lớp 9A được thống kê như sau: a) Hãy cho biết lớp 9A có bao nhiêu học sinh đạt điểm Giỏi? (Biết rằng điểm từ 8 trở lên là điểm Giỏi). b) Cô giáo cần chọn ra các học sinh dưới 4 điểm để tham gia lớp bổ trợ kiến thức. Hỏi số học sinh cần học bổ trợ kiến thức chiếm bao nhiêu phần trăm so với tổng số học sinh của lớp?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks15985.2",
+  "loai": "trich",
+  "de": "Thống kê điểm thi môn Toán của 40 học sinh lớp 9A được cho trong bảng sau. a) Lập bảng tần số tương đối của mẫu số liệu thống kê đó. b) Vẽ biểu đồ tần số tương đối ở dạng biểu dồ cột của mẫu số liệu thống kê trên.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19787.1",
+  "loai": "trich",
+  "de": "Khảo sát về thời gian đọc sách mỗi ngày của 50 học sinh lớp 9 trên địa bàn của Phường, người ta thu được kết quả trong bảng sau. a) Hỏi có bao nhiêu học sinh đã dành thời gian đọc sách mỗi ngày từ 45 phút trở lên? b) Tính tần số tương đối của nhóm [30; 45).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19847.1",
+  "loai": "trich",
+  "de": "Một siêu thị thống kê hóa đơn mua hàng (đơn vị: nghìn đồng) của 150 khách hàng đầu tiên trong ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau: a) Tìm tần số của nhóm [750;900). b) Tìm tỉ số phần trăm của nhóm khách hàng có hoá đơn mua hàng dưới 450 nghìn đồng so với tổng số khách hàng được khảo sát.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003893",
+  "loai": "tu_luan",
+  "de": "Tại một trại hè thanh thiếu niên quốc tế, người ta tìm hiểu xem mỗi đại biểu tham dự có thể sử dụng được bao nhiêu ngoại ngữ. Kết quả được như bảng sau:\na) Hãy lập bảng tần số tương đối ở bảng trên.\nb) Hãy tính tỉ lệ phần trăm đại biểu sử dụng được ít nhất $2$ ngoại ngữ.\nc) Tại trại hè thanh thiếu niên quốc tế tổ chức $1$ năm trước đó, có $54$ trong tổng số $220$ đại biểu tham dự có thể sử dụng được từ $3$ ngoại ngữ trở lên. Có ý kiến cho rằng \"Tỉ lệ đại biểu sử dụng được $3$ ngoại ngữ trở lên có tăng giữa hai năm đó\". Ý kiến đó đúng hay sai? Giải thích.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003763",
+  "loai": "tra_loi_ngan",
+  "de": "Bảng sau cho biết trữ lượng bô xít (đơn vị: tỉ tấn) của các quốc gia trên thế giới (Nguồn: Cục Khảo sát địa chất Mỹ công bố năm $2022$).\nTính tỉ số phần trăm trữ lượng bô xít của Việt Nam so với tổng trữ lượng bô xít của toàn thế giới (kết quả làm tròn đến chữ số thập phân thứ nhất).",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003547",
+  "loai": "tu_luan",
+  "de": "Hệ thống đăng kiểm quốc gia ghi nhận $2000$ xe ô tô của cùng $1$ loại xe tới đăng kiểm. Người ta thu được biểu đồ tần số ghép nhóm về số năm sử dụng tốt mà chưa phải sửa chữa lớn của xe như dưới đây:\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[8;12)$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004068",
+  "loai": "tu_luan",
+  "de": "Thống kê tuổi thọ của $30$ bóng đèn điện được lắp thử (đơn vị: giờ) được cho trong bảng dưới đây:\n$1180;\\ 1150;\\ 1190;\\ 1170;\\ 1180;\\ 1170;\\ 1160;\\ 1170;\\ 1160;\\ 1150$\n$1190;\\ 1180;\\ 1170;\\ 1170;\\ 1170;\\ 1190;\\ 1170;\\ 1170;\\ 1170;\\ 1180$\n$1170;\\ 1160;\\ 1160;\\ 1160;\\ 1170;\\ 1160;\\ 1180;\\ 1180;\\ 1150;\\ 1170$\nCó người nói: \"Có trên $75\\%$ bóng đèn có tuổi thọ từ $1160$ đến $1180$ giờ\". Theo em nhận định đó đúng hay sai?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003784",
+  "loai": "tu_luan",
+  "de": "Sau khi điều tra chiều cao của $40$ học sinh lớp $9A$, người ta có bảng tần số ghép nhóm dưới đây:\nNhóm chiều cao $[150;153)$ có $4$ học sinh; nhóm $[153;156)$ có $6$ học sinh; nhóm $[156;159)$ có $8$ học sinh; nhóm $[159;162)$ có $12$ học sinh; nhóm $[162;165)$ có $6$ học sinh; nhóm $[165;168)$ có $4$ học sinh.\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[159;162)$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003553",
+  "loai": "tu_luan",
+  "de": "Cho bảng tần số ghép nhóm sau về tuổi thọ của một số ong mật cái như sau:\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[40;50)$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002579",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê chiều cao của $40$ học sinh lớp 9B, cô giáo chủ nhiệm lập biểu đồ tần số ghép nhóm dưới đây:\nTìm tần số và tần số tương đối của nhóm $[150;158)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng các tần số của mọi nhóm bằng số học sinh được thống kê, và tần số tương đối bằng tần số chia cho tổng rồi nhân với $100\\%$.\n\n**Bước 1.** Đọc chiều cao các cột trên biểu đồ để biết tần số của từng nhóm.\n\n**Bước 2.** Đối chiếu tổng các tần số với số học sinh đề cho để chắc chắn đã đọc đúng cột của nhóm cần tìm.\n\n**Bước 3.** Lấy tần số của nhóm đó chia cho tổng số học sinh rồi đổi sang phần trăm.\n\n**Chú ý:** ba nhóm còn lại đọc rõ nên có thể tính tần số của nhóm đầu bằng hiệu của tổng và ba tần số kia.\n\n**Phần 2. Trình bày**\n\nTừ biểu đồ, tần số của các nhóm $[158;161)$, $[161;164)$, $[164;167)$ lần lượt là $8$, $18$, $9$.\n\nTổng các tần số bằng số học sinh của lớp là $40$.\n\nTần số của nhóm $[150;158)$ là $40-(8+18+9)=5$.\n\nTần số tương đối của nhóm $[150;158)$ là $\\dfrac{5}{40}\\cdot100\\%=12{,}5\\%$.\n\nVậy nhóm $[150;158)$ có tần số là $5$ và tần số tương đối là $12{,}5\\%$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003832",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn cho biết tỉ lệ mỗi loại điểm kiểm tra môn Tiếng anh của $200$ học sinh tại một trung tâm anh ngữ. (Hình vẽ bên)\na) Lập bảng thống kê tỉ lệ $\\%$ mỗi loại điểm học sinh đạt được.\nb) Tính tổng số học sinh đạt điểm $8$ và điểm $9$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004184",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho biết thông tin về số học sinh trung bình trong một lớp học của cả nước trong $5$ năm học.\na) Từ năm học $2015-2016$ đến năm học $2019-2020$, số học sinh trung bình trong một lớp học ở nước ta có xu hướng tăng hay giảm?\nb) Dựa vào biểu đồ, hãy lập bảng thống kê số học sinh trung bình trong một lớp học của cả nước trong các năm học?\nc) Năm học $2016-2017$ số học học sinh trung bình trong một lớp học ở nước ta là bao nhiêu?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004090",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ cột kép (hình bên dưới) thể hiện số lượng học sinh tham gia đăng kí hai câu lạc bộ cầu lông và cờ vua của trường THCS Thọ Lộc:\nTính tổng số học sinh đăng kí tham gia mỗi câu lạc bộ.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003975",
+  "loai": "tu_luan",
+  "de": "Bạn An gieo một con xúc xắc cân đối, đồng chất nhiều lần và ghi lại kết quả như bảng sau\nBiết rằng tần số tương đối xuất hiện mặt $3$ chấm là $22\\%$. Hãy xác định tần số tương đối xuất hiện mặt $5$ chấm.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003501",
+  "loai": "tu_luan",
+  "de": "Điểm bài kiểm tra môn toán học kì I của $32$ học sinh lớp $9$ được ghi trong bảng sau:\n$7$; $4$; $4$; $6$; $6$; $4$; $6$; $8$\n$8$; $7$; $2$; $6$; $4$; $8$; $5$; $6$\n$9$; $8$; $4$; $7$; $9$; $5$; $5$; $5$\n$7$; $2$; $7$; $6$; $7$; $8$; $6$; $10$\nTìm tần số tương đối của điểm $8$; điểm $9$ (làm tròn kết quả đến chữ số thập phân thứ $2$).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004267",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê điểm kiểm tra học kì II môn Toán lớp $9$, ban giám hiệu của một trường THCS đã lập được biểu đồ tần số ghép nhóm dưới đây:\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[5;8)$",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004274",
+  "loai": "tu_luan",
+  "de": "Bạn Minh ghi lại thời gian học mỗi ngày (đơn vị: giờ) trong suốt $20$ ngày như sau:\nHãy chia bảng số liệu thành $5$ nhóm, lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm cho dữ liệu về thời gian học của bạn Minh.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003851",
+  "loai": "tu_luan",
+  "de": "Một trường THCS tiến hành khảo sát phương tiện đi học chính của $600$ học sinh khối $9$. Kết quả điều tra được ghi nhận trong biểu đồ hình quạt tròn dưới đây gồm bốn loại phương tiện: Xe đạp điện, Xe đạp, Đi bộ, và Xe buýt.\na) Xác định tỉ lệ phần trăm học sinh đến trường bằng Xe đạp điện và tỉ lệ phần trăm học sinh Đi bộ.\nb) Tính số lượng học sinh lựa chọn đến trường bằng Xe đạp.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks19954.1",
+  "loai": "trich",
+  "de": "Để chuẩn bị cho tiết mục biểu diễn kỉ niệm 72 năm Chiến thắng Điện Biên Phủ, phường Giảng Võ có cử một số lượng người tham gia, được biểu diễn dưới biểu đồ tỉ lệ sau. a) Biết rằng có 54 người từ 25 tuổi đến 35 tuổi. Hỏi có tổng bao nhiêu người tham gia biểu diễn? b) Có bao nhiêu người tham gia biểu diễn dưới 45 tuổi?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002498",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ tần số ghép nhóm biểu diễn thời gian hoàn thành một bài kiểm tra của toàn bộ học sinh lớp $9\\text{A}$ như sau:\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Thời gian (phút)} & [90;95) & [95;100) & [100;105) & [105;110) & [110;115) & [115;120) \\\\ \\hline \\text{Tần số} & 3 & 5 & 6 & 7 & 9 & 10 \\\\ \\hline\\end{array}$\n1) Trả lời các câu hỏi sau:\na) Lớp $9\\text{A}$ có bao nhiêu học sinh?\nb) Lập bảng tần số tương đối ghép nhóm tương ứng với dữ liệu được biểu diễn ở biểu đồ trên.\n2) Chọn một học sinh bất kì trong số các học sinh trên của lớp $9\\text{A}$, tính xác suất để chọn được học sinh có thời gian làm bài dưới $100$ phút?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc tần số từng cột để cộng ra số học sinh cả lớp, lấy mỗi tần số chia cho tổng đó để có tần số tương đối, còn xác suất là tỉ số giữa số kết quả thuận lợi và số kết quả có thể xảy ra.\n\n**Bước 1.** Ý 1a: đọc chiều cao từng cột trên biểu đồ để biết tần số của mỗi nhóm thời gian, rồi cộng các tần số để được số học sinh của lớp.\n\n**Bước 2.** Ý 1b: lấy tần số của từng nhóm chia cho tổng số học sinh rồi đổi ra phần trăm để được tần số tương đối.\n\n**Bước 3.** Kiểm tra tổng các tần số tương đối bằng $100\\%$, rồi trình bày các nhóm và tần số tương đối vào một bảng.\n\n**Bước 4.** Ý 2: xác định những nhóm gồm các học sinh làm bài dưới $100$ phút, cộng tần số các nhóm đó để có số kết quả thuận lợi.\n\n**Bước 5.** Nêu rõ các kết quả đồng khả năng rồi lập tỉ số giữa số kết quả thuận lợi và số học sinh cả lớp.\n\n**Chú ý:** thời gian dưới $100$ phút chỉ gồm hai nhóm đầu tiên, không lấy nhóm bắt đầu từ $100$ phút.\n\n**Phần 2. Trình bày**\n\n1a)\n\nĐọc biểu đồ, tần số của sáu nhóm lần lượt là $3$, $5$, $6$, $7$, $9$, $10$.\n\nSố học sinh của lớp $9\\text{A}$ là $N=3+5+6+7+9+10=40$ (học sinh).\n\nVậy lớp $9\\text{A}$ có $40$ học sinh.\n\n1b)\n\nTần số tương đối của nhóm $[90;95)$ là $\\dfrac{3}{40}\\cdot100\\%=7{,}5\\%$.\n\nTần số tương đối của nhóm $[95;100)$ là $\\dfrac{5}{40}\\cdot100\\%=12{,}5\\%$.\n\nTần số tương đối của nhóm $[100;105)$ là $\\dfrac{6}{40}\\cdot100\\%=15\\%$.\n\nTần số tương đối của nhóm $[105;110)$ là $\\dfrac{7}{40}\\cdot100\\%=17{,}5\\%$.\n\nTần số tương đối của nhóm $[110;11",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002651",
+  "loai": "tu_luan",
+  "de": "Giáo viên ghi lại thời gian chạy cự li 100 mét của 40 học sinh lớp 9A và ghi lại kết quả bởi bảng tần số ghép nhóm như sau:\n$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Thời gian (giây)} & [13;15) & [15;17) & [17;19) & [19;21) & \\text{Tổng} \\\\ \\hline \\text{Tần số } (n) & 12 & 15 & 8 & 5 & N=40 \\\\ \\hline\\end{array}$\na) Tìm tần số tương đối ghép nhóm của mỗi nhóm.\nb) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tần số tương đối của một nhóm bằng tần số của nhóm chia cho tổng số học sinh $N$, đổi ra phần trăm; bảng ở ý b chỉ là kết quả ý a xếp theo từng nhóm.\n\n**Bước 1.** Ý a: lấy tần số của từng nhóm chia cho $N=40$ rồi nhân $100\\%$ để được tần số tương đối của nhóm đó.\n\n**Bước 2.** Ý a: cộng bốn tần số tương đối để kiểm tra tổng có đúng bằng $100\\%$ hay không.\n\n**Bước 3.** Ý b: kẻ bảng gồm hàng nhóm thời gian và hàng tần số tương đối, điền các giá trị vừa tính theo đúng thứ tự nhóm.\n\n**Chú ý:** tần số tương đối luôn tính trên tổng số học sinh, không tính trên tần số của nhóm khác.\n\n**Phần 2. Trình bày**\n\na) Tần số tương đối của nhóm $[13;15)$ là $\\dfrac{12}{40}\\cdot100\\%=30\\%$.\n\nTần số tương đối của nhóm $[15;17)$ là $\\dfrac{15}{40}\\cdot100\\%=37{,}5\\%$.\n\nTần số tương đối của nhóm $[17;19)$ là $\\dfrac{8}{40}\\cdot100\\%=20\\%$.\n\nTần số tương đối của nhóm $[19;21)$ là $\\dfrac{5}{40}\\cdot100\\%=12{,}5\\%$.\n\nKiểm tra: $30\\%+37{,}5\\%+20\\%+12{,}5\\%=100\\%$.\n\nb) Bảng tần số tương đối ghép nhóm:\n\n$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Thời gian (giây)} & [13;15) & [15;17) & [17;19) & [19;21) & \\text{Tổng} \\\\ \\hline \\text{Tần số tương đối } (\\%) & 30 & 37{,}5 & 20 & 12{,}5 & 100 \\\\ \\hline\\end{array}$"
+ }
+]

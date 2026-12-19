@@ -1,0 +1,508 @@
+[
+ {
+  "loai": 1,
+  "ten": "Biểu thức không đối xứng của hai nghiệm, như $x_1^2+3x_2$",
+  "dang": "Nhóm “Biểu thức đối xứng của hai nghiệm” chỉ có dạng biến đổi thẳng về tổng và tích. Câu kiểu này đang phải để tạm vào đó.",
+  "sua": "Thêm dạng **“Tính biểu thức không đối xứng của hai nghiệm”**: dùng chính phương trình để thay $x_1^2$ theo $x_1$, đưa về tổng và tích. Đổi tên nhóm thành “Biểu thức của hai nghiệm”.",
+  "can_cu": "13 câu: 4 câu ở đề cuối kì 2, 9 câu ở đề chính thức và thi thử vào 10.",
+  "cau": [
+   "T1090000002505",
+   "T1090000003498",
+   "T1090000003581",
+   "T1090000003634",
+   "T1090000003668",
+   "T1090000003676",
+   "T1090000003869",
+   "T1090000003892",
+   "T1090000003898",
+   "T1090000004073",
+   "T1090000004088",
+   "T1090000004103",
+   "T1090000004136"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Đường đi ngắn nhất, nối dây rẻ nhất",
+  "dang": "Chưa có dạng.",
+  "sua": "Thêm dạng **“Tìm vị trí để đường đi ngắn nhất, nhanh nhất hoặc rẻ nhất”** vào chuyên đề Bài toán thực tế nâng cao hình học.",
+  "can_cu": "8 câu: chèo thuyền vào bờ, kéo dây điện ra đảo, xây cầu qua sông, giăng dây từ hai cọc.",
+  "cau": [
+   "T1090000003620",
+   "T1090000003625",
+   "T1090000003742",
+   "T1090000003879",
+   "T1090000003930",
+   "T1090000004051",
+   "T1090000004137",
+   "ks19908.3"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Gấp, gò tấm tôn thành hộp, máng nước, lều",
+  "dang": "Chỉ có dạng cắt bốn góc rồi gấp thành hộp không nắp.",
+  "sua": "Thêm dạng **“Gấp tấm tôn, tấm bạt: tìm chỗ gấp để thể tích lớn nhất”**, đặt sau dạng cắt bốn góc.",
+  "can_cu": "8 câu.",
+  "cau": [
+   "T1090000002452",
+   "T1090000002507",
+   "T1090000002649",
+   "T1090000002664",
+   "T1090000003474",
+   "T1090000003831",
+   "T1090000004110",
+   "ks18732.3"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Hình chữ nhật nằm trong tam giác",
+  "dang": "Dạng `NDB01212` mang tên “Hình chữ nhật nội tiếp tam giác vuông” nhưng nội dung là thanh tựa góc tường. Câu cắt hình chữ nhật từ tấm tam giác chưa có chỗ.",
+  "sua": "Thêm dạng **“Hình chữ nhật nằm trong tam giác: tìm diện tích lớn nhất”** (tam giác vuông, đều, thường). Dạng cũ đổi tên ở mục loại 5.",
+  "can_cu": "7 câu.",
+  "cau": [
+   "T1090000002517",
+   "T1090000003635",
+   "T1090000003790",
+   "ks16515.2",
+   "ks16796.3",
+   "ks19051.3",
+   "ks19103.3"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Hình chữ nhật nằm trong nửa hình tròn",
+  "dang": "Chưa có dạng.",
+  "sua": "Thêm dạng **“Hình chữ nhật có đường chéo hoặc bán kính cố định: tìm diện tích lớn nhất”**.",
+  "can_cu": "5 câu: 4 câu cắt từ nửa hình tròn, 1 câu cho độ dài đường chéo.",
+  "cau": [
+   "T1090000002643",
+   "T1090000003524",
+   "T1090000003535",
+   "T1090000004279",
+   "ks15759.3"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Hình chữ nhật ghép với hình tròn",
+  "dang": "Chưa có dạng.",
+  "sua": "Thêm dạng **“Cửa sổ vòm, hình chữ nhật ghép hình tròn: tìm kích thước tối ưu”**.",
+  "can_cu": "6 câu: 3 câu cửa sổ vòm, 3 câu mảnh vườn chữ nhật nằm trong hình tròn.",
+  "cau": [
+   "T1090000002605",
+   "ks15795.3",
+   "ks16752.3",
+   "T1090000003899",
+   "T1090000004218",
+   "ks16920.1"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Bài tối ưu chỉ gặp 1 đến 2 câu",
+  "dang": "Mỗi câu một kiểu riêng, chưa có dạng.",
+  "sua": "Thêm **một** dạng gom chung “Bài tối ưu khác” ở cuối phần, không lập dạng riêng cho từng kiểu.",
+  "can_cu": "14 câu, ví dụ hộp biết chu vi đáy, buộc dê trên vườn cỏ, mức thuế, gấp góc tờ giấy.",
+  "cau": [
+   "T1080000001626",
+   "T1090000004131",
+   "ks16355.3",
+   "ks18750.3",
+   "T1090000003692",
+   "T1090000003754",
+   "T1090000003943",
+   "T1090000004158",
+   "T1090000004246",
+   "T1090000004293",
+   "ks15578.3",
+   "ks16627.2",
+   "ks16848.3",
+   "ks19421.3"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Biết số liệu của một nhóm, tìm tổng số",
+  "dang": "Các dạng đọc bảng, đọc biểu đồ đều hỏi xuôi: cho tổng số, tìm tỉ lệ.",
+  "sua": "Thêm dạng **“Biết số người và tỉ lệ của một nhóm, tìm tổng số”** vào nhóm Tần số ghép nhóm.",
+  "can_cu": "8 câu, ví dụ: 54 đại biểu ứng với 25 đến dưới 35 tuổi, hỏi có bao nhiêu đại biểu.",
+  "cau": [
+   "T1090000003589",
+   "T1090000003614",
+   "T1090000004045",
+   "ks16836.3",
+   "ks18862.1",
+   "ks19795.1",
+   "ks19886.1",
+   "ks19954.1"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Tính xác suất từ bảng hoặc biểu đồ thống kê",
+  "dang": "Câu kiểu này đang nằm rải ở cả phần Tần số và phần Xác suất.",
+  "sua": "Thêm dạng **“Chọn ngẫu nhiên một người từ bảng, biểu đồ thống kê”** vào phần Xác suất, đặt sau “một hành động”.",
+  "can_cu": "12 câu: đọc bảng để đếm số kết quả thuận lợi.",
+  "cau": [
+   "T1090000002463",
+   "T1090000002498",
+   "T1090000003631",
+   "T1090000003926",
+   "ks16395.1",
+   "ks19886.1",
+   "ks19908.1",
+   "T1090000003814",
+   "T1090000003951",
+   "T1090000003952",
+   "ks15729.1",
+   "ks16905.3"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Phép thử có từ ba hành động trở lên",
+  "dang": "Bản đồ chỉ có “một hành động” và “hai hành động”.",
+  "sua": "Thêm dạng **“Tính xác suất: từ ba hành động trở lên”**.",
+  "can_cu": "8 câu: gieo đồng xu ba lần, xếp ba bạn vào ba ghế, rô-bốt đi ba bước, tô màu bốn cạnh.",
+  "cau": [
+   "T1090000002680",
+   "T1090000003731",
+   "T1090000003894",
+   "T1090000003982",
+   "T1090000003995",
+   "T1090000004069",
+   "T1090000004160",
+   "T1090000004281"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Biết xác suất, tìm số bi trong hộp",
+  "dang": "Chưa có dạng: các câu hiện có đều cho số vật rồi hỏi xác suất.",
+  "sua": "Thêm dạng **“Biết xác suất, tìm số vật trong hộp”**.",
+  "can_cu": "4 câu. Ít câu, nhưng đi ngược hẳn với các dạng đang có.",
+  "cau": [
+   "T1090000002652",
+   "T1090000003778",
+   "T1090000003865",
+   "T1090000004031"
+  ]
+ },
+ {
+  "loai": 2,
+  "ten": "Bốn dạng mở đầu không được hỏi riêng",
+  "dang": "`NDB03670` Tính giá trị hàm số, `NDB03676` Đọc đồ thị, `NDB03678` Chứng minh đường thẳng luôn cắt parabol, `NDB03688` Chứng minh luôn có hai nghiệm: 0 câu hỏi riêng.",
+  "sua": "**Giữ** làm bước đệm, mỗi dạng 2 đến 3 câu dễ.",
+  "can_cu": "Ý chứng minh luôn có hai nghiệm vẫn xuất hiện làm ý a, xem 6 câu bên dưới.",
+  "cau": [
+   "T1090000002594",
+   "T1090000002629",
+   "T1090000002656",
+   "T1090000003462",
+   "T1090000003506",
+   "T1090000003767"
+  ]
+ },
+ {
+  "loai": 2,
+  "ten": "Hai dạng không có câu nào",
+  "dang": "`NDB03696` Lập phương trình có nghiệm liên quan đến nghiệm cho trước; `NDB04116` Tìm số.",
+  "sua": "**Không đưa vào sách bài tập.** Vẫn giữ trên ERP. Sổ tay ghi mỗi dạng một ví dụ ngắn.",
+  "can_cu": "0 câu Hà Nội ở cả 5 loại đề. Riêng kiểu “lập phương trình có hai nghiệm cho sẵn” có 1 câu, đang thuộc dạng Tìm hai số khi biết tổng và tích.",
+  "cau": [
+   "T1090000004224"
+  ]
+ },
+ {
+  "loai": 2,
+  "ten": "Phần Bất đẳng thức: 18 trên 21 dạng không có câu nào",
+  "dang": "Chủ đề có 21 dạng. Chỉ ba dạng chứng minh bất đẳng thức (đa thức, phân thức, căn) có câu, tổng 9 câu, đều ở đề chuyên hoặc đề khảo sát của trường Nguyễn Tất Thành.",
+  "sua": "Sách giữ **4 dạng công cụ** cho bài thực tế: biểu thức bậc hai một biến, bậc hai với $x$ nguyên, bậc ba chiều xuôi, phân thức dạng $ax+\\dfrac{b}{x}$. 17 dạng còn lại **không đưa vào sách đại trà**, để dành cho sách lớp chuyên. ERP giữ nguyên.",
+  "can_cu": "66 câu ở chủ đề này thì 62 câu nằm ở đề chuyên, đa số là số học và tổ hợp.",
+  "cau": [
+   "T1090000003981",
+   "T1090000003991",
+   "T1090000002678",
+   "T1090000003769"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "Giảm giá, tăng giá, lợi nhuận đang chung một dạng",
+  "dang": "`NDB01203` “Giảm giá để tăng lượng mua” đang chứa cả ba kiểu, 20 câu.",
+  "sua": "Tách ba dạng: **giảm giá, doanh thu lớn nhất** (4 câu) · **tăng giá, doanh thu lớn nhất** (8 câu) · **có giá vốn, lợi nhuận lớn nhất** (8 câu).",
+  "can_cu": "16 trên 20 câu không khớp tên dạng hiện tại.",
+  "cau": [
+   "T1090000003857",
+   "T1090000003541",
+   "T1090000004097",
+   "T1090000003552",
+   "T1090000002493",
+   "T1090000003836",
+   "T1090000004089"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "Đổi vận tốc giữa đường",
+  "dang": "`NDB00729` có 40 câu, gồm cả đi một mạch và đổi vận tốc giữa đường.",
+  "sua": "Tách dạng **“Đổi vận tốc giữa đường, có thể có nghỉ”**. Phần còn lại giữ tên cũ.",
+  "can_cu": "9 câu. Kiểu này phải chia quãng đường thành hai đoạn, khó hơn hẳn.",
+  "cau": [
+   "T1090000002500",
+   "T1090000002504",
+   "T1090000002674",
+   "T1090000003734",
+   "T1090000003751",
+   "T1090000004087",
+   "T1090000004102",
+   "ks18710.3",
+   "ks18794.1"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "Đã biết cả hai vận tốc hoặc cả hai năng suất",
+  "dang": "Nằm chung với bài phải giải phương trình bậc hai ở `NDB00729` và `NDB00732`.",
+  "sua": "Tách thành một dạng mở đầu **“Biết hai vận tốc (hai năng suất), tìm quãng đường (số sản phẩm)”**, giải bằng phương trình bậc nhất.",
+  "can_cu": "8 câu: 4 câu chuyển động, 4 câu năng suất.",
+  "cau": [
+   "T1090000003659",
+   "T1090000003854",
+   "T1090000004250",
+   "ks18732.1",
+   "T1090000003580",
+   "T1090000004109",
+   "ks15631.1",
+   "ks19793.1"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "Hệ thức không đối xứng có hai cách làm khác nhau",
+  "dang": "`NDB03698` gom cả hai, 12 câu.",
+  "sua": "Tách dạng **“Tính được hai nghiệm theo $m$ rồi xét từng trường hợp”**, ví dụ $x^2-(m+2)x+2m=0$ có nghiệm 2 và $m$. Phần còn lại là lập hệ với tổng hai nghiệm, hoặc dựa vào dấu của hai nghiệm.",
+  "can_cu": "5 trên 12 câu tính được hai nghiệm theo $m$.",
+  "cau": [
+   "T1090000002472",
+   "T1090000003747",
+   "T1090000003753",
+   "T1090000003830",
+   "T1090000004035"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "Trang giấy có lề, khu đất có lối đi quanh",
+  "dang": "Nằm trong `NDB01209` “Cho tích, hỏi tổng nhỏ nhất”, nhưng đại lượng cần tìm là diện tích.",
+  "sua": "Tách dạng **“Hình chữ nhật có lề hoặc lối đi quanh: tìm diện tích lớn nhất, nhỏ nhất”**.",
+  "can_cu": "5 trên 9 câu của dạng này.",
+  "cau": [
+   "T1090000002462",
+   "T1090000004232",
+   "T1090000002542",
+   "T1090000002676",
+   "ks19143.3"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "Hai dạng “biết một nghiệm”",
+  "dang": "`NDB03689` ở nhóm Phương trình chứa tham số (1 câu) và `NDB03692` ở nhóm Viète (13 câu) trùng nhau.",
+  "sua": "Gộp vào `NDB03692`, đổi tên thành **“Biết một nghiệm: tìm tham số, nghiệm còn lại, giá trị biểu thức”**.",
+  "can_cu": "11 trên 13 câu cho một nghiệm rồi hỏi giá trị biểu thức.",
+  "cau": [
+   "T1090000003960",
+   "T1090000002611",
+   "T1090000003619",
+   "T1090000003863",
+   "T1090000004116"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "Hai dạng “thêm số lượng thì mỗi phần giảm”",
+  "dang": "`NDB01204` (lợi nhuận) và `NDB01207` (năng suất, giá thuê) ở hai chuyên đề khác nhau.",
+  "sua": "Gộp thành một dạng **“Thêm số lượng thì mỗi phần giảm: tìm số cần thêm để tổng lớn nhất”**.",
+  "can_cu": "Mỗi dạng chỉ có 2 câu, cách làm giống hệt nhau.",
+  "cau": [
+   "T1090000003662",
+   "ks19343.3",
+   "T1090000002571",
+   "T1090000003582"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "“Cụm 1” trùng với dạng hình hộp biết thể tích",
+  "dang": "`NDB00512` “Cụm 1” không có mô tả. 6 câu đã gán vào đó đều là hầm biogas biết thể tích.",
+  "sua": "Gộp vào `NDB01210` “Hình hộp chữ nhật, biết thể tích”.",
+  "can_cu": "Cả 6 câu người gán vào “Cụm 1” đều khớp mô tả của `NDB01210`.",
+  "cau": [
+   "ks15985.3",
+   "T1090000004020",
+   "T1090000004074"
+  ]
+ },
+ {
+  "loai": 3,
+  "ten": "Gửi tiết kiệm và vay ngân hàng, tìm lãi suất",
+  "dang": "`NDB00734` (gửi, 2 câu) và `NDB00735` (vay, 3 câu).",
+  "sua": "Gộp thành **“Biết số tiền sau hai kì, tìm lãi suất”**.",
+  "can_cu": "5 câu, cùng một phương trình $a(1+x)^2=b$.",
+  "cau": [
+   "T1090000004033",
+   "ks15795.2",
+   "ks16627.1",
+   "ks19960.1"
+  ]
+ },
+ {
+  "loai": 4,
+  "ten": "Thứ tự các phần trong sổ tay và sách",
+  "dang": "Trên bản đồ, “Giải bài toán bằng cách lập phương trình” nằm ở chủ đề phương trình bậc nhất của học kì 1.",
+  "sua": "Trong sách xếp: hàm số $y=ax^2$ → phương trình bậc hai → Viète → **lập phương trình** → tần số → xác suất → bài thực tế tối ưu. Không cần đổi chỗ trên ERP.",
+  "can_cu": "Hầu hết 145 câu lập phương trình dẫn tới phương trình bậc hai. Thứ tự này đúng sách Kết nối tri thức. Đa số trường Hà Nội dạy như vậy; ba trường dạy thống kê, xác suất trước vẫn dùng được vì hai phần độc lập.",
+  "cau": []
+ },
+ {
+  "loai": 4,
+  "ten": "Parabol và đường thẳng học sau Viète",
+  "dang": "Nhóm “Parabol và đường thẳng” đang đứng trước nhóm giải phương trình bậc hai.",
+  "sua": "Chuyển nhóm này xuống **sau** nhóm Viète với phương trình chứa tham số.",
+  "can_cu": "4 trên 4 dạng của nhóm cần công thức nghiệm hoặc Viète.",
+  "cau": [
+   "T1090000002457",
+   "T1090000003506",
+   "T1090000004189"
+  ]
+ },
+ {
+  "loai": 4,
+  "ten": "Hình trụ, hình nón, hình cầu",
+  "dang": "Chủ đề `NCD00164` có 12 dạng đủ lý thuyết, nhưng sổ tay và sách Hình 9 kì 2 không có phần này.",
+  "sua": "Đưa vào **cuối** sổ tay và sách Đại 9 kì 2, như hình chóp lớp 8.",
+  "can_cu": "Khoảng 135 câu Hà Nội: 115 câu trong kho, 20 câu ở phần trích khảo sát. 35 câu nằm ở đề cuối kì 2.",
+  "cau": []
+ },
+ {
+  "loai": 5,
+  "ten": "Hai dạng “Dùng hệ” và “Xét x nguyên”",
+  "dang": "`NDB00513`, `NDB00514` không có mô tả, đọc tên không biết là bài gì.",
+  "sua": "`NDB00513` → **“Chọn số lượng hai loại hàng khi có nhiều giới hạn”**. `NDB00514` → **“Thuê hai loại xe vừa đủ chỗ, số xe nguyên”**.",
+  "can_cu": "16 câu và 8 câu, câu cuối của nhiều đề.",
+  "cau": [
+   "T1090000002524",
+   "T1090000003499",
+   "T1090000004066",
+   "ks19795.3"
+  ]
+ },
+ {
+  "loai": 5,
+  "ten": "“Hình chữ nhật nội tiếp tam giác vuông – Tìm đường thẳng tựa góc…”",
+  "dang": "Tên `NDB01212` lẫn hai bài khác nhau.",
+  "sua": "Đổi thành **“Đường thẳng qua một điểm cố định trong góc vuông: tìm diện tích nhỏ nhất”**.",
+  "can_cu": "Cả 3 câu đều là đường thẳng đi qua một điểm cố định.",
+  "cau": [
+   "T1090000002488",
+   "T1090000003776",
+   "T1090000004082"
+  ]
+ },
+ {
+  "loai": 5,
+  "ten": "Cắt bốn góc tấm bìa",
+  "dang": "Tên và mô tả `NDB01211` chỉ nói tấm hình vuông, hỏi thể tích.",
+  "sua": "Mở rộng: tấm vuông **hoặc chữ nhật**, hỏi thể tích **hoặc diện tích xung quanh**.",
+  "can_cu": "3 trên 6 câu nằm ngoài mô tả hiện tại.",
+  "cau": [
+   "T1090000003493",
+   "T1090000004012",
+   "ks19918.3"
+  ]
+ },
+ {
+  "loai": 5,
+  "ten": "Chi phí gồm một phần tăng, một phần giảm",
+  "dang": "`NDB01205` chỉ nói số máy, số thiết bị.",
+  "sua": "Mở rộng mô tả cho mọi bài có tổng chi phí dạng $ax+\\dfrac{b}{x}$: tốc độ tàu, số hàng đặt mỗi lần.",
+  "can_cu": "2 câu đang không có chỗ, cách làm giống hệt 7 câu của dạng.",
+  "cau": [
+   "ks15805.3",
+   "ks19870.3"
+  ]
+ },
+ {
+  "loai": 5,
+  "ten": "Mô tả dạng tính biểu thức đối xứng",
+  "dang": "Mô tả `NDB03695` không nhắc câu trắc nghiệm hỏi thẳng tổng, tích và câu tìm $m$ khi phương trình đã cho sẵn số.",
+  "sua": "Thêm hai kiểu này vào mô tả.",
+  "can_cu": "3 câu hỏi thẳng tổng, tích; 4 câu tìm $m$.",
+  "cau": [
+   "T1090000003931",
+   "T1090000003958",
+   "T1090000003968",
+   "T1090000003587",
+   "T1090000003661",
+   "T1090000004143",
+   "T1090000004157"
+  ]
+ },
+ {
+  "loai": 5,
+  "ten": "Tìm $m$ xong còn tính tiếp",
+  "dang": "Mô tả `NDB03697` dừng ở tìm $m$.",
+  "sua": "Thêm vào mô tả: có thể hỏi tiếp giá trị một biểu thức khác của hai nghiệm.",
+  "can_cu": "8 câu hỏi kiểu này.",
+  "cau": [
+   "T1090000002522",
+   "T1090000002688",
+   "T1090000003551",
+   "T1090000003594",
+   "T1090000003613",
+   "T1090000003803",
+   "T1090000004019",
+   "T1090000004123"
+  ]
+ },
+ {
+  "loai": 5,
+  "ten": "Bài chia đều nhưng tổng thay đổi",
+  "dang": "Mô tả `NDB04115` ghi “tổng cố định”.",
+  "sua": "Sửa thành “tổng cố định **hoặc thay đổi**”.",
+  "can_cu": "3 câu, ví dụ 40 chỗ ngồi tăng lên 55 chỗ.",
+  "cau": [
+   "T1090000003896",
+   "ks16796.2",
+   "ks19343.2"
+  ]
+ },
+ {
+  "loai": 5,
+  "ten": "Lỗi gõ ở ba tên dạng",
+  "dang": "`NDB01387`, `NDB01388`, `NDB01389` ghi “GLTN”.",
+  "sua": "Sửa thành “GTLN”.",
+  "can_cu": "Lỗi chính tả.",
+  "cau": []
+ },
+ {
+  "loai": 6,
+  "ten": "Nhóm chưa có lý thuyết chung",
+  "dang": "Cả 11 nhóm của ba phần Phương trình bậc hai, Tần số, Xác suất; 6 trên 7 nhóm lập phương trình; nhóm Hình vuông nội tiếp hình vuông.",
+  "sua": "Viết lý thuyết chung ngắn cho 18 nhóm này. Thùy duyệt bản sổ tay trước, rồi mới đưa lên ERP.",
+  "can_cu": "Đếm trên bản đồ ngày 19/12.",
+  "cau": []
+ },
+ {
+  "loai": 6,
+  "ten": "Dạng chưa có lý thuyết và ví dụ",
+  "dang": "`NDB04117` Số giao điểm của parabol và đường thẳng; `NDB04113`, `NDB04114` Hình học; `NDB04115` Chia đều; `NDB00513`, `NDB00514` Hai loại hàng.",
+  "sua": "Viết lý thuyết và một ví dụ cho 6 dạng này, cùng các dạng mới nếu Thùy đồng ý. Ví dụ lấy từ câu Hà Nội.",
+  "can_cu": "Riêng Chia đều có 25 câu, hai dạng hai loại hàng có 24 câu.",
+  "cau": []
+ }
+]

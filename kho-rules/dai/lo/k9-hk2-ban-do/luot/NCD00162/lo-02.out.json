@@ -1,0 +1,468 @@
+[
+ {
+  "ma_cau": "T1090000003777",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ giờ học rời, đọc và %"
+ },
+ {
+  "ma_cau": "ks18710.1",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "dữ liệu dân số theo lần điều tra, không phải tần số"
+ },
+ {
+  "ma_cau": "ks15688.1",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "ý 2 là phương trình ngoài chủ đề; ý 1 xác suất thực nghiệm bảng",
+  "dang_bai_id_2": "NDB03702",
+  "ly_do_2": "xác suất thực nghiệm bằng tần số"
+ },
+ {
+  "ma_cau": "T1090000003791",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ cỡ giày rời, đếm và %"
+ },
+ {
+  "ma_cau": "T1090000002482",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm, lập bảng"
+ },
+ {
+  "ma_cau": "T1090000003503",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "(e) biểu đồ không rõ loại; hỏi tần số lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000002463",
+  "dang_bai_id": "NDB03704",
+  "chac": "vua",
+  "ly_do": "TRỘN XÁC SUẤT: ý 2 xác suất; cỡ áo C#3 chưa chốt"
+ },
+ {
+  "ma_cau": "T1090000004029",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm, lập bảng tương đối"
+ },
+ {
+  "ma_cau": "T1090000003626",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ loại rời, lập bảng"
+ },
+ {
+  "ma_cau": "T1090000004091",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "biểu đồ cột kép, sổ chưa nêu"
+ },
+ {
+  "ma_cau": "T1090000004060",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm, nhận định tỉ lệ"
+ },
+ {
+  "ma_cau": "T1090000004005",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000003971",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "bảng cỡ giày rời, tần số một giá trị"
+ },
+ {
+  "ma_cau": "T1090000003614",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "SUY NGƯỢC: suy tổng từ tần số một nhóm",
+  "dang_bai_id_2": "NDB03703",
+  "ly_do_2": "biểu đồ tỉ lệ"
+ },
+ {
+  "ma_cau": "T1090000002538",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "ks18762.1",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "biểu đồ cột kép trị giá, không phải tần số"
+ },
+ {
+  "ma_cau": "T1090000002561",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm, lập bảng"
+ },
+ {
+  "ma_cau": "T1090000004253",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm, lập bảng tương đối"
+ },
+ {
+  "ma_cau": "ks19679.1",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000004083",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt: lập bảng tương đối từ bảng ghép nhóm",
+  "dang_bai_id_2": "NDB03704",
+  "ly_do_2": "lập bảng ghép nhóm"
+ },
+ {
+  "ma_cau": "T1090000004152",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000004098",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm, tần số tương đối nhóm"
+ },
+ {
+  "ma_cau": "ks19795.1",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "SUY NGƯỢC: suy tổng từ nhóm [0;30) = 45",
+  "dang_bai_id_2": "NDB03706",
+  "ly_do_2": "nếu cho biểu đồ"
+ },
+ {
+  "ma_cau": "T1090000003730",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "biểu đồ đoạn thẳng ghép nhóm, sổ nêu cột",
+  "dang_bai_id_2": "NDB03705",
+  "ly_do_2": "bảng ghép nhóm"
+ },
+ {
+  "ma_cau": "T1090000003919",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "bảng cỡ áo rời, tần số"
+ },
+ {
+  "ma_cau": "T1090000003596",
+  "dang_bai_id": "NDB03704",
+  "chac": "cao",
+  "ly_do": "bảng điểm lập ghép nhóm"
+ },
+ {
+  "ma_cau": "ks16836.3",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "SUY NGƯỢC: suy tổng từ nhóm [2;4) = 5 em",
+  "dang_bai_id_2": "NDB03706",
+  "ly_do_2": "bảng tần số tương đối"
+ },
+ {
+  "ma_cau": "ks18862.1",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "SUY NGƯỢC: suy tổng từ nhóm [0;3,5) = 25",
+  "dang_bai_id_2": "NDB03706",
+  "ly_do_2": "bảng tần số tương đối"
+ },
+ {
+  "ma_cau": "T1090000004045",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "SUY NGƯỢC: suy từ 12 em cỡ L; cỡ áo C#3",
+  "dang_bai_id_2": "NDB03703",
+  "ly_do_2": "biểu đồ cỡ áo rời"
+ },
+ {
+  "ma_cau": "ks19849.1",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ hoạt động rời, % so sánh"
+ },
+ {
+  "ma_cau": "ks15578.1",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "ƯỚC LƯỢNG: ước lượng số ô tô 240 từ biểu đồ",
+  "dang_bai_id_2": "NDB03702",
+  "ly_do_2": "ước lượng bằng tần số tương đối"
+ },
+ {
+  "ma_cau": "T1090000003640",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "SUY NGƯỢC: bài tỉ lệ nữ không đổi, cột kép"
+ },
+ {
+  "ma_cau": "ks19643.1",
+  "dang_bai_id": "NDB03704",
+  "chac": "vua",
+  "ly_do": "(e) bảng dữ liệu ghép nhóm, nguồn không rõ",
+  "dang_bai_id_2": "NDB03705",
+  "ly_do_2": "bảng ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000002660",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt: lập bảng tương đối từ bảng ghép nhóm",
+  "dang_bai_id_2": "NDB03704",
+  "ly_do_2": "lập bảng ghép nhóm"
+ },
+ {
+  "ma_cau": "T1090000004022",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "(e) biểu đồ không rõ loại",
+  "dang_bai_id_2": "NDB03703",
+  "ly_do_2": "biểu đồ rời"
+ },
+ {
+  "ma_cau": "T1090000003757",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "bảng số chuyến bay, tính tỉ số %"
+ },
+ {
+  "ma_cau": "T1090000004030",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm, nhận định tỉ lệ"
+ },
+ {
+  "ma_cau": "T1090000003864",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm, tính và vẽ biểu đồ cột"
+ },
+ {
+  "ma_cau": "ks19229.1",
+  "dang_bai_id": "NDB03704",
+  "chac": "vua",
+  "ly_do": "(e) bảng cần hoàn thiện, nguồn không rõ",
+  "dang_bai_id_2": "NDB03705",
+  "ly_do_2": "bảng ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000003458",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ tần số tương đối ghép nhóm"
+ },
+ {
+  "ma_cau": "T1090000003559",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "(e) biểu đồ không rõ loại",
+  "dang_bai_id_2": "NDB03703",
+  "ly_do_2": "biểu đồ rời"
+ },
+ {
+  "ma_cau": "T1090000003918",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ quạt tròn, đọc tỉ lệ"
+ },
+ {
+  "ma_cau": "T1090000003542",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm, tần số nhóm"
+ },
+ {
+  "ma_cau": "T1090000002613",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "bảng địa điểm rời, lập và vẽ biểu đồ"
+ },
+ {
+  "ma_cau": "T1090000004166",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ số sản phẩm rời, đếm ngày"
+ },
+ {
+  "ma_cau": "ks16231.1",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ trình độ rời, lập bảng"
+ },
+ {
+  "ma_cau": "T1090000003636",
+  "dang_bai_id": "NDB03703",
+  "chac": "vua",
+  "ly_do": "(e) biểu đồ không rõ loại",
+  "dang_bai_id_2": "NDB03706",
+  "ly_do_2": "biểu đồ ghép nhóm"
+ },
+ {
+  "ma_cau": "T1090000003752",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm, tìm a%"
+ },
+ {
+  "ma_cau": "T1090000003481",
+  "dang_bai_id": "NDB03704",
+  "chac": "cao",
+  "ly_do": "dãy chiều cao, lập ghép nhóm"
+ },
+ {
+  "ma_cau": "T1090000004248",
+  "dang_bai_id": "NDB03702",
+  "chac": "vua",
+  "ly_do": "SUY NGƯỢC: khôi phục số liệu từ tổng 36"
+ },
+ {
+  "ma_cau": "T1090000002468",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm, tổng và nhóm hợp"
+ },
+ {
+  "ma_cau": "T1090000003936",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000003565",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "ks19898.1",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000003500",
+  "dang_bai_id": "NDB03701",
+  "chac": "cao",
+  "ly_do": "dãy điểm 32 giá trị, lập bảng"
+ },
+ {
+  "ma_cau": "ks16934.1",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm, lập bảng"
+ },
+ {
+  "ma_cau": "ks19707.1",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ cột cỡ giày rời, lập bảng"
+ },
+ {
+  "ma_cau": "ks16617.1",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "bảng cấp động đất gộp thành nhóm khoảng",
+  "dang_bai_id_2": "NDB03704",
+  "ly_do_2": "lập ghép nhóm"
+ },
+ {
+  "ma_cau": "T1090000003621",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "bảng điểm rời, tần số"
+ },
+ {
+  "ma_cau": "T1090000004191",
+  "dang_bai_id": "NDB03702",
+  "chac": "vua",
+  "ly_do": "SUY NGƯỢC: tìm x từ tổng 100 rồi xác suất"
+ },
+ {
+  "ma_cau": "T1090000002518",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "bảng điểm rời, tổng và tương đối"
+ },
+ {
+  "ma_cau": "ks15777.1",
+  "dang_bai_id": "NDB03703",
+  "chac": "cao",
+  "ly_do": "biểu đồ quạt tròn, đọc tỉ lệ"
+ },
+ {
+  "ma_cau": "T1090000004240",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ tần số tương đối ghép nhóm"
+ },
+ {
+  "ma_cau": "T1090000004205",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm, lập bảng"
+ },
+ {
+  "ma_cau": "T1090000004044",
+  "dang_bai_id": "NDB03706",
+  "chac": "vua",
+  "ly_do": "cỡ áo C#3 chưa chốt",
+  "dang_bai_id_2": "NDB03703",
+  "ly_do_2": "biểu đồ cỡ áo rời"
+ },
+ {
+  "ma_cau": "T1090000004059",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000002670",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "bảng số ngoại ngữ rời, tỉ lệ"
+ },
+ {
+  "ma_cau": "T1090000004105",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000003970",
+  "dang_bai_id": "NDB03702",
+  "chac": "cao",
+  "ly_do": "bảng tương đối rời, đọc"
+ },
+ {
+  "ma_cau": "T1090000003813",
+  "dang_bai_id": "NDB03705",
+  "chac": "cao",
+  "ly_do": "bảng ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000004037",
+  "dang_bai_id": "NDB03706",
+  "chac": "cao",
+  "ly_do": "biểu đồ ghép nhóm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000003631",
+  "dang_bai_id": "NDB03705",
+  "chac": "vua",
+  "ly_do": "TRỘN XÁC SUẤT: ý a bảng tương đối, ý b xác suất"
+ }
+]

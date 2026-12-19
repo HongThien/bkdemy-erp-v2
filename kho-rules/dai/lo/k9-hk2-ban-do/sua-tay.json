@@ -1,0 +1,43 @@
+{
+ "T1090000003676": {
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "đổi 3/(2x₁²) theo tích hai nghiệm"
+ },
+ "ks19343.2": {
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "thêm một dãy, mỗi dãy thêm một ghế, giải phương trình bậc hai"
+ },
+ "ks16796.2": {
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "thêm hàng, mỗi hàng thêm ghế, giải phương trình bậc hai"
+ },
+ "ks16617.3": {
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "gặp nhau chính giữa: hai quãng bằng nhau, hiệu thời gian 15 phút"
+ },
+ "T1090000004256": {
+  "dang_bai_id": "NDB01635",
+  "chac": "vua",
+  "ly_do": "gửi hai năm nhập gốc, tìm tiền gốc"
+ },
+ "ks19639.3": {
+  "dang_bai_id": "NDB00731",
+  "chac": "vua",
+  "ly_do": "ca nô xuôi rồi ngược gặp bè trôi, biết tổng thời gian"
+ },
+ "T1090000003829": {
+  "hk2": true
+ },
+ "T1090000003953": {
+  "hk2": true
+ },
+ "T1090000003678": {
+  "dang_bai_id": "NDB03677",
+  "chac": "vua",
+  "ly_do": "tìm hai giao điểm rồi tính diện tích"
+ }
+}

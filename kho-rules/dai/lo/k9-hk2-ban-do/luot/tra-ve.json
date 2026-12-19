@@ -1,0 +1,380 @@
+[
+ {
+  "ma_cau": "T1090000002659",
+  "tu": "NCD00161",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (chứng minh bất đẳng thức)"
+ },
+ {
+  "ma_cau": "T1090000002681",
+  "tu": "NCD00161",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000002682",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số hữu tỉ, nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003641",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003649",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003680",
+  "tu": "NCD00161",
+  "ve": "NCD00159",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00159 (trùng phương NDB00724)"
+ },
+ {
+  "ma_cau": "T1090000003683",
+  "tu": "NCD00159",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00717 hai ngân hàng, lãi suất hơn 0,5%)"
+ },
+ {
+  "ma_cau": "T1090000003687",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính tổng dãy)"
+ },
+ {
+  "ma_cau": "T1090000003697",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003699",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000003702",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003704",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp hình học)"
+ },
+ {
+  "ma_cau": "T1090000003707",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên, số mũ)"
+ },
+ {
+  "ma_cau": "T1090000003709",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tập hợp số thực, tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000003712",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (phương trình nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003713",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003715",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp, dãy số)"
+ },
+ {
+  "ma_cau": "T1090000003717",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (chứng minh đẳng thức theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003718",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, chia hết)"
+ },
+ {
+  "ma_cau": "T1090000003719",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003720",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, chia hết)"
+ },
+ {
+  "ma_cau": "T1090000003722",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (chia tập hợp)"
+ },
+ {
+  "ma_cau": "T1090000003817",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị đa thức theo nghiệm)"
+ },
+ {
+  "ma_cau": "T1090000003822",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số nguyên tố)"
+ },
+ {
+  "ma_cau": "T1090000003824",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm hữu tỉ, số học)"
+ },
+ {
+  "ma_cau": "T1090000003825",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (trò chơi, tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000003834",
+  "tu": "NCD00159",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (rút gọn biểu thức, ý cuối giải PT)"
+ },
+ {
+  "ma_cau": "T1090000003853",
+  "tu": "NCD00159",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (rút gọn biểu thức, tìm x nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003903",
+  "tu": "NCD00159",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00717 hai ngân hàng, lãi cao hơn 1%)"
+ },
+ {
+  "ma_cau": "T1090000003916",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000003917",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số thực, tổng nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003929",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số nguyên, chia hết)"
+ },
+ {
+  "ma_cau": "T1090000003942",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003954",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (đa thức bậc 3, nghiệm vô tỉ)"
+ },
+ {
+  "ma_cau": "T1090000003978",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003980",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số nguyên, căn)"
+ },
+ {
+  "ma_cau": "T1090000003984",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số hữu tỉ)"
+ },
+ {
+  "ma_cau": "T1090000003985",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, chứng minh)"
+ },
+ {
+  "ma_cau": "T1090000003986",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, ước số)"
+ },
+ {
+  "ma_cau": "T1090000003987",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp, biến đổi)"
+ },
+ {
+  "ma_cau": "T1090000003988",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số chính phương)"
+ },
+ {
+  "ma_cau": "T1090000003990",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số hữu tỉ)"
+ },
+ {
+  "ma_cau": "T1090000003992",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (ƯCLN, số học)"
+ },
+ {
+  "ma_cau": "T1090000003993",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp, bảng ô)"
+ },
+ {
+  "ma_cau": "T1090000003994",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003997",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (đa thức, số học)"
+ },
+ {
+  "ma_cau": "T1090000003998",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, chia hết)"
+ },
+ {
+  "ma_cau": "T1090000003999",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp lưới)"
+ },
+ {
+  "ma_cau": "T1090000004001",
+  "tu": "NCD00161",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp, chứng minh số học)"
+ },
+ {
+  "ma_cau": "T1090000004002",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số nguyên tố)"
+ },
+ {
+  "ma_cau": "T1090000004003",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, tập hợp)"
+ },
+ {
+  "ma_cau": "T1090000004004",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000004093",
+  "tu": "NCD00159",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (rút gọn biểu thức, tìm x để P nguyên)"
+ },
+ {
+  "ma_cau": "T1090000004104",
+  "tu": "NCD00165",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC — bất phương trình bậc hai tìm sản phẩm ít nhất"
+ },
+ {
+  "ma_cau": "T1090000004151",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tồn tại tập hợp)"
+ },
+ {
+  "ma_cau": "ks19772.2",
+  "tu": "NCD00159",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00717 hai khoản gửi hai ngân hàng)"
+ },
+ {
+  "ma_cau": "ks19343.2",
+  "tu": "NCD00159",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00716 ghế hai cách xếp không giữ tổng 40→55)"
+ },
+ {
+  "ma_cau": "ks18750.1",
+  "tu": "NCD00159",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00717 hai ngân hàng)"
+ },
+ {
+  "ma_cau": "ks16796.2",
+  "tu": "NCD00159",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00716 ghế hai cách xếp 300→357 không giữ tổng)"
+ },
+ {
+  "ma_cau": "ks16639.2",
+  "tu": "NCD00192",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (dãy số, tổ hợp)"
+ },
+ {
+  "ma_cau": "ks16617.3",
+  "tu": "NCD00159",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00711 hai xe ngược chiều gặp nhau giữa đường)"
+ },
+ {
+  "ma_cau": "ks15801.1",
+  "tu": "NCD00159",
+  "ve": "NCD00158",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00716 hai cách xếp ghế, hệ hai ẩn)"
+ },
+ {
+  "ma_cau": "T109000000565",
+  "tu": "NCD00192",
+  "ve": "NCD00165",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00165 (lời văn thực tế, mảnh vườn)"
+ }
+]

@@ -1,0 +1,436 @@
+[
+ {
+  "ma_cau": "ks19703.2",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000003563",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "T1090000004049",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "ks16627.1",
+  "dang_bai_id": "NDB00735",
+  "chac": "cao",
+  "ly_do": "vay nhập lãi ≥2 năm, tìm lãi suất"
+ },
+ {
+  "ma_cau": "ks15941.1",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "T1090000004121",
+  "dang_bai_id": "NDB00939",
+  "chac": "vua",
+  "ly_do": "tiết kiệm theo ngày, đủ tiền mua; nghiêng 00939 vì dạng sau",
+  "dang_bai_id_2": "NDB00936",
+  "ly_do_2": "mua hàng với số tiền có hạn"
+ },
+ {
+  "ma_cau": "T1090000003666",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tổng sản phẩm qua các giai đoạn năng suất khác nhau (PT bậc nhất, không có thời gian sớm/muộn)"
+ },
+ {
+  "ma_cau": "ks16511.2",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000003896",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(⚠) tổng hàng đổi 40→54 tấn, thêm 2 xe; khác mẫu tổng cố định"
+ },
+ {
+  "ma_cau": "ks19910.2",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "ks19343.2",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00716 ghế hai cách xếp không giữ tổng 40→55)"
+ },
+ {
+  "ma_cau": "ks18896.2",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(⚠) 120 cây, bớt 4 người mỗi người thêm 1 cây"
+ },
+ {
+  "ma_cau": "T1090000003953",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hai xe chuyển động vuông góc, khoảng cách cho trước (Pythagore, ẩn thời gian)"
+ },
+ {
+  "ma_cau": "ks19918.1",
+  "dang_bai_id": "NDB00936",
+  "chac": "cao",
+  "ly_do": "đơn giá × số lượng so với ngân sách"
+ },
+ {
+  "ma_cau": "T1090000004264",
+  "dang_bai_id": "NDB00737",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho tổng thời gian"
+ },
+ {
+  "ma_cau": "T1090000002602",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "T1090000002500",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "đổi v giữa chừng, có nghỉ, đến đúng giờ"
+ },
+ {
+  "ma_cau": "T1090000003320",
+  "dang_bai_id": "NDB00938",
+  "chac": "cao",
+  "ly_do": "đúng cộng sai trừ, ngưỡng điểm"
+ },
+ {
+  "ma_cau": "T1090000003834",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (rút gọn biểu thức, ý cuối giải PT)"
+ },
+ {
+  "ma_cau": "T1090000002674",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "đổi v hai nửa quãng (+5, −4), đến đúng giờ; khác mẫu một lần đổi"
+ },
+ {
+  "ma_cau": "ks19554.2",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000004170",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "ks15591.3",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "hai xe ngược chiều xuất phát cùng lúc, hiệu thời gian đến; khác mẫu cùng hướng"
+ },
+ {
+  "ma_cau": "ks19940.2",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(⚠) góp vốn 180 triệu, thêm 3 người, mỗi người giảm 3 triệu"
+ },
+ {
+  "ma_cau": "T1090000003497",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(⚠) 120 tấn, thêm 5 xe, mỗi xe ít hơn 2 tấn"
+ },
+ {
+  "ma_cau": "ks18728.2",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(⚠) 120 tấn, thêm 5 xe, mỗi xe ít hơn 2 tấn"
+ },
+ {
+  "ma_cau": "T1090000002501",
+  "dang_bai_id": "NDB00937",
+  "chac": "cao",
+  "ly_do": "tổng khối lượng không vượt tải trọng"
+ },
+ {
+  "ma_cau": "T1090000003491",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000003522",
+  "dang_bai_id": "NDB00731",
+  "chac": "cao",
+  "ly_do": "ca nô, biết v dòng nước, tổng thời gian"
+ },
+ {
+  "ma_cau": "T1090000003467",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "ks19421.1",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Giá bán bậc thang theo số lượng (giảm giá từng khoảng), tìm giá niêm yết"
+ },
+ {
+  "ma_cau": "ks19954.3",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "ks19772.2",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00717 hai khoản gửi hai ngân hàng)"
+ },
+ {
+  "ma_cau": "T1090000003584",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "(c) hai xe khởi hành lệch 30 phút, đến cùng lúc; chưa chốt C#6"
+ },
+ {
+  "ma_cau": "T1090000003875",
+  "dang_bai_id": "NDB00936",
+  "chac": "vua",
+  "ly_do": "(f) ý a lập biểu thức lời/lỗ, ý b BPT số lượng tối thiểu"
+ },
+ {
+  "ma_cau": "T1090000004122",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(⚠) 30 tấn, xe nhỏ hơn 0,5 tấn, nhiều hơn 2 xe"
+ },
+ {
+  "ma_cau": "T1090000002529",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T109020304003",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "ks19621.2",
+  "dang_bai_id": "NDB00936",
+  "chac": "vua",
+  "ly_do": "sản xuất ít nhất bao nhiêu ngày, không phải mua; cách giải BPT"
+ },
+ {
+  "ma_cau": "T1090000004033",
+  "dang_bai_id": "NDB00734",
+  "chac": "cao",
+  "ly_do": "gửi nhập gốc ≥2 kì, tìm lãi suất"
+ },
+ {
+  "ma_cau": "ks16395.2",
+  "dang_bai_id": "NDB00939",
+  "chac": "cao",
+  "ly_do": "lãi tiết kiệm, ít nhất / đủ chi"
+ },
+ {
+  "ma_cau": "T1090000002626",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000004155",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000004182",
+  "dang_bai_id": "NDB04113",
+  "chac": "vua",
+  "ly_do": "(⚠) chu vi cho trước, rộng gấp đôi, diện tích tăng; xy không khử nhau"
+ },
+ {
+  "ma_cau": "T1090000003484",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "T1090000003693",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Mua hai loại hàng giảm giá, số nguyên kg, tiền dư (BPT/nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003593",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(đề xuất) tiền cố định = giá × lít, lít đổi 0,8 lần"
+ },
+ {
+  "ma_cau": "ks15795.2",
+  "dang_bai_id": "NDB00734",
+  "chac": "cao",
+  "ly_do": "gửi nhập gốc ≥2 kì, tìm lãi suất"
+ },
+ {
+  "ma_cau": "T1090000002635",
+  "dang_bai_id": "NDB04114",
+  "chac": "vua",
+  "ly_do": "(⚠) chu vi + đường chéo, Pythagore"
+ },
+ {
+  "ma_cau": "T1090000003574",
+  "dang_bai_id": "NDB00733",
+  "chac": "cao",
+  "ly_do": "làm chung và hiệu thời gian làm riêng"
+ },
+ {
+  "ma_cau": "T1090000004102",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "(f) đổi v giữa chừng có nghỉ, kèm ý luật giao thông"
+ },
+ {
+  "ma_cau": "T1090000003580",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "ks19789.1",
+  "dang_bai_id": "NDB00936",
+  "chac": "cao",
+  "ly_do": "đơn giá × số lượng so với ngân sách"
+ },
+ {
+  "ma_cau": "ks15631.1",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000003683",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00717 hai ngân hàng, lãi suất hơn 0,5%)"
+ },
+ {
+  "ma_cau": "T109000000057",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "người 00729, hai xe cùng A→B"
+ },
+ {
+  "ma_cau": "ks16317.2",
+  "dang_bai_id": "NDB00731",
+  "chac": "cao",
+  "ly_do": "ca nô, biết v dòng nước, tổng thời gian"
+ },
+ {
+  "ma_cau": "T1090000003461",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "T1090000002686",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "T1090000002581",
+  "dang_bai_id": "NDB00737",
+  "chac": "vua",
+  "ly_do": "tổng 2 giờ cho hai đoạn đường khác nhau, không phải đi–về"
+ },
+ {
+  "ma_cau": "ks18750.1",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00158 (NDB00717 hai ngân hàng)"
+ },
+ {
+  "ma_cau": "ks16736.2",
+  "dang_bai_id": "NDB00936",
+  "chac": "vua",
+  "ly_do": "hai loại vé, tổng vé <400, tổng tiền cho trước; nghi NCD00165"
+ },
+ {
+  "ma_cau": "T1090000004072",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000004026",
+  "dang_bai_id": "NDB00938",
+  "chac": "cao",
+  "ly_do": "đúng cộng sai trừ, ngưỡng điểm"
+ },
+ {
+  "ma_cau": "T1090000004244",
+  "dang_bai_id": "NDB04113",
+  "chac": "vua",
+  "ly_do": "(⚠) diện tích không đổi khi đổi hai cạnh"
+ },
+ {
+  "ma_cau": "T1090000003628",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000004291",
+  "dang_bai_id": "NDB00731",
+  "chac": "cao",
+  "ly_do": "ca nô, biết v dòng nước, tổng thời gian"
+ },
+ {
+  "ma_cau": "ks18800.1",
+  "dang_bai_id": "NDB00939",
+  "chac": "cao",
+  "ly_do": "lãi tiết kiệm, ít nhất / đủ chi"
+ },
+ {
+  "ma_cau": "T1090000003840",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Cước taxi/giá bậc thang theo km, tìm quãng đường biết tiền trả"
+ },
+ {
+  "ma_cau": "ks18862.2",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000003478",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(⚠) 300 giỏ, thêm 5 công nhân, mỗi người giảm 3"
+ },
+ {
+  "ma_cau": "ks16848.1",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU HÌNH: bảng giá vận tải trong hình"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "ma_cau": "ks19940.1",
+  "loai": "trich",
+  "de": "Một cửa hàng văn phòng phẩm bán vở với giá 10000 đồng/quyển. Nếu khách hàng mua từ quyển thứ 11 trở đi, những quyển đó sẽ được giảm giá 20%. Bạn Nam có 320000 đồng. Hỏi Nam có thể mua tối đa bao nhiêu quyển vở?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16653.3",
+  "loai": "trich",
+  "de": "Một ô tô khách và một ô tô tải khởi hành cùng một lúc từ bến xe A đến thị trấn B. Do trọng tải của xe tải lớn nên xe tải đi chậm hơn xe khách 10km/h. Xe khách đến thị trấn B sớm hơn xe tải 1 giờ 6 phút. Tính vận tốc mỗi xe biết quảng đường từ bến xe A đến thị trấn B là 132 km.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003659",
+  "loai": "tu_luan",
+  "de": "Một ô tô đi từ Hà Nội đến Hải Phòng với vận tốc trung bình $60\\ km/h$. Khi từ Hải Phòng về Hà Nội trên cùng quãng đường đó, do điều kiện thời tiết xấu nên ô tô đi với vận tốc trung bình $40\\ km/h$. Biết thời gian ô tô đi từ Hà Nội đến Hải Phòng ít hơn thời gian ô tô đi từ Hải Phòng về Hà Nội là $1$ giờ, tính độ dài quãng đường ô tô đã đi từ Hà Nội đến Hải Phòng.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks18710.3",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Hàng ngày bạn Bình đi học bằng xe đạp, quãng đường từ nhà đến trường dài 4 km. Hôm nay, khi đã đi được 1 km thì xe đạp bị hỏng, ngay lập tức Bình đi nhờ đến trường bằng xe máy với vận tốc lớn hơn vận tốc khi đi xe đạp là 24 km/h, vì thế Bình đã đến trường sớm hơn 10 phút. Tính vận tốc của bạn Bình khi đi học bằng xe đạp.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks18678.1",
+  "loai": "trich",
+  "de": "Bạn Bình dự định dùng hết số tiền 600 nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Bình dự định mua được giảm giá 30 nghìn đồng/chiếc. Do vậy bạn Bình đã mua được số lượng áo gấp 1,25 lần so với số lượng dự định. Tính giá tiền của mỗi chiếc áo mà bạn Bình đã mua.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks18752.1",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc lập hệ phương trình: Một tổ sản xuất theo kế hoạch phải làm xong 600 sản phẩm trong một thời gian quy định. Thực tế, nhờ cải tiến kỹ thuật, mỗi ngày tổ làm thêm được 10 sản phẩm so với kế hoạch. Vì vậy, tổ không những hoàn thành sớm hơn kế hoạch 2 ngày mà còn làm thêm được 50 sản phẩm nữa. Hỏi theo kế hoạch, mỗi ngày tổ phải làm bao nhiêu sản phẩm?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004197",
+  "loai": "tu_luan",
+  "de": "Có hai hãng điện thoại tính phí gọi cho các thuê bao cố định như sau:\nHãng A: thuê bao $22\\,000$ đồng; gọi nội hạt $220$ đồng/phút; gọi di động cùng mạng $790$ đồng/phút; gọi di động mạng khác $1\\,090$ đồng/phút.\nHãng B: thuê bao $39\\,000$ đồng; gọi nội hạt $200$ đồng/phút; gọi di động cùng mạng $800$ đồng/phút; gọi di động mạng khác $891$ đồng/phút.\nBiết cước phí hàng tháng bằng tổng tiền thuê bao, cước phí gọi nội hạt và cước phí gọi di động. Với cách tính phí như trên thì một khách hàng mỗi tháng gọi bình quân $6$ giờ nội hạt, $3$ giờ di động cùng mạng và $2$ giờ di động mạng khác nên sử dụng mạng của hãng nào sẽ rẻ hơn?",
+  "loi_giai": ""
+ }
+]

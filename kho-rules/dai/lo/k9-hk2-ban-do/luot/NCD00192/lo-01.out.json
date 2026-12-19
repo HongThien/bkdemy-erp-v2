@@ -1,0 +1,428 @@
+[
+ {
+  "ma_cau": "T1090000003994",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "ks16639.2",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (dãy số, tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000003990",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số hữu tỉ)"
+ },
+ {
+  "ma_cau": "T1090000003704",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp hình học)"
+ },
+ {
+  "ma_cau": "T1090000002682",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số hữu tỉ, nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003823",
+  "dang_bai_id": "NDB01396",
+  "chac": "vua",
+  "ly_do": "biến ở mẫu, a≥b≥c; quy đồng ra đa thức",
+  "dang_bai_id_2": "NDB01395",
+  "ly_do_2": "xét hiệu sau quy đồng"
+ },
+ {
+  "ma_cau": "T1090000003653",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức, điều kiện tổng"
+ },
+ {
+  "ma_cau": "T1090000003824",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm hữu tỉ, số học)"
+ },
+ {
+  "ma_cau": "T1090000003702",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003721",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức, điều kiện tổng"
+ },
+ {
+  "ma_cau": "T1090000003981",
+  "dang_bai_id": "NDB01397",
+  "chac": "cao",
+  "ly_do": "có căn ⇒ chứng minh dạng căn"
+ },
+ {
+  "ma_cau": "T1090000003699",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000003954",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (đa thức bậc 3, nghiệm vô tỉ)"
+ },
+ {
+  "ma_cau": "T1090000003715",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp, dãy số)"
+ },
+ {
+  "ma_cau": "T1090000002678",
+  "dang_bai_id": "NDB01396",
+  "chac": "vua",
+  "ly_do": "biến ở mẫu, điều kiện bậc hai kèm theo"
+ },
+ {
+  "ma_cau": "T1090000003712",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (phương trình nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003942",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003707",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên, số mũ)"
+ },
+ {
+  "ma_cau": "T1090000003644",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến có điều kiện hoán vị"
+ },
+ {
+  "ma_cau": "T1090000003687",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính tổng dãy)"
+ },
+ {
+  "ma_cau": "T1090000004151",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tồn tại tập hợp)"
+ },
+ {
+  "ma_cau": "T1090000003998",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, chia hết)"
+ },
+ {
+  "ma_cau": "T1090000003649",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003718",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, chia hết)"
+ },
+ {
+  "ma_cau": "T1090000003996",
+  "dang_bai_id": "NDB01397",
+  "chac": "cao",
+  "ly_do": "chứng minh có căn, ba biến"
+ },
+ {
+  "ma_cau": "T1090000003997",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (đa thức, số học)"
+ },
+ {
+  "ma_cau": "T1090000004002",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số nguyên tố)"
+ },
+ {
+  "ma_cau": "T1090000003761",
+  "dang_bai_id": "NDB01395",
+  "chac": "vua",
+  "ly_do": "đa thức, điều kiện ba biến; đề khó"
+ },
+ {
+  "ma_cau": "T1090000003769",
+  "dang_bai_id": "NDB01395",
+  "chac": "vua",
+  "ly_do": "đa thức, đánh giá từ điều kiện bậc hai"
+ },
+ {
+  "ma_cau": "T1090000003713",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T109000000150",
+  "dang_bai_id": "NDB01395",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; vế chứa cả a và b",
+  "dang_bai_id_2": "NDB01629",
+  "ly_do_2": "cho a≥2b, so sánh hai biểu thức"
+ },
+ {
+  "ma_cau": "T1090000003916",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000004003",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, tập hợp)"
+ },
+ {
+  "ma_cau": "T1090000004150",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức, điều kiện tổng"
+ },
+ {
+  "ma_cau": "T1090000003984",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số hữu tỉ)"
+ },
+ {
+  "ma_cau": "T1090000003714",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị bốn biến luỹ thừa, điều kiện tổng"
+ },
+ {
+  "ma_cau": "T1090000003691",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị một biến chứa căn / trị tuyệt đối"
+ },
+ {
+  "ma_cau": "T109000000204",
+  "dang_bai_id": "NDB01629",
+  "chac": "cao",
+  "ly_do": "cho a>b, so sánh hai biểu thức"
+ },
+ {
+  "ma_cau": "T1090000003720",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, chia hết)"
+ },
+ {
+  "ma_cau": "T1090000004239",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: giải phương trình căn bằng đánh giá bất đẳng thức"
+ },
+ {
+  "ma_cau": "T1090000003985",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, chứng minh)"
+ },
+ {
+  "ma_cau": "T1090000003822",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số nguyên tố)"
+ },
+ {
+  "ma_cau": "T1090000004004",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000003929",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số nguyên, chia hết)"
+ },
+ {
+  "ma_cau": "T1090000003917",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số thực, tổng nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003817",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị đa thức theo nghiệm)"
+ },
+ {
+  "ma_cau": "T1090000003988",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số chính phương)"
+ },
+ {
+  "ma_cau": "T1090000002532",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến chứa căn"
+ },
+ {
+  "ma_cau": "T1090000003978",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003694",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị biểu thức đối xứng hai biến điều kiện bậc hai (mục D)"
+ },
+ {
+  "ma_cau": "T1090000003703",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị nhiều biến dạng tổng bình phương phân thức"
+ },
+ {
+  "ma_cau": "T1090000003992",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (ƯCLN, số học)"
+ },
+ {
+  "ma_cau": "T1090000003708",
+  "dang_bai_id": "NDB01396",
+  "chac": "vua",
+  "ly_do": "phân thức ba biến, đề rất khó"
+ },
+ {
+  "ma_cau": "T1090000003698",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức chứa căn bậc ba"
+ },
+ {
+  "ma_cau": "T1090000003641",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tính giá trị theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003825",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (trò chơi, tổ hợp)"
+ },
+ {
+  "ma_cau": "T1090000003719",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T109000000193",
+  "dang_bai_id": "NDB01384",
+  "chac": "cao",
+  "ly_do": "x/(2-x)+8/x, Cô-si hai số"
+ },
+ {
+  "ma_cau": "T1090000003819",
+  "dang_bai_id": "NDB01396",
+  "chac": "vua",
+  "ly_do": "biến ở mẫu, điều kiện có căn",
+  "dang_bai_id_2": "NDB01397",
+  "ly_do_2": "điều kiện chứa √abc"
+ },
+ {
+  "ma_cau": "T109000000565",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00165 (lời văn thực tế, mảnh vườn)"
+ },
+ {
+  "ma_cau": "T1090000003987",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp, biến đổi)"
+ },
+ {
+  "ma_cau": "T1090000003722",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (chia tập hợp)"
+ },
+ {
+  "ma_cau": "T1090000003980",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số nguyên, căn)"
+ },
+ {
+  "ma_cau": "T1090000003999",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp lưới)"
+ },
+ {
+  "ma_cau": "T1090000003697",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (nghiệm nguyên)"
+ },
+ {
+  "ma_cau": "T1090000003986",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (số học, ước số)"
+ },
+ {
+  "ma_cau": "T1090000003991",
+  "dang_bai_id": "NDB01396",
+  "chac": "vua",
+  "ly_do": "biến ở mẫu, chứng minh a+b+…>1"
+ },
+ {
+  "ma_cau": "T1090000003993",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp, bảng ô)"
+ },
+ {
+  "ma_cau": "T1090000003717",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (chứng minh đẳng thức theo điều kiện)"
+ },
+ {
+  "ma_cau": "T1090000003709",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tập hợp số thực, tổ hợp)"
+ }
+]

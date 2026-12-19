@@ -1,0 +1,438 @@
+[
+ {
+  "ma_cau": "T1090000004246",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hình trụ, hình nón tối ưu"
+ },
+ {
+  "ma_cau": "ks19613.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá % bớt gian hàng, doanh thu lớn nhất"
+ },
+ {
+  "ma_cau": "ks19795.3",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại xe, nghiệm nguyên, tổng chỗ đúng 1100"
+ },
+ {
+  "ma_cau": "T1090000003474",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hình lăng trụ, hành lang tối ưu thể tích"
+ },
+ {
+  "ma_cau": "T1090000003797",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hộp đáy vuông, V cố định, vật liệu ít nhất"
+ },
+ {
+  "ma_cau": "T1090000003530",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "rào 3 mặt tổng 60 m, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003570",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "tổng tiền rào cố định, đơn giá khác nhau, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003742",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất"
+ },
+ {
+  "ma_cau": "T1090000003535",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp nửa đường tròn"
+ },
+ {
+  "ma_cau": "ks18939.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "LỢI NHUẬN: giảm giá tăng lượng, giá vốn, có giới hạn lượng 140"
+ },
+ {
+  "ma_cau": "T1090000003524",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp nửa đường tròn"
+ },
+ {
+  "ma_cau": "T1090000003831",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000004089",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "LỢI NHUẬN: TĂNG GIÁ bớt lượng bán, có giá vốn, giá bội 10 nghìn"
+ },
+ {
+  "ma_cau": "ks16965.3",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hộp đáy vuông, V cố định, giá đáy khác giá bên"
+ },
+ {
+  "ma_cau": "ks19960.3",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại xe, nghiệm nguyên, ràng buộc ≥ 8 xe"
+ },
+ {
+  "ma_cau": "T1090000003582",
+  "dang_bai_id": "NDB01207",
+  "chac": "vua",
+  "ly_do": "thêm HS, giá mỗi HS giảm, doanh thu; số nguyên",
+  "dang_bai_id_2": "NDB01203",
+  "ly_do_2": "ẩn cũng có thể coi là số lần giảm giá"
+ },
+ {
+  "ma_cau": "T1090000003783",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể không nắp, V cố định, dài gấp đôi rộng"
+ },
+ {
+  "ma_cau": "ks16355.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Biết tổng độ dài hai dây buộc, tìm tổng diện tích quạt tròn lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000002493",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "LỢI NHUẬN: giảm giá tăng lượng, có giá nhập"
+ },
+ {
+  "ma_cau": "T1090000004218",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp đường tròn, biết diện tích, tìm phần mở rộng nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002565",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "thùng không nắp, tỉ số cạnh đáy, V cố định"
+ },
+ {
+  "ma_cau": "T1090000004279",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật có đường chéo cố định, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "ks18756.3",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại, hai ràng buộc biên, nghiệm hệ nguyên dùng được"
+ },
+ {
+  "ma_cau": "ks18766.3",
+  "dang_bai_id": "NDB01205",
+  "chac": "cao",
+  "ly_do": "số dây chuyền: phí thiết lập tăng, phí ngày giảm"
+ },
+ {
+  "ma_cau": "ks19866.3",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hồ không nắp, V cố định, dài gấp bốn rộng"
+ },
+ {
+  "ma_cau": "T1090000003630",
+  "dang_bai_id": "NDB01210",
+  "chac": "vua",
+  "ly_do": "V cố định, nhưng có thêm vách ngăn giữa bể"
+ },
+ {
+  "ma_cau": "ks15805.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chi phí đặt hàng và lưu kho tối ưu (ax + b/x)"
+ },
+ {
+  "ma_cau": "T1090000002599",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "thùng không nắp, tỉ số cạnh đáy, V cố định"
+ },
+ {
+  "ma_cau": "ks19421.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Robot hai khu vực, tổng vận tốc giới hạn, năng lượng nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002554",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể đáy vuông, V cố định, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000003790",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)"
+ },
+ {
+  "ma_cau": "ks18732.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất"
+ },
+ {
+  "ma_cau": "T109090401003",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hệ hai ràng buộc biên cho nghiệm nguyên",
+  "dang_bai_id_2": "NDB00514",
+  "ly_do_2": "có giới hạn số xe, biến tự nhiên"
+ },
+ {
+  "ma_cau": "T1090000003857",
+  "dang_bai_id": "NDB01203",
+  "chac": "cao",
+  "ly_do": "số lần giảm giá, doanh thu lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003899",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp đường tròn, biết diện tích, tìm phần mở rộng nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000004012",
+  "dang_bai_id": "NDB01211",
+  "chac": "vua",
+  "ly_do": "cắt bốn góc tấm chữ nhật, thêm ràng buộc chi phí"
+ },
+ {
+  "ma_cau": "T109090401021",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại hộp, nghiệm nguyên, bất đẳng thức chẵn lẻ"
+ },
+ {
+  "ma_cau": "T109090401004",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại xe, lời giải có ghi sửa lỗi, biến nguyên"
+ },
+ {
+  "ma_cau": "T1090000002605",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Cửa sổ vòm, ghép hình tròn"
+ },
+ {
+  "ma_cau": "T1090000003729",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "giảm giá tăng HS, doanh thu, có miền 35–40 em"
+ },
+ {
+  "ma_cau": "T1090000002643",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp nửa đường tròn"
+ },
+ {
+  "ma_cau": "ks15757.2",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể không nắp, V cố định, giá đáy khác giá bên"
+ },
+ {
+  "ma_cau": "T1090000002488",
+  "dang_bai_id": "NDB01212",
+  "chac": "cao",
+  "ly_do": "hộp góc tường, vách qua đỉnh, diện tích thừa nhỏ nhất"
+ },
+ {
+  "ma_cau": "T109090303004",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, cao bằng rộng"
+ },
+ {
+  "ma_cau": "T1090000003508",
+  "dang_bai_id": "NDB01630",
+  "chac": "cao",
+  "ly_do": "hình vuông MNPQ nội tiếp hình vuông, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T109000000882",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá x% giảm số phòng, doanh thu"
+ },
+ {
+  "ma_cau": "T1090000002637",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể không nắp, V cố định, dài gấp bốn rộng"
+ },
+ {
+  "ma_cau": "T1090000003625",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất"
+ },
+ {
+  "ma_cau": "ks19789.3",
+  "dang_bai_id": "NDB01205",
+  "chac": "cao",
+  "ly_do": "số máy in: phí thiết lập và phí giám sát theo giờ"
+ },
+ {
+  "ma_cau": "ks16511.3",
+  "dang_bai_id": "NDB01209",
+  "chac": "cao",
+  "ly_do": "diện tích cố định, rào ba cạnh nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000003843",
+  "dang_bai_id": "NDB01211",
+  "chac": "vua",
+  "ly_do": "cắt tam giác vuông cân bốn góc gập hộp (C#9 chưa chốt)"
+ },
+ {
+  "ma_cau": "T1090000002473",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể không nắp, V cố định, dài gấp đôi rộng"
+ },
+ {
+  "ma_cau": "T1090000002560",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể đáy vuông, V cố định, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002649",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000001081",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể không nắp, V cố định, dài gấp bốn rộng"
+ },
+ {
+  "ma_cau": "T109000000893",
+  "dang_bai_id": "NDB01209",
+  "chac": "cao",
+  "ly_do": "diện tích chữ có lề, tìm trang nhỏ nhất"
+ },
+ {
+  "ma_cau": "T109090303002",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, cao bằng rộng"
+ },
+ {
+  "ma_cau": "T1090000004117",
+  "dang_bai_id": "NDB01205",
+  "chac": "cao",
+  "ly_do": "số máy in: phí khởi động và phí đội kĩ thuật theo giờ"
+ },
+ {
+  "ma_cau": "T1090000002584",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "rào ba cạnh có vách ngăn, tổng tiền cố định"
+ },
+ {
+  "ma_cau": "T1090000002676",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "ca đảo: diện tích đất cố định, hồ lớn nhất (C#6)"
+ },
+ {
+  "ma_cau": "ks19143.3",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "ca đảo: diện tích cố định, lối đi, phần trồng lớn nhất"
+ },
+ {
+  "ma_cau": "ks19554.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "LỢI NHUẬN: giảm giá tăng lượng, chi phí cố định và biến đổi"
+ },
+ {
+  "ma_cau": "ks19103.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)"
+ },
+ {
+  "ma_cau": "ks19343.3",
+  "dang_bai_id": "NDB01204",
+  "chac": "cao",
+  "ly_do": "thêm xe, lợi nhuận mỗi xe giảm, biến nguyên"
+ },
+ {
+  "ma_cau": "T1090000003669",
+  "dang_bai_id": "NDB01205",
+  "chac": "vua",
+  "ly_do": "số công nhân: thưởng tăng, thuê kho theo ngày giảm"
+ },
+ {
+  "ma_cau": "T1090000003913",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá mỗi lần bớt 5 xe, doanh thu"
+ },
+ {
+  "ma_cau": "T1090000003690",
+  "dang_bai_id": "NDB01203",
+  "chac": "cao",
+  "ly_do": "giảm giá vé thêm khán giả, doanh thu lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000004137",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất"
+ },
+ {
+  "ma_cau": "T1090000004066",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại xe, nghiệm nguyên, vừa đủ chỗ"
+ },
+ {
+  "ma_cau": "T1090000003692",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp parabol (cổng vòm)"
+ },
+ {
+  "ma_cau": "ks16515.2",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)"
+ },
+ {
+  "ma_cau": "ks15795.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Cửa sổ vòm, ghép hình tròn"
+ }
+]

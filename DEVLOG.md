@@ -85473,3 +85473,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - **Tự mở MỘT lần theo tài khoản** khi em về màn chính: đã qua hành trình đầu + ô Trò chơi đang mở. Ghi `hs_tutorial` mã `cap_nhat_game_thu_1219` (kéo tới cuối = `xem`, đóng sớm = `bo_qua`), không cần migration. Bài mới ⇒ mã MỚI; hết dùng ⇒ `TU_MO = null`. Xem lại: thẻ trong Trò chơi ("Xem trước") và thẻ "Có gì mới" ở Thư viện BK.
   - **Không nêu trong bài:** ngày mở, giá, tỉ lệ gặp / bắt, tên game, số phận nông trại cũ — đều chưa chốt.
   - **Kiểm:** 4 khổ màn (1180×820 · 1440×900 · 820×1180 · 390×844), 3 style, không tràn ngang, đủ ảnh; học sinh giả (chặn mọi lượt gọi máy chủ): em cũ ⇒ tự mở, đóng ⇒ ghi, tải lại ⇒ không mở nữa; em đã xem / ô Trò chơi khoá / em mới tinh ⇒ không mở. Dựng thử app HS xong. `check:style-hs` và `check:kien-truc` chỉ còn nợ cũ (không tăng). Trang soi: `hs.html?xem=cap_nhat`.
+
+## 19/12 — Đại 9 HK2: gom câu Hà Nội, dò bản đồ, trang duyệt 36 chỗ sửa (bước 1–4 của `spec-so-tay-kien-thuc.md` §2b)
+
+- **Làm:** gom 1.435 câu Đại của đề Hà Nội từ 2024–2025 (1.081 câu ở kho, 354 câu trích khảo sát tháng), lọc trùng còn 1.353; 828 câu thuộc học kì 2, 525 câu học kì 1 hoặc ngoài Đại để riêng. Trang duyệt: `reports/ban-do-dai-9-hk2.html`. DB chỉ đọc, chưa ghi gì.
+- **Đề xuất chính:** thêm 11 dạng (74 câu chưa có dạng khớp, phần lớn là bài tối ưu hình học) · gộp 4 cặp dạng, tách 5 dạng · 17 trong 21 dạng Bất đẳng thức không đưa vào sách đại trà · hình trụ, nón, cầu đưa vào cuối sách Đại 9 · 18 nhóm chưa có lý thuyết chung.
+- **Đo:** mẫu 45 câu người gán: máy mức cao 32, trùng 26; 6 câu lệch đều là `NDB00512` "Cụm 1" trùng nội dung với `NDB01210`. Claude đọc lại 100 câu bốc ngẫu nhiên, không thấy câu xếp sai rõ. Phương trình bậc hai, tần số, xác suất không có câu người gán để so.
+- **Còn thiếu:** 24 đề cương học kì 2 Hà Nội (toanmath cấm máy tải, danh sách có trong trang). Chờ Thùy duyệt rồi mới làm bước 5.
+- **Dựng lại:** `kho-rules/dai/lo/k9-hk2-ban-do/`: `gom-cay.mjs` → `viet-sua.mjs` → `trang.mjs`.

@@ -1,0 +1,16 @@
+{
+ "mo": [
+  "Đã gom **1.435 câu** Đại từ đề Hà Nội các năm học 2024–2025 trở đi, lọc trùng còn **1.353 câu**. **828 câu** thuộc học kì 2; 74 câu trong số đó chưa có dạng nào khớp.",
+  "Đề hỏi nhiều nhất: xác suất một hành động (102 câu), đọc bảng và biểu đồ ghép nhóm (100 câu), năng suất (47 câu), biểu thức của hai nghiệm (46 câu), chuyển động (40 câu)."
+ ],
+ "nguon": [
+  "Kho đề thi trên ERP đã có đủ đề giữa kì 2, cuối kì 2 và đề vào 10 của Hà Nội mà toanmath đăng. Chỉ thiếu 24 đề cương: trang đó không cho máy tải, cần người bấm tải.",
+  "Mỗi đề khảo sát tháng chỉ có vài câu được trích trên trang, nên cột Khảo sát nghiêng về bài thực tế."
+ ],
+ "dung": [
+  "**So với 45 câu đã có người gán:** máy chắc chắn 32 câu, trùng với người 26 câu. 6 câu lệch đều là hầm biogas: người gán “Cụm 1”, máy gán “Hình hộp biết thể tích”. Hai dạng này trùng nhau (xem mục gộp ở trên).",
+  "**Claude đọc lại:** 100 câu bốc ngẫu nhiên ở ba phần Phương trình bậc hai, Lập phương trình, Tần số, không thấy câu nào xếp sai rõ. Đọc hết phần Bài thực tế tối ưu và các câu máy để trống, chuyển chỗ 7 câu.",
+  "**Chưa chắc:** ba phần Phương trình bậc hai, Tần số, Xác suất không có câu nào do người gán để so. 142 câu xác suất do Claude xếp, chưa có người kiểm.",
+  "Còn 20 câu chưa có dạng không đưa vào danh sách sửa vì mỗi câu một kiểu hoặc chỉ có ở đề chuyên, ví dụ tìm $m$ để nghiệm là số nguyên (2 câu), cực trị ba biến (6 câu)."
+ ]
+}

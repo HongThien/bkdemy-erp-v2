@@ -1,0 +1,477 @@
+[
+ {
+  "ma_cau": "T1090000004246",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng xăng dầu định làm một bể dự trữ xăng hình trụ có thể tích là $25\\ m^3$ bằng thép. Để diện tích thép cần dùng tốn ít nhất thì cửa hàng nên làm bồn có chiều cao là bao nhiêu mét (làm tròn kết quả đến chữ số thập phân thứ $2$)?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19613.3",
+  "loai": "trich",
+  "de": "Trung tâm thương mại của thành phố có 100 gian hàng. Nếu mỗi gian hàng của trung tâm thương mại cho thuê với giá 100 triệu đồng một năm thì tất cả các gian hàng đều được thuê hết. Biết rằng, cứ mỗi lần tăng giá 5% tiền thuê mỗi gian hàng một năm thì trung tâm thương mại có thêm 2 gian hàng trống. Hỏi người quản lý phải giải quyết giá thuê mỗi gian hàng là bao nhiêu một năm để doanh thu của trung tâm thương mại từ tiền cho thuê gian hàng là lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19795.3",
+  "loai": "trich",
+  "de": "Một công ty may mặc dự định tổ chức cho toàn thể cán bộ nhân viên đi nghỉ mát tại Sầm Sơn. Tổng số người tham gia là 1100 người. Công ty đã liên hệ với đơn vị vận tải để thuê 2 loại xe: Loại xe 25 chỗ ngồi có giá thuê là 2,5 triệu đồng/xe. Loại xe 45 chỗ ngồi, giá thuê là 4,2 triệu đồng/xe (cả hai loại xe đều không kể tài xế). Hỏi công ty cần thuê mỗi loại bao nhiêu xe để vừa đủ chỗ ngồi cho 1100 người (không dư ghế nào) và tổng chi phí thuê xe là thấp nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003474",
+  "loai": "tu_luan",
+  "de": "Một hành lang có dạng hình lăng trụ đứng (hình vẽ). Hai mặt bên $ABB'A'$ và $ACC'A'$ là hai tấm kính hình chữ nhật dài $16$ m, rộng $4$ m. Gọi $x$ (m) là độ dài của cạnh $BC$. Tìm $x$ để thể tích không gian hành lang lớn nhất và tính giá trị lớn nhất đó.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003797",
+  "loai": "tu_luan",
+  "de": "Một khay bằng nhôm có dạng hình hộp chữ nhật (hộp không có nắp) với đáy là hình vuông và có thể tích là $V=32\\ cm^3$. Tìm độ dài cạnh đáy và chiều cao của khay nhôm sao cho hết ít vật liệu nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003530",
+  "loai": "tu_luan",
+  "de": "Người ta cần lập hàng rào quanh khu vực bảo vệ có dạng hình chữ nhật cho một toà nhà như hình vẽ dưới đây. Hỏi nếu có $60$ m hàng rào bao quanh $3$ mặt như trên thì diện tích tối đa của khu vực bảo vệ là bao nhiêu mét vuông?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003570",
+  "loai": "tu_luan",
+  "de": "Một người nông dân chỉ có $15000000$ đồng và muốn dùng số tiền đó làm hàng rào hình chữ $E$ để rào khu đất bên bờ sông (như hình vẽ bên). Đối với hàng rào song song với bờ sông thì chi phí nguyên vật liệu là $60000$ đồng mỗi mét dài, còn đối với ba hàng rào vuông góc với bờ sông thì chi phí nguyên vật liệu là $50000$ đồng mỗi mét dài. Tìm diện tích lớn nhất của khu đất có thể rào được.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003742",
+  "loai": "tu_luan",
+  "de": "Có hai chiếc cọc cao $5$ m và $15$ m đặt vuông góc với mặt đất tại hai vị trí $A$ và $B$. Biết khoảng cách giữa hai cọc là $12$ m. Người ta đặt một cái chốt ở vị trí $M$ trên mặt đất nằm giữa hai chân cọc để giăng dây nối đến hai đỉnh $C$ và $D$ của hai cọc (như hình vẽ). Hỏi người ta phải đặt chốt ở vị trí cách $A$ một khoảng bằng bao nhiêu để tổng độ dài của hai sợi dây đó là ngắn nhất?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003535",
+  "loai": "tu_luan",
+  "de": "Từ một miếng gỗ hình bán nguyệt có đường kính $5$ dm, người ta muốn cắt lấy một miếng gỗ hình chữ nhật $ABCD$ (như hình bên) sao cho có diện tích lớn nhất. Diện tích lớn nhất có thể của miếng gỗ hình chữ nhật là bao nhiêu?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks18939.3",
+  "loai": "trich",
+  "de": "Một cửa hàng bán giày thể thao đang bán mỗi đôi giày với giá 1 500 000 đồng, bán được 100 đôi giày mỗi tháng. Chủ cửa hàng bằng kinh nghiệm và khảo sát thị trường nhận thấy cứ mỗi lần giảm giá 10 000 đồng trên mỗi đôi, thì số lượng bán ra tăng thêm 5 đôi mỗi tháng. Tuy nhiên, do hạn chế nguồn hàng, số lượng bán ra tối đa mỗi tháng không vượt quá 140 đôi. Biết rằng chi phí nhập mỗi đôi giày là 1 100 000 đồng và các chi phí khác không đổi. Hỏi cửa hàng nên bán mỗi đôi giày với giá bao nhiêu tiền để đạt lợi nhuận lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003524",
+  "loai": "tu_luan",
+  "de": "Từ một miếng tôn hình bán nguyệt có bán kính $R=6$ m, một người thợ muốn cắt một hình chữ nhật $ABCD$ có diện tích lớn nhất (như hình vẽ). Hỏi chiều dài cạnh $AB$ bằng bao nhiêu để diện tích hình chữ nhật là lớn nhất?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003831",
+  "loai": "tu_luan",
+  "de": "Từ một tấm tôn hình vuông $AA'E'E$ có cạnh bằng $60$ cm, bác thợ gò hàn gấp tấm tôn theo các đường thẳng song song $BB'$, $CC'$ và $DD'$ cho đến khi $AA'$ và $EE'$ trùng nhau rồi hàn chúng lại như hình vẽ bên để được một khuôn định hình có dạng hình hộp chữ nhật không có hai mặt đáy. Đặt $AB=x$. Tìm các giá trị của $x$ để thể tích phần không gian bên trong khuôn này đạt giá trị lớn nhất, biết rằng kích thước mối hàn và độ dày tấm tôn không đáng kể.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004089",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng kinh doanh giày nhập khẩu với giá vốn là $400000$ đồng/$1$ đôi. Qua khảo sát, cửa hàng nhận thấy: nếu bán với giá $600000$ đồng/$1$ đôi thì mỗi tháng bán được $120$ đôi. Tuy nhiên, cứ mỗi lần tăng giá bán thêm $10000$ đồng/$1$ đôi thì số lượng giày bán ra mỗi tháng sẽ giảm đi $5$ đôi. Hỏi cửa hàng nên bán mỗi đôi giày với giá bao nhiêu để thu được lợi nhuận hàng tháng là lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16965.3",
+  "loai": "trich",
+  "de": "Bác Nam muốn thiết kế một chiếc hộp bằng inox có dạng hình hộp chữ nhật, không có nắp với đáy là hình vuông và có thể tích bằng 18 m3. Biết trên thị trường, giá inox làm phần đáy hộp là 120 000 đồng/m² và giá inox làm các mặt xung quanh hộp là 90 000 đồng/m². Em hãy tính xem bác nên chọn kích thước đáy hộp bằng bao nhiêu (tính theo đơn vị: mét) để tổng chi phí làm hộp là thấp nhất? (coi như phần mép hàn không đáng kể).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19960.3",
+  "loai": "trich",
+  "de": "Một trường THCS dự định tổ chức cho 350 học sinh và giáo viên của khối 9 đi dâng hương tại Đền thờ Chu Văn An bằng hai loại xe: xe 35 chỗ ngồi và 45 chỗ ngồi (không kể lái xe). Mỗi xe không ngồi quá số người quy định và có 8 lớp nên trường cần thuê ít nhất 8 xe. Biết giá thuê một xe 35 chỗ là 1,8 triệu đồng, giá thuê một xe 45 chỗ là 2,3 triệu đồng. Hỏi nhà trường cần thuê mỗi loại bao nhiêu xe để chi phí thuê xe là ít nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003582",
+  "loai": "tu_luan",
+  "de": "Một trung tâm giáo dục công nghệ dự định tổ chức một khóa học \"Lập trình và Lắp ráp Robot\" dành cho học sinh khối THCS. Khóa học chỉ được tổ chức nếu có ít nhất $20$ học sinh đăng ký tham gia. Để đảm bảo chất lượng thiết bị và hướng dẫn, trung tâm chỉ nhận tối đa $40$ học sinh cho một khóa học. Trung tâm đưa ra mức học phí như sau: nếu có đúng $20$ học sinh đăng ký, mức phí tham gia là $700$ nghìn đồng một học sinh. Để khuyến khích các bạn rủ thêm bạn bè cùng lớp tham gia, trung tâm ra chính sách: cứ có thêm $1$ học sinh đăng ký (vượt mốc $20$ bạn), mức phí của tất cả các học sinh tham gia sẽ được giảm $10$ nghìn đồng mỗi bạn. Tính doanh thu cao nhất đó mà trung tâm có thể đạt được khi tổ chức khóa học đó.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003783",
+  "loai": "tu_luan",
+  "de": "Người ta xây một bể bơi có dạng hình hộp chữ nhật không nắp, có thể tích $\\dfrac{500}{3}$ $m^3$. Đáy bể có dạng hình chữ nhật với chiều dài gấp đôi chiều rộng. Giá thuê nhân công để xây bể được tính theo mét vuông (gồm đáy bể và các mặt xung quanh bể). Để chi phí nhân công thấp nhất thì cần xây bể có chiều rộng là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16355.3",
+  "loai": "trich",
+  "de": "Một mảnh vườn hình chữ nhật ABCD có chiều rộng AB = 23 mét và chiều dài AD = 34 mét. Cô Ngọc Hà buộc hai con dê ở hai góc vườn A và B . Biết rằng số mét dài của mỗi sợi dây buộc là số nguyên và tổng chiều dài hai sợi dây buộc đúng bằng chiều dài cạnh AB. Hỏi chiều dài mỗi sợi dây buộc dê bằng bao nhiêu mét thì diện tích cỏ mà cả hai con dê có thể ăn được là lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002493",
+  "loai": "tra_loi_ngan",
+  "de": "Cửa hàng nhà bác Nghĩa chuyên kinh doanh máy tính loại ASUS tại Hà Nội. Giá nhập vào một chiếc là 18 triệu đồng và bán ra với giá 22 triệu đồng. Với giá bán như trên thì một năm số lượng máy tính bán được dự kiến là 500 chiếc. Để tăng thêm lượng tiêu thụ dòng máy tính này, bác Nghĩa dự định giảm giá bán và ước lượng cứ giảm 200 nghìn đồng một chiếc thì số lượng máy tính bán ra trong một năm sẽ tăng 50 chiếc. Vậy bác Nghĩa phải bán với giá bao nhiêu để sau khi giảm giá lợi nhuận thu được sẽ cao nhất?",
+  "dap_an": "21",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi giá bán mới làm ẩn rồi biểu diễn số máy bán ra và lãi mỗi máy theo ẩn đó; lợi nhuận là một tam thức bậc hai nên tìm giá trị lớn nhất bằng hoàn thành bình phương.\n\n**Bước 1.** Gọi giá bán mới là ẩn, nêu điều kiện, rồi tính số lần giảm giá $200$ nghìn đồng theo ẩn.\n\n**Bước 2.** Tính số máy bán thêm và số máy bán ra trong một năm theo ẩn.\n\n**Bước 3.** Lập biểu thức lợi nhuận bằng tích của lãi mỗi máy và số máy bán ra, rồi khai triển.\n\n**Bước 4.** Đặt hệ số $-250$ làm nhân tử chung, hoàn thành bình phương để chặn lợi nhuận bởi một hằng số.\n\n**Bước 5.** Tìm giá trị của ẩn làm dấu \"$=$\" xảy ra, đối chiếu điều kiện và kết luận.\n\n**Chú ý:** $200$ nghìn đồng bằng $0{,}2$ triệu đồng, phải đổi cùng đơn vị với giá bán trước khi lập biểu thức.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là giá bán mới của một chiếc máy tính (triệu đồng), $18<x\\le22$.\n\nSố tiền giảm cho mỗi chiếc là $22-x$ (triệu đồng).\n\nSố lần giảm giá $0{,}2$ triệu đồng là $\\dfrac{22-x}{0{,}2}$.\n\nSố máy bán thêm là $50\\cdot\\dfrac{22-x}{0{,}2}=250(22-x)$ (chiếc).\n\nSố máy bán ra trong một năm là $500+250(22-x)=6000-250x$ (chiếc).\n\nLãi mỗi chiếc máy là $x-18$ (triệu đồng).\n\nLợi nhuận thu được trong một năm là:\n\n$L=(6000-250x)(x-18)$\n\n$L=-250x^2+10500x-108000$\n\n$L=-250(x^2-42x+432)$\n\n$L=-250[(x-21)^2-9]$\n\n$L=-250(x-21)^2+2250$\n\nVì $(x-21)^2\\ge0$ nên $-250(x-21)^2\\le0$, suy ra $L\\le2250$.\n\nDấu \"$=$\" xảy ra khi $x-21=0$, tức là $x=21$ (thoả mãn điều kiện).\n\nVậy bác Nghĩa phải bán với giá $21$ triệu "
+ },
+ {
+  "ma_cau": "T1090000004218",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có diện tích $961$ $m^2$, người ta muốn mở rộng $4$ phần đất sao tro tạo thành hình tròn ngoại tiếp mảnh vườn. Biết tâm hình tròn trùng với tâm hình chữ nhật (xem hình minh họa). Tính diện tích nhỏ nhất của $4$ phần đất được mở rộng.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002565",
+  "loai": "tu_luan",
+  "de": "Một phân xưởng sản xuất những chiếc thùng bằng kẽm có dạng hình hộp chữ nhật không có nắp với các kích thước là $x$; $y$; $z$ ($\\text{dm}$). Biết tỉ số hai cạnh đáy là $x:y=1:3$. Thể tích thùng là $18\\ \\text{dm}^3$. Để tốn ít vật liệu làm thùng nhất thì các kích thước của thùng là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu diễn diện tích kẽm theo một ẩn rồi xét hiệu với giá trị nhỏ nhất dự đoán, đưa về một tích có nhân tử là bình phương.\n\n**Bước 1.** Dùng tỉ số $x:y=1:3$ để biểu diễn $y$ theo $x$, rồi dùng thể tích để biểu diễn $z$ theo $x$.\n\n**Bước 2.** Viết diện tích kẽm cần dùng (một mặt đáy và bốn mặt bên) theo biến $x$ và rút gọn.\n\n**Bước 3.** Thử vài giá trị của $x$ để dự đoán giá trị nhỏ nhất của diện tích, rồi xét hiệu diện tích trừ giá trị dự đoán đó.\n\n**Bước 4.** Quy đồng, phân tích tử thành nhân tử có chứa bình phương, nhận xét dấu của hiệu để kết luận rồi tìm $x$ lúc dấu \"=\" xảy ra, từ đó tính $y$, $z$.\n\n**Chú ý:** thùng không có nắp nên chỉ tính một mặt đáy; các kích thước $x$, $y$, $z$ đều dương.\n\n**Phần 2. Trình bày**\n\nVì $x:y=1:3$ nên $y=3x$ ($x>0$).\n\nThể tích thùng là $18\\ \\text{dm}^3$ nên $xyz=18$.\n\nThay $y=3x$ ta được $3x^2z=18$, suy ra $z=\\dfrac{6}{x^2}$.\n\nThùng không có nắp nên diện tích kẽm cần dùng là $S=xy+2xz+2yz$ ($\\text{dm}^2$).\n\n$S=3x^2+2x\\cdot\\dfrac{6}{x^2}+2\\cdot3x\\cdot\\dfrac{6}{x^2}$\n\n$=3x^2+\\dfrac{12}{x}+\\dfrac{36}{x}$\n\n$=3x^2+\\dfrac{48}{x}$\n\nXét hiệu $S-36=3x^2+\\dfrac{48}{x}-36$\n\n$=\\dfrac{3x^3-36x+48}{x}$\n\n$=\\dfrac{3(x^3-12x+16)}{x}$\n\nTa có $(x-2)^2(x+4)=(x^2-4x+4)(x+4)=x^3-12x+16$.\n\nDo đó $S-36=\\dfrac{3(x-2)^2(x+4)}{x}$.\n\nVì $x>0$ nên $x+4>0$; mà $(x-2)^2\\ge0$ nên $\\dfrac{3(x-2)^2(x+4)}{x}\\ge0$.\n\nSuy ra $S\\ge36$.\n\nDấu \"=\" xảy ra khi $(x-2)^2=0$, tức là $x=2$.\n\nKhi đó $y=3\\cdot2=6$ và $z=\\dfrac{6}{2^2}=1{,}5$.\n\nVậy diện "
+ },
+ {
+  "ma_cau": "T1090000004279",
+  "loai": "tu_luan",
+  "de": "Bác Hoa muốn làm một số chiếc khăn sữa hình chữ nhật có độ dài đường chéo là $40\\ cm$ để quàng vào cổ cho con gái nhỏ. Bác nên chọn kích thước mỗi chiếc khăn sữa là bao nhiêu để diện tích chiếc khăn là lớn nhất? (kết quả làm tròn đến hàng đơn vị của $cm$).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks18756.3",
+  "loai": "trich",
+  "de": "Một xưởng sản xuất hai loại nông sản: loại I và loại II. Mỗi kg nông sản loại I cần 2kg nguyên liệu và 2 giờ chế biến, thu được lợi nhuận 400 000 đồng. Mỗi kg nông sản loại II cần 4kg nguyên liệu và 1 giờ chế biến, thu được lợi nhuận 300 000 đồng. Biết rằng xưởng có 200kg nguyên liệu và thời gian chế biến tối đa là 80 giờ, em hãy tính xem xưởng nên sản xuất bao nhiêu kg nông sản mỗi loại để thu được lợi nhuận cao nhất? Lợi nhuận cao nhất khi đó là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks18766.3",
+  "loai": "trich",
+  "de": "Một nhà máy thép nhận đơn đặt hàng của Chính phủ sản xuất 135000 tấn thép ray phục vụ dự án đường sắt cao tốc Bắc – Nam. Nhà máy dự tính đầu tư thiết lập một số dây chuyền cán thép ray giống nhau. Sau khi thiết lập và đưa vào vận hành, mỗi dây chuyền sản xuất được 300 tấn/ngày. Chi phí bao gồm: Chi phí thiết lập mỗi dây chuyền là 1 000 000 USD. Chi phí duy trì hoạt động của dây chuyền (đội vận hành, kiểm định chất lượng, năng lượng phụ trợ, …) là 20 000 USD/ngày, không phụ thuộc số dây chuyền sử dụng. Hỏi nhà máy cần thiết lập bao nhiêu dây chuyền để tổng chi phí đầu tư và sản xuất đơn hàng là nhỏ nhất? Cho biết chi phí đầu tư và sản xuất đó là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19866.3",
+  "loai": "trich",
+  "de": "Gia đình bác Thái muốn xây một hồ chứa nước dạng hình hộp chữ nhật không nắp có thể tích bằng 400m³ với đáy bể là hình chữ nhật có chiều dài gấp bốn lần chiều rộng. Giá thuê nhân công xây bể là 400 000 đồng/m² (bao gồm cả diện tích tường và đáy bể). Hỏi chi phí thuê nhân công thấp nhất mà gia đình bác Thái phải trả để xây hồ chứa nước là bao nhiêu triệu đồng?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003630",
+  "loai": "tu_luan",
+  "de": "Người ta muốn thiết kế một bể cá bằng kính không có nắp với thể tích $72\\ dm^3$ và chiều cao là $3\\ dm$, chiều dài $b$ ($dm$), chiều rộng $a$ ($dm$). Một vách ngăn (là mặt kính) ở giữa, chia bể cá thành hai ngăn như hình vẽ. Tính $a$, $b$ để bể cá tốn ít nguyên liệu nhất (tính cả tấm kính ở giữa), coi bề dày các tấm kính như nhau và không ảnh hưởng đến thể tích của bể.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks15805.3",
+  "loai": "trich",
+  "de": "Một cửa hàng phân phối bán ra 1000 sản phẩm mỗi năm. Mỗi lần đặt hàng có chi phí là 50 USD và chi phí lưu kho là 2 USD cho một sản phẩm mỗi năm. Hãy tìm số lượng hàng hóa cần đặt mỗi lần để tối thiểu hóa tổng chi phí đặt hàng và lưu kho.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002599",
+  "loai": "tu_luan",
+  "de": "Một xưởng sản xuất các thùng chứa hàng bằng tôn có dạng hình hộp chữ nhật không có nắp với các kích thước chiều rộng, chiều dài, chiều cao lần lượt là $a$, $b$, $h$ (dm). Biết tỉ số của chiều rộng và chiều dài là $1:3$ và thể tích của thùng bằng $\\dfrac{9}{4}\\ \\text{dm}^3$. Để tốn ít vật liệu nhất thì các kích thước của thùng là bao nhiêu dm?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tỉ số và thể tích để đưa diện tích tôn về một biến, rồi tìm giá trị nhỏ nhất bằng cách xét hiệu với giá trị dự đoán.\n\n**Bước 1.** Dùng tỉ số $1:3$ để biểu diễn chiều dài $b$ theo chiều rộng $a$.\n\n**Bước 2.** Dùng thể tích đã cho để biểu diễn chiều cao $h$ theo $a$.\n\n**Bước 3.** Viết diện tích tôn (đáy cộng bốn mặt bên) theo $a$ và rút gọn thành tổng hai số hạng.\n\n**Bước 4.** Thử một vài giá trị của $a$ để dự đoán điểm nhỏ nhất, rồi xét hiệu của diện tích với giá trị dự đoán, quy đồng và phân tích thành tích có một thừa số là bình phương.\n\n**Bước 5.** Từ dấu \"$=$\" của hiệu tìm $a$, rồi tính $b$ và $h$.\n\n**Chú ý:** thùng không nắp nên chỉ tính năm mặt; cách làm ở đây không dùng bất đẳng thức Cô-si mà dùng hiệu và bình phương.\n\n**Phần 2. Trình bày**\n\nVì tỉ số chiều rộng và chiều dài là $1:3$ nên $b=3a$ ($a>0$).\n\nThể tích thùng là $V=abh=3a^2h=\\dfrac{9}{4}$.\n\nSuy ra $h=\\dfrac{3}{4a^2}$.\n\nDiện tích đáy là $ab=3a^2$.\n\nDiện tích bốn mặt bên là $2(a+b)h=2\\cdot4a\\cdot h=8ah=8a\\cdot\\dfrac{3}{4a^2}=\\dfrac{6}{a}$.\n\nDiện tích tôn cần dùng là $S=3a^2+\\dfrac{6}{a}$ ($\\text{dm}^2$).\n\nXét hiệu:\n\n$S-9=3a^2+\\dfrac{6}{a}-9=\\dfrac{3a^3-9a+6}{a}=\\dfrac{3(a^3-3a+2)}{a}$\n\n$S-9=\\dfrac{3(a-1)^2(a+2)}{a}$\n\nVì $a>0$ nên $a+2>0$, $(a-1)^2\\ge0$, do đó $S-9\\ge0$.\n\nSuy ra $S\\ge9$.\n\nDấu \"$=$\" xảy ra khi $(a-1)^2=0$, tức là $a=1$.\n\nKhi đó $b=3\\cdot1=3$ và $h=\\dfrac{3}{4\\cdot1^2}=\\dfrac{3}{4}$.\n\nVậy thùng tốn ít vật liệu nhất khi chiều rộng $1$ dm, chiều dài $3$ dm, ch"
+ },
+ {
+  "ma_cau": "ks19421.3",
+  "loai": "trich",
+  "de": "Một robot Tự hành di chuyển qua hai khu vực, khu vực A dài 6m và khu B dài 24m, với vận tốc không đổi cho từng khu. Do giới hạn tải trọng, tổng vận tốc thiết lập không được vượt quá 6m/s. Mức tiêu hao năng lượng của robot được tính bằng tổng hai thành phần: 1. Hao phí động cơ: Có giá trị bằng đúng tổng vận tốc ở từng khu của robot (đơn vị năng lượng). 2. Hao phí điều khiển: Hệ thống cảm biến tiêu thụ một đơn vị năng lượng cho mỗi giây hoạt động trên đường. Tìm vận tốc của robot ở từng khu để nó hoàn thành nhiệm vụ với mức tiêu hao năng lượng thấp nhất.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002554",
+  "loai": "tu_luan",
+  "de": "Một bể bơi mini có dạng hình hộp chữ nhật có mặt đáy $MNPQ$ là hình vuông. Hãy tìm độ dài cạnh $MN$ của mặt đáy và chiều cao $AM$ của bể bơi sao cho tổng diện tích các mặt làm bể bơi (bao gồm $4$ mặt xung quanh và một mặt đáy) là nhỏ nhất, biết rằng thể tích của bể bơi là $4\\ \\text{m}^3$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt cạnh đáy là $x$, dùng thể tích cố định để biểu diễn chiều cao theo $x$, đưa tổng diện tích về một biểu thức một biến rồi xét hiệu với một hằng số.\n\n**Bước 1.** Đặt cạnh đáy $MN$ là $x$ và chiều cao là $h$, nêu điều kiện rồi dùng công thức thể tích để biểu diễn $h$ theo $x$.\n\n**Bước 2.** Lập tổng diện tích một mặt đáy và bốn mặt xung quanh theo $x$, bể không có nắp.\n\n**Bước 3.** Dự đoán giá trị nhỏ nhất bằng cách thử vài giá trị của $x$, rồi xét hiệu của biểu thức với giá trị dự đoán.\n\n**Bước 4.** Phân tích tử của hiệu thành nhân tử có chứa bình phương để chứng minh hiệu không âm và tìm khi nào dấu bằng xảy ra.\n\n**Bước 5.** Từ giá trị $x$ làm dấu bằng xảy ra, tính chiều cao rồi kết luận hai kích thước.\n\n**Chú ý:** bể chỉ có một mặt đáy và bốn mặt xung quanh, không tính nắp.\n\n**Phần 2. Trình bày**\n\nGọi độ dài cạnh đáy $MN$ là $x$ (m) và chiều cao $AM$ là $h$ (m), với $x>0$, $h>0$.\n\nThể tích của bể là $V=x^2h=4$.\n\nSuy ra $h=\\dfrac{4}{x^2}$.\n\nTổng diện tích các mặt làm bể (một mặt đáy và bốn mặt xung quanh) là:\n\n$S=x^2+4xh$\n\n$=x^2+4x\\cdot\\dfrac{4}{x^2}$\n\n$=x^2+\\dfrac{16}{x}$ ($\\text{m}^2$)\n\nXét hiệu:\n\n$S-12=x^2+\\dfrac{16}{x}-12=\\dfrac{x^3-12x+16}{x}$\n\nTa có $(x-2)^2(x+4)=(x^2-4x+4)(x+4)=x^3-12x+16$.\n\nSuy ra $S-12=\\dfrac{(x-2)^2(x+4)}{x}$.\n\nVì $x>0$ nên $x+4>0$ và $(x-2)^2\\ge0$, do đó $S-12\\ge0$.\n\nSuy ra $S\\ge12$.\n\nDấu \"$=$\" xảy ra khi $x=2$ (thoả mãn $x>0$).\n\nKhi đó $h=\\dfrac{4}{2^2}=1$ (m).\n\nVậy tổng diện tích các mặt làm bể nhỏ nhất bằng",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003790",
+  "loai": "tu_luan",
+  "de": "Một miếng nhôm mỏng hình tam giác đều $ABC$, cạnh bằng $16$ dm. Thợ làm bảng hiệu cắt một hình chữ nhật $MNPQ$ từ miếng nhôm trên để làm một chiếc bảng hiệu (với $M$, $N$ thuộc cạnh $BC$; $P$, $Q$ lần lượt thuộc cạnh $AC$ và $AB$). Diện tích hình chữ nhật $MNPQ$ lớn nhất bằng bao nhiêu?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks18732.3",
+  "loai": "trich",
+  "de": "Từ một tấm tôn hình chữ nhật có chiều rộng 24cm, chiều dài 90cm, người ta gập lại và gò tấm tôn thành mặt xung quanh của một chiếc hộp có dạng hình hộp chữ nhật sao cho chiều rộng của tấm tôn bằng chiều cao của chiếc hộp (như hình vẽ). Thể tích lớn nhất có thể của chiếc hộp là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109090401003",
+  "loai": "tra_loi_ngan",
+  "de": "Trong dự án 'Chăm sóc trẻ em', một quỹ từ thiện cần thuê xe để đưa đón 35 trẻ em và 7,6 tấn đồ dùng học tập.Quỹ có thể thuê hai loại xe $M$ và $N$, loại xe $M$ có 7 chiếc và loại xe $N$ có 10 chiếc.Giá thuê một chiếc xe loại $M$ là 3 triệu đồng, một chiếc xe loại $N$ là 4 triệu đồng.Biết rằng mỗi xe loại $M$ có thể chở tối đa 5 trẻ em và 0,4 tấn đồ; mỗi xe loại $N$ có thể chở tối đa 2,5 trẻ em và 1 tấn đồ.Hỏi quỹ từ thiện phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+  "dap_an": "4; 6",
+  "loi_giai": "Gọi $x$ là số xe loại $M$, $y$ là số xe loại $N$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 7$ và $y \\le 10$.Để chở đủ 35 trẻ em và 7,6 tấn đồ dùng học tập:$$ \\begin{cases} 5x+2,5y \\ge 35 \\\\ 0,4x+1y \\ge 7,6 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 14 \\\\ 2x+5y \\ge 38 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 3x+4y$.Ta có $T = 3x+4y = 1(2x+y) + \\dfrac{1}{2}(2x+5y) \\ge 1.14 + \\dfrac{1}{2}.38 = 14 + 19 = 33$.Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 14 \\\\ 2x+5y = 38 \\end{cases} \\Leftrightarrow \\begin{cases} x=4 \\\\ y=6 \\end{cases} $$(thỏa mãn).Vậy quỹ từ thiện phải thuê 4 xe loại M và 6 xe loại N thì chi phí bỏ ra là bé nhất."
+ },
+ {
+  "ma_cau": "T1090000003857",
+  "loai": "tu_luan",
+  "de": "Một nhà sách bán một loại bút máy cao cấp với giá niêm yết ban đầu là $120000$ đồng/chiếc. Với mức giá này, trung bình mỗi ngày nhà sách bán được $30$ chiếc bút. Nhằm tăng lượng tiêu thụ sản phẩm, nhà sách thực hiện chính sách khuyến mại: cứ mỗi lần giảm giá bán $5000$ đồng/chiếc thì số lượng bút bán ra trong một ngày sẽ tăng thêm $5$ chiếc. Hỏi nhà sách cần thực hiện bao nhiêu lần giảm giá $5000$ đồng (với số lần giảm là một số nguyên dương) để tổng doanh thu từ việc bán loại bút này trong một ngày đạt giá trị lớn nhất? Khi đó doanh thu lớn nhất trong ngày là bao nhiêu đồng?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003899",
+  "loai": "tu_luan",
+  "de": "Bác An muốn làm một hồ cá cảnh có dạng hình chữ nhật $ABCD$ có diện tích $640$ $m^2$. Để tạo thêm cảnh quan xung quanh đẹp hơn, bác An mở rộng thêm bốn phần diện tích để trồng cỏ tạo thành một hình tròn như hình vẽ, biết tâm hình tròn trùng với giao điểm hai đường chéo của hình chữ nhật. Khi đó bác An cần chọn kích thước cạnh $ABCD$ như thế nào để diện tích của bốn phần đất trồng cỏ nhỏ nhất?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004012",
+  "loai": "tu_luan",
+  "de": "Một tấm kim loại hình chữ nhật có chiều dài $64$ cm và chiều rộng $40$ cm. Đan cắt ở bốn góc của tấm kim loại bốn hình vuông có cạnh bằng nhau để gấp thành một chiếc hộp không nắp. Giá kim loại đó là $2500$ đồng/$cm^2$. Đan chỉ có $4440000$ đồng để mua. Hỏi kích thước cạnh hình vuông phải chọn để thể tích hộp lớn nhất trong điều kiện chi phí không vượt quá số tiền cho phép. Thể tích lớn nhất đó là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109090401021",
+  "loai": "tra_loi_ngan",
+  "de": "Một cơ sở sản xuất cần chứa đựng 55 kg thực phẩm vào hai loại hộp loại lớn và loại nhỏ.\nLoại lớn: mỗi hộp chứa được 6 kg, giá mua là 10 nghìn đồng/hộp.\nLoại nhỏ: mỗi hộp chứa được 4 kg, giá mua là 7 nghìn đồng/hộp.\nHỏi chi phí mua vỏ hộp nhỏ nhất mà cơ sở đó cần chi trả để đựng hết 55 kg thực phẩm trên là bao nhiêu?",
+  "dap_an": "94",
+  "loi_giai": "Gọi $x$ là số hộp loại lớn, $y$ là số hộp loại nhỏ cần mua, với $x,y\\in\\mathbb{N}$.\nĐể chứa hết 55 kg thực phẩm, ta có: $6x+4y\\geq55$\nVì $6x+4y$ là số chẵn nên: $6x+4y\\geq56$.\nHay: $3x+2y\\geq28$. $(1)$\nMặt khác, mỗi hộp chứa nhiều nhất $6$ kg.\nVì $9$ hộp chỉ có thể chứa nhiều nhất: $9\\cdot6=54<55$ (kg).\nNên cơ sở phải mua ít nhất $10$ hộp.\nDo đó:\n$x+y\\geq10$. $(2)$\nGọi $T$ là chi phí mua hộp, tính theo nghìn đồng.\nTa có:\n$T=10x+7y$ $=3(3x+2y)+(x+y)$.\nTừ $(1)$ và $(2)$, suy ra:\n$T\\geq3\\cdot28+10$ $=94$.\nVậy: $T\\geq94$.\nDấu “=” xảy ra khi và chỉ khi đồng thời:\n$3x+2y=28$.\n$x+y=10$.\nSuy ra:\n$x=8$.\n$y=2$.\nVới $x=8$, $y=2$, ta có:\n$6\\cdot8+4\\cdot2=56\\geq55$.\nVậy chi phí nhỏ nhất mà cơ sở phải trả là: 94000 đồng.\nKhi đó, cơ sở cần mua $8$ hộp lớn và $2$ hộp nhỏ."
+ },
+ {
+  "ma_cau": "T109090401004",
+  "loai": "tra_loi_ngan",
+  "de": "Một công ty du lịch cần thuê xe để chở 40 khách du lịch và 15 tấn hành lý cho chuyến đi nghỉ dưỡng.Công ty có hai loại xe $X$ và $Y$, trong đó loại xe $X$ có 9 chiếc và loại xe $Y$ có 8 chiếc.Giá thuê một chiếc xe loại $X$ là 5 triệu đồng, một chiếc xe loại $Y$ là 6 triệu đồng.Biết rằng mỗi xe loại $X$ có thể chở tối đa 5 người và 1 tấn hành lý; mỗi xe loại $Y$ có thể chở tối đa 2,5 người và 2,5 tấn hành lý.Hỏi công ty du lịch phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+  "dap_an": "5; 6",
+  "loi_giai": "Gọi $x$ là số xe loại $X$, $y$ là số xe loại $Y$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 9$ và $y \\le 8$.Để chở đủ 40 khách du lịch và 15 tấn hành lý:$$ \\begin{cases} 5x+2,5y \\ge 40 \\\\ 1x+2,5y \\ge 15 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 16 \\\\ 2x+5y \\ge 30 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 5x+6y$.Ta có $T = 5x+6y = \\dfrac{19}{8}(2x+y) + \\dfrac{1}{8}(2x+5y) \\ge \\dfrac{19}{8}.16 + \\dfrac{1}{8}.30 = 38 + \\dfrac{15}{4} = \\dfrac{152+15}{4} = \\dfrac{167}{4}$. (Lỗi phép tính trong bài gốc, kết quả không đẹp)Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 16 \\\\ 2x+5y = 30 \\end{cases} \\Leftrightarrow \\begin{cases} x=5 \\\\ y=6 \\end{cases} $$(thỏa mãn).Vậy công ty du lịch phải thuê 5 xe loại X và 6 xe loại Y thì chi phí bỏ ra là bé nhất."
+ },
+ {
+  "ma_cau": "T1090000002605",
+  "loai": "tu_luan",
+  "de": "Bác Nam muốn làm một cửa sổ khuôn gỗ, phía trên có dạng nửa hình tròn, phía dưới có dạng hình chữ nhật. Biết rằng đường kính của nửa hình tròn cũng là cạnh phía trên của hình chữ nhật và tổng độ dài của khuôn gỗ (các đường in đậm trong hình bên) là $8$ m. Em hãy giúp bác Nam tính độ dài các cạnh của hình chữ nhật để cửa sổ có diện tích lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu diễn chiều cao của hình chữ nhật qua bán kính nửa hình tròn nhờ điều kiện tổng độ dài khuôn gỗ, rồi đưa diện tích về tam thức bậc hai và hoàn thành bình phương.\n\n**Bước 1.** Đặt bán kính nửa hình tròn và chiều cao hình chữ nhật làm ẩn, xác định các đoạn thuộc khuôn gỗ.\n\n**Bước 2.** Lập phương trình tổng độ dài khuôn gỗ rồi rút chiều cao theo bán kính, nêu điều kiện của ẩn.\n\n**Bước 3.** Viết diện tích cửa sổ bằng diện tích hình chữ nhật cộng diện tích nửa hình tròn rồi thu gọn theo bán kính.\n\n**Bước 4.** Hoàn thành bình phương để tìm giá trị lớn nhất của diện tích và tìm giá trị bán kính để dấu bằng xảy ra.\n\n**Bước 5.** Tính chiều cao tương ứng, đối chiếu điều kiện rồi kết luận độ dài các cạnh hình chữ nhật.\n\n**Chú ý:** cạnh trên của hình chữ nhật là đường kính, không thuộc khuôn gỗ; chiều rộng hình chữ nhật gấp đôi bán kính.\n\n**Phần 2. Trình bày**\n\nGọi bán kính nửa hình tròn là $r$ (m) và chiều cao hình chữ nhật là $h$ (m), điều kiện $r>0$, $h>0$.\n\nKhi đó chiều rộng hình chữ nhật là $2r$ (m).\n\nKhuôn gỗ gồm nửa đường tròn dài $\\pi r$, hai cạnh bên dài $2h$ và cạnh đáy dài $2r$ (m).\n\nTổng độ dài khuôn gỗ là $8$ m nên $\\pi r+2h+2r=8$.\n\nSuy ra $h=\\dfrac{8-(\\pi+2)r}{2}$. (1)\n\nVì $h>0$ nên $0<r<\\dfrac{8}{\\pi+2}$.\n\nDiện tích cửa sổ là:\n\n$S=2r\\cdot h+\\dfrac{\\pi r^2}{2}$\n\n$=r\\left(8-(\\pi+2)r\\right)+\\dfrac{\\pi r^2}{2}$\n\n$=8r-(\\pi+2)r^2+\\dfrac{\\pi}{2}r^2$\n\n$=8r-\\dfrac{\\pi+4}{2}r^2$\n\n$=-\\dfrac{\\pi+4}{2}\\left(r^2-\\dfrac{16}{\\pi+4}r\\right)$\n\n$=-\\df",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003729",
+  "loai": "tu_luan",
+  "de": "Ban phụ huynh của một trường THCS dự định chụp ảnh kỷ yếu cho học sinh khối $9$ của trường. Một nhóm thợ chụp ảnh báo ban phụ huynh nhà trường mức thu một học sinh là $800$ nghìn đồng, khi đó học sinh lớp $9$ của nhà trường đăng ký chỉ được $40$ em. Vì muốn khuyến khích học sinh lớp $9$ nhà trường đăng ký chụp ảnh kỷ yếu nhiều hơn, nhóm chụp ảnh đã điều tra khảo sát và thu được kết quả: Cứ mỗi lần nhóm chụp ảnh thu giảm $20$ nghìn đồng một học sinh thì số học sinh đăng ký sẽ tăng $4$ em. Hãy tính xem nhóm chụp ảnh sẽ đưa mức thu mỗi học sinh là bao nhiêu để có doanh thu lớn nhất và tính doanh thu lúc đó. (Biết nhà trường có $3$ lớp $9$, mỗi lớp $9$ có khoảng $35$ đến $40$ em học sinh).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002643",
+  "loai": "tu_luan",
+  "de": "Từ một miếng tôn có dạng nửa hình tròn có đường kính $2\\ \\text{m}$, cần cắt bỏ phần tôn với tổng diện tích bao nhiêu mét vuông để thu được phần còn lại có dạng hình chữ nhật với diện tích lớn nhất? Biết hình chữ nhật có hai đỉnh nằm trên đường kính và hai đỉnh còn lại nằm trên cung tròn.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt hai kích thước của hình chữ nhật theo bán kính nửa hình tròn, đưa diện tích về biểu thức chặn trên được bằng một bình phương; phần cắt bỏ là diện tích nửa hình tròn trừ đi diện tích lớn nhất đó.\n\n**Bước 1.** Chứng minh tâm $O$ là trung điểm cạnh đáy trên đường kính rồi đặt nửa cạnh đáy và chiều cao là hai ẩn dương.\n\n**Bước 2.** Tìm hệ thức giữa hai ẩn bằng định lí Pythagore trong tam giác vuông có cạnh huyền là bán kính.\n\n**Bước 3.** Viết diện tích hình chữ nhật theo hai ẩn, xét hiệu giữa số cần so sánh và diện tích rồi đưa về một bình phương.\n\n**Bước 4.** Tìm giá trị lớn nhất của diện tích và điều kiện để đạt, rồi trừ khỏi diện tích nửa hình tròn.\n\n**Chú ý:** phần tôn cắt bỏ ít nhất khi hình chữ nhật còn lại có diện tích lớn nhất.\n\n**Phần 2. Trình bày**\n\nNửa hình tròn có đường kính $2\\ \\text{m}$ nên có bán kính $R=1\\ \\text{m}$.\n\nGọi $O$ là tâm của nửa hình tròn, hình chữ nhật là $ABCD$ có $A$, $D$ nằm trên đường kính, $B$, $C$ nằm trên cung tròn.\n\nXét $\\triangle OAB$ và $\\triangle ODC$ vuông tại $A$ và $D$ có:\n\n$OB=OC=1$ (bán kính);\n\n$AB=DC$ (cạnh đối của hình chữ nhật).\n\nDo đó $\\triangle OAB=\\triangle ODC$ (ch - cgv).\n\nSuy ra $OA=OD$, tức là $O$ là trung điểm của $AD$.\n\nĐặt $OA=OD=x$ (m), $AB=DC=y$ (m), với $x>0$, $y>0$.\n\nXét $\\triangle OAB$ vuông tại $A$ có $OA^2+AB^2=OB^2$ (định lí Pythagore).\n\nSuy ra $x^2+y^2=1$.\n\nDiện tích hình chữ nhật $ABCD$ là $S=AD\\cdot AB=2xy\\ (\\text{m}^2)$.\n\nXét hiệu $1-S=x^2+y^2-2xy=(x-y)^2\\ge0$.\n\nSuy ra $",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks15757.2",
+  "loai": "trich",
+  "de": "Gia đình nhà bạn An muốn làm bể cá cảnh có dạng hình hộp chữ nhật không nắp, đáy là hình chữ nhật có chiều dài gấp đôi chiều rộng và có thể tích bằng 1 m3. Biết rằng chi phí để làm mặt đáy là 500 000 đồng/m2 và đắt gấp đôi chi phí làm các mặt xung quanh. Em hãy tính xem, gia đình bạn An cần chi tối thiểu bao nhiêu tiền để làm bể cá nói trên (kết quả làm tròn đến hàng nghìn)?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002488",
+  "loai": "tu_luan",
+  "de": "Hộp kỹ thuật của một ngôi nhà được đặt trong góc tường và chiếm phần diện tích của một hình chữ nhật với kích thước 60 cm × 90 cm. Để tận dụng không gian, chủ nhà dự định lắp đặt một tấm vách sát với hộp kỹ thuật và các đầu vách chạm vào tường (như hình vẽ) để tạo ra hai khu vực lưu trữ đồ (phần tô đậm). Tính chiều dài của tấm vách để hai khu vực lưu trữ đồ chiếm tổng diện tích nhỏ nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng diện tích hai khu vực là tổng diện tích hai tam giác vuông ở hai phía của hộp; hai tam giác này đồng dạng nên tích hai ẩn không đổi, rồi đánh giá tổng diện tích bằng bình phương của một hiệu.\n\n**Bước 1.** Đổi kích thước hộp ra dm, đặt hai đoạn của tường và của sàn nằm ngoài hộp là $x$, $y$ rồi biểu diễn tổng diện tích hai khu vực theo $x$, $y$.\n\n**Bước 2.** Chứng minh hai tam giác vuông ở hai phía của hộp đồng dạng để tìm hệ thức liên hệ giữa $x$ và $y$.\n\n**Bước 3.** Viết bình phương của $9x+6y$ thành bình phương của một hiệu cộng một hằng số rồi chặn tổng diện tích.\n\n**Bước 4.** Tìm điều kiện để dấu \"$=$\" xảy ra, tính $x$, $y$ rồi dùng định lí Pythagore để tính chiều dài tấm vách.\n\n**Chú ý:** đề hỏi chiều dài tấm vách chứ không hỏi diện tích nhỏ nhất, nên phải tính $x$, $y$ tại lúc dấu \"$=$\" xảy ra.\n\n**Phần 2. Trình bày**\n\nĐổi $60$ cm $=6$ dm, $90$ cm $=9$ dm.\n\nGọi $O$ là chân tường (giao của tường và sàn).\n\nHộp kỹ thuật là hình chữ nhật $OABC$ với $A$ thuộc sàn, $C$ thuộc tường, $OA=9$ dm, $OC=6$ dm.\n\nTấm vách là đoạn $MN$ với $M$ thuộc tường, $N$ thuộc sàn và đi qua đỉnh $B$ của hộp.\n\nĐặt $CM=x$ (dm) và $AN=y$ (dm), điều kiện $x>0$, $y>0$.\n\nHai khu vực lưu trữ đồ là $\\triangle MCB$ vuông tại $C$ và $\\triangle BAN$ vuông tại $A$.\n\nTa có $CB=OA=9$ dm và $BA=OC=6$ dm.\n\nTổng diện tích hai khu vực là:\n\n$S=\\dfrac{1}{2}\\cdot x\\cdot9+\\dfrac{1}{2}\\cdot6\\cdot y=\\dfrac{9x+6y}{2}\\ (\\text{dm}^2)$\n\nXét $\\triangle MCB$ và $\\triangle BAN$ có:\n\n$\\w",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109090303004",
+  "loai": "tra_loi_ngan",
+  "de": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $125$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+  "dap_an": "5",
+  "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $125$ m$^3$ nên ta có $a.b.b = 125$ hay $ab^2 = 125 \\Leftrightarrow a = \\dfrac{125}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{125}{b^2} \\cdot b + b^2) = 2(\\dfrac{250}{b} + b^2)$.Xét $S_{tp} - 150 = 2(\\dfrac{250}{b} + b^2) - 150 = 2(\\dfrac{250}{b} + b^2 - 75) = 2\\dfrac{b^3 - 75b + 250}{b} = 2\\dfrac{(b-5)^2 (b+10)}{b}$.Vì $b > 0 \\Rightarrow b+10 > 0$.Mà $(b-5)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-5)^2 (b+10)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 150$.Dấu ' $=$ ' xảy ra khi $(b-5)^2 = 0 \\Rightarrow b = 5$ (m).Khi đó $a = \\dfrac{125}{b^2} = \\dfrac{125}{5^2} = 5$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $5$m, còn chiều rộng là $5$m."
+ },
+ {
+  "ma_cau": "T1090000003508",
+  "loai": "tu_luan",
+  "de": "Nhà bạn Kiên có một mảnh sân hình vuông có cạnh là $8$ m. Kiên muốn lát gạch màu khác trên phần sân có dạng hình vuông $MNPQ$ để trang trí (như hình vẽ bên). Để tiết kiệm chi phí lát gạch, tìm vị trí của điểm $M$, $N$, $P$, $Q$ lần lượt trên các cạnh của mảnh sân để hình vuông $MNPQ$ có diện tích nhỏ nhất.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109000000882",
+  "loai": "tra_loi_ngan",
+  "de": "Một khách sạn có $100$ phòng cùng giá tiền cho thuê. Qua khảo sát người ta thấy rằng: nếu ban đầu mỗi phòng khách sạn cho thuê với giá $480$ nghìn đồng trong một ngày thì luôn kín các phòng, tuy nhiên khi tăng giá phòng thêm $x\\%$ ($x\\ge0$) so với mức giá ban đầu thì số lượng phòng cho thuê giảm đi $\\dfrac{4x}{5}\\%$ phòng. Hỏi khách sạn phải niêm yết giá tiền thuê phòng mỗi ngày là bao nhiêu (nghìn đồng) để khách sạn đạt doanh thu một ngày cao nhất?",
+  "dap_an": "540",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** doanh thu một ngày là tích của giá phòng và số phòng cho thuê, cả hai đều là biểu thức bậc nhất theo $x$, nên doanh thu là tam thức bậc hai theo $x$ và đưa được về dạng \"hằng số trừ một bình phương\".\n\n**Bước 1.** Biểu diễn giá phòng sau khi tăng $x\\%$ so với $480$ nghìn đồng.\n\n**Bước 2.** Biểu diễn số phòng cho thuê sau khi giảm $\\dfrac{4x}{5}\\%$ trong $100$ phòng.\n\n**Bước 3.** Lập doanh thu bằng tích giá phòng và số phòng, rút hệ số chung để mỗi thừa số có dạng một hằng số cộng hoặc trừ $x$.\n\n**Bước 4.** Khai triển tích hai nhị thức, đưa về dạng hằng số trừ bình phương của $x$ trừ một số, từ đó tìm giá trị lớn nhất của doanh thu.\n\n**Bước 5.** Tìm $x$ làm doanh thu lớn nhất, kiểm tra thoả điều kiện $x\\ge0$ rồi tính giá phòng tương ứng.\n\n**Phần 2. Trình bày**\n\nGiá phòng sau khi tăng $x\\%$ là $480\\left(1+\\dfrac{x}{100}\\right)=480+4{,}8x$ (nghìn đồng).\n\nSố phòng giảm đi là $100\\cdot\\dfrac{4x}{5}\\%=0{,}8x$ (phòng), nên số phòng cho thuê là $100-0{,}8x$ (phòng).\n\nDoanh thu một ngày là:\n\n$T=(100-0{,}8x)(480+4{,}8x)=0{,}8(125-x)\\cdot4{,}8(100+x)=3{,}84(125-x)(100+x)$ (nghìn đồng).\n\nTa có $(125-x)(100+x)=12500+25x-x^2=12656{,}25-(x-12{,}5)^2$.\n\nDo đó $T=3{,}84\\left[12656{,}25-(x-12{,}5)^2\\right]$.\n\nVì $(x-12{,}5)^2\\ge0$ nên $T\\le3{,}84\\cdot12656{,}25=48600$ (nghìn đồng).\n\nDấu \"$=$\" xảy ra khi $x-12{,}5=0$, tức là $x=12{,}5$ (thoả mãn $x\\ge0$).\n\nKhi đó giá phòng là $480+4{,}8\\cdot12{,}5=540$ (nghìn đồng).\n\nVậy khách sạn phải niêm yết giá $540$ nghì"
+ },
+ {
+  "ma_cau": "T1090000002637",
+  "loai": "tu_luan",
+  "de": "Một doanh nghiệp dự định xây bể lọc nước phục vụ sản xuất có dạng hình hộp chữ nhật không có nắp với thể tích $400\\ \\text{m}^3$. Đáy bể có dạng hình chữ nhật với chiều dài gấp $4$ lần chiều rộng. Chi phí xây bể được tính dựa trên diện tích thi công (chỉ tính mặt trong của bể) với giá 500 000 đồng/$\\text{m}^2$. Tính chi phí thấp nhất mà doanh nghiệp đó cần phải trả để xây bể.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá tiền tỉ lệ với diện tích thi công nên chi phí thấp nhất khi diện tích thi công nhỏ nhất; biểu diễn diện tích theo chiều rộng đáy rồi xét hiệu với giá trị dự đoán để đưa về dạng không âm.\n\n**Bước 1.** Gọi chiều rộng đáy bể là $x$, dùng thể tích đã cho để biểu diễn chiều dài đáy và chiều cao bể theo $x$.\n\n**Bước 2.** Xác định các mặt phải thi công của bể không nắp (chỉ mặt trong) rồi lập biểu thức diện tích $S$ theo $x$.\n\n**Bước 3.** Thử vài giá trị của $x$ để dự đoán điểm làm $S$ nhỏ nhất, rồi lập hiệu của $S$ và giá trị dự đoán.\n\n**Bước 4.** Quy đồng, phân tích tử của hiệu thành nhân tử có chứa một bình phương để xét dấu và tìm điểm dấu \"=\".\n\n**Bước 5.** Nhân diện tích nhỏ nhất với đơn giá để được chi phí thấp nhất.\n\n**Chú ý:** bể không có nắp nên không tính diện tích mặt trên; điểm dấu \"=\" phải thuộc miền $x>0$.\n\n**Phần 2. Trình bày**\n\nGọi chiều rộng của đáy bể là $x$ (m), điều kiện $x>0$.\n\nChiều dài của đáy bể là $4x$ (m).\n\nDiện tích đáy bể là $x\\cdot4x=4x^2$ ($\\text{m}^2$).\n\nChiều cao của bể là $h=\\dfrac{400}{4x^2}=\\dfrac{100}{x^2}$ (m).\n\nBể không có nắp nên diện tích thi công (mặt trong) gồm đáy và bốn mặt bên:\n\n$S=4x^2+2(x+4x)\\cdot\\dfrac{100}{x^2}$\n\n$=4x^2+\\dfrac{1000}{x}$ ($\\text{m}^2$)\n\nXét hiệu:\n\n$S-300=\\dfrac{4x^3-300x+1000}{x}$\n\n$=\\dfrac{4(x^3-75x+250)}{x}$\n\n$=\\dfrac{4(x-5)^2(x+10)}{x}$\n\nVì $x>0$ nên $x+10>0$ và $(x-5)^2\\ge0$.\n\nSuy ra $S-300\\ge0$, tức là $S\\ge300$.\n\nDấu \"=\" xảy ra khi $x=5$ (thoả mãn $x>0$).\n\nVậy diện tích th"
+ },
+ {
+  "ma_cau": "T1090000003625",
+  "loai": "tu_luan",
+  "de": "Trong hình bên, độ dài quãng đường $AB$ là $5\\ km$, độ dài quãng đường $BC$ là $26\\ km$, $\\widehat{ABC}=90^\\circ$. Một người có kế hoạch đi xe đạp, người đó đi thẳng từ $A$ đến vị trí $M$ trên đoạn thẳng $BC$ với tốc độ $12\\ km/h$, sau đó đi thẳng từ $M$ đến $C$ với tốc độ $13\\ km/h$. Người đó cần chọn vị trí điểm $M$ cách điểm $B$ một khoảng bằng bao nhiêu $km$ để tổng thời gian đi từ $A$ đến $M$ và từ $M$ đến $C$ là ít nhất?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks19789.3",
+  "loai": "trich",
+  "de": "Một nhà in nhận hợp đồng in 6000 cuốn tài liệu cho một trường học. Nhà in có nhiều máy in giống nhau, mỗi máy có khả năng in 100 cuốn trong một giờ. Chi phí để khởi động và thiết lập mỗi máy in là 150 nghìn đồng. Khi các máy hoạt động, nhà in phải thuê một kỹ thuật viên để giám sát toàn bộ hệ thống máy với mức lương là 160 nghìn đồng/giờ (kỹ thuật viên này giám sát tất cả các máy cùng lúc). Hỏi nhà in nên sử dụng cùng lúc bao nhiêu máy in để tổng chi phí (gồm tiền thiết lập máy và tiền thuê người giám sát) là thấp nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16511.3",
+  "loai": "trich",
+  "de": "Trên một cánh đồng trống tiếp giáp với một bờ sông, người nông dân dự định rào lại cánh đồng hình chữ nhật để trồng cây với diện tích cần rào là 320000m2 và không cần rào phía giáp bờ sông (xem hình vẽ). Người nông dân cần chọn các kích thước cần rào như thế nào để độ dài của hàng rào là nhỏ nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003843",
+  "loai": "tu_luan",
+  "de": "Từ hình vuông có cạnh bằng $60$ cm bạn Châu cắt bỏ các tam giác vuông cân tạo thành hình tô đậm như hình vẽ. Sau đó bạn Châu gập thành hộp để đồ có dạng hình hộp chữ nhật không nắp. Tìm $x$ để thể tích của khối hộp lớn nhất.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002473",
+  "loai": "tu_luan",
+  "de": "Người ta cần xây một bể chứa nước với dạng khối hộp chữ nhật không nắp có thể tích bằng $4500\\ \\text{m}^3$ (phần xây dựng gồm đáy bể và các bức tường xung quanh bể). Biết chiều dài gấp đôi chiều rộng và chi phí xây bể là 500 000 đồng$/\\text{m}^2$. Hãy xác định chi phí thấp nhất để đảm bảo xây được bể nước.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Gọi chiều rộng làm ẩn, dùng thể tích và tỉ lệ dài – rộng để tính chiều cao, rồi viết diện tích phần xây (đáy và bốn tường) thành biểu thức một biến để tìm giá trị nhỏ nhất.\n\n**Bước 1.** Đặt chiều rộng là $x$ với $x>0$, biểu diễn chiều dài theo $x$ và tính chiều cao từ công thức thể tích.\n\n**Bước 2.** Tính diện tích đáy và diện tích bốn bức tường rồi cộng lại để được biểu thức $S$ phụ thuộc một biến $x$.\n\n**Bước 3.** Nhẩm giá trị nhỏ nhất $m$ của $S$ bằng cách dự đoán điểm làm dấu \"=\" xảy ra, chẳng hạn thử vài giá trị của $x$.\n\n**Bước 4.** Xét hiệu $S-m$, quy đồng rồi phân tích tử thành tích có chứa một bình phương để chứng minh hiệu không âm.\n\n**Bước 5.** Chỉ ra dấu \"=\" xảy ra khi nào, tính diện tích nhỏ nhất rồi nhân với chi phí mỗi mét vuông.\n\n**Chú ý:** Bể không nắp nên chỉ tính đáy và bốn bức tường, không tính diện tích mặt trên.\n\n**Phần 2. Trình bày**\n\nGọi chiều rộng của bể là $x$ (m), $x>0$. Khi đó chiều dài của bể là $2x$ (m).\n\nGọi chiều cao của bể là $h$ (m), $h>0$.\n\nThể tích của bể là $2x\\cdot x\\cdot h=4500$, suy ra $h=\\dfrac{2250}{x^2}$ (m).\n\nDiện tích đáy bể là $2x\\cdot x=2x^2$ ($\\text{m}^2$).\n\nDiện tích bốn bức tường xung quanh là $2(2x+x)h=6xh$ ($\\text{m}^2$).\n\nThay $h=\\dfrac{2250}{x^2}$ ta được $6xh=6x\\cdot\\dfrac{2250}{x^2}=\\dfrac{13500}{x}$ ($\\text{m}^2$).\n\nDiện tích phần xây dựng là $S=2x^2+\\dfrac{13500}{x}$ ($\\text{m}^2$).\n\nXét hiệu $S-1350$:\n\n$S-1350=2x^2+\\dfrac{13500}{x}-1350$\n\n$S-1350=\\dfrac{2x^3-1350x+13500}{x}$\n\n$S-13"
+ },
+ {
+  "ma_cau": "T1090000002560",
+  "loai": "tu_luan",
+  "de": "Một gia đình muốn xây một cái bể chứa nước có thể tích bể là $32\\ \\text{m}^3$ ở góc một khu trang trại để chủ động tưới tiêu, bể có dạng hình hộp chữ nhật có mặt đáy $MNPQ$ là hình vuông (như hình vẽ). Hãy tìm độ dài cạnh $MN$ của mặt đáy và chiều cao $AM$ của bể bơi sao cho tổng diện tích các mặt làm bể bơi (bao gồm $4$ mặt xung quanh và một mặt đáy) là nhỏ nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt cạnh đáy là $x$, dùng thể tích cố định để biểu diễn chiều cao theo $x$, đưa tổng diện tích về một biểu thức một biến rồi xét hiệu với một hằng số.\n\n**Bước 1.** Đặt cạnh đáy $MN$ là $x$ và chiều cao là $h$, nêu điều kiện, dùng công thức thể tích để biểu diễn $h$ theo $x$.\n\n**Bước 2.** Lập tổng diện tích mặt đáy và bốn mặt xung quanh theo $x$, bể không có nắp.\n\n**Bước 3.** Dự đoán giá trị nhỏ nhất bằng cách thử vài giá trị của $x$, rồi xét hiệu của biểu thức với giá trị dự đoán.\n\n**Bước 4.** Phân tích tử của hiệu thành nhân tử có chứa bình phương để chứng minh hiệu không âm và tìm khi nào dấu bằng xảy ra.\n\n**Bước 5.** Từ giá trị $x$ làm dấu bằng xảy ra, tính chiều cao rồi kết luận hai kích thước.\n\n**Chú ý:** bể chỉ có một mặt đáy và bốn mặt xung quanh, không tính nắp; không dùng bất đẳng thức Cô-si cho ba số.\n\n**Phần 2. Trình bày**\n\nGọi độ dài cạnh đáy $MN$ là $x$ (m) và chiều cao $AM$ là $h$ (m), với $x>0$, $h>0$.\n\nThể tích của bể là $V=x^2h=32$.\n\nSuy ra $h=\\dfrac{32}{x^2}$.\n\nTổng diện tích các mặt làm bể (một mặt đáy và bốn mặt xung quanh) là:\n\n$S=x^2+4xh$\n\n$=x^2+4x\\cdot\\dfrac{32}{x^2}$\n\n$=x^2+\\dfrac{128}{x}$ ($\\text{m}^2$)\n\nXét hiệu:\n\n$S-48=x^2+\\dfrac{128}{x}-48=\\dfrac{x^3-48x+128}{x}$\n\nTa có $(x-4)^2(x+8)=(x^2-8x+16)(x+8)=x^3-48x+128$.\n\nSuy ra $S-48=\\dfrac{(x-4)^2(x+8)}{x}$.\n\nVì $x>0$ nên $x+8>0$ và $(x-4)^2\\ge0$, do đó $S-48\\ge0$.\n\nSuy ra $S\\ge48$.\n\nDấu \"=\" xảy ra khi $x=4$ (thoả mãn $x>0$).\n\nKhi đó $h=\\dfrac{32}{4^2}=2$ (m).\n\nVậy t",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002649",
+  "loai": "tu_luan",
+  "de": "Cho một tấm nhôm hình chữ nhật $ABCD$ có $AD=80\\ \\text{cm}$; $AB=50\\ \\text{cm}$. Ta gấp tấm nhôm theo hai cạnh $MN$ và $PQ$ vào phía trong để làm một cái khuôn cho đến khi $AB$ và $DC$ trùng nhau để được một hình lăng trụ khuyết hai đáy (như hình vẽ, $BM=QC=x$ và $MN$, $PQ$ song song với $AB$). Tính thể tích lớn nhất của khuôn.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đáy lăng trụ là tam giác cân có hai cạnh bên $x$ và cạnh đáy $80-2x$; thể tích bằng diện tích đáy nhân chiều cao $50$, nên tìm giá trị lớn nhất của diện tích đáy qua bình phương của nó.\n\n**Bước 1.** Xác định hình dạng đáy lăng trụ sau khi gấp, rồi tìm điều kiện của $x$ để ba cạnh lập được một tam giác.\n\n**Bước 2.** Kẻ đường cao của tam giác cân, tính nó bằng định lí Pythagore rồi viết diện tích đáy theo $x$.\n\n**Bước 3.** Viết thể tích theo $x$, bình phương hai vế rồi đặt ẩn mới để được tích của hai nhân tử đơn giản.\n\n**Bước 4.** Dự đoán giá trị lớn nhất bằng cách thử vài giá trị, rồi xét hiệu giữa giá trị dự đoán và biểu thức để phân tích thành tích có chứa một bình phương.\n\n**Bước 5.** Chỉ ra dấu \"=\" xảy ra khi nào, đối chiếu điều kiện của $x$ rồi tính thể tích lớn nhất.\n\n**Chú ý:** Không dùng thẳng bất đẳng thức Cô-si; hoàn thành bình phương hoặc xét hiệu để chứng minh bất đẳng thức.\n\n**Phần 2. Trình bày**\n\nVì $ABCD$ là hình chữ nhật nên $BC=AD=80\\ \\text{cm}$.\n\nKhi gấp, $AB$ và $DC$ trùng nhau nên $B$ trùng $C$.\n\nKhối thu được là lăng trụ đứng có đáy là tam giác $BMQ$ và chiều cao $MN=AB=50\\ \\text{cm}$.\n\nTam giác $BMQ$ có $BM=x$, $BQ=QC=x$ và $MQ=BC-BM-QC=80-2x$ (cm).\n\nĐể ba đoạn $BM$, $BQ$, $MQ$ lập thành một tam giác thì $80-2x>0$ và $x+x>80-2x$.\n\nSuy ra $20<x<40$.\n\nGọi $K$ là trung điểm của $MQ$.\n\nVì $\\triangle BMQ$ cân tại $B$ nên $BK\\perp MQ$ và $MK=\\dfrac{MQ}{2}=40-x$.\n\nXét $\\triangle BKM$ vuông tại $K$ có:\n\n$BK^2=BM^2-MK^2=x^2-(40",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000001081",
+  "loai": "tra_loi_ngan",
+  "de": "Một doanh nghiệp dự định xây dựng $1$ bể lọc nước phục vụ sản xuất có dạng hình hộp chữ nhật không nắp với thể tích $400$ ($m^3$). Đáy bể dạng hình chữ nhật với chiều dài gấp $4$ lần chiều rộng. Giá thuê nhân công để xây bể được tính theo mét vuông (gồm đáy bể và các mặt xung quanh thành bể). Để chi phí thuê nhân công thấp nhất thì cần xây bể lọc nước có chiều rộng là bao nhiêu (m)?",
+  "dap_an": "5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chi phí tỉ lệ với diện tích xây, nên bài toán là tìm giá trị nhỏ nhất của diện tích đáy cộng bốn mặt bên khi thể tích cố định; nhỏ nhất được chứng minh bằng cách đưa hiệu về dạng có bình phương.\n\n**Bước 1.** Đặt chiều rộng là $x$, suy ra chiều dài; dùng thể tích đã cho để tính chiều cao theo $x$.\n\n**Bước 2.** Viết diện tích cần xây (đáy và bốn mặt xung quanh) thành một biểu thức chỉ chứa $x$.\n\n**Bước 3.** Thử vài giá trị của $x$ để đoán điểm làm biểu thức nhỏ nhất, rồi xét hiệu giữa biểu thức và giá trị dự đoán đó.\n\n**Bước 4.** Quy đồng hiệu và phân tích tử thành nhân tử, trong đó có thừa số dạng $(x-a)^2$ để chứng minh hiệu không âm.\n\n**Bước 5.** Chỉ ra dấu bằng xảy ra khi nào, từ đó kết luận chiều rộng cần tìm.\n\n**Chú ý:** không dùng bất đẳng thức Cô-si hay đạo hàm; chỉ cần hiệu phân tích được thành tích của bình phương và các thừa số dương.\n\n**Phần 2. Trình bày**\n\nGọi chiều rộng của đáy bể là $x$ (m), điều kiện $x>0$.\n\nChiều dài của đáy bể là $4x$ (m).\n\nGọi chiều cao của bể là $h$ (m). Thể tích của bể là $4x \\cdot x \\cdot h=400$, suy ra $h=\\dfrac{100}{x^2}$.\n\nDiện tích cần xây gồm đáy và bốn mặt xung quanh là:\n\n$S=4x \\cdot x+2(x+4x)h$\n\n$S=4x^2+10x \\cdot \\dfrac{100}{x^2}$\n\n$S=4x^2+\\dfrac{1000}{x}$ ($m^2$)\n\nVì giá thuê tính theo mét vuông nên chi phí thấp nhất khi $S$ nhỏ nhất.\n\nXét hiệu:\n\n$S-300=4x^2+\\dfrac{1000}{x}-300=\\dfrac{4x^3-300x+1000}{x}=\\dfrac{4(x^3-75x+250)}{x}$\n\nTa có $x^3-75x+250=(x-5)^2(x+10)$.\n\nThật vậy, $(x-5)^2(x+10)=(x^2"
+ },
+ {
+  "ma_cau": "T109000000893",
+  "loai": "tu_luan",
+  "de": "Một trang chữ của một tạp chí cần diện tích là $384\\ \\text{cm}^2$. Lề trên, lề dưới là $3\\ \\text{cm}$; lề phải, lề trái là $2\\ \\text{cm}$. Hỏi chiều ngang và chiều dọc tối ưu của trang giấy lần lượt là bao nhiêu để diện tích trang giấy là nhỏ nhất?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích trang giấy chỉ phụ thuộc một ẩn nhờ $xy=384$, rồi đưa hiệu $S-600$ về dạng một bình phương chia cho số dương để chứng minh $S$ không nhỏ hơn $600$.\n\n**Bước 1.** Đặt hai kích thước của phần chữ làm ẩn, dùng diện tích $384$ để biểu diễn ẩn này theo ẩn kia.\n\n**Bước 2.** Cộng lề vào từng kích thước: hai lề trái phải làm chiều ngang tăng thêm $4$, hai lề trên dưới làm chiều dọc tăng thêm $6$; lập biểu thức diện tích trang giấy rồi thu gọn.\n\n**Bước 3.** Dự đoán giá trị nhỏ nhất, tính hiệu giữa diện tích và giá trị dự đoán, quy đồng và phân tích tử thành bình phương của một hiệu.\n\n**Bước 4.** Chỉ ra dấu bằng xảy ra khi nào, tính kích thước phần chữ rồi cộng lề để trả lời cho trang giấy.\n\n**Chú ý:** đề hỏi kích thước của trang giấy (đã có lề), không phải của phần chữ.\n\n**Phần 2. Trình bày**\n\nGọi chiều ngang và chiều dọc của phần chữ lần lượt là $x$ (cm) và $y$ (cm), điều kiện $x>0$, $y>0$.\n\nVì diện tích phần chữ là $384\\ \\text{cm}^2$ nên $xy=384$, suy ra $y=\\dfrac{384}{x}$.\n\nChiều ngang trang giấy là $x+2+2=x+4$ (cm), chiều dọc trang giấy là $y+3+3=y+6$ (cm).\n\nDiện tích trang giấy là $S=(x+4)(y+6)=xy+6x+4y+24$.\n\n$S=384+6x+4\\cdot\\dfrac{384}{x}+24=408+6x+\\dfrac{1536}{x}$.\n\nXét $S-600=6x+\\dfrac{1536}{x}-192=\\dfrac{6x^2-192x+1536}{x}$.\n\n$S-600=\\dfrac{6(x^2-32x+256)}{x}=\\dfrac{6(x-16)^2}{x}$.\n\nVì $x>0$ và $(x-16)^2\\ge0$ nên $S-600\\ge0$, suy ra $S\\ge600$.\n\nDấu bằng xảy ra khi $x-16=0$, tức $x=16$; khi đó $y=\\dfrac{384}{16}=24$.\n\nKhi đó chiều n"
+ },
+ {
+  "ma_cau": "T109090303002",
+  "loai": "tra_loi_ngan",
+  "de": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $64$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+  "dap_an": "4",
+  "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $64$ m$^3$ nên ta có $a.b.b = 64$ hay $ab^2 = 64 \\Leftrightarrow a = \\dfrac{64}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{64}{b^2} \\cdot b + b^2) = 2(\\dfrac{128}{b} + b^2)$.Xét $S_{tp} - 96 = 2(\\dfrac{128}{b} + b^2) - 96 = 2(\\dfrac{128}{b} + b^2 - 48) = 2\\dfrac{b^3 - 48b + 128}{b} = 2\\dfrac{(b-4)^2 (b+8)}{b}$.Vì $b > 0 \\Rightarrow b+8 > 0$.Mà $(b-4)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-4)^2 (b+8)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 96$.Dấu ' $=$ ' xảy ra khi $(b-4)^2 = 0 \\Rightarrow b = 4$ (m).Khi đó $a = \\dfrac{64}{b^2} = \\dfrac{64}{4^2} = 4$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $4$m, còn chiều rộng là $4$m."
+ },
+ {
+  "ma_cau": "T1090000004117",
+  "loai": "tu_luan",
+  "de": "Một nhà xuất bản nhận được đơn hàng đặt in $12000$ cuốn sách. Nhà xuất bản có hệ thống gồm nhiều máy in giống hệt nhau. Mỗi máy in có thể in được $40$ cuốn sách trong một giờ. Mỗi lần khởi động một máy in, chi phí tiêu tốn là $400$ nghìn đồng trên một máy. Khi các máy hoạt động, cần có một đội kĩ thuật trực để xử lý sự cố, chi phí chi trả cho đội kỹ thuật này là $300$ nghìn đồng trên một giờ (đội này giám sát toàn bộ các máy đang chạy cùng một lúc). Hỏi nhà xuất bản phải sử dụng bao nhiêu máy in để tổng chi phí thực hiện đơn hàng là thấp nhất.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002584",
+  "loai": "tu_luan",
+  "de": "Nhà bạn Cường muốn rào quanh một khu đất hình chữ nhật để trồng rau. Có một cạnh ứng với chiều dài áp sát vào bức tường gạch có sẵn nên không cần rào. Để tăng hiệu quả canh tác, họ làm thêm một hàng rào ngăn ở giữa, song song với hai cạnh bên (như hình vẽ). Biết rằng tổng số tiền mua vật liệu để rào là $12000000$ đồng. Giá vật liệu được tính theo độ dài của đoạn hàng rào. Giá vật liệu của đoạn hàng rào song song với bức tường là $50000$ đồng/m, giá vật liệu cho ba đoạn rào vuông góc với bức tường là $40000$ đồng/m. Hãy tìm chiều dài và chiều rộng của khu đất để diện tích khu đất trồng rau thu được là lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền cho một phương trình liên hệ chiều dài với chiều rộng, từ đó diện tích là một tam thức bậc hai của một ẩn nên tìm giá trị lớn nhất bằng hoàn thành bình phương.\n\n**Bước 1.** Đặt hai kích thước làm ẩn rồi xác định đoạn hàng rào nào song song, đoạn nào vuông góc với bức tường.\n\n**Bước 2.** Lập phương trình liên hệ hai kích thước từ tổng số tiền mua vật liệu và đơn giá hai loại đoạn rào.\n\n**Bước 3.** Rút một kích thước theo kích thước còn lại rồi viết diện tích như một tam thức bậc hai của một ẩn.\n\n**Bước 4.** Hoàn thành bình phương để chặn diện tích, tìm khi nào dấu bằng xảy ra rồi suy ra hai kích thước.\n\n**Chú ý:** phải đối chiếu điều kiện hai kích thước đều dương sau khi tìm được giá trị làm diện tích lớn nhất.\n\n**Phần 2. Trình bày**\n\nGọi chiều dài khu đất (cạnh song song với bức tường) là $x$ (m), chiều rộng khu đất là $y$ (m), $x>0$, $y>0$.\n\nCó một đoạn rào song song với bức tường dài $x$ (m), giá $50000$ đồng/m.\n\nCó ba đoạn rào vuông góc với bức tường, mỗi đoạn dài $y$ (m), giá $40000$ đồng/m.\n\nVì tổng số tiền mua vật liệu là $12000000$ đồng nên:\n\n$50000x+3\\cdot40000y=12000000$\n\n$5x+12y=1200$\n\n$x=\\dfrac{1200-12y}{5}$ với $0<y<100$.\n\nDiện tích khu đất là:\n\n$S=xy=\\dfrac{y(1200-12y)}{5}$\n\n$S=\\dfrac{-12y^2+1200y}{5}$\n\n$S=-\\dfrac{12}{5}(y^2-100y)$\n\n$S=-\\dfrac{12}{5}(y^2-100y+2500)+6000$\n\n$S=-\\dfrac{12}{5}(y-50)^2+6000$\n\nVì $(y-50)^2\\ge0$ nên $-\\dfrac{12}{5}(y-50)^2\\le0$, suy ra $S\\le6000$.\n\nDấu “$=$” xảy ra khi $y-50=0$, tức là $y=5",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002676",
+  "loai": "tu_luan",
+  "de": "Nhà trường dự định dành ra một thửa đất có dạng hình chữ nhật trong mảnh đất lớn của trường để làm hồ cá sinh thái. Nhà trường dự định để phần đất ở giữa dạng hình chữ nhật để xây hồ cá, phần còn lại làm lối đi (như hình bên). Lối đi rộng $1$ m ở hai cạnh phía trên và phía dưới, rộng $1{,}5$ m ở hai cạnh bên trái và bên phải của hồ cá. Biết tổng diện tích thửa đất hình chữ nhật cần dùng là $864\\ \\text{m}^2$. Nhà trường nên chọn các kích thước của thửa đất hình chữ nhật là bao nhiêu để diện tích phần cho hồ cá là lớn nhất và tính giá trị lớn nhất đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích hồ cá bằng diện tích thửa đất trừ phần lối đi nên viết được dưới dạng một hằng số trừ đi một tổng hai kích thước có hệ số; bài toán thành tìm giá trị nhỏ nhất của tổng đó khi tích hai kích thước cố định.\n\n**Bước 1.** Gọi hai kích thước của thửa đất và dùng hình để viết hai kích thước của hồ cá sau khi trừ các lối đi ở hai đầu.\n\n**Bước 2.** Khai triển diện tích hồ cá, thay tích hai kích thước bằng diện tích thửa đất để được hằng số trừ đi một tổng hai số hạng.\n\n**Bước 3.** Chặn tổng hai số hạng từ dưới bằng đẳng thức $(a+b)^2=(a-b)^2+4ab$ (không dùng thẳng bất đẳng thức Cô-si).\n\n**Bước 4.** Tìm điều kiện để dấu \"$=$\" xảy ra, giải hệ tìm hai kích thước rồi kiểm tra điều kiện của đề.\n\n**Chú ý:** mỗi kích thước của hồ cá nhỏ hơn kích thước thửa đất đúng bằng hai lối đi ở hai đầu cạnh đó, nên hai cạnh bị trừ hai số khác nhau.\n\n**Phần 2. Trình bày**\n\nGọi $x$ (m) là độ dài cạnh có hai lối đi rộng $1{,}5$ m ở hai đầu (cạnh nằm ngang trên hình).\n\nGọi $y$ (m) là độ dài cạnh còn lại (có hai lối đi rộng $1$ m ở hai đầu), $x>3$, $y>2$.\n\nDiện tích thửa đất là $xy=864$ ($\\text{m}^2$).\n\nChiều ngang của hồ cá là $x-2\\cdot1{,}5=x-3$ (m).\n\nChiều dọc của hồ cá là $y-2\\cdot1=y-2$ (m).\n\nDiện tích hồ cá là $S=(x-3)(y-2)=xy-2x-3y+6$.\n\nThay $xy=864$ ta được $S=870-(2x+3y)$.\n\nTa có $(2x+3y)^2=(2x-3y)^2+4\\cdot2x\\cdot3y=(2x-3y)^2+24xy$.\n\nSuy ra $(2x+3y)^2=(2x-3y)^2+24\\cdot864=(2x-3y)^2+20736$.\n\nVì $(2x-3y)^2\\ge0$ nên $(2x+3y)^2\\ge20736=144^2$.\n\nMà $2x+3y>0$",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks19143.3",
+  "loai": "trich",
+  "de": "Một bác nông dân có một trang trại, bác muốn ngăn một khu đất hình chữ nhật để trồng rau, diện tích khu đất là 400 m². Bên trong khu đất, bác sẽ làm lối đi bằng gạch rộng đều 1 m như hình bên, phần diện tích còn lại dùng để trồng rau. Hỏi bác nên chọn chiều dài và chiều rộng của khu đất là bao nhiêu để diện tích phần đất trồng rau là lớn nhất? Tính diện tích lớn nhất đó.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19554.3",
+  "loai": "trich",
+  "de": "Một công ty công nghệ vừa phát hành phần mềm quản lý dữ liệu trực tuyến. Qua khảo sát thị trường, bộ phận phân tích dữ liệu nhận thấy: Nếu định giá bản quyền phần mềm là 2 triệu đồng/tháng, thì trung bình mỗi tháng sẽ có 400 doanh nghiệp đăng ký sử dụng. Tuy nhiên, nếu cứ giảm giá 50 nghìn đồng cho mỗi bản quyền, thì số lượng đăng ký mới sẽ tăng thêm 50 doanh nghiệp mỗi tháng. Biết chi phí cố định để duy trì hệ thống máy chủ mỗi tháng là 80 triệu đồng và chi phí hỗ trợ kỹ thuật biến đổi cho mỗi doanh nghiệp sử dụng là 200 trăm nghìn đồng/tháng. Hỏi công ty nên định giá bán mỗi bản quyền là bao nhiêu để thu được mức lợi nhuận mỗi tháng là lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19103.3",
+  "loai": "trich",
+  "de": "Bác An có một tấm gỗ phẳng hình tam giác đều ABC cạnh bằng 100 cm. Từ tấm gỗ này, bác An muốn cắt ở 3 góc của tam giác đều ABC đi 3 mảnh để tạo ra một tấm gỗ hình chữ nhật MNPQ (như hình vẽ). Tính diện tích lớn nhất của tấm gỗ hình chữ nhật MNPQ mà bác An có thể tạo được.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19343.3",
+  "loai": "trich",
+  "de": "Một công ty kinh doanh trong lĩnh vực xe điện đang sản xuất 3000 xe điện cùng loại, với lợi nhuận trung bình của mỗi xe là 100 triệu đồng. Để mở rộng mô hình kinh doanh, công ty dự định sản xuất thêm một số xe điện cùng loại với xe đang sản xuất. Công ty đã tiến hành khảo sát và phân tích thị trường, kết quả cho thấy: cứ sản xuất bổ sung một xe điện cùng loại thì lợi nhuận trung bình của mỗi xe lại giảm đi 30 nghìn đồng. Hỏi công ty nên sản xuất thêm bao nhiêu xe điện cùng loại để lợi nhuận trung bình của công ty là lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003669",
+  "loai": "tu_luan",
+  "de": "Một công ty dự định thuê một kho xưởng và điều động một số công nhân để hoàn thành đơn hàng $1000$ sản phẩm. Chi phí thuê kho xưởng được tính theo ngày với giá $3$ triệu đồng một ngày. Biết một ngày mỗi công nhân làm được $5$ sản phẩm và công ty dự định thưởng mỗi công nhân $1$ triệu đồng sau khi đơn hàng được hoàn thành. Công ty muốn tổng chi phí thuê kho xưởng và thưởng công nhân khi hoàn thành đơn hàng là nhỏ nhất. Hỏi công ty nên điều động bao nhiêu công nhân và thuê kho xưởng trong bao nhiêu ngày?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003913",
+  "loai": "tu_luan",
+  "de": "Một công ty cho thuê xe có $100$ chiếc xe. Hiện tại, giá thuê mỗi chiếc xe là $500$ nghìn đồng một ngày và tất cả các xe đều được thuê hết. Biết rằng, cứ mỗi lần công ty tăng giá thuê xe thêm $50$ nghìn đồng mỗi ngày thì sẽ có $5$ chiếc xe không được thuê nữa. Hỏi công ty nên tăng giá thuê xe thành bao nhiêu để doanh thu của công ty trong một ngày là lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003690",
+  "loai": "trac_nghiem",
+  "de": "Một chương trình ca nhạc được tổ chức ở sân vận động có sức chứa $50000$ khán giả. Ban tổ chức ước tính nếu giá mỗi vé là $200$ nghìn đồng thì sẽ có khoảng $28000$ người đến xem. Qua tìm hiểu thị trường, ban tổ chức thấy rằng mỗi khi giá vé giảm thêm $10$ nghìn đồng thì sẽ có thêm khoảng $2000$ khán giả đến sân xem. Ban tổ chức quyết định đặt giá mỗi vé là $a$ nghìn đồng để doanh thu từ tiền bán vé là lớn nhất. Chọn khẳng định đúng trong các khẳng định sau.",
+  "lua_chon": [
+   "$95<a<105$.",
+   "$a<95$.",
+   "$a>165$.",
+   "$105<a<165$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004137",
+  "loai": "tu_luan",
+  "de": "Người ta muốn kéo một đường dây truyền tải điện từ nhà máy điện đặt tại điểm $C$ đến một hòn đảo nhỏ tại $A$. Biết rằng nhà máy nằm sát bờ biển, bờ biển được coi là thẳng, khoảng cách từ hòn đảo đến bờ biển là đoạn $AB$ dài $4$ km, khoảng cách giữa $C$ và $B$ là $6$ km.\nMỗi ki-lô-mét dây điện nếu đặt ngầm dưới nước sẽ mất $5000$ USD, còn nếu đặt ngầm dưới đất sẽ mất $4000$ USD. Người ta dự định kéo dây điện ngầm dưới đất từ điểm $C$ đến một điểm $S$ trên bờ biển, nằm giữa $C$ và $B$, sau đó chạy ngầm dưới nước từ điểm $S$ đến hòn đảo $A$ (Hình vẽ trên). Tìm vị trí điểm $S$ sao cho chi phí kéo dây là thấp nhất.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004066",
+  "loai": "tu_luan",
+  "de": "Một trường THCS tổ chức cho $750$ học sinh đi trải nghiệm. Nhà trường đã liên hệ với đơn vị du lịch để thuê hai loại xe: xe $35$ chỗ ngồi và $45$ chỗ ngồi (không kể lái xe). Biết rằng giá thuê xe loại $35$ chỗ ngồi là $3500000$ đồng/xe; loại $45$ chỗ ngồi là $5200000$ đồng/xe. Hỏi trường nên thuê mỗi loại bao nhiêu xe để vừa đủ chỗ ngồi cho $750$ học sinh và chi phí thuê xe là ít nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003692",
+  "loai": "trac_nghiem",
+  "de": "Một cổng chào có dạng parabol $y=ax^2$ với $a\\ne 0$ trong mặt phẳng toạ độ $(Oxy)$ như hình vẽ. Biết rằng trục $Ox$ song song với hai chân cổng đặt trên mặt đất bằng phẳng và đơn vị trên mỗi trục là mét. Khoảng cách giữa hai chân cổng là $8\\ m$, chiều cao của cổng tính từ đỉnh xuống mặt đất là $6,4\\ m$. Để chắc chắn hơn, người ta gia cố cho cổng bằng một khung thép hình chữ nhật $ABCD$ sao cho cạnh $AB$ nằm trên mặt đất, hai đỉnh $C$ và $D$ của khung thép chạm vào cổng parabol. Biết giá tiền mỗi mét dài của khung thép là $3$ triệu đồng. Số tiền nhiều nhất phải trả để làm khung thép là",
+  "lua_chon": [
+   "$55,6$ triệu đồng.",
+   "$54,2$ triệu đồng.",
+   "$53,4$ triệu đồng.",
+   "$52,6$ triệu đồng."
+  ],
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks16515.2",
+  "loai": "trich",
+  "de": "Bác Minh có một mảnh vườn hình tam giác vuông cân ABC với AB = AC = 80m. Bác dự định đào một cái ao hình chữ nhật DEFG sao cho vị trí D nằm trên cạnh AB; vị trí E nằm trên cạnh AC; hai vị trí G và F nằm trên cạnh BC như hình vẽ. Hỏi diện tích lớn nhất của cái ao là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks15795.3",
+  "loai": "trich",
+  "de": "Bác Sơn muốn làm một cửa sổ khuôn inox, phía trên có dạng nửa hình tròn, phía dưới có dạng hình chữ nhật (như hình vẽ). Biết rằng đường kính của nửa hình tròn cũng là cạnh phía trên của hình chữ nhật và tổng độ dài các khuôn inox (các đường in đậm trong hình vẽ bên, bỏ qua độ rộng của khuôn inox) là 12 mét. Em hãy giúp bác Sơn tính độ dài các cạnh của hình chữ nhật để khi làm xong, ánh sáng lọt qua của sổ nhiều nhất (nói cách khác, cửa sổ có diện tích lớn nhất).",
+  "loi_giai": ""
+ }
+]

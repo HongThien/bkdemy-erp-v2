@@ -1,0 +1,1382 @@
+[
+ {
+  "ma": "T309000000510",
+  "de": "Một khúc gỗ có dạng hình trụ, chiều cao $1,5\\ m$, đường kính đáy bằng $40\\ cm$.\na) Tính thể tích của khúc gỗ (cho $\\pi\\approx 3,14$).\nb) Nếu mỗi mét khối gỗ giá $8$ triệu đồng thì khúc gỗ này giá bao nhiêu tiền ?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Thái Thịnh, quận Đống Đa, Hà Nội (đề số 14, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000509",
+  "de": "Một hộp đựng chè hình trụ có đường kính đáy bằng $8\\ cm$ và chiều cao bằng $12\\ cm$.\na) Tính thể tích của hộp\nb) Tính diện tích giấy carton để làm một hộp chè đó, biết tỉ lệ giấy carton hao hụt khi làm một hộp chè là $5\\%$ (lấy $\\pi=3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 (đề số 18, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000508",
+  "de": "Một hình trụ có bán kính đáy là $3\\ cm$, chiều cao $4\\ cm$ được đặt đứng trên mặt bàn. Một phần của hình trụ bị cắt rời theo các bán kính $OA$, $OB$ và theo chiều dài thẳng đứng từ trên xuống dưới với $\\widehat{AOB}=30^\\circ$.\na) Tính thể tích ban đầu của hình trụ khi chưa bị cắt.\nb) Tính thể tích của phần còn lại sau khi hình trụ đã bị cắt.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Tô Vĩnh Diện, quận Đống Đa, Hà Nội (đề số 17, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000507",
+  "de": "Một ly nước dạng hình nón có chiều cao là $18\\ cm$, đường kính miệng ly là $6\\ cm$, lượng nước tinh khiết trong ly cao $12\\ cm$. Ly nước được đặt cố định trên mặt bàn bằng phẳng như hình vẽ dưới đây.\na) Tính thể tích lượng nước tinh khiết được chứa trong ly.\nb) Người ta thả vào ly nước $4$ viên bi hình cầu giống hệt nhau, có cùng thể tích, đồng chất và ngập hoàn toàn trong nước, làm nước trong ly dâng lên đúng bằng miệng ly, không tràn ra ngoài. Hỏi thể tích của mỗi viên bi là bao nhiêu xăng-ti-mét khối? (Giả sử độ dày của ly là không đáng kể).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Thịnh Quang, quận Đống Đa, Hà Nội (đề số 16, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000506",
+  "de": "Một hộp bóng tennis có dạng hình trụ, chứa vừa khít $3$ quả bóng. Tính diện tích phần giấy cần dùng để bọc quanh thân hộp, biết đường kính của quả bóng tennis là $6,4\\ cm$. (Cho $\\pi\\approx 3,14$ và coi các mép nối không đáng kể)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Thái Thịnh, quận Đống Đa, Hà Nội (đề số 15, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000505",
+  "de": "Có hai lọ thủy tinh hình trụ, lọ thứ nhất phía bên trong có đường kính đáy là $15\\ cm$, chiều cao $10\\ cm$, đựng đầy nước. Lọ thứ hai bên trong có đường kính đáy là $20\\ cm$, chiều cao $6\\ cm$.\nHỏi nếu đổ hết nước từ trong lọ thứ nhất sang lọ thứ hai nước có bị tràn ra ngoài không? Tại sao? (Lấy $\\pi\\approx 3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Tam Khương, quận Đống Đa, Hà Nội (đề số 13, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000504",
+  "de": "Một kho chứa ngũ cốc có dạng một hình trụ và một mái vòm có dạng nửa hình cầu. Phần hình trụ có đường kính đáy là $10\\ m$ và chiều cao là $12\\ m$. Phần mái vòm là nửa hình cầu đường kính $10\\ m$.\na) Hỏi dung tích của kho đó là bao nhiêu mét khối (bỏ qua bề dày của tường nhà kho, lấy $\\pi\\approx 3,14$ và làm tròn kết quả đến hàng phần trăm)?\nb) Để đảm bảo ngũ cốc trong kho không bị mốc người ta sơn mặt trong kho. Biết tiền công là $30000$ đồng/$m^2$. Số tiền công cần phải trả là bao nhiêu?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Quang Trung, quận Đống Đa, Hà Nội (đề số 12, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000502",
+  "de": "Có một chai đựng nước. Bạn Bình đo được đường kính của đáy chai bằng $6\\ cm$, đo chiều cao của phần nước trong chai được $12\\ cm$. (hình a)\na) Tính thể tích nước được chứa trong chai.\nb) Lật ngược chai và đo chiều cao của phần hình trụ không chứa nước được $9\\ cm$ (hình b). Tính thể tích $V$ của chai làm tròn đến hàng đơn vị (giả thiết phần thể tích vỏ chai không đáng kể).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Phương Mai, quận Đống Đa, Hà Nội (đề số 11, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000501",
+  "de": "Một bình nước hình hộp chữ nhật có chiều rộng, chiều dài của đáy bình và chiều cao lần lượt tỉ lệ với $2$; $3$ và $5$. Biết chiều cao của bình là $20\\ cm$.\na) Tính thể tích nước tối đa mà bình chứa được.\nb) Bình nước được rót ra các cốc hình trụ có đường kính đáy là $5\\ cm$, chiều cao $12\\ cm$. Biết bình đựng đầy nước và rót vào cốc $90\\%$ thể tích của cốc. Tính số cốc nước nhiều nhất có thể rót ra được (chỉ tính các cốc có đủ lượng nước cần).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Nguyễn Trường Tộ, quận Đống Đa, Hà Nội (đề số 10, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000499",
+  "de": "Công viên $X$ vừa lắp đặt một đài phun nước có dạng hình nón. Đài phun nước này có bán kính đáy là $2$ mét và chiều cao từ đáy đến đỉnh là $3$ mét. Công viên cần tính toán lượng nước để bơm vào đài phun nước trước khi hoạt động. Tuy nhiên, để đảm bảo an toàn, họ chỉ muốn đổ nước đến $80\\%$ thể tích của đài phun nước.\nTính thể tích của đài phun nước khi đầy. (kết quả làm tròn đến chữ số thập phân thứ $2$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Lý Thường Kiệt, quận Đống Đa, Hà Nội (đề số 9, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000500",
+  "de": "Công viên $X$ vừa lắp đặt một đài phun nước có dạng hình nón. Đài phun nước này có bán kính đáy là $2$ mét và chiều cao từ đáy đến đỉnh là $3$ mét. Công viên cần tính toán lượng nước để bơm vào đài phun nước trước khi hoạt động. Tuy nhiên, để đảm bảo an toàn, họ chỉ muốn đổ nước đến $80\\%$ thể tích của đài phun nước.\nNếu cứ mỗi giờ đài phun tiêu thụ $0,5$ mét khối nước, hãy tính xem sau bao nhiêu giờ đài phun hết lượng nước bên trong?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Lý Thường Kiệt, quận Đống Đa, Hà Nội (đề số 9, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000498",
+  "de": "Một bình nước hình hộp chữ nhật có chiều rộng, chiều dài đáy bình và chiều cao lần lượt là $8$ cm, $12$ cm, $20$ cm.\nBình nước được rót ra các ly thủy tinh có hình trụ có đường kính đáy là $5$ cm, chiều cao $12$ cm. Biết bình đựng đầy nước và khi rót vào ly nước chiếm $90\\%$ thể tích của ly. Tính số ly nước chứa hết số nước từ bình.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Láng Thượng, quận Đống Đa, Hà Nội (đề số 8, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000496",
+  "de": "Công ty sữa Vinamilk chuyên sản xuất sữa Ông Thọ, hộp sữa dạng hình trụ có đường kính là $7$ cm, chiều cao là $8$ cm. Tính diện tích giấy làm nhãn mác cho $12$ hộp sữa cùng loại trên. Biết nhãn dán kín phần thân hộp sữa như hình vẽ và không tính phần mép dán (Lấy $\\pi\\approx 3,14$; kết quả làm tròn đến chữ số thập phân thứ nhất).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Khương Thượng, quận Đống Đa, Hà Nội (đề số 7, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000494",
+  "de": "Một lọ thuốc hình trụ có chiều cao $10$ cm và đường kính đáy bằng $8$ cm. Nhà sản xuất phủ kín xung quanh của lọ thuốc bằng giấy in các thông tin và hướng dẫn sử dụng về loại thuốc ấy. Em hãy tính diện tích phần giấy cần dùng của lọ thuốc. (Biết phần mép dán không đáng kể và lấy $\\pi\\approx 3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Huy Văn, quận Đống Đa, Hà Nội (đề số 6, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000492",
+  "de": "Một chiếc cốc hình trụ có diện tích đáy là $16,7$ $cm^2$, chiều cao là $15$ cm (như hình dưới đây).\nTính thể tích chiếc cốc.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Đống Đa, quận Đống Đa, Hà Nội (đề số 5, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000493",
+  "de": "Một chiếc cốc hình trụ có diện tích đáy là $16,7$ $cm^2$, chiều cao là $15$ cm (như hình dưới đây).\nNgười ta thả một quả trứng vào cốc thủy tinh hình trụ có chứa nước (như hình trên). Khi trứng chìm hoàn toàn xuống đáy cốc và nằm ngang thì chứng tỏ quả trứng đó còn tươi (được đẻ từ $1$ đến $2$ ngày). Tính thể tích quả trứng đó biết khi thả quả trứng ngập hoàn toàn trong nước thì nước trong cốc dâng thêm $8,2$ mm và nước chưa tràn ra ngoài.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Đống Đa, quận Đống Đa, Hà Nội (đề số 5, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000491",
+  "de": "Nón lá là một vật dụng thân thiết và hữu ích trong cuộc sống hằng ngày của người dân Việt Nam. Mỗi chiếc nón lá có dạng một hình nón. Cứ $1$ kg lá nón có thể làm ra số nón có tổng diện tích xung quanh là $6,13$ $m^2$. Hỏi số kilogam lá nón cần dùng để làm được $10$ chiếc nón lá có bán kính đáy là $0,25$ m, chiều cao $0,3$ m (Hình dưới đây) là bao nhiêu? (Làm tròn kết quả đến hàng phần mười)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Đống Đa, quận Đống Đa, Hà Nội (đề số 4, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000489",
+  "de": "Một lon coca hình trụ có chiều cao là $11,7$ cm, bán kính đáy bằng $3$ cm.\nTính thể tích của một lon coca (lấy $\\pi\\approx 3,14$ và làm tròn kết quả đến chữ số thập phân thứ hai).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Cát Linh, quận Đống Đa, Hà Nội (đề số 3, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000490",
+  "de": "Một lon coca hình trụ có chiều cao là $11,7$ cm, bán kính đáy bằng $3$ cm.\nHỏi $5$ lon coca như vậy có đổ đầy một chai có thể tích $1,5$ lít không? (lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Cát Linh, quận Đống Đa, Hà Nội (đề số 3, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000487",
+  "de": "Một chiếc kem ốc quế của hãng Vinamilk loại Delight sô cô la đậu phộng dạng hình nón có các kích thước như hình vẽ bên. Tính thể tích của chiếc kem. (Cho $\\pi\\approx 3,14$, kết quả làm tròn đến chữ số thập phân số $2$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Bế Văn Đàn, quận Đống Đa, Hà Nội (đề số 2, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000484",
+  "de": "Một hộp bóng hình trụ chứa vừa khít $3$ quả bóng tennis có đường kính $6,5$ cm (như hình).\nTính thể tích của mỗi quả bóng.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Bế Văn Đàn, quận Đống Đa, Hà Nội (đề số 1, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000485",
+  "de": "Một hộp bóng hình trụ chứa vừa khít $3$ quả bóng tennis có đường kính $6,5$ cm (như hình).\nTính diện tích xung quanh của hộp bóng.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Bế Văn Đàn, quận Đống Đa, Hà Nội (đề số 1, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000486",
+  "de": "Cho hình sau là một thúng gạo vun đầy. Thúng có dạng nửa hình cầu với đường kính $50$ cm, phần gạo vun lên có dạng hình nón cao $15$ cm.\nNhà Danh dùng lon sữa bò cũ có dạng hình trụ (bán kính đáy bằng $5$ cm, chiều cao $15$ cm) để đong gạo mỗi ngày. Biết mỗi ngày nhà Danh ăn $5$ lon gạo và mỗi lần đong thì lượng gạo chiếm $90\\%$ thể tích lon. Hỏi với lượng gạo ở thúng trên thì nhà Danh có thể ăn nhiều nhất là bao nhiêu ngày?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề minh hoạ thi vào lớp 10 Toán — THCS Bế Văn Đàn, quận Đống Đa, Hà Nội (đề số 1, bộ đề minh hoạ quận Đống Đa)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000482",
+  "de": "Một hộp đựng bóng tennis có dạng hình trụ chứa vừa khít $3$ quả bóng tennis xếp theo chiều dọc như hình bên. Các quả bóng có dạng hình cầu, đường kính $6,8cm$ ($\\pi\\approx3,14$, các kết quả làm tròn đến hàng phần trăm).\na) Tính thể tích quả bóng.\nb) Tính thể tích bên trong hộp đựng bóng không bị chiếm bởi $3$ quả bóng tennis.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử Toán 9 tháng 5 năm học 2025-2026 — THCS Tây Mỗ, phường Tây Mỗ, Hà Nội",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000481",
+  "de": "Một bồn chứa xăng bằng thép không gỉ gồm hai đầu là hai nửa hình cầu và phần thân là một hình trụ (như hình dưới). Đường kính của hình cầu và đường kính của đáy hình trụ đều bằng $18dm$, chiều cao của hình trụ bằng $36dm$. (Kích thước đo bên ngoài bồn chứa, lấy $\\pi\\approx3,14$).\na) Tính diện tích bề mặt của bồn chứa xăng.\nb) Hỏi bồn chứa có chứa được $13000$ lít xăng hay không? (Coi độ dày của vật liệu làm bồn chứa không đáng kể.)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Giảng Võ, phường Giảng Võ, Hà Nội",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000480",
+  "de": "Một cơ sở chuyên sản xuất dụng cụ thể thao tiến hành làm một lô bóng da. Mỗi quả bóng khi bơm căng có dạng một hình cầu với đường kính $20cm$.\na) Hãy tính thể tích của một quả bóng da.\nb) Để trưng bày sản phẩm tại cửa hàng, người ta xếp vừa khít $3$ quả bóng vào một ống mica trong suốt có dạng hình trụ (như hình vẽ). Tính thể tích phần không gian trống bên trong ống mica đó. (Lấy $\\pi\\approx3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Yên Hòa, Hà Nội (lần 3)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000479",
+  "de": "Một cây kem có phần bánh hình nón, người ta đựng đầy kem trong phần bánh và thêm một nửa hình cầu kem phía trên (xem hình). Đường kính của hình tròn đáy (phía bên trong bánh hình nón) là $4cm$ và độ dài đường sinh bên trong hình nón là $8cm$. Tính thể tích của phần kem. (Kết quả làm tròn đến hàng phần mười, $\\pi\\approx3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề khảo sát vào lớp 10 Toán lần 2 năm học 2025-2026 — THCS Phúc Diễn, phường Phú Diễn, Hà Nội",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000478",
+  "de": "Người ta đặt một viên bi thép hình cầu bán kính $15cm$ vào trong một hình trụ rỗng có bán kính đáy $25cm$ và chiều cao $60cm$.\na) Tính thể tích của viên bi và thể tích của hình trụ.\nb) Người ta đổ nước vào hình trụ (đang chứa viên bi) cho đến khi đầy. Sau đó, lấy viên bi ra mà không làm thất thoát nước. Hỏi khi đó mực nước trong hình trụ cao bao nhiêu centimét?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán tháng 5 năm học 2025-2026 — THCS Mỹ Đình 1, phường Từ Liêm, Hà Nội",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000477",
+  "de": "Một ly nước hình trụ có chiều cao $20cm$ và bán kính đáy bằng $4cm$. Ly ban đầu không có nước và được đặt cố định trên mặt bàn bằng phẳng như hình vẽ dưới đây. Bạn Nam đổ nước vào ly cho đến khi mực nước cách đáy ly $17cm$ thì dừng lại.\na) Tính thể tích nước mà bạn Nam đổ vào ly.\nb) Nếu bạn Nam lấy $6$ viên bi hình cầu giống hệt nhau, đồng chất, có cùng thể tích, có cùng bán kính $2cm$ thả vào ly nước thì nước có bị trào ra ngoài ly không? Vì sao? (Giả sử độ dày của ly là không đáng kể)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán 9 tháng 5 năm học 2026-2027 — Liên trường THCS Nguyễn Tri Phương, Thống Nhất, Hoàng Hoa Thám, Hà Nội",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000476",
+  "de": "Một thùng đựng nước có dạng hình trụ chiều cao là $35cm$ đường kính đáy $30cm$.\na) Tính thể tích của thùng.\nb) Người ta sử dụng thùng trên để múc nước đổ vào một bể chứa có dung tích $1m^3$. Hỏi cần phải đổ ít nhất bao nhiêu lần thì đầy bể chứa? Biết rằng mỗi lần đổ người ta chỉ múc $80\\%$ thùng để nước không tràn ra ngoài. (Lấy $\\pi\\approx3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán tháng 4 năm học 2026-2027 — Phòng Văn hóa – Xã hội, phường Tây Tựu, Hà Nội",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000473",
+  "de": "Một ly nước dạng hình trụ có chiều cao là $15cm$, đường kính đáy là $5cm$. Bên trong ly có chứa một lượng nước cao $10cm$ như Hình 1.\na) Tính thể tích lượng nước chứa trong ly (làm tròn kết quả đến hàng phần trăm). Giả sử độ dày của ly là không đáng kể.\nb) Người ta thả vào ly nước $5$ viên bi hình cầu có cùng thể tích ngập hoàn toàn trong nước làm nước trong ly dâng lên bằng miệng ly như Hình 2. Tính bán kính của mỗi viên bi (làm tròn kết quả đến hàng phần nghìn).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Tự Lập, Hà Nội",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000468",
+  "de": "Một hãng sản xuất rượu vang đã đặt hàng một công ty sản xuất thủy tinh một kiểu ly có phần đựng rượu cao $6\\ cm$, đường kính miệng ly là $6\\ cm$. Biết rằng để tạo thành một cái ly là sự kết hợp gồm thành ly là một hình trụ cao $3\\ cm$, phần đáy ly là một nửa khối cầu có đường kính bằng với đường kính của miệng ly.\nTính thể tích rượu được chứa tối đa khi đổ vào ly?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề khảo sát thi vào lớp 10 Toán năm học 2026-2027 — THCS Mỹ Đình 2, Hà Nội (đề thi thử)",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000469",
+  "de": "Một hãng sản xuất rượu vang đã đặt hàng một công ty sản xuất thủy tinh một kiểu ly có phần đựng rượu cao $6\\ cm$, đường kính miệng ly là $6\\ cm$. Biết rằng để tạo thành một cái ly là sự kết hợp gồm thành ly là một hình trụ cao $3\\ cm$, phần đáy ly là một nửa khối cầu có đường kính bằng với đường kính của miệng ly.\nÔng $A$ cần chuẩn bị một số chai rượu vang, lượng rượu trong mỗi chai là $0,85$ lít. Biết rằng trong bữa tiệc có $12$ người (bao gồm cả ông $A$), mỗi người uống $4$ ly rượu, lượng rượu được rót bằng $60\\%$ thể tích của ly. Ông $A$ cần chuẩn bị ít nhất bao nhiêu chai rượu vang?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề khảo sát thi vào lớp 10 Toán năm học 2026-2027 — THCS Mỹ Đình 2, Hà Nội (đề thi thử)",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000466",
+  "de": "Một cốc nước hình trụ có diện tích đáy là $15\\ cm^2$ đang đựng nước. Chiều cao của mực nước trong cốc bằng $\\dfrac{3}{4}$ chiều cao của cốc. Người ta thả chìm hoàn toàn $1$ viên bi hình cầu có bán kính $R_{bi}=3\\ cm$ thì mực nước dâng lên đến miệng cốc nhưng nước không bị tràn ra ngoài.\nTính thể tích của viên đã thả vào cốc nước. (Lấy $\\pi\\approx 3,14$; kết quả làm tròn đến chữ số thập phân thứ hai)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2026-2027 — Cụm trường THCS Công Lập, Hà Nội",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000467",
+  "de": "Một cốc nước hình trụ có diện tích đáy là $15\\ cm^2$ đang đựng nước. Chiều cao của mực nước trong cốc bằng $\\dfrac{3}{4}$ chiều cao của cốc. Người ta thả chìm hoàn toàn $1$ viên bi hình cầu có bán kính $R_{bi}=3\\ cm$ thì mực nước dâng lên đến miệng cốc nhưng nước không bị tràn ra ngoài.\nTính chiều cao của lượng nước tinh khiết được chứa trong ly ban đầu. (Lấy $\\pi\\approx 3,14$; kết quả làm tròn đến chữ số thập phân thứ hai)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2026-2027 — Cụm trường THCS Công Lập, Hà Nội",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000464",
+  "de": "Một viên bi sắt có dạng hình cầu với đường kính bằng $16\\ cm$.\nTính thể tích của viên bi. (Lấy $\\pi\\approx 3,14$, kết quả làm tròn đến hàng phần trăm.)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THPT Sóc Sơn, Hà Nội",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000465",
+  "de": "Một viên bi sắt có dạng hình cầu với đường kính bằng $16\\ cm$.\nMột thùng hình trụ có đường kính đáy bằng $20\\ cm$ chứa nước tinh khiết được đặt trên một mặt bàn bằng phẳng. Khi thả viên bi vào thùng thì mực nước trong thùng dâng lên bao nhiêu $cm$, biết rằng nước không bị tràn ra ngoài và viên bi ngập hoàn toàn trong nước. (Kết quả làm tròn tới hàng phần mười.)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THPT Sóc Sơn, Hà Nội",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000462",
+  "de": "Một hộp phấn không bụi có dạng hình hộp chữ nhật đựng vừa đủ $10$ viên phấn có dạng hình trụ (sắp xếp như hình minh họa). Biết mỗi viên phấn có đường kính đáy là $1\\ cm$, chiều dài $8\\ cm$.\nTính thể tích một viên phấn (lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Ngô Sĩ Liên, quận Hoàn Kiếm, Hà Nội",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000463",
+  "de": "Một hộp phấn không bụi có dạng hình hộp chữ nhật đựng vừa đủ $10$ viên phấn có dạng hình trụ (sắp xếp như hình minh họa). Biết mỗi viên phấn có đường kính đáy là $1\\ cm$, chiều dài $8\\ cm$.\nThể tích $10$ viên phấn chiếm bao nhiêu phần trăm thể tích hộp? (Coi độ dày của vỏ hộp là không đáng kể).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Ngô Sĩ Liên, quận Hoàn Kiếm, Hà Nội",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000461",
+  "de": "Một xe bồn chở nước sạch cho một khu chung cư có $200$ hộ dân. Bồn xe có kích thước như hình vẽ, mỗi đầu của bồn xe là $1$ nửa hình cầu có đường kính là $1,8\\ m$, phần hình trụ ở giữa có chiều cao là $3,62\\ m$. Xe chở đầy bồn nước và lượng nước chia đều cho từng hộ dân. Tính xem mỗi hộ dân được nhận bao nhiêu lít nước sạch. (lấy $\\pi\\approx 3,14$, kết quả làm tròn đến hàng đơn vị).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Cầu Giấy, phường Yên Hòa, Hà Nội (lần 3)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000459",
+  "de": "Một hộp kem hình trụ có đường kính $12\\ cm$ và chiều cao $15\\ cm$ đựng đầy kem được đặt trên mặt bàn phẳng.\nTính thể tích hộp kem.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Cầu Giấy, quận Cầu Giấy, Hà Nội (lần 3)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000460",
+  "de": "Một hộp kem hình trụ có đường kính $12\\ cm$ và chiều cao $15\\ cm$ đựng đầy kem được đặt trên mặt bàn phẳng.\nNgười ta chia hết kem trong hộp vào các bánh ốc quế có dạng hình bên gồm nửa hình cầu có bán kính $3\\ cm$ và hình nón có chiều cao $12\\ cm$ và đường kính $6\\ cm$. Hãy tìm số bánh ốc quế có thể chia được.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Cầu Giấy, quận Cầu Giấy, Hà Nội (lần 3)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000457",
+  "de": "Khi thả chìm hoàn toàn một con xúc xắc nhỏ bằng thép đặc có dáng hình lập phương vào một cốc nước có dạng hình trụ thì mực nước trong cốc dâng lên $0,4$ cm và không tràn ra ngoài. Biết diện tích đáy của cốc nước bằng $540\\ cm^2$.\nTính thể tích của phần nước dâng lên.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm 2025 (lần 2) — THPT Ngô Quyền, Đông Anh, Hà Nội",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000458",
+  "de": "Khi thả chìm hoàn toàn một con xúc xắc nhỏ bằng thép đặc có dáng hình lập phương vào một cốc nước có dạng hình trụ thì mực nước trong cốc dâng lên $0,4$ cm và không tràn ra ngoài. Biết diện tích đáy của cốc nước bằng $540\\ cm^2$.\nHỏi cạnh của con xúc xắc dài bao nhiêu?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm 2025 (lần 2) — THPT Ngô Quyền, Đông Anh, Hà Nội",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000454",
+  "de": "Từ một khúc gỗ có dạng hình trụ, người ta tiện ra một vật thể có dạng hình nón với đáy là đáy của hình trụ, đường cao bằng đường cao của hình trụ. Biết thể tích của phần gỗ bị bỏ đi bằng $300\\ cm^3$. Thể tích của khúc gỗ hình trụ ban đầu bằng",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử (ĐGNL) vào lớp 10 chuyên Toán năm 2026 (môn Toán chung, lần 3) — Trường THPT chuyên ĐHSP Hà Nội (mã đề 134)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000452",
+  "de": "Một hình nón có bán kính đường tròn đáy bằng $4$ cm, chiều cao bằng $3$ cm. Diện tích xung quanh của hình nón đó bằng",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử (ĐGNL) vào lớp 10 chuyên Toán năm 2026 (môn Toán chung, lần 2) — Trường THPT chuyên ĐHSP Hà Nội (mã đề 124)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000453",
+  "de": "Có ba ống nhựa hình trụ giống nhau, mỗi ống có đường kính $12$ cm. Ba ống này được buộc theo hai cách như hình vẽ. Hỏi chiều dài phần dây buộc xung quanh ba ống đó theo cách nào dài hơn và dài hơn bao nhiêu? Giả sử thành ống có độ dày không đáng kể.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử (ĐGNL) vào lớp 10 chuyên Toán năm 2026 (môn Toán chung, lần 2) — Trường THPT chuyên ĐHSP Hà Nội (mã đề 124)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000444",
+  "de": "Một cái trục lăn sơn nước có dạng một hình trụ. Đường kính của đường tròn đáy là $5$ cm, chiều dài lăn là $30$ cm (Hình bên). Diện tích xung quanh của hình trụ đó là bao nhiêu $cm^2$ (lấy $\\pi=3,14$)?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 chuyên Toán năm 2025 (môn Toán chung, lần 2, mã đề 101) — Trường THPT Chuyên Đại học Sư phạm Hà Nội",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000442",
+  "de": "Một cốc nước có dạng hình trụ với đường kính đáy bằng $8$ cm, chiều cao $12$ cm và đang chứa một lượng nước cao $10$ cm.\nTính lượng nước đang có trong cốc. (Lấy $\\pi\\approx 3,14$ và làm tròn đến hàng đơn vị)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — Phòng GD&ĐT huyện Thanh Oai, Hà Nội (lần 2)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000443",
+  "de": "Một cốc nước có dạng hình trụ với đường kính đáy bằng $8$ cm, chiều cao $12$ cm và đang chứa một lượng nước cao $10$ cm.\nNgười ta thả từ từ một viên bi làm bằng thép đặc (không thấm nước) có thể tích là $V=4\\pi$ $cm^3$ vào trong cốc. Hỏi mực nước trong cốc lúc này cao bao nhiêu cm và nước có tràn ra ngoài không?\n(Giả sử độ dày của thành cốc và đáy cốc là không đáng kể).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — Phòng GD&ĐT huyện Thanh Oai, Hà Nội (lần 2)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000439",
+  "de": "Một ống đựng các viên vitamin C có dạng hình trụ với đường kính đáy là $4$ cm và chiều cao là $12$ cm. Mỗi viên vitamin C hình cầu với bán kính là $0,5$ cm.\nTính thể tích của ống vitamin C và thể tích của một viên vitamin C (tính theo đơn vị $cm^3$ và làm tròn đến hàng phần trăm).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2026-2027 — THCS Thọ Lộc, xã Phúc Thọ, Hà Nội (lần 4)",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000440",
+  "de": "Một ống đựng các viên vitamin C có dạng hình trụ với đường kính đáy là $4$ cm và chiều cao là $12$ cm. Mỗi viên vitamin C hình cầu với bán kính là $0,5$ cm.\nBiết rằng trong ống có một lớp không khí chiếm $10\\%$ thể tích của ống. Tính số viên vitamin C tối đa có thể chứa trong ống.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2026-2027 — THCS Thọ Lộc, xã Phúc Thọ, Hà Nội (lần 4)",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000436",
+  "de": "Một que kem ốc quế có dạng hình nón với đường kính đáy là $5$ cm và chiều cao là $10$ cm. (Lấy $\\pi\\approx 3,14$ và làm tròn kết quả đến chữ số hàng phần mười).\nTính thể tích của que kem ốc quế đó.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Thị Trấn, Sóc Sơn, Hà Nội (lần 4)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000437",
+  "de": "Một que kem ốc quế có dạng hình nón với đường kính đáy là $5$ cm và chiều cao là $10$ cm. (Lấy $\\pi\\approx 3,14$ và làm tròn kết quả đến chữ số hàng phần mười).\nCho biết lượng kem trong mỗi que kem ốc quế với kích thước như trên chiếm $90\\%$ thể tích của cả que kem. Hỏi với hộp kem có thể tích $1$ lít khi đổ vào vỏ ốc quế thì làm được bao nhiêu que kem như trên?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Thị Trấn, Sóc Sơn, Hà Nội (lần 4)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000438",
+  "de": "Cắt bỏ hình quạt tròn $AOB$ từ một mảnh tôn hình tròn có bán kính $R=4$ cm rồi dán hai bán kính $OA$, $OB$ với nhau để được một cái phễu có dạng hình nón. Gọi $x$ là số đo góc ở tâm hình quạt dùng làm phễu $(0<x<360^\\circ)$. Tìm $x$ để thể tích của cái phễu là lớn nhất.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Thị Trấn, Sóc Sơn, Hà Nội (lần 4)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000435",
+  "de": "Một dụng cụ trộn bê tông gồm một phần có dạng hình trụ, phần còn lại có dạng hình nón. Các kích thước cho trên hình bên. Tính thể tích của dụng cụ này (độ chính xác $0,005$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — THCS Phương Trung, huyện Thanh Oai, Hà Nội (lần 4)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000433",
+  "de": "Một ly nước hình trụ có chiều cao $15$ cm, đường kính đáy $6$ cm đựng đầy nước tinh khiết.\nTính thể tích nước có trong ly.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — Phòng GD&ĐT Ứng Hòa, Hà Nội (lần 3)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000434",
+  "de": "Một ly nước hình trụ có chiều cao $15$ cm, đường kính đáy $6$ cm đựng đầy nước tinh khiết.\nNếu người ta thả $5$ viên bi hình cầu bán kính $1$ cm vào trong ly nước, thì sau khi nước trong ly tràn ra, thể tích còn lại trong ly là bao nhiêu (coi độ dày của ly không đáng kể, các kết quả làm tròn đến hàng phần chục).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2024-2025 — Phòng GD&ĐT Ứng Hòa, Hà Nội (lần 3)",
+    "loai": "thu10",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000429",
+  "de": "Một hộp sữa Ông Thọ có dạng hình trụ với chiều cao $12$ cm và bán kính đáy là $4$ cm.\na) Tính diện tích toàn phần và thể tích hộp sữa (Lấy $\\pi\\approx 3,14$, làm tròn kết quả độ chính xác $0,05$)\nb) Nhà sản xuất tính toán để làm vỏ hộp sữa trên với giá $85000$ đồng/$m^2$. Tính số tiền cần bỏ ra để làm $1000$ vỏ hộp sữa nói trên. (Coi diện tích các mép nối là không đáng kể).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — Phòng GD&ĐT huyện Chương Mỹ, Hà Nội (lần 5)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000425",
+  "de": "Một cây kem đồ chơi tạo bởi một hình nón và một nửa hình cầu có cùng bán kính $R=5$ cm ghép lại với nhau (xem hình vẽ bên). Biết $\\dfrac{1}{2}$ diện tích mặt cầu bằng $\\dfrac{2}{3}$ diện tích xung quanh của hình nón. Tính thể tích của khối đồ chơi đó.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi tham khảo tuyển sinh vào lớp 10 Toán năm học 2025-2026 — Trường THCS&THPT Nguyễn Tất Thành, Hà Nội (mã đề 101)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000421",
+  "de": "Một doanh nghiệp sản xuất vỏ hộp sữa Ông Thọ dạng hình trụ (như hình minh họa bên dưới), có chiều cao bằng $12$ cm. Biết thể tích của hộp là $192\\pi\\ cm^3$.\na. Tính bán kính đáy của hình trụ.\nb. Tính số tiền mà doanh nghiệp cần chi để sản xuất $10000$ vỏ hộp sữa Ông Thọ (kể cả nắp hộp), biết chi phí để sản xuất vỏ hộp đó là $80000$ đồng/$m^2$ (làm tròn kết quả đến hàng nghìn, lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề khảo sát chất lượng vào lớp 10 Toán năm học 2025-2026 — Phòng GD&ĐT quận Hà Đông, Hà Nội",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000420",
+  "de": "Một bồn nước inox có dạng hình trụ với chiều cao $1,75$ m, bán kính đáy $1$ m.\na. Bồn inox trên chứa đầy được bao nhiêu mét khối nước?\nb. Người ta sử dụng một máy bơm để bơm nước vào bồn, mỗi giờ bơm được $4800$ lít nước. Hỏi để bơm đầy bồn nước inox trên thì mất bao nhiêu giờ?\n(Giả sử bồn cạn không có nước).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề khảo sát chất lượng vào lớp 10 Toán năm học 2026-2027 (lần 2) — Phường Hà Đông, Hà Nội",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000419",
+  "de": "Một cốc nước có dạng hình trụ có đường kính đáy bằng $6$ cm, chiều cao $12$ cm và chứa một lượng nước cao $10$ cm (như hình minh họa).\na. Tính thể tích nước trong cốc?\nb. Người ta thả từ từ từng viên bi hình cầu làm bằng thép đặc (không thấm nước) có thể tích là $\\dfrac{4}{3}\\pi$ ($cm^3$) vào trong cốc. Hỏi có thể thả tối đa bao nhiêu viên bi để nước không bị tràn ra ngoài?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề khảo sát chất lượng vào lớp 10 Toán năm học 2026-2027 (lần 1) — Phường Hà Đông, Hà Nội",
+    "loai": "thu10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000410",
+  "de": "Một chiếc lều cắm trại được thiết kế gồm hai phần: phần thân phía dưới là một hình trụ và phần mái phía trên là một hình nón. Biết rằng hình trụ và hình nón có chung mặt đáy với bán kính $r=2$ m. Chiều cao của phần thân hình trụ là $2$ m và chiều cao của riêng phần mái hình nón là $1,5$ m. Hãy tính thể tích không gian bên trong chiếc lều này theo đơn vị $m^3$. (Làm tròn kết quả đến chữ số thập phân thứ nhất).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề khảo sát vào lớp 10 Toán năm học 2025-2026 — THCS và THPT Nguyễn Tất Thành, Hà Nội (đợt 2, mã đề 901)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000406",
+  "de": "Một cốc nước thủy tinh hình trụ có bán kính trong lòng đáy cốc là $4$ cm, chiều cao mực nước có trong cốc là $10$ cm. (Lấy $\\pi\\approx3,14$)\na) Tính lượng nước có trong cốc.\nb) Một bể nuôi cá cảnh dạng hình cầu có đường kính $12$ cm. Biết lượng nước tối thiểu để đảm bảo điều kiện sống cho cá là $\\dfrac{2}{3}$ thể tích bể. Hỏi lượng nước ở cốc thủy tinh trên có đủ để đổ đầy $\\dfrac{2}{3}$ thể tích bể nuôi cá hay không?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề khảo sát vào lớp 10 Toán năm học 2025-2026 — THPT chuyên Sơn Tây, Hà Nội",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000404",
+  "de": "Lương Thế Vinh nổi tiếng là thần đồng, học có phương pháp, vừa học vừa lao động, vui chơi giải trí và được mệnh danh là “Trạng Lường”. Trong một lần chơi đá “bóng bưởi” cùng các bạn, bóng bị rơi xuống một cái hố sâu và hẹp, Lương Thế Vinh cùng các bạn dùng nón múc nước đổ xuống hố cho đến khi bóng nổi lên.\na) Biết nón có đường kính vành nón là $40$ cm và chiều cao là $20$ cm. Tính thể tích của nón.\nb) Để lấy được bóng, Lương Thế Vinh cùng các bạn phải mất $10$ lần đổ nón nước vào hố. Sau khi bóng được lấy lên, mặt nước trong hố cách mặt đất $20$ cm. Tính độ sâu của hố biết hố có dạng hình trụ đường kính $20$ cm và lượng nước dâng lên trong hố sau mỗi lần đổ một nón nước chỉ bằng $60\\%$ thể tích của nón. (Giả định lượng nước mỗi lần đổ vào hố là như nhau và trong quá trình đổ nước lấy bóng, lượng nước thấm vào đất là không đáng kể).\n(Lấy $\\pi\\approx3,14$ và làm tròn kết quả đến hàng đơn vị).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THPT chuyên Sơn Tây, Hà Nội (lần 2)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000403",
+  "de": "Một ly nước hình trụ có chiều cao $15$ cm, đường kính đáy là $6$ cm đựng đầy nước tinh khiết và đặt trên mặt bàn bằng phẳng (như hình bên).\na) Tính thể tích nước có trong ly.\nb) Nếu ta thả $5$ quả cầu giống nhau có bán kính mỗi quả cầu $1$ cm vào ly nước sao cho các quả cầu ngập chìm trong ly nước thì sau khi nước trong ly tràn ra, thể tích nước còn lại trong ly sẽ là bao nhiêu? (Coi độ dày ly không đáng kể, giả thiết lấy $\\pi=3,14$ và làm tròn kết quả đến hàng phần chục).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THPT chuyên Sơn Tây, Hà Nội (lần 1)",
+    "loai": "thu10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000397",
+  "de": "Một xô đựng nước dạng hình trụ có chiều cao bằng $25\\ cm$ và bán kính đáy bằng $12\\ cm$. (Lấy $\\pi\\approx 3,14$ và coi độ dày của xô đựng nước không đáng kể).\nTính diện tích xung quanh của xô đựng nước đó.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi tuyển sinh vào lớp 10 Toán năm học 2026-2027 — Sở GD&ĐT Hà Nội",
+    "loai": "v10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000398",
+  "de": "Một xô đựng nước dạng hình trụ có chiều cao bằng $25\\ cm$ và bán kính đáy bằng $12\\ cm$. (Lấy $\\pi\\approx 3,14$ và coi độ dày của xô đựng nước không đáng kể).\nNgười ta dùng xô đựng nước trên để múc nước đổ vào một bể có thể tích $150$ lít. Mỗi lần người ta chỉ múc lượng nước bằng $80\\%$ thể tích của xô. Lúc đầu bể không có nước, hỏi cần múc ít nhất bao nhiêu xô để đổ đầy bể? (Biết $1$ lít $=1000\\ cm^3$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi tuyển sinh vào lớp 10 Toán năm học 2026-2027 — Sở GD&ĐT Hà Nội",
+    "loai": "v10",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "ma": "T309000000395",
+  "de": "Gia đình bạn Khánh đang sử dụng một thùng đựng nước dạng hình trụ với bán kính đáy bằng $50\\ cm$ và chiều cao bằng $150\\ cm$. Thùng đựng nước được đặt thẳng đứng trên mặt sàn như hình minh họa bên. (Lấy $\\pi\\approx 3,14$ và coi chiều dày của thùng không đáng kể).\nTính diện tích xung quanh của thùng đựng nước.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi tuyển sinh vào lớp 10 Toán năm học 2025-2026 — Sở GD&ĐT Hà Nội",
+    "loai": "v10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000396",
+  "de": "Gia đình bạn Khánh đang sử dụng một thùng đựng nước dạng hình trụ với bán kính đáy bằng $50\\ cm$ và chiều cao bằng $150\\ cm$. Thùng đựng nước được đặt thẳng đứng trên mặt sàn. (Lấy $\\pi\\approx 3,14$ và coi chiều dày của thùng không đáng kể).\nSau một thời gian gia đình bạn Khánh sử dụng nước trong thùng thì mực nước còn lại đã thấp hơn $40\\ cm$ so với mực nước ban đầu. Tính thể tích nước trong thùng mà gia đình bạn Khánh đã sử dụng trong khoảng thời gian đó.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi tuyển sinh vào lớp 10 Toán năm học 2025-2026 — Sở GD&ĐT Hà Nội",
+    "loai": "v10",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000393",
+  "de": "Tháp nước Hàng Đậu tại Hà Nội, được xây dựng vào năm $1894$ dưới thời Pháp thuộc. Công trình này có vai trò quan trọng trong việc cung cấp nước sạch cho khu vực trung tâm Hà Nội vào cuối thế kỷ $19$ và đầu thế kỷ $20$. Được thiết kế theo phong cách kiến trúc châu Âu, tháp nước không chỉ là một phần của hệ thống cấp nước đô thị mà còn trở thành một di tích lịch sử mang ý nghĩa văn hóa.\nBên trong tháp nước có một bể chứa nước làm bằng thép, có dạng hình trụ với bán kính đáy khoảng $8,8\\ m$ và chiều cao khoảng $5,14\\ m$. Hãy tính thể tích bể chứa nước (Bỏ qua bề dày thép, làm tròn kết quả đến hàng đơn vị, lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Cầu Giấy, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000394",
+  "de": "Một hình chữ nhật có chu vi là $30\\ cm$ và diện tích là $56\\ cm^2$. Quay hình chữ nhật một vòng quanh một cạnh cố định để được một hình trụ. Tìm thể tích lớn nhất của hình trụ có thể đạt được.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Cầu Giấy, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000392",
+  "de": "Một bể chứa đầy nước có dạng hình hộp chữ nhật có đáy là hình chữ nhật có chiều dài $5\\ m$, chiều rộng $3\\ m$ và chiều cao $2\\ m$. Do cần sửa chữa bể nên người ta cần bơm nước ra các bình nước có dạng hình trụ có đường kính đáy bằng $2\\ m$ và chiều cao bằng $2\\ m$. Hỏi cần chuẩn bị ít nhất bao nhiêu bình nước như trên để chứa được hết lượng nước bơm ra từ bể chứa?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THPT chuyên Hà Nội - Amsterdam, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000391",
+  "de": "Một bồn nước inox có dạng một hình trụ với chiều cao $1,75\\ m$ và bán kính đáy là $0,5\\ m$. Lấy $\\pi\\approx 3,14$, làm tròn kết quả đến hàng phần trăm.\na) Tính thể tích của bồn nước inox đó.\nb) Trong bồn đang chứa đầy nước, người ta tháo nước ở trong bồn ra cho đến khi mực nước trong bồn còn cao $1\\ m$. Hỏi số lít nước đã tháo ra ngoài là bao nhiêu? (Bỏ qua bề dày của bồn nước).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Xuân Đỉnh, phường Xuân Đỉnh, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000390",
+  "de": "Một ly nước hình trụ có chiều cao $15\\ cm$, bán kính đáy $2,5\\ cm$, lượng nước tinh khiết trong ly cao $10\\ cm$. Ly nước được đặt cố định trên mặt bàn phẳng như hình vẽ dưới đây. (Lấy $\\pi\\approx 3,14$, các kết quả làm tròn đến hàng phần mười).\na) Tính thể tích lượng nước tinh khiết được chứa trong ly?\nb) Người ta thả vào ly nước $5$ viên bi hình cầu giống hệt nhau có cùng thể tích, đồng chất và ngập hoàn toàn trong nước làm nước trong ly dâng lên đúng bằng miệng ly, không tràn ra ngoài. Hỏi thể tích của mỗi viên bi là bao nhiêu $cm^3$ (giả sử độ dày của ly là không đáng kể).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Đại Áng, xã Ngọc Hồi, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000389",
+  "de": "Một hộp phô mai gồm có $8$ miếng, độ dày mỗi miếng là $2\\ cm$. Nếu xếp chúng lại trên một đĩa thì tạo thành chiếc bánh hình trụ có đường kính đáy bằng $10\\ cm$. Hỏi mỗi miếng phô mai có thể tích bao nhiêu $cm^3$ (lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — THPT chuyên Hà Nội - Amsterdam, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000388",
+  "de": "Bạn An có một quả nặng không thấm nước có dạng hình cầu với đường kính bằng $4\\ cm$.\na) Tính thể tích của quả nặng.\nb) Bạn An thả quả nặng vào cốc thủy tinh chứa đầy nước, có dạng hình trụ với bán kính đáy là $3\\ cm$, và diện tích xung quanh của cốc là $60\\pi\\ cm^2$, bạn thấy nước bị tràn ra ngoài. Tính thể tích nước còn lại trong cốc.\n(Lấy $\\pi\\approx 3,14$, làm tròn kết quả đến hàng phần trăm của centimet khối với cả hai câu a và b).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000387",
+  "de": "Một chiếc cốc thủy tinh dạng hình trụ có bán kính đáy bằng $3\\ cm$, chiều cao $10\\ cm$. Lượng nước hiện tại trong cốc có chiều cao bằng một nửa chiều cao của cốc. Hỏi cần rót thêm bao nhiêu mi-li-lít ($ml$) nước vào cốc để nước đầy tới miệng cốc, biết $1\\ ml=1\\ cm^3$. (Bỏ qua độ dày của thành cốc và đáy cốc, lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Hai Bà Trưng, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000386",
+  "de": "Chú Hùng muốn làm một bể nước bằng bê tông dạng hình trụ có chiều sâu lòng bể là $1,55\\ m$; bán kính lòng bể là $1\\ m$, bề dày của thành bể là $10\\ cm$ và bề dày của đáy bể là $5\\ cm$ (như hình dưới, lấy $\\pi\\approx 3,14$).\na) Bể có thể chứa được nhiều nhất bao nhiêu lít nước?\nb) Nếu chú Hùng có $1,3$ triệu đồng thì có đủ tiền mua bê tông tươi để làm bể nước trên không? Biết giá $1\\ m^3$ bê tông tươi là $1\\ 000\\ 000$ đồng.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — Phòng GD&ĐT quận Ba Đình, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000385",
+  "de": "Trong các trận thi đấu bóng đá chuyên nghiệp, người ta sử dụng loại bóng bằng da có dạng hình cầu với đường kính $22\\ cm$.\na) Hỏi diện tích da để làm một quả bóng đó là bao nhiêu $cm^2$ (lấy $\\pi\\approx 3,14$, bỏ qua tỉ lệ hao hụt của da).\nb) Để bơm căng một quả bóng mới hoàn toàn (đang xẹp), người ta dùng một máy bơm mỗi giây đưa được $0,5$ lít không khí vào bóng. Hỏi sau bao nhiêu giây thì quả bóng sẽ đầy hơi? (Kết quả làm tròn đến chữ số thập phân thứ nhất).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Trưng Vương, phường Cửa Nam, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000384",
+  "de": "Một cốc nước thủy tinh hình trụ có đường kính đáy $6\\ cm$, chiều cao $15\\ cm$, đang đựng một lượng nước. Lấy $\\pi\\approx 3,14$.\na) Tính thể tích của cốc thủy tinh.\nb) Người ta thả một viên bi bằng thủy tinh có dạng hình cầu vào cốc nước, viên bi chìm xuống đáy cốc làm cho cột nước dâng cao thêm $2\\ cm$ và nước không tràn ra ngoài cốc. Tính bán kính của viên bi (làm tròn đến chữ số thập phân thứ hai).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Nguyễn Du, phường Hoàn Kiếm, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000383",
+  "de": "Một viên bi sắt có bán kính $1,5\\ cm$. Lấy $\\pi\\approx 3,14$.\na) Tính thể tích của viên bi.\nb) Cho viên bi trên vào một chiếc cốc rỗng có dạng hình trụ có chiều cao $15\\ cm$ và bán kính đáy bằng $3\\ cm$ sau đó đổ nước đầy cốc. Tính thể tích nước trong cốc (coi bề dày của cốc không đáng kể).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000382",
+  "de": "Một xô nước inox hình trụ (không có nắp đậy) có chiều cao $0,6$ m, đường kính đáy $0,4$ m.\na) Tính diện tích inox để làm một chiếc xô hình trụ trên (bỏ qua phần mép nối).\nb) Trong xô có chứa nước, mực nước đó bằng $\\dfrac{2}{3}$ chiều cao của xô. Tính thể tích nước có trong xô.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra học kì 2 Toán 9 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000381",
+  "de": "Hình bên mô tả một chiếc kem ốc quế có dạng hình nón với đường kính đáy khoảng $5,8$ cm và chiều cao khoảng $12,5$ cm. Tính thể tích chiếc kem (lấy $\\pi\\approx 3,14$; làm tròn kết quả đến hàng đơn vị của centimét khối).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi học kì 2 Toán 9 năm 2025-2026 — THCS Bế Văn Đàn, phường Đống Đa, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000380",
+  "de": "Một khối sắt hình trụ có bán kính đáy $4$ cm và chiều cao $1,5$ cm (Hình a), được nung chảy và đúc thành một khối sắt hình trụ mới có bán kính đáy $2$ cm (Hình b).\na) Tính thể tích của khối sắt ban đầu (Hình a);\nb) Tính chiều cao của khối sắt mới (Hình b), bỏ qua sự hao hụt trong quá trình đúc.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra học kì 2 Toán 9 năm 2025-2026 — THCS và THPT M.V. Lô-mô-nô-xốp, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000379",
+  "de": "Một cái cốc hình trụ có chiều cao là $15$ cm, bán kính đáy là $5$ cm, chiều cao mực nước trong cốc là $10$ cm. (lấy $\\pi\\approx 3,14$; làm tròn kết quả đến hàng phần mười).\na) Tính thể tích nước ở trong cốc.\nb) Người ta thả một hòn đá vào trong cốc nước, nước trong cốc dâng lên đến miệng cốc và không bị tràn ra ngoài. Tính thể tích của hòn đá.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề thi học kì 2 Toán 9 năm 2024-2025 — THCS Ngọc Thụy, quận Long Biên, Hà Nội (đề 1)",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000378",
+  "de": "Một khúc gỗ có dạng hình trụ với bán kính đáy $10$ cm và chiều cao gấp đôi đường kính đáy.\na) Tính chiều cao của khúc gỗ.\nb) Biết $1$ $m^3$ gỗ có khối lượng $1000$ kg. Hỏi khúc gỗ nặng bao nhiêu kilôgam? (Lấy $\\pi\\approx 3,14$ và kết quả làm tròn đến chữ số thập phân thứ hai)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra học kì 2 Toán 9 năm 2024-2025 — THCS Ngọc Lâm, quận Long Biên, Hà Nội (mã đề T901)",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000377",
+  "de": "Một bồn nước inox có dạng một hình trụ với chiều cao $1,75$ m và bán kính đáy là $5$ dm. Trong bồn đang chứa đầy nước. Hỏi trong bồn chứa bao nhiêu lít nước? (Bỏ qua bề dày của bồn nước, lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra học kì 2 Toán 9 năm 2024-2025 — Phòng GD&ĐT Thạch Thất, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000376",
+  "de": "Một thùng đựng nước có dạng hình trụ với chiều cao là $40$ cm và bán kính đáy là $15$ cm (như hình vẽ bên).\na. Tính thể tích của thùng đựng nước (lấy $\\pi\\approx 3,14$).\nb. Bạn Minh Trí sử dụng thùng trên để múc nước đổ vào một bồn chứa có dạng hình trụ với chiều cao là $150$ cm và bán kính đáy là $60$ cm. Tính số thùng nước bạn Minh Trí cần phải múc để đổ đầy bồn chứa (giả thiết rằng lúc đầu bồn không có nước và trong mỗi lần múc, thùng đều được múc đầy nước và đều được đổ hết vào bồn).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra học kì 2 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Hoài Đức, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000374",
+  "de": "Một bình thủy tinh hình trụ có bán kính đáy $5$ cm, chiều cao $20$ cm (giả sử độ dày của bình là không đáng kể).\na) Tính thể tích của bình.\nb) Cho biết lúc đầu bình không chứa gì bên trong. Nếu đổ $1,5$ lít nước vào trong bình thì bình đã đầy chưa? Vì sao?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Gia Lâm, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000371",
+  "de": "Một thùng nước có dạng hình trụ với chiều cao là $12$ dm và bán kính đáy bằng $6$ dm.\nTính diện tích xung quanh của thùng nước. (Lấy $\\pi\\approx 3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Cầu Diễn, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000372",
+  "de": "Một thùng nước có dạng hình trụ với chiều cao là $12$ dm và bán kính đáy bằng $6$ dm.\nHỏi thùng nước đó chứa hết $1500$ lít nước không?\n(Coi chiều dày của thùng không đáng kể và làm tròn kết quả ở câu b đến hàng đơn vị của lít) (Lấy $\\pi\\approx 3,14$; $1\\ dm^3=1$ lít)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Cầu Diễn, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000370",
+  "de": "Đường ống nối hai bể cá trong một thủy cung có dạng hình trụ, độ dài của đường ống là $30$ m. Dung tích của đường ống nói trên là $1800$ $m^3$. Tính diện tích đáy của đường ống?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — THCS Phúc Đồng, quận Long Biên, Hà Nội (đề số 901)",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000369",
+  "de": "Một cái trục lăn sơn nước có dạng một hình trụ, đường kính của đường tròn đáy là $5$ (cm), chiều dài lăn là $23$ (cm) (như hình vẽ sau). Sau khi lăn trọn $10$ vòng thì trục lăn tạo lên tường phẳng lớp sơn có diện tích bằng bao nhiêu?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Hát Môn, xã Hát Môn, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000367",
+  "de": "Một bể nước hình trụ có chiều cao $1,8$ m và bán kính đáy $0,5$ m.\nTính thể tích của bể nước (bỏ qua bề dày của thành bể).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — THCS thị trấn Văn Điển, Hà Nội (đề 2)",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000368",
+  "de": "Một bể nước hình trụ có chiều cao $1,8$ m và bán kính đáy $0,5$ m.\nBan đầu bể cạn nước. Một vòi nước được đặt phía trên miệng bể và chảy được $2$ $m^3$ nước mỗi giờ. Hỏi vòi nước chảy sau bao lâu đầy bể (Không cho nước chảy ra trước khi vòi chảy đầy bể; Lấy $\\pi\\approx 3,14$ và làm tròn kết quả đến hàng phần mười)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — THCS thị trấn Văn Điển, Hà Nội (đề 2)",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000365",
+  "de": "Một công ty nước giải khát muốn sản xuất loại lon nhôm mới hình trụ có dung tích $330$ ml ($330$ $cm^3$) với đường kính đáy là $6$ cm.\nHãy tính chiều cao của lon nhôm đó. (Kết quả làm tròn đến chữ số thập phân thứ hai, lấy $\\pi\\approx 3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Thăng Long, phường Giảng Võ, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000366",
+  "de": "Một công ty nước giải khát muốn sản xuất loại lon nhôm mới hình trụ có dung tích $330$ ml ($330$ $cm^3$) với đường kính đáy là $6$ cm.\nTính diện tích nhôm cần dùng để làm một vỏ lon. (Kết quả làm tròn đến chữ số thập phân thứ hai, lấy $\\pi\\approx 3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Thăng Long, phường Giảng Võ, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000363",
+  "de": "Một cái cốc hình trụ có đường kính đáy bằng $10$ cm đựng nước với mực nước trong cốc cao $15$ cm.\nTính thể tích lượng nước trong cốc (bỏ qua bề dày của thành cốc, lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Thái Thịnh, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000364",
+  "de": "Một cái cốc hình trụ có đường kính đáy bằng $10$ cm đựng nước với mực nước trong cốc cao $15$ cm.\nNếu thả viên bi sắt dạng hình cầu có bán kính $2$ cm vào cốc thì lượng nước trong cốc dâng lên bao nhiêu milimet, biết rằng viên bi chìm hẳn trong nước và nước không bị tràn ra ngoài (Làm tròn đến hàng đơn vị).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Thái Thịnh, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000361",
+  "de": "Một cái trục lăn sơn có dạng hình trụ. Đường kính ống là $6$ cm, chiều dài trục là $25$ cm. (Cho $\\pi\\approx 3,14$).\nTính diện tích xung quanh của trục lăn sơn.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Phúc Đồng, phường Phúc Lợi, Hà Nội (đề số 902)",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000362",
+  "de": "Một cái trục lăn sơn có dạng hình trụ. Đường kính ống là $6$ cm, chiều dài trục là $25$ cm. (Cho $\\pi\\approx 3,14$).\nTính số tiền phải trả sau khi lăn hết $2000$ vòng sơn liên tiếp, biết cứ $1$ $m^2$ hết $16800$ đồng chi phí.",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Phúc Đồng, phường Phúc Lợi, Hà Nội (đề số 902)",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000359",
+  "de": "Một chiếc mũ sinh nhật dạng hình nón có đường kính đáy là $20$ cm, độ dài đường sinh là $26$ cm như hình vẽ.\nTính diện tích xung quanh của chiếc mũ?",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Lê Hồng Phong, phường Hà Đông, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000360",
+  "de": "Một chiếc mũ sinh nhật dạng hình nón có đường kính đáy là $20$ cm, độ dài đường sinh là $26$ cm như hình vẽ.\nTính thể tích của chiếc mũ? (lấy $\\pi\\approx 3,14$)",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2025-2026 — THCS Lê Hồng Phong, phường Hà Đông, Hà Nội",
+    "loai": "ck2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000357",
+  "de": "Một thùng rác có dạng hình trụ với bán kính đáy bằng $11$ (cm), chiều cao bằng $30$ (cm) như hình vẽ bên. Tính thể tích của thùng rác đó. (Kết quả làm tròn đến hàng đơn vị, lấy $\\pi\\approx 3,14$).",
+  "gan": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 2 Toán 9 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp, quận Nam Từ Liêm, Hà Nội",
+    "loai": "ck2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000041",
+  "de": "Một người thợ hàn gò một chiếc thùng đựng nước có dạng hình trụ có chiều cao $0{,}8\\ \\text{m}$ và bán kính đáy bằng $0{,}3\\ \\text{m}$.\na) Người ta đổ đầy nước vào thùng. Tính thể tích nước trong thùng.\nb) Người thợ muốn sơn xung quanh chiếc thùng nước đó (không sơn mặt đáy). Chi phí để sơn mỗi mét vuông là $250$ nghìn đồng. Tính số tiền người thợ cần trả để sơn xung quanh chiếc thùng đó.\n(Lấy $\\pi\\approx3{,}14$, coi bề dày vật liệu không đáng kể)",
+  "gan": "NDB03713",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Nghĩa Tân (phường Nghĩa Đô, Hà Nội)",
+    "loai": "gk2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000040",
+  "de": "Một nhà máy sản xuất vỏ hộp dạng hình trụ, có bán kính đáy $4\\ \\text{cm}$ và chiều cao $12\\ \\text{cm}$ (kết quả làm tròn đến chữ số thập phân thứ hai, lấy $\\pi\\approx3{,}14$).\na) Hỏi thể tích của một hộp hình trụ đó là bao nhiêu $\\text{cm}^3$?\nb) Tính số tiền mà nhà máy cần sử dụng để sản xuất $10000$ vỏ hộp (kể cả đáy và nắp hộp), biết chi phí để sản xuất vỏ hộp đó là $8$ nghìn đồng$/\\text{cm}^2$.",
+  "gan": "NDB03713",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Ba Đình (phường Ngọc Hà, Hà Nội)",
+    "loai": "gk2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000039",
+  "de": "Một cốc nước dạng hình trụ có chiều cao $12\\ \\text{cm}$ và đường kính đáy $8\\ \\text{cm}$. Giả sử độ dày của cốc nước là không đáng kể (lấy $\\pi\\approx3{,}14$).\na) Tính diện tích xung quanh của cốc nước.\nb) Ban đầu, mực nước trong cốc bằng $\\dfrac{3}{4}$ chiều cao của cốc. Bạn Bình thả vào cốc $3$ viên bi sắt đặc có dạng hình cầu với bán kính là $2\\ \\text{cm}$ và các viên bi này chìm hoàn toàn trong cốc nước. Hỏi nước trong cốc có bị tràn ra ngoài hay không? Vì sao?",
+  "gan": "NDB03721",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THPT chuyên Hà Nội – Amsterdam, Hà Nội",
+    "loai": "gk2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000038",
+  "de": "Một thùng đựng nước hình trụ có đường kính đáy là $40$ cm và chiều cao là $60$ cm. Tính thể tích của thùng đựng nước (lấy $\\pi\\approx3{,}14$).",
+  "gan": "NDB03713",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Tây Mỗ 3 (phường Tây Mỗ, Hà Nội)",
+    "loai": "gk2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000037",
+  "de": "Một hộp đựng chè hình trụ làm bằng giấy carton có đường kính đáy $8$ cm và chiều cao $12$ cm. Hỏi diện tích giấy carton để làm một hộp chè đó là bao nhiêu $\\text{cm}^2$ (lấy $\\pi\\approx3{,}14$, làm tròn kết quả đến hàng đơn vị, bỏ qua tỉ lệ hao hụt của giấy carton).",
+  "gan": "NDB03713",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Trưng Vương (phường Cửa Nam), Hà Nội",
+    "loai": "gk2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000036",
+  "de": "Một khúc gỗ hình trụ có đường kính đáy bằng $1{,}2\\ \\text{m}$; chiều cao bằng bán kính đáy.\na) Tính diện tích xung quanh của khúc gỗ đó (làm tròn kết quả đến hàng phần trăm).\nb) Hiện tại, $1\\ \\text{m}^3$ gỗ trên bán được $5$ triệu đồng. Hãy tính giá thành khúc gỗ trên nếu đem đi bán.",
+  "gan": "NDB03713",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Lê Ngọc Hân (phường Hai Bà Trưng, Hà Nội)",
+    "loai": "gk2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000035",
+  "de": "Một doanh nghiệp sản xuất thùng tôn có dạng hình trụ. Hình trụ đó có bán kính đáy $0{,}4\\ \\text{m}$ và chiều cao $1\\ \\text{m}$ (lấy $\\pi\\approx3{,}14$).\na) Tính thể tích của một thùng tôn.\nb) Chi phí để sản xuất mỗi thùng tôn đó (không tính nắp và đáy) là $100$ nghìn đồng$/\\text{m}^2$. Tính số tiền mà doanh nghiệp cần chi để sản xuất $400$ thùng tôn đó.",
+  "gan": "NDB03713",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — Ban Mai School (Hà Nội) (001)",
+    "loai": "gk2",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "ma": "T309000000034",
+  "de": "Kem ốc quế sử dụng loại vỏ có dạng hình nón với bán kính đáy $2{,}5$ cm và chiều cao $6$ cm. Lấy $\\pi\\approx3{,}14$.\na) Tính thể tích lượng kem mà một vỏ ốc quế có thể chứa được, coi độ dày vỏ là không đáng kể.\nb) Biết mỗi $\\text{dm}^2$ vỏ ốc quế nặng $12$ gam. Hỏi cần chuẩn bị bao nhiêu ki-lô-gam nguyên liệu để sản xuất $1000$ vỏ ốc quế (coi hao hụt trong quá trình sản xuất là không đáng kể)?",
+  "gan": "NDB03717",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Trưng Vương (Hoàn Kiếm, Hà Nội)",
+    "loai": "gk2",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "ma": "T309000000033",
+  "de": "Một doanh nghiệp sản xuất thùng tôn có dạng hình trụ. Hình trụ đó có đường kính đáy $0{,}6\\ \\text{m}$ và chiều cao $1\\ \\text{m}$ (lấy $\\pi\\approx3{,}14$).\na) Tính thể tích của một thùng tôn.\nb) Chi phí để sản xuất mỗi thùng tôn đó (không tính nắp và đáy) là $100$ nghìn đồng$/\\text{m}^2$. Tính số tiền mà doanh nghiệp cần chi để sản xuất $500$ thùng tôn đó.",
+  "gan": "NDB03713",
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Ba Đình (quận Ba Đình, Hà Nội)",
+    "loai": "gk2",
+    "nam": 2024
+   }
+  ]
+ }
+]

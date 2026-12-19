@@ -1,0 +1,443 @@
+[
+ {
+  "ma_cau": "T1090000003994",
+  "loai": "tu_luan",
+  "de": "Cho $a,b$ là các số thực thoả mãn $ab+\\sqrt{ab+1}+\\sqrt{a^2+b}\\cdot\\sqrt{b^2+a}=0$. Tính giá trị biểu thức $S=a\\sqrt{b^2+a}+b\\sqrt{a^2+b}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16639.2",
+  "loai": "trich",
+  "de": "Giả sử dãy các số x1, x2, …, xn (n ≥ 7) thoả mãn hai tính chất sau: 1. Tổng của 7 số bất kỳ nhỏ hơn 15. 2. Tổng của tất cả n số bằng 100. Hãy tìm giá trị nhỏ nhất của n.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003990",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số thực $x$ sao cho trong bốn số $x+\\sqrt{5}$, $x+\\dfrac{4}{x}$, $x-\\dfrac{4}{x}$ và $x^2+2\\sqrt{5}$ có đúng một số không phải là số hữu tỉ.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003704",
+  "loai": "tu_luan",
+  "de": "Có $100$ điểm phân biệt trong một ngũ giác lồi, các điểm này cùng $5$ đỉnh của ngũ giác tạo thành $105$ điểm trong đó không có $3$ điểm nào thẳng hàng. Biết rằng ngũ giác được chia hoàn toàn thành những tam giác được tạo bởi các đoạn thẳng nối giữa $2$ trong $105$ điểm trên sao cho:\ni) Không có $2$ đoạn thẳng nào có điểm chung (ngoại trừ các đầu mút của chúng);\nii) Mỗi tam giác không chứa bất kì điểm nào ở bên trong nó.\nTính số tam giác thỏa mãn những yêu cầu trên.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002682",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $z$ và các số hữu tỉ $x$, $y$ thoả mãn điều kiện $\\dfrac{3}{\\sqrt{2x}}-1=1-\\sqrt{\\dfrac{3}{y}}=\\dfrac{z}{x+y}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $k$ bằng giá trị chung của ba biểu thức để cả hai căn thức biểu diễn được qua $k$; $k$ là số hữu tỉ nên viết $k=\\dfrac{m}{n}$ tối giản, rồi dùng điều kiện $z$ nguyên với tính chia hết để chỉ còn rất ít khả năng.\n\n**Bước 1.** Đặt $k$ là giá trị chung của ba biểu thức, tìm khoảng giá trị của $k$ từ điều kiện các căn thức là số dương.\n\n**Bước 2.** Giải $x$ và $y$ theo $k$, viết $k$ thành phân số tối giản $\\dfrac{m}{n}$ rồi biểu diễn $z=k(x+y)$ thành một phân thức theo $m$, $n$.\n\n**Bước 3.** Dùng điều kiện $z$ nguyên và tính nguyên tố cùng nhau của $m$, $n$ để tìm điều kiện chia hết cho hai số $n-m$ và $n+m$.\n\n**Bước 4.** Giới hạn $n-m$ và $n+m$ trong vài giá trị nhỏ, liệt kê các cặp $(m,n)$ còn lại và loại các cặp không nguyên tố cùng nhau.\n\n**Bước 5.** Tính $x$, $y$, $z$ cho từng cặp còn lại rồi thử lại vào đề bài.\n\n**Chú ý:** $m$ có thể bằng $0$ hoặc âm; khi $\\text{ƯCLN}(m,n)=1$ thì $n-m$ và $n+m$ đều nguyên tố cùng nhau với $m$ và với $n$.\n\n**Phần 2. Trình bày**\n\nTìm số nguyên $z$ và các số hữu tỉ $x$, $y$ thoả mãn $\\dfrac{3}{\\sqrt{2x}}-1=1-\\sqrt{\\dfrac{3}{y}}=\\dfrac{z}{x+y}$.\n\nCác căn thức có nghĩa và nằm ở mẫu hoặc dưới dấu phân thức nên $x>0$, $y>0$, suy ra $x+y>0$.\n\nĐặt $k=\\dfrac{z}{x+y}$, đây là số hữu tỉ.\n\nKhi đó $\\dfrac{3}{\\sqrt{2x}}-1=k$ và $1-\\sqrt{\\dfrac{3}{y}}=k$.\n\nSuy ra $\\dfrac{3}{\\sqrt{2x}}=1+k$ và $\\sqrt{\\dfrac{3}{y}}=1-k$.\n\nHai vế trái đều dương nên $1+k>0$ và $1-k>0$, tức là $-1<k<1$.\n\nTừ $\\sqrt{2x}=\\dfrac{3}{1+k}$ ta "
+ },
+ {
+  "ma_cau": "T1090000003823",
+  "loai": "tu_luan",
+  "de": "Cho các số dương $a$, $b$, $c$ thoả mãn điều kiện $a\\ge b\\ge c$. Chứng minh rằng\n$\\dfrac{a^3b}{c}+b^2c+c^3\\ge\\dfrac{a^2b^2}{c}+bc^2+c^2a$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003653",
+  "loai": "tu_luan",
+  "de": "Với $a,b,c$ là các số thực không âm thỏa mãn $a+b+c=2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $P=\\dfrac{bc+2a+1}{a^2+1}+\\dfrac{ca+2b+1}{b^2+1}+\\dfrac{ab+2c+1}{c^2+1}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003824",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số nguyên dương $n$ sao cho phương trình (với ẩn $x$, $y$): $x^2+xy+y^2=2^n$, có nghiệm hữu tỉ.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003702",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y$ nguyên thỏa mãn đẳng thức\n$8x^3+27y^3=18xy+4x+6y+4$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003721",
+  "loai": "tu_luan",
+  "de": "Với các số thực không âm $a,b,c$ thỏa mãn $a+b+c=3$. Tìm giá trị lớn nhất và nhỏ nhất của biểu thức $P=\\dfrac{a}{2(a^2+1)+bc}+\\dfrac{b}{2(b^2+1)+ca}+\\dfrac{c}{2(c^2+1)+ab}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003981",
+  "loai": "tu_luan",
+  "de": "Cho các số dương $a,b$. Chứng minh rằng: $\\dfrac{a}{a+1}+\\dfrac{b}{b+2}<\\dfrac{\\sqrt{a}+\\sqrt{b}}{2}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003699",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên dương $k$ nhỏ nhất sao cho với mọi cách sắp xếp $99$ điểm màu đỏ và $100$ điểm màu xanh trên mặt phẳng (không có $3$ điểm nào thẳng hàng), ta luôn vẽ được $k$ đường thẳng, mỗi đường thẳng không đi qua điểm nào trong các điểm trên và các đường thẳng đó chia mặt phẳng thành các miền mà trong mỗi miền không có $2$ điểm khác màu.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003954",
+  "loai": "tu_luan",
+  "de": "Cho các số hữu tỉ $m,n$ thỏa mãn phương trình $x^3-2x^2+mx+n=0$ có một nghiệm là $1+\\sqrt{2}$. Tìm hai nghiệm còn lại của phương trình $x^3-2x^2+mx+n=0$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003715",
+  "loai": "tu_luan",
+  "de": "Với mỗi dãy số $a_1,a_2,\\ldots,a_{600}$ gồm $600$ số nguyên dương, ký hiệu $m$ là số bộ $\\left(a_i,a_j,a_k\\right)$ với $1\\le i<j<k\\le 600$ thỏa mãn $a_j=a_i+1$ và $a_k=a_j+1$. Xét tất cả các dãy số như trên, hãy tìm giá trị lớn nhất có thể của $m$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002678",
+  "loai": "tu_luan",
+  "de": "Cho $x$, $y$, $z$ là các số thực dương thoả mãn $4x^2+y^2=32z^2$. Chứng minh rằng $\\dfrac{1}{x}+\\dfrac{2}{y}-\\dfrac{1}{z}\\ge0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia cho $z$ để chỉ còn hai tỉ số $u=\\dfrac{x}{z}$, $v=\\dfrac{y}{z}$; mỗi phân số được chặn dưới bằng một biểu thức bậc nhất nhờ một bình phương, rồi dùng điều kiện để chặn biểu thức bậc nhất đó.\n\n**Bước 1.** Đặt $u$, $v$, đưa điều kiện về dạng $4u^2+v^2=32$ và đưa bất đẳng thức cần chứng minh về bất đẳng thức chỉ chứa $u$, $v$.\n\n**Bước 2.** Tìm điểm làm dấu \"=\" xảy ra bằng cách thử các giá trị đơn giản của $u$, $v$ thoả điều kiện.\n\n**Bước 3.** Với mỗi phân số, xét hiệu với một biểu thức bậc nhất triệt tiêu đúng tại điểm đó để được thương có tử là bình phương.\n\n**Bước 4.** Cộng hai bất đẳng thức vừa có, vế phải chỉ còn phụ thuộc vào biểu thức $2u+v$.\n\n**Bước 5.** Dùng $(2u-v)^2\\ge0$ cùng điều kiện để chặn trên $2u+v$, rồi kết luận bất đẳng thức ban đầu.\n\n**Chú ý:** chỉ được chia cho $z$ vì $z>0$; biểu thức bậc nhất ở bước 3 phải chọn sao cho dấu \"=\" xảy ra cùng một điểm ở cả ba bất đẳng thức.\n\n**Phần 2. Trình bày**\n\nCho $x$, $y$, $z>0$ và $4x^2+y^2=32z^2$. Chứng minh $\\dfrac{1}{x}+\\dfrac{2}{y}-\\dfrac{1}{z}\\ge0$.\n\nVì $z>0$ nên đặt $u=\\dfrac{x}{z}$ và $v=\\dfrac{y}{z}$, khi đó $u>0$, $v>0$.\n\nChia hai vế của $4x^2+y^2=32z^2$ cho $z^2$, ta được $4u^2+v^2=32$. (1)\n\nTa có $\\dfrac{1}{x}+\\dfrac{2}{y}-\\dfrac{1}{z}=\\dfrac{1}{z}\\left(\\dfrac{1}{u}+\\dfrac{2}{v}-1\\right)$.\n\nMà $\\dfrac{1}{z}>0$ nên chỉ cần chứng minh $\\dfrac{1}{u}+\\dfrac{2}{v}\\ge1$.\n\nXét hiệu $\\dfrac{1}{u}-1+\\dfrac{u}{4}=\\dfrac{4-4u+u^2}{4u}=\\dfrac{(u-2)^2}{4u}\\ge0$ (vì $u>0$).\n\nSuy ra $\\"
+ },
+ {
+  "ma_cau": "T1090000003712",
+  "loai": "tu_luan",
+  "de": "Xét phương trình $\\left(x^3+y\\right)\\left(y^3+x\\right)=3^z$, trong đó $x,y,z$ là các số nguyên dương.\nChứng minh rằng khi $x=y$ thì không tồn tại $z$ thỏa mãn phương trình.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003942",
+  "loai": "tu_luan",
+  "de": "Cho $x,y,z$ là các số thực thỏa mãn $x^2y+y^2z+z^2x=1$ và $xy^2+yz^2+zx^2=2$.\nTính giá trị của biểu thức $P=(x^2+xy+y^2)(y^2+yz+z^2)(z^2+zx+x^2)$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003707",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các cặp số nguyên dương $(x;y)$ thỏa mãn\n$25^y+\\left(4^x+1\\right)\\left(4x^2+3x+3\\right)=\\left(4^x+4x^2+3x+4\\right)5^y$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003644",
+  "loai": "tu_luan",
+  "de": "Với các số thực $a,b,c$ thỏa mãn $a^2b+b^2c+c^2a+16=ab^2+bc^2+ca^2$\na) Chứng minh $(a-b)(b-c)(c-a)=16$.\nb) Tìm giá trị nhỏ nhất của biểu thức $P=a^2+b^2+c^2$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003687",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $P=\\dfrac{1}{1\\cdot 3}+\\dfrac{1}{3\\cdot 5}+\\dfrac{1}{5\\cdot 7}+\\ldots+\\dfrac{1}{99\\cdot 101}$ bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{101}$.",
+   "$\\dfrac{2}{101}$.",
+   "$\\dfrac{100}{101}$.",
+   "$\\dfrac{50}{101}$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004151",
+  "loai": "tu_luan",
+  "de": "Tồn tại hay không tập hợp $A$ gồm hữu hạn các số thực dương thoả mãn đồng thời hai điều kiện\n(1) $A$ có ít nhất hai phần tử.\n(2) Với mọi $a,b\\in A$, $a\\ne b$ thì $\\sqrt{a}-\\dfrac{2}{3}b\\in A$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003998",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các bộ ba số nguyên dương, đôi một nguyên tố cùng nhau $(a,b,c)$ sao cho với mọi số nguyên dương $n$ thì biểu thức $(a^n+b^n+c^n)^2$ chia hết cho $ab+bc+ca$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003649",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là các số thực thỏa mãn đồng thời $a+b+c=0$ và $a^2+c^2-4bc-2b+2=0$. Tính giá trị của biểu thức $M=abc$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003718",
+  "loai": "tu_luan",
+  "de": "Cho $p,q$ là hai số nguyên tố sao cho $p>q>3$ và $p-q=2$. Chứng minh tổng $p+q$ chia hết cho $12$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003996",
+  "loai": "tu_luan",
+  "de": "Cho các số thực $a,b,c$ không nhỏ hơn $1$. Chứng minh:\n$\\dfrac{\\sqrt{ab-1}}{b+c}+\\dfrac{\\sqrt{bc-1}}{c+a}+\\dfrac{\\sqrt{ca-1}}{a+b}\\le\\dfrac{a+b+c}{4}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003997",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=a^{2026}x^2+bx+a^{2026}c-1$, với $a,b,c$ là các số nguyên. Giả sử rằng phương trình $f(x)=-2$ có hai nghiệm nguyên dương. Chứng minh: $\\dfrac{(f(1))^2+(f(-1))^2}{2}$ là hợp số.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004002",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số nguyên tố $a,b,c$ và số nguyên dương $d$ thoả mãn điều kiện\n$\\dfrac{1}{a}+\\dfrac{a}{b^2}+\\dfrac{b^2}{c^3}=\\dfrac{1}{d}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003761",
+  "loai": "tu_luan",
+  "de": "Cho $x,y,z$ là các số thực thoả mãn $x+y+z=xy+yz+xz=4$. Chứng minh rằng\n$(3x-1)+(3y-2)^2+(3z-3)^4<668$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003769",
+  "loai": "tu_luan",
+  "de": "Cho hai số thực $a$ và $b$ thỏa mãn $a^2+b^2-6a+8b+21\\le0$. Chứng minh $a^2+b^2\\ge9$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003713",
+  "loai": "tu_luan",
+  "de": "Xét phương trình $\\left(x^3+y\\right)\\left(y^3+x\\right)=3^z$, trong đó $x,y,z$ là các số nguyên dương.\nTìm tất cả các bộ $(x;y;z)$ thỏa mãn phương trình với $x>y$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109000000150",
+  "loai": "tu_luan",
+  "de": "Cho $a$, $b$ là các số thực và $a\\ge2b$. Chứng minh: $2a+7\\ge a+2b+7$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** so sánh hai vế cần chứng minh với giả thiết $a\\ge2b$: hai vế khác nhau đúng ở chỗ $2a$ so với $a+2b$.\n\n**Bước 1.** Nhận xét vế trái và vế phải đều có số hạng $7$, nên chỉ cần quan tâm tới phần còn lại.\n\n**Bước 2.** Chọn số cần cộng vào hai vế của giả thiết để vế trái trở thành $2a+7$ và vế phải trở thành $a+2b+7$.\n\n**Bước 3.** Áp dụng tính chất: cộng cùng một số vào hai vế của bất đẳng thức thì được bất đẳng thức cùng chiều.\n\n**Phần 2. Trình bày**\n\nTa có $a\\ge2b$.\n\nCộng hai vế của bất đẳng thức với $a+7$ (tính chất liên hệ giữa thứ tự và phép cộng), ta được $a+(a+7)\\ge2b+(a+7)$.\n\nHay $2a+7\\ge a+2b+7$.\n\nVậy $2a+7\\ge a+2b+7$ (đpcm)."
+ },
+ {
+  "ma_cau": "T1090000003916",
+  "loai": "tu_luan",
+  "de": "Spring Cup là giải bóng đá thường niên dành cho học sinh nam của trường THPT Chuyên Đại học Sư phạm Hà Nội do câu lạc bộ thể thao CSF – CSP Sporting Federation (Liên minh Thể thao Chuyên Sư Phạm) tổ chức.\nỞ mùa giải Spring Cup $2024$, một bảng đấu gồm có $5$ đội $A$, $B$, $C$, $D$, $E$ thi đấu theo thể thức vòng tròn một lượt (mỗi đội thi đấu đúng một trận với các đội còn lại). Trong mỗi trận đấu, đội thắng được $3$ điểm, đội hòa được $1$ điểm và đội thua được $0$ điểm.\na) Hỏi có tất cả bao nhiêu trận đấu đã diễn ra ở bảng đấu trên?\nb) Khi kết thúc bảng đấu, các đội $A$, $B$, $C$, $D$, $E$ lần lượt có điểm số là $10$, $9$, $6$, $4$, $0$. Hỏi có bao nhiêu trận hòa và cho biết đó là trận hòa giữa các đội nào (nếu có)?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004003",
+  "loai": "tu_luan",
+  "de": "Cho $S$ là một tập hợp khác rỗng gồm các số nguyên thỏa mãn đồng thời các điều kiện sau:\n- $0;1\\notin S$.\n- Nếu $a,b\\in S,a\\ne b$ thì $a-b\\in S$.\n- Nếu $a\\in S$ thì $2a\\in S$ và $3a\\in S$.\nChứng minh tồn tại số nguyên dương $d\\in S$ sao cho tất cả các phần tử thuộc $S$ chia hết cho $d$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004150",
+  "loai": "tu_luan",
+  "de": "Với $a$, $b$, $c$ là các số thực không âm có tổng là $2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của\n$P=\\dfrac{a}{b^3+c^3+1}+\\dfrac{b}{c^3+a^3+1}+\\dfrac{c}{a^3+b^3+1}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003984",
+  "loai": "tu_luan",
+  "de": "Cho các số hữu tỉ dương $a,b,c$ thoả mãn điều kiện\n$a+b+c=2\\sqrt{abc}$.\nChứng minh rằng $S=\\dfrac{bc-b-c}{a}$ là bình phương của một số hữu tỉ.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003714",
+  "loai": "tu_luan",
+  "de": "Với các số thực không âm $a,b,c,d$ thỏa mãn đẳng thức $a+b+c+d=1$, hãy tìm giá trị lớn nhất của biểu thức\n$S=\\left(a^4+b^4+c^4+d^4\\right)-\\left(a^5+b^5+c^5+d^5\\right)$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003691",
+  "loai": "trac_nghiem",
+  "de": "Giá trị nhỏ nhất của biểu thức $Q=\\sqrt{a^2-2a+1}+\\sqrt{a^2+2a+1}$ bằng",
+  "lua_chon": [
+   "$1$.",
+   "$0$.",
+   "$2$.",
+   "$2\\sqrt{2}$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109000000204",
+  "loai": "tu_luan",
+  "de": "Cho $a>b$, hãy so sánh: $-5a+4$ và $-5b+4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của bất đẳng thức với số âm thì phải đổi chiều; cộng cùng một số vào hai vế thì giữ nguyên chiều.\n\n**Bước 1.** Xuất phát từ bất đẳng thức đã cho $a>b$ và nhân hai vế với hệ số $-5$, chú ý dấu của hệ số này.\n\n**Bước 2.** Cộng thêm số $4$ vào hai vế của bất đẳng thức vừa nhận được để có hai biểu thức cần so sánh.\n\n**Bước 3.** Đọc chiều của bất đẳng thức cuối cùng và kết luận biểu thức nào lớn hơn.\n\n**Phần 2. Trình bày**\n\nVì $a>b$, nhân hai vế với $-5<0$ nên đổi chiều:\n\n$-5a<-5b$\n\nCộng $4$ vào hai vế:\n\n$-5a+4<-5b+4$\n\nVậy $-5a+4<-5b+4$."
+ },
+ {
+  "ma_cau": "T1090000003720",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên dương $a,b,c$ thỏa mãn $a,b$ nguyên tố cùng nhau và $ab+c^2$ chia hết cho $ac$. Chứng minh $a$ là một số chính phương.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004239",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\sqrt{3x^2+6x+12}+\\sqrt{2x^2+4x+6}=-x^2-2x+4$",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003985",
+  "loai": "tu_luan",
+  "de": "Một số nguyên dương được gọi là số giầu có nếu như tổng tất cả các ước số dương của nó lớn hơn hai lần số đó. Số nguyên dương mà không phải là số giầu có được gọi là số thiếu thốn. Chứng minh rằng\nCó vô số số thiếu thốn.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003822",
+  "loai": "tu_luan",
+  "de": "Trong các bộ ba số nguyên tố có tổng bằng $242$, bộ ba nào có tích lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004004",
+  "loai": "tu_luan",
+  "de": "Cho bảng vuông kích thước $1\\cdot 36$ được chia thành $36$ ô vuông đơn vị và $A$ là tập các số nguyên dương không vượt quá $18$. Điền các số lấy từ tập $A$ vào bảng đó sao cho mỗi ô vuông đơn vị được điền một số và mỗi số xuất hiện đúng hai lần. Hỏi tồn tại hay không cách điền thoả mãn điều kiện: Với mọi $k$ thuộc $A$, giữa hai ô vuông đơn vị được điền số $k$ luôn có đúng $k$ ô vuông đơn vị khác?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003929",
+  "loai": "tu_luan",
+  "de": "Có bao nhiêu số nguyên dương $n$ thỏa mãn giá trị của biểu thức $P=\\dfrac{n^3+n^2-4n-1}{n^2+3n+1}$ là số nguyên?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003917",
+  "loai": "tu_luan",
+  "de": "Xét bốn số thực (không nhất thiết đôi một khác nhau), mà mỗi số có giá trị tuyệt đối không vượt quá $\\dfrac{1}{2}$ và tổng của ba số bất kì trong bốn số đó là một số nguyên. Tìm tất cả các giá trị có thể của tổng bốn số đó.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003817",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $P(x)=x^3+x+1$ và $Q(x)=x^4-x^3+x^2+2025$. Giả sử số thực $a$ là một nghiệm của đa thức $P(x)$. Tính giá trị của biểu thức $Q(a)$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003988",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên $a,b,c$ thoả mãn điều kiện: $a\\sqrt{2}+\\sqrt{b^2+c^2}=2\\sqrt{a^2+\\dfrac{b^2+c^2}{2}}$. Chứng minh rằng $\\dfrac{a^2+bc}{2}$ là số chính phương.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002532",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $x$, $y$, $z>0$ và $x+y+z=1$. Tìm giá trị nhỏ nhất của biểu thức $T=\\sqrt{x^2-xy+y^2}+\\sqrt{y^2-yz+z^2}+\\sqrt{z^2-zx+x^2}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đánh giá riêng từng căn bằng cách viết biểu thức dưới căn thành \"bình phương cộng một lượng không âm\", rồi cộng ba đánh giá lại và dùng điều kiện tổng bằng $1$.\n\n**Bước 1.** Biến đổi biểu thức $a^2-ab+b^2$ về dạng một phân thức có tử là tổng của hai bình phương.\n\n**Bước 2.** Bỏ phần bình phương không âm để chặn dưới biểu thức dưới căn, rồi lấy căn bậc hai hai vế để được đánh giá cho từng căn.\n\n**Bước 3.** Áp dụng đánh giá cho ba căn của $T$, cộng lại và dùng điều kiện $x+y+z=1$ để có một cận dưới của $T$.\n\n**Bước 4.** Tìm giá trị của $x$, $y$, $z$ làm mọi dấu bằng xảy ra và tính $T$ tại đó để kết luận giá trị nhỏ nhất.\n\n**Chú ý:** phải kiểm tra điểm đạt dấu bằng thoả mãn điều kiện đề cho, nếu không thì cận dưới chưa phải giá trị nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nVới $a$, $b>0$ ta có $a^2-ab+b^2=\\dfrac{(a+b)^2+3(a-b)^2}{4}$.\n\nVì $(a-b)^2\\ge0$ nên $a^2-ab+b^2\\ge\\dfrac{(a+b)^2}{4}$.\n\nSuy ra $\\sqrt{a^2-ab+b^2}\\ge\\sqrt{\\dfrac{(a+b)^2}{4}}=\\dfrac{a+b}{2}$ (vì $a+b>0$). (*)\n\nDấu \"$=$\" xảy ra khi $a=b$.\n\nÁp dụng (*) ta có:\n\n$\\sqrt{x^2-xy+y^2}\\ge\\dfrac{x+y}{2}$\n\n$\\sqrt{y^2-yz+z^2}\\ge\\dfrac{y+z}{2}$\n\n$\\sqrt{z^2-zx+x^2}\\ge\\dfrac{z+x}{2}$\n\nCộng từng vế ba bất đẳng thức trên ta được:\n\n$T\\ge\\dfrac{x+y}{2}+\\dfrac{y+z}{2}+\\dfrac{z+x}{2}=x+y+z=1$\n\nDấu \"$=$\" xảy ra khi $x=y=z$.\n\nKết hợp với $x+y+z=1$ ta được $x=y=z=\\dfrac{1}{3}$.\n\nKhi đó $T=3\\cdot\\sqrt{\\dfrac{1}{9}-\\dfrac{1}{9}+\\dfrac{1}{9}}=3\\cdot\\dfrac{1}{3}=1$.\n\nVậy giá trị nhỏ nhất của $T$ là $1$, đạt k"
+ },
+ {
+  "ma_cau": "T1090000003978",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là các số thực phân biệt thỏa mãn $a+b+c=0$ và $a^2-b=b^2-c=c^2-a$.\nTính giá trị của biểu thức $M=ab+bc+ca$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003694",
+  "loai": "trac_nghiem",
+  "de": "Cho $x,y$ là các số thực thoả mãn $2x^2+y^2+2xy+7x+7y+6=0$. Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của tổng $S=x+y$. Khi đó $(M+m)$ bằng",
+  "lua_chon": [
+   "$2$.",
+   "$-7$.",
+   "$-5$.",
+   "$1$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003703",
+  "loai": "tu_luan",
+  "de": "Ký hiệu $\\sum_{i=1}^{n}a_i=a_1+a_2+\\cdots+a_n$. Với $y_1,y_2,\\ldots,y_6$ là các số thực bất kì, tìm giá trị lớn nhất của biểu thức\n$M=\\sum_{i=1}^{6}\\left(\\dfrac{2y_i}{1+y_i^2}\\right)^2\\left(\\dfrac{2y_{i+1}}{1+y_{i+1}^2}-\\dfrac{2y_{i-1}}{1+y_{i-1}^2}\\right)$, trong đó $y_0=y_6$, $y_7=y_1$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003992",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên dương $a,b$ thoả mãn $|a-b|>2025^3$. Với mỗi số nguyên dương $k$, đặt $d_k$ là ước chung lớn nhất của hai số $a+k,b+k$. Chứng minh rằng $d_1+\\cdots+d_{2026}<2|a-b|$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003708",
+  "loai": "tu_luan",
+  "de": "Cho các số thực $x,y,z$ thỏa mãn $1<x,y,z<2$. Chứng minh rằng\n$\\left(\\dfrac{x^3}{y^3}+\\dfrac{y^3}{z^3}+\\dfrac{z^3}{x^3}\\right)\\left(\\dfrac{x^3}{x^3+8z^3}+\\dfrac{y^3}{y^3+8x^3}+\\dfrac{z^3}{z^3+8y^3}\\right)\\ge\\dfrac{3xy}{z^2+8xy}+\\dfrac{3yz}{x^2+8yz}+\\dfrac{3zx}{y^2+8zx}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003698",
+  "loai": "tu_luan",
+  "de": "Với $a,b,c$ là các số thực dương thỏa mãn $a+b+c=\\dfrac{3}{2}$, tìm giá trị nhỏ nhất của biểu thức\n$M=\\dfrac{\\sqrt[3]{a}}{(2-a)^2(a+2b)}+\\dfrac{\\sqrt[3]{b}}{(2-b)^2(b+2c)}+\\dfrac{\\sqrt[3]{c}}{(2-c)^2(c+2a)}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003641",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là các số thực khác $0$, thỏa mãn $a+b+c\\ne 0$ và $ab+bc+ca=0$. Tính giá trị của biểu thức $P=\\dfrac{1}{a^2-bc}+\\dfrac{1}{b^2-ca}+\\dfrac{1}{c^2-ab}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003825",
+  "loai": "tu_luan",
+  "de": "Trên bàn có $1331$ viên bi. Hai người $A$ và $B$ tham gia một trò chơi với luật chơi như sau:\n- $A$ bắt đầu bằng cách lấy $1$ viên bi.\n- Hai người luân phiên nhau lấy bi. Khi đến lượt mình, mỗi người phải lấy số bi bằng hoặc nhiều hơn $1$ viên so với số bi mà người kia vừa lấy.\n- Người nào đến lượt mình mà không thể lấy được bi (do không còn đủ bi trên bàn) sẽ thua, và người còn lại thắng.\nChứng minh rằng người chơi $A$ luôn có chiến lược đảm bảo thắng cuộc, bất kể người chơi $B$ chơi như thế nào.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003719",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả cặp số nguyên $(x,y)$ thỏa mãn $(x-y)(2x+y+1)+9(y-1)=13$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109000000193",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $0<x<2$. Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{x}{2-x}+\\dfrac{8}{x}$.",
+  "dap_an": "8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $\\dfrac{8}{x}$ để xuất hiện $\\dfrac{2-x}{x}$, là nghịch đảo của $\\dfrac{x}{2-x}$; khi đó $A$ có dạng \"một số dương cộng bốn lần nghịch đảo của nó, cộng hằng số\".\n\n**Bước 1.** Từ $0<x<2$ suy ra $x>0$ và $2-x>0$, nên các phân thức trong $A$ đều dương.\n\n**Bước 2.** Viết $8=4(2-x)+4x$ để tách $\\dfrac{8}{x}$ thành hai phần, một phần chứa $\\dfrac{2-x}{x}$ và một phần là hằng số.\n\n**Bước 3.** Đặt $a=\\dfrac{x}{2-x}$ ($a>0$) để đưa $A$ về dạng $a+\\dfrac{4}{a}$ cộng một hằng số.\n\n**Bước 4.** Chứng minh $a+\\dfrac{4}{a}$ không nhỏ hơn một giá trị cố định bằng cách xét hiệu rồi quy đồng, đưa về bình phương chia cho $a$ (tự chứng minh, không dùng bất đẳng thức có sẵn).\n\n**Bước 5.** Tìm $x$ để dấu bằng xảy ra và kiểm tra $x$ đó thoả $0<x<2$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\nVì $0<x<2$ nên $x>0$ và $2-x>0$.\n\nTa có $\\dfrac{8}{x}=\\dfrac{4(2-x)+4x}{x}=\\dfrac{4(2-x)}{x}+4$.\n\nSuy ra $A=\\dfrac{x}{2-x}+\\dfrac{4(2-x)}{x}+4$.\n\nĐặt $a=\\dfrac{x}{2-x}$ thì $a>0$ và $\\dfrac{2-x}{x}=\\dfrac{1}{a}$. Khi đó $A=a+\\dfrac{4}{a}+4$.\n\nXét hiệu $a+\\dfrac{4}{a}-4=\\dfrac{a^2-4a+4}{a}=\\dfrac{(a-2)^2}{a}$.\n\nVì $(a-2)^2\\ge0$ và $a>0$ nên $\\dfrac{(a-2)^2}{a}\\ge0$.\n\nSuy ra $a+\\dfrac{4}{a}\\ge4$, do đó $A\\ge4+4=8$.\n\nDấu \"$=$\" xảy ra khi $a=2$, tức $\\dfrac{x}{2-x}=2$.\n\n$x=2(2-x)$\n\n$3x=4$\n\n$x=\\dfrac{4}{3}$ (thoả mãn $0<x<2$).\n\nVậy giá trị nhỏ nhất của $A$ là $8$, đạt được khi $x=\\dfrac{4}{3}$."
+ },
+ {
+  "ma_cau": "T1090000003819",
+  "loai": "tu_luan",
+  "de": "Cho các số dương $a$, $b$, $c$ thoả mãn điều kiện $a+b+c\\le 2\\sqrt{abc}$. Chứng minh rằng, trong ba số $\\dfrac{1}{a}$, $\\dfrac{1}{b}$, $\\dfrac{1}{c}$ không có hai số nào có tổng lớn hơn $1$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109000000565",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chiều dài $20$ m, chiều rộng $15$ m. Bố An muốn phân hai khu vực hình vuông ở hai góc đối của mảnh vườn để thiết kế trang trí (hình minh họa). Để vừa đảm bảo tính thẩm mĩ, vừa tiết kiệm chi phí, mỗi khu vực có diện tích không nhỏ hơn $1\\ \\text{m}^2$ và tổng diện tích hai khu vực là $5\\ \\text{m}^2$. Ngoài ra để phân rõ hai khu vực trên với phần diện tích còn lại, bố An trồng hoa bao quanh cả bốn cạnh của mỗi khu vực:\n- Khu vực I trồng hoa mười giờ với chi phí $30\\,000$ đồng/mét.\n- Khu vực II trồng hoa ngũ sắc với chi phí $70\\,000$ đồng/mét.\nHỏi chi phí trồng hoa dao động từ ít nhất bao nhiêu tiền và nhiều nhất bao nhiêu tiền, để bố An có thể chủ động?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi cạnh hai hình vuông là $a$, $b$ thì chi phí là một biểu thức bậc nhất của $a$ và $b$, trong khi điều kiện $a^2+b^2=5$ cùng hai diện tích không nhỏ hơn $1$ giới hạn $a$, $b$ trong một đoạn; bài toán thành tìm giá trị nhỏ nhất và lớn nhất của biểu thức đó.\n\n**Bước 1.** Gọi cạnh khu vực I là $a$, cạnh khu vực II là $b$, viết các điều kiện về diện tích rồi suy ra $a$, $b$ nằm giữa hai số nào.\n\n**Bước 2.** Tính chi phí mỗi khu vực bằng chu vi nhân đơn giá, cộng lại và đặt nhân tử chung để chỉ còn phải tìm giá trị lớn nhất, nhỏ nhất của biểu thức $3a+7b$.\n\n**Bước 3.** Để tìm cận trên, xét hiệu giữa số cần so sánh và $3a+7b$, tách theo $a-1$ và $b-2$, rồi dùng $a^2+b^2=5$ để chuyển hiệu $2-b$ về $a$.\n\n**Bước 4.** Làm tương tự để tìm cận dưới, tách hiệu theo $a-2$ và $b-1$, rồi đánh giá dấu của từng nhân tử nhờ $1\\le a\\le2$, $1\\le b\\le2$.\n\n**Bước 5.** Chỉ ra giá trị của $a$, $b$ làm xảy ra dấu bằng ở mỗi cận để chắc các giá trị đó đạt được, rồi nhân với hệ số chung để ra số tiền.\n\n**Chú ý:** hai cận chỉ đúng nếu cả hai khu vực đều có diện tích không nhỏ hơn $1\\ \\text{m}^2$; nếu bỏ điều kiện này thì $3a+7b$ còn có thể lớn hơn.\n\n**Phần 2. Trình bày**\n\nGọi $a$ (m) là cạnh của khu vực I, $b$ (m) là cạnh của khu vực II ($a>0$, $b>0$).\n\nTheo đề bài: $a^2\\ge1$, $b^2\\ge1$ và $a^2+b^2=5$.\n\nTừ $a^2\\ge1$ và $b^2\\ge1$ ta có $a\\ge1$, $b\\ge1$.\n\nVì $a^2=5-b^2\\le4$ nên $a\\le2$; tương tự $b\\le2$. Vậy $1\\le a\\le2$ và $1\\le b\\le2$.\n\nChi phí trồng hoa khu vực I l",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003987",
+  "loai": "tu_luan",
+  "de": "Trên bảng viết $1000$ số nguyên liên tiếp. Trong mỗi lượt di chuyển, ta chia các số đã viết thành các cặp tùy ý, và thay thế mỗi cặp số bằng tổng và hiệu của chúng (không nhất thiết phải trừ số lớn hơn cho số nhỏ hơn; tất cả các phép thay thế diễn ra đồng thời). Hỏi, sau một số hữu hạn lần di chuyển như trên, trên bảng có thể xuất hiện dãy gồm $1000$ số nguyên liên tiếp nữa hay không?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003722",
+  "loai": "tu_luan",
+  "de": "Có thể chia được tập hợp gồm $1975$ số nguyên dương đầu tiên thành $5$ tập hợp rời nhau sao cho mỗi nhóm có cùng số phần tử và có tổng của các phần tử bằng nhau hay không? Vì sao?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003980",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số thực $x,y$ lớn hơn $1$ sao cho $\\sqrt{x-1}+\\sqrt{y-1}$ và $\\sqrt{x+1}+\\sqrt{y+1}$ là hai số nguyên không liên tiếp.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003999",
+  "loai": "tu_luan",
+  "de": "Một khu vực được chia thành lưới $8\\cdot 8$ gồm $64$ ô vuông. Một số ô được đặt camera giám sát. Một ô không có camera gọi là được giám sát đầy đủ nếu tổng số camera nằm trên hàng và cột chứa ô đó không nhỏ hơn $8$. Biết rằng mọi ô không có camera đều được giám sát đầy đủ. Hỏi: Có thể có nhiều nhất bao nhiêu ô không có camera?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003697",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các cặp số nguyên $(x;y)$ thỏa mãn\n$y+\\dfrac{1}{y}=\\dfrac{x^4+6x^2+1}{2x\\left(x^2+1\\right)}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003986",
+  "loai": "tu_luan",
+  "de": "Một số nguyên dương được gọi là số giầu có nếu như tổng tất cả các ước số dương của nó lớn hơn hai lần số đó. Số nguyên dương mà không phải là số giầu có được gọi là số thiếu thốn. Chứng minh rằng\n$N=6\\cdot 2^n$ là số giầu có với mọi số nguyên dương $n$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003991",
+  "loai": "tu_luan",
+  "de": "Cho các số thực dương $a,b$. Chứng minh $a+b+\\dfrac{1}{4a(b+1)^2}>1$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003993",
+  "loai": "tu_luan",
+  "de": "Cho một bảng kẻ ô vuông $2026\\cdot 2026$ và một hộp đựng $k$ viên sỏi ($k$ là số nguyên dương). Gọi $(i,j)$ là ô nằm ở hàng thứ $i$ và cột thứ $j$, với $1\\le i,j\\le 2026$ (ở đây, ô $(1,1)$ là ô nằm ở góc trên cùng bên trái).\nBan đầu bảng không có sỏi. Ta được phép lấy từ hộp một viên sỏi đặt vào một ô trống $(i,j)$ nếu ô này thoả mãn đồng thời hai điều kiện sau:\n- $j=1$ hoặc ô $(i,j-1)$ có sỏi.\n- $i=2026$ hoặc ô $(i+1,j)$ có sỏi.\nNgoài ra, ta được phép lấy một viên sỏi bất kỳ trên bảng rồi bỏ vào hộp. Hỏi giá trị nhỏ nhất của $k$ là bao nhiêu để có thể đạt được trạng thái là ô $(1,2026)$ có sỏi?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003717",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là các số thực khác $0$ thỏa mãn $a+b+c=\\dfrac{1}{a}+\\dfrac{2}{b}-\\dfrac{5}{c}=0$. Chứng minh $2a^2+3b^2=4c^2$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003709",
+  "loai": "tu_luan",
+  "de": "Một tập $M$ các số thực phân biệt được gọi là tập đặc biệt nếu nó có những tính chất sau:\ni) với mỗi $x,y\\in M$, $x\\ne y$ thì $xy\\ne 0$, $x+y\\ne 0$ và đúng một trong hai số $xy$, $x+y$ là số hữu tỷ;\nii) với mỗi $x\\in M$ thì $x^2$ là số vô tỷ.\nHãy tìm số phần tử lớn nhất có thể có của tập đặc biệt.",
+  "loi_giai": ""
+ }
+]

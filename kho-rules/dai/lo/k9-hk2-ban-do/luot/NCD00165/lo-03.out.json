@@ -1,0 +1,256 @@
+[
+ {
+  "ma_cau": "ks19787.3",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hộp V cố định, dài gấp đôi rộng, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002549",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "T109090303005",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, cao bằng rộng"
+ },
+ {
+  "ma_cau": "ks15759.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp nửa đường tròn"
+ },
+ {
+  "ma_cau": "T1090000002462",
+  "dang_bai_id": "NDB01209",
+  "chac": "cao",
+  "ly_do": "diện tích chữ cố định, lề, trang nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000004051",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất"
+ },
+ {
+  "ma_cau": "T1090000003576",
+  "dang_bai_id": "NDB01630",
+  "chac": "vua",
+  "ly_do": "hình vuông nội tiếp, chi phí; hình không thấy rõ"
+ },
+ {
+  "ma_cau": "ks19847.3",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "tổng tiền cố định, hai cạnh góc vuông, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "T109090303003",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, cao bằng rộng"
+ },
+ {
+  "ma_cau": "T1090000002689",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "chu vi cố định, xếp ô nguyên (C#5)"
+ },
+ {
+  "ma_cau": "ks19793.3",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại cây, hai ràng buộc biên, lãi lớn nhất"
+ },
+ {
+  "ma_cau": "T109000000241",
+  "dang_bai_id": "NDB01630",
+  "chac": "cao",
+  "ly_do": "hình vuông EFGH nội tiếp, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002664",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000004165",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai thực đơn, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "ks15985.3",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, cao bằng rộng"
+ },
+ {
+  "ma_cau": "T1090000004036",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại xe, nghiệm nguyên, vừa đủ chỗ"
+ },
+ {
+  "ma_cau": "T1090000001109",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003546",
+  "dang_bai_id": "NDB01630",
+  "chac": "cao",
+  "ly_do": "hình vuông MNPQ nội tiếp, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "ks19886.3",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại ghế, hai ràng buộc biên, doanh thu lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003776",
+  "dang_bai_id": "NDB01212",
+  "chac": "vua",
+  "ly_do": "đường thẳng qua điểm cố định, diện tích góc nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002517",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)"
+ },
+ {
+  "ma_cau": "ks19051.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)"
+ },
+ {
+  "ma_cau": "ks16848.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tam giác trong hình vuông, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000003607",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể không nắp, V cố định, dài gấp đôi rộng"
+ },
+ {
+  "ma_cau": "T1080000001626",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hình hộp biết diện tích hoặc tổng cạnh, tìm thể tích lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003886",
+  "dang_bai_id": "NDB01630",
+  "chac": "cao",
+  "ly_do": "hình vuông EFGH nội tiếp, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000004131",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Hình hộp biết diện tích hoặc tổng cạnh, tìm thể tích lớn nhất"
+ },
+ {
+  "ma_cau": "ks19860.3",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hai ràng buộc biên, doanh thu lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000001063",
+  "dang_bai_id": "NDB01205",
+  "chac": "cao",
+  "ly_do": "số máy: phí thiết lập và giám sát theo giờ"
+ },
+ {
+  "ma_cau": "T1090000004158",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chi phí tam thức bậc hai theo số lượng, ẩn nguyên"
+ },
+ {
+  "ma_cau": "T1090000003955",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "ba loại thực phẩm, nhiều ràng buộc, chi phí nhỏ nhất",
+  "dang_bai_id_2": "NDB00514",
+  "ly_do_2": "có thể phải xét nguyên / điều kiện biên"
+ },
+ {
+  "ma_cau": "T109090303001",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, cao bằng rộng"
+ },
+ {
+  "ma_cau": "T109090303006",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, cao bằng rộng"
+ },
+ {
+  "ma_cau": "ks19940.3",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "tích cố định 240, chu vi nhỏ nhất, ẩn nguyên"
+ },
+ {
+  "ma_cau": "ks16836.1",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại thịt, ràng buộc biên, chi phí nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002612",
+  "dang_bai_id": "NDB01203",
+  "chac": "cao",
+  "ly_do": "số lần giảm giá, doanh thu lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003635",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)"
+ },
+ {
+  "ma_cau": "T1090000004104",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC — bất phương trình bậc hai tìm sản phẩm ít nhất"
+ },
+ {
+  "ma_cau": "T1090000002480",
+  "dang_bai_id": "NDB01211",
+  "chac": "cao",
+  "ly_do": "cắt bốn góc hình vuông, gấp hộp, thể tích lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003943",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp góc tờ giấy, độ dài nếp gấp nhỏ nhất"
+ },
+ {
+  "ma_cau": "T109090401005",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hai ràng buộc biên, chi phí nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002571",
+  "dang_bai_id": "NDB01207",
+  "chac": "cao",
+  "ly_do": "thêm gà, trứng mỗi con giảm cố định, biến nguyên"
+ }
+]

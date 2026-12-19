@@ -1,0 +1,1374 @@
+[
+ {
+  "ma_cau": "T1090000004142",
+  "loai": "tu_luan",
+  "de": "Hai người thợ nếu làm chung một công việc thì sau $15$ giờ sẽ xong công việc. Nếu người thứ nhất làm một mình trong $3$ giờ rồi nghỉ, sau đó người thứ hai làm tiếp trong $5$ giờ thì cả hai người làm được $\\dfrac{1}{4}$ công việc. Hỏi nếu làm một mình thì mỗi người cần bao lâu để xong công việc đó?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004143",
+  "loai": "tu_luan",
+  "de": "Biết $x_1,x_2$ là hai nghiệm phân biệt của phương trình $x^2-3x-2=0$. Tìm tất cả các giá trị của $m$ biết: $\\dfrac{m}{x_1^2+x_2^2}=x_1x_2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004145",
+  "loai": "tu_luan",
+  "de": "Giải hệ phương trình $\\begin{cases}5x^2+2y^2+2xy=26\\\\x(2x-y+3)=11+y^2\\end{cases}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004146",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên đồng thời hai con xúc xắc cân đối và đồng chất. Tính xác suất của biến cố \"tích các số chấm xuất hiện trên hai con xúc xắc nhỏ hơn tổng của chúng\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004147",
+  "loai": "tu_luan",
+  "de": "Với $n$ là số nguyên dương, chứng minh $n^2+n+9$ không chia hết cho $49$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004148",
+  "loai": "tu_luan",
+  "de": "Xác định các số nguyên dương $a$ và $b$ nguyên tố cùng nhau sao cho $a^2+b=(a-b)^3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004149",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các số tự nhiên $n$ sao cho $8^n+47$ là một số nguyên tố.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004150",
+  "loai": "tu_luan",
+  "de": "Với $a$, $b$, $c$ là các số thực không âm có tổng là $2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của\n$P=\\dfrac{a}{b^3+c^3+1}+\\dfrac{b}{c^3+a^3+1}+\\dfrac{c}{a^3+b^3+1}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004151",
+  "loai": "tu_luan",
+  "de": "Tồn tại hay không tập hợp $A$ gồm hữu hạn các số thực dương thoả mãn đồng thời hai điều kiện\n(1) $A$ có ít nhất hai phần tử.\n(2) Với mọi $a,b\\in A$, $a\\ne b$ thì $\\sqrt{a}-\\dfrac{2}{3}b\\in A$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004152",
+  "loai": "tu_luan",
+  "de": "Khối lượng (gam) của $30$ củ khoai tây thu hoạch được ở gia đình bác Hòa được thống kê trong biểu đồ sau:\nHãy tìm tần số và tần số tương đối của nhóm $[80;90)$.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004153",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ tấm thẻ cùng loại, mỗi thẻ ghi một trong các số từ $1$ đến $20$, hai thẻ khác nhau ghi số khác nhau. Bạn Yên rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $H$: \"Số xuất hiện trên tấm thẻ rút ra là ước của $20$\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004154",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức:\n$A=\\dfrac{2\\sqrt{x}-1}{\\sqrt{x}-3}$ và $B=\\left(\\dfrac{2}{\\sqrt{x}+2}-\\dfrac{6-\\sqrt{x}}{4-x}\\right)\\cdot\\dfrac{\\sqrt{x}-2}{\\sqrt{x}-3}$ với $x\\ge0$, $x\\ne4$, $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ khi $x=16$.\n2) Chứng minh rằng $B=\\dfrac{1}{\\sqrt{x}-3}$.\n3) Cho $P=A:B$. Tìm số nguyên $x$ lớn nhất thỏa mãn $P\\le\\dfrac{17}{5}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004155",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho không gian triển lãm nghệ thuật nhân dịp kỷ niệm $136$ năm ngày sinh Chủ tịch Hồ Chí Minh ($19/05/1890-19/05/2026$), tập thể lớp $9A$ nhận nhiệm vụ gấp $600$ bông sen giấy để trang trí cụm tiểu cảnh khối hình chữ S. Theo dự kiến, mỗi ngày lớp sẽ cử các bạn khéo tay nhất ở lại gấp một số lượng hoa nhất định. Tuy nhiên, khi bắt tay vào thực hiện, thực tế mỗi ngày các bạn đã gấp nhiều hơn dự kiến $10$ bông, do đó, $3$ ngày trước khi đến hạn, lớp đã gấp xong toàn bộ số bông sen giấy được giao. Hỏi theo kế hoạch ban đầu, mỗi ngày lớp phải gấp bao nhiêu bông sen giấy?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004156",
+  "loai": "tu_luan",
+  "de": "Khởi động mùa hè rực rỡ, một công ty tổ chức một chuyến đi nghỉ mát đến Vịnh Hạ Long cho đúng $330$ người. Công ty du lịch cung cấp hai lựa chọn: xe cỡ lớn chở được $45$ người/xe với giá thuê mỗi xe là $2$ triệu đồng và xe cỡ nhỏ chở được $30$ người/xe với giá thuê mỗi xe là $1,5$ triệu đồng. Để tối ưu ngân sách cho chuyến đi, ban tổ chức đã tính toán thuê xe sao cho không còn ghế trống nào và tổng chi phí thuê xe là $15,5$ triệu đồng. Hỏi ban tổ chức đã thuê bao nhiêu chiếc xe mỗi loại?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004157",
+  "loai": "tu_luan",
+  "de": "Biết phương trình: $x^2-3x+1=0$ có hai nghiệm $x_1,x_2$. Tìm tất cả các số tự nhiên $m$ thỏa mãn $(1-x_1)^2-m>x_2(2-x_2)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004158",
+  "loai": "tu_luan",
+  "de": "Câu lạc bộ Nghệ thuật lên kế hoạch trang trí phòng nền sân khấu bằng các dải đèn LED thông minh. Để đảm bảo tính đối xứng hoàn hảo cho không gian, các dải đèn bắt buộc phải được lắp đặt thành từng cặp (mỗi bên cánh gà một dải). Chi phí trang trí được ban tổ chức dự toán như sau:\n- Chi phí thiết kế hệ thống cố định là $120$ nghìn đồng.\n- Chi phí vật tư đèn LED phụ thuộc vào tổng số lượng dải đèn được sử dụng, biết giá của một dải đèn (đơn vị: nghìn đồng) bằng đúng số lượng dải đèn.\n- Đồng thời, do câu lạc bộ mua hàng trực tiếp tại xưởng nên được nhận một voucher giảm giá đặc biệt. Số tiền được giảm trừ (đơn vị: nghìn đồng) bằng đúng $18$ lần tổng số lượng dải đèn đã mua.\nHỏi câu lạc bộ cần sử dụng tổng cộng bao nhiêu dải đèn LED để tổng chi phí trang trí sân khấu là thấp nhất? Tính mức chi phí thấp nhất đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004159",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho biết số lượng các loại xe ô tô của một đại lí bán được trong quý I năm $2026$.\na) Tính số lượng xe ô tô đại lí đó đã bán được trong quý I năm $2026$.\nb) Lập bảng tần số tương đối cho dữ liệu được biểu diễn trên biểu đồ (kết quả làm tròn đến chữ số thập phân thứ nhất).",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004160",
+  "loai": "tu_luan",
+  "de": "Ba bạn Việt, Bình, An được xếp ngẫu nhiên ngồi trên một ghế băng có ba chỗ ngồi. Gọi $M$ là biến cố: \"Bình và An ngồi cạnh nhau\". Tính xác suất của biến cố $M$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004161",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}+1}$; $B=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}}+\\dfrac{1}{\\sqrt{x}-1}-\\dfrac{2}{x-\\sqrt{x}}$, với $x>0$, $x\\ne1$.\n1) Tính giá trị của biểu thức $A$ khi $x=9$.\n2) Chứng minh $B=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}-1}$.\n3) Đặt biểu thức $P=\\dfrac{A}{B}$. Tìm tất cả giá trị của $x$ để $P<\\dfrac{1}{2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004162",
+  "loai": "tu_luan",
+  "de": "Lúc $9$ giờ một ca nô chạy xuôi dòng từ bến $A$ đến bến $B$. Khi đến bến $B$ ca nô nghỉ $30$ phút rồi chạy ngược dòng trở về đến bến $A$ lúc $11$ giờ $18$ phút cùng ngày. Tính vận tốc của ca nô khi nước yên lặng, biết khoảng cách giữa hai bến $A$ và $B$ là $16km$ và vận tốc dòng nước là $2km/h$. (Giả định rằng vận tốc của ca nô khi nước yên lặng không thay đổi.)",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004163",
+  "loai": "tu_luan",
+  "de": "Bác Phúc có $200$ triệu đồng gửi tiết kiệm vào hai ngân hàng $A$ và $B$. Biết lãi suất của hai ngân hàng $A$ và $B$ lần lượt là $6\\%/$năm và $8\\%/$năm. Sau một năm bác Phúc nhận về $14,2$ triệu đồng tiền lãi. Tính số tiền gửi ban đầu của bác Phúc ở mỗi ngân hàng trên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004164",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-mx-3=0$, $x$ là ẩn số. Tìm tất cả các giá trị của $m$ để phương trình trên có hai nghiệm nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004165",
+  "loai": "tu_luan",
+  "de": "Để gây quỹ từ thiện, lớp $9A$ tổ chức hoạt động bán hàng ở hội chợ xuân với hai mặt hàng là nước chanh và khoai tây chiên. Lớp đó thiết kế hai thực đơn. Thực đơn $1$ có giá $35$ nghìn đồng, bao gồm hai cốc nước chanh và một túi khoai tây chiên. Thực đơn $2$ có giá $60$ nghìn đồng, bao gồm ba cốc nước chanh và hai túi khoai tây chiên. Biết rằng lớp đó chỉ làm được không quá $165$ cốc nước chanh và $100$ túi khoai tây chiên. Số tiền lớn nhất mà lớp đó có thể nhận được sau khi bán hết hàng là bao nhiêu đồng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004166",
+  "loai": "tu_luan",
+  "de": "Số sản phẩm bán ra trong $30$ ngày của một cửa hàng được ghi lại và thống kê trong biểu đồ dưới đây:\na) Có bao nhiêu ngày bán được $2$ sản phẩm?\nb) Chủ cửa hàng nhận định: \"Trong $30$ ngày, có hơn $50\\%$ số ngày bán được nhiều hơn $3$ sản phẩm\". Nhận định này đúng hay sai? Vì sao?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004167",
+  "loai": "tu_luan",
+  "de": "Một túi đựng $4$ viên bi có cùng khối lượng và kích thước như nhau, được đánh số $1;2;3;4$. Bạn Lan lấy ngẫu nhiên đồng thời $2$ viên bi từ trong túi. Tính xác suất của biến cố $A$: \"Tích của hai số ghi trên hai viên bi không nhỏ hơn $8$\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004168",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$ và $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}-3}-\\dfrac{6\\sqrt{x}}{x-9}$ với $x>0$; $x\\ne4$; $x\\ne9$.\n1) Tính giá trị của biểu thức $A$ khi $x=25$.\n2) Chứng minh $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.\n3) Xét biểu thức $P=A:B$. Tìm tất cả các giá trị của $x$ để $P=\\dfrac{4x+3}{\\sqrt{x}-2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004169",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho kỳ thi học kỳ, bạn Lan đến nhà sách mua $1$ chiếc máy tính cầm tay và $5$ quyển vở. Theo giá niêm yết, tổng số tiền bạn Lan phải trả là $700$ nghìn đồng. Tuy nhiên, khi thanh toán, nhà sách có chương trình điều chỉnh giá như sau: Giá mỗi chiếc máy tính cầm tay tăng $5\\%$ so với giá niêm yết. Giá mỗi quyển vở được giảm $10\\%$ so với giá niêm yết. Do đó, tổng số tiền thực tế Lan phải trả là $720$ nghìn đồng. Tính giá niêm yết của một chiếc máy tính cầm tay và một quyển vở.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004170",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch, một nông trường cao su phải khai thác $384$ tấn mủ trong một thời gian nhất định. Trên thực tế, mỗi ngày nông trường đều khai thác vượt định mức $3$ tấn nên nông trường đã khai thác được $385$ tấn và xong trước thời hạn một ngày. Hỏi theo kế hoạch mỗi ngày nông trường phải khai thác bao nhiêu tấn mủ cao su?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004171",
+  "loai": "tu_luan",
+  "de": "Cho phương trình bậc hai (ẩn $x$): $x^2-2x-m^2-3=0$. Biết rằng phương trình có hai nghiệm phân biệt $x_1,x_2$ $(x_2>x_1)$ thỏa mãn: $x_1^2+2|x_2|=15$. Tính giá trị của biểu thức $P=\\sqrt{m^2-4}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004172",
+  "loai": "tu_luan",
+  "de": "Bác An muốn xây một bể chứa nước hình hộp chữ nhật không có nắp đậy với dung tích $18m^3$. Đáy bể là một hình chữ nhật có chiều rộng là $x(m)$, chiều dài gấp ba lần chiều rộng. Bác An muốn phần diện tích cần xây (bao gồm diện tích xung quanh và đáy bể) là nhỏ nhất thì cần xây bể với kích thước như thế nào?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004173",
+  "loai": "tu_luan",
+  "de": "Sau khi điều tra về số học sinh trong $100$ lớp học (đơn vị: học sinh), người ta có bảng tần số ghép nhóm như ở bảng sau:\na) Tìm tần số tương đối của mỗi nhóm.\nb) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004174",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số.\na) Viết tập hợp $\\Omega$ tất cả các kết quả có thể xảy ra đối với số tự nhiên được viết ra.\nb) Tính xác suất của biến cố $A$: \"Số tự nhiên được viết là số chia hết cho $2$ và $5$\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004175",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:\nMột ca nô chạy xuôi dòng một khúc sông dài $120$ km, sau đó chạy ngược dòng $96$ km trên khúc sông đó. Tính vận tốc riêng của ca nô, biết rằng vận tốc của dòng nước là $4$ km/h và thời gian ca nô chạy xuôi dòng ít hơn thời gian ca nô chạy ngược dòng là $1$ giờ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004176",
+  "loai": "tu_luan",
+  "de": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $(d): y=5x-6$ và parabol $(P): y=x^2$.\na) Vẽ đồ thị của hàm số $y=x^2$.\nb) Xác định tọa độ giao điểm của $(d)$ và $(P)$ bằng công thức.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004177",
+  "loai": "tu_luan",
+  "de": "Ông An có $2400$ m hàng rào và muốn rào lại cánh đồng hình chữ nhật tiếp giáp với con sông. Ông không cần rào cho phía giáp bờ sông. Hỏi ông có thể rào được cánh đồng với diện tích lớn nhất là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004178",
+  "loai": "tu_luan",
+  "de": "Sau khi điều tra số lần truy cập Internet của $40$ người trong vòng $1$ tuần (đơn vị: số lần truy cập), người ta có biểu đồ tần số ghép nhóm dưới đây:\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[60;70)$.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004179",
+  "loai": "tu_luan",
+  "de": "Một đĩa tròn bằng bìa cứng được chia làm $6$ phần bằng nhau và ghi các số $1$, $2$, $3$, $4$, $5$, $6$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa như hình $1$. Xét phép thử “Quay đĩa tròn một lần”.\nTính xác suất của biến cố $A$: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho $3$ dư $1$”.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004180",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{3}{\\sqrt{x}-1}$ và $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{6}{x-1}$ với $x\\ge 0$, $x\\ne 1$.\n1) Tính giá trị của biểu thức $A$ khi $x=4$.\n2) Rút gọn biểu thức $P=B-A$.\n3) Tìm giá trị nhỏ nhất của biểu thức $P$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004181",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho năm học mới, bạn Minh đến một cửa hàng để mua vở và bút. Hôm đó, cửa hàng mừng khai trương nên giảm giá $10\\%$ cho vở và $15\\%$ cho bút. Vì vậy, tổng số tiền vở và bút mà Minh đã trả là $176$ nghìn đồng. Chị bán hàng cho biết, nếu cửa hàng không giảm giá thì tổng số tiền mà Minh phải trả sẽ là $200$ nghìn đồng. Em hãy tìm số tiền mua vở, số tiền mua bút mà Minh phải trả nếu cửa hàng không giảm giá.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004182",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có chu vi bằng $82$ m. Nếu tăng chiều dài thêm $5$ m và tăng chiều rộng lên $2$ lần thì diện tích của mảnh đất lúc sau tăng thêm $560$ $m^2$. Tính các kích thước của mảnh đất hình chữ nhật đó lúc ban đầu.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004183",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2+(1-m)x-m=0$ ($m$ là tham số). Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1$, $x_2$ thỏa mãn điều kiện $x_1^2+x_2^2=5$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004184",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho biết thông tin về số học sinh trung bình trong một lớp học của cả nước trong $5$ năm học.\na) Từ năm học $2015-2016$ đến năm học $2019-2020$, số học sinh trung bình trong một lớp học ở nước ta có xu hướng tăng hay giảm?\nb) Dựa vào biểu đồ, hãy lập bảng thống kê số học sinh trung bình trong một lớp học của cả nước trong các năm học?\nc) Năm học $2016-2017$ số học học sinh trung bình trong một lớp học ở nước ta là bao nhiêu?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004185",
+  "loai": "tu_luan",
+  "de": "Tung một đồng xu cân đối, đồng chất $2$ lần.\na) Hãy mô tả không gian mẫu.\nb) Xác định các quả thuận lợi cho biến cố\n$A$: “Xuất hiện $2$ lần mặt ngửa”\n$B$: “Xuất hiện $1$ lần mặt sấp, $1$ lần mặt ngửa”\n$C$: “Xuất hiện ít nhất một lần mặt sấp”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004186",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{2\\sqrt{x}+1}{\\sqrt{x}}$ và $B=\\dfrac{x-3\\sqrt{x}+4}{x-2\\sqrt{x}}-\\dfrac{1}{\\sqrt{x}-2}$ với $x>0$; $x\\ne 4$.\n1) Tính giá trị của $A$ khi $x=9$.\n2) Rút gọn $B$.\n3) Cho $P=\\dfrac{B}{A}$. Tìm $x$ để $P<0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004187",
+  "loai": "tu_luan",
+  "de": "Rạp xiếc bán vé người lớn và vé cho trẻ em giá tiền khác nhau. Một gia đình có $3$ người lớn và $2$ trẻ em mua vé hết tổng $590$ nghìn. Một gia đình khác có hai người lớn và $1$ trẻ em cũng đi xem xiếc và mua vé hết tổng $370$ nghìn. Hỏi giá vé trẻ em là bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004188",
+  "loai": "tu_luan",
+  "de": "Giá cước dịch vụ của một hãng taxi ở Hà Nội vào tháng $4/2024$ như sau:\nGiá mở cửa (tính trong $1$ km đầu tiên): $20\\,000$ đ.\nGiá những km tiếp theo sau km đầu tiên: $11\\,500$ đ.\nGiá cước từ km thứ $21$ trở đi: $9\\,500$ đ.\nCô Hạnh di chuyển bằng taxi và đã trả số tiền $343\\,000$ đ. Hỏi cô Hạnh đã di chuyển quãng đường bao nhiêu kilomet.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004189",
+  "loai": "tu_luan",
+  "de": "Cho $(P)$: $y=2x^2$ và $(d)$: $y=2(m-1)x+m-1$. Tính tổng các giá trị của $m$ để đường thẳng $(d)$ tiếp xúc với $(P)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004190",
+  "loai": "tu_luan",
+  "de": "Sau khi điều tra về chiều cao của $50$ học sinh (đơn vị: cm), người ta thống kê trong bảng dưới đây:\n$140$ $142$ $145$ $141$ $147$ $148$ $150$ $155$ $156$ $157$\n$158$ $158$ $159$ $160$ $159$ $159$ $160$ $161$ $162$ $162$\n$163$ $163$ $165$ $165$ $167$ $169$ $168$ $169$ $170$ $172$\n$175$ $173$ $174$ $172$ $172$ $171$ $177$ $166$ $166$ $158$\n$155$ $160$ $158$ $159$ $155$ $157$ $164$ $165$ $164$ $177$\na) Lập bảng tần số ghép nhóm theo mẫu sau:\nNhóm: $[140;150)$; $[150;160)$; $[160;170)$; $[170;180)$; Cộng\nTần số $(n)$: (để trống)\nb) Tính tần số tương đối ghép nhóm của nhóm $[150;160)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004191",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc đồng chất $100$ lần và ghi lại kết quả trong bảng sau:\nSố chấm xuất hiện: $1$; $2$; $3$; $4$; $5$; $6$\nTần số: $20$; $15$; $x$; $30$; $12$; $10$\nXét biến cố $A$: “Số chấm xuất hiện trên mặt xúc xắc là số lẻ chia hết cho $3$”. Tính xác suất của biến cố $A$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004192",
+  "loai": "tu_luan",
+  "de": "Tính: $P=\\sqrt{20}-3\\sqrt{45}+\\dfrac{\\sqrt{55}+\\sqrt{5}}{\\sqrt{11}+1}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004193",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $M=\\left(\\dfrac{1}{3-\\sqrt{x}}-\\dfrac{1}{\\sqrt{x}+3}\\right)\\cdot\\dfrac{\\sqrt{x}+3}{\\sqrt{x}}$ $(x>0;\\ x\\ne 9)$.\na) Rút gọn biểu thức $M$.\nb) Tìm giá trị nguyên nhỏ nhất của $x$ để $M>\\dfrac{1}{2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004194",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có chiều rộng ngắn hơn chiều dài $11$ m và diện tích là $180$ $m^2$. Tính các kích thước của mảnh đất đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004195",
+  "loai": "tu_luan",
+  "de": "Tổng số tiền để mua một cái bàn là và một cái quạt điện theo giá niêm yết là $850$ nghìn đồng. Tuy nhiên, nhờ chương trình khuyến mãi nên giá của bàn là và quạt điện lần lượt được giảm bớt $10\\%$ và $20\\%$ so với giá niêm yết. Do đó người mua chỉ phải trả ít hơn $125$ nghìn đồng khi mua hai sản phẩm trên. Tính số tiền chênh lệch giữa giá bán niêm yết và giá bán thực tế của từng loại sản phẩm trên?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004196",
+  "loai": "tu_luan",
+  "de": "Cho phương trình bậc hai $x^2+3x-5=0$ có hai nghiệm $x_1;x_2$. Không giải phương trình, tính tổng các lập phương hai nghiệm của phương trình đã cho.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004197",
+  "loai": "tu_luan",
+  "de": "Có hai hãng điện thoại tính phí gọi cho các thuê bao cố định như sau:\nHãng A: thuê bao $22\\,000$ đồng; gọi nội hạt $220$ đồng/phút; gọi di động cùng mạng $790$ đồng/phút; gọi di động mạng khác $1\\,090$ đồng/phút.\nHãng B: thuê bao $39\\,000$ đồng; gọi nội hạt $200$ đồng/phút; gọi di động cùng mạng $800$ đồng/phút; gọi di động mạng khác $891$ đồng/phút.\nBiết cước phí hàng tháng bằng tổng tiền thuê bao, cước phí gọi nội hạt và cước phí gọi di động. Với cách tính phí như trên thì một khách hàng mỗi tháng gọi bình quân $6$ giờ nội hạt, $3$ giờ di động cùng mạng và $2$ giờ di động mạng khác nên sử dụng mạng của hãng nào sẽ rẻ hơn?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004199",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên nhỏ hơn $50$. Tính xác suất của biến cố $A$: “Số tự nhiên được viết ra là bội của $10$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004200",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức: $A=\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+1}$ và $B=\\dfrac{4}{\\sqrt{x}+1}-\\dfrac{2-3\\sqrt{x}}{\\sqrt{x}}+\\dfrac{\\sqrt{x}+2}{x+\\sqrt{x}}$ với $x>0$.\na) Tính giá trị của biểu thức $A$ khi $x=2$.\nb) Tìm $x$ biết $2A=B$;\nc) Đặt $P=\\dfrac{3A}{B}$. So sánh $P$ với $2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004201",
+  "loai": "tu_luan",
+  "de": "Một hãng taxi có giá cước như sau:\nXe $4$ chỗ: giá mở cửa ($0$ km đến $1$ km): $11\\,000$ đồng; $29$ km tiếp theo (trên $1$ km đến $30$ km): $14\\,500$ đồng/km; giá cước từ kilômét thứ $31$ (trên $30$ km): $11\\,600$ đồng/km.\nXe $7$ chỗ: giá mở cửa ($0$ km đến $1$ km): $11\\,000$ đồng; $29$ km tiếp theo (trên $1$ km đến $30$ km): $15\\,500$ đồng/km; giá cước từ kilômét thứ $31$ (trên $30$ km): $13\\,600$ đồng/km.\nHai nhóm khách $A$ và $B$ đã sử dụng dịch vụ của hãng taxi này để di chuyển. Nhóm khách $A$ đã đi $45$ km bằng loại xe $4$ chỗ. Nhóm khách $B$ đã đi $40$ km bằng loại xe $7$ chỗ. Nhận định “Số tiền nhóm khách $A$ phải trả cao hơn số tiền nhóm khách $B$ phải trả và số tiền chênh lệch lớn hơn $10\\,000$ đồng” là đúng hay sai? Vì sao?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004202",
+  "loai": "tu_luan",
+  "de": "Đoàn học tập hướng nghiệp tại Bát Tràng của trường THCS $A$ gồm $180$ học sinh. Nếu dùng loại xe lớn chuyên chở một lượt hết số học sinh thì điều động ít hơn khi dùng loại xe nhỏ là $2$ chiếc. Biết rằng mỗi ghế ngồi $1$ học sinh và mỗi xe lớn nhiều hơn xe nhỏ là $15$ chỗ ngồi. Tính số xe lớn?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004203",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-12x+4=0$ có hai nghiệm dương phân biệt $x_1,x_2$. Không giải phương trình, hãy tính giá trị của biểu thức $T=\\dfrac{x_1^2+x_2^2}{\\sqrt{x_1}+\\sqrt{x_2}}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004205",
+  "loai": "tu_luan",
+  "de": "Điều tra tốc độ của $44$ ôtô khi đi qua một trạm đo tốc độ, người ta có biểu đồ tần số ghép nhóm dưới đây:\na) Từ biểu đồ trên, em hãy lập bảng tần số ghép nhóm tương ứng theo sáu nhóm sau: $[40;45)$, $[45;50)$, $[50;55)$, $[55;60)$, $[60;65)$, $[65;70)$.\nb) Tìm số xe ôtô đi với vận tốc thấp hơn $50$ km/h.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004206",
+  "loai": "tu_luan",
+  "de": "Quan sát xúc xắc ở hình bên.\nMỗi xúc xắc có sáu mặt, số chấm ở mỗi mặt là một trong các số nguyên dương: $1$; $2$; $3$; $4$; $5$; $6$.\nGieo ngẫu nhiên một xúc xắc một lần. Tính xác suất của biến cố “Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho $3$”.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004207",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{\\sqrt{x}+4}{\\sqrt{x}+1}$ và $B=\\dfrac{\\sqrt{x}+3}{x-1}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}-\\dfrac{2}{\\sqrt{x}-1}$ với $x\\ge 0$, $x\\ne 1$.\n1) Tính giá trị của biểu thức $A$ khi $x=25$.\n2) Chứng minh $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+1}$.\n3) Cho $P=\\dfrac{A}{B}$. Tìm số nguyên $x$ lớn nhất để giá trị tương ứng của $P$ là số nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004208",
+  "loai": "tu_luan",
+  "de": "Tổng giá niêm yết của một chiếc máy lọc nước và một chiếc nồi cơm điện là $8$ triệu đồng. Bác Bình mua hàng vào đúng dịp tri ân khách hàng nên so với giá niêm yết máy lọc nước được giảm giá $10\\%$ và nồi cơm điện được giảm giá $15\\%$. Do đó, tổng số tiền bác Bình phải trả là $7,05$ triệu đồng. Tìm giá niêm yết của mỗi sản phẩm đã nêu.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004209",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch, một dây chuyền phải sản xuất một số sản phẩm trong $15$ ngày với số lượng sản phẩm làm được trong mỗi ngày là như nhau. Thực tế, mỗi ngày dây chuyền đã sản xuất vượt mức $5$ sản phẩm nên sau $14$ ngày dây chuyền chẳng những đã hoàn thành kế hoạch mà còn làm thêm được $30$ sản phẩm nữa. Tìm số sản phẩm thực tế dây chuyền làm được mỗi ngày.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004210",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng phương trình bậc hai: $x^2-mx-8=0$ có hai nghiệm phân biệt $x_1$ và $x_2$ và biểu thức $M=\\dfrac{2x_1^2+5x_1-16}{3x_1}-\\dfrac{2x_2^2+5x_2-16}{3x_2}$ có giá trị không phụ thuộc vào tham số $m$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004212",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê độ dài (đơn vị: centimét) của $50$ lá dương xỉ trưởng thành, người ta có biểu đồ tần số ghép nhóm dưới đây:\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[30;40)$.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004213",
+  "loai": "tu_luan",
+  "de": "Một hộp có $30$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $2$, $4$, $6$, …, $60$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử: “Rút ngẫu nhiên một thẻ trong hộp” và biến cố $M$: “Số xuất hiện trên thẻ được rút ra chia hết cho $2$ và $5$”. Tính xác suất biến cố $M$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004216",
+  "loai": "tu_luan",
+  "de": "Bác Hà đi siêu thị mua hai loại trái cây là xoài và ổi. Số tiền bác cần trả theo giá niêm yết khi mua $2$ kg xoài và $3$ kg ổi là $80$ nghìn đồng. Tuy nhiên, khi thanh toán cho thu ngân thì giá tiền của xoài được giảm $10\\%$ so với giá niêm yết. Do đó, bác Hà chỉ phải trả $75$ nghìn đồng. Hỏi giá tiền khi mua mỗi kg xoài và ổi theo giá niêm yết là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004217",
+  "loai": "tu_luan",
+  "de": "Gọi $x_1,x_2$ là hai nghiệm của phương trình: $x^2+x-2+\\sqrt{2}=0$. Không giải phương trình, tính các giá trị của biểu thức sau: $D=x_1^3+x_2^3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004218",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có diện tích $961$ $m^2$, người ta muốn mở rộng $4$ phần đất sao tro tạo thành hình tròn ngoại tiếp mảnh vườn. Biết tâm hình tròn trùng với tâm hình chữ nhật (xem hình minh họa). Tính diện tích nhỏ nhất của $4$ phần đất được mở rộng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004219",
+  "loai": "tu_luan",
+  "de": "Sau khi điều tra về thời gian của một nhóm học sinh làm bài kiểm tra trắc nghiệm, kết quả được ghi lại trong bảng sau:\nThời gian (phút): $[0;5)$; $[5;10)$; $[10;15)$; $[15;20)$\nTần số: $1$; $5$; $9$; $5$\nHỏi có bao nhiêu học sinh tham gia điều tra và lập bảng tần số tương đối ghép nhóm cho bảng dữ liệu trên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004220",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,4,\\ldots,20$; hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố $A$: “Số xuất hiện trên thẻ được rút ra là số lẻ và chia hết cho $3$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004221",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $P=\\dfrac{9\\sqrt{x}}{x-16}$ và $Q=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}-\\dfrac{5\\sqrt{x}-8}{x-2\\sqrt{x}}$ với $x>0$; $x\\ne 4$; $x\\ne 16$\n1) Tính giá trị của biểu thức $P$ khi $x=1$.\n2) Chứng minh $Q=\\dfrac{\\sqrt{x}-4}{\\sqrt{x}}$.\n3) Xét biểu thức $P=P\\cdot Q$. Tìm các số thực $x$ để biểu thức $A$ nhận các giá trị là số nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004222",
+  "loai": "tu_luan",
+  "de": "Tổng giá niêm yết của một quyển từ điển và một món đồ chơi là $750$ nghìn đồng. Bạn An mua hàng vào đúng dịp cửa hàng có chương trình khuyến mại nên so với giá niêm yết quyển từ điển giảm giá $20\\%$ và món đồ chơi giảm giá $10\\%$. Do đó, tổng số tiền mà bạn An phải trả là $630$ nghìn đồng. Hỏi bạn An mua mỗi sản phẩm trên với giá niêm yết là bao nhiêu tiền.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004223",
+  "loai": "tu_luan",
+  "de": "Quãng đường $AB$ dài $180$ km. Một xe máy khởi hành từ $A$ đến $B$ với vận tốc không đổi. Sau đó $24$ phút một ô tô cũng khởi hành từ $A$ nhưng đi với vận tốc lớn hơn vận tốc xe máy là $5$ km/h nên đã đến $B$ cùng lúc với xe máy. Tính vận tốc của xe máy.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004224",
+  "loai": "tu_luan",
+  "de": "Lập phương trình bậc hai có hai nghiệm là $\\sqrt{5}+1$ và $\\sqrt{5}-1$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004226",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{\\sqrt{x}-2}{\\sqrt{x}-1}$ và $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{1}{1-\\sqrt{x}}+\\dfrac{2}{x-1}$ với $x\\ge 0$; $x\\ne 1$.\n1) Tính giá trị của biểu thức $A$ khi $x=9$;\n2) Chứng minh: $B=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}+1}$;\n3) Cho $P=A\\cdot B$. Tìm các giá trị nguyên của $x$ để $|P|+P=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004227",
+  "loai": "tu_luan",
+  "de": "Biểu đồ bên biểu diễn tỉ lệ đại biểu tham dự hội nghị theo độ tuổi. Biết rằng có $160$ đại biểu.\nTìm tần số tương đối ghép nhóm và tần số ghép nhóm của nhóm $[25;35)$",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004228",
+  "loai": "tu_luan",
+  "de": "Nhóm học sinh tình nguyện khối $9$ của một trường trung học cơ sở có $6$ bạn, trong đó có $3$ bạn nam là: Trung (lớp 9A); Quý (lớp 9A); Việt (lớp 9C) và $3$ bạn nữ là: An (lớp 9A); Châu (lớp 9B); Hương (lớp 9D). Chọn ngẫu nhiên một bạn trong nhóm đó để tham gia hoạt động tình nguyện của trường.\na) Liệt kê tất cả các kết quả có thể xảy ra trong phép thử trên. Có tất cả bao nhiêu kết quả có thể xảy ra.\nb) Tính xác suất của mỗi biến cố sau:\n$A$: “Bạn được chọn là bạn nữ”;\n$B$: “Bạn được chọn thuộc lớp 9A”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004229",
+  "loai": "tu_luan",
+  "de": "Nhân dịp ngày lễ Quốc Khánh $2$ tháng $9$, siêu thị điện máy Xanh đã giảm giá nhiều mặt hàng để kích cầu mua sắm. Giá niêm yết của một chiếc tủ lạnh và một chiếc máy giặt có tổng số tiền là $25,4$ triệu đồng. Tuy nhiên, trong dịp này tủ lạnh giảm $40\\%$ giá niêm yết và máy giặt giảm $25\\%$ giá niêm yết. Vì thế, cô Bình đã mua hai mặt hàng trên với tổng số tiền là $16,77$ triệu đồng. Hỏi giá niêm yết của mỗi mặt hàng trên là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004230",
+  "loai": "tu_luan",
+  "de": "Bác Tâm đi ca nô xuôi dòng sông từ bến $A$ đến bến $B$ dài $48$ km. Khi đến bến $B$, ca nô nghỉ $30$ phút sau đó lại ngược dòng từ bến $B$ về bến $A$. Tổng thời gian kể từ lúc bác Tâm đi ca nô từ bến $A$ đến khi ca nô quay trở về bến $A$ là $4$ giờ $6$ phút. Tìm vận tốc riêng của ca nô, biết vận tốc dòng nước là $3$ km/h.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004231",
+  "loai": "tu_luan",
+  "de": "Cho phương trình bậc hai: $x^2-5x+3=0$. Gọi $x_1$, $x_2$ lần lượt là hai nghiệm của phương trình. Không giải phương trình hãy tính $A=\\dfrac{1}{x_1^4}+\\dfrac{1}{x_2^4}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004232",
+  "loai": "tu_luan",
+  "de": "Một trang chữ của một quyển sách tham khảo Toán học cần diện tích $384$ $cm^2$. Biết rằng trang giấy được canh lề trái là $2$ cm, lề phải là $2$ cm, lề trên $3$ cm và lề dưới là $3$ cm. Tìm chiều dài và chiều rộng của trang sách để trang sách có diện tích nhỏ nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004233",
+  "loai": "tu_luan",
+  "de": "Chọn một số chính phương có hai chữ số nhỏ hơn $60$ và không chia hết cho $5$.\na) Phép thử và kết quả của phép thử là gì?\nb) Không gian mẫu có bao nhiêu phần tử?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004234",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một gia đình sinh hai con. Hãy tính xác suất để gia đình có con gái.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004235",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $P=\\left(\\dfrac{\\sqrt{x}}{x-1}+\\dfrac{1}{\\sqrt{x}-1}\\right)$ và $Q=\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}-1\\right)$ với $x\\ge 0$; $x\\ne 1$\n1) Tính giá trị của $Q$ khi $x=4$\n2) Rút gọn biểu thức $M=P:Q$\n3) Tìm giá trị nhỏ nhất của biểu thức $M$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004236",
+  "loai": "tu_luan",
+  "de": "Trong mặt phẳng tọa độ $Oxy$, cho parabol $(P)$: $y=(1-m)x^2$ và đường thẳng $(d)$: $y=2x+1$ (với $m$ là tham số).\na) Tìm $m$ để parabol $(P)$ đi qua điểm $E(-1;3)$.\nb) Với $m$ tìm được ở câu a, tìm tọa độ giao điểm của $(d)$ và $(P)$ bằng phép tính.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004237",
+  "loai": "tu_luan",
+  "de": "Nhân dịp chuẩn bị năm học mới, một nhà sách giảm giá mỗi quyển vở là $10\\%$ và mỗi cái bút bi là $20\\%$ so với giá niêm yết. Bạn Châu vào nhà sách mua $20$ quyển vở và $10$ cái bút bi. Khi tính tiền, bạn Châu đã trả $212$ nghìn đồng. Tính giá niêm yết của mỗi quyển vở và mỗi cái bút bi biết rằng tổng số tiền phải trả nếu không được giảm giá là $240$ nghìn đồng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004238",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2+x-6=0$. Gọi $x_1$; $x_2$ là hai nghiệm của phương trình. Không giải phương trình, hãy tính giá trị của biểu thức sau: $A=\\dfrac{x_1}{x_2}+\\dfrac{x_2}{x_1}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004239",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\sqrt{3x^2+6x+12}+\\sqrt{2x^2+4x+6}=-x^2-2x+4$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004240",
+  "loai": "tu_luan",
+  "de": "Biểu đồ tần số tương đối ghép nhóm hình bên dưới cho biết chiều cao của các cây keo giống, do một kĩ sư lâm nghiệp đã trồng trong nhà kính.\nTính tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $(30;40]$.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004241",
+  "loai": "tu_luan",
+  "de": "Hình vẽ dưới đây mô tả một đĩa tròn bằng bìa cứng được chia làm $12$ phần bằng nhau và ghi các số $1;2;3;4;\\ldots;11;12$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa.\nXét phép thử “Quay đĩa tròn một lần”, tính xác suất của biến cố $A$ “Chiếc kim chỉ vào hình quạt ghi số chia hết cho $3$”.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004242",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức $P=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}+\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}-\\dfrac{3\\sqrt{x}-2}{4-x}$ và $Q=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}$ (với $x\\ge 0$ và $x\\ne 4$)\n1) Tính giá trị của biểu thức $Q$ với $x=9$.\n2) Chứng minh $P=\\dfrac{2\\sqrt{x}}{\\sqrt{x}-2}$.\n3) Đặt $M=P:Q$. Tìm giá trị của $x$ để biểu thức $M$ nhận giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004243",
+  "loai": "tu_luan",
+  "de": "Nhân dịp khai trương, một siêu thị điện máy có chương trình khuyến mại. Bác An mua một tivi được giảm giá $10\\%$, một máy hút bụi được giảm giá $15\\%$ hết tất cả $15710000$ đồng. Tính ra bác An đã được giảm giá tới $1890000$ đồng. Hỏi mỗi chiếc tivi, máy hút bụi có giá ban đầu là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004244",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có diện tích là $600\\ m^2$. Nếu tăng chiều rộng thêm $4\\ m$ và giảm chiều dài đi $5\\ m$ thì diện tích mảnh đất không đổi. Tính chu vi mảnh đất đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004245",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $-3x^2+x+1=0$. Gọi $x_1,x_2$ là các nghiệm của phương trình, không giải phương trình, hãy tính giá trị của biểu thức: $A=\\dfrac{x_2}{x_1+3}+\\dfrac{x_1}{x_2+3}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004246",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng xăng dầu định làm một bể dự trữ xăng hình trụ có thể tích là $25\\ m^3$ bằng thép. Để diện tích thép cần dùng tốn ít nhất thì cửa hàng nên làm bồn có chiều cao là bao nhiêu mét (làm tròn kết quả đến chữ số thập phân thứ $2$)?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004247",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}}$ và $B=\\left(\\dfrac{x+3}{x-9}+\\dfrac{1}{\\sqrt{x}+3}\\right)\\cdot\\dfrac{\\sqrt{x}-3}{\\sqrt{x}}$ với $x>0,x\\ne 9$.\n1) Tính giá trị của $A$ khi $x=4$.\n2) Rút gọn biểu thức $B$.\n3) Cho biểu thức $P=A\\cdot B$. Tìm giá trị nguyên lớn nhất của $x$ thỏa mãn $2P>\\sqrt{5P}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004248",
+  "loai": "tu_luan",
+  "de": "Gia đình bác An có $36$ con vật nuôi gồm: Gà, vịt, lợn, bò. Biết rằng số con lợn gấp $1,5$ lần số con bò. Dưới đây là bảng thống kê về số vật nuôi của gia đình bác An. Tuy nhiên bảng bị dính mực nên có vài số liệu không nhìn thấy được.\nHãy khôi phục lại số liệu không nhìn thấy của bảng thống kê trên.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004249",
+  "loai": "tu_luan",
+  "de": "Mỗi bạn học sinh được đăng ký một ngày trong tuần (từ Thứ Hai đến Thứ Sáu) để tự học ở thư viện. Hai bạn Hoàng Bách và Khánh Chi đã đăng ký ngày tự học. Tính xác suất của biến cố $A$: “Hai bạn cùng đăng ký một ngày”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004250",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy dự định đi từ $A$ đến $B$ với vận tốc $40\\ km/h$. Do có công việc đột xuất ở $B$ nên người này đã tăng vận tốc thêm $10\\ km/h$ và đã đến $B$ sớm hơn dự định $30$ phút. Tìm độ dài quãng đường $AB$?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004251",
+  "loai": "tu_luan",
+  "de": "Một tổ công nhân phải làm $144$ dụng cụ. Do $3$ công nhân chuyển đi làm việc khác nên mỗi người còn lại phải làm thêm $4$ dụng cụ. Tính số công nhân lúc đầu của tổ nếu năng suất của mỗi người là như nhau.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004252",
+  "loai": "tu_luan",
+  "de": "Cho phương trình: $x^2-2(m+1)x+m-4=0$. Chứng minh rằng phương trình luôn có hai nghiệm phân biệt với mọi $m$. Gọi $x_1;x_2$ là hai nghiệm của phương trình. Chứng minh giá trị của biểu thức $A=x_1(1-x_2)+x_2(1-x_1)$ không phụ thuộc vào $m$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004253",
+  "loai": "tu_luan",
+  "de": "Sau khi theo dõi thời gian làm bài tập (tính theo phút) của $30$ học sinh, một thầy giáo đã có biểu đồ tần số ghép nhóm dưới đây:\na) Hãy lập bảng tần số tương đối ghép nhóm gồm $3$ nhóm $[5;10)$; $[10;15)$; $[15;20)$.\nb) Dựa vào bảng hãy cho biết, thầy giáo yêu cầu giải bài toán dưới $15$ phút, với tỉ lệ $\\%$ ở trên thì số bạn không đạt yêu cầu chiếm bao nhiêu phần trăm?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004254",
+  "loai": "tu_luan",
+  "de": "Trong ngăn kéo đựng tất chân của Trung có một đôi tất trắng và một đôi tất đen. Trung lấy ngẫu nhiên lần lượt hai chiếc không hoàn lại.\nTính xác suất của biến cố $C$: “Trung chọn được hai chiếc tất cùng màu”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004255",
+  "loai": "tu_luan",
+  "de": "Với $x>0;x\\ne 1$, cho hai biểu thức: $A=\\left(\\dfrac{1}{x-\\sqrt{x}}+\\dfrac{1}{\\sqrt{x}-1}\\right)$ và $B=\\dfrac{\\sqrt{x}+1}{x-2\\sqrt{x}+1}$\n1) Tính giá trị của biểu thức $B$ với $x=9$.\n2) Rút gọn biểu thức $P=\\dfrac{A}{B}$.\n3) Chứng minh $P<1$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004256",
+  "loai": "tu_luan",
+  "de": "Ông Sáu gửi một số tiền vào ngân hàng theo mức lãi suất tiết kiệm với kỳ hạn một năm là $6\\%$. Tuy nhiên, sau thời hạn một năm, ông Sáu không đến nhận lãi mà để thêm một năm nữa mới lĩnh. Khi đó số tiền lãi có được sau năm đầu tiên sẽ được ngân hàng cộng dồn vào số tiền gửi ban đầu để thành số tiền gửi cho năm kế tiếp với mức lãi suất cũ. Sau hai năm ông Sáu nhận được số tiền $112360000$ đồng (kể cả gốc lẫn lãi). Hỏi ban đầu ông Sáu đã gửi bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004257",
+  "loai": "tu_luan",
+  "de": "Có $2$ đội công nhân cùng làm $1$ công trình. Lần thứ nhất: đội $1$ làm trong $6$ ngày, đội $2$ làm trong $4$ ngày thì xong công trình. Lần thứ hai: đội $1$ làm trong $4$ ngày, đội $2$ làm trong $8$ ngày thì xong công trình. Hỏi nếu làm một mình thì mỗi đội công nhân làm trong bao lâu hoàn thành công trình?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004258",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-5x+4=0$\nKhông giải phương trình, hãy tính giá trị của biểu thức $A=\\dfrac{5x_1-x_2}{x_1}-\\dfrac{x_1-5x_2}{x_2}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004260",
+  "loai": "tu_luan",
+  "de": "Một nhà nghiên cứu khảo sát thời gian (tính bằng phút) mà mọi người dành cho mạng xã hội mỗi ngày. Cuộc khảo sát được tiến hành trong $40$ nhóm người, và phân phối tần số ghép nhóm của thời gian dành cho mạng xã hội được cho như sau:\n- $[10;20]$: $5$ nhóm\n- $[20;30]$: $10$ nhóm\n- $[30;40]$: $15$ nhóm\n- $[40;50]$: $7$ nhóm\n- $[50;60]$: $3$ nhóm\nTìm tần số tuyệt đối và tần số tương đối của nhóm $[50;60]$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004261",
+  "loai": "tu_luan",
+  "de": "Một công ty tổ chức một trò chơi quay thưởng để trao quà tặng cho nhân viên. Một vòng quay thưởng được chia làm $12$ phần bằng nhau, đánh số từ $1$ đến $12$. Một chiếc kim cố định được gắn ở tâm vòng quay. Biến cố $M$ là khi chiếc kim chỉ vào một phần của vòng quay mà số đó chia hết cho $3$. Tính xác suất của biến cố $M$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004262",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}$ và $B=\\dfrac{1}{\\sqrt{x}+2}-\\dfrac{\\sqrt{x}}{2-\\sqrt{x}}+\\dfrac{\\sqrt{x}+6}{x-4}$ với $x\\ge 0,x\\ne 4$.\n1) Tính giá trị của biểu thức $A$ khi $x=49$.\n2) Chứng minh $B=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}$.\n3) Tìm tất cả giá trị của $x$ để biểu thức $P=A\\cdot B$ có giá trị âm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004263",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch hai tổ sản xuất phải may được $2500$ chiếc khẩu trang trong một ngày. Do tổ I làm vượt mức kế hoạch $12\\%$, tổ II làm vượt mức kế hoạch $8\\%$ nên cả hai tổ đã may được $2756$ chiếc khẩu trang. Hỏi theo kế hoạch, mỗi tổ phải may được bao nhiêu khẩu trang trong một ngày.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004264",
+  "loai": "tu_luan",
+  "de": "Khôi đi xe đạp từ nhà đến trường trên quãng đường dài $4\\ km$. Khi đi từ trường về nhà vẫn trên con đường đó, Khôi đạp xe với vận tốc trung bình lớn hơn vận tốc trung bình lúc đi là $2\\ km/h$. Tổng thời gian đạp xe cả đi và về của Khôi là $44$ phút. Tính vận tốc đạp xe trung bình của Khôi lúc đi từ nhà đến trường.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004265",
+  "loai": "tu_luan",
+  "de": "Cho phương trình (ẩn $x$): $x^2-(2m-1)x+m^2-2=0$ $(1)$\na) Tìm $m$ để phương trình $(1)$ vô nghiệm.\nb) Tìm $m$ để phương trình $(1)$ có nghiệm $x_1,x_2$ thỏa mãn $x_1\\cdot x_2=2(x_1+x_2)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004267",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê điểm kiểm tra học kì II môn Toán lớp $9$, ban giám hiệu của một trường THCS đã lập được biểu đồ tần số ghép nhóm dưới đây:\nTìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[5;8)$",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004268",
+  "loai": "tu_luan",
+  "de": "Trong trò chơi bốc thăm chọn số, người ta đã chuẩn bị một hộp đựng, trong đó có $10$ mảnh giấy giống nhau được đánh số từ $1$ đến $10$. Xét phép thử: “Bốc ra một tờ giấy từ trong hộp” và biến cố $M$: “Bốc được tờ giấy có ghi số chia hết cho $4$”.\nTính xác suất của biến cố $M$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004269",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{4\\sqrt{x}+1}{\\sqrt{x}-2}$ và $B=\\dfrac{2}{\\sqrt{x}-2}+\\dfrac{3\\sqrt{x}}{\\sqrt{x}+2}-\\dfrac{2x}{x-4}$ với $x\\ge 0;x\\ne 4$.\n1) Tính giá trị của biểu thức $A$ khi $x=9$.\n2) Rút gọn biểu thức $B$.\n3) Đặt $M=A\\cdot B$. Tìm tất cả các giá trị của nguyên $x$ để $M$ nhận giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004270",
+  "loai": "tu_luan",
+  "de": "Năm ngoái, bác Hoa bán mảnh đất được $500$ triệu đồng. Bác quyết định mang gửi số tiền này vào hai ngân hàng A và B với kì hạn $1$ năm. Biết lãi suất của ngân hàng A là $4\\%$/năm và ngân hàng B là $4,5\\%$/năm. Hết kì hạn, bác nhận về $522$ triệu đồng. Hỏi bác Hoa đã gửi mỗi ngân hàng bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004271",
+  "loai": "tu_luan",
+  "de": "Một người đi xe đạp từ A đến B cách nhau $36\\ km$. Khi đi từ B trở về A, người đó tăng vận tốc thêm $3\\ km/h$, vì vậy thời gian về ít hơn thời gian đi là $36$ phút. Tính vận tốc của người đi xe đạp khi đi từ A đến B.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004272",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2+5x-1=0$. Tính tổng lập phương hai nghiệm của phương trình.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004273",
+  "loai": "tu_luan",
+  "de": "Người ta muốn xếp một khối rubik $7\\cdot 5\\cdot 7$ bằng các khối lập phương đen và trắng xếp chồng lên nhau, xen kẽ màu (như hình vẽ).\nHỏi cần chuẩn bị bao nhiêu khối lập phương màu trắng, bao nhiêu khối lập phương màu đen?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004274",
+  "loai": "tu_luan",
+  "de": "Bạn Minh ghi lại thời gian học mỗi ngày (đơn vị: giờ) trong suốt $20$ ngày như sau:\nHãy chia bảng số liệu thành $5$ nhóm, lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm cho dữ liệu về thời gian học của bạn Minh.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004275",
+  "loai": "tu_luan",
+  "de": "Một bó hoa gồm $3$ bông hoa màu đỏ và $1$ bông hoa màu vàng. Bạn Vi chọn ngẫu nhiên $2$ bông hoa từ bó hoa đó. Tính xác suất của mỗi biến cố sau:\n$R$: “Trong $2$ bông hoa được chọn ra, có đúng $1$ bông hoa màu vàng”;\n$T$: “Trong $2$ bông hoa được chọn ra, có ít nhất $1$ bông hoa màu đỏ”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004276",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}-5}{\\sqrt{x}}$ và $B=\\dfrac{4}{\\sqrt{x}+3}-\\dfrac{\\sqrt{x}}{\\sqrt{x}-3}+\\dfrac{2x-4\\sqrt{x}+12}{x-9}$ với $x>0,x\\ne 9$.\n1) Tính giá trị biểu thức $A$ khi $x=4$.\n2) Chứng minh $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}$.\n3) Tìm tất cả các giá trị của $x$ để biểu thức $P=A\\cdot B$ có giá trị âm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004277",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có diện tích là $120\\ m^2$. Tính độ dài chiều dài của mảnh đất. Biết rằng nếu tăng chiều rộng của mảnh lên $3\\ m$ và giảm chiều dài $5\\ m$ thì diện tích của mảnh đất tăng lên $15\\ m^2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004278",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $2(x-1)^2=-2x+a$ có $1$ nghiệm là $\\dfrac{1+\\sqrt{7}}{2}$. Tìm nghiệm còn lại.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004279",
+  "loai": "tu_luan",
+  "de": "Bác Hoa muốn làm một số chiếc khăn sữa hình chữ nhật có độ dài đường chéo là $40\\ cm$ để quàng vào cổ cho con gái nhỏ. Bác nên chọn kích thước mỗi chiếc khăn sữa là bao nhiêu để diện tích chiếc khăn là lớn nhất? (kết quả làm tròn đến hàng đơn vị của $cm$).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004280",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa các viên bi màu trắng và màu đỏ có kích thước và khối lượng như nhau. Bạn Minh lấy ra ngẫu nhiên $1$ một viên bi từ trong hộp, xem màu rồi trả lại hộp. Lặp lại thử nghiệm $90$ lần, Minh thấy có $54$ lần lấy được viên bi màu đỏ.\na) Hãy tính xác suất thực nghiệm của biến cố “ lấy được viên bi màu trắng” sau $90$ lần thử nghiệm.\nb) Biết tổng số bi trong hộp là $10$ viên. Hãy ước lượng trong hộp có khoảng bao nhiêu viên bi màu đỏ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004281",
+  "loai": "tu_luan",
+  "de": "Ba bạn A, B, C được xếp ngẫu nhiên ngồi trên một hàng ghế có $3$ chỗ ngồi. Tính xác suất của biến cố $E$ “ Hai bạn $A$ và $C$ ngồi cạnh nhau”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004283",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch hai tổ sản xuất $600$ sản phẩm trong một thời gian nhất định. Do cải tiến kĩ thuật nên tổ I đã vượt mức $18\\%$ và tổ II đã vượt mức $21\\%$. Vì vậy trong thời gian quy định họ đã hoàn thành vượt mức $120$ sản phẩm. Hỏi số sản phẩm được giao của mỗi tổ theo kế hoạch?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004284",
+  "loai": "tu_luan",
+  "de": "Một chiếc ca nô chuyển động xuôi dòng từ A đến B sau đó ngược dòng từ B về A hết tổng cộng $6$ giờ. Biết quãng đường sông từ A đến B dài $144\\ km$ và vận tốc của dòng nước là $7\\ km/h$. Tính vận tốc của ca nô khi nước yên lặng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004285",
+  "loai": "tu_luan",
+  "de": "Cho phương trình: $2x^2-13x-6=0$. Với $x_1$, $x_2$ là nghiệm của phương trình, không giải phương trình, hãy tính: $A=(x_1+x_2)(x_1+2x_2)-x_2^2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004287",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình cột bên dưới cho biết cỡ giày của các bạn nam khối $9$ của một trường A nào đó.\nLập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ. Tìm tần số tương đối của cỡ giày $39$",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004288",
+  "loai": "tu_luan",
+  "de": "Một hộp có $52$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,\\ldots,52$; hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất các biến cố sau: “Số xuất hiện trên thẻ được rút ra là số lớn hơn $19$ và nhỏ hơn $51$”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004289",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-1}$; $B=\\left(\\dfrac{1}{\\sqrt{x}-1}+\\dfrac{\\sqrt{x}}{x-1}\\right)\\cdot\\dfrac{x-\\sqrt{x}}{2\\sqrt{x}+1}$ (với $x\\ge 0;x\\ne 1$)\n1) Tính giá trị của biểu thức $A$ khi $x=9$\n2) Rút gọn biểu thức $B$\n3) Với $x\\in\\mathbb{N}$ hãy tìm giá trị lớn nhất của biểu thức $P=A\\cdot B$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004291",
+  "loai": "tu_luan",
+  "de": "Một ca nô chuyển động xuôi dòng từ bến A đến bến B sau đó chuyển động ngược dòng từ B về A hết tổng thời gian là $4$ giờ. Biết quãng đường sông từ A đến B dài $30\\ km$ và vận tốc dòng nước là $4\\ km/h$. Tính vận tốc của ca nô khi nước yên lặng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004292",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $3x^2-5x+1=0$ Chứng minh phương trình luôn có $2$ nghiệm phân biệt $x_1$, $x_2$. Tính giá trị biểu thức $M=x_1^2+x_2^2-6x_1x_2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004293",
+  "loai": "tu_luan",
+  "de": "Trong đợt ủng hộ đồng bào bị bão lụt, sạt lở đất khối $6$ của một trường ủng hộ được số tiền như sau: số tiền của lớp $6A$ gấp $1,8$ số tiền của lớp $6B$, số tiền của lớp $6B$ gấp $1,25$ lần số tiền lớp $6C$. Số tiền lớp $6C$ gấp $1,1$ lần số tiền lớp $6D$. Số tiền của lớp $6E$ bằng nghịch đảo của số tiền lớp $6D$. Tính số tiền ít nhất mà khối $6$ ủng hộ được. Biết số tiền của lớp $6D$ ủng hộ không nhỏ hơn $2$ triệu đồng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004294",
+  "loai": "tu_luan",
+  "de": "Biểu đồ (Hình $1$) cho biết số lượng các loại ô tô một cửa hàng bán được trong năm $2023$:\na) Lập bảng tần số và bảng tần số tương đối cho dữ liệu được biểu diễn trên biểu đồ.\nb) Giả sử tỉ lệ các loại xe bán được không đổi và cửa hàng bán được tổng số $240$ ô tô các loại trong năm $2024$. Hãy ước lượng số ô tô $4$ chỗ cửa hàng bán được.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004295",
+  "loai": "tu_luan",
+  "de": "Hình vẽ dưới đây (Hình $2$) mô tả một đĩa tròn bằng bìa cứng được chia làm $12$ phần bằng nhau và ghi các số $1,2,3,\\ldots,11,12$; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa.\nXét phép thử “Quay đĩa tròn một lần” và biến cố $M$: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho $3$”. Tính xác suất của biến cố $M$.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004296",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+\\sqrt{x}+1}{\\sqrt{x}+3}$ và $B=\\dfrac{2x-3}{x-\\sqrt{x}}-\\dfrac{\\sqrt{x}-2}{\\sqrt{x}-1}$ với $x>0,x\\ne 1$.\n1) Tính giá trị của biểu thức $A$ khi $x=4$.\n2) Chứng minh $B=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}}$\n3) Cho $P=A\\cdot B$. So sánh $P$ với $3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004297",
+  "loai": "tu_luan",
+  "de": "Cô An tiết kiệm được $500$ triệu đồng, cô chia số tiền của mình cho hai khoản đầu tư. Lãi suất cho khoản đầu tư thứ nhất là $5\\%$/năm và khoản đầu tư thứ hai là $6\\%$/năm. Sau một năm, tổng số tiền lãi thu được là $29$ triệu đồng. Tính số tiền cô An đã đầu tư cho mỗi khoản.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004298",
+  "loai": "tu_luan",
+  "de": "Một xưởng có kế hoạch in xong $2000$ quyển sách giống nhau trong một thời gian quy định, biết số quyển sách in được trong mỗi ngày là bằng nhau. Để hoàn thành sớm kế hoạch, mỗi ngày xưởng đã in nhiều hơn $100$ quyển sách so với số quyển phải in trong một ngày theo kế hoạch nên xưởng đã in xong $2000$ quyển sách nói trên sớm hơn kế hoạch một ngày. Tính số quyển sách xưởng dự định in trong một ngày theo kế hoạch.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004299",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2+4x-6=0$, gọi $x_1,x_2$ là hai nghiệm của phương trình. Tính giá trị của biểu thức $A=\\dfrac{1}{x_1+3}+\\dfrac{1}{x_2+3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1090000004300",
+  "loai": "tu_luan",
+  "de": "Từ một sợi dây thép dài $16\\ dm$, người ta uốn thành một hình chữ nhật. Trong các hình chữ nhật có thể uốn được thành hình nào có diện tích lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T109020306007",
+  "loai": "tra_loi_ngan",
+  "de": "Một thành phố dự kiến dành khu đất ở huyện ngoại thành để bố trí tái định cư cho một số hộ dân đang sinh sống tại trung tâm thuộc diện di dời phục vụ mở rộng không gian công cộng. Biết khu đất rộng 8000 mét vuông và mỗi hộ dân nhận được diện tích đất như nhau. Trong thực tế, có thêm 10 hộ dân phải di dời nên diện tích đất mà mỗi hộ nhận được bị giảm đi 40 mét vuông. Hỏi có bao nhiêu hộ dân thuộc diện dự kiến di dời?",
+  "dap_an": "40",
+  "moc": "Gọi số hộ dân thuộc diện dự kiến di dời là $x$ (hộ, $x \\in \\mathbb{N}^*$). Diện tích đất mỗi hộ dự kiến nhận được là $\\dfrac{8000}{x}$ (mét vuông). Thực tế, số hộ dân thuộc diện di dời là $x + 10$ hộ và mỗi hộ lúc này nhận được $\\dfrac{8000}{x + 10}$ mét vuông"
+ },
+ {
+  "ma_cau": "ks19960.1",
+  "loai": "trich",
+  "de": "Một cơ sở sản xuất vay ngân hàng số tiền 400 triệu đồng để nâng cấp máy móc với thời hạn 1 năm. Đúng một năm sau, cơ sở đó phải trả cả tiền vốn và lãi cho ngân hàng. Tuy nhiên, do tình hình kinh doanh đang cần giữ lại dòng tiền để mở rộng, cơ sở đã xin ngân hàng gia hạn thời gian vay thêm một năm nữa. Số tiền lãi của năm đầu được gộp vào số tiền vốn để tính lãi cho năm sau với mức lãi suất không đổi. Hết hạn hai năm, cơ sở đó phải tất toán và trả cho ngân hàng tổng cộng 441 triệu đồng. Hỏi lãi suất cho vay của ngân hàng đó là bao nhiêu phần trăm trong một năm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19960.2",
+  "loai": "trich",
+  "de": "Để chuẩn bị cho chương trình thiện nguyện vùng cao, hai lớp 9A và 9B của một trường THCS cùng tham gia quyên góp vở ô ly. Tổng số học sinh của cả hai lớp là 85 em. Mỗi học sinh lớp 9A quyên góp 4 quyển vở, còn mỗi học sinh lớp 9B quyên góp 5 quyển vở. Biết rằng tổng số vở hai lớp quyên góp được là 380 quyển. Hỏi mỗi lớp có bao nhiêu học sinh?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19960.3",
+  "loai": "trich",
+  "de": "Một trường THCS dự định tổ chức cho 350 học sinh và giáo viên của khối 9 đi dâng hương tại Đền thờ Chu Văn An bằng hai loại xe: xe 35 chỗ ngồi và 45 chỗ ngồi (không kể lái xe). Mỗi xe không ngồi quá số người quy định và có 8 lớp nên trường cần thuê ít nhất 8 xe. Biết giá thuê một xe 35 chỗ là 1,8 triệu đồng, giá thuê một xe 45 chỗ là 2,3 triệu đồng. Hỏi nhà trường cần thuê mỗi loại bao nhiêu xe để chi phí thuê xe là ít nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19954.1",
+  "loai": "trich",
+  "de": "Để chuẩn bị cho tiết mục biểu diễn kỉ niệm 72 năm Chiến thắng Điện Biên Phủ, phường Giảng Võ có cử một số lượng người tham gia, được biểu diễn dưới biểu đồ tỉ lệ sau. a) Biết rằng có 54 người từ 25 tuổi đến 35 tuổi. Hỏi có tổng bao nhiêu người tham gia biểu diễn? b) Có bao nhiêu người tham gia biểu diễn dưới 45 tuổi?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19954.2",
+  "loai": "trich",
+  "de": "Trong cuộc thi ném bóng rổ để chọn học sinh vào đội tuyển bóng rổ của trường. Mỗi học sinh được thực hiện 20 lượt ném. Mỗi lần ném vào rổ được cộng 4 điểm. Mỗi lần ném trượt bị trừ 1 điểm. Học sinh nào đạt từ 50 điểm trở lên sẽ được vào đội tuyển. Hỏi một học sinh phải ném trúng ít nhất bao nhiêu lần để được vào đội tuyển của trường?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19954.3",
+  "loai": "trich",
+  "de": "Theo kế hoạch, phường Giảng Võ sẽ cập nhật định danh mức độ 2 cho 7200 trẻ từ độ tuổi 6-14 tuổi. Thực tế, khi thực hiện nhiệm vụ, do tổ chức tuyên truyền tốt nên mỗi ngày đã cập nhật tăng thêm được cho 40 trẻ so với kế hoạch. Vì vậy đã hoàn thành nhiệm vụ sớm hơn kế hoạch 2 ngày. Hỏi theo kế hoạch ban đầu, mỗi ngày phường sẽ cập nhật định danh được cho bao nhiêu trẻ?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19940.1",
+  "loai": "trich",
+  "de": "Một cửa hàng văn phòng phẩm bán vở với giá 10000 đồng/quyển. Nếu khách hàng mua từ quyển thứ 11 trở đi, những quyển đó sẽ được giảm giá 20%. Bạn Nam có 320000 đồng. Hỏi Nam có thể mua tối đa bao nhiêu quyển vở?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19940.2",
+  "loai": "trich",
+  "de": "Một nhóm bạn trẻ cùng tham gia khởi nghiệp và dự định góp vốn là 180 triệu đồng, số tiền mỗi người góp là như nhau. Nếu có thêm 3 người tham gia cùng thì số tiền mỗi người góp giảm đi 3 triệu đồng. Hỏi ban đầu nhóm bạn trẻ đó có bao nhiêu người?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19940.3",
+  "loai": "trich",
+  "de": "Trong một kho hàng, người ta cần xếp 240 kiện hàng hình lập phương có cạnh 1 m thành một khối hình chữ nhật trên mặt sàn. Để thuận tiện cho việc dán băng keo bảo vệ xung quanh khối hàng, nhân viên cần xếp sao cho chu vi mặt đáy là nhỏ nhất. Tính chu vi nhỏ nhất đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19918.1",
+  "loai": "trich",
+  "de": "Một doanh nghiệp sản xuất giày nam có tổng chi phí là 800 triệu đồng/tháng. Giá bán của mỗi đôi giày nam là 340 nghìn đồng. Hỏi trung bình mỗi tháng, doanh nghiệp phải bán được ít nhất bao nhiêu đôi giày nam để thu được lợi nhuận không dưới 100 triệu đồng mỗi tháng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19918.2",
+  "loai": "trich",
+  "de": "Một công ty vận tải dự định điều một số xe tải để vận chuyển 24 tấn hàng. Thực tế khi đến nơi thì công ty bổ sung thên 2 xe nữa nên mỗi xe chở ít đi 2 tấn so với dự định. Hỏi số xe dự định được điều động là bao nhiêu? Biết số lượng hàng chở ở mỗi xe như nhau và mỗi xe chở một lượt.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19918.3",
+  "loai": "trich",
+  "de": "Một tấm bìa cứng hình chữ nhật có chiều dài 50 cm và chiều rộng 30 cm. Bạn Mai cắt ở mỗi góc của tấm bìa một hình vuông cạnh x (cm) và xếp phần còn lại thành một chiếc hộp không có nắp. Tìm x để diện tích xung quanh của hình hộp chữ nhật sau khi bị cắt là lớn nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19910.1",
+  "loai": "trich",
+  "de": "Trường THCS Nghĩa Tân tổ chức cho một đoàn gồm 60 người bao gồm giáo viên và học sinh lớp 9 đi tham quan, dâng hương tại Văn Miếu – Quốc Tử Giám. Giá vé cho mỗi giáo viên là 70 nghìn đồng, giá vé cho mỗi học sinh là 35 nghìn đồng. Biết tổng số tiền vé mà cả đoàn phải trả là 2,45 triệu đồng. Tính số lượng giáo viên và số lượng học sinh của đoàn.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19910.2",
+  "loai": "trich",
+  "de": "Một đội thi công dự định lắp đặt 400 tấm pin năng lượng mặt trời cho một nhà máy trong thời gian nhất định. Thực tế, do thay đổi sang loại pin thế hệ mới nên mỗi ngày đội đã lắp được nhiều hơn dự định 10 tấm và chỉ cần lắp 300 tấm pin đã đủ điện dùng cho nhà máy. Vì vậy đội đã hoàn thành công việc sớm hơn dự định 10 ngày. Tính số tấm pin mà đội lắp đặt mỗi ngày theo dự định.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19910.3",
+  "loai": "trich",
+  "de": "Ông An nhập cà phê giá 50 triệu đồng/tấn. Ban đầu, ông định bán cho công ty B giá 80 triệu đồng/tấn với số lượng 20 tấn. Hai bên thỏa thuận: Cứ mỗi lần ông An giảm giá bán 1 triệu đồng/tấn, Công ty B sẽ mua thêm 2 tấn. Biết rằng: Công ty B bán lẻ ra thị trường giá 100 triệu đồng/tấn cà phê. Chi phí vận hành cố định (nhân công, thuê kho, vận chuyển…) của công ty B là 1 tỷ đồng cho một hợp đồng. Công ty B chỉ ký hợp đồng nếu lợi nhuận của họ đạt ít nhất 408 triệu đồng. Ông An nên bán cà phê cho công ty B với giá bao nhiêu để lợi nhuận của ông đạt tối đa?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19908.1",
+  "loai": "trich",
+  "de": "Để đánh giá năng lực môn Tiếng Anh chuẩn bị cho kỳ thi vào lớp 10, nhà trường tổ chức khảo sát cho 150 học sinh khối 9. Kết quả điểm số (thang điểm 100) được tổng hợp dưới dạng bảng tần số ghép nhóm sau: Nhóm điểm: [50; 60) [60; 70) [70; 80) [80; 90) [90; 100] – Tần số (Học sinh): 8 17 ? 12 5. 1) Tính tần số và tần số tương đối của nhóm [70;80). 2) Chọn ngẫu nhiên một học sinh trong số 150 học sinh tham gia khảo sát. Tính xác suất của biến cố A: “Học sinh được chọn đạt điểm khảo sát từ 80 điểm trở lên”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19908.2",
+  "loai": "trich",
+  "de": "Trong chiến dịch “Trung thu cho em”, hai nhóm tình nguyện A và B dự định làm tất cả 84 chiếc đèn lồng để tặng các em nhỏ vùng cao. Nếu nhóm A làm trong 8 giờ và nhóm B làm trong 6 giờ thì làm được 50 chiêc đèn lồng. Nếu nhóm A làm trong 4 giờ và nhóm B làm trong 10 giờ thì làm được 46 chiếc đèn lồng. Biết số đèn lồng mỗi nhóm làm được trong mỗi giờ là không đổi. Hỏi nếu cả hai nhóm cùng làm thì cần bao nhiêu giờ để hoàn thành 84 chiếc đèn lồng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19908.3",
+  "loai": "trich",
+  "de": "Trong một thí nghiệm tối tân về động lực học chất lỏng và tối ưu hóa di chuyển, một nhà khoa học tại trạm nghiên cứu A cần vận chuyển một mẫu vật quý giá đến phòng thí nghiệm B bên kia dòng sông. Do môi trường khắc nghiệt, nhà khoa học chỉ có thể sử dụng tàu tự hành để băng qua sông và xe địa hình để di chuyển trên bờ (hình minh họa). Biết rằng: + Vận tốc tàu tự hành (trên sông) là 12km/ h. + Vận tốc xe địa hình (trên bờ) là 13km/ h. + Chiều rộng khúc sông là 1km. Khoảng cách từ điểm N đến phòng thí nghiệm B trên là 7 km. Xác định điểm cập bờ M để thời gian vận chuyển mẫu vật là ngắn nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19902.1",
+  "loai": "trich",
+  "de": "Điểm khảo sát chất lượng môn Toán của 40 học sinh lớp 9A được thống kê như sau: a) Hãy cho biết lớp 9A có bao nhiêu học sinh đạt điểm Giỏi? (Biết rằng điểm từ 8 trở lên là điểm Giỏi). b) Cô giáo cần chọn ra các học sinh dưới 4 điểm để tham gia lớp bổ trợ kiến thức. Hỏi số học sinh cần học bổ trợ kiến thức chiếm bao nhiêu phần trăm so với tổng số học sinh của lớp?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19902.2",
+  "loai": "trich",
+  "de": "Bộ phim “Gặp nhau ở trường chuyên” hiện đang thu hút đông đảo khán giả tại các rạp chiếu phim. Nhân dịp nghỉ lễ, gia đình anh Đỗ và anh Đạt cùng đi xem bộ phim này. Rạp chiếu phim quy định giá vé của người lớn và trẻ em khác nhau. Gia đình anh Đỗ có 3 người lớn và 2 trẻ em mua vé hết tổng 590 nghìn đồng. Gia đình anh Đạt có 2 người lớn và 1 trẻ em mua vé hết tổng 370 nghìn đồng. Hỏi giá vé quy định của người lớn và trẻ em là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19902.3",
+  "loai": "trich",
+  "de": "Một trang trại trồng rau sạch, mỗi tháng thu hoạch được 2,5 tấn rau. Nếu bán 1 kg rau với giá 30 000 đồng thì số lượng rau thu hoạch được bán hết. Khi bán với giá cao hơn 30 000 đồng cho 1 kg thì không bán hết 2,5 tấn rau đã thu hoạch, biết rằng cứ mỗi lần tăng giá bán thêm 2 000 đồng cho 1 kg, số lượng rau thừa lại tăng thêm 50 kg. Số lượng rau thừa này được một cơ sở chăn nuôi gia súc thu mua với giá 10 000 đồng cho 1 kg. Hỏi mỗi tháng số tiền bán rau lớn nhất mà trang trại thu được là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19898.1",
+  "loai": "trich",
+  "de": "Một trung tâm bảo hành ghi nhận 1500 máy tính xách tay cùng một dòng sản phẩm tới kiểm tra. Người ta thu được biểu đồ tần số ghép nhóm về số năm sử dụng ổn định của máy như sau. a) Tìm tần số ghép nhóm của nhóm [6;9). b) Tìm tần số tương đối ghép nhóm của nhóm [12;15).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19898.2",
+  "loai": "trich",
+  "de": "Trong ngày hội đọc sách, ban tổ chức chuẩn bị 90 phiếu được đánh số lần lượt từ 1 đến 90 và bỏ vào một hộp kín. Mỗi học sinh bốc ngẫu nhiên 1 phiếu. Học sinh bốc được phiếu ghi số có hai chữ số và tổng hai chữ số bằng 9 sẽ nhận quà. Bạn lớp phó học tập là người bốc đầu tiên. Tính xác suất của biến cố A: “Bạn lớp phó học tập nhận được quà”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19898.3",
+  "loai": "trich",
+  "de": "Một bảng đấu bóng bàn có 5 đội tham gia thi đấu vòng tròn một lượt, hai đội bất kì gặp nhau đúng một trận. Mỗi trận thắng – thua, đội thắng được 3 điểm, đội thua được 0 điểm; nếu hòa thì mỗi đội được 1 điểm. Biết tổng số điểm của tất cả các đội sau khi kết thúc bảng đấu là 27 điểm. Tính số trận hòa và số trận thắng – thua của bảng đấu đó?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19886.1",
+  "loai": "trich",
+  "de": "Biểu đồ hình cột dưới đây biểu diễn tỉ lệ phần trăm số học sinh tham gia các câu lạc bộ (CLB) kỹ năng của một trường THCS dựa trên thời gian luyện tập mỗi tuần. Biết rằng có 48 học sinh luyện tập từ 2 giờ đến dưới 4 giờ mỗi tuần. 1) Có tất cả bao nhiêu học sinh tham gia CLB kỹ năng của trường? Lập bảng tần số tương đối ghép nhóm cho dữ liệu trên. 2) Chọn ngẫu nhiên một số tự nhiên nhỏ hơn 10. Tính xác suất của biến cố: “Số tự nhiên được chọn là số nguyên tố”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19886.2",
+  "loai": "trich",
+  "de": "Trong một phòng họp hình chữ nhật, ghế được sắp theo hàng và số ghế trong mỗi hàng là như nhau. Nếu kê bớt đi 2 hàng và mỗi hàng bớt đi 2 ghế thì tổng số ghế trong phòng họp đó giảm đi 88 ghế so với ban đầu. Nếu kê thêm 1 hàng và mỗi hàng kê thêm 2 ghế thì tổng số ghế trong phòng họp đó tăng thêm 74 ghế so với ban đầu. Tính số hàng ghế và số ghế trong phòng họp đó lúc ban đầu.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19886.3",
+  "loai": "trich",
+  "de": "Một xưởng sản xuất hai loại ghế mây: ghế tựa và ghế tròn. Để làm một chiếc ghế tựa cần 2 giờ và bán với giá 300.000 đồng. Để làm một chiếc ghế tròn cần 1 giờ và bán với giá 100.000 đồng. Mỗi ngày xưởng chỉ có tối đa 12 giờ làm việc và khách hàng yêu cầu phải giao ít nhất 8 chiếc ghế các loại. Hỏi xưởng nên sản xuất mỗi loại bao nhiêu chiếc để doanh thu mỗi ngày là lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19872.1",
+  "loai": "trich",
+  "de": "Nhân dịp nghỉ hè, gia đình bác Cường và bác Thành rủ nhau đi du lịch bằng máy bay. Biết gia đình bác Cường có 2 người lớn và 2 trẻ em mua vé hết 3 900 000 đồng, gia đình bác Thành có 4 người lớn và 3 trẻ em mua vé hết 7 100 000 đồng. Hỏi giá vé máy bay của một người lớn và giá vé máy bay của một trẻ em là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19872.2",
+  "loai": "trich",
+  "de": "Hưởng ứng Tháng Thanh niên năm 2026 – kỷ niệm 95 năm Ngày thành lập Đoàn TNCS Hồ Chí Minh (26/3/1931 – 26/3/2026), chi đoàn trường THCS A dự định trồng được 600 cây xanh trong một thời gian quy định. Do mỗi ngày chi đoàn trồng được nhiều hơn dự định là 30 cây nên thời gian hoàn thành công việc sớm hơn dự định 1 ngày. Tính số ngày mà chi đoàn dự kiến hoàn thành công việc.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19870.1",
+  "loai": "trich",
+  "de": "Kết quả khảo sát 40 học sinh về thời gian đi từ nhà đến trường (đơn vị: phút) được cho trong bảng tần số ghép nhóm sau đây: Thời gian đi từ nhà đến trường (phút): [0;5) [5;10) [10;15) [15;20) – Tần số: 5 16 9 10. a) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó. b) Bạn Minh đưa ra nhận định: Số học sinh có thời gian đi từ nhà đến trường dưới 10 phút nhiều hơn 53% số học sinh tham gia tham gia khảo sát. Theo em nhận định của Minh đúng hay sai? Vì sao?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19870.2",
+  "loai": "trich",
+  "de": "Nón lá là một vật dụng cần thiết và hữu ích trong cuộc sống hàng ngày của người dân Việt Nam. Mỗi chiếc nón lá có dạng một hình nón. Cứ 1kg lá dùng để làm nón có thể làm ra số nón có tổng diện tích xung quanh là 6,13 m2. Hỏi muốn làm ra 1600 chiếc nón lá giống nhau có đường kính vành nón 50cm, chiều cao 30cm thì cần bao nhiêu kg lá. (Lấy π ≈ 3,14 và kết quả làm tròn đến hàng đơn vị).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19870.3",
+  "loai": "trich",
+  "de": "Tổng chi phí vận hành cho một con tàu được tính gồm hai phần. Phần thứ nhất không phụ thuộc vào tốc độ của tàu và được tính 360 nghìn đồng/giờ. Phần thứ hai tỉ lệ thuận với bình phương tốc độ của tàu. Biết rằng khi tốc độ của tàu là 10 km/h thì phần thứ hai được tính 160 nghìn đồng/giờ. Tính tốc độ của tàu để tổng chi phí vận hành trên 1 km là nhỏ nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19866.1",
+  "loai": "trich",
+  "de": "Một nhóm thợ thủ công lên kế hoạch làm 1200 chiếc đèn lồng cho dịp lễ Trung Thu. Trong 10 ngày đầu họ làm đúng theo kế hoạch. Những ngày còn lại do có thêm người làm cùng nên mỗi ngày họ đã làm vượt mức 40 chiếc và hoàn thành sớm hơn kế hoạch 4 ngày. Theo kế hoạch, mỗi ngày nhóm thợ phải làm bao nhiêu chiếc đèn lồng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19866.2",
+  "loai": "trich",
+  "de": "Gạch ống là một sản phẩm được tạo hình thành từ đất sét và nước, được kết hợp lại với nhau theo một công thức chung hợp lý mới có thể tạo ra hỗn hợp dẻo quánh, sau đó chúng được đổ vào khuôn, rồi đem phơi hoặc sấy khô và cuối cùng là đưa vào lò nung. Một viên gạch hình hộp chữ nhật có đáy là hình vuông cạnh 8cm, cao 20cm. Bên trong có bốn lỗ hình trụ bằng nhau, mỗi lỗ có đường kính 2cm, cao 20cm (minh họa như hình vẽ). a) Tính thể tích đất sét để làm một viên gạch (lấy π ≈ 3,14). b) Theo tính toán, bác Ba muốn xây một ngôi nhà phải mua 10 thiên gạch với giá một viên gạch là 900 đồng. Nhưng khi thi công, bác Ba phải mua dư 2% số gạch cần dùng dự phòng cho hư hao. Tính số tiền bác Ba mua gạch để xây căn nhà, biết 1 thiên gạch là 1 000 viên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19866.3",
+  "loai": "trich",
+  "de": "Gia đình bác Thái muốn xây một hồ chứa nước dạng hình hộp chữ nhật không nắp có thể tích bằng 400m³ với đáy bể là hình chữ nhật có chiều dài gấp bốn lần chiều rộng. Giá thuê nhân công xây bể là 400 000 đồng/m² (bao gồm cả diện tích tường và đáy bể). Hỏi chi phí thuê nhân công thấp nhất mà gia đình bác Thái phải trả để xây hồ chứa nước là bao nhiêu triệu đồng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19860.1",
+  "loai": "trich",
+  "de": "Tiệm Ngọt nổi tiếng với món trà sữa trân châu đường đen với giá là 30000 đồng/cốc. Nhân ngày Quốc tế Thiếu nhi 1/6, tiệm có ưu đãi sau: nếu khách mua từ cốc trà sữa trân châu đường đen thứ 6 trở đi, những cốc trà sữa cùng loại sau đó sẽ được giảm giá 20%. Hỏi bạn Danh có thể mua nhiều nhất bao nhiêu cốc trà sữa trân trâu đường đen tại tiệm Ngọt với 240000 đồng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19860.2",
+  "loai": "trich",
+  "de": "Hưởng ứng “Ngày sách và Văn hóa đọc Việt Nam”, một nhà sách đã có chương trình giảm giá cho tất cả loại sách. Bạn Nam đến mua một cuốn sách tham khảo môn Toán và một cuốn sách tham khảo môn Ngữ Văn với tổng giá ghi trên bìa hai quyển sách đó là 195000 đồng. Nhưng do quyển sách tham khảo môn Toán được giảm giá 20% và quyển sách tham khảo môn Ngữ văn được giảm giá 42000 đồng nên bạn Nam chỉ phải trả cho nhà sách 138000 đồng để mua hai quyển sách đó. Hỏi giá ghi trên bìa mỗi quyển sách tham khảo đó là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19860.3",
+  "loai": "trich",
+  "de": "Một bãi đỗ xe qua đêm có tổng diện tích dành cho việc đỗ xe là 500m2 (không tính lối đi và hạ tầng kỹ thuật). Bãi đỗ xe nhận trông hai loại xe: xe ô tô con và xe tải. Mỗi chiếc xe ô tô con cần diện tích 10m2 và phí gửi là 50 nghìn đồng một đêm. Mỗi chiếc xe tải cần diện tích 25m2 và phí gửi là 110 nghìn đồng một đêm. Biết rằng người quản lí bãi đỗ xe không thể trông coi quá 32 xe trong một đêm. Hỏi bãi đỗ xe nên nhận bao nhiêu xe ô tô con và xe tải một đêm để doanh thu đạt mức cao nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19851.1",
+  "loai": "trich",
+  "de": "Hưởng ứng phong trào trồng cây xanh vì một môi trường xanh, sạch, đẹp. Một chi đoàn thanh niên dự định trồng 120 cây xanh. Nhưng khi thực hiện, chi đoàn đó đã tăng cường thêm 3 đoàn viên nữa nên mỗi đoàn viên đã trồng ít hơn 2 cây so với dự định. Hỏi lúc đầu chi đoàn thanh niên đó có bao nhiêu đoàn viên? (biết rằng số cây của mỗi đoàn viên trồng là như nhau).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19851.2",
+  "loai": "trich",
+  "de": "Công viên X vừa lắp đặt một đài phun nước có dạng hình nón. Đài phun nước này có bán kính đáy là 2m và chiều cao từ đáy đến đỉnh là 3m. (Lấy π = 3,14). a) Tính thể tích của đài phun nước khi đầy theo đơn vị m3. b) Công viên cần tính toán lượng nước để bơm vào đài phun nước trước khi hoạt động và nhận thấy rằng để đảm bảo an toàn, họ chỉ đổ nước đến 80% thể tích của đài phun nước. Biết rằng cứ mỗi giờ đài phun tiêu thụ 0,5 mét khối nước. Tính thời gian đài phun hoạt động đến khi hết nước, làm tròn đến hàng đơn vị giờ?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19849.1",
+  "loai": "trich",
+  "de": "Biểu đồ sau đây biểu diễn dữ liệu về các hoạt động trong giờ ra chơi của học sinh lớp 9A1 trường THCS Thượng Thanh: a) Lớp 9A1 có bao nhiêu học sinh và cho biết hoạt động nào được học sinh của lớp yêu thích nhất? b) Tính tỉ số phần trăm số học sinh thích đọc sách so với số học sinh thích đá cầu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19849.3",
+  "loai": "trich",
+  "de": "Một xưởng nội thất dự trù kinh phí 216 nghìn đồng để sản xuất ngăn kéo chứa đồ cho một chiếc giường. Ngăn kéo gồm hai khoảng có dạng hình chữ nhật với kích thước bằng nhau, trong đó vật liệu làm hai thanh AB, CD có đơn giá 45 đồng/mét và vật liệu làm 3 thanh AD, BC, MN có đơn giá 80 nghìn đồng/mét. Tìm độ dài hai đoạn AB và AD để diện tích chứa đồ là lớn nhất, coi độ dày của thanh gỗ là không đáng kể.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19847.1",
+  "loai": "trich",
+  "de": "Một siêu thị thống kê hóa đơn mua hàng (đơn vị: nghìn đồng) của 150 khách hàng đầu tiên trong ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau: a) Tìm tần số của nhóm [750;900). b) Tìm tỉ số phần trăm của nhóm khách hàng có hoá đơn mua hàng dưới 450 nghìn đồng so với tổng số khách hàng được khảo sát.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19847.2",
+  "loai": "trich",
+  "de": "Cận thị học đường là tật khúc xạ phổ biến ở học sinh. Lớp 9A có 40 học sinh trong đó có 60% số học sinh nam và 40% số học sinh nữ không bị cận thị. Biết tổng số học sinh nam và học sinh nữ không bị cận thị là 19 học sinh. Tính số học sinh nam và số học sinh nữ của lớp 9A.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19847.3",
+  "loai": "trich",
+  "de": "Bác Hà có một mảnh vườn hình tam giác bên cạnh một dòng suối (dòng suối coi như một đường thẳng). Bác cần rào mảnh vườn đó và sử dụng hai đoạn hàng rào tạo thành góc vuông (hình bên). Cạnh huyền của tam giác được tạo bởi dòng suối và bác không làm hàng rào dọc theo cạnh này. Chi phí làm hàng rào cho hai cạnh góc vuông lần lượt là 500 000 đồng/m và 400 000 đồng/m. Biết bác Hà đã dùng 10 000 000 đồng làm hàng rào để được mảnh vườn có diện tích lớn nhất có thể. Hỏi diện tích lớn nhất đó là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16758.3",
+  "loai": "trich",
+  "de": "Một người công nhân dự định được giao làm 70 sản phẩm trong thời gian nhất định. Nhưng thực tế người công nhân đó phải làm 84 sản phẩm. Vì vậy mặc dù người đó đã làm mỗi giờ thêm 1 sản phẩm, song thời gian hoàn thành công việc vẫn chậm hơn so với dự định là 35 phút. Hỏi theo dự định, mỗi giờ người công nhân đó làm bao nhiêu sản phẩm? Biết rằng khả năng của người đó làm được không quá 10 sản phẩm mỗi giờ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19829.2",
+  "loai": "trich",
+  "de": "Anh Bình có 600 triệu đồng. Anh quyết định chia số tiền này thành hai phần: Một phần anh gửi tiết kiệm vào ngân hàng với lãi suất 6% / năm. Phần còn lại, anh đầu tư vào công ty văn phòng phẩm, sau một năm thu được lợi nhuận bằng 18% số tiền đầu tư ban đầu. Sau một năm, tổng số tiền anh Bình thu về (gồm vốn và lãi từ cả hai hình thức) là 678 triệu đồng. Hỏi anh Bình đã đầu tư bao nhiêu tiền vào gửi ngân hàng và bao nhiêu tiền vào công ty văn phòng phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19829.3",
+  "loai": "trich",
+  "de": "Một ban nhạc dự định tổ chức buổi biểu diễn tại một khán phòng có sức chứa tối đa 600 ghế. Khi bán vé với mức giá 240 nghìn đồng/vé, toàn bộ khán phòng không còn ghế trống. Ban tổ chức dự định tăng giá vé để tối ưu lợi nhuận. Theo khảo sát thị trường, nếu tăng giá vé thêm 10 nghìn đồng/vé, sẽ có 20 khán giả từ chối mua vé do mức giá vé cao. Để không bỏ lỡ cơ hội phát sinh thêm nguồn thu, ban tổ chức quyết định cho thuê các ghế trống còn lại cho các đơn vị quay phim với giá 40 nghìn đồng/ghế. Ban tổ chức nên đặt giá vé ở mức bao nhiêu (tính theo nghìn đồng) để tổng doanh thu từ việc bán vé và cho thuê lại ghế trống là nhiều nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19795.1",
+  "loai": "trich",
+  "de": "Một thư viện tiến hành khảo sát về thời gian đọc sách mỗi ngày của một nhóm học sinh và thu được kết quả như sau: a) Tìm tần số tương đối của nhóm học sinh đọc sách từ 60 phút đến dưới 90 phút mỗi ngày. b) Biết rằng số học sinh thuộc nhóm đọc sách từ 0 đến dưới 30 phút mỗi ngày là 45 học sinh. Hãy tính tổng số học sinh đã tham gia cuộc khảo sát này.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19795.2",
+  "loai": "trich",
+  "de": "Một bình thủy tinh hình trụ có đường kính đáy là 10cm và chiều cao là 20cm, bên trong đang chứa một lượng nước (coi độ dày của bình không đáng kể, lấy π = 3,14). a) Tính thể tích của bình thủy tinh đó. b) Người ta thả một quả cầu vào bình nước, quả cầu chìm hoàn toàn xuống đáy làm cho mực nước trong bình dâng cao thêm 4cm và nước không tràn ra ngoài (quả cầu không thấm nước). Tính bán kính của quả cầu đó (làm tròn kết quả đến hàng phần trăm).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19795.3",
+  "loai": "trich",
+  "de": "Một công ty may mặc dự định tổ chức cho toàn thể cán bộ nhân viên đi nghỉ mát tại Sầm Sơn. Tổng số người tham gia là 1100 người. Công ty đã liên hệ với đơn vị vận tải để thuê 2 loại xe: Loại xe 25 chỗ ngồi có giá thuê là 2,5 triệu đồng/xe. Loại xe 45 chỗ ngồi, giá thuê là 4,2 triệu đồng/xe (cả hai loại xe đều không kể tài xế). Hỏi công ty cần thuê mỗi loại bao nhiêu xe để vừa đủ chỗ ngồi cho 1100 người (không dư ghế nào) và tổng chi phí thuê xe là thấp nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19793.1",
+  "loai": "trich",
+  "de": "Một đơn vị hành chính thực hiện chiến dịch số hóa dữ liệu dân cư, dự định mỗi ngày xử lý 40 bộ hồ sơ cùng loại. Nhờ sử dụng phần mềm hỗ trợ AI, mỗi ngày đơn vị xử lý được 50 bộ. Do đó, đơn vị hoàn thành công việc sớm 1 ngày và còn hỗ trợ số hóa thêm được 10 bộ hồ sơ tồn đọng. Hỏi tổng số hồ sơ cần xử lý theo kế hoạch là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19793.2",
+  "loai": "trich",
+  "de": "Để hưởng ứng chính sách khuyến khích điện mặt trời mái nhà tự sản tự tiêu năm 2026, ông Bình lắp đặt hệ thống pin năng lượng mặt trời mini. Tháng 4: Tổng tiền điện và nước của ông là 800 ngàn đồng. Tháng 5: Khi hệ thống đi vào hoạt động, tiền điện giảm 20% so với tháng trước. Tuy nhiên, do nhu cầu tưới tiêu vườn tược mùa nắng, tiền nước lại tăng 10%. Tổng chi phí điện và nước tháng 5 của gia đình ông là 670 ngàn đồng. Tính số tiền điện và số tiền nước gia đình ông Bình đã trả trong tháng 4?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19793.3",
+  "loai": "trich",
+  "de": "Một nông trại dự định trồng cà rốt và khoai tây trên khu đất có diện tích 5ha. Để chăm bón các loại cây này, nông trại phải dùng phân vi sinh. Nếu trồng cà rốt trên 1 ha cần phải dùng 3 tấn phân vi sinh và thu được 50 triệu đồng tiền lãi. Nếu trồng khoai tây trên 1 ha cần dùng 5 tấn phân vi sinh và thu được 75 triệu đồng tiền lãi. Hỏi nông trại cần trồng mỗi loại cây trên diện tích là bao nhiêu để thu được tổng số tiền lãi cao nhất? Biết rằng số phân vi sinh cần dùng không được vượt quá 18 tấn.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19789.1",
+  "loai": "trich",
+  "de": "Nhân dịp kỉ niệm 85 năm ngày Thành lập Đội Thiếu niên Tiền Phong Hồ Chí Minh, các bạn trong Ban chỉ huy Chi đội được giao đi mua truyện và vở làm phần thưởng cho các bạn đội viên xuất sắc. Số tiền mua phần thưởng là 1 triệu đồng. Các bạn đã mua 15 quyển truyện với giá 42 nghìn đồng một quyển, số tiền còn lại các bạn định mua vở với giá 12 nghìn đồng một quyển. Hỏi các bạn mua được nhiều nhất bao nhiêu quyển vở?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19789.2",
+  "loai": "trich",
+  "de": "Một chiếc ly có dạng hình nón với đường kính miệng ly là 10 cm và chiều cao là 12 cm. Người ta đổ đầy nước vào chiếc ly này. a) Tính thể tích lượng nước chứa đầy trong chiếc ly hình nón đó (lấy π = 3,14 và coi chiều dày của thành ly không đáng kể). b) Toàn bộ lượng nước trong chiếc ly nói trên được đổ sang một chiếc cốc có dạng hình trụ có chiều cao là 8 cm. Sau khi đổ hết nước từ ly sang cốc, mực nước trong cốc cao bằng một nửa chiều cao của chiếc cốc. Tính bán kính đáy của chiếc cốc có dạng hình trụ này. (coi chiều dày của thành cốc không đáng kể).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19789.3",
+  "loai": "trich",
+  "de": "Một nhà in nhận hợp đồng in 6000 cuốn tài liệu cho một trường học. Nhà in có nhiều máy in giống nhau, mỗi máy có khả năng in 100 cuốn trong một giờ. Chi phí để khởi động và thiết lập mỗi máy in là 150 nghìn đồng. Khi các máy hoạt động, nhà in phải thuê một kỹ thuật viên để giám sát toàn bộ hệ thống máy với mức lương là 160 nghìn đồng/giờ (kỹ thuật viên này giám sát tất cả các máy cùng lúc). Hỏi nhà in nên sử dụng cùng lúc bao nhiêu máy in để tổng chi phí (gồm tiền thiết lập máy và tiền thuê người giám sát) là thấp nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19787.1",
+  "loai": "trich",
+  "de": "Khảo sát về thời gian đọc sách mỗi ngày của 50 học sinh lớp 9 trên địa bàn của Phường, người ta thu được kết quả trong bảng sau. a) Hỏi có bao nhiêu học sinh đã dành thời gian đọc sách mỗi ngày từ 45 phút trở lên? b) Tính tần số tương đối của nhóm [30; 45).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19787.2",
+  "loai": "trich",
+  "de": "Bạn An đang có 1200 000 đồng tiền tiết kiệm. An muốn mua một chiếc máy tính Casio FX-580VNX có giá 729 000 đồng và một chiếc ba lô có giá 850 000 đồng. Biết mỗi ngày An để dành được 15 000 đồng, hỏi An phải để dành ít nhất bao nhiêu ngày để đủ tiền mua được cả hai sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19787.3",
+  "loai": "trich",
+  "de": "Bạn Lan làm 50 chiếc hộp đựng quà giống nhau để đựng quà tặng cho các bạn trong lớp dịp cuối năm học. Chiếc hộp đó có dạng hình hộp chữ nhật có thể tích 576 cm3. Đáy hộp là hình chữ nhật có chiều rộng x (cm), chiều dài gấp đôi chiều rộng. Các hộp quà cùng làm một loại giấy có giá 100 nghìn đồng/m2. Hãy xác định chi phí thấp nhất để bạn Lan làm 50 chiếc hộp đựng quà (coi phần giấy để ghép các mặt không đáng kể).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19772.1",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập bất phương trình hoặc hệ phương trình: Một bãi đỗ xe có 600 chiếc ô tô được xếp vào các hàng với số lượng xe ở mỗi hàng bằng nhau. Do cần diện tích để xây dựng thêm trạm sạc, ban quản lý quyết định bớt đi 10 hàng xe, vì vậy mỗi hàng còn lại phải xếp thêm 5 xe nữa thì mới đủ chỗ cho tất cả 600 xe đó. Hỏi lúc đầu bãi đỗ có bao nhiêu hàng và mỗi hàng có bao nhiêu xe?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19772.2",
+  "loai": "trich",
+  "de": "Bác Hà gửi tiết kiệm 200 triệu đồng kì hạn một năm vào ngân hàng A. Cùng ngày, bác gửi tiết kiệm 150 triệu đồng kì hạn một năm vào ngân hàng B với mức lãi suất cao hơn lãi suất của ngân hàng A là 1%/năm. Biết sau đúng một năm kể từ ngày gửi tiền, bác Hà nhận được tổng số tiền lãi là 22,5 triệu đồng từ hai khoản tiết kiệm nêu trên. Tìm lãi suất tính theo năm của mỗi ngân hàng, biết trong suốt một năm đó lãi suất của mỗi ngân hàng là không thay đổi và bác Hà không rút tiền ra khỏi ngân hàng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19772.3",
+  "loai": "trich",
+  "de": "Bác Lan có 24000000 đồng để làm rào quây ba cạnh của một mảnh vườn hình chữ nhật (như hình vẽ). Vật liệu làm cạnh hàng rào AB có giá là 80000 đồng một mét dài, vật liệu làm cạnh hàng rào AD; MN và BC có giá là 40000 đồng một mét dài. Tìm kích thước của hình chữ nhật để diện tích mảnh vườn rào được là lớn nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19707.1",
+  "loai": "trich",
+  "de": "Biểu đồ hình cột sau cho biết cỡ giày của các bạn nam khối 9 trong trường. Lập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ và tính tần số tương đối của giá trị 38.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19707.2",
+  "loai": "trich",
+  "de": "Một gia đình cần đảm bảo mỗi ngày có đủ 900 đơn vị protein và 400 đơn vị lipit. Họ sử dụng hai loại thực phẩm là đậu nành và thịt gà. Biết 100 g đậu nành chứa 80 đơn vị protein và 20 đơn vị lipit; 100 g thịt gà chứa 60 đơn vị protein và 40 đơn vị lipit. Hỏi gia đình đó cần sử dụng bao nhiêu gam mỗi loại thực phẩm để đáp ứng đủ nhu cầu dinh dưỡng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19707.3",
+  "loai": "trich",
+  "de": "Trong một tiết học STEM, học sinh làm mô hình hành tinh gồm một quả cầu bằng xốp bán kính 5 cm. Để tạo hiệu ứng ánh sáng tỏa ra, học sinh đó đặt quả cầu vào trong một cái giá đỡ dạng hình nón trong suốt có bán kính đáy 8 cm và đường sinh 17 cm. a) Tính diện tích xung quanh của giá đỡ hình nón và thể tích của quả cầu xốp. (Kết quả làm tròn đến hàng phần mười). b) Để tạo hiệu ứng ánh sáng đổi màu, học sinh dự định đổ một loại dung dịch phát quang vào phần không gian bên trong giá đỡ hình nón (phần không bị quả cầu chiếm chỗ). Tính thể tích của phần dung dịch này.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15805.1",
+  "loai": "trich",
+  "de": "Một người đi xe đạp từ A đến B cách nhau 24 km. Khi từ B trở về A, người đó tăng vận tốc thêm 4 km/h so với lúc đi, vì vậy thời gian về ít hơn thời gian đi là 30 phút. Tính thời gian của người đi xe đạp lúc đi từ A đến B.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15805.3",
+  "loai": "trich",
+  "de": "Một cửa hàng phân phối bán ra 1000 sản phẩm mỗi năm. Mỗi lần đặt hàng có chi phí là 50 USD và chi phí lưu kho là 2 USD cho một sản phẩm mỗi năm. Hãy tìm số lượng hàng hóa cần đặt mỗi lần để tối thiểu hóa tổng chi phí đặt hàng và lưu kho.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19705.1",
+  "loai": "trich",
+  "de": "Nhân dịp kỷ niệm Ngày Giải phóng miền Nam 30/4 và Ngày Quốc tế Lao động 1/5, một cửa hàng đã giảm giá các mặt hàng. Bác Minh mua một chiếc bàn là và một chiếc quạt điện với tổng số tiền theo giá niêm yết là 850000 đồng. Tuy nhiên, thực tế khi trả tiền, nhờ siêu thị khuyến mãi để tri ân khách hàng nên giá của một chiếc bàn là và một chiếc quạt điện đã lần lượt giảm bớt 10% và 20% so với giá niêm yết. Do đó, bác Minh đã trả ít hơn 125000 đồng khi mua hai sản phẩm trên. Hỏi giá giá niêm yết của một chiếc bàn là và một chiếc quạt điện mà bác Minh đã mua là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19705.2",
+  "loai": "trich",
+  "de": "Để đựng nước ngọt có gas, nhà sản xuất đã thiết kế chiếc lon hình trụ tròn dáng thấp, đáy to có chiều cao 7,8 cm và đường kính đáy 7cm được làm bằng nhôm. a) Tính diện tích nhôm để làm một vỏ lon nước. b) Để cải tiến mẫu mã, nhà thiết kế đã làm theo mẫu mới với dáng thon dài chiều cao của lon 12,5 cm và bán kính đáy 2,8 cm. Kiểu dáng nào sử dụng nguyên liệu nhiều hơn? (coi các mép gấp là không đáng kể).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19705.3",
+  "loai": "trich",
+  "de": "Một công ty sản xuất dụng cụ thể thao nhận được một đơn đặt hàng sản xuất 10000 quả bóng pickleball. Công ty này sở hữu một số máy móc, mỗi máy móc có thể sản xuất 40 quả bóng pickleball trong một giờ. Chi phí thiết lập các máy này là 100 nghìn đồng cho mỗi máy. Khi được thiết lập, hoạt động sản xuất sẽ hoàn toàn diễn ra tự động dưới sự giám sát. Số tiền phải trả cho người giám sát là 160 nghìn đồng một giờ (người này sẽ giám sát tất cả các máy hoạt động). Số máy móc công ty nên sử dụng là bao nhiêu để chi phí sản xuất là thấp nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19703.1",
+  "loai": "trich",
+  "de": "Trung bình Dũng tiêu thụ hết 15 calo cho mỗi phút bơi và 10 calo cho mỗi phút chạy bộ. Hôm nay, bạn Dũng dành 1,5 giờ cho hai hoạt động trên và 1 200 calo được tiêu thụ. Hỏi hôm nay, bạn Dũng dành bao nhiêu thời gian cho mỗi hoạt động trên?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19703.2",
+  "loai": "trich",
+  "de": "Theo kế hoạch, một xưởng may phải may xong 360 bộ quần áo trong một thời gian quy định. Đến khi thực hiện, mỗi ngày xưởng đã may được nhiều hơn 4 bộ quần áo so với số bộ quần áo phải may trong một ngày theo kế hoạch. Vì thế xưởng đã hoàn thành kế hoạch trước 1 ngày. Hỏi theo kế hoạch, mỗi ngày xưởng phải may bao nhiêu bộ quần áo?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19685.1",
+  "loai": "trich",
+  "de": "Trong năm học 2024 – 2025, hai trường trung học cơ sở A và B của một xã có 500 học sinh đăng kí dự thi vào lớp 10 công lập, thì tỉ lệ đỗ vào lớp 10 của cả hai trường đạt 84%. Riêng trường A tỉ lệ đỗ là 80%, riêng trường B tỉ lệ đỗ là 90%. Tính số học sinh dự thi của mỗi trường.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19685.2",
+  "loai": "trich",
+  "de": "Hưởng ứng phong trào trồng cây xanh vì môi trường xanh sạch đẹp. Chi đoàn một trường trung học cơ sở dự định trồng 600 cây xanh trong thời gian quy định. Do mỗi ngày họ trồng được nhiều hơn dự định 30 cây nên công việc được hoàn thành sớm hơn quy định 1 ngày. Tính số ngày chi đoàn dự kiến hoàn thành công việc?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18792.3",
+  "loai": "trich",
+  "de": "Một xưởng sản xuất hai loại sản phẩm, mỗi kg sản phẩm loại I cần 2kg nguyên liệu và 30 giờ để hoàn thành, đem lại mức lợi nhuận 40000 đồng. Mỗi kg sản phẩm loại II cần 4kg nguyên liệu và 15 giờ để hoàn thành, đem lại mức lợi nhuận 30 000 đồng. Xưởng có 200kg nguyên liệu và 1200 giờ làm việc. Hãy tính xem xưởng nên sản xuất mỗi loại sản phẩm bao nhiêu kg để có mức lợi nhuận cao nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19679.1",
+  "loai": "trich",
+  "de": "Sau khi điều tra mật độ dân số (đơn vị: người/km²) của 37 tỉnh, thành phố thuộc các vùng Bắc Trung Bộ và Duyên hải miền Trung, Tây Nguyên, Đông Nam Bộ, Đồng bằng sông Cửu Long (không kể Thành phố Hồ Chí Minh) ở năm 2021, người ta có biểu đồ tần số ghép nhóm dưới đây: a) Tìm tần số ghép nhóm của nhóm [460;640). b) Tính tần số tương đối ghép nhóm của nhóm [100;280).",
+  "moc": ""
+ }
+]

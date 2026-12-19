@@ -1,0 +1,438 @@
+[
+ {
+  "ma_cau": "ks15843.3",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại xe, nghiệm nguyên, vừa đủ chỗ"
+ },
+ {
+  "ma_cau": "T1090000003552",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá bội 5000 bớt người mua, doanh thu"
+ },
+ {
+  "ma_cau": "T1090000002452",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất"
+ },
+ {
+  "ma_cau": "ks16752.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Cửa sổ vòm, ghép hình tròn"
+ },
+ {
+  "ma_cau": "ks19908.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất"
+ },
+ {
+  "ma_cau": "T109000000462",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "chu vi cố định, diện tích lớn nhất (rào 4 cạnh, C#5)"
+ },
+ {
+  "ma_cau": "T1090000003595",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại, nhiều ràng buộc, chi phí nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002512",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "tam giác diện tích cố định trong hình vuông (C#6)"
+ },
+ {
+  "ma_cau": "T109090401006",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "T1090000003818",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại ti vi, vốn và nhu cầu, lợi nhuận lớn nhất",
+  "dang_bai_id_2": "NDB00514",
+  "ly_do_2": "biến tự nhiên nếu nghiệm hệ không dùng được"
+ },
+ {
+  "ma_cau": "T1090000003768",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "chu vi 84 cố định, diện tích lớn nhất (C#5)"
+ },
+ {
+  "ma_cau": "ks19902.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá, rau thừa bán giá khác, doanh thu"
+ },
+ {
+  "ma_cau": "T1090000004172",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể không nắp, V cố định, dài gấp ba rộng"
+ },
+ {
+  "ma_cau": "T1090000003541",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá thêm phòng trống, doanh thu"
+ },
+ {
+  "ma_cau": "ks16905.1",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại ngày, biến nguyên, calo ít nhất"
+ },
+ {
+  "ma_cau": "T1090000004043",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "ba loại hàng, biến tự nhiên, nhiều ràng buộc"
+ },
+ {
+  "ma_cau": "T109000000899",
+  "dang_bai_id": "NDB01209",
+  "chac": "cao",
+  "ly_do": "diện tích chữ cố định, lề, trang nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000003930",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất"
+ },
+ {
+  "ma_cau": "T109090401001",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "T1090000002590",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "thùng không nắp, đáy vuông, V cố định, giá khác"
+ },
+ {
+  "ma_cau": "ks19229.3",
+  "dang_bai_id": "NDB01211",
+  "chac": "cao",
+  "ly_do": "cắt bốn góc hình vuông, gấp hộp, thể tích lớn nhất"
+ },
+ {
+  "ma_cau": "ks19679.3",
+  "dang_bai_id": "NDB01205",
+  "chac": "cao",
+  "ly_do": "số máy dập: phí khởi động và kĩ thuật theo giờ"
+ },
+ {
+  "ma_cau": "ks18794.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "LỢI NHUẬN: TĂNG GIÁ bớt lượng bán, có giá vốn"
+ },
+ {
+  "ma_cau": "ks19849.3",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "tổng tiền cố định, đơn giá khác nhau, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003836",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "LỢI NHUẬN: giảm giá tăng lượng, có giá vốn"
+ },
+ {
+  "ma_cau": "T1090000002578",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại gói, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "T1090000004293",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Quyên góp theo tỉ lệ, tổng tiền ít nhất (ax + b/x)"
+ },
+ {
+  "ma_cau": "T1090000003620",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất"
+ },
+ {
+  "ma_cau": "T1090000004074",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, sâu gấp rưỡi rộng"
+ },
+ {
+  "ma_cau": "ks16249.3",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể đáy vuông, V cố định, diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T109090401002",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "T1090000003588",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hộp đáy vuông, V cố định, diện tích mạ nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000003499",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "ks18971.3",
+  "dang_bai_id": "NDB00514",
+  "chac": "vua",
+  "ly_do": "hai loại xe, nghiệm nguyên, đủ chỗ"
+ },
+ {
+  "ma_cau": "ks18961.3",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "rào 3 mặt tổng 80 m, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "ks19647.3",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe máy, vốn và nhu cầu, lợi nhuận lớn nhất",
+  "dang_bai_id_2": "NDB00514",
+  "ly_do_2": "biến tự nhiên, có thể phải xét nguyên"
+ },
+ {
+  "ma_cau": "T1090000004097",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá thuê bớt căn hộ, doanh thu"
+ },
+ {
+  "ma_cau": "T1090000002542",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "ca đảo: tổng diện tích cố định, phần trong lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000004232",
+  "dang_bai_id": "NDB01209",
+  "chac": "cao",
+  "ly_do": "diện tích chữ cố định, lề, trang nhỏ nhất"
+ },
+ {
+  "ma_cau": "ks19870.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chi phí vận hành tàu theo tốc độ (ax + b/x)"
+ },
+ {
+  "ma_cau": "ks16920.1",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp đường tròn, biết diện tích, tìm phần mở rộng nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000003662",
+  "dang_bai_id": "NDB01204",
+  "chac": "cao",
+  "ly_do": "thêm xe, lợi nhuận mỗi xe giảm, biến nguyên"
+ },
+ {
+  "ma_cau": "T1090000004020",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "hầm V cố định, sâu gấp rưỡi rộng"
+ },
+ {
+  "ma_cau": "T1090000004300",
+  "dang_bai_id": "NDB01208",
+  "chac": "vua",
+  "ly_do": "dây thép cố định uốn chữ nhật, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "ks15578.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Cắt thanh vật liệu, số thanh ít nhất"
+ },
+ {
+  "ma_cau": "ks16627.2",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Doanh thu chi phí thuế, tìm mức thuế tối ưu"
+ },
+ {
+  "ma_cau": "T1090000002669",
+  "dang_bai_id": "NDB01630",
+  "chac": "cao",
+  "ly_do": "hình vuông EFGH nội tiếp, chu vi nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000002537",
+  "dang_bai_id": "NDB01205",
+  "chac": "cao",
+  "ly_do": "số máy: phí thiết lập và giám sát theo giờ"
+ },
+ {
+  "ma_cau": "ks18752.3",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "diện tích cố định, rào giá khác, có cổng (hình lạ)"
+ },
+ {
+  "ma_cau": "T1090000003493",
+  "dang_bai_id": "NDB01211",
+  "chac": "vua",
+  "ly_do": "cắt bốn góc nhưng hỏi diện tích xung quanh lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000004110",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003879",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất"
+ },
+ {
+  "ma_cau": "T1090000002524",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại xe, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "ks18792.3",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại sản phẩm, hai ràng buộc biên, nghiệm hệ nguyên"
+ },
+ {
+  "ma_cau": "ks15688.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá thuê bớt căn hộ, doanh thu"
+ },
+ {
+  "ma_cau": "ks19829.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "TĂNG GIÁ: tăng giá vé bớt khán giả, thêm thu thuê ghế"
+ },
+ {
+  "ma_cau": "ks19381.3",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "tổng tiền cố định, đơn giá khác nhau, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "ks19910.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "LỢI NHUẬN: giảm giá tăng lượng, có giá vốn, ràng buộc bên mua"
+ },
+ {
+  "ma_cau": "ks16796.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)"
+ },
+ {
+  "ma_cau": "ks15823.3",
+  "dang_bai_id": "NDB01203",
+  "chac": "vua",
+  "ly_do": "LỢI NHUẬN: giảm giá tăng lượng, có giá nhập"
+ },
+ {
+  "ma_cau": "T1090000003519",
+  "dang_bai_id": "NDB00513",
+  "chac": "vua",
+  "ly_do": "hai loại mũ, ràng buộc giờ và thị trường"
+ },
+ {
+  "ma_cau": "ks19918.3",
+  "dang_bai_id": "NDB01211",
+  "chac": "vua",
+  "ly_do": "cắt bốn góc tấm chữ nhật, hỏi diện tích xung quanh"
+ },
+ {
+  "ma_cau": "T1090000004177",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "tổng 2400 m rào ba cạnh, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003754",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Họa tiết trong hình vuông, tổng diện tích nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1090000004058",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bồn không nắp đáy vuông, V cố định, giá khác nhau"
+ },
+ {
+  "ma_cau": "ks19705.3",
+  "dang_bai_id": "NDB01205",
+  "chac": "cao",
+  "ly_do": "số máy: phí thiết lập và giám sát theo giờ"
+ },
+ {
+  "ma_cau": "T109000000822",
+  "dang_bai_id": "NDB01209",
+  "chac": "vua",
+  "ly_do": "ca đảo: tổng diện tích cố định, phần trong lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000003870",
+  "dang_bai_id": "NDB01210",
+  "chac": "cao",
+  "ly_do": "bể không nắp đáy vuông, V cố định"
+ },
+ {
+  "ma_cau": "ks19772.3",
+  "dang_bai_id": "NDB01208",
+  "chac": "cao",
+  "ly_do": "tổng tiền cố định, đơn giá khác nhau, diện tích lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000002507",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất"
+ },
+ {
+  "ma_cau": "T1090000004082",
+  "dang_bai_id": "NDB01212",
+  "chac": "vua",
+  "ly_do": "đường thẳng qua điểm cố định, diện tích góc nhỏ nhất"
+ },
+ {
+  "ma_cau": "ks18750.3",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Biết tổng độ dài hai dây buộc, tìm tổng diện tích quạt tròn lớn nhất"
+ }
+]

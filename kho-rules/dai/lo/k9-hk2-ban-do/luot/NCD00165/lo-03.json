@@ -1,0 +1,275 @@
+[
+ {
+  "ma_cau": "ks19787.3",
+  "loai": "trich",
+  "de": "Bạn Lan làm 50 chiếc hộp đựng quà giống nhau để đựng quà tặng cho các bạn trong lớp dịp cuối năm học. Chiếc hộp đó có dạng hình hộp chữ nhật có thể tích 576 cm3. Đáy hộp là hình chữ nhật có chiều rộng x (cm), chiều dài gấp đôi chiều rộng. Các hộp quà cùng làm một loại giấy có giá 100 nghìn đồng/m2. Hãy xác định chi phí thấp nhất để bạn Lan làm 50 chiếc hộp đựng quà (coi phần giấy để ghép các mặt không đáng kể).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002549",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng chương trình \"Tình nguyện mùa hè 2025\", một đoàn tình nguyện cần thuê xe để chở $28$ người và $9$ tấn hàng để giúp đỡ đồng bào hai tỉnh Yên Bái và Lào Cai bị ảnh hưởng bởi thiên tai. Nơi thuê xe có hai loại xe $A$ và $B$, trong đó loại xe $A$ có $10$ chiếc và loại xe $B$ có $9$ chiếc. Một chiếc xe loại $A$ cho thuê với giá $4$ triệu đồng, một chiếc xe loại $B$ cho thuê với giá $3$ triệu đồng. Biết rằng mỗi chiếc xe loại $A$ có thể chở được tối đa $4$ người và $0{,}6$ tấn hàng, mỗi xe loại $B$ chở được tối đa $2$ người và $1{,}5$ tấn hàng. Hỏi đoàn tình nguyện phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chi phí là biểu thức bậc nhất của số xe hai loại; viết nó thành tổng các biểu thức xuất hiện trong hai điều kiện chở đủ người và chở đủ hàng rồi cộng các bất đẳng thức để tìm cận dưới.\n\n**Bước 1.** Gọi số xe mỗi loại là hai ẩn và nêu điều kiện của ẩn theo số xe hiện có.\n\n**Bước 2.** Viết điều kiện chở đủ người và chở đủ hàng thành hai bất đẳng thức bậc nhất rồi rút gọn hệ số.\n\n**Bước 3.** Biểu diễn chi phí thành tổng của các biểu thức trong hai bất đẳng thức, mỗi biểu thức nhân một hệ số dương thích hợp.\n\n**Bước 4.** Cộng các bất đẳng thức để tìm cận dưới của chi phí rồi chỉ ra cặp số xe làm dấu bằng xảy ra.\n\n**Chú ý:** phải kiểm tra cặp số xe tìm được thoả mãn mọi điều kiện, kể cả giới hạn số xe hiện có của mỗi loại.\n\n**Phần 2. Trình bày**\n\nGọi số xe loại $A$ cần thuê là $x$ (xe) và số xe loại $B$ cần thuê là $y$ (xe), với $x,y\\in\\mathbb{N}$, $0\\le x\\le10$, $0\\le y\\le9$.\n\nĐể chở đủ $28$ người ta cần $4x+2y\\ge28$, hay $2x+y\\ge14$. (1)\n\nĐể chở đủ $9$ tấn hàng ta cần $0{,}6x+1{,}5y\\ge9$, hay $2x+5y\\ge30$. (2)\n\nChi phí thuê xe là $T=4x+3y$ (triệu đồng).\n\nTa có $4T=16x+12y=(2x+5y)+7(2x+y)$.\n\nTừ (1) và (2) suy ra $4T\\ge30+7\\cdot14=128$, hay $T\\ge32$.\n\nDấu \"=\" xảy ra khi $2x+y=14$ và $2x+5y=30$.\n\nGiải hệ này ta được $x=5$, $y=4$, thoả mãn $0\\le x\\le10$, $0\\le y\\le9$.\n\nKhi đó $5$ xe loại $A$ và $4$ xe loại $B$ chở được $4\\cdot5+2\\cdot4=28$ người và $0{,}6\\cdot5+1{,}5\\cdot4=9$ tấn hàng, thoả mãn yêu cầu.\n\nVậy cần thuê $5$ xe loại $A$ và $4$ xe loạ"
+ },
+ {
+  "ma_cau": "T109090303005",
+  "loai": "tra_loi_ngan",
+  "de": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $216$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+  "dap_an": "6",
+  "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $216$ m$^3$ nên ta có $a.b.b = 216$ hay $ab^2 = 216 \\Leftrightarrow a = \\dfrac{216}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{216}{b^2} \\cdot b + b^2) = 2(\\dfrac{432}{b} + b^2)$.Xét $S_{tp} - 216 = 2(\\dfrac{432}{b} + b^2) - 216 = 2(\\dfrac{432}{b} + b^2 - 108) = 2\\dfrac{b^3 - 108b + 432}{b} = 2\\dfrac{(b-6)^2 (b+12)}{b}$.Vì $b > 0 \\Rightarrow b+12 > 0$.Mà $(b-6)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-6)^2 (b+12)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 216$.Dấu ' $=$ ' xảy ra khi $(b-6)^2 = 0 \\Rightarrow b = 6$ (m).Khi đó $a = \\dfrac{216}{b^2} = \\dfrac{216}{6^2} = 6$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $6$m, còn chiều rộng là $6$m."
+ },
+ {
+  "ma_cau": "ks15759.3",
+  "loai": "trich",
+  "de": "Từ một nửa hình tròn có bán kính 10cm người ta cắt đi những phần thừa để có được hình chữ nhật (như hình vẽ bên). Hình chữ nhật này có diện tích lớn nhất bằng bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002462",
+  "loai": "tu_luan",
+  "de": "Một trang tạp chí có dạng hình chữ nhật. Ban biên tập cần thiết kế sao cho lề trên và lề dưới đều là $3\\ \\text{cm}$, lề trái và lề phải đều là $2\\ \\text{cm}$ thì phần còn lại chứa chữ cũng có dạng hình chữ nhật với diện tích là $384\\ \\text{cm}^2$. Hỏi chiều ngang và chiều dọc tối ưu của trang tạp chí lúc đầu lần lượt là bao nhiêu để diện tích trang tạp chí là nhỏ nhất?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích phần chứa chữ cố định nên gọi một kích thước của phần chữ là $x$, biểu diễn diện tích cả trang theo $x$ rồi đưa hiệu của nó với một hằng số về dạng bình phương chia cho $x$.\n\n**Bước 1.** Gọi chiều ngang của phần chứa chữ là $x$ và dùng diện tích đã cho để biểu diễn chiều dọc của phần chứa chữ theo $x$.\n\n**Bước 2.** Cộng thêm các lề hai bên để được chiều ngang và chiều dọc của cả trang, rồi viết diện tích trang theo $x$.\n\n**Bước 3.** Khai triển và thu gọn để diện tích có dạng tổng của một hằng số, một số hạng tỉ lệ thuận với $x$ và một số hạng tỉ lệ nghịch với $x$.\n\n**Bước 4.** Trừ đi một hằng số thích hợp để tử số là bình phương, đánh giá biểu thức không âm rồi tìm giá trị $x$ làm dấu bằng xảy ra và suy ra hai kích thước của trang.\n\n**Chú ý:** mỗi kích thước của trang bằng kích thước phần chứa chữ cộng lề ở cả hai phía, không chỉ một lề.\n\n**Phần 2. Trình bày**\n\nGọi chiều ngang của phần chứa chữ là $x$ (cm), $x>0$.\n\nDiện tích phần chứa chữ là $384\\ \\text{cm}^2$ nên chiều dọc của phần chứa chữ là $\\dfrac{384}{x}$ (cm).\n\nLề trái và lề phải đều là $2$ cm nên chiều ngang của trang tạp chí là $x+4$ (cm).\n\nLề trên và lề dưới đều là $3$ cm nên chiều dọc của trang tạp chí là $\\dfrac{384}{x}+6$ (cm).\n\nDiện tích trang tạp chí là:\n\n$S=(x+4)\\left(\\dfrac{384}{x}+6\\right)$\n\n$S=384+6x+\\dfrac{1536}{x}+24$\n\n$S=6x+\\dfrac{1536}{x}+408$\n\nXét hiệu $S-600$:\n\n$S-600=6x+\\dfrac{1536}{x}-192$\n\n$S-600=\\dfrac{6x^2-192x+1536}{x}$\n\n$S-600=\\dfrac{6(x^2-32x+256)"
+ },
+ {
+  "ma_cau": "T1090000004051",
+  "loai": "tu_luan",
+  "de": "Hai khu dân cư $A$ và $B$ nằm ở hai bờ đối diện của một con sông. Khu $A$ cách bờ sông $15\\ km$, khu $B$ cách bờ sông $25\\ km$. Chính quyền muốn xây dựng một cây cầu $PQ$ bắc ngang qua sông để thuận tiện đi lại (hình vẽ minh họa). Biết rằng $QM+NP=30\\ km$ và độ dài cây cầu $PQ$ là không đổi. Hỏi đầu cầu $Q$ cách thành phố $A$ là bao nhiêu $km$ để quãng đường đi từ thành phố $A$ đến thành phố $B$ theo đường gấp khúc $AQPB$ là ngắn nhất?",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003576",
+  "loai": "tu_luan",
+  "de": "Bác Bình thiết kế một khu vườn hình vuông có cạnh $20$ m như hình vẽ. Phần được tô đậm trong hình là khu vực dùng để trồng cỏ, phần còn lại của khu vườn dùng để trồng hoa. Biết rằng, chi phí trồng cỏ là $120000$ đồng cho mỗi mét vuông. Chi phí trồng hoa là $200000$ đồng cho mỗi mét vuông. Hãy tính tổng chi phí để thiết kế khu vườn trong trường hợp diện tích trồng hoa là lớn nhất. (Kết quả làm tròn đến hàng nghìn đồng)",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks19847.3",
+  "loai": "trich",
+  "de": "Bác Hà có một mảnh vườn hình tam giác bên cạnh một dòng suối (dòng suối coi như một đường thẳng). Bác cần rào mảnh vườn đó và sử dụng hai đoạn hàng rào tạo thành góc vuông (hình bên). Cạnh huyền của tam giác được tạo bởi dòng suối và bác không làm hàng rào dọc theo cạnh này. Chi phí làm hàng rào cho hai cạnh góc vuông lần lượt là 500 000 đồng/m và 400 000 đồng/m. Biết bác Hà đã dùng 10 000 000 đồng làm hàng rào để được mảnh vườn có diện tích lớn nhất có thể. Hỏi diện tích lớn nhất đó là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109090303003",
+  "loai": "tra_loi_ngan",
+  "de": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $8$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+  "dap_an": "2",
+  "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $8$ m$^3$ nên ta có $a.b.b = 8$ hay $ab^2 = 8 \\Leftrightarrow a = \\dfrac{8}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{8}{b^2} \\cdot b + b^2) = 2(\\dfrac{16}{b} + b^2)$.Xét $S_{tp} - 24 = 2(\\dfrac{16}{b} + b^2) - 24 = 2(\\dfrac{16}{b} + b^2 - 12) = 2\\dfrac{b^3 - 12b + 16}{b} = 2\\dfrac{(b-2)^2 (b+4)}{b}$.Vì $b > 0 \\Rightarrow b+4 > 0$.Mà $(b-2)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-2)^2 (b+4)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 24$.Dấu ' $=$ ' xảy ra khi $(b-2)^2 = 0 \\Rightarrow b = 2$ (m).Khi đó $a = \\dfrac{8}{b^2} = \\dfrac{8}{2^2} = 2$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $2$m, còn chiều rộng là $2$m."
+ },
+ {
+  "ma_cau": "T1090000002689",
+  "loai": "tu_luan",
+  "de": "Một vòng dây không giãn có độ dài là $426\\ \\text{cm}$. Người ta nắn vòng dây đó thành hình chữ nhật để xếp khít các mảnh ghép hình vuông $1\\ \\text{cm}$ vào trong lòng. Hỏi khi đó xếp được nhiều nhất bao nhiêu mảnh ghép hình vuông?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chu vi hình chữ nhật cố định nên tổng hai kích thước không đổi; số mảnh ghép là tích số mảnh theo hai cạnh, và tích lớn nhất khi hai số mảnh gần bằng nhau nhất có thể.\n\n**Bước 1.** Từ độ dài vòng dây suy ra tổng hai kích thước của hình chữ nhật.\n\n**Bước 2.** Gọi số mảnh ghép xếp dọc hai cạnh là hai số nguyên dương và lập luận tổng hai số này không vượt quá tổng hai kích thước.\n\n**Bước 3.** Biểu diễn tích của hai số qua hiệu bình phương rồi dùng bình phương của hiệu không âm để chặn tích từ trên.\n\n**Bước 4.** Vì số mảnh ghép là số nguyên nên làm tròn cận trên xuống, rồi chỉ ra một hình chữ nhật cụ thể đạt giá trị đó.\n\n**Chú ý:** hai số mảnh phải là số nguyên và tổng kích thước là số lẻ nên hai số không thể bằng nhau, cần kiểm tra giá trị chặn có đạt được hay không.\n\n**Phần 2. Trình bày**\n\nGọi hai kích thước của hình chữ nhật là $a$, $b$ ($\\text{cm}$).\n\nChu vi hình chữ nhật bằng độ dài vòng dây nên $2(a+b)=426$, suy ra $a+b=213$.\n\nGọi $m$, $n$ là số mảnh ghép hình vuông xếp theo hai cạnh của hình chữ nhật ($m$, $n$ nguyên dương).\n\nMỗi mảnh có cạnh $1\\ \\text{cm}$ và xếp trong lòng hình chữ nhật nên $m\\le a$ và $n\\le b$.\n\nSuy ra $m+n\\le a+b=213$.\n\nSố mảnh ghép xếp được là $mn$.\n\nTa có $4mn=(m+n)^2-(m-n)^2$.\n\nVì $(m-n)^2\\ge0$ nên $4mn\\le(m+n)^2$.\n\nVì $0<m+n\\le213$ nên $(m+n)^2\\le213^2=45369$.\n\nSuy ra $4mn\\le45369$, tức là $mn\\le11342{,}25$.\n\nVì $mn$ là số nguyên nên $mn\\le11342$.\n\nVới $m=106$, $n=107$ thì $mn=11342$.\n\nHình chữ nhật có hai kích "
+ },
+ {
+  "ma_cau": "ks19793.3",
+  "loai": "trich",
+  "de": "Một nông trại dự định trồng cà rốt và khoai tây trên khu đất có diện tích 5ha. Để chăm bón các loại cây này, nông trại phải dùng phân vi sinh. Nếu trồng cà rốt trên 1 ha cần phải dùng 3 tấn phân vi sinh và thu được 50 triệu đồng tiền lãi. Nếu trồng khoai tây trên 1 ha cần dùng 5 tấn phân vi sinh và thu được 75 triệu đồng tiền lãi. Hỏi nông trại cần trồng mỗi loại cây trên diện tích là bao nhiêu để thu được tổng số tiền lãi cao nhất? Biết rằng số phân vi sinh cần dùng không được vượt quá 18 tấn.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109000000241",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình vuông $ABCD$ cạnh $30$ m. Người ta xây dựng một vườn hoa dạng hình vuông $EFGH$ có các đỉnh $E$, $F$, $G$, $H$ thuộc các cạnh của hình vuông $ABCD$ (hình vẽ). Xác định vị trí điểm $E$ trên cạnh $AB$ để diện tích vườn hoa nhỏ nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $AE=x$ rồi chứng minh $BF=AE$; khi đó diện tích vườn hoa là một đa thức bậc hai theo $x$, đưa về dạng \"bình phương cộng hằng số\" để tìm giá trị nhỏ nhất.\n\n**Bước 1.** Đặt $AE=x$ nên $EB=30-x$; diện tích vườn hoa bằng $EF^2$, và $EF$ là cạnh huyền của tam giác vuông $EBF$ nên tính được theo $EB$ và $BF$.\n\n**Bước 2.** Muốn biết $BF$, so sánh hai tam giác vuông $AEH$ và $BFE$: chúng có cạnh huyền bằng nhau (cạnh hình vuông) và một cặp góc nhọn bằng nhau vì cùng phụ với $\\widehat{BEF}$.\n\n**Bước 3.** Từ hai tam giác bằng nhau suy ra $BF=AE$, rồi viết diện tích $S$ theo $x$ và khai triển thành đa thức bậc hai.\n\n**Bước 4.** Nhóm về dạng $2(x-a)^2+k$ (hoàn thành bình phương) để thấy $S\\ge k$, sau đó xét khi nào dấu bằng xảy ra để chỉ ra vị trí của $E$.\n\n**Chú ý:** chỉ cần chứng minh $BF=AE$, không cần chứng minh cả bốn tam giác ở bốn góc bằng nhau.\n\n**Phần 2. Trình bày**\n\nĐặt $AE=x$ (m), điều kiện $0<x<30$. Khi đó $EB=30-x$ (m).\n\nVì $EFGH$ là hình vuông nên $EH=EF$ và $\\widehat{HEF}=90^\\circ$.\n\nVì $A$, $E$, $B$ thẳng hàng nên $\\widehat{AEH}+\\widehat{HEF}+\\widehat{FEB}=180^\\circ$, suy ra $\\widehat{AEH}+\\widehat{FEB}=180^\\circ-90^\\circ=90^\\circ$.\n\nTrong $\\triangle BEF$ vuông tại $B$ có $\\widehat{BFE}+\\widehat{FEB}=90^\\circ$.\n\nSuy ra $\\widehat{AEH}=\\widehat{BFE}$.\n\nXét $\\triangle AEH$ và $\\triangle BFE$ có:\n\n$\\widehat{A}=\\widehat{B}=90^\\circ$\n\n$EH=FE$\n\n$\\widehat{AEH}=\\widehat{BFE}$\n\nDo đó $\\triangle AEH=\\triangle BFE$ (cạnh huyền – góc nhọn).\n\nSu",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002664",
+  "loai": "tra_loi_ngan",
+  "de": "Cắt một miếng giấy hình vuông như hình bên (phần tô đậm) và xếp thành hình một hình chóp tứ giác đều. Biết các cạnh hình vuông bằng $20\\ \\text{cm}$, $O$ là tâm hình vuông, $OM=x$ (cm). Tìm $x$ để hình chóp đều ấy có thể tích lớn nhất.",
+  "dap_an": "8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu diễn thể tích hình chóp theo $x$ từ độ dài cạnh bên lấy trên tờ giấy, rồi dùng bảng giá trị để dự đoán điểm lớn nhất và chứng minh bằng cách xét hiệu.\n\n**Bước 1.** Tìm độ dài cạnh bên của hình chóp bằng định lí Pythagore trong tam giác vuông tạo bởi đỉnh tờ giấy, trung điểm một cạnh và điểm $M$.\n\n**Bước 2.** Tính chiều cao hình chóp từ tam giác vuông có cạnh huyền là cạnh bên và một cạnh góc vuông là nửa đường chéo đáy.\n\n**Bước 3.** Tính diện tích đáy theo $x$ rồi lập công thức thể tích và đưa về hàm của $x$ trong khoảng cho phép.\n\n**Bước 4.** Thử vài giá trị của $x$ để dự đoán vị trí thể tích lớn nhất, rồi xét hiệu giữa giá trị dự đoán và biểu thức đang xét.\n\n**Bước 5.** Phân tích hiệu thành tích của bình phương và một nhân tử dương để kết luận dấu của hiệu và tìm điểm dấu bằng.\n\n**Chú ý:** hình chóp chỉ có chiều cao khi cạnh bên dài hơn nửa đường chéo đáy, nên phải chỉ rõ khoảng giá trị của $x$.\n\n**Phần 2. Trình bày**\n\nVì $A$ là trung điểm của một cạnh tờ giấy nên $OA=\\dfrac{20}{2}=10$ (cm), do đó $0<x<10$.\n\nGọi $S$ là một đỉnh của tờ giấy nằm trên cạnh chứa $A$.\n\nKhi gấp, bốn đỉnh của tờ giấy trùng nhau tại $S$ là đỉnh của hình chóp đều $S.MPNQ$, đáy $MPNQ$ là hình vuông tâm $O$.\n\nTâm $O$ cách mỗi đỉnh của đáy một đoạn $x$ nên hai đường chéo của đáy là $MN=PQ=2x$.\n\nTrên tờ giấy, $SA\\perp OA$ (cạnh tờ giấy vuông góc với đường nối tâm và trung điểm cạnh), $SA=10$ cm và $AM=OA-OM=10-x$.\n\nXét $\\triangle SAM$ vuông tại $A$ có $SM^2=SA^2",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004165",
+  "loai": "tu_luan",
+  "de": "Để gây quỹ từ thiện, lớp $9A$ tổ chức hoạt động bán hàng ở hội chợ xuân với hai mặt hàng là nước chanh và khoai tây chiên. Lớp đó thiết kế hai thực đơn. Thực đơn $1$ có giá $35$ nghìn đồng, bao gồm hai cốc nước chanh và một túi khoai tây chiên. Thực đơn $2$ có giá $60$ nghìn đồng, bao gồm ba cốc nước chanh và hai túi khoai tây chiên. Biết rằng lớp đó chỉ làm được không quá $165$ cốc nước chanh và $100$ túi khoai tây chiên. Số tiền lớn nhất mà lớp đó có thể nhận được sau khi bán hết hàng là bao nhiêu đồng?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks15985.3",
+  "loai": "trich",
+  "de": "Một trang trại chăn nuôi dự định xây dựng một hầm biogas với thể tích 27 m3 để chứa chất thải chăn nuôi và tạo khí sinh học. Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng. Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas để thi công tiết kiệm nguyên liệu nhất (không tính đến bề dày của thành hầm).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004036",
+  "loai": "tu_luan",
+  "de": "Một công ty tổ chức cho $750$ nhân viên đi nghỉ mát. Công ty đã liên hệ với đơn vị du lịch để thuê hai loại xe: xe $35$ chỗ ngồi và $45$ chỗ ngồi (không kể lái xe). Biết rằng giá thuê xe loại $35$ chỗ ngồi là $3500000$ đồng/xe; loại $45$ chỗ ngồi là $5200000$ đồng/xe. Hỏi công ty nên thuê mỗi loại bao nhiêu xe để vừa đủ chỗ ngồi cho $750$ nhân viên và chi phí thuê xe là ít nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000001109",
+  "loai": "tra_loi_ngan",
+  "de": "Từ một tấm tôn hình chữ nhật có chiều rộng $20$ cm, chiều dài $60$ cm, người ta chế tạo thành mặt xung quanh của một chiếc hộp có dạng hình hộp chữ nhật sao cho chiều rộng của tấm tôn bằng chiều cao của chiếc hộp. Thể tích lớn nhất có thể của chiếc hộp là bao nhiêu ($\\text{cm}^3$)?",
+  "dap_an": "4500",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chiều cao hộp là $20$ cm cố định, còn mặt xung quanh làm từ cả chiều dài $60$ cm của tấm tôn nên **chu vi đáy là $60$ cm**; thể tích lớn nhất khi diện tích đáy lớn nhất, tức là hai cạnh đáy có tổng không đổi $30$ cm.\n\n**Bước 1.** Nhận ra mặt xung quanh là hình chữ nhật có hai cạnh $20$ cm và $60$ cm được cuộn lại: chiều cao hộp bằng $20$ cm và chu vi đáy bằng chiều dài tấm tôn, nên tổng hai cạnh đáy bằng một nửa của $60$.\n\n**Bước 2.** Gọi một cạnh đáy là $x$, cạnh còn lại biểu diễn theo $x$, rồi viết thể tích bằng diện tích đáy nhân chiều cao.\n\n**Bước 3.** Biến đổi tích $x(30-x)$ về dạng \"hằng số trừ một bình phương\" bằng cách hoàn thành bình phương, để biết nó không vượt quá hằng số nào.\n\n**Bước 4.** Chỉ ra giá trị của $x$ làm bình phương bằng $0$ (dấu bằng xảy ra) để khẳng định thể tích lớn nhất đạt được, rồi trả lời kèm đơn vị.\n\n**Phần 2. Trình bày**\n\nMặt xung quanh của hộp được cuộn từ tấm tôn nên chiều cao hộp là $20$ cm và chu vi đáy là $60$ cm.\n\nGọi chiều rộng đáy là $x$ (cm), $0<x<30$. Nửa chu vi đáy là $60:2=30$ (cm) nên chiều dài đáy là $30-x$ (cm).\n\nThể tích hình hộp là $V=20\\cdot x(30-x)$ ($\\text{cm}^3$).\n\nTa có $x(30-x)=30x-x^2$.\n\nMà $225-x(30-x)=x^2-30x+225=(x-15)^2\\ge0$ với mọi $x$.\n\nSuy ra $x(30-x)\\le225$.\n\nDo đó $V=20\\cdot x(30-x)\\le20\\cdot225=4500$.\n\nDấu bằng xảy ra khi $(x-15)^2=0$, tức là $x=15$ (thoả mãn $0<x<30$); khi đó đáy là hình vuông cạnh $15$ cm.\n\nVậy thể tích lớn nhất của chiếc hộp là $4500$ $\\text{cm}^3$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003546",
+  "loai": "tu_luan",
+  "de": "Một cái sân hình vuông $ABCD$ có cạnh là $8$ m. Người ta muốn lát gạch màu khác để trang trí lên mảnh sân hình vuông $MNPQ$ nội tiếp trong sân hình vuông $ABCD$. Tìm vị trí của $M$, $N$, $P$, $Q$ để hình vuông $MNPQ$ có diện tích nhỏ nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19886.3",
+  "loai": "trich",
+  "de": "Một xưởng sản xuất hai loại ghế mây: ghế tựa và ghế tròn. Để làm một chiếc ghế tựa cần 2 giờ và bán với giá 300.000 đồng. Để làm một chiếc ghế tròn cần 1 giờ và bán với giá 100.000 đồng. Mỗi ngày xưởng chỉ có tối đa 12 giờ làm việc và khách hàng yêu cầu phải giao ít nhất 8 chiếc ghế các loại. Hỏi xưởng nên sản xuất mỗi loại bao nhiêu chiếc để doanh thu mỗi ngày là lớn nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003776",
+  "loai": "tu_luan",
+  "de": "Người ta giăng lưới để nuôi riêng một loại cá trên một góc hồ. Biết rằng lưới được giăng theo một đường thẳng từ một vị trí trên bờ ngang đến một vị trí trên bờ dọc và phải đi qua một cái cọc đã cắm sẵn ở vị trí $A$. Hỏi diện tích nhỏ nhất có thể giăng của khu nuôi cá riêng biệt là bao nhiêu, biết rằng khoảng cách từ cọc đến bờ ngang là $5$ m và khoảng cách từ cọc đến bờ dọc là $12$ m.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002517",
+  "loai": "tu_luan",
+  "de": "Trên mảnh đất hình chữ nhật $ABCD$ có diện tích $25\\ \\text{m}^2$, người chủ lấy một phần đất để trồng cỏ. Biết phần đất trồng cỏ này có dạng hình chữ nhật $AMHN$ với hai đỉnh đối diện là $A$ và $H$, trong đó $M$ thuộc cạnh $AB$, $N$ thuộc cạnh $AD$ và $H$ thuộc đoạn $BD$. Hỏi số tiền lớn nhất người chủ cần chuẩn bị để trồng cỏ (miền tô đậm) là bao nhiêu với chi phí trồng cỏ là 70 000 đồng/$\\text{m}^2$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt một tỉ số làm ẩn, dùng hệ quả Thalès trong tam giác $DAB$ để biểu diễn hai cạnh của hình chữ nhật $AMHN$, rồi tìm giá trị lớn nhất của diện tích bằng cách hoàn thành bình phương.\n\n**Bước 1.** Đặt $x$ là tỉ số $\\dfrac{DN}{DA}$ và nêu điều kiện của $x$ từ vị trí của điểm $H$ trên đoạn $BD$.\n\n**Bước 2.** Dùng hệ quả của định lí Thalès trong $\\triangle DAB$ để biểu diễn $NH$ và $AN$ theo $x$ và các cạnh của $ABCD$.\n\n**Bước 3.** Lập diện tích hình chữ nhật $AMHN$ theo $x$, dùng điều kiện $AB\\cdot AD=25$ để đưa về một tam thức bậc hai theo $x$.\n\n**Bước 4.** Biến đổi tam thức bằng cách hoàn thành bình phương để tìm giá trị lớn nhất và điều kiện xảy ra dấu bằng.\n\n**Bước 5.** Nhân diện tích lớn nhất với chi phí trồng cỏ mỗi mét vuông để ra số tiền cần chuẩn bị.\n\n**Chú ý:** phải kiểm tra giá trị của $x$ làm diện tích lớn nhất có thoả mãn điều kiện của $x$ hay không.\n\n**Phần 2. Trình bày**\n\nVì $ABCD$ là hình chữ nhật có diện tích $25\\ \\text{m}^2$ nên $AB\\cdot AD=25$.\n\nVì $AMHN$ là hình chữ nhật nên $NH\\parallel AM$, tức là $NH\\parallel AB$.\n\nĐặt $\\dfrac{DN}{DA}=x$ với $0<x<1$.\n\nXét $\\triangle DAB$ có $N\\in DA$, $H\\in DB$ và $NH\\parallel AB$.\n\nTheo hệ quả của định lí Thalès ta có $\\dfrac{DN}{DA}=\\dfrac{NH}{AB}=x$.\n\nSuy ra $NH=x\\cdot AB$.\n\nMà $AN=AD-DN=AD-x\\cdot AD=(1-x)\\cdot AD$.\n\nDiện tích phần trồng cỏ là $S_{AMHN}=AN\\cdot NH=(1-x)\\cdot AD\\cdot x\\cdot AB$.\n\n$=x(1-x)\\cdot AB\\cdot AD=25x(1-x)$ ($\\text{m}^2$)\n\nTa có $x(1-x)=\\dfrac{1}{4}-\\left(x-\\df",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks19051.3",
+  "loai": "trich",
+  "de": "Một cơ sở khảo sát để làm một vườn hoa hình chữ nhật MNPQ trên khu đất hình tam giác ABC vuông tại A nằm ở góc khuôn viên. Biết AB = 6m, AC = 8m. Chi phí làm 1m2 vườn hoa là 1,4 triệu đồng. Hỏi cơ sở cần chi bao nhiêu triệu đồng để diện tích vườn hoa được làm là lớn nhất.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16848.3",
+  "loai": "trich",
+  "de": "Trên một khu vườn hình vuông ABCD có diện tích là 100m2, người ta xác định phần diện tích trồng hoa như sau: Lấy một điểm H trên đường chéo AC, dựng hình chiếu của H trên AB và BC lần lượt là M và N. Phần diện tích trồng hoa là tam giác DMN. Hỏi điểm H nằm vị trí nào trên AC thì diện tích trồng hoa sẽ là nhỏ nhất. Và diện tích đó bằng bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003607",
+  "loai": "tu_luan",
+  "de": "Bác Hải cần xây một bể chứa nước có dạng hình hộp chữ nhật không có nắp, có thể tích bằng $4500\\ m^3$ (phần xây dựng gồm đáy bể và các bức tường xung quanh bể). Đáy bể nước là hình chữ nhật có rộng là $x$ ($m$, $x>0$), chiều dài gấp đôi chiều rộng. Chi phí xây bể là $520000$ đồng/$m^2$. Hãy xác định chi phí thấp nhất để đảm bảo xây được bể nước.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000001626",
+  "loai": "tu_luan",
+  "de": "Một hình hộp chữ nhật có chiều cao $8$ cm, diện tích xung quanh là $192$ $cm^2$. Tính các kích thước của đáy để hình hộp có thể tích lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích xung quanh cho biết nửa chu vi đáy là một số cố định, nên tích hai kích thước đáy là biểu thức bậc hai của một kích thước; thể tích lớn nhất khi tích đó lớn nhất.\n\n**Bước 1.** Đặt hai kích thước của đáy là $a$ và $b$; viết công thức diện tích xung quanh (chu vi đáy nhân chiều cao) để tìm tổng $a+b$.\n\n**Bước 2.** Biểu diễn $b$ theo $a$ và viết thể tích bằng diện tích đáy nhân chiều cao thành biểu thức một biến $a$.\n\n**Bước 3.** Viết biểu thức dưới dạng một hằng số trừ đi một bình phương để tìm $a$ làm thể tích lớn nhất, từ đó tính $b$.\n\n**Phần 2. Trình bày**\n\nGọi hai kích thước của đáy là $a$, $b$ (cm), $a>0$, $b>0$.\n\nDiện tích xung quanh là $2(a+b)\\cdot 8=192$ nên $a+b=12$, suy ra $b=12-a$.\n\nThể tích hình hộp là:\n\n$V=8ab=8a(12-a)$\n\n$=-8a^2+96a$\n\n$=-8(a^2-12a+36)+288$\n\n$=288-8(a-6)^2$\n\nVì $(a-6)^2\\ge 0$ nên $V\\le 288$, dấu \"=\" xảy ra khi $a=6$, khi đó $b=12-6=6$.\n\nVậy đáy là hình vuông có hai kích thước đều bằng $6$ cm thì hình hộp có thể tích lớn nhất (bằng $288$ $cm^3$)."
+ },
+ {
+  "ma_cau": "T1090000003886",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình vuông $ABCD$ cạnh $30$ m. Người ta xây dựng một vườn hoa dạng hình vuông $EFGH$ có các đỉnh $E$, $F$, $G$, $H$ thuộc các cạnh của hình vuông $ABCD$ (hình vẽ). Xác định vị trí điểm $E$ trên cạnh $AB$ để diện tích vườn hoa nhỏ nhất.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004131",
+  "loai": "tu_luan",
+  "de": "Một bể cá có dạng hình hộp chữ nhật có chiều cao $60cm$, chu vi đáy của bể cá bằng $180cm$. Xác định kích thước bể cá sao cho lượng nước khi đổ đầy bể là nhiều nhất. (Không tính độ dày của bể)",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19860.3",
+  "loai": "trich",
+  "de": "Một bãi đỗ xe qua đêm có tổng diện tích dành cho việc đỗ xe là 500m2 (không tính lối đi và hạ tầng kỹ thuật). Bãi đỗ xe nhận trông hai loại xe: xe ô tô con và xe tải. Mỗi chiếc xe ô tô con cần diện tích 10m2 và phí gửi là 50 nghìn đồng một đêm. Mỗi chiếc xe tải cần diện tích 25m2 và phí gửi là 110 nghìn đồng một đêm. Biết rằng người quản lí bãi đỗ xe không thể trông coi quá 32 xe trong một đêm. Hỏi bãi đỗ xe nên nhận bao nhiêu xe ô tô con và xe tải một đêm để doanh thu đạt mức cao nhất?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000001063",
+  "loai": "tra_loi_ngan",
+  "de": "Một công ty sản xuất dụng cụ thể thao nhận được một đơn đặt hàng sản xuất 8000 quả bóng tennis. Công ty này sở hữu một số máy móc, mỗi máy móc có thể sản xuất 30 quả bóng trong một giờ. Chi phí thiết lập các máy này là 200 nghìn đồng cho mỗi máy. Khi được thiết lập, hoạt động sản xuất sẽ hoàn toàn diễn ra tự động dưới sự giám sát. Số tiền phải trả cho người giám sát là 192 nghìn đồng một giờ (người này sẽ giám sát tất cả các máy hoạt động). Số máy móc công ty nên sử dụng là bao nhiêu để chi phí sản xuất là thấp nhất?",
+  "dap_an": "16",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết **tổng chi phí** theo số máy $n$ (chi phí thiết lập tăng theo $n$, chi phí giám sát giảm theo $n$), rồi tìm giá trị nhỏ nhất bằng cách đưa về dạng \"hằng số cộng với một biểu thức không âm\".\n\n**Bước 1.** Gọi $n$ là số máy, tính số quả bóng làm được mỗi giờ rồi suy ra số giờ cần để làm đủ $8000$ quả.\n\n**Bước 2.** Tính chi phí thiết lập và chi phí giám sát theo $n$ (cùng đơn vị nghìn đồng), cộng lại được tổng chi phí $C$.\n\n**Bước 3.** Xét hiệu giữa $C$ và một hằng số thích hợp, quy đồng rồi nhận ra tử thức là một bình phương (tự chứng minh, không dùng bất đẳng thức Cô-si có sẵn).\n\n**Bước 4.** Từ hiệu không âm suy ra chi phí nhỏ nhất và tìm số máy làm dấu bằng xảy ra, kiểm tra số máy là số nguyên dương.\n\n**Phần 2. Trình bày**\n\nGọi $n$ là số máy công ty sử dụng ($n$ là số nguyên dương).\n\nMỗi giờ $n$ máy sản xuất được $30n$ quả bóng, nên thời gian sản xuất đủ $8000$ quả là $\\dfrac{8000}{30n}=\\dfrac{800}{3n}$ (giờ).\n\nChi phí thiết lập là $200n$ (nghìn đồng).\n\nChi phí giám sát là $192 \\cdot \\dfrac{800}{3n}=\\dfrac{51200}{n}$ (nghìn đồng).\n\nTổng chi phí là $C=200n+\\dfrac{51200}{n}$ (nghìn đồng).\n\nXét $C-6400=200n+\\dfrac{51200}{n}-6400$\n\n$=\\dfrac{200n^2-6400n+51200}{n}$\n\n$=\\dfrac{200(n^2-32n+256)}{n}$\n\n$=\\dfrac{200(n-16)^2}{n}$.\n\nVì $n>0$ và $(n-16)^2\\ge0$ nên $C-6400\\ge0$, suy ra $C\\ge6400$.\n\nDấu \"$=$\" xảy ra khi $n-16=0$, tức là $n=16$ (thoả mãn là số nguyên dương).\n\nVậy chi phí thấp nhất là $6400$ nghìn đồng, đạt được khi công ty sử dụng $16$"
+ },
+ {
+  "ma_cau": "T1090000004158",
+  "loai": "tu_luan",
+  "de": "Câu lạc bộ Nghệ thuật lên kế hoạch trang trí phòng nền sân khấu bằng các dải đèn LED thông minh. Để đảm bảo tính đối xứng hoàn hảo cho không gian, các dải đèn bắt buộc phải được lắp đặt thành từng cặp (mỗi bên cánh gà một dải). Chi phí trang trí được ban tổ chức dự toán như sau:\n- Chi phí thiết kế hệ thống cố định là $120$ nghìn đồng.\n- Chi phí vật tư đèn LED phụ thuộc vào tổng số lượng dải đèn được sử dụng, biết giá của một dải đèn (đơn vị: nghìn đồng) bằng đúng số lượng dải đèn.\n- Đồng thời, do câu lạc bộ mua hàng trực tiếp tại xưởng nên được nhận một voucher giảm giá đặc biệt. Số tiền được giảm trừ (đơn vị: nghìn đồng) bằng đúng $18$ lần tổng số lượng dải đèn đã mua.\nHỏi câu lạc bộ cần sử dụng tổng cộng bao nhiêu dải đèn LED để tổng chi phí trang trí sân khấu là thấp nhất? Tính mức chi phí thấp nhất đó.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003955",
+  "loai": "tu_luan",
+  "de": "Nhu cầu canxi khuyến nghị cho một người trưởng thành là $1000$ mg/ngày. Gia đình chị Hiền có $4$ người, vì vậy cần tối thiểu $4000$ mg canxi mỗi ngày. Hàm lượng canxi và giá tiền trung bình của một số thực phẩm:\n- Sữa tươi: $120$ mg/$100$ ml; giá $30000$ đồng/lít.\n- Cá cơm: $500$ mg/$100$ g; giá $200000$ đồng/kg.\n- Rau cải xanh: $100$ mg/$100$ g; giá $20000$ đồng/kg.\nGia đình dự định mỗi ngày sử dụng ít nhất $1$ lít sữa, $1$ lạng cá cơm và $8$ lạng rau cải. Tổng khối lượng thực phẩm không vượt quá $5$ kg (trong điều kiện này quy đổi $1$ lít tương ứng với $1$ kg). Hỏi gia đình cần mua bao nhiêu mỗi loại để tổng chi phí mua sữa tươi, cá cơm và rau cải xanh nhỏ nhất mà vẫn đảm bảo đủ $4000$ mg canxi từ sữa, cá cơm và rau cải xanh?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109090303001",
+  "loai": "tra_loi_ngan",
+  "de": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $27$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Đự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+  "dap_an": "3",
+  "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $27$ m$^3$ nên ta có $a.b.b = 27$ hay $ab^2 = 27 \\Leftrightarrow a = \\dfrac{27}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{27}{b^2} \\cdot b + b^2) = 2(\\dfrac{54}{b} + b^2)$.Xét $S_{tp} - 54 = 2(\\dfrac{54}{b} + b^2) - 54 = 2(\\dfrac{54}{b} + b^2 - 27) = 2\\dfrac{b^3 - 27b + 54}{b} = 2\\dfrac{(b-3)^2 (b+6)}{b}$.Vì $b > 0 \\Rightarrow b+6 > 0$.Mà $(b-3)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-3)^2 (b+6)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 54$.Dấu ' $=$ ' xảy ra khi $(b-3)^2 = 0 \\Rightarrow b = 3$ (m).Khi đó $a = \\dfrac{27}{b^2} = \\dfrac{27}{3^2} = 3$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $3$m, còn chiều rộng là $3$m."
+ },
+ {
+  "ma_cau": "T109090303006",
+  "loai": "tra_loi_ngan",
+  "de": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $1000$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+  "dap_an": "10",
+  "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).\nThể tích hầm là $1000$ m$^3$ nên ta có $a.b.b = 1000$ hay $ab^2 = 1000 \\Leftrightarrow a = \\dfrac{1000}{b^2}$.\nĐể thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.\nTa có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{1000}{b^2} \\cdot b + b^2) = 2(\\dfrac{2000}{b} + b^2)$.\nXét $S_{tp} - 600 = 2(\\dfrac{2000}{b} + b^2) - 600 = 2(\\dfrac{2000}{b} + b^2 - 300) = 2\\dfrac{b^3 - 300b + 2000}{b} = 2\\dfrac{(b-10)^2 (b+20)}{b}$.\nVì $b > 0 \\Rightarrow b+20 > 0$.\nMà $(b-10)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-10)^2 (b+20)}{b} \\geq 0$.\nSuy ra $S_{tp} \\geq 600$.\nDấu ' $=$ ' xảy ra khi $(b-10)^2 = 0 \\Rightarrow b = 10$ (m).\nKhi đó $a = \\dfrac{1000}{b^2} = \\dfrac{1000}{10^2} = 10$ (m).\nVậy để tiết kiệm nguyên liệu nhất thì chiều dài là $10$m, còn chiều rộng là $10$m."
+ },
+ {
+  "ma_cau": "ks19940.3",
+  "loai": "trich",
+  "de": "Trong một kho hàng, người ta cần xếp 240 kiện hàng hình lập phương có cạnh 1 m thành một khối hình chữ nhật trên mặt sàn. Để thuận tiện cho việc dán băng keo bảo vệ xung quanh khối hàng, nhân viên cần xếp sao cho chu vi mặt đáy là nhỏ nhất. Tính chu vi nhỏ nhất đó.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16836.1",
+  "loai": "trich",
+  "de": "Một gia đình cần ít nhất 900 đơn vị protein và 400 đơn vị lipit trong thức ăn mỗi ngày. Mỗi kilôgam thịt bò chứa 800 đơn vị protein và 200 đơn vị lipit. Mỗi kilôgam thịt lợn chứa 600 đơn vị protein và 400 đơn vị lipit. Biết rằng gia đình này chỉ mua nhiều nhất là 1,6kg thịt bò và 1,1kg thịt lợn; giá tiền 1kg thịt bò là 250 nghìn đồng; 1kg thịt lợn là 160 nghìn đồng. Tìm khối lượng thịt mỗi loại mà gia đình cần mua để đảm bảo yêu cầu về lượng protein và lipit nhưng chi phí là ít nhất.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002612",
+  "loai": "tu_luan",
+  "de": "Một công ty du lịch dự định tổ chức một tour du lịch. Công ty dự định nếu giá tour là $2$ triệu đồng thì sẽ có khoảng $150$ người tham gia. Để kích thích mọi người tham gia, công ty sẽ quyết định giảm giá và cứ mỗi lần giảm giá tour $100$ nghìn đồng thì sẽ có thêm $20$ người tham gia. Hỏi công ty phải giảm giá tour là bao nhiêu để doanh thu từ tour đó là lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Gọi số lần giảm giá làm ẩn, biểu diễn giá tour và số người theo ẩn rồi lập doanh thu; tìm giá trị lớn nhất bằng cách xét hiệu với một số đã dự đoán.\n\n**Bước 1.** Chọn ẩn là số lần giảm giá và đổi tất cả số tiền về cùng một đơn vị nghìn đồng.\n\n**Bước 2.** Biểu diễn giá tour sau khi giảm và số người tham gia theo ẩn, rồi lập biểu thức doanh thu.\n\n**Bước 3.** Khai triển doanh thu thành tam thức bậc hai, tìm giá trị của ẩn làm biểu thức lớn nhất.\n\n**Bước 4.** Vì số lần giảm là số nguyên nên so sánh doanh thu với giá trị lớn nhất tại số nguyên gần nghiệm nhất bằng cách xét hiệu.\n\n**Bước 5.** Từ số lần giảm tìm được, tính mức giảm giá và kết luận.\n\n**Chú ý:** Giá tour sau khi giảm phải dương nên số lần giảm bị giới hạn.\n\n**Phần 2. Trình bày**\n\nĐổi $2$ triệu đồng $=2000$ nghìn đồng.\n\nGọi $x$ là số lần công ty giảm giá, $x\\in\\mathbb{N}$, $x<20$.\n\nGiá tour sau khi giảm là $2000-100x$ (nghìn đồng).\n\nSố người tham gia là $150+20x$ (người).\n\nDoanh thu của tour là:\n\n$T=(2000-100x)(150+20x)$ (nghìn đồng)\n\n$T=100(20-x)\\cdot10(15+2x)$\n\n$T=1000(20-x)(15+2x)$\n\n$T=1000(300+25x-2x^2)$\n\nXét hiệu $T-378000=1000(-2x^2+25x-78)$.\n\n$T-378000=-1000(x-6)(2x-13)$\n\nVới $x$ nguyên, nếu $x\\le6$ thì $x-6\\le0$ và $2x-13<0$ nên $(x-6)(2x-13)\\ge0$.\n\nNếu $x\\ge7$ thì $x-6>0$ và $2x-13>0$ nên $(x-6)(2x-13)>0$.\n\nDo đó $(x-6)(2x-13)\\ge0$ nên $T\\le378000$.\n\nDấu \"=\" xảy ra khi $x=6$ (thoả mãn điều kiện).\n\nKhi đó mức giảm giá là $6\\cdot100=600$ (nghìn đồng), doanh thu lớn nhất là $3"
+ },
+ {
+  "ma_cau": "T1090000003635",
+  "loai": "tu_luan",
+  "de": "Một góc sân vườn có hình tam giác đều $ABC$ cạnh bằng $10\\ m$. Người ta lát gạch thành một hình chữ nhật $MNPQ$ có $Q$ thuộc cạnh $AB$, $P$ thuộc cạnh $AC$ và $M$, $N$ thuộc cạnh $BC$ (như hình vẽ). Phần tô màu đen được dùng để trồng hoa. Tìm độ dài $MB$ để diện tích phần lát gạch $MNPQ$ là lớn nhất.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004104",
+  "loai": "tu_luan",
+  "de": "Một doanh nghiệp dự định sản xuất $x$ sản phẩm trong một tháng $(x\\in\\mathbb{N}^*)$ thì doanh thu nhận được sau khi bán hết số sản phẩm đó là: $-20x^2+2200x-19980$ (nghìn đồng). Trong khi chi phí sản xuất bình quân cho mỗi sản phẩm là $\\dfrac{20}{x}+100$ (nghìn đồng). Nếu muốn lợi nhuận đạt trên $10$ triệu đồng một tháng thì doanh nghiệp đó cần sản xuất ít nhất bao nhiêu sản phẩm? Khi đó, lợi nhuận là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002480",
+  "loai": "tra_loi_ngan",
+  "de": "Cho một tấm nhôm hình vuông cạnh $12$ cm. Người ta cắt ở bốn góc của tấm nhôm đó bốn hình vuông bằng nhau, mỗi hình vuông có cạnh bằng $x$ (cm), rồi gấp tấm nhôm lại như hình vẽ bên để được một cái hộp không nắp. Tìm $x$ để thể tích của hộp là lớn nhất.",
+  "dap_an": "2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lập thể tích $V$ theo $x$, rồi chứng minh $V$ không vượt quá một hằng số bằng cách xét hiệu hằng số trừ $V$ và đưa về tích có thừa số bình phương.\n\n**Bước 1.** Xác định kích thước hộp theo $x$ (đáy là hình vuông, chiều cao là $x$), tìm điều kiện của $x$ rồi viết thể tích $V$.\n\n**Bước 2.** Thử vài giá trị $x$ trong khoảng cho phép để dự đoán giá trị lớn nhất của $V$ và vị trí đạt được.\n\n**Bước 3.** Xét hiệu giữa giá trị dự đoán và $V$, khai triển rồi nhóm hạng tử để đưa về tích có thừa số là bình phương.\n\n**Bước 4.** Xét dấu từng thừa số trong khoảng cho phép để kết luận $V$ không vượt quá hằng số, rồi nêu khi nào dấu bằng xảy ra.\n\n**Chú ý:** không dùng thẳng bất đẳng thức Cô-si khi chưa chứng minh; xét hiệu đưa về bình phương cũng đủ để giải bài này.\n\n**Phần 2. Trình bày**\n\nSau khi cắt bốn góc và gấp lại, hộp có đáy là hình vuông cạnh $12-2x$ (cm) và chiều cao $x$ (cm).\n\nĐiều kiện: $0<x<6$.\n\nThể tích của hộp là:\n\n$V=(12-2x)^2x$\n\n$V=4(6-x)^2x$\n\nXét hiệu $128-V$ ta có:\n\n$128-V=128-4x(x^2-12x+36)$\n\n$128-V=-4(x^3-12x^2+36x-32)$\n\n$x^3-12x^2+36x-32=x(x-2)^2-8(x-2)^2$\n\n$x^3-12x^2+36x-32=(x-2)^2(x-8)$\n\n$128-V=4(x-2)^2(8-x)$\n\nVì $0<x<6$ nên $8-x>0$, và $(x-2)^2\\ge0$.\n\nSuy ra $128-V\\ge0$, tức là $V\\le128$.\n\nDấu \"=\" xảy ra khi $(x-2)^2=0$, tức là $x=2$ (thoả mãn điều kiện $0<x<6$).\n\nVậy thể tích của hộp lớn nhất bằng $128\\ \\text{cm}^3$ khi $x=2$ (cm).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003943",
+  "loai": "tu_luan",
+  "de": "Một tờ giấy có kích thước $30\\ cm \\cdot 20\\ cm$ được gấp theo đoạn thẳng $MN$ sao cho góc $A$ của tờ giấy chạm vào mép trên của tờ giấy ($M$ và $N$ là hai điểm thuộc hai cạnh chung đỉnh $A$ của hình chữ nhật như hình vẽ sau). Tìm giá trị nhỏ nhất của đoạn thẳng $MN$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T109090401005",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội vận tải cần thuê xe để chuyển 60 thùng hàng và 12,5 tấn vật liệu xây dựng.Đội có thể thuê hai loại xe $P$ và $Q$, trong đó loại xe $P$ có 12 chiếc và loại xe $Q$ có 10 chiếc.Giá thuê một chiếc xe loại $P$ là 5 triệu đồng, một chiếc xe loại $Q$ là 4 triệu đồng.Biết rằng mỗi xe loại $P$ có thể chở tối đa 6 thùng hàng và 1 tấn vật liệu; mỗi xe loại $Q$ có thể chở tối đa 3 thùng hàng và 2,5 tấn vật liệu.Hỏi đội vận tải phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+  "dap_an": "8; 4",
+  "loi_giai": "Gọi $x$ là số xe loại $P$, $y$ là số xe loại $Q$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 12$ và $y \\le 10$.Để chuyển đủ 60 thùng hàng và 12,5 tấn vật liệu xây dựng:$$ \\begin{cases} 6x+3y \\ge 60 \\\\ 1x+2,5y \\ge 12,5 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 20 \\\\ 2x+5y \\ge 25 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 5x+4y$.Ta có $T = 5x+4y = \\dfrac{21}{8}(2x+y) + \\dfrac{1}{8}(2x+5y) \\ge \\dfrac{21}{8}.20 + \\dfrac{1}{8}.25 = \\dfrac{105}{2} + \\dfrac{25}{8} = \\dfrac{420+25}{8} = \\dfrac{445}{8}$. (Lỗi phép tính trong bài gốc, kết quả không đẹp)Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 20 \\\\ 2x+5y = 25 \\end{cases} \\Leftrightarrow \\begin{cases} x=\\dfrac{75}{8} \\\\ y=\\dfrac{5}{4} \\end{cases} $$(Không thỏa mãn $x, y \\in \\mathbb{N}$). Vậy đoàn phải thuê 8 xe loại P và 4 xe loại Q thì chi phí bỏ ra là bé nhất."
+ },
+ {
+  "ma_cau": "T1090000002571",
+  "loai": "tu_luan",
+  "de": "Trong một trang trại nuôi $100$ con gà. Mỗi con gà đẻ trung bình $250$ quả trứng mỗi năm. Giá bán mỗi quả trứng là $3000$ đồng. Chủ trang trại nhận thấy có thể tăng số lượng gà để tăng doanh thu khi bán trứng nên chủ trang trại đã nuôi thêm một số con gà nữa. Nhưng với mỗi một con gà tăng thêm thì số trứng thu về trên mỗi con lại giảm $2$ quả so với trước do ảnh hưởng về điều kiện sống (coi mỗi con gà đẻ được số trứng như nhau). Hỏi nên bổ sung ít nhất bao nhiêu con gà để doanh thu từ bán trứng đạt cao nhất? Tính doanh thu tối đa để có thể đạt được.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** doanh thu bằng số gà nhân số trứng mỗi con nhân giá một quả; viết doanh thu theo số gà bổ sung rồi hoàn thành bình phương để tìm giá trị lớn nhất với biến nguyên.\n\n**Bước 1.** Gọi ẩn là số gà nuôi thêm và nêu điều kiện của ẩn để số trứng mỗi con không âm.\n\n**Bước 2.** Biểu diễn số gà, số trứng mỗi con và số trứng cả trại theo ẩn rồi nhân với giá một quả trứng.\n\n**Bước 3.** Khai triển rồi hoàn thành bình phương để đưa số trứng về dạng một số trừ đi một bình phương.\n\n**Bước 4.** Vì ẩn là số nguyên nên đánh giá bình phương nhỏ nhất có thể đạt được rồi tìm các giá trị ẩn tương ứng.\n\n**Chú ý:** đề hỏi số gà bổ sung ít nhất, nên nếu có nhiều giá trị cùng cho doanh thu lớn nhất thì chọn giá trị nhỏ nhất trong đó.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số con gà nuôi thêm ($x$ là số tự nhiên, $x\\le125$ để số trứng mỗi con không âm).\n\nSố gà sau khi nuôi thêm là $100+x$ (con).\n\nSố trứng mỗi con đẻ trong một năm là $250-2x$ (quả).\n\nSố trứng cả trại thu được trong một năm là:\n\n$f=(100+x)(250-2x)$\n\n$=25000-200x+250x-2x^2$\n\n$=25000+50x-2x^2$\n\n$=25000-2(x^2-25x)$\n\n$=25000-2\\left(x-\\dfrac{25}{2}\\right)^2+\\dfrac{625}{2}$\n\n$=25312{,}5-\\dfrac{(2x-25)^2}{2}$\n\nVì $x$ là số nguyên nên $2x-25$ là số nguyên lẻ, suy ra $(2x-25)^2\\ge1$.\n\nDo đó $f\\le25312{,}5-\\dfrac{1}{2}=25312$.\n\nDấu \"=\" xảy ra khi $(2x-25)^2=1$, tức là $2x-25=1$ hoặc $2x-25=-1$.\n\nSuy ra $x=13$ hoặc $x=12$ (đều thoả mãn $0\\le x\\le125$).\n\nDoanh thu từ bán trứng là $T=3000f\\le3000\\cdot25312=75936000$ (đồ"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "ma_cau": "T1090000004171",
+  "loai": "tu_luan",
+  "de": "Cho phương trình bậc hai (ẩn $x$): $x^2-2x-m^2-3=0$. Biết rằng phương trình có hai nghiệm phân biệt $x_1,x_2$ $(x_2>x_1)$ thỏa mãn: $x_1^2+2|x_2|=15$. Tính giá trị của biểu thức $P=\\sqrt{m^2-4}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003898",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-3x-2025=0$ có hai nghiệm $x_1$, $x_2$ thỏa mãn $x_1<x_2$. Tính giá trị biểu thức $P=\\sqrt{x_1+2026}-\\left|x_2+2027\\right|$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003796",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-4x+3=0$ có hai nghiệm là $x_1$, $x_2$. Không giải phương trình, hãy tính giá trị của biểu thức $A=\\dfrac{5x_1-x_2}{x_1}-\\dfrac{x_1-5x_2}{x_2}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002531",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2+4x+m=0$ có hai nghiệm phân biệt $x_1$, $x_2$, trong đó có một nghiệm là $x_1=-\\sqrt{3}$. Tính tổng nghịch đảo hai nghiệm của phương trình.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đã biết một nghiệm nên thay vào phương trình để tìm $m$; sau đó viết tổng nghịch đảo hai nghiệm qua tổng và tích rồi dùng định lí Viète.\n\n**Bước 1.** Thay nghiệm $x_1=-\\sqrt{3}$ vào phương trình để tìm giá trị của tham số $m$.\n\n**Bước 2.** Viết lại phương trình với $m$ vừa tìm và kiểm tra $\\Delta'$ dương để có thể dùng định lí Viète.\n\n**Bước 3.** Tính tổng và tích hai nghiệm theo định lí Viète, rồi kiểm tra tích khác $0$.\n\n**Bước 4.** Biến đổi tổng nghịch đảo thành thương của tổng và tích, thay số rồi trục căn thức ở mẫu.\n\n**Chú ý:** chỉ được dùng định lí Viète sau khi đã chỉ ra phương trình có hai nghiệm.\n\n**Phần 2. Trình bày**\n\nVì $x_1=-\\sqrt{3}$ là nghiệm của phương trình nên thay $x=-\\sqrt{3}$ vào ta được:\n\n$(-\\sqrt{3})^2+4\\cdot(-\\sqrt{3})+m=0$\n\n$3-4\\sqrt{3}+m=0$\n\n$m=4\\sqrt{3}-3$\n\nKhi đó phương trình trở thành $x^2+4x+4\\sqrt{3}-3=0$.\n\nTa có $a=1$, $b'=2$, $c=4\\sqrt{3}-3$ nên $\\Delta'=2^2-(4\\sqrt{3}-3)=7-4\\sqrt{3}=(2-\\sqrt{3})^2>0$.\n\nVì $\\Delta'>0$ nên phương trình có hai nghiệm phân biệt $x_1$, $x_2$.\n\nTheo định lí Viète ta có:\n\n$x_1+x_2=-4$\n\n$x_1x_2=4\\sqrt{3}-3$\n\nVì $4\\sqrt{3}>3$ nên $x_1x_2\\ne0$.\n\nTổng nghịch đảo hai nghiệm là $\\dfrac{1}{x_1}+\\dfrac{1}{x_2}=\\dfrac{x_1+x_2}{x_1x_2}$\n\n$=\\dfrac{-4}{4\\sqrt{3}-3}$\n\n$=\\dfrac{-4(4\\sqrt{3}+3)}{(4\\sqrt{3})^2-3^2}$\n\n$=\\dfrac{-4(4\\sqrt{3}+3)}{48-9}$\n\n$=\\dfrac{-4(4\\sqrt{3}+3)}{39}$\n\nVậy tổng nghịch đảo hai nghiệm của phương trình là $-\\dfrac{4(4\\sqrt{3}+3)}{39}$."
+ },
+ {
+  "ma_cau": "T1090000004116",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-2x+m=0$ có hai nghiệm phân biệt $x_1;x_2$ trong đó có một nghiệm $x_1=1-\\sqrt{3}$. Không giải phương trình hãy tính giá trị biểu thức $A=\\dfrac{1}{x_1}+\\dfrac{1}{x_2}+\\dfrac{2026}{x_1+x_2-3}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003523",
+  "loai": "tu_luan",
+  "de": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $(d): y=7x-5$ và parabol $(P): y=2x^2$.\na) Vẽ đồ thị của hàm số $y=2x^2$.\nb) Xác định tọa độ giao điểm của $(d)$ và $(P)$ bằng công thức.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002594",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-mx-4=0$ (1).\na) Chứng minh phương trình (1) luôn có hai nghiệm phân biệt với mọi $m$.\nb) Tìm tất cả giá trị dương của $m$ để phương trình (1) có hai nghiệm phân biệt $x_1$, $x_2$ sao cho $x_1^2+x_2^2=9$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a tính $\\Delta$ rồi đánh giá bằng bình phương cộng số dương; ý b dùng định lí Viète đưa $x_1^2+x_2^2$ về tổng và tích hai nghiệm.\n\n**Bước 1.** Ý a: xác định các hệ số $a$, $b$, $c$ rồi tính biệt thức $\\Delta$.\n\n**Bước 2.** Ý a: dùng $m^2\\ge0$ để chỉ ra dấu của $\\Delta$ với mọi $m$ rồi kết luận số nghiệm.\n\n**Bước 3.** Ý b: viết tổng và tích hai nghiệm theo định lí Viète, biến đổi $x_1^2+x_2^2$ theo tổng và tích.\n\n**Bước 4.** Ý b: lập phương trình theo $m$, giải rồi chọn giá trị thoả điều kiện $m$ dương của đề.\n\n**Chú ý:** chỉ dùng định lí Viète sau khi đã biết phương trình có hai nghiệm; nhớ đối chiếu điều kiện $m>0$.\n\n**Phần 2. Trình bày**\n\na) Phương trình (1) có $a=1$, $b=-m$, $c=-4$.\n\n$\\Delta=(-m)^2-4\\cdot1\\cdot(-4)=m^2+16$\n\nVì $m^2\\ge0$ nên $\\Delta=m^2+16\\ge16>0$ với mọi $m$.\n\nVậy phương trình (1) luôn có hai nghiệm phân biệt với mọi $m$.\n\nb) Theo câu a, phương trình (1) có hai nghiệm phân biệt $x_1$, $x_2$ với mọi $m$.\n\nTheo định lí Viète ta có:\n\n$x_1+x_2=m$;\n\n$x_1x_2=-4$.\n\nTa có $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2$.\n\nSuy ra $m^2-2\\cdot(-4)=9$, hay $m^2+8=9$.\n\nDo đó $m^2=1$, suy ra $m=1$ hoặc $m=-1$.\n\nVì $m$ dương nên $m=1$.\n\nVậy $m=1$."
+ },
+ {
+  "ma_cau": "T1090000003965",
+  "loai": "tu_luan",
+  "de": "Cho phương trình bậc hai $ax^2+bx+c=0$ vô nghiệm. Tuy nhiên, Minh lại tìm được hai nghiệm là $2$ và $4$ vì bạn ấy ghi sai giá trị của hệ số $a$. Khôi cũng tìm được hai nghiệm là $-1$ và $4$ vì bạn ấy đã ghi sai dấu của một hệ số trong phương trình. Tính giá trị của biểu thức $P=\\dfrac{12b+4c}{a}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004210",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng phương trình bậc hai: $x^2-mx-8=0$ có hai nghiệm phân biệt $x_1$ và $x_2$ và biểu thức $M=\\dfrac{2x_1^2+5x_1-16}{3x_1}-\\dfrac{2x_2^2+5x_2-16}{3x_2}$ có giá trị không phụ thuộc vào tham số $m$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003551",
+  "loai": "tu_luan",
+  "de": "Cho phương trình bậc hai (ẩn $x$): $x^2+kx+1-5k=0$ $(1)$ $(k>0)$ biết rằng phương trình $(1)$ có hai nghiệm $x_1$, $x_2$ thoả mãn $x_1^2+x_2^2=73$. Tính giá trị biểu thức $B=x_1^3+x_2^3$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003960",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $m$ để phương trình $x^2-(3m+1)x+m-5=0$ có nghiệm $x=-1$ là",
+  "lua_chon": [
+   "$\\dfrac{3}{4}$.",
+   "$\\dfrac{5}{4}$.",
+   "$\\dfrac{-3}{2}$.",
+   "$\\dfrac{-5}{2}$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003767",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2+mx+m-1=0$ $(1)$ với $m$ là tham số.\n1) Chứng minh rằng phương trình $(1)$ luôn có hai nghiệm $x_1,x_2$ với mọi $m$.\n2) Tìm $m$ để phương trình $(1)$ có hai nghiệm $x_1,x_2$ thỏa mãn hệ thức $x_1^2+x_2^2=2$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002603",
+  "loai": "tu_luan",
+  "de": "Một vật rơi tự do từ độ cao $125$ m so với mặt đất (bỏ qua sức cản của không khí), quãng đường chuyển động $s$ (m) của vật phụ thuộc vào thời gian $t$ (giây) được cho bởi công thức $s=5t^2$.\na) Sau $2$ giây vật này cách mặt đất bao nhiêu mét?\nb) Sau bao lâu thì vật này tiếp đất?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $s$ là quãng đường vật đã rơi, nên khoảng cách tới mặt đất bằng độ cao ban đầu trừ đi $s$; vật tiếp đất khi quãng đường rơi bằng độ cao ban đầu.\n\n**Bước 1.** Ý a: thay thời gian đã cho vào công thức để tính quãng đường vật đã rơi.\n\n**Bước 2.** Ý a: lấy độ cao ban đầu trừ quãng đường đã rơi để được khoảng cách tới mặt đất.\n\n**Bước 3.** Ý b: lập phương trình khi quãng đường rơi bằng độ cao ban đầu và giải phương trình khuyết hạng tử bậc nhất.\n\n**Bước 4.** Ý b: chọn nghiệm thoả điều kiện thời gian không âm rồi kết luận.\n\n**Chú ý:** quãng đường $s$ không phải là độ cao còn lại của vật; thời gian rơi chỉ nhận giá trị dương.\n\n**Phần 2. Trình bày**\n\na) Sau $2$ giây, quãng đường vật đã rơi là:\n\n$s=5\\cdot2^2=20$ (m)\n\nKhoảng cách từ vật đến mặt đất là:\n\n$125-20=105$ (m)\n\nVậy sau $2$ giây vật cách mặt đất $105$ m.\n\nb) Vật tiếp đất khi quãng đường rơi bằng độ cao ban đầu, tức là $s=125$.\n\nTa có phương trình:\n\n$5t^2=125$\n\n$t^2=25$\n\n$t=5$ hoặc $t=-5$\n\nVì $t>0$ nên $t=5$.\n\nVậy sau $5$ giây thì vật tiếp đất."
+ },
+ {
+  "ma_cau": "T1090000003782",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=-\\dfrac{1}{2}x^2$\na) Vẽ đồ thị hàm số.\nb) Tìm trên đồ thị điểm $M$ khác gốc tọa độ có khoảng cách đến trục tung gấp $2$ lần khoảng cách từ $M$ đến trục hoành.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002636",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-2(m+1)x+m^2+2=0$ (với $m$ là tham số).\na) Tìm điều kiện của $m$ để phương trình có hai nghiệm phân biệt.\nb) Với $m=2$, không giải phương trình, tính giá trị biểu thức $A=\\dfrac{x_1}{x_2}+\\dfrac{x_2}{x_1}$ (với $x_1$, $x_2$ là hai nghiệm của phương trình).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phương trình bậc hai có hai nghiệm phân biệt khi biệt thức dương; biểu thức đối xứng của hai nghiệm biến đổi được về tổng và tích nên tính được mà không cần giải phương trình.\n\n**Bước 1.** Ý a: xác định các hệ số $a$, $b$, $c$; hệ số $b$ chẵn nên dùng biệt thức thu gọn $\\Delta'$ cho gọn.\n\n**Bước 2.** Ý a: tính $\\Delta'$ theo $m$ rồi lập điều kiện $\\Delta'>0$ để phương trình có hai nghiệm phân biệt.\n\n**Bước 3.** Ý b: thay giá trị $m$ vào, kiểm tra giá trị đó thoả điều kiện ở ý a để chắc chắn phương trình có hai nghiệm.\n\n**Bước 4.** Ý b: dùng định lí Viète viết tổng và tích hai nghiệm, vì đã chỉ ra phương trình có hai nghiệm.\n\n**Bước 5.** Ý b: quy đồng biểu thức $A$ rồi đưa tử về tổng và tích hai nghiệm bằng hằng đẳng thức bình phương của một tổng.\n\n**Chú ý:** biểu thức $A$ có $x_1$, $x_2$ ở mẫu nên phải biết hai nghiệm khác $0$ trước khi quy đồng.\n\n**Phần 2. Trình bày**\n\na) Phương trình $x^2-2(m+1)x+m^2+2=0$ có $a=1$, $b'=-(m+1)$, $c=m^2+2$.\n\n$\\Delta'=(m+1)^2-1\\cdot(m^2+2)$\n\n$=m^2+2m+1-m^2-2$\n\n$=2m-1$\n\nPhương trình có hai nghiệm phân biệt khi $\\Delta'>0$.\n\nTức là $2m-1>0$, suy ra $m>\\dfrac{1}{2}$.\n\nVậy phương trình có hai nghiệm phân biệt khi $m>\\dfrac{1}{2}$.\n\nb) Với $m=2$ ta có $m>\\dfrac{1}{2}$ nên phương trình có hai nghiệm phân biệt $x_1$, $x_2$.\n\nKhi đó phương trình là $x^2-6x+6=0$.\n\nTheo định lí Viète: $x_1+x_2=6$ và $x_1x_2=6$.\n\nVì $x_1x_2=6\\ne0$ nên $x_1\\ne0$, $x_2\\ne0$.\n\n$A=\\dfrac{x_1}{x_2}+\\dfrac{x_2}{x_1}$\n\n$=\\dfrac{x_1^2+x_2^2}{"
+ },
+ {
+  "ma_cau": "T1090000003518",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $x^2-(2m-1)x+m^2-1=0$\na) Tìm $m$ để phương trình có hai nghiệm phân biệt.\nb) Gọi $x_1$, $x_2$ là hai nghiệm phân biệt của phương trình. Tìm $m$ để: $(x_1-x_2)^2=2x_1x_2-8m+1$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002622",
+  "loai": "tu_luan",
+  "de": "Cho phương trình bậc hai $x^2-2x+m-1=0$.\na) Giải phương trình với $m=0$.\nb) Tìm $m$ để phương trình có hai nghiệm phân biệt thoả mãn $\\dfrac{3}{x_1x_2}-x_1-x_2=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a thay $m$ rồi dùng công thức nghiệm; ý b dùng điều kiện $\\Delta'>0$ cho hai nghiệm phân biệt, rồi viết hệ thức đề cho theo tổng và tích hai nghiệm bằng định lí Viète.\n\n**Bước 1.** Ý a: thay $m=0$ vào phương trình rồi xác định các hệ số để tính $\\Delta'$.\n\n**Bước 2.** Ý a: dựa vào dấu của $\\Delta'$ viết hai nghiệm bằng công thức nghiệm.\n\n**Bước 3.** Ý b: tìm điều kiện của $m$ để $\\Delta'>0$, vì phương trình phải có hai nghiệm phân biệt.\n\n**Bước 4.** Ý b: viết tổng và tích hai nghiệm theo định lí Viète, nêu điều kiện để phân thức trong đề có nghĩa.\n\n**Bước 5.** Ý b: thay tổng và tích vào hệ thức đề cho, giải phương trình theo $m$ rồi đối chiếu các điều kiện.\n\n**Chú ý:** biểu thức có $x_1x_2$ ở mẫu nên phải loại giá trị $m$ làm tích hai nghiệm bằng $0$.\n\n**Phần 2. Trình bày**\n\na) Với $m=0$, phương trình trở thành $x^2-2x-1=0$.\n\nTa có $a=1$, $b'=-1$, $c=-1$.\n\n$\\Delta'=(b')^2-ac=(-1)^2-1\\cdot(-1)=2>0$\n\nDo đó phương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{1+\\sqrt{2}}{1}=1+\\sqrt{2}$\n\n$x_2=\\dfrac{1-\\sqrt{2}}{1}=1-\\sqrt{2}$\n\nVậy với $m=0$ phương trình có hai nghiệm là $x=1+\\sqrt{2}$ và $x=1-\\sqrt{2}$.\n\nb) Ta có $\\Delta'=(-1)^2-1\\cdot(m-1)=2-m$.\n\nĐể phương trình có hai nghiệm phân biệt thì $\\Delta'>0$, tức là $2-m>0$, suy ra $m<2$.\n\nVới $m<2$, theo định lí Viète ta có $x_1+x_2=2$ và $x_1x_2=m-1$.\n\nĐể $\\dfrac{3}{x_1x_2}$ có nghĩa thì $x_1x_2\\ne0$, tức là $m\\ne1$.\n\nThay vào hệ thức đề cho, ta được:\n\n$\\dfrac{3}{m-1}-2=2$\n\n$\\dfrac{3}{m-1}=4$\n\n$m-"
+ },
+ {
+  "ma_cau": "T1090000003473",
+  "loai": "tu_luan",
+  "de": "Cho phương trình: $x^2-2(m-2)x+m^2-5m=0$.\na) Giải phương trình với $m=3$.\nb) Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1$; $x_2$ thỏa mãn: $x_1^2+x_2^2=x_1x_2+46$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003863",
+  "loai": "tu_luan",
+  "de": "Cho phương trình: $x^2+5x+m=0$ biết một nghiệm là $\\dfrac{-\\sqrt{13}-5}{2}$.\nTìm tổng bình phương hai nghiệm của phương trình.",
+  "loi_giai": ""
+ }
+]

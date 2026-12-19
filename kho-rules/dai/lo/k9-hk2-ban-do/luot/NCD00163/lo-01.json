@@ -1,0 +1,469 @@
+[
+ {
+  "ma_cau": "T1090000002485",
+  "loai": "tu_luan",
+  "de": "Mô hình màu RGB tạo nên các màu khác nhau bằng cách phối trộn ba màu cơ bản: Đỏ (Red – R), Xanh lục (Green – G) và Xanh lam (Blue – B). Bạn Hưng có 6 thùng sơn được đậy kín và không có nhãn mác, gồm các màu: Đỏ, vàng, cam, xanh lục, nâu, trắng. Xét phép thử “Mở ngẫu nhiên một thùng sơn” và biến cố $A$: “Thùng sơn được mở có màu cơ bản”. Tính xác suất của biến cố $A$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mở ngẫu nhiên một thùng nên sáu màu là sáu kết quả đồng khả năng; xác suất của biến cố bằng số màu cơ bản có trong các thùng chia cho tổng số thùng.\n\n**Bước 1.** Liệt kê các kết quả có thể xảy ra của phép thử và nêu rõ chúng đồng khả năng.\n\n**Bước 2.** Đối chiếu từng màu với ba màu cơ bản của mô hình RGB để chọn các kết quả thuận lợi cho biến cố $A$.\n\n**Bước 3.** Đếm số kết quả thuận lợi rồi lập tỉ số với số phần tử của không gian mẫu và rút gọn.\n\n**Chú ý:** chỉ những màu cơ bản có mặt trong sáu thùng sơn mới được tính là kết quả thuận lợi.\n\n**Phần 2. Trình bày**\n\nKhông gian mẫu $\\Omega$ của phép thử gồm sáu kết quả: đỏ, vàng, cam, xanh lục, nâu, trắng.\n\nMở ngẫu nhiên một thùng nên $n(\\Omega)=6$ kết quả đồng khả năng.\n\nBa màu cơ bản là đỏ, xanh lục và xanh lam, trong sáu thùng sơn không có thùng màu xanh lam.\n\nCác kết quả thuận lợi cho biến cố $A$ là: đỏ, xanh lục.\n\nCó $2$ kết quả thuận lợi cho biến cố $A$.\n\n$P(A)=\\dfrac{2}{6}=\\dfrac{1}{3}$\n\nVậy xác suất của biến cố $A$ là $\\dfrac{1}{3}$."
+ },
+ {
+  "ma_cau": "T1090000003872",
+  "loai": "tu_luan",
+  "de": "Bạn An ném ngẫu nhiên một viên bi vào bảng gồm các ô vuông (như hình vẽ). Biết rằng mỗi lần ném, viên bi chỉ có thể nằm gọn vào một ô vuông màu trắng hoặc một ô vuông màu đen và việc viên bi nằm trong ô vuông màu trắng hay ô vuông màu đen là đồng khả năng.\na) Tính xác suất để trong $1$ lần ném, viên bi nằm trong ô vuông màu đen.\nb) Để trò chơi thêm kịch tính, An đặt ra quy luật tính điểm như sau: Nếu bi vào ô đen được cộng $5$ điểm, nếu vào ô trắng bị trừ $2$ điểm. Bạn An thực hiện ném bi $2$ lần liên tiếp. Tính xác suất để sau $2$ lần ném, tổng số điểm của An nhận được lớn hơn $0$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003920",
+  "loai": "trac_nghiem",
+  "de": "Trong một hội thảo quốc tế có $29$ sinh viên bao gồm $5$ sinh viên đến từ nước Đức, $7$ sinh viên đến từ nước Ai Cập, $8$ sinh viên đến từ nước Hoa Kỳ và $9$ sinh viên đến từ nước Singapore. Chọn ngẫu nhiên một sinh viên để báo cáo đầu tiên. Xác suất của biến cố \"Sinh viên được chọn đến từ nước ở khu vực Châu Á\" là:",
+  "lua_chon": [
+   "$\\dfrac{5}{29}$.",
+   "$\\dfrac{7}{29}$.",
+   "$\\dfrac{8}{29}$.",
+   "$\\dfrac{9}{29}$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003785",
+  "loai": "tu_luan",
+  "de": "Một hộp có $50$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số: $1$, $2$, $3$, …, $49$, $50$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\nTính xác suất của biến cố $A$: “Số xuất hiện trên thẻ được rút ra là bội của $8$”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003566",
+  "loai": "tu_luan",
+  "de": "Một hộp có $24$ thẻ cùng loại, mỗi thẻ ghi một trong các số $1$; $2$; $3$; ...; $24$. Hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên $1$ thẻ trong hộp. Tính xác suất của biến cố sau: \"Số ghi trên thẻ là số chính phương\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004106",
+  "loai": "tu_luan",
+  "de": "Một túi đựng $5$ viên bi có cùng khối lượng và kích thước, được đánh số $1$; $2$; $3$; $4$; $5$. Lấy ngẫu nhiên hai viên bi từ trong túi. Tính xác suất của biến cố $A$: \"Tích hai số ghi trên hai viên bi lớn hơn $5$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002483",
+  "loai": "tu_luan",
+  "de": "Xét phép thử \"Gieo một xúc xắc một lần\".\n1) Viết không gian mẫu của phép thử đó.\n2) Tính xác suất của biến cố: \"Mặt xuất hiện của xúc xắc có số chấm là số nguyên tố\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gieo xúc xắc cân đối có sáu kết quả đồng khả năng, nên xác suất của một biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả.\n\n**Bước 1.** Liệt kê mọi số chấm có thể xuất hiện trên mặt xúc xắc để viết không gian mẫu và đếm số phần tử của nó.\n\n**Bước 2.** Nêu rõ các kết quả đồng khả năng vì xúc xắc cân đối, đây là điều kiện để dùng được công thức tính xác suất.\n\n**Bước 3.** Xét lần lượt từng số trong không gian mẫu để chọn ra các số nguyên tố, nhớ rằng số $1$ không phải là số nguyên tố.\n\n**Bước 4.** Lập tỉ số giữa số kết quả thuận lợi và số phần tử của không gian mẫu rồi rút gọn phân số.\n\n**Chú ý:** số nguyên tố là số tự nhiên lớn hơn $1$ chỉ có hai ước là $1$ và chính nó.\n\n**Phần 2. Trình bày**\n\n1)\n\nKhi gieo một xúc xắc một lần, số chấm xuất hiện trên mặt xúc xắc có thể là $1$, $2$, $3$, $4$, $5$, $6$.\n\nVậy không gian mẫu của phép thử là $\\Omega=\\{1;2;3;4;5;6\\}$.\n\n2)\n\nKhông gian mẫu có $n(\\Omega)=6$ kết quả, các kết quả này đồng khả năng vì xúc xắc cân đối.\n\nGọi $A$ là biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số nguyên tố\".\n\nCác kết quả thuận lợi cho biến cố $A$ là mặt $2$ chấm, mặt $3$ chấm, mặt $5$ chấm.\n\nDo đó có $3$ kết quả thuận lợi cho $A$.\n\nXác suất của biến cố $A$ là $P(A)=\\dfrac{3}{6}=\\dfrac{1}{2}$.\n\nVậy xác suất để mặt xuất hiện có số chấm là số nguyên tố bằng $\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "T1090000003603",
+  "loai": "tu_luan",
+  "de": "Trong một hộp có $20$ chiếc thẻ cùng loại, được ghi số từ $1$ đến $20$. Hai thẻ khác nhau ghi số khác nhau. Bạn Hà rút ngẫu nhiên một thẻ trong hộp rồi ghi lại số. Hãy tính xác suất của biến cố $A$: \"Số ghi trên thẻ là số lớn hơn $15$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002539",
+  "loai": "tu_luan",
+  "de": "Một hộp có $12$ tấm thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;12$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử \"Rút ngẫu nhiên một thẻ trong hộp\".\na) Viết không gian mẫu của phép thử.\nb) Tính xác suất của biến cố $M$: \"Thẻ được rút ra ghi số chia hết cho $3$\".\nc) Tính xác suất của biến cố $N$: \"Thẻ được rút ra ghi số nguyên tố\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** liệt kê đủ mọi kết quả của phép thử, rồi với mỗi biến cố đếm các kết quả thuận lợi và lấy tỉ số với số kết quả của không gian mẫu.\n\n**Bước 1.** Ý a: nhận ra mỗi lần rút cho một kết quả là số ghi trên thẻ, rồi liệt kê đủ các kết quả có thể.\n\n**Bước 2.** Ý b: chọn trong không gian mẫu các số chia hết cho $3$ và đếm số kết quả thuận lợi cho biến cố $M$.\n\n**Bước 3.** Ý c: chọn trong không gian mẫu các số nguyên tố, lưu ý số $1$ không phải số nguyên tố, rồi đếm cho biến cố $N$.\n\n**Bước 4.** Ý b, c: tính xác suất bằng tỉ số giữa số kết quả thuận lợi và số kết quả của không gian mẫu, sau đó rút gọn phân số.\n\n**Chú ý:** phải nói rõ các kết quả đồng khả năng trước khi dùng công thức tính xác suất.\n\n**Phần 2. Trình bày**\n\na)\n\nMỗi lần rút một thẻ cho một kết quả là số ghi trên thẻ đó.\n\nKhông gian mẫu của phép thử là $\\Omega=\\{1;2;3;4;5;6;7;8;9;10;11;12\\}$.\n\nCó $n(\\Omega)=12$ kết quả.\n\nVì các thẻ cùng loại và rút ngẫu nhiên nên $12$ kết quả này đồng khả năng.\n\nb)\n\nCác kết quả thuận lợi cho biến cố $M$ là các số chia hết cho $3$: $3;6;9;12$.\n\nCó $4$ kết quả thuận lợi.\n\nVậy $P(M)=\\dfrac{4}{12}=\\dfrac{1}{3}$.\n\nc)\n\nCác kết quả thuận lợi cho biến cố $N$ là các số nguyên tố trong $\\Omega$: $2;3;5;7;11$.\n\nCó $5$ kết quả thuận lợi.\n\nVậy $P(N)=\\dfrac{5}{12}$."
+ },
+ {
+  "ma_cau": "T1090000004084",
+  "loai": "tu_luan",
+  "de": "Cho một hộp chứa $5$ thẻ cùng loại được đánh số từ $1$ đến $5$, hai thẻ khác nhau đánh số khác nhau. Lấy ngẫu nhiên đồng thời $2$ thẻ từ hộp. Tính xác suất của biến cố $A$: \"Tổng số ghi trên $2$ thẻ lấy ra là số chẵn\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003852",
+  "loai": "tu_luan",
+  "de": "Trong một hộp kín có chứa $12$ tấm thẻ cùng loại được đánh số thứ tự từ $1$ đến $12$. Rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $E$: \"Số ghi trên tấm thẻ được rút ra là số chẵn\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003756",
+  "loai": "tu_luan",
+  "de": "Bạn Thảo chọn ngẫu nhiên một số tự nhiên lớn hơn $199$ và nhỏ hơn $1000$.\na) Tập hợp các kết quả có thể xảy ra đối với số tự nhiên được chọn có $801$ phần tử.\nb) Xác suất của biến cố $A$: “Số tự nhiên được chọn nhỏ hơn $300$” là $P(A)=\\dfrac{1}{8}$.\nc) Xác suất của biến cố $B$: “Số tự nhiên được chọn là bội của $4$” là $P(B)=\\dfrac{1}{4}$.\nd) Xác suất của biến cố $C$: “Số tự nhiên được chọn nhỏ hơn $300$ và là bội của $4$” là $P(C)=\\dfrac{1}{32}$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002454",
+  "loai": "tu_luan",
+  "de": "Hai bạn nam Huy, Việt và ba bạn nữ Nga, Thảo, Diệp tham gia đội vẽ lịch Tết của lớp 9M. Cô giáo chọn ngẫu nhiên hai bạn để lên ý tưởng, chủ đề cho lịch Tết.\na) Liệt kê các cách chọn ngẫu nhiên hai bạn để lên ý tưởng, chủ đề cho lịch Tết.\nb) Tính xác suất của mỗi biến cố sau:\nA: “Trong hai bạn được chọn ra, có một bạn nam và một bạn nữ”.\nB: “Trong hai bạn được chọn ra có bạn Việt”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi cách chọn là một cặp hai bạn không phân biệt thứ tự; liệt kê đủ các cặp để có không gian mẫu, rồi đếm các cặp thuận lợi cho từng biến cố.\n\n**Bước 1.** Ý a: liệt kê có hệ thống, lần lượt ghép mỗi bạn với các bạn đứng sau để không sót và không lặp cặp.\n\n**Bước 2.** Ý a: đếm số cặp để biết số phần tử của không gian mẫu và nêu rõ các kết quả đồng khả năng.\n\n**Bước 3.** Ý b: viết ra các cặp thuận lợi cho biến cố $A$ (một nam, một nữ) rồi đếm.\n\n**Bước 4.** Ý b: viết ra các cặp thuận lợi cho biến cố $B$ (có bạn Việt) rồi đếm.\n\n**Bước 5.** Ý b: lấy số kết quả thuận lợi chia cho số phần tử của không gian mẫu và rút gọn phân số.\n\n**Chú ý:** cặp (Huy; Việt) và cặp (Việt; Huy) là cùng một cách chọn nên chỉ liệt kê một lần.\n\n**Phần 2. Trình bày**\n\na) Mỗi cách chọn là một cặp hai bạn (không phân biệt thứ tự), nên không gian mẫu là:\n\n$\\Omega=\\{(\\text{Huy};\\text{Việt});\\ (\\text{Huy};\\text{Nga});\\ (\\text{Huy};\\text{Thảo});\\ (\\text{Huy};\\text{Diệp});\\ (\\text{Việt};\\text{Nga});\\ (\\text{Việt};\\text{Thảo});\\ (\\text{Việt};\\text{Diệp});\\ (\\text{Nga};\\text{Thảo});\\ (\\text{Nga};\\text{Diệp});\\ (\\text{Thảo};\\text{Diệp})\\}$\n\nKhông gian mẫu có $n(\\Omega)=10$ kết quả đồng khả năng.\n\nb) Các kết quả thuận lợi cho biến cố $A$ là:\n\n$(\\text{Huy};\\text{Nga})$, $(\\text{Huy};\\text{Thảo})$, $(\\text{Huy};\\text{Diệp})$, $(\\text{Việt};\\text{Nga})$, $(\\text{Việt};\\text{Thảo})$, $(\\text{Việt};\\text{Diệp})$.\n\nCó $6$ kết quả thuận lợi cho biến cố $A$.\n\n$P(A)=\\dfrac{6}{10}=\\dfrac{3"
+ },
+ {
+  "ma_cau": "T1090000003465",
+  "loai": "tu_luan",
+  "de": "Hình vẽ bên mô tả một đĩa tròn bằng bìa cứng được chia làm $8$ phần bằng nhau và ghi các số $1$; $12$; $18$; $22$; $27$; $69$; $96$; $99$; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Xét phép thử “Quay đĩa tròn một lần” và biến cố $M$: “Chiếc kim chỉ vào hình quạt ghi số chia cho $5$ dư $2$”. Tính xác suất của biến cố $M$.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000002469",
+  "loai": "tu_luan",
+  "de": "Một hộp đựng ba viên bi màu xanh (ký hiệu $X_1$, $X_2$, $X_3$) và hai viên bi màu vàng (ký hiệu $V_1$, $V_2$). Các viên bi đồng chất, giống nhau về hình dáng, có cùng kích thước và khối lượng. Bạn Thắng lấy ngẫu nhiên đồng thời hai viên bi từ trong hộp, các kết quả có thể xảy ra là đồng khả năng. Tính xác suất của biến cố $A$: \"Bạn Thắng lấy được hai viên bi cùng màu\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Lấy đồng thời hai viên nên mỗi kết quả là một cặp không phân biệt thứ tự; liệt kê hết các cặp rồi đếm các cặp cùng màu để chia cho tổng số cặp.\n\n**Bước 1.** Liệt kê mọi cặp hai viên bi khác nhau từ năm viên, không sót và không lặp cặp nào, để có không gian mẫu.\n\n**Bước 2.** Đếm số kết quả của không gian mẫu; các kết quả này đồng khả năng nên dùng được công thức xác suất cổ điển.\n\n**Bước 3.** Chọn trong các cặp đó những cặp cùng màu xanh hoặc cùng màu vàng, đó là các kết quả thuận lợi cho biến cố $A$.\n\n**Bước 4.** Lập tỉ số giữa số kết quả thuận lợi và số kết quả của không gian mẫu rồi rút gọn.\n\n**Chú ý:** Cặp $X_1X_2$ và cặp $X_2X_1$ là cùng một kết quả vì hai viên được lấy đồng thời.\n\n**Phần 2. Trình bày**\n\nKhông gian mẫu là tập các cặp hai viên bi lấy từ năm viên bi:\n\n$\\Omega=\\{X_1X_2;\\ X_1X_3;\\ X_2X_3;\\ X_1V_1;\\ X_1V_2;\\ X_2V_1;\\ X_2V_2;\\ X_3V_1;\\ X_3V_2;\\ V_1V_2\\}$\n\nCó $n(\\Omega)=10$ kết quả và các kết quả này đồng khả năng.\n\nCác kết quả thuận lợi cho biến cố $A$ là: $X_1X_2$; $X_1X_3$; $X_2X_3$; $V_1V_2$.\n\nCó $4$ kết quả thuận lợi cho biến cố $A$.\n\n$P(A)=\\dfrac{4}{10}=\\dfrac{2}{5}$\n\nVậy xác suất của biến cố $A$ là $\\dfrac{2}{5}$."
+ },
+ {
+  "ma_cau": "T1090000004061",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;\\ 2;\\ 3;\\ 4;\\ 5;\\ \\dots;\\ 20$, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố: \"Số xuất hiện trên thẻ được rút ra là số có hai chữ số và chia hết cho $3$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003609",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ viên bi với kích thước và khối lượng như nhau. Bạn Nga viết lên các viên bi đó các số $1$; $2$; $3$;...; $20$; hai viên bi khác nhau thì viết hai số khác nhau. Xét phép thử: \"Lấy ngẫu nhiên một viên bi trong hộp\". Tính xác suất của biến cố $A$: \"Số xuất hiện trên viên bi được lấy ra chia $6$ dư $2$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003807",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $26$ viên bi gồm: $5$ viên bi xanh, $6$ viên bi đỏ, $7$ viên bi vàng và $8$ viên bi tím; các viên bi có hình dạng và kích thước như nhau. Xét phép thử: “Lấy ngẫu nhiên $1$ viên bi trong hộp”. Xác suất của biến cố “Viên bi được lấy ra có màu tím” bằng",
+  "lua_chon": [
+   "$\\dfrac{5}{26}$.",
+   "$\\dfrac{6}{26}$.",
+   "$\\dfrac{7}{26}$.",
+   "$\\dfrac{8}{26}$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004015",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ quả bóng được ghi số lần lượt từ $1$ đến $20$, các quả bóng có cùng khối lượng và kích thước. Người ta lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố $A$: “Lấy được quả bóng có ghi số chia hết cho $3$”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002639",
+  "loai": "tu_luan",
+  "de": "Một hộp có $52$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,\\ldots,52$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất các biến cố sau:\na) “Số xuất hiện trên thẻ được rút ra là số nhỏ hơn $27$”.\nb) “Số xuất hiện trên thẻ được rút ra là bội của $5$”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các thẻ cùng loại nên mọi kết quả của phép thử đồng khả năng; xác suất của biến cố bằng số kết quả thuận lợi chia cho số kết quả có thể.\n\n**Bước 1.** Mô tả không gian mẫu của phép rút một thẻ và đếm số kết quả có thể xảy ra.\n\n**Bước 2.** Ý a: liệt kê các số trên thẻ nhỏ hơn $27$ rồi đếm số kết quả thuận lợi.\n\n**Bước 3.** Ý b: liệt kê các bội của $5$ trong các số ghi trên thẻ rồi đếm số kết quả thuận lợi.\n\n**Bước 4.** Lập tỉ số số kết quả thuận lợi trên số kết quả có thể của mỗi biến cố và rút gọn phân số.\n\n**Chú ý:** các thẻ được ghi từ số $1$ nên không có thẻ ghi số $0$; “nhỏ hơn $27$” không gồm số $27$.\n\n**Phần 2. Trình bày**\n\nKhông gian mẫu của phép thử là $\\Omega=\\{1;2;3;\\ldots;52\\}$, có $n(\\Omega)=52$ kết quả.\n\nCác thẻ cùng loại nên $52$ kết quả này đồng khả năng.\n\na) Gọi $A$ là biến cố “Số xuất hiện trên thẻ được rút ra là số nhỏ hơn $27$”.\n\nCác kết quả thuận lợi cho $A$ là $1;2;3;\\ldots;26$, có $n(A)=26$ kết quả.\n\n$P(A)=\\dfrac{26}{52}=\\dfrac{1}{2}$\n\nb) Gọi $B$ là biến cố “Số xuất hiện trên thẻ được rút ra là bội của $5$”.\n\nCác kết quả thuận lợi cho $B$ là $5;10;15;\\ldots;50$, có $n(B)=10$ kết quả.\n\n$P(B)=\\dfrac{10}{52}=\\dfrac{5}{26}$\n\nVậy $P(A)=\\dfrac{1}{2}$ và $P(B)=\\dfrac{5}{26}$."
+ },
+ {
+  "ma_cau": "ks15657.1",
+  "loai": "trich",
+  "de": "Một hộp có 25 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; …; 25; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử “Rút ngẫu nhiên một thẻ trong hộp” và biến cố M: “Số xuất hiện trên thẻ được rút ra là một số chia hết cho 3”. Tính xác suất của biến cố M.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003476",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ viên bi với kích thước và khối lượng như nhau. Bạn Ngân viết lên các viên bi đó các số $1$; $2$; $3$; …; $20$; hai viên bi khác nhau thì viết hai số khác nhau. Xét phép thử “Lấy ngẫu nhiên một viên bi trong hộp”. Tính xác suất biến cố $A$: “Số xuất hiện trên viên bi được lấy ra chia $7$ dư $1$”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002456",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $4$ tấm thẻ cùng loại được đánh số $2$; $5$; $7$; $10$. Bạn Phi và bạn Thanh lần lượt mỗi người lấy ra $1$ tấm thẻ từ hộp (biết trong mỗi đợt lấy thì bạn Phi lấy tấm thẻ trước và không bỏ tấm thẻ lại vào hộp).\na) Liệt kê không gian mẫu của phép thử trên.\nb) Tính xác suất của mỗi biến cố sau:\nM: “Tích các số ghi trên $2$ tấm thẻ là số lẻ”.\nQ: “Số ghi trên tấm thẻ của bạn Phi lớn hơn số ghi trên tấm thẻ của bạn Thanh”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** lấy lần lượt, không hoàn lại nên kết quả là cặp có thứ tự (số của Phi; số của Thanh) với hai số khác nhau; liệt kê đủ cặp rồi đếm các cặp thuận lợi.\n\n**Bước 1.** Ý a: viết cặp (số của Phi; số của Thanh), cho Phi lấy từng thẻ rồi Thanh lấy một trong ba thẻ còn lại.\n\n**Bước 2.** Ý a: đếm số cặp để biết số phần tử của không gian mẫu và nêu rõ các kết quả đồng khả năng.\n\n**Bước 3.** Ý b: biến cố $M$ xảy ra khi cả hai số ghi trên thẻ đều lẻ; liệt kê các cặp như vậy rồi đếm.\n\n**Bước 4.** Ý b: biến cố $Q$ xảy ra khi số của Phi lớn hơn số của Thanh; liệt kê các cặp như vậy rồi đếm.\n\n**Bước 5.** Ý b: lấy số kết quả thuận lợi chia cho số phần tử của không gian mẫu và rút gọn phân số.\n\n**Chú ý:** hai cặp như $(5;7)$ và $(7;5)$ là hai kết quả khác nhau vì người lấy trước khác nhau.\n\n**Phần 2. Trình bày**\n\na) Mỗi kết quả là một cặp $(a;b)$, trong đó $a$ là số ghi trên thẻ của bạn Phi và $b$ là số ghi trên thẻ của bạn Thanh ($a\\ne b$).\n\nKhông gian mẫu là:\n\n$\\Omega=\\{(2;5);\\ (2;7);\\ (2;10);\\ (5;2);\\ (5;7);\\ (5;10);\\ (7;2);\\ (7;5);\\ (7;10);\\ (10;2);\\ (10;5);\\ (10;7)\\}$\n\nKhông gian mẫu có $n(\\Omega)=12$ kết quả đồng khả năng.\n\nb) Tích hai số là số lẻ khi cả hai số đều lẻ.\n\nCác kết quả thuận lợi cho biến cố $M$ là $(5;7)$ và $(7;5)$.\n\nCó $2$ kết quả thuận lợi cho biến cố $M$.\n\n$P(M)=\\dfrac{2}{12}=\\dfrac{1}{6}$\n\nCác kết quả thuận lợi cho biến cố $Q$ (số của Phi lớn hơn số của Thanh) là:\n\n$(5;2)$, $(7;2)$, $(7;5)$, $(10;2)$, $(10;5)$, $(10;7)$.\n\nCó $6$ kết qu"
+ },
+ {
+  "ma_cau": "T1090000003526",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc cân đối đồng chất một lần.\na) Viết tập hợp các kết quả có thể xảy ra đối với số chấm trên mặt xuất hiện của xúc xắc. Tập hợp đó có bao nhiêu phần tử?\nb) Tính xác suất của biến cố $A$: \"Số chấm trên mặt xuất hiện của xúc xắc là số lẻ\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003865",
+  "loai": "tu_luan",
+  "de": "Một hộp đựng $30$ viên bi đỏ và một số bi xanh có cùng kích thước và khối lượng. Lấy ngẫu nhiên một viên bi từ hộp. Tính số viên bi màu xanh, biết rằng xác suất của biến cố \"Lấy được một viên bi xanh từ hộp\" là $0,4$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002652",
+  "loai": "tu_luan",
+  "de": "Một hộp có 36 quả bóng với kích thước và khối lượng như nhau, mỗi quả bóng được ghi một trong các số $1$; $2$; $3$; $\\ldots$; $35$; $36$. Hai quả bóng khác nhau thì ghi hai số khác nhau. Xét phép thử \"Lấy ngẫu nhiên một quả bóng trong hộp\".\na) Tính xác suất của biến cố $A$: \"Số xuất hiện trên quả bóng được lấy ra là bội của $4$\".\nb) Mỗi quả bóng trong hộp trên chỉ có một màu là đỏ hoặc xanh. Biết rằng xác suất của biến cố \"Lấy được quả bóng màu đỏ\" gấp $2$ lần xác suất của biến cố \"Lấy được quả bóng màu xanh\". Hỏi trong hộp có bao nhiêu quả bóng đỏ, bao nhiêu quả bóng xanh?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các quả bóng giống hệt nhau nên 36 kết quả của phép thử đồng khả năng; xác suất của một biến cố là số kết quả thuận lợi chia cho 36.\n\n**Bước 1.** Ý a: nêu không gian mẫu có 36 kết quả đồng khả năng, rồi liệt kê các số bội của $4$ trong các số từ $1$ đến $36$ để đếm kết quả thuận lợi.\n\n**Bước 2.** Ý a: lập tỉ số số kết quả thuận lợi trên 36 và rút gọn để được xác suất của biến cố $A$.\n\n**Bước 3.** Ý b: vì mỗi quả bóng chỉ có một trong hai màu nên hai biến cố màu đỏ và màu xanh không thể cùng xảy ra và luôn có một biến cố xảy ra, suy ra tổng hai xác suất là $1$.\n\n**Bước 4.** Ý b: kết hợp với điều kiện xác suất màu đỏ gấp $2$ lần xác suất màu xanh để tìm từng xác suất, rồi nhân với $36$ để được số quả bóng mỗi màu.\n\n**Chú ý:** số quả bóng mỗi màu phải là số nguyên và có tổng đúng bằng $36$; hãy kiểm tra lại điều đó.\n\n**Phần 2. Trình bày**\n\na) Không gian mẫu: $\\Omega=\\{1;2;3;\\ldots;36\\}$, có $n(\\Omega)=36$ kết quả.\n\nCác quả bóng có kích thước và khối lượng như nhau nên các kết quả này đồng khả năng.\n\nCác kết quả thuận lợi cho biến cố $A$ là các số bội của $4$: $4$; $8$; $12$; $16$; $20$; $24$; $28$; $32$; $36$.\n\nCó $9$ kết quả thuận lợi cho biến cố $A$.\n\n$P(A)=\\dfrac{9}{36}=\\dfrac14$\n\nVậy xác suất của biến cố $A$ là $\\dfrac14$.\n\nb) Gọi $B$ là biến cố \"Lấy được quả bóng màu đỏ\", $C$ là biến cố \"Lấy được quả bóng màu xanh\".\n\nMỗi quả bóng chỉ có một màu là đỏ hoặc xanh nên mỗi kết quả thuận lợi cho đúng một trong hai biến cố $B$, $C$.\n\nSuy ra $P("
+ },
+ {
+  "ma_cau": "T1090000004153",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ tấm thẻ cùng loại, mỗi thẻ ghi một trong các số từ $1$ đến $20$, hai thẻ khác nhau ghi số khác nhau. Bạn Yên rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $H$: \"Số xuất hiện trên tấm thẻ rút ra là ước của $20$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003792",
+  "loai": "tu_luan",
+  "de": "Mỗi bạn Minh và Hùng có một túi đựng bi. Túi của Minh có $30$ viên bi đỏ, $10$ viên bi xanh. Túi của Hùng có $50$ viên bi đỏ và $20$ viên bi xanh. Mỗi bạn đều lấy ngẫu nhiên một viên bi từ túi của mình. Bạn nào có nhiều khả năng lấy được viên bi đỏ hơn?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002551",
+  "loai": "tra_loi_ngan",
+  "de": "Một hộp có $25$ quả bóng được đánh số thứ tự từ $1$ đến $25$. Xét phép thử \"Lấy ngẫu nhiên $1$ quả bóng từ hộp\". Tính xác suất của biến cố $A$: \"Lấy được quả bóng được đánh số chia hết cho $3$\".",
+  "dap_an": "0,32",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các quả bóng được lấy ngẫu nhiên nên các kết quả đồng khả năng; xác suất là số kết quả thuận lợi chia cho số kết quả có thể.\n\n**Bước 1.** Viết không gian mẫu là tập các số từ $1$ đến $25$ và đếm số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số trong không gian mẫu chia hết cho $3$ để biết số kết quả thuận lợi cho biến cố $A$.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên số kết quả có thể, rồi đổi ra số thập phân.\n\n**Chú ý:** số $3$ cũng chia hết cho $3$ nên không được bỏ sót ở đầu danh sách.\n\n**Phần 2. Trình bày**\n\nCác kết quả của phép thử là đồng khả năng nên không gian mẫu là $\\Omega=\\{1;2;3;\\ldots;25\\}$.\n\nSố phần tử của $\\Omega$ là $n(\\Omega)=25$.\n\nCác kết quả thuận lợi cho biến cố $A$ là $3$; $6$; $9$; $12$; $15$; $18$; $21$; $24$.\n\nCó $8$ kết quả thuận lợi cho biến cố $A$.\n\nXác suất của biến cố $A$ là $P(A)=\\dfrac{8}{25}=0{,}32$.\n\nVậy $P(A)=0{,}32$."
+ },
+ {
+  "ma_cau": "T1090000004228",
+  "loai": "tu_luan",
+  "de": "Nhóm học sinh tình nguyện khối $9$ của một trường trung học cơ sở có $6$ bạn, trong đó có $3$ bạn nam là: Trung (lớp 9A); Quý (lớp 9A); Việt (lớp 9C) và $3$ bạn nữ là: An (lớp 9A); Châu (lớp 9B); Hương (lớp 9D). Chọn ngẫu nhiên một bạn trong nhóm đó để tham gia hoạt động tình nguyện của trường.\na) Liệt kê tất cả các kết quả có thể xảy ra trong phép thử trên. Có tất cả bao nhiêu kết quả có thể xảy ra.\nb) Tính xác suất của mỗi biến cố sau:\n$A$: “Bạn được chọn là bạn nữ”;\n$B$: “Bạn được chọn thuộc lớp 9A”",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004288",
+  "loai": "tu_luan",
+  "de": "Một hộp có $52$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,\\ldots,52$; hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất các biến cố sau: “Số xuất hiện trên thẻ được rút ra là số lớn hơn $19$ và nhỏ hơn $51$”",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002596",
+  "loai": "tra_loi_ngan",
+  "de": "Một chiếc hộp có $25$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $2$; $4$; $6$; $\\ldots$; $48$; $50$; hai thẻ khác nhau thì ghi hai số khác nhau.\nRút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố: \"Số xuất hiện trên thẻ được rút ra là số chia cho $5$ dư $2$\".",
+  "dap_an": "0,2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khi các kết quả đồng khả năng thì xác suất của biến cố bằng số kết quả thuận lợi chia cho số kết quả có thể xảy ra.\n\n**Bước 1.** Xác định các kết quả có thể của phép thử và nói rõ chúng đồng khả năng vì thẻ cùng loại, rút ngẫu nhiên.\n\n**Bước 2.** Tìm các số chẵn trong danh sách có dạng $5k+2$ (chia cho $5$ dư $2$) và đếm chúng.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi và số kết quả có thể, rồi viết dưới dạng số thập phân.\n\n**Chú ý:** dạng $5k+2$ chỉ cho số chẵn khi $k$ chẵn, và các số tìm được phải không vượt quá $50$.\n\n**Phần 2. Trình bày**\n\nKhông gian mẫu là $\\Omega=\\{2;4;6;\\ldots;50\\}$.\n\nCó $n(\\Omega)=25$ kết quả đồng khả năng (các thẻ cùng loại, rút ngẫu nhiên).\n\nGọi $A$ là biến cố \"Số xuất hiện trên thẻ là số chia cho $5$ dư $2$\".\n\nSố chia cho $5$ dư $2$ có dạng $5k+2$ và là số chẵn khi $k$ chẵn.\n\nVới $k=0$; $2$; $4$; $6$; $8$ ta được các số $2$; $12$; $22$; $32$; $42$.\n\nVới $k=10$ ta được $52>50$ nên loại.\n\nCác kết quả thuận lợi cho $A$ là $2$; $12$; $22$; $32$; $42$, có $n(A)=5$ kết quả.\n\n$P(A)=\\dfrac{n(A)}{n(\\Omega)}=\\dfrac{5}{25}=\\dfrac{1}{5}=0{,}2$.\n\nVậy xác suất của biến cố $A$ là $0{,}2$."
+ },
+ {
+  "ma_cau": "T1090000004092",
+  "loai": "tu_luan",
+  "de": "Trong túi có $20$ viên bi có cùng kích thước và khối lượng, trong đó có $12$ viên bi đỏ, $5$ viên bi xanh, $3$ viên bi vàng. Lấy ngẫu nhiên một viên bi trong túi. Tính xác suất của biến cố $A$ \"lấy được viên bi màu đỏ\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003459",
+  "loai": "tu_luan",
+  "de": "Một hộp có $18$ viên bi cùng loại được ghi số $1$; $2$; …; $18$, hai viên bi khác nhau ghi hai số khác nhau. Xét phép thử: Lấy ngẫu nhiên một viên bi trong hộp. Tìm xác suất của biến cố $M$: “Viên bi được lấy có ghi số có hai chữ số”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003961",
+  "loai": "trac_nghiem",
+  "de": "Chọn ngẫu nhiên một số tự nhiên từ $1$ đến $100$. Xác suất để chọn được số chia hết cho $3$ là",
+  "lua_chon": [
+   "$\\dfrac{33}{100}$.",
+   "$\\dfrac{32}{100}$.",
+   "$\\dfrac{31}{100}$.",
+   "$\\dfrac{34}{100}$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003590",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên lẻ có hai chữ số và nhỏ hơn $40$. Tính xác suất của biến cố $M$: \"Số tự nhiên được viết ra là bội của $3$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003537",
+  "loai": "tu_luan",
+  "de": "Một hình tròn được chia thành $20$ hình quạt như nhau, đánh số từ $1$; $2$; ...; $20$ và được gắn vào trục quạt có mũi tên cố định ở tâm. Quay tấm bìa và quan sát xem mũi tên chỉ vào hình quạt nào khi tấm bìa dừng lại. Tính xác suất của biến cố $A$: \"Mũi tên chỉ vào hình quạt ghi số nguyên tố\".",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004126",
+  "loai": "tu_luan",
+  "de": "Một hộp có $25$ tấm thẻ cùng loại, mỗi thẻ ghi một trong các số $1,2,3,...,25$; hai thẻ khác nhau ghi các số khác nhau. Rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $A$: \"Số xuất hiện trên tấm thẻ rút ra là số chia cho $5$ dư $1$\"",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16734.2",
+  "loai": "trich",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm 12 phần bằng nhau và ghi các số 1, 2, 3, …, 12; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Xét phép thử “Quay đĩa tròn một lần”. Tính xác suất của biến cố A: “Chiếc kim chỉ vào hình quạt ghi số nguyên tố”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004146",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên đồng thời hai con xúc xắc cân đối và đồng chất. Tính xác suất của biến cố \"tích các số chấm xuất hiện trên hai con xúc xắc nhỏ hơn tổng của chúng\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004185",
+  "loai": "tu_luan",
+  "de": "Tung một đồng xu cân đối, đồng chất $2$ lần.\na) Hãy mô tả không gian mẫu.\nb) Xác định các quả thuận lợi cho biến cố\n$A$: “Xuất hiện $2$ lần mặt ngửa”\n$B$: “Xuất hiện $1$ lần mặt sấp, $1$ lần mặt ngửa”\n$C$: “Xuất hiện ít nhất một lần mặt sấp”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003814",
+  "loai": "tu_luan",
+  "de": "Một nhà máy đo chiều cao của $160$ học sinh nữ lớp $9$ (đơn vị: cm). Nhà máy đã thu thập số liệu và ghép thành $5$ nhóm: $[160;162)$, $[162;164)$, $[164;166)$, $[166;168)$, $[168;170)$ và lập bảng tần số ghép nhóm sau đây: nhóm $[160;162)$ có tần số $24$; nhóm $[162;164)$ có tần số $32$; nhóm $[164;166)$ có tần số $36$; nhóm $[166;168)$ có tần số $38$; nhóm $[168;170)$ có tần số $30$ (trong đó nhóm $[a;b)$ gồm các số đo chiều cao lớn hơn hoặc bằng $a$ và nhỏ hơn $b$).\nChọn ngẫu nhiên một học sinh nữ lớp $9$ trong số $160$ học sinh nữ được đo chiều cao. Xác suất chọn được bạn có chiều cao thuộc nhóm $[168;170)$ là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004167",
+  "loai": "tu_luan",
+  "de": "Một túi đựng $4$ viên bi có cùng khối lượng và kích thước như nhau, được đánh số $1;2;3;4$. Bạn Lan lấy ngẫu nhiên đồng thời $2$ viên bi từ trong túi. Tính xác suất của biến cố $A$: \"Tích của hai số ghi trên hai viên bi không nhỏ hơn $8$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004241",
+  "loai": "tu_luan",
+  "de": "Hình vẽ dưới đây mô tả một đĩa tròn bằng bìa cứng được chia làm $12$ phần bằng nhau và ghi các số $1;2;3;4;\\ldots;11;12$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa.\nXét phép thử “Quay đĩa tròn một lần”, tính xác suất của biến cố $A$ “Chiếc kim chỉ vào hình quạt ghi số chia hết cho $3$”.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003724",
+  "loai": "tu_luan",
+  "de": "Có $15$ quả bi-a giống nhau và ghi số lần lượt từ số $1$ đến $15$ trong hộp kín. Bạn Kẹo lấy ngẫu nhiên một quả bi-a trong hộp. Xét biến cố $M$: “Kẹo lấy được quả bi-a trong hộp có ghi là số nguyên tố”. Tính xác suất của biến cố $M$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004046",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ quả bóng được đánh số từ $1$ đến $20$, trong đó các quả bóng từ $1$ đến $10$ được sơn màu đỏ và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích cỡ và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố $A$: \"Quả bóng được lấy ra được sơn màu xanh và ghi số chia hết cho $3$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004119",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên một con xúc xắc một lần. Tính xác suất của biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho $2$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003597",
+  "loai": "tu_luan",
+  "de": "Trên bàn học của An có $3$ quyển sách Toán, $3$ quyển sách Văn và $2$ quyển sách Tiếng Anh. An chọn ngẫu nhiên $1$ quyển sách trên bàn đó để đọc (mỗi quyển sách đều có khả năng được chọn như nhau). Tính xác suất của biến cố: \"An chọn được sách Toán\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002671",
+  "loai": "tu_luan",
+  "de": "Trong hộp gỗ có $6$ thẻ gỗ cùng loại, được đánh số tương ứng $12$; $13$; $14$; $15$; $16$; $17$. Bình rút ngẫu nhiên một thẻ xem số ghi trên thẻ rồi bỏ lại hộp gỗ. Tính xác suất biến cố:\na) $A$: \"thẻ rút được có số ghi trên thẻ là ước của $24$\".\nb) $B$: \"thẻ rút được có số ghi trên thẻ chia cho $3$ dư $2$\".\nNếu lặp lại hành động \"rút ngẫu nhiên một thẻ xem số ghi trên thẻ rồi bỏ lại hộp gỗ\" $120$ lần thì có bao nhiêu lần rút được thẻ có số chia cho $3$ dư $2$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các thẻ cùng loại, rút ngẫu nhiên nên các kết quả đồng khả năng; xác suất bằng số kết quả thuận lợi chia cho số kết quả có thể, còn số lần dự đoán bằng xác suất nhân số lần lặp lại.\n\n**Bước 1.** Nêu không gian mẫu gồm $6$ thẻ và nói rõ các kết quả đồng khả năng vì thẻ cùng loại, rút ngẫu nhiên.\n\n**Bước 2.** Ý a: tìm trong các số ghi trên thẻ những số là ước của $24$ rồi đếm.\n\n**Bước 3.** Ý b: tìm các số chia cho $3$ dư $2$ (có dạng $3k+2$) trong các số ghi trên thẻ rồi đếm.\n\n**Bước 4.** Tính hai xác suất, rồi nhân xác suất của biến cố $B$ với số lần lặp lại để dự đoán số lần rút được thẻ có số chia cho $3$ dư $2$.\n\n**Chú ý:** số lần ở câu cuối là số lần dự đoán theo xác suất, không phải kết quả chắc chắn của một đợt thí nghiệm cụ thể.\n\n**Phần 2. Trình bày**\n\nKhông gian mẫu là $\\Omega=\\{12;13;14;15;16;17\\}$, có $n(\\Omega)=6$ kết quả.\n\nCác thẻ cùng loại, rút ngẫu nhiên nên $6$ kết quả này đồng khả năng.\n\na) Trong các số $12$; $13$; $14$; $15$; $16$; $17$ chỉ có $12$ là ước của $24$ (vì $24:12=2$, còn $24$ không chia hết cho các số còn lại).\n\nCó $n(A)=1$ kết quả thuận lợi cho biến cố $A$.\n\n$P(A)=\\dfrac{n(A)}{n(\\Omega)}=\\dfrac{1}{6}$.\n\nb) Số chia cho $3$ dư $2$ có dạng $3k+2$, trong các số trên thẻ có $14=3\\cdot4+2$ và $17=3\\cdot5+2$.\n\nCác số $12=3\\cdot4$, $13=3\\cdot4+1$, $15=3\\cdot5$, $16=3\\cdot5+1$ không thoả mãn.\n\nCó $n(B)=2$ kết quả thuận lợi cho biến cố $B$.\n\n$P(B)=\\dfrac{n(B)}{n(\\Omega)}=\\dfrac{2}{6}=\\dfrac{1}{3}$.\n\nNếu lặp lại hành động"
+ },
+ {
+  "ma_cau": "T1090000003470",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; …; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa.\nXét phép thử: “Quay đĩa tròn một lần”.\nTính xác suất của biến cố $A$: “Chiếc kim chỉ vào hình quạt ghi số không phải là số nguyên tố”.",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000003488",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $4$; $5$; …; $20$, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố: “Rút được thẻ mang số chia cho $4$ dư $1$.”",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002580",
+  "loai": "tu_luan",
+  "de": "Để chọn học sinh từ các câu lạc bộ tham gia một hoạt động của trường, các học sinh sử dụng hình thức bốc thăm ngẫu nhiên. Tất cả có $19$ lá thăm giống hệt nhau lần lượt ghi các số tự nhiên từ $1$ tới $19$ và được để trong hộp kín. Học sinh bốc được lá thăm ghi số tự nhiên chia hết cho $6$ sẽ được tham gia hoạt động. Bạn An là người được bốc thăm đầu tiên. Tính xác suất của biến cố $A$: “Bạn An được tham gia hoạt động”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bốc ngẫu nhiên một lá thăm từ các lá giống hệt nhau thì mọi kết quả đồng khả năng, nên xác suất bằng số kết quả thuận lợi chia cho số kết quả có thể.\n\n**Bước 1.** Liệt kê các kết quả có thể của việc bốc một lá thăm và đếm số kết quả đó.\n\n**Bước 2.** Tìm trong các số từ $1$ đến $19$ những số chia hết cho $6$ để có các kết quả thuận lợi cho biến cố $A$.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và số kết quả có thể rồi viết xác suất.\n\n**Chú ý:** nhớ nói rõ các lá thăm giống hệt nhau nên các kết quả đồng khả năng.\n\n**Phần 2. Trình bày**\n\nCác lá thăm giống hệt nhau và bốc ngẫu nhiên nên $19$ kết quả có thể xảy ra là đồng khả năng.\n\nKhông gian mẫu là $\\Omega=\\{1;2;3;\\dots;19\\}$, có $n(\\Omega)=19$ kết quả.\n\nCác số chia hết cho $6$ trong các số từ $1$ đến $19$ là $6$; $12$; $18$.\n\nCó $3$ kết quả thuận lợi cho biến cố $A$.\n\n$P(A)=\\dfrac{3}{19}$\n\nVậy xác suất của biến cố $A$ là $\\dfrac{3}{19}$."
+ },
+ {
+  "ma_cau": "T1090000004254",
+  "loai": "tu_luan",
+  "de": "Trong ngăn kéo đựng tất chân của Trung có một đôi tất trắng và một đôi tất đen. Trung lấy ngẫu nhiên lần lượt hai chiếc không hoàn lại.\nTính xác suất của biến cố $C$: “Trung chọn được hai chiếc tất cùng màu”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003845",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ tấm thẻ có kích thước và hình dạng như nhau được đánh số theo thứ tự từ $1$ đến $20$. Bạn An rút ngẫu nhiên một tấm thẻ từ trong hộp. Tính xác suất của biến cố $E$: “Số ghi trên tấm thẻ khi chia cho $4$ có số dư là $1$”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16515.3",
+  "loai": "trich",
+  "de": "Một hộp có 45 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, …, 45; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử “Rút ngẫu nhiên một thẻ trong hộp”. Tính xác suất của biến cố E: “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002661",
+  "loai": "tra_loi_ngan",
+  "de": "Một chiếc hộp kín chứa $30$ quả bóng bàn cùng loại, mỗi quả bóng được đánh một trong các số $1$, $2$, $3$, $\\ldots$, $29$, $30$; hai quả bóng khác nhau thì được đánh hai số khác nhau. Xét phép thử \"Lấy ngẫu nhiên một quả bóng từ trong hộp\". Tính xác suất của biến cố $B$: \"Số xuất hiện trên quả bóng được lấy ra là số chia cho $5$ dư $2$\".",
+  "dap_an": "0,2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các quả bóng có cùng khả năng được lấy, nên xác suất bằng số kết quả thuận lợi chia cho tổng số kết quả có thể xảy ra.\n\n**Bước 1.** Nêu không gian mẫu của phép thử và nhận xét các kết quả đồng khả năng để đếm số kết quả có thể xảy ra.\n\n**Bước 2.** Viết dạng tổng quát của số chia cho $5$ dư $2$ rồi liệt kê các số như vậy nằm trong khoảng từ $1$ đến $30$.\n\n**Bước 3.** Đếm số kết quả thuận lợi cho biến cố $B$ rồi lập tỉ số với tổng số kết quả.\n\n**Chú ý:** số chia cho $5$ dư $2$ có dạng $5k+2$, nên $2$ cũng là một kết quả thuận lợi (ứng với $k=0$).\n\n**Phần 2. Trình bày**\n\nLấy ngẫu nhiên một quả bóng từ hộp thì $30$ kết quả có thể xảy ra là đồng khả năng.\n\nKhông gian mẫu là $\\Omega=\\{1;2;3;\\ldots;30\\}$, có $n(\\Omega)=30$ kết quả.\n\nSố chia cho $5$ dư $2$ có dạng $5k+2$ với $k$ là số tự nhiên.\n\nVì $1\\le5k+2\\le30$ nên $k=0;1;2;3;4;5$.\n\nCác kết quả thuận lợi cho biến cố $B$ là các quả bóng ghi số $2$; $7$; $12$; $17$; $22$; $27$.\n\nCó $6$ kết quả thuận lợi cho biến cố $B$.\n\nXác suất của biến cố $B$ là $P(B)=\\dfrac{6}{30}=\\dfrac{1}{5}=0{,}2$.\n\nVậy $P(B)=0{,}2$."
+ },
+ {
+  "ma_cau": "T1090000004281",
+  "loai": "tu_luan",
+  "de": "Ba bạn A, B, C được xếp ngẫu nhiên ngồi trên một hàng ghế có $3$ chỗ ngồi. Tính xác suất của biến cố $E$ “ Hai bạn $A$ và $C$ ngồi cạnh nhau”",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003859",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số lớn hơn $40$. Tìm số phần tử của tập hợp $M$ gồm các kết quả có thể xảy ra đối với số tự nhiên được viết ra. Sau đó, hãy tính xác suất của mỗi biến cố sau:\na) Số tự nhiên được viết ra có tổng các chữ số hàng chục và hàng đơn vị bằng $9$.\nb) Số tự nhiên được viết ra là tổng của hai số tự nhiên liên tiếp.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004234",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một gia đình sinh hai con. Hãy tính xác suất để gia đình có con gái.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004220",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,4,\\ldots,20$; hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố $A$: “Số xuất hiện trên thẻ được rút ra là số lẻ và chia hết cho $3$”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003685",
+  "loai": "trac_nghiem",
+  "de": "Ta tung một con xúc xắc $6$ mặt hai lần liên tiếp. Xác suất của biến cố: “Tổng số chấm xuất hiện của hai lần tung xúc xắc bằng $6$” là",
+  "lua_chon": [
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{5}{36}$.",
+   "$\\dfrac{7}{36}$.",
+   "$\\dfrac{2}{9}$."
+  ],
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002666",
+  "loai": "tra_loi_ngan",
+  "de": "Một chiếc hộp có $20$ chiếc thẻ, mỗi thẻ được ghi một trong các số $2$, $4$, $6$, $\\ldots$, $38$, $40$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố: \"Số xuất hiện trên thẻ được rút ra là số chia cho $4$ dư $2$\".",
+  "dap_an": "0,5",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút một thẻ thì mỗi số trên thẻ là một kết quả; liệt kê các số chia $4$ dư $2$ trong dãy đã cho để đếm kết quả thuận lợi.\n\n**Bước 1.** Viết rõ không gian mẫu là tập các số ghi trên thẻ và đếm số phần tử của nó.\n\n**Bước 2.** Nêu rõ các kết quả đồng khả năng vì thẻ được rút ngẫu nhiên.\n\n**Bước 3.** Chọn ra các số trong dãy khi chia cho $4$ có số dư bằng $2$, liệt kê đủ từng số để không sót.\n\n**Bước 4.** Đếm các kết quả thuận lợi rồi lập tỉ số với số phần tử của không gian mẫu, viết kết quả dạng số thập phân.\n\n**Chú ý:** số chia $4$ dư $2$ là số chẵn nhưng chỉ một nửa các số chẵn trong dãy thoả mãn, nên phải liệt kê chứ không đếm mọi số chẵn.\n\n**Phần 2. Trình bày**\n\nKhông gian mẫu là $\\Omega=\\{2;4;6;\\ldots;38;40\\}$.\n\nCó $n(\\Omega)=20$ kết quả đồng khả năng (rút ngẫu nhiên một thẻ).\n\nGọi $E$ là biến cố \"Số xuất hiện trên thẻ được rút ra là số chia cho $4$ dư $2$\".\n\nCác kết quả thuận lợi cho biến cố $E$ là:\n\n$2$, $6$, $10$, $14$, $18$, $22$, $26$, $30$, $34$, $38$.\n\nCó $10$ kết quả thuận lợi cho biến cố $E$.\n\n$P(E)=\\dfrac{10}{20}=\\dfrac{1}{2}=0{,}5$\n\nVậy xác suất của biến cố $E$ là $0{,}5$."
+ },
+ {
+  "ma_cau": "T1090000003510",
+  "loai": "tu_luan",
+  "de": "Một hộp có $24$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; …; $24$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử “Rút ngẫu nhiên một thẻ trong hộp”. Tính xác suất của biến cố $E$: “Số ghi trên thẻ được rút ra là số chia hết cho $5$”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004077",
+  "loai": "tu_luan",
+  "de": "Một hộp có $15$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;4;\\dots;15$. Hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố $A$: \"Số xuất hiện trên thẻ được rút ra là số nguyên tố\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003881",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc cân đối đồng chất và có $6$ mặt. Tính xác suất của biến cố gieo được mặt có số chấm là bội của $3$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004053",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $21$ quả cầu được đánh số từ $1$ đến $21$, các quả cầu có màu sắc, khối lượng và kích thước như nhau. Xét phép thử lấy ngẫu nhiên $1$ quả cầu từ hộp. Tính xác suất của biến cố $A$ \"Quả cầu lấy ra có số ghi trên đó là $1$ số nguyên tố\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19898.2",
+  "loai": "trich",
+  "de": "Trong ngày hội đọc sách, ban tổ chức chuẩn bị 90 phiếu được đánh số lần lượt từ 1 đến 90 và bỏ vào một hộp kín. Mỗi học sinh bốc ngẫu nhiên 1 phiếu. Học sinh bốc được phiếu ghi số có hai chữ số và tổng hai chữ số bằng 9 sẽ nhận quà. Bạn lớp phó học tập là người bốc đầu tiên. Tính xác suất của biến cố A: “Bạn lớp phó học tập nhận được quà”.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004112",
+  "loai": "tu_luan",
+  "de": "Trong một hộp đựng $20$ tấm thẻ được đánh số thứ tự từ $1$ đến $20$ (không có hai tấm thẻ nào đánh số trùng nhau). Bạn An rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $B$: \"An rút được tấm thẻ đánh số là số nguyên tố và nhỏ hơn $15$\".",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003771",
+  "loai": "tu_luan",
+  "de": "Một tấm bìa cứng hình tròn được chia thành $20$ hình quạt tròn như nhau, đánh số $1;2;\\ldots;20$ và được gắn vào trục quay có mũi tên cố định ở tâm. Xét phép thử “Quay tấm bìa một lần” và biến cố $M$: “Mũi tên chỉ vào hình quạt tròn ghi số chính phương”. Tính xác suất của biến cố $M$. (Biết mỗi lần quay thì mũi tên chỉ rơi vào đúng một trong các hình quạt nhỏ trong số $20$ hình quạt trên)",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004268",
+  "loai": "tu_luan",
+  "de": "Trong trò chơi bốc thăm chọn số, người ta đã chuẩn bị một hộp đựng, trong đó có $10$ mảnh giấy giống nhau được đánh số từ $1$ đến $10$. Xét phép thử: “Bốc ra một tờ giấy từ trong hộp” và biến cố $M$: “Bốc được tờ giấy có ghi số chia hết cho $4$”.\nTính xác suất của biến cố $M$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003543",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; ... ; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Tính xác suất của biến cố $A$: \"Chiếc kim chỉ vào hình quạt ghi số lớn hơn $3$\".",
+  "loi_giai": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ks15729.1",
+  "loai": "trich",
+  "de": "Cô giáo chủ nhiệm lớp 9A đã thống kê tháng sinh nhật của các bạn học sinh trong lớp và thu được kết quả dưới đây. Hãy sử dụng bảng dữ liệu trên để trả lời: a) Lớp 9A có bao nhiêu bạn học sinh nam và bao nhiêu bạn học sinh nữ? b) Chọn ngẫu nhiên một bạn học sinh lớp 9A, xác suất chọn được bạn nam sinh tháng 10 là bao nhiêu? c) Chọn ngẫu nhiên một bạn học sinh lớp 9A, xác suất chọn được bạn nữ sinh từ tháng 8 đến tháng 12 là bao nhiêu?",
+  "loi_giai": ""
+ }
+]

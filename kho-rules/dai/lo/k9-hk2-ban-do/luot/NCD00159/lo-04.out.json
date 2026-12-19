@@ -1,0 +1,44 @@
+[
+ {
+  "ma_cau": "ks19940.1",
+  "dang_bai_id": "NDB00936",
+  "chac": "vua",
+  "ly_do": "giảm giá từ quyển 11, mua tối đa với số tiền hạn; giá bậc thang"
+ },
+ {
+  "ma_cau": "ks16653.3",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "cùng quãng đường, cho hiệu thời gian"
+ },
+ {
+  "ma_cau": "T1090000003659",
+  "dang_bai_id": "NDB00729",
+  "chac": "cao",
+  "ly_do": "hiệu thời gian, ẩn là quãng đường"
+ },
+ {
+  "ma_cau": "ks18710.3",
+  "dang_bai_id": "NDB00729",
+  "chac": "vua",
+  "ly_do": "đổi phương tiện giữa đường, đến sớm 10 phút; khác mẫu một vận tốc"
+ },
+ {
+  "ma_cau": "ks18678.1",
+  "dang_bai_id": "NDB04115",
+  "chac": "vua",
+  "ly_do": "(⚠) 600 nghìn mua áo, giảm 30 nghìn, số áo gấp 1,25 lần"
+ },
+ {
+  "ma_cau": "ks18752.1",
+  "dang_bai_id": "NDB00732",
+  "chac": "cao",
+  "ly_do": "năng suất đổi, sớm/muộn so kế hoạch"
+ },
+ {
+  "ma_cau": "T1090000004197",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: So sánh cước điện thoại hai hãng (tính số, không lập PT)"
+ }
+]

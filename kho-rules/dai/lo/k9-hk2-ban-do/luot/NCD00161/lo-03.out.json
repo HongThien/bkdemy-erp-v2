@@ -1,0 +1,122 @@
+[
+ {
+  "ma_cau": "T1090000004171",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "trị tuyệt đối, x₂>x₁, tính P"
+ },
+ {
+  "ma_cau": "T1090000003898",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "KHÔNG ĐỐI XỨNG: căn và |x₂+2027|, thay x₁²"
+ },
+ {
+  "ma_cau": "T1090000003796",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, đối xứng"
+ },
+ {
+  "ma_cau": "T1090000002531",
+  "dang_bai_id": "NDB03692",
+  "chac": "cao",
+  "ly_do": "biết x₁, tổng nghịch đảo"
+ },
+ {
+  "ma_cau": "T1090000004116",
+  "dang_bai_id": "NDB03692",
+  "chac": "cao",
+  "ly_do": "biết x₁, không giải, tính biểu thức"
+ },
+ {
+  "ma_cau": "T1090000003523",
+  "dang_bai_id": "NDB03677",
+  "chac": "cao",
+  "ly_do": "vẽ rồi giao điểm bằng công thức"
+ },
+ {
+  "ma_cau": "T1090000002594",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003965",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: dùng nghiệm sai suy hệ số a,b,c"
+ },
+ {
+  "ma_cau": "T1090000004210",
+  "dang_bai_id": "NDB03700",
+  "chac": "vua",
+  "ly_do": "chứng minh biểu thức không phụ thuộc m",
+  "dang_bai_id_2": "NDB03695",
+  "ly_do_2": "tính qua S,P"
+ },
+ {
+  "ma_cau": "T1090000003551",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "x₁²+x₂²=73 tìm k, cuối tính B"
+ },
+ {
+  "ma_cau": "T1090000003960",
+  "dang_bai_id": "NDB03689",
+  "chac": "cao",
+  "ly_do": "biết nghiệm x=-1, tìm m"
+ },
+ {
+  "ma_cau": "T1090000003767",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý 2 đối xứng"
+ },
+ {
+  "ma_cau": "T1090000002603",
+  "dang_bai_id": "NDB03673",
+  "chac": "cao",
+  "ly_do": "thực tế s=5t²"
+ },
+ {
+  "ma_cau": "T1090000003782",
+  "dang_bai_id": "NDB03674",
+  "chac": "vua",
+  "ly_do": "vẽ rồi tìm điểm trên đồ thị",
+  "dang_bai_id_2": "NDB03672",
+  "ly_do_2": "ý b điểm thuộc parabol"
+ },
+ {
+  "ma_cau": "T1090000002636",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý a Δ, ý b tính",
+  "dang_bai_id_2": "NDB03687",
+  "ly_do_2": "ý a điều kiện số nghiệm"
+ },
+ {
+  "ma_cau": "T1090000003518",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b (x₁-x₂)²"
+ },
+ {
+  "ma_cau": "T1090000002622",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b đúng mẫu"
+ },
+ {
+  "ma_cau": "T1090000003473",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003863",
+  "dang_bai_id": "NDB03692",
+  "chac": "cao",
+  "ly_do": "biết một nghiệm, tổng bình phương"
+ }
+]

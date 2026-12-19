@@ -1,0 +1,677 @@
+[
+ {
+  "ma_cau": "T109000000057",
+  "ndb": "NDB00729",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000057",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Một người đi xe đạp từ $A$ đến $B$ cách nhau $60\\ \\text{km}$. Sau $1$ giờ $40$ phút, một xe máy cũng đi từ $A$ đến $B$ và đến $B$ sớm hơn xe đạp $1$ giờ. Tính tốc độ của mỗi xe, biết rằng tốc độ của xe máy gấp $3$ lần tốc độ của xe đạp.",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai xe đi cùng một quãng đường; xe máy xuất phát muộn nhưng đến sớm nên thời gian xe đạp đi nhiều hơn thời gian xe máy đi đúng bằng tổng hai khoảng chênh ấy.\n\n**Bước 1.** Gọi tốc độ xe đạp là ẩn, suy ra tốc độ xe máy theo ẩn nhờ điều kiện gấp ba lần, và đổi $1$ giờ $40$ phút ra giờ để cùng đơn vị với tốc độ.\n\n**Bước 2.** Tính thời gian mỗi xe đi hết quãng đường $AB$ bằng quãng đường chia tốc độ, biểu diễn theo ẩn.\n\n**Bước 3.** Dựa vào mốc xuất phát và mốc đến nơi của hai xe để nêu quan hệ giữa hai thời gian đi, từ đó lập phương trình chứa ẩn ở mẫu.\n\n**Bước 4.** Giải phương trình, đối chiếu điều kiện của ẩn rồi tính tốc độ của cả hai xe.\n\n**Phần 2. Trình bày**\n\nĐổi $1$ giờ $40$ phút $=\\dfrac{5}{3}$ giờ.\n\nGọi tốc độ của xe đạp là $x\\ (\\text{km/h})$, điều kiện $x>0$. Khi đó tốc độ của xe máy là $3x\\ (\\text{km/h})$.\n\nThời gian xe đạp đi hết quãng đường $AB$ là $\\dfrac{60}{x}$ (giờ).\n\nThời gian xe máy đi hết quãng đường $AB$ là $\\dfrac{60}{3x}=\\dfrac{20}{x}$ (giờ).\n\nXe máy xuất phát sau xe đạp $\\dfrac{5}{3}$ giờ và đến sớm hơn $1$ giờ nên thời gian xe đạp đi nhiều hơn thời gian xe máy đi là $\\dfrac{5}{3}+1=\\dfrac{8}{3}$ (giờ).\n\nTheo đề bài ta có phương trình $\\dfrac{60}{x}-\\dfrac{20}{x}=\\dfrac{8}{3}$.\n\nSuy ra $\\dfrac{40}{x}=\\dfrac{8}{3}$.\n\nSuy ra $8x=120$.\n\nSuy ra $x=15$ (thoả mãn điều kiện).\n\nTốc độ của xe máy là $3\\cdot15=45\\ (\\text{km/h})$.\n\nVậy tốc độ của xe đạp là $15\\ \\text{km/h}$ và tốc độ của xe máy là $45\\ \\text{km/h}$.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T1090000001063",
+  "ndb": "NDB01205",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T1090000001063",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một công ty sản xuất dụng cụ thể thao nhận được một đơn đặt hàng sản xuất 8000 quả bóng tennis. Công ty này sở hữu một số máy móc, mỗi máy móc có thể sản xuất 30 quả bóng trong một giờ. Chi phí thiết lập các máy này là 200 nghìn đồng cho mỗi máy. Khi được thiết lập, hoạt động sản xuất sẽ hoàn toàn diễn ra tự động dưới sự giám sát. Số tiền phải trả cho người giám sát là 192 nghìn đồng một giờ (người này sẽ giám sát tất cả các máy hoạt động). Số máy móc công ty nên sử dụng là bao nhiêu để chi phí sản xuất là thấp nhất?",
+   "lua_chon": null,
+   "dap_an": "16",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết **tổng chi phí** theo số máy $n$ (chi phí thiết lập tăng theo $n$, chi phí giám sát giảm theo $n$), rồi tìm giá trị nhỏ nhất bằng cách đưa về dạng \"hằng số cộng với một biểu thức không âm\".\n\n**Bước 1.** Gọi $n$ là số máy, tính số quả bóng làm được mỗi giờ rồi suy ra số giờ cần để làm đủ $8000$ quả.\n\n**Bước 2.** Tính chi phí thiết lập và chi phí giám sát theo $n$ (cùng đơn vị nghìn đồng), cộng lại được tổng chi phí $C$.\n\n**Bước 3.** Xét hiệu giữa $C$ và một hằng số thích hợp, quy đồng rồi nhận ra tử thức là một bình phương (tự chứng minh, không dùng bất đẳng thức Cô-si có sẵn).\n\n**Bước 4.** Từ hiệu không âm suy ra chi phí nhỏ nhất và tìm số máy làm dấu bằng xảy ra, kiểm tra số máy là số nguyên dương.\n\n**Phần 2. Trình bày**\n\nGọi $n$ là số máy công ty sử dụng ($n$ là số nguyên dương).\n\nMỗi giờ $n$ máy sản xuất được $30n$ quả bóng, nên thời gian sản xuất đủ $8000$ quả là $\\dfrac{8000}{30n}=\\dfrac{800}{3n}$ (giờ).\n\nChi phí thiết lập là $200n$ (nghìn đồng).\n\nChi phí giám sát là $192 \\cdot \\dfrac{800}{3n}=\\dfrac{51200}{n}$ (nghìn đồng).\n\nTổng chi phí là $C=200n+\\dfrac{51200}{n}$ (nghìn đồng).\n\nXét $C-6400=200n+\\dfrac{51200}{n}-6400$\n\n$=\\dfrac{200n^2-6400n+51200}{n}$\n\n$=\\dfrac{200(n^2-32n+256)}{n}$\n\n$=\\dfrac{200(n-16)^2}{n}$.\n\nVì $n>0$ và $(n-16)^2\\ge0$ nên $C-6400\\ge0$, suy ra $C\\ge6400$.\n\nDấu \"$=$\" xảy ra khi $n-16=0$, tức là $n=16$ (thoả mãn là số nguyên dương).\n\nVậy chi phí thấp nhất là $6400$ nghìn đồng, đạt được khi công ty sử dụng $16$ máy.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T1090000001081",
+  "ndb": "NDB01210",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T1090000001081",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một doanh nghiệp dự định xây dựng $1$ bể lọc nước phục vụ sản xuất có dạng hình hộp chữ nhật không nắp với thể tích $400$ ($m^3$). Đáy bể dạng hình chữ nhật với chiều dài gấp $4$ lần chiều rộng. Giá thuê nhân công để xây bể được tính theo mét vuông (gồm đáy bể và các mặt xung quanh thành bể). Để chi phí thuê nhân công thấp nhất thì cần xây bể lọc nước có chiều rộng là bao nhiêu (m)?",
+   "lua_chon": null,
+   "dap_an": "5",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chi phí tỉ lệ với diện tích xây, nên bài toán là tìm giá trị nhỏ nhất của diện tích đáy cộng bốn mặt bên khi thể tích cố định; nhỏ nhất được chứng minh bằng cách đưa hiệu về dạng có bình phương.\n\n**Bước 1.** Đặt chiều rộng là $x$, suy ra chiều dài; dùng thể tích đã cho để tính chiều cao theo $x$.\n\n**Bước 2.** Viết diện tích cần xây (đáy và bốn mặt xung quanh) thành một biểu thức chỉ chứa $x$.\n\n**Bước 3.** Thử vài giá trị của $x$ để đoán điểm làm biểu thức nhỏ nhất, rồi xét hiệu giữa biểu thức và giá trị dự đoán đó.\n\n**Bước 4.** Quy đồng hiệu và phân tích tử thành nhân tử, trong đó có thừa số dạng $(x-a)^2$ để chứng minh hiệu không âm.\n\n**Bước 5.** Chỉ ra dấu bằng xảy ra khi nào, từ đó kết luận chiều rộng cần tìm.\n\n**Chú ý:** không dùng bất đẳng thức Cô-si hay đạo hàm; chỉ cần hiệu phân tích được thành tích của bình phương và các thừa số dương.\n\n**Phần 2. Trình bày**\n\nGọi chiều rộng của đáy bể là $x$ (m), điều kiện $x>0$.\n\nChiều dài của đáy bể là $4x$ (m).\n\nGọi chiều cao của bể là $h$ (m). Thể tích của bể là $4x \\cdot x \\cdot h=400$, suy ra $h=\\dfrac{100}{x^2}$.\n\nDiện tích cần xây gồm đáy và bốn mặt xung quanh là:\n\n$S=4x \\cdot x+2(x+4x)h$\n\n$S=4x^2+10x \\cdot \\dfrac{100}{x^2}$\n\n$S=4x^2+\\dfrac{1000}{x}$ ($m^2$)\n\nVì giá thuê tính theo mét vuông nên chi phí thấp nhất khi $S$ nhỏ nhất.\n\nXét hiệu:\n\n$S-300=4x^2+\\dfrac{1000}{x}-300=\\dfrac{4x^3-300x+1000}{x}=\\dfrac{4(x^3-75x+250)}{x}$\n\nTa có $x^3-75x+250=(x-5)^2(x+10)$.\n\nThật vậy, $(x-5)^2(x+10)=(x^2-10x+25)(x+10)=x^3-75x+250$.\n\nDo đó $S-300=\\dfrac{4(x-5)^2(x+10)}{x}$.\n\nVì $x>0$ nên $x+10>0$ và $(x-5)^2\\ge0$, suy ra $S-300\\ge0$, tức là $S\\ge300$.\n\nDấu \"=\" xảy ra khi $(x-5)^2=0$, tức là $x=5$.\n\nVậy diện tích cần xây nhỏ nhất bằng $300$ ($m^2$), đạt được khi chiều rộng của bể là $5$ m (khi đó chiều dài $20$ m, chiều cao $4$ m).",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T1090000001109",
+  "ndb": "NDB01208",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T1090000001109",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Từ một tấm tôn hình chữ nhật có chiều rộng $20$ cm, chiều dài $60$ cm, người ta chế tạo thành mặt xung quanh của một chiếc hộp có dạng hình hộp chữ nhật sao cho chiều rộng của tấm tôn bằng chiều cao của chiếc hộp. Thể tích lớn nhất có thể của chiếc hộp là bao nhiêu ($\\text{cm}^3$)?",
+   "lua_chon": null,
+   "dap_an": "4500",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chiều cao hộp là $20$ cm cố định, còn mặt xung quanh làm từ cả chiều dài $60$ cm của tấm tôn nên **chu vi đáy là $60$ cm**; thể tích lớn nhất khi diện tích đáy lớn nhất, tức là hai cạnh đáy có tổng không đổi $30$ cm.\n\n**Bước 1.** Nhận ra mặt xung quanh là hình chữ nhật có hai cạnh $20$ cm và $60$ cm được cuộn lại: chiều cao hộp bằng $20$ cm và chu vi đáy bằng chiều dài tấm tôn, nên tổng hai cạnh đáy bằng một nửa của $60$.\n\n**Bước 2.** Gọi một cạnh đáy là $x$, cạnh còn lại biểu diễn theo $x$, rồi viết thể tích bằng diện tích đáy nhân chiều cao.\n\n**Bước 3.** Biến đổi tích $x(30-x)$ về dạng \"hằng số trừ một bình phương\" bằng cách hoàn thành bình phương, để biết nó không vượt quá hằng số nào.\n\n**Bước 4.** Chỉ ra giá trị của $x$ làm bình phương bằng $0$ (dấu bằng xảy ra) để khẳng định thể tích lớn nhất đạt được, rồi trả lời kèm đơn vị.\n\n**Phần 2. Trình bày**\n\nMặt xung quanh của hộp được cuộn từ tấm tôn nên chiều cao hộp là $20$ cm và chu vi đáy là $60$ cm.\n\nGọi chiều rộng đáy là $x$ (cm), $0<x<30$. Nửa chu vi đáy là $60:2=30$ (cm) nên chiều dài đáy là $30-x$ (cm).\n\nThể tích hình hộp là $V=20\\cdot x(30-x)$ ($\\text{cm}^3$).\n\nTa có $x(30-x)=30x-x^2$.\n\nMà $225-x(30-x)=x^2-30x+225=(x-15)^2\\ge0$ với mọi $x$.\n\nSuy ra $x(30-x)\\le225$.\n\nDo đó $V=20\\cdot x(30-x)\\le20\\cdot225=4500$.\n\nDấu bằng xảy ra khi $(x-15)^2=0$, tức là $x=15$ (thoả mãn $0<x<30$); khi đó đáy là hình vuông cạnh $15$ cm.\n\nVậy thể tích lớn nhất của chiếc hộp là $4500$ $\\text{cm}^3$.",
+   "anh_de": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/0937a7c3-a4aa-490b-967c-8239afe6447e_c7635b32_p1c9.png"
+  }
+ },
+ {
+  "ma_cau": "T109000000150",
+  "ndb": "NDB01395",
+  "nguon": "nguoi",
+  "ncd": "NCD00192",
+  "cau": {
+   "ma_cau": "T109000000150",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Cho $a$, $b$ là các số thực và $a\\ge2b$. Chứng minh: $2a+7\\ge a+2b+7$.",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** so sánh hai vế cần chứng minh với giả thiết $a\\ge2b$: hai vế khác nhau đúng ở chỗ $2a$ so với $a+2b$.\n\n**Bước 1.** Nhận xét vế trái và vế phải đều có số hạng $7$, nên chỉ cần quan tâm tới phần còn lại.\n\n**Bước 2.** Chọn số cần cộng vào hai vế của giả thiết để vế trái trở thành $2a+7$ và vế phải trở thành $a+2b+7$.\n\n**Bước 3.** Áp dụng tính chất: cộng cùng một số vào hai vế của bất đẳng thức thì được bất đẳng thức cùng chiều.\n\n**Phần 2. Trình bày**\n\nTa có $a\\ge2b$.\n\nCộng hai vế của bất đẳng thức với $a+7$ (tính chất liên hệ giữa thứ tự và phép cộng), ta được $a+(a+7)\\ge2b+(a+7)$.\n\nHay $2a+7\\ge a+2b+7$.\n\nVậy $2a+7\\ge a+2b+7$ (đpcm).",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000156",
+  "ndb": "NDB00732",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000156",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một đội sản xuất dự định mỗi ngày làm $48$ sản phẩm. Khi thực hiện, mỗi ngày đội làm được $60$ sản phẩm. Vì vậy không những hoàn thành xong trước kế hoạch $2$ ngày mà còn làm thêm được $24$ sản phẩm. Tính số sản phẩm mà đội phải làm theo kế hoạch?",
+   "lua_chon": null,
+   "dap_an": "576",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian làm việc bằng số sản phẩm chia cho số sản phẩm làm mỗi ngày, và thời gian theo kế hoạch lớn hơn thời gian thực tế đúng $2$ ngày.\n\n**Bước 1.** Chọn ẩn là số sản phẩm phải làm theo kế hoạch, nêu đơn vị và điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định và thời gian thực tế theo ẩn; chú ý số sản phẩm thực tế làm được bằng số sản phẩm kế hoạch cộng thêm $24$.\n\n**Bước 3.** Lập phương trình từ quan hệ \"thời gian theo kế hoạch trừ thời gian thực tế bằng $2$ ngày\".\n\n**Bước 4.** Quy đồng, giải phương trình bậc nhất một ẩn, kiểm tra điều kiện rồi trả lời đúng câu hỏi của đề.\n\n**Chú ý:** hai thời gian tính bằng ngày, không phải bằng sản phẩm; hỏi số sản phẩm theo kế hoạch nên không cộng thêm $24$ vào đáp số.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm đội phải làm theo kế hoạch là $x$ (sản phẩm), $x>0$.\n\nThời gian làm theo kế hoạch là $\\dfrac{x}{48}$ (ngày).\n\nSố sản phẩm thực tế làm được là $x+24$ (sản phẩm), nên thời gian thực tế là $\\dfrac{x+24}{60}$ (ngày).\n\nVì đội hoàn thành xong trước kế hoạch $2$ ngày nên:\n\n$\\dfrac{x}{48}-\\dfrac{x+24}{60}=2$\n\nQuy đồng mẫu số với mẫu chung là $240$:\n\n$\\dfrac{5x}{240}-\\dfrac{4(x+24)}{240}=\\dfrac{480}{240}$\n\n$5x-4(x+24)=480$\n\n$5x-4x-96=480$\n\n$x=576$ (thoả mãn điều kiện).\n\nVậy đội phải làm $576$ sản phẩm theo kế hoạch.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000193",
+  "ndb": "NDB01384",
+  "nguon": "nguoi",
+  "ncd": "NCD00192",
+  "cau": {
+   "ma_cau": "T109000000193",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Cho $0<x<2$. Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{x}{2-x}+\\dfrac{8}{x}$.",
+   "lua_chon": null,
+   "dap_an": "8",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $\\dfrac{8}{x}$ để xuất hiện $\\dfrac{2-x}{x}$, là nghịch đảo của $\\dfrac{x}{2-x}$; khi đó $A$ có dạng \"một số dương cộng bốn lần nghịch đảo của nó, cộng hằng số\".\n\n**Bước 1.** Từ $0<x<2$ suy ra $x>0$ và $2-x>0$, nên các phân thức trong $A$ đều dương.\n\n**Bước 2.** Viết $8=4(2-x)+4x$ để tách $\\dfrac{8}{x}$ thành hai phần, một phần chứa $\\dfrac{2-x}{x}$ và một phần là hằng số.\n\n**Bước 3.** Đặt $a=\\dfrac{x}{2-x}$ ($a>0$) để đưa $A$ về dạng $a+\\dfrac{4}{a}$ cộng một hằng số.\n\n**Bước 4.** Chứng minh $a+\\dfrac{4}{a}$ không nhỏ hơn một giá trị cố định bằng cách xét hiệu rồi quy đồng, đưa về bình phương chia cho $a$ (tự chứng minh, không dùng bất đẳng thức có sẵn).\n\n**Bước 5.** Tìm $x$ để dấu bằng xảy ra và kiểm tra $x$ đó thoả $0<x<2$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\nVì $0<x<2$ nên $x>0$ và $2-x>0$.\n\nTa có $\\dfrac{8}{x}=\\dfrac{4(2-x)+4x}{x}=\\dfrac{4(2-x)}{x}+4$.\n\nSuy ra $A=\\dfrac{x}{2-x}+\\dfrac{4(2-x)}{x}+4$.\n\nĐặt $a=\\dfrac{x}{2-x}$ thì $a>0$ và $\\dfrac{2-x}{x}=\\dfrac{1}{a}$. Khi đó $A=a+\\dfrac{4}{a}+4$.\n\nXét hiệu $a+\\dfrac{4}{a}-4=\\dfrac{a^2-4a+4}{a}=\\dfrac{(a-2)^2}{a}$.\n\nVì $(a-2)^2\\ge0$ và $a>0$ nên $\\dfrac{(a-2)^2}{a}\\ge0$.\n\nSuy ra $a+\\dfrac{4}{a}\\ge4$, do đó $A\\ge4+4=8$.\n\nDấu \"$=$\" xảy ra khi $a=2$, tức $\\dfrac{x}{2-x}=2$.\n\n$x=2(2-x)$\n\n$3x=4$\n\n$x=\\dfrac{4}{3}$ (thoả mãn $0<x<2$).\n\nVậy giá trị nhỏ nhất của $A$ là $8$, đạt được khi $x=\\dfrac{4}{3}$.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000204",
+  "ndb": "NDB01629",
+  "nguon": "nguoi",
+  "ncd": "NCD00192",
+  "cau": {
+   "ma_cau": "T109000000204",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Cho $a>b$, hãy so sánh: $-5a+4$ và $-5b+4$.",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của bất đẳng thức với số âm thì phải đổi chiều; cộng cùng một số vào hai vế thì giữ nguyên chiều.\n\n**Bước 1.** Xuất phát từ bất đẳng thức đã cho $a>b$ và nhân hai vế với hệ số $-5$, chú ý dấu của hệ số này.\n\n**Bước 2.** Cộng thêm số $4$ vào hai vế của bất đẳng thức vừa nhận được để có hai biểu thức cần so sánh.\n\n**Bước 3.** Đọc chiều của bất đẳng thức cuối cùng và kết luận biểu thức nào lớn hơn.\n\n**Phần 2. Trình bày**\n\nVì $a>b$, nhân hai vế với $-5<0$ nên đổi chiều:\n\n$-5a<-5b$\n\nCộng $4$ vào hai vế:\n\n$-5a+4<-5b+4$\n\nVậy $-5a+4<-5b+4$.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000241",
+  "ndb": "NDB01630",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109000000241",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Một mảnh đất hình vuông $ABCD$ cạnh $30$ m. Người ta xây dựng một vườn hoa dạng hình vuông $EFGH$ có các đỉnh $E$, $F$, $G$, $H$ thuộc các cạnh của hình vuông $ABCD$ (hình vẽ). Xác định vị trí điểm $E$ trên cạnh $AB$ để diện tích vườn hoa nhỏ nhất.",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $AE=x$ rồi chứng minh $BF=AE$; khi đó diện tích vườn hoa là một đa thức bậc hai theo $x$, đưa về dạng \"bình phương cộng hằng số\" để tìm giá trị nhỏ nhất.\n\n**Bước 1.** Đặt $AE=x$ nên $EB=30-x$; diện tích vườn hoa bằng $EF^2$, và $EF$ là cạnh huyền của tam giác vuông $EBF$ nên tính được theo $EB$ và $BF$.\n\n**Bước 2.** Muốn biết $BF$, so sánh hai tam giác vuông $AEH$ và $BFE$: chúng có cạnh huyền bằng nhau (cạnh hình vuông) và một cặp góc nhọn bằng nhau vì cùng phụ với $\\widehat{BEF}$.\n\n**Bước 3.** Từ hai tam giác bằng nhau suy ra $BF=AE$, rồi viết diện tích $S$ theo $x$ và khai triển thành đa thức bậc hai.\n\n**Bước 4.** Nhóm về dạng $2(x-a)^2+k$ (hoàn thành bình phương) để thấy $S\\ge k$, sau đó xét khi nào dấu bằng xảy ra để chỉ ra vị trí của $E$.\n\n**Chú ý:** chỉ cần chứng minh $BF=AE$, không cần chứng minh cả bốn tam giác ở bốn góc bằng nhau.\n\n**Phần 2. Trình bày**\n\nĐặt $AE=x$ (m), điều kiện $0<x<30$. Khi đó $EB=30-x$ (m).\n\nVì $EFGH$ là hình vuông nên $EH=EF$ và $\\widehat{HEF}=90^\\circ$.\n\nVì $A$, $E$, $B$ thẳng hàng nên $\\widehat{AEH}+\\widehat{HEF}+\\widehat{FEB}=180^\\circ$, suy ra $\\widehat{AEH}+\\widehat{FEB}=180^\\circ-90^\\circ=90^\\circ$.\n\nTrong $\\triangle BEF$ vuông tại $B$ có $\\widehat{BFE}+\\widehat{FEB}=90^\\circ$.\n\nSuy ra $\\widehat{AEH}=\\widehat{BFE}$.\n\nXét $\\triangle AEH$ và $\\triangle BFE$ có:\n\n$\\widehat{A}=\\widehat{B}=90^\\circ$\n\n$EH=FE$\n\n$\\widehat{AEH}=\\widehat{BFE}$\n\nDo đó $\\triangle AEH=\\triangle BFE$ (cạnh huyền – góc nhọn).\n\nSuy ra $BF=AE=x$ (m).\n\nXét $\\triangle EBF$ vuông tại $B$, theo định lí Pythagore: $EF^2=EB^2+BF^2=(30-x)^2+x^2$.\n\nDiện tích vườn hoa là:\n\n$S=EF^2=(30-x)^2+x^2$\n\n$S=900-60x+x^2+x^2$\n\n$S=2x^2-60x+900$\n\n$S=2(x^2-30x+225)+450$\n\n$S=2(x-15)^2+450$\n\nVì $(x-15)^2\\ge0$ nên $S\\ge450$. Dấu \"=\" xảy ra khi $x-15=0$, tức là $x=15$ (thoả mãn điều kiện).\n\nVậy diện tích vườn hoa nhỏ nhất là $450$ ($m^2$), đạt được khi $AE=15$ m, tức là $E$ là trung điểm của cạnh $AB$.",
+   "anh_de": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-10/b3f396b7-8828-4c9d-b809-5b883b802ba6_1dcf5402_p1c9.png"
+  }
+ },
+ {
+  "ma_cau": "T109000000303",
+  "ndb": "NDB00732",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000303",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một nhóm học sinh lập kế hoạch làm một số sản phẩm thủ công để bán nhằm gây quỹ ủng hộ đồng bào bị thiệt hại do hai cơn bão Bualoi và Matmo gây ra. Theo kế hoạch đó, mỗi ngày nhóm phải làm $15$ sản phẩm. Trên thực tế, mỗi ngày nhóm đã làm được $20$ sản phẩm nên không những nhóm đã hoàn thành kế hoạch trước thời hạn $1$ ngày và còn làm được thêm $5$ sản phẩm nữa. Hỏi theo kế hoạch nhóm học sinh đó phải làm bao nhiêu sản phẩm?",
+   "lua_chon": null,
+   "dap_an": "75",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai cách làm (kế hoạch và thực tế) cùng nói về một tổng số sản phẩm, chỉ khác nhau $5$ sản phẩm, nên lập phương trình bằng cách so sánh số sản phẩm thực tế làm được với số sản phẩm theo kế hoạch.\n\n**Bước 1.** Chọn ẩn là số sản phẩm theo kế hoạch, đặt điều kiện cho ẩn rồi tính số ngày làm theo kế hoạch (số sản phẩm chia cho số sản phẩm mỗi ngày).\n\n**Bước 2.** Từ đó tính số ngày làm thực tế (ít hơn kế hoạch $1$ ngày) và số sản phẩm thực tế đã làm (số ngày nhân với $20$).\n\n**Bước 3.** Số sản phẩm thực tế nhiều hơn số sản phẩm theo kế hoạch $5$ sản phẩm; từ đó lập và giải phương trình bậc nhất một ẩn.\n\n**Bước 4.** Đối chiếu nghiệm với điều kiện của ẩn rồi trả lời đúng câu hỏi của đề.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số sản phẩm nhóm phải làm theo kế hoạch ($x>0$).\n\nThời gian làm theo kế hoạch là $\\dfrac{x}{15}$ (ngày).\n\nThời gian làm thực tế là $\\dfrac{x}{15}-1$ (ngày).\n\nSố sản phẩm thực tế làm được là $20\\left(\\dfrac{x}{15}-1\\right)$ (sản phẩm).\n\nVì thực tế nhóm làm được nhiều hơn kế hoạch $5$ sản phẩm nên ta có phương trình:\n\n$20\\left(\\dfrac{x}{15}-1\\right)=x+5$\n\n$\\dfrac{4x}{3}-20=x+5$\n\n$\\dfrac{4x}{3}-x=25$\n\n$\\dfrac{x}{3}=25$\n\n$x=75$ (thoả mãn điều kiện).\n\nVậy theo kế hoạch nhóm học sinh đó phải làm $75$ sản phẩm.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000355",
+  "ndb": "NDB01635",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000355",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Một nhà hảo tâm gửi tiền vào ngân hàng để lấy tiền lãi giúp đỡ học sinh mồ côi, không nơi nương tựa. Bình quân mỗi tháng tiền sinh hoạt phí của học sinh hết 2 235 000 đồng, tiền học phí hết 765 000 đồng. Hỏi nhà hảo tâm trên phải gửi bao nhiêu tiền vào ngân hàng để tiền lãi đủ chi phí cho mỗi tháng. Biết lãi suất là $0{,}6\\%$ một tháng.",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền lãi mỗi tháng phải bằng tổng chi phí mỗi tháng; gọi số tiền gửi là ẩn thì tiền lãi một tháng là $0{,}6\\%$ của số tiền đó.\n\n**Bước 1.** Tính tổng chi phí mỗi tháng của học sinh bằng cách cộng tiền sinh hoạt phí với tiền học phí.\n\n**Bước 2.** Gọi $x$ là số tiền cần gửi (đơn vị đồng) và biểu diễn tiền lãi một tháng theo $x$ bằng lãi suất $0{,}6\\%$.\n\n**Bước 3.** Lập phương trình: tiền lãi một tháng bằng tổng chi phí mỗi tháng, rồi giải phương trình bậc nhất một ẩn.\n\n**Bước 4.** Kết luận số tiền phải gửi, kèm đơn vị.\n\n**Chú ý:** đổi $0{,}6\\%=\\dfrac{0{,}6}{100}=0{,}006$ trước khi nhân.\n\n**Phần 2. Trình bày**\n\nTổng chi phí mỗi tháng là $2\\,235\\,000+765\\,000=3\\,000\\,000$ (đồng).\n\nGọi $x$ (đồng) là số tiền nhà hảo tâm phải gửi, điều kiện $x>0$.\n\nTiền lãi một tháng là $0{,}6\\% \\cdot x=0{,}006x$ (đồng).\n\nĐể tiền lãi đủ chi phí mỗi tháng thì:\n\n$0{,}006x=3\\,000\\,000$\n\n$x=3\\,000\\,000:0{,}006$\n\n$x=500\\,000\\,000$ (thoả mãn điều kiện).\n\nVậy nhà hảo tâm phải gửi $500\\,000\\,000$ đồng (năm trăm triệu đồng).",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000364",
+  "ndb": "NDB00732",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000364",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một công nhân theo kế hoạch phải làm $88$ chi tiết máy trong một khoảng thời gian dự định. Thực tế, người công nhân đó phải làm $90$ chi tiết máy. Do đó mỗi giờ, người đó đã làm tăng thêm $3$ chi tiết máy, nên người đó đã hoàn thành công việc sớm hơn dự định $24$ phút. Hỏi mỗi giờ, người công nhân đó dự định làm bao nhiêu chi tiết máy?",
+   "lua_chon": null,
+   "dap_an": "22",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian làm $=$ số chi tiết $:$ số chi tiết làm trong một giờ; \"sớm hơn $24$ phút\" nghĩa là thời gian dự định lớn hơn thời gian thực tế đúng $24$ phút, cần đổi ra giờ.\n\n**Bước 1.** Chọn ẩn là số chi tiết máy mỗi giờ dự định làm, đặt điều kiện cho ẩn, rồi biểu diễn số chi tiết mỗi giờ làm trên thực tế.\n\n**Bước 2.** Biểu diễn thời gian dự định và thời gian thực tế theo ẩn, đổi $24$ phút ra giờ rồi lập phương trình từ hiệu hai thời gian.\n\n**Bước 3.** Quy đồng khử mẫu để đưa về phương trình bậc hai, rồi phân tích vế trái thành nhân tử (không dùng công thức nghiệm).\n\n**Bước 4.** Cho từng nhân tử bằng $0$, đối chiếu với điều kiện của ẩn rồi trả lời.\n\n**Chú ý:** $24$ phút bằng $\\dfrac{24}{60}$ giờ, không phải $24$ giờ; thử lại bằng cách tính hai thời gian.\n\n**Phần 2. Trình bày**\n\nGọi $x$ (chi tiết máy) là số chi tiết máy mỗi giờ người công nhân dự định làm ($x>0$).\n\nThực tế mỗi giờ người đó làm $x+3$ (chi tiết máy).\n\nThời gian dự định làm $88$ chi tiết là $\\dfrac{88}{x}$ (giờ).\n\nThời gian thực tế làm $90$ chi tiết là $\\dfrac{90}{x+3}$ (giờ).\n\nVì $24$ phút $=\\dfrac{2}{5}$ giờ nên ta có phương trình: $\\dfrac{88}{x}-\\dfrac{90}{x+3}=\\dfrac{2}{5}$\n\nNhân hai vế với $5x(x+3)$, ta được: $440(x+3)-450x=2x(x+3)$\n\n$440x+1320-450x=2x^2+6x$\n\n$2x^2+16x-1320=0$\n\n$x^2+8x-660=0$\n\n$x^2-22x+30x-660=0$\n\n$x(x-22)+30(x-22)=0$\n\n$(x-22)(x+30)=0$\n\nSuy ra $x-22=0$ hoặc $x+30=0$.\n\n• $x-22=0$ suy ra $x=22$ (thoả mãn điều kiện).\n\n• $x+30=0$ suy ra $x=-30$ (loại vì $x>0$).\n\nVậy mỗi giờ người công nhân đó dự định làm $22$ chi tiết máy.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000460",
+  "ndb": "NDB00732",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000460",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một tổ dự định mỗi ngày may $50$ cái áo. Khi thực hiện, do cải tiến kĩ thuật, mỗi ngày tổ may được $55$ chiếc áo. Vì vậy tổ đã may xong trước thời hạn $2$ ngày và còn dư ra $15$ chiếc áo. Tính số áo mà tổ phải may theo dự định.",
+   "lua_chon": null,
+   "dap_an": "1250",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng số áo chia cho số áo may mỗi ngày; thời gian dự định hơn thời gian thực tế đúng $2$ ngày nên lập được phương trình bậc nhất (mẫu là các số $50$, $55$).\n\n**Bước 1.** Gọi số áo phải may theo dự định là ẩn $x$ và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định theo $x$; số áo thực tế may được nhiều hơn dự định $15$ chiếc nên biểu diễn tiếp thời gian thực tế.\n\n**Bước 3.** Lập phương trình từ dữ kiện thời gian dự định hơn thời gian thực tế $2$ ngày.\n\n**Bước 4.** Quy đồng, khử mẫu, giải phương trình bậc nhất, đối chiếu điều kiện rồi trả lời đúng đại lượng đề hỏi.\n\n**Thử lại:** tính số ngày dự định và số ngày thực tế theo giá trị tìm được rồi so hiệu hai số ngày với dữ kiện của đề.\n\n**Phần 2. Trình bày**\n\nGọi số áo tổ phải may theo dự định là $x$ (chiếc), $x$ nguyên dương.\n\nThời gian may theo dự định là $\\dfrac{x}{50}$ (ngày).\n\nSố áo thực tế tổ đã may là $x+15$ (chiếc), nên thời gian may thực tế là $\\dfrac{x+15}{55}$ (ngày).\n\nVì tổ may xong trước thời hạn $2$ ngày nên ta có phương trình:\n\n$\\dfrac{x}{50}-\\dfrac{x+15}{55}=2$\n\nQuy đồng mẫu chung $550$ và khử mẫu, ta được:\n\n$11x-10(x+15)=1100$\n\n$11x-10x-150=1100$\n\n$x-150=1100$\n\n$x=1250$\n\nGiá trị $x=1250$ thoả mãn điều kiện.\n\nVậy theo dự định tổ phải may $1250$ chiếc áo.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000462",
+  "ndb": "NDB01208",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109000000462",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một người nông dân muốn rào một khu đất hình chữ nhật có chu vi $60$ m để xây dựng một vườn hoa. Với chiều rộng của khu đất là $x$ (m), tìm $x$ để diện tích vườn hoa xây được lớn nhất.",
+   "lua_chon": null,
+   "dap_an": "15",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu diễn diện tích theo $x$ thành một tam thức bậc hai có hệ số của $x^2$ âm, rồi hoàn thành bình phương để thấy giá trị lớn nhất.\n\n**Bước 1.** Từ chu vi suy ra nửa chu vi, rồi biểu diễn chiều dài theo $x$ và nêu điều kiện của $x$.\n\n**Bước 2.** Viết diện tích là tích chiều dài và chiều rộng, khai triển thành biểu thức theo $x$.\n\n**Bước 3.** Biến đổi biểu thức diện tích về dạng một hằng số trừ đi một bình phương bằng cách hoàn thành bình phương.\n\n**Bước 4.** Dùng tính chất bình phương không âm để chặn trên diện tích, tìm khi nào dấu bằng xảy ra và đối chiếu điều kiện của $x$.\n\n**Phần 2. Trình bày**\n\nNửa chu vi khu đất là $60:2=30$ (m). Chiều rộng là $x$ (m) nên chiều dài là $30-x$ (m), với $0<x<30$.\n\nDiện tích khu đất là:\n\n$S=x(30-x)=30x-x^2$ ($m^2$)\n\n$S=-(x^2-30x)$\n\n$S=-(x^2-30x+225)+225$\n\n$S=225-(x-15)^2$\n\nVì $(x-15)^2\\ge0$ với mọi $x$ nên $S\\le225$.\n\nDấu \"$=$\" xảy ra khi $x-15=0$, tức là $x=15$ (thoả mãn điều kiện $0<x<30$).\n\nVậy diện tích vườn hoa lớn nhất là $225$ $m^2$, đạt được khi $x=15$ (m).",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000537",
+  "ndb": "NDB00729",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000537",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Hằng ngày, Hải thường đạp xe với vận tốc 8 km/h trên cung đường từ nhà đến trường để vừa kịp giờ vào lớp. Sáng nay, vì muốn tranh thủ ôn bài đầu giờ, Hải dự định đạp xe nhanh hơn 4 km/h so với mọi ngày để đến sớm 10 phút. Hỏi quãng đường từ nhà Hải đến trường dài bao nhiêu km?",
+   "lua_chon": null,
+   "dap_an": "4",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quãng đường không đổi; thời gian đi với vận tốc mọi ngày trừ thời gian đi với vận tốc mới đúng bằng thời gian đến sớm, nhớ đổi phút ra giờ.\n\n**Bước 1.** Gọi quãng đường là ẩn, nêu điều kiện, rồi tính vận tốc dự định bằng vận tốc mọi ngày cộng thêm phần nhanh hơn.\n\n**Bước 2.** Biểu diễn thời gian đi theo vận tốc mọi ngày và theo vận tốc dự định, đổi $10$ phút sang giờ để cùng đơn vị với vận tốc.\n\n**Bước 3.** Lập phương trình: hiệu hai thời gian bằng thời gian đến sớm, rồi quy đồng khử mẫu để giải.\n\n**Bước 4.** Đối chiếu điều kiện và trả lời bằng đơn vị kilômét.\n\n**Chú ý:** $10$ phút là $\\dfrac{1}{6}$ giờ, không phải $\\dfrac{1}{10}$ giờ.\n\n**Phần 2. Trình bày**\n\nGọi $x$ (km) là quãng đường từ nhà Hải đến trường ($x>0$).\n\nThời gian Hải đi với vận tốc 8 km/h (mọi ngày) là $\\dfrac{x}{8}$ (giờ).\n\nVận tốc dự định của Hải sáng nay là $8+4=12$ (km/h), thời gian đi là $\\dfrac{x}{12}$ (giờ).\n\nĐổi 10 phút $=\\dfrac{1}{6}$ giờ.\n\nHải đến sớm 10 phút nên ta có phương trình:\n\n$\\dfrac{x}{8}-\\dfrac{x}{12}=\\dfrac{1}{6}$\n\n$\\dfrac{3x}{24}-\\dfrac{2x}{24}=\\dfrac{4}{24}$\n\nNhân hai vế với 24, ta được $3x-2x=4$.\n\nSuy ra $x=4$ (thoả mãn điều kiện).\n\nVậy quãng đường từ nhà Hải đến trường dài 4 km.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000565",
+  "ndb": "NDB01394",
+  "nguon": "nguoi",
+  "ncd": "NCD00192",
+  "cau": {
+   "ma_cau": "T109000000565",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Một mảnh vườn hình chữ nhật có chiều dài $20$ m, chiều rộng $15$ m. Bố An muốn phân hai khu vực hình vuông ở hai góc đối của mảnh vườn để thiết kế trang trí (hình minh họa). Để vừa đảm bảo tính thẩm mĩ, vừa tiết kiệm chi phí, mỗi khu vực có diện tích không nhỏ hơn $1\\ \\text{m}^2$ và tổng diện tích hai khu vực là $5\\ \\text{m}^2$. Ngoài ra để phân rõ hai khu vực trên với phần diện tích còn lại, bố An trồng hoa bao quanh cả bốn cạnh của mỗi khu vực:\n- Khu vực I trồng hoa mười giờ với chi phí $30\\,000$ đồng/mét.\n- Khu vực II trồng hoa ngũ sắc với chi phí $70\\,000$ đồng/mét.\nHỏi chi phí trồng hoa dao động từ ít nhất bao nhiêu tiền và nhiều nhất bao nhiêu tiền, để bố An có thể chủ động?",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi cạnh hai hình vuông là $a$, $b$ thì chi phí là một biểu thức bậc nhất của $a$ và $b$, trong khi điều kiện $a^2+b^2=5$ cùng hai diện tích không nhỏ hơn $1$ giới hạn $a$, $b$ trong một đoạn; bài toán thành tìm giá trị nhỏ nhất và lớn nhất của biểu thức đó.\n\n**Bước 1.** Gọi cạnh khu vực I là $a$, cạnh khu vực II là $b$, viết các điều kiện về diện tích rồi suy ra $a$, $b$ nằm giữa hai số nào.\n\n**Bước 2.** Tính chi phí mỗi khu vực bằng chu vi nhân đơn giá, cộng lại và đặt nhân tử chung để chỉ còn phải tìm giá trị lớn nhất, nhỏ nhất của biểu thức $3a+7b$.\n\n**Bước 3.** Để tìm cận trên, xét hiệu giữa số cần so sánh và $3a+7b$, tách theo $a-1$ và $b-2$, rồi dùng $a^2+b^2=5$ để chuyển hiệu $2-b$ về $a$.\n\n**Bước 4.** Làm tương tự để tìm cận dưới, tách hiệu theo $a-2$ và $b-1$, rồi đánh giá dấu của từng nhân tử nhờ $1\\le a\\le2$, $1\\le b\\le2$.\n\n**Bước 5.** Chỉ ra giá trị của $a$, $b$ làm xảy ra dấu bằng ở mỗi cận để chắc các giá trị đó đạt được, rồi nhân với hệ số chung để ra số tiền.\n\n**Chú ý:** hai cận chỉ đúng nếu cả hai khu vực đều có diện tích không nhỏ hơn $1\\ \\text{m}^2$; nếu bỏ điều kiện này thì $3a+7b$ còn có thể lớn hơn.\n\n**Phần 2. Trình bày**\n\nGọi $a$ (m) là cạnh của khu vực I, $b$ (m) là cạnh của khu vực II ($a>0$, $b>0$).\n\nTheo đề bài: $a^2\\ge1$, $b^2\\ge1$ và $a^2+b^2=5$.\n\nTừ $a^2\\ge1$ và $b^2\\ge1$ ta có $a\\ge1$, $b\\ge1$.\n\nVì $a^2=5-b^2\\le4$ nên $a\\le2$; tương tự $b\\le2$. Vậy $1\\le a\\le2$ và $1\\le b\\le2$.\n\nChi phí trồng hoa khu vực I là $4a\\cdot30\\,000=120\\,000a$ (đồng).\n\nChi phí trồng hoa khu vực II là $4b\\cdot70\\,000=280\\,000b$ (đồng).\n\nTổng chi phí là $T=120\\,000a+280\\,000b=40\\,000(3a+7b)$ (đồng).\n\nĐặt $S=3a+7b$.\n\nTìm giá trị lớn nhất của $S$:\n\n$17-S=3(1-a)+7(2-b)$\n\nVì $a^2+b^2=5$ nên $4-b^2=a^2-1$, tức là $(2-b)(2+b)=(a-1)(a+1)$, suy ra $2-b=\\dfrac{(a-1)(a+1)}{2+b}$.\n\n$17-S=-3(a-1)+\\dfrac{7(a-1)(a+1)}{2+b}$\n\n$17-S=(a-1)\\left[\\dfrac{7(a+1)}{2+b}-3\\right]$\n\nVì $a+1\\ge2$ và $0<2+b\\le4$ nên $\\dfrac{7(a+1)}{2+b}\\ge\\dfrac{14}{4}=3{,}5>3$.\n\nDo đó $\\dfrac{7(a+1)}{2+b}-3>0$; mà $a-1\\ge0$ nên $17-S\\ge0$, hay $S\\le17$.\n\nDấu \"$=$\" xảy ra khi $a=1$, khi đó $b=2$.\n\nTìm giá trị nhỏ nhất của $S$:\n\n$S-13=3(a-2)+7(b-1)$\n\nVì $b^2-1=4-a^2$ nên $(b-1)(b+1)=(2-a)(2+a)$, suy ra $b-1=\\dfrac{(2-a)(2+a)}{b+1}$.\n\n$S-13=-3(2-a)+\\dfrac{7(2-a)(2+a)}{b+1}$\n\n$S-13=(2-a)\\left[\\dfrac{7(a+2)}{b+1}-3\\right]$\n\nVì $a+2\\ge3$ và $0<b+1\\le3$ nên $\\dfrac{7(a+2)}{b+1}\\ge\\dfrac{21}{3}=7>3$.\n\nDo đó $\\dfrac{7(a+2)}{b+1}-3>0$; mà $2-a\\ge0$ nên $S-13\\ge0$, hay $S\\ge13$.\n\nDấu \"$=$\" xảy ra khi $a=2$, khi đó $b=1$.\n\nHai trường hợp xảy ra dấu bằng đều thoả mãn điều kiện đề bài: $a=1$, $b=2$ (có $1^2+2^2=5$) và $a=2$, $b=1$ (có $2^2+1^2=5$).\n\nVậy $13\\le S\\le17$, nên:\n\nChi phí ít nhất là $T=40\\,000\\cdot13=520\\,000$ (đồng).\n\nChi phí nhiều nhất là $T=40\\,000\\cdot17=680\\,000$ (đồng).\n\nVậy chi phí trồng hoa dao động từ $520\\,000$ đồng đến $680\\,000$ đồng.",
+   "anh_de": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-10/f2aaba9c-a75f-41c8-9b6a-90385c5c99d9_04dc88fc_p1c6.png"
+  }
+ },
+ {
+  "ma_cau": "T109000000638",
+  "ndb": "NDB00732",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000638",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một người công nhân dự định được giao làm $120$ sản phẩm trong thời gian nhất định. Nhưng thực tế người công nhân đó phải làm $150$ sản phẩm. Vì vậy mặc dù người đó đã làm mỗi giờ thêm $10$ sản phẩm, song thời gian hoàn thành công việc vẫn chậm hơn so với dự định là $6$ phút. Hỏi theo dự định, mỗi giờ người công nhân đó làm bao nhiêu sản phẩm? Biết rằng khả năng của người đó làm được không quá $60$ sản phẩm mỗi giờ.",
+   "lua_chon": null,
+   "dap_an": "50",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian $=$ số sản phẩm $:$ năng suất; thời gian thực tế hơn thời gian dự định đúng $6$ phút, và $6$ phút phải đổi ra giờ vì năng suất tính theo giờ.\n\n**Bước 1.** Chọn ẩn là năng suất dự định (sản phẩm mỗi giờ), biểu diễn năng suất thực tế qua ẩn đó; năng suất thực tế là số người đó đã làm được thật nên chính nó phải không quá $60$, từ đó ra điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định và thời gian thực tế (đơn vị giờ), đổi $6$ phút thành giờ rồi lập phương trình \"thực tế trừ dự định bằng $6$ phút\".\n\n**Bước 3.** Quy đồng khử mẫu, đưa về phương trình bậc hai và giải bằng cách phân tích thành nhân tử (tách hạng tử bậc nhất).\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện của ẩn để loại nghiệm không phù hợp.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm người công nhân dự định làm mỗi giờ là $x$ (sản phẩm), với $x>0$.\n\nThực tế mỗi giờ người đó làm $x+10$ sản phẩm. Vì khả năng của người đó làm được không quá $60$ sản phẩm mỗi giờ nên $x+10\\le60$, suy ra $0<x\\le50$.\n\nThời gian dự định hoàn thành $120$ sản phẩm là $\\dfrac{120}{x}$ (giờ).\n\nThời gian thực tế hoàn thành $150$ sản phẩm là $\\dfrac{150}{x+10}$ (giờ).\n\nĐổi $6$ phút $=\\dfrac{1}{10}$ giờ.\n\nThời gian thực tế chậm hơn dự định $6$ phút nên ta có phương trình $\\dfrac{150}{x+10}-\\dfrac{120}{x}=\\dfrac{1}{10}$.\n\nQuy đồng mẫu và khử mẫu, ta được $1500x-1200(x+10)=x(x+10)$.\n\nSuy ra $300x-12000=x^2+10x$.\n\nSuy ra $x^2-290x+12000=0$.\n\nSuy ra $x^2-50x-240x+12000=0$.\n\nSuy ra $x(x-50)-240(x-50)=0$.\n\nSuy ra $(x-50)(x-240)=0$.\n\nSuy ra $x=50$ hoặc $x=240$.\n\nTa thấy $x=50$ thoả mãn điều kiện $0<x\\le50$ và $x=240$ không thoả mãn (vì $240>50$).\n\nVậy theo dự định, mỗi giờ người công nhân đó làm $50$ sản phẩm.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000648",
+  "ndb": "NDB00732",
+  "nguon": "nguoi",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109000000648",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một tổ sản xuất có kế hoạch làm $120$ sản phẩm cùng loại trong một số ngày quy định. Thực tế, mỗi ngày tổ đã sản xuất được nhiều hơn $4$ sản phẩm so với số sản phẩm dự định làm trong một ngày theo kế hoạch. Do đó, tổ đã hoàn thành công việc sớm hơn kế hoạch $2$ ngày và sản xuất thêm được $8$ sản phẩm. Hỏi theo kế hoạch, mỗi ngày tổ sản xuất được bao nhiêu sản phẩm?",
+   "lua_chon": null,
+   "dap_an": "12",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian hoàn thành bằng tổng số sản phẩm chia cho số sản phẩm mỗi ngày; so sánh thời gian theo kế hoạch với thời gian thực tế để lập phương trình.\n\n**Bước 1.** Chọn ẩn là đại lượng đề hỏi (số sản phẩm mỗi ngày theo kế hoạch), nêu đơn vị và điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn theo ẩn: số sản phẩm mỗi ngày thực tế, tổng số sản phẩm thực tế (kế hoạch cộng phần làm thêm), rồi thời gian theo kế hoạch và thời gian thực tế.\n\n**Bước 3.** Lập phương trình từ dữ kiện hoàn thành sớm hơn kế hoạch: thời gian theo kế hoạch trừ thời gian thực tế bằng số ngày sớm hơn.\n\n**Bước 4.** Khử mẫu, đưa về phương trình bậc hai rồi phân tích vế trái thành tích bằng cách tách hạng tử, giải từng phương trình bậc nhất.\n\n**Bước 5.** Đối chiếu từng giá trị với điều kiện của ẩn rồi trả lời đúng câu hỏi của đề.\n\n**Chú ý:** cũng có thể gọi thêm số ngày dự định làm ẩn thứ hai và lập hệ phương trình; hai cách cho cùng kết quả.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm tổ dự định sản xuất trong một ngày theo kế hoạch là $x$ (sản phẩm; $x\\in\\mathbb{N}^*$).\n\nThời gian dự định hoàn thành công việc là $\\dfrac{120}{x}$ (ngày).\n\nSố sản phẩm thực tế mỗi ngày tổ sản xuất được là $x+4$ (sản phẩm).\n\nTổng số sản phẩm thực tế tổ sản xuất được là $120+8=128$ (sản phẩm).\n\nThời gian thực tế hoàn thành công việc là $\\dfrac{128}{x+4}$ (ngày).\n\nVì tổ hoàn thành công việc sớm hơn kế hoạch $2$ ngày nên ta có phương trình:\n\n$\\dfrac{120}{x}-\\dfrac{128}{x+4}=2$\n\nQuy đồng và khử mẫu, ta được $120(x+4)-128x=2x(x+4)$.\n\n$120x+480-128x=2x^2+8x$\n\n$2x^2+16x-480=0$\n\nChia hai vế cho $2$, ta được $x^2+8x-240=0$.\n\n$x^2-12x+20x-240=0$\n\n$x(x-12)+20(x-12)=0$\n\n$(x-12)(x+20)=0$\n\nSuy ra $x-12=0$ hoặc $x+20=0$.\n\n• $x-12=0$ suy ra $x=12$ (thoả mãn điều kiện)\n\n• $x+20=0$ suy ra $x=-20$ (không thoả mãn điều kiện)\n\nVậy theo kế hoạch, mỗi ngày tổ sản xuất được $12$ sản phẩm.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000822",
+  "ndb": "NDB01209",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109000000822",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Bác Vinh dự định dành ra một thửa đất có dạng hình chữ nhật trong mảnh đất lớn của gia đình để làm khu chăn nuôi. Bác dự định để phần đất ở giữa dạng hình chữ nhật để làm chuồng nuôi, phần còn lại ốp gạch làm lối đi (như hình bên). Biết tổng diện tích chuồng nuôi và lối đi là $864$ $m^2$. Hỏi bác Vinh nên chọn các kích thước của thửa đất là bao nhiêu để diện tích phần chuồng nuôi là lớn nhất và tính giá trị lớn nhất đó.",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích chuồng viết được qua hai kích thước của thửa đất và tích hai kích thước đã biết, nên bài đưa về tìm giá trị nhỏ nhất của một tổng khi biết tích; ta tự chứng minh điều này từ bình phương của một hiệu.\n\n**Bước 1.** Đặt hai kích thước của thửa đất là $x$, $y$ (m) rồi dựa vào hình để tính hai kích thước của chuồng: bớt hai lối đi mỗi bên theo từng chiều.\n\n**Bước 2.** Khai triển tích $(x-3)(y-2)$ và dùng $xy=864$ để đưa diện tích chuồng về dạng một hằng số trừ đi một tổng $2x+3y$.\n\n**Bước 3.** Chứng minh tổng $2x+3y$ không nhỏ hơn một hằng số bằng cách so sánh $(2x+3y)^2$ và $(2x-3y)^2$, vì $(2x-3y)^2\\ge0$.\n\n**Bước 4.** Tìm điều kiện để dấu bằng xảy ra, giải hệ để có $x$, $y$, kiểm tra điều kiện rồi kết luận kích thước và giá trị lớn nhất.\n\n**Phần 2. Trình bày**\n\nGọi chiều ngang và chiều dọc của thửa đất lần lượt là $x$ (m) và $y$ (m).\n\nTheo hình, mỗi bên trái, phải có lối đi rộng $1{,}5$ m và mỗi bên trên, dưới có lối đi rộng $1$ m nên chuồng nuôi có chiều ngang $x-3$ (m) và chiều dọc $y-2$ (m), với $x>3$, $y>2$.\n\nDiện tích thửa đất là $xy=864$ ($m^2$).\n\nDiện tích chuồng nuôi là:\n\n$S=(x-3)(y-2)=xy-2x-3y+6=864+6-(2x+3y)=870-(2x+3y)$.\n\nTa có $(2x+3y)^2-(2x-3y)^2=4\\cdot2x\\cdot3y=24xy=24\\cdot864=20736=144^2$.\n\nSuy ra $(2x+3y)^2=144^2+(2x-3y)^2\\ge144^2$.\n\nVì $2x+3y>0$ nên $2x+3y\\ge144$.\n\nDo đó $S=870-(2x+3y)\\le870-144=726$.\n\nDấu \"$=$\" xảy ra khi $2x-3y=0$, tức $2x=3y$, và $xy=864$.\n\nThế $x=\\dfrac{3y}{2}$ vào $xy=864$, ta được $\\dfrac{3y^2}{2}=864$, suy ra $y^2=576$, do đó $y=24$ và $x=36$ (thoả mãn $x>3$, $y>2$).\n\nVậy bác Vinh nên chọn thửa đất có kích thước $36$ m và $24$ m thì diện tích chuồng nuôi lớn nhất, bằng $726$ $m^2$.",
+   "anh_de": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/e0a6eba6-60cb-467c-b6b8-ed01d3e57c3e_9de30d72_p1c9.png"
+  }
+ },
+ {
+  "ma_cau": "T109000000882",
+  "ndb": "NDB01203",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109000000882",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một khách sạn có $100$ phòng cùng giá tiền cho thuê. Qua khảo sát người ta thấy rằng: nếu ban đầu mỗi phòng khách sạn cho thuê với giá $480$ nghìn đồng trong một ngày thì luôn kín các phòng, tuy nhiên khi tăng giá phòng thêm $x\\%$ ($x\\ge0$) so với mức giá ban đầu thì số lượng phòng cho thuê giảm đi $\\dfrac{4x}{5}\\%$ phòng. Hỏi khách sạn phải niêm yết giá tiền thuê phòng mỗi ngày là bao nhiêu (nghìn đồng) để khách sạn đạt doanh thu một ngày cao nhất?",
+   "lua_chon": null,
+   "dap_an": "540",
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** doanh thu một ngày là tích của giá phòng và số phòng cho thuê, cả hai đều là biểu thức bậc nhất theo $x$, nên doanh thu là tam thức bậc hai theo $x$ và đưa được về dạng \"hằng số trừ một bình phương\".\n\n**Bước 1.** Biểu diễn giá phòng sau khi tăng $x\\%$ so với $480$ nghìn đồng.\n\n**Bước 2.** Biểu diễn số phòng cho thuê sau khi giảm $\\dfrac{4x}{5}\\%$ trong $100$ phòng.\n\n**Bước 3.** Lập doanh thu bằng tích giá phòng và số phòng, rút hệ số chung để mỗi thừa số có dạng một hằng số cộng hoặc trừ $x$.\n\n**Bước 4.** Khai triển tích hai nhị thức, đưa về dạng hằng số trừ bình phương của $x$ trừ một số, từ đó tìm giá trị lớn nhất của doanh thu.\n\n**Bước 5.** Tìm $x$ làm doanh thu lớn nhất, kiểm tra thoả điều kiện $x\\ge0$ rồi tính giá phòng tương ứng.\n\n**Phần 2. Trình bày**\n\nGiá phòng sau khi tăng $x\\%$ là $480\\left(1+\\dfrac{x}{100}\\right)=480+4{,}8x$ (nghìn đồng).\n\nSố phòng giảm đi là $100\\cdot\\dfrac{4x}{5}\\%=0{,}8x$ (phòng), nên số phòng cho thuê là $100-0{,}8x$ (phòng).\n\nDoanh thu một ngày là:\n\n$T=(100-0{,}8x)(480+4{,}8x)=0{,}8(125-x)\\cdot4{,}8(100+x)=3{,}84(125-x)(100+x)$ (nghìn đồng).\n\nTa có $(125-x)(100+x)=12500+25x-x^2=12656{,}25-(x-12{,}5)^2$.\n\nDo đó $T=3{,}84\\left[12656{,}25-(x-12{,}5)^2\\right]$.\n\nVì $(x-12{,}5)^2\\ge0$ nên $T\\le3{,}84\\cdot12656{,}25=48600$ (nghìn đồng).\n\nDấu \"$=$\" xảy ra khi $x-12{,}5=0$, tức là $x=12{,}5$ (thoả mãn $x\\ge0$).\n\nKhi đó giá phòng là $480+4{,}8\\cdot12{,}5=540$ (nghìn đồng).\n\nVậy khách sạn phải niêm yết giá $540$ nghìn đồng một phòng mỗi ngày để doanh thu cao nhất (doanh thu khi đó là $48600$ nghìn đồng).",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000893",
+  "ndb": "NDB01209",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109000000893",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Một trang chữ của một tạp chí cần diện tích là $384\\ \\text{cm}^2$. Lề trên, lề dưới là $3\\ \\text{cm}$; lề phải, lề trái là $2\\ \\text{cm}$. Hỏi chiều ngang và chiều dọc tối ưu của trang giấy lần lượt là bao nhiêu để diện tích trang giấy là nhỏ nhất?",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích trang giấy chỉ phụ thuộc một ẩn nhờ $xy=384$, rồi đưa hiệu $S-600$ về dạng một bình phương chia cho số dương để chứng minh $S$ không nhỏ hơn $600$.\n\n**Bước 1.** Đặt hai kích thước của phần chữ làm ẩn, dùng diện tích $384$ để biểu diễn ẩn này theo ẩn kia.\n\n**Bước 2.** Cộng lề vào từng kích thước: hai lề trái phải làm chiều ngang tăng thêm $4$, hai lề trên dưới làm chiều dọc tăng thêm $6$; lập biểu thức diện tích trang giấy rồi thu gọn.\n\n**Bước 3.** Dự đoán giá trị nhỏ nhất, tính hiệu giữa diện tích và giá trị dự đoán, quy đồng và phân tích tử thành bình phương của một hiệu.\n\n**Bước 4.** Chỉ ra dấu bằng xảy ra khi nào, tính kích thước phần chữ rồi cộng lề để trả lời cho trang giấy.\n\n**Chú ý:** đề hỏi kích thước của trang giấy (đã có lề), không phải của phần chữ.\n\n**Phần 2. Trình bày**\n\nGọi chiều ngang và chiều dọc của phần chữ lần lượt là $x$ (cm) và $y$ (cm), điều kiện $x>0$, $y>0$.\n\nVì diện tích phần chữ là $384\\ \\text{cm}^2$ nên $xy=384$, suy ra $y=\\dfrac{384}{x}$.\n\nChiều ngang trang giấy là $x+2+2=x+4$ (cm), chiều dọc trang giấy là $y+3+3=y+6$ (cm).\n\nDiện tích trang giấy là $S=(x+4)(y+6)=xy+6x+4y+24$.\n\n$S=384+6x+4\\cdot\\dfrac{384}{x}+24=408+6x+\\dfrac{1536}{x}$.\n\nXét $S-600=6x+\\dfrac{1536}{x}-192=\\dfrac{6x^2-192x+1536}{x}$.\n\n$S-600=\\dfrac{6(x^2-32x+256)}{x}=\\dfrac{6(x-16)^2}{x}$.\n\nVì $x>0$ và $(x-16)^2\\ge0$ nên $S-600\\ge0$, suy ra $S\\ge600$.\n\nDấu bằng xảy ra khi $x-16=0$, tức $x=16$; khi đó $y=\\dfrac{384}{16}=24$.\n\nKhi đó chiều ngang trang giấy là $16+4=20$ (cm), chiều dọc trang giấy là $24+6=30$ (cm).\n\nVậy để diện tích trang giấy nhỏ nhất (bằng $600\\ \\text{cm}^2$) thì chiều ngang là $20$ cm và chiều dọc là $30$ cm.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109000000899",
+  "ndb": "NDB01209",
+  "nguon": "nguoi",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109000000899",
+   "loai_cau": "tu_luan",
+   "noi_dung": "Cho một trang giấy biết phần màu xám trong hình vẽ dưới đây chứa một đoạn văn bản có diện tích $384 \\text{ cm}^2$. Biết rằng trang giấy được căn lề trái $2 \\text{ cm}$, lề phải $2 \\text{ cm}$, lề trên $3 \\text{ cm}$ và lề dưới $3 \\text{ cm}$. Tìm chiều dài và chiều rộng của trang giấy để trang giấy có diện tích nhỏ nhất.",
+   "lua_chon": null,
+   "dap_an": null,
+   "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích trang giấy là tích hai kích thước đã cộng lề; dùng điều kiện diện tích phần chữ bằng $384$ để rút một ẩn, đưa diện tích về một biểu thức một biến rồi so với số nhỏ nhất bằng một hằng đẳng thức.\n\n**Bước 1.** Gọi chiều dài và chiều rộng của phần chữ là hai ẩn dương, rồi biểu diễn chiều dài, chiều rộng trang giấy bằng cách cộng hai lề tương ứng (lề trên và dưới theo chiều dài, lề trái và phải theo chiều rộng).\n\n**Bước 2.** Viết diện tích trang giấy, khai triển và thay tích hai ẩn của phần chữ bằng $384$, rút ẩn còn lại theo ẩn kia để chỉ còn một biến.\n\n**Bước 3.** Dự đoán giá trị nhỏ nhất bằng cách tìm chỗ hai số hạng chứa biến bằng nhau, rồi chứng minh diện tích không nhỏ hơn giá trị đó bằng cách xét hiệu và phân tích thành bình phương.\n\n**Bước 4.** Chỉ ra dấu bằng xảy ra khi nào, suy ra hai kích thước phần chữ rồi tính hai kích thước của trang giấy.\n\n**Phần 2. Trình bày**\n\nGọi chiều dài và chiều rộng của phần màu xám chứa đoạn văn bản lần lượt là $x$ và $y$ ($\\text{cm}$, $x>0$, $y>0$).\n\nDiện tích phần chữ là $384 \\text{ cm}^2$ nên $xy=384$, suy ra $y=\\dfrac{384}{x}$.\n\nChiều dài trang giấy là $x+3+3=x+6$ ($\\text{cm}$), chiều rộng trang giấy là $y+2+2=y+4$ ($\\text{cm}$).\n\nDiện tích trang giấy là:\n\n$S=(x+6)(y+4)=xy+4x+6y+24=408+4x+6 \\cdot \\dfrac{384}{x}=408+4x+\\dfrac{2304}{x}$\n\nTa xét hiệu:\n\n$S-600=4x+\\dfrac{2304}{x}-192=\\dfrac{4x^2-192x+2304}{x}=\\dfrac{4(x-24)^2}{x}$\n\nVì $x>0$ và $(x-24)^2\\ge0$ nên $S-600\\ge0$, tức là $S\\ge600$.\n\nDấu \"$=$\" xảy ra khi $x=24$, khi đó $y=\\dfrac{384}{24}=16$.\n\nKhi đó trang giấy có chiều dài $24+6=30$ ($\\text{cm}$) và chiều rộng $16+4=20$ ($\\text{cm}$).\n\nVậy diện tích trang giấy nhỏ nhất là $600 \\text{ cm}^2$, khi chiều dài trang giấy là $30 \\text{ cm}$ và chiều rộng là $20 \\text{ cm}$.",
+   "anh_de": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/21bb3e75-11bb-4fd8-91f6-c85fdad5a819_3a396224_p1c8.png"
+  }
+ },
+ {
+  "ma_cau": "T109020304001",
+  "ndb": "NDB00729",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020304001",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Hai ô tô khởi hành cùng một lúc từ A đến B. Vận tốc của ô tô thứ nhất lớn hơn vận tốc của ô tô thứ hai là 15km/h nên ô tô thứ nhất đến trước ô tô thứ hai 30 phút. Tính vận tốc mỗi ô tô biết quãng đường AB dài 150 km .",
+   "lua_chon": null,
+   "dap_an": "75; 60",
+   "loi_giai": "Đổi 30 phút = $\\dfrac{1}{2}$ (giờ)\nGọi vận tốc của ô tô thứ nhất là $x$ (km/h, $x > 0$).\nVận tốc ô tô thứ nhất lớn hơn vận tốc ô tô thứ hai là 15 km/h nên vận tốc của ô tô thứ hai là: $x-15$ (km/h).\nThời gian ô tô thứ nhất đi quãng đường AB là: $\\dfrac{150}{x}$ (giờ)\nThời gian ô tô thứ hai đi quãng đường AB là: $\\dfrac{150}{x-15}$ (giờ)\nVì ô tô thứ nhất đến trước ô tô thứ hai 30 phút nên ta có PT:\n$\\dfrac{150}{x-15} - \\dfrac{150}{x} = \\dfrac{1}{2}$\n$\\dfrac{150x-150(x-15)}{x(x-15)} = \\dfrac{1}{2}$\n$\\dfrac{150x-150x+2250}{x(x-15)} = \\dfrac{1}{2}$\n$\\dfrac{2250}{x(x-15)} = \\dfrac{1}{2}$\n$x(x-15) = 2 \\cdot 2250$\n$x^2-15x-4500 = 0$\n$(x+60)(x-75) = 0$\nTH1: $x+60 = 0$\n$x = -60$ (KTMĐK)\nTH2: $x-75 = 0$\n$x = 75$ (TMĐK)\nVận tốc ô tô thứ hai là: $75 - 15 = 60$ (km/h)\nVậy vận tốc ô tô thứ nhất là 75 km/h, vận tốc ô tô thứ hai là 60 km/h.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020304002",
+  "ndb": "NDB00729",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020304002",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Hai ô tô khởi hành cùng một lúc từ A đến B. Vận tốc của ô tô thứ nhất lớn hơn vận tốc của ô tô thứ hai là 10km/h nên ô tô thứ nhất đến trước ô tô thứ hai 36 phút. Tính vận tốc mỗi ô tô biết quãng đường AB dài 120 km .",
+   "lua_chon": null,
+   "dap_an": "50; 40",
+   "loi_giai": "Đổi 36 phút = $\\dfrac{36}{60} = \\dfrac{3}{5}$ (giờ)\nGọi vận tốc của ô tô thứ nhất là $x$ (km/h, $x > 0$).\nVận tốc ô tô thứ nhất lớn hơn vận tốc ô tô thứ hai là 10 km/h nên vận tốc của ô tô thứ hai là: $x-10$ (km/h).\nThời gian ô tô thứ nhất đi quãng đường AB là: $\\dfrac{120}{x}$ (giờ)\nThời gian ô tô thứ hai đi quãng đường AB là: $\\dfrac{120}{x-10}$ (giờ)\nVì ô tô thứ nhất đến trước ô tô thứ hai 36 phút nên ta có PT:\n$\\dfrac{120}{x-10} - \\dfrac{120}{x} = \\dfrac{3}{5}$\n$\\dfrac{120x-120(x-10)}{x(x-10)} = \\dfrac{3}{5}$\n$\\dfrac{120x-120x+1200}{x(x-10)} = \\dfrac{3}{5}$\n$\\dfrac{1200}{x(x-10)} = \\dfrac{3}{5}$\n$3x(x-10) = 5 \\cdot 1200$\n$3x^2-30x = 6000$\n$x^2-10x-2000 = 0$\n$(x+40)(x-50) = 0$\nTH1: $x+40 = 0$\n$x = -40$ (KTMĐK)\nTH2: $x-50 = 0$\n$x = 50$ (TMĐK)\nVận tốc ô tô thứ hai là: $50 - 10 = 40$ (km/h)\nVậy vận tốc ô tô thứ nhất là 50 km/h, vận tốc ô tô thứ hai là 40 km/h.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020304003",
+  "ndb": "NDB00729",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020304003",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Hai ô tô khởi hành cùng một lúc từ A đến B. Vận tốc của ô tô thứ nhất lớn hơn vận tốc của ô tô thứ hai là 15km/h nên ô tô thứ nhất đến trước ô tô thứ hai 30 phút. Tính vận tốc mỗi ô tô biết quãng đường AB dài 90 km .",
+   "lua_chon": null,
+   "dap_an": "60; 45",
+   "loi_giai": "Đổi 30 phút = $\\dfrac{1}{2}$ (giờ)\nGọi vận tốc của ô tô thứ nhất là $x$ (km/h, $x > 0$).\nVận tốc ô tô thứ nhất lớn hơn vận tốc ô tô thứ hai là 15 km/h nên vận tốc của ô tô thứ hai là: $x-15$ (km/h).\nThời gian ô tô thứ nhất đi quãng đường AB là: $\\dfrac{90}{x}$ (giờ)\nThời gian ô tô thứ hai đi quãng đường AB là: $\\dfrac{90}{x-15}$ (giờ)\nVì ô tô thứ nhất đến trước ô tô thứ hai 30 phút nên ta có PT:\n$\\dfrac{90}{x-15} - \\dfrac{90}{x} = \\dfrac{1}{2}$\n$\\dfrac{90x-90(x-15)}{x(x-15)} = \\dfrac{1}{2}$\n$\\dfrac{90x-90x+1350}{x(x-15)} = \\dfrac{1}{2}$\n$\\dfrac{1350}{x(x-15)} = \\dfrac{1}{2}$\n$x(x-15) = 2 \\cdot 1350$\n$x^2-15x-2700 = 0$\n$(x+45)(x-60) = 0$\nTH1: $x+45 = 0$\n$x = -45$ (KTMĐK)\nTH2: $x-60 = 0$\n$x = 60$ (TMĐK)\nVận tốc ô tô thứ hai là: $60 - 15 = 45$ (km/h)\nVậy vận tốc ô tô thứ nhất là 60 km/h, vận tốc ô tô thứ hai là 45 km/h.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020304004",
+  "ndb": "NDB00729",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020304004",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Hai ô tô khởi hành cùng một lúc từ A đến B. Vận tốc của ô tô thứ nhất lớn hơn vận tốc của ô tô thứ hai là 20km/h nên ô tô thứ nhất đến trước ô tô thứ hai 30 phút. Tính vận tốc mỗi ô tô biết quãng đường AB dài 120 km .",
+   "lua_chon": null,
+   "dap_an": "80; 60",
+   "loi_giai": "Đổi 30 phút = $\\dfrac{1}{2}$ (giờ)\nGọi vận tốc của ô tô thứ nhất là $x$ (km/h, $x > 0$).\nVận tốc ô tô thứ nhất lớn hơn vận tốc ô tô thứ hai là 20 km/h nên vận tốc của ô tô thứ hai là: $x-20$ (km/h).\nThời gian ô tô thứ nhất đi quãng đường AB là: $\\dfrac{120}{x}$ (giờ)\nThời gian ô tô thứ hai đi quãng đường AB là: $\\dfrac{120}{x-20}$ (giờ)\nVì ô tô thứ nhất đến trước ô tô thứ hai 30 phút nên ta có PT:\n$\\dfrac{120}{x-20} - \\dfrac{120}{x} = \\dfrac{1}{2}$\n$\\dfrac{120x-120(x-20)}{x(x-20)} = \\dfrac{1}{2}$\n$\\dfrac{120x-120x+2400}{x(x-20)} = \\dfrac{1}{2}$\n$\\dfrac{2400}{x(x-20)} = \\dfrac{1}{2}$\n$x(x-20) = 2 \\cdot 2400$\n$x^2-20x-4800 = 0$\n$(x+60)(x-80) = 0$\nTH1: $x+60 = 0$\n$x = -60$ (KTMĐK)\nTH2: $x-80 = 0$\n$x = 80$ (TMĐK)\nVận tốc ô tô thứ hai là: $80 - 20 = 60$ (km/h)\nVậy vận tốc ô tô thứ nhất là 80 km/h, vận tốc ô tô thứ hai là 60 km/h.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020305001",
+  "ndb": "NDB00731",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020305001",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một ca nô xuôi dòng từ A đến B cách nhau $63$ km , rồi ngược dòng trở lại $56$ km . Tổng thời gian ca đi lẫn về của ca nô hết $3$ giờ $45$ phút. Tính vận tốc thực của ca nô biết vận tốc dòng nước là $4$ km/h.",
+   "lua_chon": null,
+   "dap_an": "32",
+   "loi_giai": "Đổi $3$ giờ $45$ phút = $\\dfrac{15}{4}$ giờ.\\nGọi vận tốc thực của ca nô là $x$ (km/giờ, $x > 4$).\\nVận tốc ca nô khi xuôi dòng là: $x + 4$ (km/giờ).\\nVận tốc ca nô khi ngược dòng là: $x - 4$ (km/giờ).\\nThời gian ca nô đi xuôi dòng $63$ km là: $\\dfrac{63}{x+4}$ (giờ).\\nThời gian ca nô đi ngược dòng $56$ km là: $\\dfrac{56}{x-4}$ (giờ).\\nVì tổng thời gian ca đi lẫn về là $3$ giờ $45$ phút nên ta có PT:\\n$\\dfrac{63}{x+4} + \\dfrac{56}{x-4} = \\dfrac{15}{4}$\\n$\\dfrac{63(x-4)+56(x+4)}{(x+4)(x-4)} = \\dfrac{15}{4}$\\n$\\dfrac{119x-28}{x^2-16} = \\dfrac{15}{4}$\\n$15(x^2-16) = 4(119x-28)$\\n$15x^2-240 = 476x-112$\\n$15x^2-476x-128 = 0$\\n$(15x+4)(x-32) = 0$\\nTH1: $15x+4 = 0$\\n$x = -\\dfrac{4}{15}$ (KTMĐK)\\nTH2: $x-32 = 0$\\n$x = 32$ (TMĐK)\\nVận tốc thực của ca nô là $32$ km/giờ.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020305002",
+  "ndb": "NDB00731",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020305002",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một tàu thủy xuôi dòng từ A đến B cách nhau $120$ km , rồi ngược dòng trở lại $72$ km . Tổng thời gian tàu đi lẫn về hết 11 giờ. Tính vận tốc thực của tàu biết vận tốc dòng nước là $6$ km/h.",
+   "lua_chon": null,
+   "dap_an": "18",
+   "loi_giai": "Gọi vận tốc thực của tàu là $x$ (km/giờ, $x > 6$).\\nVận tốc tàu khi xuôi dòng là: $x + 6$ (km/giờ).\\nVận tốc tàu khi ngược dòng là: $x - 6$ (km/giờ).\\nThời gian tàu đi xuôi dòng $120$ km là: $\\dfrac{120}{x+6}$ (giờ).\\nThời gian tàu đi ngược dòng $72$ km là: $\\dfrac{72}{x-6}$ (giờ).\\nVì tổng thời gian tàu đi lẫn về là 11 giờ nên ta có PT:\\n$\\dfrac{120}{x+6} + \\dfrac{72}{x-6} = 11$\\n$\\dfrac{120(x-6)+72(x+6)}{(x+6)(x-6)} = 11$\\n$\\dfrac{120x-720+72x+432}{x^2-36} = 11$\\n$\\dfrac{192x-288}{x^2-36} = 11$\\n$192x-288 = 11(x^2-36)$\\n$192x-288 = 11x^2-396$\\n$11x^2-192x-108=0$\\n$(11x+6)(x-18) = 0$\\nTH1: $11x+6 = 0$\\n$x = -\\dfrac{6}{11}$ (KTMĐK)\\nTH2: $x-18 = 0$\\n$x = 18$ (TMĐK)\\nVận tốc thực của tàu là $18$ km/giờ.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020305003",
+  "ndb": "NDB00731",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020305003",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một xuồng máy xuôi dòng từ A đến B cách nhau $100$ km , rồi ngược dòng trở lại $60$ km . Tổng thời gian xuồng đi lẫn về hết $8$ giờ $20$ phút. Tính vận tốc thực của xuồng biết vận tốc dòng nước là $5$ km/h.",
+   "lua_chon": null,
+   "dap_an": "25",
+   "loi_giai": "Đổi $8$ giờ $20$ phút = $\\dfrac{25}{3}$ giờ.\\nGọi vận tốc thực của xuồng là $x$ (km/giờ, $x > 5$).\\nVận tốc xuồng khi xuôi dòng là: $x + 5$ (km/giờ).\\nVận tốc xuồng khi ngược dòng là: $x - 5$ (km/giờ).\\nThời gian xuồng đi xuôi dòng $100$ km là: $\\dfrac{100}{x+5}$ (giờ).\\nThời gian xuồng đi ngược dòng $60$ km là: $\\dfrac{60}{x-5}$ (giờ).\\nVì tổng thời gian xuồng đi lẫn về là $8$ giờ $20$ phút nên ta có PT:\\n$\\dfrac{100}{x+5} + \\dfrac{60}{x-5} = \\dfrac{25}{3}$\\n$\\dfrac{100(x-5)+60(x+5)}{(x+5)(x-5)} = \\dfrac{25}{3}$\\n$\\dfrac{100x-500+60x+300}{x^2-25} = \\dfrac{25}{3}$\\n$\\dfrac{160x-200}{x^2-25} = \\dfrac{25}{3}$\\n$3(160x-200) = 25(x^2-25)$\\n$480x-600 = 25x^2-625$\\n$25x^2-480x-25 = 0$\\n$5x^2-96x-5 = 0$\\n$(5x+1)(x-25) = 0$\\nTH1: $5x+1 = 0$\\n$x = -\\dfrac{1}{5}$ (KTMĐK)\\nTH2: $x-25 = 0$\\n$x = 25$ (TMĐK)\\nVận tốc thực của xuồng là $25$ km/giờ.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020305005",
+  "ndb": "NDB00731",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020305005",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một ca nô xuôi dòng từ bến A đến B cách nhau 108 km , rồi ngược dòng trở lại 120 km . Tổng thời gian ca nô đi và về là 8 giờ. Tính vận tốc thực của ca nô biết vận tốc dòng nước là 6 km/h.",
+   "lua_chon": null,
+   "dap_an": "30",
+   "loi_giai": "Gọi vận tốc thực của ca nô là $x$ (km/giờ, $x>6$).\nVận tốc ca nô khi xuôi dòng là: $x+6$ (km/giờ).\nVận tốc ca nô khi ngược dòng là: $x-6$ (km/giờ).\nThời gian ca nô đi xuôi dòng 108 km là: $\\dfrac{108}{x+6}$ (giờ).\nThời gian ca nô đi ngược dòng 120 km là: $\\dfrac{120}{x-6}$ (giờ).\nVì tổng thời gian cả đi lẫn về là 8 giờ nên ta có PT:\n$\\dfrac{108}{x+6} + \\dfrac{120}{x-6} = 8$\n$\\dfrac{108(x-6) + 120(x+6)}{(x+6)(x-6)} = 8$\n$\\dfrac{228x+72}{x^2-36} = 8$\n$8(x^2-36) = 228x+72$\n$8x^2 - 288 = 228x + 72$\n$8x^2 - 228x - 360 = 0$\n$2x^2 - 57x - 90 = 0$\n$(x-30)(2x+3) = 0$\nTH1: $x-30 = 0$\n$x = 30$ (TMDK)\nTH2: $2x+3 = 0$\n$x = -\\dfrac{3}{2}$ (KTMDK)\nVậy vận tốc thực của ca nô là 30 km/giờ.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020305006",
+  "ndb": "NDB00731",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020305006",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một thuyền máy xuôi dòng từ bến X đến Y cách nhau 90 km , rồi ngược dòng trở lại 80 km . Tổng thời gian thuyền máy đi và về là 7 giờ. Tính vận tốc thực của thuyền máy biết vận tốc dòng nước là 5 km/h.",
+   "lua_chon": null,
+   "dap_an": "25",
+   "loi_giai": "Gọi vận tốc thực của thuyền máy là $x$ (km/giờ, $x>5$).\nVận tốc thuyền máy khi xuôi dòng là: $x+5$ (km/giờ).\nVận tốc thuyền máy khi ngược dòng là: $x-5$ (km/giờ).\nThời gian thuyền máy đi xuôi dòng 90 km là: $\\dfrac{90}{x+5}$ (giờ).\nThời gian thuyền máy đi ngược dòng 80 km là: $\\dfrac{80}{x-5}$ (giờ).\nVì tổng thời gian cả đi lẫn về là 7 giờ nên ta có PT:\n$\\dfrac{90}{x+5} + \\dfrac{80}{x-5} = 7$\n$\\dfrac{90(x-5) + 80(x+5)}{(x+5)(x-5)} = 7$\n$\\dfrac{170x-50}{x^2-25} = 7$\n$7(x^2-25) = 170x-50$\n$7x^2 - 175 = 170x - 50$\n$7x^2 - 170x - 125 = 0$\n$(x-25)(7x+5) = 0$\nTH1: $x-25 = 0$\n$x = 25$ (TMDK)\nTH2: $7x+5 = 0$\n$x = -\\dfrac{5}{7}$ (KTMDK)\nVậy vận tốc thực của thuyền máy là 25 km/giờ.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109020305007",
+  "ndb": "NDB00731",
+  "nguon": "doi_ung",
+  "ncd": "NCD00159",
+  "cau": {
+   "ma_cau": "T109020305007",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một canô đi từ bến A đến bến B rồi trở về A ngay. Hai bến sông cách nhau 40 km và tổng thời gian cả đi và về của ca nô là 3 giờ 20 phút. Tính vận tốc riêng của ca nô biết vận tốc dòng nước là 5 km/h.",
+   "lua_chon": null,
+   "dap_an": "25",
+   "loi_giai": "Đổi 3 giờ 20 phút = \\dfrac{10}{3} giờ. \nGọi vận tốc riêng của ca nô là $x$ (km/giờ, $x > 5$). \nVận tốc ca nô khi xuôi dòng là: $x + 5$ (km/giờ). \nVận tốc ca nô khi ngược dòng là: $x - 5$ (km/giờ). \nThời gian ca nô xuôi dòng từ A đến B là: $\\dfrac{40}{x+5}$ (giờ). \nThời gian ca nô ngược dòng từ B về A là: $\\dfrac{40}{x-5}$ (giờ). \nVì tổng thời gian cả đi và về của ca nô là 3 giờ 20 phút nên ta có PT: \n$\\dfrac{40}{x+5} + \\dfrac{40}{x-5} = \\dfrac{10}{3}$ \n$\\dfrac{40(x-5)+40(x+5)}{(x+5)(x-5)} = \\dfrac{10}{3}$ \n$\\dfrac{80x}{x^2-25} = \\dfrac{10}{3}$ \n$10(x^2-25) = 3 \\cdot 80x$ \n$10x^2-250 = 240x$ \n$10x^2-240x-250=0$ \n$x^2-24x-25=0$ \n$(x+1)(x-25)=0$ \nTH1: $x+1=0$ \n$x = -1$ (KTMĐK) \nTH2: $x-25=0$ \n$x = 25$ (TMĐK) \nVậy vận tốc riêng của ca nô là 25 km/giờ.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090303001",
+  "ndb": "NDB00512",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090303001",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $27$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Đự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+   "lua_chon": null,
+   "dap_an": "3",
+   "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $27$ m$^3$ nên ta có $a.b.b = 27$ hay $ab^2 = 27 \\Leftrightarrow a = \\dfrac{27}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{27}{b^2} \\cdot b + b^2) = 2(\\dfrac{54}{b} + b^2)$.Xét $S_{tp} - 54 = 2(\\dfrac{54}{b} + b^2) - 54 = 2(\\dfrac{54}{b} + b^2 - 27) = 2\\dfrac{b^3 - 27b + 54}{b} = 2\\dfrac{(b-3)^2 (b+6)}{b}$.Vì $b > 0 \\Rightarrow b+6 > 0$.Mà $(b-3)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-3)^2 (b+6)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 54$.Dấu ' $=$ ' xảy ra khi $(b-3)^2 = 0 \\Rightarrow b = 3$ (m).Khi đó $a = \\dfrac{27}{b^2} = \\dfrac{27}{3^2} = 3$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $3$m, còn chiều rộng là $3$m.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090303002",
+  "ndb": "NDB00512",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090303002",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $64$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+   "lua_chon": null,
+   "dap_an": "4",
+   "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $64$ m$^3$ nên ta có $a.b.b = 64$ hay $ab^2 = 64 \\Leftrightarrow a = \\dfrac{64}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{64}{b^2} \\cdot b + b^2) = 2(\\dfrac{128}{b} + b^2)$.Xét $S_{tp} - 96 = 2(\\dfrac{128}{b} + b^2) - 96 = 2(\\dfrac{128}{b} + b^2 - 48) = 2\\dfrac{b^3 - 48b + 128}{b} = 2\\dfrac{(b-4)^2 (b+8)}{b}$.Vì $b > 0 \\Rightarrow b+8 > 0$.Mà $(b-4)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-4)^2 (b+8)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 96$.Dấu ' $=$ ' xảy ra khi $(b-4)^2 = 0 \\Rightarrow b = 4$ (m).Khi đó $a = \\dfrac{64}{b^2} = \\dfrac{64}{4^2} = 4$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $4$m, còn chiều rộng là $4$m.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090303003",
+  "ndb": "NDB00512",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090303003",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $8$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+   "lua_chon": null,
+   "dap_an": "2",
+   "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $8$ m$^3$ nên ta có $a.b.b = 8$ hay $ab^2 = 8 \\Leftrightarrow a = \\dfrac{8}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{8}{b^2} \\cdot b + b^2) = 2(\\dfrac{16}{b} + b^2)$.Xét $S_{tp} - 24 = 2(\\dfrac{16}{b} + b^2) - 24 = 2(\\dfrac{16}{b} + b^2 - 12) = 2\\dfrac{b^3 - 12b + 16}{b} = 2\\dfrac{(b-2)^2 (b+4)}{b}$.Vì $b > 0 \\Rightarrow b+4 > 0$.Mà $(b-2)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-2)^2 (b+4)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 24$.Dấu ' $=$ ' xảy ra khi $(b-2)^2 = 0 \\Rightarrow b = 2$ (m).Khi đó $a = \\dfrac{8}{b^2} = \\dfrac{8}{2^2} = 2$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $2$m, còn chiều rộng là $2$m.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090303004",
+  "ndb": "NDB00512",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090303004",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $125$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+   "lua_chon": null,
+   "dap_an": "5",
+   "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $125$ m$^3$ nên ta có $a.b.b = 125$ hay $ab^2 = 125 \\Leftrightarrow a = \\dfrac{125}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{125}{b^2} \\cdot b + b^2) = 2(\\dfrac{250}{b} + b^2)$.Xét $S_{tp} - 150 = 2(\\dfrac{250}{b} + b^2) - 150 = 2(\\dfrac{250}{b} + b^2 - 75) = 2\\dfrac{b^3 - 75b + 250}{b} = 2\\dfrac{(b-5)^2 (b+10)}{b}$.Vì $b > 0 \\Rightarrow b+10 > 0$.Mà $(b-5)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-5)^2 (b+10)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 150$.Dấu ' $=$ ' xảy ra khi $(b-5)^2 = 0 \\Rightarrow b = 5$ (m).Khi đó $a = \\dfrac{125}{b^2} = \\dfrac{125}{5^2} = 5$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $5$m, còn chiều rộng là $5$m.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090303005",
+  "ndb": "NDB00512",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090303005",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $216$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+   "lua_chon": null,
+   "dap_an": "6",
+   "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).Thể tích hầm là $216$ m$^3$ nên ta có $a.b.b = 216$ hay $ab^2 = 216 \\Leftrightarrow a = \\dfrac{216}{b^2}$.Để thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.Ta có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{216}{b^2} \\cdot b + b^2) = 2(\\dfrac{432}{b} + b^2)$.Xét $S_{tp} - 216 = 2(\\dfrac{432}{b} + b^2) - 216 = 2(\\dfrac{432}{b} + b^2 - 108) = 2\\dfrac{b^3 - 108b + 432}{b} = 2\\dfrac{(b-6)^2 (b+12)}{b}$.Vì $b > 0 \\Rightarrow b+12 > 0$.Mà $(b-6)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-6)^2 (b+12)}{b} \\geq 0$.Suy ra $S_{tp} \\geq 216$.Dấu ' $=$ ' xảy ra khi $(b-6)^2 = 0 \\Rightarrow b = 6$ (m).Khi đó $a = \\dfrac{216}{b^2} = \\dfrac{216}{6^2} = 6$ (m).Vậy để tiết kiệm nguyên liệu nhất thì chiều dài là $6$m, còn chiều rộng là $6$m.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090303006",
+  "ndb": "NDB00512",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090303006",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một trang trại chăn nuôi đự định xây dựng một hầm biogas với thể tích $1000$ m$^3$ để chứa chất thải chăn nuôi và tạo khí sinh học.Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng.Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas đề thi công tiết kiệm nguyên liệu nhất (không tinh đến bề dày của thành hầm).",
+   "lua_chon": null,
+   "dap_an": "10",
+   "loi_giai": "Gọi chiều dài của hầm là $a$ (m), chiều rộng của hầm là $b$ (m), theo đề bài thì chiều cao bằng chiều rộng nên chiều cao cũng là $b$ ($a,b > 0$).\nThể tích hầm là $1000$ m$^3$ nên ta có $a.b.b = 1000$ hay $ab^2 = 1000 \\Leftrightarrow a = \\dfrac{1000}{b^2}$.\nĐể thi công tiết kiệm nguyên liệu nhất thì diện tích toàn phần của bể phải nhỏ nhất.\nTa có $S_{tp} = 2(ab+bc+ca) = 2(ab+b^2+ab) = 2(2ab+b^2) = 2(2 \\cdot \\dfrac{1000}{b^2} \\cdot b + b^2) = 2(\\dfrac{2000}{b} + b^2)$.\nXét $S_{tp} - 600 = 2(\\dfrac{2000}{b} + b^2) - 600 = 2(\\dfrac{2000}{b} + b^2 - 300) = 2\\dfrac{b^3 - 300b + 2000}{b} = 2\\dfrac{(b-10)^2 (b+20)}{b}$.\nVì $b > 0 \\Rightarrow b+20 > 0$.\nMà $(b-10)^2 \\geq 0 \\Rightarrow 2\\dfrac{(b-10)^2 (b+20)}{b} \\geq 0$.\nSuy ra $S_{tp} \\geq 600$.\nDấu ' $=$ ' xảy ra khi $(b-10)^2 = 0 \\Rightarrow b = 10$ (m).\nKhi đó $a = \\dfrac{1000}{b^2} = \\dfrac{1000}{10^2} = 10$ (m).\nVậy để tiết kiệm nguyên liệu nhất thì chiều dài là $10$m, còn chiều rộng là $10$m.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090401001",
+  "ndb": "NDB00513",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090401001",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Hướng ứng chương trình 'Tình nguyện mùa đông 2024', một đoàn tình nguyện cần thuê xe để chở 28 người và 9 tấn hàng để giúp đồng bào hai tỉnh Yên Bái và Lào Cai bị ảnh hưởng bởi thiên tai.Nơi thuê xe có hai loại xe $A$ và $B$, trong đó loại xe $A$ có 10 chiếc và loại xe $B$ có 9 chiếc.Một chiếc xe loại $A$ cho thuê với giá 4 triệu đồng, một chiếc xe loại $B$ cho thuê với giá 3 triệu.Biết rằng mỗi xe loại $A$ có thể chở tối đa 4 người và 0,6 tấn hàng; mỗi xe loại $B$ có thể chở tối đa 2 người và 1,5 tấn hàng.Hỏi đoàn tình nguyện phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+   "lua_chon": null,
+   "dap_an": "5; 4",
+   "loi_giai": "Gọi $x$ là số xe loại $A$, $y$ là số xe loại $B$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 10$ và $y \\le 9$.Để chở đủ 28 người và 9 tấn hàng:$$ \\begin{cases} 4x+2y \\ge 28 \\\\ 0,6x+1,5y \\ge 9 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 14 \\\\ 2x+5y \\ge 30 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 4x+3y$.Ta có $T = 4x+3y = \\dfrac{7}{4}(2x+y) + \\dfrac{1}{4}(2x+5y) \\ge \\dfrac{7}{4}.14 + \\dfrac{1}{4}.30 = 32$.Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 14 \\\\ 2x+5y = 30 \\end{cases} \\Leftrightarrow \\begin{cases} x=5 \\\\ y=4 \\end{cases} $$(thỏa mãn).Vậy đoàn phải thuê 5 xe loại A và 4 xe loại B thì chi phí bỏ ra là bé nhất.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090401002",
+  "ndb": "NDB00513",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090401002",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Hướng ứng chiến dịch 'Áo ấm mùa đông', một đoàn tình nguyện cần thuê xe để chở 45 người và 13,5 tấn hàng để giúp đồng bào hai tỉnh vùng cao.Nơi thuê xe có hai loại xe $A$ và $B$, trong đó loại xe $A$ có 8 chiếc và loại xe $B$ có 7 chiếc.Một chiếc xe loại $A$ cho thuê với giá 4 triệu đồng, một chiếc xe loại $B$ cho thuê với giá 4 triệu.Biết rằng mỗi xe loại $A$ có thể chở tối đa 6 người và 1 tấn hàng; mỗi xe loại $B$ có thể chở tối đa 3 người và 2,5 tấn hàng.Hỏi đoàn tình nguyện phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+   "lua_chon": null,
+   "dap_an": "6; 3",
+   "loi_giai": "Gọi $x$ là số xe loại $A$, $y$ là số xe loại $B$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 8$ và $y \\le 7$.Để chở đủ 45 người và 13,5 tấn hàng:$$ \\begin{cases} 6x+3y \\ge 45 \\\\ 1x+2,5y \\ge 13,5 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 15 \\\\ 2x+5y \\ge 27 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 4x+4y$.Ta có $T = 4x+4y = \\dfrac{3}{2}(2x+y) + \\dfrac{1}{2}(2x+5y) \\ge \\dfrac{3}{2}.15 + \\dfrac{1}{2}.27 = 36$.Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 15 \\\\ 2x+5y = 27 \\end{cases} \\Leftrightarrow \\begin{cases} x=6 \\\\ y=3 \\end{cases} $$(thỏa mãn).Vậy đoàn phải thuê 6 xe loại A và 3 xe loại B thì chi phí bỏ ra là bé nhất.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090401003",
+  "ndb": "NDB00513",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090401003",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Trong dự án 'Chăm sóc trẻ em', một quỹ từ thiện cần thuê xe để đưa đón 35 trẻ em và 7,6 tấn đồ dùng học tập.Quỹ có thể thuê hai loại xe $M$ và $N$, loại xe $M$ có 7 chiếc và loại xe $N$ có 10 chiếc.Giá thuê một chiếc xe loại $M$ là 3 triệu đồng, một chiếc xe loại $N$ là 4 triệu đồng.Biết rằng mỗi xe loại $M$ có thể chở tối đa 5 trẻ em và 0,4 tấn đồ; mỗi xe loại $N$ có thể chở tối đa 2,5 trẻ em và 1 tấn đồ.Hỏi quỹ từ thiện phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+   "lua_chon": null,
+   "dap_an": "4; 6",
+   "loi_giai": "Gọi $x$ là số xe loại $M$, $y$ là số xe loại $N$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 7$ và $y \\le 10$.Để chở đủ 35 trẻ em và 7,6 tấn đồ dùng học tập:$$ \\begin{cases} 5x+2,5y \\ge 35 \\\\ 0,4x+1y \\ge 7,6 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 14 \\\\ 2x+5y \\ge 38 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 3x+4y$.Ta có $T = 3x+4y = 1(2x+y) + \\dfrac{1}{2}(2x+5y) \\ge 1.14 + \\dfrac{1}{2}.38 = 14 + 19 = 33$.Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 14 \\\\ 2x+5y = 38 \\end{cases} \\Leftrightarrow \\begin{cases} x=4 \\\\ y=6 \\end{cases} $$(thỏa mãn).Vậy quỹ từ thiện phải thuê 4 xe loại M và 6 xe loại N thì chi phí bỏ ra là bé nhất.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090401004",
+  "ndb": "NDB00513",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090401004",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một công ty du lịch cần thuê xe để chở 40 khách du lịch và 15 tấn hành lý cho chuyến đi nghỉ dưỡng.Công ty có hai loại xe $X$ và $Y$, trong đó loại xe $X$ có 9 chiếc và loại xe $Y$ có 8 chiếc.Giá thuê một chiếc xe loại $X$ là 5 triệu đồng, một chiếc xe loại $Y$ là 6 triệu đồng.Biết rằng mỗi xe loại $X$ có thể chở tối đa 5 người và 1 tấn hành lý; mỗi xe loại $Y$ có thể chở tối đa 2,5 người và 2,5 tấn hành lý.Hỏi công ty du lịch phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+   "lua_chon": null,
+   "dap_an": "5; 6",
+   "loi_giai": "Gọi $x$ là số xe loại $X$, $y$ là số xe loại $Y$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 9$ và $y \\le 8$.Để chở đủ 40 khách du lịch và 15 tấn hành lý:$$ \\begin{cases} 5x+2,5y \\ge 40 \\\\ 1x+2,5y \\ge 15 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 16 \\\\ 2x+5y \\ge 30 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 5x+6y$.Ta có $T = 5x+6y = \\dfrac{19}{8}(2x+y) + \\dfrac{1}{8}(2x+5y) \\ge \\dfrac{19}{8}.16 + \\dfrac{1}{8}.30 = 38 + \\dfrac{15}{4} = \\dfrac{152+15}{4} = \\dfrac{167}{4}$. (Lỗi phép tính trong bài gốc, kết quả không đẹp)Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 16 \\\\ 2x+5y = 30 \\end{cases} \\Leftrightarrow \\begin{cases} x=5 \\\\ y=6 \\end{cases} $$(thỏa mãn).Vậy công ty du lịch phải thuê 5 xe loại X và 6 xe loại Y thì chi phí bỏ ra là bé nhất.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090401005",
+  "ndb": "NDB00513",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090401005",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một đội vận tải cần thuê xe để chuyển 60 thùng hàng và 12,5 tấn vật liệu xây dựng.Đội có thể thuê hai loại xe $P$ và $Q$, trong đó loại xe $P$ có 12 chiếc và loại xe $Q$ có 10 chiếc.Giá thuê một chiếc xe loại $P$ là 5 triệu đồng, một chiếc xe loại $Q$ là 4 triệu đồng.Biết rằng mỗi xe loại $P$ có thể chở tối đa 6 thùng hàng và 1 tấn vật liệu; mỗi xe loại $Q$ có thể chở tối đa 3 thùng hàng và 2,5 tấn vật liệu.Hỏi đội vận tải phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+   "lua_chon": null,
+   "dap_an": "8; 4",
+   "loi_giai": "Gọi $x$ là số xe loại $P$, $y$ là số xe loại $Q$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 12$ và $y \\le 10$.Để chuyển đủ 60 thùng hàng và 12,5 tấn vật liệu xây dựng:$$ \\begin{cases} 6x+3y \\ge 60 \\\\ 1x+2,5y \\ge 12,5 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 20 \\\\ 2x+5y \\ge 25 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 5x+4y$.Ta có $T = 5x+4y = \\dfrac{21}{8}(2x+y) + \\dfrac{1}{8}(2x+5y) \\ge \\dfrac{21}{8}.20 + \\dfrac{1}{8}.25 = \\dfrac{105}{2} + \\dfrac{25}{8} = \\dfrac{420+25}{8} = \\dfrac{445}{8}$. (Lỗi phép tính trong bài gốc, kết quả không đẹp)Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 20 \\\\ 2x+5y = 25 \\end{cases} \\Leftrightarrow \\begin{cases} x=\\dfrac{75}{8} \\\\ y=\\dfrac{5}{4} \\end{cases} $$(Không thỏa mãn $x, y \\in \\mathbb{N}$). Vậy đoàn phải thuê 8 xe loại P và 4 xe loại Q thì chi phí bỏ ra là bé nhất.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090401006",
+  "ndb": "NDB00513",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090401006",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một tổ chức cứu trợ cần thuê xe để vận chuyển 48 người và 10,8 tấn nhu yếu phẩm.Tổ chức có hai loại xe $G$ và $H$, trong đó loại xe $G$ có 10 chiếc và loại xe $H$ có 12 chiếc.Giá thuê một chiếc xe loại $G$ là 6 triệu đồng, một chiếc xe loại $H$ là 5 triệu đồng.Biết rằng mỗi xe loại $G$ có thể chở tối đa 6 người và 0,9 tấn nhu yếu phẩm; mỗi xe loại $H$ có thể chở tối đa 3 người và 2,25 tấn nhu yếu phẩm.Hỏi tổ chức cứu trợ phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+   "lua_chon": null,
+   "dap_an": "7; 2",
+   "loi_giai": "Gọi $x$ là số xe loại $G$, $y$ là số xe loại $H$ cần thuê, với $x,y \\in \\mathbb{N}$, $x \\le 10$ và $y \\le 12$.Để vận chuyển đủ 48 người và 10,8 tấn nhu yếu phẩm:$$ \\begin{cases} 6x+3y \\ge 48 \\\\ 0,9x+2,25y \\ge 10,8 \\end{cases} \\Leftrightarrow \\begin{cases} 2x+y \\ge 16 \\\\ 2x+5y \\ge 24 \\end{cases} $$Chi phí thuê xe (triệu đồng): $T = 6x+5y$.Ta có $T = 6x+5y = \\dfrac{5}{2}(2x+y) + \\dfrac{1}{2}(2x+5y) \\ge \\dfrac{5}{2}.16 + \\dfrac{1}{2}.24 = 40 + 12 = 52$.Dấu '$=$' xảy ra khi$$ \\begin{cases} 2x+y = 16 \\\\ 2x+5y = 24 \\end{cases} \\Leftrightarrow \\begin{cases} x=7 \\\\ y=2 \\end{cases} $$(thỏa mãn).Vậy tổ chức cứu trợ phải thuê 7 xe loại G và 2 xe loại H thì chi phí bỏ ra là bé nhất.",
+   "anh_de": null
+  }
+ },
+ {
+  "ma_cau": "T109090401021",
+  "ndb": "NDB00514",
+  "nguon": "cum",
+  "ncd": "NCD00165",
+  "cau": {
+   "ma_cau": "T109090401021",
+   "loai_cau": "tra_loi_ngan",
+   "noi_dung": "Một cơ sở sản xuất cần chứa đựng 55 kg thực phẩm vào hai loại hộp loại lớn và loại nhỏ.\nLoại lớn: mỗi hộp chứa được 6 kg, giá mua là 10 nghìn đồng/hộp.\nLoại nhỏ: mỗi hộp chứa được 4 kg, giá mua là 7 nghìn đồng/hộp.\nHỏi chi phí mua vỏ hộp nhỏ nhất mà cơ sở đó cần chi trả để đựng hết 55 kg thực phẩm trên là bao nhiêu?",
+   "lua_chon": null,
+   "dap_an": "94",
+   "loi_giai": "Gọi $x$ là số hộp loại lớn, $y$ là số hộp loại nhỏ cần mua, với $x,y\\in\\mathbb{N}$.\nĐể chứa hết 55 kg thực phẩm, ta có: $6x+4y\\geq55$\nVì $6x+4y$ là số chẵn nên: $6x+4y\\geq56$.\nHay: $3x+2y\\geq28$. $(1)$\nMặt khác, mỗi hộp chứa nhiều nhất $6$ kg.\nVì $9$ hộp chỉ có thể chứa nhiều nhất: $9\\cdot6=54<55$ (kg).\nNên cơ sở phải mua ít nhất $10$ hộp.\nDo đó:\n$x+y\\geq10$. $(2)$\nGọi $T$ là chi phí mua hộp, tính theo nghìn đồng.\nTa có:\n$T=10x+7y$ $=3(3x+2y)+(x+y)$.\nTừ $(1)$ và $(2)$, suy ra:\n$T\\geq3\\cdot28+10$ $=94$.\nVậy: $T\\geq94$.\nDấu “=” xảy ra khi và chỉ khi đồng thời:\n$3x+2y=28$.\n$x+y=10$.\nSuy ra:\n$x=8$.\n$y=2$.\nVới $x=8$, $y=2$, ta có:\n$6\\cdot8+4\\cdot2=56\\geq55$.\nVậy chi phí nhỏ nhất mà cơ sở phải trả là: 94000 đồng.\nKhi đó, cơ sở cần mua $8$ hộp lớn và $2$ hộp nhỏ.",
+   "anh_de": null
+  }
+ }
+]

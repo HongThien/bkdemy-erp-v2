@@ -1,0 +1,453 @@
+[
+ {
+  "ma_cau": "ks19851.1",
+  "loai": "trich",
+  "de": "Hưởng ứng phong trào trồng cây xanh vì một môi trường xanh, sạch, đẹp. Một chi đoàn thanh niên dự định trồng 120 cây xanh. Nhưng khi thực hiện, chi đoàn đó đã tăng cường thêm 3 đoàn viên nữa nên mỗi đoàn viên đã trồng ít hơn 2 cây so với dự định. Hỏi lúc đầu chi đoàn thanh niên đó có bao nhiêu đoàn viên? (biết rằng số cây của mỗi đoàn viên trồng là như nhau).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003638",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình:\nMột tổ sản xuất có kế hoạch làm $360$ sản phẩm theo năng suất dự kiến. Nếu mỗi ngày tổ làm thêm $15$ sản phẩm so với dự định, thì sẽ hoàn thành sớm hơn $2$ ngày. Hỏi theo kế hoạch, tổ sản xuất dự định làm bao nhiêu sản phẩm mỗi ngày?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004256",
+  "loai": "tu_luan",
+  "de": "Ông Sáu gửi một số tiền vào ngân hàng theo mức lãi suất tiết kiệm với kỳ hạn một năm là $6\\%$. Tuy nhiên, sau thời hạn một năm, ông Sáu không đến nhận lãi mà để thêm một năm nữa mới lĩnh. Khi đó số tiền lãi có được sau năm đầu tiên sẽ được ngân hàng cộng dồn vào số tiền gửi ban đầu để thành số tiền gửi cho năm kế tiếp với mức lãi suất cũ. Sau hai năm ông Sáu nhận được số tiền $112360000$ đồng (kể cả gốc lẫn lãi). Hỏi ban đầu ông Sáu đã gửi bao nhiêu tiền?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003854",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy từ tỉnh $A$ đến tỉnh $B$ với vận tốc trung bình $40$ km/h. Khi từ $B$ trở về $A$, người đó đi với vận tốc trung bình $30$ km/h nên thời gian về nhiều hơn thời gian đi là $45$ phút. Tính độ dài quãng đường từ $A$ đến $B$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16758.3",
+  "loai": "trich",
+  "de": "Một người công nhân dự định được giao làm 70 sản phẩm trong thời gian nhất định. Nhưng thực tế người công nhân đó phải làm 84 sản phẩm. Vì vậy mặc dù người đó đã làm mỗi giờ thêm 1 sản phẩm, song thời gian hoàn thành công việc vẫn chậm hơn so với dự định là 35 phút. Hỏi theo dự định, mỗi giờ người công nhân đó làm bao nhiêu sản phẩm? Biết rằng khả năng của người đó làm được không quá 10 sản phẩm mỗi giờ.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003539",
+  "loai": "tu_luan",
+  "de": "Một người đi ô tô từ $A$ đến $B$ cách nhau $100$ km với vận tốc xác định. Khi từ $B$ trở về $A$ người đó đi theo đường khác dài hơn đường cũ $20$ km nhưng với vận tốc lớn hơn vận tốc lúc đi mỗi giờ $20$ km. Vì vậy, thời gian về ít hơn thời gian đi $30$ phút. Tính vận tốc lúc đi.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002509",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình: Để chuẩn bị tham gia kỳ thi tuyển sinh vào lớp $10$, bạn Quân đã lập kế hoạch sẽ làm xong $80$ bài tập trong khoảng thời gian nhất định với số lượng bài tập được chia đều trong các ngày. Trên thực tế, khi làm bài tập mỗi ngày bạn Quân đã làm thêm $2$ bài tập so với kế hoạch ban đầu nên đã hoàn thành sớm hơn $2$ ngày so với dự định. Hỏi theo kế hoạch, mỗi ngày bạn Quân phải làm xong bao nhiêu bài tập?",
+  "dap_an": "8",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cùng $80$ bài tập nên thời gian bằng số bài chia số bài làm mỗi ngày; thời gian theo kế hoạch lớn hơn thời gian thực tế đúng $2$ ngày.\n\n**Bước 1.** Gọi số bài tập mỗi ngày theo kế hoạch là ẩn $x$ rồi nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn số bài làm mỗi ngày trên thực tế, rồi viết hai thời gian hoàn thành bằng công thức thời gian bằng khối lượng chia năng suất.\n\n**Bước 3.** Vì hoàn thành sớm hơn nên lập phương trình từ hiệu của thời gian kế hoạch và thời gian thực tế.\n\n**Bước 4.** Quy đồng, khử mẫu để đưa về phương trình bậc hai một ẩn rồi giải bằng công thức nghiệm thu gọn.\n\n**Bước 5.** Đối chiếu từng nghiệm với điều kiện của ẩn rồi trả lời đúng đại lượng đề hỏi.\n\n**Chú ý:** sớm hơn nghĩa là thời gian theo kế hoạch lớn hơn thời gian thực tế, đừng viết đảo hai vế của phương trình.\n\n**Phần 2. Trình bày**\n\nGọi số bài tập mỗi ngày bạn Quân phải làm theo kế hoạch là $x$ (bài tập), điều kiện $x\\in\\mathbb{N}^*$, $x<80$.\n\nSố ngày hoàn thành $80$ bài tập theo kế hoạch là $\\dfrac{80}{x}$ (ngày).\n\nSố bài tập mỗi ngày bạn Quân làm trên thực tế là $x+2$ (bài tập).\n\nSố ngày hoàn thành $80$ bài tập trên thực tế là $\\dfrac{80}{x+2}$ (ngày).\n\nVì hoàn thành sớm hơn $2$ ngày so với dự định nên ta có phương trình:\n\n$\\dfrac{80}{x}-\\dfrac{80}{x+2}=2$\n\n$\\dfrac{80(x+2)-80x}{x(x+2)}=2$\n\n$\\dfrac{160}{x(x+2)}=2$\n\n$2x(x+2)=160$\n\n$x^2+2x-80=0$\n\nTa có $a=1$, $b'=1$, $c=-80$ nên $\\Delta'=1^2-1\\cdot(-80)=81>0$ và $\\sqrt{\\Delta'}=9$.\n\nPhương trình có hai nghiệm phâ"
+ },
+ {
+  "ma_cau": "ks16949.1",
+  "loai": "trich",
+  "de": "Câu chuyện người cựu chiến binh Nguyễn Văn Thanh đi xe máy từ Nghệ An vào Thành phố Hồ Chí Minh để được chứng kiến Lễ diễu binh kỉ niệm 50 năm giải phóng miền Nam thống nhất đất nước đang là một câu chuyện truyền cảm hứng cho người dân Việt Nam. Giả sử 5 ngày đầu, mỗi ngày ông Thanh dùng 3 giờ để di chuyển với vận tốc dự định. Sau đó, để đến thành phố Hồ Chí Minh đúng thời gian, 6 ngày sau, mỗi ngày ông sẽ phải dùng 5 giờ để di chuyển với vận tốc lớn hơn vận tốc ban đầu là 5 km/giờ. Tính vận tốc ban đầu của ông Thanh biết quãng đường ông Thanh di chuyển từ Nghệ An đến thành phố Hồ Chí Minh là 1500 km.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003727",
+  "loai": "tu_luan",
+  "de": "Nhà trường THPT Sơn Tây được công nhận là trường THPT chuyên Sơn Tây từ ngày $15/01/2025$. Nhà trường nhờ một tổ Công nhân làm Lôgo mới với số lượng $1800$ chiếc cho hơn $1760$ học sinh trong một số ngày dự định. Nhưng vì tổ công nhân làm chưa khoa học nên đã làm chậm mỗi ngày $20$ sản phẩm Lôgo so với dự định. Vì thế tổ công nhân đã xong sau dự định $3$ ngày. Hỏi theo dự định tổ công nhân sẽ cần làm mỗi ngày bao nhiêu Lôgo? (Với giả định các ngày tổ công nhân làm số Lôgo giống nhau)",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004141",
+  "loai": "tu_luan",
+  "de": "Anh Hùng đi ô tô trên quãng đường $AB$ dài $100km$. Khi đi từ $B$ trở về $A$ trên con đường cũ, anh Hùng giảm vận tốc so với lúc đi mỗi giờ $10km$. Vì vậy thời gian lúc về nhiều hơn lúc đi là $30$ phút. Tính vận tốc lúc anh Hùng đi từ $A$ đến $B$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004129",
+  "loai": "tu_luan",
+  "de": "Một xưởng có kế hoạch in xong $3000$ quyển sách giống nhau trong một thời gian quy định, biết số quyển sách in được trong mỗi ngày là bằng nhau. Để hoàn thành sớm kế hoạch, mỗi ngày xưởng đã in nhiều hơn $100$ quyển sách so với số quyển phải in trong một ngày theo kế hoạch nên xưởng đã in xong $3000$ quyển sách nói trên sớm hơn kế hoạch một ngày. Tính số quyển sách xưởng dự định in trong một ngày theo kế hoạch.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003618",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch, một tổ trong xưởng may phải may xong $9100$ chiếc khẩu trang trong một thời gian quy định. Do tình hình dịch bệnh Covid-19 diễn biến phức tạp, tổ đã quyết định tăng năng suất nên mỗi ngày tổ đã may được nhiều hơn $100$ chiếc khẩu trang so với số khẩu trang phải may trong một ngày theo kế hoạch. Vì thế, trước thời gian quy định $4$ ngày, tổ đã may được $7200$ chiếc khẩu trang. Hỏi số khẩu trang mà tổ phải may mỗi ngày theo kế hoạch là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks15805.1",
+  "loai": "trich",
+  "de": "Một người đi xe đạp từ A đến B cách nhau 24 km. Khi từ B trở về A, người đó tăng vận tốc thêm 4 km/h so với lúc đi, vì vậy thời gian về ít hơn thời gian đi là 30 phút. Tính thời gian của người đi xe đạp lúc đi từ A đến B.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19866.1",
+  "loai": "trich",
+  "de": "Một nhóm thợ thủ công lên kế hoạch làm 1200 chiếc đèn lồng cho dịp lễ Trung Thu. Trong 10 ngày đầu họ làm đúng theo kế hoạch. Những ngày còn lại do có thêm người làm cùng nên mỗi ngày họ đã làm vượt mức 40 chiếc và hoàn thành sớm hơn kế hoạch 4 ngày. Theo kế hoạch, mỗi ngày nhóm thợ phải làm bao nhiêu chiếc đèn lồng?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16796.2",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Phòng họp của một cụm dân cư có 300 ghế ngồi được xếp thành các hàng với số ghế trong mỗi hàng như nhau. Chuẩn bị cho buổi Mít tinh chào mừng 50 năm ngày Giải phóng Miền Nam thống nhất đất nước, để đủ chỗ ngồi cho 357 người tham gia, ban tổ chức phải kê thêm 1 hàng ghế và mỗi hàng phải kê thêm 2 ghế. Tính số hàng ghế và số ghế trong mỗi hàng của phòng họp lúc đầu.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004194",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có chiều rộng ngắn hơn chiều dài $11$ m và diện tích là $180$ $m^2$. Tính các kích thước của mảnh đất đó.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002547",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội xe dự định chở $60$ tấn hàng và dùng một số loại xe nhất định. Lúc sắp khởi hành có $3$ xe được điều đi làm việc khác nên để chở được hết số hàng đã dự định, mỗi xe còn lại phải chở nhiều hơn $1$ tấn hàng. Tính số xe lúc đầu của đội, biết rằng khối lượng hàng mỗi xe phải chở là như nhau.",
+  "dap_an": "15",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng khối lượng hàng không đổi nên khối lượng mỗi xe phải chở bằng $60$ chia cho số xe; bớt xe thì mỗi xe còn lại phải chở nhiều hơn.\n\n**Bước 1.** Chọn ẩn là số xe lúc đầu và nêu điều kiện của ẩn (số tự nhiên lớn hơn số xe bị điều đi).\n\n**Bước 2.** Biểu diễn khối lượng mỗi xe phải chở theo dự định và theo thực tế qua ẩn.\n\n**Bước 3.** Lập phương trình từ việc mỗi xe thực tế chở nhiều hơn dự định một lượng đề cho.\n\n**Bước 4.** Quy đồng, khử mẫu để đưa về phương trình bậc hai rồi giải bằng công thức nghiệm.\n\n**Bước 5.** Đối chiếu từng nghiệm với điều kiện của ẩn rồi kết luận số xe lúc đầu.\n\n**Chú ý:** số xe phải là số tự nhiên và lớn hơn $3$ nên nghiệm âm bị loại.\n\n**Phần 2. Trình bày**\n\nGọi số xe lúc đầu của đội là $x$ (xe, $x\\in\\mathbb{N}^*$, $x>3$).\n\nTheo dự định, mỗi xe phải chở $\\dfrac{60}{x}$ (tấn).\n\nThực tế còn $x-3$ xe nên mỗi xe phải chở $\\dfrac{60}{x-3}$ (tấn).\n\nTheo đề bài, ta có phương trình:\n\n$\\dfrac{60}{x-3}-\\dfrac{60}{x}=1$\n\nNhân hai vế với $x(x-3)$, ta được:\n\n$60x-60(x-3)=x(x-3)$\n\n$180=x^2-3x$\n\n$x^2-3x-180=0$\n\nTa có $\\Delta=(-3)^2-4\\cdot1\\cdot(-180)=729>0$ và $\\sqrt{\\Delta}=27$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{3+27}{2}=15$ (thoả mãn điều kiện)\n\n$x_2=\\dfrac{3-27}{2}=-12$ (không thoả mãn điều kiện)\n\nVậy lúc đầu đội có $15$ xe."
+ },
+ {
+  "ma_cau": "T1090000002471",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:\nMột phân xưởng theo kế hoạch cần phải sản xuất 1100 sản phẩm trong một số ngày quy định. Do mỗi ngày phân xưởng đó sản xuất vượt mức 5 sản phẩm nên đã hoàn thành kế hoạch sớm hơn thời gian quy định 2 ngày. Hỏi theo kế hoạch, mỗi ngày phân xưởng sản xuất được bao nhiêu sản phẩm?",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khối lượng 1100 sản phẩm không đổi, thời gian bằng khối lượng chia cho năng suất; lập phương trình từ hiệu hai thời gian.\n\n**Bước 1.** Chọn ẩn là số sản phẩm mỗi ngày phân xưởng làm theo kế hoạch, ghi đơn vị và điều kiện dương cho ẩn.\n\n**Bước 2.** Biểu diễn năng suất thực tế theo ẩn, rồi tính thời gian làm theo kế hoạch và thời gian làm thực tế.\n\n**Bước 3.** Lập phương trình bằng cách cho hiệu hai thời gian bằng số ngày hoàn thành sớm, rồi quy đồng và khử mẫu.\n\n**Bước 4.** Đưa về phương trình bậc hai, phân tích vế trái thành tích hai nhân tử và giải từng nhân tử.\n\n**Bước 5.** Đối chiếu nghiệm với điều kiện của ẩn rồi kết luận đúng đại lượng mà đề hỏi.\n\n**Chú ý:** Hoàn thành sớm hơn nghĩa là thời gian theo kế hoạch lớn hơn thời gian thực tế, nên lấy thời gian kế hoạch trừ thời gian thực tế.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm phân xưởng sản xuất mỗi ngày theo kế hoạch là $x$ (sản phẩm; $x\\in\\mathbb{N}^*$).\n\nThực tế mỗi ngày phân xưởng sản xuất được $x+5$ (sản phẩm).\n\nThời gian hoàn thành theo kế hoạch là $\\dfrac{1100}{x}$ (ngày).\n\nThời gian hoàn thành thực tế là $\\dfrac{1100}{x+5}$ (ngày).\n\nVì hoàn thành sớm hơn kế hoạch $2$ ngày nên ta có phương trình:\n\n$\\dfrac{1100}{x}-\\dfrac{1100}{x+5}=2$\n\n$\\dfrac{1100(x+5)-1100x}{x(x+5)}=2$\n\n$\\dfrac{5500}{x(x+5)}=2$\n\n$x(x+5)=2750$\n\n$x^2+5x-2750=0$\n\n$x^2-50x+55x-2750=0$\n\n$x(x-50)+55(x-50)=0$\n\n$(x-50)(x+55)=0$\n\n• $x-50=0$ suy ra $x=50$ (thoả mãn điều kiện).\n\n• $x+55=0$ suy ra $x=-55$ (không thoả mãn đ"
+ },
+ {
+  "ma_cau": "T1090000004298",
+  "loai": "tu_luan",
+  "de": "Một xưởng có kế hoạch in xong $2000$ quyển sách giống nhau trong một thời gian quy định, biết số quyển sách in được trong mỗi ngày là bằng nhau. Để hoàn thành sớm kế hoạch, mỗi ngày xưởng đã in nhiều hơn $100$ quyển sách so với số quyển phải in trong một ngày theo kế hoạch nên xưởng đã in xong $2000$ quyển sách nói trên sớm hơn kế hoạch một ngày. Tính số quyển sách xưởng dự định in trong một ngày theo kế hoạch.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003573",
+  "loai": "tu_luan",
+  "de": "Bạn Chi tham dự kì thi tuyển vào trường THPT Chuyên Ngoại ngữ. Điểm xét tuyển là tổng điểm bốn môn: Ngữ văn, Toán, Tiếng Anh và Ngoại ngữ chuyên (trong đó Ngoại ngữ chuyên tính hệ số $2$), tất cả chấm thang điểm $10$. Để trúng tuyển vào ngành học đã đăng kí, bạn Chi cần đạt $34,5$ điểm trở lên. Hỏi bạn Chi cần đạt điểm Ngoại ngữ chuyên ít nhất là bao nhiêu để trúng tuyển, biết rằng bạn đã thi Toán được $7$ điểm, thi Ngữ văn được $6,5$ điểm và thi Tiếng Anh được $8$ điểm.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003868",
+  "loai": "tu_luan",
+  "de": "Hai người cùng làm chung một công việc thì sau $3$ giờ $36$ phút làm xong. Nếu làm một mình thì người thứ nhất hoàn thành công việc sớm hơn người thứ hai là $3$ giờ. Hỏi nếu mỗi người làm một mình thì bao lâu xong công việc.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004009",
+  "loai": "tu_luan",
+  "de": "Để lập đội tuyển năng khiếu về bóng rổ của trường, thầy giáo đưa ra quy định tuyển chọn như sau: mỗi bạn dự tuyển sẽ được ném $15$ quả bóng vào rổ, quả bóng vào rổ được cộng $2$ điểm; quả bóng ném ra ngoài bị trừ $1$ điểm. Nếu bạn nào có số điểm từ $15$ điểm trở lên thì sẽ được chọn vào đội tuyển. Hỏi một học sinh muốn được chọn vào đội tuyển thì phải ném ít nhất bao nhiêu quả vào rổ?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16617.3",
+  "loai": "trich",
+  "de": "Một người đi xe máy từ tỉnh A đến tỉnh B. Sau đó 15 phút có một ô tô đi từ B về A với vận tốc lớn hơn vận tốc của xe máy là 10 km/h. Xe máy gặp ô tô tại một địa điểm ở chính giữa AB. Tính vận tốc của ô tô, biết rằng quãng đường AB dài 60 km.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003966",
+  "loai": "tu_luan",
+  "de": "An và Bình, mỗi bạn mang một số tiền ra nhà sách mua bút và vở. Một cây bút có giá $6$ nghìn đồng và mỗi quyển vở có giá $15$ nghìn đồng. An và Bình dự tính với số tiền mang theo cả hai sẽ mua vừa đủ một số bút và vở, trong đó mỗi bạn sẽ mua được số bút nhiều gấp đôi số vở. Khi đến nơi hai bạn mới biết hôm nay nhà sách giảm giá $25\\%$ trên mỗi cây bút và $20\\%$ trên mỗi quyển vở.\nAn nhận thấy với cách giảm giá trên mình có vừa đủ tiền để mua cùng số bút và nhiều hơn $2$ quyển vở so với dự tính. Hỏi An mang theo bao nhiêu tiền?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004134",
+  "loai": "tu_luan",
+  "de": "Với sự phát triển của khoa học kĩ thuật hiện nay, người ta tạo ra nhiều mẫu xe lăn đẹp và tiện dụng cho người khuyết tật.\nCông ty $A$ đã sản xuất ra những chiếc xe lăn cho người khuyết tật với số vốn ban đầu là $500$ triệu đồng. Chi phí sản xuất ra một chiếc xe lăn là $2,5$ triệu đồng. Giá bán ra mỗi chiếc là $3$ triệu đồng. Gọi $x$ là số xe lăn đã sản xuất và bán được $(x\\in N)$.\na) Viết hàm số $C(x)$ biểu diễn tổng chi phí sản xuất (bao gồm vốn ban đầu và chi phí sản xuất $x$ là chiếc xe); và hàm số $T(x)$ biểu diễn số tiền thu được khi bán $x$ chiếc xe. (Đơn vị: triệu đồng)\nb) Hỏi công ty phải bán ít nhất bao nhiêu chiếc xe lăn để thu hồi được vốn đã đầu tư?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks16752.1",
+  "loai": "trich",
+  "de": "Bác Châu vay 20 000 000 đồng của ngân hàng để làm kinh tế. Trong một năm đầu bác chưa trả được nên số tiền lãi trong năm đầu được chuyển thành vốn để tính lãi năm sau. Sau 2 năm bác Châu phải trả là 22 575 000 đồng. Hỏi lãi suất cho vay là bao nhiêu phần trăm trong một năm đầu? Biết rằng lãi suất năm thứ hai tăng 50% so với lãi suất năm đầu.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003780",
+  "loai": "tu_luan",
+  "de": "Trong một kì thi tuyển sinh vào lớp $10$ của một trường THPT gồm $3$ môn thi Toán, Ngữ văn và Tiếng Anh, điểm của môn Toán và Tiếng Anh tính theo hệ số $2$, điểm của môn Ngữ văn tính theo hệ số $1$. Để trúng tuyển vào trường đó, điểm số trung bình của ba môn ít nhất bằng $8$. Bạn Nam muốn trúng tuyển và đã đạt $9$ điểm môn toán, $7$ điểm môn Ngữ văn. Hỏi bạn Nam cần được ít nhất bao nhiêu điểm ở môn tiếng Anh?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004284",
+  "loai": "tu_luan",
+  "de": "Một chiếc ca nô chuyển động xuôi dòng từ A đến B sau đó ngược dòng từ B về A hết tổng cộng $6$ giờ. Biết quãng đường sông từ A đến B dài $144\\ km$ và vận tốc của dòng nước là $7\\ km/h$. Tính vận tốc của ca nô khi nước yên lặng.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109000000355",
+  "loai": "tu_luan",
+  "de": "Một nhà hảo tâm gửi tiền vào ngân hàng để lấy tiền lãi giúp đỡ học sinh mồ côi, không nơi nương tựa. Bình quân mỗi tháng tiền sinh hoạt phí của học sinh hết 2 235 000 đồng, tiền học phí hết 765 000 đồng. Hỏi nhà hảo tâm trên phải gửi bao nhiêu tiền vào ngân hàng để tiền lãi đủ chi phí cho mỗi tháng. Biết lãi suất là $0{,}6\\%$ một tháng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền lãi mỗi tháng phải bằng tổng chi phí mỗi tháng; gọi số tiền gửi là ẩn thì tiền lãi một tháng là $0{,}6\\%$ của số tiền đó.\n\n**Bước 1.** Tính tổng chi phí mỗi tháng của học sinh bằng cách cộng tiền sinh hoạt phí với tiền học phí.\n\n**Bước 2.** Gọi $x$ là số tiền cần gửi (đơn vị đồng) và biểu diễn tiền lãi một tháng theo $x$ bằng lãi suất $0{,}6\\%$.\n\n**Bước 3.** Lập phương trình: tiền lãi một tháng bằng tổng chi phí mỗi tháng, rồi giải phương trình bậc nhất một ẩn.\n\n**Bước 4.** Kết luận số tiền phải gửi, kèm đơn vị.\n\n**Chú ý:** đổi $0{,}6\\%=\\dfrac{0{,}6}{100}=0{,}006$ trước khi nhân.\n\n**Phần 2. Trình bày**\n\nTổng chi phí mỗi tháng là $2\\,235\\,000+765\\,000=3\\,000\\,000$ (đồng).\n\nGọi $x$ (đồng) là số tiền nhà hảo tâm phải gửi, điều kiện $x>0$.\n\nTiền lãi một tháng là $0{,}6\\% \\cdot x=0{,}006x$ (đồng).\n\nĐể tiền lãi đủ chi phí mỗi tháng thì:\n\n$0{,}006x=3\\,000\\,000$\n\n$x=3\\,000\\,000:0{,}006$\n\n$x=500\\,000\\,000$ (thoả mãn điều kiện).\n\nVậy nhà hảo tâm phải gửi $500\\,000\\,000$ đồng (năm trăm triệu đồng)."
+ },
+ {
+  "ma_cau": "T1090000002534",
+  "loai": "tra_loi_ngan",
+  "de": "Trong cuộc thi “Đố vui để học”, mỗi thí sinh phải trả lời đủ $15$ câu hỏi của ban tổ chức. Mỗi câu hỏi gồm bốn phương án, trong đó chỉ có một phương án đúng. Với mỗi câu hỏi, nếu trả lời đúng thì được cộng $5$ điểm, trả lời sai bị trừ $2$ điểm. Khi bắt đầu cuộc thi mỗi thí sinh có sẵn $20$ điểm. Thí sinh nào đạt từ $90$ điểm trở lên sẽ được vào vòng tiếp theo. Hỏi thí sinh phải trả lời đúng ít nhất bao nhiêu câu thì được vào vòng thi tiếp theo?",
+  "dap_an": "15",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi số câu đúng là ẩn, biểu diễn số câu sai, lập bất phương trình cho tổng điểm không nhỏ hơn $90$ rồi chọn số tự nhiên nhỏ nhất thoả mãn.\n\n**Bước 1.** Đặt ẩn là số câu trả lời đúng, nêu điều kiện của ẩn rồi biểu diễn số câu trả lời sai.\n\n**Bước 2.** Tính tổng điểm gồm điểm ban đầu, điểm cộng cho các câu đúng và điểm bị trừ cho các câu sai.\n\n**Bước 3.** Lập bất phương trình tổng điểm không nhỏ hơn mức yêu cầu rồi giải bất phương trình bậc nhất.\n\n**Bước 4.** Đối chiếu điều kiện của ẩn để chọn số câu đúng nhỏ nhất và kết luận.\n\n**Chú ý:** mỗi câu sai làm mất điểm nên số điểm của các câu sai phải đi với dấu trừ.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số câu thí sinh trả lời đúng ($x\\in\\mathbb{N}$, $x\\le15$).\n\nSố câu thí sinh trả lời sai là $15-x$.\n\nSố điểm thí sinh có được là $20+5x-2(15-x)$.\n\nĐể vào vòng tiếp theo thì $20+5x-2(15-x)\\ge90$.\n\n$20+5x-30+2x\\ge90$\n\n$7x\\ge100$\n\n$x\\ge\\dfrac{100}{7}$\n\nVì $\\dfrac{100}{7}>\\dfrac{98}{7}=14$ nên $x>14$.\n\nMà $x$ là số tự nhiên không vượt quá $15$ nên $x=15$.\n\nVậy thí sinh phải trả lời đúng ít nhất $15$ câu."
+ },
+ {
+  "ma_cau": "T1090000004115",
+  "loai": "tu_luan",
+  "de": "Sau Tết Bính Ngọ, bạn Bình có $2500000$ đồng tiền lì xì. Sau đó, mỗi ngày bạn Bình dự định tiết kiệm thêm $15000$ đồng từ tiền tiêu vặt để mua một chiếc xe đạp trị giá $3480000$ đồng. Hỏi bạn Bình phải để tiết kiệm ít nhất bao nhiêu ngày để có đủ tiền mua chiếc xe đạp đó?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003612",
+  "loai": "tu_luan",
+  "de": "Hai người làm chung một công việc thì sau $4$ giờ xong. Nếu làm một mình thì người thứ hai làm xong công việc nhanh hơn người thứ nhất là $6$ giờ. Tính thời gian mỗi người làm một mình xong công việc.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks19960.1",
+  "loai": "trich",
+  "de": "Một cơ sở sản xuất vay ngân hàng số tiền 400 triệu đồng để nâng cấp máy móc với thời hạn 1 năm. Đúng một năm sau, cơ sở đó phải trả cả tiền vốn và lãi cho ngân hàng. Tuy nhiên, do tình hình kinh doanh đang cần giữ lại dòng tiền để mở rộng, cơ sở đã xin ngân hàng gia hạn thời gian vay thêm một năm nữa. Số tiền lãi của năm đầu được gộp vào số tiền vốn để tính lãi cho năm sau với mức lãi suất không đổi. Hết hạn hai năm, cơ sở đó phải tất toán và trả cho ngân hàng tổng cộng 441 triệu đồng. Hỏi lãi suất cho vay của ngân hàng đó là bao nhiêu phần trăm trong một năm?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003774",
+  "loai": "tu_luan",
+  "de": "Bạn Toàn có $100$ nghìn đồng. Bạn muốn mua một cái bút giá $18$ nghìn đồng và một số quyển vở, mỗi quyển vở giá $7$ nghìn đồng. Hỏi bạn Toàn mua được nhiều nhất bao nhiêu quyển vở?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109020305006",
+  "loai": "tra_loi_ngan",
+  "de": "Một thuyền máy xuôi dòng từ bến X đến Y cách nhau 90 km , rồi ngược dòng trở lại 80 km . Tổng thời gian thuyền máy đi và về là 7 giờ. Tính vận tốc thực của thuyền máy biết vận tốc dòng nước là 5 km/h.",
+  "dap_an": "25",
+  "loi_giai": "Gọi vận tốc thực của thuyền máy là $x$ (km/giờ, $x>5$).\nVận tốc thuyền máy khi xuôi dòng là: $x+5$ (km/giờ).\nVận tốc thuyền máy khi ngược dòng là: $x-5$ (km/giờ).\nThời gian thuyền máy đi xuôi dòng 90 km là: $\\dfrac{90}{x+5}$ (giờ).\nThời gian thuyền máy đi ngược dòng 80 km là: $\\dfrac{80}{x-5}$ (giờ).\nVì tổng thời gian cả đi lẫn về là 7 giờ nên ta có PT:\n$\\dfrac{90}{x+5} + \\dfrac{80}{x-5} = 7$\n$\\dfrac{90(x-5) + 80(x+5)}{(x+5)(x-5)} = 7$\n$\\dfrac{170x-50}{x^2-25} = 7$\n$7(x^2-25) = 170x-50$\n$7x^2 - 175 = 170x - 50$\n$7x^2 - 170x - 125 = 0$\n$(x-25)(7x+5) = 0$\nTH1: $x-25 = 0$\n$x = 25$ (TMDK)\nTH2: $7x+5 = 0$\n$x = -\\dfrac{5}{7}$ (KTMDK)\nVậy vận tốc thực của thuyền máy là 25 km/giờ."
+ },
+ {
+  "ma_cau": "ks19349.1",
+  "loai": "trich",
+  "de": "Một thang máy chở hàng trong một kho vận có tải trọng tối đa là 1 200 kg. Người nhân viên kho nặng 75 kg đang đứng trong thang máy và cần vận chuyển các thùng hàng lên tầng trên. Biết rằng mỗi thùng hàng đều có khối lượng là 45 kg. Hỏi nhân viên kho có thể mang theo tối đa bao nhiêu thùng hàng trong một chuyến thang máy để đảm bảo an toàn (tổng khối lượng không vượt quá tải trọng cho phép)?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002586",
+  "loai": "tu_luan",
+  "de": "Một sân khấu hình chữ nhật có các kích thước như hình dưới (đường chéo dài $10\\ \\text{m}$, hai cạnh dài $x\\ \\text{m}$ và $(x+2)\\ \\text{m}$). Hãy tìm chiều dài, chiều rộng của sân khấu.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đường chéo chia hình chữ nhật thành hai tam giác vuông có cạnh huyền là đường chéo, nên dùng định lí Pythagore để lập phương trình.\n\n**Bước 1.** Nêu điều kiện của ẩn $x$ là độ dài một cạnh của sân khấu.\n\n**Bước 2.** Xét tam giác vuông tạo bởi hai cạnh và đường chéo, viết định lí Pythagore theo $x$.\n\n**Bước 3.** Khai triển, thu gọn thành phương trình bậc hai rồi giải bằng $\\Delta'$.\n\n**Bước 4.** Đối chiếu điều kiện để loại nghiệm không hợp lí, rồi tính hai kích thước và kết luận.\n\n**Chú ý:** độ dài cạnh phải dương; cạnh ngắn là $x$ nên chiều dài là $x+2$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x>0$.\n\nĐường chéo chia sân khấu thành hai tam giác vuông có hai cạnh góc vuông là $x$ và $x+2$, cạnh huyền là $10$.\n\nTheo định lí Pythagore ta có:\n\n$x^2+(x+2)^2=10^2$\n\n$2x^2+4x+4=100$\n\n$x^2+2x-48=0$\n\nTa có $a=1$, $b'=1$, $c=-48$ nên $\\Delta'=1^2-1\\cdot(-48)=49>0$ và $\\sqrt{\\Delta'}=7$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=-1+7=6$ (thoả mãn $x>0$)\n\n$x_2=-1-7=-8$ (không thoả mãn $x>0$, loại)\n\nSuy ra $x=6$ và $x+2=8$.\n\nVậy sân khấu có chiều dài $8\\ \\text{m}$, chiều rộng $6\\ \\text{m}$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1090000004250",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy dự định đi từ $A$ đến $B$ với vận tốc $40\\ km/h$. Do có công việc đột xuất ở $B$ nên người này đã tăng vận tốc thêm $10\\ km/h$ và đã đến $B$ sớm hơn dự định $30$ phút. Tìm độ dài quãng đường $AB$?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "ks15801.1",
+  "loai": "trich",
+  "de": "Tại một hội nghị, người ta dự định xếp ghế chia đều thành các hàng cho các đại biểu tham dự (mỗi hàng ghế có số ghế ngồi như nhau). Nếu tăng mỗi hàng thêm 4 ghế thì số hàng cần xếp giảm đi 2 hàng. Ngược lại, nếu giảm mỗi hàng đi 4 ghế thì lại cần thêm xếp thêm 3 hàng nữa so với dự định. Hỏi lúc đầu số ghế mỗi hàng trong dự định là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002587",
+  "loai": "tra_loi_ngan",
+  "de": "Bạn Hoa đi xe đạp từ nhà đến địa điểm $A$ với vận tốc không đổi. Khi từ địa điểm $A$ trở về nhà vẫn trên con đường đó, bạn Hoa tăng vận tốc thêm $4$ km/h so với vận tốc dự định, do đó thời gian về ít hơn thời gian đi là $15$ phút. Tính vận tốc của bạn Hoa lúc đi biết rằng quãng đường từ nhà bạn Hoa đến địa điểm $A$ dài $12$ km.",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** quãng đường đi và về như nhau nên thời gian bằng quãng đường chia vận tốc; thời gian đi hơn thời gian về đúng $15$ phút (đổi ra giờ).\n\n**Bước 1.** Đổi $15$ phút ra giờ rồi gọi vận tốc lúc đi là $x$, nêu điều kiện của $x$.\n\n**Bước 2.** Biểu diễn vận tốc lúc về theo $x$ rồi viết thời gian đi và thời gian về bằng $t=\\dfrac{S}{v}$.\n\n**Bước 3.** Lập phương trình từ hiệu hai thời gian, quy đồng khử mẫu để được phương trình bậc hai.\n\n**Bước 4.** Giải bằng $\\Delta'$ rồi đối chiếu điều kiện của ẩn để kết luận.\n\n**Chú ý:** vận tốc tính bằng km/h thì thời gian phải đổi ra giờ.\n\n**Phần 2. Trình bày**\n\nĐổi $15$ phút $=\\dfrac{1}{4}$ giờ.\n\nGọi vận tốc lúc đi của bạn Hoa là $x$ (km/h), điều kiện $x>0$.\n\nVận tốc lúc về là $x+4$ (km/h).\n\nThời gian đi là $\\dfrac{12}{x}$ (giờ).\n\nThời gian về là $\\dfrac{12}{x+4}$ (giờ).\n\nVì thời gian về ít hơn thời gian đi $15$ phút nên ta có phương trình:\n\n$\\dfrac{12}{x}-\\dfrac{12}{x+4}=\\dfrac{1}{4}$\n\n$48(x+4)-48x=x(x+4)$\n\n$192=x^2+4x$\n\n$x^2+4x-192=0$\n\nTa có $a=1$, $b'=2$, $c=-192$ nên $\\Delta'=2^2-1\\cdot(-192)=196>0$ và $\\sqrt{\\Delta'}=14$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=-2+14=12$ (thoả mãn $x>0$)\n\n$x_2=-2-14=-16$ (không thoả mãn $x>0$, loại)\n\nVậy vận tốc của bạn Hoa lúc đi là $12$ km/h."
+ },
+ {
+  "ma_cau": "ks19229.2",
+  "loai": "trich",
+  "de": "Theo kế hoạch, một phân xưởng phải làm xong 900 sản phẩm trong một số ngày quy định. Thực tế mỗi ngày phân xưởng làm được nhiều hơn so với kế hoạch 15 sản phẩm. Vì thế, 3 ngày trước khi hết hạn phân xưởng đã làm xong 900 sản phẩm. Hỏi theo kế hoạch, mỗi ngày phân xưởng phải làm bao nhiêu sản phẩm?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002540",
+  "loai": "tu_luan",
+  "de": "Cho quãng đường từ địa điểm $A$ tới địa điểm $B$ dài $90\\ \\text{km}$. Lúc $6$ giờ một xe máy đi từ $A$ để tới $B$. Lúc $6$ giờ $30$ phút cùng ngày, một ô tô cũng đi từ $A$ để tới $B$ với vận tốc lớn hơn vận tốc xe máy $15\\ \\text{km/h}$ (Hai xe chạy trên cùng một con đường đã cho). Hai xe nói trên đều đến $B$ cùng lúc. Tính vận tốc mỗi xe.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai xe đi cùng quãng đường và đến cùng lúc, nên thời gian đi của xe máy nhiều hơn thời gian đi của ô tô đúng bằng khoảng thời gian ô tô xuất phát muộn.\n\n**Bước 1.** Đặt ẩn là vận tốc xe máy, nêu điều kiện của ẩn rồi biểu diễn vận tốc của ô tô qua ẩn đó.\n\n**Bước 2.** Tính khoảng thời gian ô tô xuất phát muộn hơn xe máy và đổi sang đơn vị giờ.\n\n**Bước 3.** Biểu diễn thời gian đi hết quãng đường $AB$ của mỗi xe, rồi lập phương trình từ hiệu hai thời gian này.\n\n**Bước 4.** Khử mẫu, đưa về phương trình bậc hai và giải bằng $\\Delta$, đối chiếu điều kiện rồi tính vận tốc của ô tô.\n\n**Chú ý:** vận tốc phải là số dương nên cần loại nghiệm không phù hợp của phương trình bậc hai.\n\n**Phần 2. Trình bày**\n\nÔ tô xuất phát muộn hơn xe máy $30$ phút $=\\dfrac{1}{2}$ giờ.\n\nGọi vận tốc của xe máy là $x$ (km/h), $x>0$.\n\nVận tốc của ô tô là $x+15$ (km/h).\n\nThời gian xe máy đi hết quãng đường $AB$ là $\\dfrac{90}{x}$ (giờ).\n\nThời gian ô tô đi hết quãng đường $AB$ là $\\dfrac{90}{x+15}$ (giờ).\n\nHai xe đến $B$ cùng lúc mà ô tô xuất phát muộn hơn $\\dfrac{1}{2}$ giờ\n\nnên thời gian đi của xe máy nhiều hơn thời gian đi của ô tô $\\dfrac{1}{2}$ giờ.\n\nTa có phương trình $\\dfrac{90}{x}-\\dfrac{90}{x+15}=\\dfrac{1}{2}$.\n\nNhân hai vế với $2x(x+15)$ (khác $0$ vì $x>0$), ta được:\n\n$180(x+15)-180x=x(x+15)$\n\n$2700=x^2+15x$\n\n$x^2+15x-2700=0$\n\nTa có $a=1$, $b=15$, $c=-2700$.\n\n$\\Delta=15^2-4\\cdot1\\cdot(-2700)=225+10800=11025=105^2>0$\n\nVì $\\Delta>0$ nên phương trình có hai nghiệm phân "
+ },
+ {
+  "ma_cau": "ks19793.1",
+  "loai": "trich",
+  "de": "Một đơn vị hành chính thực hiện chiến dịch số hóa dữ liệu dân cư, dự định mỗi ngày xử lý 40 bộ hồ sơ cùng loại. Nhờ sử dụng phần mềm hỗ trợ AI, mỗi ngày đơn vị xử lý được 50 bộ. Do đó, đơn vị hoàn thành công việc sớm 1 ngày và còn hỗ trợ số hóa thêm được 10 bộ hồ sơ tồn đọng. Hỏi tổng số hồ sơ cần xử lý theo kế hoạch là bao nhiêu?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003915",
+  "loai": "tu_luan",
+  "de": "Công ty viễn thông $A$ có hai gói cước gọi điện thoại hàng tháng được tính như sau:\n+) Gói cước $1$: $1800$ đồng/phút cho $60$ phút đầu tiên và $1500$ đồng/phút cho thời gian còn lại.\n+) Gói cước $2$: $2000$ đồng/phút cho $30$ phút đầu tiên, $1800$ đồng/phút cho $30$ phút tiếp theo và $1200$ đồng/phút cho thời gian còn lại.\nSau khi cân nhắc thời gian gọi trung bình mỗi tháng, bác Minh chọn gói cước $2$ vì so với gói cước $1$ thì bác Minh sẽ tiết kiệm được $66000$ đồng. Hỏi một tháng trung bình bác Minh gọi điện thoại bao nhiêu phút?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002491",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:\nMột tổ công nhân theo kế hoạch phải sản xuất 120 sản phẩm trong một thời gian dự định. Tuy nhiên, khi thực hiện, nhờ cải tiến quy trình nên mỗi giờ tổ đã làm thêm được 10 sản phẩm so với kế hoạch. Vì vậy, tổ đã hoàn thành công việc sớm hơn dự định 1 giờ. Hãy tính năng suất dự kiến theo kế hoạch ban đầu (số sản phẩm dự định làm trong một giờ).",
+  "dap_an": "30",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khối lượng công việc không đổi nên thời gian bằng khối lượng chia cho năng suất; làm nhanh hơn thì thời gian thực tế ngắn hơn dự định đúng $1$ giờ.\n\n**Bước 1.** Gọi năng suất dự định là ẩn, ghi đơn vị và điều kiện, rồi biểu diễn năng suất thực tế theo ẩn đó.\n\n**Bước 2.** Tính thời gian hoàn thành theo dự định và theo thực tế bằng cách lấy $120$ chia cho từng năng suất.\n\n**Bước 3.** Lập phương trình từ việc thời gian dự định lớn hơn thời gian thực tế $1$ giờ.\n\n**Bước 4.** Quy đồng, khử mẫu để được phương trình bậc hai, giải bằng $\\Delta'$ rồi đối chiếu điều kiện của ẩn.\n\n**Chú ý:** \"sớm hơn\" nghĩa là thời gian dự định trừ thời gian thực tế bằng $1$, đừng viết ngược hai vế.\n\n**Phần 2. Trình bày**\n\nGọi năng suất dự định của tổ là $x$ (sản phẩm/giờ), $x>0$.\n\nNăng suất thực tế là $x+10$ (sản phẩm/giờ).\n\nThời gian hoàn thành theo dự định là $\\dfrac{120}{x}$ (giờ).\n\nThời gian hoàn thành thực tế là $\\dfrac{120}{x+10}$ (giờ).\n\nVì tổ hoàn thành sớm hơn dự định $1$ giờ nên ta có phương trình:\n\n$\\dfrac{120}{x}-\\dfrac{120}{x+10}=1$\n\n$\\dfrac{120(x+10)-120x}{x(x+10)}=1$\n\n$\\dfrac{1200}{x(x+10)}=1$\n\n$x(x+10)=1200$\n\n$x^2+10x-1200=0$\n\nTa có $a=1$, $b'=5$, $c=-1200$.\n\n$\\Delta'=5^2-1\\cdot(-1200)=1225>0$ nên $\\sqrt{\\Delta'}=35$.\n\nPhương trình có hai nghiệm phân biệt:\n\n$x_1=\\dfrac{-5+35}{1}=30$ (thoả mãn điều kiện)\n\n$x_2=\\dfrac{-5-35}{1}=-40$ (không thoả mãn điều kiện, loại)\n\nVậy năng suất dự kiến theo kế hoạch ban đầu là $30$ sản phẩm mỗi giờ."
+ },
+ {
+  "ma_cau": "T1090000004175",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:\nMột ca nô chạy xuôi dòng một khúc sông dài $120$ km, sau đó chạy ngược dòng $96$ km trên khúc sông đó. Tính vận tốc riêng của ca nô, biết rằng vận tốc của dòng nước là $4$ km/h và thời gian ca nô chạy xuôi dòng ít hơn thời gian ca nô chạy ngược dòng là $1$ giờ.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002476",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình: Một cơ sở sản xuất nước mắm dự định thu mua $120$ tấn cá trong một thời gian nhất định. Nhờ đổi mới phương pháp thu mua, cơ sở đã mua vượt mức $6$ tấn mỗi tuần. Vì vậy cơ sở đã hoàn thành kế hoạch sớm hơn $1$ tuần và vượt mức $10$ tấn cá. Tính lượng cá mà cơ sở phải mua mỗi tuần theo kế hoạch.",
+  "dap_an": "20",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** với cùng một công việc, thời gian bằng khối lượng chia cho năng suất, nên lấy thời gian theo kế hoạch trừ thời gian thực tế bằng $1$ tuần để lập phương trình.\n\n**Bước 1.** Gọi lượng cá mua mỗi tuần theo kế hoạch là $x$ và biểu diễn lượng cá mua mỗi tuần trên thực tế theo $x$.\n\n**Bước 2.** Tính số tuần theo kế hoạch với khối lượng dự định và số tuần thực tế với khối lượng đã vượt mức.\n\n**Bước 3.** Lập phương trình từ việc hoàn thành sớm hơn $1$ tuần, quy đồng rồi khử mẫu để đưa về phương trình bậc hai.\n\n**Bước 4.** Phân tích vế trái thành nhân tử, giải từng nhân tử rồi đối chiếu điều kiện của ẩn để kết luận.\n\n**Chú ý:** khối lượng cá thực tế là khối lượng dự định cộng thêm phần vượt mức, không dùng lại khối lượng dự định.\n\n**Phần 2. Trình bày**\n\nGọi lượng cá cơ sở phải mua mỗi tuần theo kế hoạch là $x$ (tấn; $x>0$).\n\nSố tuần cơ sở dự định mua cá là $\\dfrac{120}{x}$ (tuần).\n\nThực tế mỗi tuần cơ sở mua được $x+6$ (tấn cá).\n\nThực tế cơ sở mua được $120+10=130$ (tấn cá).\n\nSố tuần cơ sở thực tế mua cá là $\\dfrac{130}{x+6}$ (tuần).\n\nVì cơ sở hoàn thành kế hoạch sớm hơn $1$ tuần nên ta có phương trình:\n\n$\\dfrac{120}{x}-\\dfrac{130}{x+6}=1$\n\n$\\dfrac{120(x+6)-130x}{x(x+6)}=1$\n\n$\\dfrac{720-10x}{x(x+6)}=1$\n\n$720-10x=x(x+6)$\n\n$x^2+16x-720=0$\n\n$x^2-20x+36x-720=0$\n\n$x(x-20)+36(x-20)=0$\n\n$(x-20)(x+36)=0$\n\n• $x-20=0$ suy ra $x=20$ (thoả mãn điều kiện).\n\n• $x+36=0$ suy ra $x=-36$ (không thoả mãn điều kiện).\n\nVậy theo kế hoạch, mỗi tuần cơ sở phải mua $20$ tấ"
+ },
+ {
+  "ma_cau": "ks18794.1",
+  "loai": "trich",
+  "de": "Một bác tài xế chở hàng từ Hà Nội đến làng cổ Đường Lâm theo lịch hẹn, trên quãng đường có độ dài 55km. Xe xuất phát lúc 7 giờ sáng và phải đến nơi lúc 8 giờ 20 phút. Sau khi đi được 40km với vận tốc không đổi, để kịp giao hàng đúng giờ, xe đã tăng vận tốc thêm 5km/h ở quãng đường còn lại. Tính vận tốc ban đầu của xe chở hàng.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109020306007",
+  "loai": "tra_loi_ngan",
+  "de": "Một thành phố dự kiến dành khu đất ở huyện ngoại thành để bố trí tái định cư cho một số hộ dân đang sinh sống tại trung tâm thuộc diện di dời phục vụ mở rộng không gian công cộng. Biết khu đất rộng 8000 mét vuông và mỗi hộ dân nhận được diện tích đất như nhau. Trong thực tế, có thêm 10 hộ dân phải di dời nên diện tích đất mà mỗi hộ nhận được bị giảm đi 40 mét vuông. Hỏi có bao nhiêu hộ dân thuộc diện dự kiến di dời?",
+  "dap_an": "40",
+  "loi_giai": "Gọi số hộ dân thuộc diện dự kiến di dời là $x$ (hộ, $x \\in \\mathbb{N}^*$).\nDiện tích đất mỗi hộ dự kiến nhận được là $\\dfrac{8000}{x}$ (mét vuông).\nThực tế, số hộ dân thuộc diện di dời là $x + 10$ hộ và mỗi hộ lúc này nhận được $\\dfrac{8000}{x + 10}$ mét vuông.\nVì diện tích đất mỗi hộ nhận bị giảm đi 40 mét vuông nên ta có PT:\n$\\dfrac{8000}{x} - \\dfrac{8000}{x + 10} = 40$\n$\\dfrac{8000(x + 10) - 8000x}{x(x + 10)} = 40$\n$\\dfrac{80000}{x(x + 10)} = 40$\n$x^2 + 10x = 2000$\n$x^2 + 10x - 2000 = 0$\n$(x + 50)(x - 40) = 0$\nTH1: $x + 50 = 0$\n$x = -50$ (loại)\nTH2: $x - 40 = 0$\n$x = 40$ (TMĐK)\nVậy có 40 hộ dân thuộc diện dự kiến di dời."
+ },
+ {
+  "ma_cau": "T109000000460",
+  "loai": "tra_loi_ngan",
+  "de": "Một tổ dự định mỗi ngày may $50$ cái áo. Khi thực hiện, do cải tiến kĩ thuật, mỗi ngày tổ may được $55$ chiếc áo. Vì vậy tổ đã may xong trước thời hạn $2$ ngày và còn dư ra $15$ chiếc áo. Tính số áo mà tổ phải may theo dự định.",
+  "dap_an": "1250",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng số áo chia cho số áo may mỗi ngày; thời gian dự định hơn thời gian thực tế đúng $2$ ngày nên lập được phương trình bậc nhất (mẫu là các số $50$, $55$).\n\n**Bước 1.** Gọi số áo phải may theo dự định là ẩn $x$ và nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định theo $x$; số áo thực tế may được nhiều hơn dự định $15$ chiếc nên biểu diễn tiếp thời gian thực tế.\n\n**Bước 3.** Lập phương trình từ dữ kiện thời gian dự định hơn thời gian thực tế $2$ ngày.\n\n**Bước 4.** Quy đồng, khử mẫu, giải phương trình bậc nhất, đối chiếu điều kiện rồi trả lời đúng đại lượng đề hỏi.\n\n**Thử lại:** tính số ngày dự định và số ngày thực tế theo giá trị tìm được rồi so hiệu hai số ngày với dữ kiện của đề.\n\n**Phần 2. Trình bày**\n\nGọi số áo tổ phải may theo dự định là $x$ (chiếc), $x$ nguyên dương.\n\nThời gian may theo dự định là $\\dfrac{x}{50}$ (ngày).\n\nSố áo thực tế tổ đã may là $x+15$ (chiếc), nên thời gian may thực tế là $\\dfrac{x+15}{55}$ (ngày).\n\nVì tổ may xong trước thời hạn $2$ ngày nên ta có phương trình:\n\n$\\dfrac{x}{50}-\\dfrac{x+15}{55}=2$\n\nQuy đồng mẫu chung $550$ và khử mẫu, ta được:\n\n$11x-10(x+15)=1100$\n\n$11x-10x-150=1100$\n\n$x-150=1100$\n\n$x=1250$\n\nGiá trị $x=1250$ thoả mãn điều kiện.\n\nVậy theo dự định tổ phải may $1250$ chiếc áo."
+ },
+ {
+  "ma_cau": "T109000000638",
+  "loai": "tra_loi_ngan",
+  "de": "Một người công nhân dự định được giao làm $120$ sản phẩm trong thời gian nhất định. Nhưng thực tế người công nhân đó phải làm $150$ sản phẩm. Vì vậy mặc dù người đó đã làm mỗi giờ thêm $10$ sản phẩm, song thời gian hoàn thành công việc vẫn chậm hơn so với dự định là $6$ phút. Hỏi theo dự định, mỗi giờ người công nhân đó làm bao nhiêu sản phẩm? Biết rằng khả năng của người đó làm được không quá $60$ sản phẩm mỗi giờ.",
+  "dap_an": "50",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian $=$ số sản phẩm $:$ năng suất; thời gian thực tế hơn thời gian dự định đúng $6$ phút, và $6$ phút phải đổi ra giờ vì năng suất tính theo giờ.\n\n**Bước 1.** Chọn ẩn là năng suất dự định (sản phẩm mỗi giờ), biểu diễn năng suất thực tế qua ẩn đó; năng suất thực tế là số người đó đã làm được thật nên chính nó phải không quá $60$, từ đó ra điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn thời gian dự định và thời gian thực tế (đơn vị giờ), đổi $6$ phút thành giờ rồi lập phương trình \"thực tế trừ dự định bằng $6$ phút\".\n\n**Bước 3.** Quy đồng khử mẫu, đưa về phương trình bậc hai và giải bằng cách phân tích thành nhân tử (tách hạng tử bậc nhất).\n\n**Bước 4.** Đối chiếu từng nghiệm với điều kiện của ẩn để loại nghiệm không phù hợp.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm người công nhân dự định làm mỗi giờ là $x$ (sản phẩm), với $x>0$.\n\nThực tế mỗi giờ người đó làm $x+10$ sản phẩm. Vì khả năng của người đó làm được không quá $60$ sản phẩm mỗi giờ nên $x+10\\le60$, suy ra $0<x\\le50$.\n\nThời gian dự định hoàn thành $120$ sản phẩm là $\\dfrac{120}{x}$ (giờ).\n\nThời gian thực tế hoàn thành $150$ sản phẩm là $\\dfrac{150}{x+10}$ (giờ).\n\nĐổi $6$ phút $=\\dfrac{1}{10}$ giờ.\n\nThời gian thực tế chậm hơn dự định $6$ phút nên ta có phương trình $\\dfrac{150}{x+10}-\\dfrac{120}{x}=\\dfrac{1}{10}$.\n\nQuy đồng mẫu và khử mẫu, ta được $1500x-1200(x+10)=x(x+10)$.\n\nSuy ra $300x-12000=x^2+10x$.\n\nSuy ra $x^2-290x+12000=0$.\n\nSuy ra $x^2-50x-240x+12000=0$.\n\nSuy ra $x(x-50)-240(x"
+ },
+ {
+  "ma_cau": "ks16734.3",
+  "loai": "trich",
+  "de": "Một dây chuyền có kế hoạch sản xuất 480 chi tiết máy cùng loại trong một số ngày quy định. Thực tế, mỗi ngày dây chuyền đã sản xuất nhiều hơn 8 chi tiết máy so với số chi tiết máy dự định làm trong một ngày theo kế hoạch. Vì vậy, dây chuyền đã hoàn thành công việc sớm hơn kế hoạch 2 ngày. Hỏi theo kế hoạch, mỗi ngày dây chuyền phải sản xuất bao nhiêu chi tiết máy? (Giả định rằng số chi tiết máy dây chuyền làm trong mỗi ngày là bằng nhau).",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004201",
+  "loai": "tu_luan",
+  "de": "Một hãng taxi có giá cước như sau:\nXe $4$ chỗ: giá mở cửa ($0$ km đến $1$ km): $11\\,000$ đồng; $29$ km tiếp theo (trên $1$ km đến $30$ km): $14\\,500$ đồng/km; giá cước từ kilômét thứ $31$ (trên $30$ km): $11\\,600$ đồng/km.\nXe $7$ chỗ: giá mở cửa ($0$ km đến $1$ km): $11\\,000$ đồng; $29$ km tiếp theo (trên $1$ km đến $30$ km): $15\\,500$ đồng/km; giá cước từ kilômét thứ $31$ (trên $30$ km): $13\\,600$ đồng/km.\nHai nhóm khách $A$ và $B$ đã sử dụng dịch vụ của hãng taxi này để di chuyển. Nhóm khách $A$ đã đi $45$ km bằng loại xe $4$ chỗ. Nhóm khách $B$ đã đi $40$ km bằng loại xe $7$ chỗ. Nhận định “Số tiền nhóm khách $A$ phải trả cao hơn số tiền nhóm khách $B$ phải trả và số tiền chênh lệch lớn hơn $10\\,000$ đồng” là đúng hay sai? Vì sao?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109000000364",
+  "loai": "tra_loi_ngan",
+  "de": "Một công nhân theo kế hoạch phải làm $88$ chi tiết máy trong một khoảng thời gian dự định. Thực tế, người công nhân đó phải làm $90$ chi tiết máy. Do đó mỗi giờ, người đó đã làm tăng thêm $3$ chi tiết máy, nên người đó đã hoàn thành công việc sớm hơn dự định $24$ phút. Hỏi mỗi giờ, người công nhân đó dự định làm bao nhiêu chi tiết máy?",
+  "dap_an": "22",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian làm $=$ số chi tiết $:$ số chi tiết làm trong một giờ; \"sớm hơn $24$ phút\" nghĩa là thời gian dự định lớn hơn thời gian thực tế đúng $24$ phút, cần đổi ra giờ.\n\n**Bước 1.** Chọn ẩn là số chi tiết máy mỗi giờ dự định làm, đặt điều kiện cho ẩn, rồi biểu diễn số chi tiết mỗi giờ làm trên thực tế.\n\n**Bước 2.** Biểu diễn thời gian dự định và thời gian thực tế theo ẩn, đổi $24$ phút ra giờ rồi lập phương trình từ hiệu hai thời gian.\n\n**Bước 3.** Quy đồng khử mẫu để đưa về phương trình bậc hai, rồi phân tích vế trái thành nhân tử (không dùng công thức nghiệm).\n\n**Bước 4.** Cho từng nhân tử bằng $0$, đối chiếu với điều kiện của ẩn rồi trả lời.\n\n**Chú ý:** $24$ phút bằng $\\dfrac{24}{60}$ giờ, không phải $24$ giờ; thử lại bằng cách tính hai thời gian.\n\n**Phần 2. Trình bày**\n\nGọi $x$ (chi tiết máy) là số chi tiết máy mỗi giờ người công nhân dự định làm ($x>0$).\n\nThực tế mỗi giờ người đó làm $x+3$ (chi tiết máy).\n\nThời gian dự định làm $88$ chi tiết là $\\dfrac{88}{x}$ (giờ).\n\nThời gian thực tế làm $90$ chi tiết là $\\dfrac{90}{x+3}$ (giờ).\n\nVì $24$ phút $=\\dfrac{2}{5}$ giờ nên ta có phương trình: $\\dfrac{88}{x}-\\dfrac{90}{x+3}=\\dfrac{2}{5}$\n\nNhân hai vế với $5x(x+3)$, ta được: $440(x+3)-450x=2x(x+3)$\n\n$440x+1320-450x=2x^2+6x$\n\n$2x^2+16x-1320=0$\n\n$x^2+8x-660=0$\n\n$x^2-22x+30x-660=0$\n\n$x(x-22)+30(x-22)=0$\n\n$(x-22)(x+30)=0$\n\nSuy ra $x-22=0$ hoặc $x+30=0$.\n\n• $x-22=0$ suy ra $x=22$ (thoả mãn điều kiện).\n\n• $x+30=0$ suy ra $x=-30$ (loại vì $x>0$).\n"
+ },
+ {
+  "ma_cau": "T1090000004277",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có diện tích là $120\\ m^2$. Tính độ dài chiều dài của mảnh đất. Biết rằng nếu tăng chiều rộng của mảnh lên $3\\ m$ và giảm chiều dài $5\\ m$ thì diện tích của mảnh đất tăng lên $15\\ m^2$.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000002592",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ trên quãng đường dài $90\\ \\text{km}$. Lúc quay lại từ $B$ về $A$, người đó đi một đường khác dài $100\\ \\text{km}$ với vận tốc lớn hơn vận tốc lúc đi $10\\ \\text{km/h}$. Tính vận tốc của người đó lúc đi từ $A$ đến $B$, biết rằng thời gian lúc về ít hơn thời gian lúc đi $15$ phút.",
+  "dap_an": "40",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng quãng đường chia vận tốc; hiệu hai thời gian cho phương trình có ẩn ở mẫu, khử mẫu được phương trình bậc hai.\n\n**Bước 1.** Đổi $15$ phút sang giờ, gọi vận tốc lúc đi là $x$ rồi nêu điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn vận tốc lúc về theo $x$ rồi tính thời gian đi và thời gian về bằng quãng đường chia vận tốc.\n\n**Bước 3.** Lập phương trình từ việc thời gian lúc về ít hơn thời gian lúc đi $15$ phút.\n\n**Bước 4.** Quy đồng, khử mẫu để đưa về phương trình bậc hai rồi giải bằng biệt thức $\\Delta'$.\n\n**Bước 5.** Đối chiếu từng nghiệm với điều kiện của ẩn rồi kết luận.\n\n**Chú ý:** thời gian tính bằng giờ nên phải đổi $15$ phút; có thể thử lại bằng cách tính hai thời gian từ vận tốc tìm được.\n\n**Phần 2. Trình bày**\n\nĐổi $15$ phút $=\\dfrac{1}{4}$ giờ.\n\nGọi vận tốc lúc đi từ $A$ đến $B$ là $x$ (km/h), $x>0$.\n\nThời gian lúc đi là $\\dfrac{90}{x}$ (giờ).\n\nVận tốc lúc về là $x+10$ (km/h) nên thời gian lúc về là $\\dfrac{100}{x+10}$ (giờ).\n\nVì thời gian lúc về ít hơn thời gian lúc đi $15$ phút nên ta có phương trình:\n\n$\\dfrac{90}{x}-\\dfrac{100}{x+10}=\\dfrac{1}{4}$\n\nNhân hai vế với $4x(x+10)$ (khác $0$) ta được:\n\n$360(x+10)-400x=x(x+10)$\n\n$360x+3600-400x=x^2+10x$\n\n$x^2+50x-3600=0$\n\nTa có $a=1$, $b'=25$, $c=-3600$.\n\n$\\Delta'=25^2-1\\cdot(-3600)=625+3600=4225=65^2$\n\nVì $\\Delta'>0$ nên phương trình có hai nghiệm phân biệt:\n\n$x_1=-25+65=40$ (thoả mãn điều kiện);\n\n$x_2=-25-65=-90$ (không thoả mãn điều kiện $x>0$).\n\nVậy vận tốc của người đó lúc "
+ },
+ {
+  "ma_cau": "T109000000648",
+  "loai": "tra_loi_ngan",
+  "de": "Một tổ sản xuất có kế hoạch làm $120$ sản phẩm cùng loại trong một số ngày quy định. Thực tế, mỗi ngày tổ đã sản xuất được nhiều hơn $4$ sản phẩm so với số sản phẩm dự định làm trong một ngày theo kế hoạch. Do đó, tổ đã hoàn thành công việc sớm hơn kế hoạch $2$ ngày và sản xuất thêm được $8$ sản phẩm. Hỏi theo kế hoạch, mỗi ngày tổ sản xuất được bao nhiêu sản phẩm?",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian hoàn thành bằng tổng số sản phẩm chia cho số sản phẩm mỗi ngày; so sánh thời gian theo kế hoạch với thời gian thực tế để lập phương trình.\n\n**Bước 1.** Chọn ẩn là đại lượng đề hỏi (số sản phẩm mỗi ngày theo kế hoạch), nêu đơn vị và điều kiện của ẩn.\n\n**Bước 2.** Biểu diễn theo ẩn: số sản phẩm mỗi ngày thực tế, tổng số sản phẩm thực tế (kế hoạch cộng phần làm thêm), rồi thời gian theo kế hoạch và thời gian thực tế.\n\n**Bước 3.** Lập phương trình từ dữ kiện hoàn thành sớm hơn kế hoạch: thời gian theo kế hoạch trừ thời gian thực tế bằng số ngày sớm hơn.\n\n**Bước 4.** Khử mẫu, đưa về phương trình bậc hai rồi phân tích vế trái thành tích bằng cách tách hạng tử, giải từng phương trình bậc nhất.\n\n**Bước 5.** Đối chiếu từng giá trị với điều kiện của ẩn rồi trả lời đúng câu hỏi của đề.\n\n**Chú ý:** cũng có thể gọi thêm số ngày dự định làm ẩn thứ hai và lập hệ phương trình; hai cách cho cùng kết quả.\n\n**Phần 2. Trình bày**\n\nGọi số sản phẩm tổ dự định sản xuất trong một ngày theo kế hoạch là $x$ (sản phẩm; $x\\in\\mathbb{N}^*$).\n\nThời gian dự định hoàn thành công việc là $\\dfrac{120}{x}$ (ngày).\n\nSố sản phẩm thực tế mỗi ngày tổ sản xuất được là $x+4$ (sản phẩm).\n\nTổng số sản phẩm thực tế tổ sản xuất được là $120+8=128$ (sản phẩm).\n\nThời gian thực tế hoàn thành công việc là $\\dfrac{128}{x+4}$ (ngày).\n\nVì tổ hoàn thành công việc sớm hơn kế hoạch $2$ ngày nên ta có phương trình:\n\n$\\dfrac{120}{x}-\\dfrac{128}{x+4}=2$\n\nQuy đồng và khử mẫu, ta được $12"
+ },
+ {
+  "ma_cau": "T109020305003",
+  "loai": "tra_loi_ngan",
+  "de": "Một xuồng máy xuôi dòng từ A đến B cách nhau $100$ km , rồi ngược dòng trở lại $60$ km . Tổng thời gian xuồng đi lẫn về hết $8$ giờ $20$ phút. Tính vận tốc thực của xuồng biết vận tốc dòng nước là $5$ km/h.",
+  "dap_an": "25",
+  "loi_giai": "Đổi $8$ giờ $20$ phút = $\\dfrac{25}{3}$ giờ.\\nGọi vận tốc thực của xuồng là $x$ (km/giờ, $x > 5$).\\nVận tốc xuồng khi xuôi dòng là: $x + 5$ (km/giờ).\\nVận tốc xuồng khi ngược dòng là: $x - 5$ (km/giờ).\\nThời gian xuồng đi xuôi dòng $100$ km là: $\\dfrac{100}{x+5}$ (giờ).\\nThời gian xuồng đi ngược dòng $60$ km là: $\\dfrac{60}{x-5}$ (giờ).\\nVì tổng thời gian xuồng đi lẫn về là $8$ giờ $20$ phút nên ta có PT:\\n$\\dfrac{100}{x+5} + \\dfrac{60}{x-5} = \\dfrac{25}{3}$\\n$\\dfrac{100(x-5)+60(x+5)}{(x+5)(x-5)} = \\dfrac{25}{3}$\\n$\\dfrac{100x-500+60x+300}{x^2-25} = \\dfrac{25}{3}$\\n$\\dfrac{160x-200}{x^2-25} = \\dfrac{25}{3}$\\n$3(160x-200) = 25(x^2-25)$\\n$480x-600 = 25x^2-625$\\n$25x^2-480x-25 = 0$\\n$5x^2-96x-5 = 0$\\n$(5x+1)(x-25) = 0$\\nTH1: $5x+1 = 0$\\n$x = -\\dfrac{1}{5}$ (KTMĐK)\\nTH2: $x-25 = 0$\\n$x = 25$ (TMĐK)\\nVận tốc thực của xuồng là $25$ km/giờ."
+ },
+ {
+  "ma_cau": "T1090000004128",
+  "loai": "tu_luan",
+  "de": "Sau Tết, bạn An có $3200000$ đồng tiền lì xì. Sau đó, mỗi ngày bạn tiết kiệm thêm được $25000$ đồng từ tiền tiêu vặt. Bạn An muốn mua một chiếc máy tính bảng có giá $4980000$ đồng. Hỏi bạn An phải tiết kiệm ít nhất bao nhiêu ngày để có đủ tiền mua chiếc máy tính bảng đó?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109020305007",
+  "loai": "tra_loi_ngan",
+  "de": "Một canô đi từ bến A đến bến B rồi trở về A ngay. Hai bến sông cách nhau 40 km và tổng thời gian cả đi và về của ca nô là 3 giờ 20 phút. Tính vận tốc riêng của ca nô biết vận tốc dòng nước là 5 km/h.",
+  "dap_an": "25",
+  "loi_giai": "Đổi 3 giờ 20 phút = \\dfrac{10}{3} giờ. \nGọi vận tốc riêng của ca nô là $x$ (km/giờ, $x > 5$). \nVận tốc ca nô khi xuôi dòng là: $x + 5$ (km/giờ). \nVận tốc ca nô khi ngược dòng là: $x - 5$ (km/giờ). \nThời gian ca nô xuôi dòng từ A đến B là: $\\dfrac{40}{x+5}$ (giờ). \nThời gian ca nô ngược dòng từ B về A là: $\\dfrac{40}{x-5}$ (giờ). \nVì tổng thời gian cả đi và về của ca nô là 3 giờ 20 phút nên ta có PT: \n$\\dfrac{40}{x+5} + \\dfrac{40}{x-5} = \\dfrac{10}{3}$ \n$\\dfrac{40(x-5)+40(x+5)}{(x+5)(x-5)} = \\dfrac{10}{3}$ \n$\\dfrac{80x}{x^2-25} = \\dfrac{10}{3}$ \n$10(x^2-25) = 3 \\cdot 80x$ \n$10x^2-250 = 240x$ \n$10x^2-240x-250=0$ \n$x^2-24x-25=0$ \n$(x+1)(x-25)=0$ \nTH1: $x+1=0$ \n$x = -1$ (KTMĐK) \nTH2: $x-25=0$ \n$x = 25$ (TMĐK) \nVậy vận tốc riêng của ca nô là 25 km/giờ."
+ },
+ {
+  "ma_cau": "T1090000004087",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy từ địa điểm $A$ đến địa điểm $B$ cách nhau $90\\ km$ với vận tốc dự định không đổi. Sau khi đi được một phần ba quãng đường, xe bị hỏng nên người đó phải dừng lại sửa xe mất $30$ phút. Để đến $B$ đúng thời gian dự định, người đó đã phải tăng vận tốc thêm $10\\ km/h$ trên quãng đường còn lại. Tính vận tốc dự định của người đi xe máy đó.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004093",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{2x+5}{x-2}$ và $B=\\dfrac{x-3}{x^2-1}+\\dfrac{x}{x-1}-\\dfrac{5}{x+1}$ với $x\\ne 2,\\ x\\ne -1;\\ x\\ne 1$.\n1) Tính giá trị của biểu thức $A$ khi $x=5$.\n2) Rút gọn biểu thức $B$.\n3) Tìm tất cả các giá trị không âm của $x$ để biểu thức $P=A\\cdot B$ đạt giá trị nguyên.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109020305005",
+  "loai": "tra_loi_ngan",
+  "de": "Một ca nô xuôi dòng từ bến A đến B cách nhau 108 km , rồi ngược dòng trở lại 120 km . Tổng thời gian ca nô đi và về là 8 giờ. Tính vận tốc thực của ca nô biết vận tốc dòng nước là 6 km/h.",
+  "dap_an": "30",
+  "loi_giai": "Gọi vận tốc thực của ca nô là $x$ (km/giờ, $x>6$).\nVận tốc ca nô khi xuôi dòng là: $x+6$ (km/giờ).\nVận tốc ca nô khi ngược dòng là: $x-6$ (km/giờ).\nThời gian ca nô đi xuôi dòng 108 km là: $\\dfrac{108}{x+6}$ (giờ).\nThời gian ca nô đi ngược dòng 120 km là: $\\dfrac{120}{x-6}$ (giờ).\nVì tổng thời gian cả đi lẫn về là 8 giờ nên ta có PT:\n$\\dfrac{108}{x+6} + \\dfrac{120}{x-6} = 8$\n$\\dfrac{108(x-6) + 120(x+6)}{(x+6)(x-6)} = 8$\n$\\dfrac{228x+72}{x^2-36} = 8$\n$8(x^2-36) = 228x+72$\n$8x^2 - 288 = 228x + 72$\n$8x^2 - 228x - 360 = 0$\n$2x^2 - 57x - 90 = 0$\n$(x-30)(2x+3) = 0$\nTH1: $x-30 = 0$\n$x = 30$ (TMDK)\nTH2: $2x+3 = 0$\n$x = -\\dfrac{3}{2}$ (KTMDK)\nVậy vận tốc thực của ca nô là 30 km/giờ."
+ },
+ {
+  "ma_cau": "ks19860.1",
+  "loai": "trich",
+  "de": "Tiệm Ngọt nổi tiếng với món trà sữa trân châu đường đen với giá là 30000 đồng/cốc. Nhân ngày Quốc tế Thiếu nhi 1/6, tiệm có ưu đãi sau: nếu khách mua từ cốc trà sữa trân châu đường đen thứ 6 trở đi, những cốc trà sữa cùng loại sau đó sẽ được giảm giá 20%. Hỏi bạn Danh có thể mua nhiều nhất bao nhiêu cốc trà sữa trân trâu đường đen tại tiệm Ngọt với 240000 đồng?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003787",
+  "loai": "tu_luan",
+  "de": "Lúc $6$ giờ $30$ phút sáng, một ca-nô chở hàng đi xuôi dòng từ $A$ đến $B$ dài $48$ km. Khi đến $B$, ca-nô nghỉ $30$ phút để bốc dỡ hàng sau đó lại đi ngược dòng từ $B$ đến $C$ dài $30$ km. Ca-nô đến $C$ lúc $10$ giờ $30$ phút buổi sáng cùng ngày. Tìm vận tốc của ca-nô khi nước yên lặng, biết vận tốc dòng nước là $2$ km/h và vận tốc ca-nô khi nước yên lặng không thay đổi trong suốt quá trình chuyển động của ca-nô.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004251",
+  "loai": "tu_luan",
+  "de": "Một tổ công nhân phải làm $144$ dụng cụ. Do $3$ công nhân chuyển đi làm việc khác nên mỗi người còn lại phải làm thêm $4$ dụng cụ. Tính số công nhân lúc đầu của tổ nếu năng suất của mỗi người là như nhau.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003592",
+  "loai": "tu_luan",
+  "de": "Một công ty phân phối sử dụng xe tải để chở các thùng nước ngọt đóng lon từ kho đến siêu thị. Mỗi thùng nặng trung bình $8,3\\ kg$. Theo quy định, trọng tải tối đa của xe là $2,5$ tấn (trọng tải là tổng khối lượng hàng hóa và người tối đa mà xe có thể chở). Biết tài xế nặng $70\\ kg$. Hỏi xe có thể chở tối đa bao nhiêu thùng nước ngọt?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T109020305002",
+  "loai": "tra_loi_ngan",
+  "de": "Một tàu thủy xuôi dòng từ A đến B cách nhau $120$ km , rồi ngược dòng trở lại $72$ km . Tổng thời gian tàu đi lẫn về hết 11 giờ. Tính vận tốc thực của tàu biết vận tốc dòng nước là $6$ km/h.",
+  "dap_an": "18",
+  "loi_giai": "Gọi vận tốc thực của tàu là $x$ (km/giờ, $x > 6$).\\nVận tốc tàu khi xuôi dòng là: $x + 6$ (km/giờ).\\nVận tốc tàu khi ngược dòng là: $x - 6$ (km/giờ).\\nThời gian tàu đi xuôi dòng $120$ km là: $\\dfrac{120}{x+6}$ (giờ).\\nThời gian tàu đi ngược dòng $72$ km là: $\\dfrac{72}{x-6}$ (giờ).\\nVì tổng thời gian tàu đi lẫn về là 11 giờ nên ta có PT:\\n$\\dfrac{120}{x+6} + \\dfrac{72}{x-6} = 11$\\n$\\dfrac{120(x-6)+72(x+6)}{(x+6)(x-6)} = 11$\\n$\\dfrac{120x-720+72x+432}{x^2-36} = 11$\\n$\\dfrac{192x-288}{x^2-36} = 11$\\n$192x-288 = 11(x^2-36)$\\n$192x-288 = 11x^2-396$\\n$11x^2-192x-108=0$\\n$(11x+6)(x-18) = 0$\\nTH1: $11x+6 = 0$\\n$x = -\\dfrac{6}{11}$ (KTMĐK)\\nTH2: $x-18 = 0$\\n$x = 18$ (TMĐK)\\nVận tốc thực của tàu là $18$ km/giờ."
+ },
+ {
+  "ma_cau": "ks18732.1",
+  "loai": "trich",
+  "de": "Một ô tô đi từ Hà Nội đến Hải Phòng với vận tốc trung bình 60km/h. Khi từ Hải Phòng về Hà Nội trên cùng quãng đường đó, do điều kiện thời tiết xấu nên ô tô đi với vận tốc trung bình 45km/h. Biết thời gian ô tô đi từ Hà Nội đến Hải Phòng ít hơn thời gian ô tô đi từ Hải Phòng về Hà Nội là 40 phút, tính độ dài quãng đường ô tô đã đi từ Hà Nội đến Hải Phòng.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003967",
+  "loai": "tu_luan",
+  "de": "An và Bình, mỗi bạn mang một số tiền ra nhà sách mua bút và vở. Một cây bút có giá $6$ nghìn đồng và mỗi quyển vở có giá $15$ nghìn đồng. An và Bình dự tính với số tiền mang theo cả hai sẽ mua vừa đủ một số bút và vở, trong đó mỗi bạn sẽ mua được số bút nhiều gấp đôi số vở. Khi đến nơi hai bạn mới biết hôm nay nhà sách giảm giá $25\\%$ trên mỗi cây bút và $20\\%$ trên mỗi quyển vở.\nBình nhận thấy với cách giảm giá trên mình có thể mua nhiều hơn $2$ cây bút và $1$ quyển vở so với dự tính mà vẫn dư lại một số tiền. Hỏi Bình mang theo bao nhiêu tiền, biết rằng số tiền còn dư ít hơn $6$ nghìn đồng?",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000003472",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình\nMột ô tô và một xe máy cùng khởi hành từ $A$ để đi đến $B$ với tốc độ của mỗi xe không đổi trên toàn bộ quãng đường $AB$ dài $120$ km. Do tốc độ xe ô tô lớn hơn tốc độ xe máy là $10$ km/h nên xe ô tô đến $B$ sớm hơn xe máy là $36$ phút. Tính tốc độ của mỗi xe.",
+  "loi_giai": ""
+ },
+ {
+  "ma_cau": "T1090000004202",
+  "loai": "tu_luan",
+  "de": "Đoàn học tập hướng nghiệp tại Bát Tràng của trường THCS $A$ gồm $180$ học sinh. Nếu dùng loại xe lớn chuyên chở một lượt hết số học sinh thì điều động ít hơn khi dùng loại xe nhỏ là $2$ chiếc. Biết rằng mỗi ghế ngồi $1$ học sinh và mỗi xe lớn nhiều hơn xe nhỏ là $15$ chỗ ngồi. Tính số xe lớn?",
+  "loi_giai": ""
+ }
+]

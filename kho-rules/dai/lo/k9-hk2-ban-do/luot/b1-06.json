@@ -1,0 +1,1352 @@
+[
+ {
+  "ma_cau": "ks19679.2",
+  "loai": "trich",
+  "de": "Nhân dịp ngày Giỗ Tổ Hùng Vương, một siêu thị điện máy đã giảm giá nhiều mặt hàng để kích cầu mua sắm. Tổng giá niêm yết của một chiếc tủ lạnh và một chiếc máy giặt là 30 triệu đồng. Trong dịp này, tủ lạnh được giảm 40% giá niêm yết và máy giặt được giảm 20% giá niêm yết. Vì thế, anh Liêm đã mua hai mặt hàng trên với giá 20 triệu đồng. Hỏi giá niêm yết của mỗi mặt hàng là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19679.3",
+  "loai": "trich",
+  "de": "Một xưởng sản xuất nhận được đơn đặt hàng 45 000 vỏ hộp giấy đựng sản phẩm. Xưởng có nhiều máy dập hộp tự động, mỗi máy khi hoạt động có thể sản xuất 7 500 vỏ hộp trong một giờ. Để sử dụng một máy, xưởng phải khởi động và chuẩn bị, chi phí là 300 nghìn đồng cho mỗi máy. Khi các máy hoạt động, toàn bộ quá trình được giám sát bởi một kỹ thuật viên. Tiền công của kỹ thuật viên là 300 nghìn đồng mỗi giờ (có thể giám sát tất cả các máy cùng lúc). Hỏi xưởng nên sử dụng bao nhiêu máy để hoàn thành đơn hàng sao cho tổng chi phí là thấp nhất, biết các máy hoạt động với công suất như nhau và không nghỉ giữa chừng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19663.2",
+  "loai": "trich",
+  "de": "Một cơ sở sản xuất lập kế hoạch làm 600 sản phẩm trong một thời gian nhất định. Do cải tiến kĩ thuật, năng suất mỗi ngày tăng 10 sản phẩm. Vì thế không những hoàn thành sớm kế hoạch 1 ngày, mà còn vượt mức 100 sản phẩm. Hỏi theo kế hoạch mỗi ngày phải làm bao nhiêu sản phẩm. (Giả định rằng số sản phẩm mà tổ đó làm được trong mỗi ngày là bằng nhau).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19647.1",
+  "loai": "trich",
+  "de": "Một xe du lịch khởi hành từ A để đến B. Nửa giờ sau một xe tải xuất phát từ B để về A. Xe tải đi được 1 giờ thì gặp xe du lịch. Tính vận tốc của mỗi xe biết xe du lịch có vận tốc lớn hơn xe tải là 10 km/h và quãng đường AB dài 90 km.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19647.2",
+  "loai": "trich",
+  "de": "Hai tấm pin năng lượng mặt trời (tấm A và tấm B) cùng sạc vào một trạm tích điện lớn thì sau 12 giờ sẽ đầy trạm. Người ta mở cả hai tấm cùng sạc trong 4 giờ, sau đó tấm A bị mây che khuất nên ngừng hoạt động. Tấm B tiếp tục sạc một mình trong 20 giờ nữa thì trạm mới đầy. Hỏi nếu ngay từ đầu chỉ dùng tấm B thì sau bao lâu sẽ đầy trạm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19647.3",
+  "loai": "trich",
+  "de": "Trong Quý I năm 2026, một cửa hàng kinh doanh xe máy dự định bán hai loại xe 110 phân khối gồm xe ga và xe số với số vốn ban đầu không vượt quá 1 tỉ đồng. Giá nhập và lợi nhuận dự kiến của mỗi loại xe được tính trong bảng sau: Cửa hàng ước tính rằng tổng nhu cầu thị trường trong Quý I không vượt quá 70 chiếc cho cả hai loại xe. Hỏi cửa hàng cần nhập về bao nhiêu chiếc xe mỗi loại để lợi nhuận thu được là lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19643.1",
+  "loai": "trich",
+  "de": "Trong đợt tổng kết phong trào “Kế hoạch nhỏ”, kết quả thu gom giấy vụn của khối 9 một trường THCS được Ban chỉ huy Liên đội thống kê trong bảng dữ liệu ghép nhóm sau: a) Hãy lập bảng tần số ghép nhóm về kết quả thu gom giấy vụn của khối 9. b) Nhà trường quy định các lớp có mức thu gom từ 60 kg trở lên sẽ đạt danh hiệu “Chi đội xanh”. Em hãy tính xem số lớp đạt danh hiệu này chiếm bao nhiêu phần trăm so với tổng số lớp của cả khối 9?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19643.2",
+  "loai": "trich",
+  "de": "Tại gian hàng “Sống Xanh”, ban tổ chức thiết kế một vòng quay may mắn là một tấm bìa cứng hình tròn được chia làm 8 hình quạt bằng nhau và được đánh số từ 1 đến 8. Mỗi học sinh được quay vòng quay một lần, nếu kim dừng ở ô có số là số nguyên tố thì học sinh đó sẽ nhận được một thẻ quà tặng là “Cây mầm yêu thương”. Tính xác suất của biến cố: “Học sinh tham gia quay nhận được thẻ quà tặng”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19643.3",
+  "loai": "trich",
+  "de": "Một cửa hàng trà sữa đặt làm loại cốc giấy hình trụ có đường kính đáy mặt bên trong là 8cm và chiều cao trong lòng cốc là 18cm. Để đảm bảo vệ sinh và chống thấm, toàn bộ mặt trong của thân cốc và đáy cốc được tráng một lớp màng PE mỏng. a) Tính diện tích màng PE cần thiết để tráng lòng trong cho mỗi chiếc cốc đó. b) Khi nhân viên cửa hàng thả thêm 50 viên trân châu có dạng hình cầu, mỗi viên có đường kính là 12mm vào cốc thì mực sữa sẽ dâng lên bao nhiêu centimet (giả sử các viên trân châu ngập hoàn toàn trong trà sữa)? (Lấy π = 3,14, làm tròn kết quả đến hàng phần mười).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19639.1",
+  "loai": "trich",
+  "de": "Tỉ lệ học sinh bình chọn cho danh hiệu cầu thủ xuất sắc nhất trong giải bóng đá của trường được cho trong bảng sau: Cầu thủ: Tuấn; Trường; An; Linh – Tỉ lệ học sinh bình chọn: 30%; 25%; 10%; 35%. Biết rằng có 500 học sinh tham gia bình chọn, hãy lập bảng tần số học sinh bình chọn cho danh hiệu cầu thủ xuất sắc nhất trong giải bóng đá của trường.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19639.2",
+  "loai": "trich",
+  "de": "Hai A.I (trí tuệ nhân tạo) là Gemini và GPT cùng phân tích một tệp dữ liệu với tốc độ xử lý chuẩn của mỗi A.I thì dự kiến mất 12 giây sẽ hoàn thành. Tuy nhiên khi hai A.I cùng phân tích tệp dữ liệu đó được 8 giây thì Gemini bị mất kết nối, GPT phải phân tích tiếp phần dữ liệu còn lại. GPT đã kích hoạt chế độ “ép xung” giúp tốc độ xử lý tăng gấp đôi so với tốc độ xử lý chuẩn. Nhờ đó GPT đã phân tích dữ liệu còn lại trong đúng 5 giây. Hỏi nếu mỗi A.I độc lập phân tích tệp dữ liệu đó với tốc độ xử lý chuẩn của mỗi A.I thì mỗi A.I sẽ mất bao nhiêu giây để phân tích hết tệp dữ liệu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19639.3",
+  "loai": "trich",
+  "de": "Một ca-nô xuôi dòng từ bến A đến bến B cách nhau 80 km. Ngay khi đến bến B, ca-nô lập tức quay ngược lại về bến A. Khi đi ngược dòng được 64 km thì ca-nô gặp một chiếc bè nứa. Biết chiếc bè nứa này được thả trôi tự do từ bến A cùng lúc ca-nô bắt đầu xuất phát từ A, và vận tốc dòng nước là 2 km/h. Tính vận tốc riêng của ca-nô (giả sử vận tốc riêng của ca-nô không đổi).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19621.1",
+  "loai": "trich",
+  "de": "Theo kế hoạch, hai tổ sản xuất phải làm được 900 chi tiết máy trong một thời gian quy định. Do cải tiến kĩ thuật nên trong khoảng thời gian đó, tổ thứ nhất làm vượt mức 20% và tổ thứ hai làm vượt mức 15% so với kế hoạch. Kết quả, cả hai tổ sản xuất được 1050 chi tiết máy. Hỏi theo kế hoạch, mỗi tổ sản xuất phải làm bao nhiêu chi tiết máy?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19621.2",
+  "loai": "trich",
+  "de": "Một nhà máy sản xuất xi măng mỗi ngày đều sản xuất được 100 tấn xi măng. Lượng xi măng tồn trong kho của nhà máy là 300 tấn. Hỏi nhà máy đó cần sản xuất trong ít nhất bao nhiêu ngày để có thể xuất đi 15 300 tấn xi măng (tính cả lượng xi măng tồn trong kho)?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19051.3",
+  "loai": "trich",
+  "de": "Một cơ sở khảo sát để làm một vườn hoa hình chữ nhật MNPQ trên khu đất hình tam giác ABC vuông tại A nằm ở góc khuôn viên. Biết AB = 6m, AC = 8m. Chi phí làm 1m2 vườn hoa là 1,4 triệu đồng. Hỏi cơ sở cần chi bao nhiêu triệu đồng để diện tích vườn hoa được làm là lớn nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19613.1",
+  "loai": "trich",
+  "de": "Tổng chi phí của một doanh nghiệp sản xuất đồ bảo hộ lao động là 520 triệu đồng/tháng. Giá bán của mỗi bộ bảo hộ lao động là 250 nghìn đồng. Hỏi trung bình mỗi tháng doanh nghiệp phải bán được ít nhất bao nhiêu bộ bảo hộ lao động để thu được lợi nhuận ít nhất là 2,05 tỉ đồng sau 1 năm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19613.2",
+  "loai": "trich",
+  "de": "Một chiếc ca nô xuôi dòng từ bến A đến bến B cách nhau 90 km. Khi đến B, ca nô nghỉ 30 phút rồi quay về A. Thời gian từ lúc xuất phát đến lúc quay về A mất 8 giờ 45 phút. Tính tốc độ riêng của ca nô, biết tốc độ dòng nước là 2 km/h.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19613.3",
+  "loai": "trich",
+  "de": "Trung tâm thương mại của thành phố có 100 gian hàng. Nếu mỗi gian hàng của trung tâm thương mại cho thuê với giá 100 triệu đồng một năm thì tất cả các gian hàng đều được thuê hết. Biết rằng, cứ mỗi lần tăng giá 5% tiền thuê mỗi gian hàng một năm thì trung tâm thương mại có thêm 2 gian hàng trống. Hỏi người quản lý phải giải quyết giá thuê mỗi gian hàng là bao nhiêu một năm để doanh thu của trung tâm thương mại từ tiền cho thuê gian hàng là lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19554.1",
+  "loai": "trich",
+  "de": "Trong dự án khởi nghiệp trên sàn thương mại điện tử, một nhóm học sinh triển khai bán hai sản phẩm trang trí góc học tập là chậu cây Sen đá mini và chậu cây Xương rồng mini. Tổng giá tiền niêm yết của một chậu Sen đá và một chậu Xương rồng là 150 nghìn đồng. Nhân dịp khai trương gian hàng, nhóm quyết định chạy chương trình “Flash Sale”: giảm giá 20% cho mỗi chậu Sen đá và 10% cho mỗi chậu Xương rồng so với giá niêm yết. Nhờ áp dụng mức chiết khấu này, khách hàng mua combo một chậu Sen đá và một chậu Xương rồng chỉ phải thanh toán 128 nghìn đồng. Hỏi giá tiền niêm yết ban đầu của một chậu Sen đá và một chậu Xương rồng là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19554.2",
+  "loai": "trich",
+  "de": "Để chuẩn bị tập dữ liệu huấn luyện cho một mô hình Trí tuệ Nhân tạo (AI), một kỹ sư dữ liệu được giao nhiệm vụ gán nhãn cho 750 hình ảnh trong một khoảng thời gian dự kiến. Tuy nhiên, khi bắt tay vào việc, người kỹ sư này đã viết thêm một đoạn mã tự động hóa để tối ưu thao tác. Nhờ đó, mỗi giờ người này gán nhãn được nhiều hơn dự kiến 100 hình ảnh. Kết quả là, không những hoàn thành công việc sớm hơn kế hoạch 45 phút, người kỹ sư còn gán nhãn vượt chỉ tiêu thêm 150 hình ảnh để làm phong phú tập dữ liệu. Hỏi theo kế hoạch ban đầu, mỗi giờ người kỹ sư đó phải gán nhãn bao nhiêu hình ảnh?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19554.3",
+  "loai": "trich",
+  "de": "Một công ty công nghệ vừa phát hành phần mềm quản lý dữ liệu trực tuyến. Qua khảo sát thị trường, bộ phận phân tích dữ liệu nhận thấy: Nếu định giá bản quyền phần mềm là 2 triệu đồng/tháng, thì trung bình mỗi tháng sẽ có 400 doanh nghiệp đăng ký sử dụng. Tuy nhiên, nếu cứ giảm giá 50 nghìn đồng cho mỗi bản quyền, thì số lượng đăng ký mới sẽ tăng thêm 50 doanh nghiệp mỗi tháng. Biết chi phí cố định để duy trì hệ thống máy chủ mỗi tháng là 80 triệu đồng và chi phí hỗ trợ kỹ thuật biến đổi cho mỗi doanh nghiệp sử dụng là 200 trăm nghìn đồng/tháng. Hỏi công ty nên định giá bán mỗi bản quyền là bao nhiêu để thu được mức lợi nhuận mỗi tháng là lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19421.1",
+  "loai": "trich",
+  "de": "Bác Lan mua 16 chiếc Pizza tại một cửa hàng, nhân viên cửa hàng thông báo cửa hàng Pizza có chương trình bán hàng như sau: 5 chiếc Pizza đầu tiên thì cửa hàng tính tiền với giá niêm yết. Từ chiếc thứ 6 đến chiếc thứ 10 cửa hàng giảm giá 30 000 đồng cho mỗi chiếc so với giá niêm yết. Từ chiếc thứ 11 trở đi cửa hàng tiếp tục giảm 20% cho mỗi chiếc trên giá đã giảm trước đó. Do vậy bác Lan phải trả 3 110 000 đồng cho cửa hàng. Tính giá niêm yết của mỗi chiếc Pizza trong cửa hàng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19421.2",
+  "loai": "trich",
+  "de": "Một chiếc chum hình trụ có chiều cao trong lòng chum là 70cm và bán kính đáy 20cm đang đựng nước với chiều cao mực nước là 45cm. Đặt khối đá hình nón vào trong chum thì khối đá chìm hoàn toàn trong nước và nước trong chum dâng lên không bị tràn ra ngoài. Hỏi sau khi đặt khối đá vào trong chum thì mực nước cách miệng chum là bao nhiêu centimet?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19421.3",
+  "loai": "trich",
+  "de": "Một robot Tự hành di chuyển qua hai khu vực, khu vực A dài 6m và khu B dài 24m, với vận tốc không đổi cho từng khu. Do giới hạn tải trọng, tổng vận tốc thiết lập không được vượt quá 6m/s. Mức tiêu hao năng lượng của robot được tính bằng tổng hai thành phần: 1. Hao phí động cơ: Có giá trị bằng đúng tổng vận tốc ở từng khu của robot (đơn vị năng lượng). 2. Hao phí điều khiển: Hệ thống cảm biến tiêu thụ một đơn vị năng lượng cho mỗi giây hoạt động trên đường. Tìm vận tốc của robot ở từng khu để nó hoàn thành nhiệm vụ với mức tiêu hao năng lượng thấp nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19381.1",
+  "loai": "trich",
+  "de": "Hai anh Bắc và Nam đi xe máy, khởi hành cùng lúc từ hai địa điểm cách nhau 150 km, đi ngược chiều nhau và gặp nhau sau 2 giờ. Biết rằng nếu anh Bắc tăng tốc độ thêm 5 km/h và anh Nam giảm tốc độ 5 km/h thì tốc độ của anh Bắc gấp đôi tốc độ của anh Nam. Tìm tốc độ của mỗi người.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19381.2",
+  "loai": "trich",
+  "de": "Một thùng inox có dạng hình trụ với đường kính đáy là 30 cm và chiều cao (không tính phần nắp thùng) là 70 cm, đang đựng đầy kem. Lấy π ≈ 3,14. a) Thùng đó chứa được bao nhiêu lít kem (làm tròn kết quả đến hàng phần mười)? b) Người bán dùng muỗng múc được các viên kem dạng hình cầu với đường kính 6 cm. Biết rằng mỗi ly kem có 3 viên kem. Hỏi với lượng kem có trong thùng trên, người đó có thể bán được nhiều nhất bao nhiêu ly kem?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19381.3",
+  "loai": "trich",
+  "de": "Một người nông dân dùng 15000000 đồng mua nguyên vật liệu làm hàng rào hình chữ E để rào khu đất bên bờ sông (như hình vẽ bên). Chi phí nguyên vật liệu được tính theo chiều dài của hàng rào: đối với hàng rào song song với bờ sông (vị trí 1) là 60000 đồng/m; đối với ba hàng rào (có cùng độ dài) vuông góc với bờ sông (vị trí 2, 3, 4) là 50000 đồng/m. Tìm diện tích lớn nhất của khu đất có thể rào được.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19349.1",
+  "loai": "trich",
+  "de": "Một thang máy chở hàng trong một kho vận có tải trọng tối đa là 1 200 kg. Người nhân viên kho nặng 75 kg đang đứng trong thang máy và cần vận chuyển các thùng hàng lên tầng trên. Biết rằng mỗi thùng hàng đều có khối lượng là 45 kg. Hỏi nhân viên kho có thể mang theo tối đa bao nhiêu thùng hàng trong một chuyến thang máy để đảm bảo an toàn (tổng khối lượng không vượt quá tải trọng cho phép)?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19349.2",
+  "loai": "trich",
+  "de": "Một nông trại nhập khẩu hai loại hạt giống: ngô và đậu tương. Trong một đợt nhập hàng, họ mua tổng cộng 60 kg hạt giống. Biết giá của 1 kg hạt ngô là 80 nghìn đồng, giá của 1 kg hạt đậu tương là 120 nghìn đồng và tổng chi phí mua hàng là 5 600 nghìn đồng. Hỏi nông trại đã nhập bao nhiêu ki-lô-gam hạt ngô và bao nhiêu ki-lô-gam hạt đậu tương?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19349.3",
+  "loai": "trich",
+  "de": "Một ly nước có dạng hình trụ với bán kính đáy là 2 cm và chiều cao là 12 cm. (Lấy π = 3,14 và coi chiều dày của ly nước không đáng kể). a) Tính diện tích xung quanh của ly nước. b) Lúc đầu ly chứa một lượng nước có chiều cao bằng 2/3 chiều cao của ly. Người ta thả 6 viên bi thủy tinh hình cầu có cùng bán kính là 1 cm vào ly thì thấy các viên bi chìm hoàn toàn trong nước và không có nước tràn ra ngoài. Hỏi mực nước trong ly dâng lên thêm bao nhiêu xăng-ti-mét?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16788.3",
+  "loai": "trich",
+  "de": "Giải các bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Nhân dịp lễ Quốc tế Lao động và mừng ngày Giải phóng miền Nam thống nhất đất nước, siêu thị giảm giá một số sản phẩm. Bạn An mua một chiếc máy xay sinh tố và một chiếc nồi cơm điện với tổng giá niêm yết là 2 200 000 đồng. Do máy xay sinh tố giảm giá 30% và nồi cơm điện giảm 20% so với giá niêm yết nên bạn An chỉ phải trả 1 610 000 đồng. Tính giá niêm yết của máy xay sinh tố và nồi cơm điện.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19343.2",
+  "loai": "trich",
+  "de": "Trong phòng tư vấn định hướng thi vào lớp 10, lúc đầu có một số dãy ghế với tổng cộng 40 chỗ ngồi. Do phải sắp xếp 55 chỗ ngồi nên người ta kê thêm một dãy ghế và mỗi dãy ghế xếp thêm một chỗ ngồi. Hỏi lúc đầu có mấy dãy ghế trong phòng tư vấn đó? (Biết số dãy ghế là một số lớn hơn 5).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19343.3",
+  "loai": "trich",
+  "de": "Một công ty kinh doanh trong lĩnh vực xe điện đang sản xuất 3000 xe điện cùng loại, với lợi nhuận trung bình của mỗi xe là 100 triệu đồng. Để mở rộng mô hình kinh doanh, công ty dự định sản xuất thêm một số xe điện cùng loại với xe đang sản xuất. Công ty đã tiến hành khảo sát và phân tích thị trường, kết quả cho thấy: cứ sản xuất bổ sung một xe điện cùng loại thì lợi nhuận trung bình của mỗi xe lại giảm đi 30 nghìn đồng. Hỏi công ty nên sản xuất thêm bao nhiêu xe điện cùng loại để lợi nhuận trung bình của công ty là lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19229.1",
+  "loai": "trich",
+  "de": "Thống kê thời gian đi từ nhà đến trường (đơn vị tính là phút) của 40 học sinh trong một lớp được kết quả như sau. Hoàn thiện bảng tân số ghép nhóm sau rồi lập bảng tần số tương đối ghép nhóm cho bảng tần số ghép nhóm thu được.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19229.2",
+  "loai": "trich",
+  "de": "Theo kế hoạch, một phân xưởng phải làm xong 900 sản phẩm trong một số ngày quy định. Thực tế mỗi ngày phân xưởng làm được nhiều hơn so với kế hoạch 15 sản phẩm. Vì thế, 3 ngày trước khi hết hạn phân xưởng đã làm xong 900 sản phẩm. Hỏi theo kế hoạch, mỗi ngày phân xưởng phải làm bao nhiêu sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19229.3",
+  "loai": "trich",
+  "de": "Một miếng bìa hình vuông có cạnh 6dm. Ở mỗi góc của hình vuông, người ta cắt đi một hình vuông nhỏ rồi gấp bìa được một cái hình hộp chữ nhật không có nắp. Tìm độ dài x của hình vuông nhỏ để chiếc hộp có thể tích lớn nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19143.1",
+  "loai": "trich",
+  "de": "Trong tháng 5, tiền điện và tiền nước của nhà bác Mai là 1 890 000 đồng. Sang tháng 6, tiền điện tăng 30% và tiền nước tăng 20% so với tháng 5 nên tổng số tiền điện và tiền nước tháng 6 là 2 433 000 đồng. Hỏi tiền điện, tiền nước của nhà bác Mai trong tháng 5 là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19143.2",
+  "loai": "trich",
+  "de": "Một công nhân phải làm 480 sản phẩm trong một số ngày quy định. Thực tế, mỗi ngày công nhân đó đã làm nhiều hơn 4 sản phẩm so với số sản phẩm phải làm trong một ngày theo kế hoạch. Vì thế 6 ngày trước khi hết thời hạn, công nhân đó đã làm xong 480 sản phẩm. Hỏi theo kế hoạch, mỗi ngày người công nhân phải làm bao nhiêu sản phẩm? (Giả định rằng số sản phẩm mà công nhân đó làm xong trong mỗi ngày là bằng nhau).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19143.3",
+  "loai": "trich",
+  "de": "Một bác nông dân có một trang trại, bác muốn ngăn một khu đất hình chữ nhật để trồng rau, diện tích khu đất là 400 m². Bên trong khu đất, bác sẽ làm lối đi bằng gạch rộng đều 1 m như hình bên, phần diện tích còn lại dùng để trồng rau. Hỏi bác nên chọn chiều dài và chiều rộng của khu đất là bao nhiêu để diện tích phần đất trồng rau là lớn nhất? Tính diện tích lớn nhất đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19103.2",
+  "loai": "trich",
+  "de": "Một chiếc quạt giấy khi xòe hết ra có dạng nửa hình tròn bán kính 28 cm, phần không dán giấy của chiếc quạt có dạng nửa hình tròn đường kính 16 cm. Tính diện tích phần giấy của chiếc quạt (làm tròn kết quả đến hàng phần trăm của сm²).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19103.3",
+  "loai": "trich",
+  "de": "Bác An có một tấm gỗ phẳng hình tam giác đều ABC cạnh bằng 100 cm. Từ tấm gỗ này, bác An muốn cắt ở 3 góc của tam giác đều ABC đi 3 mảnh để tạo ra một tấm gỗ hình chữ nhật MNPQ (như hình vẽ). Tính diện tích lớn nhất của tấm gỗ hình chữ nhật MNPQ mà bác An có thể tạo được.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19051.1",
+  "loai": "trich",
+  "de": "Hình vẽ bên mô tả một chiếc đĩa tròn bằng bìa cứng được chia thành 20 phần bằng nhau và ghi các số 1; 2; 3; … ; 20. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Xét phép thử “Quay đĩa tròn một lần” và biến cố M: “Chiếc kim chỉ vào hình quạt ghi số chia cho 5 dư 1”. Tính xác suất của biến cố M.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks19051.2",
+  "loai": "trich",
+  "de": "Một khách du lịch khởi hành từ ga Hà Nội, đi tuyến tàu thứ nhất trong 2 giờ, sau đó đi tiếp bằng tuyến tàu thứ hai trong 5 giờ thì đến ga Vinh cách ga Hà Nội 320km. Để đi từ ga Vinh về ga Hà Nội, người đó đi tuyến tàu thứ hai trong 2 giờ, sau đó phải đi tiếp bằng tuyến tàu thứ nhất trong 4 giờ. Hỏi vận tốc của mỗi tuyến tàu bằng bao nhiêu, coi vận tốc của mỗi tuyến tàu không thay đổi?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18971.1",
+  "loai": "trich",
+  "de": "Người ta khảo sát môn thể thao yêu thích của một số học sinh. Mỗi em chọn một môn duy nhất trong các môn: Bóng đá, Bóng chuyền, Cầu lông, Bơi lội, Bóng rổ. Kết quả thu được thể hiện trong biểu đồ tần số sau. a) Xác định số học sinh tham gia cuộc khảo sát này. b) Số học sinh không chọn yêu thích môn Bơi lội chiếm bao nhiêu phần trăm tổng số học sinh tham gia khảo sát?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18971.2",
+  "loai": "trich",
+  "de": "Tháng trước, để vận hành máy móc của một phân xưởng, cần hai loại nhiên liệu với tổng chi phí là 115000 đồng mỗi tuần. Tháng này, giá nhiên liệu loại I tăng 35% và giá nhiên liệu loại II tăng 20%, biết rằng chi phí nhiên liệu sau khi tăng giá sẽ là 144000 đồng mỗi tuần, hỏi chi phí mua nhiên liệu mỗi loại sau khi tăng giá là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18971.3",
+  "loai": "trich",
+  "de": "Một trường THCS chuẩn bị chuyến đi dã ngoại cho 325 học sinh và người lớn. Nhà xe có hai loại xe: Loại 1 có thể chở được tối đa 15 hành khách (không kể tài xế), giá thuê là 3 triệu đồng mỗi xe; loại II có thể chở được tối đa 28 hành khách (không kể tài xế), giá thuê là 5,5 triệu đồng mỗi xe. Hỏi số tiền thuê xe nhỏ nhất là bao nhiêu để mỗi người đi dã ngoại đều có ít nhất một chỗ ngồi?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18961.1",
+  "loai": "trich",
+  "de": "Trong hộp rút thăm trúng thưởng của một chương trình có 1 phiếu giải đặc biệt với phần quà trị giá 1 triệu đồng, 3 phiếu giải nhất với phần quà trị giá 500000 đồng, 5 phiếu giải nhì với phần quà trị giá 200000 đồng, 10 phiếu giải ba với phần quà trị giá 100000 đồng và 81 phiếu “chúc may mắn lần sau” không có phần quà. 1) Tổng số tiền trong cơ cấu giải thưởng là bao nhiêu? 2) Xét phép thử: “Rút một lá phiếu” và biến cố M: “Trúng giải nhì hoặc giải cao hơn”. Tính xác suất của biến cố M.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18961.2",
+  "loai": "trich",
+  "de": "Bạn Hương hàng ngày đi học bằng xe đạp từ nhà đến trường cách nhau 2014 m bằng xe đạp có đường kính bánh xe là 650 mm. Hỏi đi từ nhà đến trường bánh xe của Hương quay khoảng bao nhiêu vòng? (lấy п ≈ 3,14).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18961.3",
+  "loai": "trich",
+  "de": "Người ta cần lập hàng rào quanh khu vực bảo vệ có dạng hình chữ nhật cho một toà nhà như hình vẽ. Hỏi nếu có 80m hàng rào bao quanh 3 mặt như trên thì diện tích tối đa của khu vực bảo vệ là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16627.1",
+  "loai": "trich",
+  "de": "Một hộ nông dân vay vốn ở một ngân hàng số tiền 500 000 000 đồng (năm trăm triệu đồng) để phát triển sản xuất trong thời hạn một năm. Đúng một năm sau hộ nông dân đó phải trả cả tiền vốn và tiền lãi cho ngân hàng, tuy nhiên do gặp khó khăn trong sản xuất nên hộ nông dân đó đã được ngân hàng cho kéo dài thời hạn vay thêm một năm nữa. Số tiền lãi ở năm đầu được gộp vào tiền vốn để tính lãi năm sau và với lãi suất không đổi. Hết hạn hai năm hộ nông dân đó phải trả tất cả 605000 000 đồng (sáu trăm linh năm triệu đồng). Hỏi lãi suất cho vay của ngân hàng đó là bao nhiêu phần trăm trong một năm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18953.2",
+  "loai": "trich",
+  "de": "Một cơ sở sản xuất lập kế hoạch làm 600 sản phẩm trong một thời gian nhất định. Do cải tiến kỹ thuật, năng suất mỗi ngày tăng 10 sản phẩm. Vì thế không những hoàn thành sớm hơn kế hoạch 1 ngày, mà đội còn làm được 700 sản phẩm. Hỏi theo kế hoạch mỗi ngày phải làm bao nhiêu sản phẩm. (Giả định rằng số sản phẩm mà tổ đó làm được trong mỗi ngày là bằng nhau).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18953.3",
+  "loai": "trich",
+  "de": "Từ một cái bánh Pizza hình tròn bán kính 20 cm, người ta chia thành các miếng bánh có dạng hình quạt tròn góc ở tâm bằng 36° (như hình vẽ bên). Tính diện tích một miếng bánh Pizza sau khi chia (lấy π ≈ 3,14).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18939.1",
+  "loai": "trich",
+  "de": "Hình vẽ bên mô tả một đĩa tròn bằng bìa cứng được chia làm mười hai phần bằng nhau và ghi các số 1; 2; 3; …; 12; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. a) Viết tập hợp các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại. b) Tính xác suất của biến cố A: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho 3”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18939.2",
+  "loai": "trich",
+  "de": "Một máy bay bay từ A đến B với quỹ đạo như trong hình 1. Biết rằng hai điểm A và B cùng nằm trên một đường tròn tâm O có bán kính R = 195km và quãng đường AB theo quỹ đạo trên dài 510km. a) Giả sử thời gian máy bay bay từ A tới B là 36 phút. Tính vận tốc trung bình của máy bay (đơn vị km/h). b) Tính số đo góc AOB (lấy π = 3,14, kết quả làm tròn đến hàng đơn vị của độ).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18939.3",
+  "loai": "trich",
+  "de": "Một cửa hàng bán giày thể thao đang bán mỗi đôi giày với giá 1 500 000 đồng, bán được 100 đôi giày mỗi tháng. Chủ cửa hàng bằng kinh nghiệm và khảo sát thị trường nhận thấy cứ mỗi lần giảm giá 10 000 đồng trên mỗi đôi, thì số lượng bán ra tăng thêm 5 đôi mỗi tháng. Tuy nhiên, do hạn chế nguồn hàng, số lượng bán ra tối đa mỗi tháng không vượt quá 140 đôi. Biết rằng chi phí nhập mỗi đôi giày là 1 100 000 đồng và các chi phí khác không đổi. Hỏi cửa hàng nên bán mỗi đôi giày với giá bao nhiêu tiền để đạt lợi nhuận lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18920.1",
+  "loai": "trich",
+  "de": "Cho tam giác nhọn ABC (AB < AC) nội tiếp (O), với trực tâm H, đường cao AD. M, N, P theo thứ tự là trung điểm của ВС, СА, АВ. Qua A kẻ đường thẳng song song với HM, cắt BC tại X. AO cắt lại đường tròn ngoại tiếp tam giác ADN, ADP lần lượt tại T, Z. 1) Chứng minh rằng T nằm trên MN và Z nằm trên MP. 2) Chứng minh rằng tiếp tuyến tại T của đường tròn ngoại tiếp tam giác ADN cắt tiếp tuyến tại Z của đường tròn ngoại tiếp tam giác ADP tại một điểm nằm trên AD. 3) Chứng minh rằng đường tròn đường kính MX tiếp xúc với đường tròn ngoại tiếp các tam giác ADN và ADP.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18920.2",
+  "loai": "trich",
+  "de": "Trong mỗi ô của bảng 2 × 200 có đặt một đồng xu. Hai bạn An và Bình chơi một trò chơi, luân phiên thực hiện các nước đi, An bắt đầu trước. Trong một lượt, người chơi chọn bất kỳ một đồng xu nào và di chuyển nó: An di chuyển đồng xu sang một ô chung đỉnh theo đường chéo, Bình di chuyển sang một ô chung cạnh. Nếu hai đồng xu nằm trong cùng một ô, một trong số chúng sẽ ngay lập tức được đưa ra khỏi bảng và thuộc về Bình. Bình có thể dừng trò chơi bất cứ lúc nào và lấy tất cả các đồng xu thu được. Hỏi số xu tối đa mà Bình có thể nhận được là bao nhiêu, bất kể An chơi như thế nào?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18918.1",
+  "loai": "trich",
+  "de": "Cho tam giác nhọn ABC nội tiếp (O), với đường kính AX. M là trung điểm BC. Trên đoạn thẳng AM lấy điểm P sao cho BPC = 90°. Đường thẳng qua P vuông góc với AP cắt XB, XC theo thứ tự tại E, F. Gọi N là trung điểm của EF, D là điểm đối xứng với A qua M. 1) Chứng minh rằng EAB + FAC = 90°. 2) Chứng minh rằng XN vuông góc BC. 3) Chứng minh rằng EDF = 90°.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18918.2",
+  "loai": "trich",
+  "de": "Một chiếc bánh sinh nhật được cắt thành 9 phần (khối lượng mỗi phần có thể khác nhau). Chứng minh rằng ta luôn có thể chọn được một phần và cắt nó thành 2 phần mới sao cho với 10 phần bánh đó có thể chia thành hai nhóm, mỗi nhóm gồm 5 phần, mà tổng khối lượng hai nhóm này bằng nhau.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18896.1",
+  "loai": "trich",
+  "de": "Hai trường A; B có tổng số 980 học sinh lớp 9 dự thi vào lớp 10, kết quả có 832 học sinh đã trúng tuyển. Tính riêng tỉ lệ đỗ thì trường A đạt 80%, trường B đạt 90%. Hỏi mỗi trường có bao nhiêu học sinh lớp 9 dự thi vào lớp 10?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18896.2",
+  "loai": "trich",
+  "de": "Trong dịp “Tết trồng cây đời đời nhớ ơn Bác Hồ” Xuân Ất Tỵ 2025, ban tổ chức dự kiến trồng 120 cây xanh. Tuy nhiên, đến ngày tổ chức có 4 người không thể tham gia trồng cây nên mỗi người còn lại phải trồng thêm 1 cây để hoàn thành công việc. Biết số cây mỗi người trồng được là như nhau. Hỏi lúc đầu, ban tổ chức dự kiến có bao nhiêu người tham gia trồng cây?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18862.1",
+  "loai": "trich",
+  "de": "Điểm khảo sát môn Toán của toàn bộ học sinh khối 9 tháng 12 của trường THCS Dịch Vọng được thống kê trong bảng tần số tương đối ghép nhóm sau. a) Tìm tần số tương đối của nhóm [6,5; 8). b) Biết số học sinh trong nhóm [0; 3,5) là 25 em. Tính số học sinh lớp 9 đạt điểm giỏi (Điểm từ 8 trở lên được tính đạt điểm giỏi).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18862.2",
+  "loai": "trich",
+  "de": "Để chuẩn bị quà tặng cho các em nhỏ ở Bản Én – Thanh Hóa, bạn Minh Anh dự định tự tay làm 70 chiếc kẹp tóc trong một khoảng thời gian nhất định. Nhưng thực tế, để có đủ quà cho tất cả các em, Minh Anh phải làm tổng cộng 84 chiếc. Mặc dù mỗi giờ bạn ấy đã cố gắng làm thêm 1 chiếc so với dự định, song thời gian hoàn thành toàn bộ số kẹp tóc vẫn chậm hơn so với kế hoạch ban đầu là 35 phút. Hỏi theo dự định, mỗi giờ Minh Anh làm được bao nhiêu chiếc kẹp tóc? Biết rằng năng suất làm tối đa của bạn ấy không vượt quá 10 chiếc mỗi giờ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18862.3",
+  "loai": "trich",
+  "de": "Trong cuộc thi “Rung chuông vàng” mỗi thí sinh phải trả lời 12 câu hỏi của ban tổ chức. Mỗi câu hỏi gồm 4 phương án, trong đó chỉ có một phương án đúng. Với mỗi câu hỏi, nếu trả lời đúng được cộng 5 điểm, trả lời sai (hoặc không trả lời) bị trừ 2 điểm. Khi bắt đầu cuộc thi, mỗi thí sinh được tặng 20 điểm. Thí sinh nào đạt từ 50 điểm trở lên sẽ được vào vòng thi tiếp theo. Hỏi thí sinh phải trả lời ít nhất bao nhiêu câu trả lời đúng để được vào vòng tiếp theo?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18800.1",
+  "loai": "trich",
+  "de": "Một ngân hàng đang áp dụng lãi suất gửi tiết kiệm kì hạn 1 tháng là 0,51%. Hỏi nếu muốn có số tiền lãi hằng tháng ít nhất là 15 triệu đồng thì số tiền gửi tiết kiệm ít nhất là bao nhiêu (làm tròn đến triệu đồng)?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18800.2",
+  "loai": "trich",
+  "de": "Một người mua hai loại hàng và phải trả tổng 6,51 triệu đồng, kể cả thuế giá trị gia tăng (VAT) với mức 10% đối với loại hàng thứ nhất và 8% đối với loại hàng thứ hai. Nếu thuế VAT là 9% đối với cả hai loại hàng thì người đó phải trả tổng 6,54 triệu đồng. Hỏi nếu không kể thuế VAT thì người đó phải trả bao nhiêu tiền cho mỗi loại hàng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18800.3",
+  "loai": "trich",
+  "de": "Cho đoạn thẳng AE = 4cm. C, B và D theo thứ tự là trung điểm các đoạn thẳng AE, AC và CE. Các điểm M, N thay đổi trên đoạn thẳng AE sao cho M nằm giữa A và N, thỏa mãn tổng độ dài AM và EN là 0,5cm. Qua C vẽ đường thẳng vuông góc với đường thẳng AE, cắt các đường tròn đường kính MD và đường kính NB theo thứ tự tại P và Q (P và Q nằm khác phía nhau so với AE). Tìm giá trị nhỏ nhất của đoạn thẳng PQ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18794.1",
+  "loai": "trich",
+  "de": "Một bác tài xế chở hàng từ Hà Nội đến làng cổ Đường Lâm theo lịch hẹn, trên quãng đường có độ dài 55km. Xe xuất phát lúc 7 giờ sáng và phải đến nơi lúc 8 giờ 20 phút. Sau khi đi được 40km với vận tốc không đổi, để kịp giao hàng đúng giờ, xe đã tăng vận tốc thêm 5km/h ở quãng đường còn lại. Tính vận tốc ban đầu của xe chở hàng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18794.3",
+  "loai": "trich",
+  "de": "Một cửa hàng bán bánh mì gần khu dân cư có chi phí trung bình để làm ra một ổ bánh mì (bao gồm nguyên liệu và nhân công) là 15000 đồng. Nếu cửa hàng bán với giá 22000 đồng/ổ thì trung bình mỗi ngày bán được 360 ổ. Sau một thời gian kinh doanh, do chi phí đầu vào tăng, cửa hàng dự định điều chỉnh tăng giá bán. Biết rằng mỗi lần tăng giá thêm 1000 đồng/ổ thì số lượng bánh mì bán ra giảm 20 ổ mỗi ngày. Để lợi nhuận thu được trong một ngày là lớn nhất, cửa hàng nên tăng giá bán bao nhiêu nghìn đồng cho mỗi ổ bánh mì?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18792.2",
+  "loai": "trich",
+  "de": "Một xưởng thiết kế đồ gỗ được đặt hàng làm một loại khung gỗ hình tam giác đều để đặt vừa khít một chiếc đồng hồ hình tròn (mẫu như hình bên). Biết một cạnh của khung gỗ dài 3dm (bỏ qua độ dày của khung). Hỏi với kích thước khung như vậy có đặt khít được chiếc đồng hồ có đường kính là 18cm hay không?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18766.1",
+  "loai": "trich",
+  "de": "Một công ty trích một khoản tiền cố định để thưởng Tết cho nhân viên. Ban đầu có 25 nhân viên đủ điều kiện nhận thưởng. Trước ngày tổng kết, có 5 nhân viên nghỉ việc nên số người nhận thưởng giảm, trong khi tổng quỹ thưởng không thay đổi. Vì vậy, mỗi nhân viên còn lại được nhận thêm 1500 000 đồng so với dự kiến ban đầu. Tính số tiền thưởng ban đầu dự kiến cho mỗi nhân viên. (Số tiền mỗi nhân viên được nhận là như nhau).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18766.2",
+  "loai": "trich",
+  "de": "Một người thợ hồ đi mua 3 bao xi măng và 2 bao cát ở cửa hàng vật liệu xây dựng về trộn vữa hết tất cả 180 000 đồng theo giá niêm yết. Tuy nhiên tới lúc thanh toán hóa đơn người thợ đó phải trả 201 000 đồng do mức giá niêm yết chưa bao gồm thuế giá trị gia tăng (VAT). Biết thuế VAT của xi măng và cát lần lượt là 10% và 15%. Tính mức giá niêm yết của mỗi bao xi măng và cát.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18766.3",
+  "loai": "trich",
+  "de": "Một nhà máy thép nhận đơn đặt hàng của Chính phủ sản xuất 135000 tấn thép ray phục vụ dự án đường sắt cao tốc Bắc – Nam. Nhà máy dự tính đầu tư thiết lập một số dây chuyền cán thép ray giống nhau. Sau khi thiết lập và đưa vào vận hành, mỗi dây chuyền sản xuất được 300 tấn/ngày. Chi phí bao gồm: Chi phí thiết lập mỗi dây chuyền là 1 000 000 USD. Chi phí duy trì hoạt động của dây chuyền (đội vận hành, kiểm định chất lượng, năng lượng phụ trợ, …) là 20 000 USD/ngày, không phụ thuộc số dây chuyền sử dụng. Hỏi nhà máy cần thiết lập bao nhiêu dây chuyền để tổng chi phí đầu tư và sản xuất đơn hàng là nhỏ nhất? Cho biết chi phí đầu tư và sản xuất đó là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18762.1",
+  "loai": "trich",
+  "de": "Biểu đồ cột kép ở hình bên biểu diễn trị giá xuất khẩu lớn của các mặt hàng điện thoại & linh kiện; hàng dệt, may; giày dép; gỗ và sản phẩm gỗ trong 15 ngày đầu năm 2023 và cùng kỳ năm 2022. (Nguồn: Tổng cục hải quan). Lập bảng số liệu trị giá xuất khẩu lớn của các mặt hàng trên trong 15 ngày đầu năm 2023 và cùng kỳ năm 2022 (đơn vị: Tỷ USD).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18762.2",
+  "loai": "trich",
+  "de": "Hai người thợ cùng làm một công việc trong 4 giờ 30 phút thì xong. Nếu người thứ nhất làm một mình trong 3 giờ và người thứ hai làm một mình trong 2 giờ thì tổng số họ làm được 50% công việc. Hỏi mỗi người làm công việc đó một mình thì trong bao lâu sẽ xong?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18762.3",
+  "loai": "trich",
+  "de": "Một cửa sổ dạng vòm trong hình vẽ gồm phần hình chữ nhật phía dưới và nửa hình tròn phía trên. Phần hình chữ nhật có chiều dài của cạnh đứng là 1m, chiều dài cạnh ngang là 1,2m. Biết giá làm mỗi m² của là 700000 đồng. Hãy tính giá tiền làm cửa sổ vòm nói trên. (Lấy π = 3,14, làm tròn kết quả đến nghìn đồng).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18760.1",
+  "loai": "trich",
+  "de": "Một cây quạt giấy có chiều dài nan quạt 27 cm, độ dài phần nan quạt không dán giấy là 12 cm, biết độ xòe căng nhất của quạt là một góc 150°. Tính diện tích giấy để làm nên chiếc quạt như trên, biết rằng cần hai lớp giấy để dán hai mặt của chiếc quạt đó. (Bỏ qua phần nếp gấp; lấy π ≈ 3,14; kết quả làm tròn đến hàng phần mười của centimet vuông).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18760.2",
+  "loai": "trich",
+  "de": "Cho đường tròn (O) với đường kính AC. Trên đoạn OC lấy điểm B. Gọi M là trung điểm AB, từ M kẻ dây DE vuông góc với AB. Từ B kẻ BF vuông góc với CD (F thuộc CD). a) Chứng minh bốn điểm B, M, D, F cùng thuộc một đường tròn. b) Chứng minh tứ giác ADBE là hình thoi và MF2 = MB.MC. c) Gọi S là giao điểm của BD với MF, tia CS lần lượt cắt AD, DE tại H và K. Chứng minh DA/DH + DB/DS = DE/DK.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18756.1",
+  "loai": "trich",
+  "de": "Sau khi thống kê sản lượng sản xuất than ở tỉnh Quảng Ninh trong các năm 2017; 2018; 2019; 2020 người ta có biểu đồ cột dưới đây: Sản lượng sản xuất than ở Quảng Ninh (Nguồn: Báo cáo của Bộ Công Thương từ năm 2017 đến năm 2020). a) Sản lượng sản xuất than của năm 2019 chiếm bao nhiêu phần trăm so với tổng sản lượng của 4 năm 2017; 2018; 2019; 2020? b) Sản lượng than năm 2020 so với năm 2017 là tăng hay giảm, bao nhiêu phần trăm? (Làm tròn các kết quả đến hàng phần mười).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18756.2",
+  "loai": "trich",
+  "de": "Bác Phong vừa bán một căn nhà được 8 tỷ đồng. Với số tiền này bác chia ra mang một phần đi gửi ở ngân hàng A với lãi suất là 6%/năm, số tiền còn lại đi gửi vào ngân hàng B với lãi suất 5%/năm. Sau một năm, số tiền lãi bác nhận được ở cả hai ngân hàng là 450 triệu đồng. Hỏi bác Phong đã gửi vào mỗi ngân hàng bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18756.3",
+  "loai": "trich",
+  "de": "Một xưởng sản xuất hai loại nông sản: loại I và loại II. Mỗi kg nông sản loại I cần 2kg nguyên liệu và 2 giờ chế biến, thu được lợi nhuận 400 000 đồng. Mỗi kg nông sản loại II cần 4kg nguyên liệu và 1 giờ chế biến, thu được lợi nhuận 300 000 đồng. Biết rằng xưởng có 200kg nguyên liệu và thời gian chế biến tối đa là 80 giờ, em hãy tính xem xưởng nên sản xuất bao nhiêu kg nông sản mỗi loại để thu được lợi nhuận cao nhất? Lợi nhuận cao nhất khi đó là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18754.2",
+  "loai": "trich",
+  "de": "Bác Minh đi trung tâm thương mại định mua 1 chiếc áo khoác và 1 đôi giày với tổng giá niêm yết là 3 200 000 đồng. Đúng dịp khuyến mại nên giá áo khoác giảm 10% và giá đôi giày giảm 20%, vì vậy bác Minh phải trả 2 620 000 đồng. a) Hãy tính giá niêm yết ban đầu của 1 áo khoác và 1 đôi giày. b) Ngoài ra, trung tâm còn có ưu đãi: Với hóa đơn từ 5000000 đồng trở lên thì khách hàng được giảm thêm 10% giá trị hóa đơn đó. Để tận dụng ưu đãi này bác Minh mua 3 áo khoác và 2 đôi giày trên. Tính số tiền cuối cùng bác Minh phải trả?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18754.3",
+  "loai": "trich",
+  "de": "Trong một công viên, người ta thiết kế một vòng tròn hoa. Trên vòng tròn này, người ta thiết kế 6 bồn hoa như nhau. Mỗi bồn hoa là một phần của hình vành khuyên được giới hạn bởi hai đường tròn đồng tâm có bán kính lần lượt là 8 m và 4m, với góc ở tâm của mỗi bồn là 45° (phần tô đậm như hình vẽ dưới đây, lấy π ≈ 3,14, làm tròn kết quả tới chữ số thập phân thứ 2). a) Tính diện tích của một bồn hoa. b) Để trang trí cho vòng hoa, người ta dự định lắp dây đèn LED chạy dọc theo các cung tròn ngoài (bán kính 8 m) của cả 6 bồn hoa này. Hỏi tổng chi phí mua dây đèn là bao nhiêu, biết giá mỗi mét dây đèn là 80 000 đồng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18752.1",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc lập hệ phương trình: Một tổ sản xuất theo kế hoạch phải làm xong 600 sản phẩm trong một thời gian quy định. Thực tế, nhờ cải tiến kỹ thuật, mỗi ngày tổ làm thêm được 10 sản phẩm so với kế hoạch. Vì vậy, tổ không những hoàn thành sớm hơn kế hoạch 2 ngày mà còn làm thêm được 50 sản phẩm nữa. Hỏi theo kế hoạch, mỗi ngày tổ phải làm bao nhiêu sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18752.2",
+  "loai": "trich",
+  "de": "Một phòng họp có một số dãy ghế và số ghế trong mỗi dãy là như nhau. Nếu bớt đi 2 dãy ghế và mỗi dãy còn lại xếp thêm 3 ghế thì tổng số ghế trong phòng giảm đi 6 ghế. Nếu tăng thêm 1 dãy ghế và mỗi dãy bớt đi 2 ghế thì tổng số ghế trong phòng giảm đi 12 ghế. Tính số ghế trong phòng họp lúc ban đầu.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18752.3",
+  "loai": "trich",
+  "de": "Cô Lan muốn làm hàng rào bao quanh mảnh vườn có dạng hình chữ nhật với diện tích 600 m² trên khu đất của cô để trồng hoa mầu. Một cạnh của mảnh vườn giáp đường quốc lộ nên cô rào bằng lưới thép loại 1 với giá 550 nghìn đồng mỗi mét dài, ba cạnh còn lại rào bằng lưới thép loại 2 với mức giá 275 nghìn đồng một mét dài. Trong ba cạnh đó, cạnh giáp đường làng nhỏ, cô Lan làm một cổng rộng 1,4m (hình vẽ). Tìm chu vi của mảnh vườn sao cho chi phí nguyên liệu cô Lan bỏ ra là ít nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18750.1",
+  "loai": "trich",
+  "de": "Giải toán bằng cách lập hệ phương trình hoặc phương trình: Bác Hưng gửi tiết kiệm 700 triệu đồng vào ngân hàng A và gửi 500 triệu đồng vào ngân hàng B. Biết lãi suất kì hạn một năm ở ngân hàng A cao hơn lãi suất một năm ở ngân hàng B là 1,5%. Sau một năm bác Hưng nhận được tổng số tiền lãi là 76,5 triệu đồng. Tìm lãi suất theo năm của mỗi ngân hàng biết lãi suất ấy không đổi trong suốt một năm và bác Hưng không rút tiền ra khỏi ngân hàng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18750.2",
+  "loai": "trich",
+  "de": "Một chiếc quạt giấy khi xòe ra có dạng nửa hình tròn bán kính 2,2 dm như hình. a/ Tính diện tích phần giấy của chiếc quạt biết rằng khi gập lại, phần giấy có chiều dài khoảng 1,6 dm. b/ Tính diện tích giấy cần dùng để làm 1000 chiếc quạt giấy như trên biết mỗi chiếc quạt được dán 2 mặt giấy (kết quả làm tròn đến hàng phần trăm của dm²).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18750.3",
+  "loai": "trich",
+  "de": "Một mảnh vườn trồng cỏ hình chữ nhật ABCD có chiều rộng AB = 25 (m) và chiều dài AD = 35 (m). Người ta buộc hai con bò ở hai góc vườn A và B. Biết rằng số mét dài của mỗi sợi dây buộc là một số nguyên và tổng chiều dài hai sợi dây buộc đúng bằng chiều dài cạnh AB. Hỏi chiều dài mỗi sợi dây buộc bò bằng bao nhiêu mét thì diện tích mà cả hai con bò có thể ăn được là lớn nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18732.1",
+  "loai": "trich",
+  "de": "Một ô tô đi từ Hà Nội đến Hải Phòng với vận tốc trung bình 60km/h. Khi từ Hải Phòng về Hà Nội trên cùng quãng đường đó, do điều kiện thời tiết xấu nên ô tô đi với vận tốc trung bình 45km/h. Biết thời gian ô tô đi từ Hà Nội đến Hải Phòng ít hơn thời gian ô tô đi từ Hải Phòng về Hà Nội là 40 phút, tính độ dài quãng đường ô tô đã đi từ Hà Nội đến Hải Phòng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18732.2",
+  "loai": "trich",
+  "de": "Tổng số tiền điện cần thanh toán trong tháng 11 và tháng 12 của một gia đình là 1 800 000 đồng. Nếu số tiền điện cần thanh toán trong tháng 11 giảm 15% và tháng 12 giảm 25% thì tổng số tiền điện giảm trong hai tháng là 350 000 đồng. Tính số tiền điện cần thanh toán trong tháng 11 và tháng 12 của gia đình trên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18732.3",
+  "loai": "trich",
+  "de": "Từ một tấm tôn hình chữ nhật có chiều rộng 24cm, chiều dài 90cm, người ta gập lại và gò tấm tôn thành mặt xung quanh của một chiếc hộp có dạng hình hộp chữ nhật sao cho chiều rộng của tấm tôn bằng chiều cao của chiếc hộp (như hình vẽ). Thể tích lớn nhất có thể của chiếc hộp là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18728.1",
+  "loai": "trich",
+  "de": "Hai ô tô khởi hành cùng một lúc từ A đến B. Vận tốc của ô tô thứ nhất lớn hơn vận tốc của ô tô thứ hai là 15km/h nên ô tô thứ nhất đến trước ô tô thứ hai 30 phút. Tính vận tốc mỗi ô tô biết quãng đường AB dài 150km.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18728.2",
+  "loai": "trich",
+  "de": "Một đội xe dự định dùng một số xe ô tô cùng loại để chở 120 tấn hàng ủng hộ đồng bào khó khăn ở vùng lũ lụt. Lúc sắp khởi hành, đội được bổ sung thêm 5 xe nữa cùng loại. Vì vậy, mỗi xe phải chở ít hơn 2 tấn so với dự định ban đầu. Hỏi lúc đầu đội đó có bao nhiêu xe, biết rằng khối lượng hàng chở trên mỗi xe là như nhau?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18710.1",
+  "loai": "trich",
+  "de": "Cho biểu đồ dưới đây: DÂN SỐ VIỆT NAM QUA 5 LẦN TỔNG ĐIỀU TRA. a) Lập bảng thống kê dân số Việt Nam trong mỗi lần tổng điều tra dân số. b) Giai đoạn 10 năm nào cho thấy dân số Việt Nam tăng nhiều nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16355.1",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Cô Khánh Linh đi đến một cửa hàng điện máy để mua một chiếc điều hòa và một chiếc tủ lạnh. Nhân dịp giỗ tổ Hùng Vương, cửa hàng đã giảm giá bán của điều hòa là 20% và giảm giá bán của tủ lạnh là 10% so với giá ban đầu. Vì thế, cô Khánh Linh đã trả cho cửa hàng tổng số tiền là 25 triệu đồng. Biết rằng, tổng số tiền của một chiếc điều hòa và một chiếc tủ lạnh khi chưa giảm giá là 30 triệu đồng. Hỏi giá của một chiếc điều hòa và một chiếc tủ lạnh khi chưa được giảm là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18710.3",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Hàng ngày bạn Bình đi học bằng xe đạp, quãng đường từ nhà đến trường dài 4 km. Hôm nay, khi đã đi được 1 km thì xe đạp bị hỏng, ngay lập tức Bình đi nhờ đến trường bằng xe máy với vận tốc lớn hơn vận tốc khi đi xe đạp là 24 km/h, vì thế Bình đã đến trường sớm hơn 10 phút. Tính vận tốc của bạn Bình khi đi học bằng xe đạp.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18684.1",
+  "loai": "trich",
+  "de": "Cho ngũ giác lồi ABCDE có AB = BC = CD = DE và ABC + CDE = 180°. 1) Chứng minh rằng tồn tại một điểm P thuộc đoạn thẳng BD sao cho CPB – CPD = ABD – EDB. 2) Chứng minh rằng các phân giác hai góc ABD và EDB đồng quy với CP. 3) Gọi M là trung điểm BD. Lấy N (khác C) thuộc CP sao cho MN = MC. Chứng minh rằng NA vuông góc NE.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18684.2",
+  "loai": "trich",
+  "de": "Chứng minh rằng trong một tập con bất kì gồm 51 số từ tập {1; 2; 3; …; 100} luôn tồn tại 2 số phân biệt mà số này chia hết cho số kia.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18682.1",
+  "loai": "trich",
+  "de": "Cho tam giác ABC không cân, nội tiếp đường tròn w. Phân giác BAC cắt lại w tại D. Gọi M là trung điểm BC. Lấy P thuộc w sao cho DP // AM. Gọi giao điểm thứ hai của AM với w là J. 1) Gọi giao điểm của AD với PC là Q. Chứng minh rằng PAQ ~ ЈМС. 2) Gọi giao điễm của AD với PB là R. Chứng minh rằng A là trung điểm QR. 3) Chứng minh rằng BR = CQ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18682.2",
+  "loai": "trich",
+  "de": "Cho n ≥ 1 nguyên dương; a1, a2, …, an là những số nguyên dương. Chứng minh rằng ta có thể tô xanh một số số trong dãy sao cho tổng các số tô xanh chia hết cho n.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18678.1",
+  "loai": "trich",
+  "de": "Bạn Bình dự định dùng hết số tiền 600 nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Bình dự định mua được giảm giá 30 nghìn đồng/chiếc. Do vậy bạn Bình đã mua được số lượng áo gấp 1,25 lần so với số lượng dự định. Tính giá tiền của mỗi chiếc áo mà bạn Bình đã mua.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18678.2",
+  "loai": "trich",
+  "de": "Hình bên mô tả mảnh vải có dạng một phần tư hình vành khuyên giới hạn bởi 2 đường tròn cùng tâm và có bán kính lần lượt là 3,5 dm và 5,2 dm. Diện tích mảnh vải đó bằng bao nhiêu dm² (làm tròn kết quả đến hàng phần mười).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks18678.3",
+  "loai": "trich",
+  "de": "Cho đường tròn (O) đường kính BC và một điểm A thuộc đường tròn (O) (A khác C, B) sao cho AB > AC. Vẽ tiếp tuyến Bx của đường tròn (O), qua O vẽ đường thẳng vuông góc với dây cung AB tại I cắt tia Bx tại K. a) Chứng minh IA = IB và OK // AС. b) Chứng minh: KA là tiếp tuyến của đường tròn (O). c) Đoạn thẳng KC cắt đường tròn (O) tại M, trên tia đối của tia MB lấy điểm N sao cho M là trung điểm của cạnh BN. Từ N vẽ đường thẳng vuông góc với Bx tại P. Chứng minh: NK = KB và AC đi qua trung điểm của NP.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16653.3",
+  "loai": "trich",
+  "de": "Một ô tô khách và một ô tô tải khởi hành cùng một lúc từ bến xe A đến thị trấn B. Do trọng tải của xe tải lớn nên xe tải đi chậm hơn xe khách 10km/h. Xe khách đến thị trấn B sớm hơn xe tải 1 giờ 6 phút. Tính vận tốc mỗi xe biết quảng đường từ bến xe A đến thị trấn B là 132 km.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16967.2",
+  "loai": "trich",
+  "de": "Bác Dũng có số tiền nhàn dỗi là 700 triệu đồng. Bác Dũng quyết định gửi một phần của số tiền đó vào ngân hàng A với lãi suất 0,5% mỗi tháng, phần còn lại gửi vào ngân hàng B với lãi suất 0,4% mỗi tháng. Sau mỗi tháng bác đều rút toàn bộ số tiền lãi của cả hai gói và được 3,2 triệu đồng. Tính số tiền bác Dũng gửi vào mỗi ngân hàng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16965.1",
+  "loai": "trich",
+  "de": "Trong tháng 4, tiền điện và tiền nước của nhà bạn An là 900 nghìn đồng. Sang tháng 5, tiền điện tăng 10% và tiền nước giảm 5% so với tháng 4 nên tổng số tiền điện và tiền nước tháng 5 là 960 nghìn đồng. Hỏi trong tháng 4, nhà bạn An phải trả bao nhiêu tiền cho mỗi loại?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16965.3",
+  "loai": "trich",
+  "de": "Bác Nam muốn thiết kế một chiếc hộp bằng inox có dạng hình hộp chữ nhật, không có nắp với đáy là hình vuông và có thể tích bằng 18 m3. Biết trên thị trường, giá inox làm phần đáy hộp là 120 000 đồng/m² và giá inox làm các mặt xung quanh hộp là 90 000 đồng/m². Em hãy tính xem bác nên chọn kích thước đáy hộp bằng bao nhiêu (tính theo đơn vị: mét) để tổng chi phí làm hộp là thấp nhất? (coi như phần mép hàn không đáng kể).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16949.1",
+  "loai": "trich",
+  "de": "Câu chuyện người cựu chiến binh Nguyễn Văn Thanh đi xe máy từ Nghệ An vào Thành phố Hồ Chí Minh để được chứng kiến Lễ diễu binh kỉ niệm 50 năm giải phóng miền Nam thống nhất đất nước đang là một câu chuyện truyền cảm hứng cho người dân Việt Nam. Giả sử 5 ngày đầu, mỗi ngày ông Thanh dùng 3 giờ để di chuyển với vận tốc dự định. Sau đó, để đến thành phố Hồ Chí Minh đúng thời gian, 6 ngày sau, mỗi ngày ông sẽ phải dùng 5 giờ để di chuyển với vận tốc lớn hơn vận tốc ban đầu là 5 km/giờ. Tính vận tốc ban đầu của ông Thanh biết quãng đường ông Thanh di chuyển từ Nghệ An đến thành phố Hồ Chí Minh là 1500 km.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16949.2",
+  "loai": "trich",
+  "de": "Một viên bi bằng sắt, đặc ruột, hình cầu có đường kính 6 cm. Người ta sơn màu xanh bề mặt của viên bi đó. Một cái cốc hình trụ đựng đầy nước có chiều cao 10 cm và bán kính đáy là 5 cm, người ta thả viên bi vào trong cốc để nước tràn ra ngoài và nước vẫn đầy đến miệng cốc, sau đó bỏ viên bi ra. a) Tính diện tích cần sơn viên bi theo 2 cm. b) Hỏi thể tích nước còn lại trong cốc bao nhiêu 3 cm. (lấy π ≈ 3,14 và coi lượng nước hao hụt khi bỏ viên bi ra khỏi cái cốc không đáng kể).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16947.1",
+  "loai": "trich",
+  "de": "Tại một trại hè thanh thiếu niên quốc tế, người ta tìm hiểu xem mỗi đại biểu tham dự có thể sử dụng được bao nhiêu ngoại ngữ. Kết quả được biểu diễn như bảng sau: Số ngoại ngữ 1 2 3 4 5. Số đại biểu 84 64 24 16 12. a) Hãy cho biết có tất cả bao nhiêu đại biểu tham dự trại hè thanh thiếu niên quốc tế? b) Tính tần số tương đối cho số đại biểu chỉ sử dụng được 2 ngoại ngữ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16947.2",
+  "loai": "trich",
+  "de": "Một hộp đựng bóng tennis có dạng hình trụ. Biết rằng hộp chứa vừa khít ba quả bóng tennis được xếp theo chiều dọc, các quả bóng tennis có đường kính là 6,2 cm và có kích thước như nhau. (Lấy π ≈ 3,14 và kết quả làm tròn đến chữ số thập phân thứ nhất). a) Tính thể tích hộp đựng bóng tennis. b) Tính thể tích phần không gian còn trống bên trong hộp đựng bóng tennis? (Bỏ qua độ dày của vỏ hộp).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16945.2",
+  "loai": "trich",
+  "de": "Một người đi xe máy từ địa điểm A đến địa điểm B cách nhau 90km với vận tốc dự định trước. Sau khi đi được quãng đường, do điều kiện thời tiết không thuận lợi nên trên quãng đường còn lại người đó phải đi với vận tốc ít hơn so với vận tốc ban đầu 10km/h. Tính vận tốc dự định và thời gian người đó đi từ A đến B, biết người đó đến muộn hơn dự định 18 phút.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16945.3",
+  "loai": "trich",
+  "de": "Một hộp đựng bóng tennis có dạng hình trụ chứa vừa khít ba quả bóng tennis xếp theo chiều dọc (hình vẽ). Các quả bóng tennis có dạng hình cầu, đường kính 6,4cm. Tính thể tích bên trong hộp đựng bóng không bị chiếm bởi ba quả bóng tennis. (Lấy π ≈ 3,14, kết quả làm tròn đến hàng đơn vị).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16934.1",
+  "loai": "trich",
+  "de": "Thời gian tự học trong tuần (đơn vị: giờ) của 50 học sinh lớp 9A được biểu diễn trong biểu đồ tần số ghép nhóm bên dưới. a) Lập bảng tần số ghép nhóm cho dữ liệu được biểu diễn trên biểu đồ. b) Có ý kiến cho rằng 56% số học sinh của lớp 9A có thời gian tự học trong tuần ít hơn 16 giờ. Thông tin đó có chính xác không? Vì sao?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16934.2",
+  "loai": "trich",
+  "de": "Giải các bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một nhà hàng buffet áp dụng hai mức giá: một mức giá dành cho người lớn và một mức giá dành cho trẻ em. Một gia đình gồm ba người lớn và hai trẻ em, khi vào nhà hàng đã thanh toán 1 375 000 đồng. Một gia đình khác gồm hai người lớn và một trẻ em, khi vào nhà hàng đã thanh toán 875 000 đồng. Hãy xác định giá buffet cho mỗi người lớn và mỗi trẻ em.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16934.3",
+  "loai": "trich",
+  "de": "Một chiếc ly thủy tinh (như hình vẽ), phần phía trên có dạng hình nón có chiều cao 8 cm, đường kính miệng ly 12 cm. a) Hỏi chiếc ly trên đựng đầy được bao nhiêu centimet khối nước? (lấy π ≈ 3,14, coi độ dày của ly không đáng kể). b) Trong một sự kiện, người ta sử dụng rượu vang và sử dụng loại ly trên. Mỗi chai rượu vang có dung tích 750ml. Hỏi một chai rượu vang rót được bao nhiêu ly trên biết rằng lượng rượu rót vào ly mỗi lần chiếm 80% dung tích ly.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16920.1",
+  "loai": "trich",
+  "de": "Người ta muốn làm một vườn rau có dạng hình chữ nhật ABCD có diện tích 640m2, để tạo thêm cảnh quan xung quanh đẹp hơn, người ta mở rộng thêm bốn phần diện tích để trồng hoa, tạo thành một đường tròn đi như hình vẽ, biết tâm hình tròn trùng với giao điểm hai đường chéo của hình chữ nhật. Khi đó chọn kích thước cạnh ABCD như thế nào để diện tích của bốn phần đất trồng hoa nhỏ nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16920.2",
+  "loai": "trich",
+  "de": "Để hoàn thành một công việc, hai tổ sản xuất phải làm chung trong 24 giờ. Nếu tổ thứ nhất làm 10 giờ, tổ thứ hai làm 15 giờ thì cả hai tổ hoàn thiện được 50% công việc. Hỏi nếu mỗi tổ làm một mình thì sau bao lâu sẽ hoàn thành xong công việc?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16920.3",
+  "loai": "trich",
+  "de": "Một mảnh đất hình chữ nhật có chu vi bằng 28 mét. Chiều dài lớn hơn chiều rộng 2 mét. Tính chiều dài và chiều rộng của mảnh đất đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16905.1",
+  "loai": "trich",
+  "de": "Một tập đoàn phát động cuộc thi chạy bộ và bơi lội trực tuyến để nhân viên có thể tham gia và ghi nhận thành tích mọi lúc mọi nơi. Thể lệ dành cho vận động viên (VĐV) như sau: Mục tiêu chính: Hoàn thành tối thiểu 14km chạy bộ và 5km bơi. Nếu tham gia trong các ngày thường (từ thứ 2 đến thứ 6), VĐV cần chạy 1km và bơi 400m. Nếu tham gia trong các ngày cuối tuần (thứ 7 và Chủ nhật), VĐV cần chạy 2km và bơi 1km. Số calo tiêu thụ được ở mỗi ngày thường và ngày cuối tuần được BTC quy đổi lần lượt là 220 calo và 630 calo. Cuộc thi diễn ra trong tối đa hai tuần, VĐV hoàn thành mục tiêu chính với lượng calo tiêu thụ ít nhất đoạt huy chương Vàng. Em hãy nêu một chiến thuật để VĐV có thể đoạt được huy chương Vàng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16905.2",
+  "loai": "trich",
+  "de": "Câu lạc bộ bóng đá Juventus đã có một mùa giải bất bại khi không để thua bất kì trận đấu nào trong tổng cộng 38 trận đấu của mùa giải Serie A 2011-2012 và giành được tổng cộng 84 điểm. Hỏi câu lạc bộ thắng bao nhiêu trận đấu, hòa bao nhiêu trận đấu ở mùa giải này? Biết mỗi trận thắng được 3 điểm, mỗi trận hòa được 1 điểm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16905.3",
+  "loai": "trich",
+  "de": "Chỉ số thông minh (Intelligence Quotient – IQ) của 20 học sinh được cô giáo ghi lại dưới đây: 90 102 98 116 96 115 86 103 91 100 85 104 102 114 110 102 95 93 99 104. Cô giáo cử ngẫu nhiên một bạn từ những học sinh trên để tham gia một cuộc thi về trí tuệ. Tính xác suất của biến cố A: “Học sinh được chọn thuộc nhóm thông minh”, biết nhóm thông minh được quy định là những người có IQ từ 115 đến 130.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16848.1",
+  "loai": "trich",
+  "de": "Một công ty cần giao những kiện hàng đến địa điểm cách công ty 42km. Công ty này đã thuê một đơn vị vận tải chở số hàng này đi giao. Cho biết bảng giá vận tải như hình bên. Hãy tính số tiền công ty phải trả khi thuê một xe 1,4 tấn để vận chuyển hàng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16848.2",
+  "loai": "trich",
+  "de": "Theo kế hoạch, một đội sản xuất dự định làm 75 sản phẩm trong một số ngày. Trên thực tế, do cải tiến về cách tổ chức nên mỗi ngày đội làm được nhiều hơn 5 sản phẩm so với kế hoạch. Vì vậy đội đã hoàn thành công việc sớm hơn 1 ngày và làm được thêm 5 sản phẩm. Hỏi theo kế hoạch, mỗi ngày đội sản xuất phải làm bao nhiêu sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16848.3",
+  "loai": "trich",
+  "de": "Trên một khu vườn hình vuông ABCD có diện tích là 100m2, người ta xác định phần diện tích trồng hoa như sau: Lấy một điểm H trên đường chéo AC, dựng hình chiếu của H trên AB và BC lần lượt là M và N. Phần diện tích trồng hoa là tam giác DMN. Hỏi điểm H nằm vị trí nào trên AC thì diện tích trồng hoa sẽ là nhỏ nhất. Và diện tích đó bằng bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16838.3",
+  "loai": "trich",
+  "de": "Một bình nước có dạng hình trụ có chiều cao h và bán kính đáy R kết hợp với nửa hình cầu như hình vẽ minh họa sau. Khi bình nước nằm ngang, mực nước trong bình có độ cao bằng bán kính đáy của hình trụ. Nếu đặt bình nước thẳng đứng sao cho nửa hình cầu ở phía trên thì chiều cao mực nước trong bình lúc này bằng chiều cao của hình trụ. Tính giá trị của biểu thức A = (R2 + h2)/Rh.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16836.1",
+  "loai": "trich",
+  "de": "Một gia đình cần ít nhất 900 đơn vị protein và 400 đơn vị lipit trong thức ăn mỗi ngày. Mỗi kilôgam thịt bò chứa 800 đơn vị protein và 200 đơn vị lipit. Mỗi kilôgam thịt lợn chứa 600 đơn vị protein và 400 đơn vị lipit. Biết rằng gia đình này chỉ mua nhiều nhất là 1,6kg thịt bò và 1,1kg thịt lợn; giá tiền 1kg thịt bò là 250 nghìn đồng; 1kg thịt lợn là 160 nghìn đồng. Tìm khối lượng thịt mỗi loại mà gia đình cần mua để đảm bảo yêu cầu về lượng protein và lipit nhưng chi phí là ít nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16836.2",
+  "loai": "trich",
+  "de": "Hai nhà bạn An và Bình cùng nhau đi xem phim tại rạp chiếu phim Quốc gia. Theo quy định của rạp giá vé phim của người lớn và trẻ em khác nhau. Nhà bạn An có 4 người lớn và 3 trẻ em mua vé hết tổng cộng 810 nghìn đồng. Nhà bạn Bình có 3 người lớn và 2 trẻ em mua vé hết tổng cộng 590 nghìn đồng. Hỏi giá vé quy định của người lớn và trẻ em là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16836.3",
+  "loai": "trich",
+  "de": "Điểm khảo sát môn Toán của toàn bộ học sinh khối 9 được thống kê trong bảng tần số tương đối ghép nhóm sau: Nhóm: [0;2) [2;4) [4;6) [6;8) [8;10). Tần số tương đối (%): 2; 10; 24; 28. a) Tìm tần số tương đối của nhóm [6;8). b) Biết số học sinh trong nhóm [2;4) là 5 em. Tính số học sinh lớp 9 đạt điểm giỏi (Điểm từ 8 trở lên được tính đạt điểm giỏi).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16798.1",
+  "loai": "trich",
+  "de": "Tháng thứ nhất hai tổ cùng sản xuất được 500 sản phẩm. Sang tháng thứ hai, do cải tiến kĩ thuật, tổ 1 làm vượt mức 15%, tổ 2 làm vượt mức 10% so với tháng thứ nhất. Vì vậy, tháng thứ hai cả hai tổ đã sản xuất được 562 sản phẩm. Hỏi trong tháng thứ nhất mỗi tổ sản xuất được bao nhiêu sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16798.2",
+  "loai": "trich",
+  "de": "Để tham dự giải Bóng rổ, bạn Minh đi xe đạp từ nhà đến sân thi đấu trên quãng đường dài 6 km. Khi từ sân thi đấu trở về nhà, bạn vẫn đi theo con đường cũ nhưng đã tăng vận tốc thêm 3 km/h. Biết rằng tổng thời gian đạp xe cả khi đi và khi về của bạn là 54 phút. Tính vận tốc của bạn Minh khi đi từ nhà đến sân thi đấu.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16798.3",
+  "loai": "trich",
+  "de": "Để chào mừng lễ kỉ niệm 50 năm ngày Giải phóng miền Nam – thống nhất đất nước, người thợ sơn hình ảnh cờ đỏ sao vàng lên bề mặt xung quanh của nón. Hỏi diện tích cần sơn là bao nhiêu cm2? (lấy pi = 3,14).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16796.1",
+  "loai": "trich",
+  "de": "Một công ty tổ chức thi tuyển kĩ thuật viên mới. Thời gian hoàn thành một bài thực hành của các ứng cử viên được ghi lại trong bảng sau: (đơn vị: giây). a) Lập bảng tần số ghép nhóm cho mẫu số liệu trên với 5 nhóm sau: [300, 350); [350; 400); [400; 450); [450; 500); [500; 550). b) Người ta sẽ loại 40% ứng cử viên có thời gian làm bài thi lâu nhất. Hỏi các thí sinh có thời gian hoàn thành bài thi trên với bao nhiêu giây sẽ bị loại?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16796.2",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Phòng họp của một cụm dân cư có 300 ghế ngồi được xếp thành các hàng với số ghế trong mỗi hàng như nhau. Chuẩn bị cho buổi Mít tinh chào mừng 50 năm ngày Giải phóng Miền Nam thống nhất đất nước, để đủ chỗ ngồi cho 357 người tham gia, ban tổ chức phải kê thêm 1 hàng ghế và mỗi hàng phải kê thêm 2 ghế. Tính số hàng ghế và số ghế trong mỗi hàng của phòng họp lúc đầu.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16796.3",
+  "loai": "trich",
+  "de": "Trên mảnh đất hình ∆ABC nhọn. Người ta muốn lấy một phần đất hình chữ nhật MNQP để làm vườn hoa sao cho điểm M thuộc AB; N thuộc AC; P, Q thuộc BC (như hình vẽ). Hãy tìm vị trí của điểm M, N sao cho diện tích phần đất hình chữ nhật MNQP là lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16788.1",
+  "loai": "trich",
+  "de": "Giáo viên lớp 9B tiến hành khảo sát thời gian tự học tại nhà (tính theo giờ/tuần) của các học sinh trong lớp, kết quả được tổng hợp như sau: Khoảng thời gian tự học (giờ/tuần): [0;5) [5;10) [10;15) [15;20) [20;25) [25;30). Số học sinh (tần số): 4; 10; 12; 7; 5; 2;. a) Xác định tổng số học sinh tham gia khảo sát. b) Tính tần số tương đối (%) cho nhóm có giờ tự học ít hơn 15 giờ/tuần.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16788.2",
+  "loai": "trich",
+  "de": "Trong một cuộc thi có 10 đội tham gia, mỗi đội đều được bốc thăm một trong các số từ 1 đến 10 tương ứng với thứ tự thi của đội mình. Số thứ tự đã được rút thăm sẽ được loại bỏ khỏi lượt rút tiếp theo. Đội Hoa Mai cử bạn Hoa tham gia rút thăm và là đội rút thăm đầu tiên. Tính xác suất của biến cố B: “Đội Hoa Mai không phải 3 đội thi đầu tiên”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16774.1",
+  "loai": "trich",
+  "de": "Anh Bình đến siêu thị để mua một cái máy sấy tóc và một cái quạt điện có tổng giá niêm yết là 850 nghìn đồng. Tuy nhiên, thực tế khi trả tiền, nhờ siêu thị khuyến mãi để tri ân khách hàng nên giá bán máy sấy tóc và quạt điện đã giảm lần lượt 10% và 20% so với giá niêm yết. Do đó, anh Bình đã được giảm 125 nghìn đồng khi mua hai sản phẩm trên. Hỏi số tiền chênh lệch giữa giá bán niêm yết với giá bán thực tế của mỗi sản phẩm mà anh Bình đã mua nói trên là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16774.2",
+  "loai": "trich",
+  "de": "Một cốc thủy tinh hình trụ đang chứa một lượng nước. Bán kính đáy cột nước hình trụ là 2cm. Người ta thả một viên bi hình cầu không thấm nước, viên bi chìm xuống đáy cốc làm cho cốc nước dâng lên cao 3cm và nước chưa tràn ra ngoài. Tính thể tích viên bi?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16774.3",
+  "loai": "trich",
+  "de": "Cho nửa đường tròn tâm O đường kính AB. Lấy điểm M thuộc đoạn OA, điểm N thuộc nửa đường tròn (O). Từ A và B vẽ các tiếp tuyến Ax và By. Đường thẳng qua N và vuông góc với NM cắt Ax, By theo thứ tự tại C và D. a) Chứng minh: A, C, N, M cùng thuộc một đường tròn. b) Chứng minh: AN.CD = AB.CM. c) Gọi I là giao điểm của AN và CM, K là giao điểm của BN và DM. Chứng minh rằng: IK // AB.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16758.1",
+  "loai": "trich",
+  "de": "Trong một trò chơi, có một bánh xe được gắn vào một trục quay vuông góc với mặt đất có mũi tên ở tâm. Bánh xe được chia làm tám hình quạt như nhau và được đánh số từ 1 đến 8. Người chơi quay bánh xe một lần. Người chơi trúng giải thưởng nếu mũi tên dừng lại ở hình quạt mang số chia hết cho 4. Tính xác suất của biến cố 𝐴: “Người chơi trúng giải thưởng”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16758.2",
+  "loai": "trich",
+  "de": "Nhằm kích cầu mua sắm nhân dịp chào hè năm 2025, một cửa hàng điện máy đã giảm giá nhiều mặt hàng. Giá niêm yết của một chiếc tủ lạnh loại 𝑀 và một chiếc điều hoà loại 𝑁 có tổng số tiền là 25,4 triệu đồng. Trong dịp này cửa hàng đã giảm 40% giá bán của một chiếc tủ lạnh loại 𝑀 và 25% giá bán của một chiếc điều hoà loại 𝑁. Chú Bình đã đến cửa hàng mua hai món đồ trên với tổng số tiền là 16,77 triệu đồng. Hỏi giá niêm yết của mỗi sản phẩm trên là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16752.1",
+  "loai": "trich",
+  "de": "Bác Châu vay 20 000 000 đồng của ngân hàng để làm kinh tế. Trong một năm đầu bác chưa trả được nên số tiền lãi trong năm đầu được chuyển thành vốn để tính lãi năm sau. Sau 2 năm bác Châu phải trả là 22 575 000 đồng. Hỏi lãi suất cho vay là bao nhiêu phần trăm trong một năm đầu? Biết rằng lãi suất năm thứ hai tăng 50% so với lãi suất năm đầu.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16752.2",
+  "loai": "trich",
+  "de": "Hai ô tô cùng khởi hành một lúc từ hai tỉnh cách nhau 150 km, đi ngược chiều và gặp nhau sau 2 giờ. Nếu tăng vận tốc của ô tô thứ nhất 5km/h và giảm vận tốc của ô tô thứ hai 5km/h thì vận tốc của ô tô thứ nhất bằng 2 lần vận tốc của ô tô thứ hai. Tìm vận tốc của mỗi ô tô?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16752.3",
+  "loai": "trich",
+  "de": "Bác Hoàng muốn làm một khuôn cửa gỗ, phía trên có dạng nửa hình tròn, phía dưới có dạng hình chữ nhật. Biết rằng đường kính có độ dài x(m) của nửa hình tròn cũng là độ dài một cạnh của hình chữ nhật, độ dài cạnh còn lại của hình chữ nhật là y(m) và tổng độ dài của khuôn gỗ là 8m. Em hãy giúp bác Hoàng tính độ dài các cạnh của hình chữ nhật để cửa có diện tích lớn nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16736.1",
+  "loai": "trich",
+  "de": "Cho nửa đường tròn (O) đường kính AB = 2R và C là điểm bất kì nằm trên nửa đường tròn sao cho C khác A và AC < CB. Điểm D thuộc cung nhỏ BC sao cho COD = 90. Gọi E là giao điểm của AD và BC, F là giao điểm của AC và BD, I là trung điểm của EF. a) Chứng minh: CEDF là tứ giác nội tiếp. b) Chứng minh: FC.FA = FD.FB và IC là tiếp tuyến của (O). c) Khi vị trí điểm C thay đổi thỏa mãn điều kiện bài toán, điểm E thuộc đường tròn cố định nào?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16736.2",
+  "loai": "trich",
+  "de": "Ở một rạp xiếc, người ta có bán hai loại vé: Vé người lớn 100 nghìn đồng và vé trẻ em có giá 50 nghìn đồng. Một ngày nọ, vị quản lý nói rằng đã có ít hơn 400 vé được bán ra và tổng số tiền thu được là 23 triệu 250 nghìn đồng. Hỏi có ít nhất bao nhiêu vé người lớn đã được bán ra trong ngày hôm đó?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16734.2",
+  "loai": "trich",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm 12 phần bằng nhau và ghi các số 1, 2, 3, …, 12; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Xét phép thử “Quay đĩa tròn một lần”. Tính xác suất của biến cố A: “Chiếc kim chỉ vào hình quạt ghi số nguyên tố”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16734.3",
+  "loai": "trich",
+  "de": "Một dây chuyền có kế hoạch sản xuất 480 chi tiết máy cùng loại trong một số ngày quy định. Thực tế, mỗi ngày dây chuyền đã sản xuất nhiều hơn 8 chi tiết máy so với số chi tiết máy dự định làm trong một ngày theo kế hoạch. Vì vậy, dây chuyền đã hoàn thành công việc sớm hơn kế hoạch 2 ngày. Hỏi theo kế hoạch, mỗi ngày dây chuyền phải sản xuất bao nhiêu chi tiết máy? (Giả định rằng số chi tiết máy dây chuyền làm trong mỗi ngày là bằng nhau).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16653.2",
+  "loai": "trich",
+  "de": "Hai vòi nước cùng chảy vào một bể không có nước thì sau 7 giờ 12 phút đầy bể. Nếu mở vòi 1 chảy trong 5 giờ rồi khóa lại, mở tiếp vòi 2 chảy trong 6 giờ thì cả hai vòi chảy được 3/4 bể. Tính thời gian mỗi vòi chảy một mình đầy bể.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16641.1",
+  "loai": "trich",
+  "de": "Cho hình thang ABCD nội tiếp đường tròn (O) với AD // BC và AD < ВС. Giả sử tam giác ABC nhọn, không cân. Gọi P là điểm đối xứng của A qua ВС. 1) Chứng minh rằng DP đi qua trung điểm M của BC. 2) Gọi K là trung điểm AP. Chứng minh rằng KD đi qua trọng tâm tam giác ABC. 3) Gọi H là trực tâm tam giác ABC. Giả sử có F nằm trên đường thẳng BD sao cho AF vuông góc HM. Chứng minh rằng FK, AC, PD đồng quy.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16641.2",
+  "loai": "trich",
+  "de": "Với n nguyên, n ≥ 3, hãy tìm n để có thể viết các số 1, 2, 3, …, n² vào các ô vuông của bảng (n x n) mỗi ô đúng một số, sao cho tổng 4 số trên các hình bất kỳ dạng của bảng đều là số chẵn.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16639.1",
+  "loai": "trich",
+  "de": "Với tứ giác ABCD lồi có hai đường chéo AC và BD cắt nhau tại P. Giả sử Q là giao điểm thứ hai của các đường tròn ngoại tiếp các tam giác PAD và PBC. 1) Chứng minh rằng hai tam giác QDB và QAC đồng dạng. 2) Chứng minh rằng 2AD/BC ≤ QD/QC + QA/QB. 3) Gọi M là trung điểm CD. Giả sử Q nằm trong tam giác PCD và QPD = MPC. Chứng minh rằng ABCD là hình thang.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16639.2",
+  "loai": "trich",
+  "de": "Giả sử dãy các số x1, x2, …, xn (n ≥ 7) thoả mãn hai tính chất sau: 1. Tổng của 7 số bất kỳ nhỏ hơn 15. 2. Tổng của tất cả n số bằng 100. Hãy tìm giá trị nhỏ nhất của n.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16627.2",
+  "loai": "trich",
+  "de": "Một doanh nghiệp sản xuất độc quyền một loại sản phẩm. Giả sử khi sản xuất và bán hết x sản phẩm đó (với 0 < x =< 400), khi đó tổng số tiền doanh nghiệp thu được là f(x) = 400x – x2 (đơn vị: chục nghìn đồng) và tổng chi phí doanh nghiệp chi ra là g(x) = x2 + 280x + 10 (đơn vị: chục nghìn đồng). Mức thuế phụ thu trên một đơn vị sản phẩm bán được là t (chục nghìn đồng) (với 0 < t < 100).Tìm mức thuế phụ thu t sao cho nhà nước nhận được số tiền thuế phụ thu lớn nhất và doanh nghiệp cũng thu được lợi nhuận lớn nhất theo mức thuế phụ thu đó. (Biết rằng: Lợi nhuận = Tổng doanh thu – Chi phí – Thuế).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16627.3",
+  "loai": "trich",
+  "de": "Cho đường tròn tâm O bán kính R ngoại tiếp tam giác nhọn ABC. Tam giác ABC (đỉnh A thay đổi trên cung tròn và thỏa mãn AB < AC) có M là trung điểm cạnh BC và BC = R3. Đường phân giác trong góc BAC cắt cạnh BC tại D và đường tròn tâm O tại Q, từ Q kẻ đường kính QP. Gọi I là trung điểm đoạn PD. a) Chứng minh tứ giác APMD nội tiếp đường tròn tâm I. b) Chứng minh QM.QP = QD.QA và OI // AD. c) Khi đỉnh A ở vị trí thỏa mãn S_APQ = R2√3/2, tính độ dài đoạn OI.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16617.1",
+  "loai": "trich",
+  "de": "Thống kê cấp độ động đất của các trận động đất xảy ra tại một vùng, người ta thu được kết quả như trong bảng tần số sau. Biết rằng theo thang Richter thì trận động đất cấp I có độ lớn từ 1 đến dưới 3; cấp II và cấp III có độ lớn từ 3 đến dưới 4; cấp IV và cấp V có độ lớn từ 4 đến dưới 5; cấp VI và cấp VII có độ lớn từ 5 đến dưới 6; cấp VIII có độ lớn từ 6 đến dưới 7. Lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm cho độ lớn các trận động đất xảy ra ở vùng này theo thang Richter.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16617.2",
+  "loai": "trich",
+  "de": "Một nhóm khách mua 15 cốc trà sữa gồm hai loại trà sữa phô mai và trà sữa trân châu. Giá mỗi cốc trà sữa phô mai và trà sữa trân châu lần lượt là 33000 đồng và 28000 đồng. Tổng số tiền nhóm khách thanh toán cho đơn hàng này là 470000 đồng. Hỏi nhóm khách hàng đó mua bao nhiêu cốc trà sữa mỗi loại?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16617.3",
+  "loai": "trich",
+  "de": "Một người đi xe máy từ tỉnh A đến tỉnh B. Sau đó 15 phút có một ô tô đi từ B về A với vận tốc lớn hơn vận tốc của xe máy là 10 km/h. Xe máy gặp ô tô tại một địa điểm ở chính giữa AB. Tính vận tốc của ô tô, biết rằng quãng đường AB dài 60 km.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16515.1",
+  "loai": "trich",
+  "de": "Quả dọi là một công cụ dùng để xác định phương thẳng đứng, được sử dụng phổ biến trong nghề xây dựng và nghề mộc. Một quả dọi được làm bằng kim loại có phần thân dạng hình trụ ghép với phần đầu nhọn dạng hình nón như hình vẽ dưới đây. Phần thân có đường kính đáy là 3,6 cm và chiều cao là 4 cm. Phần đầu nhọn có chiều cao là 3,5 cm. Tính thể tích của quả dọi (kết quả làm tròn đến hàng phần mười).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16515.2",
+  "loai": "trich",
+  "de": "Bác Minh có một mảnh vườn hình tam giác vuông cân ABC với AB = AC = 80m. Bác dự định đào một cái ao hình chữ nhật DEFG sao cho vị trí D nằm trên cạnh AB; vị trí E nằm trên cạnh AC; hai vị trí G và F nằm trên cạnh BC như hình vẽ. Hỏi diện tích lớn nhất của cái ao là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16515.3",
+  "loai": "trich",
+  "de": "Một hộp có 45 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, …, 45; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử “Rút ngẫu nhiên một thẻ trong hộp”. Tính xác suất của biến cố E: “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16511.1",
+  "loai": "trich",
+  "de": "Trong một đợt khuyến mãi, siêu thị giảm giá 25% cho mặt hàng tủ lạnh và 35% cho mặt hàng tivi so với giá niêm yết. Một khách hàng mua 1 chiếc tủ lạnh và 1 chiếc tivi. Người đó phải thanh toán số tiền sau khi đã giảm giá là 8,3 triệu đồng. Tính giá niêm yết của mặt hàng tủ lạnh và tivi, biết tổng giá niêm yết của chiếc tủ lạnh và chiếc tivi là 12 triệu đồng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16511.2",
+  "loai": "trich",
+  "de": "Một công nhân theo kế hoạch phải làm 80 sản phẩm trong một khoảng thời gian dự định. Nhưng do yêu cầu đột xuất, người công nhân đó phải làm 96 sản phẩm. Mặc dù người công nhân đó mỗi giờ đã làm tăng thêm 2 sản phẩm nhưng người đó vẫn hoàn thành công việc muộn hơn so với thời gian dự định là 20 phút. Tính xem theo dự định mỗi giờ người đó phải làm bao nhiêu sản phẩm, biết mỗi giờ người đó làm không quá 20 sản phẩm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16511.3",
+  "loai": "trich",
+  "de": "Trên một cánh đồng trống tiếp giáp với một bờ sông, người nông dân dự định rào lại cánh đồng hình chữ nhật để trồng cây với diện tích cần rào là 320000m2 và không cần rào phía giáp bờ sông (xem hình vẽ). Người nông dân cần chọn các kích thước cần rào như thế nào để độ dài của hàng rào là nhỏ nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16455.1",
+  "loai": "trich",
+  "de": "Một trường đại học trên địa bàn Thành phố Hà Nội tổ chức khảo sát trình độ tiếng Anh của sinh viên cuối năm thứ nhất, kết quả thu được ở bảng tần số sau: Trình độ A1 A2 B1 B2 C1 C2. Tần số 45 75 210 95 5 0. a) Tính số sinh viên cuối năm thứ nhất đã đạt trình độ tiếng Anh ở mức B1 trở lên? b) Tính tỷ số % của số sinh viên cuối năm thứ nhất đã đạt trình độ tiếng Anh ở mức B1 trở lên so với tổng số sinh viên năm thứ nhất của trường đại học trên?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16455.2",
+  "loai": "trich",
+  "de": "Cho hình trụ có bán kính đáy 9 cm và chiều cao 24 cm (như hình vẽ bên). Biết AB và CD là hai đường sinh sao cho AOC = 128. Điểm K trên CD sao cho CK = 4 cm. Một con kiến bò từ B đến K. Tính độ dài ngắn nhất mà kiến phải bò (làm tròn kết quả đến cm).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16455.3",
+  "loai": "trich",
+  "de": "Để tổ chức tham quan cho 195 người gồm học sinh khối lớp 9 và giáo viên phụ trách, nhà trường đã thuê 5 chiếc xe gồm hai loại: loại 45 chỗ và loại 30 chỗ. Biết rằng các xe đều vừa đủ chỗ (mỗi chỗ có 1 người ngồi và không còn chỗ trống). Hỏi nhà trường đã thuê bao nhiêu xe mỗi loại để chở hết số người đó?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16395.1",
+  "loai": "trich",
+  "de": "Kết quả khảo sát chất lượng giữa học kỳ II môn Toán của 40 học sinh lớp 9A được thống kê bởi bảng sau. 1. Lập bảng tần số của mẫu số liệu thống kê trên. 2. Tính xác suất của biến cố A: “Điểm khảo sát chất lượng lớn hơn 8”. 3. Tính tỉ lệ phần trăm số học sinh có điểm khảo sát chất lượng dưới 7 với tổng số học sinh lớp 9A.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16395.2",
+  "loai": "trich",
+  "de": "Một ngân hàng đang áp dụng lãi suất tiết kiệm kì hạn 12 tháng là 4,7%/năm (lãi tính vào cuối năm). Chị Minh dự kiến gửi một khoản tiền vào ngân hàng này và cần số tiền lãi sau một năm ít nhất là 50 triệu đồng để chi tiêu. Hỏi số tiền chị Minh cần gửi tiết kiệm ít nhất là bao nhiêu (làm tròn đến triệu đồng)?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16395.3",
+  "loai": "trich",
+  "de": "Bạn Nam mua hai hộp bánh ở siêu thị và phải trả tổng cộng 480 000 đồng, trong đó đã tính cả 40 000 đồng thuế giá trị gia tăng (viết tắt là thuế VAT). Biết rằng thuế VAT đối với hộp bánh thứ nhất là 10%, thuế VAT đối với hộp bánh thứ hai là 8%. Hỏi nếu không kể thuế VAT thì bạn Nam phải trả mỗi hộp bánh là bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16369.1",
+  "loai": "trich",
+  "de": "Rạp chiếu phim Quốc gia quy định giá vé xem phim của người lớn và trẻ em khác nhau. Gia đình Mai có 3 người lớn và 2 trẻ em mua vé hết tổng 590 nghìn đồng. Gia đình Lan có 2 người lớn và 1 trẻ em cũng đi xem phim và mua vé hết tổng 370 nghìn đồng. Hỏi giá vé quy định của người lớn và trẻ em là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16355.3",
+  "loai": "trich",
+  "de": "Một mảnh vườn hình chữ nhật ABCD có chiều rộng AB = 23 mét và chiều dài AD = 34 mét. Cô Ngọc Hà buộc hai con dê ở hai góc vườn A và B . Biết rằng số mét dài của mỗi sợi dây buộc là số nguyên và tổng chiều dài hai sợi dây buộc đúng bằng chiều dài cạnh AB. Hỏi chiều dài mỗi sợi dây buộc dê bằng bao nhiêu mét thì diện tích cỏ mà cả hai con dê có thể ăn được là lớn nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16317.1",
+  "loai": "trich",
+  "de": "Một công nhân phải may 120 chiếc khẩu trang vải trong một thời gian quy định. Khi thực hiện, nhờ cải tiến kĩ thuật nên mỗi giờ người đó may thêm được 3 chiếc khẩu trang và hoàn thành kế hoạch sớm hơn 2 giờ. Tính số khẩu trang công nhân đó phải may trong 1 giờ theo quy định?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16317.2",
+  "loai": "trich",
+  "de": "Một canô đi từ bến A đến bến B rồi trở về A ngay. Hai bến sông cách nhau 40km và tổng thời gian cả đi và về của ca nô là 3 giờ 20 phút. Tính vận tốc riêng của ca nô biết vận tốc dòng nước là 5km/h.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16317.3",
+  "loai": "trich",
+  "de": "Cho nửa đường tròn (O; R) đường kính AB và điểm M bất kì thuộc nửa đường tròn (M ≠ A, B). Kẻ tiếp tuyến Ax và By với nửa đường tròn (O) (A, B là tiếp điểm). Kẻ tiếp tuyến tại M của nửa (O) cắt Ax, By lần lượt tại D, E. Gọi N là giao điểm của BM và Ax. a. Chứng minh: Bốn điểm A, D, M, O cùng thuộc một đường tròn. b. Chứng minh: AD. BE = R2. c. Chứng minh: D là trung điểm của NA.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16249.1",
+  "loai": "trich",
+  "de": "Sau khi khảo sát mức độ thường xuyên tự tập thể dục của học sinh tại một trường THCS, người ta thu được biểu đồ dưới đây. a) Tính tổng số học sinh tham gia khảo sát và xác định mức độ thường xuyên tự tập thể dục có số học sinh nhiều nhất? b) Số học sinh tập thể dục ít nhất 1 lần/tuần chiếm bao nhiêu phần trăm so với tổng số học sinh tham gia khảo sát? (Kết quả làm tròn đến hàng phần trăm).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16249.2",
+  "loai": "trich",
+  "de": "Giải các bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Bác Lan nhập tổng cộng 100 kg táo và cam về bán nhưng không nhớ rõ mỗi loại bao nhiêu kg. Biết rằng sau khi bán hết hai loại quả trên với giá 20 000 đồng/kg táo và 30 000 đồng/kg cam thì thu được số tiền là 2 400 000 đồng. Em hãy tính giúp bác Lan số kg mỗi loại quả mà bác đã nhập.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16249.3",
+  "loai": "trich",
+  "de": "Ông Long muốn xây một bể chứa nước dạng hình hộp chữ nhật, đáy bể hình vuông, thể tích bể 13,5 m3. Giá tiền mua gạch để lát mặt đáy và mặt xung quanh bể là 100 000 đồng/ m2. Hỏi ông Long nên xây bể có cạnh đáy là bao nhiêu để chi phí mua gạch là ít nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16231.1",
+  "loai": "trich",
+  "de": "Biểu đồ sau cho biết kết quả khảo sát trình độ tiếng Anh của sinh viên cuối năm thứ nhất ở một trường đại học: a) Lập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ. b) Tính số sinh viên cuối năm thứ nhất đã đạt trình độ tiếng Anh ở mức B1 trở lên. c) Tính tỷ số % của số sinh viên cuối năm thứ nhất đã đạt trình độ tiếng Anh ở mức B1 trở lên so với tổng số sinh viên năm thứ nhất của trường đại học.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16231.2",
+  "loai": "trich",
+  "de": "Khi Nam trúng tuyển vào trường THPT, bố Nam dự định mua cho Nam một chiếc xe đạp điện và một bộ máy tính tổng cộng hết 20 000 000 đồng. Tuy nhiên bố Nam mua đúng vào đợt khuyến mại nên số tiền dùng để mua xe đạp điện và máy tính rẻ hơn so với giá niêm yết là 3 600 000 đồng. Biết rằng một chiếc xe đạp điện được giảm 20% so với giá niêm yết, một bộ máy tính được giảm 15% so với giá niêm yết. Hãy tính giá niêm yết của chiếc xe đạp điện và bộ máy tính?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks16231.3",
+  "loai": "trich",
+  "de": "Ghi nhớ lời Bác Hồ dạy “Mùa xuân là Tết trồng cây” lớp 9A lên kế hoạch trồng 390 cây xanh. Kế hoạch của lớp là mỗi học sinh phải trồng số cây bằng nhau, nhưng khi bắt đầu thực hiện thì có 4 bạn được phân công làm nhiệm vụ khác nên mỗi bạn còn lại phải trồng thêm 2 cây so với kế hoạch. Tính số học sinh lớp 9A.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15985.1",
+  "loai": "trich",
+  "de": "Hai người thợ quét sơn một tòa nhà. Nếu họ cùng làm trong 12 ngày thì xong công việc. Tuy nhiên thực tế hai người làm cùng nhau trong 4 ngày thì người thứ nhất được chuyển đi làm công việc khác, người thứ hai làm một mình trong 14 ngày nữa mới xong. Hỏi nếu làm riêng thì mỗi người hoàn thành công việc đó trong bao lâu.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15985.2",
+  "loai": "trich",
+  "de": "Thống kê điểm thi môn Toán của 40 học sinh lớp 9A được cho trong bảng sau. a) Lập bảng tần số tương đối của mẫu số liệu thống kê đó. b) Vẽ biểu đồ tần số tương đối ở dạng biểu dồ cột của mẫu số liệu thống kê trên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15985.3",
+  "loai": "trich",
+  "de": "Một trang trại chăn nuôi dự định xây dựng một hầm biogas với thể tích 27 m3 để chứa chất thải chăn nuôi và tạo khí sinh học. Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng. Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas để thi công tiết kiệm nguyên liệu nhất (không tính đến bề dày của thành hầm).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15941.1",
+  "loai": "trich",
+  "de": "Một ô tô khách và một ô tô tải cùng xuất phát từ địa điểm A đi đến địa điểm B, quãng đường dài 180 km. Do vận tốc của ô tô khách lớn hơn ô tô tải 10 km/h nên ô tô khách đến B trước ô tô tải 36 phút. Tính vận tốc của mỗi ô tô. Biết rằng trong quá trình đi từ A đến B vận tốc của mỗi ô tô không đổi.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15941.3",
+  "loai": "trich",
+  "de": "Để làm một chiếc quạt giấy, người thợ làm quạt thường sử dụng 18 thanh tre làm cốt và xâu thành một xâu ở đầu. Mỗi thanh tre dài 30 cm. Để dán mỗi cái quạt cần hai phần giấy bằng nhau để dán cả hai bên (hình vẽ). Phần không được dán giấy của mỗi thanh tre là 10 cm. Khi mở rộng nhất, hai thanh ngoài cùng của quạt tạo với nhau một góc bằng 150. Tính diện tích giấy tối thiểu cần để dán mỗi chiếc quạt? (Lấy pi = 3,14, làm tròn kết quả đến chữ số thập phân thứ hai).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15843.1",
+  "loai": "trich",
+  "de": "Bảng dưới đây thống kê số lần giáo viên sử dụng trí tuệ nhân tạo (AI) trong tháng 1/2025 tại một trường THCS. Tính tổng số giáo viên trong trường đã sử dụng AI ít nhất 1 lần? Có bao nhiêu giáo viên đã sử dụng AI 5 lần trong tháng đó?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15843.2",
+  "loai": "trich",
+  "de": "Trong dịp Tết Nguyên Đán vừa qua, ông An đã chuẩn bị 60 bao lì xì để mừng tuổi các cháu. Trong đó, có 30 bao lì xì chứa 50 000 đồng, 20 bao lì xì chứa 100 000 đồng và 10 bao lì xì chứa 200 000 đồng. Ông An chọn ngẫu nhiên một bao lì xì để tặng cho một cháu. Gọi biến cố A: “Bao lì xì được chọn chứa 100 000 đồng”. Tính xác suất của biến cố A.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15843.3",
+  "loai": "trich",
+  "de": "Một trường THCS dự định tổ chức cho 645 người gồm giáo viên và học sinh hai khối 8 và 9 tham gia hoạt động trải nghiệm. Nhà trường đã liên hệ với công ty du lịch để thuê 2 loại xe. Loại 35 chỗ ngồi và loại xe 50 chỗ ngồi (không kể lái xe). Biết rằng giá thuê xe loại 35 chỗ ngồi là 3 500 000 đồng/chiếc; loại xe 50 chỗ ngồi là 5 200 00 đồng/chiếc. Hỏi nhà trường cần thuê mỗi loại bao nhiêu chiếc để vừa đủ số chỗ ngồi cho 645 người và chi phí thuê xe là ít nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15823.1",
+  "loai": "trich",
+  "de": "Cho một hình chữ nhật biết khi tăng chiều rộng thêm 2cm và chiều dài thêm 1cm thì diện tích hình chữ nhật tăng 30cm2 và khi tăng chiều rộng thêm 4cm và giảm chiều dài đi 4cm thì được một hình vuông. Tính chiều dài và chiều rộng của hình chữ nhật đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15823.2",
+  "loai": "trich",
+  "de": "Để chở hết 120 tấn hàng ủng hộ đồng bào vùng cao biên giới, một đội xe dự định dùng một số xe cùng loại. Lúc sắp khởi hành, họ được bổ sung thêm 5 xe cùng loại của đội, nhờ vậy, so với dự định ban đầu, mỗi xe phải chở ít hơn 2 tấn. Hỏi lúc đầu đội có bao nhiêu xe nếu khối lượng hàng mỗi xe phải chở bằng nhau.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15823.3",
+  "loai": "trich",
+  "de": "Một doanh nghiệp chuyên kinh doanh xe điện nhập vào một chiếc xe 18 triệu đồng và bán ra với giá 22 triệu đồng một xe. Với giá bán như trên thì một năm số lượng xe bán dự kiến là 500 chiếc. Để tăng thêm lượng tiêu thụ, doanh nghiệp dự định giảm giá bán và ước lượng cứ giảm 200 nghìn đồng một xe thì số lượng xe bán ra trong một năm sẽ tăng 50 chiếc. Vậy doanh nghiệp phải bán với giá bao nhiêu để sau khi giảm giá, lợi nhuận thu được là cao nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15805.2",
+  "loai": "trich",
+  "de": "Cô Mai chia số tiền 1 tỉ đồng của mình cho hai khoản đầu tư. Sau một năm, tổng số tiền lãi thu được là 63 triệu đồng. Lãi suất cho khoản đầu tư thứ nhất là 5% một năm. Lãi suất cho khoản đầu tư thứ hai là 7% một năm. Tính số tiền cô Mai đầu tư cho mỗi khoản.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15801.1",
+  "loai": "trich",
+  "de": "Tại một hội nghị, người ta dự định xếp ghế chia đều thành các hàng cho các đại biểu tham dự (mỗi hàng ghế có số ghế ngồi như nhau). Nếu tăng mỗi hàng thêm 4 ghế thì số hàng cần xếp giảm đi 2 hàng. Ngược lại, nếu giảm mỗi hàng đi 4 ghế thì lại cần thêm xếp thêm 3 hàng nữa so với dự định. Hỏi lúc đầu số ghế mỗi hàng trong dự định là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15801.3",
+  "loai": "trich",
+  "de": "Một viên gạch lát nền hình vuông có độ dài cạnh bằng 16cm có hoa văn như hình vẽ bên. Tính diện tích của phần tô đậm trong viên gạch trên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15795.1",
+  "loai": "trich",
+  "de": "Hai ô tô xuất phát cùng một thời điểm từ Phú Thọ đến Quảng Bình với tốc độ của mỗi ô tô không đổi. Sau 1 giờ quãng đường đi được của ô tô thứ nhất nhiều hơn quãng đường đi được của ô tô thứ hai là 5 km. Quãng đường đi được của ô tô thứ hai sau 3 giờ nhiều hơn quãng đường đi được của ô tô thứ nhất sau 2 giờ là 45 km. Tính tốc độ của mỗi ô tô.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15795.2",
+  "loai": "trich",
+  "de": "Cô Dương gửi tiết kiệm 100 triệu đồng kì hạn 1 năm ở một ngân hàng. Sau kì hạn 1 năm, do chưa có nhu cầu sử dụng nên cô Dương không rút tiền ra mà tiếp tục đem (cả gốc và lãi sau năm đầu tiên) gửi 1 năm nữa, với lãi suất như cũ. Sau 2 năm, cô Dương rút tiền ra thì nhận được 110 250 000 đồng cả vốn lẫn lãi. Hỏi lãi suất gửi tiết kiệm cho kì hạn 1 năm của ngân hàng đó là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15795.3",
+  "loai": "trich",
+  "de": "Bác Sơn muốn làm một cửa sổ khuôn inox, phía trên có dạng nửa hình tròn, phía dưới có dạng hình chữ nhật (như hình vẽ). Biết rằng đường kính của nửa hình tròn cũng là cạnh phía trên của hình chữ nhật và tổng độ dài các khuôn inox (các đường in đậm trong hình vẽ bên, bỏ qua độ rộng của khuôn inox) là 12 mét. Em hãy giúp bác Sơn tính độ dài các cạnh của hình chữ nhật để khi làm xong, ánh sáng lọt qua của sổ nhiều nhất (nói cách khác, cửa sổ có diện tích lớn nhất).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15789.1",
+  "loai": "trich",
+  "de": "Giải bài toán bằng cách lập hệ phương trình: Trong tháng 1, tiền điện và tiền nước của nhà bạn Nga là 990 000 đồng. Sang tháng 2, tiền điện giảm 5% và tiền nước tăng 20% so với tháng trước nên tổng số tiền điện và tiền nước tháng 2 giảm 15 000 đồng. Hỏi tháng 2, Nhà bạn Nga phải trả bao nhiêu tiền cho mỗi loại?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15789.2",
+  "loai": "trich",
+  "de": "Một viên gạch lát nền có hình lục giác đều, độ dài cạnh là 20 cm, được trang trí bằng sáu nửa đường tròn, mỗi nửa đường tròn có đường kính là cạnh của lục giác. Tính diện tích của phần được tô màu (làm tròn kết quả đến hàng phần trăm của cm2).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15789.3",
+  "loai": "trich",
+  "de": "Một cây quạt giấy có bán kính nan quạt 27 cm, đội dài phần nan quạt không dán giấy là 12 cm, biết độ xòe căng nhất của quạt là một góc 150. Tính diện tích giấy để làm nên chiếc quạt như trên, biết quạt được dán bằng 2 lớp giấy. (Bỏ qua phần hoa phí cho các mét dán, kết quả làm tròn đến hàng phần trăm).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15777.1",
+  "loai": "trich",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) các thị trường cung cấp cà phê cho Tây Ban Nha trong 7 tháng đầu năm 2022. a) Trong 7 tháng đầu năm 2022 thị trường nào cung cấp cà phê cho Tây Ban Nha là nhiều nhất? Ít nhất? b) Biết lượng cà phê mà tất cả các thị trường cung cấp cho Tây Ban Nha trong 7 tháng đầu năm 2022 là 222 956 tấn. Hãy cho biết lượng cà phê mà thị trường Việt Nam cung cấp cho Tây Ban Nha nhiều gấp mấy lần thị trường Bỉ? (Làm tròn kết quả đến hàng đơn vị).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15777.2",
+  "loai": "trich",
+  "de": "Sơ đồ bên phải cho thấy một khu vườn hình bán nguyệt SRT với tâm O và bán kính 12m. Khu vực PQR được bao phủ bởi cỏ là một khu vực hình quạt tròn với tâm Q và bán kính 16 m và O là trung điểm của PQ. Phần còn lại trồng hoa như hình vẽ. Tính diện tích phần trồng hoa, biết rằng chiều dài vòng cung PR là 14m. (kết quả làm tròn đến chữ số thập phân thứ nhất).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15759.1",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một mảnh vườn hình chữ nhật có chiều dài lớn hơn chiều rộng 15 m. Nếu giảm chiều dài 2 m và tăng chiều rộng 3 m thì diện tích mảnh vườn tăng thêm 44 m2. Tính diện tích mảnh vườn.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15759.2",
+  "loai": "trich",
+  "de": "Một chiếc bánh pizza có dạng hình tròn đường kính 30 cm. Cắt chiếc bánh này bằng những lát cắt đi qua tâm tạo thành 8 miếng bánh bằng nhau có dạng hình quạt tròn. a) Tính độ dài cung tròn của mỗi miếng bánh. b) Nếu lấy hai miếng bánh cạnh nhau, tính diện tích bề mặt phần bánh được lấy ra.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15759.3",
+  "loai": "trich",
+  "de": "Từ một nửa hình tròn có bán kính 10cm người ta cắt đi những phần thừa để có được hình chữ nhật (như hình vẽ bên). Hình chữ nhật này có diện tích lớn nhất bằng bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15757.2",
+  "loai": "trich",
+  "de": "Gia đình nhà bạn An muốn làm bể cá cảnh có dạng hình hộp chữ nhật không nắp, đáy là hình chữ nhật có chiều dài gấp đôi chiều rộng và có thể tích bằng 1 m3. Biết rằng chi phí để làm mặt đáy là 500 000 đồng/m2 và đắt gấp đôi chi phí làm các mặt xung quanh. Em hãy tính xem, gia đình bạn An cần chi tối thiểu bao nhiêu tiền để làm bể cá nói trên (kết quả làm tròn đến hàng nghìn)?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15757.3",
+  "loai": "trich",
+  "de": "Người ta muốn nới rộng mặt bàn bằng cách ghép thêm vào giữa một mặt hình chữ nhật có một kích thước là AB (như hình vẽ). Hỏi kích thước còn lại của hình chữ nhật phải là bao nhiêu để diện tích mặt bàn tăng gấp ba lần sau khi nới?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15729.1",
+  "loai": "trich",
+  "de": "Cô giáo chủ nhiệm lớp 9A đã thống kê tháng sinh nhật của các bạn học sinh trong lớp và thu được kết quả dưới đây. Hãy sử dụng bảng dữ liệu trên để trả lời: a) Lớp 9A có bao nhiêu bạn học sinh nam và bao nhiêu bạn học sinh nữ? b) Chọn ngẫu nhiên một bạn học sinh lớp 9A, xác suất chọn được bạn nam sinh tháng 10 là bao nhiêu? c) Chọn ngẫu nhiên một bạn học sinh lớp 9A, xác suất chọn được bạn nữ sinh từ tháng 8 đến tháng 12 là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15729.3",
+  "loai": "trich",
+  "de": "Bạn Phong đi siêu thị nếu mua 1 chiếc áo polo Lacoste và 1 đôi giày hãng Li-Ning theo giá niêm yết hết 800 000 đồng. Nhưng gặp đợt khuyến mãi nên 1 chiếc áo polo Lacoste giảm 5% và 1 đôi giày hãng Li-Ning giảm 10%, vì vậy bạn Phong chỉ phải trả 735 000 đồng. a) Hãy tính giá niêm yết ban đầu của 1 chiếc áo polo Lacoste và 1 đôi giày hãng Li-Ning? b) Ngoài ra, Siêu thị có thêm ưu đãi nếu khách hàng có hóa đơn từ 2 000 000 đồng trở lên sẽ được giảm tiếp 10% trên tổng số tiền đã mua. Trong dịp này, bạn Phong đã mua 4 chiếc áo polo Lacoste và 2 đôi giày hãng Li-Ning. Hỏi bạn Phong trả hết tất cả bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15688.1",
+  "loai": "trich",
+  "de": "Thống kê thời gian của 80 chương trình quảng cáo trên đài truyền hình tỉnh C cho kết quả như sau: Thời gian quảng cáo Số chương trình quảng cáo. Tính xác suất thực nghiệm của các biến cố sau a) A : “Chương trình quảng cáo của đài truyền hình tỉnh C kéo dài trên 1 phút” b) B : “Chương trình quảng cáo của đài truyền hình tỉnh C kéo dài trong khoảng từ 20 đến 59 giây” 2) Giải các phương trình và bất phương trình sau.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15688.2",
+  "loai": "trich",
+  "de": "Nước muối sinh lý NaCl 0,9% thường được dùng để làm sạch mũi, họng và mắt mà không gây kích ứng khi tiếp xúc với niêm mạc, vì vậy nước muối sinh lý thường được dùng trong mỗi gia đình. Để pha được 200g dung dịch NaCl 0,9% từ hai loại dung dịch NaCl 0,5% và dung dịch NaCl 1% cần dùng bao nhiêu gam NaCl trong mỗi loại dung dịch?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15688.3",
+  "loai": "trich",
+  "de": "Một công ty bất động sản có 50 căn hộ cho thuê. Biết rằng nếu cho thuê mỗi căn hộ với giá 2 000 000 đồng/tháng thì mọi căn hộ đều có người thuê và cứ tăng thêm giá cho thuê mỗi căn hộ 50 000 đồng/tháng thì sẽ có 1 căn hộ bị bỏ trống. Hỏi hàng tháng công ty muốn thu được số tiền cho thuê nhà nhiều nhất thì công ty đó phải cho thuê mỗi căn hộ với giá bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15657.1",
+  "loai": "trich",
+  "de": "Một hộp có 25 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; …; 25; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử “Rút ngẫu nhiên một thẻ trong hộp” và biến cố M: “Số xuất hiện trên thẻ được rút ra là một số chia hết cho 3”. Tính xác suất của biến cố M.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15657.2",
+  "loai": "trich",
+  "de": "Trong Hội chợ Tết, bạn Dương đề xuất với bố mẹ cho bán thêm mặt hàng bánh chưng trong gian hàng của gia đình. Mỗi chiếc bánh chưng có giá mua vào là 40 nghìn đồng và giá bán ra là 50 nghìn đồng. Để nhận được 500 nghìn đồng tiền lãi trở lên thì bạn Dương phải bán được ít nhất bao nhiêu chiếc bánh chưng?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15657.3",
+  "loai": "trich",
+  "de": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Trong một chuyến đi trải nghiệm, học sinh lớp 9A trường THCS Bình Minh đã quyên góp tiền mua 90 quyển vở gồm hai loại để tặng các em làng Nguyên Thủy (Chiềng Hắc – Mộc Châu – Sơn La). Giá mỗi quyển vở loại thứ nhất là 8 nghìn đồng, giá mỗi quyển vở loại thứ hai là 10 nghìn đồng. Hỏi lớp 9A đã mua bao nhiêu quyển vở mỗi loại? Biết rằng tổng số tiền lớp 9A đã quyên góp được là 840 nghìn đồng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15655.1",
+  "loai": "trich",
+  "de": "Cô Tâm đi cửa hàng điện máy mua một chiếc ti vi đúng dịp cửa hàng điện máy đang có chương trình khuyến mãi giảm giá 10%. Nhưng vì có thẻ khách hàng VIP nên cô được giảm thêm 5% nữa trên giá đã giảm. Do đó cô chỉ phải trả số tiền là 17100000 đồng. Hỏi giá ban đầu của chiếc ti vi khi chưa khuyến mãi là bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15655.3",
+  "loai": "trich",
+  "de": "Để làm một chiếc mũ sinh nhật, bạn Mai dùng một miếng bìa có dạng hình quạt tròn AOB với kính thước như hình vẽ bên. Hãy tính diện tích miếng bìa mà bạn Mai cần sử dụng (coi như các mép dán không đáng kể, làm tròn kết quả đến hàng đơn vị).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15631.1",
+  "loai": "trich",
+  "de": "Nhân dịp Tết Ất Tỵ 2025, một trường THCS tổ chức Hội chợ Tết Âm nhằm gây quỹ từ thiện. Các bạn học sinh lớp 9A dự định làm một số phong bao lì xì để bán trong hội chợ. Theo kế hoạch, các bạn dự kiến mỗi ngày làm 50 chiếc phong bao lì xì. Nhưng khi thực hiện, do trong lớp có nhiều bạn khéo tay nên mỗi ngày các bạn đã làm được 57 chiếc. Vì vậy lớp 9A không những đã hoàn thành trước kế hoạch một ngày mà còn làm thêm được 13 chiếc phong bao lì xì nữa. Hỏi theo kế hoạch, các bạn lớp 9A dự định làm bao nhiêu chiếc phong bao lì xì?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15631.2",
+  "loai": "trich",
+  "de": "Một chiếc quạt giấy khi xòe ra có dạng nửa hình tròn (như hình bên). Phần giấy dán có dạng một nửa hình vành khuyên giới hạn bởi hai nửa đường tròn cùng tâm và có bán kính lần lượt là 21 cm và 6 cm. Tính diện tích phần giấy để làm quạt, biết rằng cần hai lớp giấy để dán hai mặt của chiếc quạt đó. (Bỏ qua phần nếp gấp; Lấy pi = 3,14; Làm tròn kết quả đến hàng phần mười của centimét vuông).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15591.1",
+  "loai": "trich",
+  "de": "Một cỗ máy gieo một xúc xắc cân đối, đồng chất 30 lần liên tiếp, có 5 lần xuất hiện mặt 4 chấm. a) Tính xác suất thực nghiệm của biến cố A: “Mặt xuất hiện của xúc xắc là mặt 4 chấm”. b) Giả sử cỗ máy gieo xúc xắc 12000 lần liên tiếp. Dự đoán số lần xuất hiện mặt 4 chấm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15591.2",
+  "loai": "trich",
+  "de": "Tại một giải vô địch bóng đá, mỗi đội thi đấu tổng cộng 38 trận. Đội M đã vô địch giải đấu với 5 trận thua và đạt được 89 điểm. Biết mỗi trận thắng được 3 điểm, mỗi trận hòa được 1 điểm, mỗi trận thua được 0 điểm. Hỏi đội M có bao nhiêu trận thắng và bao nhiêu trận hòa?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "ks15591.3",
+  "loai": "trich",
+  "de": "Hai thành phố A và B cách nhau 120 km. Một xe máy khởi hành từ A đến B, cùng lúc đó một ô tô cũng khởi hành từ B đến A trên cùng con đường với vận tốc lớn hơn vận tốc của xe máy là 10 km/h. Khi ô tô đến A được 36 phút thì xe máy cũng đến B. Tính vận tốc của xe máy.",
+  "moc": ""
+ }
+]

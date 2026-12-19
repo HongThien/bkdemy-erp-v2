@@ -1,0 +1,448 @@
+[
+ {
+  "ma_cau": "T1090000003747",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý 2 x₁+2x₂=2"
+ },
+ {
+  "ma_cau": "T1090000002453",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000003540",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b đối xứng"
+ },
+ {
+  "ma_cau": "T1090000004130",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "trị tuyệt đối, hệ thức không đối xứng"
+ },
+ {
+  "ma_cau": "T1090000002608",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000002558",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "x₁x₂+1=1/x₁+1/x₂ đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003678",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: diện tích tam giác từ giao điểm (P)–(d)"
+ },
+ {
+  "ma_cau": "T1090000003513",
+  "dang_bai_id": "NDB03692",
+  "chac": "cao",
+  "ly_do": "biết một nghiệm, tính biểu thức"
+ },
+ {
+  "ma_cau": "T1090000004245",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003564",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý dẫn rồi tính"
+ },
+ {
+  "ma_cau": "T1090000004136",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "KHÔNG ĐỐI XỨNG: thay x₁² theo PT"
+ },
+ {
+  "ma_cau": "T1090000004001",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (tổ hợp, chứng minh số học)"
+ },
+ {
+  "ma_cau": "T1090000002494",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000002659",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (chứng minh bất đẳng thức)"
+ },
+ {
+  "ma_cau": "T1090000002527",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000004252",
+  "dang_bai_id": "NDB03700",
+  "chac": "vua",
+  "ly_do": "chứng minh biểu thức không phụ thuộc m; (c) C#2",
+  "dang_bai_id_2": "NDB03695",
+  "ly_do_2": "tính biểu thức qua S,P"
+ },
+ {
+  "ma_cau": "T1090000002593",
+  "dang_bai_id": "NDB03673",
+  "chac": "cao",
+  "ly_do": "thực tế E=½mv²"
+ },
+ {
+  "ma_cau": "T1090000002522",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "hệ thức đưa về S,P; cuối tính K"
+ },
+ {
+  "ma_cau": "T1090000002536",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "x₁x₂+1=1/x₁+1/x₂ đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003977",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "ẩn là a,b tự nhiên; hệ thức đối xứng"
+ },
+ {
+  "ma_cau": "T1090000004236",
+  "dang_bai_id": "NDB03671",
+  "chac": "vua",
+  "ly_do": "hai ý rải 03671 và 03677",
+  "dang_bai_id_2": "NDB03677",
+  "ly_do_2": "ý b giao điểm"
+ },
+ {
+  "ma_cau": "T1090000003498",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "KHÔNG ĐỐI XỨNG: A=x₁²+3x₂, thay x₁²; (c) C#2"
+ },
+ {
+  "ma_cau": "T1090000002478",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000002574",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000003869",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "KHÔNG ĐỐI XỨNG: x₁³+10x₂, hạ bậc"
+ },
+ {
+  "ma_cau": "T1090000004217",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, tổng lập phương"
+ },
+ {
+  "ma_cau": "T1090000002479",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "x₁²+x₂²=20 đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003928",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: chứng minh đẳng thức hai nghiệm với tham số"
+ },
+ {
+  "ma_cau": "T1090000004011",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; chứng minh khác 0 rồi tính"
+ },
+ {
+  "ma_cau": "T1090000004057",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "khai triển ra x₁²+x₁x₂+x₂²"
+ },
+ {
+  "ma_cau": "T1090000003492",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003958",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "tích hai nghiệm theo Viète; sổ thiếu dạng"
+ },
+ {
+  "ma_cau": "T1090000004196",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, tổng lập phương"
+ },
+ {
+  "ma_cau": "T1090000002455",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000002656",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý c đối xứng"
+ },
+ {
+  "ma_cau": "T1090000004265",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b x₁x₂=2(x₁+x₂)"
+ },
+ {
+  "ma_cau": "T1090000003462",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003629",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003534",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003849",
+  "dang_bai_id": "NDB03671",
+  "chac": "vua",
+  "ly_do": "tìm m qua điểm rồi kiểm tra B",
+  "dang_bai_id_2": "NDB03672",
+  "ly_do_2": "ý b kiểm tra điểm thuộc"
+ },
+ {
+  "ma_cau": "T1090000003876",
+  "dang_bai_id": "NDB03692",
+  "chac": "vua",
+  "ly_do": "biết một giao điểm, tính biểu thức; bối cảnh (P)–(d)",
+  "dang_bai_id_2": "NDB03679",
+  "ly_do_2": "bối cảnh (P)–(d)"
+ },
+ {
+  "ma_cau": "T1090000004019",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "hệ thức đối xứng tìm a, tính A"
+ },
+ {
+  "ma_cau": "T1090000002607",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000003959",
+  "dang_bai_id": "NDB03672",
+  "chac": "cao",
+  "ly_do": "kiểm tra điểm thuộc parabol"
+ },
+ {
+  "ma_cau": "T1090000003569",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b tổng bình phương"
+ },
+ {
+  "ma_cau": "T1090000004272",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, tổng lập phương"
+ },
+ {
+  "ma_cau": "T1090000002477",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000002589",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, đối xứng"
+ },
+ {
+  "ma_cau": "T1090000002525",
+  "dang_bai_id": "NDB03674",
+  "chac": "cao",
+  "ly_do": "chỉ yêu cầu vẽ parabol"
+ },
+ {
+  "ma_cau": "T1090000003931",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "tổng hai nghiệm theo Viète; sổ thiếu dạng"
+ },
+ {
+  "ma_cau": "T1090000003639",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "BPT đối xứng theo m"
+ },
+ {
+  "ma_cau": "T1090000004073",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "KHÔNG ĐỐI XỨNG: x₁³+10x₂, hạ bậc"
+ },
+ {
+  "ma_cau": "T1090000004081",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003619",
+  "dang_bai_id": "NDB03692",
+  "chac": "cao",
+  "ly_do": "biết một nghiệm, tính biểu thức"
+ },
+ {
+  "ma_cau": "T1090000003753",
+  "dang_bai_id": "NDB03698",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt; ý b x₁=2x₂²"
+ },
+ {
+  "ma_cau": "T1090000004203",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "căn hai nghiệm, đối xứng sau bình phương"
+ },
+ {
+  "ma_cau": "T1090000003892",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "KHÔNG ĐỐI XỨNG: thay x₁² theo PT"
+ },
+ {
+  "ma_cau": "T1090000003599",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "giải bằng công thức nghiệm"
+ },
+ {
+  "ma_cau": "T1090000003668",
+  "dang_bai_id": "NDB03695",
+  "chac": "vua",
+  "ly_do": "KHÔNG ĐỐI XỨNG: thay bậc hai theo PT"
+ },
+ {
+  "ma_cau": "T1090000002526",
+  "dang_bai_id": "NDB03684",
+  "chac": "cao",
+  "ly_do": "PT bậc hai, Δ trực tiếp"
+ },
+ {
+  "ma_cau": "T1090000003741",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, đối xứng"
+ },
+ {
+  "ma_cau": "T1090000002450",
+  "dang_bai_id": "NDB03671",
+  "chac": "vua",
+  "ly_do": "ba ý rải 03671, 03674, 03677",
+  "dang_bai_id_2": "NDB03677",
+  "ly_do_2": "ý c giao điểm"
+ },
+ {
+  "ma_cau": "T1090000002496",
+  "dang_bai_id": "NDB03684",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; khai triển ra tam thức"
+ },
+ {
+  "ma_cau": "T1090000004224",
+  "dang_bai_id": "NDB03693",
+  "chac": "cao",
+  "ly_do": "lập PT có hai nghiệm cho sẵn"
+ },
+ {
+  "ma_cau": "T1090000002619",
+  "dang_bai_id": "NDB03671",
+  "chac": "vua",
+  "ly_do": "hai ý rải 03671 và 03677",
+  "dang_bai_id_2": "NDB03677",
+  "ly_do_2": "ý b giao điểm"
+ },
+ {
+  "ma_cau": "T1090000004278",
+  "dang_bai_id": "NDB03692",
+  "chac": "vua",
+  "ly_do": "hỏi nghiệm còn lại; (c) C#3 chưa chốt",
+  "dang_bai_id_2": "NDB03689",
+  "ly_do_2": "có a ẩn, biết một nghiệm"
+ },
+ {
+  "ma_cau": "T1090000003485",
+  "dang_bai_id": "NDB03697",
+  "chac": "cao",
+  "ly_do": "x₁²+x₂²=2025 đối xứng"
+ },
+ {
+  "ma_cau": "T1090000003803",
+  "dang_bai_id": "NDB03697",
+  "chac": "vua",
+  "ly_do": "hệ thức căn bình phương về S,P; cuối tính"
+ },
+ {
+  "ma_cau": "T1090000004164",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: tìm m để nghiệm nguyên"
+ },
+ {
+  "ma_cau": "T1090000003816",
+  "dang_bai_id": "NDB03699",
+  "chac": "vua",
+  "ly_do": "chứng minh trái dấu kèm đẳng thức căn"
+ },
+ {
+  "ma_cau": "T1090000004189",
+  "dang_bai_id": "NDB04117",
+  "chac": "vua",
+  "ly_do": "tiếp xúc ⇒ Δ=0; dạng có ⚠"
+ },
+ {
+  "ma_cau": "T1090000004299",
+  "dang_bai_id": "NDB03695",
+  "chac": "cao",
+  "ly_do": "không giải, đối xứng"
+ }
+]

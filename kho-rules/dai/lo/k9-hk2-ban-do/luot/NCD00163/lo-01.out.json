@@ -1,0 +1,436 @@
+[
+ {
+  "ma_cau": "T1090000002485",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003872",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000003920",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003785",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003566",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004106",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000002483",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003603",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000002539",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004084",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000003852",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003756",
+  "dang_bai_id": "NDB03708",
+  "chac": "vua",
+  "ly_do": "câu đúng sai nhiều ý"
+ },
+ {
+  "ma_cau": "T1090000002454",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000003465",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000002469",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000004061",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003609",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003807",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004015",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000002639",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "ks15657.1",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003476",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000002456",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000003526",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003865",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Biết xác suất, tìm số vật trong hộp"
+ },
+ {
+  "ma_cau": "T1090000002652",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Biết xác suất, tìm số vật trong hộp"
+ },
+ {
+  "ma_cau": "T1090000004153",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003792",
+  "dang_bai_id": "NDB03708",
+  "chac": "vua",
+  "ly_do": "so sánh khả năng giữa hai túi"
+ },
+ {
+  "ma_cau": "T1090000002551",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004228",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004288",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000002596",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004092",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003459",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003961",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003590",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003537",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004126",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "ks16734.2",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004146",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000004185",
+  "dang_bai_id": "NDB03707",
+  "chac": "vua",
+  "ly_do": "chỉ hỏi không gian mẫu và kết quả thuận lợi",
+  "dang_bai_id_2": "NDB03709",
+  "ly_do_2": "tung hai lần"
+ },
+ {
+  "ma_cau": "T1090000003814",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004167",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000004241",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003724",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004046",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004119",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003597",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000002671",
+  "dang_bai_id": "NDB03708",
+  "chac": "vua",
+  "ly_do": "ƯỚC LƯỢNG: hỏi thêm số lần khi lặp 120 lần"
+ },
+ {
+  "ma_cau": "T1090000003470",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003488",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000002580",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004254",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000003845",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "ks16515.3",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000002661",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004281",
+  "dang_bai_id": "NDB03709",
+  "chac": "vua",
+  "ly_do": "TỪ BA HÀNH ĐỘNG: C#1 chưa chốt"
+ },
+ {
+  "ma_cau": "T1090000003859",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004234",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000004220",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003685",
+  "dang_bai_id": "NDB03709",
+  "chac": "cao",
+  "ly_do": "hai hành động"
+ },
+ {
+  "ma_cau": "T1090000002666",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003510",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004077",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003881",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004053",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "ks19898.2",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004112",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003771",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000004268",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "T1090000003543",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ },
+ {
+  "ma_cau": "ks15729.1",
+  "dang_bai_id": "NDB03708",
+  "chac": "cao",
+  "ly_do": "một hành động"
+ }
+]
