@@ -85600,3 +85600,13 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Bài học:** trước khi xin phép xoá một dạng phải đếm luôn bảng lịch sử (`bai_test_cau`, `gami_session_problems`, `bo_tro_yeu_dang`, `tu_luyen_dang_lan`, `buoi_danh_gia_dang`, `mastery_luu_san`…), không chỉ đếm câu kho. `ghi-db.mjs` nay tự dừng nếu dạng sắp xoá còn bị trỏ.
 - **Đo trước khi ghi trong giờ học:** 197 lệnh, 10 giây, chỉ khoá dòng, không khoá bảng.
 - **Sổ phân dạng K9:** 6 sổ viết lại theo bản đồ mới, sổ `NCD00158` sửa tham chiếu, `kiem.mjs 9` đạt 8/8. Dạng mới chưa có lý thuyết, ví dụ nên còn cờ ⚠, soạn cùng sổ tay.
+
+## 19/12 — Sổ tay Đại 7 học kì 2, bản trọn sổ để Thùy nhận xét (chưa ghi DB)
+
+- **Thùy duyệt 23 mục** rồi viết "Tạm như này-  ra html sổ tay thì t nhận xét thêm". Claude làm theo: mọi câu cơ bản về dãy tỉ số, cả thay tỉ số bằng tỉ số của hai số nguyên, vào một dạng "Tính chất cơ bản của dãy tỉ số bằng nhau" · tìm nghiệm bậc nhất, ax² + c, ax³ + c là một dạng · quan hệ hệ số a, b, c vào "Bài toán nâng cao về đa thức bậc hai" · nâng cao tỉ lệ thức chia ba: tính giá trị biểu thức đồng bậc, chứng minh đẳng thức khi biết tỉ lệ thức, các bài toán khác · "luôn dương" gộp vào "không có nghiệm" · bài nhiều ý thì tách ý.
+- **Làm:** `reports/so-tay-dai-7-hk2.html`, nguồn `kho-rules/dai/lo/k7-hk2-so-tay/` (ba tệp `p1`, `p2`, `p3`). 3 Phần, 6 chuyên đề có tiêu đề, 25 nhóm, 88 dạng, 163 câu mẫu: 162 câu ghi trường và năm, 1 câu là ví dụ tự đặt (dạng 1.2.4 không có câu nguồn).
+- **Bỏ Thống kê khỏi sổ** theo lời duyệt mục 1, trái câu trả lời trước đó; đang hỏi lại Thùy.
+- **Thử bằng máy:** `thu.mjs` so đề và phương án với `cau-dang.json` (chỉ lệch ở chỗ cố ý: trích một ý, kẻ lại bảng), 271 dấu "=" đúng với số ngẫu nhiên, 93/93 đáp số tính lại từ đề. `kiem-html.mjs` đạt, điện thoại 375px không tràn.
+- **Sai / sửa:** trường `nam` trong `cau-dang.json` là năm ĐẦU của năm học, bản dựng đầu hiểu là năm cuối nên lùi một năm ⇒ đã sửa. Dấu nhân lớp 7 là dấu chấm, sát chữ số thì dễ đọc thành số thập phân ⇒ thêm khe mỏng hai bên lúc hiển thị.
+- **Nhãn dạng sai phải sửa trước khi ghi DB:** câu 5794 đang ở "Xác suất của biến cố chắc chắn, không thể", đúng ra là rút thẻ, chọn số (5 là số nguyên tố, xác suất 1/4).
+- **Dựng lại:** `k7-hk2-so-tay/thu.mjs` → `xem.mjs`.
