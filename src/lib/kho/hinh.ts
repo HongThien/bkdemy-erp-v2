@@ -257,6 +257,9 @@ function chaKeThua(L: Luoi, baiToanId: string, daTham: Set<string>): BaiToan | n
     .filter((id) => !daTham.has(id))
     .map((id) => L.baiToan.find((b) => b.id === id))
     .filter(Boolean) as BaiToan[]
+  // Nút có ĐỀ ĐẦY ĐỦ riêng (gt_thay_the — nhóm bài, spec-hinh §A5b): tiền đề ở nhóm khác chỉ là kết quả được dùng, không cho mượn giả thiết
+  const bt = L.baiToan.find((b) => b.id === baiToanId)
+  if (bt && L.moHinh.find((m) => m.id === bt.mo_hinh_id)?.gt_thay_the) return bts.filter((b) => b.mo_hinh_id === bt.mo_hinh_id).sort((a, b) => b.cap - a.cap || b.ma.localeCompare(a.ma))[0] ?? null
   return bts.sort((a, b) => b.cap - a.cap || b.ma.localeCompare(a.ma))[0] ?? null
 }
 export function giaThietBaiToan(L: Luoi, baiToanId: string, daTham: Set<string> = new Set()): string {

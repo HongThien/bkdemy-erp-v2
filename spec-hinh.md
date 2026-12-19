@@ -103,6 +103,8 @@ Thùy 18/12, theo Sổ tay Hình 9 học kì 2: *"Bên dưới mô hình là cá
 
 **Không còn bài lẻ:** mô hình chỉ chứa nhóm bài; mọi bài mẫu phải nằm trong một nhóm.
 
+**Màn Chuỗi** ✅ Thùy 19/12 ("Chuỗi là các nhóm liên kết. Nhóm là các bài liên kết"): tổng quát chỉ vẽ các nhóm nối nhau; bấm vào một nhóm mới vẽ các bài nối nhau. Nhóm dùng kết quả của nhóm khác thì ghi ngay trên thẻ nhóm. Nhóm có đề bài đầy đủ riêng được dùng kết quả nhóm khác trong cùng mô hình, không tính là "sai nhánh" và không mượn giả thiết của bài nhóm khác.
+
 ### A5b.2 Nhóm bài có hai mặt ✅ Thùy
 
 *"Cái chuỗi nhóm kia sẽ là cái Lý thuyết in ra cho học sinh học và hiểu. Còn kho bài tập là để luyện."*
@@ -341,7 +343,7 @@ Phần vận hành phải chung vì một em chỉ có một quỹ thời gian: 
 | **H0 — mẫu K9** | một mô hình *Hai tiếp tuyến*: chuỗi nhóm bài để in + khoảng 20 bài thi gán đủ hai nhãn từng ý · trang xem thử: kho hai lối vào, hai bảng đánh giá, đọc chéo | Không |
 | **H1 — nền** | bảng nhóm bài, bảng gán ý → nhóm, gỡ phần ép cả bài một bài học. Mọi ý giữ bài học cũ ⇒ **số đánh giá không đổi** | Có |
 | **H2 — màn kho + duyệt** | thẻ cả bài, ý sáng / mờ, duyệt hai nhãn từng ý | Ít (hàm đọc, hàm duyệt) |
-| **H3 — dựng chuỗi nhóm bài** | gộp nút cũ thành nhóm theo §A5b.5; K9 lấy từ sổ tay | Có |
+| **H3 — dựng chuỗi nhóm bài** | gộp nút cũ thành nhóm theo §A5b.5; K9 lấy từ sổ tay. **Đã làm 19/12: K9 kì 2, 6 mô hình, 24 nhóm, 208 bài mẫu ở chủ đề NCD00289** (nhóm = nút con `gt_thay_the`, đề đầy đủ; script `kho-rules/hinh/lo/k9-hk2-mo-hinh-vao-kho/`) | Có |
 | **H3b — gán nhóm bài + bài học từng ý** | máy đề xuất, trưởng khối duyệt; K9 → K8 → K7 | Có |
 | **H4 — builder** | chọn ý từ mọi kho, gợi ý mới, báo trùng theo bài | Ít |
 | **H5 — đánh giá** | màn Hình hai bảng + đọc chéo; KPI · báo cáo tuần · bổ trợ theo hai bảng | Có |

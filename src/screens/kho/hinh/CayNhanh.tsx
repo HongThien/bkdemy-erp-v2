@@ -26,10 +26,10 @@ type BaiX = BaiToan & { so: string }
 // ⭐ Thùy 19/10: danh sách mô hình MẶC ĐỊNH THU GỌN (chỉ hiện tên nhóm), người dùng tự mở; hệ thống NHỚ trạng thái các lần truy cập
 // trước (nhóm nào đang mở · mô hình đang xem · tab · nhánh đã gấp) — module-level cho tới F5 + localStorage cho các lần sau.
 // localStorage chỉ là tiện ích theo từng người dùng/trình duyệt (CLAUDE.md §2): lỗi/bị chặn thì cứ chạy như chưa có gì.
-type Nho = { gocId: string | null; tab: 'chuoi' | 'nhom' | 'kho'; gap: Record<string, string[]>; mo: boolean; cuon: Record<string, [number, number]>; tim: string; moNhom: Record<string, boolean> }
+type Nho = { gocId: string | null; tab: 'chuoi' | 'nhom' | 'kho'; gap: Record<string, string[]>; mo: boolean; cuon: Record<string, [number, number]>; tim: string; moNhom: Record<string, boolean>; nhomChuoi: Record<string, string | null> }
 const LS_NHO = 'bk.cayNhanh.v1'
 const docNho = (): Partial<Nho> => { try { return JSON.parse(localStorage.getItem(LS_NHO) ?? '{}') ?? {} } catch { return {} } }
-const luuNho = () => { try { localStorage.setItem(LS_NHO, JSON.stringify({ gocId: NHO.gocId, tab: NHO.tab, gap: NHO.gap, mo: NHO.mo, moNhom: NHO.moNhom })) } catch { /* bỏ qua */ } }
+const luuNho = () => { try { localStorage.setItem(LS_NHO, JSON.stringify({ gocId: NHO.gocId, tab: NHO.tab, gap: NHO.gap, mo: NHO.mo, moNhom: NHO.moNhom, nhomChuoi: NHO.nhomChuoi })) } catch { /* bỏ qua */ } }
 const NHO: Nho = (() => {
   const s = docNho()
   return {
@@ -38,6 +38,7 @@ const NHO: Nho = (() => {
     gap: s.gap && typeof s.gap === 'object' ? s.gap : {},
     mo: typeof s.mo === 'boolean' ? s.mo : true,
     cuon: {}, tim: '',
+    nhomChuoi: s.nhomChuoi && typeof s.nhomChuoi === 'object' ? s.nhomChuoi : {},   // mô hình → nhóm đang mở ở tab Chuỗi
     moNhom: s.moNhom && typeof s.moNhom === 'object' ? s.moNhom : {},   // id nhóm → true = ĐANG MỞ (vắng = thu gọn)
   }
 })()
@@ -74,7 +75,7 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
   const [nhanhs, setNhanhs] = useState<MoHinh[]>([])
   const [demKho, setDemKho] = useState<Map<string, DemKho>>(new Map())   // số chuỗi kho theo mô hình (badge)
   const [bais, setBais] = useState<BaiX[]>([])
-  const [sai, setSai] = useState<Map<string, string[]>>(new Map())      // bài → các tiền đề sai nhánh
+  const [saiDB, setSai] = useState<Map<string, string[]>>(new Map())      // bài → các tiền đề sai nhánh
   const [nhanBai, setNhanBai] = useState<api.NhanBai[]>([])             // Độ khó · Dạng bài · Bổ đề của bài (Thùy 23/10)
   // NHÓM BÀI (spec-hinh-cay-nhanh §13, Thùy 09/11): nút nhóm (giả thiết = đầu ra) + thành viên "cho … ⇒ hỏi …"
   const [nhomBai, setNhomBai] = useState<api.NhomBai[]>([])
@@ -137,6 +138,8 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
   // ── suy cấu trúc để VẼ ──
   const baiById = useMemo(() => new Map(bais.map((b) => [b.id, b])), [bais])
   const nhanhById = useMemo(() => new Map(nhanhs.map((n) => [n.id, n])), [nhanhs])
+  // Nhóm có ĐỀ ĐẦY ĐỦ riêng (gt_thay_the) được dùng kết quả của nhóm khác trong cùng mô hình (spec-hinh §A5b.3) ⇒ không phải "sai nhánh"
+  const sai = useMemo(() => new Map([...saiDB].filter(([b]) => !laNhomDe(nhanhById.get(baiById.get(b)?.mo_hinh_id ?? '')))), [saiDB, nhanhById, baiById])
   const lan = useMemo(() => {                                         // giả thiết → bài của nó, theo số B
     const m = new Map<string, string[]>()
     for (const n of nhanhs) m.set(n.id, [])
@@ -275,7 +278,7 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
     if (!h.id) { await chay(() => api.themGiaThiet(h.cha, h.ten.trim(), h.gt.trim(), false), 'Đã thêm nhánh'); setHopGT(null); return }
     setBan(true); setLoi(null)
     try {
-      await api.suaNhanh(h.id, { ten: h.ten.trim() || h.gt.trim(), gia_thiet_them: h.gt.trim() })
+      await api.suaNhanh(h.id, { ten: h.ten.trim() || h.gt.trim(), ...(laNhomDe(nhanhById.get(h.id)) ? { gia_thiet: h.gt.trim() } : { gia_thiet_them: h.gt.trim() }) })
       if (h.cha !== chaCua(h.id)) await api.doiChaGiaThiet(h.id, h.cha, false)
       await reload(); bao('Đã lưu giả thiết'); setHopGT(null)
     } catch (e: any) { setLoi(e.message ?? String(e)) }
@@ -396,16 +399,16 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
                   onThemBai={(g) => setHopBai({ id: null, nhanh: g })}
                   onThemGT={(g, chinh) => setHopGT({ id: null, cha: g, ten: '', gt: '', chinh })}
                   onSuaGT={(g) => g === gocId ? setHopMH({ id: gocMH.id, ten: gocMH.ten, gt: gocMH.gia_thiet ?? '', anh: gocMH.anh_cau_hinh ?? null })
-                    : setHopGT({ id: g, cha: chaCua(g) ?? gocId!, ten: nhanhById.get(g)?.ten ?? '', gt: nhanhById.get(g)?.gia_thiet_them ?? '', chinh: laChinh(g) })} />
+                    : setHopGT({ id: g, cha: chaCua(g) ?? gocId!, ten: nhanhById.get(g)?.ten ?? '', gt: gtSua(nhanhById.get(g)), chinh: laChinh(g) })} />
               : <TabNhom {...{ vai: vaiNut, nbById, tvCua, onNhomBai: moNhomBai, onThanhVien: moThanhVien, gocId: gocId!, lan, nhanhs, baiById, nhanhById, sai, cur, doSau, baiCaNhanh, conCuaNhanh, chaCua, laChinh, nhanCua, ban, L }}
                   onMo={(id) => { setCur(id); setPop(id) }} onChuyen={chuyen}
-                  onSuaGT={(g) => setHopGT({ id: g, cha: chaCua(g) ?? gocId!, ten: nhanhById.get(g)?.ten ?? '', gt: nhanhById.get(g)?.gia_thiet_them ?? '', chinh: laChinh(g) })}
+                  onSuaGT={(g) => setHopGT({ id: g, cha: chaCua(g) ?? gocId!, ten: nhanhById.get(g)?.ten ?? '', gt: gtSua(nhanhById.get(g)), chinh: laChinh(g) })}
                   onThemGT={(g, chinh) => setHopGT({ id: null, cha: g, ten: '', gt: '', chinh })}
                   onThemSau={(id) => setHopBai({ id: null, nhanh: baiById.get(id)!.mo_hinh_id, sau: id })} />}
 
             <Note>
-              <b>Giả thiết nối giả thiết, bài nối bài.</b> Nhánh <b>chính</b> đi thẳng xuống dưới giả thiết cha, nhánh <b>phụ</b> rẽ sang phải.
-              Trong mỗi giả thiết, chuỗi bài nằm ngang theo tiền đề (bài trước → bài sau). <b>Số B1, B2…</b> chỉ để đọc; <b>mã bài không bao giờ đổi</b>.
+              <b>Chuỗi là các nhóm nối nhau, nhóm là các bài nối nhau.</b> Bấm vào một nhóm để xem chuỗi bài bên trong,
+              xếp ngang theo tiền đề (bài trước → bài sau). <b>Số B1, B2…</b> chỉ để đọc; <b>mã bài không bao giờ đổi</b>.
               Bài có <span className="rounded border border-amber-400 bg-amber-50 px-1 text-[10.5px] font-bold text-amber-800">⚠</span> = tiền đề nằm ở giả thiết không thuộc đường của bài — vẫn lưu được, nhưng không in được.
             </Note>
           </>
@@ -425,7 +428,7 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
           return {
             id: n.id, nhan,
             anh: (loai === 'cach_hoi' ? cha?.anh_cau_hinh : null) ?? n.anh_cau_hinh ?? null,   // thành viên dùng chung MỘT hình đại diện của nhóm (spec §10.5)
-            giaThiet: (loai === 'goc' ? n.gia_thiet : n.gia_thiet_them) ?? '',
+            giaThiet: (loai === 'goc' || laNhomDe(n) ? n.gia_thiet : n.gia_thiet_them) ?? '',
             bai: (lan.get(n.id) ?? []).map((id) => {
               const b = baiById.get(id)!, cach = api.cachMacDinh(L, id)
               return { ma: b.ma, so: b.so, rieng: b.gia_thiet_rieng ?? null, phatBieu: b.phat_bieu, loiGiai: cach?.loi_giai ?? null, anhLoiGiai: cach?.anh_loi_giai ?? null, doKho: nhanCua.get(id)?.doKho ?? null }
@@ -451,7 +454,7 @@ export default function CayNhanh({ L, khoi, reload, chuDeId }: { L: Luoi; khoi: 
         return (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-5" onClick={() => setHopGT(null)}>
           <div className="w-full max-w-lg rounded-2xl bg-white p-5 shadow-2xl" onClick={(e) => e.stopPropagation()}>
-            <h2 className="mb-1 text-[16px] font-semibold">{hopGT.id ? 'Sửa giả thiết' : 'Thêm giả thiết'}</h2>
+            <h2 className="mb-1 text-[16px] font-semibold">{!hopGT.id ? 'Thêm giả thiết' : laNhomDe(nhanhById.get(hopGT.id)) ? 'Sửa nhóm bài (đề bài đầy đủ)' : 'Sửa giả thiết'}</h2>
             <p className="mb-3 text-[12.5px] text-slate-500">Giả thiết mới rẽ ra từ một giả thiết (không rẽ từ bài). Bài trong giả thiết mới dùng được mọi giả thiết trên đường từ giả thiết mô hình xuống.</p>
             <label className="mb-1 block text-[11px] font-semibold uppercase tracking-wide text-slate-400">Rẽ ra từ giả thiết</label>
             <select className={inpCls} value={hopGT.cha} onChange={(e) => setHopGT({ ...hopGT, cha: e.target.value })}>
@@ -770,6 +773,10 @@ function TabKho({ gocId, L, khoi, coBai, onMo }: { gocId: string; L: Luoi; khoi:
   )
 }
 
+/** Nhóm bài kiểu mới (spec-hinh §A5b): nút con mang đề bài ĐẦY ĐỦ, không cộng dồn giả thiết phía trên. Thành viên nhóm cách hỏi cũ cũng gt_thay_the ⇒ loại ra. */
+const laNhomDe = (n: MoHinh | undefined) => !!n && n.la_mo_hinh === false && n.gt_thay_the && (n.vai ?? 'thuong') === 'thuong'
+const gtSua = (n: MoHinh | undefined) => (laNhomDe(n) ? n!.gia_thiet : n?.gia_thiet_them) ?? ''
+
 function gomSai(s: { baitoan_id: string; tien_de_id: string }[]) {
   const m = new Map<string, string[]>()
   for (const r of s) m.set(r.baitoan_id, [...(m.get(r.baitoan_id) ?? []), r.tien_de_id])
@@ -801,17 +808,111 @@ const nhanVaiNut = (p: Pick<ChungProps, 'vai' | 'tvCua' | 'nbById'>, n: MoHinh, 
 const soB = (so: string | undefined) => parseInt((so ?? '').replace(/\D/g, ''), 10) || 1e6
 const mauGT = (laGoc: boolean, chinh: boolean) => (laGoc ? MAU[0] : chinh ? MAU[1] : MAU[2])
 const tenGT = (laGoc: boolean, _chinh: boolean) => (laGoc ? 'Giả thiết mô hình' : 'Nhánh')   // bỏ chính / phụ (Thùy 21/11)
-function TabChuoi(p: ChungProps & {
+// Chuỗi = các NHÓM nối nhau; trong một nhóm = các BÀI nối nhau (Thùy 19/12).
+type ChuoiProps = ChungProps & {
   khung: React.RefObject<HTMLDivElement>; L: Luoi
   onMo: (id: string) => void; onThemBai: (gt: string) => void; onThemGT: (gt: string, chinh: boolean) => void; onSuaGT: (gt: string) => void
-}) {
-  const { gocId, nhanhs, baiById, sai, cur, conCuaNhanh, chaCua, laChinh, khung, L } = p
+}
+const Mui = ({ c = 'self-center' }: { c?: string }) => (
+  <svg width="38" height="16" viewBox="0 0 38 16" className={`shrink-0 ${c}`} aria-hidden="true"><path d="M2,8 H29" stroke={MAU[2].dac} strokeWidth="2.6" /><path d="M27,2 L36,8 L27,14 z" fill={MAU[2].dac} /></svg>)
+/** Tổng quát: mỗi thẻ là một nhóm. Nhóm có đề đầy đủ xếp theo thứ tự học; nhánh kiểu cũ nối từ giả thiết cha.
+ *  Nhóm nào dùng kết quả của nhóm khác thì ghi ngay trên thẻ (từ tiền đề của bài). Bấm thẻ ⇒ chuỗi bài trong nhóm. */
+function TabChuoi(p: ChuoiProps) {
+  const { gocId, nhanhs, nhanhById, baiById, lan, chaCua, conCuaNhanh, vai, L } = p
+  const [, ve] = useState(0)
+  const moNhom = (id: string | null) => { NHO.nhomChuoi[gocId] = id; luuNho(); ve((x) => x + 1) }
+  const conN = (id: string) => conCuaNhanh(id).filter((n) => vai(n.id) !== 'thanh_vien')
+  const baiCua = (id: string) => [...(lan.get(id) ?? []), ...nhanhs.filter((n) => vai(n.id) === 'thanh_vien' && chaCua(n.id) === id).flatMap((n) => lan.get(n.id) ?? [])]
+  const thuTu: string[] = []
+  const di = (id: string, sau = 0) => { if (sau > 64) return; if (id !== gocId || baiCua(id).length) thuTu.push(id); conN(id).forEach((c) => di(c.id, sau + 1)) }
+  di(gocId)
+  const soNhom = new Map(thuTu.map((id, i) => [id, i + 1]))
+  const nutCua = (bai: string) => { const m = baiById.get(bai)?.mo_hinh_id; return m && vai(m) === 'thanh_vien' ? chaCua(m) : m ?? null }
+  // nhóm khác mà nhóm này lấy kết quả: nhóm → các bài được dùng
+  const dung = (id: string) => {
+    const m = new Map<string, Set<string>>()
+    for (const b of baiCua(id)) for (const t of api.tienDeCua(L, b)) { const g = nutCua(t); if (g && g !== id) m.set(g, (m.get(g) ?? new Set()).add(baiById.get(t)?.so ?? '?')) }
+    return [...m].sort((x, y) => (soNhom.get(x[0]) ?? 0) - (soNhom.get(y[0]) ?? 0))
+  }
+  const ten = (id: string) => (id === gocId ? 'Giả thiết mô hình' : nhanhById.get(id)?.ten ?? '')
+
+  const dangMo = NHO.nhomChuoi[gocId]
+  if (dangMo && soNhom.has(dangMo)) {
+    const n = nhanhById.get(dangMo)!
+    // đề của nhóm: từ nút "đề đầy đủ" sâu nhất trên đường, cộng phần thêm phía dưới (như fn_hl_gia_thiet_phan)
+    const ds: MoHinh[] = []; for (let c: string | null = dangMo, i = 0; c && i < 64; c = chaCua(c), i++) { const x = nhanhById.get(c); if (x) ds.unshift(x); if (x && i >= 0 && x.gt_thay_the && x.id !== gocId) break }
+    const de = ds.map((x, i) => ((i === 0 ? x.gia_thiet : x.gia_thiet_them) ?? '').trim()).filter(Boolean).join(' ')
+    return (
+      <div>
+        <div className="mb-2 flex flex-wrap items-center gap-1.5">
+          <Btn onClick={() => moNhom(null)}>← Tất cả nhóm</Btn>
+          {thuTu.map((id) => (
+            <button key={id} onClick={() => moNhom(id)} title={tron(ten(id))}
+              className={`h-8 min-w-8 rounded-lg border px-2 text-[12.5px] font-semibold ${id === dangMo ? 'border-violet-600 bg-violet-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:bg-violet-50'}`}>{soNhom.get(id)}</button>))}
+        </div>
+        <div className="mb-2 rounded-xl border border-violet-200 bg-violet-50 px-3 py-2">
+          <div className="text-[15px] font-semibold text-violet-900">Nhóm {soNhom.get(dangMo)} · <MathText className="inline">{ten(dangMo)}</MathText> <Ma>{n.ma}</Ma></div>
+          {de && <div className="mt-0.5 text-[13px] text-slate-700"><MathText className="inline">{de}</MathText></div>}
+        </div>
+        <ChuoiTrongNhom key={dangMo} {...p} nhom={dangMo} />
+      </div>)
+  }
+
+  const the = (id: string) => {
+    const n = nhanhById.get(id)!, m = mauGT(id === gocId, false), bai = baiCua(id), dk = dung(id), ws = bai.filter((b) => p.sai.has(b)).length
+    const gt = id === gocId ? n.gia_thiet : n.gia_thiet_them
+    const cach = nhanhs.filter((x) => vai(x.id) === 'thanh_vien' && chaCua(x.id) === id).length
+    return (
+      <div role="button" tabIndex={0} onClick={() => moNhom(id)} onKeyDown={(e) => { if (e.key === 'Enter') moNhom(id) }} title="Bấm để xem chuỗi bài trong nhóm"
+        className="flex w-[256px] shrink-0 cursor-pointer flex-col overflow-hidden rounded-xl border-2 bg-white text-left shadow-sm transition hover:shadow-md" style={{ borderColor: m.vien }}>
+        <div className="px-3 py-2 text-white" style={{ background: m.dac }}>
+          <div className="flex items-center text-[12px] opacity-90">
+            <span>{soNhom.has(id) ? `Nhóm ${soNhom.get(id)} · ${bai.length} bài` : 'Giả thiết gốc'}{cach ? ` · ${cach} cách hỏi` : ''}</span>
+            <button className="ml-auto rounded px-1.5 hover:bg-white/20" title="Sửa nhóm" onClick={(e) => { e.stopPropagation(); p.onSuaGT(id) }}>✎</button>
+          </div>
+          <b className="line-clamp-2 min-h-[38px] text-[14.5px] leading-snug"><MathText className="inline">{ten(id)}</MathText></b>
+        </div>
+        <div className="flex h-[132px] items-center justify-center border-b border-slate-100 p-1.5">
+          {n.anh_cau_hinh ? <img src={n.anh_cau_hinh} alt="" className="max-h-full max-w-full object-contain" /> : <span className="text-[11px] text-slate-400">chưa có hình</span>}
+        </div>
+        <div className="flex-1 space-y-1.5 px-3 py-2 text-[12.5px] leading-snug text-slate-700">
+          {gt && <div className="line-clamp-3"><MathText className="inline">{gt}</MathText></div>}
+          {dk.map(([g, so]) => <div key={g} className="rounded-md bg-blue-50 px-2 py-0.5 text-[12px] text-blue-800" title={tron(ten(g))}>dùng kết quả nhóm {soNhom.get(g) ?? '?'}: {[...so].sort(soSanhSo).join(', ')}</div>)}
+          {!!ws && <div className="rounded-md bg-amber-50 px-2 py-0.5 text-[12px] font-semibold text-amber-800">⚠ {ws} bài sai nhánh</div>}
+        </div>
+      </div>)
+  }
+  const cay = (id: string, sau = 0): JSX.Element => {
+    const con = conN(id), noi = con.length > 0 && con.every((c) => laNhomDe(c) && !conN(c.id).length)   // các nhóm đề đầy đủ ngang hàng ⇒ một chuỗi theo thứ tự học
+    if (noi) return (
+      <div className="flex flex-wrap items-stretch gap-y-4">
+        {(id !== gocId || baiCua(id).length > 0) && <div className="flex">{the(id)}<Mui /></div>}
+        {con.map((c, i) => <div key={c.id} className="flex">{the(c.id)}{i < con.length - 1 && <Mui />}</div>)}
+      </div>)
+    return (
+      <div className="flex items-start">
+        {the(id)}
+        {con.length > 0 && sau < 64 && <div className="ml-1 flex flex-col gap-4 border-l-[3px]" style={{ borderColor: MAU[2].dac }}>
+          {con.map((c) => <div key={c.id} className="flex items-start"><Mui c="mt-6" />{cay(c.id, sau + 1)}</div>)}</div>}
+      </div>)
+  }
+  return (
+    <>
+      <div className="max-h-[calc(100vh-290px)] min-h-[220px] overflow-auto rounded-xl border border-slate-200 bg-white p-3">{cay(gocId)}</div>
+      <div className="mt-2 text-[11.5px] text-slate-500">Mỗi thẻ là một nhóm bài, mũi tên là thứ tự nối của các nhóm. Ô xanh = nhóm đó dùng kết quả của nhóm khác. Bấm vào thẻ để xem các bài trong nhóm nối với nhau.</div>
+    </>
+  )
+}
+/** Chuỗi bài TRONG một nhóm (khung vẽ chốt 22/10, từ 19/12 chỉ vẽ nhóm đang mở + các cách hỏi của nó). */
+function ChuoiTrongNhom(p: ChuoiProps & { nhom: string }) {
+  const { nhom: gocId, baiById, sai, cur, conCuaNhanh, chaCua, laChinh, khung, L } = p   // gocId ở đây = nhóm đang mở (gốc của khung vẽ), KHÔNG phải gốc mô hình
+  const nhanhs = useMemo(() => p.nhanhs.filter((n) => n.id === gocId || (p.vai(n.id) === 'thanh_vien' && chaCua(n.id) === gocId)), [p.nhanhs, gocId, chaCua, p.vai]) // eslint-disable-line react-hooks/exhaustive-deps
   const [menu, setMenu] = useState<string | null>(null)
   const td = useMemo(() => new Map([...baiById.keys()].map((id) => [id, api.tienDeCua(L, id)])), [baiById, L])
   const bc = useMemo(() => api.xepGiaThiet({
     gocId,
     gt: nhanhs.map((n) => ({ id: n.id, cha: n.id === gocId ? null : chaCua(n.id), chinh: laChinh(n.id), vai: p.vai(n.id) })),
-    bai: [...baiById.values()].map((b) => ({ id: b.id, gt: b.mo_hinh_id, so: soB(b.so), tienDe: td.get(b.id) ?? [] })),
+    bai: [...baiById.values()].filter((b) => nhanhs.some((n) => n.id === b.mo_hinh_id)).map((b) => ({ id: b.id, gt: b.mo_hinh_id, so: soB(b.so), tienDe: td.get(b.id) ?? [] })),
   }), [gocId, nhanhs, baiById, chaCua, laChinh, td])
 
   // nhớ vị trí cuộn theo gốc
@@ -860,10 +961,10 @@ function TabChuoi(p: ChungProps & {
 
   return (
     <>
-      <div ref={khung} className="max-h-[calc(100vh-330px)] min-h-[220px] overflow-auto rounded-xl border border-slate-200 bg-white p-2.5" onClick={() => setMenu(null)}>
+      <div ref={khung} className="max-h-[calc(100vh-380px)] min-h-[220px] overflow-auto rounded-xl border border-slate-200 bg-white p-2.5" onClick={() => setMenu(null)}>
         <div className="relative" style={{ width: bc.rong + 2 * OX, height: bc.cao + 2 * OY + (menu ? 120 : 0) }}>
           {/* khối giả thiết */}
-          {nhanhs.map((n) => { const k = bc.khoi.get(n.id); if (!k) return null; const { m } = nhanVaiNut(p, n, n.id === gocId, laChinh(n.id)); const nhom = p.vai(n.id) === 'nhom_bai'; return (
+          {nhanhs.map((n) => { const k = bc.khoi.get(n.id); if (!k) return null; const { m } = nhanVaiNut(p, n, n.id === p.gocId, laChinh(n.id)); const nhom = p.vai(n.id) === 'nhom_bai'; return (
             <div key={'k' + n.id} className={`absolute rounded-2xl ${nhom ? 'border-2 border-solid' : 'border border-dashed'}`}
               style={{ left: OX + k.x, top: OY + k.y, width: k.w, height: k.h, background: m.nhat, borderColor: m.vien }} />) })}
           {/* KHUNG NHÓM BÀI: ôm các thành viên (Thùy 23/11) */}
@@ -882,8 +983,8 @@ function TabChuoi(p: ChungProps & {
             {day}
           </svg>
           {/* thẻ giả thiết (bo tròn — Thùy 23/10 bỏ lục giác: cạnh nhọn cắt chữ) — bấm để thêm bài / nhánh, sửa */}
-          {nhanhs.map((n) => { const k = bc.khoi.get(n.id); if (!k) return null; const laGoc = n.id === gocId; const chinh = laChinh(n.id)
-            const { nhan, gt, m } = nhanVaiNut(p, n, laGoc, chinh); const v = p.vai(n.id); const cha = chaCua(n.id)
+          {nhanhs.map((n) => { const k = bc.khoi.get(n.id); if (!k) return null; const laGoc = n.id === p.gocId; const chinh = laChinh(n.id)
+            const { nhan: nhan0, gt, m } = nhanVaiNut(p, n, laGoc, chinh); const v = p.vai(n.id); const nhan = n.id === gocId && !laGoc && v === 'thuong' ? 'Giả thiết thêm của nhóm' : nhan0; const cha = chaCua(n.id)
             const nb = p.nbById.get(n.id)
             const mi = 'block w-full rounded-lg px-2.5 py-1.5 text-left hover:bg-slate-100 disabled:opacity-40'
             return (
@@ -944,7 +1045,7 @@ function TabChuoi(p: ChungProps & {
         </div>
       </div>
       <div className="mt-2 text-[11.5px] text-slate-500">
-        Thẻ màu = giả thiết (bấm để thêm bài / nhánh) · <span style={{ color: MAU[1].dac }}>mũi tên xanh</span> = nhánh chính · <span style={{ color: MAU[2].dac }}>mũi tên tím</span> = nhánh phụ ·
+        Thẻ màu = giả thiết của nhóm (bấm để thêm bài / sửa) ·
         thẻ trắng = bài, mũi tên xám = bài trước → bài sau · chữ xanh góc thẻ = tiền đề khác · bấm bài: viền xanh nhạt = tiền đề của nó, xanh lá = bài đi tiếp từ nó ·
         khung viền cam đậm = <b>nhóm bài</b>, thẻ <span style={{ color: MAU_TV.dac }}>cam</span> = thành viên (cho … ⇒ hỏi …; cả nhóm dùng MỘT hình đại diện ở bên trái khung), mũi tên cam đổ vào nhóm · ★ = trọng điểm.
       </div>

@@ -3,7 +3,7 @@
 // Cách đặt vào bảng đang có (spec-hinh §A5b, không migration):
 //   mô hình = hinh_mo_hinh gốc (la_mo_hinh) · nhóm bài = nút con, gt_thay_the = true ⇒ gia_thiet = ĐỀ BÀI ĐẦY ĐỦ của nhóm, gia_thiet_them = phần nhóm thêm
 //   bài mẫu = hinh_baitoan + hinh_cach_giai · trỏ câu khác `câu @A1.2` ⇒ "Bài n" (n = số B… màn cây hiện trong mô hình)
-//   tiền đề chỉ nối trong CÙNG nhóm (khác nhóm thì chữ "Bài n" trong lời giải vẫn còn; nối vào thì màn cây báo "sai nhánh")
+//   tiền đề chỉ nối trong CÙNG nhóm ; tiền đề KHÁC nhóm do noi-nhom.mjs nối thêm sau khi ghi
 // Chạy từ gốc repo:  node --env-file=.env <file này>          chạy thử (giao dịch ROLLBACK)
 //                    node --env-file=.env <file này> --ghi    ghi thật, rồi ghi da-ghi.json (mã từng câu)
 import pg from 'pg'

@@ -94,9 +94,9 @@ export async function doiChaGiaThiet(nhanhId: string, chaId: string, chinh: bool
   return kq(data)
 }
 /** Sửa tên / giả thiết thêm của một nhánh — CRUD dòng đơn. Mã nhánh không đổi. */
-export async function suaNhanh(id: string, v: { ten: string; gia_thiet_them: string | null }): Promise<void> {
+export async function suaNhanh(id: string, v: { ten: string; gia_thiet_them?: string | null; gia_thiet?: string }): Promise<void> {
   const { error } = await supabase.from('hinh_mo_hinh')
-    .update({ ten: v.ten, gia_thiet_them: v.gia_thiet_them, updated_at: new Date().toISOString() }).eq('id', id)
+    .update({ ...v, updated_at: new Date().toISOString() }).eq('id', id)
   if (error) throw error
 }
 
