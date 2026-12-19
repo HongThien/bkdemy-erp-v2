@@ -85768,3 +85768,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Dữ liệu:** danh mục ở `dang.mjs`; `xep.mjs` gắn dạng cho 479/481 ý của 140 bài (1c và 9c chưa có dạng hợp). Danh mục và nhãn là ĐỀ XUẤT, chưa có trong DB.
 - **Câu mẫu** lấy nguyên lời giải và hình đã kiểm, đã ghi kho (`k8-hk2-giai`), không viết lại. 48 ý của 15 bài có sẵn lời giải trong kho chỉ nằm ở phần bài tập áp dụng.
 - **Kiểm:** 0 công thức lỗi, 0 công thức tràn khung, hình minh hoạ mới qua kiểm góc vuông và góc bằng nhau, câu mẫu nằm đúng dạng đã xếp; đã xem mắt bản rộng và bản điện thoại (không xem hết từng câu). Chưa làm PDF.
+
+## 2026-12-19 · Sách bài tập dạng bài Hình 8 học kì 2 + xuất PDF in cả cặp (chưa ghi DB)
+- **Thùy:** "Làm sách bài tập luôn đi rồi xuất sổ tay 1 thể".
+- **Làm:** sách bài tập theo 30 dạng: 303 bài, 322 ý phải làm, 142 hình để cuối sách. Một bài gốc có ý thuộc nhiều dạng thì hiện ở mỗi dạng; ý của dạng khác đứng trước in xám (được dùng kết quả). PDF: sổ tay 93 trang, sách 76 trang, hai bìa riêng ở `reports/bia-so-tay/`. Sổ tay trỏ số bài sang sách này.
+- **Bỏ khỏi sách:** 75 ý hỏi lại y nguyên ở bài khác, 82 ý đã là câu mẫu trong sổ tay. Hai ý 1c, 9c chưa có dạng nên để ngoài.
+- **Số ý theo phần:** 50 / 24 / 30 / 59 / 110 / 49. Dạng ít bài (2–3 ý): 1.4, 2.3, 3.3, 4.5, 6.2, 6.6, 6.7.
+- **Chạy lại:** trong `kho-rules/hinh/lo/k8-hk2-dang-bai/`: `xem.mjs` (sổ tay), `sach-xem.mjs` (sách), rồi `xuat-pdf.mjs so-tay|sach`.
+- **Sai đã sửa:** trang đầu phần hình trống (khối hình không cho ngắt trang) · phân số đầu trang bị cắt nét trên (khoảng cách lề bị bỏ ở đầu trang ⇒ dùng đệm trong) · dòng "Cách làm" dạng 6.3 tràn khung · bìa không ghi "Đề Hà Nội" vì có đề tỉnh khác.
+- **Kiểm:** mục lục 37 dòng đúng trang ở cả hai cuốn, 303/303 bài đúng thứ tự, 0 công thức tràn khung; đã xem ảnh từng trang.

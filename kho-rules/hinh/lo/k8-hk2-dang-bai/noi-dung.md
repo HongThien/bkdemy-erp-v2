@@ -5,7 +5,7 @@ Mỗi dạng :: một việc đề hỏi và kiến thức để làm việc đ�
 Dấu hiệu nhận ra :: đọc đề thấy điều này thì nghĩ tới dạng này
 Câu mẫu :: lấy từ đề thi thật; ý được giải có chữ cái màu đỏ
 (ý a) trong lời giải :: kết quả của ý a đã chứng minh ở phần trước của cùng bài
-Bài tập áp dụng :: 12b là ý b của bài 12 trong sách bài tập Hình 8 học kì 2
+Bài tập áp dụng :: số bài trong sách bài tập Hình 8 theo dạng bài, học kì 2
 Nét đỏ trong hình :: điều phải chứng minh hoặc đường kẻ thêm
 
 # PHẦN 1
@@ -128,7 +128,8 @@ DE/BC = AE/AC, EF/AB = CE/AC :: ⇒ DE/BC + EF/AB = 1
 
 ##TC Kiến thức dùng trong phần này
 AD là phân giác của △ABC :: ⇒ DB/DC = AB/AC
-DB/DC = AB/AC :: ⇒ DB/AB = DC/AC = BC/(AB + AC)
+DB/DC = AB/AC :: ⇒ DB/AB = DC/AC
+DB/AB = DC/AC :: cùng bằng BC/(AB + AC)
 
 @@G1
 > đề có đường phân giác và biết các cạnh của tam giác; đề hỏi độ dài hai đoạn trên cạnh đối diện.
@@ -387,7 +388,7 @@ Bước 2: Đổi mỗi tích thành cạnh đó nhân với một đoạn.
 Bước 3: Cộng lại, đặt cạnh đó làm nhân tử chung.
 
 ##CY
-AH·AD = AC·AE, CH·CF = AC·CE :: ⇒ AH·AD + CH·CF = AC·(AE + CE) = AC²
+AH·AD = AC·AE, CH·CF = AC·CE :: cộng lại được AC·(AE + CE) = AC²
 Chưa có đường cao chia cạnh đó :: kẻ thêm, hoặc tìm trực tâm để có đường cao
 Mỗi tích là bình phương một cạnh của hình chữ nhật :: cộng lại bằng định lí Pythagore
 
@@ -486,7 +487,7 @@ Hai đoạn vừa song song vừa bằng nhau :: tạo ra hình bình hành
 [HÌNH: th-2]
 
 ##TC Cách làm
-∠AMB = ∠CMD, A và D khác phía đối với BC :: ⇒ ∠AMB + ∠BMD = 180° ⇒ A, M, D thẳng hàng
+∠AMB = ∠CMD, A và D khác phía đối với BC :: ∠AMB, ∠BMD cộng lại bằng 180° ⇒ A, M, D thẳng hàng
 Một điểm là trung điểm của đường chéo :: đường chéo kia của hình bình hành cũng đi qua điểm đó
 Hai đường cùng song song với một đường, cùng đi qua một điểm :: thì trùng nhau
 Ba đường thẳng đồng quy :: gọi J là giao điểm của hai đường, chứng minh đường thứ ba đi qua J
