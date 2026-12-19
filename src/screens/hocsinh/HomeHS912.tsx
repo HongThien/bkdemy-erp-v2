@@ -71,6 +71,7 @@ type HomeProps = {
   chuoi?: Chuoi | null; onLuyenChuoi?: () => void // chuỗi làm bài (spec-v1 §3): ngọn lửa đầu màn chính · undefined = đang tải, null = lỗi (ẩn) // Góp ý & báo lỗi (menu ⋯) + số lời trả lời em chưa đọc ⇒ chấm đỏ trên ⋯
   onHoSo?: () => void // có ⇒ bấm avatar mở HỒ SƠ (DON-HANG-GAMI-HS Đơn 4); đổi ảnh chuyển vào trong Hồ sơ
   gioiTinh?: 'nam' | 'nu' | null // chỉ để chọn NHÂN VẬT của style — không đổi màu theo giới tính
+  capNhat?: ReactNode // dải nổi bật "Có gì mới" (capnhat/BannerCapNhat, Thùy 19/12) — trên cùng, trước Chuỗi; không có bài ⇒ không truyền
   theGioi?: TheGioiHome | null; onTheGioi?: () => void // thẻ Thế giới BK (thay thẻ "Việc cần làm" — Thùy 29/09)
   rank?: { bac: number; ten: string; sao: number } | null; onRank?: () => void // bậc Rank của MÔN đang chọn — huy hiệu cạnh tên (Thùy 01/10)
 }
@@ -116,6 +117,8 @@ function ManChinh({ p, skin, toi, onHinhNen, nutRef }: { p: HomeProps; skin: Ski
           ))}
         </div>
       )}
+
+      {p.capNhat}
 
       {/* CHUỖI LÀM BÀI — nổi bật ngay đầu màn chính (Thùy 08/10); không có dữ liệu chuỗi (tắt tính năng / lỗi) ⇒ không vẽ */}
       {'chuoi' in p && <BannerChuoi c={p.chuoi} onLuyen={p.onLuyenChuoi} />}
@@ -402,6 +405,8 @@ function ManNgang({ p, skin, toi, onHinhNen, nutRef }: { p: HomeProps; skin: Ski
               ))}
             </div>
           )}
+
+          {p.capNhat}
 
           {/* CHUỖI LÀM BÀI — nổi bật ngay đầu màn chính (Thùy 08/10) */}
           {'chuoi' in p && <BannerChuoi c={p.chuoi} onLuyen={p.onLuyenChuoi} />}

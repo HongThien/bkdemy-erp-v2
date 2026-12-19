@@ -7,7 +7,7 @@
 // ============================================================================
 export type AnhCapNhat = { src: string; mo: string; chu?: string; rong: number; cao: number }
 export type MucCapNhat = { tieuDe: string; doan: string[]; anh?: AnhCapNhat[] }
-export type BaiCapNhat = { id: string; nhan: string; tieuDe: string; moDau: string; bia: AnhCapNhat; muc: MucCapNhat[] }
+export type BaiCapNhat = { id: string; nhan: string; tieuDe: string; moDau: string; bia: AnhCapNhat; /** ảnh bìa cỡ nhỏ (640×437) cho dải nổi bật ở màn chính */ biaNho: string; muc: MucCapNhat[] }
 
 const G = '/bk-ui/hs/cap-nhat/game-thu/'
 const anh = (ten: string, mo: string, chu?: string, rong = 1280, cao = 800): AnhCapNhat => ({ src: `${G}${ten}.jpg`, mo, chu, rong, cao })
@@ -16,6 +16,7 @@ export const BAI_GAME_THU: BaiCapNhat = {
   id: 'cap_nhat_game_thu_1219', nhan: 'Sắp ra mắt', tieuDe: 'Game mới: nuôi thú và bắt thú',
   moDau: 'Thầy cô đang làm một game mới cho các em. Em sẽ có một bé thú của riêng mình để chăm, mặc đồ, làm nhà rồi đem đi đua. Xem trước vài hình chụp trong game nhé!',
   bia: anh('bia', 'Các bé thú đeo cánh, đeo kính đứng ở vạch xuất phát'),
+  biaNho: `${G}bia-nho.jpg`,
   muc: [
     { tieuDe: 'Nhận một bé thú về nuôi',
       doan: ['Em được tặng bé thú đầu tiên, tự chọn và tự đặt tên. Bé sống trên một hòn đảo nhỏ có chuồng riêng.', 'Mỗi ngày em cho bé ăn, chơi cùng và tắm cho bé. Chăm đều thì bé lên cấp.'],

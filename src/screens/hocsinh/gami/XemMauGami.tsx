@@ -22,6 +22,8 @@ import * as M from './mauGami'
 import { TheGioiView, TamBinhLuan, TamCamXuc, TamKetBan, TamKhoe, LenSong, type BanPhim } from '../thegioi/TheGioiHS'
 import * as TG from '../thegioi/mauTheGioi'
 import HomeHS912 from '../HomeHS912'
+import BannerCapNhat from '../capnhat/BannerCapNhat'
+import { BAI_GAME_THU } from '../capnhat/noiDungCapNhat'
 import { BangXepHangView } from '../bxh/BangXepHangHS'
 import type { BxhKetQua, BxhLoai } from '../../../lib/bxh'
 import type { TtCuaToi } from '../../../lib/thanhtuu_moi'
@@ -112,6 +114,7 @@ function MauHome({ tt }: { tt: number }) {
       mons={[]} mon="Toán" onChonMon={noop} lich={tt === 1 ? [CA] : []} soRetest={tt === 2 ? 2 : 0} cards={tt === 3 ? O_HOME.map((c) => ({ ...c, badge: 0 })) : O_HOME}
       onHopThu={noop} onDoiMK={noop} onThoat={noop} onLich={noop} onRetest={noop} onHoSo={noop} gioiTinh={tt === 2 ? 'nu' : 'nam'}
       rank={tt === 2 ? { bac: 9, ten: 'God of War', sao: 0 } : { bac: 3, ten: 'Captain', sao: 2 }} onRank={noop}
+      capNhat={<BannerCapNhat bai={BAI_GAME_THU} chuaDoc={tt !== 3} onMo={noop} />}
       chuoi={CHUOI_MAU(tt) as never} onLuyenChuoi={noop}
       onTheGioi={noop} theGioi={tt === 3 ? { tuong_tac: { so: 0, so_nguoi: 0, nguoi: null }, loi_moi: 0, tin: TG.KENH_TG.tin.slice(0, 2) }
         : { tuong_tac: { so: 5, so_nguoi: 3, nguoi: { an: false, ten: 'Nguyễn Thu Hà', lop: '9A1' } }, loi_moi: 2, tin: TG.KENH_TG.tin.slice(0, 1), cho_khoe: TG.CHO_KHOE }} />

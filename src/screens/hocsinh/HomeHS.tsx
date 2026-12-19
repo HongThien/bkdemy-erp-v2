@@ -97,11 +97,11 @@ function NutTron({ onClick, title, children }: { onClick: () => void; title: str
   )
 }
 
-export default function HomeHS({ hoTen, maHS, lopMon, mons, mon, onChonMon, gioiTinh, anhUrl, onAnhChanged, chuaDoc, lich, soRetest, cards, onHopThu, onDoiMK, onThoat, onLich, onRetest }: {
+export default function HomeHS({ hoTen, maHS, lopMon, mons, mon, onChonMon, gioiTinh, anhUrl, onAnhChanged, chuaDoc, lich, soRetest, cards, capNhat, onHopThu, onDoiMK, onThoat, onLich, onRetest }: {
   hoTen: string; maHS: string; lopMon: string | null; gioiTinh: 'nam' | 'nu' | null
   mons: LopMonHS[]; mon: string | null; onChonMon: (mon: string) => void
   anhUrl: string | null; onAnhChanged: (url: string) => void
-  chuaDoc: number; lich: LichBoTro[]; soRetest: number; cards: HomeCard[]
+  chuaDoc: number; lich: LichBoTro[]; soRetest: number; cards: HomeCard[]; capNhat?: ReactNode
   onHopThu: () => void; onDoiMK: () => void; onThoat: () => void; onLich: () => void; onRetest: () => void
 }) {
   const tt = tomTatLich(lich)
@@ -169,6 +169,8 @@ export default function HomeHS({ hoTen, maHS, lopMon, mons, mon, onChonMon, gioi
           <div className="font-hand pointer-events-none absolute right-2 top-2.5 rotate-[8deg] text-right text-[11.5px] leading-[1.05] text-white/90">Dream<br />Learn<br />Grow<br />Repeat</div>
           <div className="font-hand pointer-events-none absolute bottom-1.5 left-2.5 -rotate-[8deg] text-[10px] leading-[1.05] text-white/80">Better Student<br />Brighter You!</div>
         </div>
+
+        {capNhat && <div className="mt-2.5">{capNhat}</div>}
 
         {/* CHỌN MÔN — đổi môn là cả góc học tập (bài trên lớp, tự luyện, sổ tay, bổ trợ…) chạy theo môn đó */}
         <ThanhChonMon mons={mons} mon={mon} onChon={onChonMon} className="mt-2.5" luonHien

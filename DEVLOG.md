@@ -85685,3 +85685,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Nhóm vẫn dưới 25 câu vì hết câu Hà Nội dùng được:** 1.3 (20) · 1.6 (2) · 1.8 (14) · 2.8 (8) · 2.11 (9) · 2.12 (12) · 3.4 (5). Chờ Thùy cho tự soạn câu đổi số hay không.
 - **Kiểm:** 0 trùng câu, 0 công thức lỗi, không tràn ở 900, 760, 375 px. Đáp số câu thêm mới nhẩm tay lúc chọn.
 - **Câu đề sai trong kho, gặp thêm, chưa sửa:** 3198 (không phương án nào đúng) · hht23dc-018 (phương trình vô lí 11 = −2) · nl23c-024 (giả thiết không suy ra kết luận) · hht23dc-001 (x⁴ + 4x² − 1 có nghiệm mà đề bảo chứng tỏ không có) · 3375, tc23dc-076 (ba ẩn mà chỉ cho hai điều kiện) · 4426, kt25-001 (có hai phương án đúng).
+
+### 19/12 — App HS: dải nổi bật "Game mới" trên màn hình chính
+- **Thùy:** sau khi deploy bài giới thiệu: "nó phải highlight ở màn hình chính".
+- **Làm:** `capnhat/BannerCapNhat.tsx` (mới) — dải có ảnh bìa, viền sáng nhịp nhẹ, đứng ngay dưới lời chào và trên Chuỗi; bấm ⇒ mở bài, đóng ⇒ về màn chính. Gắn qua prop `capNhat` ở `HomeHS912` (cả khổ dọc lẫn ngang), `HomeHS`, và `extra` của `HomeCap1`. Ảnh nhỏ `bia-nho.jpg` 39 KB. Hiện khi `TU_MO` khác null và ô Trò chơi mở cho em; ra game thì đổi `TU_MO` là dải tự mất.
+- **Quyết định:** viền sáng suốt, không tắt theo "đã đọc" — bài tự mở một lần nên gần như em nào cũng đã "đọc", tắt thì hết nổi bật. Chưa đọc chỉ thêm chữ "Mới".
+- **Kiểm:** 8 khổ màn × style (PC, iPad ngang / dọc, điện thoại 390 và 360; rpg, khối, lofi, đáng yêu, tối giản, halloween); học sinh giả: em cũ, em đã đọc ⇒ có dải, bấm mở được, đóng về màn chính; ô Trò chơi khoá ⇒ không có dải. Cổng kiểm chỉ còn nợ cũ.
+- **Thấy thêm, chưa sửa:** trên điện thoại, em có huy hiệu Rank cạnh avatar thì nút ⋯ bị đẩy ra ngoài mép phải 27–43 px (bỏ dải đi vẫn vậy, lỗi có từ trước).

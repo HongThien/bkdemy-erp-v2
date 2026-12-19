@@ -93,6 +93,7 @@ import { LocMoGame } from './tutorial/LocMoGame'
 import { NutBaoLoiCau } from './gopy/BaoLoiCau'
 import { datMan, EVT_MO_GOP_Y } from './gopy/manHienTai'
 import BaiCapNhatHS from './capnhat/BaiCapNhatHS'
+import BannerCapNhat from './capnhat/BannerCapNhat'
 import { BAI_GAME_THU, TU_MO } from './capnhat/noiDungCapNhat'
 import { chuongMo, CHUONG_LOI, CHUONG_TIN_MOI, NGUOI_DAN_LOC, type DichThu } from './tutorial/noiDungTutorial'
 import { tutorialGhi } from '../../lib/tutorial_hs'
@@ -964,10 +965,13 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
     <LocMoGame hien={locMoGame} onVao={() => { void tutorialGhi(['nong_trai'], 'bo_qua').catch(() => {}); setTutXong((s) => new Set([...(s ?? []), 'nong_trai'])); setDirect('nong_trai') }}
       onNghe={() => { tutLanDau.current = false; setTutDs(['nong_trai']); setDirect('tutorial') }} />
     {tutXong && tutXong.size > 0 && <LocMoi n={chuongMoi.length} ten={NGUOI_DAN_LOC} onMo={() => { tutLanDau.current = false; setTutDs(chuongMoi.map((c) => c.id)); setDirect('tutorial') }} />}</>
+  // Dải nổi bật trên màn chính dẫn vào bài giới thiệu cập nhật (Thùy 19/12). Chưa biết đã đọc chưa (tutXong chưa tải) ⇒ vẫn hiện, không gắn "Mới".
+  const capNhatHome = TU_MO && moTN('tro_choi') ? <BannerCapNhat bai={TU_MO} chuaDoc={!!tutXong && !tutXong.has(TU_MO.id)} onMo={() => { setCapNhatTu(null); setDirect('cap_nhat') }} /> : undefined
   // Cấp 1 DÙNG CHUNG màn chính với cấp 2 (Thùy 11/10): HomeCap1 chỉ còn là đường lùi khi không xác định được khối để chọn style.
   if (!khu && cap1 && !nhom912) return <>{moiQuay}<HomeCap1 hoTen={hoTen} maHS={maHS} maymanCoLuot={maymanCoLuot} thanhTuuCho={ttCho} chiHien={oMo}
     onOpen={(d) => setDirect(d === 'tu_luyen' ? 'tu_luyen_chon' : d)} chuaDoc={chuaDoc} onHopThu={() => setDirect('hop_thu')}
     extra={<>
+      {capNhatHome && <div className="mt-5">{capNhatHome}</div>}
       {moTN('chuoi') && chuoi && <div className="mt-5"><BannerChuoi c={chuoi} onLuyen={() => setDirect('tu_luyen_chon')} /></div>}
       <ThanhChonMon mons={lopMons} mon={monChon} onChon={doiMon} className="mt-5" dem={demMon} luonHien
         nut={(chon) => chon
@@ -1054,7 +1058,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
     if (nhom912 && giaoDien !== undefined) return <>{moiQuay}<MungMocChuoi c={moTN('chuoi') ? chuoi : null} hsId={hocSinhId} /><HomeHS912 giaoDien={giaoDien} macDinh={gdMacDinh} onDaLuu={setGiaoDien} data={duLieu912}
       hoTen={hoTen} maHS={maHS} lopMon={lopMon} anhUrl={anhUrl} onAnhChanged={setAnhUrl} chuaDoc={chuaDoc}
       mons={lopMons} mon={monChon} onChonMon={doiMon} demMon={demMon}
-      lich={lichMon} soRetest={boTro.soRetest} cards={cards}
+      lich={lichMon} soRetest={boTro.soRetest} cards={cards} capNhat={capNhatHome}
       onHopThu={() => setDirect('hop_thu')} onDoiMK={() => setDoiMK(true)} onThoat={() => supabase.auth.signOut()}
       onLich={() => setDirect('lich_bo_tro')} onRetest={() => setDirect('retest')} onHoSo={() => setDirect('ho_so')} gioiTinh={gioiTinh}
       onGopY={() => { setTuHoSo(false); setDirect('gop_y') }} gopYMoi={gopYMoi}
@@ -1064,7 +1068,7 @@ export default function HocSinhApp({ hocSinhId, hoTen, maHS }: { hocSinhId: stri
       rank={moTN('rank') && rankHome?.toi ? { bac: rankHome.toi.bac, ten: rankHome.toi.ten_bac, sao: rankHome.toi.sao } : null} onRank={moTN('rank') ? moTuHome('rank') : undefined} /></>
     return <>{moiQuay}<HomeHS hoTen={hoTen} maHS={maHS} lopMon={lopMon} gioiTinh={gt} anhUrl={anhUrl} onAnhChanged={setAnhUrl} chuaDoc={chuaDoc}
       mons={lopMons} mon={monChon} onChonMon={doiMon}
-      lich={lichMon} soRetest={boTro.soRetest} cards={cards}
+      lich={lichMon} soRetest={boTro.soRetest} cards={cards} capNhat={capNhatHome}
       onHopThu={() => setDirect('hop_thu')} onDoiMK={() => setDoiMK(true)} onThoat={() => supabase.auth.signOut()}
       onLich={() => setDirect('lich_bo_tro')} onRetest={() => setDirect('retest')} /></>
   }
