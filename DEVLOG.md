@@ -85449,3 +85449,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Kiểm:** máy thử số 6099 khẳng định trên hình in và 800 hình khác dáng, sai 0; 13 chỗ máy không hiểu (biểu thức có x, y, k) đã đọc tay. Chín trạm đọc độc lập từng ý trong 400 ý mới: sửa 142 ý, trong đó 31 ý có lỗi toán, gần hết là dùng vị trí điểm theo hình mà chưa nêu lí do (nằm giữa, cùng phía, tia nằm giữa hai tia). Soát lại cả 400 hình mới bằng mắt.
 - **Đề không ghi tam giác nhọn** (q14-10, q07-8, c09-1): hiểu đường cao là đoạn thẳng, các đoạn cắt nhau tại H nên tam giác nhọn. q07-4.c giải cho cả AB > AD và AB < AD. q14-2 (không xét góc B tù) và q02-9 (không xét đường thẳng nằm ngoài góc BAD) theo hình trong sách.
 - **Công cụ:** `kho-rules/hinh/lo/k8-hk2-giai/` — `brief.md` · `brief-kiem.md` · `chia.mjs` · `kiem.mjs` · `may-lg.mjs` · `xem.mjs` · `bien-ban/`. Trang đọc `reports/hinh-8-hk2-loi-giai.html` nặng 13,6 MB nên không đưa vào git; dựng lại bằng `node kho-rules/hinh/lo/k8-hk2-giai/xem.mjs hinh-8-hk2-loi-giai.html`.
+
+
+## 19/12 — Đại số học kì 2 lớp 6, 7, 8, 9: viết quy trình chung, mở bốn phiên riêng
+
+- **Thùy:** làm sổ tay và sách bài tập Đại số học kì 2, ý nghĩa như Hình nhưng theo bốn tầng chủ đề – chuyên đề – nhóm bài – dạng; đề ưu tiên Hà Nội; bản đồ đã có thì dò lại một lần; mỗi lớp một phiên.
+- **Làm:** `spec-so-tay-kien-thuc.md` §2b (8 bước, nguồn, cách dò bản đồ, bố cục sổ tay, sách bài tập, luật chạy song song, điểm riêng từng khối). Chưa đụng DB, chưa soạn nội dung.
+- **Đo (chỉ đọc):** bản đồ K7, K8, K9 đủ chủ đề học kì 2; K6 mới có Phân số, thiếu Số thập phân và Dữ liệu – xác suất thực nghiệm. Đề Hà Nội ở kho: K6 chỉ 7 trên 58 bài trong sổ tải, tệp PDF không có trên máy này.
+- **Claude đặt tạm, chờ Thùy sửa nếu khác ý:** sổ tay gồm cả cơ bản lẫn nâng cao; K6–K8 lấy đề từ 2023–2024, K9 từ 2024–2025; hình chóp lớp 8 đưa vào sách Đại; soạn thử một chuyên đề cho duyệt khuôn trước khi soạn hết.
