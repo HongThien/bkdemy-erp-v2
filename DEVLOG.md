@@ -85212,3 +85212,7 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Quyết định (Thùy):** chỉ tính bài hình 3–4 ý; không tính câu 1 ý và câu trắc nghiệm. Hiểu là bài tự luận từ 3 ý trở lên, nên bài 2 ý cũng không tính.
 - **Làm:** `k8-hk2-loc-trung/bai-that.mjs` lọc 290 bài còn 231; mọi số bài trên trang đề xuất và bản thử sổ tay đếm lại. Bỏ 12 câu không còn bài thật nào (trong đó C1 câu 9). Còn 210 câu; 9 mô hình giữ nguyên.
 - **Bài học:** đếm "bài" làm căn cứ chọn mô hình thì phải chốt thế nào là một bài ngay từ bước gom nguồn.
+
+## 2026-12-19 — Hình 7 học kì 2: gộp 6 nhóm hiếm vào "Mô hình khác" (Thùy đồng ý)
+- **Quyết định:** nhóm có nhiều nhất 1 đề kì hỏi (C2, F2, F3, G1, G2, G3) gộp vào phần "Mô hình khác" sau mô hình F; mô hình G không còn. Mỗi nhóm vẫn giữ đề, hình, chuỗi câu riêng vì hình khác hẳn nhau, không trộn thành một chuỗi.
+- Sổ tay còn 6 mô hình chính A–F, Mô hình khác, học sinh giỏi; vẫn 33 nhóm nên độ phủ không đổi. Trang duyệt dựng lại, vẫn chờ Thùy duyệt.

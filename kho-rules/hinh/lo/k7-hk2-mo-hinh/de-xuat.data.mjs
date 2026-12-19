@@ -2,7 +2,7 @@
 // nhóm: [mã, tên, đề đầy đủ, [[câu, dựng thêm, công cụ, cờ?]...], cách cho khác?]
 // Chỉ tính bài từ 3 ý trở lên (Thùy 19/12). dung.mjs (trang cũ) chỉ chạy với bản dữ liệu ở commit b3a0b057.
 // cờ: 'nc' = nâng cao cuối chuỗi · 'le' = chỉ một bài hỏi, đề xuất chuyển sang sách bài tập
-export const MO_HINH=[
+const GOC=[
 {id:'A',ten:'Tam giác cân tại A',nhom:[
 ['A1','Hình chiếu của trung điểm đáy lên hai cạnh bên','Cho △ABC cân tại A, M là trung điểm của BC. Kẻ ME ⊥ AB tại E, MF ⊥ AC tại F.',[
 ['△ABM = △ACM; AM là tia phân giác góc BAC và AM ⊥ BC.','','(c.c.c) hoặc (c.g.c)'],
@@ -223,6 +223,11 @@ export const MO_HINH=[
 ['AM = HC.','','lấy điểm đối xứng với B qua H','nc'],
 ['BD < (AB + BC)/2.','','kéo dài trung tuyến BD','nc'],
 ['Phân giác góc A cắt BC tại I: AC = AB + BI.','I','lấy E trên AC với AE = AB','nc']]]]}]
+// Thùy 19/12: nhóm có nhiều nhất 1 đề kì hỏi gộp vào "Mô hình khác", đứng sau F. Mã nhóm giữ nguyên để khớp xep.txt, đánh số lại khi viết sổ tay
+export const KHAC=['C2','F2','F3','G1','G2','G3']
+const mo=GOC.map(m=>({...m,nhom:m.nhom.filter(n=>!KHAC.includes(n[0]))})).filter(m=>m.nhom.length)
+mo.splice(mo.findIndex(m=>m.id==='I'),0,{id:'K',ten:'Mô hình khác',nhom:GOC.flatMap(m=>m.nhom).filter(n=>KHAC.includes(n[0]))})
+export const MO_HINH=mo
 // Thùy 19/12: chỉ tính bài Hình từ 3 ý. Nhóm H không còn là nhóm của sổ tay (chỉ còn xuất hiện như ý mở đầu của bài dài), giữ lại để dịch mã H trong xep.txt
 export const MO_DAU={id:'H',ten:'So sánh góc, cạnh, đường xiên; bất đẳng thức tam giác (nền, học trước)',nhom:[
 ['H1','Góc và cạnh đối diện','Cho tam giác biết số đo góc hoặc độ dài cạnh.',[
