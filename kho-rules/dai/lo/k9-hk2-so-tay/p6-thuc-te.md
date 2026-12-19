@@ -562,7 +562,8 @@ Bước 1: Gọi ẩn và đặt điều kiện
 - Gọi $CM=a$, $CN=b$ (m, $0<a,b\le8$). Diện tích tam giác $CMN$ bằng $2$ m² nên $\dfrac{1}{2}ab=2$, tức là $ab=4$.
 Bước 2: Biểu diễn diện tích trồng rau
 - $BM=8-a$ và $DN=8-b$ (m).
-- Diện tích trồng rau là $S=\dfrac{1}{2}\cdot8(8-a)+\dfrac{1}{2}\cdot8(8-b)=64-4(a+b)$ (m²).
+- Diện tích trồng rau là $S=\dfrac{1}{2}\cdot8(8-a)+\dfrac{1}{2}\cdot8(8-b)$ (m²).
+- $S=64-4(a+b)$.
 Bước 3: Tìm giá trị lớn nhất và kết luận
 - $(a+b)^2=(a-b)^2+4ab\ge16$, mà $a+b>0$ nên $a+b\ge4$.
 - Suy ra $S\le64-16=48$. Dấu "$=$" xảy ra khi $a=b=2$ (thoả mãn).

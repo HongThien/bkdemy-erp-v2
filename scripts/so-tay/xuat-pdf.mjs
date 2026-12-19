@@ -76,9 +76,11 @@ const footerTemplate = GOC + `<div style="position:relative;width:100%;height:18
   <div style="position:absolute;left:0;right:0;top:8mm;text-align:center;color:#6a7a93;font-weight:700;font-size:7.5pt;white-space:pre">BK Academy   ·   Tel: 0963.209.309   ·   17A10 KĐT Geleximco</div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:3mm;background:${GRAD}"></div></div>`
 
-export async function xuatPdf({ nguon: NGUON, dich: DICH, dauTrang, tenPhan: TEN_PHAN, nhanPhan = 'Sổ tay kiến thức', cssThem = '' }) {
+export async function xuatPdf({ nguon: NGUON, dich: DICH, dauTrang, tenPhan: TEN_PHAN, nhanPhan = 'Sổ tay kiến thức', cssThem = '', mocCuoi = false }) {
 // cssThem: CSS in riêng của một sổ tay (vd khung kiến thức dài được chảy qua trang) — không đổi bản của khối khác.
 if (!CHROME) throw new Error('Không thấy Chrome / Edge trên máy.')
+// mocCuoi (19/12): dấu mốc dò trang đặt CUỐI tiêu đề, chỗ chờ số trang rộng 3 chữ số. Khuôn Đại tô kiểu ô số bằng `h3.dang>span:first-child`,
+// đặt mốc ở đầu là ô số mất kiểu, tiêu đề đổi chiều cao ⇒ lượt thử và bản thật lệch trang (sổ tay Đại 9 HK2: mục lục lệch 1 trang). Mặc định giữ cách cũ.
 const headerTemplate = dauTrangMau(dauTrang)
 const trinhDuyet = await puppeteer.launch({ executablePath: CHROME, headless: true })
 try {
@@ -117,16 +119,16 @@ try {
   const thamSoIn = { format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true, headerTemplate, footerTemplate }
   // MỤC LỤC có số trang (Thùy 11/12): xuất thử một lượt trong bộ nhớ với dấu mốc ẩn ở mỗi tiêu đề, đọc PDF xem mốc rơi vào trang nào,
   // rồi điền số vào mục lục và xuất thật. Lượt thử điền sẵn "00" để mục lục dài đúng như bản thật ⇒ số trang không xê dịch.
-  const coMucLuc = await trang.evaluate(() => {
+  const coMucLuc = await trang.evaluate((mocCuoi) => {
     const o = [...document.querySelectorAll('.muc-luc [data-trang]')]
     for (const u of o) {
-      u.textContent = '00'
+      u.textContent = mocCuoi ? '000' : '00'
       const dich = document.getElementById(u.dataset.trang); if (!dich) continue
       const moc = document.createElement('span'); moc.className = 'moc-trang'; moc.textContent = `QZ${u.dataset.trang}ZQ`
-      ;(dich.querySelector('.mh-main') ?? dich).prepend(moc)
+      ;(dich.querySelector('.mh-main') ?? dich)[mocCuoi ? 'append' : 'prepend'](moc)
     }
     return o.length
-  })
+  }, mocCuoi)
   if (coMucLuc) {
     const { getDocument } = await import('pdfjs-dist/legacy/build/pdf.mjs')
     const pdf = await getDocument({ data: new Uint8Array(await trang.pdf(thamSoIn)), verbosity: 0 }).promise

@@ -85673,3 +85673,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thiếu câu đề:** Phần Bất đẳng thức có 23 câu lấy từ ví dụ trên ERP (ghi "Câu của BKdemy") vì đề Hà Nội học kì 2 không hỏi riêng các dạng đó.
 - **Hai dạng không đưa vào sổ:** `NDB03670`, `NDB03676`.
 - **Còn khi in thật:** `xuat-pdf.mjs` với sổ này cho số trang ở mục lục lệch một trang từ khoảng mục 1.8 (mục lục ghi 45, trang thật 46), trang 1 chỉ có chữ Mục lục. Công cụ chung, chưa sửa.
+
+### 19/12 — Sổ tay Đại 9 HK2: xuất PDF in
+- **Thùy:** "làm pdf đi". Ruột `reports/So-tay-Dai-so-9-hoc-ki-2.pdf` 147 trang; bìa riêng `reports/bia-so-tay/Bia-So-tay-Dai-so-9-Hoc-ki-2-{co-ban,nang-cao}.pdf` (mẫu bìa chỉ có hai loại, chờ Thùy chọn).
+- **Lỗi mục lục lệch trang đã sửa:** dấu mốc dò trang đặt đầu tiêu đề làm ô số của khuôn Đại mất kiểu, tiêu đề đổi chiều cao. `scripts/so-tay/xuat-pdf.mjs` thêm tuỳ chọn `mocCuoi` (mặc định giữ cách cũ); sổ tay Đại khối khác dùng `khuon-dai.mjs` nên bật.
+- **Kiểm:** `k9-hk2-so-tay/xuat-pdf.mjs` tự so 131 dòng mục lục với trang thật, đúng cả 131; xem hết các trang bản in; không trang nào mở đầu bằng dòng "Vậy".
