@@ -85590,3 +85590,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 ## 19/12 — Sổ tay Đại 8 HK2: tên dạng đặt trong card bo tròn
 
 - **Thùy xem bản thử:** "Form khá ok nhưng mà tên dạng theo t nên đặt trong 1 cái card bo tròn nhỉ". Đã sửa: số dạng nền đậm, card nền nhạt, màu theo màu của Phần (`h3.dang` ở `k8-hk2-so-tay/xem.mjs`). Đã xem trên máy tính, điện thoại và bản in.
+
+- **Thùy chốt (Đại 7 HK2, 19/12):** sổ học kì 2 lớp 7 có phần Thống kê, để cuối sổ (mục 1 trang duyệt). 22 mục còn lại chờ duyệt, chưa ghi DB.
