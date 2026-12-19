@@ -85339,3 +85339,4 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - Thử số 962 điều, 0 sai; 44 ý loại "So sánh", "Tính", "Tìm điều kiện" máy không thử được. Đã xem bằng mắt 134 hình. Chỗ đề gốc mất dấu hoặc in sai ghi ngay ở từng bài trong bản duyệt.
   - Tách dùng chung cho sổ tay và sách: `k7-hk2-so-tay/nhom.mjs` (nhóm, số câu), `thu-cau.mjs` (thử số); dựng lại sổ tay ra đúng bản cũ.
   - Còn: chưa thử bản in, chưa giải, chưa ghi kho. Thẳng hàng bằng ba đường trung trực chưa có bài luyện (nguồn không có).
+  - (19/12) **Thùy chốt: hình để cuối sách.** Trang chỉ còn "Bản duyệt" và "Bản học sinh" (đề không hình, phần "Hình để đối chiếu" ở cuối, in 58 trang). Kiểu đề trái hình phải vẫn mở được bằng `?ban=hinh`.
