@@ -1,6 +1,6 @@
 # Phạm vi: Đại số lớp 7 học kì 2 (bài theo sách Kết nối tri thức)
 
-Sổ tay và sách bài tập gồm ba chủ đề đang có trên bản đồ, không có Thống kê (theo kết quả duyệt 19/12):
+Sổ tay và sách bài tập gồm ba chủ đề đang có trên bản đồ, thêm Thống kê ở cuối sổ (Thùy chốt 19/12: "Thêm vào cuối sổ"):
 
 | Chủ đề | Bài trong sách (tập 2) | Trên bản đồ |
 |---|---|---|
@@ -10,7 +10,7 @@ Sổ tay và sách bài tập gồm ba chủ đề đang có trên bản đồ, 
 
 **Hai bộ sách (19/12, Thùy: phân biệt đề Cánh Diều và đề Kết nối).** Bảng trường → sách và căn cứ ở `bo-sach.mjs`. Kết nối học Tỉ lệ thức ở học kì 2, Thống kê ở học kì 1; Cánh Diều ngược lại. Đa thức và Xác suất thì cả hai sách đều ở học kì 2.
 
-**Thống kê**: không đưa vào sổ. Trước đó Thùy trả lời "Có, để cuối sổ", nhưng khi duyệt mục 1 thì bấm Không, ghi "giờ ko còn cánh diều ko cần quan tâm". Thống kê trong học kì 2 gần như chỉ đề Cánh Diều hỏi (GK2 Cánh Diều 20 đề, CK2 Cánh Diều 12; Kết nối 1 đề CK2 và 1 đề cương), nên Claude hiểu là bỏ; đã hỏi lại Thùy khi gửi sổ tay. Thùy đồng ý Thống kê là chủ đề riêng trên bản đồ (mục 2).
+**Thống kê**: là Phần 4, cuối sổ (Thùy chốt 19/12). Tên chủ đề "Dữ liệu và biểu đồ", một nhóm, ba dạng theo mục 2 trang duyệt. Không ghi nhãn bộ sách. Thống kê trong học kì 2 gần như chỉ đề Cánh Diều hỏi (GK2 20 đề, CK2 12 đề; Kết nối 1 đề CK2 và 1 đề cương).
 
 **Chương X** (hình hộp chữ nhật, hình lập phương, lăng trụ đứng) không thuộc sổ này. Bản đồ Đại không có, sổ tay Hình 7 học kì 2 cũng không có.
 

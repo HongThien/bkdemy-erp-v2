@@ -85619,3 +85619,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Nhóm:** `NNB01080` trống nên xoá. `NNB01082` KHÔNG xoá như đã định: giáo trình 9A, 9S… đang dùng 24 phần; đổi tên thành "Bài toán tối ưu lợi nhuận", chuyển lên chuyên đề doanh thu, làm nhóm của `NDB01204`. Nhờ vậy trình soạn không báo dạng lệch nhóm.
 - **Bài học:** dạng và nhóm còn được giáo trình trỏ bằng chữ (`tai_lieu_phan.ref_ma`), không có khoá ngoại. Xoá dạng phải soát cả chỗ này; dạng phải nằm đúng nhóm của phần chứa nó, nếu không trình soạn từ chối lưu.
 - **Thấy thêm, không sửa:** dạng `NDB01209` trong giáo trình khối 9 có 19 phần trỏ nhóm `NNB01084` không còn trên bản đồ; toàn hệ có 121 phần dạng nằm lệch nhóm ở 34 tài liệu, có từ trước.
+
+## 19/12 — Đại 7 HK2, sổ tay: thêm Phần 4 Dữ liệu và biểu đồ (chưa ghi DB)
+
+- **Thùy chốt:** "Thêm vào cuối sổ". Một nhóm, ba dạng theo mục 2 trang duyệt, 11 câu mẫu (Câu 164–174). Cả sổ: 4 Phần, 26 nhóm, 91 dạng, 174 câu mẫu.
+- **Biểu đồ vẽ bằng code** (`k7-hk2-so-tay/bieu-do.mjs`, gọi bằng `[[BĐ:ten]]`) từ số liệu ghi trong đề: cột, cột kép, đoạn thẳng, quạt tròn. Đề chép trong kho kể số liệu trong ngoặc vì không có hình ⇒ sổ bỏ phần ngoặc, thay bằng biểu đồ. Không phải hình gốc của đề.
+- **Kiểm:** 100/100 đáp số tính lại đúng, 0 công thức lỗi, không tràn ở 900, 760, 375 px.

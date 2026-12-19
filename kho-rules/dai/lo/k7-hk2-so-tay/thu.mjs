@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const DAY = dirname(fileURLToPath(import.meta.url)), CAU = new Map(JSON.parse(readFileSync(join(DAY, '../k7-hk2-ban-do/cau-dang.json'), 'utf8')).map((c) => [c.id, c]))
-const s = ['p1-ti-le-thuc.md', 'p2-da-thuc.md', 'p3-xac-suat.md'].map((f) => readFileSync(join(DAY, f), 'utf8').replace(/\r\n/g, '\n')).join('\n\n')
+const s = ['p1-ti-le-thuc.md', 'p2-da-thuc.md', 'p3-xac-suat.md', 'p4-thong-ke.md'].map((f) => readFileSync(join(DAY, f), 'utf8').replace(/\r\n/g, '\n')).join('\n\n')
 // ---- (1) đề
 const gon = (t) => t.replace(/\\,|\s+/g, '').replace(/[.;:,]+$/g, '').toLowerCase(), lech = [], dung = new Map(), thieu = []
 let dang = ''
@@ -13,7 +13,7 @@ for (const khoi of s.split(/\n\s*\n/)) {
   const m = khoi.match(/^##VD\n@nguồn (\S+)\n([\s\S]*?)\nBài giải:/); if (!m) { if (khoi.startsWith('##VD')) lech.push('không đọc được: ' + khoi.slice(0, 80)); continue }
   dung.set(dang, [...(dung.get(dang) ?? []), m[1]]); if (m[1] === '-') continue
   const c = CAU.get(/^\d{4}$/.test(m[1]) ? 'T107000000' + m[1] : m[1]); if (!c) { lech.push('không có câu ' + m[1]); continue }
-  if (c.nghi || c.co_hinh) lech.push(m[1] + ' còn cờ nghi / có hình')
+  if (c.nghi || (c.co_hinh && !/\[\[BĐ:/.test(m[2]))) lech.push(m[1] + ' còn cờ nghi / có hình')
   const goc = gon(c.de), de = m[2].split('\n').filter((x) => !/^[A-D]\. /.test(x) || !c.lua_chon), pa = m[2].split('\n').filter((x) => /^[A-D]\. /.test(x)).map((x) => gon(x.slice(3)))
   if (gon(de.join('')) !== goc) lech.push(`${dang} ${m[1]} ĐỀ KHÁC:\n     sổ : ${de.join(' / ').slice(0, 260)}\n     kho: ${c.de.replace(/\n/g, ' / ').slice(0, 330)}`)
   if (c.lua_chon && Object.values(c.lua_chon).map(gon).join('|') !== pa.join('|')) lech.push(`${dang} ${m[1]} PHƯƠNG ÁN KHÁC: ${pa.join(' | ')}  ≠  ${Object.values(c.lua_chon).map(gon).join(' | ')}`)
@@ -82,4 +82,7 @@ mo('3298', (x) => (x * x + x) / 2 - ((x - 1) ** 2 + x - 1) / 2, (x) => x); { con
 const de = (n, f) => Array.from({ length: n }, (_, i) => i + 1).filter(f).length, cap = (f) => { let n = 0; for (let a = 1; a <= 6; a++) for (let b = 1; b <= 6; b++) if (f(a, b)) n++; return n / 36 }, nt = (n) => n > 1 && Array.from({ length: n - 2 }, (_, i) => i + 2).every((q) => n % q)
 k('2686', de(12, nt) === 5); k('3157', 9 - 3 === 6); k('3112', de(6, (x) => 5 % x === 0) === 2 && de(6, (x) => x % 2 === 0 && x % 4) === 2); k('3185', de(10, nt) === 4); k('5739', de(20, (x) => x % 2 === 1 && x % 3 === 1) === 4); k('2687', 15 / 40 === 0.375); k('3148', de(2025, (x) => x % 12 === 0 && x % 15 === 0 && x % 36 === 0) + 1 === 12)
 k('2313', gan(cap((a, b) => a - b === 3), 1 / 12)); k('Bài7b', gan(cap((a, b) => (a * b) % 2 === 0), 3 / 4)); { let n = 0, t = 0, e = 0, w = 0; for (let i = 1; i <= 7; i++) for (let j = i + 1; j <= 7; j++) { t++; if (j <= 4) n++ } for (let i = 1; i <= 6; i++) for (let j = i + 1; j <= 6; j++) { w++; if (i * j === 4) e++ } k('2641', gan(n / t, 2 / 7)); k('Bài5e', gan(e / w, 1 / 15)) }
+const pt = (a, b) => ((b - a) / a) * 100, cong = (...x) => x.reduce((u, v) => u + v)
+k('nt24-025', cong(3, 1, 5, 8, 6, 12, 6, 2) === 43 && cong(8, 6, 12, 6, 2) === 34); k('4047', 450 * 0.3 === 135); k('4065', cong(8, 10, 15, 22, 27, 30) === 112 && cong(12, 15, 14, 20, 31, 35) === 127 && pt(12, 15) === 25); k('4045', Math.round(cong(73, 58, 98, 205, 136, 87) / 6) === 110 && Math.round(pt(98, 205)) === 109)
+k('2291', gan(240 * (100 - 10 - 45 - 15) / 100, 72)); k('4029', gan(180 * (100 - 20 - 25 - 15) / 100, 72)); k('4064', gan(120 / 0.6 * 0.25, 50) && gan(120 / 0.6 * 0.15, 30))
 console.log('Đáp số:', D.filter((d) => d[1]).length + '/' + D.length + ' đúng', D.filter((d) => !d[1]).map((d) => '✗ ' + d[0]).join(' · ')); process.exitCode = sai.length || D.some((d) => !d[1]) ? 1 : 0
