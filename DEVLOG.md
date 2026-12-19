@@ -85189,3 +85189,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai / sửa:** định chặn xoá `zl_tin` bằng `revoke` từ `service_role` nhưng không có tác dụng, vì `service_role` là thành viên của `claude_build` (chủ bảng) ⇒ chặn bằng trigger. **Bài học:** với bảng do `claude_build` tạo, revoke quyền của `service_role` là vô nghĩa.
 - **Đã kiểm:** hàm DB bằng dữ liệu giả rồi hoàn tác · 10 phép kiểm code · trang xem với dữ liệu giả · lời nhắc thử qua trợ lý phụ với 9 tin giả.
 - **CHƯA kiểm:** đăng nhập và nhận tin Zalo thật (chờ nick phụ) · lệnh `claude -p` thật (login Claude Code trên máy hết hạn, 401).
+
+## 2026-12-19 — Hình 7 học kì 2: trang duyệt mô hình bản mới, có số liệu + hình + đề mẫu (Thùy: "html mới đủ insight để duyệt")
+- **Làm:** `reports/duyet-mo-hinh-hinh-7-hk2.html`: độ phủ đề, 5 việc cần chốt kèm căn cứ, bảng tần suất giữa kì / cuối kì / Hà Nội, mỗi nhóm có hình + chìa khoá + số bài hỏi từng câu + một đề thật, nút duyệt từng nhóm. Dựng bằng `k7-hk2-mo-hinh/dung-duyet.mjs` (số ở `so-lieu.mjs`, hình ở `hinh.mjs`). Trang cũ ghi rõ là bản cũ.
+- **Sai / sửa:** số "337 đề" đã báo trước là số TỆP. Cùng một đề nằm ở hai nguồn hoặc nhiều mã đề bị đếm nhiều lần; gộp lại còn 269, trong đó 192 đề kì.
+- **Bài học:** lọc trùng BÀI chưa phải lọc trùng ĐỀ. Muốn nói "bao nhiêu đề hỏi câu này" thì phải gộp đề trước khi đếm.
