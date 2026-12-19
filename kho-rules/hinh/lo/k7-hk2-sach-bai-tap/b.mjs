@@ -27,7 +27,7 @@ nhom('B5')
 B('a144','B1.1|B1.2|B5.1','r A B C 3 4.2; M=cpg A B C A C; N=chan M B C; H=cat A N B M; K=cvg N A N A C','ABC BM MN AN NK #BAC #MNB #ANK ^ABM,CBM')
 B('a228b','B1.1|B5.1|B5.1|~B5.2a*','r A B C 3 4.2; M=cpg A B C A C; N=chan M B C; K=css N B M A C','ABC BM MN AN NK #BAC #MNB ^ABM,CBM',{sua:[['$AN\\perp AK$','$AN\\perp NK$']],nghi:'ý c in AN ⊥ AK, sửa thành AN ⊥ NK'})
 B('a296','B1.1|B5.2b',R+'E=tren B C B A; K=css A B D E D','ABC BD EK AK #BAC =BA,BE ^ABD,CBD')
-B('a110','B5.4|B5.4|B5.4*','r A B C 3 4.6; M=cpg A B C A C; D=dx B M; N=chan D A C; E=cat D N B C; H=chan M B C','ABC BD DE MH HN AH ME #BAC #DNA #MHB =MB,MD ^ABM,CBM')
+B('a110','B5.4|B5.4|B5.4*','r A B C 3 4.6; M=cpg A B C A C; D=dx B M; N=chan D A C; E=cat D N B C; H=chan M B C','ABC BD DE MH HN AH ME #BAC #DNA #MHB =MB,MD ^ABM,CBM',{sua:[['$\\widehat{HME}=\\widehat{NME}$','$\\triangle HME=\\triangle NME$']]})
 B('a165','B1.1|B1.2|B5.3,B5.2a*',R+'E=chan D B C; F=cvg E A E A C; I=cat B D A E; K=giua E F','ABC BD DE AE EF AK FI #BAC #DEB #AEF =KE,KF ^ABD,CBD')
 nhom('B6')
 const R6='A=0,3; B=-2,0; C=4.5,0; H=0,0; '

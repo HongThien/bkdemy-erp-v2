@@ -30,7 +30,7 @@ nhom('C3')
 const CC='tg A B C 1.7 2.9 5; p=pg B A C; q=pg A C B; '
 B('a321','C3.1|C3.1,C3.2|C3.3*',CC+'I=cat A p C q; D=chan I B C; E=chan I A C; M=tren D C A E; K=cat A M D E; N=css M A C D E; H=chan I A B','ABC AI CI ID IE DE AM MN IH #IDC #IEC #IHB =DM,AE ^BAI,CAI ^ACI,BCI')
 B('a359','C3.1|C3.2|C3.3*','r A B C 3 4.2; p=pg B A C; q=pg A C B; O=cat A p C q; M=chan O B C; H=chan O A C; I=tren M C A H; K=cat M H A I; P=css I A C M H','ABC AO CO OM OH HM AI IP #BAC #OMC #OHC =MI,AH ^BAO,CAO ^ACO,BCO',{sua:[['Vẽ $P$ thuộc $MH$','Lấy điểm $P$ thuộc $MH$']]})
-B('a188','C2.1|~C3.2|-|~C3.2*','tg A B C 1.9 3.3 4; D=cpg B A C B C; E=chan D A B; F=chan D A C; M=tren E A C F; N=css M A C E F; I=cat E N C M; H=cat D I A C; K=cat D F C M','ABC AD DE DF EF MN DM CM DH HK #DEA #DFA =EM,CF ^BAD,CAD',{sua:[['$KH\\parallel BC$','$KH\\perp BC$']],nghi:'đề mất dấu ở góc A và ở KH, BC: điền < 90°, KH ⊥ BC'})
+B('a188','C2.1|~C3.2|-|~C3.2*','tg A B C 1.8 1.75 4.4; D=cpg B A C B C; E=chan D A B; F=chan D A C; M=tren E A C F; N=css M A C E F; I=cat E N C M; H=cat D I A C; K=cat D F C M','ABC AD DE DF EF EM MN EN DM CM DI DK HK #DEA #DFA =EM,CF ^BAD,CAD',{sua:[['$\\widehat{BAC}<90^\\circ$','$\\widehat{BAC}>90^\\circ$'],['$KH\\parallel BC$','$KH\\perp BC$']]})
 nhom('I1')
 const I='tg A B C 1.15 2.7 4; '
 B('a339','I1.1,I1.2|-*|I1.4',I+'D=quay B A -1; E=quay C A 1; K=cat B E C D; M=giua B C; N=giua D E','ABC AD BD AE CE BE CD KM DE AN #DAB #EAC =AB,AD =AC,AE =MB,MC',{tl:'BC 6'})

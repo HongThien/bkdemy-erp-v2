@@ -85354,3 +85354,15 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Dò kho (mọi khối trừ 11, cả `hinh_bai` và `hinh_baitoan`):** 131 bài ĐÃ có trong kho (47 bài có từ 2 bản trở lên, tổng 197 bản), 9 bài mới: w02, w05, w08, w09, w10, w11, c06-4, c07-2, g17-4. Trong 131 bài: 2 bài đã duyệt, 15 bài có lời giải, 99 bài có hình.
 - **12 mã trong kho đang có đề sai** (11 bài): danh sách và cách sửa ở `kho-rules/hinh/lo/k8-hk2-vao-kho/de-sai-trong-kho.json`. Chưa sửa, chờ Thùy.
 - **Bảng mã:** `kho-rules/hinh/lo/k8-hk2-vao-kho/co-san.json` (mã bài sách → các mã kho, bản khớp nhất đứng đầu), `moi.json`.
+
+## 19/12 — Sách bài tập Hình 7 HK2: Thùy "Duyệt, ghi kho"; đã ghi vào kho, chờ duyệt (bước 7)
+
+- **Ghi:** 132 bài nhiều ý, 456 ý vào bài chờ `HH07000000`, mã HHB002965–HHB003096, `da_duyet = false`, không lời giải. 42 bài mới; 90 bài đã nằm trong đề thi ở kho (phiên khác nhập sáng 19/12, một câu = cả bài) ⇒ không tạo câu gốc thứ hai, dựng bài nhiều ý trỏ về câu đó (`ma_cau_goc`), không sửa câu gốc; màn kho tự ẩn câu cả bài khi đã có bản tách ý.
+- **Chỉ trỏ, không ghi:** a269 (HHB001561, đã duyệt, đã giải) · a259 (HHC015122, có lời giải cả bài, ở HH00104).
+- **Hình đề:** 132 hình của sách gắn vào bài (`gan_hinh.mjs --bang baiy`). Bảng `kho_hinh_nguon` không đếm hình của bài nhiều ý nên nhãn `ve_moi` không có dòng ở đó.
+- **Kiểm:** `kiem-lai.mjs` đọc lại DB: chữ khớp 456/456 ý, ảnh khớp từng byte, 90/90 câu gốc còn nguyên; 2.790 công thức dựng được hết. Chưa mở trên app (cần đăng nhập).
+- **So đề gốc, sách sửa 5 bài:** a110c (hai tam giác, không phải hai góc) · a188 (góc BAC > 90°, vẽ lại hình) · a195a (hai tam giác) · a245d (hai góc ECB, DKC) · a277 (thêm M khác B và I). Câu kho HHC025901 sai (góc A < 60°, đề in = 60°): ghi ở `de-sai-trong-kho.json`, chưa sửa.
+- **Sai:** a272 ghi thừa. Kho có sẵn bài này nhưng cắt rời thành 3 câu liền mã (HHC019007–HHC019009), phép dò theo cả bài không bắt được vì mỗi câu chỉ phủ một phần. Bản thừa HHB003061 chờ Thùy cho bỏ. **Lần sau dò trùng phải so TỪNG Ý (lời dẫn + ý) với từng câu lẻ, không chỉ so cả bài.**
+- **Bản trùng có sẵn trong kho:** 20 bài có hai câu cả bài (đề cương Archimedes 2024–2025 và 2025–2026…), liệt kê ở `co-san.json` (bản đứng sau). Chưa đụng.
+- **Trang sách:** còn hai nút Bản duyệt, Bản học sinh (hình dồn cuối sách), như sách lớp 8.
+- **Công cụ:** `kho-rules/hinh/lo/k7-hk2-vao-kho/` (`chuan-bi.mjs` → `nhap.mjs` → `kiem-lai.mjs`; mã ở `ma.json`).

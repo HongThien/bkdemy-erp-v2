@@ -1,0 +1,5142 @@
+[
+ {
+  "id": "a223",
+  "nhom": "A1",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "co_san": [
+   "HHC024907"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Từ $A$ kẻ $AH$ vuông góc với $BC$ tại $H$, trên đoạn thẳng $AH$ lấy điểm $M$ tùy ý ($M$ khác $A$ và $H$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABH=\\triangle ACH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $H$ là trung điểm của $BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $MB=MC$ và $MH$ là tia phân giác của góc $BMC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.10"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $MB<AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a021",
+  "nhom": "A1",
+  "nguon": "Giữa HK2, THCS Tam Hiệp 2023–2024",
+  "co_san": [
+   "HHC026220"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$, trung tuyến $AM$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle ACM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $ME$, $MF$ là các đường vuông góc kẻ từ $M$ đến $AB$, $AC$ ($E\\in AB$, $F\\in AC$). So sánh $ME$ và $MF$, $ME$ và $MA$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.2",
+     "A1.8"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kéo dài $FM$ cắt tia $AB$ tại $I$, kéo dài $EM$ cắt tia $AC$ tại $K$. Chứng minh $AM$ là trung trực của $IK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a042",
+  "nhom": "A1",
+  "nguon": "Cuối HK2, THCS Phúc Đồng 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Tia phân giác của $\\widehat{A}$ cắt $BC$ tại $D$. Từ $D$ kẻ $DE$ vuông góc với $AB$ tại $E$, $DF$ vuông góc với $AC$ tại $F$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ADE=\\triangle ADF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AD$ là đường trung trực của đoạn thẳng $EF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ $BH$ vuông góc $AC$ tại $H$, cắt $AD$ tại $I$. Chứng minh $CI$ song song với $DE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.7a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dc24.5",
+  "nhom": "A1",
+  "nguon": "Đề cương HK2, THCS Ngọc Thụy 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$. Gọi $M$ là trung điểm của cạnh $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle ACM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $H$ là hình chiếu của $M$ trên $AB$, $K$ là hình chiếu của $M$ trên $AC$. Chứng minh $BH=CK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Vẽ đường cao $BP$ của $\\triangle ABC$, $BP$ cắt $MH$ tại $I$. Chứng minh $\\triangle IBM$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.7b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a166",
+  "nhom": "A1",
+  "nguon": "Cuối HK2, THCS Phúc Đồng 2025–2026",
+  "co_san": [
+   "HHC024514"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, vẽ trung tuyến $AM$. Từ $M$ kẻ $ME$ vuông góc với $AB$ tại $E$, kẻ $MF$ vuông góc với $AC$ tại $F$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AMB=\\triangle AMC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AM$ là đường trung trực của đoạn thẳng $EF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Từ $B$ kẻ đường thẳng vuông góc với $AB$ tại $B$, từ $C$ kẻ đường thẳng vuông góc với $AC$ tại $C$, hai đường thẳng này cắt nhau ở $D$. Chứng minh ba điểm $A$; $M$; $D$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a308",
+  "nhom": "A1",
+  "nguon": "Giữa HK2, THCS Nguyễn Huệ (Bà Rịa – Vũng Tàu) 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$. Vẽ tia $Bx\\perp AB$, tia $Cy\\perp AC$. Gọi $M$ là giao điểm của $Bx$ và $Cy$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle ACM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.6"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "$\\triangle BCM$ có phải là tam giác cân không? Vì sao?",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.6"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$ là trung điểm của đoạn thẳng $BC$. Chứng minh ba điểm $A$, $I$, $M$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a210",
+  "nhom": "A1",
+  "nguon": "Đề cương HK2, THCS Ba Đình 2024–2025",
+  "co_san": [
+   "HHC024639"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân ở $A$ có đường cao $AH$ ($H$ thuộc $BC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $H$ là trung điểm của $BC$ và $\\widehat{BAH}=\\widehat{HAC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ $HM$ vuông góc với $AB$ tại $M$, $HN$ vuông góc với $AC$ tại $N$. Chứng minh tam giác $AMN$ cân ở $A$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Vẽ điểm $P$ sao cho điểm $H$ là trung điểm của đoạn thẳng $NP$. Chứng minh đường thẳng $BC$ là đường trung trực của đoạn thẳng $MP$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.9"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "$MP$ cắt $BC$ tại điểm $K$. $NK$ cắt $MH$ tại điểm $D$. Chứng minh Ba đường thẳng $AH, MN, DP$ cùng đi qua một điểm.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A1.9"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a001",
+  "nhom": "A1",
+  "nguon": "Giữa HK2, Trường Ban Mai 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ có $AB=AC$. Gọi $D$ là trung điểm của cạnh $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle ACD$ và $AD$ là tia phân giác của $\\widehat{BAC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ $DM\\perp AB$, $M$ thuộc cạnh $AB$. Trên cạnh $AC$ lấy điểm $N$ sao cho $AN=AM$. Chứng minh $DN\\perp AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $K$ là trung điểm của đoạn thẳng $NC$. Trên tia đối của tia $KD$ lấy điểm $E$ sao cho $KD=KE$. Chứng minh ba điểm $M$, $N$, $E$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A1.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dc25.4",
+  "nhom": "A1",
+  "nguon": "Đề cương HK2, THCS Ngọc Lâm 2024–2025",
+  "co_san": [
+   "HHC024631"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, $H$ là trung điểm $BC$. Kẻ $HM\\perp AB$ ($M\\in AB$), $HN\\perp AC$ ($N\\in AC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AHB=\\triangle AHC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle HMN$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $MN\\parallel BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $E$ là giao điểm của đường thẳng $AB$ và đường thẳng $HN$, $F$ là giao điểm của đường thẳng $AC$ và đường thẳng $HM$, $I$ là giao điểm của $AH$ và $EF$. Chứng minh điểm $H$ cách đều ba cạnh của $\\triangle MNI$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A1.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a228c",
+  "nhom": "A2",
+  "nguon": "Đề cương giữa HK2, THCS Nghĩa Tân 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$. Lấy điểm $M$, $N$ lần lượt là hình chiếu vuông góc của $H$ trên cạnh $AB, AC$. Đường thẳng qua $H$ và song song với $AC$ cắt cạnh $AB$ ở $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $BH=HC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh độ dài hai đoạn thẳng $BH$ và $HN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.8"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh rằng $DH=\\dfrac{1}{2}AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a118",
+  "nhom": "A2",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Vũ Thư (Thái Bình) 2023–2024",
+  "co_san": [
+   "HHC026125"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Kẻ tia phân giác của $\\widehat{BAC}$ cắt $BC$ tại $M$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle ACM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Qua $M$ kẻ đường thẳng song song với $AC$ cắt $AB$ tại $K$. Chứng minh $KA=KM$ và $K$ là trung điểm của $AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.2",
+     "A2.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $H$ là giao điểm của $AM$ và $CK$. $BH$ cắt $AC$ tại $E$. Chứng minh $AB+BC>2BE$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "A2.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a255",
+  "nhom": "A2",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2024–2025",
+  "co_san": [
+   "HHC024957"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Kẻ $AH$ vuông góc với $BC$ tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AHB=\\triangle AHC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Từ $H$ kẻ đường thẳng song song với $AC$ cắt $AB$ tại $D$. Chứng minh $AD=DH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $E$ là trung điểm của $AC$, $CD$ cắt $AH$ tại $G$. Chứng minh ba điểm $B$, $G$, $E$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh chu vi tam giác $ABC$ lớn hơn $AH+3BG$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "A2.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a298",
+  "nhom": "A2",
+  "nguon": "Cuối HK2, THCS Vạn Phúc 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$ (góc $A$ nhọn). Vẽ tia phân giác $AD$ của góc $A$ ($D$ thuộc $BC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle ACD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $H$ là trung điểm của cạnh $DC$. Qua $H$ vẽ đường thẳng vuông góc với cạnh $DC$ cắt cạnh $AC$ tại $E$. Chứng minh tam giác $DEC$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.5"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Nối $BE$ cắt $AD$ tại $G$. Chứng minh $G$ là trọng tâm tam giác $ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A2.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a329",
+  "nhom": "A2",
+  "nguon": "Cuối HK2, Cụm các THCS số 34 (Ninh Bình) 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$, có $M$ là trung điểm của $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle ACM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên đoạn thẳng $AM$ lấy điểm $N$ ($N$ khác $A$ và $M$). Chứng minh $BN=CN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.10"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia đối của tia $NC$ lấy điểm $H$ sao cho $NC=NH$. Gọi $I$ là trung điểm của $BH$, $BN$ cắt $HM$ tại $K$. Chứng minh ba điểm $C$, $K$, $I$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A2.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a139",
+  "nhom": "A3",
+  "nguon": "Giữa HK2, THCS Lý Tự Trọng (Điện Bàn) 2024–2025",
+  "co_san": [
+   "HHC025800"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$ và có cạnh $BC$ lớn nhất. Đường trung tuyến $AH$ và đường trung tuyến $BM$ cắt nhau tại $I$. Trên tia đối tia $HA$ lấy điểm $D$ sao cho $HD=HI$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "So sánh $\\widehat{BAC}$ và $\\widehat{BCA}$ của $\\triangle ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=So sánh góc và cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giả sử $BM=6$ cm. Tính $BI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A3.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh rằng $BI=DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A3.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a161",
+  "nhom": "A3",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Hoài Nhơn 2024–2025",
+  "co_san": [
+   "HHC025842"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$ có đường phân giác $AD$ và đường trung tuyến $BE$ cắt nhau tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABH=\\triangle ACH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A3.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Qua $C$ kẻ đường thẳng song song với $AD$, đường thẳng này cắt tia $BE$ tại $F$. Chứng minh $EH=EF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A3.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $G$ là giao điểm của $FD$ với $CH$. Chứng minh $HG=\\dfrac{2}{3}HE$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "A3.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a156",
+  "nhom": "A3",
+  "nguon": "Cuối HK2, THCS Trưng Vương (Pleiku) 2024–2025",
+  "co_san": [
+   "HHC026624"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, kẻ $AH$ vuông góc với $BC$ tại $H$. Lấy $N$ là trung điểm của cạnh $AC$, hai đoạn thẳng $BN$ và $AH$ cắt nhau tại $G$. Trên tia đối của tia $NG$ lấy điểm $K$ sao cho $NK=NG$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABH=\\triangle ACH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $CK\\perp BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A3.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$ là giao điểm của $KH$ và $CG$. Chứng minh $I$ là trọng tâm của $\\triangle BCK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A3.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $M$ là trung điểm của cạnh $AB$. Chứng minh $GM<\\dfrac{1}{4}(BC+AG)$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "A3.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a052",
+  "nhom": "A3",
+  "nguon": "Giữa HK2, THCS Lê Thanh Nghị 2023–2024",
+  "co_san": [
+   "HHC025955"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$ ($AB>BC$), $AH$ là đường trung tuyến ($H\\in BC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABH=\\triangle ACH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $D$ là trung điểm của $AC$. Trên tia đối của tia $DH$ lấy điểm $E$ sao cho $D$ là trung điểm của $HE$. Gọi $F$ là trung điểm của $AH$, $Q$ là giao điểm của $CF$ và $HD$. Chứng minh $Q$ là trọng tâm của tam giác $AHC$ và $HQ=\\dfrac13 HE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A3.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $3BC<2HE+4CF$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "A3.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a263",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Nguyễn Bỉnh Khiêm 2025–2026",
+  "co_san": [
+   "HHC024892"
+  ],
+  "loi_dan": "Cho tam giác $MNP$ có $MN=MP$, gọi $I$ là trung điểm của $NP$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle MIN=\\triangle MIP$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $MI$ là tia phân giác của $\\widehat{NMP}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia đối của tia $NM$ lấy điểm $E$, trên tia đối của tia $PM$ lấy điểm $F$ sao cho $NE=PF$. Gọi $Q$ là trung điểm của $EF$. Chứng minh $M$, $I$, $Q$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A4.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a259",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Ngọc Thụy 2024–2025",
+  "co_san": [
+   "HHC015122"
+  ],
+  "loi_dan": "Cho góc $xOy$ khác góc bẹt. Lấy điểm $A$ và $B$ thuộc tia $Ox$, $C$ và $D$ thuộc tia $Oy$ sao cho $OA=OC$; $OB=OD$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AD=BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $I$ là giao điểm của $AD$ và $BC$. Chứng minh $\\triangle IAB=\\triangle ICD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $OI$ là phân giác của góc $xOy$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $AC\\parallel BD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dg40.4",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Ngọc Thụy 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$. Trên tia đối của tia $AB$ lấy điểm $D$. Trên tia đối của tia $AC$ lấy điểm $E$ sao cho $AE=AD$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $BE=CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle BEC=\\triangle CDB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A4.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $BC\\parallel DE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A4.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $I$ là trung điểm của đoạn $BC$. Chứng minh $AI\\perp ED$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A4.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a222",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "co_san": [
+   "HHC024910"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $C$. Gọi $D$, $E$ lần lượt là trung điểm của $AC, BC$. Các đường thẳng $AE, BD$ cắt nhau tại $M$. Các đường thẳng $CM$ và $AB$ cắt nhau tại $I$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AE=BD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $DE\\parallel AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $IM\\perp AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $AB+2BC>CI+2AE$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "A4.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a269",
+  "nhom": "A4",
+  "nguon": "Giữa HK2, THCS Ngô Sĩ Liên 2024–2025",
+  "co_san": [
+   "HHB001561"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$. Gọi $D$ là trung điểm của $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ADB=\\triangle ADC$ và $AD$ là tia phân giác $\\widehat{BAC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên cạnh $AB$ và $AC$ lấy lần lượt hai điểm $M$, $N$ sao cho $AM=AN$. Gọi $K$ là giao điểm của $AD$ và $MN$. Chứng minh $\\triangle AKM=\\triangle AKN$ và $AD\\perp MN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A4.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $O$ là trung điểm của $BM$, trên tia đối của tia $OD$ lấy điểm $P$ sao cho $OD=OP$. Chứng minh $P$, $M$, $N$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A4.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a191",
+  "nhom": "A4",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024574",
+   "HHC024607"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$, $AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $AN=AM$ và $\\triangle ABN=\\triangle ACM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $I$ là giao điểm của $BN$ và $CM$. Chứng minh tam giác $IBC$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AI$ là đường trung trực của đoạn $MN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A4.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $E$, $F$ lần lượt là các điểm thuộc tia đối của tia $BA$, $CA$ sao cho $BM=BE$; $CN=CF$. Gọi $D$ là điểm thuộc tia $FA$ sao cho $A$ là trung điểm của $DF$. Gọi $H$ là giao điểm của tia $AI$ và $EF$. Chứng minh ba điểm $D$, $M$, $H$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A4.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a240",
+  "nhom": "A5",
+  "nguon": "Đề cương giữa HK2, THCS Nguyễn Bỉnh Khiêm 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ có $AB=AC$, gọi $I$ là trung điểm của $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABI=\\triangle ACI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $IA$ lấy điểm $M$ sao cho $IM=IA$. Chứng minh $AB=MC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ tia $Bx$ cùng phía với tia $IM$ và vuông góc với $BC$. Trên tia $Bx$ lấy điểm $E$ sao cho $BE=IM$. Gọi $K$ là trung điểm của $IB$. Chứng minh ba điểm $A$, $K$, $E$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A5.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a204",
+  "nhom": "A5",
+  "nguon": "Đề cương HK2, THCS Nguyễn Bỉnh Khiêm 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle GEF$ cân tại $G$, vẽ trung tuyến $GH$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle GEH=\\triangle GFH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia $GH$ lấy điểm $P$ sao cho $H$ là trung điểm của $GP$. Chứng minh $\\triangle GHE=\\triangle PHF$ và $GE\\parallel FP$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $D$ và $K$ lần lượt là trung điểm của đoạn thẳng $GF$ và $EP$. Chứng minh $D$, $H$, $K$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a258",
+  "nhom": "A5",
+  "nguon": "Đề cương giữa HK2, THCS Ngọc Thụy 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Trên tia đối của tia $AB$ lấy điểm $D$ sao cho $AD=AB$ và tia phân giác $AE$ của $\\widehat{CAD}$ ($E\\in CD$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $\\triangle ADE=\\triangle ACE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng $AE\\perp CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Vẽ tia phân giác $AK$ của $\\widehat{BAC}$ ($K\\in BC$). Chứng minh rằng $AK\\parallel CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.6"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính $\\widehat{BCD}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a289",
+  "nhom": "A5",
+  "nguon": "Giữa HK2, THCS Giao Long (Nam Định) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$ có $\\widehat{A}=50^\\circ$. Gọi $M$ là trung điểm của $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số đo góc $B$, góc $C$, so sánh $AB$ và $BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=Tam giác cân: tính góc",
+     "so sánh cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle ACM$. Suy ra $AM$ vuông góc với $BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia đối của tia $AB$ lấy điểm $E$ sao cho $AE=AB$. Từ $E$ kẻ đường thẳng vuông góc với đường thẳng $MA$ tại $D$. Chứng minh $EC$ vuông góc với $ED$ tại $E$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a115",
+  "nhom": "A5",
+  "nguon": "Cuối HK2, THCS Vĩnh Quỳnh 2023–2024",
+  "co_san": [
+   "HHC025921"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, đường trung tuyến $AM$. Qua $B$ vẽ đường thẳng song song với đường thẳng $AC$ cắt đường thẳng $AM$ tại điểm $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AMC=\\triangle DMB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AB=BD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $P$ là trung điểm của đoạn thẳng $AB$, đoạn thẳng $PD$ cắt đoạn thẳng $BC$ tại điểm $O$. Trên tia đối của tia $PO$ lấy điểm $N$ sao cho $PN=PO$. Chứng minh điểm $O$ là trọng tâm của tam giác $ABD$ và $NA=2MO$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A5.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a215",
+  "nhom": "A5",
+  "nguon": "Đề cương HK2, THCS Thành Công 2025–2026",
+  "co_san": [
+   "HHC024652"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$. Gọi $M$ là trung điểm của $AC$. Trên tia đối của tia $MB$ lấy điểm $D$ sao cho $DM=BM$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle BMC=\\triangle DMA$. Suy ra $AD\\parallel BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.3"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle ACD$ là tam giác cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia đối của tia $CA$ lấy điểm $E$ sao cho $CA=CE$. Chứng minh $DC$ đi qua trung điểm $I$ của $BE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dc24.4",
+  "nhom": "A5",
+  "nguon": "Đề cương HK2, THCS Ngọc Thụy 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, kẻ đường trung tuyến $AH$. Trên tia đối của tia $HA$ lấy điểm $D$ sao cho $HD=HA$. Trên tia đối của tia $BC$ lấy điểm $E$ sao cho $BE=BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABH=\\triangle DCH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $B$ là trọng tâm của $\\triangle AED$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đường thẳng $AB$ cắt $DE$ tại $M$. Chứng minh $M$ là trung điểm của $DE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $N$ là trung điểm của đoạn thẳng $AE$. Chứng minh $N$, $B$, $D$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A5.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a195",
+  "nhom": "A5",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024564",
+   "HHC024596"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$, và điểm $M$ là trung điểm cạnh $BC$. Vẽ tia $Ax$ song song với $BC$, tia $Cy$ song song với $AB$ sao cho $Ax$ cắt $Cy$ tại $D$. Kéo dài $AM$ cắt tia đối của tia $Cy$ tại điểm $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ACB=\\triangle CAD$; $AB=DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.3"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle MBA=\\triangle MCE$; $MA=ME$ và $EC=CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A5.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia $Ax$ lấy $N$ sao cho $AN=BM$ và $G$ là giao điểm của $AC$ và $MD$. Chứng minh $E$, $G$, $N$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A5.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $P$ là trọng tâm $\\triangle ABC$. Chứng minh $NG>AP$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A5.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a164",
+  "nhom": "A6",
+  "nguon": "Cuối HK2, THCS Phúc Lợi 2024–2025",
+  "co_san": [
+   "HHC024510"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, hai đường cao $BD$ và $CE$ cắt nhau tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle BCD=\\triangle CBE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh tam giác $BHC$ và tam giác $AED$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.3",
+     "A6.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $K$ là trung điểm của $BC$, chứng minh ba điểm $A$, $H$, $K$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a149",
+  "nhom": "A6",
+  "nguon": "Cuối HK2, THCS Đại Mỗ 2024–2025",
+  "co_san": [
+   "HHC025853"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$ ($\\widehat{A}<90^\\circ$). Kẻ $BD$ vuông góc với $AC$, $CE$ vuông góc với $AB$ ($D\\in AC$, $E\\in AB$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ADB=\\triangle AEC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $H$ là giao điểm của $BD$ và $CE$. Chứng minh $AH$ là tia phân giác của góc $BAC$ và $ED\\parallel BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.4",
+     "A6.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $HB>\\dfrac{BC}{2}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A6.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a203",
+  "nhom": "A6",
+  "nguon": "Đề cương HK2, THCS Thành Công 2024–2025",
+  "co_san": [
+   "HHC024619"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$ ($\\widehat{A}<90^\\circ$), hai đường cao $BE, CD$ (với $E$ thuộc $AC$, $D$ thuộc $AB$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $BE=CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh tam giác $ADE$ cân tại $A$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $H$ là giao điểm của $BE$ và $CD$. Chứng minh $AH$ là tia phân giác của góc $BAC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Trên tia đối của tia $EB$ lấy điểm $K$ sao cho $EK=EB$. Chứng minh tam giác $BCK$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a245",
+  "nhom": "A6",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2025–2026",
+  "co_san": [
+   "HHC024951"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$ ($\\widehat{A}<90^\\circ$). Vẽ $BD$ vuông góc với $AC$ và $CE$ vuông góc với $AB$. Gọi $H$ là giao điểm của $BD$ và $CE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle ACE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle AED$ là tam giác cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AH$ là đường trung trực của $ED$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Trên tia đối của tia $DB$ lấy điểm $K$ sao cho $DK=DB$. Chứng minh rằng $\\widehat{ECB}=\\widehat{DKC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a159",
+  "nhom": "A6",
+  "nguon": "Cuối HK2, đề không in tên trường, 2024–2025",
+  "co_san": [
+   "HHC025832"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$ ($\\widehat{A}<90^\\circ$), đường phân giác $AD$ ($D\\in BC$). Kẻ đường cao $BM$ ($M\\in AC$). Gọi $H$ là giao điểm của $BM$ và $AD$. Gọi $N$ là giao điểm của $CH$ và $AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AD$ là đường cao của tam giác $ABC$ và $CH\\perp AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A1.7a",
+     "A6.4"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AM=AN$ và $AH$ là đường trung trực của đoạn thẳng $MN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A6.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ $MK\\perp HC$, $NI\\perp HB$ với $K\\in HC$, $I\\in HB$. Chứng minh ba đường thẳng $MK$, $NI$, $AD$ cùng đi qua một điểm.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A6.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a213",
+  "nhom": "A7",
+  "nguon": "Đề cương HK2, THCS Ba Đình 2024–2025",
+  "co_san": [
+   "HHC024638"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ cân tại $A$, trung tuyến $AM$. Trên tia đối của tia $BC$ lấy điểm $D$, trên tia đối của tia $CB$ lấy điểm $E$ sao cho $BD=CE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ADE$ cân tại $A$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AM$ là phân giác của $\\widehat{DAE}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ $BH\\perp AD$ ($H\\in AD$); $CK\\perp AE$ ($K\\in AE$). Chứng minh $\\triangle DBH=\\triangle ECK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $N$ là giao điểm của $HB$ và $CK$. Chứng minh ba đường thẳng $HB, CK$ và $AM$ đồng quy.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a016",
+  "nhom": "A7",
+  "nguon": "Đề cương giữa HK2, THCS Thăng Long 2024–2025",
+  "co_san": [
+   "HHC025901"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$ có $\\widehat{A}=60^\\circ$. Lấy điểm $D$ thuộc tia đối của tia $BC$, điểm $E$ thuộc tia đối của tia $CB$ sao cho $BD=CE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle ACE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ $BH\\perp AD$ ($H\\in AD$), $CK\\perp AE$ ($K\\in AE$). Tia $HB$ và tia $KC$ cắt nhau tại $F$. Chứng minh $AF$ là tia phân giác của góc $DAE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.5"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $HK\\parallel BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $M$ là trung điểm của $BC$. Chứng minh $A$, $F$, $M$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a277",
+  "nhom": "A7",
+  "nguon": "Giữa HK2, THCS Nghĩa Tân 2025–2026",
+  "co_san": [
+   "HHC024883"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Gọi $I$ là trung điểm của đoạn thẳng $BC$. Trên đoạn thẳng $BI$ lấy điểm $M$ ($M$ khác $B$ và $I$), trên đoạn thẳng $IC$ lấy điểm $N$ sao cho $BM=CN$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle ACN$ và $\\triangle AMN$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A7.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $H$ là hình chiếu của $M$ trên $AB$; $K$ là hình chiếu của $N$ trên $AC$. Tia $HM$ cắt tia $KN$ tại $O$. Chứng minh $\\triangle BHM=\\triangle CKN$ và $OM=ON$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A7.6"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh ba điểm $A$, $I$, $O$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A7.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a182",
+  "nhom": "A7",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "co_san": [
+   "HHC024567",
+   "HHC024599"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Trên tia đối của tia $BC$ lấy điểm $D$, trên tia đối của tia $CB$ lấy điểm $E$ sao cho $BD=CE$, kẻ $DH$ và $EK$ lần lượt vuông góc với các tia $AB$ và $AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tam giác $DEA$ là tam giác gì? Vì sao?",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng $\\triangle ADH=\\triangle AEK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.6"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $O$ là giao điểm của $DH$ và $EK$. Chứng minh rằng tam giác $DOE$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.6"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $I$ là trung điểm của $BC$. Chứng minh rằng $A$, $I$, $O$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a189",
+  "nhom": "A7",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024570",
+   "HHC024602"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, trung tuyến $AM$. Trên tia đối của tia $BC$ lấy điểm $D$, trên tia đối của tia $CB$ lấy điểm $E$ sao cho $BD=CE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tam giác $AED$ cân tại $A$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AM$ là tia phân giác của góc $DAE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Từ $B$ và $C$ hạ $BH$, $CK$ theo thứ tự vuông góc với $AD$ và $AE$ ($H$ thuộc $AD$, $K$ thuộc $AE$). Chứng minh rằng $\\triangle AHB=\\triangle AKC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh rằng $HK\\parallel DE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.4"
+    ]
+   },
+   {
+    "nhan": "e",
+    "hoi": "Gọi $I$ là giao điểm của $HB$ và $AM$. Chứng minh rằng $AB\\perp ID$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~A7.5"
+    ]
+   },
+   {
+    "nhan": "f",
+    "hoi": "Chứng minh rằng $HB$, $AM$, $CK$ cùng đi qua một điểm.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A7.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a011",
+  "nhom": "B1",
+  "nguon": "Giữa HK2, THCS La Phù 2023–2024",
+  "co_san": [
+   "HHC025870",
+   "HHC025874"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông ở $A$ ($AB<AC$), $BD$ là tia phân giác của góc $ABC$ ($D\\in AC$). Từ $D$ kẻ $DE$ vuông góc với $BC$ ($E\\in BC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AD=DE$. Từ đó so sánh $AD$ và $DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh $BA$, $BD$, $BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a141",
+  "nhom": "B1",
+  "nguon": "Giữa HK2, đề không in tên trường, 2024–2025",
+  "co_san": [
+   "HHC025758"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$. Tia phân giác của góc $B$ cắt $AC$ tại $D$. Từ $D$ kẻ $DH$ vuông góc với $BC$ tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle HBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $DA<DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $BC-BA>DC-DA$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "B1.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a022",
+  "nhom": "B1",
+  "nguon": "Giữa HK2, đề không in tên trường, 2023–2024",
+  "co_san": [
+   "HHC026223"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$. Kẻ $BD$ là tia phân giác của $\\widehat{ABC}$ ($D\\in AC$). Trên cạnh $BC$ lấy điểm $E$ sao cho $BE=BA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $DE=AD$ và $DE\\perp BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AC>EC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~B1.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $K$ là trung điểm của $BE$. Trên tia đối của tia $KA$ lấy điểm $M$ sao cho $MK=AK$. Trên tia đối của tia $ME$ lấy điểm $Q$ sao cho $ME=EQ$. Chứng minh ba điểm $B$, $D$, $Q$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~B1.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a330",
+  "nhom": "B2",
+  "nguon": "Cuối HK2, Sở GD&ĐT Bắc Ninh 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$. Tia phân giác của $\\widehat{ABC}$ cắt cạnh $AC$ tại $E$, kẻ $EH$ vuông góc với $BC$ ($H\\in BC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABE=\\triangle HBE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường thẳng $BA$ cắt đường thẳng $HE$ tại $K$. Chứng minh $AK=HC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AH\\parallel KC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a278",
+  "nhom": "B2",
+  "nguon": "Giữa HK2, Xã Đông Anh 2025–2026",
+  "co_san": [
+   "HHC024888"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ sao cho $AB<AC$. Trên cạnh $BC$ lấy điểm $D$ sao cho $BD=AB$. Từ $D$ kẻ đường vuông góc với $BC$ cắt $AC$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABE=\\triangle DBE$ và $AE=DE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $F$ là giao điểm của đường thẳng $AB$ và đường thẳng $DE$. Chứng minh rằng $AF=DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh tam giác $BCF$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.2"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $AB>\\dfrac{DF-DC}{2}$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "B2.8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a283",
+  "nhom": "B2",
+  "nguon": "Giữa HK2, THCS Đức Giang 2025–2026",
+  "co_san": [
+   "HHC024903"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ ($AB<AC$), vẽ $BD$ là tia phân giác của $\\widehat{ABC}$ ($D\\in AC$). Kẻ $DE\\perp BC$ ($E\\in BC$). Tia $ED$ cắt tia $BA$ tại $F$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AF=EC$ và $EC<DF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.1",
+     "B2.6"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $M$ là trung điểm của đoạn thẳng $FC$. Chứng minh ba điểm $B$, $D$, $M$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a221",
+  "nhom": "B2",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "co_san": [
+   "HHC024908",
+   "HHC024915"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$. Kẻ đường phân giác $BE$ ($E\\in AC$), kẻ $EH$ vuông góc với $BC$ ($H\\in BC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AEB=\\triangle HEB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $BE$ là đường trung trực của $AH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $K$ là giao điểm của $BA$ và $EH$. So sánh $EK$ với $HE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.6"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $BE$ vuông góc với $KC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dg32.3",
+  "nhom": "B2",
+  "nguon": "Đề cương giữa HK2, THCS Khương Thượng 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $B$. $AD$ là tia phân giác của $\\widehat{BAC}$ ($D\\in BC$). Kẻ $DI\\perp AC$ tại $I$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle AID$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh $DB$ và $DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia $AB$ lấy điểm $E$ sao cho $AE=AC$, $EC$ cắt tia $AD$ tại $K$. Chứng minh $K$ là trung điểm của $CE$ và $AK$ vuông góc với $EC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $BI\\parallel EC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.3"
+    ]
+   },
+   {
+    "nhan": "e",
+    "hoi": "Chứng minh ba điểm $E$, $D$, $I$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a154",
+  "nhom": "B2",
+  "nguon": "Cuối HK2, THCS Mai Dịch 2024–2025",
+  "co_san": [
+   "HHC026336"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$, tia phân giác của góc $B$ cắt $AC$ tại $D$. Kẻ $DE$ vuông góc với $BC$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh $DA$ và $DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Tia $ED$ cắt tia $BA$ tại $M$. Gọi $K$ là trung điểm của $BC$. $MK$ cắt $BD$ tại $G$. Chứng minh $GM=2GK$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~B2.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a130",
+  "nhom": "B3",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Vĩnh Bảo, đề không in năm học",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$) có $AH$ là đường cao và $BD$ là đường phân giác. Trên cạnh $BC$ lấy điểm $E$ sao cho $BA=BE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AH$ song song với $DE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $F$ là giao điểm của $DE$ và $AB$. Chứng minh tam giác $BFC$ là tam giác cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B2.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a170",
+  "nhom": "B3",
+  "nguon": "Cuối HK2, THCS Lê Ngọc Hân 2025–2026",
+  "co_san": [
+   "HHC024537"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, đường phân giác $BD$. Kẻ $AE$ vuông góc với $BD$ ($E\\in BD$), $AE$ cắt $BC$ tại $K$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABE=\\triangle KBE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $H$ là chân đường vuông góc của $A$ trên $BC$. Chứng minh $DK\\perp BC$ và $AK$ là tia phân giác của $\\widehat{HAC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$ là giao điểm của $AH$ và $BD$. Chứng minh $IK\\parallel AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a119",
+  "nhom": "B3",
+  "nguon": "Cuối HK2, đề không in tên trường, 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, $BD$ là tia phân giác của $\\widehat{ABC}$ ($D$ thuộc $AC$). Kẻ $DE$ vuông góc với $BC$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ $AH$ vuông góc với $BC$ tại $H$. Trên tia đối của tia $HA$ lấy điểm $I$ sao cho $HA=HI$. Chứng minh $EI=EA$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.6a"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $M$ là giao điểm của $BD$ và $AE$, $IM$ cắt $BC$ tại $F$. Chứng minh $F$ là trọng tâm của tam giác $AIE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.6b"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $MF<ME$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~B3.6b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a150",
+  "nhom": "B3",
+  "nguon": "Cuối HK2, THCS Mỹ Thuận (Nam Định) 2024–2025",
+  "co_san": [
+   "HHC026313"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ có $BM$ là đường phân giác ($M\\in AC$). Kẻ $MK$ vuông góc với $BC$ tại $K$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle KBM$ và $\\triangle ABK$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ đường cao $AD$ của $\\triangle ABC$ ($D\\in BC$). Chứng minh $AK$ là tia phân giác của $\\widehat{DAC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ $CE\\perp AK$ tại $E$, $CE$ cắt đường thẳng $AD$ tại $H$. Gọi $I$ là giao điểm của $AD$ và $BM$. Tính số đo $\\widehat{IKH}$ và chứng minh $AI<MC$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~B3.4",
+     "~B3.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a242",
+  "nhom": "B4",
+  "nguon": "Đề cương giữa HK2, THCS Thăng Long 2024–2025",
+  "co_san": [
+   "HHC024944"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ có $\\widehat{A}=90^\\circ$; $\\widehat{B}=60^\\circ$. Trên cạnh $BC$ lấy điểm $D$ sao cho $BD=AB$. Đường vuông góc với $BC$ tại $D$ cắt $AC$ ở $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABE=\\triangle DBE$; $\\triangle ABD$ là tam giác đều.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $H$ là chân đường vuông góc hạ từ $A$ xuống $BC$, $AH$ cắt $BE$ tại $N$. Chứng minh $\\triangle ANE$ là tam giác cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh tia $AD$ là tia phân giác của $\\widehat{HAC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.2"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "So sánh $HD$ và $DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B3.5"
+    ]
+   },
+   {
+    "nhan": "e",
+    "hoi": "Chứng minh $AH+BC>AB+AC$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "B3.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a252",
+  "nhom": "B4",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2024–2025",
+  "co_san": [
+   "HHC024958"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $C$ có $\\widehat{A}=60^\\circ$. Trên cạnh $AB$ lấy điểm $K$ sao cho $AK=AC$. Từ $K$ kẻ đường thẳng vuông góc với $AB$, cắt $BC$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AE$ là tia phân giác của góc $CAB$ và $EC<EB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1",
+     "B1.3"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $K$ là trung điểm của $AB$ và $AB=2AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B4.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $EB>AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B4.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Kẻ $BD$ vuông góc với $AE$ tại $D$. Gọi $G$ là giao điểm của $AC$ và $BD$. Chứng minh tam giác $AGB$ đều.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B4.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a184",
+  "nhom": "B4",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "co_san": [
+   "HHC024568",
+   "HHC024600"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $C$ có $\\widehat{A}=60^\\circ$. Tia phân giác của $\\widehat{BAC}$ cắt $BC$ tại $E$. Kẻ $EK\\perp AB$, $K$ thuộc $AB$. Kẻ $BD$ vuông góc với tia $AE$ ($D$ thuộc $AE$). Lấy điểm $M$ sao cho $C$ là trung điểm của $AM$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AC=AK$ và $AE\\perp CK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1",
+     "B1.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $KA=KB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B4.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $EB>AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B4.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh ba đường thẳng $AC$, $BD$, $KE$ cùng đi qua một điểm.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B4.4"
+    ]
+   },
+   {
+    "nhan": "e",
+    "hoi": "Chứng minh ba điểm $K$, $E$, $M$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~B4.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a144",
+  "nhom": "B5",
+  "nguon": "Giữa HK2, THCS Phùng Hưng (Sơn Tây) 2024–2025",
+  "co_san": [
+   "HHC025778"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$), tia phân giác của $\\widehat{ABC}$ cắt $AC$ tại $M$. Kẻ $MN$ vuông góc với $BC$ tại $N$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle NBM$ và $MB$ là tia phân giác của $\\widehat{AMN}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $H$ là giao điểm của $AN$ và $BM$. Chứng minh $BM$ vuông góc với $AN$ tại $H$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Qua $N$ vẽ đường thẳng vuông góc với $AN$, đường thẳng đó cắt $AC$ tại $K$. Chứng minh $\\triangle MNK$ cân và $MK<BN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B5.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a228b",
+  "nhom": "B5",
+  "nguon": "Đề cương giữa HK2, THCS Nghĩa Tân 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, tia phân giác của $\\widehat{ABC}$ cắt $AC$ tại $M$. Gọi $N$ là hình chiếu của $M$ trên $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle NBM$ và $MB$ là tia phân giác của $\\widehat{AMN}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ $NK\\parallel BM$ ($K$ thuộc $MC$). Chứng minh $\\widehat{BMN}=\\widehat{MNK}$ và $\\triangle MNK$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B5.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $BM\\perp AN$ và $AN\\perp NK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B5.1"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm điều kiện của $\\triangle ABC$ vuông ban đầu để $K$ là trung điểm của $MC$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~B5.2a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a296",
+  "nhom": "B5",
+  "nguon": "Giữa HK2, Phòng GD&ĐT TP Bắc Giang 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$. Tia phân giác của góc $ABC$ cắt $AC$ tại $D$. Trên cạnh $BC$ lấy điểm $E$ sao cho $BE=BA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Qua $A$ kẻ đường thẳng song song với $BD$ cắt đường thẳng $ED$ tại $K$. Chứng minh $D$ là trung điểm của đoạn thẳng $EK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B5.2b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a110",
+  "nhom": "B5",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Thanh Trì 2023–2024",
+  "co_san": [
+   "HHC025910"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ ($AB<AC$), tia phân giác của góc $B$ cắt $AC$ tại $M$. Trên tia đối của tia $MB$ lấy điểm $D$ sao cho $MB=MD$, từ điểm $D$ vẽ đường thẳng vuông góc với $AC$ tại $N$ và cắt $BC$ tại điểm $E$. Kẻ $MH$ vuông góc với $BC$ tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle NDM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B5.4"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh tam giác $EBD$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B5.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $\\triangle HME=\\triangle NME$, từ đó suy ra $HN\\parallel BD$ và $AH\\perp HN$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "B5.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a165",
+  "nhom": "B5",
+  "nguon": "Cuối HK2, THCS Chúc Sơn 2025–2026",
+  "co_san": [
+   "HHC024511"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, phân giác góc $ABC$ cắt cạnh $AC$ tại điểm $D$. Kẻ $DE$ vuông góc với $BC$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EBD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $BD$ là trung trực của $AE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đường thẳng vuông góc với $AE$ tại $E$ cắt $AC$ ở điểm $F$. Gọi $I$ là giao điểm của $BD$ và $AE$. Lấy $K$ là trung điểm của $EF$. Chứng minh ba đường thẳng $AK$, $FI$, $ED$ đồng quy.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "B5.3",
+     "B5.2a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a211",
+  "nhom": "B6",
+  "nguon": "Đề cương HK2, THCS Ba Đình 2024–2025",
+  "co_san": [
+   "HHC024637"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ có $AB<AC$, đường cao $AH$. Trên cạnh $AC$ lấy điểm $E$ sao cho $AH=AE$. Qua $E$ kẻ đường thẳng vuông góc với $AC$, cắt $BC$ tại $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AHD=\\triangle AED$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh $DH$ và $DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B6.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $DE$ cắt $AH$ tại $K$. Chứng minh tam giác $DKC$ cân tại $D$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B6.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $M$ là trung điểm của $KC$. Chứng minh ba điểm $A$, $D$, $M$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B6.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a342",
+  "nhom": "B6",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Quảng Ninh (Quảng Bình) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ có $AB<AC$. Kẻ $AH$ vuông góc với $BC$ tại $H$, tia phân giác của $\\widehat{HAC}$ cắt $BC$ tại $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $BA=BD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B6.5"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $AB$ lấy điểm $K$ sao cho $AK=HD$. Kẻ $DE$ vuông góc với $AC$ tại $E$. Chứng minh $KE\\parallel AD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~B6.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $F$ là giao điểm của $HK$ với $AD$. Chứng minh $F$ là trung điểm của đoạn thẳng $HK$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~B6.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a372",
+  "nhom": "B6",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Đông Hưng (Thái Bình) 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$). Kẻ $AH$ vuông góc với $BC$ tại $H$. $AM$ là tia phân giác của góc $BAH$, $AN$ là tia phân giác của góc $CAH$ ($M$, $N$ thuộc $BC$). Trên cạnh $AB$ lấy điểm $D$ sao cho $AD=AH$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $MD$ vuông góc với $AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~B6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $BA=BN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B6.5"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $MN=AB+AC-BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B6.6"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Kẻ $BK$ vuông góc với $AN$ tại $K$, $CI$ vuông góc với $AM$ tại $I$, $BK$ cắt $CI$ tại $O$. Chứng minh tam giác $OMN$ vuông cân.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~B6.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a320",
+  "nhom": "C1",
+  "nguon": "Giữa HK2, THCS Nguyễn Trường Tộ 2025–2026",
+  "co_san": [
+   "HHC024905"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ nhọn ($AB<AC$). Kẻ $AD$ là tia phân giác của $\\widehat{BAC}$ ($D$ thuộc $BC$), trên $AC$ lấy điểm $E$ sao cho $AB=AE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle AED$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle BDE$ cân và $AD$ là đường trung trực của đoạn thẳng $BE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Qua $C$ kẻ đường thẳng vuông góc với $AD$, cắt $AB$ kéo dài tại $Q$. Chứng minh $2(AC-AB)>CQ-BE$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "C1.8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a214",
+  "nhom": "C1",
+  "nguon": "Đề cương HK2, THCS Ba Đình 2024–2025",
+  "co_san": [
+   "HHC024635"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ nhọn ($AB<AC$), phân giác $AD$. Trên cạnh $AC$ lấy điểm $M$ sao cho $AM=AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle AMD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tia $MD$ cắt tia $AB$ tại $N$. Chứng minh $\\triangle BDN=\\triangle MDC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AD$ là đường trung trực của $NC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.5"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $BD<DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a103",
+  "nhom": "C1",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Mỹ Hào 2023–2024",
+  "co_san": [
+   "HHC026145"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ có $AB<AC$ và $AE$ là tia phân giác của góc $BAC$ ($E\\in BC$). Trên cạnh $AC$ lấy điểm $M$ sao cho $AM=AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABE=\\triangle AME$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $EM$ lấy điểm $N$ sao cho $EN=EC$. Chứng minh $\\triangle ENB=\\triangle ECM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh ba điểm $A$, $B$, $N$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a039",
+  "nhom": "C1",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Đan Phượng 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ ($AB<AC$) có $AD$ là tia phân giác của $\\widehat{BAC}$ ($D\\in BC$). Trên cạnh $AC$ lấy điểm $E$ sao cho $AB=AE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle AED$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $M$ là giao điểm của $AD$ và $BE$. Chứng minh $\\triangle DBE$ cân và $AD\\perp BE$ tại $M$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.1",
+     "C1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lấy điểm $G$ thuộc $AM$ sao cho $AG=\\dfrac23 AM$. Trên tia đối của tia $MA$ lấy điểm $K$ sao cho $GA=GK$. Chứng minh $G$ là trọng tâm của $\\triangle ABE$ và $GB=EK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.7a",
+     "C1.7b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a238",
+  "nhom": "C1",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "co_san": [
+   "HHC024916"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ có $AC=2AB$, kẻ phân giác $AM$ của tam giác $ABC$. Lấy điểm $N$ thuộc $AC$ sao cho $AN=AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle ANM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lấy điểm $P$ sao cho $B$ là trung điểm $AP$. Chứng minh $\\triangle MPC$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~C1.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $MC-MB<AC-AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.8"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Trên tia đối tia $MA$ lấy điểm $Q$ sao cho $MQ=\\dfrac{1}{2}AM$. Chứng minh ba điểm $C$, $Q$, $P$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~C1.7a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a181",
+  "nhom": "C1",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "co_san": [
+   "HHC024611",
+   "HHC024577"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ ($AB<AC$) có $AD$ là tia phân giác của $\\widehat{BAC}$ ($D\\in BC$). Trên cạnh $AC$ lấy điểm $M$ sao cho $AM=AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle AMD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $I$ là giao điểm của $AD$ và $BM$. Chứng minh $I$ là trung điểm của $BM$ và $AI\\perp BM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $K$ là trung điểm $AM$. Trên tia đối của tia $KB$ lấy điểm $P$ sao cho $KB=KP$. Chứng minh $MP\\parallel AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A5.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Trên tia đối của tia $MP$ lấy điểm $E$ sao cho $MP=ME$. Chứng minh ba điểm $A$, $I$, $E$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~C1.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a008",
+  "nhom": "D1",
+  "nguon": "Giữa HK2, THCS Cổ Loa 2023–2024",
+  "co_san": [
+   "HHC025864"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, có $AB=8$ cm, $BC=10$ cm, $AC=6$ cm.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "So sánh các góc của tam giác $ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=So sánh góc và cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $AB$ lấy điểm $D$ sao cho $A$ là trung điểm của đoạn thẳng $BD$. Chứng minh $\\triangle ABC=\\triangle ADC$. Từ đó suy ra tam giác $BCD$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "$E$ là trung điểm cạnh $CD$, $BE$ cắt $AC$ ở $G$. $F$ là trung điểm cạnh $BC$. Chứng minh $D$, $G$, $F$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~D1.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a151",
+  "nhom": "D1",
+  "nguon": "Cuối HK2, THCS Ngô Gia Tự 2024–2025",
+  "co_san": [
+   "HHC026325"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ có $AB=9$ cm, $AC=12$ cm, $BC=15$ cm. Trên tia đối của tia $AB$ lấy điểm $E$ sao cho $A$ là trung điểm của $BE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABC=\\triangle AEC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ đường trung tuyến $BH$ của $\\triangle BEC$ cắt cạnh $AC$ tại $M$ ($H\\in CE$). Chứng minh $M$ là trọng tâm của $\\triangle BEC$ và tính độ dài đoạn $CM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Từ $A$ vẽ đường thẳng song song với $EC$, cắt $BC$ tại $K$. Chứng minh ba điểm $E$, $M$, $K$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~D1.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a014",
+  "nhom": "D1",
+  "nguon": "Giữa HK2, THCS Lý Thường Kiệt 2023–2024",
+  "co_san": [
+   "HHC025896"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$. Trên tia đối của tia $AB$ lấy điểm $D$ sao cho $AD=AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $\\triangle CBD$ là tam giác cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $M$ là trung điểm của $CD$, đường thẳng qua $D$ và song song với $BC$ cắt đường thẳng $BM$ tại $E$. Chứng minh rằng $BC=DE$ và $BC+BD>BE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $G$ là giao điểm của $AE$ và $DM$. Chứng minh rằng $BC=6GM$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "D1.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a276",
+  "nhom": "D1",
+  "nguon": "Giữa HK2, THCS Mai Dịch 2025–2026",
+  "co_san": [
+   "HHC024880"
+  ],
+  "loi_dan": "Cho $\\triangle ADC$ vuông tại $D$ có $\\widehat{DAC}<45^\\circ$. Trên tia $CD$ lấy điểm $B$ sao cho $D$ là trung điểm của đoạn thẳng $BC$. Kẻ $BM\\perp AC$ ($M\\in AC$).",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ADC=\\triangle ADB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle ABC$ cân. Kẻ $MN\\parallel BC$ ($N\\in AB$), chứng minh $\\triangle AMN$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A6.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $\\triangle AMB=\\triangle ANC$. Gọi $AD$ cắt $BM$ tại $H$. Chứng minh $N$, $H$, $C$ thẳng hàng.",
+    "da_biet": "Kẻ $MN\\parallel BC$ ($N\\in AB$).",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A6.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dc25.1",
+  "nhom": "D1",
+  "nguon": "Đề cương HK2, THCS Ngọc Lâm 2024–2025",
+  "co_san": [
+   "HHC024628"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ có $\\widehat{B}=60^\\circ$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính $\\widehat{C}$ và so sánh các cạnh của tam giác $ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=So sánh góc và cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $AB$ lấy điểm $D$ sao cho $AD=AB$. Chứng minh $BC=CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $K$ là trung điểm của cạnh $BC$, đường thẳng $DK$ cắt $AC$ tại $M$. Biết $AC=8\\text{ cm}$. Tính độ dài đoạn thẳng $AM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Đường trung trực $d$ của đoạn thẳng $AC$ cắt đường thẳng $DC$ tại $Q$. Chứng minh ba điểm $B$, $M$, $Q$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "D1.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a138",
+  "nhom": "D2",
+  "nguon": "Giữa HK2, THCS Lý Tự Trọng (Điện Bàn) 2024–2025",
+  "co_san": [
+   "HHC025809"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$. Trên tia đối của tia $AB$ lấy điểm $D$ sao cho $AD=AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABC=\\triangle ADC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ $AK$ vuông góc với $BC$ tại $K$ và $AH$ vuông góc với $CD$ tại $H$. Chứng minh $\\triangle AKC=\\triangle AHC$ từ đó suy ra $\\triangle AKH$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $E$ là trung điểm của $DC$ và $G$ là giao điểm của $BE$ với $AC$; $DG$ cắt $BC$ tại $M$. Chứng minh rằng $\\dfrac{GM}{DG}=\\dfrac{1}{2}$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "D1.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a200",
+  "nhom": "D2",
+  "nguon": "Đề cương HK2, THCS Thành Công 2024–2025",
+  "co_san": [
+   "HHC024621"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ ($AB<AC$). Trên tia đối của tia $AB$ lấy điểm $D$ sao cho $AB=AD$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ADC=\\triangle ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ $AH$ vuông góc với $DC$ tại $H$, $AK$ vuông góc với $BC$ tại $K$. Chứng minh $AH=AK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $M$ là giao điểm của $AK$ và $DC$, $N$ là giao điểm của $HA$ và $BC$. Gọi $I$ là trung điểm của $MN$. Chứng minh ba điểm $A$, $I$, $C$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~D2.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a237",
+  "nhom": "D2",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "co_san": [
+   "HHC024919"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, $AB<AC$. Trên tia đối của tia $AB$ lấy điểm $D$ sao cho $AD=AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $CA$ là tia phân giác của góc $BCD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ $BE$ vuông góc với $CD$ ($E\\in CD$), $BE$ cắt $CA$ tại $I$. Kẻ $IF$ vuông góc với $BC$ tại $F$. Chứng minh $\\triangle CEF$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D2.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh $IE$ và $IB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "D2.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm điều kiện của $\\triangle ABC$ để $\\triangle BEF$ cân tại $F$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "D2.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a198",
+  "nhom": "E1",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024566",
+   "HHC024598"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, có $AC>AB$. Kẻ $AH\\perp BC$. Trên tia $HC$ lấy điểm $D$ sao cho $HD=HB$. Kẻ $CE$ vuông góc với đường thẳng $AD$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AHB=\\triangle AHD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\widehat{BAH}=\\widehat{ACB}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $CB$ là tia phân giác của góc $ACE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi giao điểm của $AH$ và $CE$ là $K$. Chứng minh $KD\\parallel AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.4"
+    ]
+   },
+   {
+    "nhan": "e",
+    "hoi": "So sánh $AC$ và $CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a217",
+  "nhom": "E1",
+  "nguon": "Đề cương HK2, THCS Thành Công 2025–2026",
+  "co_san": [
+   "HHC024649"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông ở $A$, có $\\widehat{C}=30^\\circ$, $AH\\perp BC$ ($H\\in BC$). Trên đoạn $HC$ lấy điểm $D$ sao cho $HD=HB$. Từ $C$ kẻ $CE\\perp AD$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh tam giác $ABD$ là tam giác đều.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.6"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AH=CE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.6"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $EH\\parallel AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a197",
+  "nhom": "E1",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024617"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ có $\\widehat{ABC}=60^\\circ$ và đường cao $AH$. Trên tia $HC$ lấy điểm $D$ sao cho $HD=HB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AB=AD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ $CE$ vuông góc với $AD$ tại $E$. Đường thẳng $CE$ cắt đường thẳng $AH$ tại $F$. Chứng minh $FD$ song song với $AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E1.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $BH$ là tia phân giác góc $ABF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~E1.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $AE=3DE$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~E1.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a097",
+  "nhom": "E1",
+  "nguon": "Cuối HK2, THCS Lý Thường Kiệt (Quảng Nam) 2023–2024",
+  "co_san": [
+   "HHC026513"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ có $\\widehat{A}=30^\\circ$, $\\widehat{B}=60^\\circ$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tam giác $ABC$ là tam giác gì? Vì sao? Tìm cạnh lớn nhất của tam giác $ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=So sánh góc và cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Vẽ $CH$ vuông góc với $AB$ ($H$ thuộc $AB$). Tìm đường vuông góc và đường xiên xuất phát từ $C$ đến cạnh $AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=Đường vuông góc và đường xiên"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên cạnh $AB$ lấy điểm $D$ nằm giữa $A$ và $H$ sao cho $DH=HB$. Tính số đo góc $ADC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~E1.1"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Qua $B$ vẽ đường thẳng $a$ song song với $CD$ và qua $D$ vẽ đường thẳng $b$ song song với $CB$. Hai đường thẳng $a,b$ cắt nhau tại $E$. Chứng minh ba điểm $C$, $H$, $E$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~E2.3b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a023",
+  "nhom": "E2",
+  "nguon": "Giữa HK2, THCS Thụy Phương 2023–2024",
+  "co_san": [
+   "HHC026228"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$. Kẻ $AH$ vuông góc với $BC$ ($H\\in BC$). Lấy điểm $D$ thuộc tia đối của tia $HA$ sao cho $HD=HA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle CAH=\\triangle CDH$. Từ đó suy ra $\\triangle ACD$ cân tại $C$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh $CD$ và $BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E2.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lấy $K$ là trung điểm của đoạn thẳng $AB$. Đoạn thẳng $DK$ cắt $BC$ tại $G$. Tìm điều kiện của tam giác $ABC$ để $DK=BH$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a311",
+  "nhom": "E2",
+  "nguon": "Giữa HK2, Phòng GD&ĐT Mỹ Hào (Hưng Yên) 2024–2025",
+  "co_san": [
+   "HHC025752"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ có $AB<AC$. Kẻ đường cao $AH$. Trên tia đối của tia $HA$ lấy điểm $M$ sao cho $H$ là trung điểm của $AM$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "So sánh $\\widehat{B}$ và $\\widehat{C}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=So sánh góc và cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AB=MB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $\\triangle MBC$ là tam giác vuông.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E2.2"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Đường thẳng qua $A$ vuông góc với $MC$ lần lượt cắt $BC, MC$ tại $N$ và $D$. Chứng minh $MN\\parallel AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E2.3a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a299",
+  "nhom": "E2",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Thái Hòa (Nghệ An) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, kẻ $AH$ vuông góc với $BC$. Trên tia đối của tia $HA$ lấy điểm $M$ sao cho $HM=HA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AHC=\\triangle MHC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ đường thẳng $Mx$ song song với $AC$, cắt đường thẳng $BC$ tại $D$. Chứng minh $AM$ là đường trung trực của $DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "E2.3b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a335",
+  "nhom": "E2",
+  "nguon": "Cuối HK2, Liên trường phường Quỳnh Mai (Nghệ An) 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ có $\\widehat{ABC}=70^\\circ$; $\\widehat{ACB}=40^\\circ$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "So sánh $AB$ và $AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=So sánh góc và cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ đường cao $AH$. Trên tia đối của tia $HA$ lấy điểm $D$ sao cho $HA=HD$. Chứng minh rằng $BH$ là tia phân giác của $\\widehat{ABD}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~E2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $M$ là trung điểm của $CD$. Trên đoạn $HC$ lấy điểm $G$ sao cho $CG=2GH$. Chứng minh ba điểm $A$, $G$, $M$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~E2.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a226",
+  "nhom": "F1",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "co_san": [
+   "HHC024912"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ có $AC>AB$. Gọi $M$ là trung điểm của $BC$. Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MA=MD$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle DCM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AC\\parallel BD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh $\\widehat{MAB}$ và $\\widehat{MAC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a225",
+  "nhom": "F1",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "co_san": [
+   "HHC024911"
+  ],
+  "loi_dan": "Cho $\\triangle DEF$ có $I$ là trung điểm của $EF$. Kẻ $EH$ vuông góc $DI$ tại $H$, kẻ $FK$ vuông góc $DI$ tại $K$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle EHI=\\triangle FKI$ và $IH=IK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.7"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $HF=EK$ và $HF\\parallel EK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.7"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $DE+DF>2DI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a171",
+  "nhom": "F1",
+  "nguon": "Cuối HK2, THCS Nghĩa Tân 2025–2026",
+  "co_san": [
+   "HHC024540"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ nhọn có $AB<AC$. Gọi $M$ là trung điểm của đoạn thẳng $BC$. Lấy điểm $N$ sao cho $M$ là trung điểm của $AN$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AMB=\\triangle NMC$ và $AB=CN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lấy $K$ là trung điểm của đoạn thẳng $AC$. Vẽ đường thẳng qua $A$ và song song với $BC$, cắt tia $MK$ tại $I$. Chứng minh $\\triangle MKC=\\triangle IKA$ và $K$ là trung điểm của $MI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đoạn thẳng $IN$ cắt đoạn thẳng $MC$ tại $H$. Chứng minh $H$ là trung điểm của $IN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F1.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a004",
+  "nhom": "F1",
+  "nguon": "Giữa HK2, THCS Phúc Đồng 2023–2024",
+  "co_san": [
+   "HHC026294"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ có $\\widehat{A}=80^\\circ$, $\\widehat{B}=60^\\circ$, $M$ là trung điểm của $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "So sánh các cạnh $AB$, $AC$ của tam giác $ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=So sánh góc và cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MA=MD$. Chứng minh $AB=CD$ và $AB+AC>AD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.1",
+     "F1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $N$ là trung điểm của $CD$ và $K$ là giao điểm của $AN$ với $BC$. Chứng minh $BC=3CK$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "F1.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a040",
+  "nhom": "F1",
+  "nguon": "Cuối HK2, THCS Đống Đa 2023–2024",
+  "co_san": [
+   "HHC026596"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ nhọn có trung tuyến $AD$. Gọi $M$ là điểm thuộc tia $AD$ sao cho $D$ là trung điểm của $AM$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ADC=\\triangle MDB$. Từ đó suy ra $BM\\parallel AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $N$ là trung điểm của $AC$. Đường thẳng $ND$ cắt $MB$ tại $K$. Chứng minh $D$ là trung điểm của $KN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F1.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$, $E$ lần lượt là trung điểm của $AK$ và $AB$. Chứng minh ba đường thẳng $AD,CE,NI$ đồng quy.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "F1.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a135",
+  "nhom": "F2",
+  "nguon": "Giữa HK2, THCS Tả Thanh Oai 2024–2025",
+  "co_san": [
+   "HHC025785"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, đường trung tuyến $BM$. Trên tia đối của tia $MB$ lấy điểm $D$ sao cho $MD=MB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $CD=AB$ và $AC\\perp DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh $\\widehat{ABM}$ và $\\widehat{CBM}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $E$ là trung điểm $BC$. Gọi $I$ là giao điểm của $DE$ và $AC$. Tính $\\dfrac{CI}{CA}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F4.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dg34.4",
+  "nhom": "F2",
+  "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2025–2026",
+  "co_san": [
+   "HHC024927",
+   "HHC024934"
+  ],
+  "loi_dan": "Cho $\\triangle MNP$ vuông tại $M$. Lấy $I$ là trung điểm của $MP$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $NM<NI<NP$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=Đường vuông góc và đường xiên"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $IN$ lấy điểm $K$ sao cho $IK=IN$. Chứng minh $MN=PK$, từ đó suy ra $PK<NP$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.1",
+     "F4.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh $\\widehat{MNI}$ và $\\widehat{INP}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Từ $I$ kẻ $IH\\perp NP$. So sánh $IM$ và $IH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=Đường vuông góc và đường xiên"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a254",
+  "nhom": "F2",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2024–2025",
+  "co_san": [
+   "HHC024959"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$. Lấy $M$ là trung điểm của $AC$. Trên tia đối của tia $MB$ lấy điểm $D$ sao cho $MD=MB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABM=\\triangle CDM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "So sánh độ dài $BC$ và $BA$, từ đó so sánh độ dài $BC$ và $CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia đối của tia $CA$ lấy điểm $E$ sao cho $CE=CA$. Gọi $I$ là trung điểm $DE$. Chứng minh ba điểm $B$, $C$, $I$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a061",
+  "nhom": "F2",
+  "nguon": "Giữa HK2, THCS Quang Trung (Thanh Hóa) 2023–2024",
+  "co_san": [
+   "HHC026567",
+   "HHC026574"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$, đường trung tuyến $BM$. Trên tia đối của tia $MB$ lấy điểm $D$ sao cho $MD=MB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $\\triangle ABM=\\triangle CDM$ và $AB=CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng $AB+BC>BD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên đoạn thẳng $BM$ lấy điểm $K$ sao cho $BK=\\dfrac23 BM$. Gọi $N$ là giao điểm của $AK$ và $BC$, $G$ là giao điểm của $DN$ và $AC$. Chứng minh rằng $AC=6MG$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "F4.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a218",
+  "nhom": "F2",
+  "nguon": "Đề cương HK2, THCS Thành Công 2025–2026",
+  "co_san": [
+   "HHC024651"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$, $M$ là trung điểm của $AC$. Gọi $E$ và $F$ là chân đường vuông góc vẽ từ $A$ và $C$ đến đường thẳng $BM$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $ME=MF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.6"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $BE+BF=2MB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.6"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $\\dfrac{BE+BF}{2}>AB$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "F4.6",
+     "F4.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a272",
+  "nhom": "F3",
+  "nguon": "Giữa HK2, Trường Ban Mai 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$, trên tia đối của tia $AB$ lấy điểm $M$, trên tia đối của tia $AC$ lấy điểm $N$ sao cho $AM=AB$, $AN=AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AMN=\\triangle ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F5.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $MN\\parallel BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F5.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$ là trung điểm của $BC$ và $K$ là trung điểm của $MN$. Chứng minh $A$ là trung điểm của đoạn thẳng $IK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F5.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a326",
+  "nhom": "F3",
+  "nguon": "Giữa HK2, THCS Ngọc Lâm 2025–2026",
+  "co_san": [
+   "HHC024310"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ nhọn. Trên tia đối của tia $AB$ lấy điểm $M$ sao cho $AM=AB$. Trên tia đối của tia $AC$ lấy điểm $N$ sao cho $AN=AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AMN=\\triangle ABC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F5.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $NB=MC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F5.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Lấy điểm $F$ thuộc cạnh $NB$. Trên tia đối của tia $AF$ lấy điểm $E$ sao cho $AE=AF$. Chứng minh ba điểm $M$, $E$, $C$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F5.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dg34.7",
+  "nhom": "F4",
+  "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2025–2026",
+  "co_san": [
+   "HHC024930"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ có $AM$ là trung tuyến. Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD=MA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ACD$ vuông.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $K$ là trung điểm của $AC$, chứng minh $KB=KD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.5a"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "$KD$ cắt $BC$ tại $I$ và $KB$ cắt $AD$ tại $N$. Chứng minh $\\triangle KNI$ cân.",
+    "da_biet": "Gọi $K$ là trung điểm của $AC$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "F6.5b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a208",
+  "nhom": "F4",
+  "nguon": "Đề cương HK2, THCS Gia Thụy 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$, vẽ trung tuyến $AM$ ($M\\in BC$). Từ $M$ kẻ $MH$ vuông góc với $AC$, trên tia đối của tia $MH$ lấy điểm $K$ sao cho $MK=MH$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle MHC=\\triangle MKB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.3"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $BK\\parallel AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $G$ là giao điểm của $BH$ và $AM$, $I$ là trung điểm của $AB$. Chứng minh $I$, $G$, $C$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $GA+GC>GB$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "F6.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dg35.7",
+  "nhom": "F4",
+  "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2024–2025",
+  "co_san": [
+   "HHC024937",
+   "HHC024955"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, $AB>AC$. $M$ là trung điểm của $BC$. Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD=MA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AB=DC$ và $AB\\parallel DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle ACD=\\triangle CAB$, từ đó suy ra $AM=\\dfrac{BC}{2}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia đối của tia $AC$ lấy điểm $E$ sao cho $AE=AC$. Chứng minh $BE\\parallel AM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F6.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tìm điều kiện của tam giác $ABC$ để $AC=\\dfrac{BC}{2}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F6.2"
+    ]
+   },
+   {
+    "nhan": "e",
+    "hoi": "Gọi $O$ là trung điểm của $AB$. Chứng minh ba điểm $E$, $O$, $D$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~F6.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dc18.6",
+  "nhom": "F4",
+  "nguon": "Đề cương HK2, THCS Thọ Lộc 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, $\\widehat{ABC}>\\widehat{ACB}$, trung tuyến $AM$. Trên tia đối của tia $CB$ lấy điểm $D$ sao cho $C$ là trung điểm của $MD$. Trên tia đối của tia $BA$ lấy điểm $E$ sao cho $BE=BA$. Trên tia đối của tia $MA$ lấy điểm $N$ sao cho $MN=MA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AMB=\\triangle NMC$ và $NC$ vuông góc với $AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $I$ là trung điểm của $DE$. Chứng minh ba điểm $A$, $M$, $I$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F6.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "So sánh $AD$ và $BC$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~F6.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a354",
+  "nhom": "F4",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Kim Sơn (Ninh Bình) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ ($AB<AC$). Gọi $M$ là trung điểm của $BC$. Trên tia đối của tia $MA$ lấy điểm $E$ sao cho $ME=MA$. Gọi $I$ là một điểm trên đoạn thẳng $AC$ ($I$ khác $A$ và $C$); $K$ là một điểm trên đoạn thẳng $EB$ ($K$ khác $E$ và $B$) sao cho $AI=EK$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AC=EB$ và $\\widehat{ABE}=90^\\circ$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh điểm $M$ là trung điểm của đoạn thẳng $IK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F1.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Từ điểm $B$ và điểm $C$ kẻ các đường thẳng $BP$ và $CQ$ lần lượt vuông góc với đường thẳng $AE$ ($P$, $Q$ thuộc $AE$). Chứng minh $AP+AQ=BC$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "F6.7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a250",
+  "nhom": "G1",
+  "nguon": "Đề cương giữa HK2, THCS Chu Văn An 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\widehat{xOy}$ nhọn có tia phân giác $Oz$. Trên tia $Ox$ lấy $A$, trên tia $Oy$ lấy $B$ sao cho $OB=OA$. Trên tia $Oz$ lấy điểm $M$ tùy ý.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AOM=\\triangle BOM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~C2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $I$ là giao điểm của $AB$ và $Oz$. Chứng minh $\\triangle AOI$ vuông tại $I$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C2.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $\\widehat{MAI}=\\widehat{MBI}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~C2.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a194",
+  "nhom": "G1",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024573",
+   "HHC024605"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$ và $\\widehat{A}<90^\\circ$, $CD$ là tia phân giác của góc $ACB$ ($D$ thuộc $AB$). Từ $D$ kẻ $DE\\perp AC$ tại $E$, $DF\\perp BC$ tại $F$. Đường thẳng $DE$ cắt $BC$ tại $K$, đường thẳng $DF$ cắt $AC$ tại $H$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ECD=\\triangle FCD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle ECK=\\triangle FCH$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C2.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $M$ là trung điểm của $HK$. Chứng minh ba điểm $C$, $D$, $M$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C2.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Đường thẳng qua $A$ vuông góc với $HD$ cắt $CM$ tại $I$. Chứng minh tam giác $IKD$ cân.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a167",
+  "nhom": "G2",
+  "nguon": "Cuối HK2, THCS Ngô Gia Tự 2025–2026",
+  "co_san": [
+   "HHC024525"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ có hai đường trung tuyến $CM$ và $BN$ ($M\\in AB$, $N\\in AC$). Trên tia đối của tia $NB$ lấy điểm $P$ sao cho $BN=NP$. Trên tia đối của tia $MC$ lấy điểm $Q$ sao cho $MC=MQ$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ANP=\\triangle CNB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $BC=AQ$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $A$ là trung điểm của $PQ$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F2.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a201",
+  "nhom": "G2",
+  "nguon": "Đề cương HK2, THCS Thành Công 2024–2025",
+  "co_san": [
+   "HHC024623"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ có các đường trung tuyến $AM$ và $BN$ cắt nhau tại $G$. Trên tia đối của tia $MG$ lấy điểm $E$ sao cho $ME=MG$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $G$ là trung điểm của $AE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle BMG=\\triangle CME$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Trên tia đối của tia $NG$ lấy điểm $F$ sao cho $NF=NG$. Chứng minh $EC=GF$ và $EC\\parallel GF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F2.1"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh nếu tam giác $ABC$ cân tại $C$ thì $CE=CF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F2.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a180",
+  "nhom": "G2",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "co_san": [
+   "HHC024558",
+   "HHC024590"
+  ],
+  "loi_dan": "Cho tam giác $ABC$. Gọi $E$, $F$ theo thứ tự là trung điểm của các cạnh $AB$, $AC$. Trên tia đối của tia $FB$ lấy điểm $P$ sao cho $PF=BF$. Trên tia đối của tia $EC$ lấy điểm $Q$ sao cho $QE=CE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AQE=\\triangle BCE$, $\\triangle APF=\\triangle CBF$, từ đó suy ra $AP=AQ$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh ba điểm $P$, $A$, $Q$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F2.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $BQ\\parallel AC$ và $CP\\parallel AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F2.3a"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $R$ là giao điểm của hai đường thẳng $PC$ và $QB$. Chứng minh rằng $AR$, $BP$, $CQ$ đồng quy.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "F2.3b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a175",
+  "nhom": "G3",
+  "nguon": "Đề cương HK2, THCS Phú Thị 2024–2025",
+  "co_san": [
+   "HHC024550"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ có trung tuyến $AD$. Đường thẳng qua $D$ song song với $AB$ cắt đường thẳng qua $B$ song song với $AD$ tại $E$. $AE$ cắt $BD$ tại $I$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle EDB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $IA=IE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $K$ là trung điểm của đoạn thẳng $EC$. Chứng minh ba điểm $A$, $D$, $K$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F3.3a",
+     "F3.3b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a072",
+  "nhom": "G3",
+  "nguon": "Giữa HK2, TH&THCS Võ Thị Sáu (Hòa Bình) 2023–2024",
+  "co_san": [
+   "HHC026264"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ nhọn ($AB<AC$), đường trung tuyến $AD$. Lấy $I$ là trung điểm của $BD$. Qua $D$ kẻ đường thẳng song song với $AB$ cắt tia $AI$ tại $E$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABI=\\triangle EDI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $IA=IE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AB+AD>2AI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~F3.2"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $K$ là trung điểm $CE$. Chứng minh $A$, $D$, $K$ thẳng hàng.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F3.3b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a192",
+  "nhom": "G4",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024595",
+   "HHC024563"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ nhọn, đường cao $AH$. Gọi $D$ và $E$ là hình chiếu vuông góc của $H$ trên $AB$, $AC$. Lấy điểm $P$ sao cho $D$ là trung điểm $PH$; lấy điểm $Q$ sao cho $E$ là trung điểm $HQ$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AP=AQ$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\widehat{PAQ}=2\\widehat{BAC}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $I$, $K$ là giao điểm của $PQ$ với $AB$, $AC$. Chứng minh $HA$ là tia phân giác $\\widehat{IHK}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G1.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "$CI$ cắt $AH$ tại $O$. Chứng minh $B$, $O$, $K$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "G1.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a379",
+  "nhom": "G4",
+  "nguon": "Học sinh giỏi, THCS Tân Thọ (Thanh Hóa) 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ nhọn, $AD$ vuông góc với $BC$ tại $D$. Xác định $I$, $J$ sao cho $AB$ là trung trực của $DI$, $AC$ là trung trực của $DJ$; $IJ$ cắt $AB, AC$ lần lượt ở $L$ và $K$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AIJ$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $DA$ là tia phân giác của góc $LDK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $BK\\perp AC$; $CL\\perp AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G1.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Thay giả thiết $AD$ vuông góc với $BC$ bằng $D$ là một điểm tùy ý trên cạnh $BC$. Chứng minh rằng góc $IAJ$ có số đo không đổi và tìm vị trí điểm $D$ trên cạnh $BC$ để $IJ$ có độ dài nhỏ nhất.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "G1.2",
+     "G1.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dc18.4",
+  "nhom": "G5",
+  "nguon": "Đề cương HK2, THCS Thọ Lộc 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ nhọn, đường cao $BD$, $CE$ cắt nhau ở $H$, $AH$ cắt $BC$ tại $M$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AM$ vuông góc với $BC$; $\\widehat{BAM}=\\widehat{ECB}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lấy điểm $K$ sao cho $AB$ là trung trực của $HK$. Chứng minh rằng $\\widehat{KAB}=\\widehat{KCB}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~G2.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a199",
+  "nhom": "G5",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024569",
+   "HHC024601"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ có $AB<AC$, hai đường cao $AD$ và $BE$ cắt nhau tại $H$ và có $AD=BE$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "So sánh $\\widehat{BAD}$ và $\\widehat{CAD}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=So sánh góc và cạnh"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Tam giác $ABC$ là tam giác gì? Vì sao?",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G2.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh rằng đường thẳng $CH$ là trung trực của $AB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G2.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $DE\\parallel BA$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G2.4"
+    ]
+   },
+   {
+    "nhan": "e",
+    "hoi": "Gọi $O$ là trung điểm của $CH$, chứng minh $OD=OE$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~G2.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dc25.5",
+  "nhom": "G5",
+  "nguon": "Đề cương HK2, THCS Ngọc Lâm 2024–2025",
+  "co_san": [
+   "HHC024632"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, gọi $D$ là trung điểm của cạnh $AC$. Trên tia đối của tia $DB$ lấy điểm $E$ sao cho $DE=DB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Biết $\\widehat{B}=60^\\circ$. Tính số đo góc $C$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "=Tổng hai góc nhọn của tam giác vuông"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle ABD=\\triangle CED$. Từ đó suy ra $AB\\parallel CE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Vẽ $AM\\perp BD$ tại $M$, $CN\\perp DE$ tại $N$. Chứng minh $AM=CN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F4.6"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Kẻ đường cao $DH$ của $\\triangle BCD$. Chứng minh các đường thẳng $BA, HD, CN$ cùng đi qua một điểm.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~G2.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a236",
+  "nhom": "G5",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "co_san": [
+   "HHC024920"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ vuông tại $A$ có $AB<AC$, $M$ là trung điểm của $BC$. Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD=MA$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $AB=DC$ và $AC\\perp DC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AM=\\dfrac{BC}{2}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ $MN$ vuông góc với $AC$ ($N\\in AC$); $BN$ cắt $AD$ tại $G$. Chứng minh $AD=3AG$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F6.4"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Kẻ $DE$ vuông góc với $BC$ tại $E$; $BI$ vuông góc với $AD$ tại $I$. Chứng minh các đường thẳng $BI, DE, MN$ đồng quy.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~G2.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a183",
+  "nhom": "G5",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "co_san": [
+   "HHC024597",
+   "HHC024565"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ nhọn, $AB>AC$, các đường cao $BE$, $CF$ cắt nhau tại $H$. Gọi $M$ là trung điểm $BC$. Trên tia đối của các tia $AM$ và $AC$ lần lượt lấy các điểm $P$, $Q$ sao cho $AP=AM$, $AQ=AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ACM=\\triangle AQP$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "F5.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $AH\\perp PQ$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~G2.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $BQ=2AM$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~F1.1"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $N$ là giao điểm của $QM$ và $AB$. $J$ là trung điểm của $BM$. Chứng minh $P$, $N$, $J$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a233",
+  "nhom": "G6",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "co_san": [
+   "HHC024921"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, $\\widehat{C}=30^\\circ$. Kẻ đường trung trực của đoạn thẳng $AC$, cắt $AC$ tại $H$ và cắt $BC$ tại $D$. Nối $A$ và $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ABD$ đều.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~E1.6"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Kẻ phân giác góc $B$ cắt $AD$ tại $K$, cắt $DH$ kéo dài tại $I$. Chứng minh $I$ là điểm cách đều ba đỉnh của $\\triangle ADC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G3.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $E$, $F$ lần lượt là hình chiếu vuông góc của $I$ xuống các đường thẳng $BC, BA$. Chứng minh $IE=IF=IK$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "-"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính số đo $\\widehat{DAI}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~G3.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a193",
+  "nhom": "G6",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024575",
+   "HHC024609"
+  ],
+  "loi_dan": "Cho tam giác đều $DEF$. Tia phân giác của góc $E$ cắt cạnh $DF$ tại $M$. Qua $D$ kẻ đường thẳng vuông góc với $DE$, đường thẳng này cắt tia $EM$ tại $N$ và cắt tia $EF$ tại $P$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $\\triangle DNF$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~B1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh rằng $NF$ vuông góc với $EF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~B1.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh rằng $\\triangle NEP$ cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "B4.2"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Gọi $Q$ là trung điểm của $NF$. Qua $Q$ kẻ đường thẳng $d$ song song với $EP$, $d$ cắt $NE$ tại $I$. Chứng minh rằng $I$ cách đều ba đỉnh của $\\triangle DNF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~G3.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a185",
+  "nhom": "G6",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "co_san": [
+   "HHC024562",
+   "HHC024594"
+  ],
+  "loi_dan": "Cho tam giác $ABC$ nhọn, có $\\widehat{A}=60^\\circ$ và $AB<AC$. Hai điểm $D$ và $E$ lần lượt là trung điểm của $AB$ và $AC$. Trung trực của đoạn thẳng $AB$, $AC$ cắt nhau tại $O$ và cắt đường thẳng $BC$ lần lượt tại $M$, $N$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle ODA=\\triangle ODB$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle NOA=\\triangle NOC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G3.1"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AO$ là phân giác góc $NAM$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "G3.2"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Tính số đo góc $NAM$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "G3.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a345",
+  "nhom": "H1",
+  "nguon": "Học sinh giỏi, THCS Quảng Chính (Thanh Hóa) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$. Trên cạnh $BC$ lấy điểm $D$ ($D$ khác $B$, $C$). Trên tia đối của tia $CB$, lấy điểm $E$ sao cho $CE=BD$. Đường vuông góc với $BC$ kẻ từ $D$ cắt $AB$ tại $M$. Đường vuông góc với $BC$ kẻ từ $E$ cắt đường thẳng $AC$ tại $N$, $MN$ cắt $BC$ tại $I$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $DM=EN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A8.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $IM=IN$, $BC<MN$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "A8.2",
+     "A8.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $O$ là giao của đường phân giác góc $A$ và đường thẳng vuông góc với $MN$ tại $I$. Chứng minh rằng $\\triangle BMO=\\triangle CNO$. Từ đó suy ra điểm $O$ cố định.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "A8.4",
+     "A8.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a321",
+  "nhom": "H2",
+  "nguon": "Giữa HK2, THCS Lý Tự Trọng (Phú Thọ) 2025–2026",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ có $AB<AC<BC$. Các tia phân giác của góc $A$ và góc $C$ cắt nhau tại $I$. Từ $I$ lần lượt kẻ $ID, IE$ vuông góc với $BC$ và $AC$ ($D\\in BC$, $E\\in AC$). Trên đoạn $DC$ lấy điểm $M$ sao cho $DM=AE$. Gọi $K$ là giao điểm của $AM$ và $DE$. Qua $M$ kẻ đường thẳng song song với $AC$ cắt đoạn $DK$ tại $N$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle DCI=\\triangle ECI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $\\triangle ECD$ cân và $MN=AE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C3.1",
+     "C3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Kẻ $IH$ vuông góc $AB$, $H\\in AB$. Chứng minh ba điểm $B$, $I$, $K$ thẳng hàng.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "C3.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a359",
+  "nhom": "H2",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Phúc Thọ 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ và $AB<AC$. Các tia phân giác của góc $A$ và góc $C$ cắt nhau tại $O$. Từ $O$ kẻ $OM$ vuông góc với $BC$, $OH$ vuông góc với $AC$ ($M$ thuộc $BC$, $H$ thuộc $AC$). Lấy điểm $I$ trên đoạn $MC$ sao cho $MI=AH$. Gọi $K$ là giao điểm của $MH$ và $AI$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AHO$ và $\\triangle CHM$ là các tam giác cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lấy điểm $P$ thuộc $MH$ sao cho $IP$ song song với $AC$. Chứng minh $K$ là trung điểm của $AI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh ba điểm $B$, $O$, $K$ thẳng hàng và $\\widehat{KBI}=\\widehat{IAH}$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "C3.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a188",
+  "nhom": "H2",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "co_san": [
+   "HHC024579",
+   "HHC024613"
+  ],
+  "loi_dan": "Cho $\\triangle ABC$ có $\\widehat{BAC}>90^\\circ$. Tia phân giác góc $BAC$ cắt cạnh $BC$ tại điểm $D$. Gọi $E$, $F$ lần lượt là hình chiếu của $D$ lên các cạnh $AB$, $AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $\\triangle ADE=\\triangle ADF$, từ đó suy ra $\\triangle AEF$ cân tại $A$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "C2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia $EA$ lấy điểm $M$ sao cho $EM=CF$. Qua $M$ kẻ đường thẳng song song với $AC$, cắt đường thẳng $EF$ tại $N$. Chứng minh rằng $\\triangle MEN$ cân, từ đó suy ra $MN=CF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~C3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh rằng tam giác $CDM$ cân tại $D$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "-"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Đường thẳng $EN$ cắt $CM$ tại $I$. Gọi $H$ là giao điểm của $DI$ và $AC$. Gọi $K$ là giao điểm của đường thẳng $DF$ và $CM$. Chứng minh rằng $I$ là trung điểm $CM$ và $KH\\perp BC$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~C3.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a339",
+  "nhom": "H3",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Tiên Du (Bắc Ninh) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ nhọn. Bên ngoài tam giác $ABC$ vẽ tam giác $ABD$ vuông cân tại $A$ và tam giác $ACE$ vuông cân tại $A$. Gọi $K$ là giao điểm của $BE$ và $CD$. Gọi $M$ là trung điểm của $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $BE=CD$ và $BE$ vuông góc $CD$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I1.1",
+     "I1.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Giả sử $BC=6$ cm. Tính độ dài đoạn $KM$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "-"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi $N$ là trung điểm của $DE$. Chứng minh $AN$ vuông góc $BC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I1.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a336",
+  "nhom": "H3",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Nông Cống (Thanh Hóa) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho $\\triangle ABC$ có ba góc nhọn, $AB<AC$, trung tuyến $AM$. Trên nửa mặt phẳng bờ $AB$ chứa điểm $C$, vẽ đoạn thẳng $AE$ vuông góc với $AB$ và $AE=AB$. Trên nửa mặt phẳng bờ $AC$ chứa điểm $B$, vẽ đoạn thẳng $AD$ vuông góc với $AC$ và $AD=AC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $BD=CE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~I1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Trên tia đối của tia $MA$ lấy $N$ sao cho $MN=MA$. Chứng minh $\\widehat{ACN}+\\widehat{BAC}=180^\\circ$ và $\\widehat{ADE}=\\widehat{CAN}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~I1.3"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Gọi giao điểm của $DE$ với $AB, AC$ lần lượt là $Q$, $P$. Chứng minh $AP<AQ$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a361",
+  "nhom": "H3",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Tứ Kỳ (Hải Dương) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ cân tại $A$, có ba góc đều là góc nhọn. Về phía ngoài của tam giác $ABC$ vẽ các tam giác vuông cân: $ABE$ vuông cân tại $B$, $ACF$ vuông cân tại $C$. Kẻ đường cao $AH$, trên tia đối của tia $AH$ lấy điểm $I$ sao cho $AI=BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\widehat{EAH}=\\widehat{FAH}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~I1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $BI=CE$ và $BI$ vuông góc với $CE$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~I1.1",
+     "~I1.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh ba đường thẳng $AH, CE, BF$ đồng quy.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "~I1.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a343",
+  "nhom": "H4",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Anh Sơn (Nghệ An) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông cân tại $A$. Gọi $D$ là trung điểm $BC$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh các tam giác $DAB$ và $DAC$ vuông cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I2.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Lấy điểm $M$ bất kỳ trên đoạn $CD$. Kẻ các đoạn thẳng $BE$ và $CF$ vuông góc với đường thẳng $AM$ ($E$, $F$ thuộc đường thẳng $AM$). Chứng minh rằng $BE=AF$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I2.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh tam giác $DEF$ vuông cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I2.3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a369",
+  "nhom": "H4",
+  "nguon": "Học sinh giỏi, Cụm CM số 5 Nga Sơn (Thanh Hóa) 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông cân tại $A$. Vẽ các tia $Bx, Cy$ vuông góc với $BC$ nằm trên nửa mặt phẳng bờ $BC$ chứa điểm $A$. Gọi $D$ là một điểm nằm giữa $B$ và $C$. Đường thẳng vuông góc với $AD$ tại $A$ cắt $Bx$ và $Cy$ theo thứ tự tại $E$ và $F$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle AEB=\\triangle ADC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I2.4"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh tam giác $EDF$ vuông cân.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I2.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Xác định vị trí điểm $D$ trên $BC$ để $EF$ có độ dài nhỏ nhất.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "I2.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a375",
+  "nhom": "H4",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Lâm Thao (Phú Thọ) 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông cân tại $A$. Gọi $M$ là trung điểm $BC$. Lấy điểm $D$ trên đoạn thẳng $AB$ ($D$ khác $A$ và $B$), trên tia đối của tia $CA$ lấy điểm $K$ sao cho $CK=BD$; $DK$ cắt $BC$ tại $I$. Kẻ $DP$ vuông góc với $BC$ tại $P$ và $KQ$ vuông góc với $BC$ tại $Q$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh rằng $\\triangle BDP=\\triangle CKQ$ và $I$ là trung điểm $DK$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A8.2"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Đường vuông góc với $DK$ tại $I$ cắt $AM$ tại $S$. Tính góc $\\widehat{SCK}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~A8.4"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Đường thẳng vuông góc với $MD$ tại $M$ cắt $AC$ tại $E$. Chứng minh rằng $MD+ME\\ge AD+AE$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "I2.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a368",
+  "nhom": "H5",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Đông Hưng (Thái Bình) 2024–2025",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ nhọn, biết $\\widehat{ABC}=2\\widehat{ACB}$. Từ $A$ kẻ $AH$ vuông góc với $BC$ ($H$ thuộc $BC$). Trên tia đối của tia $BA$ lấy điểm $M$ sao cho $BM=BH$, tia $MH$ cắt cạnh $AC$ tại $D$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Chứng minh $\\triangle BHM$ cân và $\\widehat{AMH}=\\widehat{ACB}$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I3.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Chứng minh $D$ là trung điểm của $AC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I3.2"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AM=HC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I3.3"
+    ]
+   },
+   {
+    "nhan": "d",
+    "hoi": "Chứng minh $BD<\\dfrac{AB+BC}{2}$.",
+    "nang_cao": true,
+    "cau_so_tay": [
+     "I3.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a360",
+  "nhom": "H5",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Phú Vang (Thừa Thiên Huế) 2023–2024",
+  "co_san": null,
+  "loi_dan": "Cho tam giác $ABC$ vuông tại $A$ và $\\widehat{ABC}=2\\widehat{ACB}$, tia phân giác góc $A$ cắt $BC$ tại $I$. Trên cạnh $AC$ lấy điểm $D$ sao cho $AD=AB$.",
+  "y": [
+   {
+    "nhan": "a",
+    "hoi": "Tính số đo góc $\\widehat{ABC}$ và chứng minh $IB=ID$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~C1.1"
+    ]
+   },
+   {
+    "nhan": "b",
+    "hoi": "Gọi $E$ là giao điểm của $AB$ và $ID$. Chứng minh $\\widehat{AIE}=\\widehat{AIC}$ và $BD$ song song với $EC$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "~C1.4",
+     "~C1.5"
+    ]
+   },
+   {
+    "nhan": "c",
+    "hoi": "Chứng minh $AC=AB+BI$.",
+    "nang_cao": false,
+    "cau_so_tay": [
+     "I3.5"
+    ]
+   }
+  ]
+ }
+]

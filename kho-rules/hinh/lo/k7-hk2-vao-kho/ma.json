@@ -1,0 +1,1830 @@
+[
+ {
+  "id": "a223",
+  "nhom": "A1",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "bai": "HHB002965",
+  "san": [
+   "HHC024907"
+  ],
+  "y": {
+   "a": "HHC027547",
+   "b": "HHC027548",
+   "c": "HHC027549",
+   "d": "HHC027550"
+  }
+ },
+ {
+  "id": "a021",
+  "nhom": "A1",
+  "nguon": "Giữa HK2, THCS Tam Hiệp 2023–2024",
+  "bai": "HHB002966",
+  "san": [
+   "HHC026220"
+  ],
+  "y": {
+   "a": "HHC027551",
+   "b": "HHC027552",
+   "c": "HHC027553"
+  }
+ },
+ {
+  "id": "a042",
+  "nhom": "A1",
+  "nguon": "Cuối HK2, THCS Phúc Đồng 2023–2024",
+  "bai": "HHB002967",
+  "y": {
+   "a": "HHC027554",
+   "b": "HHC027555",
+   "c": "HHC027556"
+  }
+ },
+ {
+  "id": "dc24.5",
+  "nhom": "A1",
+  "nguon": "Đề cương HK2, THCS Ngọc Thụy 2025–2026",
+  "bai": "HHB002968",
+  "y": {
+   "a": "HHC027557",
+   "b": "HHC027558",
+   "c": "HHC027559"
+  }
+ },
+ {
+  "id": "a166",
+  "nhom": "A1",
+  "nguon": "Cuối HK2, THCS Phúc Đồng 2025–2026",
+  "bai": "HHB002969",
+  "san": [
+   "HHC024514"
+  ],
+  "y": {
+   "a": "HHC027560",
+   "b": "HHC027561",
+   "c": "HHC027562"
+  }
+ },
+ {
+  "id": "a308",
+  "nhom": "A1",
+  "nguon": "Giữa HK2, THCS Nguyễn Huệ (Bà Rịa – Vũng Tàu) 2024–2025",
+  "bai": "HHB002970",
+  "y": {
+   "a": "HHC027563",
+   "b": "HHC027564",
+   "c": "HHC027565"
+  }
+ },
+ {
+  "id": "a210",
+  "nhom": "A1",
+  "nguon": "Đề cương HK2, THCS Ba Đình 2024–2025",
+  "bai": "HHB002971",
+  "san": [
+   "HHC024639"
+  ],
+  "y": {
+   "a": "HHC027566",
+   "b": "HHC027567",
+   "c": "HHC027568",
+   "d": "HHC027569"
+  }
+ },
+ {
+  "id": "a001",
+  "nhom": "A1",
+  "nguon": "Giữa HK2, Trường Ban Mai 2023–2024",
+  "bai": "HHB002972",
+  "y": {
+   "a": "HHC027570",
+   "b": "HHC027571",
+   "c": "HHC027572"
+  }
+ },
+ {
+  "id": "dc25.4",
+  "nhom": "A1",
+  "nguon": "Đề cương HK2, THCS Ngọc Lâm 2024–2025",
+  "bai": "HHB002973",
+  "san": [
+   "HHC024631"
+  ],
+  "y": {
+   "a": "HHC027573",
+   "b": "HHC027574",
+   "c": "HHC027575",
+   "d": "HHC027576"
+  }
+ },
+ {
+  "id": "a228c",
+  "nhom": "A2",
+  "nguon": "Đề cương giữa HK2, THCS Nghĩa Tân 2024–2025",
+  "bai": "HHB002974",
+  "y": {
+   "a": "HHC027577",
+   "b": "HHC027578",
+   "c": "HHC027579"
+  }
+ },
+ {
+  "id": "a118",
+  "nhom": "A2",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Vũ Thư (Thái Bình) 2023–2024",
+  "bai": "HHB002975",
+  "san": [
+   "HHC026125"
+  ],
+  "y": {
+   "a": "HHC027580",
+   "b": "HHC027581",
+   "c": "HHC027582"
+  }
+ },
+ {
+  "id": "a255",
+  "nhom": "A2",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2024–2025",
+  "bai": "HHB002976",
+  "san": [
+   "HHC024957"
+  ],
+  "y": {
+   "a": "HHC027583",
+   "b": "HHC027584",
+   "c": "HHC027585",
+   "d": "HHC027586"
+  }
+ },
+ {
+  "id": "a298",
+  "nhom": "A2",
+  "nguon": "Cuối HK2, THCS Vạn Phúc 2023–2024",
+  "bai": "HHB002977",
+  "y": {
+   "a": "HHC027587",
+   "b": "HHC027588",
+   "c": "HHC027589"
+  }
+ },
+ {
+  "id": "a329",
+  "nhom": "A2",
+  "nguon": "Cuối HK2, Cụm các THCS số 34 (Ninh Bình) 2025–2026",
+  "bai": "HHB002978",
+  "y": {
+   "a": "HHC027590",
+   "b": "HHC027591",
+   "c": "HHC027592"
+  }
+ },
+ {
+  "id": "a139",
+  "nhom": "A3",
+  "nguon": "Giữa HK2, THCS Lý Tự Trọng (Điện Bàn) 2024–2025",
+  "bai": "HHB002979",
+  "san": [
+   "HHC025800"
+  ],
+  "y": {
+   "a": "HHC027593",
+   "b": "HHC027594",
+   "c": "HHC027595"
+  }
+ },
+ {
+  "id": "a161",
+  "nhom": "A3",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Hoài Nhơn 2024–2025",
+  "bai": "HHB002980",
+  "san": [
+   "HHC025842"
+  ],
+  "y": {
+   "a": "HHC027596",
+   "b": "HHC027597",
+   "c": "HHC027598"
+  }
+ },
+ {
+  "id": "a156",
+  "nhom": "A3",
+  "nguon": "Cuối HK2, THCS Trưng Vương (Pleiku) 2024–2025",
+  "bai": "HHB002981",
+  "san": [
+   "HHC026624"
+  ],
+  "y": {
+   "a": "HHC027599",
+   "b": "HHC027600",
+   "c": "HHC027601",
+   "d": "HHC027602"
+  }
+ },
+ {
+  "id": "a052",
+  "nhom": "A3",
+  "nguon": "Giữa HK2, THCS Lê Thanh Nghị 2023–2024",
+  "bai": "HHB002982",
+  "san": [
+   "HHC025955"
+  ],
+  "y": {
+   "a": "HHC027603",
+   "b": "HHC027604",
+   "c": "HHC027605"
+  }
+ },
+ {
+  "id": "a263",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Nguyễn Bỉnh Khiêm 2025–2026",
+  "bai": "HHB002983",
+  "san": [
+   "HHC024892"
+  ],
+  "y": {
+   "a": "HHC027606",
+   "b": "HHC027607",
+   "c": "HHC027608"
+  }
+ },
+ {
+  "id": "a259",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Ngọc Thụy 2024–2025",
+  "bai": null,
+  "san": [
+   "HHC015122"
+  ],
+  "ghi": "câu có sẵn lời giải cả bài, chưa tách ý",
+  "y": {}
+ },
+ {
+  "id": "dg40.4",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Ngọc Thụy 2025–2026",
+  "bai": "HHB002984",
+  "y": {
+   "a": "HHC027609",
+   "b": "HHC027610",
+   "c": "HHC027611",
+   "d": "HHC027612"
+  }
+ },
+ {
+  "id": "a222",
+  "nhom": "A4",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "bai": "HHB002985",
+  "san": [
+   "HHC024910"
+  ],
+  "y": {
+   "a": "HHC027613",
+   "b": "HHC027614",
+   "c": "HHC027615",
+   "d": "HHC027616"
+  }
+ },
+ {
+  "id": "a269",
+  "nhom": "A4",
+  "nguon": "Giữa HK2, THCS Ngô Sĩ Liên 2024–2025",
+  "bai": "HHB001561",
+  "san": [
+   "HHB001561"
+  ],
+  "y": {
+   "a": "HHC019476",
+   "b": "HHC019477",
+   "c": "HHC019478"
+  }
+ },
+ {
+  "id": "a191",
+  "nhom": "A4",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB002986",
+  "san": [
+   "HHC024574",
+   "HHC024607"
+  ],
+  "y": {
+   "a": "HHC027617",
+   "b": "HHC027618",
+   "c": "HHC027619",
+   "d": "HHC027620"
+  }
+ },
+ {
+  "id": "a240",
+  "nhom": "A5",
+  "nguon": "Đề cương giữa HK2, THCS Nguyễn Bỉnh Khiêm 2024–2025",
+  "bai": "HHB002987",
+  "y": {
+   "a": "HHC027621",
+   "b": "HHC027622",
+   "c": "HHC027623"
+  }
+ },
+ {
+  "id": "a204",
+  "nhom": "A5",
+  "nguon": "Đề cương HK2, THCS Nguyễn Bỉnh Khiêm 2025–2026",
+  "bai": "HHB002988",
+  "y": {
+   "a": "HHC027624",
+   "b": "HHC027625",
+   "c": "HHC027626"
+  }
+ },
+ {
+  "id": "a258",
+  "nhom": "A5",
+  "nguon": "Đề cương giữa HK2, THCS Ngọc Thụy 2024–2025",
+  "bai": "HHB002989",
+  "y": {
+   "a": "HHC027627",
+   "b": "HHC027628",
+   "c": "HHC027629",
+   "d": "HHC027630"
+  }
+ },
+ {
+  "id": "a289",
+  "nhom": "A5",
+  "nguon": "Giữa HK2, THCS Giao Long (Nam Định) 2023–2024",
+  "bai": "HHB002990",
+  "y": {
+   "a": "HHC027631",
+   "b": "HHC027632",
+   "c": "HHC027633"
+  }
+ },
+ {
+  "id": "a115",
+  "nhom": "A5",
+  "nguon": "Cuối HK2, THCS Vĩnh Quỳnh 2023–2024",
+  "bai": "HHB002991",
+  "san": [
+   "HHC025921"
+  ],
+  "y": {
+   "a": "HHC027634",
+   "b": "HHC027635",
+   "c": "HHC027636"
+  }
+ },
+ {
+  "id": "a215",
+  "nhom": "A5",
+  "nguon": "Đề cương HK2, THCS Thành Công 2025–2026",
+  "bai": "HHB002992",
+  "san": [
+   "HHC024652"
+  ],
+  "y": {
+   "a": "HHC027637",
+   "b": "HHC027638",
+   "c": "HHC027639"
+  }
+ },
+ {
+  "id": "dc24.4",
+  "nhom": "A5",
+  "nguon": "Đề cương HK2, THCS Ngọc Thụy 2025–2026",
+  "bai": "HHB002993",
+  "y": {
+   "a": "HHC027640",
+   "b": "HHC027641",
+   "c": "HHC027642",
+   "d": "HHC027643"
+  }
+ },
+ {
+  "id": "a195",
+  "nhom": "A5",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB002994",
+  "san": [
+   "HHC024564",
+   "HHC024596"
+  ],
+  "y": {
+   "a": "HHC027644",
+   "b": "HHC027645",
+   "c": "HHC027646",
+   "d": "HHC027647"
+  }
+ },
+ {
+  "id": "a164",
+  "nhom": "A6",
+  "nguon": "Cuối HK2, THCS Phúc Lợi 2024–2025",
+  "bai": "HHB002995",
+  "san": [
+   "HHC024510"
+  ],
+  "y": {
+   "a": "HHC027648",
+   "b": "HHC027649",
+   "c": "HHC027650"
+  }
+ },
+ {
+  "id": "a149",
+  "nhom": "A6",
+  "nguon": "Cuối HK2, THCS Đại Mỗ 2024–2025",
+  "bai": "HHB002996",
+  "san": [
+   "HHC025853"
+  ],
+  "y": {
+   "a": "HHC027651",
+   "b": "HHC027652",
+   "c": "HHC027653"
+  }
+ },
+ {
+  "id": "a203",
+  "nhom": "A6",
+  "nguon": "Đề cương HK2, THCS Thành Công 2024–2025",
+  "bai": "HHB002997",
+  "san": [
+   "HHC024619"
+  ],
+  "y": {
+   "a": "HHC027654",
+   "b": "HHC027655",
+   "c": "HHC027656",
+   "d": "HHC027657"
+  }
+ },
+ {
+  "id": "a245",
+  "nhom": "A6",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2025–2026",
+  "bai": "HHB002998",
+  "san": [
+   "HHC024951"
+  ],
+  "y": {
+   "a": "HHC027658",
+   "b": "HHC027659",
+   "c": "HHC027660",
+   "d": "HHC027661"
+  }
+ },
+ {
+  "id": "a159",
+  "nhom": "A6",
+  "nguon": "Cuối HK2, đề không in tên trường, 2024–2025",
+  "bai": "HHB002999",
+  "san": [
+   "HHC025832"
+  ],
+  "y": {
+   "a": "HHC027662",
+   "b": "HHC027663",
+   "c": "HHC027664"
+  }
+ },
+ {
+  "id": "a213",
+  "nhom": "A7",
+  "nguon": "Đề cương HK2, THCS Ba Đình 2024–2025",
+  "bai": "HHB003000",
+  "san": [
+   "HHC024638"
+  ],
+  "y": {
+   "a": "HHC027665",
+   "b": "HHC027666",
+   "c": "HHC027667",
+   "d": "HHC027668"
+  }
+ },
+ {
+  "id": "a016",
+  "nhom": "A7",
+  "nguon": "Đề cương giữa HK2, THCS Thăng Long 2024–2025",
+  "bai": "HHB003001",
+  "san": [
+   "HHC025901"
+  ],
+  "y": {
+   "a": "HHC027669",
+   "b": "HHC027670",
+   "c": "HHC027671",
+   "d": "HHC027672"
+  }
+ },
+ {
+  "id": "a277",
+  "nhom": "A7",
+  "nguon": "Giữa HK2, THCS Nghĩa Tân 2025–2026",
+  "bai": "HHB003002",
+  "san": [
+   "HHC024883"
+  ],
+  "y": {
+   "a": "HHC027673",
+   "b": "HHC027674",
+   "c": "HHC027675"
+  }
+ },
+ {
+  "id": "a182",
+  "nhom": "A7",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "bai": "HHB003003",
+  "san": [
+   "HHC024567",
+   "HHC024599"
+  ],
+  "y": {
+   "a": "HHC027676",
+   "b": "HHC027677",
+   "c": "HHC027678",
+   "d": "HHC027679"
+  }
+ },
+ {
+  "id": "a189",
+  "nhom": "A7",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB003004",
+  "san": [
+   "HHC024570",
+   "HHC024602"
+  ],
+  "y": {
+   "a": "HHC027680",
+   "b": "HHC027681",
+   "c": "HHC027682",
+   "d": "HHC027683",
+   "e": "HHC027684",
+   "f": "HHC027685"
+  }
+ },
+ {
+  "id": "a011",
+  "nhom": "B1",
+  "nguon": "Giữa HK2, THCS La Phù 2023–2024",
+  "bai": "HHB003005",
+  "san": [
+   "HHC025870",
+   "HHC025874"
+  ],
+  "y": {
+   "a": "HHC027686",
+   "b": "HHC027687",
+   "c": "HHC027688"
+  }
+ },
+ {
+  "id": "a141",
+  "nhom": "B1",
+  "nguon": "Giữa HK2, đề không in tên trường, 2024–2025",
+  "bai": "HHB003006",
+  "san": [
+   "HHC025758"
+  ],
+  "y": {
+   "a": "HHC027689",
+   "b": "HHC027690",
+   "c": "HHC027691"
+  }
+ },
+ {
+  "id": "a022",
+  "nhom": "B1",
+  "nguon": "Giữa HK2, đề không in tên trường, 2023–2024",
+  "bai": "HHB003007",
+  "san": [
+   "HHC026223"
+  ],
+  "y": {
+   "a": "HHC027692",
+   "b": "HHC027693",
+   "c": "HHC027694",
+   "d": "HHC027695"
+  }
+ },
+ {
+  "id": "a330",
+  "nhom": "B2",
+  "nguon": "Cuối HK2, Sở GD&ĐT Bắc Ninh 2025–2026",
+  "bai": "HHB003008",
+  "y": {
+   "a": "HHC027696",
+   "b": "HHC027697",
+   "c": "HHC027698"
+  }
+ },
+ {
+  "id": "a278",
+  "nhom": "B2",
+  "nguon": "Giữa HK2, Xã Đông Anh 2025–2026",
+  "bai": "HHB003009",
+  "san": [
+   "HHC024888"
+  ],
+  "y": {
+   "a": "HHC027699",
+   "b": "HHC027700",
+   "c": "HHC027701",
+   "d": "HHC027702"
+  }
+ },
+ {
+  "id": "a283",
+  "nhom": "B2",
+  "nguon": "Giữa HK2, THCS Đức Giang 2025–2026",
+  "bai": "HHB003010",
+  "san": [
+   "HHC024903"
+  ],
+  "y": {
+   "a": "HHC027703",
+   "b": "HHC027704",
+   "c": "HHC027705"
+  }
+ },
+ {
+  "id": "a221",
+  "nhom": "B2",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "bai": "HHB003011",
+  "san": [
+   "HHC024908",
+   "HHC024915"
+  ],
+  "y": {
+   "a": "HHC027706",
+   "b": "HHC027707",
+   "c": "HHC027708",
+   "d": "HHC027709"
+  }
+ },
+ {
+  "id": "dg32.3",
+  "nhom": "B2",
+  "nguon": "Đề cương giữa HK2, THCS Khương Thượng 2025–2026",
+  "bai": "HHB003012",
+  "y": {
+   "a": "HHC027710",
+   "b": "HHC027711",
+   "c": "HHC027712",
+   "d": "HHC027713",
+   "e": "HHC027714"
+  }
+ },
+ {
+  "id": "a154",
+  "nhom": "B2",
+  "nguon": "Cuối HK2, THCS Mai Dịch 2024–2025",
+  "bai": "HHB003013",
+  "san": [
+   "HHC026336"
+  ],
+  "y": {
+   "a": "HHC027715",
+   "b": "HHC027716",
+   "c": "HHC027717"
+  }
+ },
+ {
+  "id": "a130",
+  "nhom": "B3",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Vĩnh Bảo, đề không in năm học",
+  "bai": "HHB003014",
+  "y": {
+   "a": "HHC027718",
+   "b": "HHC027719",
+   "c": "HHC027720"
+  }
+ },
+ {
+  "id": "a170",
+  "nhom": "B3",
+  "nguon": "Cuối HK2, THCS Lê Ngọc Hân 2025–2026",
+  "bai": "HHB003015",
+  "san": [
+   "HHC024537"
+  ],
+  "y": {
+   "a": "HHC027721",
+   "b": "HHC027722",
+   "c": "HHC027723"
+  }
+ },
+ {
+  "id": "a119",
+  "nhom": "B3",
+  "nguon": "Cuối HK2, đề không in tên trường, 2023–2024",
+  "bai": "HHB003016",
+  "y": {
+   "a": "HHC027724",
+   "b": "HHC027725",
+   "c": "HHC027726",
+   "d": "HHC027727"
+  }
+ },
+ {
+  "id": "a150",
+  "nhom": "B3",
+  "nguon": "Cuối HK2, THCS Mỹ Thuận (Nam Định) 2024–2025",
+  "bai": "HHB003017",
+  "san": [
+   "HHC026313"
+  ],
+  "y": {
+   "a": "HHC027728",
+   "b": "HHC027729",
+   "c": "HHC027730"
+  }
+ },
+ {
+  "id": "a242",
+  "nhom": "B4",
+  "nguon": "Đề cương giữa HK2, THCS Thăng Long 2024–2025",
+  "bai": "HHB003018",
+  "san": [
+   "HHC024944"
+  ],
+  "y": {
+   "a": "HHC027731",
+   "b": "HHC027732",
+   "c": "HHC027733",
+   "d": "HHC027734",
+   "e": "HHC027735"
+  }
+ },
+ {
+  "id": "a252",
+  "nhom": "B4",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2024–2025",
+  "bai": "HHB003019",
+  "san": [
+   "HHC024958"
+  ],
+  "y": {
+   "a": "HHC027736",
+   "b": "HHC027737",
+   "c": "HHC027738",
+   "d": "HHC027739"
+  }
+ },
+ {
+  "id": "a184",
+  "nhom": "B4",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "bai": "HHB003020",
+  "san": [
+   "HHC024568",
+   "HHC024600"
+  ],
+  "y": {
+   "a": "HHC027740",
+   "b": "HHC027741",
+   "c": "HHC027742",
+   "d": "HHC027743",
+   "e": "HHC027744"
+  }
+ },
+ {
+  "id": "a144",
+  "nhom": "B5",
+  "nguon": "Giữa HK2, THCS Phùng Hưng (Sơn Tây) 2024–2025",
+  "bai": "HHB003021",
+  "san": [
+   "HHC025778"
+  ],
+  "y": {
+   "a": "HHC027745",
+   "b": "HHC027746",
+   "c": "HHC027747"
+  }
+ },
+ {
+  "id": "a228b",
+  "nhom": "B5",
+  "nguon": "Đề cương giữa HK2, THCS Nghĩa Tân 2024–2025",
+  "bai": "HHB003022",
+  "y": {
+   "a": "HHC027748",
+   "b": "HHC027749",
+   "c": "HHC027750",
+   "d": "HHC027751"
+  }
+ },
+ {
+  "id": "a296",
+  "nhom": "B5",
+  "nguon": "Giữa HK2, Phòng GD&ĐT TP Bắc Giang 2023–2024",
+  "bai": "HHB003023",
+  "y": {
+   "a": "HHC027752",
+   "b": "HHC027753"
+  }
+ },
+ {
+  "id": "a110",
+  "nhom": "B5",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Thanh Trì 2023–2024",
+  "bai": "HHB003024",
+  "san": [
+   "HHC025910"
+  ],
+  "y": {
+   "a": "HHC027754",
+   "b": "HHC027755",
+   "c": "HHC027756"
+  }
+ },
+ {
+  "id": "a165",
+  "nhom": "B5",
+  "nguon": "Cuối HK2, THCS Chúc Sơn 2025–2026",
+  "bai": "HHB003025",
+  "san": [
+   "HHC024511"
+  ],
+  "y": {
+   "a": "HHC027757",
+   "b": "HHC027758",
+   "c": "HHC027759"
+  }
+ },
+ {
+  "id": "a211",
+  "nhom": "B6",
+  "nguon": "Đề cương HK2, THCS Ba Đình 2024–2025",
+  "bai": "HHB003026",
+  "san": [
+   "HHC024637"
+  ],
+  "y": {
+   "a": "HHC027760",
+   "b": "HHC027761",
+   "c": "HHC027762",
+   "d": "HHC027763"
+  }
+ },
+ {
+  "id": "a342",
+  "nhom": "B6",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Quảng Ninh (Quảng Bình) 2023–2024",
+  "bai": "HHB003027",
+  "y": {
+   "a": "HHC027764",
+   "b": "HHC027765",
+   "c": "HHC027766"
+  }
+ },
+ {
+  "id": "a372",
+  "nhom": "B6",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Đông Hưng (Thái Bình) 2024–2025",
+  "bai": "HHB003028",
+  "y": {
+   "a": "HHC027767",
+   "b": "HHC027768",
+   "c": "HHC027769",
+   "d": "HHC027770"
+  }
+ },
+ {
+  "id": "a320",
+  "nhom": "C1",
+  "nguon": "Giữa HK2, THCS Nguyễn Trường Tộ 2025–2026",
+  "bai": "HHB003029",
+  "san": [
+   "HHC024905"
+  ],
+  "y": {
+   "a": "HHC027771",
+   "b": "HHC027772",
+   "c": "HHC027773"
+  }
+ },
+ {
+  "id": "a214",
+  "nhom": "C1",
+  "nguon": "Đề cương HK2, THCS Ba Đình 2024–2025",
+  "bai": "HHB003030",
+  "san": [
+   "HHC024635"
+  ],
+  "y": {
+   "a": "HHC027774",
+   "b": "HHC027775",
+   "c": "HHC027776",
+   "d": "HHC027777"
+  }
+ },
+ {
+  "id": "a103",
+  "nhom": "C1",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Mỹ Hào 2023–2024",
+  "bai": "HHB003031",
+  "san": [
+   "HHC026145"
+  ],
+  "y": {
+   "a": "HHC027778",
+   "b": "HHC027779",
+   "c": "HHC027780"
+  }
+ },
+ {
+  "id": "a039",
+  "nhom": "C1",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Đan Phượng 2023–2024",
+  "bai": "HHB003032",
+  "y": {
+   "a": "HHC027781",
+   "b": "HHC027782",
+   "c": "HHC027783"
+  }
+ },
+ {
+  "id": "a238",
+  "nhom": "C1",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "bai": "HHB003033",
+  "san": [
+   "HHC024916"
+  ],
+  "y": {
+   "a": "HHC027784",
+   "b": "HHC027785",
+   "c": "HHC027786",
+   "d": "HHC027787"
+  }
+ },
+ {
+  "id": "a181",
+  "nhom": "C1",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "bai": "HHB003034",
+  "san": [
+   "HHC024611",
+   "HHC024577"
+  ],
+  "y": {
+   "a": "HHC027788",
+   "b": "HHC027789",
+   "c": "HHC027790",
+   "d": "HHC027791"
+  }
+ },
+ {
+  "id": "a008",
+  "nhom": "D1",
+  "nguon": "Giữa HK2, THCS Cổ Loa 2023–2024",
+  "bai": "HHB003035",
+  "san": [
+   "HHC025864"
+  ],
+  "y": {
+   "a": "HHC027792",
+   "b": "HHC027793",
+   "c": "HHC027794"
+  }
+ },
+ {
+  "id": "a151",
+  "nhom": "D1",
+  "nguon": "Cuối HK2, THCS Ngô Gia Tự 2024–2025",
+  "bai": "HHB003036",
+  "san": [
+   "HHC026325"
+  ],
+  "y": {
+   "a": "HHC027795",
+   "b": "HHC027796",
+   "c": "HHC027797"
+  }
+ },
+ {
+  "id": "a014",
+  "nhom": "D1",
+  "nguon": "Giữa HK2, THCS Lý Thường Kiệt 2023–2024",
+  "bai": "HHB003037",
+  "san": [
+   "HHC025896"
+  ],
+  "y": {
+   "a": "HHC027798",
+   "b": "HHC027799",
+   "c": "HHC027800"
+  }
+ },
+ {
+  "id": "a276",
+  "nhom": "D1",
+  "nguon": "Giữa HK2, THCS Mai Dịch 2025–2026",
+  "bai": "HHB003038",
+  "san": [
+   "HHC024880"
+  ],
+  "y": {
+   "a": "HHC027801",
+   "b": "HHC027802",
+   "c": "HHC027803"
+  }
+ },
+ {
+  "id": "dc25.1",
+  "nhom": "D1",
+  "nguon": "Đề cương HK2, THCS Ngọc Lâm 2024–2025",
+  "bai": "HHB003039",
+  "san": [
+   "HHC024628"
+  ],
+  "y": {
+   "a": "HHC027804",
+   "b": "HHC027805",
+   "c": "HHC027806",
+   "d": "HHC027807"
+  }
+ },
+ {
+  "id": "a138",
+  "nhom": "D2",
+  "nguon": "Giữa HK2, THCS Lý Tự Trọng (Điện Bàn) 2024–2025",
+  "bai": "HHB003040",
+  "san": [
+   "HHC025809"
+  ],
+  "y": {
+   "a": "HHC027808",
+   "b": "HHC027809",
+   "c": "HHC027810"
+  }
+ },
+ {
+  "id": "a200",
+  "nhom": "D2",
+  "nguon": "Đề cương HK2, THCS Thành Công 2024–2025",
+  "bai": "HHB003041",
+  "san": [
+   "HHC024621"
+  ],
+  "y": {
+   "a": "HHC027811",
+   "b": "HHC027812",
+   "c": "HHC027813"
+  }
+ },
+ {
+  "id": "a237",
+  "nhom": "D2",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "bai": "HHB003042",
+  "san": [
+   "HHC024919"
+  ],
+  "y": {
+   "a": "HHC027814",
+   "b": "HHC027815",
+   "c": "HHC027816",
+   "d": "HHC027817"
+  }
+ },
+ {
+  "id": "a198",
+  "nhom": "E1",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB003043",
+  "san": [
+   "HHC024566",
+   "HHC024598"
+  ],
+  "y": {
+   "a": "HHC027818",
+   "b": "HHC027819",
+   "c": "HHC027820",
+   "d": "HHC027821",
+   "e": "HHC027822"
+  }
+ },
+ {
+  "id": "a217",
+  "nhom": "E1",
+  "nguon": "Đề cương HK2, THCS Thành Công 2025–2026",
+  "bai": "HHB003044",
+  "san": [
+   "HHC024649"
+  ],
+  "y": {
+   "a": "HHC027823",
+   "b": "HHC027824",
+   "c": "HHC027825"
+  }
+ },
+ {
+  "id": "a197",
+  "nhom": "E1",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB003045",
+  "san": [
+   "HHC024617"
+  ],
+  "y": {
+   "a": "HHC027826",
+   "b": "HHC027827",
+   "c": "HHC027828",
+   "d": "HHC027829"
+  }
+ },
+ {
+  "id": "a097",
+  "nhom": "E1",
+  "nguon": "Cuối HK2, THCS Lý Thường Kiệt (Quảng Nam) 2023–2024",
+  "bai": "HHB003046",
+  "san": [
+   "HHC026513"
+  ],
+  "y": {
+   "a": "HHC027830",
+   "b": "HHC027831",
+   "c": "HHC027832",
+   "d": "HHC027833"
+  }
+ },
+ {
+  "id": "a023",
+  "nhom": "E2",
+  "nguon": "Giữa HK2, THCS Thụy Phương 2023–2024",
+  "bai": "HHB003047",
+  "san": [
+   "HHC026228"
+  ],
+  "y": {
+   "a": "HHC027834",
+   "b": "HHC027835",
+   "c": "HHC027836"
+  }
+ },
+ {
+  "id": "a311",
+  "nhom": "E2",
+  "nguon": "Giữa HK2, Phòng GD&ĐT Mỹ Hào (Hưng Yên) 2024–2025",
+  "bai": "HHB003048",
+  "san": [
+   "HHC025752"
+  ],
+  "y": {
+   "a": "HHC027837",
+   "b": "HHC027838",
+   "c": "HHC027839",
+   "d": "HHC027840"
+  }
+ },
+ {
+  "id": "a299",
+  "nhom": "E2",
+  "nguon": "Cuối HK2, Phòng GD&ĐT Thái Hòa (Nghệ An) 2023–2024",
+  "bai": "HHB003049",
+  "y": {
+   "a": "HHC027841",
+   "b": "HHC027842"
+  }
+ },
+ {
+  "id": "a335",
+  "nhom": "E2",
+  "nguon": "Cuối HK2, Liên trường phường Quỳnh Mai (Nghệ An) 2025–2026",
+  "bai": "HHB003050",
+  "y": {
+   "a": "HHC027843",
+   "b": "HHC027844",
+   "c": "HHC027845"
+  }
+ },
+ {
+  "id": "a226",
+  "nhom": "F1",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "bai": "HHB003051",
+  "san": [
+   "HHC024912"
+  ],
+  "y": {
+   "a": "HHC027846",
+   "b": "HHC027847",
+   "c": "HHC027848"
+  }
+ },
+ {
+  "id": "a225",
+  "nhom": "F1",
+  "nguon": "Đề cương giữa HK2, THCS Đa Tốn 2024–2025",
+  "bai": "HHB003052",
+  "san": [
+   "HHC024911"
+  ],
+  "y": {
+   "a": "HHC027849",
+   "b": "HHC027850",
+   "c": "HHC027851"
+  }
+ },
+ {
+  "id": "a171",
+  "nhom": "F1",
+  "nguon": "Cuối HK2, THCS Nghĩa Tân 2025–2026",
+  "bai": "HHB003053",
+  "san": [
+   "HHC024540"
+  ],
+  "y": {
+   "a": "HHC027852",
+   "b": "HHC027853",
+   "c": "HHC027854"
+  }
+ },
+ {
+  "id": "a004",
+  "nhom": "F1",
+  "nguon": "Giữa HK2, THCS Phúc Đồng 2023–2024",
+  "bai": "HHB003054",
+  "san": [
+   "HHC026294"
+  ],
+  "y": {
+   "a": "HHC027855",
+   "b": "HHC027856",
+   "c": "HHC027857"
+  }
+ },
+ {
+  "id": "a040",
+  "nhom": "F1",
+  "nguon": "Cuối HK2, THCS Đống Đa 2023–2024",
+  "bai": "HHB003055",
+  "san": [
+   "HHC026596"
+  ],
+  "y": {
+   "a": "HHC027858",
+   "b": "HHC027859",
+   "c": "HHC027860"
+  }
+ },
+ {
+  "id": "a135",
+  "nhom": "F2",
+  "nguon": "Giữa HK2, THCS Tả Thanh Oai 2024–2025",
+  "bai": "HHB003056",
+  "san": [
+   "HHC025785"
+  ],
+  "y": {
+   "a": "HHC027861",
+   "b": "HHC027862",
+   "c": "HHC027863"
+  }
+ },
+ {
+  "id": "dg34.4",
+  "nhom": "F2",
+  "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2025–2026",
+  "bai": "HHB003057",
+  "san": [
+   "HHC024927",
+   "HHC024934"
+  ],
+  "y": {
+   "a": "HHC027864",
+   "b": "HHC027865",
+   "c": "HHC027866",
+   "d": "HHC027867"
+  }
+ },
+ {
+  "id": "a254",
+  "nhom": "F2",
+  "nguon": "Đề cương giữa HK2, THCS Thành Công 2024–2025",
+  "bai": "HHB003058",
+  "san": [
+   "HHC024959"
+  ],
+  "y": {
+   "a": "HHC027868",
+   "b": "HHC027869",
+   "c": "HHC027870"
+  }
+ },
+ {
+  "id": "a061",
+  "nhom": "F2",
+  "nguon": "Giữa HK2, THCS Quang Trung (Thanh Hóa) 2023–2024",
+  "bai": "HHB003059",
+  "san": [
+   "HHC026567",
+   "HHC026574"
+  ],
+  "y": {
+   "a": "HHC027871",
+   "b": "HHC027872",
+   "c": "HHC027873"
+  }
+ },
+ {
+  "id": "a218",
+  "nhom": "F2",
+  "nguon": "Đề cương HK2, THCS Thành Công 2025–2026",
+  "bai": "HHB003060",
+  "san": [
+   "HHC024651"
+  ],
+  "y": {
+   "a": "HHC027874",
+   "b": "HHC027875",
+   "c": "HHC027876"
+  }
+ },
+ {
+  "id": "a272",
+  "nhom": "F3",
+  "nguon": "Giữa HK2, Trường Ban Mai 2025–2026",
+  "bai": "HHB003061",
+  "y": {
+   "a": "HHC027877",
+   "b": "HHC027878",
+   "c": "HHC027879"
+  },
+  "trung": "HHC019007, HHC019008, HHC019009: cùng bài này, trong kho cắt rời thành 3 câu, đã có lời giải; chờ Thùy cho bỏ bản HHB003061"
+ },
+ {
+  "id": "a326",
+  "nhom": "F3",
+  "nguon": "Giữa HK2, THCS Ngọc Lâm 2025–2026",
+  "bai": "HHB003062",
+  "san": [
+   "HHC024310"
+  ],
+  "y": {
+   "a": "HHC027880",
+   "b": "HHC027881",
+   "c": "HHC027882"
+  }
+ },
+ {
+  "id": "dg34.7",
+  "nhom": "F4",
+  "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2025–2026",
+  "bai": "HHB003063",
+  "san": [
+   "HHC024930"
+  ],
+  "y": {
+   "a": "HHC027883",
+   "b": "HHC027884",
+   "c": "HHC027885"
+  }
+ },
+ {
+  "id": "a208",
+  "nhom": "F4",
+  "nguon": "Đề cương HK2, THCS Gia Thụy 2024–2025",
+  "bai": "HHB003064",
+  "y": {
+   "a": "HHC027886",
+   "b": "HHC027887",
+   "c": "HHC027888",
+   "d": "HHC027889"
+  }
+ },
+ {
+  "id": "dg35.7",
+  "nhom": "F4",
+  "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2024–2025",
+  "bai": "HHB003065",
+  "san": [
+   "HHC024937",
+   "HHC024955"
+  ],
+  "y": {
+   "a": "HHC027890",
+   "b": "HHC027891",
+   "c": "HHC027892",
+   "d": "HHC027893",
+   "e": "HHC027894"
+  }
+ },
+ {
+  "id": "dc18.6",
+  "nhom": "F4",
+  "nguon": "Đề cương HK2, THCS Thọ Lộc 2025–2026",
+  "bai": "HHB003066",
+  "y": {
+   "a": "HHC027895",
+   "b": "HHC027896",
+   "c": "HHC027897"
+  }
+ },
+ {
+  "id": "a354",
+  "nhom": "F4",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Kim Sơn (Ninh Bình) 2023–2024",
+  "bai": "HHB003067",
+  "y": {
+   "a": "HHC027898",
+   "b": "HHC027899",
+   "c": "HHC027900"
+  }
+ },
+ {
+  "id": "a250",
+  "nhom": "G1",
+  "nguon": "Đề cương giữa HK2, THCS Chu Văn An 2025–2026",
+  "bai": "HHB003068",
+  "y": {
+   "a": "HHC027901",
+   "b": "HHC027902",
+   "c": "HHC027903"
+  }
+ },
+ {
+  "id": "a194",
+  "nhom": "G1",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB003069",
+  "san": [
+   "HHC024573",
+   "HHC024605"
+  ],
+  "y": {
+   "a": "HHC027904",
+   "b": "HHC027905",
+   "c": "HHC027906",
+   "d": "HHC027907"
+  }
+ },
+ {
+  "id": "a167",
+  "nhom": "G2",
+  "nguon": "Cuối HK2, THCS Ngô Gia Tự 2025–2026",
+  "bai": "HHB003070",
+  "san": [
+   "HHC024525"
+  ],
+  "y": {
+   "a": "HHC027908",
+   "b": "HHC027909",
+   "c": "HHC027910"
+  }
+ },
+ {
+  "id": "a201",
+  "nhom": "G2",
+  "nguon": "Đề cương HK2, THCS Thành Công 2024–2025",
+  "bai": "HHB003071",
+  "san": [
+   "HHC024623"
+  ],
+  "y": {
+   "a": "HHC027911",
+   "b": "HHC027912",
+   "c": "HHC027913",
+   "d": "HHC027914"
+  }
+ },
+ {
+  "id": "a180",
+  "nhom": "G2",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "bai": "HHB003072",
+  "san": [
+   "HHC024558",
+   "HHC024590"
+  ],
+  "y": {
+   "a": "HHC027915",
+   "b": "HHC027916",
+   "c": "HHC027917",
+   "d": "HHC027918"
+  }
+ },
+ {
+  "id": "a175",
+  "nhom": "G3",
+  "nguon": "Đề cương HK2, THCS Phú Thị 2024–2025",
+  "bai": "HHB003073",
+  "san": [
+   "HHC024550"
+  ],
+  "y": {
+   "a": "HHC027919",
+   "b": "HHC027920",
+   "c": "HHC027921"
+  }
+ },
+ {
+  "id": "a072",
+  "nhom": "G3",
+  "nguon": "Giữa HK2, TH&THCS Võ Thị Sáu (Hòa Bình) 2023–2024",
+  "bai": "HHB003074",
+  "san": [
+   "HHC026264"
+  ],
+  "y": {
+   "a": "HHC027922",
+   "b": "HHC027923",
+   "c": "HHC027924",
+   "d": "HHC027925"
+  }
+ },
+ {
+  "id": "a192",
+  "nhom": "G4",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB003075",
+  "san": [
+   "HHC024595",
+   "HHC024563"
+  ],
+  "y": {
+   "a": "HHC027926",
+   "b": "HHC027927",
+   "c": "HHC027928",
+   "d": "HHC027929"
+  }
+ },
+ {
+  "id": "a379",
+  "nhom": "G4",
+  "nguon": "Học sinh giỏi, THCS Tân Thọ (Thanh Hóa) 2025–2026",
+  "bai": "HHB003076",
+  "y": {
+   "a": "HHC027930",
+   "b": "HHC027931",
+   "c": "HHC027932",
+   "d": "HHC027933"
+  }
+ },
+ {
+  "id": "dc18.4",
+  "nhom": "G5",
+  "nguon": "Đề cương HK2, THCS Thọ Lộc 2025–2026",
+  "bai": "HHB003077",
+  "y": {
+   "a": "HHC027934",
+   "b": "HHC027935"
+  }
+ },
+ {
+  "id": "a199",
+  "nhom": "G5",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB003078",
+  "san": [
+   "HHC024569",
+   "HHC024601"
+  ],
+  "y": {
+   "a": "HHC027936",
+   "b": "HHC027937",
+   "c": "HHC027938",
+   "d": "HHC027939",
+   "e": "HHC027940"
+  }
+ },
+ {
+  "id": "dc25.5",
+  "nhom": "G5",
+  "nguon": "Đề cương HK2, THCS Ngọc Lâm 2024–2025",
+  "bai": "HHB003079",
+  "san": [
+   "HHC024632"
+  ],
+  "y": {
+   "a": "HHC027941",
+   "b": "HHC027942",
+   "c": "HHC027943",
+   "d": "HHC027944"
+  }
+ },
+ {
+  "id": "a236",
+  "nhom": "G5",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "bai": "HHB003080",
+  "san": [
+   "HHC024920"
+  ],
+  "y": {
+   "a": "HHC027945",
+   "b": "HHC027946",
+   "c": "HHC027947",
+   "d": "HHC027948"
+  }
+ },
+ {
+  "id": "a183",
+  "nhom": "G5",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "bai": "HHB003081",
+  "san": [
+   "HHC024597",
+   "HHC024565"
+  ],
+  "y": {
+   "a": "HHC027949",
+   "b": "HHC027950",
+   "c": "HHC027951",
+   "d": "HHC027952"
+  }
+ },
+ {
+  "id": "a233",
+  "nhom": "G6",
+  "nguon": "Đề cương giữa HK2, THCS Lê Quý Đôn 2025–2026",
+  "bai": "HHB003082",
+  "san": [
+   "HHC024921"
+  ],
+  "y": {
+   "a": "HHC027953",
+   "b": "HHC027954",
+   "c": "HHC027955",
+   "d": "HHC027956"
+  }
+ },
+ {
+  "id": "a193",
+  "nhom": "G6",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB003083",
+  "san": [
+   "HHC024575",
+   "HHC024609"
+  ],
+  "y": {
+   "a": "HHC027957",
+   "b": "HHC027958",
+   "c": "HHC027959",
+   "d": "HHC027960"
+  }
+ },
+ {
+  "id": "a185",
+  "nhom": "G6",
+  "nguon": "Đề cương HK2, Archimedes School 2024–2025",
+  "bai": "HHB003084",
+  "san": [
+   "HHC024562",
+   "HHC024594"
+  ],
+  "y": {
+   "a": "HHC027961",
+   "b": "HHC027962",
+   "c": "HHC027963",
+   "d": "HHC027964"
+  }
+ },
+ {
+  "id": "a345",
+  "nhom": "H1",
+  "nguon": "Học sinh giỏi, THCS Quảng Chính (Thanh Hóa) 2023–2024",
+  "bai": "HHB003085",
+  "y": {
+   "a": "HHC027965",
+   "b": "HHC027966",
+   "c": "HHC027967"
+  }
+ },
+ {
+  "id": "a321",
+  "nhom": "H2",
+  "nguon": "Giữa HK2, THCS Lý Tự Trọng (Phú Thọ) 2025–2026",
+  "bai": "HHB003086",
+  "y": {
+   "a": "HHC027968",
+   "b": "HHC027969",
+   "c": "HHC027970"
+  }
+ },
+ {
+  "id": "a359",
+  "nhom": "H2",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Phúc Thọ 2023–2024",
+  "bai": "HHB003087",
+  "y": {
+   "a": "HHC027971",
+   "b": "HHC027972",
+   "c": "HHC027973"
+  }
+ },
+ {
+  "id": "a188",
+  "nhom": "H2",
+  "nguon": "Đề cương HK2, Archimedes School 2025–2026",
+  "bai": "HHB003088",
+  "san": [
+   "HHC024579",
+   "HHC024613"
+  ],
+  "y": {
+   "a": "HHC027974",
+   "b": "HHC027975",
+   "c": "HHC027976",
+   "d": "HHC027977"
+  }
+ },
+ {
+  "id": "a339",
+  "nhom": "H3",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Tiên Du (Bắc Ninh) 2023–2024",
+  "bai": "HHB003089",
+  "y": {
+   "a": "HHC027978",
+   "b": "HHC027979",
+   "c": "HHC027980"
+  }
+ },
+ {
+  "id": "a336",
+  "nhom": "H3",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Nông Cống (Thanh Hóa) 2023–2024",
+  "bai": "HHB003090",
+  "y": {
+   "a": "HHC027981",
+   "b": "HHC027982",
+   "c": "HHC027983"
+  }
+ },
+ {
+  "id": "a361",
+  "nhom": "H3",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Tứ Kỳ (Hải Dương) 2023–2024",
+  "bai": "HHB003091",
+  "y": {
+   "a": "HHC027984",
+   "b": "HHC027985",
+   "c": "HHC027986"
+  }
+ },
+ {
+  "id": "a343",
+  "nhom": "H4",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Anh Sơn (Nghệ An) 2023–2024",
+  "bai": "HHB003092",
+  "y": {
+   "a": "HHC027987",
+   "b": "HHC027988",
+   "c": "HHC027989"
+  }
+ },
+ {
+  "id": "a369",
+  "nhom": "H4",
+  "nguon": "Học sinh giỏi, Cụm CM số 5 Nga Sơn (Thanh Hóa) 2024–2025",
+  "bai": "HHB003093",
+  "y": {
+   "a": "HHC027990",
+   "b": "HHC027991",
+   "c": "HHC027992"
+  }
+ },
+ {
+  "id": "a375",
+  "nhom": "H4",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Lâm Thao (Phú Thọ) 2024–2025",
+  "bai": "HHB003094",
+  "y": {
+   "a": "HHC027993",
+   "b": "HHC027994",
+   "c": "HHC027995"
+  }
+ },
+ {
+  "id": "a368",
+  "nhom": "H5",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Đông Hưng (Thái Bình) 2024–2025",
+  "bai": "HHB003095",
+  "y": {
+   "a": "HHC027996",
+   "b": "HHC027997",
+   "c": "HHC027998",
+   "d": "HHC027999"
+  }
+ },
+ {
+  "id": "a360",
+  "nhom": "H5",
+  "nguon": "Học sinh giỏi, Phòng GD&ĐT Phú Vang (Thừa Thiên Huế) 2023–2024",
+  "bai": "HHB003096",
+  "y": {
+   "a": "HHC028000",
+   "b": "HHC028001",
+   "c": "HHC028002"
+  }
+ }
+]
