@@ -85678,3 +85678,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy:** "làm pdf đi". Ruột `reports/So-tay-Dai-so-9-hoc-ki-2.pdf` 147 trang; bìa riêng `reports/bia-so-tay/Bia-So-tay-Dai-so-9-Hoc-ki-2-{co-ban,nang-cao}.pdf` (mẫu bìa chỉ có hai loại, chờ Thùy chọn).
 - **Lỗi mục lục lệch trang đã sửa:** dấu mốc dò trang đặt đầu tiêu đề làm ô số của khuôn Đại mất kiểu, tiêu đề đổi chiều cao. `scripts/so-tay/xuat-pdf.mjs` thêm tuỳ chọn `mocCuoi` (mặc định giữ cách cũ); sổ tay Đại khối khác dùng `khuon-dai.mjs` nên bật.
 - **Kiểm:** `k9-hk2-so-tay/xuat-pdf.mjs` tự so 131 dòng mục lục với trang thật, đúng cả 131; xem hết các trang bản in; không trang nào mở đầu bằng dòng "Vậy".
+
+### 19/12 — Sách bài tập Đại 7 HK2: tăng từ 523 lên 1.088 bài (chưa ghi DB)
+- **Thùy:** "1 buổi trên lớp phải 10 -15 câu, về nhà cũng thế, xong còn ôn tập thì phải tầm 30 câu chứ". Mức 3–8 câu mỗi dạng ở `spec-so-tay-kien-thuc.md` §2b.6 là quá ít, nay đếm theo nhóm, mỗi nhóm khoảng 30 câu trở lên.
+- **Làm:** thêm 565 câu đề Hà Nội ở `k7-hk2-sach-bai-tap/them.mjs` (tệp này trộn với `chon.mjs`: trắc nghiệm trước, đề ngắn trước). Phần 1: 307 · Phần 2: 575 · Phần 3: 161 · Phần 4: 45. Tỉ lệ thức 22 → 41, dãy tỉ số bằng nhau 28 → 77.
+- **Nhóm vẫn dưới 25 câu vì hết câu Hà Nội dùng được:** 1.3 (20) · 1.6 (2) · 1.8 (14) · 2.8 (8) · 2.11 (9) · 2.12 (12) · 3.4 (5). Chờ Thùy cho tự soạn câu đổi số hay không.
+- **Kiểm:** 0 trùng câu, 0 công thức lỗi, không tràn ở 900, 760, 375 px. Đáp số câu thêm mới nhẩm tay lúc chọn.
+- **Câu đề sai trong kho, gặp thêm, chưa sửa:** 3198 (không phương án nào đúng) · hht23dc-018 (phương trình vô lí 11 = −2) · nl23c-024 (giả thiết không suy ra kết luận) · hht23dc-001 (x⁴ + 4x² − 1 có nghiệm mà đề bảo chứng tỏ không có) · 3375, tc23dc-076 (ba ẩn mà chỉ cho hai điều kiện) · 4426, kt25-001 (có hai phương án đúng).

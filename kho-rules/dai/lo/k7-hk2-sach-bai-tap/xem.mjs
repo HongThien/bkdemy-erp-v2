@@ -3,7 +3,8 @@
 import fs from 'node:fs'
 import katex from 'katex'
 import { CAU, CAY, DEM, TEN, MAU as CAU_MAU, dai, ngan } from './dang-so.mjs'
-import { CHON, TONG, IN_LAI } from './chon.mjs'
+import { TONG, IN_LAI } from './chon.mjs'
+import { SACH } from './them.mjs'
 import { SUA, BD } from './sua.mjs'
 import { chuan } from './chuan.mjs'
 import { sachCua } from '../k7-hk2-nguon/bo-sach.mjs'
@@ -12,7 +13,7 @@ const tach = (s) => s.split(' ').filter(Boolean)
 // ── Xếp bài, đánh số liên tục
 let so = 0; const BAI = []
 const them = (m, d, p) => { const x = M.get(dai(m)); if (!x) throw Error('không có câu ' + m); const b = { so: ++so, m, x, d, p }; BAI.push(b); return b }
-const phan = CAY.map((p) => ({ ...p, muc: p.muc.map((k) => (k.loai === 'dang' ? { ...k, bai: tach(CHON[k.so] ?? (loi.push('thiếu dạng ' + k.so), '')).map((m) => them(m, k.so, p.so)) } : k)), tong: tach(TONG[p.so]).map((m) => them(m, null, p.so)) }))
+const phan = CAY.map((p) => ({ ...p, muc: p.muc.map((k) => (k.loai === 'dang' ? { ...k, bai: (SACH[k.so] ?? (loi.push('thiếu dạng ' + k.so), [])).map((m) => them(m, k.so, p.so)) } : k)), tong: tach(TONG[p.so]).map((m) => them(m, null, p.so)) }))
 // ── Nguồn: ưu tiên đề thi, rồi trường không dùng Cánh Diều (như sổ tay)
 const noiRa = (c) => { const h = (n) => (n.loai === 'DC' ? 2 : 0) + (sachCua(n.truong).s === 'CD' ? 1 : 0), n = [...c.nguon].sort((a, b) => h(a) - h(b))[0]; return `${n.truong.replace(/\s*\(.*?\)/g, '').replace(/^Trường (?=THCS|THPT|TH&)/, '').split(',')[0].trim()}, ${n.nam} – ${n.nam + 1}` }
 // ── Chữ và công thức
