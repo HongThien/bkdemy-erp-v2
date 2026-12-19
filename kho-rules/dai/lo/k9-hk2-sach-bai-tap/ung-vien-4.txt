@@ -1,0 +1,742 @@
+
+######## NHÓM 4.1 Xác suất của biến cố liên quan tới phép thử.
+
+==== DẠNG 4.1.1 Mô tả không gian mẫu của phép thử (đề Hà Nội có 26 câu, đặt được 4)
+
+@dc10.9 [4.1.1] (dc2024)
+Một hộp chứa 1 quả bóng màu đỏ, 1 quả bóng màu trắng và 1 quả bóng màu xanh. Lấy ngẫu nhiên một quả bóng trong hộp, ghi lại màu quả bóng, sau đó lấy tiếp một quả bóng trong hộp rồi lại ghi lại màu quả bóng. Không gian mẫu của phép thử có bao nhiêu phần tử?
+⟦A. 3 phần tử. | B. 6 phần tử. | C. 9 phần tử. | D. 12 phần tử.⟧
+
+@4185 [4.1.1] (thu102024)
+Tung một đồng xu cân đối, đồng chất $2$ lần.
+a) Hãy mô tả không gian mẫu.
+b) Xác định các quả thuận lợi cho biến cố
+$A$: “Xuất hiện $2$ lần mặt ngửa”
+$B$: “Xuất hiện $1$ lần mặt sấp, $1$ lần mặt ngửa”
+$C$: “Xuất hiện ít nhất một lần mặt sấp”.
+
+@dc10.61 [4.1.1] (dc2025, dc2024)
+Trong các hoạt động sau, hoạt động nào là phép thử ngẫu nhiên? Tại sao?
+a) Gieo hai khối gỗ hình lập phương, mỗi khối được sơn một màu, màu xanh và màu vàng. Quan sát màu sắc của mặt xuất hiện bên trên.
+b) Chọn bất kì 1 cây bút bi từ hộp có 4 cây bút bi.
+c) Chọn ra đồng thời 2 que gỗ từ hộp có 2 que gỗ màu xanh và que gỗ màu đỏ.
+
+@dc10.62 [4.1.1] (dc2024)
+Màu hạt của đậu Hà Lan có hai kiểu hình: màu vàng và màu xanh, có hai gene ứng với hai kiểu hình này allele lặn $a$. Hình dạng hạt của đậu Hà Lan có hai kiểu hình: hạt trơn và hạt nhăn, có hai gene ứng với hai kiểu hình này allele trội $B$ và allele lặn $b$.
+Khi cho lai hai cây đậu Hà Lan, cây con lấy ngẫu nhiên một gene từ cây bố và một gene từ cây mẹ để hình thành một cặp gene. Phép thử là cho lai hai cây đậu Hà Lan, trong đó cây bố có kiểu gene là $(AA;Bb)$, cây mẹ có kiểu gene là $(Aa;Bb)$.
+Hãy mô tả không gian mẫu của phép thử trên. Không gian mẫu có bao nhiêu phân tử?
+Gợi ý: Về kiểu gene, có hai kiểu gene ứng với màu hạt của cây con là $AA$; $Aa$.
+Có bốn kiểu gene ứng với dạng hạt của cây con là $BB$; $Bb$; $bB$; $bb$.
+
+==== DẠNG 4.1.2 Tính xác suất — một hành động (đề Hà Nội có 112 câu, đặt được 108)
+
+@3961 [4.1.2] (thu102025)
+Chọn ngẫu nhiên một số tự nhiên từ $1$ đến $100$. Xác suất để chọn được số chia hết cho $3$ là
+⟦A. $\dfrac{33}{100}$. | B. $\dfrac{32}{100}$. | C. $\dfrac{31}{100}$. | D. $\dfrac{34}{100}$.⟧
+
+@3675 [4.1.2] (v102026)
+Cho tập hợp $X=\{1;2;3;4;\ldots;100\}$ là tập các số tự nhiên từ $1$ đến $100$. Bạn Thiện lấy ngẫu nhiên một số bất kì trong tập hợp $X$. Xác suất của biến cố: “Bạn Thiện lấy được số chia hết cho $5$” là
+⟦A. $\dfrac{19}{100}$. | B. $\dfrac{21}{100}$. | C. $\dfrac{2}{5}$. | D. $\dfrac{1}{5}$.⟧
+
+@3949 [4.1.2] (thu102025)
+Một người làm lại mật khẩu tài khoản thanh toán trực tuyến. Khi lập mật khẩu, hệ thống báo lại số điện thoại người đó mã OTP là một dãy $4$ kí tự, mỗi kí tự là một chữ số. Xác suất của biến cố ‘mã OTP là lập thành số lớn hơn $9000$’ bằng
+⟦A. $\dfrac{1000}{10000}$. | B. $\dfrac{1001}{10000}$. | C. $\dfrac{998}{10000}$. | D. $\dfrac{999}{10000}$.⟧
+
+@3807 [4.1.2] (thu102025)
+Một hộp có $26$ viên bi gồm: $5$ viên bi xanh, $6$ viên bi đỏ, $7$ viên bi vàng và $8$ viên bi tím; các viên bi có hình dạng và kích thước như nhau. Xét phép thử: “Lấy ngẫu nhiên $1$ viên bi trong hộp”. Xác suất của biến cố “Viên bi được lấy ra có màu tím” bằng
+⟦A. $\dfrac{5}{26}$. | B. $\dfrac{6}{26}$. | C. $\dfrac{7}{26}$. | D. $\dfrac{8}{26}$.⟧
+
+@3920 [4.1.2] (thu102024)
+Trong một hội thảo quốc tế có $29$ sinh viên bao gồm $5$ sinh viên đến từ nước Đức, $7$ sinh viên đến từ nước Ai Cập, $8$ sinh viên đến từ nước Hoa Kỳ và $9$ sinh viên đến từ nước Singapore. Chọn ngẫu nhiên một sinh viên để báo cáo đầu tiên. Xác suất của biến cố "Sinh viên được chọn đến từ nước ở khu vực Châu Á" là:
+⟦A. $\dfrac{5}{29}$. | B. $\dfrac{7}{29}$. | C. $\dfrac{8}{29}$. | D. $\dfrac{9}{29}$.⟧
+
+@dc10.11 [4.1.2] (dc2024)
+Một xạ thủ bắn vào một tấm bia được chia thành các ô bằng nhau đánh số từ 1 đến 10. Xác suất để xạ thủ bắn được điểm tốt (từ 8 đến 10 điểm) là
+⟦A. $\dfrac{3}{10}$ | B. $\dfrac{5}{10}$ | C. $\dfrac{8}{10}$ | D. $\dfrac{9}{10}$⟧
+
+@3554 [4.1.2] (thu102025, ck22024, dc2025)
+Trong một hộp đựng $15$ tấm thẻ đánh số từ $1$ đến $15$ và không có hai tấm thẻ nào đánh số trùng nhau. An rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $A$: "An rút được tấm thẻ đánh số chia hết cho $3$ và không vượt quá $10$".
+
+@3482 [4.1.2] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/194214b2-5bb7-4eec-aa15-75e6d56232d8_7639ff4c_p1c3.png
+Gieo một con xúc xắc cân đối đồng chất và có $6$ mặt. Tính xác suất của biến cố gieo được mặt có số chấm là bội của $2$.
+
+@3881 [4.1.2] (thu102024)
+Gieo một con xúc xắc cân đối đồng chất và có $6$ mặt. Tính xác suất của biến cố gieo được mặt có số chấm là bội của $3$.
+
+@4199 [4.1.2] (thu102024)
+Viết ngẫu nhiên một số tự nhiên nhỏ hơn $50$. Tính xác suất của biến cố $A$: “Số tự nhiên được viết ra là bội của $10$”.
+
+@4119 [4.1.2] (thu102026)
+Gieo ngẫu nhiên một con xúc xắc một lần. Tính xác suất của biến cố "Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho $2$".
+
+@3578 [4.1.2] (ck22025)
+Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn $30$. Tính xác suất của biến cố $A$: "Số tự nhiên viết được là bội của $5$".
+
+@3590 [4.1.2] (ck22025)
+Viết ngẫu nhiên một số tự nhiên lẻ có hai chữ số và nhỏ hơn $40$. Tính xác suất của biến cố $M$: "Số tự nhiên được viết ra là bội của $3$".
+
+@3648 [4.1.2] (v102026)
+Chọn ngẫu nhiên một số tự nhiên nhỏ hơn $125$. Tính xác suất của biến cố $A$: “Số được chọn viết được dưới dạng tổng của hai số chính phương liên tiếp”.
+
+@2483 [4.1.1 4.1.2] (gk22024)
+Xét phép thử "Gieo một xúc xắc một lần".
+1) Viết không gian mẫu của phép thử đó.
+2) Tính xác suất của biến cố: "Mặt xuất hiện của xúc xắc có số chấm là số nguyên tố".
+
+@2551 [4.1.2] (gk22024)
+Một hộp có $25$ quả bóng được đánh số thứ tự từ $1$ đến $25$. Xét phép thử "Lấy ngẫu nhiên $1$ quả bóng từ hộp". Tính xác suất của biến cố $A$: "Lấy được quả bóng được đánh số chia hết cho $3$".
+→ kho ghi đáp án: 0,32
+
+@3852 [4.1.2] (thu102027)
+Trong một hộp kín có chứa $12$ tấm thẻ cùng loại được đánh số thứ tự từ $1$ đến $12$. Rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $E$: "Số ghi trên tấm thẻ được rút ra là số chẵn".
+
+@4092 [4.1.2] (thu102025)
+Trong túi có $20$ viên bi có cùng kích thước và khối lượng, trong đó có $12$ viên bi đỏ, $5$ viên bi xanh, $3$ viên bi vàng. Lấy ngẫu nhiên một viên bi trong túi. Tính xác suất của biến cố $A$ "lấy được viên bi màu đỏ".
+
+@4174 [4.1.1 4.1.2] (ck22025)
+Viết ngẫu nhiên một số tự nhiên có hai chữ số.
+a) Viết tập hợp $\Omega$ tất cả các kết quả có thể xảy ra đối với số tự nhiên được viết ra.
+b) Tính xác suất của biến cố $A$: "Số tự nhiên được viết là số chia hết cho $2$ và $5$".
+
+@3566 [4.1.2] (ck22025)
+Một hộp có $24$ thẻ cùng loại, mỗi thẻ ghi một trong các số $1$; $2$; $3$; ...; $24$. Hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên $1$ thẻ trong hộp. Tính xác suất của biến cố sau: "Số ghi trên thẻ là số chính phương".
+
+@3724 [4.1.2] (thu102025)
+Có $15$ quả bi-a giống nhau và ghi số lần lượt từ số $1$ đến $15$ trong hộp kín. Bạn Kẹo lấy ngẫu nhiên một quả bi-a trong hộp. Xét biến cố $M$: “Kẹo lấy được quả bi-a trong hộp có ghi là số nguyên tố”. Tính xác suất của biến cố $M$.
+
+@3459 [4.1.2] (ck22024)
+Một hộp có $18$ viên bi cùng loại được ghi số $1$; $2$; …; $18$, hai viên bi khác nhau ghi hai số khác nhau. Xét phép thử: Lấy ngẫu nhiên một viên bi trong hộp. Tìm xác suất của biến cố $M$: “Viên bi được lấy có ghi số có hai chữ số”.
+
+@3603 [4.1.2] (ck22024)
+Trong một hộp có $20$ chiếc thẻ cùng loại, được ghi số từ $1$ đến $20$. Hai thẻ khác nhau ghi số khác nhau. Bạn Hà rút ngẫu nhiên một thẻ trong hộp rồi ghi lại số. Hãy tính xác suất của biến cố $A$: "Số ghi trên thẻ là số lớn hơn $15$".
+
+@3845 [4.1.2] (thu102025)
+Một hộp có $20$ tấm thẻ có kích thước và hình dạng như nhau được đánh số theo thứ tự từ $1$ đến $20$. Bạn An rút ngẫu nhiên một tấm thẻ từ trong hộp. Tính xác suất của biến cố $E$: “Số ghi trên tấm thẻ khi chia cho $4$ có số dư là $1$”.
+
+@4015 [4.1.2] (thu102024)
+Một hộp có $20$ quả bóng được ghi số lần lượt từ $1$ đến $20$, các quả bóng có cùng khối lượng và kích thước. Người ta lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố $A$: “Lấy được quả bóng có ghi số chia hết cho $3$”.
+
+@2562 [4.1.1 4.1.2] (gk22025)
+Viết ngẫu nhiên một số tự nhiên có hai chữ số lớn hơn $84$.
+a) Viết tập hợp $\Omega$ gồm các kết quả có thể xảy ra đối với số tự nhiên được viết ra.
+b) Tính xác suất của biến cố $A$: "Số tự nhiên được viết ra chia hết cho cả $2$ và $3$".
+
+@3488 [4.1.2] (ck22025)
+Một hộp có $20$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $4$; $5$; …; $20$, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố: “Rút được thẻ mang số chia cho $4$ dư $1$.”
+
+@4153 [4.1.2] (thu102025)
+Một hộp có $20$ tấm thẻ cùng loại, mỗi thẻ ghi một trong các số từ $1$ đến $20$, hai thẻ khác nhau ghi số khác nhau. Bạn Yên rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $H$: "Số xuất hiện trên tấm thẻ rút ra là ước của $20$".
+
+@3764 [4.1.2] (thu102025)
+Một hộp có $20$ chiếc thẻ lần lượt được đánh các số $1,2,3,\ldots,19,20$. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong số $20$ thẻ đó. Tính xác suất của biến cố $A$: “Số trên thẻ được rút ra là số chia cho $5$ dư $2$”.
+
+@2645 [4.1.2] (gk22025)
+Một túi đựng $30$ viên bi có kích thước và khối lượng như nhau, trong đó có $5$ viên bi đỏ, $6$ viên bi xanh, $7$ viên bi vàng, còn lại là bi trắng. Lấy ngẫu nhiên một viên bi trong túi. Tính xác suất của biến cố $A$: "Lấy được viên bi màu trắng".
+→ kho ghi đáp án: 0,4
+
+@4053 [4.1.2] (thu102024)
+Một hộp chứa $21$ quả cầu được đánh số từ $1$ đến $21$, các quả cầu có màu sắc, khối lượng và kích thước như nhau. Xét phép thử lấy ngẫu nhiên $1$ quả cầu từ hộp. Tính xác suất của biến cố $A$ "Quả cầu lấy ra có số ghi trên đó là $1$ số nguyên tố".
+
+@4077 [4.1.2] (thu102026)
+Một hộp có $15$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;4;\dots;15$. Hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố $A$: "Số xuất hiện trên thẻ được rút ra là số nguyên tố".
+
+@3664 [4.1.2] (v102026)
+Một hộp đựng $6$ quả bóng cùng loại, mỗi quả bóng ghi một trong các số $1,2,3,4,5,6$; hai quả bóng khác nhau được ghi hai số khác nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố $A$: “Số ghi trên quả bóng lấy được là số chẵn”.
+
+@4126 [4.1.2] (thu102026)
+Một hộp có $25$ tấm thẻ cùng loại, mỗi thẻ ghi một trong các số $1,2,3,...,25$; hai thẻ khác nhau ghi các số khác nhau. Rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $A$: "Số xuất hiện trên tấm thẻ rút ra là số chia cho $5$ dư $1$"
+
+@3597 [4.1.2] (ck22024)
+Trên bàn học của An có $3$ quyển sách Toán, $3$ quyển sách Văn và $2$ quyển sách Tiếng Anh. An chọn ngẫu nhiên $1$ quyển sách trên bàn đó để đọc (mỗi quyển sách đều có khả năng được chọn như nhau). Tính xác suất của biến cố: "An chọn được sách Toán".
+
+@3548 [4.1.2] (ck22024)
+Một hộp có $20$ quả bóng được ghi số lần lượt từ $1$ đến $20$. Biết các quả bóng có cùng màu sắc, khối lượng và kích thước. Bạn Nam lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố: "Bạn Nam lấy được quả bóng có ghi số chia hết cho $4$".
+
+@3657 [4.1.2] (v102025)
+Một hộp có $8$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,4,5,6,7,8$; hai thẻ khác nhau được ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố $A$: “Số ghi trên thẻ rút được là một số chia hết cho $3$”.
+
+@3792 [4.1.2] (thu102026)
+Mỗi bạn Minh và Hùng có một túi đựng bi. Túi của Minh có $30$ viên bi đỏ, $10$ viên bi xanh. Túi của Hùng có $50$ viên bi đỏ và $20$ viên bi xanh. Mỗi bạn đều lấy ngẫu nhiên một viên bi từ túi của mình. Bạn nào có nhiều khả năng lấy được viên bi đỏ hơn?
+
+@4112 [4.1.2] (thu102025)
+Trong một hộp đựng $20$ tấm thẻ được đánh số thứ tự từ $1$ đến $20$ (không có hai tấm thẻ nào đánh số trùng nhau). Bạn An rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của biến cố $B$: "An rút được tấm thẻ đánh số là số nguyên tố và nhỏ hơn $15$".
+
+@3526 [4.1.1 4.1.2] (ck22024)
+Gieo một con xúc xắc cân đối đồng chất một lần.
+a) Viết tập hợp các kết quả có thể xảy ra đối với số chấm trên mặt xuất hiện của xúc xắc. Tập hợp đó có bao nhiêu phần tử?
+b) Tính xác suất của biến cố $A$: "Số chấm trên mặt xuất hiện của xúc xắc là số lẻ".
+
+@4206 [4.1.2] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/3d163739-4d72-4a3c-b0ff-1a8c26bcb8ab_308b457e_p1c2.png
+Quan sát xúc xắc ở hình bên.
+Mỗi xúc xắc có sáu mặt, số chấm ở mỗi mặt là một trong các số nguyên dương: $1$; $2$; $3$; $4$; $5$; $6$.
+Gieo ngẫu nhiên một xúc xắc một lần. Tính xác suất của biến cố “Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho $3$”.
+
+@3785 [4.1.2] (thu102026)
+Một hộp có $50$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số: $1$, $2$, $3$, …, $49$, $50$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.
+Tính xác suất của biến cố $A$: “Số xuất hiện trên thẻ được rút ra là bội của $8$”.
+
+@4220 [4.1.2] (thu102024)
+Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,4,\ldots,20$; hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố $A$: “Số xuất hiện trên thẻ được rút ra là số lẻ và chia hết cho $3$”.
+
+@ks16515.3 [4.1.2] (ks2024)
+Một hộp có 45 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, …, 45; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử “Rút ngẫu nhiên một thẻ trong hộp”. Tính xác suất của biến cố E: “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5”.
+
+@4288 [4.1.2] (thu102025)
+Một hộp có $52$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,\ldots,52$; hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất các biến cố sau: “Số xuất hiện trên thẻ được rút ra là số lớn hơn $19$ và nhỏ hơn $51$”
+
+@3838 [4.1.2] (thu102025)
+Một chiếc túi có $20$ tấm thẻ có cùng hình dạng và kích thước gồm $3$ màu, trong đó có $8$ tấm thẻ màu đỏ, $5$ tấm thẻ màu vàng và $7$ tấm thẻ màu trắng. Xét phép thử: “Lấy ngẫu nhiên $1$ tấm thẻ từ túi”. Tính xác suất của biến cố $E$: “Không lấy được tấm thẻ màu vàng”.
+
+@2666 [4.1.2] (gk22024)
+Một chiếc hộp có $20$ chiếc thẻ, mỗi thẻ được ghi một trong các số $2$, $4$, $6$, $\ldots$, $38$, $40$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố: "Số xuất hiện trên thẻ được rút ra là số chia cho $4$ dư $2$".
+→ kho ghi đáp án: 0,5
+
+@4007 [4.1.2] (thu102025)
+Trong hộp có $13$ quả bóng đỏ, $10$ quả bóng vàng và $80$ quả bóng trắng. Lấy ngẫu nhiên một quả trong hộp. Biết các quả bóng có kích thước và khối lượng như nhau, tính xác suất của biến cố $A$ = “quả bóng lấy được không phải là màu trắng”. (Làm tròn đến hàng phần trăm.)
+
+@3510 [4.1.2] (ck22024)
+Một hộp có $24$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; …; $24$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử “Rút ngẫu nhiên một thẻ trong hộp”. Tính xác suất của biến cố $E$: “Số ghi trên thẻ được rút ra là số chia hết cho $5$”.
+
+@2567 [4.1.2] (gk22025)
+Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;4;\ldots;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử "Rút một thẻ trong chiếc hộp" và biến cố $A$: "Số xuất hiện trên thẻ là số chia hết cho $3$". Tính xác suất của biến cố $A$.
+→ kho ghi đáp án: 0,3
+
+@ks16734.2 [4.1.2] (ks2024)
+Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm 12 phần bằng nhau và ghi các số 1, 2, 3, …, 12; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Xét phép thử “Quay đĩa tròn một lần”. Tính xác suất của biến cố A: “Chiếc kim chỉ vào hình quạt ghi số nguyên tố”.
+
+@4061 [4.1.2] (thu102026)
+Một hộp có $20$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;\ 2;\ 3;\ 4;\ 5;\ \dots;\ 20$, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố: "Số xuất hiện trên thẻ được rút ra là số có hai chữ số và chia hết cho $3$".
+
+@4268 [4.1.2] (thu102025)
+Trong trò chơi bốc thăm chọn số, người ta đã chuẩn bị một hộp đựng, trong đó có $10$ mảnh giấy giống nhau được đánh số từ $1$ đến $10$. Xét phép thử: “Bốc ra một tờ giấy từ trong hộp” và biến cố $M$: “Bốc được tờ giấy có ghi số chia hết cho $4$”.
+Tính xác suất của biến cố $M$.
+
+@3543 [4.1.2] (ck22024, dc2024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/dd90ca12-dbd4-4c17-93f9-8608738e4a38_e80ad1a1_p1c2.png
+Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; ... ; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Tính xác suất của biến cố $A$: "Chiếc kim chỉ vào hình quạt ghi số lớn hơn $3$".
+
+@2596 [4.1.2] (gk22024)
+Một chiếc hộp có $25$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $2$; $4$; $6$; $\ldots$; $48$; $50$; hai thẻ khác nhau thì ghi hai số khác nhau.
+Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố: "Số xuất hiện trên thẻ được rút ra là số chia cho $5$ dư $2$".
+→ kho ghi đáp án: 0,2
+
+@2519 [4.1.2] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/ff6d7b43-06e0-4ba2-b17e-8807ce7ba70b_656bdb1b_p1c2.png
+Một tấm bìa cứng hình tròn được chia thành $20$ hình quạt như nhau, đánh số từ $1;2;3;\ldots;20$ và được gắn vào trục quay có mũi tên cố định ở tâm. Xét phép thử "Quay đĩa tròn một lần". Tính xác suất của biến cố $A$: "Số trên hình quạt mà mũi tên chỉ vào không phải là số nguyên tố".
+→ kho ghi đáp án: 0,6
+
+@ks15657.1 [4.1.2] (ks2024)
+Một hộp có 25 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; …; 25; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử “Rút ngẫu nhiên một thẻ trong hộp” và biến cố M: “Số xuất hiện trên thẻ được rút ra là một số chia hết cho 3”. Tính xác suất của biến cố M.
+
+@3833 [4.1.2] (thu102025)
+Một hộp có $40$ viên bi với kích thước và khối lượng như nhau. Các viên bi được đánh số $1$, $2$, $3$, …, $40$; hai viên bi khác nhau thì đánh hai số khác nhau. Bốc ngẫu nhiên $1$ viên bi trong hộp. Tính xác suất của biến cố $A$: “Số xuất hiện trên viên bi được lấy ra là bội của $5$”.
+
+@2684 [4.1.2] (thu102025)
+Một hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số nguyên dương không vượt quá $10$, hai thẻ khác nhau thì ghi hai số khác nhau.
+Xét phép thử "Lấy một chiếc thẻ từ trong hộp" và biến cố $A$: "Số trên thẻ được lấy ra là số chính phương". Tính xác suất của biến cố $A$.
+→ kho ghi đáp án: 0,3
+
+@4099 [4.1.2] (thu102025)
+Một hộp đựng $50$ cái thẻ cùng loại, mỗi thẻ lần lượt được ghi một trong các số từ $50$, $51$, $52$, ..., $98$, $99$ (hai thẻ khác nhau ghi hai số khác nhau). Rút ngẫu nhiên một thẻ từ hộp nêu trên. Tính xác suất của biến cố $A$: "Số ghi trên thẻ rút được là một số chia cho $7$ dư $1$".
+
+@4213 [4.1.2] (thu102024)
+Một hộp có $30$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $2$, $4$, $6$, …, $60$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử: “Rút ngẫu nhiên một thẻ trong hộp” và biến cố $M$: “Số xuất hiện trên thẻ được rút ra chia hết cho $2$ và $5$”. Tính xác suất biến cố $M$.
+
+@3537 [4.1.2] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/5c85f84c-d509-470d-9c82-7aafa5dbf7f5_25222825_p1c2.png
+Một hình tròn được chia thành $20$ hình quạt như nhau, đánh số từ $1$; $2$; ...; $20$ và được gắn vào trục quạt có mũi tên cố định ở tâm. Quay tấm bìa và quan sát xem mũi tên chỉ vào hình quạt nào khi tấm bìa dừng lại. Tính xác suất của biến cố $A$: "Mũi tên chỉ vào hình quạt ghi số nguyên tố".
+
+@2514 [4.1.2] (gk22025)
+Một chiếc hộp có $25$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$, $2$, $3$, $\ldots$, $24$, $25$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử "Rút ngẫu nhiên một thẻ trong hộp". Tính xác suất của biến cố $A$: "Số xuất hiện trên thẻ được rút ra là số chia cho $4$ dư $1$".
+→ kho ghi đáp án: 0,28
+
+@4241 [4.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/d5b22a6f-0d74-4d6d-926c-cd718d5ea511_bb074a63_p1c2.png
+Hình vẽ dưới đây mô tả một đĩa tròn bằng bìa cứng được chia làm $12$ phần bằng nhau và ghi các số $1;2;3;4;\ldots;11;12$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa.
+Xét phép thử “Quay đĩa tròn một lần”, tính xác suất của biến cố $A$ “Chiếc kim chỉ vào hình quạt ghi số chia hết cho $3$”.
+
+@3560 [4.1.2] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/e8f8606b-c755-418c-9400-5ade0cc98f12_4d8506d9_p1c2.png
+Một đĩa tròn bằng bìa cứng được chia làm $6$ phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa như hình vẽ bên. Xét phép thử "Quay đĩa tròn một lần".
+Tính xác suất của biến cố $A$: "Chiếc kim chỉ vào hình quạt ghi số chia cho $3$ dư $2$".
+
+@4179 [4.1.2] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/04de0586-d3b7-4672-8f99-38143d46f5bf_871b0673_p1c2.png
+Một đĩa tròn bằng bìa cứng được chia làm $6$ phần bằng nhau và ghi các số $1$, $2$, $3$, $4$, $5$, $6$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa như hình $1$. Xét phép thử “Quay đĩa tròn một lần”.
+Tính xác suất của biến cố $A$: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho $3$ dư $1$”.
+
+@ks19051.1 [4.1.2] (ks2025)
+Hình vẽ bên mô tả một chiếc đĩa tròn bằng bìa cứng được chia thành 20 phần bằng nhau và ghi các số 1; 2; 3; … ; 20. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Xét phép thử “Quay đĩa tròn một lần” và biến cố M: “Chiếc kim chỉ vào hình quạt ghi số chia cho 5 dư 1”. Tính xác suất của biến cố M.
+
+@3470 [4.1.2] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/198295a5-168e-4a90-86e7-84041ffbfdca_862799ee_p1c2.png
+Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; …; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa.
+Xét phép thử: “Quay đĩa tròn một lần”.
+Tính xác suất của biến cố $A$: “Chiếc kim chỉ vào hình quạt ghi số không phải là số nguyên tố”.
+
+@3737 [4.1.2] (thu102025)
+Trên một giá sách có $8$ quyển sách tham khảo môn Toán khác nhau, $7$ quyển sách tham khảo môn Vật lí khác nhau và $5$ quyển sách tham khảo môn Hóa học khác nhau. Bạn Hoàng chọn ngẫu nhiên một quyển sách tham khảo trên giá sách. Tính xác suất của biến cố $A$ “Quyển sách bạn Hoàng chọn không phải môn Toán”.
+
+@2639 [4.1.2] (gk22025)
+Một hộp có $52$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,\ldots,52$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất các biến cố sau:
+a) “Số xuất hiện trên thẻ được rút ra là số nhỏ hơn $27$”.
+b) “Số xuất hiện trên thẻ được rút ra là bội của $5$”.
+
+@3609 [4.1.2] (ck22024)
+Một hộp có $20$ viên bi với kích thước và khối lượng như nhau. Bạn Nga viết lên các viên bi đó các số $1$; $2$; $3$;...; $20$; hai viên bi khác nhau thì viết hai số khác nhau. Xét phép thử: "Lấy ngẫu nhiên một viên bi trong hộp". Tính xác suất của biến cố $A$: "Số xuất hiện trên viên bi được lấy ra chia $6$ dư $2$".
+
+@2495 [4.1.2] (gk22025)
+Một hộp có 60 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, ..., 60; hai thẻ khác nhau thì ghi hai số khác nhau.
+Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:
+a) "Số xuất hiện trên thẻ được rút ra là số nhỏ hơn 31".
+b) "Số xuất hiện trên thẻ được rút ra là số chia cho 8 dư 5".
+
+@4261 [4.1.2] (thu102025)
+Một công ty tổ chức một trò chơi quay thưởng để trao quà tặng cho nhân viên. Một vòng quay thưởng được chia làm $12$ phần bằng nhau, đánh số từ $1$ đến $12$. Một chiếc kim cố định được gắn ở tâm vòng quay. Biến cố $M$ là khi chiếc kim chỉ vào một phần của vòng quay mà số đó chia hết cho $3$. Tính xác suất của biến cố $M$.
+
+@4295 [4.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/5e076fff-051f-4844-8b30-1072584be7b2_4e4d9bb7_p1c2.png
+Hình vẽ dưới đây (Hình $2$) mô tả một đĩa tròn bằng bìa cứng được chia làm $12$ phần bằng nhau và ghi các số $1,2,3,\ldots,11,12$; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa.
+Xét phép thử “Quay đĩa tròn một lần” và biến cố $M$: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho $3$”. Tính xác suất của biến cố $M$.
+
+@3465 [4.1.2] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/87167a92-d49f-4344-879a-d5548a3ea0c5_db0a0dfb_p1c2.png
+Hình vẽ bên mô tả một đĩa tròn bằng bìa cứng được chia làm $8$ phần bằng nhau và ghi các số $1$; $12$; $18$; $22$; $27$; $69$; $96$; $99$; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Xét phép thử “Quay đĩa tròn một lần” và biến cố $M$: “Chiếc kim chỉ vào hình quạt ghi số chia cho $5$ dư $2$”. Tính xác suất của biến cố $M$.
+
+@4046 [4.1.2] (thu102024)
+Một hộp có $20$ quả bóng được đánh số từ $1$ đến $20$, trong đó các quả bóng từ $1$ đến $10$ được sơn màu đỏ và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích cỡ và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố $A$: "Quả bóng được lấy ra được sơn màu xanh và ghi số chia hết cho $3$".
+
+@2661 [4.1.2] (gk22025)
+Một chiếc hộp kín chứa $30$ quả bóng bàn cùng loại, mỗi quả bóng được đánh một trong các số $1$, $2$, $3$, $\ldots$, $29$, $30$; hai quả bóng khác nhau thì được đánh hai số khác nhau. Xét phép thử "Lấy ngẫu nhiên một quả bóng từ trong hộp". Tính xác suất của biến cố $B$: "Số xuất hiện trên quả bóng được lấy ra là số chia cho $5$ dư $2$".
+→ kho ghi đáp án: 0,2
+
+@2544 [4.1.2] (gk22024)
+Trong túi có $6$ quả bóng bàn được làm bằng cùng chất liệu, có kích thước và khối lượng như nhau, gồm hai quả màu đỏ được đánh số $1$; $2$, hai quả màu trắng được đánh số $3$; $4$, hai quả màu xanh được đánh số $5$; $6$. Xét phép thử: Lấy ngẫu nhiên một quả bóng từ trong túi. Tính xác suất của biến cố $A$: "Không lấy được quả bóng màu đỏ".
+
+@ks19898.2 [4.1.2] (ks2025)
+Trong ngày hội đọc sách, ban tổ chức chuẩn bị 90 phiếu được đánh số lần lượt từ 1 đến 90 và bỏ vào một hộp kín. Mỗi học sinh bốc ngẫu nhiên 1 phiếu. Học sinh bốc được phiếu ghi số có hai chữ số và tổng hai chữ số bằng 9 sẽ nhận quà. Bạn lớp phó học tập là người bốc đầu tiên. Tính xác suất của biến cố A: “Bạn lớp phó học tập nhận được quà”.
+
+@ks15843.2 [4.1.2] (ks2024)
+Trong dịp Tết Nguyên Đán vừa qua, ông An đã chuẩn bị 60 bao lì xì để mừng tuổi các cháu. Trong đó, có 30 bao lì xì chứa 50 000 đồng, 20 bao lì xì chứa 100 000 đồng và 10 bao lì xì chứa 200 000 đồng. Ông An chọn ngẫu nhiên một bao lì xì để tặng cho một cháu. Gọi biến cố A: “Bao lì xì được chọn chứa 100 000 đồng”. Tính xác suất của biến cố A.
+
+@ks16788.2 [4.1.2] (ks2024)
+Trong một cuộc thi có 10 đội tham gia, mỗi đội đều được bốc thăm một trong các số từ 1 đến 10 tương ứng với thứ tự thi của đội mình. Số thứ tự đã được rút thăm sẽ được loại bỏ khỏi lượt rút tiếp theo. Đội Hoa Mai cử bạn Hoa tham gia rút thăm và là đội rút thăm đầu tiên. Tính xác suất của biến cố B: “Đội Hoa Mai không phải 3 đội thi đầu tiên”.
+
+@3859 [4.1.1 4.1.2] (thu102025)
+Viết ngẫu nhiên một số tự nhiên có hai chữ số lớn hơn $40$. Tìm số phần tử của tập hợp $M$ gồm các kết quả có thể xảy ra đối với số tự nhiên được viết ra. Sau đó, hãy tính xác suất của mỗi biến cố sau:
+a) Số tự nhiên được viết ra có tổng các chữ số hàng chục và hàng đơn vị bằng $9$.
+b) Số tự nhiên được viết ra là tổng của hai số tự nhiên liên tiếp.
+
+@ks16758.1 [4.1.2] (ks2024)
+Trong một trò chơi, có một bánh xe được gắn vào một trục quay vuông góc với mặt đất có mũi tên ở tâm. Bánh xe được chia làm tám hình quạt như nhau và được đánh số từ 1 đến 8. Người chơi quay bánh xe một lần. Người chơi trúng giải thưởng nếu mũi tên dừng lại ở hình quạt mang số chia hết cho 4. Tính xác suất của biến cố 𝐴: “Người chơi trúng giải thưởng”.
+
+@2539 [4.1.1 4.1.2] (gk22024)
+Một hộp có $12$ tấm thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\ldots;12$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử "Rút ngẫu nhiên một thẻ trong hộp".
+a) Viết không gian mẫu của phép thử.
+b) Tính xác suất của biến cố $M$: "Thẻ được rút ra ghi số chia hết cho $3$".
+c) Tính xác suất của biến cố $N$: "Thẻ được rút ra ghi số nguyên tố".
+
+@2485 [4.1.2] (gk22024)
+Mô hình màu RGB tạo nên các màu khác nhau bằng cách phối trộn ba màu cơ bản: Đỏ (Red – R), Xanh lục (Green – G) và Xanh lam (Blue – B). Bạn Hưng có 6 thùng sơn được đậy kín và không có nhãn mác, gồm các màu: Đỏ, vàng, cam, xanh lục, nâu, trắng. Xét phép thử “Mở ngẫu nhiên một thùng sơn” và biến cố $A$: “Thùng sơn được mở có màu cơ bản”. Tính xác suất của biến cố $A$.
+
+@ks18939.1 [4.1.1 4.1.2] (ks2025)
+Hình vẽ bên mô tả một đĩa tròn bằng bìa cứng được chia làm mười hai phần bằng nhau và ghi các số 1; 2; 3; …; 12; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. a) Viết tập hợp các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại. b) Tính xác suất của biến cố A: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho 3”.
+
+@3771 [4.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c3a870ea-8ab2-4783-9150-22bbd443aaf8_4b7a8304_p1c2.png
+Một tấm bìa cứng hình tròn được chia thành $20$ hình quạt tròn như nhau, đánh số $1;2;\ldots;20$ và được gắn vào trục quay có mũi tên cố định ở tâm. Xét phép thử “Quay tấm bìa một lần” và biến cố $M$: “Mũi tên chỉ vào hình quạt tròn ghi số chính phương”. Tính xác suất của biến cố $M$. (Biết mỗi lần quay thì mũi tên chỉ rơi vào đúng một trong các hình quạt nhỏ trong số $20$ hình quạt trên)
+
+@ks19643.2 [4.1.2] (ks2025)
+Tại gian hàng “Sống Xanh”, ban tổ chức thiết kế một vòng quay may mắn là một tấm bìa cứng hình tròn được chia làm 8 hình quạt bằng nhau và được đánh số từ 1 đến 8. Mỗi học sinh được quay vòng quay một lần, nếu kim dừng ở ô có số là số nguyên tố thì học sinh đó sẽ nhận được một thẻ quà tặng là “Cây mầm yêu thương”. Tính xác suất của biến cố: “Học sinh tham gia quay nhận được thẻ quà tặng”.
+
+@2580 [4.1.2] (gk22025)
+Để chọn học sinh từ các câu lạc bộ tham gia một hoạt động của trường, các học sinh sử dụng hình thức bốc thăm ngẫu nhiên. Tất cả có $19$ lá thăm giống hệt nhau lần lượt ghi các số tự nhiên từ $1$ tới $19$ và được để trong hộp kín. Học sinh bốc được lá thăm ghi số tự nhiên chia hết cho $6$ sẽ được tham gia hoạt động. Bạn An là người được bốc thăm đầu tiên. Tính xác suất của biến cố $A$: “Bạn An được tham gia hoạt động”.
+
+@3756 [4.1.1 4.1.2] (thu102025)
+Bạn Thảo chọn ngẫu nhiên một số tự nhiên lớn hơn $199$ và nhỏ hơn $1000$.
+a) Tập hợp các kết quả có thể xảy ra đối với số tự nhiên được chọn có $801$ phần tử.
+b) Xác suất của biến cố $A$: “Số tự nhiên được chọn nhỏ hơn $300$” là $P(A)=\dfrac{1}{8}$.
+c) Xác suất của biến cố $B$: “Số tự nhiên được chọn là bội của $4$” là $P(B)=\dfrac{1}{4}$.
+d) Xác suất của biến cố $C$: “Số tự nhiên được chọn nhỏ hơn $300$ và là bội của $4$” là $P(C)=\dfrac{1}{32}$.
+
+@3901 [4.1.2] (thu102025)
+Trong hộp có chứa $2025$ viên bi màu (mỗi viên bi chỉ có đúng $1$ màu) trong đó có $800$ viên bi màu đỏ, $700$ viên bi màu xanh, $508$ viên bi màu tím và $17$ viên bi còn lại là các viên bi màu vàng hoặc màu trắng (mỗi màu có ít nhất $1$ viên).
+a) Lấy ngẫu nhiên một viên bi trong hộp. Tính xác suất để lấy được viên bi màu đỏ.
+b) Người ta lấy ra từ hộp $123$ viên bi bất kì. Chứng minh rằng trong số các viên bi vừa lấy ra có ít nhất $36$ viên bi cùng màu.
+
+@ks19886.1 [3.2.3 3.2.4 4.1.2] (ks2025)
+Biểu đồ hình cột dưới đây biểu diễn tỉ lệ phần trăm số học sinh tham gia các câu lạc bộ (CLB) kỹ năng của một trường THCS dựa trên thời gian luyện tập mỗi tuần. Biết rằng có 48 học sinh luyện tập từ 2 giờ đến dưới 4 giờ mỗi tuần. 1) Có tất cả bao nhiêu học sinh tham gia CLB kỹ năng của trường? Lập bảng tần số tương đối ghép nhóm cho dữ liệu trên. 2) Chọn ngẫu nhiên một số tự nhiên nhỏ hơn 10. Tính xác suất của biến cố: “Số tự nhiên được chọn là số nguyên tố”.
+
+@2671 [4.1.2] (thu102024)
+Trong hộp gỗ có $6$ thẻ gỗ cùng loại, được đánh số tương ứng $12$; $13$; $14$; $15$; $16$; $17$. Bình rút ngẫu nhiên một thẻ xem số ghi trên thẻ rồi bỏ lại hộp gỗ. Tính xác suất biến cố:
+a) $A$: "thẻ rút được có số ghi trên thẻ là ước của $24$".
+b) $B$: "thẻ rút được có số ghi trên thẻ chia cho $3$ dư $2$".
+Nếu lặp lại hành động "rút ngẫu nhiên một thẻ xem số ghi trên thẻ rồi bỏ lại hộp gỗ" $120$ lần thì có bao nhiêu lần rút được thẻ có số chia cho $3$ dư $2$?
+
+@ks18961.1 [4.1.2] (ks2025)
+Trong hộp rút thăm trúng thưởng của một chương trình có 1 phiếu giải đặc biệt với phần quà trị giá 1 triệu đồng, 3 phiếu giải nhất với phần quà trị giá 500000 đồng, 5 phiếu giải nhì với phần quà trị giá 200000 đồng, 10 phiếu giải ba với phần quà trị giá 100000 đồng và 81 phiếu “chúc may mắn lần sau” không có phần quà. 1) Tổng số tiền trong cơ cấu giải thưởng là bao nhiêu? 2) Xét phép thử: “Rút một lá phiếu” và biến cố M: “Trúng giải nhì hoặc giải cao hơn”. Tính xác suất của biến cố M.
+
+@4228 [4.1.1 4.1.2] (thu102024)
+Nhóm học sinh tình nguyện khối $9$ của một trường trung học cơ sở có $6$ bạn, trong đó có $3$ bạn nam là: Trung (lớp 9A); Quý (lớp 9A); Việt (lớp 9C) và $3$ bạn nữ là: An (lớp 9A); Châu (lớp 9B); Hương (lớp 9D). Chọn ngẫu nhiên một bạn trong nhóm đó để tham gia hoạt động tình nguyện của trường.
+a) Liệt kê tất cả các kết quả có thể xảy ra trong phép thử trên. Có tất cả bao nhiêu kết quả có thể xảy ra.
+b) Tính xác suất của mỗi biến cố sau:
+$A$: “Bạn được chọn là bạn nữ”;
+$B$: “Bạn được chọn thuộc lớp 9A”
+
+@3745 [4.1.2] (thu102025)
+Nhân dịp Tết Nguyên Đán, một trung tâm thương mại có tổ chức bốc thăm trúng thưởng cho khách hàng. Có tất cả $200$ vé số giống nhau về hình dạng, kích thước được cho vào trong hộp kín, trên mỗi vé số ghi một dãy $3$ chữ số được đánh thứ tự từ $001$ đến $200$ (mỗi vé số ghi một dãy số duy nhất, hai vé số khác nhau ghi hai dãy số khác nhau). Mỗi khách hàng được bốc thăm ngẫu nhiên một vé số rồi trả lại hộp. Khách hàng trúng thưởng khi bốc được vé số mà tích $3$ chữ số ghi trên vé bằng $3$. Tính xác suất khách hàng bốc thăm được trúng thưởng.
+
+@dc13.10 [4.1.2] (dc2024)
+Lấy ngẫu nhiên một thẻ từ một hộp chứa 20 thẻ được đánh số từ 1 đến 20. Tìm xác suất để thẻ được lấy ghi số lẻ và chia hết cho 5
+
+@dc21.8 [4.1.2] (dc2024)
+Gieo một con xúc xắc đồng chất và cân đối một lần. Tính xác suất của biến cố A: "Xúc xắc xuất hiện mặt có số chấm là số nguyên tố".
+
+@dc11.41 [4.1.2] (dc2024)
+Viết ngẫu nhiên một số tự nhiên lẻ có 2 chữ số. Xét biến cố A: “Số tự nhiên viết ra là bình phương của một số tự nhiên”.
+Tính xác suất của biến cố A.
+
+@dc11.46 [4.1.2] (dc2024)
+Trên bàn có 52 tấm thẻ được đánh số từ 1 đến 52 (trên mỗi tấm thẻ chỉ có đúng 1 số và các số trên các tấm thẻ là khác nhau). Tính xác suất để rút ngẫu nhiên ra được 1 tấm thẻ có chữ số tận cùng là 2 hoặc 5.
+
+@dc01.21 [4.1.2] (dc2025)
+Một toà nhà chung cư có 30 tầng, được đánh số lần lượt từ 1 đến 30. Bạn Bình vào thang máy ở tầng 1, bấm chọn ngẫu nhiên số một tầng để đi lên. Tính xác suất của các biến cố $A$: "Bình đi lên tầng có số là một số nguyên tố".
+
+@dc11.35 [4.1.2] (dc2024)
+Nhóm học sinh tình nguyện khối 9 của một trường trung học cơ sở có 6 bạn, trong đó có 3 bạn nam là: Trung, Quý, Việt và 3 bạn nữ là: An, Châu, Hương. Chọn ngẫu nhiên một bạn trong nhóm đó để tham gia hoạt động tình nguyện bên trường. Tính xác suất của biến cố A: “Bạn được chọn là bạn nữ”
+
+@dc19.5 [4.1.2] (dc2024)
+Một hình tròn được chia thành 10 hình quạt như nhau, được đánh số như hình bên và được gắn vào trục quay có mũi tên cố định ở tâm. Xét phép thử "Quay đĩa tròn một lần" và biến cố $A$: "Mũi tên chỉ vào các số la mã". Tính xác suất của biến cố $A$.
+[HÌNH: hình tròn chia 10 hình quạt, các ô ghi lần lượt X, I, II, 3, IV, 5, VI, 7, VIII, 9; mũi tên cố định ở tâm]
+
+@dc11.30 [4.1.2] (dc2024)
+Hình vẽ dưới đây mô tả một đĩa tròn bằng bìa cứng được chia làm 12 phần bằng nhau và ghi các số 1, 2, 3, ..., 11, 12; chiếc kim được gắn cố định vào trục quay ở tâm của đĩa.
+[HÌNH: đĩa tròn chia 12 hình quạt đều ghi các số 1 đến 12, có kim ở tâm]
+Xét phép thử “Quay đĩa tròn một lần” và biến cố M: “Chiếc kim chỉ vào hình quạt ghi số chia cho 3 dư 1”. Tính xác suất của biến cố M.
+
+@dc10.63 [4.1.2] (dc2024)
+Bánh xe được chia thành 16 hình quạt bằng nhau, đánh số thứ tự từ 1 đến 16. Quay bánh xe và quan sát xem khi nó dừng thì mũi kim (được gắn cố định) chỉ vào hình quạt số mấy (ta nói ngắn gọn là "kim chỉ vào số mấy").
+[HÌNH: bánh xe chia 16 hình quạt đánh số 1 đến 16 theo chiều kim đồng hồ, có mũi kim cố định]
+Hãy liệt kê các kết quả thuận lợi cho biến cố sau:
+$A$: "Kim chỉ vào số là bội số của 5";
+$B$: "Kim chỉ vào số là ước của 14".
+
+@dc12.21 [4.1.1 4.1.2] (dc2024)
+Một hộp có 20 viên bi với kích thước và khối lượng như nhau. Bạn Ngân viết lên các viên bi đó các số 1, 2, 3, …, 30; hai viên bi khác nhau thì viết hai số khác nhau. Xét phép thử “Lấy ngẫu nhiên một viên bi trong hộp”.
+a) Liệt kê các kết quả có thể xảy ra đối với số xuất hiện trên viên bi được lấy ra.
+b) Viết không gian mẫu phép thử đó.
+c) Tính xác suất biến cố M. “Số xuất hiện trên viên bi được lấy ra chia 7 dư 1”.
+d) Tính xác suất biến cố N. “Số xuất hiện trên viên bi được lấy ra là số chính phương”.
+
+@dc21.11 [4.1.2] (dc2024)
+Quân và Tuấn mỗi người có một túi kẹo. Quân có 3 viên kẹo vị cam, 2 viên kẹo vị chanh và 5 viên kẹo vị dâu. Tuấn có 2 viên kẹo vị cam, 5 viên kẹo vị chuối và 4 viên kẹo vị sô cô la.
+a) Người này rút ngẫu nhiên 1 viên kẹo từ túi của người kia. Tính xác suất của các biến cố:
+A: "Tuấn lấy được viên kẹo vị dâu trong túi của Quân";
+B: "Quân lấy được viên kẹo vị chuối trong túi của Tuấn".
+b) Quân và Tuấn đổ chung kẹo vào một túi. Lấy ngẫu nhiên một viên kẹo trong túi. Tìm xác suất để lấy được 1 viên kẹo vị cam.
+
+@dc05.1 [3.1.3 4.1.2] (dc2025)
+Biên độ nhiệt là khoảng cách chênh lệch giữa nhiệt độ cao nhất và nhiệt độ thấp nhất trong cùng một khoảng thời gian nhất định (một ngày, một tháng, một năm,…) của cùng một vùng địa lí. Biểu đồ cột kép dưới đây biểu diễn nhiệt độ (độ C) các ngày trong một tuần tại Thành phố Hồ Chí Minh.
+[HÌNH: Biểu đồ cột kép "Nhiệt độ cao nhất, thấp nhất các ngày trong tuần". Nhiệt độ cao nhất theo thứ tự Thứ 2, Thứ 3, Thứ 4, Thứ 5, Thứ 6, Thứ 7, CN: 36; 35; 36; 35; 37; 36; 34. Nhiệt độ thấp nhất theo cùng thứ tự: 26; 24; 27; 25; 25; 22; 23.]
+1) Trong tuần này, ngày có biên độ nhiệt lớn nhất của thành phố Hồ Chí Minh là thứ mấy?
+2) Chọn ngẫu nhiên một ngày trong tuần, tính xác suất của các biến cố sau:
+A: “Ngày được chọn có nhiệt độ cao nhất không quá 35 độ C”
+B: “Ngày được chọn có biên độ nhiệt nhỏ hơn 12 độ C”
+
+==== DẠNG 4.1.3 Tính xác suất từ bảng, biểu đồ thống kê (đề Hà Nội có 14 câu, đặt được 12)
+
+@3951 [4.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/f3f4c44c-6cdf-40ad-b986-e263bb2fe419_a9e47443_p2c1.png
+Thống kê thâm niên công tác (đơn vị: năm) của $40$ cán bộ của một cơ quan và được kết quả như sau (xem hình). Chọn ngẫu nhiên một cán bộ. Tính xác suất của biến cố sau:
+Cán bộ được chọn có thâm niên công tác là $15$ năm.
+
+@3952 [4.1.3] (thu102025)
+Thống kê thâm niên công tác (đơn vị: năm) của $40$ cán bộ của một cơ quan và được kết quả như sau (xem hình). Chọn ngẫu nhiên một cán bộ. Tính xác suất của biến cố sau:
+Cán bộ được chọn có thâm niên công tác nhiều hơn $15$ năm.
+
+@ks16395.1 [3.1.1 4.1.3] (ks2024)
+Kết quả khảo sát chất lượng giữa học kỳ II môn Toán của 40 học sinh lớp 9A được thống kê bởi bảng sau. 1. Lập bảng tần số của mẫu số liệu thống kê trên. 2. Tính xác suất của biến cố A: “Điểm khảo sát chất lượng lớn hơn 8”. 3. Tính tỉ lệ phần trăm số học sinh có điểm khảo sát chất lượng dưới 7 với tổng số học sinh lớp 9A.
+
+@ks16905.3 [4.1.3] (ks2024)
+Chỉ số thông minh (Intelligence Quotient – IQ) của 20 học sinh được cô giáo ghi lại dưới đây: 90 102 98 116 96 115 86 103 91 100 85 104 102 114 110 102 95 93 99 104. Cô giáo cử ngẫu nhiên một bạn từ những học sinh trên để tham gia một cuộc thi về trí tuệ. Tính xác suất của biến cố A: “Học sinh được chọn thuộc nhóm thông minh”, biết nhóm thông minh được quy định là những người có IQ từ 115 đến 130.
+
+@ks15729.1 [3.1.2 4.1.3] (ks2024)
+Cô giáo chủ nhiệm lớp 9A đã thống kê tháng sinh nhật của các bạn học sinh trong lớp và thu được kết quả dưới đây. Hãy sử dụng bảng dữ liệu trên để trả lời: a) Lớp 9A có bao nhiêu bạn học sinh nam và bao nhiêu bạn học sinh nữ? b) Chọn ngẫu nhiên một bạn học sinh lớp 9A, xác suất chọn được bạn nam sinh tháng 10 là bao nhiêu? c) Chọn ngẫu nhiên một bạn học sinh lớp 9A, xác suất chọn được bạn nữ sinh từ tháng 8 đến tháng 12 là bao nhiêu?
+
+@ks19908.1 [3.2.2 4.1.3] (ks2025)
+Để đánh giá năng lực môn Tiếng Anh chuẩn bị cho kỳ thi vào lớp 10, nhà trường tổ chức khảo sát cho 150 học sinh khối 9. Kết quả điểm số (thang điểm 100) được tổng hợp dưới dạng bảng tần số ghép nhóm sau: Nhóm điểm: [50; 60) [60; 70) [70; 80) [80; 90) [90; 100] – Tần số (Học sinh): 8 17 ? 12 5. 1) Tính tần số và tần số tương đối của nhóm [70;80). 2) Chọn ngẫu nhiên một học sinh trong số 150 học sinh tham gia khảo sát. Tính xác suất của biến cố A: “Học sinh được chọn đạt điểm khảo sát từ 80 điểm trở lên”.
+
+@3814 [4.1.3] (thu102025)
+Một nhà máy đo chiều cao của $160$ học sinh nữ lớp $9$ (đơn vị: cm). Nhà máy đã thu thập số liệu và ghép thành $5$ nhóm: $[160;162)$, $[162;164)$, $[164;166)$, $[166;168)$, $[168;170)$ và lập bảng tần số ghép nhóm sau đây: nhóm $[160;162)$ có tần số $24$; nhóm $[162;164)$ có tần số $32$; nhóm $[164;166)$ có tần số $36$; nhóm $[166;168)$ có tần số $38$; nhóm $[168;170)$ có tần số $30$ (trong đó nhóm $[a;b)$ gồm các số đo chiều cao lớn hơn hoặc bằng $a$ và nhỏ hơn $b$).
+Chọn ngẫu nhiên một học sinh nữ lớp $9$ trong số $160$ học sinh nữ được đo chiều cao. Xác suất chọn được bạn có chiều cao thuộc nhóm $[168;170)$ là bao nhiêu?
+
+@2498 [3.2.3 4.1.3] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/d55d8bd3-7203-49a0-a3f3-ccb6dc7635b2_b0c79acd_p1c1.png
+Cho biểu đồ tần số ghép nhóm biểu diễn thời gian hoàn thành một bài kiểm tra của toàn bộ học sinh lớp $9\text{A}$ như sau:
+$\begin{array}{|c|c|c|c|c|c|c|}\hline \text{Thời gian (phút)} & [90;95) & [95;100) & [100;105) & [105;110) & [110;115) & [115;120) \\ \hline \text{Tần số} & 3 & 5 & 6 & 7 & 9 & 10 \\ \hline\end{array}$
+1) Trả lời các câu hỏi sau:
+a) Lớp $9\text{A}$ có bao nhiêu học sinh?
+b) Lập bảng tần số tương đối ghép nhóm tương ứng với dữ liệu được biểu diễn ở biểu đồ trên.
+2) Chọn một học sinh bất kì trong số các học sinh trên của lớp $9\text{A}$, tính xác suất để chọn được học sinh có thời gian làm bài dưới $100$ phút?
+
+@2463 [3.2.1 3.2.3 4.1.3] (gk22024)
+Kết quả đo chiều cao của $40$ học sinh (đơn vị: $\text{cm}$) được thống kê trong bảng sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 158 & 164 & 148 & 150 & 160 & 151 & 155 & 152 & 152 & 163 \\ \hline 153 & 154 & 154 & 154 & 155 & 155 & 168 & 157 & 155 & 156 \\ \hline 156 & 156 & 156 & 157 & 157 & 151 & 158 & 150 & 162 & 163 \\ \hline 163 & 163 & 152 & 163 & 148 & 165 & 167 & 168 & 158 & 170 \\ \hline\end{array}$
+Theo quy định của công ty may mặc, cỡ S tương ứng với chiều cao từ $146\ \text{cm}$ đến dưới $152\ \text{cm}$. Cỡ M tương ứng với chiều cao từ $152\ \text{cm}$ đến dưới $158\ \text{cm}$. Cỡ L tương ứng với chiều cao từ $158\ \text{cm}$ đến dưới $164\ \text{cm}$. Cỡ XL tương ứng với chiều cao từ $164\ \text{cm}$ đến $170\ \text{cm}$.
+1)
+a) Lập bảng tần số ghép nhóm - tần số tương đối ghép nhóm theo mẫu sau:
+$\begin{array}{|c|c|c|c|}\hline \text{Cỡ áo} & \text{Chiều cao (cm)} & \text{Tần số } (n) & \text{Tần số tương đối } (f) \\ \hline \text{S} & \ldots & \ldots & \ldots \\ \hline \text{M} & \ldots & \ldots & \ldots \\ \hline \text{L} & \ldots & \ldots & \ldots \\ \hline \text{XL} & \ldots & \ldots & \ldots \\ \hline \text{Tổng cộng} & & N=\ldots & \ldots \\ \hline\end{array}$
+b) Vẽ biểu đồ tần số tương đối ghép nhóm ở dạng biểu đồ cột để biểu diễn mẫu số liệu ghép nhóm trên.
+2) Chọn một học sinh bất kì trong $40$ học sinh trên, tính xác suất để chọn được học sinh có chiều cao từ $1\ \text{m}\ 58\ \text{cm}$ trở lên.
+
+@dc13.6 [4.1.3] (dc2024)
+Một nhà máy sản xuất linh kiện điện tử, kiểm tra chất lượng 100 sản phẩm. Kết quả kiểm tra được ghi trong bảng sau:
+| Số lỗi | 0 | 1 | > 1 |
+|---|---|---|---|
+| Số sản phẩm | 62 | 35 | 3 |
+Chọn ngẫu nhiên một sản phẩm của nhà máy. Hãy tính xác suất của các biến cố sau:
+A: “Sản phẩm không có lỗi”.
+B: “Sản phẩm có đúng 1 lỗi”.
+C: “Sản phẩm có nhiều hơn 1 lỗi”.
+
+@dc10.65 [4.1.3] (dc2024)
+Cho biểu đồ thống kê số học sinh tham gia câu lạc bộ cờ vua như sau:
+[HÌNH: biểu đồ cột kép (Nam, Nữ) theo lớp, trục tung "Tần số" (các mốc 0, 2, 4, 6, 8, 10); Lớp 6: Nam 3, Nữ 4; Lớp 7: Nam 8, Nữ 5; Lớp 8: Nam 6, Nữ 4; Lớp 9: Nam 9, Nữ 7]
+Lấy ngẫu nhiên một học sinh trong số các học sinh tham gia. Tính xác suất của các biến cố:
+a) $A$: "Lấy được một học sinh nữ lớp 9".
+b) $B$: "Lấy được một học sinh lớp 6".
+c) $C$: "Lấy được một học sinh nam lớp 7 hoặc lớp 8".
+
+@dc17.3 [4.1.3] (dc2024)
+Biểu đồ cột kép ở Hình 30 biểu diễn số lượng học sinh tham gia giải thi đấu thể thao của một trường trung học cơ sở.
+[HÌNH: Biểu đồ cột kép, trục ngang là khối 6, 7, 8, 9, trục dọc là số học sinh; Nam (xanh lá) theo thứ tự khối 6, 7, 8, 9: 7; 9; 9; 9. Nữ (cam) theo cùng thứ tự: 9; 7; 8; 8.]
+Chọn ngẫu nhiên một học sinh tham gia giải thi đấu thể thao của trường đó. Tính xác suất của mỗi biến cố sau:
+A: “Học sinh được chọn là nam”;
+B: “Học sinh được chọn thuộc khối $6$”;
+C: “Học sinh được là nữ và không thuộc khối $9$”.
+
+==== DẠNG 4.1.4 Tính xác suất — từ hai hành động trở lên (đề Hà Nội có 53 câu, đặt được 50)
+
+@dc10.10 [4.1.4] (dc2024)
+Một chiếc hộp chứa 1 viên bi xanh, 1 viên bi đỏ và 1 viên bi trắng. Các viên bi có cùng kích thước và khối lượng. Dung lần lượt lấy ra ngẫu nhiên từng viên bi từ trong hộp cho đến khi hết bi. Xác suất của các biến cố $A$: "Viên bi màu xanh được lấy ra cuối cùng" là
+⟦A. $\dfrac{1}{3}$ | B. $\dfrac{2}{3}$ | C. $\dfrac{1}{2}$ | D. $\dfrac{2}{5}$⟧
+
+@4234 [4.1.4] (thu102024)
+Chọn ngẫu nhiên một gia đình sinh hai con. Hãy tính xác suất để gia đình có con gái.
+
+@4160 [4.1.4] (thu102025)
+Ba bạn Việt, Bình, An được xếp ngẫu nhiên ngồi trên một ghế băng có ba chỗ ngồi. Gọi $M$ là biến cố: "Bình và An ngồi cạnh nhau". Tính xác suất của biến cố $M$.
+
+@4023 [4.1.4] (thu102025)
+Gieo hai xúc xắc cân đối, đồng chất và giống hệt nhau. Tính xác suất để tổng số chấm xuất hiện trên hai con xúc xắc này trong cùng một lần gieo là số lớn hơn $8$.
+
+@4146 [4.1.4] (thu102025)
+Gieo ngẫu nhiên đồng thời hai con xúc xắc cân đối và đồng chất. Tính xác suất của biến cố "tích các số chấm xuất hiện trên hai con xúc xắc nhỏ hơn tổng của chúng".
+
+@3995 [4.1.4] (thu102025)
+Mỗi cạnh của một hình vuông được tô màu một cách ngẫu nhiên bởi một trong ba màu xanh, đỏ hoặc vàng. Tính xác suất để hai cạnh kề nhau bất kì của hình vuông luôn khác màu.
+
+@4069 [4.1.4] (thu102026)
+Bình tung một đồng tiền xu có hai mặt sấp ($S$) và ngửa ($N$) liên tiếp ba lần, sau mỗi lần tung Bình đều ghi lại mặt xuất hiện. Tính xác suất của biến cố $A$: "Mặt sấp xuất hiện đúng một lần".
+
+@4254 [4.1.4] (thu102025)
+Trong ngăn kéo đựng tất chân của Trung có một đôi tất trắng và một đôi tất đen. Trung lấy ngẫu nhiên lần lượt hai chiếc không hoàn lại.
+Tính xác suất của biến cố $C$: “Trung chọn được hai chiếc tất cùng màu”.
+
+@4106 [4.1.4] (thu102025)
+Một túi đựng $5$ viên bi có cùng khối lượng và kích thước, được đánh số $1$; $2$; $3$; $4$; $5$. Lấy ngẫu nhiên hai viên bi từ trong túi. Tính xác suất của biến cố $A$: "Tích hai số ghi trên hai viên bi lớn hơn $5$".
+
+@4249 [4.1.4] (thu102025)
+Mỗi bạn học sinh được đăng ký một ngày trong tuần (từ Thứ Hai đến Thứ Sáu) để tự học ở thư viện. Hai bạn Hoàng Bách và Khánh Chi đã đăng ký ngày tự học. Tính xác suất của biến cố $A$: “Hai bạn cùng đăng ký một ngày”.
+
+@4084 [4.1.4] (thu102025)
+Cho một hộp chứa $5$ thẻ cùng loại được đánh số từ $1$ đến $5$, hai thẻ khác nhau đánh số khác nhau. Lấy ngẫu nhiên đồng thời $2$ thẻ từ hộp. Tính xác suất của biến cố $A$: "Tổng số ghi trên $2$ thẻ lấy ra là số chẵn".
+
+@3888 [4.1.4] (thu102024)
+Một hộp kín có $5$ quả bóng giống hệt nhau nhưng khác màu, bao gồm $3$ quả bóng màu đỏ và $2$ quả bóng màu xanh. Lấy ngẫu nhiên đồng thời $2$ quả bóng trong hộp. Tính xác suất của biến cố $A$: "Hai quả bóng lấy ra có cùng màu".
+
+@3820 [4.1.4] (thu102025)
+Một chiếc hộp chứa $40$ tấm thẻ cùng loại, trong đó có bốn tấm thẻ ghi số $1$, bốn tấm thẻ ghi số $2$, …, và bốn tấm thẻ ghi số $10$. Chọn ngẫu nhiên đồng thời hai tấm thẻ từ hộp. Tính xác suất để hai tấm thẻ được chọn cùng ghi một số.
+
+@3982 [4.1.4] (thu102024)
+Trong một khu vườn nhỏ có $3$ con thỏ và $3$ cây cà rốt. Mỗi con thỏ sẽ chọn ngẫu nhiên một cây cà rốt để ăn. Tính xác suất để mỗi cây cà rốt được chọn bởi không quá một con thỏ (tức là không có hai con thỏ nào chọn cùng một cây cà rốt).
+
+@3586 [4.1.4] (ck22025)
+Một hộp đựng ba viên bi màu xanh và một viên bi màu đỏ (các viên bi có cùng kích thước và khối lượng). Lấy ngẫu nhiên đồng thời trong hộp ra hai viên bi. Tính xác suất của biến cố $A$: "Lấy được một viên bi màu xanh và một viên bi màu đỏ".
+
+@4167 [4.1.4] (thu102025)
+Một túi đựng $4$ viên bi có cùng khối lượng và kích thước như nhau, được đánh số $1;2;3;4$. Bạn Lan lấy ngẫu nhiên đồng thời $2$ viên bi từ trong túi. Tính xác suất của biến cố $A$: "Tích của hai số ghi trên hai viên bi không nhỏ hơn $8$".
+
+@4038 [4.1.4] (thu102025)
+Trong túi có $6$ quả bóng bàn kích thước và chất liệu như nhau gồm $2$ quả màu đỏ, $2$ quả màu trắng, $2$ quả màu xanh. Không nhìn vào túi mà lấy ra cùng lúc $2$ quả bóng. Tính xác suất của biến cố $A$ "lấy được ít nhất một quả bóng màu đỏ".
+
+@2632 [4.1.4] (gk22025)
+Một hộp có chứa ba viên bi vàng ($V_1$, $V_2$, $V_3$) và hai viên bi nâu ($N_1$, $N_2$). Các viên bi có kích thước và khối lượng như nhau. Lấy ngẫu nhiên đồng thời hai viên bi trong hộp. Tính xác suất của biến cố: "Hai viên bi được lấy ra khác màu".
+→ kho ghi đáp án: 0,6
+
+@2497 [4.1.1 4.1.4] (gk22025)
+Một chiếc hộp có chứa 5 tấm thẻ cùng loại, được đánh số lần lượt là 3; 5; 6; 7; 9. Lấy ngẫu nhiên đồng thời 2 tấm thẻ từ hộp.
+a) Xác định không gian mẫu và tìm số kết quả có thể xảy ra của phép thử.
+b) Tính xác suất của biến cố: "Tích các số ghi trên 2 tấm thẻ chia hết cho 3".
+
+@3799 [4.1.4] (thu102025)
+Cho hai túi $I$ và $II$, mỗi túi chứa $3$ tấm thẻ được ghi các số $2$; $3$; $7$. Rút ngẫu nhiên từ mỗi túi ra một tấm thẻ và ghép thành số có hai chữ số với chữ số trên tấm thẻ rút từ túi $I$ là chữ số hàng chục. Tính xác suất của các biến cố sau: “Số tạo thành là số nguyên tố”.
+
+@4275 [4.1.4] (thu102025)
+Một bó hoa gồm $3$ bông hoa màu đỏ và $1$ bông hoa màu vàng. Bạn Vi chọn ngẫu nhiên $2$ bông hoa từ bó hoa đó. Tính xác suất của mỗi biến cố sau:
+$R$: “Trong $2$ bông hoa được chọn ra, có đúng $1$ bông hoa màu vàng”;
+$T$: “Trong $2$ bông hoa được chọn ra, có ít nhất $1$ bông hoa màu đỏ”.
+
+@3894 [4.1.4] (thu102026)
+Có $3$ hộp đựng thẻ. Hộp $1$ chứa các tấm thẻ đánh số $\{1;2;3\}$. Hộp $2$ chứa các tấm thẻ đánh số $\{2;4;6;8\}$. Hộp $3$ chứa các tấm thẻ đánh số $\{1;3;5;7;9;11\}$. Từ mỗi hộp rút ngẫu nhiên một tấm thẻ rồi cộng ba số trên ba tấm thẻ với nhau. Tính xác suất để kết quả được chọn là một số lẻ.
+
+@3908 [4.1.4] (thu102025)
+Một túi đựng $4$ viên bi có cùng khối lượng và kích thước, được đánh số $1;2;3;4$. Lấy ngẫu nhiên lần lượt $2$ viên bi từ túi đó, viên bi lấy ra lần đầu không trả lại vào túi. Xác định không gian mẫu của phép thử và tính xác suất để lấy được $2$ viên bi mà tổng hai số trên hai viên bi đó là số chia $3$ dư $1$.
+
+@2469 [4.1.4] (gk22024)
+Một hộp đựng ba viên bi màu xanh (ký hiệu $X_1$, $X_2$, $X_3$) và hai viên bi màu vàng (ký hiệu $V_1$, $V_2$). Các viên bi đồng chất, giống nhau về hình dáng, có cùng kích thước và khối lượng. Bạn Thắng lấy ngẫu nhiên đồng thời hai viên bi từ trong hộp, các kết quả có thể xảy ra là đồng khả năng. Tính xác suất của biến cố $A$: "Bạn Thắng lấy được hai viên bi cùng màu".
+
+@2454 [4.1.1 4.1.4] (gk22024)
+Hai bạn nam Huy, Việt và ba bạn nữ Nga, Thảo, Diệp tham gia đội vẽ lịch Tết của lớp 9M. Cô giáo chọn ngẫu nhiên hai bạn để lên ý tưởng, chủ đề cho lịch Tết.
+a) Liệt kê các cách chọn ngẫu nhiên hai bạn để lên ý tưởng, chủ đề cho lịch Tết.
+b) Tính xác suất của mỗi biến cố sau:
+A: “Trong hai bạn được chọn ra, có một bạn nam và một bạn nữ”.
+B: “Trong hai bạn được chọn ra có bạn Việt”.
+
+@2680 [4.1.4] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/0ed0e4d4-74ff-45f0-b352-32e842e1b440_42f6a9d8_p1c4.png
+Một rô-bốt di chuyển trên một bảng gồm $7$ ô được đánh số từ $1$ đến $7$ như hình vẽ sau.
+Ban đầu, rô-bốt đứng ở ô số $4$. Mỗi bước, nó có thể nhảy sang trái hoặc sang phải, mỗi hướng có xác suất bằng nhau, và mỗi lần nhảy chỉ di chuyển đúng một ô. Tại ô số $1$ và ô số $7$ có đặt kẹo, và khi rô-bốt đến một trong hai ô này, nó lấy kẹo và dừng lại. Tính xác suất để rô-bốt lấy kẹo sau đúng $3$ bước.
+→ kho ghi đáp án: 0,25
+
+@2456 [4.1.1 4.1.4] (gk22024)
+Một hộp chứa $4$ tấm thẻ cùng loại được đánh số $2$; $5$; $7$; $10$. Bạn Phi và bạn Thanh lần lượt mỗi người lấy ra $1$ tấm thẻ từ hộp (biết trong mỗi đợt lấy thì bạn Phi lấy tấm thẻ trước và không bỏ tấm thẻ lại vào hộp).
+a) Liệt kê không gian mẫu của phép thử trên.
+b) Tính xác suất của mỗi biến cố sau:
+M: “Tích các số ghi trên $2$ tấm thẻ là số lẻ”.
+Q: “Số ghi trên tấm thẻ của bạn Phi lớn hơn số ghi trên tấm thẻ của bạn Thanh”.
+
+@3827 [4.1.1 4.1.4] (thu102025)
+Gieo đồng thời hai con xúc xắc cân đối, đồng chất loại $6$ mặt. Gieo xong ghi lại số chấm xuất hiện ở mặt trên của hai con xúc xắc. Khi đó:
+a) Số phần tử của không gian mẫu là $12$.
+b) Số kết quả thuận lợi của biến cố $A$: “Có đúng một con xúc xắc xuất hiện mặt $1$ chấm” là $6$.
+c) Biến cố $B$: “Tổng số chấm xuất hiện trên hai con xúc xắc bằng $13$” là biến cố không thể.
+d) Xác suất của biến cố $C$: “Tích số chấm xuất hiện trên hai con xúc xắc là số chẵn” bằng $\dfrac{3}{4}$.
+
+@3615 [4.1.4] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/4fa2adda-f29f-4143-bdf5-9bbff0d58aa1_15a71be2_p1c2.png
+Tấm bìa cứng $A$ hình tròn được chia thành $3$ hình quạt có diện tích bằng nhau, đánh số $1$; $2$; $3$. Tấm bìa cứng $B$ hình tròn được chia thành $5$ hình quạt có diện tích bằng nhau, đánh số $1$; $2$; $3$; $4$; $5$. Trục quay của tấm bìa $A$ và $B$ được gắn mũi tên ở tâm. Bạn An quay tấm bìa $A$, bạn Bảo quay tấm bìa $B$. Quan sát mũi tên dừng ở hình quạt nào trên hai tấm bìa. (Xem hình vẽ).
+Tính xác suất biến cố: "Tích hai số ở hình quạt mà hai mũi tên chỉ vào bằng một số có $2$ chữ số".
+
+@3750 [4.1.1 4.1.4] (thu102025)
+Cho hai tập hợp $A=\{3;4;5\}$ và $B=\{0;1;2\}$. Người ta viết ngẫu nhiên một số tự nhiên có hai chữ số $\overline{ab}$, trong đó chữ số hàng chục $a\in A$ và chữ số hàng đơn vị $b\in B$. Xét tính đúng sai của các mệnh đề sau:
+a) Không gian mẫu của phép thử có $9$ phần tử.
+b) Số các kết quả thuận lợi cho biến cố “Số tự nhiên được viết ra chia hết cho $5$” là $2$.
+c) Xác suất của biến cố “Số tự nhiên được viết ra lớn hơn $35$” là $\dfrac{2}{3}$.
+d) Xác suất của biến cố “Số tự nhiên được viết ra là một số chia hết cho $3$” là $\dfrac{1}{2}$.
+
+@3872 [4.1.2 4.1.4] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c0409fbe-3d32-4640-a6cb-3ec52732cc64_e1da1d1d_p1c2.png
+Bạn An ném ngẫu nhiên một viên bi vào bảng gồm các ô vuông (như hình vẽ). Biết rằng mỗi lần ném, viên bi chỉ có thể nằm gọn vào một ô vuông màu trắng hoặc một ô vuông màu đen và việc viên bi nằm trong ô vuông màu trắng hay ô vuông màu đen là đồng khả năng.
+a) Tính xác suất để trong $1$ lần ném, viên bi nằm trong ô vuông màu đen.
+b) Để trò chơi thêm kịch tính, An đặt ra quy luật tính điểm như sau: Nếu bi vào ô đen được cộng $5$ điểm, nếu vào ô trắng bị trừ $2$ điểm. Bạn An thực hiện ném bi $2$ lần liên tiếp. Tính xác suất để sau $2$ lần ném, tổng số điểm của An nhận được lớn hơn $0$.
+
+@dc11.51 [4.1.4] (dc2024)
+Quay hai lần bánh xe như hình bên và ghi lại kết quả. Tính xác suất để tích hai số thu được là số lẻ.
+[HÌNH: bánh xe tròn chia 5 hình quạt ghi các số 1, 2, 3, 4, 5]
+
+@dc12.22 [4.1.4] (dc2024)
+Ba bạn Châu, Đức, Minh được xếp ngẫu nhiên ngồi trên một hàng ghế có ba chỗ ngồi. Tính xác suất của các biến cố sau.
+a) A. “Châu không ngồi ngoài cùng bên phải”
+b) B. “Châu và Đức không ngồi cạnh nhau”
+
+@dc19.6 [4.1.4] (dc2024)
+Một hộp đựng 5 tấm thẻ như nhau được đánh số từ 1 đến 5. Rút ngẫu nhiên ba tấm thẻ trong hộp (Sau mỗi lần rút không trả lại thẻ vào trong hộp). Tính xác suất của biến cố $A$: "Tích các số trên ba tấm thẻ là số lẻ".
+
+@dc12.24 [4.1.1 4.1.4] (dc2024)
+Trên một dãy phố có ba quán ăn A, B, C. Hai bạn Thành và Công mỗi người chọn ngẫu nhiên một quán ăn để ăn trưa.
+a) Mô tả không gian mẫu của phép thử.
+b) Tính xác suất của biến cố E. “Có ít nhất một bạn chọn quán B”.
+
+@dc13.8 [4.1.4] (dc2024)
+Có hai túi I và II, mỗi túi chứa 4 tấm thẻ được đánh số 1, 2, 3, 4. Rút ngẫu nhiên từ mỗi túi ra một tấm thẻ và nhân hai số ghi trên tấm thẻ với nhau. Tính xác suất của biến cố A “Kết quả là một hoặc một số nguyên tố”
+
+@dc21.13 [4.1.4] (dc2024)
+Có năm đoạn thẳng có độ dài lần lượt là 2 cm, 4 cm, 6 cm, 8 cm và 10 cm. Lấy ngẫu nhiên ba đoạn thẳng trong năm đoạn thẳng trên. Tính xác suất của biến cố A: "Ba đoạn thẳng được lấy ra lập thành ba cạnh của một tam giác".
+
+@dc21.12 [4.1.4] (dc2024)
+Xét phép thử: "Gieo ngẫu nhiên hai con súc sắc cân đối và đồng chất". Tính xác suất của các biến cố sau:
+a) A: "Tổng số chấm trên hai mặt bằng 11";
+b) B: "Kết quả sau hai lần gieo là như nhau";
+c) C: "Tích số chấm trên hai mặt lớn hơn 12".
+
+@dc01.6 [4.1.4] (dc2025)
+Một túi đựng 5 viên bi có cùng khối lượng và kích thước như nhau, được đánh số 1; 2; 3; 4; 5. Xét phép thử: "Lấy ngẫu nhiên hai viên bi từ trong túi" và biến cố A: "Tích của hai số ghi trên hai viên bi lớn hơn 10" Tính xác xuất của biến cố A?
+
+@dc19.7 [4.1.4] (dc2024)
+Một bình đựng 6 viên bi có kích thước và khối lượng như nhau, trong đó có 3 viên bi màu xanh, 2 viên bi màu đỏ, 1 viên bi màu vàng. Chọn ngẫu nhiên hai viên bi. Tính xác suất biến cố $A$: "Trong hai viên bi được chọn, có ít nhất một viên màu vàng" là bao nhiêu?
+
+@dc09.4 [4.1.4] (dc2024)
+Một túi vải đựng 4 viên bi có cùng khối lượng và kích thước, được đánh số 1; 2; 3; 4. Lấy ngẫu nhiên hai viên bi trong túi. Hãy tính xác suất của mỗi biến cố sau:
+A: "Tích hai số ghi trên hai viên bi lớn hơn 3"
+B: "Tổng hai số ghi trên hai viên bi là số nguyên tố"
+
+@dc11.4 [4.1.4] (dc2024)
+Gieo đồng thời hai con xúc sắc cân đối đồng chất I và II. Tính xác suất của các biến cố sau:
+a) D: “Không có con xúc sắc nào xuất hiện mặt 6 chấm”
+b) E: “Số chấm xuất hiện trên con xúc sắc I là số chẵn và số chấm xuất hiện trên con xúc sắc II lớn hơn 4”
+c) F: “số chấm trên cả hai con xúc sắc đều lớn hơn 3”
+
+@dc21.14 [4.1.4] (dc2024)
+Bạn An gieo một đồng xu cân đối và bạn Bình rút ngẫu nhiên một tấm thẻ từ hộp chứa 5 tấm thẻ ghi các số 1; 2; 3; 4; 5. Tính xác suất của các biến cố sau:
+E: "Rút được tấm thẻ ghi số lẻ";
+F: "Rút được tấm thẻ ghi số chẵn và đồng xu xuất hiện mặt sấp";
+G: "Rút được tấm thẻ ghi số 5 hoặc đồng xu xuất hiện mặt ngửa".
+
+@dc13.4 [4.1.4] (dc2024)
+Một hộp chứa 4 tấm thẻ cùng loại. Trên mỗi tấm thẻ được đánh số tương ứng là 2; 3; 5; 8. Bạn Phi và bạn Thanh lần lượt mỗi người lấy ra 1 tấm thẻ từ hộp (Biết trong mỗi đợt lấy thì bạn Phi lấy tấm thẻ trước và không bỏ tấm thẻ lại vào hộp). Tính xác suất của biến cố sau: M “Tích các số ghi trên 2 tấm thẻ là số lẻ”.
+
+@dc01.2 [4.1.4] (dc2025)
+Trên mặt phẳng cho năm điểm phân biệt $A, B, C, D, E$ trong đó không có 3 điểm nào thẳng hàng. Hai điểm $A, B$ được tô màu đỏ; ba điểm $C, D, E$ được tô màu xanh. Bạn Châu chọn ra ngẫu nhiên một điểm tô màu đỏ, sau đó chọn ngẫu nhiên một điểm tô màu xanh để nối thành một đoạn thẳng. Tính xác suất của mỗi biến cố $X$: "Trong hai điểm được chọn ra có điểm $A$".
+
+@dc11.3 [4.1.4] (dc2024)
+Hai bạn An và Bình chơi một trò chơi như sau: An chọn ngẫu nhiên một số trong tập hợp $\{5; 6; 7; 8; 9; 10\}$, Bình chọn ngẫu nhiên một số trong tập hợp $\{4; 5; 7; 8; 9; 11\}$. Bạn nào chọn được số lớn hơn sẽ là người thắng cuộc. Nếu hai số chọn được bằng nhau thì kết quả là hoà. Tính xác suất của các biến cố sau:
+a) A: “Bạn An thắng”
+b) B: “Bạn Bình thắng”
+c) C: “Hai bạn hoà”
+
+@dc09.3 [4.1.1 4.1.4] (dc2025, dc2024, dc2024)
+Hộp thứ nhất đựng 1 quả bóng trắng, 1 quả bóng đỏ. Hộp thứ hai đựng 1 quả bóng đỏ, quả bóng vàng. Lấy ra ngẫu nhiên từ mỗi hộp 1 quả bóng.
+a) Xác định không gian mẫu và số kết quả có thể xảy ra của phép thử.
+b) Biết rằng các quả bóng có cùng kích thước và khối lượng. Hãy tính xác suất của mỗi biến cố sau:
+A: "Hai quả bóng lấy ra có cùng màu".
+B: "Có đúng một quả bóng màu đỏ trong hai quả bóng lấy ra".
+
+@dc12.23 [4.1.1 4.1.4] (dc2024)
+Có hai túi I và II. Túi I chứa 3 tấm thẻ cùng loại, đánh số 4; 5; 6. Túi II chứa 2 tấm thẻ cùng loại, đánh số 7; 8. Từ mỗi túi I và II, rút ngẫu nhiên một tấm thẻ.
+a) Liệt kê các kết quả có thể xảy ra đối với số xuất hiện trên 2 tấm thẻ được rút ra.
+b) Tính xác suất của mỗi biến cố sau.
+A. “Hai số ghi trên hai tấm thẻ chênh nhau 3 đơn vị”.
+B. “Tích hai số ghi trên hai tấm thẻ là một số lẻ”.
+C. “Tổng hai số ghi trên hai tấm thẻ là một số nguyên tố”.
+
+@dc11.5 [4.1.1 4.1.4] (dc2024)
+Bạn Tùng và Trung thực hành phép thử lấy ngẫu nhiên, trong đó bạn Tùng lấy thực hiện lấy một quả cầu từ túi đựng gồm một quả bóng màu đỏ và một quả cầu màu trắng có cùng khối lượng, cùng kích thước, bạn Trung rút ngẫu nhiên một tấm thẻ từ một hộp đựng ba tấm thẻ A, B, C.
+a) Mô tả không gian mẫu của phép thử.
+b) Hãy mô tả kết quả thuận lợi của các biến cố sau:
+G: “Bạn Tùng lấy được quả cầu màu đỏ”
+H: “Bạn Tùng lấy đượ quả bóng màu trắng và bạn Trung không rút được tấm thẻ B”
+K: “ Bạn Trung rút được tấm thẻ C”
+c) Tính xác suất của các biến cố trên.
+
+@dc10.21 [4.1.4] (dc2024)
+Tấm bìa cứng $A$ hình tròn được chia thành 3 hình quạt có diện tích bằng nhau, đánh số 1; 2; 3 và tấm bìa cứng $B$ hình tròn được chia thành 5 hình quạt có diện tích bằng nhau, đánh số 1; 2; 3; 4; 5. Trục quay của $A$ và $B$ được gắn mũi tên ở tên. Bạn Nam quay tấm bìa $A$, bạn Bình quay tấm bìa $B$. Quan sát xem mũi tên dừng ở hình quạt nào trên hai tấm bìa. (xem hình vẽ)
+[HÌNH: tấm bìa A chia 3 hình quạt ghi 1, 2, 3; tấm bìa B chia 5 hình quạt ghi 1, 2, 3, 4, 5; mỗi tấm có mũi tên ở tâm]
+Cho các biến cố sau:
+$E$: "Tích hai số ở hình quạt mà hai mũi tên chỉ vào bằng 6".
+$F$: "Tích hai số ở hình quạt mà hai mũi tên chỉ vào nhỏ hơn 5".
+a) Số phần tử của $\Omega$ là 8.
+b) Số kết quả thuận lợi cho biến cố $E$ là 2.
+c) Số kết quả thuận lợi cho biến cố $F$ nhiều hơn biến cố $E$ là 5.
+d) Xác suất của biến cố $F$ là $\dfrac{7}{8}$.
+
+==== DẠNG 4.1.5 Biết xác suất, tìm số vật (đề Hà Nội có 6 câu, đặt được 4)
+
+@3865 [4.1.5] (thu102024)
+Một hộp đựng $30$ viên bi đỏ và một số bi xanh có cùng kích thước và khối lượng. Lấy ngẫu nhiên một viên bi từ hộp. Tính số viên bi màu xanh, biết rằng xác suất của biến cố "Lấy được một viên bi xanh từ hộp" là $0,4$.
+
+@2652 [4.1.5] (gk22025)
+Một hộp có 36 quả bóng với kích thước và khối lượng như nhau, mỗi quả bóng được ghi một trong các số $1$; $2$; $3$; $\ldots$; $35$; $36$. Hai quả bóng khác nhau thì ghi hai số khác nhau. Xét phép thử "Lấy ngẫu nhiên một quả bóng trong hộp".
+a) Tính xác suất của biến cố $A$: "Số xuất hiện trên quả bóng được lấy ra là bội của $4$".
+b) Mỗi quả bóng trong hộp trên chỉ có một màu là đỏ hoặc xanh. Biết rằng xác suất của biến cố "Lấy được quả bóng màu đỏ" gấp $2$ lần xác suất của biến cố "Lấy được quả bóng màu xanh". Hỏi trong hộp có bao nhiêu quả bóng đỏ, bao nhiêu quả bóng xanh?
+
+@dc21.10 [4.1.5] (dc2024)
+Trong túi đựng 48 viên bi cùng kích thước và khối lượng với hai màu đỏ và xanh. Lấy ngẫu nhiên một viên bi từ túi. Biết rằng xác suất lấy được viên bi đỏ bằng 92% xác suất lấy được viên bi màu xanh. Hỏi trong túi có bao nhiêu viên bi đỏ, bao nhiêu viên bi xanh?
+
+@dc10.27 [4.1.5] (dc2025, dc2024, dc2024)
+Một hộp chứa 5 quả bóng màu đỏ và một số quả bóng trắng. Các quả bóng có cùng kích thước và khối lượng. Lấy ra ngẫu nhiên một quả bóng từ hộp, xem màu rồi trả lại hộp. Biết xác suất của biến cố "Lấy được quả bóng màu đỏ" là 0,25. Hỏi trong hộp có bao nhiêu quả bóng màu trắng?

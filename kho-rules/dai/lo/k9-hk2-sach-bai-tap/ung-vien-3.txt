@@ -1,0 +1,1587 @@
+
+######## NHÓM 3.1 Bảng tần số - Biểu đồ tần số
+
+==== DẠNG 3.1.1 Lập bảng tần số, tần số tương đối từ dãy dữ liệu (đề Hà Nội có 26 câu, đặt được 20)
+
+@dc20.1 [3.1.1] (dc2024)
+Điều tra về sự tiêu thụ điện năng (tính theo kw.h) của một số phòng cho thuê trong một chung cư mini, ta được kết quả như bảng sau. Hãy trả lời các câu hỏi dưới đây
+| 165 | 85 | 65 | 65 | 70 | 50 | 45 | 100 | 45 | 100 |
+|---|---|---|---|---|---|---|---|---|---|
+| 100 | 100 | 100 | 90 | 53 | 70 | 140 | 41 | 50 | 150 |
+1.1. Dấu hiệu tìm hiểu ở đây là?
+⟦A. Sự tiêu thụ điện năng của các phòng. | B. Sự tiêu thụ điện năng của một phòng. | C. Sự tiêu thụ điện năng (tính theo kw.h) của một chung cư mini. | D. Sự tiêu thụ điện năng (tính theo kw.h) của một số phòng trong một chung cư mini.
+1.2. Có bao nhiêu phòng cần điều tra? | undefined. 22 | undefined. 20 | undefined. 28 | undefined. 30
+1.3. Có bao nhiêu phòng tiêu thụ mức điện năng nhỏ hơn 100 kwh | undefined. 22 | undefined. 10 | undefined. 12 | undefined. 15⟧
+
+@dc24.14 [3.1.1] (dc2024)
+Thống kê lượng hàng bán được (đơn vị: chiếc) của $39$ mặt hàng ở một siêu thị điện máy như sau. Có bao nhiêu giá trị khác nhau và các giá trị đó là:
+| 4 | 5 | 5 | 8 | 9 | 10 | 5 | 10 | 4 | 8 | 4 | 9 | 7 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 7 | 10 | 5 | 9 | 8 | 7 | 10 | 7 | 9 | 9 | 5 | 10 |
+| 4 | 9 | 4 | 8 | 5 | 4 | 5 | 9 | 4 | 8 | 8 | 5 | 9 |
+⟦A. 4 giá trị khác nhau là 4; 5; 8; 9 | B. 5 giá trị khác nhau là 4; 5; 7; 8; 9 | C. 6 giá trị khác nhau là 4; 5; 7; 8; 9; 10 | D. 7 giá trị khác nhau là 4; 5; 6; 7; 8; 9; 10⟧
+
+@dc20.6 [3.1.1] (dc2024)
+Tổng điểm mà các thành viên đội tuyển Olympic Toán quốc tế (IMO – hình thức thi trực tiếp) của Việt Nam đạt được trong các năm 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023 được thống kê lần lượt như sau: 159; 161; 133; 113; 148; 180; 157; 151; 151; 155; 148; 177; 150; 196; 180. (Nguồn: https://imo-official.org).
+6.1. Cho biết có bao nhiêu số liệu thống kê ở trên.
+⟦A. 14 | B. 15 | C. 30 | D. 28
+6.2. Trong các số liệu thống kê ở trên có bao nhiêu giá trị khác nhau? | undefined. 12 | undefined. 13 | undefined. 14 | undefined. 15⟧
+
+@dc20.5 [3.1.1] (dc2024)
+Một công ty nông sản xuất khẩu 4 mặt hàng chủ lực là Chè (C), Hạt điều (Đ), Hạt tiêu (T), Sắn (S). 40 container hàng xuất khẩu của công ty được thông quan qua cửa khẩu quốc tế Móng Cái vào tháng 5 năm 2023 như sau. Tần số tương đối của các giá trị C, Đ, T, S lần lượt là:
+| C | C | C | Đ | Đ | Đ | Đ | C | C | C | T | T | S | S | S | C | C | C | Đ | T |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T | T | S | Đ | Đ | C | S | S | S | C | T | T | Đ | Đ | T | T | T | C | C | T |
+⟦A. 22,5%; 32,5%; 17,5%; 27,5% | B. 32,5%; 22,5%; 27,5%; 17,5% | C. 27,5%; 27,5%; 17,5%; 32,5% | D. 37,5%; 27,5%; 22,5%; 12,5%⟧
+
+@dc20.8 [3.1.1] (dc2024)
+Khối lượng thức ăn trung bình (đơn vị: gam) trong một ngày cho mỗi con lợn 50 kg của một số hộ gia đình được thống kê như sau:
+| 2200 | 2150 | 2100 | 2100 | 2200 | 2200 | 2100 | 2200 | 2100 | 2050 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2100 | 2200 | 2200 | 2150 | 2050 | 2100 | 2200 | 2050 | 2100 | 2050 |
+| 2150 | 2100 | 2050 | 2200 | 2150 | 2100 | 2150 | 2100 | 2200 | 2200 |
+| 2100 | 2100 | 2050 | 2150 | 2100 | 2150 | 2150 | 2100 | 2150 | 2100 |
+| 2100 | 2050 | 2100 | 2200 | 2200 | 2100 | 2100 | 2150 | 2200 | 2150 |
+8.1. Có bao nhiêu giá trị thống kê?
+⟦A. 2200 | B. 50 | C. 100 | D. 4
+8.2. Số giá trị khác nhau là: | undefined. 4 | undefined. 100 | undefined. 50 | undefined. 2200
+8.3. Tần số của giá trị 2100 là: | undefined. 7 | undefined. 18 | undefined. 12 | undefined. 13
+8.4. Tần số tương đối của giá trị 2150 là: | undefined. 14% | undefined. 36% | undefined. 24% | undefined. 26%⟧
+
+@dc24.18 [3.1.1] (dc2024)
+Khối lượng thức ăn trung bình (đơn vị: gam) trong một ngày cho mỗi con lợn $50$ kg của một số hộ gia đình được thống kê như sau:
+| 2200 | 2150 | 2100 | 2100 | 2200 | 2200 | 2100 | 2200 | 2100 | 2050 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2100 | 2200 | 2200 | 2150 | 2050 | 2150 | 2200 | 2050 | 2100 | 2050 |
+| 2150 | 2100 | 2050 | 2200 | 2150 | 2100 | 2150 | 2100 | 2200 | 2200 |
+| 2100 | 2100 | 2050 | 2150 | 2100 | 2150 | 2150 | 2100 | 2150 | 2100 |
+| 2100 | 2050 | 2100 | 2200 | 2200 | 2100 | 2100 | 2150 | 2200 | 2150 |
+Tần số tương đối của giá trị $2200$ là:
+⟦A. 14% | B. 36% | C. 24% | D. 26%⟧
+
+@dc20.7 [3.1.1] (dc2024)
+Thống kê số quyển sách quyên góp ủng hộ thư viện nhà trường của 100 học sinh khối 9 như sau:
+| 50 | 38 | 35 | 38 | 50 | 38 | 27 | 38 | 47 | 27 | 27 | 35 | 38 | 32 | 38 | 32 | 35 | 32 | 35 | 32 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 38 | 38 | 35 | 32 | 35 | 38 | 38 | 50 | 32 | 47 | 27 | 38 | 35 | 27 | 47 | 35 | 38 | 38 | 32 | 35 |
+| 35 | 35 | 27 | 32 | 38 | 35 | 32 | 32 | 38 | 32 | 38 | 35 | 27 | 38 | 27 | 38 | 27 | 32 | 38 | 38 |
+| 38 | 32 | 38 | 32 | 35 | 27 | 35 | 38 | 32 | 27 | 50 | 32 | 27 | 35 | 47 | 32 | 38 | 27 | 32 | 32 |
+| 38 | 27 | 35 | 38 | 35 | 47 | 35 | 38 | 35 | 38 | 35 | 35 | 35 | 35 | 35 | 27 | 50 | 38 | 32 | 38 |
+7.1. Trong 100 số liệu thống kê ở trên, có bao nhiêu giá trị khác nhau?
+⟦A. 6 | B. 7 | C. 8 | D. 9
+7.2. Tần số của giá trị 27 là? | undefined. 15 | undefined. 20 | undefined. 25 | undefined. 30
+7.3. Tần số tương đối của giá trị 38 là? | undefined. 15% | undefined. 20% | undefined. 25% | undefined. 30%
+7.4. Tần số tương đối của giá trị 32 là? | undefined. 15% | undefined. 20% | undefined. 25% | undefined. 30%⟧
+
+@4067 [3.1.1] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/a8ad6ed2-764f-4d73-ac6c-0cf96102072b_be0ad309_p1c1.png
+Thống kê tuổi thọ của $30$ bóng đèn điện được lắp thử (đơn vị: giờ) được cho trong bảng dưới đây:
+Lập bảng tần số và tần số tương đối của mẫu số liệu trên.
+
+@3536 [3.1.1] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/ec425ee2-ad27-48a7-aa84-27effd0d137f_25222825_p1c1.png
+Thời gian đi từ nhà đến trường (đơn vị: phút) của $16$ bạn học sinh được ghi lại ở bảng sau:
+Lập bảng tần số của mẫu số liệu thống kê trên. Hãy cho biết, trong $16$ bạn học sinh trên, có bao nhiêu bạn học sinh dành thời gian để đi đến trường nhiều hơn $10$ phút?
+
+@4068 [3.1.1] (thu102026)
+Thống kê tuổi thọ của $30$ bóng đèn điện được lắp thử (đơn vị: giờ) được cho trong bảng dưới đây:
+$1180;\ 1150;\ 1190;\ 1170;\ 1180;\ 1170;\ 1160;\ 1170;\ 1160;\ 1150$
+$1190;\ 1180;\ 1170;\ 1170;\ 1170;\ 1190;\ 1170;\ 1170;\ 1170;\ 1180$
+$1170;\ 1160;\ 1160;\ 1160;\ 1170;\ 1160;\ 1180;\ 1180;\ 1150;\ 1170$
+Có người nói: "Có trên $75\%$ bóng đèn có tuổi thọ từ $1160$ đến $1180$ giờ". Theo em nhận định đó đúng hay sai?
+
+@3871 [3.1.1] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/07696605-cb3f-4dd6-bc02-883008064125_e1da1d1d_p1c1.png
+Trong bài thơ "Gọi mẹ", nhà thơ Lưu Quang Vũ ($1948-1988$) day dứt vì những lỗi lầm ngày thơ bé (bài thơ được viết vào năm $1969$, khi tác giả đang tại ngũ) như sau:
+"Mẹ ơi nếu con được sống lại tuổi thơ
+Con sẽ chẳng bao giờ mải chơi trốn học
+Đứa con trai nhiều lỗi lầm ương nghạnh
+Sẽ không lần nào làm mẹ xót xa."
+Mẫu dữ liệu thống kê các chữ cái $B$, $H$, $I$, $S$ xuất hiện trong đoạn thơ trên được mô tả ở bảng sau:
+Lập bảng tần số của mẫu dữ liệu thống kê đã cho ở bảng trên.
+
+@2502 [3.1.1] (gk22025)
+Thống kê tuổi thọ của $30$ bóng đèn điện được lắp thử (đơn vị: giờ) được cho trong bảng dưới đây:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 1180 & 1150 & 1190 & 1170 & 1180 & 1170 & 1160 & 1170 & 1160 & 1150 \\ \hline 1190 & 1180 & 1170 & 1170 & 1170 & 1190 & 1170 & 1170 & 1170 & 1180 \\ \hline 1170 & 1160 & 1160 & 1160 & 1170 & 1160 & 1180 & 1180 & 1150 & 1170 \\ \hline\end{array}$
+a) Lập bảng tần số của dữ liệu trên.
+b) Tìm tần số tương đối của các bóng đèn có tuổi thọ cao nhất.
+
+@dc20.17 [3.1.1] (dc2024)
+Thầy Tùng ghi lại điểm bài kiểm tra giữa học kì I môn Toán của một số bạn học sinh khối 9 như sau, Có thể thu gọn bảng số liệu trên được không?
+| 6 | 9 | 9 | 8 |
+|---|---|---|---|
+| 8 | 8 | 6 | 9 |
+| 8 | 8 | 6 | 10 |
+| 7 | 6 | 9 | 10 |
+| 7 | 7 | 7 | 9 |
+
+@dc04.72 [3.1.1] (dc2025, dc2024)
+Thống kê số cuộc gọi đến tổng đài CSKH mỗi ngày trong tháng 11/2024 được ghi lại như sau:
+| 4 | 2 | 6 | 3 | 6 | 3 | 2 | 5 | 4 | 2 | 5 | 4 | 3 | 3 | 3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | 5 | 4 | 4 | 3 | 4 | 6 | 5 | 3 | 6 | 3 | 5 | 3 | 5 | 5 |
+a) Xác định cỡ mẫu.
+b) Lập bảng tần số cho mẫu số liệu trên.
+c) Có bao nhiêu giá trị có tần số lớn hơn 4?
+
+@dc10.53 [3.1.1] (dc2025, dc2024)
+Một đội bóng đá thi đấu 26 trận trong một mùa giải. Số bàn thắng mà đội đó ghi được trong từng trận đấu được thống kê lại như sau:
+| 2 | 3 | 2 | 3 | 3 | 1 | 0 | 3 | 1 | 0 | 1 | 1 | 2 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | 4 | 0 | 0 | 2 | 2 | 2 | 0 | 3 | 4 | 0 | 2 | 0 |
+Mẫu dữ liệu trên có bao nhiêu giá trị khác nhau? Xác định tần số của mỗi giá trị và lập bảng tần số của mẫu dữ liệu.
+
+@dc04.73 [3.1.1] (dc2025, dc2024)
+Bảng sau đây ghi lại tên của các bạn đạt điểm tốt vào các ngày trong tuần của lớp 9V, mỗi điểm tốt ghi tên một lần.
+| Ngày | Thứ Hai | Thứ Ba | Thứ Tư | Thứ Năm | Thứ Sáu |
+|---|---|---|---|---|---|
+| Tên bạn đạt điểm tốt | Bình, Nam | Tuấn, Thảo | Bình | Yến, Nam | Nam, Thảo |
+a) Trong tuần những bạn nào đạt điểm tốt? Mỗi bạn đạt được mấy điểm tốt?
+b) Lập bảng tần số cho dãy dữ liệu này. Bạn nào có số lần đạt điểm tốt nhiều nhất?
+
+@dc04.76 [3.1.1] (dc2025, dc2024)
+Sau khi điều tra 60 hộ gia đình ở vùng dân cư về số nhân khẩu của mỗi hộ gia đình, người ta được dãy số liệu sau. Lập bảng tần số tương đối của mẫu số liệu thống kê trên.
+| 6 | 6 | 6 | 7 | 5 | 5 | 4 | 5 | 6 | 4 | 4 | 8 | 6 | 6 | 6 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6 | 5 | 5 | 5 | 4 | 6 | 6 | 7 | 7 | 5 | 5 | 5 | 5 | 6 | 4 |
+| 4 | 6 | 6 | 6 | 6 | 5 | 5 | 5 | 4 | 8 | 6 | 6 | 5 | 5 | 5 |
+| 5 | 6 | 6 | 4 | 5 | 6 | 7 | 6 | 8 | 6 | 5 | 5 | 6 | 5 | 6 |
+
+@dc19.1 [3.1.1] (dc2024)
+Sau bài thi môn Ngữ văn, cô giáo ghi lại số lỗi chính tả mà một học sinh mắc phải vào bảng thống kê sau:
+| 2 | 5 | 2 | 2 | 1 | 3 | 4 | 0 | 5 | 2 | 5 | 1 | 2 | 1 | 3 | 5 | 1 | 0 | 4 | 1 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 2 | 1 | 4 | 3 | 3 | 2 | 0 | 4 | 5 | 4 | 5 | 1 | 4 | 1 | 1 | 0 | 3 | 1 | 4 |
+a) Mẫu số liệu trên gồm những giá trị khác nhau nào?
+b) Hãy lập bảng tần số và bảng tần số tương đối của số lỗi chính tả mà học sinh mắc phải.
+
+@dc13.5 [3.1.1] (dc2024)
+Sau bài kiểm tra môn Ngữ văn, giáo viên ghi lại số lỗi trong bài làm của 32 học sinh mắc phải như sau:
+| 0 | 2 | 3 | 1 | 3 | 0 | 2 | 0 | 3 | 1 | 0 | 4 | 4 | 1 | 2 | 0 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | 0 | 0 | 3 | 2 | 1 | 1 | 0 | 2 | 3 | 1 | 0 | 2 | 4 | 1 |
+a) Tính tần số tương đối của số lỗi chính tả mà 32 học sinh mắc phải.
+b) Trong số học sinh được khảo sát, giáo viên muốn chọn ra 25% số học sinh mắc nhiều lỗi nhất để hướng dẫn cách sửa. Hỏi giáo viên cần chọn các học sinh mắc bao nhiêu lỗi?
+
+@dc04.77 [3.1.1] (dc2025, dc2024)
+Điều tra về "Loại nhạc cụ bạn muốn chơi nhất" đối với các bạn trong lớp, bạn Linh thu được ý kiến trả lời và ghi lại như dưới đây:
+| Đàn piano | Trống | Đàn Bầu | Đàn piano | Đàn guitar |
+|---|---|---|---|---|
+| Đàn guitar | Sáo | Đàn guitar | Đàn guitar | Đàn piano |
+| Sáo | Đàn piano | Sáo | Kèn harmonica | Đàn violin |
+| Trống | Đàn guitar | Đàn Bầu | Đàn piano | Đàn piano |
+| Đàn violin | Đàn piano | Đàn violin | Sáo | Trống |
+| Kèn harmonica | Đàn violin | Đàn piano | Đàn piano | Đàn guitar |
+a) Có bao nhiêu loại nhạc cụ được các bạn nêu trên?
+b) Hãy xác định tỉ lệ phần trăm học sinh chọn mỗi loại nhạc cụ.
+
+==== DẠNG 3.1.2 Đọc bảng tần số, tần số tương đối (đề Hà Nội có 44 câu, đặt được 33)
+
+@3919 [3.1.2] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/ccbdec94-dc0a-4ee7-9df2-88b590cbd68b_5cebbbee_p1c2.png
+Cô Hiền khai trương cửa hàng bán áo sơ mi nam. Số áo cửa hàng đã bán ra trong tháng đầu tiên được thống kê trong bảng tần số sau:
+Số áo cỡ $40$ bán được là:
+⟦A. $76$. | B. $61$. | C. $53$. | D. $22$.⟧
+
+@3971 [3.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/d5fd5d00-0266-42c5-9824-68403f5bfc5b_14871aa5_p1c7.png
+Để mua giày cho $16$ bạn nam trong lớp tập luyện thể thao, bạn Minh đã thu thập cỡ giày của các bạn nam trong lớp và ghi lại theo bảng sau:
+Tần số của giá trị cỡ giày $39$ là
+⟦A. $6$. | B. $5$. | C. $4$. | D. $2$.⟧
+
+@3970 [3.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/adae7e21-d73c-49e1-b989-2e51aff95fcd_14871aa5_p1c5.png
+Khảo sát mức độ hài lòng của $40$ học sinh lớp $8A$ về bữa trưa được cung cấp tại một trường THCS người ta thu được bảng tần số tương đối sau:
+Số học sinh lớp $8A$ không hài lòng về bữa trưa được cung cấp ở trường là
+⟦A. $32$. | B. $18$. | C. $14$. | D. $8$.⟧
+
+@3806 [3.1.2] (thu102025)
+Bảng dưới đây cho biết nhiệt độ trung bình của các tháng trong năm ở Hà Nội.
+Nhiệt độ ($^\circ C$) của các tháng $1$ đến $12$ lần lượt là: $16,4$; $17,0$; $20,2$; $23,7$; $27,3$; $28,8$; $28,9$; $28,2$; $27,2$; $24,6$; $21,4$; $18,2$.
+(Nguồn: Tập bản đồ Địa lí $6$, NXB giáo dục Việt Nam, $2020$)
+Nhiệt độ trung bình của tháng $5$ là
+⟦A. $20,2^\circ C$. | B. $23,7^\circ C$. | C. $27,3^\circ C$. | D. $28,8^\circ C$.⟧
+
+@dc20.3 [3.1.2] (dc2024)
+Công thức tính tần số tương đối $f_i$ của giá trị $x_i$ là:
+⟦A. $f_i=n_i\cdot N$ | B. $f_i=\dfrac{n_i}{N}$ | C. $f_i=\dfrac{N}{n_i}$ | D. $f_i=\dfrac{n_i}{N}\cdot x_i$⟧
+
+@dc10.5 [3.1.2] (dc2024)
+[Dùng bảng số liệu ở Câu 4]
+Tần số xuất hiện của mặt 3 chấm là
+⟦A. 9. | B. 10. | C. 11. | D. 12.⟧
+
+@dc10.6 [3.1.2] (dc2024)
+[Dùng bảng số liệu ở Câu 4]
+Tần số tương đối xuất hiện của mặt 5 chấm là
+⟦A. 6%. | B. 8%. | C. 12%. | D. 14%.⟧
+
+@dc20.15 [3.1.2] (dc2024)
+Dãy $N$ số liệu thống kê được cho trong bảng phân bố tần suất sau đây:
+| Giá trị | 0 | 1 | 2 | 3 | 4 | Cộng |
+|---|---|---|---|---|---|---|
+| Tần suất (%) | 6,25 | 50 | 25 | 6,25 | 12,5 | 100% |
+$N$ có thể nhận giá trị nào trong các giá trị cho sau đây?
+⟦A. $N=72$ | B. $N=68$ | C. $N=88$ | D. $N=64$⟧
+
+@dc24.17 [3.1.2] (dc2024)
+Một cửa hàng đem cân một số bao gạo (đơn vị kilogram), kết quả ghi lại ở bảng sau:
+| Khối lượng 1 bao (x) | 40 | 45 | 50 | 55 | 60 | 65 | |
+|---|---|---|---|---|---|---|---|
+| Tần số (n) | 2 | 3 | 6 | 8 | 4 | 1 | N = 24 |
+Chọn phát biểu sai trong các phát biểu sau
+⟦A. Có 6 giá trị khác nhau của dấu hiệu. | B. Khối lượng chủ yếu của 1 bao gạo là: 50kg và 55kg. | C. Khối lượng cao nhất của một bao gạo là 60kg. | D. Khối lượng thấp nhất của một bao gạo là 40 kg.⟧
+
+@dc24.16 [3.1.2] (dc2024)
+Một cửa hàng đem cân một số bao gạo (đơn vị kilogram), kết quả ghi lại ở bảng sau:
+| Khối lượng 1 bao (x) | 40 | 45 | 50 | 55 | 60 | 65 | |
+|---|---|---|---|---|---|---|---|
+| Tần số (n) | 2 | 3 | 6 | 8 | 4 | 1 | N = 24 |
+Có bao nhiêu bao gạo cân nặng lớn hơn $50$ kg?
+⟦A. 13 | B. 14 | C. 12 | D. 32⟧
+
+@dc20.4 [3.1.2] (dc2024)
+Một trường trung học cơ sở thống kê số giờ (trung bình) chơi thể thao trong một tuần của 420 học sinh. Kết quả mẫu số liệu thống kê đó được cho ở bảng tần số sau. Tần số tương đối của các giá trị lần lượt là:
+| Số giờ chơi thể thao ($x$) | 8 | 9 | 10 | 12 | Cộng |
+|---|---|---|---|---|---|
+| Tần số ($n$) | 147 | 126 | 84 | 63 | $N=420$ |
+⟦A. 35%; 30%; 20%; 15% | B. 34%; 32%; 21%; 13% | C. 36%; 33%; 16%; 15% | D. 34%; 31%; 22%; 13%⟧
+
+@dc10.4 [3.1.2] (dc2024)
+Bạn Minh gieo một con xúc xắc cân đối và đồng chất một số lần và ghi lại tần số, tần số tương đối số lần xuất hiện của mỗi mặt trong bảng sau:
+| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm | Tổng |
+|---|---|---|---|---|---|---|---|
+| Tần số | 6 | 1 | 10 | 12 | 3 | 8 | $n=40$ |
+| Tần số tương đối (%) | 15 | 2,5 | 25 | 30 | 7 | 20 | 100 |
+Trong bảng số liệu trên có một số liệu không chính xác. Khẳng định nào sau đây là đúng?
+⟦A. Giá trị mặt 2 chấm sai tần số tương đối, sửa lại: 2%. | B. Giá trị mặt 5 chấm sai tần số tương đối, sửa lại: 7,5%. | C. Giá trị mặt 6 chấm sai tần số tương đối, sửa lại: 20,5%. | D. Giá trị mặt 4 chấm sai tần số tương đối, sửa lại: 30,5%.⟧
+
+@3602 [3.1.2] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/d2f817b8-3d7a-43a7-81e5-19d909068952_3613bb66_p1c1.png
+Bạn Minh hỏi $40$ bạn học sinh bất kì về môn học mà bạn đó yêu thích nhất. Kết quả thống kê được ghi lại ở bảng sau
+Hãy chỉ ra tần số và tính tần số tương đối của môn Lịch sử.
+
+@3975 [3.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/293a7fef-f900-416a-9046-f7c944047c74_14871aa5_p2c1.png
+Bạn An gieo một con xúc xắc cân đối, đồng chất nhiều lần và ghi lại kết quả như bảng sau
+Biết rằng tần số tương đối xuất hiện mặt $3$ chấm là $22\%$. Hãy xác định tần số tương đối xuất hiện mặt $5$ chấm.
+
+@ks15843.1 [3.1.2] (ks2024)
+Bảng dưới đây thống kê số lần giáo viên sử dụng trí tuệ nhân tạo (AI) trong tháng 1/2025 tại một trường THCS. Tính tổng số giáo viên trong trường đã sử dụng AI ít nhất 1 lần? Có bao nhiêu giáo viên đã sử dụng AI 5 lần trong tháng đó?
+
+@ks15591.1 [3.1.2] (ks2024)
+Một cỗ máy gieo một xúc xắc cân đối, đồng chất 30 lần liên tiếp, có 5 lần xuất hiện mặt 4 chấm. a) Tính xác suất thực nghiệm của biến cố A: “Mặt xuất hiện của xúc xắc là mặt 4 chấm”. b) Giả sử cỗ máy gieo xúc xắc 12000 lần liên tiếp. Dự đoán số lần xuất hiện mặt 4 chấm.
+
+@4191 [3.1.2] (thu102024, dc2024)
+Gieo một con xúc xắc đồng chất $100$ lần và ghi lại kết quả trong bảng sau:
+Số chấm xuất hiện: $1$; $2$; $3$; $4$; $5$; $6$
+Tần số: $20$; $15$; $x$; $30$; $12$; $10$
+Xét biến cố $A$: “Số chấm xuất hiện trên mặt xúc xắc là số lẻ chia hết cho $3$”. Tính xác suất của biến cố $A$.
+
+@3798 [3.1.2] (thu102025)
+Kết quả khảo sát chất lượng môn Toán một lớp $9$ của trường THCS $A$ như sau: điểm $5$ có tần số $4$; điểm $6$ có tần số $6$; điểm $7$ có tần số $12$; điểm $8$ có tần số $8$; điểm $9$ có tần số $8$; điểm $10$ có tần số $2$.
+Lập bảng tần số tương đối của mẫu số liệu thống kê đó.
+
+@3763 [3.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/9c519780-19dd-4d60-8a85-1834ec7d27ba_f37db9ad_p2c1.png
+Bảng sau cho biết trữ lượng bô xít (đơn vị: tỉ tấn) của các quốc gia trên thế giới (Nguồn: Cục Khảo sát địa chất Mỹ công bố năm $2022$).
+Tính tỉ số phần trăm trữ lượng bô xít của Việt Nam so với tổng trữ lượng bô xít của toàn thế giới (kết quả làm tròn đến chữ số thập phân thứ nhất).
+
+@3531 [3.1.2] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/14731db9-861c-43bf-abda-962984aa3d7d_bc8e911b_p1c1.png
+Kết quả bình chọn danh hiệu "Cầu thủ xuất sắc nhất" trong giải bóng đá học sinh trường $A$ được Ban tổ chức ghi lại như sau:
+Biết mỗi người chỉ được bình chọn cho một cầu thủ.
+a) Có tất cả bao nhiêu người tham gia bình chọn?
+b) Tính tần số tương đối cho số lượng bình chọn của cầu thủ Đức Thành.
+
+@4248 [3.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/daf6b3a5-9651-4fa2-9007-6c5d3150616d_205301f7_p1c2.png
+Gia đình bác An có $36$ con vật nuôi gồm: Gà, vịt, lợn, bò. Biết rằng số con lợn gấp $1,5$ lần số con bò. Dưới đây là bảng thống kê về số vật nuôi của gia đình bác An. Tuy nhiên bảng bị dính mực nên có vài số liệu không nhìn thấy được.
+Hãy khôi phục lại số liệu không nhìn thấy của bảng thống kê trên.
+
+@2595 [3.1.2] (gk22024)
+Cô giáo đã ghi lại điểm thi môn Toán của học sinh lớp $9A$ trong bảng dưới đây:
+$\begin{array}{|c|c|c|c|c|}\hline \text{Điểm} & 7 & 8 & 9 & 10 \\ \hline \text{Số học sinh} & 6 & 14 & 16 & 4 \\ \hline\end{array}$
+a) Lớp $9A$ có bao nhiêu học sinh?
+b) Lập bảng tần số tương đối của mẫu số liệu thống kê đó.
+
+@2665 [3.1.2] (gk22024)
+Cô giáo đã ghi lại điểm thi môn Toán của học sinh lớp $9B$ trong bảng dưới đây:
+$\begin{array}{|c|c|c|c|c|}\hline \text{Điểm} & 6 & 8 & 9 & 10 \\ \hline \text{Số học sinh} & 8 & 16 & 18 & 3 \\ \hline\end{array}$
+a) Lớp $9B$ có bao nhiêu học sinh?
+b) Lập bảng tần số tương đối của mẫu số liệu thống kê đó.
+
+@2518 [3.1.2] (gk22025)
+Kết quả điểm khảo sát tháng 2 môn Toán của học sinh lớp 9G được thống kê trong bảng tần số:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|}\hline \text{Điểm số} & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\ \hline \text{Tần số } (n) & 1 & 2 & 6 & 5 & 7 & 8 & 7 & 4 \\ \hline\end{array}$
+a) Lớp 9G có bao nhiêu học sinh?
+b) Tính tần số tương đối của điểm 9.
+
+@ks19639.1 [3.1.2] (ks2025, dc2024, dc2024)
+Tỉ lệ học sinh bình chọn cho danh hiệu cầu thủ xuất sắc nhất trong giải bóng đá của trường được cho trong bảng sau: Cầu thủ: Tuấn; Trường; An; Linh – Tỉ lệ học sinh bình chọn: 30%; 25%; 10%; 35%. Biết rằng có 500 học sinh tham gia bình chọn, hãy lập bảng tần số học sinh bình chọn cho danh hiệu cầu thủ xuất sắc nhất trong giải bóng đá của trường.
+
+@ks19902.1 [3.1.2] (ks2025)
+Điểm khảo sát chất lượng môn Toán của 40 học sinh lớp 9A được thống kê như sau: a) Hãy cho biết lớp 9A có bao nhiêu học sinh đạt điểm Giỏi? (Biết rằng điểm từ 8 trở lên là điểm Giỏi). b) Cô giáo cần chọn ra các học sinh dưới 4 điểm để tham gia lớp bổ trợ kiến thức. Hỏi số học sinh cần học bổ trợ kiến thức chiếm bao nhiêu phần trăm so với tổng số học sinh của lớp?
+
+@ks16947.1 [3.1.2] (ks2024)
+Tại một trại hè thanh thiếu niên quốc tế, người ta tìm hiểu xem mỗi đại biểu tham dự có thể sử dụng được bao nhiêu ngoại ngữ. Kết quả được biểu diễn như bảng sau: Số ngoại ngữ 1 2 3 4 5. Số đại biểu 84 64 24 16 12. a) Hãy cho biết có tất cả bao nhiêu đại biểu tham dự trại hè thanh thiếu niên quốc tế? b) Tính tần số tương đối cho số đại biểu chỉ sử dụng được 2 ngoại ngữ.
+
+@3757 [3.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/96421eae-aeaf-4c35-b181-e636490b48eb_c757f939_p2c1.png
+Bảng sau cho biết số chuyến bay bị chậm chuyến do tàu bay về muộn trong tháng $02/2025$ của sáu hãng hàng không Việt Nam (Nguồn: Cục Hàng không Việt Nam).
+Tính tỉ số phần trăm số chuyến bay bị chậm chuyến do tàu bay về muộn của VietJet Air so với tổng số chuyến bay bị chậm do tàu bay về muộn của cả sáu hãng hàng không trên (kết quả làm tròn đến chữ số thập phân thứ nhất).
+
+@3828 [3.1.2] (thu102025)
+Bảng sau cho biết trữ lượng đất hiếm (đơn vị: triệu tấn) của các quốc gia trên thế giới (nguồn: Cục Khảo sát địa chất Mỹ công bố năm $2022$): Trung Quốc $44$; Việt Nam $22$; Brazil $21$; Nga $21$; các quốc gia còn lại $12$.
+Tính tỉ số phần trăm trữ lượng đất hiếm của Việt Nam so với tổng trữ lượng đất hiếm của toàn thế giới (kết quả làm tròn đến chữ số thập phân thứ nhất).
+
+@3716 [3.1.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/2276b38e-6802-448b-965a-86cb959f4d2c_46908337_p1c1.png
+Bạn An gieo một con xúc xắc cân đối, đồng chất và ghi lại số lần xuất hiện các mặt của con xúc xắc. An đem xóa số lần xuất hiện mặt $3$ chấm và mặt $4$ chấm (như bảng).
+An nói với Bình rằng “Đố bạn điền được đúng số vào hai chỗ trống tớ đã xóa. Biết rằng, xác suất thực nghiệm của biến cố ‘xúc xắc ra mặt lẻ’ bằng $\dfrac{3}{5}$ và tổng số lần gieo xúc xắc của tớ lớn hơn $10$ và bé hơn $20$”. Bạn hãy giúp bạn Bình điền số vào chỗ trống?
+
+@4280 [3.1.2] (thu102025)
+Một hộp chứa các viên bi màu trắng và màu đỏ có kích thước và khối lượng như nhau. Bạn Minh lấy ra ngẫu nhiên $1$ một viên bi từ trong hộp, xem màu rồi trả lại hộp. Lặp lại thử nghiệm $90$ lần, Minh thấy có $54$ lần lấy được viên bi màu đỏ.
+a) Hãy tính xác suất thực nghiệm của biến cố “ lấy được viên bi màu trắng” sau $90$ lần thử nghiệm.
+b) Biết tổng số bi trong hộp là $10$ viên. Hãy ước lượng trong hộp có khoảng bao nhiêu viên bi màu đỏ.
+
+@ks16455.1 [3.1.2] (ks2024)
+Một trường đại học trên địa bàn Thành phố Hà Nội tổ chức khảo sát trình độ tiếng Anh của sinh viên cuối năm thứ nhất, kết quả thu được ở bảng tần số sau: Trình độ A1 A2 B1 B2 C1 C2. Tần số 45 75 210 95 5 0. a) Tính số sinh viên cuối năm thứ nhất đã đạt trình độ tiếng Anh ở mức B1 trở lên? b) Tính tỷ số % của số sinh viên cuối năm thứ nhất đã đạt trình độ tiếng Anh ở mức B1 trở lên so với tổng số sinh viên năm thứ nhất của trường đại học trên?
+
+@3571 [3.1.2] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/e1998668-93fc-4d8e-95b2-e50814d65424_64d5d7f8_p1c1.png
+Trong bài thơ "Một khúc ca xuân" của nhà thơ, nhà hoạt động cách mạng Tố Hữu có đoạn thơ sau:
+"Nếu là con chim, chiếc lá
+Thì con chim phải hót, chiếc lá phải xanh
+Lẽ nào vay mà không có trả
+Sống là cho, đâu chỉ nhận riêng mình?"
+Số lần xuất hiện của mỗi loại dấu (thanh) trong đoạn thơ được ghi lại trong bảng tần số dưới đây:
+a) Tìm tần số của dấu sắc trong đoạn thơ trên.
+b) Tính tần số tương đối của dấu huyền (làm tròn kết quả đến hàng đơn vị).
+
+==== DẠNG 3.1.3 Vẽ và đọc biểu đồ tần số, tần số tương đối (đề Hà Nội có 65 câu, đặt được 59)
+
+@3805 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/88bb45be-2c46-4bab-b167-77843ef53b0d_71023c4b_p1c1.png
+Biểu đồ ở Hình bên cho biết thu nhập bình quân đầu người/năm của Việt Nam (tính theo đô la Mỹ) ở một số năm trong giai đoạn từ năm $1986$ đến năm $2020$. Thu nhập bình quân đầu người năm $2019$ là bao nhiêu đô la Mỹ?
+⟦A. $2\ 786$ đô la Mỹ. | B. $2\ 715$ đô la Mỹ. | C. $2\ 567$ đô la Mỹ. | D. $2\ 366$ đô la Mỹ.⟧
+
+@3918 [3.1.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/41c9b0cb-d411-472a-8b79-b0d171a5cebd_5cebbbee_p1c1.png
+Năm $2020$, Việt Nam xuất khẩu (ước đạt) $6,15$ triệu tấn gạo, thu được $3,07$ tỉ đô la Mỹ. Biểu đồ hình quạt tròn ở Hình bên biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong số gạo xuất khẩu (tính theo tỉ số phần trăm). Khối lượng xuất khẩu gạo thơm chiếm bao nhiêu phần trăm?
+⟦A. $9\%$. | B. $19\%$. | C. $26,8\%$. | D. $45,2\%$.⟧
+
+@dc20.2 [3.1.3] (dc2024)
+Dân số nước ta qua một số năm được thể hiện bằng biểu đồ bên phải. Hãy trả lời các câu hỏi sau
+[HÌNH: biểu đồ cột dân số (triệu người): năm 1921 là 16; 1960 là 30; 1980 là 54; 1990 là 66; 1999 là 76]
+2.1. Từ năm 1960 đến năm 1999 số dân nước ta tăng thêm
+⟦A. 46 triệu người | B. 66 triệu người | C. 56 triệu người | D. 36 triệu người
+2.2. Chọn câu trả lời sai | undefined. Năm 1921 số dân của nước ta là 16 triệu người | undefined. Năm 1980 số dân của nước ta là 54 triệu người | undefined. Năm 1990 số dân của nước ta là 66 nghìn người | undefined. Năm 1999 số dân của nước ta là 76 triệu người⟧
+
+@dc10.7 [3.1.3] (dc2024)
+Kết quả tham gia chạy Việt dã trong ngày Hội khỏe Phù Đổng cấp trường của khối 9 cho bởi biểu đồ sau:
+[HÌNH: biểu đồ hình quạt "Kết quả tham gia chạy Việt dã trong ngày Hội khỏe Phù Đổng cấp trường của khối 9"; bốn phần 12,5%, 18,75%, 26,25%, 42,5%; chú giải 9A, 9B, 9C, 9D bằng bốn sắc xám khác nhau (bản scan, khó phân biệt phần nào ứng với lớp nào)]
+Tần số tương đối của số học sinh tham gia chạy Việt dã của lớp 9D là
+⟦A. 10%. | B. 38,75%. | C. 12,5%. | D. 42,5%.⟧
+
+@4076 [3.1.3] (thu102026)
+Cho biểu đồ về điểm số môn Tiếng Anh thi HKI của lớp $9A1$ tại một trường THCS.
+Số học sinh đạt từ điểm $8$ chiếm bao nhiêu phần trăm của cả lớp?
+
+@3503 [3.1.3] (ck22025)
+Một xưởng sản xuất đá giải khát đã thống kê số tạ đá bán được trong tháng $6$ bằng biểu đồ (biểu đồ ở Bài I.2a).
+Số tạ đá có tần số lớn nhất là bao nhiêu?
+
+@ks19707.1 [3.1.3] (ks2025)
+Biểu đồ hình cột sau cho biết cỡ giày của các bạn nam khối 9 trong trường. Lập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ và tính tần số tương đối của giá trị 38.
+
+@3504 [3.1.3] (ck22025)
+Một xưởng sản xuất đá giải khát đã thống kê số tạ đá bán được trong tháng $6$ bằng biểu đồ (biểu đồ ở Bài I.2a).
+Tính lượng đá trung bình bán được trong tháng $6$ của xưởng?
+
+@4287 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/0ac5f6f6-1e76-4a14-be92-d9d010c81b88_8c372d1c_p1c1.png
+Biểu đồ hình cột bên dưới cho biết cỡ giày của các bạn nam khối $9$ của một trường A nào đó.
+Lập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ. Tìm tần số tương đối của cỡ giày $39$
+
+@4090 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/3263f325-e388-4179-9bcb-fece56baf895_64c8d4a4_p1c1.png
+Cho biểu đồ cột kép (hình bên dưới) thể hiện số lượng học sinh tham gia đăng kí hai câu lạc bộ cầu lông và cờ vua của trường THCS Thọ Lộc:
+Tính tổng số học sinh đăng kí tham gia mỗi câu lạc bộ.
+
+@4075 [3.1.3] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/103c5149-1ce5-4af1-b342-91a32479d4af_8dc03191_p1c1.png
+Cho biểu đồ về điểm số môn Tiếng Anh thi HKI của lớp $9A1$ tại một trường THCS.
+Lập bảng thống kê về điểm số môn Tiếng Anh theo bảng:
+Điểm: $6$; $7$; $8$; $9$; $10$
+Số học sinh: $?$; $?$; $?$; $?$; $?$
+
+@ks18710.1 [3.1.3] (ks2025)
+Cho biểu đồ dưới đây: DÂN SỐ VIỆT NAM QUA 5 LẦN TỔNG ĐIỀU TRA. a) Lập bảng thống kê dân số Việt Nam trong mỗi lần tổng điều tra dân số. b) Giai đoạn 10 năm nào cho thấy dân số Việt Nam tăng nhiều nhất?
+
+@ks15985.2 [3.1.2 3.1.3] (ks2024)
+Thống kê điểm thi môn Toán của 40 học sinh lớp 9A được cho trong bảng sau. a) Lập bảng tần số tương đối của mẫu số liệu thống kê đó. b) Vẽ biểu đồ tần số tương đối ở dạng biểu dồ cột của mẫu số liệu thống kê trên.
+
+@3626 [3.1.3] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/9fd2ec85-363b-4831-973b-2ecdcfa4e144_bffa666d_p1c1.png
+Số lượt mượn các loại sách trong một tuần tại thư viện một trường THCS được biểu diễn bằng biểu đồ dưới đây:
+1) Lập bảng tần số cho dữ liệu được biểu diễn ở biểu đồ trên.
+2) Tính tần số tương đối của số lượt mượn sách tham khảo.
+
+@3832 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c30b5c91-577d-4479-9367-d6661caeb9c1_58eb2120_p1c1.png
+Biểu đồ hình quạt tròn cho biết tỉ lệ mỗi loại điểm kiểm tra môn Tiếng anh của $200$ học sinh tại một trung tâm anh ngữ. (Hình vẽ bên)
+a) Lập bảng thống kê tỉ lệ $\%$ mỗi loại điểm học sinh đạt được.
+b) Tính tổng số học sinh đạt điểm $8$ và điểm $9$.
+
+@4166 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/adb05c3a-4cfb-4634-badd-df748b9201a6_be485ef1_p1c1.png
+Số sản phẩm bán ra trong $30$ ngày của một cửa hàng được ghi lại và thống kê trong biểu đồ dưới đây:
+a) Có bao nhiêu ngày bán được $2$ sản phẩm?
+b) Chủ cửa hàng nhận định: "Trong $30$ ngày, có hơn $50\%$ số ngày bán được nhiều hơn $3$ sản phẩm". Nhận định này đúng hay sai? Vì sao?
+
+@4159 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/43f5cb1d-6127-40bb-9e85-eac4c3c2bcbe_87f8654b_p1c1.png
+Biểu đồ dưới đây cho biết số lượng các loại xe ô tô của một đại lí bán được trong quý I năm $2026$.
+a) Tính số lượng xe ô tô đại lí đó đã bán được trong quý I năm $2026$.
+b) Lập bảng tần số tương đối cho dữ liệu được biểu diễn trên biểu đồ (kết quả làm tròn đến chữ số thập phân thứ nhất).
+
+@3791 [3.1.3] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/11a73cd8-f76c-4d9b-82ce-c29d791d8104_e2bc74a2_p1c1.png
+Dưới đây là biểu đồ thống kê của một cửa hàng bán giày trẻ em trong tháng $01/2026$ (đơn vị: đôi giày).
+a. Cửa hàng đó bán được bao nhiêu đôi giày cỡ dưới “cỡ $34$” trong tháng $01/2026$?
+b. Tính tỉ số phần trăm số đôi giày cỡ $31$ so với tổng số đôi giày đã bán được trong tháng $01/2026$?
+
+@ks19849.1 [3.1.3] (ks2025)
+Biểu đồ sau đây biểu diễn dữ liệu về các hoạt động trong giờ ra chơi của học sinh lớp 9A1 trường THCS Thượng Thanh: a) Lớp 9A1 có bao nhiêu học sinh và cho biết hoạt động nào được học sinh của lớp yêu thích nhất? b) Tính tỉ số phần trăm số học sinh thích đọc sách so với số học sinh thích đá cầu?
+
+@ks15578.1 [3.1.3] (ks2024)
+Biểu đồ sau cho biết số lượng các loại ô tô một cửa hàng bán được trong năm 2023. a) Lập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ. b) Giả sử tỉ lệ các loại xe bán được không đổi và cửa hàng bán được tổng số 240 ô tô các loại trong năm 2023. Hãy ước lượng số ô tô 4 chỗ cửa hàng bán được.
+
+@4091 [3.1.3] (thu102025)
+Cho biểu đồ cột kép (hình bên dưới) thể hiện số lượng học sinh tham gia đăng kí hai câu lạc bộ cầu lông và cờ vua của trường THCS Thọ Lộc:
+Tính tỉ số phần trăm của tổng số học sinh đăng kí tham gia câu lạc bộ cầu lông với tổng số học sinh đăng kí tham gia câu lạc bộ cờ vua. (Làm tròn đến chữ số thập phân thứ hai).
+
+@4294 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/b6205a43-9556-456a-8e48-8ea4c30c1e18_4e4d9bb7_p1c1.png
+Biểu đồ (Hình $1$) cho biết số lượng các loại ô tô một cửa hàng bán được trong năm $2023$:
+a) Lập bảng tần số và bảng tần số tương đối cho dữ liệu được biểu diễn trên biểu đồ.
+b) Giả sử tỉ lệ các loại xe bán được không đổi và cửa hàng bán được tổng số $240$ ô tô các loại trong năm $2024$. Hãy ước lượng số ô tô $4$ chỗ cửa hàng bán được.
+
+@ks18762.1 [3.1.3] (ks2025)
+Biểu đồ cột kép ở hình bên biểu diễn trị giá xuất khẩu lớn của các mặt hàng điện thoại & linh kiện; hàng dệt, may; giày dép; gỗ và sản phẩm gỗ trong 15 ngày đầu năm 2023 và cùng kỳ năm 2022. (Nguồn: Tổng cục hải quan). Lập bảng số liệu trị giá xuất khẩu lớn của các mặt hàng trên trong 15 ngày đầu năm 2023 và cùng kỳ năm 2022 (đơn vị: Tỷ USD).
+
+@3777 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/dea90b47-7e95-40bb-ab1b-e5d26658175c_0c1b35f1_p1c1.png
+Kết quả khảo sát $30$ học sinh lớp $9$ về thời gian tự học của mỗi bạn trong một ngày (đơn vị: giờ) được cho trong biểu đồ sau:
+a) Trong $30$ học sinh có bao nhiêu phần trăm bạn tự học $4$ giờ trong một ngày?
+b) Một bạn học sinh nhận định: “Trong $30$ học sinh, có hơn một nửa số học sinh tự học hơn ba giờ trong một ngày”. Nhận định này đúng hay sai? Vì sao?
+
+@3837 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/cf536424-34c8-4de2-bc50-8ef992bb7800_c7474c09_p1c1.png
+Trong đợt thi đua thu gom kế hoạch nhỏ do Liên đội phát động dịp tết Ất Tỵ $2025$, số vỏ lon các lớp khối $9$ của một trường THCS được biểu diễn trên biểu đồ:
+a) Tính tổng số vỏ lon khối $9$ đã thu gom được.
+b) Tính tỉ số phần trăm số vỏ lon thu gom được của lớp $9B$ so với số vỏ lon thu gom được của cả khối $9$. (Kết quả làm tròn đến chữ số thập phân thứ $2$).
+
+@ks18971.1 [3.1.3] (ks2025)
+Người ta khảo sát môn thể thao yêu thích của một số học sinh. Mỗi em chọn một môn duy nhất trong các môn: Bóng đá, Bóng chuyền, Cầu lông, Bơi lội, Bóng rổ. Kết quả thu được thể hiện trong biểu đồ tần số sau. a) Xác định số học sinh tham gia cuộc khảo sát này. b) Số học sinh không chọn yêu thích môn Bơi lội chiếm bao nhiêu phần trăm tổng số học sinh tham gia khảo sát?
+
+@4111 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/8aadc1d6-bb50-4658-8d92-4493338c097c_0640bce3_p1c1.png
+Biểu đồ cột kép dưới đây biểu diễn số lượng học sinh đạt điểm Giỏi môn toán của hai lớp $9A$ và $9B$ trong $4$ lần kiểm tra định kỳ đầu năm học.
+a) Dựa vào biểu đồ, em hãy cho biết trong lần kiểm tra thứ $2$, mỗi lớp có bao nhiêu học sinh đạt điểm giỏi?
+b) Tính tỉ số phần trăm giữa tổng số lượt học sinh đạt điểm Giỏi của lớp $9B$ so với lớp $9A$ (làm tròn đến hàng phần trăm).
+
+@3851 [3.1.3] (thu102027) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/df0c931d-60f2-4966-923b-5d9d763ff20c_6608b17d_p1c1.png
+Một trường THCS tiến hành khảo sát phương tiện đi học chính của $600$ học sinh khối $9$. Kết quả điều tra được ghi nhận trong biểu đồ hình quạt tròn dưới đây gồm bốn loại phương tiện: Xe đạp điện, Xe đạp, Đi bộ, và Xe buýt.
+a) Xác định tỉ lệ phần trăm học sinh đến trường bằng Xe đạp điện và tỉ lệ phần trăm học sinh Đi bộ.
+b) Tính số lượng học sinh lựa chọn đến trường bằng Xe đạp.
+
+@4118 [3.1.3] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/e4f20bfb-18d3-41c5-9e69-240786b061e7_83f5b226_p1c1.png
+Biểu đồ cột dưới đây biểu diễn số đôi giày thể thao được bán ra trong $4$ tháng đầu năm $2025$ của cửa hàng $A$:
+a) Tháng $1$ cửa hàng bán được bao nhiêu đôi giày? Tính tổng số đôi giày bán được của cửa hàng đó trong $4$ tháng đầu năm $2025$?
+b) Tính tỉ lệ phần trăm số đôi giày bán được trong tháng $3$ so với tổng số giày bán được trong $4$ tháng? (Kết quả làm tròn đến hàng đơn vị).
+
+@3858 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/db8af05c-fc4b-451b-bf5f-c555704db46b_8113ebd5_p1c1.png
+Trong đợt thi đua dịp kỉ niệm $94$ năm thành lập đoàn TNCS Hồ Chí Minh, Liên đội phát động thu gom kế hoạch nhỏ. Số vỏ lon các lớp khối $9$ của nhà trường được biểu diễn trên biểu đồ:
+a) Tính tổng số vỏ lon khối $9$ đã thu gom được.
+b) Tính tỉ số phần trăm số vỏ lon thu gom được của lớp $9B$ so với số vỏ lon thu gom được của cả khối $9$. (Kết quả làm tròn đến chữ số thập phân thứ $2$).
+
+@ks16249.1 [3.1.3] (ks2024)
+Sau khi khảo sát mức độ thường xuyên tự tập thể dục của học sinh tại một trường THCS, người ta thu được biểu đồ dưới đây. a) Tính tổng số học sinh tham gia khảo sát và xác định mức độ thường xuyên tự tập thể dục có số học sinh nhiều nhất? b) Số học sinh tập thể dục ít nhất 1 lần/tuần chiếm bao nhiêu phần trăm so với tổng số học sinh tham gia khảo sát? (Kết quả làm tròn đến hàng phần trăm).
+
+@3844 [3.1.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/abaa3b85-b990-45bd-b93b-fb352ebdfb28_672049f6_p1c1.png
+Biểu đồ cột kép dưới đây cho biết thời gian tự luyện tập piano ở nhà các ngày trong tuần của $2$ bạn Trang và Huy.
+a) Hỏi sau một tuần, thời gian luyện tập Piano của bạn nào nhiều hơn và nhiều hơn bao nhiêu phút?
+b) Tính tỉ số phần trăm giữa tổng thời gian luyện tập piano ở nhà cả tuần của bạn Huy với tổng thời gian luyện tập piano ở nhà cả tuần của bạn Trang (Làm tròn đến chữ số thập phân thứ $2$).
+
+@ks16231.1 [3.1.3] (ks2024)
+Biểu đồ sau cho biết kết quả khảo sát trình độ tiếng Anh của sinh viên cuối năm thứ nhất ở một trường đại học: a) Lập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ. b) Tính số sinh viên cuối năm thứ nhất đã đạt trình độ tiếng Anh ở mức B1 trở lên. c) Tính tỷ số % của số sinh viên cuối năm thứ nhất đã đạt trình độ tiếng Anh ở mức B1 trở lên so với tổng số sinh viên năm thứ nhất của trường đại học.
+
+@4184 [3.1.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/3c0e37d8-d43e-419a-b6e6-7d6c3594e601_61468179_p1c1.png
+Biểu đồ dưới đây cho biết thông tin về số học sinh trung bình trong một lớp học của cả nước trong $5$ năm học.
+a) Từ năm học $2015-2016$ đến năm học $2019-2020$, số học sinh trung bình trong một lớp học ở nước ta có xu hướng tăng hay giảm?
+b) Dựa vào biểu đồ, hãy lập bảng thống kê số học sinh trung bình trong một lớp học của cả nước trong các năm học?
+c) Năm học $2016-2017$ số học học sinh trung bình trong một lớp học ở nước ta là bao nhiêu?
+
+@2484 [3.1.3] (gk22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/717e3147-8fc4-4289-9385-d7cacf18acee_71a8c5de_p1c1.png
+Trong bài “Tiếng Việt” của cố nhà văn, nhà soạn kịch kiêm nhà thơ Lưu Quang Vũ, có khổ thơ sau:
+“Trái đất rộng giàu sang bao thứ tiếng
+Cao quý thâm trầm rực rỡ vui tươi
+Tiếng Việt rung rinh nhịp đập trái tim người
+Như tiếng sáo như dây đàn máu nhỏ.”
+Số lần xuất hiện của mỗi loại dấu (thanh) được ghi lại trong biểu đồ tần số dưới đây:
+a) Tìm tần số của dấu sắc trong khổ thơ.
+b) Tần số tương đối của dấu nặng bằng bao nhiêu phần trăm (làm tròn kết quả đến hàng đơn vị)?
+
+@ks18756.1 [3.1.3] (ks2025)
+Sau khi thống kê sản lượng sản xuất than ở tỉnh Quảng Ninh trong các năm 2017; 2018; 2019; 2020 người ta có biểu đồ cột dưới đây: Sản lượng sản xuất than ở Quảng Ninh (Nguồn: Báo cáo của Bộ Công Thương từ năm 2017 đến năm 2020). a) Sản lượng sản xuất than của năm 2019 chiếm bao nhiêu phần trăm so với tổng sản lượng của 4 năm 2017; 2018; 2019; 2020? b) Sản lượng than năm 2020 so với năm 2017 là tăng hay giảm, bao nhiêu phần trăm? (Làm tròn các kết quả đến hàng phần mười).
+
+@3640 [3.1.3] (v102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c7dd8f1a-568a-4c29-9891-adb1e65c75f7_49870c9d_p1c1.png
+Giải bơi của một trường Trung học cơ sở ban đầu chỉ có học sinh khối $6$, $7$ và $8$ đăng kí tham gia với số liệu học sinh được cho như trong biểu đồ cột kép ở hình bên. Ngay trước khi giải đấu diễn ra, có thêm $6$ học sinh nam khối $9$ và một số học sinh nữ khối $9$ đăng kí bổ sung. Biết rằng tỉ lệ học sinh nữ so với tổng số học sinh đăng kí tham gia giải trước và sau khi các học sinh khối $9$ đăng kí bổ sung là không thay đổi. Tìm số học sinh nữ khối $9$ đã đăng kí thi đấu.
+
+@ks15777.1 [3.1.3] (ks2024)
+Biểu đồ hình quạt tròn biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) các thị trường cung cấp cà phê cho Tây Ban Nha trong 7 tháng đầu năm 2022. a) Trong 7 tháng đầu năm 2022 thị trường nào cung cấp cà phê cho Tây Ban Nha là nhiều nhất? Ít nhất? b) Biết lượng cà phê mà tất cả các thị trường cung cấp cho Tây Ban Nha trong 7 tháng đầu năm 2022 là 222 956 tấn. Hãy cho biết lượng cà phê mà thị trường Việt Nam cung cấp cho Tây Ban Nha nhiều gấp mấy lần thị trường Bỉ? (Làm tròn kết quả đến hàng đơn vị).
+
+@2613 [3.1.2 3.1.3] (gk22024)
+Công ty du lịch ghi lại thông tin về số lượng du khách thăm các điểm du lịch trong một tháng như sau:
+$\begin{array}{|l|c|}\hline \text{Địa điểm du lịch} & \text{Số lượng du khách} \\ \hline \text{Biển Cửa Đại} & 100 \\ \hline \text{Khu du lịch Bà Nà Hills} & 70 \\ \hline \text{Phố cổ Hội An} & 40 \\ \hline \text{Khu du lịch Sun World Fansipan Legend} & 20 \\ \hline \text{Vịnh Hạ Long} & 10 \\ \hline\end{array}$
+a) Tính tần số tương đối của các dữ liệu trong bảng trên.
+b) Lập bảng tần số tương đối cho dữ liệu trên.
+c) Vẽ biểu đồ cột thể hiện tần số tương đối của số lượng du khách thăm các điểm du lịch.
+
+@3636 [3.1.3] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c7a03b8c-92a8-4dc4-b5de-91e58966f113_a3540626_p1c1.png
+Một trường THCS khảo sát thời gian tiếp xúc với các thiết bị điện tử (điện thoại thông minh, ipad, máy tính, ti vi) trung bình trong một ngày của $150$ học sinh và biểu diễn kết quả thu được trong biểu đồ sau:
+1) Lập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ.
+2) Nhiều nghiên cứu đã chỉ ra rằng việc trẻ em tiếp xúc các thiết bị điện tử quá nhiều có thể gây rối loạn giấc ngủ, mỏi mắt, cận thị, cũng như đau cổ, vai và lưng. Ngoài ra, trẻ dễ mất tập trung, học tập kém, ít vận động, dễ béo phì và gặp các vấn đề tâm lý. Các chuyên gia khuyến nghị thời gian trẻ em tiếp xúc các thiết bị điện tử an toàn là ít hơn $2$ giờ mỗi ngày. Trong $150$ học sinh tham gia khảo sát, có bao nhiêu phần trăm học sinh đã thực hiện đúng khuyến cáo trên?
+
+@dc04.74 [3.1.3] (dc2025, dc2024)
+Biểu đồ hình bên dưới cho biết số ngày sử dụng phương tiện đến trường của bạn Mai trong tháng 9. Lập bảng tần số cho dữ liệu được biểu diễn trên biểu đồ.
+[HÌNH: biểu đồ cột "Phương tiện đến trường của Mai": Xe buýt 9, Xe máy 5, Xe đạp 8 (trục tung là số ngày)]
+
+@dc12.19 [3.1.3] (dc2024)
+Biểu đồ cột sau đây cho biết cỡ giày của các bạn nam khối lớp 9 trong trường.
+[HÌNH: Biểu đồ cột "Cỡ giày của các bạn nam khối lớp 9", số học sinh theo cỡ giày: 36 là 28; 37 là 37; 38 là 30; 39 là 10; 40 là 15]
+Lập bảng tần số tương đối cho dữ liệu được biểu diễn trong biểu đồ
+
+@dc21.1 [3.1.3] (dc2024)
+Đội bóng bàn tại một trường học ghi lại số trận thắng của mỗi thành viên trong một giải đấu nội bộ như sau:
+| Số trận thắng | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|
+| Số người | 3 | 5 | 2 | 3 | 7 |
+Vẽ biểu đồ cột và biểu đồ đoạn thẳng biểu diễn những dữ liệu thống kê trên.
+
+@dc04.81 [3.1.3] (dc2025, dc2024)
+Biểu đồ cột hình bên dưới cho biết cỡ giày của các bạn nam khối lớp 9 trong trường. Lập bảng tần số và bảng tần số tương đối cho dữ liệu được biểu diễn trên biểu đồ.
+[HÌNH: biểu đồ cột "Cỡ giày của các bạn nam khối lớp 9": cỡ 36 có 28 học sinh, 37 có 37, 38 có 30, 39 có 10, 40 có 15]
+
+@dc13.3 [3.1.3] (dc2024)
+Biểu đồ hình cột sau thống kê về sự yêu thích các môn học của học sinh khối 9. Biết mỗi học sinh chỉ chọn một môn yêu thích.
+[HÌNH: Biểu đồ cột số học sinh yêu thích từng môn: Toán 40; Ngữ Văn 35; Tiếng Anh 20; Khoa học tự nhiên 25]
+Lập bảng tần số và bảng tần số tương đối của dữ liệu được biểu diễn trên biểu đồ.
+
+@dc21.4 [3.1.2 3.1.3] (dc2024)
+Bạn Kha thống kê lại số sách mà mỗi bạn trong lớp đã đọc sau "tuần lễ đọc sách" và ghi lại trong bảng dưới đây:
+| Số cuốn sách | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Số học sinh | 5 | 8 | 16 | 9 | 12 |
+a) Lập bảng tần số tương đối của mẫu số liệu trên.
+b) Vẽ biểu đồ tần số tương đối dạng hình quạt tròn biểu diễn số liệu trên.
+
+@dc21.3 [3.1.3] (dc2024)
+Biểu đồ tranh sau đây biểu diễn số lượng học sinh lớp 9A bình chọn môn học yêu thích nhất:
+[HÌNH: biểu đồ tranh, mỗi biểu tượng ứng với 2 học sinh; Môn Toán 7 biểu tượng, Môn Ngữ văn 4 biểu tượng, Môn Tiếng Anh 6 biểu tượng]
+Lập bảng tần số tương đối và vẽ biểu đồ tần số tương đối dạng cột cho dữ liệu được biểu diễn trong biểu đồ tranh trên (làm tròn kết quả đến hàng đơn vị).
+
+@dc04.75 [3.1.1 3.1.3] (dc2025, dc2024)
+Thống kê thâm niên công tác (đơn vị: năm) của 33 nhân viên ở một công sở như sau:
+| 7 | 2 | 5 | 9 | 7 | 4 | 3 | 8 | 10 | 4 | 4 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | 4 | 4 | 5 | 6 | 7 | 7 | 5 | 4 | 1 | 8 |
+| 9 | 4 | 2 | 8 | 5 | 5 | 7 | 3 | 14 | 8 | 8 |
+a) Lập bảng tần số ở dạng bảng dọc của mẫu số liệu thống kê đó
+b) Vẽ biểu đồ tần số ở dạng biểu đồ đoạn thẳng của mẫu số liệu thống kê trên.
+
+@dc19.2 [3.1.1 3.1.3] (dc2024)
+Một doanh nghiệp thu thập mức độ yêu thích của người tiêu dùng về một loại sản phẩm theo các mức: 1, 2, 3, 4, 5. Mẫu số liệu thống kê sau phản ánh ý kiến của 50 người tiêu dùng như sau:
+4 4 1 4 5 2 2 5 5 5 2 4 3 4 4 4 5
+3 3 4 4 4 5 1 5 4 4 4 2 4 4 2 5 5
+1 1 1 4 4 4 3 2 4 3 3 3 4 4 4 5
+a) Lập bảng tần số tương đối của mẫu số liệu thống kê đó.
+b) Vẽ biểu đồ tần số tương đối ở dạng biểu đồ cột của mẫu số liệu thống kê đó.
+
+@dc04.78 [3.1.2 3.1.3] (dc2025, dc2024)
+Bảng sau thống kê số lượt click chuột vào xem quảng cáo ở một trang web vào tháng 12/2022.
+| Số lượt nháy chuột | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| Số người dùng | 25 | 56 | 12 | 9 | 5 | 3 |
+a) Lập bảng tần số tương đối cho mẫu số liệu trên.
+b) Vẽ biểu đồ tần số tương đối dạng hình quạt tròn biểu diễn mẫu số liệu trên.
+c) Tính số lượt click chọn xem quảng cáo trung bình của một người khi truy cập trang web?
+
+@dc10.55 [3.1.3] (dc2024)
+Cho hai biểu đồ sau:
+[HÌNH: hai biểu đồ "Kết quả kiểm tra môn Toán": bên trái biểu đồ cột (trục tung "Tần số"), bên phải biểu đồ đoạn thẳng (trục tung "Số học sinh"); trục hoành Điểm 6, 7, 8, 9, 10 với giá trị lần lượt 5, 8, 12, 6, 4 ở cả hai biểu đồ]
+a) Đọc và giải thích mỗi biểu đồ trên.
+b) Hai biểu đồ trên có biểu diễn cùng một dữ liệu không? Lập bảng thống kê cho dữ liệu đó. Bảng thống kê thu được có phải là bảng tần số hay không?
+
+@dc21.2 [3.1.3] (dc2024)
+Bảng thống kê điểm thi học kì II với bốn môn Toán, Ngữ Văn, Tiếng Anh, Khoa học tự nhiên của hai bạn Nam và Hải như sau:
+| Môn học | Toán | Ngữ Văn | Tiếng Anh | Khoa học tự nhiên |
+|---|---|---|---|---|
+| Điểm thi của Nam | 8 | 6 | 5 | 7,5 |
+| Điểm thi của Hải | 7 | 8 | 9 | 4 |
+a) Hãy vẽ biểu đồ cột kép biểu diễn các số liệu đó.
+b) Phát biểu "Trung bình cộng điểm thi bốn môn Toán, Ngữ Văn, Tiếng Anh, Khoa học tự nhiên của Nam cao hơn của Hải" là đúng hay sai? Vì sao?
+
+@dc04.80 [3.1.3] (dc2025, dc2024)
+Biểu đồ hình quạt tròn dưới đây biểu diễn tần số tương đối của các ngôn ngữ lập trình được sử dụng khi viết 200 phần mềm của một công ty công nghệ. Biết rằng, mỗi phần mềm được viết bằng đúng một ngôn ngữ lập trình.
+[HÌNH: biểu đồ quạt "Tần số tương đối của các ngôn ngữ lập trình": Python 34%, JavaScript 29%, Java 18%, C++ 12%, Các ngôn ngữ khác 7%]
+a) Ngôn ngữ lập trình nào được sử dụng phổ biến nhất khi viết 200 phần mềm đó?
+b) Hãy lập bảng tần số biểu diễn số liệu cho bởi biểu đồ trên.
+
+@dc11.1 [3.1.2 3.1.3] (dc2024)
+Bản tần số sau cho biết số học sinh của lớp 9A dự đoán đội bóng vô địch World Cup 2022 trước khi bắt đầu trận đấu:
+| Đội bóng | Brazil | Anh | Pháp | Argentina |
+|---|---|---|---|---|
+| Số bạn dự đoán | 8 | 15 | 12 | 5 |
+a) Tính số học sinh của lớp 9A, (biết tất cả các bạn đều tham gia dự đoán, mỗi bạn dự đoán một đội)
+b) Vẽ biểu đồ tần số dạng cột biểu diễn bảng tần số trên.
+c) Vẽ biểu đồ dạng đoạn thẳng biểu diễn bảng tần số trên.
+d) Lập bảng tần số tương đối và vẽ biểu đồ tần số tương đối hình quạt tròn.
+
+@dc04.79 [3.1.3] (dc2025, dc2024)
+Một cửa hàng thống kê lại số điện thoại di động bán được trong tháng 04/2022 và tháng 04/2023 ở bảng sau:
+| Thương hiệu | A | B | C | D | Các thương hiệu khác |
+|---|---|---|---|---|---|
+| Tháng 4/2022 | 54 | 48 | 32 | 96 | 20 |
+| Tháng 4/2023 | 60 | 56 | 60 | 120 | 24 |
+a) Hãy lựa chọn và vẽ biểu đồ phù hợp để thấy xu thế thay đổi lựa chọn thương hiệu điện thoại giữa hai đợt thống kê.
+b) Hãy cho biết trong các thương hiệu điện thoại A, B, C, D, thương hiệu nào tăng trưởng cao nhất, thương hiệu nào tăng trưởng thấp nhất.
+
+@dc09.1 [3.1.1 3.1.3] (dc2024)
+Thống kê điểm kiểm tra môn Toán của học sinh lớp 9C, cô giáo ghi lại bảng sau
+| 5 | 7 | 7 | 9 | 5 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| 6 | 7 | 6 | 8 | 7 | 8 | 7 | 6 | 6 | 7 |
+| 5 | 7 | 8 | 9 | 8 | 8 | 6 | 7 | 9 | 8 |
+| 6 | 5 | 8 | 8 | 8 | 8 | 7 | 6 | 8 | 5 |
+a) Mẫu số liệu trên gồm những giá trị khác nhau nào?
+b) Lớp 9C có bao nhiêu học sinh?
+c) Hãy lập bảng tần số và bảng tần số tương đối cho mẫu dữ liệu trên.
+d) Vẽ biểu đồ tần số tương đối ở dạng biểu đồ cột và biểu đồ hình quạt tròn biểu diễn số liệu thống kê đó.
+
+@dc10.54 [3.1.3] (dc2024)
+Vào đợt nghỉ hè vừa rồi, mỗi ngày bạn Bình đề học thêm một số từ vựng tiếng Anh mới. Số lượng từ vựng mới bạn Bình học mỗi ngày được biểu diễn ở biểu đồ cột như hình bên dưới.
+[HÌNH: biểu đồ cột; trục hoành "Số từ mới" gồm 5, 6, 7, 8, 9; trục tung tần số; chiều cao cột tương ứng 12, 8, 5, 4, 2 (nhãn "Số ngày" ở trục tung)]
+a) Số lượng từ vựng mới mà bạn Bình học mỗi ngày nhận được những giá trị nào? Tìm tần số của mỗi giá trị đó?
+b) Bạn Bình đã học từ vựng tiếng Anh mới trong bao nhiêu ngày?
+c) Có bao nhiêu ngày bạn Bình nhiều hơn 7 từ vựng mới?
+
+@dc17.2 [3.1.2 3.1.3] (dc2024)
+Khối lượng thóc bán được trong các năm 2020, 2021, 2022, 2023 của một hợp tác xã lần lượt là 40 tấn, 50 tấn, 55 tấn, 70 tấn.
+a) Em hãy cho biết đối tượng thống kê và tiêu chí thống kê.
+b) Lập bảng thống kê biểu diễn các số liệu trên.
+c) Vẽ biểu đồ cột và biểu đồ đoạn thẳng để biểu diễn các số liệu đó.
+d) Em hãy cho biết năm nào có khối lượng thóc bán được nhiều nhất? năm nào có khối lượng thóc bán được ít nhất?
+e) Tính xem trung bình mỗi tháng hợp tác xã bán được bao nhiêu tấn thóc?
+g) Một người nhận xét: “Số tấn thóc bán được trong năm 2020 chiếm tỉ lệ nhiều hơn $20\%$ trong tổng số tấn thóc bán được của cả 4 năm”. Nhận xét đó đúng hay sai? Vì sao?
+
+@dc10.19 [3.1.3] (dc2024)
+Một nhà máy kiểm tra cân nặng 100 sản phẩm của một dây chuyền đóng gói bánh đang trong thời gian thử nghiệm. Cân nặng của mỗi gói bánh có tiêu chuẩn là 500 gam. Những gói bánh có khối lượng chênh lệch không quá 10 gam so với tiêu chuẩn được xem là đạt yêu cầu. Kết quả kiểm tra được biểu diễn ở biểu đồ dưới đây:
+[HÌNH: biểu đồ cột "Cân nặng của 100 sản phẩm"; trục hoành khối lượng 480, 490, 495, 500, 520; tần số tương ứng 2, 3, 40, 50, 5]
+a) Có 40 gói bánh có khối lượng 495 gam.
+b) Các gói bánh đạt yêu cầu là các gói bánh có khối lượng 495 gam; 500 gam; 520 gam.
+c) Có tổng cộng 95 gói bánh có khối lượng đạt yêu cầu.
+d) Số gói bánh đạt yêu cầu chênh lệch 86 gói bánh so với số gói bánh không đạt yêu cầu.
+
+######## NHÓM 3.2 Bảng và biểu đồ tần số ghép nhóm
+
+==== DẠNG 3.2.1 Lập bảng tần số, tần số tương đối ghép nhóm (đề Hà Nội có 37 câu, đặt được 27)
+
+@dc24.15 [3.2.1] (dc2024)
+Doanh thu của $19$ công ti trong năm vừa qua được cho như sau (đơn vị triệu đồng):
+| 17638 | 16162 | 18746 | 16602 | 17357 | 15420 | 19630 |
+|---|---|---|---|---|---|---|
+| 18969 | 17301 | 18322 | 18870 | 17679 | 18101 | 16598 |
+| 20275 | 19902 | 17733 | 18405 | 18739 | | |
+Các số liệu trên được phân thành $6$ nhóm:
+$L_1=[15000;16000)$; $L_2=[16000;17000)$; $L_3=[17000;18000)$; $L_4=[18000;19000)$; $L_5=[19000;20000)$; $L_6=[20000;21000)$.
+Tần số của nhóm nào là lớn nhất?
+⟦A. $L_1$ | B. $L_3$ | C. $L_4$ | D. $L_5$⟧
+
+@dc20.11 [3.2.1] (dc2024)
+Kết quả kì thi trắc nghiệm môn Toán với thang điểm 100 của 32 học sinh được cho trong mẫu số liệu sau và được phân thành 6 lớp:
+| 68 | 52 | 49 | 56 | 69 | 74 | 41 | 59 |
+|---|---|---|---|---|---|---|---|
+| 79 | 61 | 42 | 57 | 60 | 88 | 87 | 47 |
+| 65 | 55 | 68 | 65 | 50 | 78 | 61 | 90 |
+| 86 | 65 | 66 | 72 | 63 | 95 | 72 | 74 |
+$L_1=[40;50)$; $L_2=[50;60)$; $L_3=[60;70)$; $L_4=[70;80)$; $L_5=[80;90)$; $L_6=[90;100)$
+Có bao nhiêu học sinh có số điểm trong nửa khoảng $[50;80)$?
+⟦A. 23 | B. 24 | C. 25 | D. 26⟧
+
+@dc20.10 [3.2.1] (dc2024)
+Thời gian để 30 con chuột thoát khỏi mê cung trong một thí nghiệm về động vật được ghi lại như sau (đơn vị phút):
+| 1,97 | 0,6 | 4,02 | 3,20 | 1,15 | 6,06 | 4,44 | 2,02 | 3,37 | 3,65 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1,74 | 2,75 | 3,81 | 9,70 | 8,29 | 5,63 | 5,21 | 4,55 | 7,60 | 3,16 |
+| 3,77 | 5,36 | 1,06 | 1,71 | 2,47 | 4,25 | 1,93 | 5,15 | 2,06 | 1,65 |
+Gọi $f$ là tỉ lệ phần trăm số liệu nằm trong khoảng $(1{,}5; 5{,}98)$. Trong các giá trị dưới đây, giá trị nào gần với $f$ nhất?
+⟦A. 76% | B. 76,5% | C. 77% | D. 77,5%⟧
+
+@dc20.9 [3.2.1] (dc2024)
+Điều tra về số tiền mua sách trong một năm của 40 sinh viên ta có mẫu số liệu sau:
+| 203 | 37 | 141 | 43 | 55 | 303 | 252 | 758 | 321 | 123 |
+|---|---|---|---|---|---|---|---|---|---|
+| 425 | 27 | 72 | 87 | 215 | 358 | 521 | 863 | 279 | 284 |
+| 608 | 302 | 703 | 68 | 149 | 327 | 127 | 125 | 234 | 489 |
+| 498 | 968 | 350 | 57 | 75 | 503 | 712 | 440 | 404 | 185 |
+Các số liệu trên được phân thành 10 lớp (đơn vị nghìn đồng): $L_1=[0;100)$, $L_2=[100;200)$, ... , $L_{10}=[900;1000)$.
+9.1. Có bao nhiêu phần trăm số sinh viên có mức chi cho việc mua sách trong khoảng từ 300 nghìn đồng tới dưới 700 nghìn đồng?
+⟦A. 30%; | B. 35%; | C. 32% | D. 32,5%.
+9.2. Có bao nhiêu phần trăm số sinh viên có mức cho cho việc mua sách từ 500 nghìn đồng trở lên? | undefined. 19,5%; | undefined. 20%; | undefined. 21%; | undefined. 22%.⟧
+
+@3596 [3.2.1] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/aa9459f0-9178-4425-8ec9-e1ded0ace7a2_e4d55fd9_p1c1.png
+Bảng dưới đây ghi lại điểm kiểm tra học kỳ I môn Toán của lớp $9A$:
+Hãy lập bảng tần số ghép nhóm và tần số tương đối ghép nhóm cho mẫu số liệu trên với các nhóm $[5;6,5)$; $[6,5;8)$; $[8;9,5)$.
+
+@ks19229.1 [3.2.1] (ks2025)
+Thống kê thời gian đi từ nhà đến trường (đơn vị tính là phút) của 40 học sinh trong một lớp được kết quả như sau. Hoàn thiện bảng tân số ghép nhóm sau rồi lập bảng tần số tương đối ghép nhóm cho bảng tần số ghép nhóm thu được.
+
+@3608 [3.2.1] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/aa4c1360-cad4-40de-8678-0c5d89302942_5f78ffde_p1c1.png
+Cho bảng thống kê điểm kiểm tra khảo sát môn Toán của một lớp gồm $50$ học sinh như sau:
+Mẫu số liệu trên được ghép nhóm thành ba nhóm sau: $[4;6)$, $[6;8)$, $[8;10)$.
+Tìm tần số và tính tần số tương đối ghép nhóm của nhóm $[4;6)$.
+
+@3880 [3.2.1] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c93eca7b-f4bf-41bb-acdf-e374f1be5281_9a5f6116_p1c1.png
+Khối lượng (đơn vị: gam) của $30$ củ khoai tây thu hoạch được ở gia đình bác Ngọc là:
+a) Hãy ghép các số liệu trên thành năm nhóm sau $[70;80)$, $[80;90)$, $[90;100)$, $[100;110)$, $[110;120)$. Lập bảng tần số ghép nhóm.
+b) Tìm tần số tương đối của nhóm $[90;100)$.
+
+@3907 [3.2.1] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/8c3dc351-4c5b-4350-bca6-5f59133835d9_0f1baf17_p1c1.png
+Công ty điện lực Thanh Oai thống kê lượng điện tiêu thụ (đơn vị: kWh) của một số hộ gia đình trong tháng $3$ năm $2025$. Dữ liệu được ghi lại như sau:
+Lập bảng tần số ghép nhóm lượng điện tiêu thụ theo các nhóm sau: $[100;130)$; $[130;160)$; $[160;190)$; $[190;220)$. Nhóm lượng điện nào có nhiều gia đình tiêu thụ trong tháng $3$ nhất?
+
+@3480 [3.2.1] (ck22025)
+Chiều cao (đơn vị: cm) của $30$ học sinh lớp $4$ của một trường tiểu học là:
+$90$; $73$; $88$; $93$; $101$; $104$; $111$; $95$; $78$; $95$
+$81$; $97$; $96$; $92$; $95$; $83$; $90$; $101$; $103$; $117$
+$109$; $110$; $112$; $87$; $75$; $90$; $82$; $97$; $86$; $96$
+Hãy ghép các số liệu thành năm nhóm sau $[70;80)$, $[80;90)$, $[90;100)$, $[100;110)$, $[110;120)$. Lập bảng tần số ghép nhóm.
+
+@3481 [3.2.1] (ck22025)
+Chiều cao (đơn vị: cm) của $30$ học sinh lớp $4$ của một trường tiểu học là:
+$90$; $73$; $88$; $93$; $101$; $104$; $111$; $95$; $78$; $95$
+$81$; $97$; $96$; $92$; $95$; $83$; $90$; $101$; $103$; $117$
+$109$; $110$; $112$; $87$; $75$; $90$; $82$; $97$; $86$; $96$
+Các số liệu được ghép thành năm nhóm $[70;80)$, $[80;90)$, $[90;100)$, $[100;110)$, $[110;120)$. Tìm tần số tương đối của nhóm $[90;100)$.
+
+@ks16796.1 [3.2.1] (ks2024)
+Một công ty tổ chức thi tuyển kĩ thuật viên mới. Thời gian hoàn thành một bài thực hành của các ứng cử viên được ghi lại trong bảng sau: (đơn vị: giây). a) Lập bảng tần số ghép nhóm cho mẫu số liệu trên với 5 nhóm sau: [300, 350); [350; 400); [400; 450); [450; 500); [500; 550). b) Người ta sẽ loại 40% ứng cử viên có thời gian làm bài thi lâu nhất. Hỏi các thí sinh có thời gian hoàn thành bài thi trên với bao nhiêu giây sẽ bị loại?
+
+@ks19643.1 [3.2.1] (ks2025)
+Trong đợt tổng kết phong trào “Kế hoạch nhỏ”, kết quả thu gom giấy vụn của khối 9 một trường THCS được Ban chỉ huy Liên đội thống kê trong bảng dữ liệu ghép nhóm sau: a) Hãy lập bảng tần số ghép nhóm về kết quả thu gom giấy vụn của khối 9. b) Nhà trường quy định các lớp có mức thu gom từ 60 kg trở lên sẽ đạt danh hiệu “Chi đội xanh”. Em hãy tính xem số lớp đạt danh hiệu này chiếm bao nhiêu phần trăm so với tổng số lớp của cả khối 9?
+
+@2614 [3.2.1] (gk22024)
+Đo chiều cao (đơn vị là cm) của học sinh lớp 9/1 cho kết quả như sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 156 & 157 & 161 & 158 & 166 & 160 & 162 & 157 & 163 & 160 \\ \hline 163 & 164 & 158 & 159 & 166 & 162 & 161 & 165 & 163 & 163 \\ \hline 162 & 159 & 165 & 163 & 162 & 161 & 155 & 159 & 158 & 164 \\ \hline 165 & 162 & 161 & 160 & 164 & 162 & 161 & 162 & 166 & 160 \\ \hline\end{array}$
+Lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm cho mẫu số liệu này với các nhóm $[155;158)$, $[158;161)$, $[161;164)$, $[164;167)$.
+
+@2543 [3.2.1] (gk22024)
+Đo chiều cao (đơn vị là cm) của $40$ học sinh lớp 9A cho kết quả như sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 156 & 157 & 164 & 166 & 166 & 165 & 157 & 155 & 155 & 158 \\ \hline 160 & 163 & 163 & 161 & 162 & 159 & 159 & 160 & 160 & 160 \\ \hline 159 & 158 & 160 & 160 & 158 & 163 & 162 & 162 & 162 & 161 \\ \hline 162 & 161 & 163 & 161 & 163 & 161 & 164 & 166 & 165 & 165 \\ \hline\end{array}$
+a) Hãy lập bảng tần số ghép nhóm với các nhóm $[155;158)$, $[158;161)$, $[161;164)$, $[164;167)$.
+b) Tính tần số tương đối của nhóm $[161;164)$.
+
+@4190 [3.2.1] (thu102024)
+Sau khi điều tra về chiều cao của $50$ học sinh (đơn vị: cm), người ta thống kê trong bảng dưới đây:
+$140$ $142$ $145$ $141$ $147$ $148$ $150$ $155$ $156$ $157$
+$158$ $158$ $159$ $160$ $159$ $159$ $160$ $161$ $162$ $162$
+$163$ $163$ $165$ $165$ $167$ $169$ $168$ $169$ $170$ $172$
+$175$ $173$ $174$ $172$ $172$ $171$ $177$ $166$ $166$ $158$
+$155$ $160$ $158$ $159$ $155$ $157$ $164$ $165$ $164$ $177$
+a) Lập bảng tần số ghép nhóm theo mẫu sau:
+Nhóm: $[140;150)$; $[150;160)$; $[160;170)$; $[170;180)$; Cộng
+Tần số $(n)$: (để trống)
+b) Tính tần số tương đối ghép nhóm của nhóm $[150;160)$.
+
+@2617 [3.2.1] (gk22024)
+Cô Loan ghi lại chiều cao (đơn vị: cm) của các cây bạch đàn giống vừa được chuyển đến nông trường ở bảng sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|c|c|}\hline 21{,}2 & 19{,}8 & 28{,}6 & 18 & 29{,}8 & 27{,}2 & 18{,}1 & 28{,}4 & 18{,}8 & 23{,}8 \\ \hline 16 & 19 & 29{,}6 & 18{,}3 & 21{,}8 & 20{,}6 & 25 & 27{,}1 & 23{,}3 & 19{,}5 \\ \hline 23{,}2 & 17 & 17{,}8 & 15{,}9 & 16{,}8 & 18{,}4 & 21{,}9 & 24{,}3 & 27{,}3 & 21 \\ \hline 29{,}2 & 23{,}5 & 29{,}6 & 22{,}2 & 24{,}4 & 15{,}4 & 23{,}8 & 16{,}4 & 17{,}2 & 23{,}5 \\ \hline\end{array}$
+Hãy chia dữ liệu trên thành $5$ nhóm $[15;18)$, $[18;21)$, $[21;24)$, $[24;27)$, $[27;30)$ và lập bảng tần số tương đối ghép nhóm tương ứng.
+
+@3770 [3.2.1] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/15f976ba-48c0-4bbc-aa6b-e754e0711ec6_4b7a8304_p1c1.png
+Để chuẩn bị may đồng phục cho học sinh, người ta đo chiều cao của $36$ học sinh trong một lớp học và thu được các số liệu ghi lại trong bảng sau (chiều cao của $36$ học sinh, đơn vị: cm):
+Nhằm xác định hợp lí số lượng quần áo cần may cho mỗi kích cỡ, người ta chia ra các kích cỡ như sau: size S: Chiều cao từ $150$ cm đến dưới $156$ cm; size M: chiều cao từ $156$ cm đến dưới $162$ cm; size L: chiều cao từ $162$ cm đến dưới $168$ cm; size XL: chiều cao từ $168$ cm đến dưới $174$ cm.
+a) Lập bảng thống kê theo kích cỡ cho số liệu được nêu trong bảng trên.
+b) Tính tỉ lệ phần trăm học sinh mặc quần áo size M trong tổng số học sinh của lớp. (Kết quả làm tròn đến hàng phần mười).
+
+@dc20.19 [3.2.1] (dc2024)
+Chiều cao (đơn vị: mét) của 35 cây bạch đàn được cho như sau:
+| 6,6 | 7,2 | 8,0 | 8,0 | 7,5 | 7,5 | 7,7 |
+|---|---|---|---|---|---|---|
+| 6,6 | 7,2 | 8,0 | 8,0 | 7,5 | 7,5 | 7,7 |
+| 8,2 | 8,3 | 7,8 | 7,9 | 8,2 | 7,4 | 8,3 |
+| 7,8 | 8,7 | 8,6 | 8,5 | 7,9 | 7,7 | 8,1 |
+| 9,0 | 7,0 | 8,1 | 8,0 | 8,9 | 9,4 | 9,2 |
+Hãy ghép các số liệu trên thành năm nhóm ứng với năm nửa khoảng có độ dài bằng nhau.
+
+@dc13.9 [3.2.1] (dc2024)
+Điểm đánh giá học kì I môn Toán của lớp 9A được người ta ghi lại bảng như sau:
+| 8,5 | 8 | 8 | 7,5 | 9 | 8,5 | 7 | 9 | 8 | 8 |
+|---|---|---|---|---|---|---|---|---|---|
+| 6,5 | 9,3 | 8,5 | 8,5 | 6 | 9 | 7,5 | 8,5 | 8,5 | 8 |
+| 8 | 6 | 9,3 | 6,5 | 8 | 5,5 | 5 | 8 | 8 | 8,5 |
+| 8,5 | 7,5 | 8,5 | 7,5 | 8 | 8,5 | 9 | 8 | 8,5 | 9 |
+Lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm cho mẫu số liệu trên với các nhóm $[5;6{,}5);[6{,}5;8);[8;9{,}5)$.
+
+@dc20.23 [3.2.1] (dc2024)
+Ông Thành ghi lại chiều cao (đơn vị: cm) của các cây bạch đàn giống vừa được chuyển đến nông trường ở bảng sau:
+| 16,4 | 19 | 29,6 | 18,3 | 21,8 | 20,6 | 22,2 | 27,1 |
+|---|---|---|---|---|---|---|---|
+| 21,2 | 15,9 | 28,6 | 18 | 29,8 | 27,2 | 18,1 | 28,4 |
+| 29,2 | 23,8 | 29,6 | 25 | 24,4 | 15,4 | 23,8 | 16 |
+Hãy chia dữ liệu trên thành 5 nhóm, với nhóm đầu tiên gồm các cây có chiều cao từ 15 cm đến dưới 18 cm và bảng tần số tương đối ghép nhóm tương ứng.
+
+@dc10.57 [3.2.1] (dc2025, dc2024)
+Ghi lại cự li ném tạ (đơn vị: mét) của một vận động viên sau đợt tập huấn đặc biệt trong bảng sau:
+| 20 | 20,5 | 20,64 | 20,35 | 20,65 | 20,4 | 20,67 | 20,8 |
+|---|---|---|---|---|---|---|---|
+| 20,7 | 20,45 | 20,72 | 20,5 | 20,85 | 20,2 | 21,1 | 20,9 |
+a) Để thu gọn bảng dữ liệu trên thì nên chọn bảng tần số ghép nhóm hay tần số không ghép nhóm? Vì sao?
+b) Hãy lập bảng số liệu làm 6 nhóm trong đó nhóm đầu tiên cự li là từ 20 đến dưới 20,2 m. Lập bảng tần số và tần số tương đối ghép nhóm.
+
+@dc20.24 [3.2.1] (dc2024)
+Bạn Giang ghi lại cự li nhảy xa của các bạn trong câu lạc bộ thể thao ở bảng sau (đơn vị: mét):
+| 5,4 | 3,6 | 4,7 | 4,2 | 4,4 | 4,8 |
+|---|---|---|---|---|---|
+| 4,2 | 3,8 | 4,2 | 4,4 | 4,6 | 4,8 |
+| 5,4 | 4,1 | 3,5 | 4,7 | 5,1 | 4,1 |
+a) Để thu gọn bảng dữ liệu thì nên chọn bảng tần số không ghép nhóm hay bảng tần số ghép nhóm để biểu thị dữ liệu trên tại sao?
+b) Hãy chia số liệu thành 4 nhóm, trong đó nhóm đầu tiên cự li từ 3,5 m đến dưới 4 m; lập bảng tần số và tần số tương đối ghép nhóm.
+
+@dc20.22 [3.2.1] (dc2024)
+Bạn Phương Linh ghi lại thời gian truy cập Internet của mình mỗi ngày (đơn vị: giờ) trong vòng 1 tháng như sau:
+| 1,2 | 3,2 | 2,4 | 2,7 | 0,5 | 2,6 | 4,8 | 2,4 |
+|---|---|---|---|---|---|---|---|
+| 3,7 | 2,3 | 3,5 | 4,9 | 0,4 | 0,6 | 1,5 | 4,6 |
+[HÌNH: bảng còn các dòng sau bị cắt mất trong tài liệu]
+Bạn Phương Linh đánh giá mức độ sử dụng Internet mỗi ngày của mình theo tiêu chí sau:
+Ít = [0,2; 1,2), Trung bình = [1,2; 2,2), Hơi nhiều = [2,2; 3,2), Nhiều = [3,2; 4,2), Rất nhiều = [4,2; 5,2)
+Hãy xác định tỉ lệ các ngày trong tháng bạn Phương Linh cập Internet mức độ "Rất nhiều".
+
+@dc19.3 [3.2.1] (dc2024)
+Cô Hoa ghi lại thời gian truy cập Internet của mình mỗi ngày (đơn vị: phút) trong vòng 1 tháng như sau:
+| 1{,}2 | 3{,}2 | 2{,}4 | 2{,}7 | 0{,}5 | 2{,}6 | 4{,}8 | 2{,}4 | 4{,}2 | 2{,}4 |
+|---|---|---|---|---|---|---|---|---|---|
+| 3{,}7 | 2{,}3 | 3{,}5 | 4{,}9 | 0{,}4 | 0{,}6 | 1{,}5 | 4{,}6 | 1{,}7 | 3{,}4 |
+| 3{,}9 | 2{,}1 | 3{,}4 | 2{,}7 | 1{,}5 | 1{,}8 | 2{,}9 | 3{,}5 | 3{,}9 | 1{,}6 |
+a) Hãy ghép các số liệu trên thành năm nhóm tương ứng với năm nửa khoảng có độ dài bằng nhau.
+b) Hãy lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm cho dữ liệu về thời gian truy cập Internet của cô Hoa.
+
+@dc20.20 [3.2.1] (dc2024)
+Nhà may Châu Anh tặng áo phông đồng phục lớp cho 40 học sinh của lớp 9A6. Nhà may đo chiều cao (đơn vị: centimét) của cả lớp để quyết định chọn các cỡ áo khi may, kết quả như sau:
+| 161 | 159 | 168 | 153 | 150 | 157 | 172 | 165 | 161 | 158 |
+|---|---|---|---|---|---|---|---|---|---|
+| 169 | 153 | 164 | 167 | 172 | 174 | 163 | 156 | 166 | 166 |
+| 161 | 152 | 165 | 169 | 160 | 152 | 165 | 163 | 174 | 168 |
+| 159 | 168 | 164 | 169 | 156 | 172 | 167 | 158 | 161 | 160 |
+a) Mẫu số liệu trên có bao nhiêu giá trị khác nhau?
+b) Có nên dùng bảng tần số (hay bảng tần số tương đối) để biểu diễn mẫu số liệu thống kê đó không?
+c) Mẫu số liệu thống kê ở trên đã được ghép thành năm nhóm: [150; 155), [155; 160), [160; 165), [165; 170), [170; 175). Có bao nhiêu số liệu trong mẫu số liệu đó thuộc vào nhóm 1?
+
+@dc10.56 [3.2.1] (dc2025, dc2024)
+Chỉ số phát triển con người (HDI) là chỉ tiêu tổng hợp hản ánh các mặt thu nhập, sức khỏe, giáo dục của người dân trong một quốc gia. Các nước và vùng lãnh thổ trên thế giới được chia thành bốn nhóm theo HDI: Nhóm 1 (rất cao) có HDI từ 0,8 trở lên; Nhóm 2 (cao) có HDI từ 0,7 đến dưới 0,8; Nhóm 3 (trung bình) có HDI từ 0,55 đến dưới 0,7; Nhóm 4 (thấp) có HDI dưới 0,55. Năm 2021, chỉ số HDI của 11 quốc gia Đông Nam Á như sau:
+| 0,939 | 0,829 | 0,803 | 0,8 | 0,705 | 0,703 | 0,699 | 0,607 | 0,607 | 0,593 | 0,585 |
+|---|---|---|---|---|---|---|---|---|---|---|
+Dựa vào dữ liệu trên, hãy hoàn thành bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm:
+| Chỉ số HDI | $[0;0{,}55)$ | $[0{,}55;0{,}7)$ | $[0{,}7;0{,}8)$ | $[0{,}8;1{,}0]$ |
+|---|---|---|---|---|
+| Tần số | | | | |
+| Tần số tương đối | | | | |
+
+==== DẠNG 3.2.2 Đọc bảng tần số ghép nhóm (đề Hà Nội có 67 câu, đặt được 53)
+
+@3937 [3.2.2] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/a52c81eb-1804-4632-97c1-a76c1bf91421_4e14ee64_p1c9.png
+Mẫu số liệu ghép nhóm về lượng rau (đơn vị: tấn) thu được trong một năm của các đội sản xuất ở một hợp tác xã như bảng sau:
+Mẫu số liệu trên được chia thành bao nhiêu nhóm?
+⟦A. $4$. | B. $5$. | C. $6$. | D. $7$.⟧
+
+@3936 [3.2.2] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/5a651548-9414-4153-b42e-a3fe9e1d6a73_4e14ee64_p1c8.png
+Khi đo chiều cao (đơn vị: cm) của $40$ học sinh lớp $7A$ tại một trường THCS người ta thu được bảng tần số ghép nhóm như sau:
+Tần số tương đối ghép nhóm của nhóm $[155;160)$ là
+⟦A. $12,5\%$. | B. $20\%$. | C. $37,5\%$. | D. $30\%$.⟧
+
+@3957 [3.2.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/3de10009-66b1-4525-8e67-7eeea66e9915_6e14e480_p1c2.png
+Mẫu số liệu ghép nhóm về lượng rau (đơn vị: tấn) thu được trong một năm của các đội sản xuất ở một hợp tác xã như bảng sau:
+Tần số tương đối ghép nhóm của nhóm nào bằng $25\%$?
+⟦A. $[10;15)$. | B. $[30;35)$. | C. $[20;25)$. | D. $[15;20)$.⟧
+
+@3673 [3.2.2] (v102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/6214703b-3db5-4d82-8e1c-921ac1478687_a163e80d_p1c5.png
+Ta có bảng tần số ghép nhóm thống kê về số tiền chi tiêu hàng tháng (đơn vị: triệu đồng) của một số hộ gia đình được cho như bên dưới
+Tần số tương đối ghép nhóm của nhóm $[11;12,5)$ là
+⟦A. $30\%$. | B. $15\%$. | C. $20\%$. | D. $25\%$.⟧
+
+@dc10.3 [3.2.2] (dc2024)
+Đo độ dài (đơn vị: cm) của 40 lá dương xỉ trưởng thành ta có bảng tần số ghép nhóm như sau:
+| Chiều cao (cm) | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |
+|---|---|---|---|---|
+| Số lá | 5 | 12 | 13 | 10 |
+Khi đó, tỉ lệ lá có chiều dài từ 20 cm đến dưới 30 cm là
+⟦A. 42,5%. | B. 62,5%. | C. 32,5%. | D. 30%.⟧
+
+@dc20.13 [3.2.2] (dc2024)
+Bảng phân bố tần số sau đây ghi lại số vé không bán được trong 62 buổi chiếu phim:
+| Lớp | [0; 5) | [5; 10) | [10; 15) | [15; 20) | [20; 25) | [25; 30) | Cộng |
+|---|---|---|---|---|---|---|---|
+| Tần số | 3 | 8 | 15 | 18 | 12 | 6 | $N=62$ |
+Có bao nhiêu buổi chiếu phim có nhiều nhất 19 vé không bán được?
+⟦A. 42 | B. 43 | C. 44 | D. 45⟧
+
+@dc20.14 [3.2.2] (dc2024)
+Mẫu số liệu ghép nhóm về lượng rau (đơn vị: tấn) thu được trong một năm của các đội sản xuất ở một hợp tác xã như bảng sau:
+| Nhóm | [5; 10) | [10; 15) | [15;20) | [20;25) | [25;30) | [30;35) | Cộng |
+|---|---|---|---|---|---|---|---|
+| Tần số | 2 | 4 | 3 | 5 | 4 | 2 | $N=20$ |
+Mẫu số liệu được chia thành số nhóm là:
+⟦A. 4. | B. 5. | C. 6. | D. 7.⟧
+
+@4013 [3.2.2] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/2858369e-5140-4b33-9c48-9d0dbf78a889_9b278e8c_p1c1.png
+Giáo viên ghi lại thời gian (phút) hoàn thành một bài tập của các học sinh $9A$ và cho kết quả như sau:
+Hỏi lớp $9A$ có tất cả bao nhiêu học sinh?
+
+@4014 [3.2.2] (thu102024)
+Giáo viên ghi lại thời gian (phút) hoàn thành một bài tập của các học sinh $9A$ và cho kết quả như sau:
+Tính tần số tương đối ghép nhóm của nhóm $[19;22)$.
+
+@4005 [3.2.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/4b541863-190d-4933-baeb-8d2da64679fc_f9881271_p1c1.png
+Thống kê điểm thi học kỳ I môn Toán $9$ của một trường THCS theo nhóm được cho bởi bảng sau (không có học sinh bỏ thi)
+Hỏi khối $9$ của trường đó có bao nhiêu học sinh?
+
+@3663 [3.2.2] (v102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/eb9992ee-9a7e-437c-afb9-00506933c750_bc32f900_p1c1.png
+Kết quả đo chiều cao của $50$ học sinh lớp $6$ (đơn vị: $cm$) được thống kê trong bảng tần số ghép nhóm sau đây:
+Xác định tần số và tần số tương đối của nhóm $[150;155)$.
+
+@3723 [3.2.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/2955f368-5fb6-4737-8ba4-e8dbb68c4b1d_5cddbfb7_p1c1.png
+Qua điều tra, một lớp học ở trường THCS P.Hung gồm $40$ học sinh thi khảo sát chất lượng môn Toán có kết quả dạng bảng ghép nhóm như sau:
+Hãy cho biết tần số và tần số tương đối của nhóm $[6;8)$?
+
+@3656 [3.2.2] (v102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/ab0df252-ee6c-4a5b-9646-67e8aa895d6d_48082a91_p1c1.png
+Kết quả khảo sát $300$ học sinh lớp $9$ về thời gian tự học của mỗi bạn trong một tuần (đơn vị: giờ) được cho trong bảng tần số ghép nhóm sau đây:
+Xác định tần số và tần số tương đối của nhóm $[12;16)$.
+
+@4006 [3.2.2] (thu102025)
+Thống kê điểm thi học kỳ I môn Toán $9$ của một trường THCS theo nhóm được cho bởi bảng sau (không có học sinh bỏ thi)
+Nhóm điểm nào (trong bảng) có nhiều học sinh nhất và chiếm bao nhiêu phần trăm số học sinh của khối $9$?
+
+@3752 [3.2.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/0f9a2933-93fd-4fe6-a2c1-1e21b53abc42_2ab26b65_p2c2.png
+Khảo sát khối lượng (đơn vị: gam) của một số quả táo được thu hoạch tại một nông trại, người ta thu được bảng thống kê sau:
+Biết tần số tương đối của nhóm táo có khối lượng thuộc nhóm $[180;190)$ là $a\%$. Tính giá trị của $a$.
+
+@4173 [3.2.2] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/8cd3e200-624b-46e6-8aa5-e7a0c6661689_647bf598_p1c1.png
+Sau khi điều tra về số học sinh trong $100$ lớp học (đơn vị: học sinh), người ta có bảng tần số ghép nhóm như ở bảng sau:
+a) Tìm tần số tương đối của mỗi nhóm.
+b) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.
+
+@3736 [3.2.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/5dae4420-7f9c-421f-9a8d-2e73df121040_a1d833c1_p1c1.png
+Kết quả khảo sát chất lượng $240$ học sinh lớp $9$ của một trường THCS trên địa bàn thành phố Hà Nội về ba môn Toán, Văn, Tiếng Anh được ghi lại trong bảng tần số ghép nhóm dưới đây:
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[20;25)$.
+
+@ks19787.1 [3.2.2] (ks2025)
+Khảo sát về thời gian đọc sách mỗi ngày của 50 học sinh lớp 9 trên địa bàn của Phường, người ta thu được kết quả trong bảng sau. a) Hỏi có bao nhiêu học sinh đã dành thời gian đọc sách mỗi ngày từ 45 phút trở lên? b) Tính tần số tương đối của nhóm [30; 45).
+
+@4105 [3.2.2] (thu102025)
+Đo chiều cao của học sinh lớp $9A$ của một trường THCS ta có bảng tần số ghép nhóm sau:
+Chiều cao ($cm$): $[155;158)$; $[158;161)$; $[161;164)$; $[164;167)$
+Số học sinh: $5$; $12$; $15$; $8$
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[158;161)$?
+
+@3495 [3.2.2] (ck22024)
+Một bác thợ đóng giày thống kê lại độ dài bàn chân (đơn vị: cm) của $40$ khách hàng ở bảng tần số ghép nhóm như sau:
+Độ dài (cm): $[27;28)$; $[28;29)$; $[29;30)$; $[30;31)$; $[31;32)$
+Tần số: $2$; $8$; $20$; (ô trống); $4$
+Tính tần số tương đối ghép nhóm của nhóm $[30;31)$.
+
+@3542 [3.2.2] (ck22024, dc2024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/68391196-262f-4c8e-af1d-28000e4c3c91_e80ad1a1_p1c1.png
+Ban phụ huynh đặt tặng áo phông cho $40$ học sinh của lớp $9A$. Ban phụ huynh đo chiều cao (đơn vị: centimét) của cả lớp để quyết định chọn các cỡ áo, kết quả cho bởi bảng tần số ghép nhóm như sau:
+Xác định tần số ghép nhóm và tìm tần số tương đối ghép nhóm của nhóm $[160;165)$.
+
+@3475 [3.2.2] (ck22025)
+Một cuộc khảo sát về chiều cao một nhóm học sinh cho ra kết quả như sau:
+Nhóm chiều cao: $[140;150)$; $[150;160)$; $[160;170)$; $[170;180)$
+Tần số: $5$; $15$; $12$; $8$
+Cho biết có bao nhiêu học sinh được khảo sát chiều cao và lập bảng tần số tương đối ghép nhóm cho kết quả điều tra.
+
+@4083 [3.2.2] (thu102025)
+Khảo sát thời gian đọc sách trong ngày của một số học sinh khối $9$ thu được mẫu số liệu ghép nhóm sau (thời gian (phút) — số học sinh):
+$[0;30)$ — $2$; $[30;60)$ — $5$; $[60;90)$ — $12$; $[90;120)$ — $15$; $[120;150)$ — $6$.
+Lập bảng tần số tương đối ghép nhóm cho bảng thống kê trên.
+
+@4125 [3.2.2] (thu102026)
+Thống kê số lần truy cập Internet của học sinh lớp $9A$ trong một tuần cho kết quả như sau:
+Số lần truy cập Internet: $[10;20)$; $[20;30)$; $[30;40)$; $[40;50)$; $[50;60)$
+Số người: $10$; $9$; $9$; $7$; $5$
+a) Lớp $9A$ có bao nhiêu học sinh?
+b) Tính tần số tương đối của nhóm $[10;20)$.
+
+@4219 [3.2.2] (thu102024, dc2025)
+Sau khi điều tra về thời gian của một nhóm học sinh làm bài kiểm tra trắc nghiệm, kết quả được ghi lại trong bảng sau:
+Thời gian (phút): $[0;5)$; $[5;10)$; $[10;15)$; $[15;20)$
+Tần số: $1$; $5$; $9$; $5$
+Hỏi có bao nhiêu học sinh tham gia điều tra và lập bảng tần số tương đối ghép nhóm cho bảng dữ liệu trên.
+
+@3525 [3.2.2] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/b41219de-235b-42c2-b304-9684de6b7a1f_4a404693_p1c1.png
+Một nhà may thống kê chiều cao (đơn vị: centimét) của $40$ học sinh của một lớp $9$ để may đồng phục. Sau khi ghép nhóm mẫu số liệu thu được, nhà may nhận được bảng tần số ghép nhóm như sau:
+a) Tìm tần số ghép nhóm của nhóm $[160;165)$ và của nhóm $[165;170)$.
+b) Tìm tần số tương đối ghép nhóm của nhóm $[160;165)$.
+
+@4132 [3.2.2] (thu102025)
+Giáo viên ghi lại thời gian bơi cự ly $50$ mét của học sinh lớp $9A$ cho kết quả trong bảng sau:
+Thời gian (giây): $[40;45)$; $[45;50)$; $[50;55)$; $[55;60)$
+Số học sinh: $3$; $7$; $10$; $20$
+a) Lớp $9A$ có tổng bao nhiêu học sinh?
+b) Nhóm học sinh có thời gian bơi từ $55$ giây đến dưới $60$ giây chiếm bao nhiêu phần trăm?
+
+@4098 [3.2.2] (thu102025)
+Kết quả khảo sát độ tuổi của $500$ đồng chí tham gia Lễ diễu binh, diễu hành Kỷ niệm $80$ năm Quốc khánh $2/9$ được cho trong bảng tần số ghép nhóm sau đây:
+Tuổi: $[18;20)$; $[20;22)$; $[22;24)$; $[24;26)$; $[26;28)$; $[28;30)$
+Số đồng chí: $114$; $86$; $97$; $61$; $73$; $69$
+Xác định tần số và tần số tương đối của nhóm $[20;22)$.
+
+@3494 [3.2.2] (ck22024)
+Một bác thợ đóng giày thống kê lại độ dài bàn chân (đơn vị: cm) của $40$ khách hàng ở bảng tần số ghép nhóm như sau:
+Độ dài (cm): $[27;28)$; $[28;29)$; $[29;30)$; $[30;31)$; $[31;32)$
+Tần số: $2$; $8$; $20$; (ô trống); $4$
+Tần số ghép nhóm của nhóm $[30;31)$, bác thợ chưa kịp thống kê. Em hãy giúp bác tính tần số ghép nhóm của nhóm đó.
+
+@2638 [3.2.2] (gk22025)
+Độ dài một cú nhảy ba bước (đơn vị: mét) của $40$ vận động viên trong lúc tập luyện được ghi lại ở bảng tần số ghép nhóm sau:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Độ dài (mét)} & [10;11) & [11;12) & [12;13) & [13;14) & [14;15) \\ \hline \text{Tần số} & 18 & 10 & 6 & 4 & 2 \\ \hline\end{array}$
+Xác định tần số và tần số tương đối của nhóm $[13;14)$.
+
+@2566 [3.2.2] (gk22025)
+Độ dài một cú nhảy ba bước (đơn vị: mét) của $50$ học sinh lớp 9A1 của một trường THCS được ghi lại ở bảng tần số ghép nhóm sau:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Độ dài (mét)} & [6;7) & [7;8) & [8;9) & [9;10) & [10;11) \\ \hline \text{Tần số} & 23 & 10 & 9 & 6 & 2 \\ \hline\end{array}$
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[9;10)$.
+
+@2660 [3.2.2] (gk22025)
+Thời gian tự học ở nhà trong một tuần (đơn vị: giờ) của $50$ học sinh lớp $9\text{A}$ được ghi lại ở bảng tần số ghép nhóm sau:
+$\begin{array}{|c|c|c|c|c|c|c|}\hline \text{Nhóm} & [0;5) & [5;10) & [10;15) & [15;20) & [20;25) & \text{Cộng} \\ \hline \text{Tần số} & 6 & 14 & 16 & 10 & 4 & N=50 \\ \hline\end{array}$
+Lập bảng tần số tương đối của mẫu số liệu thống kê trên.
+
+@2513 [3.2.2] (gk22025)
+Số lượng học viên (đơn vị: học viên) trong $40$ lớp học tại một trung tâm bồi dưỡng văn hóa được ghi lại ở bảng tần số ghép nhóm sau:
+$\begin{array}{|c|c|c|c|c|c|c|}\hline \text{Nhóm} & [5;10) & [10;15) & [15;20) & [20;25) & [25;30) & \text{Cộng} \\ \hline \text{Tần số} & 7 & 10 & 12 & 8 & 3 & N=40 \\ \hline\end{array}$
+Lập bảng tần số tương đối của mẫu số liệu thống kê trên.
+
+@3469 [3.2.2] (ck22025)
+Ban phụ huynh đặt tặng áo phông cho $40$ học sinh của lớp $9A$. Ban phụ huynh đo chiều cao (đơn vị: centimét) của cả lớp để quyết định chọn các cỡ áo, kết quả cho bởi bảng tần số ghép nhóm như sau:
+Nhóm: $[150;155)$; $[155;160)$; $[160;165)$; $[165;170)$; $[170;175)$; Cộng
+Tần số $(n)$: $5$; $11$; $?$; $8$; $4$; $N=40$
+Xác định tần số và tần số tương đối của nhóm $[160;165)$.
+
+@ks16788.1 [3.2.2] (ks2024)
+Giáo viên lớp 9B tiến hành khảo sát thời gian tự học tại nhà (tính theo giờ/tuần) của các học sinh trong lớp, kết quả được tổng hợp như sau: Khoảng thời gian tự học (giờ/tuần): [0;5) [5;10) [10;15) [15;20) [20;25) [25;30). Số học sinh (tần số): 4; 10; 12; 7; 5; 2;. a) Xác định tổng số học sinh tham gia khảo sát. b) Tính tần số tương đối (%) cho nhóm có giờ tự học ít hơn 15 giờ/tuần.
+
+@3784 [3.2.2] (thu102026)
+Sau khi điều tra chiều cao của $40$ học sinh lớp $9A$, người ta có bảng tần số ghép nhóm dưới đây:
+Nhóm chiều cao $[150;153)$ có $4$ học sinh; nhóm $[153;156)$ có $6$ học sinh; nhóm $[156;159)$ có $8$ học sinh; nhóm $[159;162)$ có $12$ học sinh; nhóm $[162;165)$ có $6$ học sinh; nhóm $[165;168)$ có $4$ học sinh.
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[159;162)$.
+
+@4260 [3.2.2] (thu102025)
+Một nhà nghiên cứu khảo sát thời gian (tính bằng phút) mà mọi người dành cho mạng xã hội mỗi ngày. Cuộc khảo sát được tiến hành trong $40$ nhóm người, và phân phối tần số ghép nhóm của thời gian dành cho mạng xã hội được cho như sau:
+- $[10;20]$: $5$ nhóm
+- $[20;30]$: $10$ nhóm
+- $[30;40]$: $15$ nhóm
+- $[40;50]$: $7$ nhóm
+- $[50;60]$: $3$ nhóm
+Tìm tần số tuyệt đối và tần số tương đối của nhóm $[50;60]$.
+
+@2489 [3.2.2] (gk22025)
+Thống kê số lần truy cập internet của toàn bộ học sinh lớp 9B trong một tuần cho kết quả bảng tần số ghép nhóm như sau:
+$\begin{array}{|c|c|c|c|c|c|c|}\hline \text{Số lần truy cập internet} & [30;40) & [40;50) & [50;60) & [60;70) & [70;80) & [80;90) \\ \hline \text{Tần số} & 6 & 12 & 7 & 8 & 6 & 9 \\ \hline\end{array}$
+a) Lớp 9B có bao nhiêu học sinh?
+b) Tìm tần số tương đối ghép nhóm của nhóm $[70;90)$.
+
+@2468 [3.2.2] (gk22024)
+Thống kê số lần truy cập Internet của toàn bộ học sinh lớp 9A trong một tuần cho kết quả bảng tần số ghép nhóm như sau:
+$\begin{array}{|c|c|c|c|c|c|c|}\hline \text{Số lần truy cập Internet} & [30;40) & [40;50) & [50;60) & [60;70) & [70;80) & [80;90) \\ \hline \text{Tần số} & 6 & 12 & 6 & 9 & 6 & 9 \\ \hline\end{array}$
+a) Lớp 9A có bao nhiêu học sinh?
+b) Tìm tần số tương đối ghép nhóm của nhóm $[60;80)$.
+
+@2631 [3.2.2] (gk22025)
+Khảo sát về chiều cao của $40$ học sinh được bảng tần số ghép nhóm sau:
+$\begin{array}{|c|c|c|c|c|}\hline \text{Nhóm chiều cao (cm)} & [140;148) & [148;156) & [156;164) & [164;172) \\ \hline \text{Số học sinh} & 5 & 15 & 12 & 8 \\ \hline\end{array}$
+a) Tính tần số tương đối ghép nhóm của các nhóm trên.
+b) Bạn Hà nói có $30\%$ học sinh trên có chiều cao từ $156\ \text{cm}$ trở lên. Bạn Hà nói đúng không? Tại sao?
+
+@ks15688.1 [3.2.2] (ks2024)
+Thống kê thời gian của 80 chương trình quảng cáo trên đài truyền hình tỉnh C cho kết quả như sau: Thời gian quảng cáo Số chương trình quảng cáo. Tính xác suất thực nghiệm của các biến cố sau a) A : “Chương trình quảng cáo của đài truyền hình tỉnh C kéo dài trên 1 phút” b) B : “Chương trình quảng cáo của đài truyền hình tỉnh C kéo dài trong khoảng từ 20 đến 59 giây” 2) Giải các phương trình và bất phương trình sau.
+
+@2651 [3.2.2] (gk22025)
+Giáo viên ghi lại thời gian chạy cự li 100 mét của 40 học sinh lớp 9A và ghi lại kết quả bởi bảng tần số ghép nhóm như sau:
+$\begin{array}{|c|c|c|c|c|c|}\hline \text{Thời gian (giây)} & [13;15) & [15;17) & [17;19) & [19;21) & \text{Tổng} \\ \hline \text{Tần số } (n) & 12 & 15 & 8 & 5 & N=40 \\ \hline\end{array}$
+a) Tìm tần số tương đối ghép nhóm của mỗi nhóm.
+b) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.
+
+@ks19870.1 [3.2.2] (ks2025)
+Kết quả khảo sát 40 học sinh về thời gian đi từ nhà đến trường (đơn vị: phút) được cho trong bảng tần số ghép nhóm sau đây: Thời gian đi từ nhà đến trường (phút): [0;5) [5;10) [10;15) [15;20) – Tần số: 5 16 9 10. a) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó. b) Bạn Minh đưa ra nhận định: Số học sinh có thời gian đi từ nhà đến trường dưới 10 phút nhiều hơn 53% số học sinh tham gia tham gia khảo sát. Theo em nhận định của Minh đúng hay sai? Vì sao?
+
+@ks16617.1 [3.2.2] (ks2024)
+Thống kê cấp độ động đất của các trận động đất xảy ra tại một vùng, người ta thu được kết quả như trong bảng tần số sau. Biết rằng theo thang Richter thì trận động đất cấp I có độ lớn từ 1 đến dưới 3; cấp II và cấp III có độ lớn từ 3 đến dưới 4; cấp IV và cấp V có độ lớn từ 4 đến dưới 5; cấp VI và cấp VII có độ lớn từ 5 đến dưới 6; cấp VIII có độ lớn từ 6 đến dưới 7. Lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm cho độ lớn các trận động đất xảy ra ở vùng này theo thang Richter.
+
+@3813 [3.2.2] (thu102025)
+Một nhà máy đo chiều cao của $160$ học sinh nữ lớp $9$ (đơn vị: cm). Nhà máy đã thu thập số liệu và ghép thành $5$ nhóm: $[160;162)$, $[162;164)$, $[164;166)$, $[166;168)$, $[168;170)$ và lập bảng tần số ghép nhóm sau đây: nhóm $[160;162)$ có tần số $24$; nhóm $[162;164)$ có tần số $32$; nhóm $[164;166)$ có tần số $36$; nhóm $[166;168)$ có tần số $38$; nhóm $[168;170)$ có tần số $30$ (trong đó nhóm $[a;b)$ gồm các số đo chiều cao lớn hơn hoặc bằng $a$ và nhỏ hơn $b$).
+Tính tần số và tần số tương đối của nhóm $[166;168)$.
+
+@dc11.40 [3.2.2] (dc2024)
+Một lớp học gồm 40 học sinh được khảo sát về chiều cao và đưa ra bảng tần số ghép nhóm dưới đây:
+| Nhóm chiều cao | Tần số |
+|---|---|
+| [140; 150) | 5 |
+| [150; 160) | 15 |
+| [160; 170) | 12 |
+| [170; 180) | 8 |
+Tính tần số tương đối ghép nhóm và tần số ghép nhóm của nhóm $[170;180)$.
+
+@dc01.1 [3.2.2] (dc2025)
+Sau khi thống kê độ dài (đơn vị: centimét) của 60 lá dương xỉ trưởng thành, người ta có bảng tần số ghép nhóm như sau:
+| Nhóm | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ | Cộng |
+|---|---|---|---|---|---|
+| Tần số ($n$) | 7 | 16 | 27 | 10 | 60 |
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[30;40)$.
+
+@dc01.5 [3.2.2] (dc2025)
+Sau khi điều tra về thời gian đi từ nhà đến trường của học sinh lớp 9A có 40 học sinh ta có bảng tần số tương đối ghép nhóm sau:
+| Thời gian từ nhà đến trường (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ |
+|---|---|---|---|
+| Tần số tương đối | 30% | 45% | 25% |
+Tìm tần số tương đối ghép nhóm và tần số ghép nhóm của nhóm $[10;20)$?
+
+@dc13.7 [3.2.2] (dc2024)
+Giáo viên chủ nhiệm chia thời gian sử dụng Internet trong một ngày của 40 học sinh trong lớp thành 5 nhóm (đơn vị: phút) và lập bảng tần số ghép nhóm như sau:
+| Thời gian sử dụng Internet trong một ngày (phút) | Tần số |
+|---|---|
+| [0;60) | 6 |
+| [60;120) | 13 |
+| [120;180) | 13 |
+| [180;240) | 6 |
+| [240;300) | 2 |
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[180;240)$
+
+@dc20.21 [3.2.2] (dc2024)
+Giáo viên chủ nhiệm lớp 9C đã thu được kết quả như sau: Thời gian tự học dưới 1 giờ có 10 bạn; từ 1 giờ đến dưới 2 giờ có 15 bạn; từ 2 giờ đến dưới 3 giờ có 8 bạn; từ 3 giờ đến dưới 4 giờ có 7 bạn. Dựa vào dữ liệu trên, hãy hoàn thành các bảng sau vào vở:
+Bảng 1
+| Thời gian (giờ) | [0; 1) | [1; 2) | [2; 3) | [3; 4) |
+|---|---|---|---|---|
+| Tần số | ? | ? | ? | ? |
+Bảng 2
+| Thời gian (giờ) | [0; 1) | [1; 2) | [2; 3) | [3; 4) |
+|---|---|---|---|---|
+| Tần số tương đối | ? | ? | ? | ? |
+
+@dc24.23 [3.2.2] (dc2024)
+Bảng tần số ghép nhóm sau cho biết thời gian (phút) đi từ nhà đến trường của các học sinh trong một lớp 9A của một trường như sau:
+| Thời gian | [0; 5) | [5; 10) | [10; 15) | [15; 20) | [20; 25) | [25; 30) |
+|---|---|---|---|---|---|---|
+| Số học sinh | 3 | 2 | 5 | 12 | 5 | 13 |
+Xét tính đúng sai của các khẳng định sau:
+a) Số học sinh lớp 9A là 30 học sinh.
+b) Tần số nhóm [25; 30) lớn nhất.
+c) Tần số tương đối của nhóm $[10;15)$ là 12,5%.
+d) Tỉ lệ học sinh trong lớp dành ít nhất 15 phút để đi từ nhà đến trường là 75%.
+
+@dc11.50 [3.2.2] (dc2024)
+Một cuộc điều tra về thời gian dùng mạng Internet trong ngày của học sinh lớp 9 tại một thành phố cho thấy học sinh dùng từ 0 đến dưới 2,5 giờ theo bảng số liệu dưới đây.
+| Thời gian (giờ) | $[0;0{,}5)$ | $[0{,}5;1{,}0)$ | $[1{,}0;1{,}5)$ | $[1{,}5;2{,}0)$ | $[2{,}0;2{,}5)$ |
+|---|---|---|---|---|---|
+| Tỉ lệ | 15% | 27% | 23% | 18% | ? |
+Để thu được bảng thống kê trên, người ta đã lập phiếu điều tra và thu về tổng cộng 2 000 phiếu trả lời. Tìm tần số ghép nhóm của nhóm $[0;0{,}5)$ và tần số tương đối ghép nhóm của nhóm $[2{,}0;2{,}5)$.
+
+@dc20.25 [3.2.2] (dc2024)
+Một cuộc điều tra về thời gian dùng mạng Internet trong ngày của học sinh lớp 9 tại một thành phố cho kết quả như sau:
+| Thời gian (giờ) | [0; 0,5) | [0,5; 1,0) | [1,0; 1,5) | [1,5; 2,0) | [2,0; 2,5) |
+|---|---|---|---|---|---|
+| Tỉ lệ | 15% | 27% | 23% | 18% | 17% |
+a) Đọc và giải thích bảng thống kê trên.
+b) Để thu được bảng thống kê trên, người ta đã lập phiếu điều tra và thu về tổng cộng 2 000 phiếu trả lời. Lập bảng tần số ghép nhóm cho kết quả thu được.
+c) Hãy tính thời gian trung bình sử dụng internet trong ngày của học sinh lớp 9.
+
+==== DẠNG 3.2.3 Vẽ và đọc biểu đồ tần số ghép nhóm dạng cột (đề Hà Nội có 76 câu, đặt được 65)
+
+@dc10.2 [3.2.3] (dc2024)
+Trong một kỳ thi học sinh giỏi Toán (thang điểm 20) của 50 học sinh, kết quả được cho bởi biểu đồ sau:
+[HÌNH: biểu đồ cột "Điểm số kỳ thi học sinh giỏi môn"; trục hoành điểm số các mốc 8, 10, 12, 14, 16, 18, 20; trục tung tần số; sáu cột liên tiếp có tần số 3, 5, 15, 18, 8, 1 (nhóm [8;10) có tần số 3, [10;12) 5, [12;14) 15, [14;16) 18, [16;18) 8, [18;20) 1)]
+Tần số của nhóm thí sinh có điểm thi thấp nhất là
+⟦A. 1. | B. 3. | C. 5. | D. 18.⟧
+
+@dc24.19 [3.2.1 3.2.3] (dc2024)
+Cho dãy số liệu sau:
+| 121 | 142 | 154 | 159 | 171 | 189 | 203 | 211 | 223 | 247 |
+|---|---|---|---|---|---|---|---|---|---|
+| 251 | 264 | 278 | 290 | 305 | 315 | 322 | 355 | 367 | 388 |
+| 450 | 490 | 54 | 75 | 259 | | | | | |
+Các số liệu trên được phân thành $9$ nhóm:
+$L_1=[50;100)$; $L_2=[100;150)$; $L_3=[150;200)$; $L_4=[200;250)$; $L_5=[250;300)$; $L_6=[300;350)$; $L_7=[350;400)$; $L_8=[400;450)$; $L_9=[450;500)$.
+Ta vẽ biểu đồ hình cột với $9$ cột hình chữ nhật cho bảng phân bố tần số tương đối ghép nhóm này. Cột cao nhất là:
+⟦A. $L_5$ | B. $L_4$ | C. $L_6$ | D. $L_7$⟧
+
+@dc10.8 [3.2.3] (dc2024)
+Một câu lạc bộ thể hình thống kê số lượng người đến tập mỗi ngày trong 2 tuần liên tiếp. Các số liệu được chia thành 5 nhóm sau: $[0;10)$, $[10;20)$, $[20;30)$, $[30;40)$, $[40;50)$. Sau khi ghép nhóm mẫu số liệu thu được, người ta nhận được biểu đồ tần số tương đối ghép nhóm dạng đoạn thẳng như sau:
+[HÌNH: biểu đồ đoạn thẳng "Số lượng người đến tập mỗi ngày trong 2 tuần liên"; trục hoành các mốc giữa nhóm 5, 15, 25, 35, 45; tần số tương đối (%) tương ứng 5%, 15%, 35%, 25%, 20%]
+Nhóm có nhiều người đến tập nhất cao hơn nhóm có ít người đến tập nhất bao nhiêu phần trăm?
+⟦A. 30%. | B. 35%. | C. 5%. | D. 20%.⟧
+
+@dc20.12 [3.2.1 3.2.3] (dc2024)
+Chọn 36 học sinh nam của một trường THPT và đo chiều cao của họ ta thu được mẫu số liệu sau (đơn vị xen-ti-mét):
+| 160 | 161 | 161 | 162 | 162 | 162 | 163 | 163 | 163 | 164 |
+|---|---|---|---|---|---|---|---|---|---|
+| 164 | 164 | 164 | 165 | 165 | 165 | 165 | 165 | 166 | 166 |
+| 166 | 166 | 167 | 167 | 168 | 168 | 168 | 168 | 169 | 169 |
+| 170 | 171 | 171 | 172 | 172 | 174 | | | | |
+Ta vẽ biểu đồ hình quạt với 5 lớp: $L_1=[159{,}5;162{,}5)$; $L_2=[162{,}5;165{,}5)$; $L_3=[165{,}5;168{,}5)$; $L_4=[168{,}5;171{,}5)$; $L_5=[171{,}5;174{,}5]$
+Hình quạt nào có diện tích lớn nhất?
+⟦A. $L_1$ | B. $L_2$ | C. $L_3$ | D. $L_4$.⟧
+
+@dc20.16 [3.2.1 3.2.3] (dc2024)
+Cho dãy số liệu thống kê sau:
+| 53 | 47 | 59 | 66 | 36 | 69 | 84 | 77 | 42 | 57 |
+|---|---|---|---|---|---|---|---|---|---|
+| 51 | 60 | 78 | 63 | 46 | 63 | 42 | 55 | 63 | 48 |
+| 75 | 60 | 58 | 80 | 44 | 59 | 60 | 75 | 49 | 63 |
+Các số liệu trên được phân thành 10 lớp: $L_1=[36;40{,}8)$; $L_2=[40{,}8;45{,}6)$; $L_3=[45{,}6;50{,}4)$; $L_4=[50{,}4;55{,}2)$; $L_5=[55{,}2;60)$; $L_6=[60;64{,}8)$; $L_7=[64{,}8;69{,}6)$; $L_8=[69{,}6;74{,}4)$; $L_9=[74{,}4;79{,}2)$; $L_{10}=[79{,}2;84)$.
+Ta vẽ biểu đồ tần số hình cột với 10 cột hình chữ nhật cho bảng phân bố tần số ghép lớp này. Diện tích của cột với đáy $[45{,}6;50{,}4)$ là:
+⟦A. 14,4 | B. 19,2 | C. 33,6 | D. 9,6⟧
+
+@3464 [3.2.3] (ck22024, ks2024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/f7af2b81-38a5-4d24-8029-68beb48921bd_db0a0dfb_p1c1.png
+Một ngân hàng thống kê số tiền (đơn vị: triệu đồng) mà $80$ hộ gia đình vay để phát triển sản xuất. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm ở hình dưới đây:
+Lập bảng tần số ghép nhóm của mẫu số liệu được ghép nhóm đó.
+
+@3509 [3.2.3] (ck22024, ks2024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/09c4953e-0f44-40bc-876b-f54c9ec4bb30_c2fd2669_p1c1.png
+Một cửa hàng sách thống kê số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua sách ở cửa hàng đó trong một ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm dưới đây.
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[40;50)$.
+
+@2561 [3.2.3] (gk22025, thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/9d88a6e6-bb8c-4630-86a5-4f662e5d4ca1_8f7cedd1_p1c1.png
+Một đội công nhân tham gia hội thi tay nghề giỏi. Mỗi công nhân phải hoàn thành bài thi (lí thuyết và thực hành) trong thời gian $120$ phút. Biểu đồ tần số ghép nhóm dưới đây biểu diễn thời gian hoàn thành bài thi của các công nhân trong đội.
+a) Lập bảng tần số ghép nhóm theo mẫu sau:
+$\begin{array}{|c|c|c|c|c|c|c|c|}\hline \text{Nhóm} & [90;95) & [95;100) & [100;105) & [105;110) & [110;115) & [115;120) & \text{Tổng} \\ \hline \text{Tần số } (n) & \ldots & \ldots & \ldots & \ldots & \ldots & \ldots & N=\ldots \\ \hline\end{array}$
+b) Xác định tần số tương đối của nhóm $[105;110)$.
+c) Nhóm công nhân hoàn thành bài thi muộn nhất chiếm bao nhiêu phần trăm?
+d) Tính số công nhân đã hoàn thành bài thi trước khi hết giờ trên $20$ phút.
+
+@4044 [3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/68b41019-99aa-45d0-aa8b-1abb6c58ef8d_762b7243_p1c1.png
+Biểu đồ dưới đây ghi lại kết quả đăng kí cỡ áo đồng phục của các học sinh lớp $8A$.
+Xác định tần số tương đối của cỡ áo $L$.
+
+@3514 [3.2.3] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/eed378fe-49f8-42df-a4aa-6dbaf5346c37_e6b2afbc_p1c1.png
+Biểu đồ dưới đây biểu diễn kết quả khảo sát thành tích chạy $100$ m của $16$ học sinh.
+Có bao nhiêu học sinh chạy $100$ m hết ít hơn $13$ giây.
+
+@4152 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/e3fa2787-f89c-4e64-9560-3e0a191ba935_f8c5ffd3_p1c1.png
+Khối lượng (gam) của $30$ củ khoai tây thu hoạch được ở gia đình bác Hòa được thống kê trong biểu đồ sau:
+Hãy tìm tần số và tần số tương đối của nhóm $[80;90)$.
+
+@2579 [3.2.3] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/430548d2-9e4b-4e0d-973c-575e64ff0d63_a51e4261_p1c1.png
+Sau khi thống kê chiều cao của $40$ học sinh lớp 9B, cô giáo chủ nhiệm lập biểu đồ tần số ghép nhóm dưới đây:
+Tìm tần số và tần số tương đối của nhóm $[150;158)$.
+
+@4227 [3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/1beb60e5-61f3-40e3-bfcb-b93ef5c617a4_baafa96f_p1c2.png
+Biểu đồ bên biểu diễn tỉ lệ đại biểu tham dự hội nghị theo độ tuổi. Biết rằng có $160$ đại biểu.
+Tìm tần số tương đối ghép nhóm và tần số ghép nhóm của nhóm $[25;35)$
+
+@3577 [3.2.3] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/57cf27a1-c4c4-4025-ac21-681e5cb1c01e_92134395_p1c1.png
+Sau khi điều tra cân nặng (tính theo kg) của các học sinh trong một lớp người ta thu được biểu đồ tần số ghép nhóm sau:
+Xác định tần số và tần số tương đối của nhóm $[50;55)$.
+
+@3565 [3.2.3] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/4a64bbf5-d156-4d38-860a-f344d44feec8_6241121f_p1c1.png
+Sau khi điều tra cân nặng của $40$ học sinh lớp $9A$, người ta có biểu đồ tần số ghép nhóm dưới đây:
+Tìm tần số ghép nhóm của nhóm $[30;40)$ và tần số tương đối ghép nhóm của nhóm $[40;50)$.
+
+@3457 [3.2.3] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/06a4cfba-69b7-45bf-ad7e-347b7aef39c0_61a956c8_p1c1.png
+Sau khi khảo sát về số học sinh trong một lớp học của $200$ lớp (đơn vị: học sinh), người ta có biểu đồ tần số tương đối ghép nhóm như hình bên.
+Tìm tần số tương đối ghép nhóm của nhóm $[35;40)$.
+
+@4212 [3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/9bec3edc-c90f-4e55-9c24-1d912e2b0008_95ec555d_p1c1.png
+Sau khi thống kê độ dài (đơn vị: centimét) của $50$ lá dương xỉ trưởng thành, người ta có biểu đồ tần số ghép nhóm dưới đây:
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[30;40)$.
+
+@2683 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/0d944a98-b779-4538-9954-74e2eff52689_96ff1690_p1c1.png
+Sau khi tiến hành đo chiều cao (đơn vị là cm) của học sinh lớp $9\text{A}$, người ta có biểu đồ tần số ghép nhóm dưới đây:
+Tìm tần số ghép nhóm của nhóm $[158;161)$ và lập bảng tần số tương đối ghép nhóm.
+
+@4267 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/47708a13-f9ae-45e7-8241-7260427cc78d_cf5054c3_p1c1.png
+Sau khi thống kê điểm kiểm tra học kì II môn Toán lớp $9$, ban giám hiệu của một trường THCS đã lập được biểu đồ tần số ghép nhóm dưới đây:
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[5;8)$
+
+@3864 [3.2.2 3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/0e4ee339-b9d0-4c20-8a1a-35c45f14f3df_7904afe7_p1c1.png
+Một lớp gồm $40$ học sinh được khảo sát về chiều cao, ta có bảng tần số ghép nhóm dưới đây.
+a) Tính tần số tương đối ghép nhóm của nhóm $[145;150)$.
+b) Vẽ biểu đồ tần số hình cột cho bảng tần số ghép nhóm trên.
+
+@4240 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/18a81d59-ed32-4807-bd35-7393fa979d57_bb074a63_p1c1.png
+Biểu đồ tần số tương đối ghép nhóm hình bên dưới cho biết chiều cao của các cây keo giống, do một kĩ sư lâm nghiệp đã trồng trong nhà kính.
+Tính tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $(30;40]$.
+
+@2550 [3.2.3] (gk22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/0b4375fb-332c-440e-95d2-c25e13773644_2f5de1dc_p1c1.png
+Sau khi điều tra số tiền điện phải trả của $50$ hộ gia đình trong một tháng (đơn vị: nghìn đồng), người ta có biểu đồ tần số ghép nhóm dưới đây.
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[500;600)$.
+
+@4178 [3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/7c5f7702-9d8e-457c-9414-45cfb43482b1_871b0673_p1c1.png
+Sau khi điều tra số lần truy cập Internet của $40$ người trong vòng $1$ tuần (đơn vị: số lần truy cập), người ta có biểu đồ tần số ghép nhóm dưới đây:
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[60;70)$.
+
+@3515 [3.2.3] (ck22025)
+Biểu đồ dưới đây biểu diễn kết quả khảo sát thành tích chạy $100$ m của $16$ học sinh (biểu đồ ở Bài I.1a).
+Thầy giáo đã nhận định “Có trên $18\%$ học sinh chạy $100$ m hết từ $14$ giây đến $16$ giây”. Theo em nhận định đó đúng hay sai?
+
+@3458 [3.2.3] (ck22024)
+Sau khi khảo sát về số học sinh trong một lớp học của $200$ lớp (đơn vị: học sinh), người ta có biểu đồ tần số tương đối ghép nhóm như hình bên.
+Trong $200$ lớp được khảo sát, có bao nhiêu lớp mà mỗi lớp có từ $35$ đến dưới $40$ học sinh?
+
+@4059 [3.2.3] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/e4d49b5b-f814-4aa8-aac3-d1cecbeef525_034f9399_p1c1.png
+Một cửa hàng bán đồ chơi cho trẻ em thống kê số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua đồ ở cửa hàng đó trong một ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau:
+Tính tần số tương đối ghép nhóm của nhóm $[80;90)$.
+
+@4052 [3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/32534c53-a780-402b-86eb-df6499b74fd2_244116fc_p1c1.png
+Thành tích của các vận động viên nam trong cuộc thi bơi tự do dài $50\ m$ do một trung tâm thể dục thể thao tổ chức được ghi lại trong biểu đồ tần số ghép nhóm dưới đây:
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[28;30)$.
+
+@2538 [3.2.3] (gk22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/d69733ec-c5f1-498c-990a-e37f32c7c1b4_3381d663_p1c1.png
+Một cửa hàng tạp hóa thống kê số tiền lãi (đơn vị: nghìn đồng) trong $60$ ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau:
+a) Tính tần số ghép nhóm của nhóm $[2500;3000]$.
+b) Tính tần số tương đối ghép nhóm của nhóm $[2500;3000]$.
+
+@4029 [3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/238753bc-008f-4e6d-9446-088bfc1a0e0b_6327a06a_p1c1.png
+Một cửa hàng bán đồ lưu niệm thống kê số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua đồ ở cửa hàng đó trong một ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau:
+Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.
+
+@4037 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/dfbccfd4-0d8c-4c9c-b883-3c1f75fef35a_fb71476b_p1c1.png
+Một siêu thị thống kê hóa đơn mua hàng (đơn vị: nghìn đồng) của $150$ khách hàng đầu tiên trong ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau:
+Tính tần số tương đối của nhóm có tần số lớn nhất (làm tròn đến số thập phân thứ nhất).
+
+@4021 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/4a5361ea-1ec8-48ad-8edd-36e786d24dd5_81a383f6_p1c1.png
+Khảo sát $200$ học sinh khối $6$ của một trường THCS về thời gian sử dụng điện thoại di động trung bình mỗi ngày (đơn vị: phút). Kết quả thể hiện ở biểu đồ sau:
+Hãy chỉ ra thời gian sử dụng điện thoại di động trung bình trong một ngày phổ biến nhất.
+
+@3487 [3.2.3] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/a2e2492a-66ef-478c-a7aa-532d5350d9cf_1aa097a0_p1c1.png
+Trường $A$ thống kê thời gian tự học tiếng Anh tại nhà (đơn vị: phút) trong một ngày của $60$ học sinh bất kì trong khối $9$. Kết quả được cho bởi biểu đồ tần số ghép nhóm dưới đây:
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[80;90)$.
+
+@3547 [3.2.3] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/9a9618ae-92f7-4593-a96f-5aa9064285c2_3bb8c2f2_p1c1.png
+Hệ thống đăng kiểm quốc gia ghi nhận $2000$ xe ô tô của cùng $1$ loại xe tới đăng kiểm. Người ta thu được biểu đồ tần số ghép nhóm về số năm sử dụng tốt mà chưa phải sửa chữa lớn của xe như dưới đây:
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[8;12)$.
+
+@ks19898.1 [3.2.3] (ks2025)
+Một trung tâm bảo hành ghi nhận 1500 máy tính xách tay cùng một dòng sản phẩm tới kiểm tra. Người ta thu được biểu đồ tần số ghép nhóm về số năm sử dụng ổn định của máy như sau. a) Tìm tần số ghép nhóm của nhóm [6;9). b) Tìm tần số tương đối ghép nhóm của nhóm [12;15).
+
+@3730 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/af9f757c-c50d-4901-ad9f-0f54cdb79728_97e62fb6_p1c1.png
+Thống kê thời gian tự học ở nhà của $350$ học sinh lớp $9$ tại một trường THCS ta được biểu đồ đoạn thẳng biểu diễn tần số tương đối ghép nhóm với các nhóm $[0;1)$, $[1;2)$, $[2;3)$, $[3;4)$ như sau:
+Tìm tần số tương đối ghép nhóm và tần số ghép nhóm của nhóm có số học sinh tự học nhiều nhất.
+
+@4205 [3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/66957731-2668-41f4-9bee-b6f45ed9a2e0_308b457e_p1c1.png
+Điều tra tốc độ của $44$ ôtô khi đi qua một trạm đo tốc độ, người ta có biểu đồ tần số ghép nhóm dưới đây:
+a) Từ biểu đồ trên, em hãy lập bảng tần số ghép nhóm tương ứng theo sáu nhóm sau: $[40;45)$, $[45;50)$, $[50;55)$, $[55;60)$, $[60;65)$, $[65;70)$.
+b) Tìm số xe ôtô đi với vận tốc thấp hơn $50$ km/h.
+
+@ks19847.1 [3.2.3] (ks2025)
+Một siêu thị thống kê hóa đơn mua hàng (đơn vị: nghìn đồng) của 150 khách hàng đầu tiên trong ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau: a) Tìm tần số của nhóm [750;900). b) Tìm tỉ số phần trăm của nhóm khách hàng có hoá đơn mua hàng dưới 450 nghìn đồng so với tổng số khách hàng được khảo sát.
+
+@3520 [3.2.3] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/a2b84326-11cf-4060-b9f0-0e513416bc05_408c76ea_p1c1.png
+Một xã thống kê khối lượng ngô (đơn vị: tạ) mà $60$ hộ gia đình trong xã thu hoạch được năm $2023$. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau:
+a) Khối lượng ngô (đơn vị: tạ) mà $60$ hộ gia đình trong xã thu hoạch được năm $2023$ nhiều nhất ở nhóm nào?
+b) Tính tần số tương đối ghép nhóm của nhóm $[60;70)$.
+
+@ks16934.1 [3.2.3] (ks2024)
+Thời gian tự học trong tuần (đơn vị: giờ) của 50 học sinh lớp 9A được biểu diễn trong biểu đồ tần số ghép nhóm bên dưới. a) Lập bảng tần số ghép nhóm cho dữ liệu được biểu diễn trên biểu đồ. b) Có ý kiến cho rằng 56% số học sinh của lớp 9A có thời gian tự học trong tuần ít hơn 16 giờ. Thông tin đó có chính xác không? Vì sao?
+
+@3887 [3.2.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c0d45c70-b34b-4041-b843-c475700f2da9_016d0560_p1c1.png
+Một cửa hàng trà sữa thống kê số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua trà sữa ở cửa hàng đó trong một ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm dưới đây:
+a) Theo thống kê trên, số lượng khách hàng nhiều nhất dành tiền mua trà sữa trong khoảng nào?
+b) Tìm tần số tương đối ghép nhóm của nhóm $[40;60)$.
+
+@2644 [3.2.3] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/88741033-cf05-43ad-9f1a-ea9dc1bf13e4_da3959b2_p1c1.png
+Một cửa hàng sách thống kê số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua sách ở cửa hàng đó trong một ngày. Số liệu được ghi lại trong biểu đồ gồm các nhóm $[40;50)$; $[50;60)$; $[60;70)$; $[70;80)$; $[80;90)$ ở hình dưới đây.
+a) Lập bảng tần số ghép nhóm từ biểu đồ trên.
+b) Tìm tần số tương đối ghép nhóm của nhóm $[80;90)$.
+
+@4030 [3.2.3] (thu102024)
+Một cửa hàng bán đồ lưu niệm thống kê số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua đồ ở cửa hàng đó trong một ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau:
+Chủ của cửa hàng nhận xét: "Có trên $75\%$ số người mua hàng với số tiền từ $60$ nghìn đồng đến dưới $80$ nghìn đồng". Theo em nhận định đó đúng hay sai?
+
+@4060 [3.2.3] (thu102026)
+Một cửa hàng bán đồ chơi cho trẻ em thống kê số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua đồ ở cửa hàng đó trong một ngày. Số liệu được ghi lại trong biểu đồ tần số ghép nhóm sau:
+Chủ của cửa hàng nhận xét: "Có không ít hơn $70\%$ số người mua hàng với số tiền từ $60$ nghìn đồng đến dưới $80$ nghìn đồng". Theo em nhận định đó đúng hay sai?
+
+@ks19679.1 [3.2.3] (ks2025)
+Sau khi điều tra mật độ dân số (đơn vị: người/km²) của 37 tỉnh, thành phố thuộc các vùng Bắc Trung Bộ và Duyên hải miền Trung, Tây Nguyên, Đông Nam Bộ, Đồng bằng sông Cửu Long (không kể Thành phố Hồ Chí Minh) ở năm 2021, người ta có biểu đồ tần số ghép nhóm dưới đây: a) Tìm tần số ghép nhóm của nhóm [460;640). b) Tính tần số tương đối ghép nhóm của nhóm [100;280).
+
+@4253 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/f6f2e4f9-5c24-4a71-8741-b4a15f0ce82a_5ce27d5a_p1c1.png
+Sau khi theo dõi thời gian làm bài tập (tính theo phút) của $30$ học sinh, một thầy giáo đã có biểu đồ tần số ghép nhóm dưới đây:
+a) Hãy lập bảng tần số tương đối ghép nhóm gồm $3$ nhóm $[5;10)$; $[10;15)$; $[15;20)$.
+b) Dựa vào bảng hãy cho biết, thầy giáo yêu cầu giải bài toán dưới $15$ phút, với tỉ lệ $\%$ ở trên thì số bạn không đạt yêu cầu chiếm bao nhiêu phần trăm?
+
+@4022 [3.2.3] (thu102025)
+Khảo sát $200$ học sinh khối $6$ của một trường THCS về thời gian sử dụng điện thoại di động trung bình mỗi ngày (đơn vị: phút). Kết quả thể hiện ở biểu đồ sau:
+Theo khuyến cáo, trẻ em dưới $13$ tuổi chỉ nên sử dụng điện thoại từ $1$ đến $2$ giờ mỗi ngày để đảm bảo cho sức khoẻ. Hãy tính xem theo biểu đồ trên, số học sinh khối $6$ sử dụng điện thoại đúng theo khuyến cáo chiếm bao nhiêu $\%$?
+
+@4138 [3.2.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/06a5be3d-7421-454a-8f7e-007e26b625d7_fe241ea9_p1c1.png
+Lương của $200$ công nhân ở một nhà máy (đơn vị triệu đồng) được biểu diễn trong biểu đồ tần số ghép nhóm dưới đây:
+a) Hãy lập bảng tần số tương đối ghép nhóm cho năm nhóm sau: $[5;7)$; $[7;9)$; $[9;11)$; $[11;13)$; $[13;15)$
+b) Với các công nhân có thu nhập từ $9$ triệu trở lên mới đảm bảo nhu cầu cơ bản cho cuộc sống. Hỏi với tỉ lệ % ở trên thì tỉ lệ công nhân còn khó khăn trong cuộc sống chiếm bao nhiêu %?
+
+@3559 [3.2.3] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/895dd659-beef-4e50-8186-07da3a9c5291_4d8506d9_p1c1.png
+Một đội công nhân tham gia hội thi tay nghề giỏi. Mỗi công nhân đều phải làm một bài thi (gồm lí thuyết và thực hành) trong thời gian $120$ phút. Thời gian hoàn thành bài thi của các công nhân trong đội đó được cho ở biểu đồ sau:
+a) Đội công nhân đó có bao nhiêu người tham gia hội thi tay nghề giỏi?
+b) Số công nhân đã hoàn thành bài thi dưới $110$ phút chiếm bao nhiêu phần trăm so với tổng số công nhân tham gia hội thi?
+
+@2482 [3.2.3] (gk22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/1e6cfdef-be50-4aa4-a3a8-3d12110f56c1_e0b3bada_p1c2.png
+Một đội công nhân tham gia hội thi tay nghề giỏi. Mỗi công nhân phải hoàn thành bài thi (lí thuyết và thực hành) trong thời gian 120 phút. Biểu đồ tần số ghép nhóm dưới đây biểu diễn thời gian hoàn thành bài thi của các công nhân trong đội.
+1) Lập bảng tần số ghép nhóm theo mẫu sau:
+$\begin{array}{|c|c|c|c|c|c|c|}\hline \text{Nhóm} & [90;95) & [95;100) & [100;105) & [105;110) & [110;115) & [115;120) \\ \hline \text{Tần số}\ (n) & \ldots & \ldots & \ldots & \ldots & \ldots & \ldots \\ \hline\end{array}$
+2) Tính số công nhân đã hoàn thành bài thi trước khi hết giờ trên 20 phút.
+
+@dc20.27 [3.2.3] (dc2024)
+Vẽ biểu đồ tần số tương đối ghép nhóm dạng cột cho bảng sau về chiều cao của một số cây chà là giống 3 tháng tuổi.
+| Chiều cao (cm) | [30; 34) | [34; 38) | [38; 42) | [42; 46) |
+|---|---|---|---|---|
+| Tần số tương đối | 20% | 35% | 30% | 15% |
+
+@dc12.18 [3.2.2 3.2.3] (dc2024)
+Một cửa hàng ghi lại số lượng khách hàng đến mua sắm mỗi ngày trong 1 tháng thì có bảng tần số ghép nhóm như sau.
+| Nhóm (số lượng khách hàng) | [15;25) | [25;35) | [35;45) | [45;55) |
+|---|---|---|---|---|
+| Tần số | 10 | 12 | 5 | 3 |
+Lập bảng tần số tương đối ghép nhóm và vẽ biểu đồ tần số dạng cột cho bảng trên.
+
+@dc11.29 [3.2.3] (dc2024)
+Sau khi điều tra số học sinh trong 40 lớp học (đơn vị: học sinh), người ta có biểu đồ tần số ghép nhóm dưới đây.
+[HÌNH: Biểu đồ cột tần số ghép nhóm số học sinh: [34; 36) cao khoảng 15; [36; 38) khoảng 10; [38; 40) khoảng 10; [40; 42) khoảng 5; trục tung chia 0, 5, 10, 15, 20]
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[34; 36)$.
+
+@dc21.5 [3.2.3] (dc2024)
+Cho biểu đồ biểu diễn kết quả khảo sát thành tích chạy của 100 m của một số học sinh như sau:
+[HÌNH: biểu đồ cột tần số (n) theo thời gian (giây), các cột liền nhau: 13–14 có tần số 3; 14–15 có tần số 6; 15–16 có tần số 4; 16–17 có tần số 2; 17–18 có tần số 1]
+a) Có bao nhiêu học sinh chạy hết 100 m ít hơn 15 giây?
+b) Có tổng số bao nhiêu học sinh tham gia khảo sát?
+
+@dc11.45 [3.2.3] (dc2024)
+Sau khi thống kê tuổi thọ (đơn vị: nghìn giờ) của 200 chiếc bóng đèn dây tóc trong một lô sản xuất, người ta có biểu đồ tần số ghép nhóm dưới đây:
+[HÌNH: Biểu đồ tần số ghép nhóm "Tuổi thọ của chiếc bóng đèn dây tóc", trục hoành 1; 1,25; 1,5; 1,75; 2 (nghìn giờ): nhóm [1; 1,25) tần số 36; [1,25; 1,5) tần số 42; [1,5; 1,75) cột cao nhất (không ghi số, khoảng 110); [1,75; 2) tần số 10]
+Tìm tần số ghép nhóm và tần số tương đối ghép nhóm của nhóm $[1{,}5; 1{,}75)$.
+
+@dc20.26 [3.2.2 3.2.3] (dc2024)
+Sau khi thống kê độ dài (đơn vị: centimét) của 60 lá dương xỉ trưởng thành, người ta có bảng tần số ghép nhóm như sau:
+| Nhóm | [10; 20) | [20; 30) | [30; 40) | [40; 50] | Cộng |
+|---|---|---|---|---|---|
+| Tần số ($n$) | 8 | 18 | 24 | 10 | 60 |
+a) Tìm tần số tương đối của mỗi nhóm đó.
+b) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.
+c) Vẽ biểu đồ tần số tương đối ghép nhóm ở dạng biểu đồ cột và biểu đồ đoạn thẳng của mẫu số liệu ghép nhóm đó.
+
+@dc01.3 [3.2.3] (dc2025)
+Nam thống kê lại độ dài quãng đường (đơn vị: km) mình đi bộ mỗi ngày trong tháng 9 và biểu diễn dưới dạng biểu đồ tần số tương đối ghép nhóm sau:
+[HÌNH: biểu đồ cột "Tần số tương đối của số ngày theo độ dài quãng đường đi được mỗi ngày"; trục tung: tần số tương đối (%), trục hoành: quãng đường (km) với các mốc 4, 5, 6, 7, 8, 9; năm cột có giá trị lần lượt 17, 40, 27, 10, 6 (%)]
+Tìm nhóm có tần số tương đối ghép nhóm lớn nhất. Xác định tần số và tần số tương đối ghép nhóm của nhóm đó.
+
+@dc11.2 [3.2.3] (dc2024)
+Năm 2017, sau khi điều tra số loài cây trên một tuyến phố của 56 tuyến phố của một Quân trên địa bàn Hà Nội, người ta thu được biểu đồ tần số tương đối ghép nhóm dưới đây:
+[HÌNH: Biểu đồ cột tần số tương đối ghép nhóm (%): nhóm [1; 7) là 17,86; nhóm [7; 13) là 50; nhóm [13; 19) là 19,64; nhóm [19; 25) là 12,5]
+a) Tìm tần số ghép nhóm tương đối và số lượng các tuyến phố của nhóm [7; 13).
+b) Lập bảng tần số ghép nhóm.
+c) Có bao nhiêu tuyến phố có từ 13 cây trở lên trên địa bàn của Quận trên.
+
+@dc12.17 [3.2.1 3.2.3] (dc2024)
+Một nhóm học sinh được khảo sát về thời gian hoàn thành một bài kiểm tra (tính bằng phút). Kết quả được ghi lại như sau.
+| 10 | 12 | 15 | 11 | 13 | 16 | 14 | 12 | 11 | 15 |
+|---|---|---|---|---|---|---|---|---|---|
+| 17 | 18 | 19 | 20 | 22 | 21 | 18 | 19 | 23 | 24 |
+a) Ghép mẫu số lượng trên thành nhóm với nhóm nhỏ nhất là $[10;13)$ thì cần mấy nhóm?
+b) Lập bảng tần số và bảng tần số tương đối ghép nhóm với các nhóm ở câu a.
+c) Vẽ biểu đồ tần số tương đối ghép nhóm dạng cột cho bảng thống kê trên.
+
+@dc21.7 [3.2.2 3.2.3] (dc2024)
+Khối lượng (đơn vị: gam) của một số quả cà chua thu hoạch được từ khu vườn của gia đình An như sau:
+| Khối lượng | $[70;80)$ | $[80;90)$ | $[90;100)$ | $[100;110)$ | $[110;120)$ |
+|---|---|---|---|---|---|
+| Số quả | 8 | 6 | 9 | 12 | 5 |
+a) Lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.
+b) Vẽ biểu đồ tần số ghép nhóm ở dạng biểu đồ cột của mẫu số liệu ghép nhóm câu a.
+c) Vẽ biểu đồ tần số tương đối ghép nhóm ở dạng biểu đồ đoạn thẳng của mẫu số liệu ghép.
+
+@dc20.18 [3.2.3] (dc2024)
+Khảo sát các học sinh lớp 6 một trường THCS về thời gian sử dụng mạng xã hội trung bình trong một ngày (đơn vị: giờ), kết quả thu được như hình bên.
+[HÌNH: biểu đồ tần số tương đối ghép nhóm "Tần số tương đối của số học sinh theo thời gian sử dụng mạng xã hội mỗi ngày": [0; 1,5) 46,7%; [1,5; 3) 40%; [3; 4,5) 10%; [4,5; 6) 3,3%]
+a) Có bao nhiêu bạn tham gia khảo sát, biết rằng có 4 bạn sử dụng mạng xã hội từ 4,5 giờ trở lên?
+b) Một người cho rằng có trên 50% học sinh tham gia khảo sát sử dụng mạng xã hội từ 3 giờ trở lên mỗi ngày. Nhận định của người đó có hợp lí không? Tại sao?
+
+@dc10.20 [3.2.3] (dc2024)
+Một thư viện thống kê số lượng người đến đọc sách mỗi ngày trong 200 ngày liên tiếp. Biết có 400 người đã đến đọc sách trong các ngày được khảo sát. Sau khi ghép nhóm mẫu số liệu thu được, người ta nhận được biểu đồ sau
+[HÌNH: biểu đồ đoạn thẳng "Số lượng người đến đọc sách mỗi ngày trong 200 ngày liên tiếp"; trục hoành số người: 10, 30, 50, 70, 90; tần số tương đối (%) tương ứng 10%, 15%, 30%, 35%, 10%]
+a) Nhóm $[60;80)$ có giá trị đại diện là 80.
+b) Tần số tương đối ghép nhóm của nhóm $[40;60)$ là 30%.
+c) Tần số ghép nhóm của nhóm $[60;80)$ là 400.
+d) Nhóm $[60;80)$ nhiều hơn nhóm $[40;60)$ là 40 người.
+
+@dc04.82 [3.2.1 3.2.3] (dc2025, dc2024)
+Thời gian đi từ nhà đến trường (đơn vị: phút) của học sinh lớp 9C được ghi lại ở bảng sau:
+| 9,5 | 13,9 | 5,6 | 13,2 | 10,3 | 15,1 | 19,5 | 14,1 | 11,4 | 19,7 | 15,1 | 11,1 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 16,6 | 7,2 | 18 | 11,6 | 6,2 | 6,2 | 16,7 | 7,8 | 17,7 | 7,7 | 7,7 | 5,5 |
+| 18,2 | 7,4 | 19,8 | 19 | 5,2 | 18,3 | 14,7 | 14,1 | 19,6 | 7,2 | 7,2 | 12,5 |
+a) Hãy chia số liệu thành 4 nhóm, với nhóm thứ nhất là khoảng từ 5 phút đến dưới 9 phút và lập bảng tần số ghép nhóm và tần số tương đối ghép nhóm.
+b) Vẽ biểu đồ tần số tương đối ghép nhóm dạng cột và dạng đoạn thẳng mô tả bảng tần số tương đối ghép nhóm.
+
+@dc20.28 [3.2.2 3.2.3] (dc2024)
+Hai bạn Hà và Hồng thống kê lại chỉ số chất lượng không khí (AQI) nơi ở tại thời điểm 12:00 mỗi ngày trong tháng 9/2024 ở bảng sau:
+| Chỉ số | [50; 100) | [100; 150) | [150; 200) | [200; 250) |
+|---|---|---|---|---|
+| Tại nơi ở của Hà | 12 | 8 | 6 | 4 |
+| Tại nơi ở của Hồng | ? | ? | ? | ? |
+a) Hãy vẽ trên cùng một hệ trục hai biểu đồ dạng đoạn thẳng biểu diễn tần số tương đối cho chỉ số chất lượng không khí tại nơi ở của bạn Hà và tại nơi ở của bạn Hồng.
+b) Chỉ số AQI từ 150 trở lên được coi là không lành mạnh. Dựa vào biểu đồ tần số tương đối trên, hãy so sánh tỉ lệ số ngày chất lượng không khí được coi là không lành mạnh ở mỗi khu vực.
+
+@dc09.2 [3.2.1 3.2.3] (dc2024)
+Nhà may Hưng Thịnh tặng áo phông cho 40 học sinh lớp 9A. Nhà may đo chiều cao (đơn vị: centimet) của cả lớp để quyết định được các cỡ áo khi may, kết quả như sau:
+| 161 | 159 | 168 | 153 | 150 | 157 | 172 | 165 | 161 | 158 |
+|---|---|---|---|---|---|---|---|---|---|
+| 169 | 153 | 164 | 167 | 172 | 174 | 163 | 156 | 166 | 166 |
+| 161 | 152 | 165 | 169 | 160 | 152 | 165 | 163 | 174 | 168 |
+| 159 | 168 | 164 | 169 | 156 | 172 | 167 | 158 | 161 | 160 |
+a) Hãy ghép các số liệu trên thành năm nhóm ứng với năm nửa khoảng có độ dài bằng nhau.
+b) Lập bảng tần số ghép nhóm và bảng tần số tương đối ghép nhóm.
+c) Hãy vẽ biểu đồ tần số tương đối ghép nhóm dạng cột và dạng đoạn thẳng biểu diễn mẫu dữ liệu trên.
+
+@dc04.83 [3.2.1 3.2.3] (dc2025, dc2024)
+Mẫu số liệu dưới đây ghi lại độ dài quãng đường di chuyển trong một tuần (đơn vị: kilômét) của 60 chiếc ô tô:
+| 100 | 105 | 115 | 116 | 130 | 135 | 138 | 132 | 135 | 120 | 118 | 118 | 121 | 124 | 128 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 125 | 128 | 120 | 124 | 140 | 140 | 146 | 145 | 142 | 142 | 135 | 135 | 142 | 144 | 151 |
+| 145 | 148 | 150 | 150 | 159 | 155 | 151 | 156 | 155 | 151 | 157 | 155 | 159 | 151 | 155 |
+| 154 | 152 | 153 | 160 | 162 | 175 | 176 | 165 | 188 | 198 | 175 | 178 | 172 | 170 | 195 |
+Ghép các số liệu trên thành năm nhóm sau: [100 ; 120), [120 ; 140), [140 ; 160), [160 ; 180), [180 ; 200).
+a) Tìm tần số của mỗi nhóm đó. Lập bảng tần số ghép nhóm của mẫu số liệu ghép nhóm đó.
+b) Lập bảng tần số tương đối ghép nhóm của mẫu số liệu ghép nhóm đó.
+c) Vẽ biểu đồ tần số tương đối ghép nhóm ở dạng biểu đồ cột và biểu đồ đoạn thẳng của mẫu số liệu ghép nhóm đó.
+d) Tính độ dài trung bình quãng đường di chuyển của 60 ôtô đó?
+
+==== DẠNG 3.2.4 Biết số liệu của một nhóm, tìm tổng số (đề Hà Nội có 12 câu, đặt được 9)
+
+@3589 [3.2.3 3.2.4] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c355d530-a083-4579-b005-6d62f19d5dba_a49d1b5f_p1c1.png
+Một tổ chức khảo sát thời gian sử dụng điện thoại thông minh mỗi ngày của một nhóm sinh viên thu được kết quả sau:
+a) Tìm tần số tương đối của nhóm $[5;6)$.
+b) Biết số người sử dụng điện thoại trong nhóm $[3;4)$ là $20$ người. Tính số người tham gia khảo sát ban đầu.
+
+@ks18862.1 [3.2.2 3.2.4] (ks2025)
+Điểm khảo sát môn Toán của toàn bộ học sinh khối 9 tháng 12 của trường THCS Dịch Vọng được thống kê trong bảng tần số tương đối ghép nhóm sau. a) Tìm tần số tương đối của nhóm [6,5; 8). b) Biết số học sinh trong nhóm [0; 3,5) là 25 em. Tính số học sinh lớp 9 đạt điểm giỏi (Điểm từ 8 trở lên được tính đạt điểm giỏi).
+
+@ks19954.1 [3.2.3 3.2.4] (ks2025)
+Để chuẩn bị cho tiết mục biểu diễn kỉ niệm 72 năm Chiến thắng Điện Biên Phủ, phường Giảng Võ có cử một số lượng người tham gia, được biểu diễn dưới biểu đồ tỉ lệ sau. a) Biết rằng có 54 người từ 25 tuổi đến 35 tuổi. Hỏi có tổng bao nhiêu người tham gia biểu diễn? b) Có bao nhiêu người tham gia biểu diễn dưới 45 tuổi?
+
+@ks19795.1 [3.2.2 3.2.4] (ks2025)
+Một thư viện tiến hành khảo sát về thời gian đọc sách mỗi ngày của một nhóm học sinh và thu được kết quả như sau: a) Tìm tần số tương đối của nhóm học sinh đọc sách từ 60 phút đến dưới 90 phút mỗi ngày. b) Biết rằng số học sinh thuộc nhóm đọc sách từ 0 đến dưới 30 phút mỗi ngày là 45 học sinh. Hãy tính tổng số học sinh đã tham gia cuộc khảo sát này.
+
+@4045 [3.2.4] (thu102024)
+Biểu đồ dưới đây ghi lại kết quả đăng kí cỡ áo đồng phục của các học sinh lớp $8A$.
+Theo quy ước của công ty may, chiều cao học sinh và cỡ áo tương ứng được cho bởi bảng sau (chiều cao $(cm)$ — cỡ áo):
+$[146;152)$ — $S$; $[152;158)$ — $M$; $[158;164)$ — $L$; $[164;170)$ — $XL$; $[170;176)$ — $XXL$; $[176;182)$ — $XXXL$.
+Biết rằng có $12$ học sinh chọn cỡ áo $L$. Hãy tính số học sinh lớp $8A$ và số học sinh của lớp $8A$ có chiều cao từ $164\ cm$ trở lên.
+
+@dc10.26 [3.2.3 3.2.4] (dc2024)
+Điểm thi giữa kì môn Tiếng Anh lớp 9A biểu diễn bởi biểu đồ sau:
+[HÌNH: biểu đồ cột tần số tương đối "Điểm thi giữa kì môn Tiếng Anh lớp 9A"; các nhóm theo mốc 4, 5,5, 7, 8,5, 10 với tần số tương đối lần lượt 12,5%, 12,5%, 50%, 25%]
+Biết rằng số học sinh có điểm thuộc nhóm $[5{,}5;7)$ là 5 học sinh. Tính tổng số học sinh lớp 9A.
+
+@dc21.6 [3.2.2 3.2.4] (dc2024)
+Thầy Hải đang thực hiện thống kê về số điểm trung bình môn Toán thi vào lớp 10 của học sinh khối 9 tại một trường trung học cơ sở. Do sơ suất nên thầy Hải đã ghi thiếu một số số liệu. Em hãy giúp thầy hoàn thành bảng thống kê sau:
+| Nhóm | $[4;6)$ | ? | $[?;10)$ |
+|---|---|---|---|
+| Tần số (n) | 20 | ? | ? |
+| Tần số tương đối (%) | 10 | ? | 25 |
+
+@dc12.20 [3.1.3 3.2.4] (dc2024)
+Bảng tần số tương đối sau thống kê số lượng vật nuôi của 60 hộ gia đình trong xã X ta được bảng thống kê sau đây
+| Loại vật nuôi | Trâu | Bò | Lợn | Gà | Vịt |
+|---|---|---|---|---|---|
+| Tần số tương đối | 10 % | 15% | 20% | 35% | 20% |
+a) Vẽ biểu đồ quạt tròn thể hiện cơ cấu vật nuôi trong 60 hộ gia đình trên.
+b) Biết rằng số lượng trâu có trong 60 hộ gia đình trên là 40 con. Hãy tính số lượng các loại vật nuôi còn lại trong 60 hộ gia đình trên?
+
+@dc10.58 [3.2.3 3.2.4] (dc2025, dc2024)
+Biểu đồ dưới đây biểu diễn tỉ lệ về cân nặng của các bạn học sinh lớp 9A (đơn vị: kg).
+[HÌNH: biểu đồ cột tần số tương đối (%); trục hoành cân nặng các mốc 35, 40, 45, 50, 55, 60, 65; sáu cột liên tiếp có tần số tương đối 5,0; 10,0; 37,5; 27,5; 15,0; 5,0]
+Biết rằng có 11 học sinh có cân nặng từ 50 kg đến dưới 55 kg.
+a) Lập bảng tần số ghép nhóm tương ứng.
+b) Bạn lớp trưởng cho rằng có trên 50% số học sinh của lớp có cân nặng từ 50 kg trở lên. Nhận định đó đúng hay sai? Tại sao?

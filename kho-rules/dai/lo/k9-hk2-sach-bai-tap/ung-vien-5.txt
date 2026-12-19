@@ -1,0 +1,172 @@
+
+######## NHÓM 5.1 Bất đẳng thức một biến
+
+==== DẠNG 5.1.1 GTLN - GTNN của biểu thức một biến bậc hai (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.1.2 GTLN - GTNN của biểu thức một biến có điều kiện (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.1.3 GTLN - GTNN của biểu thức bậc 3 dạng ứng dụng Cauchy chiều xuôi (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.1.4 GTLN - GTNN của biểu thức bậc 3 dạng ứng dụng Cauchy chiều ngược (đề Hà Nội có 1 câu, đặt được 0)
+
+==== DẠNG 5.1.5 GTLN - GTNN của biểu thức dạng phân thức ứng dụng Cauchy 2 số (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.1.6 GTLN - GTNN của biểu thức bậc hai với điều kiện x nguyên (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.1.7 GTLN - GTNN của biểu thức dạng phân thức ứng dụng Cauchy 2 số với điều kiện x nguyên (đề Hà Nội có 0 câu, đặt được 0)
+
+######## NHÓM 5.2 Bất đẳng thức hai biến đối xứng
+
+==== DẠNG 5.2.1 Tìm GTLN - GTNN của biểu thức dạng tổng (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.2.2 Tìm GTLN - GTNN của biểu thức dạng tích (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.2.3 Tìm GTLN - GTNN của biểu thức dạng tổng bình phương (đề Hà Nội có 0 câu, đặt được 0)
+
+######## NHÓM 5.3 Ứng dụng phương pháp dồn biến
+
+==== DẠNG 5.3.1 Tìm GTLN - GTNN của biểu thức hai biến bằng dồn biến dạng tổng (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.3.2 Tìm GTLN - GTNN của biểu thức hai biến bằng dồn biến dạng tích (đề Hà Nội có 0 câu, đặt được 0)
+
+######## NHÓM 5.4 Các bài toán về biểu thức bậc nhất hai biến
+
+==== DẠNG 5.4.1 Ứng dụng phương trình nghiệm nguyên dạng bậc nhất hai biến (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.4.2 Ứng dụng biểu diễn hệ thức bậc nhất hai biến qua các hệ thức bậc nhất khác (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.4.3 Tìm GTLN - GTNN của biểu thức hai biến có nhiều điều kiện của biến (đề Hà Nội có 0 câu, đặt được 0)
+
+######## NHÓM 5.5 Tính chất của bất đẳng thức
+
+==== DẠNG 5.5.1 So sánh hai biểu thức bằng tính chất của bất đẳng thức (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.5.2 Chứng minh bất đẳng thức dạng đa thức (đề Hà Nội có 2 câu, đặt được 1)
+
+@3761 [5.5.2] (thu102025)
+Cho $x,y,z$ là các số thực thoả mãn $x+y+z=xy+yz+xz=4$. Chứng minh rằng
+$(3x-1)+(3y-2)^2+(3z-3)^4<668$.
+
+==== DẠNG 5.5.3 Chứng minh bất đẳng thức dạng phân thức (đề Hà Nội có 6 câu, đặt được 5)
+
+@2678 [5.5.3] (thu102024)
+Cho $x$, $y$, $z$ là các số thực dương thoả mãn $4x^2+y^2=32z^2$. Chứng minh rằng $\dfrac{1}{x}+\dfrac{2}{y}-\dfrac{1}{z}\ge0$.
+
+@3823 [5.5.3] (thu102025)
+Cho các số dương $a$, $b$, $c$ thoả mãn điều kiện $a\ge b\ge c$. Chứng minh rằng
+$\dfrac{a^3b}{c}+b^2c+c^3\ge\dfrac{a^2b^2}{c}+bc^2+c^2a$.
+
+@3819 [5.5.3] (thu102025)
+Cho các số dương $a$, $b$, $c$ thoả mãn điều kiện $a+b+c\le 2\sqrt{abc}$. Chứng minh rằng, trong ba số $\dfrac{1}{a}$, $\dfrac{1}{b}$, $\dfrac{1}{c}$ không có hai số nào có tổng lớn hơn $1$.
+
+@3708 [5.5.3] (v102025)
+Cho các số thực $x,y,z$ thỏa mãn $1<x,y,z<2$. Chứng minh rằng
+$\left(\dfrac{x^3}{y^3}+\dfrac{y^3}{z^3}+\dfrac{z^3}{x^3}\right)\left(\dfrac{x^3}{x^3+8z^3}+\dfrac{y^3}{y^3+8x^3}+\dfrac{z^3}{z^3+8y^3}\right)\ge\dfrac{3xy}{z^2+8xy}+\dfrac{3yz}{x^2+8yz}+\dfrac{3zx}{y^2+8zx}$.
+
+@dc09.24 [5.5.3] (dc2024)
+Cho các số thực dương a, b, c thoả mãn $m$ Chứng minh bất đẳng thức sau:
+$\dfrac{a^3}{a^2+b^2}+\dfrac{b^2}{b^2+c^2}+\dfrac{c'}{c^2+a^2}\ge 3$
+
+==== DẠNG 5.5.4 Chứng minh bất đẳng thức dạng căn thức (đề Hà Nội có 4 câu, đặt được 3)
+
+@3996 [5.5.4] (thu102025)
+Cho các số thực $a,b,c$ không nhỏ hơn $1$. Chứng minh:
+$\dfrac{\sqrt{ab-1}}{b+c}+\dfrac{\sqrt{bc-1}}{c+a}+\dfrac{\sqrt{ca-1}}{a+b}\le\dfrac{a+b+c}{4}$.
+
+@dc22.23 [5.5.4] (dc2024)
+Cho $x, y, z$ là các số thực dương thỏa mãn $x+y+z+2=xyz$, chứng minh rằng:
+$\dfrac{1}{\sqrt{x+4}}+\dfrac{1}{\sqrt{y+4}}+\dfrac{1}{\sqrt{z+4}}\le\sqrt{\dfrac{3}{2}}$
+
+@dc23.4 [5.5.4] (dc2024)
+Cho các số thực $a, b, c$ không âm thỏa mãn không có hai số nào đồng thời bằng $0$ và $a^2+b^2+c^2=2(ab+ac+bc)$. Chứng minh $\sqrt{\dfrac{2ab}{a^2+b^2}}+\sqrt{\dfrac{2bc}{b^2+c^2}}+\sqrt{\dfrac{2ca}{c^2+a^2}}\ge 1$
+
+==== DẠNG 5.5.5 Chứng minh bất đẳng thức có chứa dấu giá trị tuyệt đối (đề Hà Nội có 0 câu, đặt được 0)
+
+==== DẠNG 5.5.6 Các bài toán cực trị, bất đẳng thức nâng cao khác (đề Hà Nội có 28 câu, đặt được 25)
+
+@3691 [5.5.6] (v102026)
+Giá trị nhỏ nhất của biểu thức $Q=\sqrt{a^2-2a+1}+\sqrt{a^2+2a+1}$ bằng
+⟦A. $1$. | B. $0$. | C. $2$. | D. $2\sqrt{2}$.⟧
+
+@3644 [5.5.6] (v102025)
+Với các số thực $a,b,c$ thỏa mãn $a^2b+b^2c+c^2a+16=ab^2+bc^2+ca^2$
+a) Chứng minh $(a-b)(b-c)(c-a)=16$.
+b) Tìm giá trị nhỏ nhất của biểu thức $P=a^2+b^2+c^2$.
+
+@3714 [5.5.6] (v102026)
+Với các số thực không âm $a,b,c,d$ thỏa mãn đẳng thức $a+b+c+d=1$, hãy tìm giá trị lớn nhất của biểu thức
+$S=\left(a^4+b^4+c^4+d^4\right)-\left(a^5+b^5+c^5+d^5\right)$.
+
+@4150 [5.5.6] (thu102025)
+Với $a$, $b$, $c$ là các số thực không âm có tổng là $2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của
+$P=\dfrac{a}{b^3+c^3+1}+\dfrac{b}{c^3+a^3+1}+\dfrac{c}{a^3+b^3+1}$.
+
+@3721 [5.5.6] (thu102025)
+Với các số thực không âm $a,b,c$ thỏa mãn $a+b+c=3$. Tìm giá trị lớn nhất và nhỏ nhất của biểu thức $P=\dfrac{a}{2(a^2+1)+bc}+\dfrac{b}{2(b^2+1)+ca}+\dfrac{c}{2(c^2+1)+ab}$.
+
+@3653 [5.5.6] (v102026)
+Với $a,b,c$ là các số thực không âm thỏa mãn $a+b+c=2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $P=\dfrac{bc+2a+1}{a^2+1}+\dfrac{ca+2b+1}{b^2+1}+\dfrac{ab+2c+1}{c^2+1}$.
+
+@3698 [5.5.6] (v102025)
+Với $a,b,c$ là các số thực dương thỏa mãn $a+b+c=\dfrac{3}{2}$, tìm giá trị nhỏ nhất của biểu thức
+$M=\dfrac{\sqrt[3]{a}}{(2-a)^2(a+2b)}+\dfrac{\sqrt[3]{b}}{(2-b)^2(b+2c)}+\dfrac{\sqrt[3]{c}}{(2-c)^2(c+2a)}$.
+
+@3703 [5.5.6] (v102026)
+Ký hiệu $\sum_{i=1}^{n}a_i=a_1+a_2+\cdots+a_n$. Với $y_1,y_2,\ldots,y_6$ là các số thực bất kì, tìm giá trị lớn nhất của biểu thức
+$M=\sum_{i=1}^{6}\left(\dfrac{2y_i}{1+y_i^2}\right)^2\left(\dfrac{2y_{i+1}}{1+y_{i+1}^2}-\dfrac{2y_{i-1}}{1+y_{i-1}^2}\right)$, trong đó $y_0=y_6$, $y_7=y_1$.
+
+@dc23.3 [5.5.6] (dc2024)
+Với $x,y\ge 0$, tìm GTNN của biểu thức: $P=x^2+y^2+\dfrac{16}{\sqrt{(x+1)(y+1)}}$.
+
+@dc14.23 [5.5.6] (dc2024, dc2024, dc2024)
+Cho các số thực $x,y$ thỏa mãn $x^2+y^2-4x-12=0$. Tìm giá trị nhỏ nhất của biểu thức: $Q=x^2+y^2$.
+
+@dc14.21 [5.5.6] (dc2024, dc2024)
+Cho các số thực dương $x,y$ thỏa mãn $x+y\le 2$. Tìm GTLN của biểu thức: $A=\sqrt{x(y+1)}+\sqrt{y(x+1)}$.
+
+@dc14.22 [5.5.6] (dc2024, dc2024)
+Cho các số thực dương $x,y$ thỏa mãn $x+y=3$. Tìm GTNN của biểu thức: $B=\dfrac{5}{x^2+y^2}+\dfrac{3}{xy}$.
+
+@dc21.21 [5.5.6] (dc2024)
+Cho hai số không âm $a,b$ thỏa mãn $a^2+b^2=2$. Tìm GTNN của biểu thức: $P=\dfrac{a}{3-a^2}+\dfrac{b}{3-b^2}$.
+
+@dc11.28 [5.5.6] (dc2024)
+Cho $a, b, c$ là các số thực không âm thỏa mãn: $a+b+2c=1$. Tìm giá trị nhỏ nhất và lớn nhất của biểu thức
+$P=ab+ac+bc$
+
+@dc15.28 [5.5.6] (dc2024)
+Cho hai số dương $x$, $y$ thỏa mãn điều kiện $x+2y=3$. Tìm giá trị nhỏ nhất của biểu thức: $A=\dfrac{1}{x}+\dfrac{2}{y}$.
+
+@dc09.25 [5.5.6] (dc2024)
+Cho $x, y$ là các số thực thỏa mãn điều kiện $10x^2+\dfrac{1}{x^2}+\dfrac{y^2}{4}=20$. Tìm giá trị nhỏ nhất của biểu thức $P=xy$.
+
+@dc23.2 [5.5.6] (dc2024)
+Cho ba số $a, b, c$ dương thỏa mãn $a^2+b^2+c^2=abc$. Tìm giá trị nhỏ nhất của $P=\dfrac{a}{a^2+bc}+\dfrac{b}{b^2+ca}+\dfrac{c}{c^2+ab}$.
+
+@dc09.22 [5.5.6] (dc2024)
+Cho biểu thức $P=\sqrt{a(b+1)}+\sqrt{b(a+1)}$, với $a,b$ là các số thực không âm thỏa mãn $a+b=1$. Tìm giá trị nhỏ nhất của biểu thức $P$.
+
+@dc07.12 [5.5.6] (dc2025, dc2024)
+Cho a, b, c là các số thực làm cho phương trình ẩn x sau có nghiệm: $x^2-2(2a-b)x+5a^2-4ab+2b^2-1=0$. Chứng minh rằng: $a^{2000}+b^{2001}<2$
+
+@dc23.1 [5.5.6] (dc2024)
+Cho các số thực dương $a,b,c$ thỏa mãn $a+b+c=3$.
+Tìm giá trị nhỏ nhất của biểu thức $P=\dfrac{a}{b^2+1}+\dfrac{b}{c^2+1}+\dfrac{c}{a^2+1}$.
+
+@dc11.26 [5.5.6] (dc2024)
+Cho $a, b$ là các số thực dương thỏa mãn $a\sqrt{2-b^2}+b\sqrt{2-a^2}=2$
+Tìm giá trị nhỏ nhất của biểu thức $P=a+b+\dfrac{2}{a}+\dfrac{2}{b}$
+
+@dc18.6 [5.5.6] (dc2024)
+Cho các số $a,b,c$ dương thỏa mãn $2ab+c(a+b)=6$. Tìm giá trị nhỏ nhất của biểu thức $P=\dfrac{2a+2b+c}{\sqrt{4a^2+12}+\sqrt{4b^2+12}+\sqrt{c^2+12}}$.
+
+@dc11.27 [5.5.6] (dc2024)
+Cho $a, b, c$ là các số thực không âm thỏa mãn $a+b+c=3$
+Tìm giá trị lớn nhất của biểu thức: $P=\sqrt{12a+(b-c)^2}+\sqrt{12b+(c-a)^2}+\sqrt{12c+(a-b)^2}$
+
+@dc22.24 [5.5.6] (dc2024)
+Cho các số $x, y, z$ dương thỏa mãn $x+y+z=1$. Tìm giá trị lớn nhất của biểu thức
+$P=\dfrac{xy}{\sqrt{z+xy}}+\dfrac{yz}{\sqrt{x+yz}}+\dfrac{zx}{\sqrt{y+zx}}$
+
+@dc18.7 [5.5.6] (dc2024)
+Cho $a,b,c$ là các số thực dương thỏa mãn $a+b+c=1$. Tìm giá trị lớn nhất của biểu thức $A=\dfrac{ab}{\sqrt{c+ab}}+\dfrac{bc}{\sqrt{a+bc}}+\dfrac{ca}{\sqrt{b+ca}}$.

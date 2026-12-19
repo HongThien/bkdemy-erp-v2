@@ -85745,3 +85745,13 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Bản in bỏ tiêu đề** hai dạng 4.2.3, 4.2.4 (chưa có câu nào); dạng 2.5.1, 3.2.5 in dòng chỉ sang bài có dạng đó.
 - **Kiểm:** mục lục khớp trang thật (97 dòng mỗi cuốn), 916/916 bài đúng thứ tự, không lộ mã câu, không chữ nào quá lề; xem mắt hết các trang (một số trang sách xem ở bản trước lần dàn cuối).
 - **Chưa làm:** ghi kho; soạn thêm câu cho nhóm thiếu: 4.1 6 bài · 4.2 4 · 4.3 15 · 2.5 10 · 5.1 25 (chờ Thùy).
+
+### 19/12 — Đại 9 học kì 2: sách bài tập 889 bài, xuất PDF in (160 trang) kèm bìa, chờ duyệt (chưa ghi DB)
+- **Thùy:** "Làm sách bài tập" · "xuất pdf luôn nhé".
+- **Làm:** `reports/sach-bai-tap-dai-9-hk2.html` (bản duyệt, có mã dạng và bảng phủ) · `reports/Sach-bai-tap-Dai-so-9-hoc-ki-2.pdf` (bản học sinh, không đáp số) · bìa `reports/bia-so-tay/Bia-Sach-bai-tap-Dai-so-9-Hoc-ki-2.pdf`. Nguồn và công cụ: `kho-rules/dai/lo/k9-hk2-sach-bai-tap/` (`chon-p*` chọn câu · `them.mjs` câu lấy và soạn thêm · `sua.mjs` · `ve*.mjs` hình · `thu-p*` thử đáp số · `xem.mjs` dựng · `xuat-pdf.mjs`).
+- **Số chính:** đủ 80 dạng, 33 nhóm · 618 bài đề Hà Nội học kì 2 · 57 bài đề học kì 1, lớp 8 · 126 câu kho BKdemy · 88 câu soạn thêm · 37 hình vẽ lại.
+- **Nhóm dưới 20 bài:** 2.3 19 · 2.4 18 · 2.7 19 · 5.3 19 · 6.1 13 · 6.2 10 · 6.3 8 · 6.4 14 · 6.5 13 · 6.6 13 · 6.7 9 · 6.8 7 · 6.10 16. Dạng 1.7.6 mới 3 bài.
+- **Sai rồi sửa:** bài "ao hình chữ nhật" nằm ở cả Phần 5 và Phần 6 ⇒ bỏ ở Phần 5 · kho ghi năm 2027-2028 cho đề THCS Chương Mỹ 1 ⇒ sách chỉ in tên trường · chạy `xuat-bia.mjs --help` (công cụ không có trợ giúp) làm xuất lại 7 bìa Toán 1–4 ⇒ đã trả về bản đã lưu.
+- **Kho sai, chưa sửa:** `T109080102032` (x² − 2x + 8 trên [1; 5]) ghi 18; 7, đúng là 23; 7. Khoảng 25 câu đề sai số liệu đã loại khỏi sách.
+- **Kiểm:** máy tính lại đáp số từng câu đều khớp; mục lục 45 dòng khớp trang thật; không tràn ở 900, 760, 375 px; đã xem mắt hết các trang.
+- **Chưa làm:** ghi câu vào kho, lời giải, đáp số cuối sách.

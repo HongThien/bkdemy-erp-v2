@@ -1,0 +1,564 @@
+
+######## NHÓM 6.1 Bài toán tối ưu doanh thu - Lợi nhuận
+
+==== DẠNG 6.1.1 Doanh thu lớn nhất: tăng giá, giảm giá, thêm số lượng (đề Hà Nội có 13 câu, đặt được 11)
+
+@3690 [6.1.1] (v102026)
+Một chương trình ca nhạc được tổ chức ở sân vận động có sức chứa $50000$ khán giả. Ban tổ chức ước tính nếu giá mỗi vé là $200$ nghìn đồng thì sẽ có khoảng $28000$ người đến xem. Qua tìm hiểu thị trường, ban tổ chức thấy rằng mỗi khi giá vé giảm thêm $10$ nghìn đồng thì sẽ có thêm khoảng $2000$ khán giả đến sân xem. Ban tổ chức quyết định đặt giá mỗi vé là $a$ nghìn đồng để doanh thu từ tiền bán vé là lớn nhất. Chọn khẳng định đúng trong các khẳng định sau.
+⟦A. $95<a<105$. | B. $a<95$. | C. $a>165$. | D. $105<a<165$.⟧
+
+@4097 [6.1.1] (thu102025, ks2024, dc2024)
+Bác An có $50$ căn hộ cho thuê. Biết rằng nếu cho thuê mỗi căn hộ với giá $2000000$ đồng/tháng thì $50$ căn hộ đều có người thuê và cứ tăng thêm giá cho thuê mỗi căn hộ $50000$ đồng/tháng thì sẽ có $1$ căn hộ bị bỏ trống. Hỏi hàng tháng bác An muốn thu được số tiền cho thuê nhà nhiều nhất thì bác An phải cho thuê mỗi căn hộ với giá bao nhiêu tiền.
+
+@2612 [6.1.1] (gk22024, ks2024, dc2024)
+Một công ty du lịch dự định tổ chức một tour du lịch. Công ty dự định nếu giá tour là $2$ triệu đồng thì sẽ có khoảng $150$ người tham gia. Để kích thích mọi người tham gia, công ty sẽ quyết định giảm giá và cứ mỗi lần giảm giá tour $100$ nghìn đồng thì sẽ có thêm $20$ người tham gia. Hỏi công ty phải giảm giá tour là bao nhiêu để doanh thu từ tour đó là lớn nhất.
+
+@3729 [6.1.1] (thu102025, thu102025)
+Ban phụ huynh của một trường THCS dự định chụp ảnh kỷ yếu cho học sinh khối $9$ của trường. Một nhóm thợ chụp ảnh báo ban phụ huynh nhà trường mức thu một học sinh là $800$ nghìn đồng, khi đó học sinh lớp $9$ của nhà trường đăng ký chỉ được $40$ em. Vì muốn khuyến khích học sinh lớp $9$ nhà trường đăng ký chụp ảnh kỷ yếu nhiều hơn, nhóm chụp ảnh đã điều tra khảo sát và thu được kết quả: Cứ mỗi lần nhóm chụp ảnh thu giảm $20$ nghìn đồng một học sinh thì số học sinh đăng ký sẽ tăng $4$ em. Hãy tính xem nhóm chụp ảnh sẽ đưa mức thu mỗi học sinh là bao nhiêu để có doanh thu lớn nhất và tính doanh thu lúc đó. (Biết nhà trường có $3$ lớp $9$, mỗi lớp $9$ có khoảng $35$ đến $40$ em học sinh).
+
+@3552 [6.1.1] (ck22024)
+Một rạp chiếu phim có $300$ ghế và giá vé là $50000$ đồng/vé. Với giá vé này, tất cả các ghế đều được bán hết. Ban quản lý rạp muốn tăng giá vé theo bội số của $5000$ đồng, nhưng nhận thấy rằng mỗi lần tăng $5000$ đồng thì có $10$ người không mua vé. Hỏi ban quản lý nên tăng giá vé bao nhiêu để doanh thu là lớn nhất?
+
+@3913 [6.1.1] (thu102025)
+Một công ty cho thuê xe có $100$ chiếc xe. Hiện tại, giá thuê mỗi chiếc xe là $500$ nghìn đồng một ngày và tất cả các xe đều được thuê hết. Biết rằng, cứ mỗi lần công ty tăng giá thuê xe thêm $50$ nghìn đồng mỗi ngày thì sẽ có $5$ chiếc xe không được thuê nữa. Hỏi công ty nên tăng giá thuê xe thành bao nhiêu để doanh thu của công ty trong một ngày là lớn nhất?
+
+@ks19613.3 [6.1.1] (ks2025)
+Trung tâm thương mại của thành phố có 100 gian hàng. Nếu mỗi gian hàng của trung tâm thương mại cho thuê với giá 100 triệu đồng một năm thì tất cả các gian hàng đều được thuê hết. Biết rằng, cứ mỗi lần tăng giá 5% tiền thuê mỗi gian hàng một năm thì trung tâm thương mại có thêm 2 gian hàng trống. Hỏi người quản lý phải giải quyết giá thuê mỗi gian hàng là bao nhiêu một năm để doanh thu của trung tâm thương mại từ tiền cho thuê gian hàng là lớn nhất?
+
+@ks19902.3 [6.1.1] (ks2025)
+Một trang trại trồng rau sạch, mỗi tháng thu hoạch được 2,5 tấn rau. Nếu bán 1 kg rau với giá 30 000 đồng thì số lượng rau thu hoạch được bán hết. Khi bán với giá cao hơn 30 000 đồng cho 1 kg thì không bán hết 2,5 tấn rau đã thu hoạch, biết rằng cứ mỗi lần tăng giá bán thêm 2 000 đồng cho 1 kg, số lượng rau thừa lại tăng thêm 50 kg. Số lượng rau thừa này được một cơ sở chăn nuôi gia súc thu mua với giá 10 000 đồng cho 1 kg. Hỏi mỗi tháng số tiền bán rau lớn nhất mà trang trại thu được là bao nhiêu?
+
+@3857 [6.1.1] (thu102027)
+Một nhà sách bán một loại bút máy cao cấp với giá niêm yết ban đầu là $120000$ đồng/chiếc. Với mức giá này, trung bình mỗi ngày nhà sách bán được $30$ chiếc bút. Nhằm tăng lượng tiêu thụ sản phẩm, nhà sách thực hiện chính sách khuyến mại: cứ mỗi lần giảm giá bán $5000$ đồng/chiếc thì số lượng bút bán ra trong một ngày sẽ tăng thêm $5$ chiếc. Hỏi nhà sách cần thực hiện bao nhiêu lần giảm giá $5000$ đồng (với số lần giảm là một số nguyên dương) để tổng doanh thu từ việc bán loại bút này trong một ngày đạt giá trị lớn nhất? Khi đó doanh thu lớn nhất trong ngày là bao nhiêu đồng?
+
+@ks19829.3 [6.1.1] (ks2025)
+Một ban nhạc dự định tổ chức buổi biểu diễn tại một khán phòng có sức chứa tối đa 600 ghế. Khi bán vé với mức giá 240 nghìn đồng/vé, toàn bộ khán phòng không còn ghế trống. Ban tổ chức dự định tăng giá vé để tối ưu lợi nhuận. Theo khảo sát thị trường, nếu tăng giá vé thêm 10 nghìn đồng/vé, sẽ có 20 khán giả từ chối mua vé do mức giá vé cao. Để không bỏ lỡ cơ hội phát sinh thêm nguồn thu, ban tổ chức quyết định cho thuê các ghế trống còn lại cho các đơn vị quay phim với giá 40 nghìn đồng/ghế. Ban tổ chức nên đặt giá vé ở mức bao nhiêu (tính theo nghìn đồng) để tổng doanh thu từ việc bán vé và cho thuê lại ghế trống là nhiều nhất?
+
+@3582 [6.1.1] (ck22025)
+Một trung tâm giáo dục công nghệ dự định tổ chức một khóa học "Lập trình và Lắp ráp Robot" dành cho học sinh khối THCS. Khóa học chỉ được tổ chức nếu có ít nhất $20$ học sinh đăng ký tham gia. Để đảm bảo chất lượng thiết bị và hướng dẫn, trung tâm chỉ nhận tối đa $40$ học sinh cho một khóa học. Trung tâm đưa ra mức học phí như sau: nếu có đúng $20$ học sinh đăng ký, mức phí tham gia là $700$ nghìn đồng một học sinh. Để khuyến khích các bạn rủ thêm bạn bè cùng lớp tham gia, trung tâm ra chính sách: cứ có thêm $1$ học sinh đăng ký (vượt mốc $20$ bạn), mức phí của tất cả các học sinh tham gia sẽ được giảm $10$ nghìn đồng mỗi bạn. Tính doanh thu cao nhất đó mà trung tâm có thể đạt được khi tổ chức khóa học đó.
+
+######## NHÓM 6.2 Bài toán tối ưu lợi nhuận
+
+==== DẠNG 6.2.1 Lợi nhuận lớn nhất (đề Hà Nội có 12 câu, đặt được 10)
+
+@4089 [6.2.1] (thu102025)
+Một cửa hàng kinh doanh giày nhập khẩu với giá vốn là $400000$ đồng/$1$ đôi. Qua khảo sát, cửa hàng nhận thấy: nếu bán với giá $600000$ đồng/$1$ đôi thì mỗi tháng bán được $120$ đôi. Tuy nhiên, cứ mỗi lần tăng giá bán thêm $10000$ đồng/$1$ đôi thì số lượng giày bán ra mỗi tháng sẽ giảm đi $5$ đôi. Hỏi cửa hàng nên bán mỗi đôi giày với giá bao nhiêu để thu được lợi nhuận hàng tháng là lớn nhất?
+
+@ks15823.3 [6.2.1] (ks2024)
+Một doanh nghiệp chuyên kinh doanh xe điện nhập vào một chiếc xe 18 triệu đồng và bán ra với giá 22 triệu đồng một xe. Với giá bán như trên thì một năm số lượng xe bán dự kiến là 500 chiếc. Để tăng thêm lượng tiêu thụ, doanh nghiệp dự định giảm giá bán và ước lượng cứ giảm 200 nghìn đồng một xe thì số lượng xe bán ra trong một năm sẽ tăng 50 chiếc. Vậy doanh nghiệp phải bán với giá bao nhiêu để sau khi giảm giá, lợi nhuận thu được là cao nhất?
+
+@ks18794.3 [6.2.1] (ks2025)
+Một cửa hàng bán bánh mì gần khu dân cư có chi phí trung bình để làm ra một ổ bánh mì (bao gồm nguyên liệu và nhân công) là 15000 đồng. Nếu cửa hàng bán với giá 22000 đồng/ổ thì trung bình mỗi ngày bán được 360 ổ. Sau một thời gian kinh doanh, do chi phí đầu vào tăng, cửa hàng dự định điều chỉnh tăng giá bán. Biết rằng mỗi lần tăng giá thêm 1000 đồng/ổ thì số lượng bánh mì bán ra giảm 20 ổ mỗi ngày. Để lợi nhuận thu được trong một ngày là lớn nhất, cửa hàng nên tăng giá bán bao nhiêu nghìn đồng cho mỗi ổ bánh mì?
+
+@ks19343.3 [6.2.1] (ks2025)
+Một công ty kinh doanh trong lĩnh vực xe điện đang sản xuất 3000 xe điện cùng loại, với lợi nhuận trung bình của mỗi xe là 100 triệu đồng. Để mở rộng mô hình kinh doanh, công ty dự định sản xuất thêm một số xe điện cùng loại với xe đang sản xuất. Công ty đã tiến hành khảo sát và phân tích thị trường, kết quả cho thấy: cứ sản xuất bổ sung một xe điện cùng loại thì lợi nhuận trung bình của mỗi xe lại giảm đi 30 nghìn đồng. Hỏi công ty nên sản xuất thêm bao nhiêu xe điện cùng loại để lợi nhuận trung bình của công ty là lớn nhất?
+
+@ks19910.3 [6.2.1] (ks2025)
+Ông An nhập cà phê giá 50 triệu đồng/tấn. Ban đầu, ông định bán cho công ty B giá 80 triệu đồng/tấn với số lượng 20 tấn. Hai bên thỏa thuận: Cứ mỗi lần ông An giảm giá bán 1 triệu đồng/tấn, Công ty B sẽ mua thêm 2 tấn. Biết rằng: Công ty B bán lẻ ra thị trường giá 100 triệu đồng/tấn cà phê. Chi phí vận hành cố định (nhân công, thuê kho, vận chuyển…) của công ty B là 1 tỷ đồng cho một hợp đồng. Công ty B chỉ ký hợp đồng nếu lợi nhuận của họ đạt ít nhất 408 triệu đồng. Ông An nên bán cà phê cho công ty B với giá bao nhiêu để lợi nhuận của ông đạt tối đa?
+
+@3662 [6.2.1] (v102025)
+Một công ty kinh doanh trong lĩnh vực vận tải đang vận hành một đội gồm $35$ xe chở hàng cùng loại, với lợi nhuận trung bình của mỗi xe là $1$ triệu đồng một ngày. Để mở rộng mô hình kinh doanh, công ty dự định bổ sung một số xe chở hàng cùng loại với xe đang vận hành. Công ty đã tiến hành khảo sát và phân tích thị trường, kết quả cho thấy: cứ bổ sung một xe chở hàng cùng loại vào hoạt động thì lợi nhuận trung bình của mỗi xe trong cả đội lại giảm đi $20$ nghìn đồng một ngày. Hỏi công ty nên bổ sung bao nhiêu xe chở hàng cùng loại để lợi nhuận trung bình mỗi ngày của đội xe là lớn nhất?
+
+@ks19554.3 [6.2.1] (ks2025)
+Một công ty công nghệ vừa phát hành phần mềm quản lý dữ liệu trực tuyến. Qua khảo sát thị trường, bộ phận phân tích dữ liệu nhận thấy: Nếu định giá bản quyền phần mềm là 2 triệu đồng/tháng, thì trung bình mỗi tháng sẽ có 400 doanh nghiệp đăng ký sử dụng. Tuy nhiên, nếu cứ giảm giá 50 nghìn đồng cho mỗi bản quyền, thì số lượng đăng ký mới sẽ tăng thêm 50 doanh nghiệp mỗi tháng. Biết chi phí cố định để duy trì hệ thống máy chủ mỗi tháng là 80 triệu đồng và chi phí hỗ trợ kỹ thuật biến đổi cho mỗi doanh nghiệp sử dụng là 200 trăm nghìn đồng/tháng. Hỏi công ty nên định giá bán mỗi bản quyền là bao nhiêu để thu được mức lợi nhuận mỗi tháng là lớn nhất?
+
+@3836 [6.2.1] (thu102025)
+Một doanh nghiệp chuyên kinh doanh sản phẩm của Apple. Hiện nay, doanh nghiệp đang tập trung chiến lược kinh doanh điện thoại Iphone $16$ Plus với chi phí mua vào là $23$ triệu đồng và bán ra với giá $27$ triệu đồng mỗi chiếc. Với giá bán này thì số lượng điện thoại mà khách hàng mua trong một tháng là $600$ chiếc. Nhằm mục tiêu đẩy mạnh hơn nữa lượng tiêu thụ dòng điện thoại đang bán chạy này, doanh nghiệp dự định giảm giá bán và ước tính rằng, theo tỉ lệ cứ giảm $100$ nghìn đồng mỗi chiếc điện thoại thì số lượng điện thoại bán ra trong mỗi tháng sẽ tăng thêm $20$ chiếc. Vậy doanh nghiệp phải bán với giá mới là bao nhiêu để sau khi giảm giá lợi nhuận thu được sẽ cao nhất?
+
+@dc14.16 [6.2.1] (dc2024, dc2024)
+Một doanh nghiệp sản xuất và bán một loại sản phẩm với giá 45 (ngàn đồng) mỗi sản phẩm, tại giá bán này khách hàng sẽ mua 60 sản phẩm mỗi tháng. Doanh nghiệp dự định tăng giá bán và họ ước tính rằng nếu tăng 2 (ngàn đồng) trong giá bán thì mỗi tháng sẽ bán ít hơn 6 sản phẩm. Biết rằng chi phí sản xuất mỗi sản phẩm là 27 (ngàn đồng). Hỏi doanh nghiệp nên bán sản phẩm với giá nào để lợi nhuận thu được là lớn nhất?
+
+@dc22.26 [6.2.1] (dc2024, dc2024)
+Nhân dịp Tết Trung Thu, câu lạc bộ sinh viên muốn kinh doanh đèn ông sao. Chi phí để hoàn thiện mỗi chiếc đèn ông sao là 7 nghìn đông. Với giá bán 25 nghìn đồng cho mỗi chiếc đèn ông sao, câu lạc bộ bán được 200 chiếc đèn. Để bán được được nhiều đèn ông sao, câu lạc bộ sinh viên dự định giảm giá bán và ước tính rằng theo tỉ lệ cứ giảm giá 1 nghìn đồng mỗi chiếc đèn thì số lượng bán ra tăng thêm 20 chiếc. Vậy câu lạc bộ nên bán mỗi chiếc đèn với giá bao nhiêu để sau khi giảm giá thu được lợi nhuận cao nhất?
+
+######## NHÓM 6.3 Bài toán tối ưu chi phí sản xuất - Dạng 1 biến
+
+==== DẠNG 6.3.1 Chi phí tăng theo số thiết bị, giảm theo thời gian – Tìm số thiết bị cho chi phí thấp nhất (đề Hà Nội có 9 câu, đặt được 7)
+
+@ks15805.3 [6.3.1] (ks2025, ks2025, ks2024)
+Một cửa hàng phân phối bán ra 1000 sản phẩm mỗi năm. Mỗi lần đặt hàng có chi phí là 50 USD và chi phí lưu kho là 2 USD cho một sản phẩm mỗi năm. Hãy tìm số lượng hàng hóa cần đặt mỗi lần để tối thiểu hóa tổng chi phí đặt hàng và lưu kho.
+
+@ks19870.3 [6.3.1] (ks2025)
+Tổng chi phí vận hành cho một con tàu được tính gồm hai phần. Phần thứ nhất không phụ thuộc vào tốc độ của tàu và được tính 360 nghìn đồng/giờ. Phần thứ hai tỉ lệ thuận với bình phương tốc độ của tàu. Biết rằng khi tốc độ của tàu là 10 km/h thì phần thứ hai được tính 160 nghìn đồng/giờ. Tính tốc độ của tàu để tổng chi phí vận hành trên 1 km là nhỏ nhất.
+
+@ks19789.3 [6.3.1] (ks2025)
+Một nhà in nhận hợp đồng in 6000 cuốn tài liệu cho một trường học. Nhà in có nhiều máy in giống nhau, mỗi máy có khả năng in 100 cuốn trong một giờ. Chi phí để khởi động và thiết lập mỗi máy in là 150 nghìn đồng. Khi các máy hoạt động, nhà in phải thuê một kỹ thuật viên để giám sát toàn bộ hệ thống máy với mức lương là 160 nghìn đồng/giờ (kỹ thuật viên này giám sát tất cả các máy cùng lúc). Hỏi nhà in nên sử dụng cùng lúc bao nhiêu máy in để tổng chi phí (gồm tiền thiết lập máy và tiền thuê người giám sát) là thấp nhất?
+
+@ks19705.3 [6.3.1] (ks2025)
+Một công ty sản xuất dụng cụ thể thao nhận được một đơn đặt hàng sản xuất 10000 quả bóng pickleball. Công ty này sở hữu một số máy móc, mỗi máy móc có thể sản xuất 40 quả bóng pickleball trong một giờ. Chi phí thiết lập các máy này là 100 nghìn đồng cho mỗi máy. Khi được thiết lập, hoạt động sản xuất sẽ hoàn toàn diễn ra tự động dưới sự giám sát. Số tiền phải trả cho người giám sát là 160 nghìn đồng một giờ (người này sẽ giám sát tất cả các máy hoạt động). Số máy móc công ty nên sử dụng là bao nhiêu để chi phí sản xuất là thấp nhất?
+
+@4117 [6.3.1] (thu102025)
+Một nhà xuất bản nhận được đơn hàng đặt in $12000$ cuốn sách. Nhà xuất bản có hệ thống gồm nhiều máy in giống hệt nhau. Mỗi máy in có thể in được $40$ cuốn sách trong một giờ. Mỗi lần khởi động một máy in, chi phí tiêu tốn là $400$ nghìn đồng trên một máy. Khi các máy hoạt động, cần có một đội kĩ thuật trực để xử lý sự cố, chi phí chi trả cho đội kỹ thuật này là $300$ nghìn đồng trên một giờ (đội này giám sát toàn bộ các máy đang chạy cùng một lúc). Hỏi nhà xuất bản phải sử dụng bao nhiêu máy in để tổng chi phí thực hiện đơn hàng là thấp nhất.
+
+@ks19679.3 [6.3.1] (ks2025)
+Một xưởng sản xuất nhận được đơn đặt hàng 45 000 vỏ hộp giấy đựng sản phẩm. Xưởng có nhiều máy dập hộp tự động, mỗi máy khi hoạt động có thể sản xuất 7 500 vỏ hộp trong một giờ. Để sử dụng một máy, xưởng phải khởi động và chuẩn bị, chi phí là 300 nghìn đồng cho mỗi máy. Khi các máy hoạt động, toàn bộ quá trình được giám sát bởi một kỹ thuật viên. Tiền công của kỹ thuật viên là 300 nghìn đồng mỗi giờ (có thể giám sát tất cả các máy cùng lúc). Hỏi xưởng nên sử dụng bao nhiêu máy để hoàn thành đơn hàng sao cho tổng chi phí là thấp nhất, biết các máy hoạt động với công suất như nhau và không nghỉ giữa chừng?
+
+@ks18766.3 [6.3.1] (ks2025)
+Một nhà máy thép nhận đơn đặt hàng của Chính phủ sản xuất 135000 tấn thép ray phục vụ dự án đường sắt cao tốc Bắc – Nam. Nhà máy dự tính đầu tư thiết lập một số dây chuyền cán thép ray giống nhau. Sau khi thiết lập và đưa vào vận hành, mỗi dây chuyền sản xuất được 300 tấn/ngày. Chi phí bao gồm: Chi phí thiết lập mỗi dây chuyền là 1 000 000 USD. Chi phí duy trì hoạt động của dây chuyền (đội vận hành, kiểm định chất lượng, năng lượng phụ trợ, …) là 20 000 USD/ngày, không phụ thuộc số dây chuyền sử dụng. Hỏi nhà máy cần thiết lập bao nhiêu dây chuyền để tổng chi phí đầu tư và sản xuất đơn hàng là nhỏ nhất? Cho biết chi phí đầu tư và sản xuất đó là bao nhiêu?
+
+######## NHÓM 6.4 Bài toán chu vi - diện tích
+
+==== DẠNG 6.4.1 Bài toán chu vi - diện tích : Cho tổng - Hỏi GTLN của tích (đề Hà Nội có 15 câu, đặt được 13)
+
+@4300 [6.4.1] (thu102025)
+Từ một sợi dây thép dài $16\ dm$, người ta uốn thành một hình chữ nhật. Trong các hình chữ nhật có thể uốn được thành hình nào có diện tích lớn nhất?
+
+@ks18961.3 [6.4.1] (ks2025)
+Người ta cần lập hàng rào quanh khu vực bảo vệ có dạng hình chữ nhật cho một toà nhà như hình vẽ. Hỏi nếu có 80m hàng rào bao quanh 3 mặt như trên thì diện tích tối đa của khu vực bảo vệ là bao nhiêu?
+
+@3530 [6.4.1] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/419d570d-2e92-4e97-ad98-49dffa3a57d9_4a404693_p1c10.png
+Người ta cần lập hàng rào quanh khu vực bảo vệ có dạng hình chữ nhật cho một toà nhà như hình vẽ dưới đây. Hỏi nếu có $60$ m hàng rào bao quanh $3$ mặt như trên thì diện tích tối đa của khu vực bảo vệ là bao nhiêu mét vuông?
+
+@2689 [6.4.1] (thu102025)
+Một vòng dây không giãn có độ dài là $426\ \text{cm}$. Người ta nắn vòng dây đó thành hình chữ nhật để xếp khít các mảnh ghép hình vuông $1\ \text{cm}$ vào trong lòng. Hỏi khi đó xếp được nhiều nhất bao nhiêu mảnh ghép hình vuông?
+
+@3768 [6.4.1] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/5cbaa66c-25c2-4acf-811b-b95e68235992_f37db9ad_p3c4.png
+Bác Đức có một mảnh đất hình chữ nhật $ABCD$ có chiều dài $AB=30$ m và chiều rộng $AD=20$ m. Bác Đức muốn đào một cái ao hình chữ nhật $CEFG$ có chu vi bằng $84$ m (tham khảo hình vẽ bên). Biết $CG=x$ (m). Tìm $x$ để diện tích cái ao đó lớn nhất.
+
+@ks19772.3 [6.4.1] (ks2025)
+Bác Lan có 24000000 đồng để làm rào quây ba cạnh của một mảnh vườn hình chữ nhật (như hình vẽ). Vật liệu làm cạnh hàng rào AB có giá là 80000 đồng một mét dài, vật liệu làm cạnh hàng rào AD; MN và BC có giá là 40000 đồng một mét dài. Tìm kích thước của hình chữ nhật để diện tích mảnh vườn rào được là lớn nhất.
+
+@ks19381.3 [6.4.1] (ks2025)
+Một người nông dân dùng 15000000 đồng mua nguyên vật liệu làm hàng rào hình chữ E để rào khu đất bên bờ sông (như hình vẽ bên). Chi phí nguyên vật liệu được tính theo chiều dài của hàng rào: đối với hàng rào song song với bờ sông (vị trí 1) là 60000 đồng/m; đối với ba hàng rào (có cùng độ dài) vuông góc với bờ sông (vị trí 2, 3, 4) là 50000 đồng/m. Tìm diện tích lớn nhất của khu đất có thể rào được.
+
+@ks19849.3 [6.4.1] (ks2025)
+Một xưởng nội thất dự trù kinh phí 216 nghìn đồng để sản xuất ngăn kéo chứa đồ cho một chiếc giường. Ngăn kéo gồm hai khoảng có dạng hình chữ nhật với kích thước bằng nhau, trong đó vật liệu làm hai thanh AB, CD có đơn giá 45 đồng/mét và vật liệu làm 3 thanh AD, BC, MN có đơn giá 80 nghìn đồng/mét. Tìm độ dài hai đoạn AB và AD để diện tích chứa đồ là lớn nhất, coi độ dày của thanh gỗ là không đáng kể.
+
+@ks19847.3 [6.4.1] (ks2025)
+Bác Hà có một mảnh vườn hình tam giác bên cạnh một dòng suối (dòng suối coi như một đường thẳng). Bác cần rào mảnh vườn đó và sử dụng hai đoạn hàng rào tạo thành góc vuông (hình bên). Cạnh huyền của tam giác được tạo bởi dòng suối và bác không làm hàng rào dọc theo cạnh này. Chi phí làm hàng rào cho hai cạnh góc vuông lần lượt là 500 000 đồng/m và 400 000 đồng/m. Biết bác Hà đã dùng 10 000 000 đồng làm hàng rào để được mảnh vườn có diện tích lớn nhất có thể. Hỏi diện tích lớn nhất đó là bao nhiêu?
+
+@2584 [6.4.1] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/18ce2e31-1cfc-469c-9063-c9141e3393af_a51e4261_p1c7.png
+Nhà bạn Cường muốn rào quanh một khu đất hình chữ nhật để trồng rau. Có một cạnh ứng với chiều dài áp sát vào bức tường gạch có sẵn nên không cần rào. Để tăng hiệu quả canh tác, họ làm thêm một hàng rào ngăn ở giữa, song song với hai cạnh bên (như hình vẽ). Biết rằng tổng số tiền mua vật liệu để rào là $12000000$ đồng. Giá vật liệu được tính theo độ dài của đoạn hàng rào. Giá vật liệu của đoạn hàng rào song song với bức tường là $50000$ đồng/m, giá vật liệu cho ba đoạn rào vuông góc với bức tường là $40000$ đồng/m. Hãy tìm chiều dài và chiều rộng của khu đất để diện tích khu đất trồng rau thu được là lớn nhất.
+
+@dc22.25 [6.4.1] (dc2024, dc2024)
+Một người nông dân muốn rào một khu đất hình chữ nhật có chu vi là 600 m để xây dựng một vườn hoa. Với chiều rộng x của khu vườn, tìm x để diện tích vườn hoa xây được là lớn nhất.
+
+@dc11.25 [6.4.1] (dc2024)
+Chú Bình mua 100 m lưới thép gai để rào lại mảnh vườn nhà mình. Biết mảnh vườn có dạng hình chữ nhật và đã có sẵn mảng tường gạch làm một cạnh cho hàng rào của vườn. Hỏi với 100 m thép gai trên, diện tích vườn lớn nhất mà chú Bình rào được là bao nhiêu?
+
+@dc15.36 [6.4.1] (dc2024)
+Ông Bình có 24 m rào thép B40. Ông Bình muốn rào một mảnh vườn hình chữ nhật bằng cách tận dụng một cạnh của vườn là một bức tường dài (hình vẽ), chỉ có ba mặt là rào thép B40. Hỏi kích thước mảnh vườn phải như thế nào để diện tích mảnh vườn là lớn nhất.
+[HÌNH: mảnh vườn hình chữ nhật có một cạnh là bức tường, ba cạnh còn lại rào thép]
+
+==== DẠNG 6.4.2 Bài toán chu vi - diện tích : Cho tích - Hỏi GTNN của tổng (gồm trang giấy có lề, đất có lối đi) (đề Hà Nội có 7 câu, đặt được 4)
+
+@2542 [6.4.2] (gk22024, thu102024, dc2025, dc2024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/448b294c-0a89-4d05-b2e7-933a4e0e2a08_3381d663_p1c7.png
+Bác Nam dự định dành ra một thửa đất có dạng hình chữ nhật trong mảnh đất lớn của gia đình để làm khu chăn nuôi. Bác dự định để phần đất ở giữa dạng hình chữ nhật để làm trang trại, phần còn lại ốp gạch làm lối đi. Biết lối đi rộng $1\ \text{m}$ ở mỗi cạnh trên và cạnh dưới, rộng $1{,}5\ \text{m}$ ở mỗi cạnh trái và cạnh phải; tổng diện tích trang trại và lối đi là $864\ \text{m}^2$. Hỏi bác Nam nên chọn các kích thước của thửa đất là bao nhiêu để diện tích phần trang trại là lớn nhất và tính giá trị lớn nhất đó.
+
+@ks19940.3 [6.4.2] (ks2025)
+Trong một kho hàng, người ta cần xếp 240 kiện hàng hình lập phương có cạnh 1 m thành một khối hình chữ nhật trên mặt sàn. Để thuận tiện cho việc dán băng keo bảo vệ xung quanh khối hàng, nhân viên cần xếp sao cho chu vi mặt đáy là nhỏ nhất. Tính chu vi nhỏ nhất đó.
+
+@ks19143.3 [6.4.2] (ks2025)
+Một bác nông dân có một trang trại, bác muốn ngăn một khu đất hình chữ nhật để trồng rau, diện tích khu đất là 400 m². Bên trong khu đất, bác sẽ làm lối đi bằng gạch rộng đều 1 m như hình bên, phần diện tích còn lại dùng để trồng rau. Hỏi bác nên chọn chiều dài và chiều rộng của khu đất là bao nhiêu để diện tích phần đất trồng rau là lớn nhất? Tính diện tích lớn nhất đó.
+
+@ks18752.3 [6.4.2] (ks2025)
+Cô Lan muốn làm hàng rào bao quanh mảnh vườn có dạng hình chữ nhật với diện tích 600 m² trên khu đất của cô để trồng hoa mầu. Một cạnh của mảnh vườn giáp đường quốc lộ nên cô rào bằng lưới thép loại 1 với giá 550 nghìn đồng mỗi mét dài, ba cạnh còn lại rào bằng lưới thép loại 2 với mức giá 275 nghìn đồng một mét dài. Trong ba cạnh đó, cạnh giáp đường làng nhỏ, cô Lan làm một cổng rộng 1,4m (hình vẽ). Tìm chu vi của mảnh vườn sao cho chi phí nguyên liệu cô Lan bỏ ra là ít nhất.
+
+######## NHÓM 6.5 Bài toán thể tích - diện tích : Cho thể tích - hỏi diện tích
+
+==== DẠNG 6.5.1 Hình hộp chữ nhật – Biết thể tích, tìm kích thước để tốn ít vật liệu nhất (đề Hà Nội có 27 câu, đặt được 25)
+
+@2565 [6.5.1] (gk22025, ck22025, thu102026, ks2024)
+Một phân xưởng sản xuất những chiếc thùng bằng kẽm có dạng hình hộp chữ nhật không có nắp với các kích thước là $x$; $y$; $z$ ($\text{dm}$). Biết tỉ số hai cạnh đáy là $x:y=1:3$. Thể tích thùng là $18\ \text{dm}^3$. Để tốn ít vật liệu làm thùng nhất thì các kích thước của thùng là bao nhiêu?
+
+@4058 [6.5.1] (thu102024, ks2025, ks2024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/2af142e7-7c76-4fdb-b629-aaa903d0f9e2_244116fc_p1c12.png
+Một nhóm học sinh trong câu lạc bộ khoa học muốn thiết kế một bồn chứa nước mưa bằng inox để sử dụng trong trường học. Bồn có dạng hình hộp chữ nhật, không có nắp với đáy là hình vuông và có thể tích bằng $18\ m^3$. Biết rằng trên thị trường:
+• Giá inox làm phần đáy bồn là $120000$ đồng/$m^2$.
+• Giá inox làm các mặt xung quanh bồn là $90000$ đồng/$m^2$.
+Hỏi các em học sinh nên chọn kích thước đáy bồn bằng bao nhiêu (tính bằng $m$) để tổng chi phí làm bồn là ít nhất? (Coi như phần mép hàn không đáng kể.)
+
+@3607 [6.5.1] (ck22024, ks2025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/e9486a4c-2df4-4694-a574-5d7eb8c0b45c_3613bb66_p1c10.png
+Bác Hải cần xây một bể chứa nước có dạng hình hộp chữ nhật không có nắp, có thể tích bằng $4500\ m^3$ (phần xây dựng gồm đáy bể và các bức tường xung quanh bể). Đáy bể nước là hình chữ nhật có rộng là $x$ ($m$, $x>0$), chiều dài gấp đôi chiều rộng. Chi phí xây bể là $520000$ đồng/$m^2$. Hãy xác định chi phí thấp nhất để đảm bảo xây được bể nước.
+
+@3797 [6.5.1] (thu102026)
+Một khay bằng nhôm có dạng hình hộp chữ nhật (hộp không có nắp) với đáy là hình vuông và có thể tích là $V=32\ cm^3$. Tìm độ dài cạnh đáy và chiều cao của khay nhôm sao cho hết ít vật liệu nhất?
+
+@ks16249.3 [6.5.1] (ks2024)
+Ông Long muốn xây một bể chứa nước dạng hình hộp chữ nhật, đáy bể hình vuông, thể tích bể 13,5 m3. Giá tiền mua gạch để lát mặt đáy và mặt xung quanh bể là 100 000 đồng/ m2. Hỏi ông Long nên xây bể có cạnh đáy là bao nhiêu để chi phí mua gạch là ít nhất?
+
+@3870 [6.5.1] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/265348b7-1899-4884-8053-41fa506355ab_7904afe7_p1c12.png
+Một khách hàng đặt một người thợ làm một chiếc bể hình hộp chữ nhật không có nắp phải chứa được $4$ $m^3$ nước, đáy là hình vuông có cạnh là $x$ và chiều cao bể là $h$. Hỏi chiều dài cạnh đáy và chiều cao của bể bằng bao nhiêu để người thợ tiết kiệm chi phí và nguyên vật liệu nhất?
+
+@2554 [6.5.1] (gk22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/81f32873-d264-4724-90a6-d7fd98d47fd4_2f5de1dc_p1c7.png
+Một bể bơi mini có dạng hình hộp chữ nhật có mặt đáy $MNPQ$ là hình vuông. Hãy tìm độ dài cạnh $MN$ của mặt đáy và chiều cao $AM$ của bể bơi sao cho tổng diện tích các mặt làm bể bơi (bao gồm $4$ mặt xung quanh và một mặt đáy) là nhỏ nhất, biết rằng thể tích của bể bơi là $4\ \text{m}^3$.
+
+@2473 [6.5.1] (gk22024)
+Người ta cần xây một bể chứa nước với dạng khối hộp chữ nhật không nắp có thể tích bằng $4500\ \text{m}^3$ (phần xây dựng gồm đáy bể và các bức tường xung quanh bể). Biết chiều dài gấp đôi chiều rộng và chi phí xây bể là 500 000 đồng$/\text{m}^2$. Hãy xác định chi phí thấp nhất để đảm bảo xây được bể nước.
+
+@4172 [6.5.1] (thu102025)
+Bác An muốn xây một bể chứa nước hình hộp chữ nhật không có nắp đậy với dung tích $18m^3$. Đáy bể là một hình chữ nhật có chiều rộng là $x(m)$, chiều dài gấp ba lần chiều rộng. Bác An muốn phần diện tích cần xây (bao gồm diện tích xung quanh và đáy bể) là nhỏ nhất thì cần xây bể với kích thước như thế nào?
+
+@3783 [6.5.1] (thu102025)
+Người ta xây một bể bơi có dạng hình hộp chữ nhật không nắp, có thể tích $\dfrac{500}{3}$ $m^3$. Đáy bể có dạng hình chữ nhật với chiều dài gấp đôi chiều rộng. Giá thuê nhân công để xây bể được tính theo mét vuông (gồm đáy bể và các mặt xung quanh bể). Để chi phí nhân công thấp nhất thì cần xây bể có chiều rộng là bao nhiêu?
+
+@ks15985.3 [6.5.1] (ks2024)
+Một trang trại chăn nuôi dự định xây dựng một hầm biogas với thể tích 27 m3 để chứa chất thải chăn nuôi và tạo khí sinh học. Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều cao bằng chiều rộng. Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas để thi công tiết kiệm nguyên liệu nhất (không tính đến bề dày của thành hầm).
+
+@2599 [6.5.1] (gk22024)
+Một xưởng sản xuất các thùng chứa hàng bằng tôn có dạng hình hộp chữ nhật không có nắp với các kích thước chiều rộng, chiều dài, chiều cao lần lượt là $a$, $b$, $h$ (dm). Biết tỉ số của chiều rộng và chiều dài là $1:3$ và thể tích của thùng bằng $\dfrac{9}{4}\ \text{dm}^3$. Để tốn ít vật liệu nhất thì các kích thước của thùng là bao nhiêu dm?
+
+@4074 [6.5.1] (thu102026)
+Một trang trại chăn nuôi dự định xây dựng một hầm biogas với thể tích $12\ m^3$ để chứa chất thải chăn nuôi và tạo khí sinh học. Dự kiến hầm chứa có dạng hình hộp chữ nhật có chiều sâu gấp rưỡi chiều rộng. Hãy xác định các kích thước đáy (dài, rộng) của hầm biogas để thi công tiết kiệm nguyên vật liệu nhất (không tính đến bề dày của thành bể)
+
+@ks19866.3 [6.5.1] (ks2025)
+Gia đình bác Thái muốn xây một hồ chứa nước dạng hình hộp chữ nhật không nắp có thể tích bằng 400m³ với đáy bể là hình chữ nhật có chiều dài gấp bốn lần chiều rộng. Giá thuê nhân công xây bể là 400 000 đồng/m² (bao gồm cả diện tích tường và đáy bể). Hỏi chi phí thuê nhân công thấp nhất mà gia đình bác Thái phải trả để xây hồ chứa nước là bao nhiêu triệu đồng?
+
+@2560 [6.5.1] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/e9adf8bd-e9b8-486f-b2ce-33b026edd3b5_7211ddbb_p1c8.png
+Một gia đình muốn xây một cái bể chứa nước có thể tích bể là $32\ \text{m}^3$ ở góc một khu trang trại để chủ động tưới tiêu, bể có dạng hình hộp chữ nhật có mặt đáy $MNPQ$ là hình vuông (như hình vẽ). Hãy tìm độ dài cạnh $MN$ của mặt đáy và chiều cao $AM$ của bể bơi sao cho tổng diện tích các mặt làm bể bơi (bao gồm $4$ mặt xung quanh và một mặt đáy) là nhỏ nhất.
+
+@2637 [6.5.1] (gk22025)
+Một doanh nghiệp dự định xây bể lọc nước phục vụ sản xuất có dạng hình hộp chữ nhật không có nắp với thể tích $400\ \text{m}^3$. Đáy bể có dạng hình chữ nhật với chiều dài gấp $4$ lần chiều rộng. Chi phí xây bể được tính dựa trên diện tích thi công (chỉ tính mặt trong của bể) với giá 500 000 đồng/$\text{m}^2$. Tính chi phí thấp nhất mà doanh nghiệp đó cần phải trả để xây bể.
+
+@ks15757.2 [6.5.1] (ks2024)
+Gia đình nhà bạn An muốn làm bể cá cảnh có dạng hình hộp chữ nhật không nắp, đáy là hình chữ nhật có chiều dài gấp đôi chiều rộng và có thể tích bằng 1 m3. Biết rằng chi phí để làm mặt đáy là 500 000 đồng/m2 và đắt gấp đôi chi phí làm các mặt xung quanh. Em hãy tính xem, gia đình bạn An cần chi tối thiểu bao nhiêu tiền để làm bể cá nói trên (kết quả làm tròn đến hàng nghìn)?
+
+@4020 [6.5.1] (thu102024)
+Một trang trại chăn nuôi dự định xây một hầm biogas với thể tích $14,4\ cm^3$ để chứa chất thải chăn nuôi và tạo khí sinh học. Dự kiến hầm chứa có dạng hình hộp chữ nhật với chiều sâu gấp rưỡi chiều rộng. Hãy xác định các kích thước đáy (chiều dài, chiều rộng) của hầm biogas để tiết kiệm nguyên vật liệu nhất khi xây dựng (không tính bề dày của thành hầm, làm tròn các kết quả đến chữ số thập phân thứ hai).
+
+@ks19787.3 [6.5.1] (ks2025)
+Bạn Lan làm 50 chiếc hộp đựng quà giống nhau để đựng quà tặng cho các bạn trong lớp dịp cuối năm học. Chiếc hộp đó có dạng hình hộp chữ nhật có thể tích 576 cm3. Đáy hộp là hình chữ nhật có chiều rộng x (cm), chiều dài gấp đôi chiều rộng. Các hộp quà cùng làm một loại giấy có giá 100 nghìn đồng/m2. Hãy xác định chi phí thấp nhất để bạn Lan làm 50 chiếc hộp đựng quà (coi phần giấy để ghép các mặt không đáng kể).
+
+@2590 [6.5.1] (gk22024)
+Một người bán gạo muốn đóng một thùng tôn đựng gạo có thể tích không đổi bằng $8\ \text{m}^3$, thùng tôn hình hộp chữ nhật có đáy là hình vuông, không nắp. Trên thị trường, giá tôn làm đáy thùng là 100 000 đồng/$\text{m}^2$ và giá tôn làm thành xung quanh thùng là 50 000 đồng/$\text{m}^2$. Hỏi người bán gạo đó cần đóng thùng đựng gạo với cạnh đáy bằng bao nhiêu mét để chi phí mua nguyên liệu là nhỏ nhất? (Coi như phần mép hàn không đáng kể)
+→ kho ghi đáp án: 2
+
+@dc21.20 [6.5.1] (dc2024)
+Trong các hình hộp chữ nhật có đáy là hình vuông và có cùng thể tích là $27\,\text{cm}^3$, hình hộp nào có diện tích toàn phần nhỏ nhất?
+
+@dc11.23 [6.5.1] (dc2024, dc2024, dc2024)
+Người ta muốn chế tạo một chiếc hộp hình hộp chữ nhật có thể tích $500\,\text{cm}^3$, chiều cao của hộp là $2\,\text{cm}$. Tìm kích thước đáy của hộp sao cho sử dụng ít vật liệu nhất.
+[HÌNH: hình hộp chữ nhật, chiều cao 2 cm]
+
+@dc15.31 [6.5.1] (dc2024)
+Ông An muốn xây một bể dạng hình hộp chữ nhật có nắp với dung tích 3000 lít. Đáy bể là một hình chữ nhật có chiều dài gấp đôi chiều rộng. Giá thuê công nhân để xây hồ là 500000 đồng cho mỗi mét vuông. Hỏi chi phí thấp nhất ông An cần bỏ ra để xây bể nước là bao nhiêu?
+
+@dc14.19 [6.5.1] (dc2024, dc2024)
+Ông Bình muốn thiết kế một chiếc bể cá hình hộp chữ nhật (không có nắp) với chiều cao 40 cm và thể tích là $40000\,\text{cm}^3$. Biết rằng loại kính để làm mặt đáy có giá 150000 đồng/$\text{m}^2$ và loại kính để làm các mặt bên có giá 480000 đồng/$\text{m}^2$. Hãy giúp ông Bình tính chi phí thấp nhất để làm được bể cá.
+
+@dc18.8 [6.5.1] (dc2024)
+Một gia đình muốn xây một bể chứa nước dạng hình hộp với chiều dài $x$ (m), chiều rộng $x$ (m) và chiều cao $h$ (m) có thể tích bằng 4 m$^3$. Để xây dựng bể chứa nước này, gia đình đó cần phải trả $500\,000$ đồng cho mỗi mét vuông để xây hai mặt đáy của bể và $1\,000\,000$ đồng cho mỗi mét vuông để xây bốn mặt bể. Tính chi phí tối thiểu gia đình đó phải trả để xây bể chứa nước.
+
+######## NHÓM 6.6 Bài toán thể tích - diện tích : Cho diện tích - hỏi thể tích
+
+==== DẠNG 6.6.1 Cắt, gấp tấm bìa, tấm tôn thành hộp, máng: tìm kích thước tối ưu (đề Hà Nội có 16 câu, đặt được 14)
+
+@ks19229.3 [6.6.1] (ks2025)
+Một miếng bìa hình vuông có cạnh 6dm. Ở mỗi góc của hình vuông, người ta cắt đi một hình vuông nhỏ rồi gấp bìa được một cái hình hộp chữ nhật không có nắp. Tìm độ dài x của hình vuông nhỏ để chiếc hộp có thể tích lớn nhất.
+
+@3843 [6.6.1] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/d4cab913-46d1-48e2-8793-e52c339d462a_c7474c09_p1c9.png
+Từ hình vuông có cạnh bằng $60$ cm bạn Châu cắt bỏ các tam giác vuông cân tạo thành hình tô đậm như hình vẽ. Sau đó bạn Châu gập thành hộp để đồ có dạng hình hộp chữ nhật không nắp. Tìm $x$ để thể tích của khối hộp lớn nhất.
+
+@2664 [6.6.1] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/ebf6cbf7-a1f1-4b57-a25f-168c2af3fb6f_4f19c01d_p1c7.png
+Cắt một miếng giấy hình vuông như hình bên (phần tô đậm) và xếp thành hình một hình chóp tứ giác đều. Biết các cạnh hình vuông bằng $20\ \text{cm}$, $O$ là tâm hình vuông, $OM=x$ (cm). Tìm $x$ để hình chóp đều ấy có thể tích lớn nhất.
+→ kho ghi đáp án: 8
+
+@ks19918.3 [6.6.1] (ks2025)
+Một tấm bìa cứng hình chữ nhật có chiều dài 50 cm và chiều rộng 30 cm. Bạn Mai cắt ở mỗi góc của tấm bìa một hình vuông cạnh x (cm) và xếp phần còn lại thành một chiếc hộp không có nắp. Tìm x để diện tích xung quanh của hình hộp chữ nhật sau khi bị cắt là lớn nhất.
+
+@2452 [6.6.1] (gk22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/adc1979a-3417-4beb-b49c-44fc1e3477c5_5386843e_p1c5.png
+Từ một tấm tôn hình chữ nhật có chiều rộng $20$ cm, chiều dài $60$ cm, người ta chế tạo thành mặt xung quanh của một chiếc hộp có dạng hình hộp chữ nhật sao cho chiều rộng của tấm tôn bằng chiều cao của chiếc hộp. Thể tích lớn nhất có thể của chiếc hộp là bao nhiêu?
+→ kho ghi đáp án: 4500
+
+@ks18732.3 [6.6.1] (ks2025)
+Từ một tấm tôn hình chữ nhật có chiều rộng 24cm, chiều dài 90cm, người ta gập lại và gò tấm tôn thành mặt xung quanh của một chiếc hộp có dạng hình hộp chữ nhật sao cho chiều rộng của tấm tôn bằng chiều cao của chiếc hộp (như hình vẽ). Thể tích lớn nhất có thể của chiếc hộp là bao nhiêu?
+
+@2649 [6.6.1] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/0354eced-0d62-4bbf-b937-215ec06c7335_da3959b2_p1c8.png
+Cho một tấm nhôm hình chữ nhật $ABCD$ có $AD=80\ \text{cm}$; $AB=50\ \text{cm}$. Ta gấp tấm nhôm theo hai cạnh $MN$ và $PQ$ vào phía trong để làm một cái khuôn cho đến khi $AB$ và $DC$ trùng nhau để được một hình lăng trụ khuyết hai đáy (như hình vẽ, $BM=QC=x$ và $MN$, $PQ$ song song với $AB$). Tính thể tích lớn nhất của khuôn.
+
+@4110 [6.6.1] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/ac56292c-0a33-49ca-83a9-7e34c481973e_5ba8d13a_p1c10.png
+Để xử lí một chiếc máng thoát nước, từ $1$ tấm tôn hình chữ nhật kích thước $1m\cdot40cm$, người thợ đánh dấu $2$ đường chia và gò lại thành $1$ chiếc máng có dạng hình hộp chữ nhật (thiếu mặt đáy trên và $2$ mặt bên) như hình vẽ.
+Em hãy giúp người thợ tìm giá trị của $x$ (đơn vị $cm$) để thể tích khối hộp chữ nhật là lớn nhất?
+
+@2507 [6.6.1] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/e37237b7-ee40-4bcf-945d-9db6b3d4e132_1330c44a_p1c7.png
+Bạn Hoa đi dã ngoại đã chuẩn bị một cái bạt hình chữ nhật $ABCD$ có chiều dài $AB=12\ \text{m}$ và chiều rộng $BC=5\ \text{m}$ để dựng thành một chiếc lều dạng hình lăng trụ đứng tam giác gồm hai mái lều và đáy lều. Biết hai điểm $E$ và $G$ nằm trên cạnh $AB$ sao cho $AE=EG=x\ (\text{m})$. Tìm $x$ để thể tích không gian trong lều là lớn nhất.
+→ kho ghi đáp án: 4
+
+@3493 [6.6.1] (ck22025)
+Một nghệ nhân làm hộp muốn tạo ra một chiếc hộp không nắp từ một tấm đồng hình vuông có cạnh là $60$ cm. Người đó cắt ở bốn góc của tấm đồng bốn hình vuông bằng nhau có cạnh là $x$ (cm), rồi gấp các phần còn lại để được một chiếc hộp hình chữ nhật không nắp. Tìm $x$ để diện tích xung quanh của hình hộp chữ nhật sau khi nghệ nhân cắt là lớn nhất.
+
+@4012 [6.6.1] (thu102025)
+Một tấm kim loại hình chữ nhật có chiều dài $64$ cm và chiều rộng $40$ cm. Đan cắt ở bốn góc của tấm kim loại bốn hình vuông có cạnh bằng nhau để gấp thành một chiếc hộp không nắp. Giá kim loại đó là $2500$ đồng/$cm^2$. Đan chỉ có $4440000$ đồng để mua. Hỏi kích thước cạnh hình vuông phải chọn để thể tích hộp lớn nhất trong điều kiện chi phí không vượt quá số tiền cho phép. Thể tích lớn nhất đó là bao nhiêu?
+
+@3831 [6.6.1] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/52345b28-e043-470c-8723-00ff7a704225_e8de4ee4_p3c5.png
+Từ một tấm tôn hình vuông $AA'E'E$ có cạnh bằng $60$ cm, bác thợ gò hàn gấp tấm tôn theo các đường thẳng song song $BB'$, $CC'$ và $DD'$ cho đến khi $AA'$ và $EE'$ trùng nhau rồi hàn chúng lại như hình vẽ bên để được một khuôn định hình có dạng hình hộp chữ nhật không có hai mặt đáy. Đặt $AB=x$. Tìm các giá trị của $x$ để thể tích phần không gian bên trong khuôn này đạt giá trị lớn nhất, biết rằng kích thước mối hàn và độ dày tấm tôn không đáng kể.
+
+@dc16.17 [6.6.1] (dc2024)
+Cho một tấm nhôm hình vuông cạnh 20 cm như hình vẽ. Người ta cắt ở bốn góc bốn hình vuông bằng nhau, rồi gập tấm nhôm lại để được một cái hộp không nắp. Để thể tích của khối hộp là lớn nhất thì cạnh của hình vuông bị cắt ra bằng bao nhiêu?
+[HÌNH: tấm nhôm hình vuông cạnh 20 cm, bốn hình vuông bằng nhau bị cắt ở bốn góc; hình hộp không nắp sau khi gập]
+
+@dc11.33 [6.6.1] (dc2024)
+Trong buổi thăm quan dã ngoại, mỗi lớp khối 9 được chuẩn bị một tấm bạt hình chữ nhật ABCD cùng loại, có chiều dài $10\,\text{m}$ và chiều rộng $6\,\text{m}$; với M, N lần lượt là trung điểm của AD, BC (hình 1). Mỗi lớp sử dụng tấm bạt như trên để dựng thành chiếc lều có dạng hình lăng trụ đứng tam giác (hình 2); hai đáy hình lăng trụ là hai tam giác cân: $\triangle AMD$ và $\triangle BNC$, với độ dài cạnh đáy của hai tam giác cân này là $x\,(\text{m})$. (Tấm bạt chỉ sử dụng để dựng thành hai mái lều, không trải thành đáy lều). Tìm $x$ để thể tích không gian trong lều là lớn nhất.
+[HÌNH: Hình 1: hình chữ nhật ABCD dài 10m rộng 6m, M, N là trung điểm AD, BC. Hình 2: lăng trụ đứng tam giác AMD.BNC với cạnh đáy AD = x (m)]
+
+######## NHÓM 6.7 Hình chữ nhật nội tiếp hình tam giác
+
+==== DẠNG 6.7.1 Hình chữ nhật nội tiếp tam giác (đề Hà Nội có 11 câu, đặt được 9)
+
+@2488 [6.7.1] (gk22024, gk22025, ks2025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/ea0d0365-0db2-4a8c-83dc-994d41dda987_71a8c5de_p1c7.png
+Hộp kỹ thuật của một ngôi nhà được đặt trong góc tường và chiếm phần diện tích của một hình chữ nhật với kích thước 60 cm × 90 cm. Để tận dụng không gian, chủ nhà dự định lắp đặt một tấm vách sát với hộp kỹ thuật và các đầu vách chạm vào tường (như hình vẽ) để tạo ra hai khu vực lưu trữ đồ (phần tô đậm). Tính chiều dài của tấm vách để hai khu vực lưu trữ đồ chiếm tổng diện tích nhỏ nhất.
+
+@ks19051.3 [6.7.1] (ks2025, ks2025)
+Một cơ sở khảo sát để làm một vườn hoa hình chữ nhật MNPQ trên khu đất hình tam giác ABC vuông tại A nằm ở góc khuôn viên. Biết AB = 6m, AC = 8m. Chi phí làm 1m2 vườn hoa là 1,4 triệu đồng. Hỏi cơ sở cần chi bao nhiêu triệu đồng để diện tích vườn hoa được làm là lớn nhất.
+
+@ks16796.3 [6.7.1] (ks2024)
+Trên mảnh đất hình ∆ABC nhọn. Người ta muốn lấy một phần đất hình chữ nhật MNQP để làm vườn hoa sao cho điểm M thuộc AB; N thuộc AC; P, Q thuộc BC (như hình vẽ). Hãy tìm vị trí của điểm M, N sao cho diện tích phần đất hình chữ nhật MNQP là lớn nhất?
+
+@ks19103.3 [6.7.1] (ks2025)
+Bác An có một tấm gỗ phẳng hình tam giác đều ABC cạnh bằng 100 cm. Từ tấm gỗ này, bác An muốn cắt ở 3 góc của tam giác đều ABC đi 3 mảnh để tạo ra một tấm gỗ hình chữ nhật MNPQ (như hình vẽ). Tính diện tích lớn nhất của tấm gỗ hình chữ nhật MNPQ mà bác An có thể tạo được.
+
+@ks16515.2 [6.7.1] (ks2024)
+Bác Minh có một mảnh vườn hình tam giác vuông cân ABC với AB = AC = 80m. Bác dự định đào một cái ao hình chữ nhật DEFG sao cho vị trí D nằm trên cạnh AB; vị trí E nằm trên cạnh AC; hai vị trí G và F nằm trên cạnh BC như hình vẽ. Hỏi diện tích lớn nhất của cái ao là bao nhiêu?
+
+@3635 [6.7.1] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/03625517-c1b9-430e-8761-b51c8b63fd67_9080a8ba_p1c9.png
+Một góc sân vườn có hình tam giác đều $ABC$ cạnh bằng $10\ m$. Người ta lát gạch thành một hình chữ nhật $MNPQ$ có $Q$ thuộc cạnh $AB$, $P$ thuộc cạnh $AC$ và $M$, $N$ thuộc cạnh $BC$ (như hình vẽ). Phần tô màu đen được dùng để trồng hoa. Tìm độ dài $MB$ để diện tích phần lát gạch $MNPQ$ là lớn nhất.
+
+@2517 [6.7.1] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/d1de4934-b267-4739-99cb-7c1115b1e0f9_c9805abb_p1c7.png
+Trên mảnh đất hình chữ nhật $ABCD$ có diện tích $25\ \text{m}^2$, người chủ lấy một phần đất để trồng cỏ. Biết phần đất trồng cỏ này có dạng hình chữ nhật $AMHN$ với hai đỉnh đối diện là $A$ và $H$, trong đó $M$ thuộc cạnh $AB$, $N$ thuộc cạnh $AD$ và $H$ thuộc đoạn $BD$. Hỏi số tiền lớn nhất người chủ cần chuẩn bị để trồng cỏ (miền tô đậm) là bao nhiêu với chi phí trồng cỏ là 70 000 đồng/$\text{m}^2$?
+
+@dc01.23 [6.7.1] (dc2025)
+Cho một tấm nhôm có hình tam giác đều có cạnh bằng $100\,\text{cm}$. Người ta cắt ở ba góc của tấm nhôm đó ba tam giác như hình vẽ dưới đây để được hình chữ nhật $MNPQ$. Tìm độ dài $MB$ để hình chữ nhật $MNPQ$ có diện tích lớn nhất.
+[HÌNH: tam giác đều ABC, đáy BC; M, N thuộc BC; P thuộc AC, Q thuộc AB; MNPQ là hình chữ nhật nội tiếp, ba góc tam giác bị cắt tô đen]
+
+@dc07.15 [6.7.1] (dc2025, dc2024)
+Trong ngày hội cắm trại hoạt động trải nghiệm, lớp 9A dự định trang trí cổng trại hình tam giác đều ABC có cạnh $4$ m. Lớp 9A cần làm cửa ra vào hình chữ nhật MNPQ sao cho đỉnh M và đỉnh N nằm trên cạnh BC, đỉnh P và đỉnh Q theo thứ tự nằm trên cạnh AC và cạnh AB (hình vẽ). Hỏi có thể làm cửa ra vào hình chữ nhật MNPQ với diện tích lớn nhất là bao nhiêu?
+[HÌNH: Tam giác đều ABC cạnh 4 m, hình chữ nhật MNPQ nội tiếp với M, N trên BC, P trên AC, Q trên AB.]
+
+######## NHÓM 6.8 Hình vuông nội tiếp hình vuông
+
+==== DẠNG 6.8.1 Hình vuông nội tiếp hình vuông – Tìm vị trí đỉnh để diện tích nhỏ nhất (đề Hà Nội có 6 câu, đặt được 5)
+
+@3546 [6.8.1] (ck22024)
+Một cái sân hình vuông $ABCD$ có cạnh là $8$ m. Người ta muốn lát gạch màu khác để trang trí lên mảnh sân hình vuông $MNPQ$ nội tiếp trong sân hình vuông $ABCD$. Tìm vị trí của $M$, $N$, $P$, $Q$ để hình vuông $MNPQ$ có diện tích nhỏ nhất?
+
+@3508 [6.8.1] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/8b7da098-586f-402a-a95a-7330828f8821_e0cb8f51_p1c13.png
+Nhà bạn Kiên có một mảnh sân hình vuông có cạnh là $8$ m. Kiên muốn lát gạch màu khác trên phần sân có dạng hình vuông $MNPQ$ để trang trí (như hình vẽ bên). Để tiết kiệm chi phí lát gạch, tìm vị trí của điểm $M$, $N$, $P$, $Q$ lần lượt trên các cạnh của mảnh sân để hình vuông $MNPQ$ có diện tích nhỏ nhất.
+
+@2669 [6.8.1] (gk22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/681cd850-25b5-4025-b89e-c80018413e98_f39ee008_p1c7.png
+Bác Bình có mảnh vườn hình vuông $ABCD$ có cạnh bằng $10\ \text{m}$. Ở bốn góc vườn, bác Bình muốn trồng hoa thành các hình tam giác vuông bằng nhau (hình vẽ). Hãy tính khoảng cách từ góc vườn $A$ đến vị trí $E$ sao cho tứ giác $EFGH$ có chu vi nhỏ nhất. Biết $E$, $F$, $G$, $H$ lần lượt thuộc các cạnh $AB$, $BC$, $CD$, $DA$ và các tam giác vuông $AEH$, $BFE$, $CGF$, $DHG$ bằng nhau.
+→ kho ghi đáp án: 5
+
+@3576 [6.8.1] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/75c15ce5-6e7e-4383-b135-8b3313e3f280_64d5d7f8_p1c10.png
+Bác Bình thiết kế một khu vườn hình vuông có cạnh $20$ m như hình vẽ. Phần được tô đậm trong hình là khu vực dùng để trồng cỏ, phần còn lại của khu vườn dùng để trồng hoa. Biết rằng, chi phí trồng cỏ là $120000$ đồng cho mỗi mét vuông. Chi phí trồng hoa là $200000$ đồng cho mỗi mét vuông. Hãy tính tổng chi phí để thiết kế khu vườn trong trường hợp diện tích trồng hoa là lớn nhất. (Kết quả làm tròn đến hàng nghìn đồng)
+
+@dc01.13 [6.8.1] (dc2025)
+Bác Bình có mảnh vườn hình vuông ABCD có cạnh bằng 10m. Ở bốn góc vườn, bác Bình muốn trồng hoa thành các hình tam giác vuông bằng nhau (hình vẽ). Hãy tính khoảng cách từ góc vườn A đến vị trí E sao cho tứ giác EFGH có chu vi nhỏ nhất.
+[HÌNH: hình vuông ABCD cạnh 10 m; E thuộc AB, F thuộc BC, G thuộc CD, H thuộc DA; tứ giác EFGH nội tiếp hình vuông, bốn góc vườn là bốn tam giác vuông bằng nhau]
+
+######## NHÓM 6.9 Các bài hình tối ưu khác
+
+==== DẠNG 6.9.1 Hình chữ nhật và hình tròn (đề Hà Nội có 15 câu, đặt được 13)
+
+@ks15759.3 [6.9.1] (ks2024, dc2024)
+Từ một nửa hình tròn có bán kính 10cm người ta cắt đi những phần thừa để có được hình chữ nhật (như hình vẽ bên). Hình chữ nhật này có diện tích lớn nhất bằng bao nhiêu?
+
+@3535 [6.9.1] (ck22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/489b4266-45b3-46d6-8718-9d8a32a8e507_bc8e911b_p1c9.png
+Từ một miếng gỗ hình bán nguyệt có đường kính $5$ dm, người ta muốn cắt lấy một miếng gỗ hình chữ nhật $ABCD$ (như hình bên) sao cho có diện tích lớn nhất. Diện tích lớn nhất có thể của miếng gỗ hình chữ nhật là bao nhiêu?
+
+@4279 [6.9.1] (thu102025)
+Bác Hoa muốn làm một số chiếc khăn sữa hình chữ nhật có độ dài đường chéo là $40\ cm$ để quàng vào cổ cho con gái nhỏ. Bác nên chọn kích thước mỗi chiếc khăn sữa là bao nhiêu để diện tích chiếc khăn là lớn nhất? (kết quả làm tròn đến hàng đơn vị của $cm$).
+
+@2643 [6.9.1] (gk22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/f0eda87e-d0fe-4eef-b03e-70fc2c871a07_3215e491_p1c7.png
+Từ một miếng tôn có dạng nửa hình tròn có đường kính $2\ \text{m}$, cần cắt bỏ phần tôn với tổng diện tích bao nhiêu mét vuông để thu được phần còn lại có dạng hình chữ nhật với diện tích lớn nhất? Biết hình chữ nhật có hai đỉnh nằm trên đường kính và hai đỉnh còn lại nằm trên cung tròn.
+
+@2605 [6.9.1] (gk22024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-11/3d6840f2-7991-4586-96d6-ab3513ca69c7_8ab75a65_p1c7.png
+Bác Nam muốn làm một cửa sổ khuôn gỗ, phía trên có dạng nửa hình tròn, phía dưới có dạng hình chữ nhật. Biết rằng đường kính của nửa hình tròn cũng là cạnh phía trên của hình chữ nhật và tổng độ dài của khuôn gỗ (các đường in đậm trong hình bên) là $8$ m. Em hãy giúp bác Nam tính độ dài các cạnh của hình chữ nhật để cửa sổ có diện tích lớn nhất.
+
+@ks16752.3 [6.9.1] (ks2024)
+Bác Hoàng muốn làm một khuôn cửa gỗ, phía trên có dạng nửa hình tròn, phía dưới có dạng hình chữ nhật. Biết rằng đường kính có độ dài x(m) của nửa hình tròn cũng là độ dài một cạnh của hình chữ nhật, độ dài cạnh còn lại của hình chữ nhật là y(m) và tổng độ dài của khuôn gỗ là 8m. Em hãy giúp bác Hoàng tính độ dài các cạnh của hình chữ nhật để cửa có diện tích lớn nhất.
+
+@ks16920.1 [6.9.1] (ks2024, dc2024)
+Người ta muốn làm một vườn rau có dạng hình chữ nhật ABCD có diện tích 640m2, để tạo thêm cảnh quan xung quanh đẹp hơn, người ta mở rộng thêm bốn phần diện tích để trồng hoa, tạo thành một đường tròn đi như hình vẽ, biết tâm hình tròn trùng với giao điểm hai đường chéo của hình chữ nhật. Khi đó chọn kích thước cạnh ABCD như thế nào để diện tích của bốn phần đất trồng hoa nhỏ nhất?
+
+@3899 [6.9.1] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/c0daa699-f829-47e2-a9c6-186c79f4dc66_88dda081_p1c12.png
+Bác An muốn làm một hồ cá cảnh có dạng hình chữ nhật $ABCD$ có diện tích $640$ $m^2$. Để tạo thêm cảnh quan xung quanh đẹp hơn, bác An mở rộng thêm bốn phần diện tích để trồng cỏ tạo thành một hình tròn như hình vẽ, biết tâm hình tròn trùng với giao điểm hai đường chéo của hình chữ nhật. Khi đó bác An cần chọn kích thước cạnh $ABCD$ như thế nào để diện tích của bốn phần đất trồng cỏ nhỏ nhất?
+
+@ks15795.3 [6.9.1] (ks2024)
+Bác Sơn muốn làm một cửa sổ khuôn inox, phía trên có dạng nửa hình tròn, phía dưới có dạng hình chữ nhật (như hình vẽ). Biết rằng đường kính của nửa hình tròn cũng là cạnh phía trên của hình chữ nhật và tổng độ dài các khuôn inox (các đường in đậm trong hình vẽ bên, bỏ qua độ rộng của khuôn inox) là 12 mét. Em hãy giúp bác Sơn tính độ dài các cạnh của hình chữ nhật để khi làm xong, ánh sáng lọt qua của sổ nhiều nhất (nói cách khác, cửa sổ có diện tích lớn nhất).
+
+@dc14.18 [6.9.1] (dc2024, dc2024)
+Tính diện tích lớn nhất $S_{\max}$ của một hình chữ nhật nội tiếp trong nửa đường tròn bán kính $R=6\,\text{cm}$ nếu một cạnh của hình chữ nhật nằm dọc theo đường kính của hình tròn mà hình chữ nhật đó nội tiếp.
+
+@dc07.17 [6.9.1] (dc2025)
+Trong khu công viên mới xây có một phần sân chơi hình tròn cho thiếu nhi với đường kính $20$ mét. Người ta dự định trồng một bồn hoa hình chữ nhật sao cho $4$ đỉnh của bồn hoa nằm trên đường tròn như hình vẽ. Tính diện tích lớn nhất có thể xây được của bồn hoa hình chữ nhật đó.
+[HÌNH: Hình chữ nhật ABCD có bốn đỉnh A, B, C, D nằm trên đường tròn tâm O; hai đường chéo AC, BD cắt nhau tại O.]
+
+@dc11.21 [6.9.1] (dc2024)
+Một mảnh vườn hình chữ nhật ABCD có diện tích bằng $729\,\text{m}^2$. Người ta muốn mở rộng thêm 4 phần đất sao cho tạo thành đường tròn đi qua 4 đỉnh của hình chữ nhật như hình vẽ Biết tâm đường tròn trùng với tâm hình chữ nhật ABCD. Tính diện tích nhỏ nhất của 4 phần đất được mở rộng, lấy $\pi\approx 3{,}14$ và kết quả làm tròn đến chữ số thập phân thứ 2
+[HÌNH: hình chữ nhật ABCD nội tiếp đường tròn tâm O (A trên trái, B trên phải, C dưới phải, D dưới trái), có hai đường chéo AC, BD cắt nhau tại O]
+
+@dc11.49 [6.9.1] (dc2024)
+Công ty cây xanh đô thị Hà Nội dự định làm một vườn hoa có dạng hình chữ nhật, diện tích $400\,\text{m}^2$ trong công viên. Để cảnh quan xung quanh vườn hoa đẹp hơn, người ta mở rộng thêm về bốn phía để trồng cỏ, tạo thành một hình tròn (như minh họa trong hình dưới). Biết tâm hình tròn trùng với giao điểm hai đường chéo của hình chữ nhật. Tính độ dài mỗi cạnh hình chữ nhật ABCD để tổng diện tích của bốn phần đất trồng cỏ là nhỏ nhất?
+[HÌNH: hình chữ nhật ABCD (AB = x, BC = y) nội tiếp đường tròn; bên phải là ảnh minh họa vườn hoa hình chữ nhật trong vòng tròn cỏ]
+
+==== DẠNG 6.9.2 Đường đi ngắn nhất, nhanh nhất, rẻ nhất (đề Hà Nội có 9 câu, đặt được 7)
+
+@3930 [6.9.2] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/198b4cf6-727e-460c-83ba-c04fc1d57c5a_5cebbbee_p2c8.png
+Trong hình bên, quãng đường $AB$ dài $5$ km, quãng đường $BC$ dài $26$ km, góc $ABC$ là góc vuông. Một người có kế hoạch đi xe đạp, đi thẳng từ $A$ đến một vị trí $M$ trên quãng đường $BC$ với tốc độ $12$ km/h, sau đó lại đi thẳng từ $M$ đến $C$ với tốc độ $13$ km/h. Người đó cần chọn vị trí $M$ cách $B$ một khoảng bằng bao nhiêu km để tổng thời gian đi từ $A$ đến $M$ và từ $M$ đến $C$ là ít nhất?
+
+@3625 [6.9.2] (ck22025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/02415b69-68b5-4518-9977-1064ff41d2fe_a9ebce1f_p1c9.png
+Trong hình bên, độ dài quãng đường $AB$ là $5\ km$, độ dài quãng đường $BC$ là $26\ km$, $\widehat{ABC}=90^\circ$. Một người có kế hoạch đi xe đạp, người đó đi thẳng từ $A$ đến vị trí $M$ trên đoạn thẳng $BC$ với tốc độ $12\ km/h$, sau đó đi thẳng từ $M$ đến $C$ với tốc độ $13\ km/h$. Người đó cần chọn vị trí điểm $M$ cách điểm $B$ một khoảng bằng bao nhiêu $km$ để tổng thời gian đi từ $A$ đến $M$ và từ $M$ đến $C$ là ít nhất?
+
+@4051 [6.9.2] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/825cac3b-ebab-497f-82f4-becac6c81cd4_762b7243_p1c14.png
+Hai khu dân cư $A$ và $B$ nằm ở hai bờ đối diện của một con sông. Khu $A$ cách bờ sông $15\ km$, khu $B$ cách bờ sông $25\ km$. Chính quyền muốn xây dựng một cây cầu $PQ$ bắc ngang qua sông để thuận tiện đi lại (hình vẽ minh họa). Biết rằng $QM+NP=30\ km$ và độ dài cây cầu $PQ$ là không đổi. Hỏi đầu cầu $Q$ cách thành phố $A$ là bao nhiêu $km$ để quãng đường đi từ thành phố $A$ đến thành phố $B$ theo đường gấp khúc $AQPB$ là ngắn nhất?
+
+@ks19908.3 [6.9.2] (ks2025)
+Trong một thí nghiệm tối tân về động lực học chất lỏng và tối ưu hóa di chuyển, một nhà khoa học tại trạm nghiên cứu A cần vận chuyển một mẫu vật quý giá đến phòng thí nghiệm B bên kia dòng sông. Do môi trường khắc nghiệt, nhà khoa học chỉ có thể sử dụng tàu tự hành để băng qua sông và xe địa hình để di chuyển trên bờ (hình minh họa). Biết rằng: + Vận tốc tàu tự hành (trên sông) là 12km/ h. + Vận tốc xe địa hình (trên bờ) là 13km/ h. + Chiều rộng khúc sông là 1km. Khoảng cách từ điểm N đến phòng thí nghiệm B trên là 7 km. Xác định điểm cập bờ M để thời gian vận chuyển mẫu vật là ngắn nhất.
+
+@4137 [6.9.2] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/78373960-013a-48c7-a8cc-9998bc2c0143_db557de2_p1c11.png
+Người ta muốn kéo một đường dây truyền tải điện từ nhà máy điện đặt tại điểm $C$ đến một hòn đảo nhỏ tại $A$. Biết rằng nhà máy nằm sát bờ biển, bờ biển được coi là thẳng, khoảng cách từ hòn đảo đến bờ biển là đoạn $AB$ dài $4$ km, khoảng cách giữa $C$ và $B$ là $6$ km.
+Mỗi ki-lô-mét dây điện nếu đặt ngầm dưới nước sẽ mất $5000$ USD, còn nếu đặt ngầm dưới đất sẽ mất $4000$ USD. Người ta dự định kéo dây điện ngầm dưới đất từ điểm $C$ đến một điểm $S$ trên bờ biển, nằm giữa $C$ và $B$, sau đó chạy ngầm dưới nước từ điểm $S$ đến hòn đảo $A$ (Hình vẽ trên). Tìm vị trí điểm $S$ sao cho chi phí kéo dây là thấp nhất.
+
+@3879 [6.9.2] (thu102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/810a1991-650f-4865-b63f-c544bd9f323b_e1da1d1d_p1c12.png
+Bác Mạnh đang trên chiếc thuyền đánh cá tại vị trí $A$ cách bờ biển $2$ km và chèo thuyền về nhà ở địa điểm $B$ trên bờ sông. Để về nhà với thời gian ngắn nhất bác dự định chèo thuyền vào bờ ở một vị trí $P$ nằm giữa $O$, $B$ và tiếp tục chạy bộ theo một đường thẳng để về nhà tại địa điểm $B$ cách vị trí $O$ trên bờ gần với thuyền nhất là $4$ km (hình vẽ). Biết rằng thuyền di chuyển với vận tốc $6$ km/h (bỏ qua sức gió và vận tốc của dòng nước) và bác Mạnh chạy bộ trên bờ với vận tốc $10$ km/h. Tìm vị trí điểm $P$ để khoảng thời gian bác Mạnh đi từ vị trí $A$ về đến nhà $(B)$ là ngắn nhất? Khi đó thời gian ngắn nhất là bao nhiêu phút?
+
+@dc05.4 [6.9.2] (dc2025)
+Một ô tô đang chuyển động trên đường thẳng $AC$ theo hướng từ $A$ đi về phía $C$ với vận tốc $10$ m/s, một người đứng tại $B$ cách mép đường một khoảng $BH=50$ m. Khi khoảng cách giữa người và ô tô là $AB=200$ m thì người đó bắt đầu chạy ra đón ô tô (coi ô tô và người chuyển động thẳng đều). Tìm vận tốc tối thiểu và hướng chạy của người tạo với $AB$ góc bao nhiêu để đón được ô tô (tham khảo hình vẽ dưới đây).
+[HÌNH: Đường thẳng nằm ngang chứa các điểm A, H, C theo thứ tự từ trái sang phải; B nằm dưới H sao cho BH vuông góc với AC tại H; nối A với B.]
+
+==== DẠNG 6.9.3 Các bài toán tối ưu khác (đề Hà Nội có 19 câu, đặt được 18)
+
+@3692 [6.9.3] (v102026) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/0cfff992-7cc2-415f-8ad2-38e1bc4cff7f_a163e80d_p1c32.png
+Một cổng chào có dạng parabol $y=ax^2$ với $a\ne 0$ trong mặt phẳng toạ độ $(Oxy)$ như hình vẽ. Biết rằng trục $Ox$ song song với hai chân cổng đặt trên mặt đất bằng phẳng và đơn vị trên mỗi trục là mét. Khoảng cách giữa hai chân cổng là $8\ m$, chiều cao của cổng tính từ đỉnh xuống mặt đất là $6,4\ m$. Để chắc chắn hơn, người ta gia cố cho cổng bằng một khung thép hình chữ nhật $ABCD$ sao cho cạnh $AB$ nằm trên mặt đất, hai đỉnh $C$ và $D$ của khung thép chạm vào cổng parabol. Biết giá tiền mỗi mét dài của khung thép là $3$ triệu đồng. Số tiền nhiều nhất phải trả để làm khung thép là
+⟦A. $55,6$ triệu đồng. | B. $54,2$ triệu đồng. | C. $53,4$ triệu đồng. | D. $52,6$ triệu đồng.⟧
+
+@T1080000001626 [6.9.3] (thu102025, thu102024, dc2024)
+Một hình hộp chữ nhật có chiều cao $8$ cm, diện tích xung quanh là $192$ $cm^2$. Tính các kích thước của đáy để hình hộp có thể tích lớn nhất.
+
+@4293 [6.9.3] (thu102025, ks2025)
+Trong đợt ủng hộ đồng bào bị bão lụt, sạt lở đất khối $6$ của một trường ủng hộ được số tiền như sau: số tiền của lớp $6A$ gấp $1,8$ số tiền của lớp $6B$, số tiền của lớp $6B$ gấp $1,25$ lần số tiền lớp $6C$. Số tiền lớp $6C$ gấp $1,1$ lần số tiền lớp $6D$. Số tiền của lớp $6E$ bằng nghịch đảo của số tiền lớp $6D$. Tính số tiền ít nhất mà khối $6$ ủng hộ được. Biết số tiền của lớp $6D$ ủng hộ không nhỏ hơn $2$ triệu đồng.
+
+@4246 [6.9.3] (thu102025)
+Một cửa hàng xăng dầu định làm một bể dự trữ xăng hình trụ có thể tích là $25\ m^3$ bằng thép. Để diện tích thép cần dùng tốn ít nhất thì cửa hàng nên làm bồn có chiều cao là bao nhiêu mét (làm tròn kết quả đến chữ số thập phân thứ $2$)?
+
+@3943 [6.9.3] (thu102024) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/adbf7022-8702-457a-ba0f-9c37e9de3b87_4e14ee64_p2c8.png
+Một tờ giấy có kích thước $30\ cm \cdot 20\ cm$ được gấp theo đoạn thẳng $MN$ sao cho góc $A$ của tờ giấy chạm vào mép trên của tờ giấy ($M$ và $N$ là hai điểm thuộc hai cạnh chung đỉnh $A$ của hình chữ nhật như hình vẽ sau). Tìm giá trị nhỏ nhất của đoạn thẳng $MN$.
+
+@ks15578.3 [6.9.3] (ks2024)
+Trong một xưởng cơ khí đang có sẵn những thanh thép dài 7,4m. Một công trình xây dựng đang cần có 1000 đoạn thép dài 0,7m và 2000 đoạn thép dài 0,5m (cùng kích cỡ với thanh thép 7,4m). Em hãy tìm xem cần dùng bao nhiêu thanh thép 7,4m để thỏa mãn yêu cầu trên với chi phi tiết kiệm nhất.
+
+@ks16848.3 [6.9.3] (ks2024)
+Trên một khu vườn hình vuông ABCD có diện tích là 100m2, người ta xác định phần diện tích trồng hoa như sau: Lấy một điểm H trên đường chéo AC, dựng hình chiếu của H trên AB và BC lần lượt là M và N. Phần diện tích trồng hoa là tam giác DMN. Hỏi điểm H nằm vị trí nào trên AC thì diện tích trồng hoa sẽ là nhỏ nhất. Và diện tích đó bằng bao nhiêu?
+
+@ks16355.3 [6.9.3] (ks2024)
+Một mảnh vườn hình chữ nhật ABCD có chiều rộng AB = 23 mét và chiều dài AD = 34 mét. Cô Ngọc Hà buộc hai con dê ở hai góc vườn A và B . Biết rằng số mét dài của mỗi sợi dây buộc là số nguyên và tổng chiều dài hai sợi dây buộc đúng bằng chiều dài cạnh AB. Hỏi chiều dài mỗi sợi dây buộc dê bằng bao nhiêu mét thì diện tích cỏ mà cả hai con dê có thể ăn được là lớn nhất?
+
+@ks18750.3 [6.9.3] (ks2025)
+Một mảnh vườn trồng cỏ hình chữ nhật ABCD có chiều rộng AB = 25 (m) và chiều dài AD = 35 (m). Người ta buộc hai con bò ở hai góc vườn A và B. Biết rằng số mét dài của mỗi sợi dây buộc là một số nguyên và tổng chiều dài hai sợi dây buộc đúng bằng chiều dài cạnh AB. Hỏi chiều dài mỗi sợi dây buộc bò bằng bao nhiêu mét thì diện tích mà cả hai con bò có thể ăn được là lớn nhất.
+
+@3754 [6.9.3] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/ca8beced-80b7-475e-845a-a67c0f9e7c30_2ab26b65_p3c5.png
+Cho một tấm bìa hình vuông $ABCD$ cạnh $4$ cm. Người ta vẽ hai cặp đường thẳng song song đối xứng qua các đường chéo của hình vuông để tạo thành một họa tiết trang trí (tham khảo hình vẽ bên). Họa tiết này bao gồm một hình vuông nhỏ ở chính giữa đồng tâm với hình vuông $ABCD$ và $4$ tam giác cân tại các đỉnh của hình vuông nhỏ. Tìm giá trị nhỏ nhất của tổng diện tích hình vuông ở giữa và bốn tam giác cân đó.
+
+@ks19421.3 [6.9.3] (ks2025)
+Một robot Tự hành di chuyển qua hai khu vực, khu vực A dài 6m và khu B dài 24m, với vận tốc không đổi cho từng khu. Do giới hạn tải trọng, tổng vận tốc thiết lập không được vượt quá 6m/s. Mức tiêu hao năng lượng của robot được tính bằng tổng hai thành phần: 1. Hao phí động cơ: Có giá trị bằng đúng tổng vận tốc ở từng khu của robot (đơn vị năng lượng). 2. Hao phí điều khiển: Hệ thống cảm biến tiêu thụ một đơn vị năng lượng cho mỗi giây hoạt động trên đường. Tìm vận tốc của robot ở từng khu để nó hoàn thành nhiệm vụ với mức tiêu hao năng lượng thấp nhất.
+
+@ks16627.2 [6.9.3] (ks2024)
+Một doanh nghiệp sản xuất độc quyền một loại sản phẩm. Giả sử khi sản xuất và bán hết x sản phẩm đó (với 0 < x =< 400), khi đó tổng số tiền doanh nghiệp thu được là f(x) = 400x – x2 (đơn vị: chục nghìn đồng) và tổng chi phí doanh nghiệp chi ra là g(x) = x2 + 280x + 10 (đơn vị: chục nghìn đồng). Mức thuế phụ thu trên một đơn vị sản phẩm bán được là t (chục nghìn đồng) (với 0 < t < 100).Tìm mức thuế phụ thu t sao cho nhà nước nhận được số tiền thuế phụ thu lớn nhất và doanh nghiệp cũng thu được lợi nhuận lớn nhất theo mức thuế phụ thu đó. (Biết rằng: Lợi nhuận = Tổng doanh thu – Chi phí – Thuế).
+
+@4158 [6.9.3] (thu102025)
+Câu lạc bộ Nghệ thuật lên kế hoạch trang trí phòng nền sân khấu bằng các dải đèn LED thông minh. Để đảm bảo tính đối xứng hoàn hảo cho không gian, các dải đèn bắt buộc phải được lắp đặt thành từng cặp (mỗi bên cánh gà một dải). Chi phí trang trí được ban tổ chức dự toán như sau:
+- Chi phí thiết kế hệ thống cố định là $120$ nghìn đồng.
+- Chi phí vật tư đèn LED phụ thuộc vào tổng số lượng dải đèn được sử dụng, biết giá của một dải đèn (đơn vị: nghìn đồng) bằng đúng số lượng dải đèn.
+- Đồng thời, do câu lạc bộ mua hàng trực tiếp tại xưởng nên được nhận một voucher giảm giá đặc biệt. Số tiền được giảm trừ (đơn vị: nghìn đồng) bằng đúng $18$ lần tổng số lượng dải đèn đã mua.
+Hỏi câu lạc bộ cần sử dụng tổng cộng bao nhiêu dải đèn LED để tổng chi phí trang trí sân khấu là thấp nhất? Tính mức chi phí thấp nhất đó.
+
+@dc16.19 [6.9.3] (dc2024)
+Bạn An có một tấm bìa hình tam giác $ABC$ có diện tích $300\,\text{cm}^2$. Bạn An cắt tấm bìa bằng một đường thẳng song song với $BC$ cắt các cạnh $AB,AC$ lần lượt tại $D,E$ sao cho diện tích tam giác $BDE$ lớn nhất. Tính diện tích lớn nhất có thể đạt được của tam giác $BDE$.
+[HÌNH: tam giác ABC, DE song song BC, D thuộc AB, E thuộc AC, tô tam giác BDE]
+
+@dc18.11 [6.9.3] (dc2024)
+Kim cương là một khoáng sản quý, có rất nhiều giá trị và được sử dụng với nhiều mục đích khác nhau. Giá bán của một viên kim cương tỉ lệ với bình phương khối lượng của nó. Khi đem một viên kim cương cắt thành ba phần và vẫn bán với giá như trên (theo đúng tỉ lệ trên) thì tổng số tiền thu được tăng hay giảm? Trong trường hợp nào giá kim cương ban đầu giảm nhiều nhất?
+
+@dc16.16 [6.9.3] (dc2024)
+Cho hình vuông $ABCD$ có cạnh bằng 4, chính giữa có một hình vuông đồng tâm với $ABCD$. Biết rằng bốn tam giác là bốn tam giác cân. Hỏi tổng diện tích của hình vuông ở giữa và bốn tam giác cân nhỏ nhất bằng bao nhiêu (kết quả làm tròn đến hàng phần trăm)?
+[HÌNH: hình vuông ABCD, mỗi cạnh có một tam giác cân đáy nằm trên cạnh, đỉnh hướng vào tâm; bốn đỉnh tam giác chạm hình vuông nhỏ ở giữa; chưa có số đo]
+
+@dc14.20 [6.9.3] (dc2024, dc2024)
+Chuẩn bị đón năm mới, bạn Lan dự định trang trí bảng tin của lớp bằng các họa tiết hình vuông. Để tạo ra các hình vuông, bạn Lan cắt mỗi đoạn dây dài 60 cm thành 3 đoạn nhỏ. Sau đó mỗi đoạn nhỏ được uốn lại thành một hình vuông (hình bên dưới). Hỏi phải chia đoạn dây thành 3 phần có độ dài như thế nào để tổng diện tích các hình vuông có giá trị nhỏ nhất.
+[HÌNH: đoạn thẳng AD có các điểm chia B, C; ba mũi tên chỉ xuống ba hình vuông có cạnh khác nhau (hình vuông giữa lớn nhất, hình vuông bên phải nhỏ nhất); chưa có số đo]
+
+@dc07.14 [6.9.3] (dc2025, dc2024)
+Để chuẩn bị cho ngày 8/3 bạn An dự định trang trí bảng tin của lớp bằng các họa tiết hình vuông. Để tạo ra các hình vuông, bạn An cắt mỗi đoạn dây dài $45$ cm thành $3$ đoạn nhỏ. Sau đó mỗi đoạn nhỏ được uốn lại thành một hình vuông (hình bên dưới). Hỏi phải chia đoạn dây thành $3$ phần có độ dài như thế nào để tổng diện tích các hình vuông có giá trị nhỏ nhất.
+[HÌNH: Đoạn dây AD có các điểm B, C chia thành ba đoạn AB, BC, CD; mỗi đoạn được uốn thành một hình vuông, ba hình vuông có kích thước khác nhau (đoạn BC cho hình vuông lớn nhất, CD cho hình nhỏ nhất).]
+
+######## NHÓM 6.10 Bài toán tối ưu doanh thu chi phí có miền điều kiện
+
+==== DẠNG 6.10.1 Chọn số lượng hai loại hàng khi có nhiều giới hạn (đề Hà Nội có 17 câu, đặt được 15)
+
+@ks19886.3 [6.10.1] (ks2025)
+Một xưởng sản xuất hai loại ghế mây: ghế tựa và ghế tròn. Để làm một chiếc ghế tựa cần 2 giờ và bán với giá 300.000 đồng. Để làm một chiếc ghế tròn cần 1 giờ và bán với giá 100.000 đồng. Mỗi ngày xưởng chỉ có tối đa 12 giờ làm việc và khách hàng yêu cầu phải giao ít nhất 8 chiếc ghế các loại. Hỏi xưởng nên sản xuất mỗi loại bao nhiêu chiếc để doanh thu mỗi ngày là lớn nhất?
+
+@ks19647.3 [6.10.1] (ks2025)
+Trong Quý I năm 2026, một cửa hàng kinh doanh xe máy dự định bán hai loại xe 110 phân khối gồm xe ga và xe số với số vốn ban đầu không vượt quá 1 tỉ đồng. Giá nhập và lợi nhuận dự kiến của mỗi loại xe được tính trong bảng sau: Cửa hàng ước tính rằng tổng nhu cầu thị trường trong Quý I không vượt quá 70 chiếc cho cả hai loại xe. Hỏi cửa hàng cần nhập về bao nhiêu chiếc xe mỗi loại để lợi nhuận thu được là lớn nhất?
+
+@ks18756.3 [6.10.1] (ks2025)
+Một xưởng sản xuất hai loại nông sản: loại I và loại II. Mỗi kg nông sản loại I cần 2kg nguyên liệu và 2 giờ chế biến, thu được lợi nhuận 400 000 đồng. Mỗi kg nông sản loại II cần 4kg nguyên liệu và 1 giờ chế biến, thu được lợi nhuận 300 000 đồng. Biết rằng xưởng có 200kg nguyên liệu và thời gian chế biến tối đa là 80 giờ, em hãy tính xem xưởng nên sản xuất bao nhiêu kg nông sản mỗi loại để thu được lợi nhuận cao nhất? Lợi nhuận cao nhất khi đó là bao nhiêu?
+
+@ks19860.3 [6.10.1] (ks2025)
+Một bãi đỗ xe qua đêm có tổng diện tích dành cho việc đỗ xe là 500m2 (không tính lối đi và hạ tầng kỹ thuật). Bãi đỗ xe nhận trông hai loại xe: xe ô tô con và xe tải. Mỗi chiếc xe ô tô con cần diện tích 10m2 và phí gửi là 50 nghìn đồng một đêm. Mỗi chiếc xe tải cần diện tích 25m2 và phí gửi là 110 nghìn đồng một đêm. Biết rằng người quản lí bãi đỗ xe không thể trông coi quá 32 xe trong một đêm. Hỏi bãi đỗ xe nên nhận bao nhiêu xe ô tô con và xe tải một đêm để doanh thu đạt mức cao nhất?
+
+@ks19793.3 [6.10.1] (ks2025)
+Một nông trại dự định trồng cà rốt và khoai tây trên khu đất có diện tích 5ha. Để chăm bón các loại cây này, nông trại phải dùng phân vi sinh. Nếu trồng cà rốt trên 1 ha cần phải dùng 3 tấn phân vi sinh và thu được 50 triệu đồng tiền lãi. Nếu trồng khoai tây trên 1 ha cần dùng 5 tấn phân vi sinh và thu được 75 triệu đồng tiền lãi. Hỏi nông trại cần trồng mỗi loại cây trên diện tích là bao nhiêu để thu được tổng số tiền lãi cao nhất? Biết rằng số phân vi sinh cần dùng không được vượt quá 18 tấn.
+
+@4165 [6.10.1] (thu102025)
+Để gây quỹ từ thiện, lớp $9A$ tổ chức hoạt động bán hàng ở hội chợ xuân với hai mặt hàng là nước chanh và khoai tây chiên. Lớp đó thiết kế hai thực đơn. Thực đơn $1$ có giá $35$ nghìn đồng, bao gồm hai cốc nước chanh và một túi khoai tây chiên. Thực đơn $2$ có giá $60$ nghìn đồng, bao gồm ba cốc nước chanh và hai túi khoai tây chiên. Biết rằng lớp đó chỉ làm được không quá $165$ cốc nước chanh và $100$ túi khoai tây chiên. Số tiền lớn nhất mà lớp đó có thể nhận được sau khi bán hết hàng là bao nhiêu đồng?
+
+@3595 [6.10.1] (ck22025)
+Một xưởng may sản xuất hai loại áo $A$ và $B$ mỗi ngày để cung cấp cho thị trường. Tổng số áo sản xuất mỗi ngày tối thiểu là $300$ chiếc. Do năng suất của các dây chuyền, mỗi ngày xưởng chỉ có thể may không quá $500$ áo loại $A$ và không quá $400$ áo loại $B$. Để đảm bảo cân đối đơn hàng, số áo mỗi loại không được ít hơn một nửa số áo loại còn lại. Biết chi phí sản xuất mỗi áo loại $A$ là $90$ nghìn đồng và mỗi áo loại $B$ là $70$ nghìn đồng. Hỏi mỗi ngày xưởng nên sản xuất bao nhiêu áo mỗi loại để tổng chi phí là nhỏ nhất?
+
+@3519 [6.10.1] (ck22025)
+Một phân xưởng sản xuất hai kiểu mũ. Thời gian để làm ra một chiếc mũ loại I nhiều gấp đôi thời gian làm một chiếc mũ loại II. Nếu chỉ sản xuất mũ loại II thì trong $1$ giờ phân xưởng sản xuất được $60$ chiếc. Phân xưởng làm việc không quá $8$ tiếng mỗi ngày và thị trường tiêu thụ tối đa mỗi ngày $200$ chiếc mũ loại I và $240$ chiếc mũ loại II. Tiền lãi khi bán một chiếc mũ loại I là $24$ nghìn đồng, một chiếc mũ loại II là $15$ nghìn đồng. Hỏi phân xưởng phải sản xuất mỗi loại bao nhiêu chiếc mỗi ngày để lợi nhuận lớn nhất.
+
+@2578 [6.10.1] (gk22025)
+Hưởng ứng chương trình "Tiếp sức mùa thi", một đoàn tình nguyện của trường THCS Tây Mỗ 3 cần mua các gói hàng để có $240$ cây bút và $130$ thước kẻ mang tặng các em học sinh lớp 9. Cửa hàng có hai loại gói hàng $A$ và $B$. Trong đó, loại $A$ có $16$ gói và loại $B$ có $25$ gói. Một gói loại $A$ giá $47$ nghìn đồng, một gói loại $B$ giá $34$ nghìn đồng. Biết rằng mỗi gói loại $A$ có $15$ cây bút và $10$ thước kẻ, mỗi gói loại $B$ có $12$ cây bút và $5$ thước kẻ. Hỏi đoàn tình nguyện cần mua bao nhiêu gói mỗi loại để chi phí bỏ ra là ít nhất?
+
+@2524 [6.10.1] (gk22025)
+Trong chiến dịch "Xuân tình nguyện 2026", một tổ chức từ thiện cần vận chuyển $160$ tình nguyện viên và $28$ tấn nhu yếu phẩm lên hai huyện miền núi. Tại bãi xe họ có thể thuê hai loại xe là xe loại A và xe loại B với số lượng và định mức như sau:
+- Xe loại A có tất cả $10$ chiếc. Mỗi xe chở được tối đa $20$ người và $2$ tấn hàng, giá thuê là $4$ triệu đồng/xe.
+- Xe loại B có tất cả $12$ chiếc. Mỗi chiếc chở tối đa $10$ người và $4$ tấn hàng, giá thuê là $3$ triệu đồng/xe.
+Hỏi đơn vị tình nguyện cần thuê bao nhiêu xe mỗi loại để đáp ứng đủ nhu cầu vận chuyển (cả người và hàng) sao cho tổng chi phí thuê xe là thấp nhất?
+
+@3499 [6.10.1] (ck22024)
+Một đoàn tình nguyện cần thuê xe để chở $45$ người và $10,8$ tấn hàng để giúp đỡ đồng bào ảnh hưởng bởi động đất. Nơi thuê xe có hai loại xe là $A$ và $B$, trong đó xe loại $A$ có $15$ chiếc và xe loại $B$ có $10$ chiếc. Một chiếc xe loại $A$ cho thuê với giá $5$ triệu đồng, một chiếc xe loại $B$ cho thuê với giá $4$ triệu đồng. Biết rằng mỗi chiếc xe loại $A$ có thể chở được tối đa $6$ người và $0,8$ tấn hàng. Mỗi chiếc xe loại $B$ chở được tối đa $3$ người và $2$ tấn hàng. Biết rằng đoàn tình nguyện cần chở đủ số người và số hàng dự định. Hỏi đoàn tình nguyện phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?
+
+@2549 [6.10.1] (gk22024)
+Hưởng ứng chương trình "Tình nguyện mùa hè 2025", một đoàn tình nguyện cần thuê xe để chở $28$ người và $9$ tấn hàng để giúp đỡ đồng bào hai tỉnh Yên Bái và Lào Cai bị ảnh hưởng bởi thiên tai. Nơi thuê xe có hai loại xe $A$ và $B$, trong đó loại xe $A$ có $10$ chiếc và loại xe $B$ có $9$ chiếc. Một chiếc xe loại $A$ cho thuê với giá $4$ triệu đồng, một chiếc xe loại $B$ cho thuê với giá $3$ triệu đồng. Biết rằng mỗi chiếc xe loại $A$ có thể chở được tối đa $4$ người và $0{,}6$ tấn hàng, mỗi xe loại $B$ chở được tối đa $2$ người và $1{,}5$ tấn hàng. Hỏi đoàn tình nguyện phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?
+
+@3818 [6.10.1] (thu102025)
+Một cửa hàng điện tử dự định sử dụng số vốn ban đầu không vượt quá $2$ tỉ $750$ triệu đồng để nhập về hai loại ti vi: loại $50$ inch và loại $55$ inch. Giá nhập và lợi nhuận dự kiến của mỗi loại ti vi được tính trong bảng sau: ti vi $50$ inch có giá nhập vào $20$ triệu đồng/$1$ ti vi, lợi nhuận dự kiến $2$ triệu đồng/$1$ ti vi; ti vi $55$ inch có giá nhập vào $25$ triệu đồng/$1$ ti vi, lợi nhuận dự kiến $3,375$ triệu đồng/$1$ ti vi.
+Cửa hàng ước tính rằng tổng nhu cầu tiêu thụ của thị trường sẽ không vượt quá $120$ chiếc ti vi cả hai loại. Tính số lượng ti vi mỗi loại mà cửa hàng nên nhập về để lợi nhuận thu được (sau khi bán hết hàng nhập về) là lớn nhất.
+
+@3955 [6.10.1] (thu102025)
+Nhu cầu canxi khuyến nghị cho một người trưởng thành là $1000$ mg/ngày. Gia đình chị Hiền có $4$ người, vì vậy cần tối thiểu $4000$ mg canxi mỗi ngày. Hàm lượng canxi và giá tiền trung bình của một số thực phẩm:
+- Sữa tươi: $120$ mg/$100$ ml; giá $30000$ đồng/lít.
+- Cá cơm: $500$ mg/$100$ g; giá $200000$ đồng/kg.
+- Rau cải xanh: $100$ mg/$100$ g; giá $20000$ đồng/kg.
+Gia đình dự định mỗi ngày sử dụng ít nhất $1$ lít sữa, $1$ lạng cá cơm và $8$ lạng rau cải. Tổng khối lượng thực phẩm không vượt quá $5$ kg (trong điều kiện này quy đổi $1$ lít tương ứng với $1$ kg). Hỏi gia đình cần mua bao nhiêu mỗi loại để tổng chi phí mua sữa tươi, cá cơm và rau cải xanh nhỏ nhất mà vẫn đảm bảo đủ $4000$ mg canxi từ sữa, cá cơm và rau cải xanh?
+
+@dc15.30 [6.10.1] (dc2024)
+Bác Lan dự định trồng hành và trồng tỏi trên diện tích đất không vượt quá 8 sào. Biết rằng cứ 1 sào đất trồng hành cần 20 kg phân lân và thu được lãi là 7 triệu đồng, còn 1 sào đất trồng tỏi cần 30 kg phân lân và thu lãi được 9 triệu đồng. Hỏi diện tích mỗi loại cây bác Lan cần trồng là bao nhiêu để thu được tiền lãi cao nhất khi tổng số phân lân cần dùng không vượt quá 180 kg? (1 sào Bắc Bộ có diện tích là $360\,\text{m}^2$).
+
+==== DẠNG 6.10.2 Thuê hai loại xe vừa đủ chỗ, số xe nguyên (đề Hà Nội có 8 câu, đặt được 6)
+
+@4043 [6.10.2] (thu102025, ks2025)
+Một cửa hàng bán $3$ loại trái cây: táo, cam và quýt. Mỗi ngày, số lượng hộp quả táo, hộp quả cam và hộp quả quýt nhập về được ký hiệu lần lượt là $x,y,z$ ($x,y,z$ là các số tự nhiên). Cửa hàng có các thông tin và điều kiện như sau:
+1) Chi phí nhập mỗi hộp quả táo là $100000$ đồng, mỗi hộp quả cam là $200000$ đồng và mỗi hộp quả quýt là $100000$ đồng.
+2) Tổng chi phí nhập không được vượt quá $1000000$ đồng.
+3) Cửa hàng phải nhập đủ cả $3$ loại trái cây.
+4) Cửa hàng cần nhập ít nhất $3$ hộp quả táo và cam cộng lại.
+Lợi nhuận (lãi) thu về từ việc bán mỗi loại trái cây là $200000$ đồng cho mỗi hộp quả táo, $300000$ đồng cho mỗi hộp quả cam và $100000$ đồng cho mỗi hộp quả quýt.
+Giả định rằng tất cả số trái cây nhập về đều được bán hết trong ngày, hãy chỉ ra phương án nhập hàng giúp người bán hàng có được lợi nhuận cao nhất.
+
+@4066 [6.10.2] (thu102026)
+Một trường THCS tổ chức cho $750$ học sinh đi trải nghiệm. Nhà trường đã liên hệ với đơn vị du lịch để thuê hai loại xe: xe $35$ chỗ ngồi và $45$ chỗ ngồi (không kể lái xe). Biết rằng giá thuê xe loại $35$ chỗ ngồi là $3500000$ đồng/xe; loại $45$ chỗ ngồi là $5200000$ đồng/xe. Hỏi trường nên thuê mỗi loại bao nhiêu xe để vừa đủ chỗ ngồi cho $750$ học sinh và chi phí thuê xe là ít nhất?
+
+@ks18971.3 [6.10.2] (ks2025)
+Một trường THCS chuẩn bị chuyến đi dã ngoại cho 325 học sinh và người lớn. Nhà xe có hai loại xe: Loại 1 có thể chở được tối đa 15 hành khách (không kể tài xế), giá thuê là 3 triệu đồng mỗi xe; loại II có thể chở được tối đa 28 hành khách (không kể tài xế), giá thuê là 5,5 triệu đồng mỗi xe. Hỏi số tiền thuê xe nhỏ nhất là bao nhiêu để mỗi người đi dã ngoại đều có ít nhất một chỗ ngồi?
+
+@ks19795.3 [6.10.2] (ks2025)
+Một công ty may mặc dự định tổ chức cho toàn thể cán bộ nhân viên đi nghỉ mát tại Sầm Sơn. Tổng số người tham gia là 1100 người. Công ty đã liên hệ với đơn vị vận tải để thuê 2 loại xe: Loại xe 25 chỗ ngồi có giá thuê là 2,5 triệu đồng/xe. Loại xe 45 chỗ ngồi, giá thuê là 4,2 triệu đồng/xe (cả hai loại xe đều không kể tài xế). Hỏi công ty cần thuê mỗi loại bao nhiêu xe để vừa đủ chỗ ngồi cho 1100 người (không dư ghế nào) và tổng chi phí thuê xe là thấp nhất?
+
+@ks15843.3 [6.10.2] (ks2024, dc2024)
+Một trường THCS dự định tổ chức cho 645 người gồm giáo viên và học sinh hai khối 8 và 9 tham gia hoạt động trải nghiệm. Nhà trường đã liên hệ với công ty du lịch để thuê 2 loại xe. Loại 35 chỗ ngồi và loại xe 50 chỗ ngồi (không kể lái xe). Biết rằng giá thuê xe loại 35 chỗ ngồi là 3 500 000 đồng/chiếc; loại xe 50 chỗ ngồi là 5 200 00 đồng/chiếc. Hỏi nhà trường cần thuê mỗi loại bao nhiêu chiếc để vừa đủ số chỗ ngồi cho 645 người và chi phí thuê xe là ít nhất?
+
+@ks16905.1 [6.10.2] (ks2024)
+Một tập đoàn phát động cuộc thi chạy bộ và bơi lội trực tuyến để nhân viên có thể tham gia và ghi nhận thành tích mọi lúc mọi nơi. Thể lệ dành cho vận động viên (VĐV) như sau: Mục tiêu chính: Hoàn thành tối thiểu 14km chạy bộ và 5km bơi. Nếu tham gia trong các ngày thường (từ thứ 2 đến thứ 6), VĐV cần chạy 1km và bơi 400m. Nếu tham gia trong các ngày cuối tuần (thứ 7 và Chủ nhật), VĐV cần chạy 2km và bơi 1km. Số calo tiêu thụ được ở mỗi ngày thường và ngày cuối tuần được BTC quy đổi lần lượt là 220 calo và 630 calo. Cuộc thi diễn ra trong tối đa hai tuần, VĐV hoàn thành mục tiêu chính với lượng calo tiêu thụ ít nhất đoạt huy chương Vàng. Em hãy nêu một chiến thuật để VĐV có thể đoạt được huy chương Vàng.

@@ -1,0 +1,1171 @@
+[
+ {
+  "id": "T1080000001015",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $M=3\\left(x^2+y^2\\right)$ biết $x^2+y^2=xy+12$.",
+  "lua_chon": null,
+  "dap_an": "24",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Phiếu bổ sung và đề cương ôn tập giữa học kì I Toán 8 năm 2026–2027 — Trường THCS Nam Từ Liêm, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1080000002348",
+  "de": "Với các số thực không âm $a$, $b$ thỏa mãn $a+b=2$, tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $P=(a+1)(2b+1)$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ"
+   },
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 8 năm 2026-2027 — THCS Nguyễn Trường Tộ, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1080000004410",
+  "de": "Chứng minh rằng với mọi số thực $x$ và $y$ không âm ta có $\\dfrac{x+y}{2}\\ge\\sqrt{xy}$",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Mỹ Đình 2 (Hà Nội)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000065",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $\\dfrac{a^3+b^3}{2}\\ge\\left(\\dfrac{a+b}{2}\\right)^3$, với $a,\\ b\\ge0$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027"
+   }
+  ]
+ },
+ {
+  "id": "T109000000066",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $a^4+b^4\\ge a^3b+ab^3$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027"
+   }
+  ]
+ },
+ {
+  "id": "T109000000067",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $a^4+3\\ge4a$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027"
+   }
+  ]
+ },
+ {
+  "id": "T109000000068",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $a^2+b^2+c^2\\ge ab+bc+ca$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027"
+   }
+  ]
+ },
+ {
+  "id": "T109000000069",
+  "de": "Cho $a,\\ b,\\ c,\\ d$ là các số dương. Chứng minh: $1<\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}<2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001002",
+  "de": "Cho các số thực không âm $x$, $y$, $z$ thoả mãn $x+y+z=1$. Tìm giá trị nhỏ nhất của biểu thức $A=\\sqrt{3x+1}+\\sqrt{3y+1}+\\sqrt{3z+1}$.",
+  "lua_chon": null,
+  "dap_an": "4",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 11)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000102",
+  "de": "Cho các số thực $x\\ge1$; $y\\ge1$; $z\\ge1$ thỏa mãn $xy+yz+xz=9$. Tìm GTNN, GTLN của $P=x^2+y^2+z^2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Tây Mỗ (Hà Nội)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000103",
+  "de": "Cho hai số dương $x,\\ y$ thỏa mãn điều kiện $x+y=2$. Chứng minh rằng $x^2y^2(x^2+y^2)\\le2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Tây Mỗ (Hà Nội)"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001055",
+  "de": "Cho $a>b$, chứng minh $3a+2024>3b+2024$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Phúc Thọ, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001056",
+  "de": "Cho $x+y>1$, chứng minh $x^2+y^2>\\dfrac{1}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Phúc Thọ, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001120",
+  "de": "Cho hai số thực dương $a$, $b$ thỏa mãn $a+b\\le 1$. Chứng minh $\\dfrac{1}{a^2+b^2}+\\dfrac{3}{2ab}\\ge 8$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — THCS Marie Curie, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T109000000128",
+  "de": "Cho số thực $x$ thoả mãn $0<x<3$. Tìm giá trị nhỏ nhất của biểu thức: $A=\\dfrac{4}{3-x}+\\dfrac{100}{x}+2024$.",
+  "lua_chon": null,
+  "dap_an": "2072",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS và THPT M.V. Lô-mô-nô-xốp (Nam Từ Liêm, Hà Nội) (Đề 2)"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001304",
+  "de": "Cho $x$, $y$ là các số dương thoả mãn $\\dfrac{1}{x}+\\dfrac{4}{y}=1$. Tìm giá trị nhỏ nhất của biểu thức $P=x+y$.",
+  "lua_chon": null,
+  "dap_an": "9",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Chu Văn An (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001305",
+  "de": "Cho các số thực dương $x$, $y$, $z$ sao cho $x+y+z+xy+yz+zx=6$. Chứng minh $x^2+y^2+z^2\\ge3$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Chu Văn An (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001343",
+  "de": "Cho $a+3>b+3$, khi đó ta có:",
+  "lua_chon": [
+   "$a<b$",
+   "$-3a-3>-3b-3$",
+   "$4a+3<4b+3$",
+   "$3a+1>3b$"
+  ],
+  "dap_an": "D",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — Everest Schools (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001345",
+  "de": "Với ba số $a$, $b$ và $c<0$, các khẳng định sau khẳng định nào đúng?",
+  "lua_chon": [
+   "Nếu $a>b$ thì $ac>bc$",
+   "Nếu $a>b$ thì $\\dfrac{a}{c}>\\dfrac{b}{c}$",
+   "Nếu $a>b$ thì $ac<bc$",
+   "Nếu $a>b$ thì $a+c<b+c$"
+  ],
+  "dap_an": "C",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — Everest Schools (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001346",
+  "de": "Nếu $-16a>-16b$ thì",
+  "lua_chon": [
+   "$a<b$.",
+   "$a\\le b$.",
+   "$a=b$.",
+   "$a>b$."
+  ],
+  "dap_an": "A",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — Everest Schools (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T109000000136",
+  "de": "Cho các số $a,b,c,d$ thoả mãn $0<a,b,c,d<1$. Chứng minh rằng: $(1-a)(1-b)(1-c)(1-d)>1-a-b-c-d$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ (Hà Nội)"
+   },
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Nguyễn Huy Tưởng"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001448",
+  "de": "Cho $a>b$, hãy so sánh $-a-6$ và $-b+3$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001449",
+  "de": "Cho $0<a<b$. Hãy so sánh $a^2$ và $ab$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001451",
+  "de": "Cho $0<a<b$. Hãy so sánh $a^2$ và $b^2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001452",
+  "de": "Cho các số thực $a,b,c$. Chứng minh bất đẳng thức $2(a^2+b^2)\\ge(a+b)^2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001453",
+  "de": "Cho các số thực $a,b,c$. Chứng minh bất đẳng thức $3(a^2+b^2+c^2)\\ge(a+b+c)^2\\ge3(ab+bc+ca)$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001479",
+  "de": "Với các số thực dương $x$, $y$ thỏa mãn $xy=6$, tìm giá trị nhỏ nhất của biểu thức $Q=\\dfrac{2}{x}+\\dfrac{3}{y}+\\dfrac{6}{3x+2y}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001480",
+  "de": "Với các số thực $a$, $b$ thỏa mãn $a^2+b^2+ab=3$, tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $P=a^4+b^4-ab$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T109000000150",
+  "de": "Cho $a$, $b$ là các số thực và $a\\ge2b$. Chứng minh: $2a+7\\ge a+2b+7$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Lý Nam Đế, quận Nam Từ Liêm (Hà Nội)"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001537",
+  "de": "Cho $x>0$; $y>0$ và $\\left(\\sqrt x+1\\right)\\left(\\sqrt y+1\\right)\\ge4$. Tìm giá trị nhỏ nhất (GTNN) của $P=\\dfrac{x^2}{y}+\\dfrac{y^2}{x}+2024$.",
+  "lua_chon": null,
+  "dap_an": "2026",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Hoàng Hoa Thám (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001538",
+  "de": "Cho $a$, $b$ là các số thực thoả mãn $(a+b-1)^2=ab$. Tìm giá trị nhỏ nhất (GTNN) của $P=a+b+\\dfrac{9}{a+b}$.",
+  "lua_chon": null,
+  "dap_an": "6,5",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Hoàng Hoa Thám (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001649",
+  "de": "Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất (nếu có) của biểu thức: $F=x\\sqrt{4-x^2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — Trường M.V. Lômônôxốp (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T109000000170",
+  "de": "Tìm giá trị lớn nhất của biểu thức $D=\\dfrac{2x+1}{x^2+2}$.",
+  "lua_chon": null,
+  "dap_an": "1",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Ngọc Lâm (Long Biên) (mã đề T902)"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001707",
+  "de": "Cho các số thực $x$, $y$ thoả mãn $x^3+y^3-6xy=-11$. Chứng minh rằng $-\\dfrac{7}{3}<x+y<-2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ngọc Lâm (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001708",
+  "de": "Cho ba số thực $a,b,c$ là các số thực lớn hơn $1$. Tìm giá trị nhỏ nhất của biểu thức $P=\\dfrac{a^2}{a-1}+\\dfrac{2b^2}{b-1}+\\dfrac{3c^2}{c-1}$.",
+  "lua_chon": null,
+  "dap_an": "24",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ngọc Lâm (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001709",
+  "de": "Cho $a,b>0$ và $a+b\\ge6$. Tìm giá trị nhỏ nhất của biểu thức $P=3a+2b+\\dfrac{6}{a}+\\dfrac{8}{b}$.",
+  "lua_chon": null,
+  "dap_an": "19",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Ngọc Lâm (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T109000000213",
+  "de": "Chứng minh: $2-5a<2-5b$ với $a>b$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Phúc Lợi (Long Biên) (mã đề 902)"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002223",
+  "de": "Cho $x$, $y$, $z>0$. Chứng minh $\\dfrac{x}{y+z}+\\dfrac{y}{z+x}+\\dfrac{z}{x+y}\\ge\\dfrac{3}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002225",
+  "de": "Cho $a$, $b$ là các số thực không âm thoả mãn $a^2+b^2=4$. Tìm giá trị lớn nhất của $P=\\dfrac{ab}{a+b+2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002266",
+  "de": "Cho $x>0$, tìm GTNN của $A=9x^2-5x+\\dfrac{1}{9x}+2022$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Phan Chu Trinh (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002267",
+  "de": "Cho $x>0$; $y>0$. Chứng minh: $\\left(x+\\dfrac{2}{y}\\right)\\left(\\dfrac{y}{x}+2\\right)\\ge8$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Phan Chu Trinh (Hà Nội) · phần Đại số"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003204",
+  "de": "Một đoạn dây dài $100\\ \\text{cm}$ được cắt thành hai đoạn, một đoạn được uốn thành hình vuông và đoạn còn lại được uốn thành một hình tròn. Xác định đoạn dây này được cắt như thế nào để tổng diện tích cả hai hình là nhỏ nhất.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003206",
+  "de": "Bác An có một mảnh đất hình chữ nhật $ABCD$ có chiều dài $AB=30\\ \\text{m}$ và chiều rộng $AD=20\\ \\text{m}$. Bác An cần đào một cái ao hình chữ nhật $CEFG$ có chu vi bằng $84\\ \\text{m}$, với $E$ thuộc cạnh $CD$, $G$ thuộc cạnh $BC$. Biết $CG=x$ (m). Tìm $x$ (đơn vị: mét) để diện tích ao lớn nhất.",
+  "lua_chon": null,
+  "dap_an": "20",
+  "anh": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/afe92a71-724d-41bf-84a7-959bec85df9f_7ca3022f_p5c5.png",
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003242",
+  "de": "Bác An dùng hết một sợi dây thép dài $7$ m để uốn thành $1$ hình vuông và $1$ hình chữ nhật có chiều rộng bằng $\\dfrac{1}{3}$ chiều dài. Tìm cạnh hình vuông để tổng diện tích hình vuông và hình chữ nhật mà bác An uốn được là nhỏ nhất.",
+  "lua_chon": null,
+  "dap_an": "0,75",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — THCS Từ Liêm 2, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003270",
+  "de": "Để gây quỹ từ thiện, câu lạc bộ thiện nguyện của một trường THPT tổ chức hoạt động bán hàng với hai mặt hàng là nước chanh và khoai chiên. Câu lạc bộ thiết kế hai thực đơn. Thực đơn 1 có giá 25 nghìn đồng, bao gồm hai cốc nước chanh và một túi khoai chiên. Thực đơn 2 có giá 40 nghìn đồng, bao gồm ba cốc nước chanh và hai túi khoai chiên. Biết rằng câu lạc bộ chỉ làm được không quá 165 cốc nước chanh và 100 túi khoai chiên. Số tiền lớn nhất mà câu lạc bộ có thể nhận được sau khi bán hết hàng bằng bao nhiêu nghìn đồng?",
+  "lua_chon": null,
+  "dap_an": "2150",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — THCS Từ Liêm 2, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003330",
+  "de": "Cho ba số dương $a,b,c$ thoả mãn $a^2+b^2+c^2=\\dfrac{5}{3}$. Chứng minh rằng: $\\dfrac{1}{a}+\\dfrac{1}{b}-\\dfrac{1}{c}<\\dfrac{1}{abc}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — THCS Tây Mỗ, Hà Nội"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003390",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A=(1+x)\\left(1+\\dfrac{1}{y}\\right)+(1+y)\\left(1+\\dfrac{1}{x}\\right)$ với $x$, $y$ dương thỏa mãn $x^2+y^2=1$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập học kì I Toán 9 năm học 2026–2027 — ALPHA School (bản phát cho học sinh)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000565",
+  "de": "Một mảnh vườn hình chữ nhật có chiều dài $20$ m, chiều rộng $15$ m. Bố An muốn phân hai khu vực hình vuông ở hai góc đối của mảnh vườn để thiết kế trang trí (hình minh họa). Để vừa đảm bảo tính thẩm mĩ, vừa tiết kiệm chi phí, mỗi khu vực có diện tích không nhỏ hơn $1\\ \\text{m}^2$ và tổng diện tích hai khu vực là $5\\ \\text{m}^2$. Ngoài ra để phân rõ hai khu vực trên với phần diện tích còn lại, bố An trồng hoa bao quanh cả bốn cạnh của mỗi khu vực:\n- Khu vực I trồng hoa mười giờ với chi phí $30\\,000$ đồng/mét.\n- Khu vực II trồng hoa ngũ sắc với chi phí $70\\,000$ đồng/mét.\nHỏi chi phí trồng hoa dao động từ ít nhất bao nhiêu tiền và nhiều nhất bao nhiêu tiền, để bố An có thể chủ động?",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-10/f2aaba9c-a75f-41c8-9b6a-90385c5c99d9_04dc88fc_p1c6.png",
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Trưng Vương"
+   }
+  ]
+ },
+ {
+  "id": "T109000000632",
+  "de": "Cho $a$, $b$, $c$ là ba số thực dương thoả mãn điều kiện $a+b+c=1$. Chứng minh rằng: $\\sqrt{\\dfrac{ab}{c+ab}}+\\sqrt{\\dfrac{bc}{a+bc}}+\\sqrt{\\dfrac{ca}{b+ca}}\\le\\dfrac{3}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Marie Curie"
+   }
+  ]
+ },
+ {
+  "id": "T109000000679",
+  "de": "Cho các số thực $x$, $y$ thỏa mãn $x^2-xy+y^2=9$. Tìm giá trị lớn nhất của biểu thức $P=x^2+y^2$.",
+  "lua_chon": null,
+  "dap_an": "18",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Ngọc Thụy (Hà Nội)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000685",
+  "de": "Cho $a>b$. Chứng minh $4a+4>4b+3$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000700",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức sau: $E=\\dfrac{x}{\\sqrt{2}}+\\dfrac{2}{\\sqrt{x}}-\\sqrt{x}-\\sqrt{2}$.",
+  "lua_chon": null,
+  "dap_an": "0",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000705",
+  "de": "Cho $a$, $b$, $c$ là các số thực dương thỏa mãn điều kiện $a+b+c=3$. Tìm giá trị nhỏ nhất của biểu thức $P=\\dfrac{a^3}{a^2+b^2}+\\dfrac{b^3}{b^2+c^2}+\\dfrac{c^3}{c^2+a^2}$.",
+  "lua_chon": null,
+  "dap_an": "1,5",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000927",
+  "de": "Cho $a$, $b>0$ thoả mãn $a+b\\ge4$. Tìm giá trị nhỏ nhất của biểu thức $P=a+b+\\dfrac{1}{2a}+\\dfrac{9}{2b}$.",
+  "lua_chon": null,
+  "dap_an": "6",
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Cổ Loa, Hà Nội (Đề ôn tập số 3)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000974",
+  "de": "Cho $a>0$, $b>0$ và $a^2+b^2=1$. Tìm giá trị lớn nhất của biểu thức $S=ab+2(a+b)$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 4)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000978",
+  "de": "Cho các số dương $a;b;c$ thỏa mãn $abc=1$. Chứng minh rằng: $\\dfrac{1}{a^2(b+c)}+\\dfrac{1}{b^2(c+a)}+\\dfrac{1}{c^2(a+b)}\\ge\\dfrac{3}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 5)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000990",
+  "de": "Cho các số dương $a, b, c$, chứng minh rằng $\\dfrac{a^3}{b}+\\dfrac{b^3}{c}+\\dfrac{c^3}{a}\\ge ab+bc+ca$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 8)"
+   }
+  ]
+ },
+ {
+  "id": "T109000000994",
+  "de": "Cho hai số thực $x; y$ dương thỏa mãn $x\\ge 2y$. Tìm giá trị lớn nhất của biểu thức $A=\\dfrac{xy}{x^2+y^2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 9)"
+   }
+  ]
+ },
+ {
+  "id": "T109080101006",
+  "de": "Tìm GTNN của biểu thức : $F = x^2 - 6x + 19$",
+  "lua_chon": null,
+  "dap_an": "10",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080101016",
+  "de": "Tìm GTLN của biểu thức : $A = (7-x)(x+3)$",
+  "lua_chon": null,
+  "dap_an": "25",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080101026",
+  "de": "Tìm GTNN của $C = 2x^2 + 8x + 1$",
+  "lua_chon": null,
+  "dap_an": "$-7$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080101030",
+  "de": "Tìm GTNN của $K = 3x^2 + 7x + 1$",
+  "lua_chon": null,
+  "dap_an": "$-\\dfrac{37}{12}$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080101037",
+  "de": "Tìm GTLN của $A = -2x^2 + 8x - 1$",
+  "lua_chon": null,
+  "dap_an": "7",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080101041",
+  "de": "Tìm GTLN của $A = -2x^2 + 2x + 5$",
+  "lua_chon": null,
+  "dap_an": "\\dfrac{11}{2}",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080102002",
+  "de": "Tìm GTLN – GTNN của biểu thức $A = x^2 - 6x + 5$ với $0 \\leq x \\leq 6$",
+  "lua_chon": null,
+  "dap_an": "5; -4",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080102008",
+  "de": "Tìm GTLN – GTNN của biểu thức $A = x^2 - 4x + 10$ với $1 \\le x \\le 5$",
+  "lua_chon": null,
+  "dap_an": "15, 6",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080102017",
+  "de": "Tìm GTLN – GTNN của biểu thức $C = -x^2 + 4x + 3$ với $0 \\le x \\le 3$",
+  "lua_chon": null,
+  "dap_an": "7; 3",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080102031",
+  "de": "Tìm GTLN – GTNN của biểu thức $R = -x^2 + 12x - 30$ với $4 \\le x \\le 9$",
+  "lua_chon": null,
+  "dap_an": "6; -3",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080102032",
+  "de": "Tìm GTLN – GTNN của biểu thức $S = x^2 - 2x + 8$ với $1 \\le x \\le 5$",
+  "lua_chon": null,
+  "dap_an": "18; 7",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080103002",
+  "de": "Tìm GTNN của $A = x^2 + \\dfrac{2}{x}$; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "3",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080103003",
+  "de": "Tìm GTNN của $A = x^2 + \\dfrac{54}{x}$; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "27",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080103007",
+  "de": "Tìm GTNN của $A = x^2 + \\dfrac{27}{4x}$; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "\\dfrac{27}{4}",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080103009",
+  "de": "Tìm GTNN của $A = x^2 + \\dfrac{128}{27x}$; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "\\dfrac{16}{3}",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080103013",
+  "de": "Tìm GTNN của $A = 2x + \\dfrac{1}{x^2}$ ; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "3",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080103015",
+  "de": "Tìm GTNN của $A = x + \\dfrac{4}{x^2}$ ; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "3",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080103018",
+  "de": "Tìm GTNN của $A = 4x + \\dfrac{16}{x^2}$ ; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "12",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080104002",
+  "de": "Tìm GTLN của $A = x^2 (3 - x)$ với $0 \\leq x \\leq 3$",
+  "lua_chon": null,
+  "dap_an": "4",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080104004",
+  "de": "Tìm GTLN của $A = x^2 (12 - x)$ với $0 \\leq x \\leq 12$",
+  "lua_chon": null,
+  "dap_an": "256",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080104023",
+  "de": "Tìm GTLN của $A = x(3-x)^2$ với $0 \\le x \\le 3$",
+  "lua_chon": null,
+  "dap_an": "4",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080104025",
+  "de": "Tìm GTLN của $A = x(12-x)^2$ với $0 \\le x \\le 12$",
+  "lua_chon": null,
+  "dap_an": "256",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080105007",
+  "de": "Tìm GTNN của biểu thức $G = x + \\dfrac{49}{x}$ $(x > 0)$",
+  "lua_chon": null,
+  "dap_an": "14",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080105014",
+  "de": "Tìm GTNN của biểu thức $C = 9x + \\dfrac{4}{x}$ ($x>0$)",
+  "lua_chon": null,
+  "dap_an": "12",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080106006",
+  "de": "Tìm GTNN của biểu thức $F = x^2 - 5x + 9$ với $x \\in Z$",
+  "lua_chon": null,
+  "dap_an": "3",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080106009",
+  "de": "Tìm GTNN của biểu thức $A = 2x^2 - 9x + 13$ với $x \\in Z$",
+  "lua_chon": null,
+  "dap_an": "3",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080106010",
+  "de": "Tìm GTNN của biểu thức $A = 2x^2 + 3x + 11$ với $x \\in Z$",
+  "lua_chon": null,
+  "dap_an": "10",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080106014",
+  "de": "Tìm GTNN của biểu thức $A = 3x^2 - 13x + 21$ với $x \\in Z$",
+  "lua_chon": null,
+  "dap_an": "7",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080106016",
+  "de": "Tìm GTNN của biểu thức $A = 4x^2 - 9x + 11$ với $x \\in Z$",
+  "lua_chon": null,
+  "dap_an": "6",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080106027",
+  "de": "Tìm GTNN của biểu thức $A = 5x^2 + 9x + 15$ với $x \\in Z$",
+  "lua_chon": null,
+  "dap_an": "11",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080107002",
+  "de": "Tìm GTNN của $A=x+\\dfrac{2}{x}$ với $x \\in N^*$",
+  "lua_chon": null,
+  "dap_an": "3",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080107005",
+  "de": "Tìm GTNN của $A=x+\\dfrac{30}{x}$ với $x \\in N^*$",
+  "lua_chon": null,
+  "dap_an": "11",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080502005",
+  "de": "Cho $A = 3 - \\dfrac{10}{x^2 + 2}$. Chứng minh rằng $A \\ge -2$",
+  "lua_chon": null,
+  "dap_an": "-2",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109110401002",
+  "de": "Tìm GTLN – GTNN của biểu thức: $-3x^2-8x+11$.",
+  "lua_chon": null,
+  "dap_an": "GTLN = 49/3 khi x = -4/3; không có GTNN",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T109110401004",
+  "de": "Cho biểu thức $S=2x+\\dfrac{3200}{x}$ với $x>0$. Chứng minh rằng $S\\geq 160$.",
+  "lua_chon": null,
+  "dap_an": "$S \\geq 160$, dấu bằng khi $x=40$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T000000061",
+  "de": "Cho $a>b>0$, $c>d>0$. Chứng minh rằng $ac>bd$.",
+  "lua_chon": null,
+  "dap_an": "Chứng minh",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T000000063",
+  "de": "Chứng minh với mọi số thực $x,y,z$ luôn có: $\\lvert x+y-z\\rvert+\\lvert y+z-x\\rvert+\\lvert z+x-y\\rvert+\\lvert x+y+z\\rvert\\ge2\\left(\\lvert x\\rvert+\\lvert y\\rvert+\\lvert z\\rvert\\right)$ $(*)$.",
+  "lua_chon": null,
+  "dap_an": "Chứng minh",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T000000067",
+  "de": "Cho $a^2+b^2\\le2$. Chứng minh rằng $a+b\\le2$.",
+  "lua_chon": null,
+  "dap_an": "Chứng minh",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030101040",
+  "de": "Cho các số dương $a$ và $b$ thỏa mãn điều kiện $a+b=1$. Chứng minh rằng $\\left(1+\\dfrac{1}{a}\\right)\\left(1+\\dfrac{1}{b}\\right)\\ge9$.",
+  "lua_chon": null,
+  "dap_an": "Chứng minh",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030101051",
+  "de": "Chứng minh bất đẳng thức: $a^2+b^2+1\\ge ab+a+b$.",
+  "lua_chon": null,
+  "dap_an": "Chứng minh",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030101054",
+  "de": "Chứng minh rằng: Nếu $a+b\\ge1$ thì $a^3+b^3\\ge\\dfrac{1}{4}$.",
+  "lua_chon": null,
+  "dap_an": "Chứng minh",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030201007",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $(x-1)(x+2)(x+3)(x+6)$.",
+  "lua_chon": null,
+  "dap_an": "GTNN $=-36$, đạt khi $x=0$ hoặc $x=-5$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030201012",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức: $A=(x-1)^2+(x-3)^2$.",
+  "lua_chon": null,
+  "dap_an": "GTNN $=2$, đạt khi $x=2$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030202019",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $B=\\dfrac{16x^2+4x+1}{2x}$ với $x>0$.",
+  "lua_chon": null,
+  "dap_an": "GTNN $B=6$, đạt khi $x=\\dfrac{1}{4}$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030203008",
+  "de": "Tìm giá trị nhỏ nhất của $A=x^3+y^3+xy$ biết rằng $x+y=1$.",
+  "lua_chon": null,
+  "dap_an": "GTNN $=\\dfrac{1}{2}$, đạt khi $x=y=\\dfrac{1}{2}$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030203009",
+  "de": "Cho $x+y+z=3$. Tìm giá trị nhỏ nhất của $A=x^2+y^2+z^2$.",
+  "lua_chon": null,
+  "dap_an": "GTNN $=3$, đạt khi $x=y=z=1$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030203010",
+  "de": "Cho $x+y+z=3$. Tìm giá trị lớn nhất của $B=xy+yz+zx$.",
+  "lua_chon": null,
+  "dap_an": "GTLN $=3$, đạt khi $x=y=z=1$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030203012",
+  "de": "Chứng minh: $(ab+cd)^2\\le(a^2+c^2)(b^2+d^2)$ (bất đẳng thức Bu-nhi-a-cốp-xki).\n\nÁp dụng: Cho $x+4y=5$. Tìm giá trị nhỏ nhất của biểu thức $M=4x^2+4y^2$.",
+  "lua_chon": null,
+  "dap_an": "Chứng minh $(ab+cd)^2\\le(a^2+c^2)(b^2+d^2)$; GTNN $M=\\dfrac{100}{17}$, đạt khi $x=\\dfrac{5}{17}$, $y=\\dfrac{20}{17}$",
+  "anh": null,
+  "nguon": null
+ },
+ {
+  "id": "T18T030203015",
+  "de": "Tìm giá trị nhỏ nhất và giá trị lớn nhất của tích $xy$, biết rằng $x$ và $y$ là các số nguyên dương thỏa mãn $x+y=2005$.",
+  "lua_chon": null,
+  "dap_an": "GTNN $xy=2004$, đạt khi $x=2004$, $y=1$ (hoặc đổi chỗ); GTLN $xy=1005006$, đạt khi $x=1003$, $y=1002$ (hoặc đổi chỗ)",
+  "anh": null,
+  "nguon": null
+ }
+]

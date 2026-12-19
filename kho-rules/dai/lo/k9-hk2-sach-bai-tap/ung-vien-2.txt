@@ -1,0 +1,692 @@
+
+######## NHÓM 2.1 Bài toán Năng suất
+
+==== DẠNG 2.1.1 Năng suất thay đổi dẫn đến thời gian hoàn thành thay đổi (đề Hà Nội có 52 câu, đặt được 49)
+
+@3628 [2.1.1] (ck22025, thu102024, ks2024, dc2024, dc2024)
+Một xưởng thủ công mỹ nghệ dự định hoàn thành đơn hàng $75$ chiếc túi cói trong một số ngày nhất định để kịp chuyến hàng xuất khẩu. Tuy nhiên, nhờ áp dụng quy trình đan mới nên mỗi ngày xưởng đã làm vượt mức $5$ chiếc túi so với dự kiến. Kết quả là xưởng đã làm được tổng cộng $80$ chiếc túi và còn hoàn thành xong trước kế hoạch $1$ ngày. Hỏi theo dự định ban đầu, mỗi ngày xưởng làm được bao nhiêu chiếc túi cói?
+
+@3605 [2.1.1] (ck22024, ks2024)
+Một tổ sản xuất được giao nhiệm vụ hoàn thành $300$ sản phẩm trong một thời gian quy định. Khi thực hiện, tổ làm được nhiều hơn $5$ sản phẩm so với số sản phẩm dự định làm trong mỗi giờ theo kế hoạch. Tổ sản xuất đã hoàn thành công việc sớm hơn kế hoạch $2$ giờ. Hỏi theo kế hoạch, mỗi giờ tổ sản xuất làm bao nhiêu sản phẩm?
+
+@3491 [2.1.1] (ck22025, ck22024)
+Để hưởng ứng phong trào làm xanh mát môi trường của phường Giảng Võ, chi đoàn Thanh niên Phường dự định trồng bổ sung $30$ cây trong một thời gian nhất định. Do mỗi giờ chi đoàn trồng nhiều hơn dự định $5$ cây nên không những hoàn thành công việc trước dự định $20$ phút mà còn trồng thêm được $10$ cây nữa. Tính số cây xanh mà Chi đoàn dự định trồng trong mỗi giờ.
+
+@ks16317.1 [2.1.1] (ks2024)
+Một công nhân phải may 120 chiếc khẩu trang vải trong một thời gian quy định. Khi thực hiện, nhờ cải tiến kĩ thuật nên mỗi giờ người đó may thêm được 3 chiếc khẩu trang và hoàn thành kế hoạch sớm hơn 2 giờ. Tính số khẩu trang công nhân đó phải may trong 1 giờ theo quy định?
+
+@3638 [2.1.1] (ck22024)
+Giải bài toán sau bằng cách lập phương trình:
+Một tổ sản xuất có kế hoạch làm $360$ sản phẩm theo năng suất dự kiến. Nếu mỗi ngày tổ làm thêm $15$ sản phẩm so với dự định, thì sẽ hoàn thành sớm hơn $2$ ngày. Hỏi theo kế hoạch, tổ sản xuất dự định làm bao nhiêu sản phẩm mỗi ngày?
+
+@ks19229.2 [2.1.1] (ks2025, dc2025, dc2024)
+Theo kế hoạch, một phân xưởng phải làm xong 900 sản phẩm trong một số ngày quy định. Thực tế mỗi ngày phân xưởng làm được nhiều hơn so với kế hoạch 15 sản phẩm. Vì thế, 3 ngày trước khi hết hạn phân xưởng đã làm xong 900 sản phẩm. Hỏi theo kế hoạch, mỗi ngày phân xưởng phải làm bao nhiêu sản phẩm?
+
+@2687 [2.1.1] (thu102025)
+Một công nhân may phải hoàn thành $5000$ khẩu trang trong một thời gian dự định.
+Do tăng năng suất thêm $50$ chiếc mỗi ngày nên không những hoàn thành sớm $1$ ngày mà công nhân đó còn làm thêm được $20\%$ số khẩu trang so với dự định. Hỏi công nhân may phải hoàn thành theo dự định là bao nhiêu ngày?
+→ kho ghi đáp án: 25
+
+@2529 [2.1.1] (gk22025, dc2025, dc2024)
+Giải bài toán sau bằng cách lập phương trình: Một đội xe theo kế hoạch chở hết $140$ tấn hàng trong một số ngày quy định. Do mỗi ngày đội đó chở vượt mức $5$ tấn nên đội đã hoàn thành kế hoạch sớm hơn thời gian quy định $1$ ngày và chở thêm được $10$ tấn. Hỏi theo kế hoạch đội xe chở hàng hết bao nhiêu ngày?
+→ kho ghi đáp án: 7
+
+@ks19685.2 [2.1.1] (ks2025, dc2025)
+Hưởng ứng phong trào trồng cây xanh vì môi trường xanh sạch đẹp. Chi đoàn một trường trung học cơ sở dự định trồng 600 cây xanh trong thời gian quy định. Do mỗi ngày họ trồng được nhiều hơn dự định 30 cây nên công việc được hoàn thành sớm hơn quy định 1 ngày. Tính số ngày chi đoàn dự kiến hoàn thành công việc?
+
+@ks19866.1 [2.1.1] (ks2025)
+Một nhóm thợ thủ công lên kế hoạch làm 1200 chiếc đèn lồng cho dịp lễ Trung Thu. Trong 10 ngày đầu họ làm đúng theo kế hoạch. Những ngày còn lại do có thêm người làm cùng nên mỗi ngày họ đã làm vượt mức 40 chiếc và hoàn thành sớm hơn kế hoạch 4 ngày. Theo kế hoạch, mỗi ngày nhóm thợ phải làm bao nhiêu chiếc đèn lồng?
+
+@3904 [2.1.1] (thu102025)
+Một đội công nhân theo kế hoạch làm $480$ sản phẩm trong một thời gian nhất định. Khi làm được $60$ sản phẩm, do yêu cầu đẩy nhanh tiến độ công việc nên mỗi ngày đội đã làm thêm được nhiều hơn dự kiến $5$ sản phẩm, vì vậy đội hoàn thành sớm hơn so với dự kiến $2$ ngày. Hỏi ban đầu đội dự định mỗi ngày làm bao nhiêu sản phẩm?
+
+@ks19703.2 [2.1.1] (ks2025)
+Theo kế hoạch, một xưởng may phải may xong 360 bộ quần áo trong một thời gian quy định. Đến khi thực hiện, mỗi ngày xưởng đã may được nhiều hơn 4 bộ quần áo so với số bộ quần áo phải may trong một ngày theo kế hoạch. Vì thế xưởng đã hoàn thành kế hoạch trước 1 ngày. Hỏi theo kế hoạch, mỗi ngày xưởng phải may bao nhiêu bộ quần áo?
+
+@ks19793.1 [2.1.1] (ks2025)
+Một đơn vị hành chính thực hiện chiến dịch số hóa dữ liệu dân cư, dự định mỗi ngày xử lý 40 bộ hồ sơ cùng loại. Nhờ sử dụng phần mềm hỗ trợ AI, mỗi ngày đơn vị xử lý được 50 bộ. Do đó, đơn vị hoàn thành công việc sớm 1 ngày và còn hỗ trợ số hóa thêm được 10 bộ hồ sơ tồn đọng. Hỏi tổng số hồ sơ cần xử lý theo kế hoạch là bao nhiêu?
+
+@2471 [2.1.1] (gk22024, dc2025, dc2025, dc2024)
+Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:
+Một phân xưởng theo kế hoạch cần phải sản xuất 1100 sản phẩm trong một số ngày quy định. Do mỗi ngày phân xưởng đó sản xuất vượt mức 5 sản phẩm nên đã hoàn thành kế hoạch sớm hơn thời gian quy định 2 ngày. Hỏi theo kế hoạch, mỗi ngày phân xưởng sản xuất được bao nhiêu sản phẩm?
+→ kho ghi đáp án: 50
+
+@ks19663.2 [2.1.1] (ks2025)
+Một cơ sở sản xuất lập kế hoạch làm 600 sản phẩm trong một thời gian nhất định. Do cải tiến kĩ thuật, năng suất mỗi ngày tăng 10 sản phẩm. Vì thế không những hoàn thành sớm kế hoạch 1 ngày, mà còn vượt mức 100 sản phẩm. Hỏi theo kế hoạch mỗi ngày phải làm bao nhiêu sản phẩm. (Giả định rằng số sản phẩm mà tổ đó làm được trong mỗi ngày là bằng nhau).
+
+@4209 [2.1.1] (thu102024)
+Theo kế hoạch, một dây chuyền phải sản xuất một số sản phẩm trong $15$ ngày với số lượng sản phẩm làm được trong mỗi ngày là như nhau. Thực tế, mỗi ngày dây chuyền đã sản xuất vượt mức $5$ sản phẩm nên sau $14$ ngày dây chuyền chẳng những đã hoàn thành kế hoạch mà còn làm thêm được $30$ sản phẩm nữa. Tìm số sản phẩm thực tế dây chuyền làm được mỗi ngày.
+
+@2476 [2.1.1] (gk22024, dc2024)
+Giải bài toán bằng cách lập phương trình hoặc hệ phương trình: Một cơ sở sản xuất nước mắm dự định thu mua $120$ tấn cá trong một thời gian nhất định. Nhờ đổi mới phương pháp thu mua, cơ sở đã mua vượt mức $6$ tấn mỗi tuần. Vì vậy cơ sở đã hoàn thành kế hoạch sớm hơn $1$ tuần và vượt mức $10$ tấn cá. Tính lượng cá mà cơ sở phải mua mỗi tuần theo kế hoạch.
+→ kho ghi đáp án: 20
+
+@ks18953.2 [2.1.1] (ks2025)
+Một cơ sở sản xuất lập kế hoạch làm 600 sản phẩm trong một thời gian nhất định. Do cải tiến kỹ thuật, năng suất mỗi ngày tăng 10 sản phẩm. Vì thế không những hoàn thành sớm hơn kế hoạch 1 ngày, mà đội còn làm được 700 sản phẩm. Hỏi theo kế hoạch mỗi ngày phải làm bao nhiêu sản phẩm. (Giả định rằng số sản phẩm mà tổ đó làm được trong mỗi ngày là bằng nhau).
+
+@ks19954.3 [2.1.1] (ks2025)
+Theo kế hoạch, phường Giảng Võ sẽ cập nhật định danh mức độ 2 cho 7200 trẻ từ độ tuổi 6-14 tuổi. Thực tế, khi thực hiện nhiệm vụ, do tổ chức tuyên truyền tốt nên mỗi ngày đã cập nhật tăng thêm được cho 40 trẻ so với kế hoạch. Vì vậy đã hoàn thành nhiệm vụ sớm hơn kế hoạch 2 ngày. Hỏi theo kế hoạch ban đầu, mỗi ngày phường sẽ cập nhật định danh được cho bao nhiêu trẻ?
+
+@ks19872.2 [2.1.1] (ks2025)
+Hưởng ứng Tháng Thanh niên năm 2026 – kỷ niệm 95 năm Ngày thành lập Đoàn TNCS Hồ Chí Minh (26/3/1931 – 26/3/2026), chi đoàn trường THCS A dự định trồng được 600 cây xanh trong một thời gian quy định. Do mỗi ngày chi đoàn trồng được nhiều hơn dự định là 30 cây nên thời gian hoàn thành công việc sớm hơn dự định 1 ngày. Tính số ngày mà chi đoàn dự kiến hoàn thành công việc.
+
+@ks19910.2 [2.1.1] (ks2025)
+Một đội thi công dự định lắp đặt 400 tấm pin năng lượng mặt trời cho một nhà máy trong thời gian nhất định. Thực tế, do thay đổi sang loại pin thế hệ mới nên mỗi ngày đội đã lắp được nhiều hơn dự định 10 tấm và chỉ cần lắp 300 tấm pin đã đủ điện dùng cho nhà máy. Vì vậy đội đã hoàn thành công việc sớm hơn dự định 10 ngày. Tính số tấm pin mà đội lắp đặt mỗi ngày theo dự định.
+
+@2626 [2.1.1] (gk22025, dc2025, dc2024)
+Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:
+Một công nhân dự định làm xong $240$ sản phẩm trong một thời gian nhất định. Nhưng khi thực hiện, nhờ cải tiến kĩ thuật nên mỗi ngày người công nhân đó làm tăng thêm $10$ sản phẩm so với dự định. Do đó đã hoàn thành công việc sớm hơn dự định $2$ ngày. Hỏi theo dự định mỗi ngày người công nhân đó làm được bao nhiêu sản phẩm?
+→ kho ghi đáp án: 30
+
+@4072 [2.1.1] (thu102026)
+Theo kế hoạch, một tổ trong xưởng may phải may xong $8400$ chiếc khẩu trang trong một thời gian quy định. Do cải tiến kĩ thuật nên mỗi ngày tổ đã may được nhiều hơn $102$ chiếc khẩu trang so với số khẩu trang phải may trong một ngày theo kế hoạch. Vì vậy, trước thời gian quy định $4$ ngày, tổ đã may được $6416$ chiếc khẩu trang. Hỏi số khẩu trang mà tổ phải may mỗi ngày theo kế hoạch là bao nhiêu?
+
+@ks18752.1 [2.1.1] (ks2025)
+Giải bài toán sau bằng cách lập phương trình hoặc lập hệ phương trình: Một tổ sản xuất theo kế hoạch phải làm xong 600 sản phẩm trong một thời gian quy định. Thực tế, nhờ cải tiến kỹ thuật, mỗi ngày tổ làm thêm được 10 sản phẩm so với kế hoạch. Vì vậy, tổ không những hoàn thành sớm hơn kế hoạch 2 ngày mà còn làm thêm được 50 sản phẩm nữa. Hỏi theo kế hoạch, mỗi ngày tổ phải làm bao nhiêu sản phẩm?
+
+@2491 [2.1.1] (gk22025)
+Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:
+Một tổ công nhân theo kế hoạch phải sản xuất 120 sản phẩm trong một thời gian dự định. Tuy nhiên, khi thực hiện, nhờ cải tiến quy trình nên mỗi giờ tổ đã làm thêm được 10 sản phẩm so với kế hoạch. Vì vậy, tổ đã hoàn thành công việc sớm hơn dự định 1 giờ. Hãy tính năng suất dự kiến theo kế hoạch ban đầu (số sản phẩm dự định làm trong một giờ).
+→ kho ghi đáp án: 30
+
+@3580 [2.1.1] (ck22025)
+Theo kế hoạch, một xưởng may phải hoàn thành một số lượng áo nhất định trong một thời gian quy định. Ban đầu xưởng dự định mỗi ngày sẽ may $50$ cái áo. Thực tế nhờ cải tiến kỹ thuật, mỗi ngày xưởng đã may được $60$ cái áo, do đó xưởng không những hoàn thành kế hoạch sớm hơn $2$ ngày mà còn may thêm được $20$ cái áo nữa so với kế hoạch ban đầu. Hỏi theo kế hoạch, xưởng phải may tổng cộng bao nhiêu cái áo?
+
+@ks19143.2 [2.1.1] (ks2025)
+Một công nhân phải làm 480 sản phẩm trong một số ngày quy định. Thực tế, mỗi ngày công nhân đó đã làm nhiều hơn 4 sản phẩm so với số sản phẩm phải làm trong một ngày theo kế hoạch. Vì thế 6 ngày trước khi hết thời hạn, công nhân đó đã làm xong 480 sản phẩm. Hỏi theo kế hoạch, mỗi ngày người công nhân phải làm bao nhiêu sản phẩm? (Giả định rằng số sản phẩm mà công nhân đó làm xong trong mỗi ngày là bằng nhau).
+
+@4129 [2.1.1] (thu102026)
+Một xưởng có kế hoạch in xong $3000$ quyển sách giống nhau trong một thời gian quy định, biết số quyển sách in được trong mỗi ngày là bằng nhau. Để hoàn thành sớm kế hoạch, mỗi ngày xưởng đã in nhiều hơn $100$ quyển sách so với số quyển phải in trong một ngày theo kế hoạch nên xưởng đã in xong $3000$ quyển sách nói trên sớm hơn kế hoạch một ngày. Tính số quyển sách xưởng dự định in trong một ngày theo kế hoạch.
+
+@4298 [2.1.1] (thu102025)
+Một xưởng có kế hoạch in xong $2000$ quyển sách giống nhau trong một thời gian quy định, biết số quyển sách in được trong mỗi ngày là bằng nhau. Để hoàn thành sớm kế hoạch, mỗi ngày xưởng đã in nhiều hơn $100$ quyển sách so với số quyển phải in trong một ngày theo kế hoạch nên xưởng đã in xong $2000$ quyển sách nói trên sớm hơn kế hoạch một ngày. Tính số quyển sách xưởng dự định in trong một ngày theo kế hoạch.
+
+@ks16511.2 [2.1.1] (ks2024)
+Một công nhân theo kế hoạch phải làm 80 sản phẩm trong một khoảng thời gian dự định. Nhưng do yêu cầu đột xuất, người công nhân đó phải làm 96 sản phẩm. Mặc dù người công nhân đó mỗi giờ đã làm tăng thêm 2 sản phẩm nhưng người đó vẫn hoàn thành công việc muộn hơn so với thời gian dự định là 20 phút. Tính xem theo dự định mỗi giờ người đó phải làm bao nhiêu sản phẩm, biết mỗi giờ người đó làm không quá 20 sản phẩm.
+
+@4109 [2.1.1] (thu102025)
+Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:
+Một công xưởng sản xuất một lượng hàng, theo kế hoạch mỗi ngày công xưởng phải sản xuất $380$ sản phẩm. Nhưng khi thực hiện, do cải tiến kĩ thuật mỗi ngày công xưởng sản xuất được $480$ sản phẩm. Do đó, công xưởng đã hoàn thành kế hoạch trước thời hạn $1$ ngày và còn vượt mức $20$ sản phẩm. Hỏi theo kế hoạch, công xưởng phải sản xuất bao nhiêu sản phẩm?
+
+@3467 [2.1.1] (ck22024)
+Theo kế hoạch, một công nhân phải hoàn thành $80$ sản phẩm trong một thời gian qui định. Do cải tiến kĩ thuật, mỗi giờ người công nhân đó làm thêm được $4$ sản phẩm. Vì vậy, người công nhân không những hoàn thành công việc sớm hơn kế hoạch $15$ phút mà còn vượt mức $10$ sản phẩm. Hỏi theo kế hoạch, mỗi giờ người công nhân phải làm bao nhiêu sản phẩm? (Giả định rằng số sản phẩm mà người công nhân đó làm được trong mỗi giờ là bằng nhau).
+
+@ks16734.3 [2.1.1] (ks2024)
+Một dây chuyền có kế hoạch sản xuất 480 chi tiết máy cùng loại trong một số ngày quy định. Thực tế, mỗi ngày dây chuyền đã sản xuất nhiều hơn 8 chi tiết máy so với số chi tiết máy dự định làm trong một ngày theo kế hoạch. Vì vậy, dây chuyền đã hoàn thành công việc sớm hơn kế hoạch 2 ngày. Hỏi theo kế hoạch, mỗi ngày dây chuyền phải sản xuất bao nhiêu chi tiết máy? (Giả định rằng số chi tiết máy dây chuyền làm trong mỗi ngày là bằng nhau).
+
+@3802 [2.1.1] (thu102025)
+Một công nhân dự định làm $72$ sản phẩm trong một thời gian đã định. Nhưng thực tế xí nghiệp lại giao $80$ sản phẩm. Mặc dù người đó mỗi giờ đã làm thêm một sản phẩm so với dự kiến, nhưng thời gian hoàn thành công việc vẫn chậm so với dự định là $12$ phút. Tính số sản phẩm dự kiến làm trong $1$ giờ của người đó. Biết mỗi giờ người đó làm không quá $20$ sản phẩm. (Giả định rằng số sản phẩm mà công nhân đó làm được trong mỗi giờ là bằng nhau).
+
+@3618 [2.1.1] (ck22024)
+Theo kế hoạch, một tổ trong xưởng may phải may xong $9100$ chiếc khẩu trang trong một thời gian quy định. Do tình hình dịch bệnh Covid-19 diễn biến phức tạp, tổ đã quyết định tăng năng suất nên mỗi ngày tổ đã may được nhiều hơn $100$ chiếc khẩu trang so với số khẩu trang phải may trong một ngày theo kế hoạch. Vì thế, trước thời gian quy định $4$ ngày, tổ đã may được $7200$ chiếc khẩu trang. Hỏi số khẩu trang mà tổ phải may mỗi ngày theo kế hoạch là bao nhiêu?
+
+@2509 [2.1.1] (gk22025)
+Giải bài toán bằng cách lập phương trình hoặc hệ phương trình: Để chuẩn bị tham gia kỳ thi tuyển sinh vào lớp $10$, bạn Quân đã lập kế hoạch sẽ làm xong $80$ bài tập trong khoảng thời gian nhất định với số lượng bài tập được chia đều trong các ngày. Trên thực tế, khi làm bài tập mỗi ngày bạn Quân đã làm thêm $2$ bài tập so với kế hoạch ban đầu nên đã hoàn thành sớm hơn $2$ ngày so với dự định. Hỏi theo kế hoạch, mỗi ngày bạn Quân phải làm xong bao nhiêu bài tập?
+→ kho ghi đáp án: 8
+
+@4056 [2.1.1] (thu102024)
+Theo kế hoạch, một xưởng may phải may xong $2500$ chiếc áo chống nắng trong một thời gian quy định. Thực tế do thời điểm bắt đầu vào hè và nhu cầu sử dụng áo chống nắng nhiều, xưởng đã quyết định tăng năng suất nên mỗi ngày xưởng đã may nhiều hơn $10$ chiếc áo so với số áo phải may trong một ngày theo kế hoạch. Vì vậy trước thời gian quy định $4$ ngày, xưởng đã may được $2160$ chiếc áo. Hỏi theo kế hoạch mỗi ngày xưởng phải may xong bao nhiêu chiếc áo chống nắng?
+
+@3727 [2.1.1] (thu102025)
+Nhà trường THPT Sơn Tây được công nhận là trường THPT chuyên Sơn Tây từ ngày $15/01/2025$. Nhà trường nhờ một tổ Công nhân làm Lôgo mới với số lượng $1800$ chiếc cho hơn $1760$ học sinh trong một số ngày dự định. Nhưng vì tổ công nhân làm chưa khoa học nên đã làm chậm mỗi ngày $20$ sản phẩm Lôgo so với dự định. Vì thế tổ công nhân đã xong sau dự định $3$ ngày. Hỏi theo dự định tổ công nhân sẽ cần làm mỗi ngày bao nhiêu Lôgo? (Với giả định các ngày tổ công nhân làm số Lôgo giống nhau)
+
+@ks15631.1 [2.1.1] (ks2024)
+Nhân dịp Tết Ất Tỵ 2025, một trường THCS tổ chức Hội chợ Tết Âm nhằm gây quỹ từ thiện. Các bạn học sinh lớp 9A dự định làm một số phong bao lì xì để bán trong hội chợ. Theo kế hoạch, các bạn dự kiến mỗi ngày làm 50 chiếc phong bao lì xì. Nhưng khi thực hiện, do trong lớp có nhiều bạn khéo tay nên mỗi ngày các bạn đã làm được 57 chiếc. Vì vậy lớp 9A không những đã hoàn thành trước kế hoạch một ngày mà còn làm thêm được 13 chiếc phong bao lì xì nữa. Hỏi theo kế hoạch, các bạn lớp 9A dự định làm bao nhiêu chiếc phong bao lì xì?
+
+@4155 [2.1.1] (thu102025)
+Để chuẩn bị cho không gian triển lãm nghệ thuật nhân dịp kỷ niệm $136$ năm ngày sinh Chủ tịch Hồ Chí Minh ($19/05/1890-19/05/2026$), tập thể lớp $9A$ nhận nhiệm vụ gấp $600$ bông sen giấy để trang trí cụm tiểu cảnh khối hình chữ S. Theo dự kiến, mỗi ngày lớp sẽ cử các bạn khéo tay nhất ở lại gấp một số lượng hoa nhất định. Tuy nhiên, khi bắt tay vào thực hiện, thực tế mỗi ngày các bạn đã gấp nhiều hơn dự kiến $10$ bông, do đó, $3$ ngày trước khi đến hạn, lớp đã gấp xong toàn bộ số bông sen giấy được giao. Hỏi theo kế hoạch ban đầu, mỗi ngày lớp phải gấp bao nhiêu bông sen giấy?
+
+@ks19554.2 [2.1.1] (ks2025)
+Để chuẩn bị tập dữ liệu huấn luyện cho một mô hình Trí tuệ Nhân tạo (AI), một kỹ sư dữ liệu được giao nhiệm vụ gán nhãn cho 750 hình ảnh trong một khoảng thời gian dự kiến. Tuy nhiên, khi bắt tay vào việc, người kỹ sư này đã viết thêm một đoạn mã tự động hóa để tối ưu thao tác. Nhờ đó, mỗi giờ người này gán nhãn được nhiều hơn dự kiến 100 hình ảnh. Kết quả là, không những hoàn thành công việc sớm hơn kế hoạch 45 phút, người kỹ sư còn gán nhãn vượt chỉ tiêu thêm 150 hình ảnh để làm phong phú tập dữ liệu. Hỏi theo kế hoạch ban đầu, mỗi giờ người kỹ sư đó phải gán nhãn bao nhiêu hình ảnh?
+
+@dc22.17 [2.1.1] (dc2024)
+Một người dự định sản xuất 120 sản phẩm trong một thời gian nhất định. Do tăng năng suất 4 sản phẩm mỗi giờ, nên đã hoàn thành sớm hơn dự định 1 giờ. Hãy tính năng suất dự kiến của người đó.
+
+@dc04.49 [2.1.1] (dc2025)
+Một phân xưởng theo kế hoạch phải dệt 3000 tấm thảm. Trong 8 ngày đầu họ đã thực hiện được đúng kế hoạch, những ngày còn lại họ đã dệt vượt mức một ngày 10 tấm, nên đã hoàn thành kế hoạch trước 2 ngày. Hỏi theo kế hoạch mỗi ngày phân xưởng phải dệt bao nhiêu tấm?
+
+@dc15.24 [2.1.1] (dc2024)
+Một nhóm thợ đặt kế hoạch sản xuất 500 sản phẩm với năng suất dự định. Trong 200 sản phẩm đầu họ làm với năng suất dự định, 300 sản phẩm sau họ vượt mức kế hoạch mỗi ngày 10 sản phẩm nên đã hoàn thành kế hoạch sớm hơn 1 ngày. Hỏi theo kế hoạch mỗi ngày nhóm sản xuất bao nhiêu sản phẩm?
+
+@dc09.16 [2.1.1] (dc2024)
+Một xưởng may phải may 1 500 chiếc áo trong thời gian quy định. Để hoàn thành sớm kế hoạch, mỗi ngày xưởng đã may được nhiều hơn 10 chiếc áo so với số áo phải may trong một ngày theo kế hoạch. Do đó, ba ngày trước khi hết thời hạn, xưởng đã may được 1 320 áo. Hỏi theo kế hoạch, mỗi ngày xưởng đó phải may xong bao nhiêu chiếc áo?
+
+@dc04.50 [2.1.1] (dc2025, dc2025)
+Một tổ sản xuất phải làm được 600 sản phẩm trong một thời gian quy định với năng suất quy định. Sau khi làm xong 400 sản phẩm tổ sản xuất tăng năng suất lao động, mỗi ngày làm tăng thêm 10 sản phẩm so với quy định. Vì vậy mà công việc được hoàn thành sớm hơn quy định một ngày. Hỏi theo quy định, mỗi ngày tổ sản xuất phải làm bao nhiêu sản phẩm?
+
+@dc04.48 [2.1.1] (dc2025)
+Một công nhân theo kế hoạch phải làm 85 sản phẩm trong một khoảng thời gian dự định. Nhưng do yêu cầu đột xuất, người công nhân đó phải làm thêm 96 sản phẩm. Do người công nhân mỗi giờ đã làm tăng thêm 3 sản phẩm, nên người đó đã hoàn thành công việc sớm hơn so với thời gian dự định là 20 phút. Hỏi mỗi giờ người công nhân đó làm bao nhiêu sản phẩm?
+
+@dc07.3 [2.1.1] (dc2025, dc2024)
+Một tổ sản xuất phải làm xong $4800$ bộ đồ bảo hộ y tế trong một số ngày quy định. Thực tế, mỗi ngày tổ đó đã làm được nhiều hơn $100$ bộ đồ bảo hộ y tế so với số bộ đồ bảo hộ y tế phải làm trong một ngày theo kế hoạch. Vì thế $8$ ngày trước khi hết thời hạn, tổ sản xuất đã làm xong $4800$ bộ đồ bảo hộ y tế đó. Hỏi theo kế hoạch, mỗi ngày tổ sản xuất phải làm bao nhiêu bộ đồ bảo hộ y tế? (Giả định rằng số bộ đồ bảo hộ y tế mà tổ đó làm xong trong mỗi ngày là bằng nhau)
+
+@dc11.12 [2.1.1] (dc2024)
+Theo kế hoạch, Công an tỉnh Khánh Hòa sẽ cấp 7200 thẻ Căn cước công dân cho địa phương A. Một tổ công tác được điều động đến địa phương A để cấp thẻ Căn cước công dân trong một thời gian nhất định. Khi thực hiện nhiệm vụ, tổ công tác đã cải tiến kĩ thuật nên mỗi ngày đã cấp tăng thêm được 40 thẻ Căn cước so với kế hoạch. Vì vậy, tổ công tác đã hoàn thành nhiệm vụ sớm hơn kế hoạch 2 ngày. Hỏi theo kế hoạch ban đầu, mỗi ngày tổ công tác sẽ cấp được bao nhiêu thẻ Căn cước?
+
+######## NHÓM 2.2 Bài toán Chuyển động
+
+==== DẠNG 2.2.1 Chuyển động cơ bản: cùng chiều, ngược chiều, đi và về (đề Hà Nội có 45 câu, đặt được 43)
+
+@dc04.11 [2.2.1] (dc2025)
+Bạn Lan và Mai đi xe đạp cùng xuất phát cùng một lúc từ $A$ đến $B$ dài $20$ km. Vận tốc của Lan hơn vận tốc của Mai là $2$ km/h nên Lan đến sớm hơn Mai $20$ phút. Vận tốc của Lan là
+⟦A. $14$ km/h. | B. $12$ km/h. | C. $18$ km/h. | D. $10$ km/h.⟧
+
+@2686 [2.2.1] (thu102025, ck22025)
+Quãng đường $AB$ dài $80\ \text{km}$. Hai xe khởi hành cùng một lúc từ $A$ để đi đến $B$.
+Vận tốc của xe thứ nhất lớn hơn vận tốc của xe thứ hai là $10\ \text{km/h}$ nên xe thứ nhất đến $B$ sớm hơn xe thứ hai là $24$ phút. Tính vận tốc của xe thứ hai.
+→ kho ghi đáp án: 40
+
+@3461 [2.2.1] (ck22024, ks2025)
+Giải bài toán sau bằng cách lập phương trình:
+Một ô tô và một xe máy khởi hành cùng một lúc từ $A$ để đi đến $B$. Vận tốc của ô tô lớn hơn vận tốc của xe máy là $10$ km/h nên ô tô đến $B$ sớm hơn xe máy $30$ phút. Biết quãng đường $AB$ dài $100$ km. Tính vận tốc của xe máy.
+
+@ks16653.3 [2.2.1] (ks2024, ks2024)
+Một ô tô khách và một ô tô tải khởi hành cùng một lúc từ bến xe A đến thị trấn B. Do trọng tải của xe tải lớn nên xe tải đi chậm hơn xe khách 10km/h. Xe khách đến thị trấn B sớm hơn xe tải 1 giờ 6 phút. Tính vận tốc mỗi xe biết quảng đường từ bến xe A đến thị trấn B là 132 km.
+
+@3539 [2.2.1] (ck22024, ks2024, dc2024)
+Một người đi ô tô từ $A$ đến $B$ cách nhau $100$ km với vận tốc xác định. Khi từ $B$ trở về $A$ người đó đi theo đường khác dài hơn đường cũ $20$ km nhưng với vận tốc lớn hơn vận tốc lúc đi mỗi giờ $20$ km. Vì vậy, thời gian về ít hơn thời gian đi $30$ phút. Tính vận tốc lúc đi.
+
+@3584 [2.2.1] (ck22025, thu102024)
+Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:
+Một xe máy và một ô tô cùng đi từ địa điểm $A$ đến địa điểm $B$, quãng đường $AB$ dài $60\ km$. Vận tốc của ô tô lớn hơn vận tốc của xe máy là $20\ km/h$. Biết rằng ô tô khởi hành sau xe máy $30$ phút nhưng đến $B$ cùng lúc với xe máy. Tính vận tốc của xe máy.
+
+@2602 [2.2.1] (gk22024)
+Một ô tô và một xe máy cùng khởi hành để đi từ $A$ đến $B$. Do vận tốc của ô tô lớn hơn vận tốc xe máy là $20$ km/h nên ô tô đến $B$ sớm hơn xe máy $30$ phút. Tính vận tốc mỗi xe biết quãng đường $AB$ dài $120$ km.
+
+@ks18728.1 [2.2.1] (ks2025)
+Hai ô tô khởi hành cùng một lúc từ A đến B. Vận tốc của ô tô thứ nhất lớn hơn vận tốc của ô tô thứ hai là 15km/h nên ô tô thứ nhất đến trước ô tô thứ hai 30 phút. Tính vận tốc mỗi ô tô biết quãng đường AB dài 150km.
+
+@4250 [2.2.1] (thu102025)
+Một người đi xe máy dự định đi từ $A$ đến $B$ với vận tốc $40\ km/h$. Do có công việc đột xuất ở $B$ nên người này đã tăng vận tốc thêm $10\ km/h$ và đã đến $B$ sớm hơn dự định $30$ phút. Tìm độ dài quãng đường $AB$?
+
+@4271 [2.2.1] (thu102025, dc2024)
+Một người đi xe đạp từ A đến B cách nhau $36\ km$. Khi đi từ B trở về A, người đó tăng vận tốc thêm $3\ km/h$, vì vậy thời gian về ít hơn thời gian đi là $36$ phút. Tính vận tốc của người đi xe đạp khi đi từ A đến B.
+
+@2575 [2.2.1] (gk22025)
+Một ô tô và một xe máy cùng khởi hành để đi từ $A$ đến $B$. Do vận tốc của ô tô lớn hơn vận tốc của xe máy là $25$ km/h nên ô tô đến $B$ sớm hơn xe máy $60$ phút. Tính vận tốc mỗi xe biết quãng đường $AB$ dài $150$ km.
+
+@4049 [2.2.1] (thu102024)
+Anh Đông chở hàng bằng xe đạp lên chợ trung tâm để bán. Lúc về, anh đã tăng tốc độ thêm $3\ km$, do đó thời gian về ít hơn thời gian đi là $20$ phút. Tính tốc độ của anh Đông lúc đi, biết quãng đường từ nhà anh đến chợ là $20\ km$.
+
+@3854 [2.2.1] (thu102027)
+Một người đi xe máy từ tỉnh $A$ đến tỉnh $B$ với vận tốc trung bình $40$ km/h. Khi từ $B$ trở về $A$, người đó đi với vận tốc trung bình $30$ km/h nên thời gian về nhiều hơn thời gian đi là $45$ phút. Tính độ dài quãng đường từ $A$ đến $B$.
+
+@ks16617.3 [2.2.1] (ks2024)
+Một người đi xe máy từ tỉnh A đến tỉnh B. Sau đó 15 phút có một ô tô đi từ B về A với vận tốc lớn hơn vận tốc của xe máy là 10 km/h. Xe máy gặp ô tô tại một địa điểm ở chính giữa AB. Tính vận tốc của ô tô, biết rằng quãng đường AB dài 60 km.
+
+@3563 [2.2.1] (ck22025)
+Một người dự định đi xe máy từ $A$ đến $B$ với quãng đường dài $100$ km. Do có công việc đột xuất ở $B$ nên người đó đã tăng vận tốc thêm $10$ km/h và đã đến $B$ sớm hơn dự định $30$ phút. Hỏi người đó dự định đi với vận tốc là bao nhiêu km/h?
+
+@4141 [2.2.1] (thu102025, dc2025, dc2024)
+Anh Hùng đi ô tô trên quãng đường $AB$ dài $100km$. Khi đi từ $B$ trở về $A$ trên con đường cũ, anh Hùng giảm vận tốc so với lúc đi mỗi giờ $10km$. Vì vậy thời gian lúc về nhiều hơn lúc đi là $30$ phút. Tính vận tốc lúc anh Hùng đi từ $A$ đến $B$.
+
+@2559 [2.2.1] (gk22025)
+Một người đi xe đạp từ $A$ đến $B$ với vận tốc không đổi. Khi đi từ $B$ về $A$ người đó giảm vận tốc $3$ km/h so với lúc đi nên thời gian đi ít hơn thời gian về là $6$ phút. Tính vận tốc người đi xe đạp lúc đi và về, biết quãng đường $AB$ dài $6$ km.
+
+@4223 [2.2.1] (thu102024)
+Quãng đường $AB$ dài $180$ km. Một xe máy khởi hành từ $A$ đến $B$ với vận tốc không đổi. Sau đó $24$ phút một ô tô cũng khởi hành từ $A$ nhưng đi với vận tốc lớn hơn vận tốc xe máy là $5$ km/h nên đã đến $B$ cùng lúc với xe máy. Tính vận tốc của xe máy.
+
+@2451 [2.2.1] (gk22024)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Quãng đường $AB$ dài $270$ km, hai ô tô khởi hành cùng một lúc đi từ $A$ đến $B$, ô tô thứ nhất chạy nhanh hơn ô tô thứ hai $12$ km/h nên đến trước ô tô thứ hai $45$ phút. Tính vận tốc mỗi xe.
+
+@ks15591.3 [2.2.1] (ks2024)
+Hai thành phố A và B cách nhau 120 km. Một xe máy khởi hành từ A đến B, cùng lúc đó một ô tô cũng khởi hành từ B đến A trên cùng con đường với vận tốc lớn hơn vận tốc của xe máy là 10 km/h. Khi ô tô đến A được 36 phút thì xe máy cũng đến B. Tính vận tốc của xe máy.
+
+@3484 [2.2.1] (ck22025)
+Một ô tô và một xe máy khởi hành cùng một lúc để đi từ $A$ đến $B$. Biết quãng đường $AB$ dài $90$ km và vận tốc của ô tô lớn hơn vận tốc xe máy $15$ km/h nên ô tô đến $B$ sớm hơn xe máy $30$ phút (biết vận tốc mỗi xe không đổi trên toàn bộ quãng đường). Tính vận tốc mỗi xe?
+
+@3517 [2.2.1] (ck22025, dc2025, dc2024)
+Quãng đường từ $A$ đến $B$ dài $90$ km. Một người đi xe máy từ $A$ đến $B$. Khi đến $B$, người đó nghỉ $30$ phút rồi quay trở về $A$ với vận tốc lớn hơn vận tốc lúc đi là $9$ km/h. Thời gian kể từ lúc bắt đầu đi từ $A$ đến lúc trở về $A$ là $5$ giờ. Tính vận tốc xe máy lúc đi từ $A$ đến $B$.
+
+@2657 [2.2.1] (gk22025, dc2024)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một người đi xe máy từ $A$ đến $B$. Vì có việc gấp phải đến $B$ trước thời gian dự định là $45$ phút nên người đó tăng vận tốc thêm mỗi giờ $10$ km. Tính vận tốc mà người đó dự định đi (km/h), biết quãng đường $AB$ dài $90$ km.
+→ kho ghi đáp án: 30
+
+@ks15941.1 [2.2.1] (ks2024)
+Một ô tô khách và một ô tô tải cùng xuất phát từ địa điểm A đi đến địa điểm B, quãng đường dài 180 km. Do vận tốc của ô tô khách lớn hơn ô tô tải 10 km/h nên ô tô khách đến B trước ô tô tải 36 phút. Tính vận tốc của mỗi ô tô. Biết rằng trong quá trình đi từ A đến B vận tốc của mỗi ô tô không đổi.
+
+@2592 [2.2.1] (gk22024)
+Một người đi xe máy từ $A$ đến $B$ trên quãng đường dài $90\ \text{km}$. Lúc quay lại từ $B$ về $A$, người đó đi một đường khác dài $100\ \text{km}$ với vận tốc lớn hơn vận tốc lúc đi $10\ \text{km/h}$. Tính vận tốc của người đó lúc đi từ $A$ đến $B$, biết rằng thời gian lúc về ít hơn thời gian lúc đi $15$ phút.
+→ kho ghi đáp án: 40
+
+@4264 [2.2.1] (thu102025)
+Khôi đi xe đạp từ nhà đến trường trên quãng đường dài $4\ km$. Khi đi từ trường về nhà vẫn trên con đường đó, Khôi đạp xe với vận tốc trung bình lớn hơn vận tốc trung bình lúc đi là $2\ km/h$. Tổng thời gian đạp xe cả đi và về của Khôi là $44$ phút. Tính vận tốc đạp xe trung bình của Khôi lúc đi từ nhà đến trường.
+
+@2621 [2.2.1] (gk22025)
+Giải bài toán sau bằng cách lập phương trình.
+Một người đi xe máy từ địa điểm $A$ đến địa điểm $B$ cách nhau $60$ km. Khi trở về từ địa điểm $B$ về địa điểm $A$, do trời mưa nên tốc độ lúc về giảm so với lúc đi là $10$ km/h và thời gian lúc về nhiều hơn thời gian lúc đi là $30$ phút. Tính tốc độ lúc về của người đó.
+→ kho ghi đáp án: 30
+
+@ks16798.2 [2.2.1] (ks2024)
+Để tham dự giải Bóng rổ, bạn Minh đi xe đạp từ nhà đến sân thi đấu trên quãng đường dài 6 km. Khi từ sân thi đấu trở về nhà, bạn vẫn đi theo con đường cũ nhưng đã tăng vận tốc thêm 3 km/h. Biết rằng tổng thời gian đạp xe cả khi đi và khi về của bạn là 54 phút. Tính vận tốc của bạn Minh khi đi từ nhà đến sân thi đấu.
+
+@3953 [2.2.1] (thu102025) ẢNH: https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/2a594c1f-c4db-4daa-8a5e-963ba78e3d30_a9e47443_p2c3.png
+Hai ô tô chuyển động đều, xuất phát tại cùng một thời điểm với tốc độ trung bình như nhau là $60$ km/h từ hai vị trí $A$ và $B$ theo hai hướng vuông góc với nhau để cùng đi về bến cuối $O$ (Hình bên). Vị trí $A$ cách bến $57$ km, vị trí $B$ cách bến $50$ km. Sau mấy giờ xuất phát hai xe vừa chưa đến $O$ vừa cách nhau $13$ km?
+
+@2587 [2.2.1] (gk22024)
+Bạn Hoa đi xe đạp từ nhà đến địa điểm $A$ với vận tốc không đổi. Khi từ địa điểm $A$ trở về nhà vẫn trên con đường đó, bạn Hoa tăng vận tốc thêm $4$ km/h so với vận tốc dự định, do đó thời gian về ít hơn thời gian đi là $15$ phút. Tính vận tốc của bạn Hoa lúc đi biết rằng quãng đường từ nhà bạn Hoa đến địa điểm $A$ dài $12$ km.
+→ kho ghi đáp án: 12
+
+@2540 [2.2.1] (gk22024)
+Cho quãng đường từ địa điểm $A$ tới địa điểm $B$ dài $90\ \text{km}$. Lúc $6$ giờ một xe máy đi từ $A$ để tới $B$. Lúc $6$ giờ $30$ phút cùng ngày, một ô tô cũng đi từ $A$ để tới $B$ với vận tốc lớn hơn vận tốc xe máy $15\ \text{km/h}$ (Hai xe chạy trên cùng một con đường đã cho). Hai xe nói trên đều đến $B$ cùng lúc. Tính vận tốc mỗi xe.
+
+@ks18732.1 [2.2.1] (ks2025)
+Một ô tô đi từ Hà Nội đến Hải Phòng với vận tốc trung bình 60km/h. Khi từ Hải Phòng về Hà Nội trên cùng quãng đường đó, do điều kiện thời tiết xấu nên ô tô đi với vận tốc trung bình 45km/h. Biết thời gian ô tô đi từ Hà Nội đến Hải Phòng ít hơn thời gian ô tô đi từ Hải Phòng về Hà Nội là 40 phút, tính độ dài quãng đường ô tô đã đi từ Hà Nội đến Hải Phòng.
+
+@3659 [2.2.1] (v102025)
+Một ô tô đi từ Hà Nội đến Hải Phòng với vận tốc trung bình $60\ km/h$. Khi từ Hải Phòng về Hà Nội trên cùng quãng đường đó, do điều kiện thời tiết xấu nên ô tô đi với vận tốc trung bình $40\ km/h$. Biết thời gian ô tô đi từ Hà Nội đến Hải Phòng ít hơn thời gian ô tô đi từ Hải Phòng về Hà Nội là $1$ giờ, tính độ dài quãng đường ô tô đã đi từ Hà Nội đến Hải Phòng.
+
+@3847 [2.2.1] (thu102025)
+Nhân kỷ niệm $94$ năm ngày thành lập Đoàn thanh niên cộng sản Hồ Chí Minh, nhà trường tổ chức cho học sinh tham quan trải nghiệm tại khu du lịch Khoang Xanh - Suối Tiên bằng xe ô tô. Nhưng do Nam say xe nên bố chở Nam từ trường đến địa điểm tham quan bằng xe máy. Để có thể đến khu du lịch cùng lúc với các bạn, bố Nam phải xuất phát trước $25$ phút. Tính vận tốc mỗi xe, biết vận tốc ô tô lớn hơn vận tốc xe máy là $20$ km/h và quãng đường từ trường đến khu du lịch là $50$ km.
+
+@dc04.43 [2.2.1] (dc2025)
+Hai ô tô cùng đi từ A đến B với quãng đường dài 200km. Vận tốc của xe thứ nhất lớn hơn vận tốc của xe thứ hai là 10km/h nên xe thứ nhất đến B trước xe thứ hai là 1 giờ. Tính vận tốc của mỗi xe.
+
+@dc05.2 [2.2.1] (dc2025)
+Quãng đường AB dài $200$ km. Lúc 8 giờ, một xe tải đi từ A đến B; 40 phút sau, một xe con cũng đi từ A đến B với vận tốc xe tải $10$ km/h. Hai xe đến B cùng một lúc. Hỏi hai xe đến B lúc mấy giờ?
+
+@dc04.42 [2.2.1] (dc2025)
+Hai ô tô khởi hành cùng một lúc từ thành phố A đến thành phố B cách nhau 90km. Tốc độ của xe thứ hai nhanh hơn tốc độ của xe thứ nhất là 10km/h nên đã đến sớm hơn xe thứ nhất 27 phút. Tính tốc độ của mỗi xe.
+
+@dc04.40 [2.2.1] (dc2025)
+Một người đi xe máy từ A đến B cách nhau 30km. Khi đi từ B trở về A, nhờ xuôi gió nên tốc độ lúc về nhanh hơn tốc độ lúc đi là 5km/h. Vì thế thời gian về ít hơn thời gian đi là 5 phút. Tính tốc độ của xe máy khi đi từ A đến B.
+
+@dc21.17 [2.2.1] (dc2024)
+Một xe khách và một xe du lịch khởi hành đồng thời từ A đi đến B. Biết vận tốc của xe du lịch lớn hơn vận tốc của xe khách là 20 km/h. Do đó xe du lịch đến B trước xe khách 50 phút. Tính vận tốc của mỗi xe, biết quãng đường AB dài 100 km.
+
+@dc10.51 [2.2.1] (dc2025, dc2024)
+Quãng đường AB dài 90 km, có hai ô tô khởi hành cùng một lúc. Ô tô thứ nhất đi từ A đến B ô tô thứ hai đi từ B đến A. Sau 1 giờ hai xe gặp nhau và tiếp tục đi. Xe ô tô thứ hai tới A trước xe thứ nhất tới B là 27 phút. Tính vận tốc của mỗi xe.
+
+@dc07.2 [2.2.1] (dc2025, dc2024)
+Một ô tô và một xe máy cùng khởi hành từ địa điểm A và đi đến địa điểm B. Do vận tốc của ô tô lớn hơn vận tốc của xe máy là $20$ km/h nên ô tô đến B sớm hơn xe máy $30$ phút. Biết quãng đường AB dài $60$ km, tính vận tốc của mỗi xe. (Giả định rằng vận tốc mỗi xe là không đổi trên toàn bộ quãng đường AB).
+
+@dc09.14 [2.2.1] (dc2024)
+Một máy bay khởi hành từ Hà Nội vào Thành phố Hồ Chí Minh, sau đó nghỉ 96 phút và tiếp tục bay về Hà Nội với vận tốc lớn hơn vận tốc lúc đi là 100 km/h. Tổng thời gian của cả hành trình, kể từ khi xuất phát từ Hà Nội đến khi quay về Hà Nội là 6 giờ. Tính vận tốc của máy bay lúc đi, biết quãng đường bay Hà Nội – Thành phố Hồ Chí Minh dài khoảng 1 200 km.
+
+@dc11.52 [2.2.1] (dc2024)
+Trong giờ thể dục hai bạn An và Bình chạy bền trong trên cùng một quãng đường dài 2 km và xuất phát tại cùng một thời điểm. Biết bạn An chạy bền với vận tốc trung bình lớn hơn vận tốc trung bình của bạn Bình là 2 km/h và về đích sớm hơn bạn Bình 5 phút. Tính thời gian chạy hết quãng đường của mỗi bạn ( giả sử vận tốc của mỗi bạn không đổi trong suốt quãng đường ).
+
+==== DẠNG 2.2.2 Chuyển động: thay đổi giữa chừng (nghỉ, đổi vận tốc) (đề Hà Nội có 15 câu, đặt được 13)
+
+@dc24.13 [2.2.2] (dc2024)
+Một ô tô phải đi quãng đường AB dài $60$ km trong một thời gian nhất định. Xe đi nửa quãng đường đầu với vận tốc hơn dự định là $10$km/h và đi nửa sau kém hơn dự định $6$km/h. Biết ô tô đã đến đúng như dự định. Tính thời gian người đó dự định đi quãng đường AB;
+⟦A. 3 giờ | B. 2 giờ | C. 4 giờ | D. 5 giờ⟧
+
+@2581 [2.2.2] (gk22025)
+Một người lái ô tô đi trên quãng đường dài $160\ \text{km}$. Sau khi đi được $100\ \text{km}$ với vận tốc không đổi, ô tô tăng vận tốc thêm $15\ \text{km/h}$ trên quãng đường còn lại. Biết thời gian ô tô đi hết toàn bộ quãng đường là $2$ giờ. Tính vận tốc của ô tô lúc đầu (đơn vị km/h).
+→ kho ghi đáp án: 75
+
+@3751 [2.2.2] (thu102025)
+Một người dự định đi xe máy từ $A$ đến $B$ với vận tốc không đổi. Sau khi đi được $1$ giờ, người đó dừng nghỉ $15$ phút. Vì vậy để tới $B$ đúng thời gian dự định, người đó phải tăng vận tốc thêm $10$ km/h trên quãng đường còn lại. Tính vận tốc dự định của người đó (đơn vị: km/h), biết quãng đường $AB$ dài $60$ km.
+
+@ks18794.1 [2.2.2] (ks2025)
+Một bác tài xế chở hàng từ Hà Nội đến làng cổ Đường Lâm theo lịch hẹn, trên quãng đường có độ dài 55km. Xe xuất phát lúc 7 giờ sáng và phải đến nơi lúc 8 giờ 20 phút. Sau khi đi được 40km với vận tốc không đổi, để kịp giao hàng đúng giờ, xe đã tăng vận tốc thêm 5km/h ở quãng đường còn lại. Tính vận tốc ban đầu của xe chở hàng.
+
+@4087 [2.2.2] (thu102025)
+Một người đi xe máy từ địa điểm $A$ đến địa điểm $B$ cách nhau $90\ km$ với vận tốc dự định không đổi. Sau khi đi được một phần ba quãng đường, xe bị hỏng nên người đó phải dừng lại sửa xe mất $30$ phút. Để đến $B$ đúng thời gian dự định, người đó đã phải tăng vận tốc thêm $10\ km/h$ trên quãng đường còn lại. Tính vận tốc dự định của người đi xe máy đó.
+
+@ks18710.3 [2.2.2] (ks2025)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Hàng ngày bạn Bình đi học bằng xe đạp, quãng đường từ nhà đến trường dài 4 km. Hôm nay, khi đã đi được 1 km thì xe đạp bị hỏng, ngay lập tức Bình đi nhờ đến trường bằng xe máy với vận tốc lớn hơn vận tốc khi đi xe đạp là 24 km/h, vì thế Bình đã đến trường sớm hơn 10 phút. Tính vận tốc của bạn Bình khi đi học bằng xe đạp.
+
+@2500 [2.2.2] (gk22025)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một người dự định lái xe máy từ Hà Nội đến Hải Phòng dài $120\ \text{km}$ với vận tốc không đổi. Sau khi đi được $\dfrac{1}{2}$ quãng đường với vận tốc ban đầu, người đó nghỉ $30$ phút. Để đến nơi đúng thời gian dự định, người đó tăng vận tốc thêm $10\ \text{km}$ mỗi giờ. Tính vận tốc ban đầu của xe máy (đơn vị: $\text{km/h}$).
+→ kho ghi đáp án: 30
+
+@3734 [2.2.2] (thu102025)
+Năm $2025$, nhân kỷ niệm $135$ năm ngày sinh của Chủ tịch Hồ Chí Minh, Lan và gia đình vào thăm quê Bác trên một chuyến xe du lịch từ Hà Nội đến Nghệ An cách nhau $336$ km trong một thời gian đã định. Đi được $1$ giờ $30$ phút thì xe nghỉ, nhưng vì thời gian nghỉ quá $30$ phút so với dự định nên để đến nơi đúng thời gian đã định, xe phải tăng tốc thêm $7$ km mỗi giờ. Tính vận tốc lúc đầu của xe. (Giả định xe đi luôn tuân thủ luật giao thông và đảm bảo an toàn).
+
+@4102 [2.2.2] (thu102025)
+Hàng ngày, bạn Nam đi học từ nhà đến trường trên quãng đường $12km$ bằng xe máy điện với vận tốc không đổi. Hôm nay, vẫn trên đoạn đường đó, $3km$ đầu bạn Nam đi với vận tốc như thường ngày, sau đó vì xe non hơi nên bạn đã dừng lại $3$ phút để bơm. Để đến trường đúng giờ, bạn Nam phải tăng vận tốc lên thêm $6km/h$. Tính vận tốc xe máy điện của bạn Nam khi tăng tốc. Với vận tốc đó, bạn Nam có vi phạm luật giao thông hay không? Tại sao? Biết rằng đoạn đường bạn Nam đi giới hạn tốc độ tối đa là $40km/h$.
+
+@dc21.15 [2.2.2] (dc2024)
+Một xe ô tô dự định đi từ A đến B với vận tốc 50 km/h. Nhưng sau khi đi được 30 km thì dừng lại 10 phút. Vì vậy để đến B đúng dự định thì xe tải phải tăng vận tốc thêm 10 km/h trên đoạn đường còn lại. Tính quãng đường AB.
+
+@dc04.41 [2.2.2] (dc2025)
+Một người dự định đi từ A đến B cách nhau 36km trong thời gian nhất định. Sau khi đi được nửa đường, người đó nghỉ 18 phút. Do đó, để đến B đúng hẹn người đó tăng vận tốc thêm 2km/h trên quãng đường còn lại. Tính vận tốc lúc đi.
+
+@dc12.12 [2.2.2] (dc2024)
+Một ô tô đi trên quãng đường AB dài 400 km. Sau khi đi được 180km thì ô tô tăng vận tốc thêm 10km/giờ so với vận tốc lúc đầu trên quãng đường còn lại. Tính vận tốc lúc đầu của ô tô, biết thời gian đi hết cả quãng đường AB là 8 giờ
+
+@dc14.14 [2.2.2] (dc2024)
+Bác An đi xe máy từ nhà đến nơi làm việc cách nhau 60 km với vận tốc dự định trước. Sau khi đi được $\dfrac{1}{3}$ quãng đường, do điều kiện thời tiết không thuận lợi nên trên quãng đường còn lại bác An phải đi với vận tốc ít hơn so với vận tốc dự định ban đầu 10 km/h. Tính vận tốc dự định của bác An khi đi từ nhà đến nơi làm việc, biết bác An đến nơi làm việc muộn hơn dự định 20 phút.
+
+==== DẠNG 2.2.3 Cho vận tốc dòng nước, quãng đường xuôi chiều - ngược chiều và tổng hiệu thời gian (đề Hà Nội có 25 câu, đặt được 23)
+
+@ks16317.2 [2.2.3] (ks2024)
+Một canô đi từ bến A đến bến B rồi trở về A ngay. Hai bến sông cách nhau 40km và tổng thời gian cả đi và về của ca nô là 3 giờ 20 phút. Tính vận tốc riêng của ca nô biết vận tốc dòng nước là 5km/h.
+
+@3740 [2.2.3] (thu102025)
+Một ca nô xuôi dòng từ bến $A$ đến bến $B$ rồi chạy ngược dòng từ $B$ về $A$ hết tất cả $4$ giờ. Tính vận tốc thực của ca nô, biết quãng đường sông $AB$ dài $35$ km và vận tốc dòng nước là $3$ km/h.
+
+@4284 [2.2.3] (thu102025)
+Một chiếc ca nô chuyển động xuôi dòng từ A đến B sau đó ngược dòng từ B về A hết tổng cộng $6$ giờ. Biết quãng đường sông từ A đến B dài $144\ km$ và vận tốc của dòng nước là $7\ km/h$. Tính vận tốc của ca nô khi nước yên lặng.
+
+@ks19613.2 [2.2.3] (ks2025)
+Một chiếc ca nô xuôi dòng từ bến A đến bến B cách nhau 90 km. Khi đến B, ca nô nghỉ 30 phút rồi quay về A. Thời gian từ lúc xuất phát đến lúc quay về A mất 8 giờ 45 phút. Tính tốc độ riêng của ca nô, biết tốc độ dòng nước là 2 km/h.
+
+@4291 [2.2.3] (thu102025, dc2025)
+Một ca nô chuyển động xuôi dòng từ bến A đến bến B sau đó chuyển động ngược dòng từ B về A hết tổng thời gian là $4$ giờ. Biết quãng đường sông từ A đến B dài $30\ km$ và vận tốc dòng nước là $4\ km/h$. Tính vận tốc của ca nô khi nước yên lặng.
+
+@3568 [2.2.3] (ck22025)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình:
+Một ca nô xuôi dòng từ $A$ đến $B$ cách nhau $63$ km, rồi ngược dòng trở lại $56$ km. Tổng thời gian cả đi lẫn về của ca nô hết $3$ giờ $45$ phút. Tính vận tốc thực của ca nô biết vận tốc dòng nước là $4$ km/h.
+
+@4230 [2.2.3] (thu102024)
+Bác Tâm đi ca nô xuôi dòng sông từ bến $A$ đến bến $B$ dài $48$ km. Khi đến bến $B$, ca nô nghỉ $30$ phút sau đó lại ngược dòng từ bến $B$ về bến $A$. Tổng thời gian kể từ lúc bác Tâm đi ca nô từ bến $A$ đến khi ca nô quay trở về bến $A$ là $4$ giờ $6$ phút. Tìm vận tốc riêng của ca nô, biết vận tốc dòng nước là $3$ km/h.
+
+@4175 [2.2.3] (ck22025)
+Giải bài toán bằng cách lập phương trình hoặc hệ phương trình:
+Một ca nô chạy xuôi dòng một khúc sông dài $120$ km, sau đó chạy ngược dòng $96$ km trên khúc sông đó. Tính vận tốc riêng của ca nô, biết rằng vận tốc của dòng nước là $4$ km/h và thời gian ca nô chạy xuôi dòng ít hơn thời gian ca nô chạy ngược dòng là $1$ giờ.
+
+@2466 [2.2.3] (gk22024)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Lúc $6$ giờ $30$ phút sáng, một ca nô xuôi dòng sông từ $A$ đến $B$ dài $48\ \text{km}$. Khi đến $B$, ca nô nghỉ $30$ phút sau đó ngược dòng từ $B$ về $A$ lúc $10$ giờ $36$ phút cùng ngày. Tìm vận tốc riêng của ca nô biết vận tốc dòng nước là $3\ \text{km/h}$.
+→ kho ghi đáp án: 27
+
+@4162 [2.2.3] (thu102025)
+Lúc $9$ giờ một ca nô chạy xuôi dòng từ bến $A$ đến bến $B$. Khi đến bến $B$ ca nô nghỉ $30$ phút rồi chạy ngược dòng trở về đến bến $A$ lúc $11$ giờ $18$ phút cùng ngày. Tính vận tốc của ca nô khi nước yên lặng, biết khoảng cách giữa hai bến $A$ và $B$ là $16km$ và vận tốc dòng nước là $2km/h$. (Giả định rằng vận tốc của ca nô khi nước yên lặng không thay đổi.)
+
+@ks19639.3 [2.2.3] (ks2025)
+Một ca-nô xuôi dòng từ bến A đến bến B cách nhau 80 km. Ngay khi đến bến B, ca-nô lập tức quay ngược lại về bến A. Khi đi ngược dòng được 64 km thì ca-nô gặp một chiếc bè nứa. Biết chiếc bè nứa này được thả trôi tự do từ bến A cùng lúc ca-nô bắt đầu xuất phát từ A, và vận tốc dòng nước là 2 km/h. Tính vận tốc riêng của ca-nô (giả sử vận tốc riêng của ca-nô không đổi).
+
+@dc15.20 [2.2.3] (dc2024)
+Một ca nô xuôi và ngược trên một khúc sông dài 40 km, mất 4 giờ 30 phút. Biết vận tốc của dòng nước là 2 km/h. Tính vận tốc thực của ca nô.
+
+@dc22.22 [2.2.3] (dc2025, dc2024)
+Một tàu thủy chạy trên khúc sông dài 120 km, cả đi và về mất 6 giờ 45 phút. Tính vận tốc của tàu thủy khi nước yên lặng, biết rằng vận tốc của dòng nước là 4 km/h.
+
+@dc04.45 [2.2.3] (dc2025)
+Một canô chạy trên khúc sông dài 30km. Thời gian canô xuôi dòng ít hơn thời gian canô ngược dòng là 1giờ 30 phút. Tìm vận tốc của canô biết vận tốc dòng nước là 5km/h.
+
+@dc21.16 [2.2.3] (dc2024)
+Một tàu thủy chạy xuôi dòng một khúc sông dài 72 km, sau đó chạy ngược dòng khúc sông ấy 54 km hết tất cả 6 giờ. Tính vận tốc riêng của tàu thủy biết vận tốc của dòng nước là 3 km/h.
+
+@dc24.32 [2.2.3] (dc2024)
+Một ca nô xuôi dòng $50$ km rồi ngược dòng $30$ km. Biết thời gian đi xuôi dòng lâu hơn thời gian ngược dòng là $30$ phút và vận tốc đi xuôi dòng lớn hơn vận tốc đi ngược dòng là $5$ km/h. Tính vận tốc lúc đi xuôi dòng?
+
+@dc12.13 [2.2.3] (dc2024)
+Một tàu tuần tra chạy ngược dòng 60km, sau đó chạy xuôi dòng 48 km trên cùng một dòng sông có vận tốc của dòng nước là 2km/h. Tính vận tốc của tàu tuần tra khi nước yên lặng, biết thời gian xuôi dòng ít hơn thời gian ngược dòng là 1 giờ.
+
+@dc11.14 [2.2.3] (dc2024)
+Lúc 7 giờ sáng, một ca nô xuôi dòng sông từ bến A đến bến B dài 36km. Khi đến bến B, ca nô nghỉ 30 phút. Sau đó, ca nô lại ngược dòng từ bến B về đến bến A lúc 10 giờ 48 phút cùng ngày. Tính vận tốc riêng của ca nô, biết vận tốc dòng nước là $2\,\text{km/h}$.
+
+@dc11.36 [2.2.3] (dc2024, dc2024)
+Khoảng cách giữa hai bến sông C và D là 60km. Một ca nô đi xuôi dòng từ bến C đến bến D, nghỉ 36 phút rồi đi ngược dòng quay lại bến C. Kể từ lúc khởi hành đến khi về tới bến C hết tất cả 7 giờ. Tìm vận tốc của ca nô trong nước yên lặng, biết rằng vận tốc nước chảy là 5km/h.
+
+@dc22.21 [2.2.3] (dc2024)
+Một ca nô xuôi từ $A$ đến $B$ với vận tốc xuôi dòng là 30 km/h, sau đó lại ngược từ $B$ về $A$. Thời gian xuôi ít hơn thời gian ngược là 1 giờ 20 phút. Tính khoảng cách giữa hai bến $A$ và $B$ biết vận tốc dòng nước là 5 km/h và vận tốc riêng của ca nô khi xuôi và ngược dòng là không đổi.
+
+@dc04.44 [2.2.3] (dc2025)
+Khoảng các giữa hai bến sông A và B là 12km. Một tàu du lịch đi từ bến A đến bến B, nghỉ 60 phút ở bến B rồi quay lại bến A. Thời gian kể từ lúc khởi hành đến khi về đến bến A là 3,5 giờ. Hãy tìm vận tốc thực của tàu du lịch (tức là vận tốc của tàu khi nước yên lặng), biết rằng vận tốc của dòng nước là 2km/h.
+
+@dc09.13 [2.2.3] (dc2024)
+Khoảng cách giữa hai bến sông A và B là 36 km. Một tàu du lịch đi từ bến A đến bến B, nghỉ 30 phút ở bến B rồi quay lại bến A. Thời gian kể từ lúc khởi hành đến khi về đến bến A là 5,5 giờ. Hãy tìm vận tốc thực của tàu du lịch (tức là vận tốc của tàu khi nước yên lặng), biết rằng vận tốc của dòng nước là 3 km/h.
+
+@dc05.3 [2.2.3] (dc2025)
+Một ca nô xuôi dòng trên một khúc sông từ bến A đến bến B dài $90$ km, sau đó lại đi ngược dòng đến địa điểm C cách bến B $60$ km. Thời gian ca nô ngược dòng ít hơn thời gian ca nô xuôi dòng là 15 phút. Tính vận tốc của ca nô khi dòng nước yên lặng (biết vận tốc của dòng nước là $5$ km/h, vận tốc của ca nô khi dòng nước yên lặng nhỏ hơn $50$ km/h)
+
+######## NHÓM 2.3 Bài toán Công việc chung - riêng
+
+==== DẠNG 2.3.1 Cho thời gian làm chung và tổng - hiệu thời gian làm riêng (đề Hà Nội có 9 câu, đặt được 7)
+
+@3574 [2.3.1] (ck22025)
+Hai vòi nước cùng chảy vào một bể không có nước sau $4$ giờ thì đầy bể. Nếu chảy một mình thì vòi thứ nhất chảy đầy bể nhanh hơn vòi thứ hai chảy đầy bể là $6$ giờ. Hỏi nếu chảy một mình thì mỗi vòi chảy đầy bể trong bao lâu?
+
+@dc10.50 [2.3.1] (dc2025, dc2024)
+Hai vòi nước cùng chảy vào một bể thì 6 giờ đầy bể. Nếu mở vòi chảy một mình cho đầy bể thì vòi thứ hai cần nhiều hơn vòi thứ nhất 5 giờ. Tính thời gian để mỗi vòi chảy một mình đầy bể.
+
+@dc16.14 [2.3.1] (dc2024)
+Hai vòi nước cùng chảy vào một bể không có nước và sau 5 giờ 50 phút thì đầy bể. Nếu chảy riêng một vòi thì vòi thứ nhất chảy đầy bể nhanh hơn vòi thứ hai 4 giờ. Hỏi mỗi vòi chảy riêng thì bao lâu mới đầy bể.
+
+@dc24.31 [2.3.1] (dc2024)
+Hai vòi nước cùng chảy vào một bể cạn chưa có nước thì sau $18$ giờ đầy bể. Nếu chảy riêng thì vòi thứ nhất sẽ chảy đầy bể chậm hơn vòi thứ hai $27$ giờ. Hỏi nếu chảy riêng thì mỗi vòi mất bao lâu mới chảy đầy bể?
+
+@dc15.22 [2.3.1] (dc2024)
+Hai vòi nước cùng chảy vào một bể không có nước và chảy đầy bể trong 4 giờ 48 phút. Nếu chảy riêng thì vòi thứ nhất có thể chảy đầy bể nhanh hơn vòi thứ hai 4 giờ. Hỏi nếu chảy riêng thì mỗi vòi sẽ chảy đầy bể trong bao lâu?
+
+@dc12.15 [2.3.1] (dc2024)
+Hai người thợ cùng làm chung một công việc trong 6 giờ thì xong. Nếu họ làm riêng thì người thứ nhất hoàn thành công việc nhanh hơn người thứ hai là 5 giờ. Hỏi nếu làm riêng thì mỗi người cần bao nhiêu giờ để xong công việc đó?
+
+@dc03.30 [2.3.1] (dc2025, dc2024)
+Hai công nhân cùng làm một công việc thì hoàn thành công việc đó trong 6 giờ 40 phút. Nếu họ làm riêng thì công nhân thứ nhất hoàn thành công việc đó ít hơn công nhân thứ hai 3 giờ. Hỏi nếu làm riêng thì mỗi công nhân phải làm trong bao lâu thì xong công việc?
+
+######## NHÓM 2.4 Bài toán về Lãi suất
+
+==== DẠNG 2.4.1 Bài toán lãi suất (đề Hà Nội có 9 câu, đặt được 7)
+
+@ks16627.1 [2.4.1] (ks2025, ks2024)
+Một hộ nông dân vay vốn ở một ngân hàng số tiền 500 000 000 đồng (năm trăm triệu đồng) để phát triển sản xuất trong thời hạn một năm. Đúng một năm sau hộ nông dân đó phải trả cả tiền vốn và tiền lãi cho ngân hàng, tuy nhiên do gặp khó khăn trong sản xuất nên hộ nông dân đó đã được ngân hàng cho kéo dài thời hạn vay thêm một năm nữa. Số tiền lãi ở năm đầu được gộp vào tiền vốn để tính lãi năm sau và với lãi suất không đổi. Hết hạn hai năm hộ nông dân đó phải trả tất cả 605000 000 đồng (sáu trăm linh năm triệu đồng). Hỏi lãi suất cho vay của ngân hàng đó là bao nhiêu phần trăm trong một năm?
+
+@4256 [2.4.1] (thu102025)
+Ông Sáu gửi một số tiền vào ngân hàng theo mức lãi suất tiết kiệm với kỳ hạn một năm là $6\%$. Tuy nhiên, sau thời hạn một năm, ông Sáu không đến nhận lãi mà để thêm một năm nữa mới lĩnh. Khi đó số tiền lãi có được sau năm đầu tiên sẽ được ngân hàng cộng dồn vào số tiền gửi ban đầu để thành số tiền gửi cho năm kế tiếp với mức lãi suất cũ. Sau hai năm ông Sáu nhận được số tiền $112360000$ đồng (kể cả gốc lẫn lãi). Hỏi ban đầu ông Sáu đã gửi bao nhiêu tiền?
+
+@4033 [2.4.1] (thu102024)
+Bác An gửi tiết kiệm $200$ triệu đồng kì hạn $6$ tháng ở một ngân hàng. Sau kì hạn $6$ tháng, do chưa có nhu cầu sử dụng nên bác An không rút tiền mà tiếp tục đem gửi $6$ tháng nữa (toàn bộ lãi của $6$ tháng đầu được cộng với gốc cho kỳ hạn tiếp theo), với lãi suất như cũ. Sau $12$ tháng, bác An rút tiền thì nhận được $211,152$ triệu đồng cả vốn lẫn lãi. Hỏi lãi suất gửi tiết kiệm cho kì hạn $6$ tháng của ngân hàng đó là bao nhiêu $\%$? (làm tròn đến hàng phần trăm.)
+
+@ks19960.1 [2.4.1] (ks2025)
+Một cơ sở sản xuất vay ngân hàng số tiền 400 triệu đồng để nâng cấp máy móc với thời hạn 1 năm. Đúng một năm sau, cơ sở đó phải trả cả tiền vốn và lãi cho ngân hàng. Tuy nhiên, do tình hình kinh doanh đang cần giữ lại dòng tiền để mở rộng, cơ sở đã xin ngân hàng gia hạn thời gian vay thêm một năm nữa. Số tiền lãi của năm đầu được gộp vào số tiền vốn để tính lãi cho năm sau với mức lãi suất không đổi. Hết hạn hai năm, cơ sở đó phải tất toán và trả cho ngân hàng tổng cộng 441 triệu đồng. Hỏi lãi suất cho vay của ngân hàng đó là bao nhiêu phần trăm trong một năm?
+
+@dc10.48 [2.4.1] (dc2025, dc2024)
+Dân số của một tỉnh sau hai năm tăng từ 2 000 000 người lên 2 048 288 người. Tính xem hàng năm trung bình dân số tăng bao nhiêu phần trăm?
+
+@dc10.49 [2.4.1] (dc2025, dc2024)
+Một người vay 20 triệu đồng ở ngân hàng thời hạn một năm phải trả cả vốn lẫn lời. Song được ngân hàng tiếp tục cho vay thêm một năm nữa. Hết hai năm phải trả 24 200 000 đồng. Hỏi lãi suất cho vay là bao nhiêu phần trăm trong một năm.
+
+@dc24.33 [2.4.1] (dc2024)
+Ông Lâm gửi $100$ triệu đồng vào ngân hàng theo mức lãi suất tiết kiệm với kỳ hạn $1$ năm là $x\%$. Tuy nhiên sau thời hạn một năm ông Sáu không đến nhận tiền lãi mà để thêm một năm nữa mới lãnh. Sau $2$ năm ông Lâm nhận được số tiền là $112.360.000$ đồng (kể cả gốc lẫn lãi). Hỏi lãi suất của ngân hàng với kì hạn $1$ năm là bao nhiêu ?, biết lãi suất của ngân hàng không thay đổi trong $2$ năm đó.
+
+######## NHÓM 2.5 Bài toán Hình học
+
+==== DẠNG 2.5.1 Hình biết diện tích hoặc đường chéo: tìm kích thước (đề Hà Nội có 25 câu, đặt được 23)
+
+@dc04.10 [2.5.1] (dc2025)
+Cạnh huyền của một tam giác vuông có độ dài bằng $13$ cm, hai cạnh góc vuông của tam giác vuông đó hơn kém nhau $7$ cm. Độ dài hai cạnh góc vuông đó là
+⟦A. $1$ cm, $8$ cm. | B. $5$ cm, $12$ cm. | C. $5$ cm, $9$ cm. | D. $9$ cm, $2$ cm.⟧
+
+@4194 [2.5.1] (thu102024, dc2024)
+Một mảnh đất hình chữ nhật có chiều rộng ngắn hơn chiều dài $11$ m và diện tích là $180$ $m^2$. Tính các kích thước của mảnh đất đó.
+
+@3528 [2.5.1] (ck22024)
+Một mảnh đất hình chữ nhật có chiều dài hơn chiều rộng $2$ m và diện tích bằng $24$ $m^2$. Tính chiều dài, chiều rộng và chu vi của mảnh đất đó.
+
+@4277 [2.5.1] (thu102025)
+Một mảnh đất hình chữ nhật có diện tích là $120\ m^2$. Tính độ dài chiều dài của mảnh đất. Biết rằng nếu tăng chiều rộng của mảnh lên $3\ m$ và giảm chiều dài $5\ m$ thì diện tích của mảnh đất tăng lên $15\ m^2$.
+
+@2635 [2.5.1] (gk22025)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Một mảnh đất hình chữ nhật có chu vi bằng $42\ \text{m}$. Đường chéo mảnh đất hình chữ nhật dài $15\ \text{m}$. Tính diện tích mảnh đất hình chữ nhật đó.
+→ kho ghi đáp án: 108
+
+@4182 [2.5.1] (thu102024)
+Một mảnh đất hình chữ nhật có chu vi bằng $82$ m. Nếu tăng chiều dài thêm $5$ m và tăng chiều rộng lên $2$ lần thì diện tích của mảnh đất lúc sau tăng thêm $560$ $m^2$. Tính các kích thước của mảnh đất hình chữ nhật đó lúc ban đầu.
+
+@dc04.57 [2.5.1] (dc2025)
+Một mảnh đất có dạng hình chữ nhật, chiều dài hơn chiều rộng 6m, độ dài đường chéo là 30m. Tính diện tích của mảnh đất đó.
+
+@dc04.59 [2.5.1] (dc2025)
+Một tam giác vuông có chu vi là 30cm, độ dài hai cạnh góc vuông hơn kém nhau 7cm. Tính độ dài các cạnh của tam giác vuông.
+
+@dc09.15 [2.5.1] (dc2024)
+Một mảnh đất hình chữ nhật có chiều dài hơn chiều rộng 2 mét và đường chéo dài 10m. Tính diện tích của mảnh đất hình chữ nhật đó.
+
+@dc04.56 [2.5.1] (dc2025)
+Một mảnh vườn hình chữ nhật có chiều rộng ngắn hơn chiều dài 11m và có diện tích là $108\text{m}^2$. Tính các kích thước của mảnh vườn đó.
+
+@dc15.26 [2.5.1] (dc2024, dc2024)
+Một mảnh đất hình chữ nhật có độ dài đường chéo là 13 m và chiều dài lớn hơn chiều rộng 7 m. Tính chiều dài và chiều rộng của mảnh đất đó.
+
+@dc03.29 [2.5.1] (dc2025, dc2024)
+Một khu vườn hình chữ nhật có chiều dài lớn hơn chiều rộng 6 m. Diện tích của khu vườn là 216 m$^2$. Tính chiều rộng và chiều dài mảnh vườn đó.
+
+@dc09.12 [2.5.1] (dc2024)
+Một sân bóng đá 7 người có chiều rộng nhỏ hơn chiều dài 30 m và có diện tích bằng $1\,800\ \text{m}^2$. Tính chiều dài và chiều rộng của sân bóng đó.
+
+@dc04.58 [2.5.1] (dc2025, dc2024, dc2025)
+Một khu vườn hình chữ nhật có chu vi bằng 280m. Người ta làm một lối đi xung quanh vườn rộng 2m, diện tích còn lại của khu vườn là $4256\text{m}^2$. Tính các kích thước của khu vườn.
+
+@dc14.12 [2.5.1] (dc2024)
+Một mảnh đất hình chữ nhật có diện tích $80\,\text{m}^2$. Nếu giảm chiều rộng 3 m và tăng chiều dài 10 m thì diện tích mảnh đất tăng thêm $20\,\text{m}^2$. Tính kích thước của mảnh đất.
+
+@dc22.15 [2.5.1] (dc2025, dc2024)
+Một mảnh vườn hình chữ nhật có diện tích $720\,\text{m}^2$. Nếu tăng chiều dài thêm 10 m và giảm chiều rộng 6 m thì diện tích mảnh vườn không đổi. Tính chiều dài và chiều rộng mảnh vườn.
+
+@dc11.10 [2.5.1] (dc2024)
+Một mảnh vườn hình chữ nhật có chu vi bằng 80m. Nếu tăng chiều dài lên 3 lần và giảm chiều rộng 10m thì diện tích của mảnh vườn tăng thêm $132\,\text{m}^2$. Tính chiều dài, chiều rộng ban đầu của mảnh vườn.
+
+@dc13.12 [2.5.1] (dc2024)
+Sân vận động Quốc gia Mỹ Đình (Quận Nam Từ Liêm – Hà Nội) có mặt sân bóng hình chữ nhật với chiều dài hơn chiều rộng 37m và có diện tích là $7140\,m^2$. Hãy tính chiều dài và chiều rộng của mặt sân bóng đá này.
+
+@dc24.30 [2.5.1] (dc2024)
+Một hình chữ nhật có chiều dài gấp $3$ lần chiều rộng. Nếu cả chiều dài và chiều rộng cùng tăng thêm $5$ cm thì được một hình chữ nhật mới có diện tích bằng $153\ \text{cm}^2$. Tìm chu vi của hình chữ nhật ban đầu.
+
+@dc24.29 [2.5.1] (dc2024)
+Một tấm bìa hình chữ nhật có chu vi $80$ cm. Người ta cắt ra ở mỗi góc một hình vuông cạnh $3$ cm rồi gấp lên thành một hình hộp chữ nhật không nắp có diện tích là $339\ \text{cm}^2$. Tính kích thước ban đầu của tấm bìa.
+
+@dc04.61 [2.5.1] (dc2025)
+Một công ty sản xuất các khay có dạng hình hộp chữ nhật để trồng rau trong chung cư ở các thành phố. Biết diện tích mặt đáy của khay đó là 2856cm$^2$ và chu vi mặt đáy của khay đó là 220cm. Tìm các kích thước mặt đáy của khay đó.
+
+@dc04.60 [2.5.1] (dc2025)
+Từ một tấm tôn hình vuông, người ta cắt bỏ bốn hình vuông có độ dài cạnh 15 cm ở bốn góc, sau đó gấp thành một chiếc thùng có dạng hình hộp chữ nhật không có nắp và có thể tích là $13{,}5$ dm$^3$. Tính độ dài cạnh của tấm tôn hình vuông ban đầu.
+
+@dc15.25 [2.5.1] (dc2024)
+Một khu vườn hình chữ nhật có chu vi là 280 m. Sau khi người ta làm một lối đi rộng 3 m xung quanh vườn (thuộc đất của vườn) thì phần đất còn lại để trồng cây là một hình chữ nhật có diện tích $3996\,\text{m}^2$. Tính các kích thước của khu vườn lúc đầu.
+
+######## NHÓM 2.6 Bài toán Chia đều
+
+==== DẠNG 2.6.1 Số phần thay đổi làm mỗi phần thay đổi (số xe, dãy ghế, số cây) (đề Hà Nội có 38 câu, đặt được 36)
+
+@2459 [2.6.1] (gk22024, thu102025)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình.
+Để chở hết 60 tấn quà tặng đồng bào nghèo ở vùng cao, một đội xe dự định sử dụng một số xe cùng loại. Trước khi khởi hành, có 2 xe phải điều đi làm việc khác. Vì vậy, mỗi xe còn lại phải chở nhiều hơn so với dự định 1 tấn hàng mới hết. Hỏi theo kế hoạch đội dự định sử dụng bao nhiêu xe để vận chuyển?
+→ kho ghi đáp án: 12
+
+@ks19940.2 [2.6.1] (ks2025)
+Một nhóm bạn trẻ cùng tham gia khởi nghiệp và dự định góp vốn là 180 triệu đồng, số tiền mỗi người góp là như nhau. Nếu có thêm 3 người tham gia cùng thì số tiền mỗi người góp giảm đi 3 triệu đồng. Hỏi ban đầu nhóm bạn trẻ đó có bao nhiêu người?
+
+@ks19918.2 [2.6.1] (ks2025)
+Một công ty vận tải dự định điều một số xe tải để vận chuyển 24 tấn hàng. Thực tế khi đến nơi thì công ty bổ sung thên 2 xe nữa nên mỗi xe chở ít đi 2 tấn so với dự định. Hỏi số xe dự định được điều động là bao nhiêu? Biết số lượng hàng chở ở mỗi xe như nhau và mỗi xe chở một lượt.
+
+@3593 [2.6.1] (ck22025)
+Để chuẩn bị cho chuyến đi du lịch xuyên Việt, anh Nam dự định dùng $1,8$ triệu đồng để đổ xăng. Nhưng do giá xăng tăng thêm $6$ nghìn đồng/lít nên với số tiền trên, anh Nam chỉ đổ được số lít xăng bằng $0,8$ lần so với số lượng dự kiến. Tính giá tiền mỗi lít xăng trước khi tăng giá?
+
+@ks19343.2 [2.6.1] (ks2025, dc2024)
+Trong phòng tư vấn định hướng thi vào lớp 10, lúc đầu có một số dãy ghế với tổng cộng 40 chỗ ngồi. Do phải sắp xếp 55 chỗ ngồi nên người ta kê thêm một dãy ghế và mỗi dãy ghế xếp thêm một chỗ ngồi. Hỏi lúc đầu có mấy dãy ghế trong phòng tư vấn đó? (Biết số dãy ghế là một số lớn hơn 5).
+
+@4202 [2.6.1] (thu102024)
+Đoàn học tập hướng nghiệp tại Bát Tràng của trường THCS $A$ gồm $180$ học sinh. Nếu dùng loại xe lớn chuyên chở một lượt hết số học sinh thì điều động ít hơn khi dùng loại xe nhỏ là $2$ chiếc. Biết rằng mỗi ghế ngồi $1$ học sinh và mỗi xe lớn nhiều hơn xe nhỏ là $15$ chỗ ngồi. Tính số xe lớn?
+
+@2547 [2.6.1] (gk22024, dc2024)
+Một đội xe dự định chở $60$ tấn hàng và dùng một số loại xe nhất định. Lúc sắp khởi hành có $3$ xe được điều đi làm việc khác nên để chở được hết số hàng đã dự định, mỗi xe còn lại phải chở nhiều hơn $1$ tấn hàng. Tính số xe lúc đầu của đội, biết rằng khối lượng hàng mỗi xe phải chở là như nhau.
+→ kho ghi đáp án: 15
+
+@3478 [2.6.1] (ck22025)
+Một xưởng thủ công mỹ nghệ dự định sản xuất một lô hàng gồm $300$ cái giỏ tre. Trước khi tiến hành, xưởng được bổ sung thêm $5$ công nhân nên số giỏ tre mỗi người phải làm giảm $3$ cái so với dự định. Hỏi lúc đầu xưởng có bao nhiêu công nhân? Biết rằng số giỏ tre được giao cho mỗi công nhân là như nhau.
+
+@ks16231.3 [2.6.1] (ks2024)
+Ghi nhớ lời Bác Hồ dạy “Mùa xuân là Tết trồng cây” lớp 9A lên kế hoạch trồng 390 cây xanh. Kế hoạch của lớp là mỗi học sinh phải trồng số cây bằng nhau, nhưng khi bắt đầu thực hiện thì có 4 bạn được phân công làm nhiệm vụ khác nên mỗi bạn còn lại phải trồng thêm 2 cây so với kế hoạch. Tính số học sinh lớp 9A.
+
+@3795 [2.6.1] (thu102026)
+Hưởng ứng phong trào “Tết trồng cây năm $2026$”, lớp $9A$ của một trường THCS dự định trồng $180$ cây xanh. Đến ngày trồng cây, có $15$ bạn học sinh được Liên Đội cử đi tham gia đội tuyên truyền an toàn giao thông nên mỗi bạn còn lại phải trồng thêm $2$ cây mới đảm bảo kế hoạch đặt ra. Hỏi lớp $9A$ có bao nhiêu học sinh?
+
+@ks18678.1 [2.6.1] (ks2025)
+Bạn Bình dự định dùng hết số tiền 600 nghìn đồng để mua một số chiếc áo đồng giá tặng các bạn có hoàn cảnh khó khăn. Khi đến cửa hàng, loại áo mà bạn Bình dự định mua được giảm giá 30 nghìn đồng/chiếc. Do vậy bạn Bình đã mua được số lượng áo gấp 1,25 lần so với số lượng dự định. Tính giá tiền của mỗi chiếc áo mà bạn Bình đã mua.
+
+@ks18896.2 [2.6.1] (ks2025)
+Trong dịp “Tết trồng cây đời đời nhớ ơn Bác Hồ” Xuân Ất Tỵ 2025, ban tổ chức dự kiến trồng 120 cây xanh. Tuy nhiên, đến ngày tổ chức có 4 người không thể tham gia trồng cây nên mỗi người còn lại phải trồng thêm 1 cây để hoàn thành công việc. Biết số cây mỗi người trồng được là như nhau. Hỏi lúc đầu, ban tổ chức dự kiến có bao nhiêu người tham gia trồng cây?
+
+@ks19851.1 [2.6.1] (ks2025)
+Hưởng ứng phong trào trồng cây xanh vì một môi trường xanh, sạch, đẹp. Một chi đoàn thanh niên dự định trồng 120 cây xanh. Nhưng khi thực hiện, chi đoàn đó đã tăng cường thêm 3 đoàn viên nữa nên mỗi đoàn viên đã trồng ít hơn 2 cây so với dự định. Hỏi lúc đầu chi đoàn thanh niên đó có bao nhiêu đoàn viên? (biết rằng số cây của mỗi đoàn viên trồng là như nhau).
+
+@3896 [2.6.1] (thu102026)
+Một đoàn xe vận tải dự định điều một số xe cùng loại để vận chuyển $40$ tấn hàng. Lúc sắp khởi hành, đoàn được giao thêm $14$ tấn nữa. Do đó phải điều thêm $2$ xe cùng loại trên và mỗi xe phải chở thêm $0,5$ tấn so với ban đầu. Tính số lượng xe dự định phải điều ban đầu. Biết rằng mỗi xe đều chở số lượng hàng như nhau và số xe ban đầu của đoàn không quá $15$ xe.
+
+@ks19772.1 [2.6.1] (ks2025)
+Giải bài toán sau bằng cách lập bất phương trình hoặc hệ phương trình: Một bãi đỗ xe có 600 chiếc ô tô được xếp vào các hàng với số lượng xe ở mỗi hàng bằng nhau. Do cần diện tích để xây dựng thêm trạm sạc, ban quản lý quyết định bớt đi 10 hàng xe, vì vậy mỗi hàng còn lại phải xếp thêm 5 xe nữa thì mới đủ chỗ cho tất cả 600 xe đó. Hỏi lúc đầu bãi đỗ có bao nhiêu hàng và mỗi hàng có bao nhiêu xe?
+
+@T109020306007 [2.6.1] (gk22024)
+Một thành phố dự kiến dành khu đất ở huyện ngoại thành để bố trí tái định cư cho một số hộ dân đang sinh sống tại trung tâm thuộc diện di dời phục vụ mở rộng không gian công cộng. Biết khu đất rộng 8000 mét vuông và mỗi hộ dân nhận được diện tích đất như nhau. Trong thực tế, có thêm 10 hộ dân phải di dời nên diện tích đất mà mỗi hộ nhận được bị giảm đi 40 mét vuông. Hỏi có bao nhiêu hộ dân thuộc diện dự kiến di dời?
+→ kho ghi đáp án: 40
+
+@ks18766.1 [2.6.1] (ks2025)
+Một công ty trích một khoản tiền cố định để thưởng Tết cho nhân viên. Ban đầu có 25 nhân viên đủ điều kiện nhận thưởng. Trước ngày tổng kết, có 5 nhân viên nghỉ việc nên số người nhận thưởng giảm, trong khi tổng quỹ thưởng không thay đổi. Vì vậy, mỗi nhân viên còn lại được nhận thêm 1500 000 đồng so với dự kiến ban đầu. Tính số tiền thưởng ban đầu dự kiến cho mỗi nhân viên. (Số tiền mỗi nhân viên được nhận là như nhau).
+
+@ks16796.2 [2.6.1] (ks2024)
+Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình: Phòng họp của một cụm dân cư có 300 ghế ngồi được xếp thành các hàng với số ghế trong mỗi hàng như nhau. Chuẩn bị cho buổi Mít tinh chào mừng 50 năm ngày Giải phóng Miền Nam thống nhất đất nước, để đủ chỗ ngồi cho 357 người tham gia, ban tổ chức phải kê thêm 1 hàng ghế và mỗi hàng phải kê thêm 2 ghế. Tính số hàng ghế và số ghế trong mỗi hàng của phòng họp lúc đầu.
+
+@2521 [2.6.1] (gk22025)
+Để kịp giao $60$ tấn bánh kẹo cho dịp tết Bính Ngọ, một công ty vận tải dự định điều động một số xe tải cùng loại, mỗi xe chở khối lượng hàng như nhau. Tuy nhiên, trước ngày xuất phát, có $5$ xe tải được điều động đi làm việc khác. Để kịp tiến độ giao hàng, mỗi xe tải còn lại phải chở nhiều hơn dự định ban đầu $2$ tấn hàng (mà vẫn đảm bảo quy định về tải trọng). Hỏi theo kế hoạch ban đầu, công ty dự định sử dụng bao nhiêu xe tải để vận chuyển hết $60$ tấn bánh kẹo này?
+→ kho ghi đáp án: 15
+
+@4122 [2.6.1] (thu102026)
+Để trang trí đường phố chào mừng ngày Giải phóng miền Nam thống nhất đất nước $30/4$, một đội công nhân môi trường cần vận chuyển $30$ tấn cây hoa. Theo kế hoạch ban đầu, họ dự định dùng xe tải lớn để chở số cây hoa này. Nhưng khi bắt đầu làm việc thì không còn xe tải lớn nên phải thay bằng những xe có tải trọng nhỏ hơn $0,5$ tấn so với xe lớn ban đầu. Do đó, để vận chuyển hết số cây hoa, đội phải sử dụng nhiều hơn kế hoạch $2$ xe. Hỏi trọng tải của mỗi xe nhỏ là bao nhiêu tấn?
+
+@dc04.62 [2.6.1] (dc2025)
+Một đoàn xe vận tải nhận chuyên chở 30 tấn hàng. Khi sắp khởi hành thì được bổ sung thêm 2 xe nên mỗi xe chở ít hơn 0,5 tấn hàng. Hỏi lúc đầu, đoàn xe có bao nhiêu chiếc ?
+
+@dc09.17 [2.6.1] (dc2024)
+Một phòng họp có 240 ghế được xếp thành các dãy có số ghế bằng nhau. Nếu mỗi dãy bớt đi một ghế thì phải xếp thêm 20 dãy mới hết số ghế. Hỏi phòng họp lúc đầu được xếp thành bao nhiêu dãy ghế.
+
+@dc04.71 [2.6.1] (dc2025)
+Một đội công nhân xây dựng hoàn thành căn nhà với 480 ngày công. Khi thực hiện đội tăng cường thêm 3 công nhân nên thời gian hoàn thành công việc sớm hơn 8 ngày. Tính số công nhân ban đầu của đội.
+
+@dc04.67 [2.6.1] (dc2025)
+Một lớp học có 42 học sinh dự buổi sinh hoạt ngoại khóa được sắp xếp đều nhau trên các băng ghế. Nếu ta bớt đi 1 băng ghế thì mỗi băng ghế còn lại phải xếp thêm 1 học sinh. Tính số băng ghế lúc đầu.
+
+@dc04.63 [2.6.1] (dc2025)
+Một đoàn xe nhận chở 480 tấn hàng. Khi sắp khởi hành, đoàn xe có thêm 3 xe nữa nên mỗi xe chở ít hơn 8 tấn so với dự định. Hỏi lúc đầu đoàn xe có bao nhiêu chiếc xe? Biết rằng các xe chở khối lượng hàng bằng nhau.
+
+@dc04.68 [2.6.1] (dc2025)
+Một phòng họp có 90 người được sắp xếp ngồi đều trên các dãy ghế. Nếu ta bớt đi 5 dãy ghế thì mỗi dãy ghế còn lại phải xếp thêm 3 người mới đủ chỗ. Hỏi lúc đầu có mấy dãy ghế và mỗi dãy ghế được xếp bao nhiêu người?
+
+@dc04.65 [2.6.1] (dc2025)
+Một đội xe nhận vận chuyển 72 tấn hàng nhưng khi sắp khởi hành thì có 3 xe bị bỏng, do đó mỗi xe phải chở nhiều hơn 2 tấn so với dự định. Hỏi lúc đầu đội xe có bao nhiêu chiếc, biết khối lượng hàng mỗi xe chở là như nhau.
+
+@dc03.31 [2.6.1] (dc2025, dc2024)
+Một đội xe cần vận chuyển 160 tấn gạo với khối lượng mỗi xe chở bằng nhau. Khi sắp khởi hành thì được bổ sung thêm 4 xe nữa nên mỗi xe chở ít hơn dự định lúc đầu là 2 tấn gạo (khối lượng mỗi xe chở vẫn bằng nhau). Hỏi đội xe ban đầu có bao nhiêu chiếc?
+
+@dc04.70 [2.6.1] (dc2025)
+Lớp 9A dự định trồng 420 cây xanh. Đến ngày thực hiện có 7 bạn không tham gia do được triệu tập học bồi dưỡng đội tuyển học sinh giỏi của nhà trường nên mỗi bạn còn lại phải trồng thêm 3 cây mới đảm bảo kế hoạch đặt ra. Hỏi lớp 9A có bao nhiêu học sinh.
+
+@dc04.64 [2.6.1] (dc2025)
+Một công ty vận tải điều một số xe đến kho để chở 21 tấn hàng. Khi đến kho hàng thì có 1 xe bị hỏng nên để chở hết lượng hàng đó, mỗi xe phải chở thêm 0,5 tấn so với dự định. Hỏi lúc đầu công ty đã điều bao nhiêu xe để kho, biết mỗi xe chở khối lượng hàng như nhau.
+
+@dc19.8 [2.6.1] (dc2024)
+Một phòng họp có 165 ghế ngồi được xếp thành các hàng, mỗi hàng có số ghế bằng nhau. Trong một buổi họp có 208 người đến dự họp, do đó ban tổ chức đã kê thêm 1 hàng ghế và mỗi hàng ghế phải nhiều hơn quy định 2 hàng ghế mới đủ chỗ ngồi. Hỏi lúc đầu mỗi phòng họp có bao nhiêu hàng ghế, mỗi hàng ghế có bao nhiêu ghế?
+
+@dc14.13 [2.6.1] (dc2024)
+Trong vụ Vải vừa qua, nhà bạn Mai nhận được đơn hàng xuất khẩu 36 tấn vải nhưng số xe nhà Mai không đủ để chở hết một lượt số Vải đó. Vì thế nhà Mai phải thuê thêm 3 xe nữa cùng chủng loại, nhờ vậy mà mỗi xe chở ít hơn 1 tấn so với dự kiến. Biết rằng số Vải chở trên mỗi xe là như nhau. Hỏi nhà bạn Mai có bao nhiêu xe?
+
+@dc04.66 [2.6.1] (dc2025)
+Một nhóm gồm 15 học sinh (cả nam và nữ) tham gia buổi lao động trồng cây. Các bạn nam trồng được 30 cây, các bạn nữ trồng được 36 cây. Mỗi bạn nam trồng được số cây như nhau và mỗi bạn nữ trồng được số cây như nhau. Tính số học sinh nam và số học sinh nữ của nhóm? Biết rằng mỗi bạn nam trồng được nhiều hơn mỗi bạn nữ 1 cây.
+
+@dc14.15 [2.6.1] (dc2024)
+Một phòng họp có 300 ghế ngồi, được xếp thành một số hàng có số ghế bằng nhau. Buổi họp hôm đó có 378 người đến dự họp nên ban tổ chức đã kê thêm 3 hàng ghế và mỗi hàng ghế phải xếp thêm 1 ghế, mới đủ chỗ ngồi. Hỏi lúc đầu phòng họp có bao nhiêu hàng ghế và mỗi hàng ghế có bao nhiêu ghế, biết số hàng ghế ban đầu không vượt quá 20.
+
+@dc04.69 [2.6.1] (dc2025)
+Ban đầu, khán đài của nhà thi đấu các nội dung thuộc môn Bơi tại SEA Games chứa 1188 ghế được xếp thành các dãy, số lượng ghế ở các dãy bằng nhau. Để phục vụ đông đảo khán giả hơn, khán đài sau đó đã được lắp thêm 2 dãy ghế và mỗi dãy được lắp thêm 4 ghế. Vì thế, khán đài đã được tăng thêm 254 ghế. Tìm số dãy ghế ban đầu của khán đài.
+
+@dc12.11 [2.6.1] (dc2024)
+Để đóng gói hết 600 tập vở tặng các bạn nghèo vùng cao, lớp 9A dự định sử dụng một số thùng carton cùng loại, số tập vở trong mỗi thùng là như nhau. Tuy nhiên, khi đóng gói vở vào các thùng có 3 thùng bị hỏng, không sử dụng được nên mỗi thùng còn lại phải đóng thêm 10 tập vở nữa mới hết. Tính số thùng carton ban đầu lớp 9A dự định sử dụng và số tập vở dự định đóng trong mỗi thùng.
+
+######## NHÓM 2.7 Bài toán về Số
+
+==== DẠNG 2.7.1 Tìm số - Lập phương trình bậc hai (đề Hà Nội có 9 câu, đặt được 6)
+
+@dc04.55 [2.7.1] (dc2025)
+Tìm hai số tự nhiên liên tiếp có tổng các bình phương của nó bằng 85.
+
+@dc04.53 [2.7.1] (dc2025)
+Tìm hai số biết tổng của chúng là 17 và tổng lập phương của chúng bằng 1241.
+
+@dc12.4 [1.5.2 2.7.1] (dc2024)
+Tìm hai số $u$ và $v$ biết.
+a) $u+v=13,\ uv=36$
+b) $u+v=1,\ uv=-3$
+c) $u^2+v^2=13,\ uv=6$
+
+@dc04.51 [2.7.1] (dc2025)
+Tìm một số tự nhiên có hai chữ số, biết rằng hiệu giữa chữ số hàng chục và chữ số hàng đơn vị là $-2$ và tích của chúng bằng $15$.
+
+@dc04.54 [2.7.1] (dc2025)
+Tìm tất cả các số tự nhiên có hai chữ số biết rằng tổng các chữ số của nó bằng 5 và tổng các bình phương hai chữ số của nó bằng 13.
+
+@dc04.52 [2.7.1] (dc2025)
+Một phân số có tử số bé hơn mẫu số là $11$. Nếu bớt tử số đi $7$ đơn vị và tăng mẫu lên $4$ đơn vị thì sẽ được phân số nghịch đảo của phân số đã cho. Tìm phân số đó

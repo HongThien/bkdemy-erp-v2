@@ -1,0 +1,1552 @@
+[
+ {
+  "id": "T109000000679",
+  "dang": "NDB01389",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tra_loi_ngan",
+  "de": "Cho các số thực $x$, $y$ thỏa mãn $x^2-xy+y^2=9$. Tìm giá trị lớn nhất của biểu thức $P=x^2+y^2$.",
+  "lua_chon": null,
+  "dap_an": "18",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức $P$ và điều kiện đề đều chứa $x^2+y^2$, chỉ khác nhau số hạng $xy$, nên dùng bình phương của một hiệu để so sánh $xy$ với $x^2+y^2$ rồi chặn $P$.\n\n**Bước 1.** Viết lại điều kiện của đề theo $P$ và tích $xy$, vì $x^2+y^2$ chính là $P$, để có một đẳng thức nối $P$ với $xy$.\n\n**Bước 2.** Tự chứng minh bất đẳng thức giữa $xy$ và $x^2+y^2$ bằng cách xét bình phương của hiệu hai số (luôn không âm), không viện dẫn bất đẳng thức Cô-si có sẵn.\n\n**Bước 3.** Thay đẳng thức ở bước 1 vào bất đẳng thức ở bước 2 để được một bất đẳng thức chỉ chứa $P$, rồi giải để chặn $P$ từ một phía.\n\n**Bước 4.** Tìm giá trị của $x$, $y$ làm dấu \"$=$\" xảy ra và kiểm tra chúng thỏa điều kiện của đề, vì chỉ khi đó cận vừa tìm mới là giá trị lớn nhất thật sự.\n\n**Phần 2. Trình bày**\n\nTa có $x^2-xy+y^2=9$, tức là $(x^2+y^2)-xy=9$.\n\nSuy ra $P-xy=9$, do đó $xy=P-9$ (1)\n\nVới mọi số thực $x$, $y$ ta có $(x-y)^2\\ge0$.\n\nSuy ra $x^2-2xy+y^2\\ge0$.\n\nSuy ra $x^2+y^2\\ge2xy$, tức là $P\\ge2xy$ (2)\n\nThay (1) vào (2), ta được $P\\ge2(P-9)$.\n\nSuy ra $P\\ge2P-18$.\n\nSuy ra $P\\le18$.\n\nDấu \"$=$\" xảy ra khi $(x-y)^2=0$, tức là $x=y$.\n\nThay $y=x$ vào điều kiện: $x^2-x^2+x^2=9$, suy ra $x^2=9$.\n\nSuy ra $x=3$ hoặc $x=-3$.\n\nVới $x=y=3$ hoặc $x=y=-3$ thì $x^2-xy+y^2=9$ và $P=9+9=18$.\n\nVậy giá trị lớn nhất của $P$ bằng $18$, đạt khi $x=y=3$ hoặc $x=y=-3$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Ngọc Thụy (Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109080107001",
+  "dang": "NDB01386",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của $A=x+\\dfrac{6}{x}$ với $x \\in N^*$",
+  "lua_chon": null,
+  "dap_an": "5",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Với dạng biểu thức $A = x + \\dfrac{6}{x}$ thì ta đã học $A$ sẽ đạt GTNN khi $x = \\dfrac{6}{x} \\Rightarrow x^2 = 6 \\Rightarrow x = \\sqrt{6}$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109000000150",
+  "dang": "NDB01395",
+  "gan_nguon": "nguoi",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a$, $b$ là các số thực và $a\\ge2b$. Chứng minh: $2a+7\\ge a+2b+7$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** so sánh hai vế cần chứng minh với giả thiết $a\\ge2b$: hai vế khác nhau đúng ở chỗ $2a$ so với $a+2b$.\n\n**Bước 1.** Nhận xét vế trái và vế phải đều có số hạng $7$, nên chỉ cần quan tâm tới phần còn lại.\n\n**Bước 2.** Chọn số cần cộng vào hai vế của giả thiết để vế trái trở thành $2a+7$ và vế phải trở thành $a+2b+7$.\n\n**Bước 3.** Áp dụng tính chất: cộng cùng một số vào hai vế của bất đẳng thức thì được bất đẳng thức cùng chiều.\n\n**Phần 2. Trình bày**\n\nTa có $a\\ge2b$.\n\nCộng hai vế của bất đẳng thức với $a+7$ (tính chất liên hệ giữa thứ tự và phép cộng), ta được $a+(a+7)\\ge2b+(a+7)$.\n\nHay $2a+7\\ge a+2b+7$.\n\nVậy $2a+7\\ge a+2b+7$ (đpcm).",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Lý Nam Đế, quận Nam Từ Liêm (Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000193",
+  "dang": "NDB01384",
+  "gan_nguon": "nguoi",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Cho $0<x<2$. Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{x}{2-x}+\\dfrac{8}{x}$.",
+  "lua_chon": null,
+  "dap_an": "8",
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $\\dfrac{8}{x}$ để xuất hiện $\\dfrac{2-x}{x}$, là nghịch đảo của $\\dfrac{x}{2-x}$; khi đó $A$ có dạng \"một số dương cộng bốn lần nghịch đảo của nó, cộng hằng số\".\n\n**Bước 1.** Từ $0<x<2$ suy ra $x>0$ và $2-x>0$, nên các phân thức trong $A$ đều dương.\n\n**Bước 2.** Viết $8=4(2-x)+4x$ để tách $\\dfrac{8}{x}$ thành hai phần, một phần chứa $\\dfrac{2-x}{x}$ và một phần là hằng số.\n\n**Bước 3.** Đặt $a=\\dfrac{x}{2-x}$ ($a>0$) để đưa $A$ về dạng $a+\\dfrac{4}{a}$ cộng một hằng số.\n\n**Bước 4.** Chứng minh $a+\\dfrac{4}{a}$ không nhỏ hơn một giá trị cố định bằng cách xét hiệu rồi quy đồng, đưa về bình phương chia cho $a$ (tự chứng minh, không dùng bất đẳng thức có sẵn).\n\n**Bước 5.** Tìm $x$ để dấu bằng xảy ra và kiểm tra $x$ đó thoả $0<x<2$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\nVì $0<x<2$ nên $x>0$ và $2-x>0$.\n\nTa có $\\dfrac{8}{x}=\\dfrac{4(2-x)+4x}{x}=\\dfrac{4(2-x)}{x}+4$.\n\nSuy ra $A=\\dfrac{x}{2-x}+\\dfrac{4(2-x)}{x}+4$.\n\nĐặt $a=\\dfrac{x}{2-x}$ thì $a>0$ và $\\dfrac{2-x}{x}=\\dfrac{1}{a}$. Khi đó $A=a+\\dfrac{4}{a}+4$.\n\nXét hiệu $a+\\dfrac{4}{a}-4=\\dfrac{a^2-4a+4}{a}=\\dfrac{(a-2)^2}{a}$.\n\nVì $(a-2)^2\\ge0$ và $a>0$ nên $\\dfrac{(a-2)^2}{a}\\ge0$.\n\nSuy ra $a+\\dfrac{4}{a}\\ge4$, do đó $A\\ge4+4=8$.\n\nDấu \"$=$\" xảy ra khi $a=2$, tức $\\dfrac{x}{2-x}=2$.\n\n$x=2(2-x)$\n\n$3x=4$\n\n$x=\\dfrac{4}{3}$ (thoả mãn $0<x<2$).\n\nVậy giá trị nhỏ nhất của $A$ là $8$, đạt được khi $x=\\dfrac{4}{3}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Ngô Sĩ Liên (Toán 9A5)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000204",
+  "dang": "NDB01629",
+  "gan_nguon": "nguoi",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a>b$, hãy so sánh: $-5a+4$ và $-5b+4$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của bất đẳng thức với số âm thì phải đổi chiều; cộng cùng một số vào hai vế thì giữ nguyên chiều.\n\n**Bước 1.** Xuất phát từ bất đẳng thức đã cho $a>b$ và nhân hai vế với hệ số $-5$, chú ý dấu của hệ số này.\n\n**Bước 2.** Cộng thêm số $4$ vào hai vế của bất đẳng thức vừa nhận được để có hai biểu thức cần so sánh.\n\n**Bước 3.** Đọc chiều của bất đẳng thức cuối cùng và kết luận biểu thức nào lớn hơn.\n\n**Phần 2. Trình bày**\n\nVì $a>b$, nhân hai vế với $-5<0$ nên đổi chiều:\n\n$-5a<-5b$\n\nCộng $4$ vào hai vế:\n\n$-5a+4<-5b+4$\n\nVậy $-5a+4<-5b+4$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Phan Đình Giót",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000213",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Chứng minh: $2-5a<2-5b$ với $a>b$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đi từ bất đẳng thức đã cho $a>b$ đến bất đẳng thức cần chứng minh bằng hai tính chất: nhân với số âm (đổi chiều) và cộng cùng một số vào hai vế (giữ chiều).\n\n**Bước 1.** Xuất phát từ giả thiết $a>b$ và so sánh với kết quả cần có để thấy cần nhân hai vế với $-5$.\n\n**Bước 2.** Nhân hai vế với số âm thì bất đẳng thức đổi chiều, ghi rõ tính chất này trong bài làm.\n\n**Bước 3.** Cộng cùng số $2$ vào hai vế (chiều không đổi) để được bất đẳng thức cần chứng minh.\n\n**Chú ý:** quên đổi chiều khi nhân với số âm là lỗi hay gặp nhất ở dạng này.\n\n**Phần 2. Trình bày**\n\nTa có $a>b$.\n\nNhân hai vế với $-5<0$ nên đổi chiều bất đẳng thức, ta được $-5a<-5b$.\n\nCộng hai vế với $2$ ta được $2-5a<2-5b$.\n\nVậy $2-5a<2-5b$ với $a>b$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Phúc Lợi (Long Biên) (mã đề 902)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000321",
+  "dang": "NDB01384",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Một trang chữ của một tạp chí cần diện tích là $384$ $cm^2$. Lề trên và lề dưới là $3$ cm; lề phải và lề trái là $2$ cm. Hỏi chiều ngang và chiều dọc tối ưu của trang giấy lần lượt là bao nhiêu để diện tích trang giấy là nhỏ nhất?",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết diện tích trang giấy theo một ẩn là chiều ngang của trang chữ, rồi chứng minh biểu thức đó không nhỏ hơn một số cố định bằng cách xét hiệu và đưa về bình phương.\n\n**Bước 1.** Gọi chiều ngang trang chữ là $x$, suy ra chiều dọc trang chữ từ diện tích đã cho.\n\n**Bước 2.** Cộng thêm hai lề vào mỗi chiều để được chiều ngang và chiều dọc của trang giấy, rồi viết diện tích trang giấy theo $x$ và khai triển.\n\n**Bước 3.** Xét hiệu giữa phần chứa $x$ của diện tích và một hằng số thích hợp, quy đồng và đưa về dạng bình phương chia cho $x$ để thấy hiệu này không âm.\n\n**Bước 4.** Tìm giá trị $x$ làm dấu bằng xảy ra rồi tính hai kích thước của trang giấy.\n\n**Phần 2. Trình bày**\n\nGọi $x$ (cm) là chiều ngang của trang chữ ($x>0$). Chiều dọc của trang chữ là $\\dfrac{384}{x}$ (cm).\n\nChiều ngang của trang giấy là $x+2 \\cdot 2=x+4$ (cm).\n\nChiều dọc của trang giấy là $\\dfrac{384}{x}+2 \\cdot 3=\\dfrac{384}{x}+6$ (cm).\n\nDiện tích trang giấy là $S=(x+4)\\left(\\dfrac{384}{x}+6\\right)=384+6x+\\dfrac{1536}{x}+24=408+6x+\\dfrac{1536}{x}$.\n\nXét $6x+\\dfrac{1536}{x}-192=\\dfrac{6x^2-192x+1536}{x}=\\dfrac{6(x^2-32x+256)}{x}=\\dfrac{6(x-16)^2}{x}\\ge0$ với mọi $x>0$.\n\nSuy ra $6x+\\dfrac{1536}{x}\\ge192$, do đó $S\\ge408+192=600$.\n\nDấu \"$=$\" xảy ra khi $x=16$.\n\nKhi đó chiều ngang trang giấy là $16+4=20$ (cm), chiều dọc trang giấy là $\\dfrac{384}{16}+6=30$ (cm).\n\nVậy diện tích trang giấy nhỏ nhất là $600$ $cm^2$ khi chiều ngang là $20$ cm và chiều dọc là $30$ cm.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Phú Diễn (phường Phú Diễn, Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000449",
+  "dang": "NDB01389",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tra_loi_ngan",
+  "de": "Cho $a+b=1$ và $a,b>0$. Tìm giá trị nhỏ nhất của biểu thức: $P=\\left(1+\\dfrac{1}{a}\\right)^2+\\left(1+\\dfrac{1}{b}\\right)^2$.",
+  "lua_chon": null,
+  "dap_an": "18",
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đoán giá trị nhỏ nhất đạt khi $a=b$ (do hai biến đối xứng và có tổng cố định), rồi chứng minh mọi giá trị của $P$ không nhỏ hơn giá trị đó bằng cách dùng $(x-y)^2\\ge0$.\n\n**Bước 1.** Đặt $x=1+\\dfrac{1}{a}$ và $y=1+\\dfrac{1}{b}$ để $P$ trở thành tổng hai bình phương, rồi dùng $(x-y)^2\\ge0$ để chặn $x^2+y^2$ bởi $(x+y)^2$.\n\n**Bước 2.** Tính $x+y$ theo tích $ab$ bằng cách quy đồng $\\dfrac{1}{a}+\\dfrac{1}{b}$ và dùng điều kiện $a+b=1$.\n\n**Bước 3.** Dùng $(a-b)^2\\ge0$ để chặn tích $ab$ từ trên, từ đó chặn $x+y$ từ dưới.\n\n**Bước 4.** Ghép các bất đẳng thức để có cận dưới của $P$, rồi chỉ ra giá trị của $a$, $b$ làm dấu bằng xảy ra để cận đó thật sự đạt được.\n\n**Phần 2. Trình bày**\n\nĐặt $x=1+\\dfrac{1}{a}$ và $y=1+\\dfrac{1}{b}$. Vì $a,b>0$ nên $x>0$, $y>0$ và $P=x^2+y^2$.\n\nVì $(x-y)^2\\ge0$ nên $x^2+y^2\\ge2xy$, suy ra $2(x^2+y^2)\\ge(x+y)^2$.\n\nDo đó $P\\ge\\dfrac{(x+y)^2}{2}$. (1)\n\nTa có $x+y=2+\\dfrac{1}{a}+\\dfrac{1}{b}=2+\\dfrac{a+b}{ab}=2+\\dfrac{1}{ab}$ (vì $a+b=1$). (2)\n\nVì $(a-b)^2\\ge0$ nên $(a+b)^2\\ge4ab$, mà $a+b=1$ nên $4ab\\le1$, tức là $ab\\le\\dfrac{1}{4}$.\n\nVì $ab>0$ nên $\\dfrac{1}{ab}\\ge4$.\n\nTừ (2) suy ra $x+y\\ge2+4=6$. Vì $x+y>0$ nên $(x+y)^2\\ge36$.\n\nTừ (1) suy ra $P\\ge\\dfrac{36}{2}=18$.\n\nDấu \"$=$\" xảy ra khi $x=y$ và $ab=\\dfrac{1}{4}$, tức là $a=b$ và $a+b=1$, suy ra $a=b=\\dfrac{1}{2}$.\n\nKhi $a=b=\\dfrac{1}{2}$ thì $P=(1+2)^2+(1+2)^2=9+9=18$.\n\nVậy giá trị nhỏ nhất của $P$ là $18$, đạt được khi $a=b=\\dfrac{1}{2}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề T901)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000456",
+  "dang": "NDB01389",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Cho $a+b=1$ và $a$, $b>0$. Tìm giá trị nhỏ nhất của biểu thức $P=\\left(1+\\dfrac{1}{a}\\right)^2+\\left(1+\\dfrac{1}{b}\\right)^2$.",
+  "lua_chon": null,
+  "dap_an": "18",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng hai bình phương không nhỏ hơn một nửa bình phương của tổng hai số đó, còn điều kiện $a+b=1$ cho phép chặn dưới $\\dfrac{1}{ab}$ bằng cách dùng $(a-b)^2\\ge0$.\n\n**Bước 1.** Đặt hai biểu thức trong ngoặc là hai số dương mới rồi chứng minh $u^2+v^2\\ge\\dfrac{(u+v)^2}{2}$ từ bất đẳng thức $(u-v)^2\\ge0$.\n\n**Bước 2.** Tính tổng $u+v$ theo $a$, $b$: quy đồng $\\dfrac{1}{a}+\\dfrac{1}{b}$ rồi dùng điều kiện $a+b=1$ để rút gọn thành một biểu thức chỉ còn $ab$.\n\n**Bước 3.** Từ $(a-b)^2\\ge0$ và $a+b=1$ chứng minh $ab$ không vượt quá một hằng số, rồi suy ra $\\dfrac{1}{ab}$ không nhỏ hơn một hằng số.\n\n**Bước 4.** Ghép các bất đẳng thức để tìm giá trị chặn dưới của $P$, rồi chỉ ra giá trị của $a$, $b$ làm xảy ra dấu bằng vì giá trị nhỏ nhất phải đạt được.\n\n**Phần 2. Trình bày**\n\nĐặt $u=1+\\dfrac{1}{a}$ và $v=1+\\dfrac{1}{b}$, khi đó $u>0$, $v>0$ và $P=u^2+v^2$.\n\nVì $(u-v)^2\\ge0$ nên $u^2+v^2\\ge2uv$.\n\nSuy ra $2(u^2+v^2)\\ge u^2+2uv+v^2=(u+v)^2$, tức là $P\\ge\\dfrac{(u+v)^2}{2}$ (1).\n\nTa có $u+v=2+\\dfrac{1}{a}+\\dfrac{1}{b}=2+\\dfrac{a+b}{ab}=2+\\dfrac{1}{ab}$ (vì $a+b=1$) (2).\n\nVì $(a-b)^2\\ge0$ nên $a^2+b^2\\ge2ab$.\n\nSuy ra $(a+b)^2=a^2+2ab+b^2\\ge4ab$, mà $a+b=1$ nên $4ab\\le1$.\n\nVì $ab>0$, chia hai vế cho $ab$ ta được $4\\le\\dfrac{1}{ab}$ (3).\n\nTừ (2) và (3) suy ra $u+v\\ge2+4=6$.\n\nVì $u+v>0$ nên $(u+v)^2\\ge36$.\n\nTừ (1) suy ra $P\\ge\\dfrac{36}{2}=18$.\n\nDấu bằng xảy ra khi $a=b$, mà $a+b=1$ nên $a=b=\\dfrac{1}{2}$.\n\nKhi đó $P=(1+2)^2+(1+2)^2=9+9=18$.\n\nVậy giá trị nhỏ nhất của $P$ là $18$, đạt được khi $a=b=\\dfrac{1}{2}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề (mã đề T902)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000632",
+  "dang": "NDB01397",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a$, $b$, $c$ là ba số thực dương thoả mãn điều kiện $a+b+c=1$. Chứng minh rằng: $\\sqrt{\\dfrac{ab}{c+ab}}+\\sqrt{\\dfrac{bc}{a+bc}}+\\sqrt{\\dfrac{ca}{b+ca}}\\le\\dfrac{3}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay $1=a+b+c$ vào mỗi mẫu để $c+ab=(c+a)(c+b)$, khi đó mỗi căn là căn của tích hai phân số, và căn của tích hai số không âm không vượt quá trung bình cộng của chúng.\n\n**Bước 1.** Viết $c=c(a+b+c)$ rồi nhóm lại để phân tích $c+ab$ thành tích hai tổng; làm tương tự cho $a+bc$ và $b+ca$.\n\n**Bước 2.** Viết mỗi biểu thức dưới căn thành tích của hai phân số có tử là một biến và mẫu là tổng hai biến.\n\n**Bước 3.** Tự chứng minh rằng căn của tích hai số không âm không vượt quá trung bình cộng của chúng, bằng cách xét hiệu và dùng bình phương luôn không âm (không dùng thẳng bất đẳng thức Cô-si).\n\n**Bước 4.** Áp dụng cho ba căn rồi cộng lại; các phân số cùng mẫu ghép từng cặp thành $1$.\n\n**Chú ý:** các phân số $\\dfrac{a}{a+c}$, $\\dfrac{b}{b+c}$… đều dương nên được phép áp dụng bất đẳng thức giữa căn của tích và trung bình cộng.\n\n**Phần 2. Trình bày**\n\nVì $a+b+c=1$ nên:\n\n$c+ab=c(a+b+c)+ab=ac+bc+c^2+ab=(c+a)(c+b)$.\n\nTương tự $a+bc=(a+b)(a+c)$ và $b+ca=(b+a)(b+c)$.\n\nDo đó:\n\n$\\sqrt{\\dfrac{ab}{c+ab}}=\\sqrt{\\dfrac{a}{a+c} \\cdot \\dfrac{b}{b+c}}$; $\\sqrt{\\dfrac{bc}{a+bc}}=\\sqrt{\\dfrac{b}{a+b} \\cdot \\dfrac{c}{a+c}}$; $\\sqrt{\\dfrac{ca}{b+ca}}=\\sqrt{\\dfrac{c}{b+c} \\cdot \\dfrac{a}{a+b}}$.\n\nVới hai số $x\\ge0$, $y\\ge0$ ta có $\\dfrac{x+y}{2}-\\sqrt{xy}=\\dfrac{(\\sqrt{x}-\\sqrt{y})^2}{2}\\ge0$, nên $\\sqrt{xy}\\le\\dfrac{x+y}{2}$. (*)\n\nÁp dụng (*) cho từng căn:\n\n$\\sqrt{\\dfrac{ab}{c+ab}}\\le\\dfrac{1}{2}\\left(\\dfrac{a}{a+c}+\\dfrac{b}{b+c}\\right)$\n\n$\\sqrt{\\dfrac{bc}{a+bc}}\\le\\dfrac{1}{2}\\left(\\dfrac{b}{a+b}+\\dfrac{c}{a+c}\\right)$\n\n$\\sqrt{\\dfrac{ca}{b+ca}}\\le\\dfrac{1}{2}\\left(\\dfrac{c}{b+c}+\\dfrac{a}{a+b}\\right)$\n\nCộng từng vế ba bất đẳng thức trên:\n\n$\\sqrt{\\dfrac{ab}{c+ab}}+\\sqrt{\\dfrac{bc}{a+bc}}+\\sqrt{\\dfrac{ca}{b+ca}}\\le\\dfrac{1}{2}\\left(\\dfrac{a+c}{a+c}+\\dfrac{b+c}{b+c}+\\dfrac{a+b}{a+b}\\right)=\\dfrac{1}{2} \\cdot 3=\\dfrac{3}{2}$.\n\nVậy bất đẳng thức được chứng minh. Dấu bằng xảy ra khi $a=b=c=\\dfrac{1}{3}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Marie Curie",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109080101012",
+  "dang": "NDB01380",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN của biểu thức : $A = (4-x)(x+2)$",
+  "lua_chon": null,
+  "dap_an": "9",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Ta có $A = (4-x)(x+2) = -x^2 + 2x + 8 = -(x^2 - 2x + 1) + 8 + 1 = -(x-1)^2 + 9$\\nVì $(x-1)^2 \\ge 0 \\Rightarrow -(x-1)^2 \\le 0 \\Rightarrow -(x-1)^2 + 9 \\le 9 \\Rightarrow A \\le 9$\\nDấu '=' xảy ra khi $(x-1)^2 = 0 \\Rightarrow x=1$\\nVậy GTLN của A là 9 khi $x=1$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080502001",
+  "dang": "NDB01396",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Cho $A = 2 - \\dfrac{5}{(x+1)^2 + 1}$. Chứng minh rằng $A \\ge -3$",
+  "lua_chon": null,
+  "dap_an": "-3",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Ta có\n$(x+1)^2 \\ge 0$\nSuy ra\n$(x+1)^2 + 1 \\ge 1$\n$\\dfrac{5}{(x+1)^2 + 1} \\le \\dfrac{5}{1} = 5$\n$2 - \\dfrac{5}{(x+1)^2 + 1} \\ge 2 - 5$\n$A \\ge -3(dpcm)$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109000000064",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $ab\\le\\left(\\dfrac{a+b}{2}\\right)^2\\le\\dfrac{a^2+b^2}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bất đẳng thức kép thì chứng minh từng vế, mỗi vế xét hiệu của hai biểu thức rồi biến đổi hiệu đó về bình phương của một biểu thức.\n\n**Bước 1.** Tách bất đẳng thức kép thành hai bất đẳng thức riêng: vế thứ nhất so $ab$ với $\\left(\\dfrac{a+b}{2}\\right)^2$, vế thứ hai so $\\left(\\dfrac{a+b}{2}\\right)^2$ với $\\dfrac{a^2+b^2}{2}$.\n\n**Bước 2.** Với mỗi bất đẳng thức, lập hiệu \"vế lớn trừ vế nhỏ\", khai triển hằng đẳng thức $(a+b)^2$ rồi quy đồng mẫu số.\n\n**Bước 3.** Thu gọn tử thức để nhận ra một hằng đẳng thức, từ đó thấy hiệu bằng một bình phương chia cho số dương nên không âm.\n\n**Bước 4.** Kết luận từng vế, ghép lại thành bất đẳng thức kép và nêu khi nào dấu bằng xảy ra.\n\n**Phần 2. Trình bày**\n\nXét hiệu của vế thứ nhất:\n\n$\\left(\\dfrac{a+b}{2}\\right)^2-ab=\\dfrac{a^2+2ab+b^2}{4}-ab$\n\n$=\\dfrac{a^2+2ab+b^2-4ab}{4}$\n\n$=\\dfrac{a^2-2ab+b^2}{4}$\n\n$=\\dfrac{(a-b)^2}{4}$\n\nVì $(a-b)^2\\ge0$ nên $\\dfrac{(a-b)^2}{4}\\ge0$, suy ra $ab\\le\\left(\\dfrac{a+b}{2}\\right)^2$ (1).\n\nXét hiệu của vế thứ hai:\n\n$\\dfrac{a^2+b^2}{2}-\\left(\\dfrac{a+b}{2}\\right)^2=\\dfrac{2a^2+2b^2}{4}-\\dfrac{a^2+2ab+b^2}{4}$\n\n$=\\dfrac{2a^2+2b^2-a^2-2ab-b^2}{4}$\n\n$=\\dfrac{a^2-2ab+b^2}{4}$\n\n$=\\dfrac{(a-b)^2}{4}\\ge0$\n\nSuy ra $\\left(\\dfrac{a+b}{2}\\right)^2\\le\\dfrac{a^2+b^2}{2}$ (2).\n\nTừ (1) và (2) ta có $ab\\le\\left(\\dfrac{a+b}{2}\\right)^2\\le\\dfrac{a^2+b^2}{2}$. Dấu $=$ xảy ra khi $a-b=0$, tức là $a=b$.\n\nVậy bất đẳng thức đã cho được chứng minh.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000065",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $\\dfrac{a^3+b^3}{2}\\ge\\left(\\dfrac{a+b}{2}\\right)^3$, với $a,\\ b\\ge0$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét hiệu hai vế rồi phân tích tử thức thành nhân tử, trong đó có một thừa số là bình phương và một thừa số là $a+b$, chính thừa số này cần điều kiện $a,\\ b\\ge0$.\n\n**Bước 1.** Lập hiệu vế trái trừ vế phải rồi quy đồng mẫu số về $8$ để gộp thành một phân thức duy nhất.\n\n**Bước 2.** Khai triển $(a+b)^3$ bằng hằng đẳng thức, rút gọn các hạng tử đồng dạng ở tử thức.\n\n**Bước 3.** Phân tích tử thức thành nhân tử bằng cách nhóm hạng tử và đặt nhân tử chung, rồi dùng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 4.** Xét dấu từng thừa số: bình phương thì không âm với mọi số thực, còn thừa số kia chỉ chắc chắn không âm nhờ điều kiện đề cho; từ đó kết luận.\n\n**Chú ý:** nếu không có điều kiện $a,\\ b\\ge0$ thì thừa số $a+b$ có thể âm và hiệu có thể âm, bất đẳng thức không còn đúng.\n\n**Phần 2. Trình bày**\n\nXét hiệu $H=\\dfrac{a^3+b^3}{2}-\\left(\\dfrac{a+b}{2}\\right)^3$.\n\n$H=\\dfrac{4(a^3+b^3)}{8}-\\dfrac{(a+b)^3}{8}$\n\n$=\\dfrac{4a^3+4b^3-(a^3+3a^2b+3ab^2+b^3)}{8}$\n\n$=\\dfrac{3a^3+3b^3-3a^2b-3ab^2}{8}$\n\n$=\\dfrac{3(a^3-a^2b+b^3-ab^2)}{8}$\n\n$=\\dfrac{3[a^2(a-b)-b^2(a-b)]}{8}$\n\n$=\\dfrac{3(a-b)(a^2-b^2)}{8}$\n\n$=\\dfrac{3(a-b)^2(a+b)}{8}$\n\nTa có $(a-b)^2\\ge0$ với mọi số thực $a,\\ b$.\n\nVì $a\\ge0$ và $b\\ge0$ nên $a+b\\ge0$.\n\nDo đó $\\dfrac{3(a-b)^2(a+b)}{8}\\ge0$, tức là $H\\ge0$.\n\nSuy ra $\\dfrac{a^3+b^3}{2}\\ge\\left(\\dfrac{a+b}{2}\\right)^3$. Dấu $=$ xảy ra khi $a=b$.\n\nVậy bất đẳng thức đã cho được chứng minh.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000066",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $a^4+b^4\\ge a^3b+ab^3$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển mọi hạng tử sang một vế rồi phân tích thành tích của một bình phương với một tam thức $a^2+ab+b^2$, tam thức này luôn không âm nhờ hoàn thành bình phương.\n\n**Bước 1.** Lập hiệu $a^4+b^4-a^3b-ab^3$ và nhóm các hạng tử có thể đặt nhân tử chung $a^3$ và $b^3$.\n\n**Bước 2.** Đặt nhân tử chung $a-b$, sau đó phân tích hiệu hai lập phương để lộ thêm một thừa số $a-b$ nữa.\n\n**Bước 3.** Viết hiệu dưới dạng bình phương nhân với tam thức, rồi biến đổi tam thức thành tổng của một bình phương và một số hạng không âm.\n\n**Bước 4.** Kết luận hiệu là tích của hai số không âm và nêu trường hợp xảy ra dấu bằng.\n\n**Phần 2. Trình bày**\n\nXét hiệu $H=a^4+b^4-a^3b-ab^3$.\n\n$H=(a^4-a^3b)-(ab^3-b^4)$\n\n$=a^3(a-b)-b^3(a-b)$\n\n$=(a-b)(a^3-b^3)$\n\n$=(a-b)(a-b)(a^2+ab+b^2)$\n\n$=(a-b)^2(a^2+ab+b^2)$\n\nTa có $a^2+ab+b^2=\\left(a+\\dfrac{b}{2}\\right)^2+\\dfrac{3b^2}{4}$.\n\nVì $\\left(a+\\dfrac{b}{2}\\right)^2\\ge0$ và $\\dfrac{3b^2}{4}\\ge0$ nên $a^2+ab+b^2\\ge0$.\n\nLại có $(a-b)^2\\ge0$, nên $H=(a-b)^2(a^2+ab+b^2)\\ge0$.\n\nSuy ra $a^4+b^4\\ge a^3b+ab^3$. Dấu $=$ xảy ra khi $a=b$.\n\nVậy bất đẳng thức đã cho được chứng minh.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000067",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $a^4+3\\ge4a$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết hiệu $a^4+3-4a$ thành tổng của hai bình phương bằng cách tách số hạng tự do $3=1+2$ và ghép với $a^4$, $-4a$ cho đúng.\n\n**Bước 1.** Chuyển $4a$ sang vế trái để cần chứng minh một biểu thức luôn không âm, rồi tìm cách ghép thành bình phương.\n\n**Bước 2.** Nhận thấy $a^4+1$ cần thêm $-2a^2$ để thành bình phương của $a^2-1$, nên ta cộng và trừ $2a^2$ cho cân bằng.\n\n**Bước 3.** Phần còn lại $2a^2-4a+3-1$ gom lại thành hai lần một bình phương nhờ hằng đẳng thức bình phương của một hiệu.\n\n**Bước 4.** Kết luận hiệu là tổng của hai biểu thức không âm và tìm giá trị $a$ làm cả hai cùng bằng $0$.\n\n**Phần 2. Trình bày**\n\nXét hiệu $H=a^4+3-4a$.\n\n$H=(a^4-2a^2+1)+(2a^2-4a+2)$\n\n$=(a^2-1)^2+2(a^2-2a+1)$\n\n$=(a^2-1)^2+2(a-1)^2$\n\nVì $(a^2-1)^2\\ge0$ và $2(a-1)^2\\ge0$ nên $H\\ge0$.\n\nSuy ra $a^4+3\\ge4a$.\n\nDấu $=$ xảy ra khi $a^2-1=0$ và $a-1=0$, tức là $a=1$.\n\nVậy bất đẳng thức đã cho được chứng minh.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000068",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $a^2+b^2+c^2\\ge ab+bc+ca$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hiệu với $2$ rồi ghép các hạng tử thành ba bình phương dạng $(x-y)^2$ để thấy hiệu là một tổng không âm.\n\n**Bước 1.** Lập hiệu $a^2+b^2+c^2-ab-bc-ca$ rồi viết nó dưới dạng một nửa của biểu thức đã nhân đôi để tạo ra các hệ số $2ab$, $2bc$, $2ca$.\n\n**Bước 2.** Chia sáu số hạng bậc hai thành ba nhóm, mỗi nhóm gồm hai bình phương và một tích chéo, mỗi nhóm là một hằng đẳng thức.\n\n**Bước 3.** Kết luận hiệu bằng một nửa tổng ba bình phương nên không âm, và tìm điều kiện để cả ba bình phương cùng triệt tiêu.\n\n**Phần 2. Trình bày**\n\nXét hiệu $H=a^2+b^2+c^2-ab-bc-ca$.\n\n$H=\\dfrac{1}{2}(2a^2+2b^2+2c^2-2ab-2bc-2ca)$\n\n$=\\dfrac{1}{2}[(a^2-2ab+b^2)+(b^2-2bc+c^2)+(c^2-2ca+a^2)]$\n\n$=\\dfrac{1}{2}[(a-b)^2+(b-c)^2+(c-a)^2]$\n\nVì $(a-b)^2\\ge0$, $(b-c)^2\\ge0$, $(c-a)^2\\ge0$ nên $H\\ge0$.\n\nSuy ra $a^2+b^2+c^2\\ge ab+bc+ca$.\n\nDấu $=$ xảy ra khi $a-b=0$, $b-c=0$, $c-a=0$, tức là $a=b=c$.\n\nVậy bất đẳng thức đã cho được chứng minh.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000069",
+  "dang": "NDB01396",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a,\\ b,\\ c,\\ d$ là các số dương. Chứng minh: $1<\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}<2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kẹp từng phân số giữa hai phân số có cùng mẫu $a+b+c$ rồi cộng ba bất đẳng thức, mỗi vế của bất đẳng thức kép ứng với một lần kẹp.\n\n**Bước 1.** Với vế bên trái, so từng phân số với phân số cùng tử nhưng mẫu là $a+b+c$: mẫu lớn hơn thì phân số nhỏ hơn vì tử dương.\n\n**Bước 2.** Cộng ba bất đẳng thức vừa có, vế phải thành tổng ba tử chia cho cùng một mẫu nên rút gọn được.\n\n**Bước 3.** Với vế bên phải, chứng minh một nhận xét tổng quát bằng cách xét hiệu: thêm cùng một số dương vào tử và mẫu của một phân số nhỏ hơn $1$ thì phân số lớn lên.\n\n**Bước 4.** Áp dụng nhận xét cho ba phân số, chọn số được thêm là phần còn thiếu để mẫu mới là $a+b+c$, rồi cộng ba bất đẳng thức để được vế phải.\n\n**Chú ý:** mỗi lần dùng nhận xét tổng quát phải kiểm tra điều kiện \"mẫu lớn hơn tử\" của phân số đang xét.\n\n**Phần 2. Trình bày**\n\nVì $a,\\ b,\\ c>0$ nên các mẫu $a+b$, $b+c$, $c+a$ và $a+b+c$ đều dương.\n\nTrước hết, ta chứng minh $\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}>1$.\n\nVì $c>0$ nên $a+b<a+b+c$. Do $a>0$ nên $\\dfrac{a}{a+b}>\\dfrac{a}{a+b+c}$ (cùng tử dương, mẫu nhỏ hơn thì phân số lớn hơn).\n\nVì $a>0$ nên $b+c<a+b+c$. Do $b>0$ nên $\\dfrac{b}{b+c}>\\dfrac{b}{a+b+c}$.\n\nVì $b>0$ nên $c+a<a+b+c$. Do $c>0$ nên $\\dfrac{c}{c+a}>\\dfrac{c}{a+b+c}$.\n\nCộng ba bất đẳng thức theo từng vế, ta được:\n\n$\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}>\\dfrac{a}{a+b+c}+\\dfrac{b}{a+b+c}+\\dfrac{c}{a+b+c}=\\dfrac{a+b+c}{a+b+c}=1$.\n\nTiếp theo, ta chứng minh $\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}<2$.\n\nNhận xét: với $x,\\ y,\\ p>0$ và $p>x$ thì $\\dfrac{x}{p}<\\dfrac{x+y}{p+y}$.\n\nThật vậy, xét hiệu:\n\n$\\dfrac{x+y}{p+y}-\\dfrac{x}{p}=\\dfrac{(x+y)p-x(p+y)}{p(p+y)}$\n\n$=\\dfrac{xp+yp-xp-xy}{p(p+y)}$\n\n$=\\dfrac{y(p-x)}{p(p+y)}$\n\nVì $y>0$, $p-x>0$, $p>0$, $p+y>0$ nên hiệu này dương, tức là $\\dfrac{x}{p}<\\dfrac{x+y}{p+y}$.\n\nÁp dụng với $x=a$, $p=a+b$, $y=c$ (có $p>x$ vì $b>0$): $\\dfrac{a}{a+b}<\\dfrac{a+c}{a+b+c}$.\n\nÁp dụng với $x=b$, $p=b+c$, $y=a$ (có $p>x$ vì $c>0$): $\\dfrac{b}{b+c}<\\dfrac{b+a}{a+b+c}$.\n\nÁp dụng với $x=c$, $p=c+a$, $y=b$ (có $p>x$ vì $a>0$): $\\dfrac{c}{c+a}<\\dfrac{c+b}{a+b+c}$.\n\nCộng ba bất đẳng thức theo từng vế, ta được:\n\n$\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}<\\dfrac{(a+c)+(b+a)+(c+b)}{a+b+c}=\\dfrac{2(a+b+c)}{a+b+c}=2$.\n\nVậy $1<\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}<2$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000070",
+  "dang": "NDB01396",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a,\\ b,\\ c,\\ d$ là các số dương. Chứng minh: $1<\\dfrac{a}{a+b+c}+\\dfrac{b}{b+c+d}+\\dfrac{c}{c+d+a}+\\dfrac{d}{d+a+b}<2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $S=a+b+c+d$ rồi kẹp mỗi phân số giữa phân số có mẫu $S$ và tử cũ, và phân số có mẫu $S$ và tử cộng thêm số hạng còn thiếu.\n\n**Bước 1.** Với vế bên trái, mỗi mẫu của đề thiếu đúng một số dương so với $S$, nên mẫu nhỏ hơn $S$ và phân số lớn hơn phân số cùng tử có mẫu $S$.\n\n**Bước 2.** Cộng bốn bất đẳng thức ở bước 1 để tổng bốn tử chia $S$ rút gọn thành một số.\n\n**Bước 3.** Với vế bên phải, chứng minh một nhận xét tổng quát bằng cách xét hiệu: thêm cùng một số dương vào tử và mẫu của phân số nhỏ hơn $1$ thì phân số lớn lên.\n\n**Bước 4.** Áp dụng nhận xét cho từng phân số, số được thêm chính là số hạng bị thiếu trong mẫu, rồi cộng bốn bất đẳng thức để được vế phải.\n\n**Chú ý:** phải kiểm tra mẫu lớn hơn tử ở mỗi lần áp dụng nhận xét, vì nhận xét chỉ đúng khi phân số nhỏ hơn $1$.\n\n**Phần 2. Trình bày**\n\nĐặt $S=a+b+c+d$. Vì $a,\\ b,\\ c,\\ d>0$ nên mọi mẫu của đề và $S$ đều dương.\n\nTrước hết, ta chứng minh tổng đã cho lớn hơn $1$.\n\nVì $d>0$ nên $a+b+c<S$. Do $a>0$ nên $\\dfrac{a}{a+b+c}>\\dfrac{a}{S}$ (cùng tử dương, mẫu nhỏ hơn thì phân số lớn hơn).\n\nVì $a>0$ nên $b+c+d<S$. Do $b>0$ nên $\\dfrac{b}{b+c+d}>\\dfrac{b}{S}$.\n\nVì $b>0$ nên $c+d+a<S$. Do $c>0$ nên $\\dfrac{c}{c+d+a}>\\dfrac{c}{S}$.\n\nVì $c>0$ nên $d+a+b<S$. Do $d>0$ nên $\\dfrac{d}{d+a+b}>\\dfrac{d}{S}$.\n\nCộng bốn bất đẳng thức theo từng vế, ta được:\n\n$\\dfrac{a}{a+b+c}+\\dfrac{b}{b+c+d}+\\dfrac{c}{c+d+a}+\\dfrac{d}{d+a+b}>\\dfrac{a+b+c+d}{S}=1$.\n\nTiếp theo, ta chứng minh tổng đã cho nhỏ hơn $2$.\n\nNhận xét: với $x,\\ y,\\ p>0$ và $p>x$ thì $\\dfrac{x}{p}<\\dfrac{x+y}{p+y}$.\n\nThật vậy, xét hiệu:\n\n$\\dfrac{x+y}{p+y}-\\dfrac{x}{p}=\\dfrac{(x+y)p-x(p+y)}{p(p+y)}$\n\n$=\\dfrac{xp+yp-xp-xy}{p(p+y)}$\n\n$=\\dfrac{y(p-x)}{p(p+y)}$\n\nVì $y>0$, $p-x>0$, $p>0$, $p+y>0$ nên hiệu này dương, tức là $\\dfrac{x}{p}<\\dfrac{x+y}{p+y}$.\n\nÁp dụng với $x=a$, $p=a+b+c$, $y=d$ (có $p>x$ vì $b+c>0$): $\\dfrac{a}{a+b+c}<\\dfrac{a+d}{S}$.\n\nÁp dụng với $x=b$, $p=b+c+d$, $y=a$ (có $p>x$ vì $c+d>0$): $\\dfrac{b}{b+c+d}<\\dfrac{b+a}{S}$.\n\nÁp dụng với $x=c$, $p=c+d+a$, $y=b$ (có $p>x$ vì $d+a>0$): $\\dfrac{c}{c+d+a}<\\dfrac{c+b}{S}$.\n\nÁp dụng với $x=d$, $p=d+a+b$, $y=c$ (có $p>x$ vì $a+b>0$): $\\dfrac{d}{d+a+b}<\\dfrac{d+c}{S}$.\n\nCộng bốn bất đẳng thức theo từng vế, ta được:\n\n$\\dfrac{a}{a+b+c}+\\dfrac{b}{b+c+d}+\\dfrac{c}{c+d+a}+\\dfrac{d}{d+a+b}<\\dfrac{(a+d)+(b+a)+(c+b)+(d+c)}{S}=\\dfrac{2S}{S}=2$.\n\nVậy $1<\\dfrac{a}{a+b+c}+\\dfrac{b}{b+c+d}+\\dfrac{c}{c+d+a}+\\dfrac{d}{d+a+b}<2$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000396",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a>b$, hãy so sánh: $-5a-4$ và $-5b-4$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của bất đẳng thức với số **âm** thì phải **đổi chiều**; cộng cùng một số vào hai vế thì giữ nguyên chiều.\n\n**Bước 1.** Xuất phát từ bất đẳng thức đã cho $a>b$.\n\n**Bước 2.** Nhân hai vế với $-5$, là số âm, nên đổi chiều bất đẳng thức.\n\n**Bước 3.** Cộng cùng một số vào hai vế để tạo ra đúng hai biểu thức cần so sánh, rồi kết luận.\n\n**Phần 2. Trình bày**\n\nVì $a>b$ nên $-5a<-5b$ (nhân hai vế với $-5<0$ nên đổi chiều).\n\nSuy ra $-5a-4<-5b-4$ (cộng hai vế với $-4$).\n\nVậy $-5a-4<-5b-4$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi, Hà Nội) (mã đề 902)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109080107012",
+  "dang": "NDB01386",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của $A=x+\\dfrac{6}{x}$ với $x \\in N^*$",
+  "lua_chon": null,
+  "dap_an": "5",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Với dạng biểu thức $A = x + \\dfrac{6}{x}$ thì ta đã học $A$ sẽ đạt GTNN khi $x = \\sqrt{\\dfrac{6}{x}}$ \\Rightarrow $x^2 = 6$ \\Rightarrow $x = \\sqrt{6}$\nTuy nhiên vì $x \\in N^*$ nên không thể bằng $\\sqrt{6}$, nên ta sẽ chứng minh $A$ đạt GTNN tại giá trị xung quanh $\\sqrt{6}$ là $x=2$; $x=3$\nVới $x=2$ \\Rightarrow $A=5$\nVới $x=3$ \\Rightarrow $A=5$\nVậy ta dự đoán GTNN của $A$ sẽ là $5$ khi $x=2$ hoặc $x=3$\nTa trình bày như sau :\nTa có $A-5=x+\\dfrac{6}{x}-5=\\dfrac{x^2+6-5x}{x} = \\dfrac{x^2-5x+6}{x}=\\dfrac{(x-2)(x-3)}{x}$\nXét $x \\ge 3$ \\Rightarrow $x-3 \\ge 0$; $x-2 > 0$; $x > 0$ \\Rightarrow $\\dfrac{(x-2)(x-3)}{x} \\ge 0$\nXét $x < 3$ mà $x \\in N^*$ \\Rightarrow $x \\le 2$ \\Rightarrow $x-2 \\le 0$; $x-3 < 0$; $x > 0$ \\Rightarrow $\\dfrac{(x-2)(x-3)}{x} \\ge 0$\nVậy $\\dfrac{(x-2)(x-3)}{x} \\ge 0$ \\Rightarrow $A-5 \\ge 0$ \\Rightarrow $A \\ge 5$\nDấu ' = ' xảy ra khi $x = 2$ hoặc $x=3$\nVậy GTNN của $A$ là $5$ khi $x = 2$ hoặc $x = 3$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080105012",
+  "dang": "NDB01384",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của biểu thức $A = 4x + \\dfrac{9}{x}$ ($x>0$)",
+  "lua_chon": null,
+  "dap_an": "12",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Nhận xét : Dấu '=' của bài toán này xảy ra khi $4x = \\dfrac{9}{x} \\Rightarrow x^2 = \\dfrac{9}{4} \\Rightarrow x = \\dfrac{3}{2}$\nKhi $x = \\dfrac{3}{2} \\Rightarrow A = 12$\nVậy ta trình bày bài như sau :\nXét $A - 12 = 4x + \\dfrac{9}{x} - 12 = \\dfrac{4x^2+9-12x}{x} = \\dfrac{(2x-3)^2}{x}$\nVì $x > 0$; $(2x-3)^2 \\ge 0 \\Rightarrow \\dfrac{(2x-3)^2}{x} \\ge 0 \\Rightarrow A-12 \\ge 0 \\Rightarrow A \\ge 12$\nDấu '=' xảy ra khi $x = \\dfrac{3}{2}$\nVậy GTNN của A là $12$ khi $x = \\dfrac{3}{2}$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080106007",
+  "dang": "NDB01385",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của biểu thức $A = 2x^2 - 5x + 7$ với $x \\in Z$",
+  "lua_chon": null,
+  "dap_an": "4",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Điểm đặc biệt của hàm số là $x = \\dfrac{5}{4}$, tức là GTNN của A là khi $x = \\dfrac{5}{4}$. Tuy nhiên $x \\in Z$ nên không thỏa mãn. Vậy GTNN của A sẽ xảy ra tại các giá trị xung quanh $x = \\dfrac{5}{4}$, nghĩa là $x=1$; $x=2$\nVới $x=1$, ta có $A=4$\nVới $x=2$, ta có $A=5$\nNhư vậy, GTNN của A là 4 khi $x=1$\nVậy ta trình bày như sau :\nTa có $A-4 = 2x^2 - 5x + 7 - 4 = 2x^2 - 5x + 3 = (x-1)(2x-3)$\nXét $x \\ge \\dfrac{3}{2}$. Vì $x \\in Z \\Rightarrow x \\ge 2 \\Rightarrow x-1 > 0$; $2x-3 > 0 \\Rightarrow (x-1)(2x-3) > 0$\nXét $x < \\dfrac{3}{2}$. Vì $x \\in Z \\Rightarrow x \\le 1$. Suy ra $x-1 \\le 0$; $2x-3 < 0 \\Rightarrow (x-1)(2x-3) \\ge 0$\nVậy $(x-1)(2x-3) \\ge 0$ với mọi $x \\in Z \\Rightarrow A-4 \\ge 0 \\Rightarrow A \\ge 4$\nDấu '=' xảy ra khi $x=1$\nVậy GTNN của A là 4 khi $x=1$.",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T1090000001343",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "trac_nghiem",
+  "de": "Cho $a+3>b+3$, khi đó ta có:",
+  "lua_chon": [
+   "$a<b$",
+   "$-3a-3>-3b-3$",
+   "$4a+3<4b+3$",
+   "$3a+1>3b$"
+  ],
+  "dap_an": "D",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng cùng một số vào hai vế giữ nguyên chiều bất đẳng thức, còn nhân với số âm thì đổi chiều.\n\n**Bước 1.** Từ giả thiết, rút ra quan hệ thứ tự giữa $a$ và $b$ bằng cách cộng hai vế với $-3$.\n\n**Bước 2.** Biến đổi bất đẳng thức đó theo dạng của từng phương án, chú ý nhân với số âm thì đổi chiều.\n\n**Bước 3.** Chọn phương án luôn đúng với quan hệ vừa tìm được.\n\n**Phần 2. Trình bày**\n\nTừ $a+3>b+3$ suy ra $a>b$ (cộng hai vế với $-3$).\n\nPhương án A sai vì $a>b$.\n\nNhân hai vế của $a>b$ với $-3<0$ được $-3a<-3b$, suy ra $-3a-3<-3b-3$ nên B sai.\n\nNhân hai vế của $a>b$ với $4>0$ được $4a>4b$, suy ra $4a+3>4b+3$ nên C sai.\n\nNhân hai vế của $a>b$ với $3>0$ được $3a>3b$, cộng hai vế với $1$ được $3a+1>3b+1>3b$ nên D đúng.\n\nChọn D.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — Everest Schools (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001345",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "trac_nghiem",
+  "de": "Với ba số $a$, $b$ và $c<0$, các khẳng định sau khẳng định nào đúng?",
+  "lua_chon": [
+   "Nếu $a>b$ thì $ac>bc$",
+   "Nếu $a>b$ thì $\\dfrac{a}{c}>\\dfrac{b}{c}$",
+   "Nếu $a>b$ thì $ac<bc$",
+   "Nếu $a>b$ thì $a+c<b+c$"
+  ],
+  "dap_an": "C",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hoặc chia hai vế của bất đẳng thức với một số âm thì phải đổi chiều bất đẳng thức.\n\n**Bước 1.** Với $a>b$ và $c<0$, xét phép nhân hai vế với $c$ rồi chọn chiều đúng.\n\n**Bước 2.** Xét phép chia hai vế cho $c$ để loại phương án chia sai chiều.\n\n**Bước 3.** Xét phép cộng hai vế với $c$ để loại phương án còn lại rồi chọn phương án đúng.\n\n**Phần 2. Trình bày**\n\nVì $a>b$ và $c<0$ nên $ac<bc$ (nhân hai vế với số âm thì đổi chiều), do đó A sai, C đúng.\n\nCũng vì $c<0$ nên $\\dfrac{a}{c}<\\dfrac{b}{c}$ (chia hai vế cho số âm thì đổi chiều), do đó B sai.\n\nCộng hai vế của $a>b$ với $c$ được $a+c>b+c$ nên D sai.\n\nChọn C.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — Everest Schools (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001346",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "trac_nghiem",
+  "de": "Nếu $-16a>-16b$ thì",
+  "lua_chon": [
+   "$a<b$.",
+   "$a\\le b$.",
+   "$a=b$.",
+   "$a>b$."
+  ],
+  "dap_an": "A",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hai vế của bất đẳng thức cho một số âm thì đổi chiều.\n\n**Bước 1.** Nhận ra hệ số chung $-16$ là số âm ở cả hai vế.\n\n**Bước 2.** Chia hai vế cho $-16$ và nhớ đổi chiều bất đẳng thức.\n\n**Bước 3.** Chọn phương án mô tả chính xác nhất quan hệ giữa $a$ và $b$.\n\n**Phần 2. Trình bày**\n\nTừ $-16a>-16b$, chia hai vế cho $-16<0$ ta được $a<b$.\n\nChọn A.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — Everest Schools (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109080103001",
+  "dang": "NDB01382",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của $A = x^2 + \\dfrac{16}{x}$; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "12",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Bước 1: Nhầm dấu “=” xảy ra :\nLý thuyết gốc: BĐT Cosi 3 số: $A = x^2 + \\dfrac{16}{x} = x^2 + \\dfrac{8}{x} + \\dfrac{8}{x} \\ge 3\\sqrt[3]{x^2 \\cdot \\dfrac{8}{x} \\cdot \\dfrac{8}{x}} = 12$\nVậy dấu bằng xảy ra khi $x^2 = \\dfrac{8}{x} \\Rightarrow x = 2$. Khi đó $A = 12$\nBước 2: Trình bày\nXét $A - 12 = x^2 + \\dfrac{16}{x} - 12 = \\dfrac{x^3 + 16 - 12x}{x} = \\dfrac{(x-2)^2(x+4)}{x}$\nVì $x > 0 \\Rightarrow x+4 > 0$ mà $(x-2)^2 \\ge 0 \\Rightarrow \\dfrac{(x-2)^2(x+4)}{x} \\ge 0$\nSuy ra $A - 12 \\ge 0 \\Rightarrow A \\ge 12$\nDấu “=” xảy ra khi $(x-2)^2 = 0 \\Rightarrow x = 2$\nVậy GTNN của A là 12 khi $x = 2$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080104001",
+  "dang": "NDB01383",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN của $A = x^2 (6 - x)$ với $0 \\leq x \\leq 6$",
+  "lua_chon": null,
+  "dap_an": "32",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Giải:\nBước 1: Nhẩm dấu bằng\nÁp dụng tính chất của BĐT Cosi 3 số : $abc \\leq \\dfrac{(a+b+c)^3}{27}$\nTa có $A = x.x.(6 - x) \\Rightarrow 2A = x.x.(12 - 2x) \\leq \\dfrac{(x+x+12-2x)^3}{27} = 64 \\Rightarrow A \\leq 32$\nDấu '$=$' xảy ra khi $x = 12 - 2x \\Rightarrow x = 4$\nBước 2 : Xét hiệu để chứng minh\nXét $A - 32 = x^2 (6 - x) - 32 = -x^3 + 6x^2 - 32 = -(x-4)^2 (x+2)$\nVì $0 \\leq x \\leq 6$ nên $x+2 > 0$ mà $(x-4)^2 \\geq 0 \\Rightarrow -(x-4)^2 (x+2) \\leq 0$\nSuy ra $A - 32 \\leq 0 \\Rightarrow A \\leq 32$\nDấu '$=$' xảy ra khi $(x-4)^2 = 0 \\Rightarrow x = 4$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080104022",
+  "dang": "NDB01383",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN của $A = x(6-x)^2$ với $0 \\le x \\le 6$",
+  "lua_chon": null,
+  "dap_an": "32",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Giải :\nBước 1: Nhẩm dấu bằng\nÁp dụng tính chất của BĐT Cosi 3 số: $abc \\le \\dfrac{(a+b+c)^3}{27}$\nTa có $A = x(6-x)(6-x) \\Rightarrow 2A = 2x(6-x)(6-x) \\le \\dfrac{(2x+6-x+6-x)^3}{27} = 64 \\Rightarrow A \\le 32$\nDấu '$=$' xảy ra khi $x = 2x = 6-x \\Rightarrow x = 2$\nBước 2 : Xét hiệu để chứng minh\nXét $A-32 = x(6-x)^2 - 32 = x(6-x)^2 - 32 = x(36-12x+x^2) - 32$\n$= x^3-12x^2+36x-32 = (x-2)^2(x-8)$\nVì $0 \\le x \\le 6$ nên $x-8 < 0$ mà $(x-2)^2 \\ge 0 \\Rightarrow (x-2)^2(x-8) \\le 0$\nSuy ra $A-32 \\le 0 \\Rightarrow A \\le 32$\nDấu '$=$' xảy ra khi $(x-2)^2 = 0 \\Rightarrow x = 2$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080103012",
+  "dang": "NDB01382",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của $A = 2x + \\dfrac{8}{x^2}$ ; $x > 0$",
+  "lua_chon": null,
+  "dap_an": "6",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Bước 1: Nhẩm dấu \"=\" xảy ra:\nLý thuyết gốc: BĐT Cosi 3 số: $A = 2x + \\dfrac{8}{x^2} = x + x + \\dfrac{8}{x^2} \\ge 3\\sqrt[3]{x.x.\\dfrac{8}{x^2}} = 6$\nVậy dấu bằng xảy ra khi $x = \\dfrac{8}{x^2} \\Rightarrow x = 2$. Khi đó $A = 6$\nBước 2: Trình bày\nXét $A - 6 = 2x + \\dfrac{8}{x^2} - 6 = \\dfrac{2x^3 + 8 - 6x^2}{x^2} = \\dfrac{(x - 2)^2 (2x + 2)}{x^2}$\nVì $x > 0 \\Rightarrow 2x + 2 > 0$ mà $(x - 2)^2 \\ge 0$; $x^2 > 0 \\Rightarrow \\dfrac{(x - 2)^2 (2x + 2)}{x^2} \\ge 0$\nSuy ra $A - 6 \\ge 0 \\Rightarrow A \\ge 6$\nDấu \"=\" xảy ra khi $(x - 2)^2 = 0 \\Rightarrow x = 2$\nVậy GTNN của A là 6 khi $x = 2$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080105018",
+  "dang": "NDB01384",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của biểu thức $A = 4x + \\dfrac{9}{x}$ ($x>0$)",
+  "lua_chon": null,
+  "dap_an": "12",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Nhận xét : Dấu '=' của bài toán này xảy ra khi $4x = \\dfrac{9}{x} \\Rightarrow x^2 = \\dfrac{9}{4} \\Rightarrow x = \\dfrac{3}{2}$\nKhi $x = \\dfrac{3}{2} \\Rightarrow A = 12$\nVậy ta trình bày bài như sau :\nXét $A-12 = 4x + \\dfrac{9}{x} - 12 = \\dfrac{4x^2 + 9 - 12x}{x} = \\dfrac{(2x-3)^2}{x}$\nVì $x>0$; $(2x-3)^2 \\ge 0 \\Rightarrow \\dfrac{(2x-3)^2}{x} \\ge 0 \\Rightarrow A-12 \\ge 0 \\Rightarrow A \\ge 12$\nDấu '=' xảy ra khi $x = \\dfrac{3}{2}$\nVậy GTNN của $A$ là $12$ khi $x = \\dfrac{3}{2}$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080102007",
+  "dang": "NDB01381",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN – GTNN của biểu thức $A = x^2 - 2x + 6$ với $0 \\le x \\le 4$",
+  "lua_chon": null,
+  "dap_an": "14, 5",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Nhận xét : $3$ giá trị đặc biệt của $x$ là : $0$, $4$, và $2$\nVới $x = 0 \\Rightarrow A = 6$\nVới $x = 4 \\Rightarrow A = 14$\nVới $x = 1 \\Rightarrow A = 5$\nVậy ta nhẩm được : GTLN bằng $14$ còn GTNN là $5$\nTrình bày thực tế:\nXét $A - 5 = x^2 - 2x + 6 - 5 = x^2 - 2x + 1 = (x - 1)^2$\nVì $(x - 1)^2 \\ge 0 \\Rightarrow A - 5 \\ge 0 \\Rightarrow A \\ge 5$\nDấu '$=$' xảy ra khi $(x - 1)^2 = 0 \\Rightarrow x = 1$\nVậy GTNN của $A$ là $5$ khi $x = 1$\nXét $A - 14 = x^2 - 2x + 6 - 14 = x^2 - 2x - 8 = (x + 2)(x - 4)$\nVì $0 \\le x \\le 4 \\Rightarrow x - 4 \\le 0$ ; $x + 2 > 0 \\Rightarrow (x + 2)(x - 4) \\le 0 \\Rightarrow A - 14 \\le 0 \\Rightarrow A \\le 14$\nDấu '$=$' xảy ra khi $x = 4$\nVậy GTLN của $A$ là $14$ khi $x = 4$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109000000685",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a>b$. Chứng minh $4a+4>4b+3$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất liên hệ giữa thứ tự và phép nhân, phép cộng để biến $a>b$ thành $4a+4>4b+4$, rồi so với $4b+3$ bằng bắc cầu.\n\n**Bước 1.** Từ $a>b$, nhân hai vế với số dương $4$ để được bất đẳng thức cùng chiều có dạng $4a$ và $4b$.\n\n**Bước 2.** Cộng cùng một số vào hai vế sao cho vế trái có đúng dạng $4a+4$ của đề.\n\n**Bước 3.** Vế phải lúc này lớn hơn vế phải của đề $1$ đơn vị, nên so sánh hai biểu thức đó rồi nối hai bất đẳng thức bằng tính chất bắc cầu.\n\n**Phần 2. Trình bày**\n\nTa có $a>b$.\n\nNhân hai vế với $4>0$, ta được $4a>4b$ (nhân hai vế với số dương thì giữ nguyên chiều).\n\nCộng $4$ vào hai vế, ta được $4a+4>4b+4$ (cộng hai vế với cùng một số).\n\nMặt khác $4b+4>4b+3$ (vì $4>3$).\n\nDo đó $4a+4>4b+4>4b+3$.\n\nVậy $4a+4>4b+3$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000700",
+  "dang": "NDB01382",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức sau: $E=\\dfrac{x}{\\sqrt{2}}+\\dfrac{2}{\\sqrt{x}}-\\sqrt{x}-\\sqrt{2}$.",
+  "lua_chon": null,
+  "dap_an": "0",
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $t=\\sqrt{x}$ rồi quy đồng để biểu thức thành một phân thức có tử phân tích được thành tích chứa một bình phương, từ đó xét dấu.\n\n**Bước 1.** Nêu điều kiện để các căn có nghĩa và đổi biến $t=\\sqrt{x}$ để biểu thức chỉ còn một ẩn $t$ dương.\n\n**Bước 2.** Quy đồng mẫu số các hạng tử rồi gộp thành một phân thức duy nhất theo $t$.\n\n**Bước 3.** Phân tích tử thức thành nhân tử bằng cách nhóm hạng tử và dùng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 4.** Xét dấu từng nhân tử với $t>0$ để đánh giá biểu thức, tìm khi dấu \"=\" xảy ra và đối chiếu với điều kiện ban đầu.\n\n**Chú ý:** bài hỏi giá trị nhỏ nhất nên ngoài việc chặn dưới biểu thức còn phải chỉ ra giá trị đó thật sự đạt được.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x>0$.\n\nĐặt $t=\\sqrt{x}$ với $t>0$, khi đó $x=t^2$ và\n\n$E=\\dfrac{t^2}{\\sqrt{2}}+\\dfrac{2}{t}-t-\\sqrt{2}$.\n\nQuy đồng mẫu số chung $\\sqrt{2}t$, ta được:\n\n$E=\\dfrac{t^3+2\\sqrt{2}-\\sqrt{2}t^2-2t}{\\sqrt{2}t}$.\n\nPhân tích tử thức bằng cách nhóm hạng tử:\n\n$t^3-\\sqrt{2}t^2-2t+2\\sqrt{2}=t^2(t-\\sqrt{2})-2(t-\\sqrt{2})$\n\n$=(t-\\sqrt{2})(t^2-2)$\n\nVì $2=(\\sqrt{2})^2$ nên $t^2-2=(t-\\sqrt{2})(t+\\sqrt{2})$ (hằng đẳng thức hiệu hai bình phương).\n\nSuy ra tử thức bằng $(t-\\sqrt{2})^2(t+\\sqrt{2})$, do đó:\n\n$E=\\dfrac{(t-\\sqrt{2})^2(t+\\sqrt{2})}{\\sqrt{2}t}$.\n\nVì $t>0$ nên $t+\\sqrt{2}>0$ và $\\sqrt{2}t>0$; lại có $(t-\\sqrt{2})^2\\ge0$.\n\nSuy ra $E\\ge0$ với mọi $x>0$.\n\nDấu \"=\" xảy ra khi $t-\\sqrt{2}=0$, tức $t=\\sqrt{2}$, suy ra $\\sqrt{x}=\\sqrt{2}$ nên $x=2$ (thoả mãn $x>0$).\n\nVậy giá trị nhỏ nhất của $E$ bằng $0$, đạt được khi $x=2$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109080101001",
+  "dang": "NDB01380",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của biểu thức : $A = 2x^2 + 4x + 5$",
+  "lua_chon": null,
+  "dap_an": "3",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Ta có $A = 2x^2 + 4x + 5 = 2(x^2 + 2x + 1) + 5 - 2 = 2(x + 1)^2 + 3$\nVì $(x + 1)^2 \\ge 0$ nên $2(x + 1)^2 + 3 \\ge 3 \\Rightarrow A \\ge 3$\nDấu '=' xảy ra khi $(x + 1)^2 = 0 \\Rightarrow x = -1$\nVậy GTNN của A là 3 khi $x = -1$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080102013",
+  "dang": "NDB01381",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN – GTNN của biểu thức $A = x^2 - 2x + 6$ với $0 \\le x \\le 4$",
+  "lua_chon": null,
+  "dap_an": "14; 5",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Nhận xét : 3 giá trị đặc biệt của x là : 0, 4, và 2\nVới $x=0 \\Rightarrow A=6$\nVới $x=4 \\Rightarrow A=14$\nVới $x=1 \\Rightarrow A=5$\nVậy ta nhẩm được : GTLN bằng 14 còn GTNN là 5\nTrình bày thực tế :\nXét $A-5 = x^2 - 2x + 6 - 5 = x^2 - 2x + 1 = (x-1)^2$\nVì $(x-1)^2 \\ge 0 \\Rightarrow A-5 \\ge 0 \\Rightarrow A \\ge 5$\nDấu ‘$=’$ xảy ra khi $(x-1)^2 = 0 \\Rightarrow x=1$\nVậy GTNN của A là 5 khi $x=1$\nXét $A-14 = x^2 - 2x + 6 - 14 = x^2 - 2x - 8 = (x+2)(x-4)$\nVì $0 \\le x \\le 4 \\Rightarrow x-4 \\le 0 ; x+2 > 0 \\Rightarrow (x+2)(x-4) \\le 0 \\Rightarrow A-14 \\le 0 \\Rightarrow A \\le 14$\nDấu ‘$=’$ xảy ra khi $x=4$\nVậy GTLN của A là 14 khi $x=4$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109000000565",
+  "dang": "NDB01394",
+  "gan_nguon": "nguoi",
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chiều dài $20$ m, chiều rộng $15$ m. Bố An muốn phân hai khu vực hình vuông ở hai góc đối của mảnh vườn để thiết kế trang trí (hình minh họa). Để vừa đảm bảo tính thẩm mĩ, vừa tiết kiệm chi phí, mỗi khu vực có diện tích không nhỏ hơn $1\\ \\text{m}^2$ và tổng diện tích hai khu vực là $5\\ \\text{m}^2$. Ngoài ra để phân rõ hai khu vực trên với phần diện tích còn lại, bố An trồng hoa bao quanh cả bốn cạnh của mỗi khu vực:\n- Khu vực I trồng hoa mười giờ với chi phí $30\\,000$ đồng/mét.\n- Khu vực II trồng hoa ngũ sắc với chi phí $70\\,000$ đồng/mét.\nHỏi chi phí trồng hoa dao động từ ít nhất bao nhiêu tiền và nhiều nhất bao nhiêu tiền, để bố An có thể chủ động?",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-10/f2aaba9c-a75f-41c8-9b6a-90385c5c99d9_04dc88fc_p1c6.png",
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi cạnh hai hình vuông là $a$, $b$ thì chi phí là một biểu thức bậc nhất của $a$ và $b$, trong khi điều kiện $a^2+b^2=5$ cùng hai diện tích không nhỏ hơn $1$ giới hạn $a$, $b$ trong một đoạn; bài toán thành tìm giá trị nhỏ nhất và lớn nhất của biểu thức đó.\n\n**Bước 1.** Gọi cạnh khu vực I là $a$, cạnh khu vực II là $b$, viết các điều kiện về diện tích rồi suy ra $a$, $b$ nằm giữa hai số nào.\n\n**Bước 2.** Tính chi phí mỗi khu vực bằng chu vi nhân đơn giá, cộng lại và đặt nhân tử chung để chỉ còn phải tìm giá trị lớn nhất, nhỏ nhất của biểu thức $3a+7b$.\n\n**Bước 3.** Để tìm cận trên, xét hiệu giữa số cần so sánh và $3a+7b$, tách theo $a-1$ và $b-2$, rồi dùng $a^2+b^2=5$ để chuyển hiệu $2-b$ về $a$.\n\n**Bước 4.** Làm tương tự để tìm cận dưới, tách hiệu theo $a-2$ và $b-1$, rồi đánh giá dấu của từng nhân tử nhờ $1\\le a\\le2$, $1\\le b\\le2$.\n\n**Bước 5.** Chỉ ra giá trị của $a$, $b$ làm xảy ra dấu bằng ở mỗi cận để chắc các giá trị đó đạt được, rồi nhân với hệ số chung để ra số tiền.\n\n**Chú ý:** hai cận chỉ đúng nếu cả hai khu vực đều có diện tích không nhỏ hơn $1\\ \\text{m}^2$; nếu bỏ điều kiện này thì $3a+7b$ còn có thể lớn hơn.\n\n**Phần 2. Trình bày**\n\nGọi $a$ (m) là cạnh của khu vực I, $b$ (m) là cạnh của khu vực II ($a>0$, $b>0$).\n\nTheo đề bài: $a^2\\ge1$, $b^2\\ge1$ và $a^2+b^2=5$.\n\nTừ $a^2\\ge1$ và $b^2\\ge1$ ta có $a\\ge1$, $b\\ge1$.\n\nVì $a^2=5-b^2\\le4$ nên $a\\le2$; tương tự $b\\le2$. Vậy $1\\le a\\le2$ và $1\\le b\\le2$.\n\nChi phí trồng hoa khu vực I là $4a\\cdot30\\,000=120\\,000a$ (đồng).\n\nChi phí trồng hoa khu vực II là $4b\\cdot70\\,000=280\\,000b$ (đồng).\n\nTổng chi phí là $T=120\\,000a+280\\,000b=40\\,000(3a+7b)$ (đồng).\n\nĐặt $S=3a+7b$.\n\nTìm giá trị lớn nhất của $S$:\n\n$17-S=3(1-a)+7(2-b)$\n\nVì $a^2+b^2=5$ nên $4-b^2=a^2-1$, tức là $(2-b)(2+b)=(a-1)(a+1)$, suy ra $2-b=\\dfrac{(a-1)(a+1)}{2+b}$.\n\n$17-S=-3(a-1)+\\dfrac{7(a-1)(a+1)}{2+b}$\n\n$17-S=(a-1)\\left[\\dfrac{7(a+1)}{2+b}-3\\right]$\n\nVì $a+1\\ge2$ và $0<2+b\\le4$ nên $\\dfrac{7(a+1)}{2+b}\\ge\\dfrac{14}{4}=3{,}5>3$.\n\nDo đó $\\dfrac{7(a+1)}{2+b}-3>0$; mà $a-1\\ge0$ nên $17-S\\ge0$, hay $S\\le17$.\n\nDấu \"$=$\" xảy ra khi $a=1$, khi đó $b=2$.\n\nTìm giá trị nhỏ nhất của $S$:\n\n$S-13=3(a-2)+7(b-1)$\n\nVì $b^2-1=4-a^2$ nên $(b-1)(b+1)=(2-a)(2+a)$, suy ra $b-1=\\dfrac{(2-a)(2+a)}{b+1}$.\n\n$S-13=-3(2-a)+\\dfrac{7(2-a)(2+a)}{b+1}$\n\n$S-13=(2-a)\\left[\\dfrac{7(a+2)}{b+1}-3\\right]$\n\nVì $a+2\\ge3$ và $0<b+1\\le3$ nên $\\dfrac{7(a+2)}{b+1}\\ge\\dfrac{21}{3}=7>3$.\n\nDo đó $\\dfrac{7(a+2)}{b+1}-3>0$; mà $2-a\\ge0$ nên $S-13\\ge0$, hay $S\\ge13$.\n\nDấu \"$=$\" xảy ra khi $a=2$, khi đó $b=1$.\n\nHai trường hợp xảy ra dấu bằng đều thoả mãn điều kiện đề bài: $a=1$, $b=2$ (có $1^2+2^2=5$) và $a=2$, $b=1$ (có $2^2+1^2=5$).\n\nVậy $13\\le S\\le17$, nên:\n\nChi phí ít nhất là $T=40\\,000\\cdot13=520\\,000$ (đồng).\n\nChi phí nhiều nhất là $T=40\\,000\\cdot17=680\\,000$ (đồng).\n\nVậy chi phí trồng hoa dao động từ $520\\,000$ đồng đến $680\\,000$ đồng.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Trưng Vương",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109080101023",
+  "dang": "NDB01380",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của $A = 2x^2 + 5x + 2$",
+  "lua_chon": null,
+  "dap_an": "$-\\dfrac{9}{8}$",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Giải: Ta có $A = 2\\left( x^2 + \\dfrac{5}{2}x + \\dfrac{25}{16} \\right) + 2 - 2\\cdot\\dfrac{25}{16}\\\\ \n= 2\\left( x + \\dfrac{5}{4} \\right)^2 - \\dfrac{9}{8}$\nVì $\\left( x + \\dfrac{5}{4} \\right)^2 \\geq 0 \\\\\n\\Rightarrow 2\\left( x + \\dfrac{5}{4} \\right)^2 \\geq 0\\\\ \n\\Rightarrow 2\\left( x + \\dfrac{5}{4} \\right)^2 - \\dfrac{9}{8} \\geq -\\dfrac{9}{8}$\nSuy ra $A \\geq -\\dfrac{9}{8}$.\nDấu ' = ' xảy ra khi $\\left( x + \\dfrac{5}{4} \\right)^2 = 0 \\Rightarrow x = -\\dfrac{5}{4}$\nVậy GTNN của A là $-\\dfrac{9}{8}$ khi $x = -\\dfrac{5}{4}$.",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109000000808",
+  "dang": "NDB01392",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Trong những ngày đầu tháng $9$ năm $2024$, cơn bão số $3$ (có tên quốc tế là Yagi) với cường độ rất mạnh, kèm theo mưa lũ rất lớn đã ảnh hưởng đến các tỉnh miền Bắc nước ta. Với truyền thống đoàn kết, \"tương thân, tương ái\", \"lá lành đùm lá rách\". Tập thể lớp $9A$ đã không tổ chức một buổi Trung thu vui vẻ mà thay vào đó là một buổi chia sẻ và quyên góp ủng hộ các bạn nhỏ trong cùng thành phố mà chịu hậu quả của bão lũ. Số tiền lớp $9A$ quyên góp được là $4\\,000\\,000$ đồng. Các bạn quyết định dành hết số tiền quyên góp được để mua cả vở và bút tặng cho các bạn nhỏ. Gọi $x$, $y$ lần lượt là số vở và số bút các bạn lớp $9A$ có thể mua được ($x>0$; $x\\in\\mathbb{Z}$; $y>0$; $y\\in\\mathbb{Z}$). Biết vở có giá là $15\\,000$ đồng/quyển, bút có giá là $8\\,000$ đồng/chiếc. Em hãy giúp các bạn lớp $9A$ tìm số vở và số bút các bạn có thể mua được thỏa mãn yêu cầu trên với tổng số tiền đúng bằng $4\\,000\\,000$ đồng.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đây là phương trình bậc nhất hai ẩn lấy nghiệm nguyên dương; dùng tính chia hết để thấy một ẩn phải là bội của một số cố định, từ đó biểu diễn mọi nghiệm bằng một tham số nguyên.\n\n**Bước 1.** Lập phương trình từ tổng số tiền, rồi chia hai vế cho ước chung của các hệ số để phương trình gọn hơn.\n\n**Bước 2.** Chuyển một hạng tử sang vế kia và đặt nhân tử chung, để thấy một vế phải chia hết cho hệ số của ẩn còn lại; viết ẩn đầu thành hiệu của hai bội của số đó (hệ số $15$ chỉ kém $16$ một đơn vị) để suy ra ẩn đầu chia hết cho một số xác định.\n\n**Bước 3.** Đặt ẩn đầu bằng tích của số ấy với một tham số nguyên, thay vào phương trình để biểu diễn ẩn thứ hai theo tham số.\n\n**Bước 4.** Dùng điều kiện cả hai ẩn đều dương để chặn khoảng giá trị của tham số, rồi thay dạng nghiệm tổng quát vào phương trình để kiểm tra lại.\n\n**Chú ý:** phải chặn tham số từ cả hai phía, vì cả số vở và số bút đều phải dương.\n\n**Phần 2. Trình bày**\n\nSố tiền mua vở và bút là $15\\,000x+8\\,000y=4\\,000\\,000$.\n\nChia hai vế cho $1000$, ta được $15x+8y=4000$ (1).\n\nTừ (1) suy ra $15x=4000-8y=8(500-y)$.\n\nDo đó $15x$ chia hết cho $8$.\n\nMà $16x=8\\cdot2x$ chia hết cho $8$, nên $x=16x-15x$ chia hết cho $8$.\n\nĐặt $x=8k$ với $k$ là số nguyên; vì $x>0$ nên $k\\ge1$.\n\nThay $x=8k$ vào (1), ta được $120k+8y=4000$.\n\nChia hai vế cho $8$, ta được $15k+y=500$, suy ra $y=500-15k$.\n\nVì $y>0$ nên $500-15k>0$, suy ra $k<\\dfrac{100}{3}$, mà $k$ nguyên nên $k\\le33$.\n\nVậy $k$ nhận các giá trị nguyên từ $1$ đến $33$.\n\nThử lại: $15\\cdot8k+8(500-15k)=120k+4000-120k=4000$, đúng với mọi $k$.\n\nVậy lớp $9A$ có thể mua $x=8k$ quyển vở và $y=500-15k$ chiếc bút với $k$ là số nguyên, $1\\le k\\le33$ (có $33$ cách mua). Chẳng hạn $k=1$ cho $8$ quyển vở và $485$ chiếc bút; $k=33$ cho $264$ quyển vở và $5$ chiếc bút.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109080101034",
+  "dang": "NDB01380",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN của $A = -2x^2 + 6x + 3$",
+  "lua_chon": null,
+  "dap_an": "\\dfrac{15}{2}",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Giải :\nTa có $A = -2x^2 + 6x + 3 \\\\= -2\\left( x^2 - 3x + \\dfrac{9}{4} \\right) + 3 + 2.\\dfrac{9}{4} \\\\= -2\\left( x - \\dfrac{3}{2} \\right)^2 + \\dfrac{15}{2}$\nVì $\\left( x - \\dfrac{3}{2} \\right)^2 \\geq 0 \\\\\\Rightarrow -2\\left( x - \\dfrac{3}{2} \\right)^2 \\leq 0\\\\ \\Rightarrow -2\\left( x - \\dfrac{3}{2} \\right)^2 + \\dfrac{15}{2} \\leq \\dfrac{15}{2}$\nDấu ' = ' xảy ra khi $\\left( x - \\dfrac{3}{2} \\right)^2 = 0 \\Rightarrow x = \\dfrac{3}{2}$\nVậy GTLN của A là $\\dfrac{15}{2}$ khi $x = \\dfrac{3}{2}$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080106001",
+  "dang": "NDB01385",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của biểu thức $A = x^2 - 3x + 5$ với $x \\in Z$",
+  "lua_chon": null,
+  "dap_an": "3",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Điểm đặc biệt của hàm số là $x = \\dfrac{3}{2}$, tức là GTNN của $A$ là khi $x = \\dfrac{3}{2}$. Tuy nhiên $x \\in Z$ nên không thỏa mãn.\nVậy GTNN của $A$ sẽ xảy ra tại các giá trị xung quanh $x = \\dfrac{3}{2}$, nghĩa là $x=1$; $x=2$\nVới $x=1$, ta có $A=3$\nVới $x=2$, ta có $A=3$\nNhư vậy, GTNN của $A$ là $3$ khi $x=1$; $x=2$\nVậy ta trình bày như sau:\nTa có $A-3 = x^2 - 3x + 5 - 3 = x^2 - 3x + 2 = (x-1)(x-2)$\nXét $x \\ge 2 \\Rightarrow x-2 \\ge 0; x-1 > 0 \\Rightarrow (x-2)(x-1) \\ge 0$\nXét $x < 2$. Vì $x \\in Z \\Rightarrow x \\le 1$. Suy ra $x-1 \\le 0; x-2 < 0 \\Rightarrow (x-1)(x-2) \\ge 0$\nVậy $(x-2)(x-1) \\ge 0$ với mọi $x\\in Z \\Rightarrow A-3 \\ge 0 \\Rightarrow A \\ge 3$\nDấu ' = ' xảy ra khi $x=1$ hoặc $x=2$\nVậy GTNN của $A$ là $3$ khi $x=1$ hoặc $x=2$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080501001",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Cho $A=3(x-1)^2+2$. CMR : $A \\ge 2$",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "Ta có $(x-1)^2 \\ge 0$\\nSuy ra $3(x-1)^2 \\ge 0$\\n$3(x-1)^2+2 \\ge 2$\\n$A \\ge 2(dpcm)$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080501007",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Cho $B=5-2(x+2)^2$.\nChứng minh rằng : $B \\le 5$",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "Ta có $(x+2)^2 \\ge 0 \\Rightarrow 2(x+2)^2 \\ge 0$\n$5-2(x+2)^2 \\le 5-0$\n$B \\le 5$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109110401001",
+  "dang": "NDB01380",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN – GTNN của biểu thức: $x^2-4x+9$.",
+  "lua_chon": null,
+  "dap_an": "GTNN = 5 khi x = 2; không có GTLN",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Ta có: $x^2-4x+9=(x-2)^2+5$.\nVì $(x-2)^2\\ge 0$ với mọi $x$ nên $(x-2)^2+5\\ge 5$, dấu \"=\" xảy ra khi $x=2$.\nVậy biểu thức có GTNN bằng $5$ khi $x=2$.\nKhi $x\\to\\pm\\infty$ thì $(x-2)^2+5\\to+\\infty$ nên biểu thức không bị chặn trên, không có GTLN.",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109110401002",
+  "dang": "NDB01380",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN – GTNN của biểu thức: $-3x^2-8x+11$.",
+  "lua_chon": null,
+  "dap_an": "GTLN = 49/3 khi x = -4/3; không có GTNN",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Ta có: $-3x^2-8x+11=-3\\left(x^2+\\dfrac{8}{3}x\\right)+11=-3\\left(x+\\dfrac{4}{3}\\right)^2+\\dfrac{16}{3}+11=-3\\left(x+\\dfrac{4}{3}\\right)^2+\\dfrac{49}{3}$.\nVì $-3\\left(x+\\dfrac{4}{3}\\right)^2\\le 0$ với mọi $x$ nên $-3\\left(x+\\dfrac{4}{3}\\right)^2+\\dfrac{49}{3}\\le \\dfrac{49}{3}$, dấu \"=\" xảy ra khi $x=-\\dfrac{4}{3}$.\nVậy biểu thức có GTLN bằng $\\dfrac{49}{3}$ khi $x=-\\dfrac{4}{3}$.\nKhi $x\\to\\pm\\infty$ thì biểu thức $\\to-\\infty$ nên không có GTNN.",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109110401003",
+  "dang": "NDB01381",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN – GTNN của biểu thức $A=x^2-4x+2$ với $0\\leq x\\leq 4$.",
+  "lua_chon": null,
+  "dap_an": "$A_{\\min} = -2$ tại $x=2$; $A_{\\max} = 2$ tại $x=0$ hoặc $x=4$",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Ta có $A = x^2 - 4x + 2 = (x-2)^2 - 2$.\nVới $0 \\leq x \\leq 4$: vì $(x-2)^2 \\geq 0$ nên $A \\geq -2$, dấu bằng khi $x = 2$ (thoả $0 \\leq 2 \\leq 4$).\nDo đó $A_{\\min} = -2$ khi $x = 2$.\nMặt khác, với $x \\in [0;4]$ thì $|x-2| \\leq 2$ nên $(x-2)^2 \\leq 4$, suy ra $A \\leq 2$, dấu bằng khi $x = 0$ hoặc $x = 4$.\nDo đó $A_{\\max} = 2$ khi $x = 0$ hoặc $x = 4$.",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109110401004",
+  "dang": "NDB01396",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Cho biểu thức $S=2x+\\dfrac{3200}{x}$ với $x>0$. Chứng minh rằng $S\\geq 160$.",
+  "lua_chon": null,
+  "dap_an": "$S \\geq 160$, dấu bằng khi $x=40$",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Với $x>0$, áp dụng bất đẳng thức Cauchy (AM-GM) cho hai số dương $2x$ và $\\dfrac{3200}{x}$:\n$S = 2x + \\dfrac{3200}{x} \\geq 2\\sqrt{2x \\cdot \\dfrac{3200}{x}} = 2\\sqrt{6400} = 2 \\cdot 80 = 160$.\nDấu bằng xảy ra khi $2x = \\dfrac{3200}{x}$, tức $x^2 = 1600$, suy ra $x = 40$ (do $x>0$).\nVậy $S \\geq 160$ với mọi $x>0$, dấu bằng khi $x=40$.",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080102001",
+  "dang": "NDB01381",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTLN – GTNN của biểu thức $A = x^2 - 4x + 2$ với $0 \\leq x \\leq 4$",
+  "lua_chon": null,
+  "dap_an": "2; -2",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Giải :\nNhận xét : 3 giá trị đặc biệt của x là : 0, 4, và 2\nVới $x = 0 \\Rightarrow A=2$\nVới $x=4 \\Rightarrow A=2$\nVới $x = 2 \\Rightarrow A=-2$\nVậy ta nhẩm được : GTLN bằng 2 còn GTNN là -2.\nTrình bày thực tế :\nXét $A+2=x^2-4x+2+2=x^2-4x+4=(x-2)^2$\nVì $(x-2)^2 \\geq 0 \\Rightarrow A+2 \\geq 0 \\Rightarrow A \\geq -2$\nDấu ' = ' xảy ra khi $(x-2)^2 = 0 \\Rightarrow x = 2$\nVậy GTNN của A là -2 khi $x = 2$\nXét $A-2 = x^2 - 4x+2-2 = x^2 - 4x = x(x-4)$\nVì $0 \\leq x \\leq 4  \\Rightarrow x \\geq 0 ; x-4 \\leq 0 \\Rightarrow x(x-4) \\leq 0 \\Rightarrow A-2 \\leq 0 \\Rightarrow A \\leq 2$\nDấu ' = ' xảy ra khi $x = 0$ hoặc $x = 4$\nVậy GTLN của A là 2 khi $x = 0$ hoặc $x = 4$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T109080105001",
+  "dang": "NDB01384",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tra_loi_ngan",
+  "de": "Tìm GTNN của biểu thức $A = x + \\dfrac{4}{x}$ $(x > 0)$",
+  "lua_chon": null,
+  "dap_an": "4",
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "Nhận xét : Dấu '=' của bài toán này xảy ra khi $x = \\dfrac{4}{x} \\Rightarrow x^2 = 4 \\Rightarrow x = 2$\nKhi $x = 2 \\Rightarrow A = 4$\nVậy ta trình bày như sau :\nXét $A - 4 = x + \\dfrac{4}{x} - 4 = \\dfrac{x^2 + 4 - 4x}{x} = \\dfrac{(x - 2)^2}{x}$\nVì $x > 0$; $(x - 2)^2 \\ge 0 \\Rightarrow \\dfrac{(x - 2)^2}{x} \\ge 0 \\Rightarrow A - 4 \\ge 0 \\Rightarrow A \\ge 4$\nDấu '=' xảy ra khi $x = 2$\nVậy GTNN của A là 4 khi $x = 2$",
+  "parent_ma_cau": null,
+  "nguon": null
+ },
+ {
+  "id": "T1090000002223",
+  "dang": "NDB01396",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Cho $x$, $y$, $z>0$. Chứng minh $\\dfrac{x}{y+z}+\\dfrac{y}{z+x}+\\dfrac{z}{x+y}\\ge\\dfrac{3}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $a=y+z$, $b=z+x$, $c=x+y$ để biểu diễn $x$, $y$, $z$ theo $a$, $b$, $c$; khi đó bất đẳng thức quy về $\\dfrac{b}{a}+\\dfrac{a}{b}\\ge 2$ (suy ra từ $(a-b)^2\\ge0$).\n\n**Bước 1.** Đặt $a$, $b$, $c$ là các mẫu số rồi tính $x$, $y$, $z$ theo $a$, $b$, $c$.\n\n**Bước 2.** Thay vào vế trái, tách thành tổng các phân số dạng $\\dfrac{b}{a}+\\dfrac{a}{b}$.\n\n**Bước 3.** Chứng minh $\\dfrac{b}{a}+\\dfrac{a}{b}\\ge2$ từ $(a-b)^2\\ge0$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\nĐặt $a=y+z$, $b=z+x$, $c=x+y$. Vì $x$, $y$, $z>0$ nên $a$, $b$, $c>0$.\n\nCộng ba đẳng thức: $a+b+c=2(x+y+z)$, suy ra $x=\\dfrac{b+c-a}{2}$, $y=\\dfrac{c+a-b}{2}$, $z=\\dfrac{a+b-c}{2}$.\n\nDo đó vế trái bằng $\\dfrac{b+c-a}{2a}+\\dfrac{c+a-b}{2b}+\\dfrac{a+b-c}{2c}=\\dfrac{1}{2}\\left(\\dfrac{b}{a}+\\dfrac{c}{a}+\\dfrac{c}{b}+\\dfrac{a}{b}+\\dfrac{a}{c}+\\dfrac{b}{c}-3\\right)$.\n\nNhóm lại, ta được vế trái bằng $\\dfrac{1}{2}\\left[\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)+\\left(\\dfrac{c}{a}+\\dfrac{a}{c}\\right)-3\\right]$.\n\nVới $m$, $n>0$ ta có $(m-n)^2\\ge0$, suy ra $m^2+n^2\\ge2mn$, chia hai vế cho $mn>0$ được $\\dfrac{m}{n}+\\dfrac{n}{m}\\ge2$.\n\nÁp dụng cho ba cặp $(a;b)$, $(b;c)$, $(c;a)$, ta có mỗi ngoặc đều $\\ge2$.\n\nDo đó vế trái $\\ge\\dfrac{1}{2}(2+2+2-3)=\\dfrac{3}{2}$.\n\nDấu bằng xảy ra khi $a=b=c$, tức $x=y=z$.\n\nVậy $\\dfrac{x}{y+z}+\\dfrac{y}{z+x}+\\dfrac{z}{x+y}\\ge\\dfrac{3}{2}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Nguyễn Trường Tộ (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002266",
+  "dang": "NDB01382",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Cho $x>0$, tìm GTNN của $A=9x^2-5x+\\dfrac{1}{9x}+2022$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đoán điểm rơi bằng cách thử vài giá trị, rồi cộng thêm một hằng số để tử của biểu thức sau quy đồng có nghiệm kép tại điểm rơi, tức là chứa một bình phương.\n\n**Bước 1.** Thử vài giá trị của $x>0$ (chú ý $x$ là phân số đơn giản) để đoán điểm làm cho $A$ nhỏ nhất và tính $A$ tại điểm đó.\n\n**Bước 2.** Xét hiệu giữa $A$ và giá trị dự đoán, quy đồng mẫu $9x$ thành một phân thức.\n\n**Bước 3.** Phân tích tử thức thành tích có thừa số bình phương nhờ biết nghiệm kép tại điểm rơi.\n\n**Bước 4.** Nhận xét dấu của từng thừa số với $x>0$, suy ra bất đẳng thức, nêu khi nào dấu bằng xảy ra rồi kết luận.\n\n**Phần 2. Trình bày**\n\nXét $A-2022+\\dfrac{1}{3}=9x^2-5x+\\dfrac{1}{9x}+\\dfrac{1}{3}=\\dfrac{81x^3-45x^2+3x+1}{9x}$.\n\nTa có $(3x-1)^2(9x+1)=(9x^2-6x+1)(9x+1)=81x^3+9x^2-54x^2-6x+9x+1=81x^3-45x^2+3x+1$.\n\nDo đó $A-2022+\\dfrac{1}{3}=\\dfrac{(3x-1)^2(9x+1)}{9x}$.\n\nVới $x>0$ thì $(3x-1)^2\\ge0$, $9x+1>0$ và $9x>0$ nên $\\dfrac{(3x-1)^2(9x+1)}{9x}\\ge0$.\n\nSuy ra $A\\ge2022-\\dfrac{1}{3}=\\dfrac{6065}{3}$.\n\nDấu \"=\" xảy ra khi $(3x-1)^2=0$, tức là $x=\\dfrac{1}{3}$ (thoả mãn $x>0$).\n\nVậy giá trị nhỏ nhất của $A$ là $\\dfrac{6065}{3}$, đạt được khi $x=\\dfrac{1}{3}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Phan Chu Trinh (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002267",
+  "dang": "NDB01396",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Cho $x>0$; $y>0$. Chứng minh: $\\left(x+\\dfrac{2}{y}\\right)\\left(\\dfrac{y}{x}+2\\right)\\ge8$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển tích rồi nhóm lại thành hai tổng dạng \"số cộng nghịch đảo của nó\", mỗi tổng được đánh giá bằng bình phương không âm.\n\n**Bước 1.** Khai triển tích ở vế trái và rút gọn các phân thức nhận được.\n\n**Bước 2.** Nhóm các hạng tử theo từng biến thành tổng $x+\\dfrac{1}{x}$ (kèm hệ số) và tổng $y+\\dfrac{4}{y}$.\n\n**Bước 3.** Chứng minh từng tổng không nhỏ hơn một hằng số bằng cách xét hiệu và dùng bình phương không âm.\n\n**Bước 4.** Cộng hai bất đẳng thức và nêu dấu bằng xảy ra khi nào.\n\n**Phần 2. Trình bày**\n\nKhai triển vế trái:\n\n$\\left(x+\\dfrac{2}{y}\\right)\\left(\\dfrac{y}{x}+2\\right)=y+2x+\\dfrac{2}{x}+\\dfrac{4}{y}=2\\left(x+\\dfrac{1}{x}\\right)+\\left(y+\\dfrac{4}{y}\\right)$\n\nVới $x>0$ ta có $x+\\dfrac{1}{x}-2=\\dfrac{x^2-2x+1}{x}=\\dfrac{(x-1)^2}{x}\\ge0$, suy ra $x+\\dfrac{1}{x}\\ge2$.\n\nVới $y>0$ ta có $y+\\dfrac{4}{y}-4=\\dfrac{y^2-4y+4}{y}=\\dfrac{(y-2)^2}{y}\\ge0$, suy ra $y+\\dfrac{4}{y}\\ge4$.\n\nDo đó $\\left(x+\\dfrac{2}{y}\\right)\\left(\\dfrac{y}{x}+2\\right)\\ge2\\cdot2+4=8$.\n\nDấu \"=\" xảy ra khi $x=1$ và $y=2$.\n\nVậy bất đẳng thức được chứng minh.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Phan Chu Trinh (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000709",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a<b$. So sánh $2a+2024$ với $2b+2024$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của bất đẳng thức với một số dương hoặc cộng cùng một số vào hai vế thì chiều bất đẳng thức không đổi.\n\n**Bước 1.** Xuất phát từ giả thiết $a<b$ và xác định cần biến đổi hai vế này thành hai biểu thức mà đề yêu cầu so sánh.\n\n**Bước 2.** Nhân hai vế với số $2$ rồi nêu rõ số này dương nên chiều bất đẳng thức giữ nguyên.\n\n**Bước 3.** Cộng cùng số $2024$ vào hai vế, ghi tính chất đã dùng rồi kết luận quan hệ giữa hai biểu thức.\n\n**Phần 2. Trình bày**\n\nTa có $a<b$.\n\nNhân hai vế với $2>0$, ta được $2a<2b$ (nhân hai vế với số dương thì giữ nguyên chiều).\n\nCộng $2024$ vào hai vế, ta được $2a+2024<2b+2024$ (cộng cùng một số vào hai vế).\n\nVậy $2a+2024<2b+2024$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000389",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a<b$, hãy so sánh: $-4a+3$ và $-4b+3$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của bất đẳng thức với số âm thì phải đổi chiều; cộng cùng một số vào hai vế thì giữ nguyên chiều.\n\n**Bước 1.** Xuất phát từ bất đẳng thức đã cho $a<b$, là điều kiện duy nhất có sẵn.\n\n**Bước 2.** Nhân hai vế với $-4$ để tạo ra hai hạng tử $-4a$ và $-4b$, chú ý $-4$ là số âm nên chiều bất đẳng thức bị đổi.\n\n**Bước 3.** Cộng $3$ vào hai vế để được hai biểu thức cần so sánh, rồi kết luận.\n\n**Chú ý:** ghi rõ tính chất đã dùng ở mỗi bước, vì đây là bài so sánh bằng tính chất của bất đẳng thức.\n\n**Phần 2. Trình bày**\n\nTa có $a<b$.\n\nNhân hai vế với $-4<0$, ta được $-4a>-4b$ (nhân hai vế với số âm thì đổi chiều).\n\nCộng $3$ vào hai vế, ta được $-4a+3>-4b+3$.\n\nVậy $-4a+3>-4b+3$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm (Phúc Lợi) (Đề 901)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000692",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Chứng minh bất đẳng thức sau: $3(a^2+b^2+c^2)\\ge(a+b+c)^2\\ge3(ab+bc+ca)$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét hiệu hai vế rồi biến đổi về tổng các bình phương, vì bình phương của một số thực luôn không âm.\n\n**Bước 1.** Tách bất đẳng thức kép thành hai bất đẳng thức riêng rồi chứng minh từng vế.\n\n**Bước 2.** Với mỗi bất đẳng thức, khai triển $(a+b+c)^2$ rồi lập hiệu hai vế và gom các hạng tử đồng dạng.\n\n**Bước 3.** Viết hiệu thu được thành tổng của các bình phương $(a-b)^2$, $(b-c)^2$, $(c-a)^2$ để chỉ ra hiệu không âm.\n\n**Bước 4.** Ghép hai kết quả để kết luận và nêu khi nào dấu bằng xảy ra.\n\n**Chú ý:** đề không nói $a$, $b$, $c$ dương nên chỉ được dùng tính chất bình phương luôn không âm, không dùng điều kiện về dấu của $a$, $b$, $c$.\n\n**Phần 2. Trình bày**\n\nTa có $(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ca$.\n\nChứng minh $3(a^2+b^2+c^2)\\ge(a+b+c)^2$. Xét hiệu:\n\n$3(a^2+b^2+c^2)-(a+b+c)^2$\n\n$=3a^2+3b^2+3c^2-a^2-b^2-c^2-2ab-2bc-2ca$\n\n$=2a^2+2b^2+2c^2-2ab-2bc-2ca$\n\n$=(a^2-2ab+b^2)+(b^2-2bc+c^2)+(c^2-2ca+a^2)$\n\n$=(a-b)^2+(b-c)^2+(c-a)^2\\ge0$.\n\nDo đó $3(a^2+b^2+c^2)\\ge(a+b+c)^2$ (1).\n\nChứng minh $(a+b+c)^2\\ge3(ab+bc+ca)$. Xét hiệu:\n\n$(a+b+c)^2-3(ab+bc+ca)$\n\n$=a^2+b^2+c^2+2ab+2bc+2ca-3ab-3bc-3ca$\n\n$=a^2+b^2+c^2-ab-bc-ca$\n\n$=\\dfrac{1}{2}\\left(2a^2+2b^2+2c^2-2ab-2bc-2ca\\right)$\n\n$=\\dfrac{1}{2}\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]\\ge0$.\n\nDo đó $(a+b+c)^2\\ge3(ab+bc+ca)$ (2).\n\nTừ (1) và (2) suy ra $3(a^2+b^2+c^2)\\ge(a+b+c)^2\\ge3(ab+bc+ca)$.\n\nDấu \"$=$\" xảy ra khi $a-b=0$, $b-c=0$, $c-a=0$, tức là khi $a=b=c$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS An Khánh (Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000978",
+  "dang": "NDB01396",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Cho các số dương $a;b;c$ thỏa mãn $abc=1$. Chứng minh rằng: $\\dfrac{1}{a^2(b+c)}+\\dfrac{1}{b^2(c+a)}+\\dfrac{1}{c^2(a+b)}\\ge\\dfrac{3}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $x=\\dfrac{1}{a}$, $y=\\dfrac{1}{b}$, $z=\\dfrac{1}{c}$ thì $xyz=1$ và mỗi số hạng trở thành $\\dfrac{x}{y+z}$, đưa về bất đẳng thức Nesbitt.\n\n**Bước 1.** Đặt ba ẩn mới là nghịch đảo của $a$, $b$, $c$, ghi nhận tích bằng $1$ và biểu diễn số hạng đầu theo $x$, $y$, $z$ rồi dùng $xyz=1$ để rút gọn.\n\n**Bước 2.** Làm tương tự cho hai số hạng còn lại để vế trái thành $\\dfrac{x}{y+z}+\\dfrac{y}{z+x}+\\dfrac{z}{x+y}$.\n\n**Bước 3.** Đặt $p=y+z$, $q=z+x$, $r=x+y$ và biểu diễn $x$, $y$, $z$ theo $p$, $q$, $r$ để vế trái chỉ còn các tỉ số dạng $\\dfrac{q}{p}+\\dfrac{p}{q}$.\n\n**Bước 4.** Chứng minh $\\dfrac{u}{v}+\\dfrac{v}{u}\\ge2$ với $u$, $v$ dương từ $(u-v)^2\\ge0$, rồi áp dụng cho ba cặp để suy ra kết quả và nêu khi nào dấu bằng xảy ra.\n\n**Phần 2. Trình bày**\n\nĐặt $x=\\dfrac{1}{a}$, $y=\\dfrac{1}{b}$, $z=\\dfrac{1}{c}$. Khi đó $x$, $y$, $z$ dương và $xyz=\\dfrac{1}{abc}=1$.\n\nTa có $a=\\dfrac{1}{x}$, $b+c=\\dfrac{1}{y}+\\dfrac{1}{z}=\\dfrac{y+z}{yz}$ nên:\n\n$\\dfrac{1}{a^2(b+c)}=\\dfrac{x^2}{\\dfrac{y+z}{yz}}=\\dfrac{x^2yz}{y+z}=\\dfrac{x\\cdot xyz}{y+z}=\\dfrac{x}{y+z}$.\n\nTương tự $\\dfrac{1}{b^2(c+a)}=\\dfrac{y}{z+x}$ và $\\dfrac{1}{c^2(a+b)}=\\dfrac{z}{x+y}$.\n\nGọi $S$ là vế trái, ta có $S=\\dfrac{x}{y+z}+\\dfrac{y}{z+x}+\\dfrac{z}{x+y}$.\n\nĐặt $p=y+z$, $q=z+x$, $r=x+y$ (đều dương). Khi đó $x=\\dfrac{q+r-p}{2}$, $y=\\dfrac{r+p-q}{2}$, $z=\\dfrac{p+q-r}{2}$.\n\n$S=\\dfrac{q+r-p}{2p}+\\dfrac{r+p-q}{2q}+\\dfrac{p+q-r}{2r}$\n\n$=\\dfrac{1}{2}\\left[\\left(\\dfrac{q}{p}+\\dfrac{p}{q}\\right)+\\left(\\dfrac{r}{p}+\\dfrac{p}{r}\\right)+\\left(\\dfrac{r}{q}+\\dfrac{q}{r}\\right)-3\\right]$.\n\nVới $u$, $v$ dương ta có $\\dfrac{u}{v}+\\dfrac{v}{u}-2=\\dfrac{(u-v)^2}{uv}\\ge0$, nên $\\dfrac{u}{v}+\\dfrac{v}{u}\\ge2$.\n\nÁp dụng cho ba cặp $(q,p)$, $(r,p)$, $(r,q)$ ta được:\n\n$S\\ge\\dfrac{1}{2}(2+2+2-3)=\\dfrac{3}{2}$.\n\nVậy $\\dfrac{1}{a^2(b+c)}+\\dfrac{1}{b^2(c+a)}+\\dfrac{1}{c^2(a+b)}\\ge\\dfrac{3}{2}$.\n\nDấu \"$=$\" xảy ra khi $p=q=r$, tức là $x=y=z=1$, hay $a=b=c=1$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 5)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000990",
+  "dang": "NDB01396",
+  "gan_nguon": null,
+  "chac": "cao",
+  "loai_cau": "tu_luan",
+  "de": "Cho các số dương $a, b, c$, chứng minh rằng $\\dfrac{a^3}{b}+\\dfrac{b^3}{c}+\\dfrac{c^3}{a}\\ge ab+bc+ca$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** không dùng bất đẳng thức Cô-si trực tiếp mà đánh giá từng phân thức bằng cách xét hiệu rồi đưa về dạng bình phương $(a-b)^2\\ge0$.\n\n**Bước 1.** Xét hiệu của phân thức $\\dfrac{a^3}{b}$ cộng một hạng tử thích hợp trừ đi một bội của $a^2$, quy đồng và đặt nhân tử chung để thấy hiệu này không âm.\n\n**Bước 2.** Từ đó viết ra cận dưới cho từng phân thức trong ba phân thức (đổi vai trò vòng quanh), rồi cộng ba bất đẳng thức lại.\n\n**Bước 3.** Dùng tổng ba bình phương $(a-b)^2+(b-c)^2+(c-a)^2\\ge0$ để so sánh $a^2+b^2+c^2$ với $ab+bc+ca$, rồi kết luận.\n\n**Phần 2. Trình bày**\n\nVì $a, b, c>0$ nên với mỗi phân thức ta có:\n\n$\\dfrac{a^3}{b}+ab-2a^2=\\dfrac{a^3+ab^2-2a^2b}{b}=\\dfrac{a(a-b)^2}{b}\\ge0$.\n\nSuy ra $\\dfrac{a^3}{b}\\ge2a^2-ab$.\n\nTương tự $\\dfrac{b^3}{c}\\ge2b^2-bc$ và $\\dfrac{c^3}{a}\\ge2c^2-ca$.\n\nCộng từng vế ba bất đẳng thức, ta được $\\dfrac{a^3}{b}+\\dfrac{b^3}{c}+\\dfrac{c^3}{a}\\ge2(a^2+b^2+c^2)-(ab+bc+ca)$. (1)\n\nMặt khác $(a-b)^2+(b-c)^2+(c-a)^2\\ge0$, tức $2(a^2+b^2+c^2)-2(ab+bc+ca)\\ge0$.\n\nSuy ra $2(a^2+b^2+c^2)\\ge2(ab+bc+ca)$. (2)\n\nTừ (1) và (2) ta có $\\dfrac{a^3}{b}+\\dfrac{b^3}{c}+\\dfrac{c^3}{a}\\ge2(ab+bc+ca)-(ab+bc+ca)=ab+bc+ca$.\n\nVậy $\\dfrac{a^3}{b}+\\dfrac{b^3}{c}+\\dfrac{c^3}{a}\\ge ab+bc+ca$ (đẳng thức xảy ra khi $a=b=c$).",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề ôn tập cuối học kì 1 Toán 9 năm 2024-2025 — THCS Nghĩa Tân, Hà Nội (Đề ôn tập số 8)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001055",
+  "dang": "NDB01629",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Cho $a>b$, chứng minh $3a+2024>3b+2024$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng hai tính chất của bất đẳng thức: nhân hai vế với một số dương thì giữ nguyên chiều, cộng cùng một số vào hai vế thì giữ nguyên chiều.\n\n**Bước 1.** Xuất phát từ bất đẳng thức đã cho $a>b$ làm điểm bắt đầu của chứng minh.\n\n**Bước 2.** Nhân cả hai vế với số dương $3$ để xuất hiện $3a$ và $3b$ mà chiều bất đẳng thức không đổi.\n\n**Bước 3.** Cộng $2024$ vào cả hai vế để được bất đẳng thức cần chứng minh.\n\n**Phần 2. Trình bày**\n\nVì $a>b$ nên nhân hai vế với $3>0$ ta được $3a>3b$ (tính chất liên hệ giữa thứ tự và phép nhân).\n\nCộng $2024$ vào hai vế của bất đẳng thức $3a>3b$ ta được $3a+2024>3b+2024$ (tính chất liên hệ giữa thứ tự và phép cộng).\n\nVậy $3a+2024>3b+2024$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Phúc Thọ, Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001056",
+  "dang": "NDB01395",
+  "gan_nguon": null,
+  "chac": "cao",
+  "loai_cau": "tu_luan",
+  "de": "Cho $x+y>1$, chứng minh $x^2+y^2>\\dfrac{1}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nối $x^2+y^2$ với $(x+y)^2$ bằng bình phương không âm $(x-y)^2\\ge0$ (tự chứng minh, không dùng bất đẳng thức Cô-si), rồi dùng giả thiết $x+y>1$ để chặn $(x+y)^2$ từ dưới.\n\n**Bước 1.** Nhận ra $2(x^2+y^2)$ và $(x+y)^2$ hơn kém nhau đúng $(x-y)^2$, một bình phương luôn không âm, nên $2(x^2+y^2)$ không nhỏ hơn $(x+y)^2$.\n\n**Bước 2.** Viết bất đẳng thức $(x-y)^2\\ge0$, khai triển rồi cộng hai vế với $x^2+2xy+y^2$ để có bất đẳng thức giữa $2x^2+2y^2$ và $(x+y)^2$.\n\n**Bước 3.** Từ giả thiết $x+y>1$ (hai vế dương) suy ra $(x+y)^2>1$, bằng cách nhân hai vế của giả thiết với số dương $x+y$ rồi dùng tính chất bắc cầu.\n\n**Bước 4.** Ghép hai bất đẳng thức ở bước 2 và bước 3, rồi chia hai vế cho $2$ để được điều phải chứng minh.\n\n**Phần 2. Trình bày**\n\nVới mọi số thực $x$, $y$ ta có $(x-y)^2\\ge0$, tức là $x^2-2xy+y^2\\ge0$.\n\nCộng hai vế với $x^2+2xy+y^2$ ta được $2x^2+2y^2\\ge x^2+2xy+y^2$, tức là $2(x^2+y^2)\\ge(x+y)^2$ (1).\n\nVì $x+y>1$ nên $x+y>0$. Nhân hai vế của $x+y>1$ với $x+y>0$ ta được $(x+y)^2>x+y$.\n\nMà $x+y>1$ nên $(x+y)^2>1$ (2).\n\nTừ (1) và (2) suy ra $2(x^2+y^2)\\ge(x+y)^2>1$.\n\nChia hai vế cho $2>0$ ta được $x^2+y^2>\\dfrac{1}{2}$.\n\nVậy nếu $x+y>1$ thì $x^2+y^2>\\dfrac{1}{2}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — Phòng GD&ĐT huyện Phúc Thọ, Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002524",
+  "dang": "NDB01393",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Trong chiến dịch \"Xuân tình nguyện 2026\", một tổ chức từ thiện cần vận chuyển $160$ tình nguyện viên và $28$ tấn nhu yếu phẩm lên hai huyện miền núi. Tại bãi xe họ có thể thuê hai loại xe là xe loại A và xe loại B với số lượng và định mức như sau:\n- Xe loại A có tất cả $10$ chiếc. Mỗi xe chở được tối đa $20$ người và $2$ tấn hàng, giá thuê là $4$ triệu đồng/xe.\n- Xe loại B có tất cả $12$ chiếc. Mỗi chiếc chở tối đa $10$ người và $4$ tấn hàng, giá thuê là $3$ triệu đồng/xe.\nHỏi đơn vị tình nguyện cần thuê bao nhiêu xe mỗi loại để đáp ứng đủ nhu cầu vận chuyển (cả người và hàng) sao cho tổng chi phí thuê xe là thấp nhất?",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chi phí là biểu thức bậc nhất của số xe hai loại; viết nó thành tổng của hai biểu thức xuất hiện trong hai điều kiện về người và hàng rồi dùng hai điều kiện đó để đánh giá cận dưới.\n\n**Bước 1.** Gọi số xe mỗi loại là hai ẩn, nêu điều kiện của ẩn theo số xe hiện có.\n\n**Bước 2.** Viết hai điều kiện chở đủ người và chở đủ hàng thành hai bất đẳng thức bậc nhất rồi rút gọn hệ số.\n\n**Bước 3.** Biểu diễn chi phí thành tổng của hai biểu thức trong hai bất đẳng thức, mỗi biểu thức nhân một hệ số dương thích hợp.\n\n**Bước 4.** Cộng các bất đẳng thức để tìm cận dưới của chi phí, rồi chỉ ra cặp số xe làm dấu bằng xảy ra và thoả mọi điều kiện.\n\n**Chú ý:** phải kiểm tra cặp số xe tìm được thật sự thoả các điều kiện về số xe hiện có.\n\n**Phần 2. Trình bày**\n\nGọi số xe loại A thuê là $x$ (xe) và số xe loại B thuê là $y$ (xe), với $x,y\\in\\mathbb{N}$, $0\\le x\\le10$, $0\\le y\\le12$.\n\nĐể chở đủ $160$ người ta cần $20x+10y\\ge160$, hay $2x+y\\ge16$. (1)\n\nĐể chở đủ $28$ tấn hàng ta cần $2x+4y\\ge28$, hay $x+2y\\ge14$. (2)\n\nTổng chi phí thuê xe là $T=4x+3y$ (triệu đồng).\n\nTa có $T=4x+3y=\\dfrac{5}{3}(2x+y)+\\dfrac{2}{3}(x+2y)$.\n\nTừ (1) và (2) suy ra $T\\ge\\dfrac{5}{3}\\cdot16+\\dfrac{2}{3}\\cdot14=\\dfrac{108}{3}=36$.\n\nDấu \"=\" xảy ra khi $2x+y=16$ và $x+2y=14$.\n\nGiải hệ này ta được $x=6$, $y=4$, thoả mãn $0\\le x\\le10$, $0\\le y\\le12$.\n\nKhi đó $6$ xe loại A và $4$ xe loại B chở được $20\\cdot6+10\\cdot4=160$ người và $2\\cdot6+4\\cdot4=28$ tấn hàng, thoả mãn yêu cầu.\n\nVậy cần thuê $6$ xe loại A và $4$ xe loại B, chi phí thấp nhất là $36$ triệu đồng.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2025-2026 — THCS Trưng Vương (phường Cửa Nam), Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001120",
+  "dang": "NDB01396",
+  "gan_nguon": null,
+  "chac": "cao",
+  "loai_cau": "tu_luan",
+  "de": "Cho hai số thực dương $a$, $b$ thỏa mãn $a+b\\le 1$. Chứng minh $\\dfrac{1}{a^2+b^2}+\\dfrac{3}{2ab}\\ge 8$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách $\\dfrac{3}{2ab}=\\dfrac{1}{2ab}+\\dfrac{1}{ab}$; khi đó $\\dfrac{1}{a^2+b^2}+\\dfrac{1}{2ab}$ có tổng hai mẫu đúng bằng $(a+b)^2$, còn $\\dfrac{1}{ab}$ chặn được nhờ $ab\\le\\dfrac{(a+b)^2}{4}$.\n\n**Bước 1.** Đặt $u=a^2+b^2$, $v=2ab$ (đều dương) và nhận ra $u+v=(a+b)^2$ nên $u+v\\le 1$.\n\n**Bước 2.** Chứng minh $\\dfrac{1}{u}+\\dfrac{1}{v}\\ge\\dfrac{4}{u+v}$ bằng cách xét $(u+v)\\left(\\dfrac{1}{u}+\\dfrac{1}{v}\\right)$ và dùng $(u-v)^2\\ge 0$, từ đó suy ra $\\dfrac{1}{u}+\\dfrac{1}{v}$ lớn hơn hoặc bằng một số cụ thể.\n\n**Bước 3.** Chứng minh $ab\\le\\dfrac{(a+b)^2}{4}$ từ $(a-b)^2\\ge 0$, rồi dùng $a+b\\le 1$ để chặn $\\dfrac{1}{ab}$.\n\n**Bước 4.** Viết vế trái thành tổng của hai biểu thức vừa chặn được rồi cộng hai bất đẳng thức.\n\n**Phần 2. Trình bày**\n\nĐặt $u=a^2+b^2>0$ và $v=2ab>0$. Khi đó $u+v=(a+b)^2$.\n\nVì $a$, $b$ dương và $a+b\\le 1$ nên $0<(a+b)^2\\le 1$, tức là $0<u+v\\le 1$.\n\nTa có $(u+v)\\left(\\dfrac{1}{u}+\\dfrac{1}{v}\\right)=2+\\dfrac{u}{v}+\\dfrac{v}{u}=4+\\dfrac{(u-v)^2}{uv}\\ge 4$.\n\nSuy ra $\\dfrac{1}{u}+\\dfrac{1}{v}\\ge\\dfrac{4}{u+v}\\ge 4$ (vì $0<u+v\\le 1$) (1).\n\nMặt khác $(a-b)^2\\ge 0$ nên $(a+b)^2\\ge 4ab$, suy ra $ab\\le\\dfrac{(a+b)^2}{4}\\le\\dfrac{1}{4}$.\n\nDo đó $\\dfrac{1}{ab}\\ge 4$ (2).\n\nTa có $\\dfrac{1}{a^2+b^2}+\\dfrac{3}{2ab}=\\dfrac{1}{u}+\\dfrac{3}{v}=\\left(\\dfrac{1}{u}+\\dfrac{1}{v}\\right)+\\dfrac{2}{v}=\\left(\\dfrac{1}{u}+\\dfrac{1}{v}\\right)+\\dfrac{1}{ab}$.\n\nTừ (1) và (2) suy ra $\\dfrac{1}{a^2+b^2}+\\dfrac{3}{2ab}\\ge 4+4=8$.\n\nVậy $\\dfrac{1}{a^2+b^2}+\\dfrac{3}{2ab}\\ge 8$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2024-2025 — THCS Marie Curie, Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002549",
+  "dang": "NDB01393",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Hưởng ứng chương trình \"Tình nguyện mùa hè 2025\", một đoàn tình nguyện cần thuê xe để chở $28$ người và $9$ tấn hàng để giúp đỡ đồng bào hai tỉnh Yên Bái và Lào Cai bị ảnh hưởng bởi thiên tai. Nơi thuê xe có hai loại xe $A$ và $B$, trong đó loại xe $A$ có $10$ chiếc và loại xe $B$ có $9$ chiếc. Một chiếc xe loại $A$ cho thuê với giá $4$ triệu đồng, một chiếc xe loại $B$ cho thuê với giá $3$ triệu đồng. Biết rằng mỗi chiếc xe loại $A$ có thể chở được tối đa $4$ người và $0{,}6$ tấn hàng, mỗi xe loại $B$ chở được tối đa $2$ người và $1{,}5$ tấn hàng. Hỏi đoàn tình nguyện phải thuê bao nhiêu xe mỗi loại để chi phí bỏ ra là ít nhất?",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chi phí là biểu thức bậc nhất của số xe hai loại; viết nó thành tổng các biểu thức xuất hiện trong hai điều kiện chở đủ người và chở đủ hàng rồi cộng các bất đẳng thức để tìm cận dưới.\n\n**Bước 1.** Gọi số xe mỗi loại là hai ẩn và nêu điều kiện của ẩn theo số xe hiện có.\n\n**Bước 2.** Viết điều kiện chở đủ người và chở đủ hàng thành hai bất đẳng thức bậc nhất rồi rút gọn hệ số.\n\n**Bước 3.** Biểu diễn chi phí thành tổng của các biểu thức trong hai bất đẳng thức, mỗi biểu thức nhân một hệ số dương thích hợp.\n\n**Bước 4.** Cộng các bất đẳng thức để tìm cận dưới của chi phí rồi chỉ ra cặp số xe làm dấu bằng xảy ra.\n\n**Chú ý:** phải kiểm tra cặp số xe tìm được thoả mãn mọi điều kiện, kể cả giới hạn số xe hiện có của mỗi loại.\n\n**Phần 2. Trình bày**\n\nGọi số xe loại $A$ cần thuê là $x$ (xe) và số xe loại $B$ cần thuê là $y$ (xe), với $x,y\\in\\mathbb{N}$, $0\\le x\\le10$, $0\\le y\\le9$.\n\nĐể chở đủ $28$ người ta cần $4x+2y\\ge28$, hay $2x+y\\ge14$. (1)\n\nĐể chở đủ $9$ tấn hàng ta cần $0{,}6x+1{,}5y\\ge9$, hay $2x+5y\\ge30$. (2)\n\nChi phí thuê xe là $T=4x+3y$ (triệu đồng).\n\nTa có $4T=16x+12y=(2x+5y)+7(2x+y)$.\n\nTừ (1) và (2) suy ra $4T\\ge30+7\\cdot14=128$, hay $T\\ge32$.\n\nDấu \"=\" xảy ra khi $2x+y=14$ và $2x+5y=30$.\n\nGiải hệ này ta được $x=5$, $y=4$, thoả mãn $0\\le x\\le10$, $0\\le y\\le9$.\n\nKhi đó $5$ xe loại $A$ và $4$ xe loại $B$ chở được $4\\cdot5+2\\cdot4=28$ người và $0{,}6\\cdot5+1{,}5\\cdot4=9$ tấn hàng, thoả mãn yêu cầu.\n\nVậy cần thuê $5$ xe loại $A$ và $4$ xe loại $B$, chi phí thấp nhất là $32$ triệu đồng.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 2 Toán 9 năm 2024-2025 — THCS Nhật Tân (quận Tây Hồ, Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000136",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho các số $a,b,c,d$ thoả mãn $0<a,b,c,d<1$. Chứng minh rằng: $(1-a)(1-b)(1-c)(1-d)>1-a-b-c-d$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thêm từng thừa số một: chứng minh bất đẳng thức cho hai số, rồi nhân hai vế với thừa số dương kế tiếp (không đổi chiều) và bỏ đi một hạng tử dương, cứ thế cho tới đủ bốn số.\n\n**Bước 1.** Khai triển $(1-a)(1-b)$ và so với $1-a-b$: hiệu của chúng là $ab$, dương vì $a$, $b$ dương.\n\n**Bước 2.** Nhân hai vế bất đẳng thức vừa có với $1-c$, là số dương vì $c<1$ nên chiều bất đẳng thức giữ nguyên.\n\n**Bước 3.** Khai triển vế phải mới; ngoài $1-a-b-c$ còn thừa hạng tử $c(a+b)$ dương, bỏ đi hạng tử này ta được bất đẳng thức cho ba số.\n\n**Bước 4.** Lặp lại với thừa số $1-d>0$: nhân hai vế rồi bỏ hạng tử dương $d(a+b+c)$ để được điều phải chứng minh.\n\n**Chú ý:** vế phải $1-a-b$ có thể âm, nhưng nhân hai vế của bất đẳng thức với một số dương thì chiều vẫn giữ nguyên nên không cần xét dấu vế phải.\n\n**Phần 2. Trình bày**\n\nVì $0<a,b,c,d<1$ nên $1-c>0$ và $1-d>0$, còn $ab>0$.\n\nTa có $(1-a)(1-b)=1-a-b+ab>1-a-b$ (vì $ab>0$) (1).\n\nNhân hai vế của (1) với $1-c>0$, ta được:\n\n$(1-a)(1-b)(1-c)>(1-a-b)(1-c)$\n\n$(1-a)(1-b)(1-c)>1-a-b-c+c(a+b)$\n\nVì $c(a+b)>0$ nên $1-a-b-c+c(a+b)>1-a-b-c$.\n\nDo đó $(1-a)(1-b)(1-c)>1-a-b-c$ (2).\n\nNhân hai vế của (2) với $1-d>0$, ta được:\n\n$(1-a)(1-b)(1-c)(1-d)>(1-a-b-c)(1-d)$\n\n$(1-a)(1-b)(1-c)(1-d)>1-a-b-c-d+d(a+b+c)$\n\nVì $d(a+b+c)>0$ nên $1-a-b-c-d+d(a+b+c)>1-a-b-c-d$.\n\nVậy $(1-a)(1-b)(1-c)(1-d)>1-a-b-c-d$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Chu Văn An, quận Tây Hồ (Hà Nội)",
+    "loai": "de_thi"
+   },
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Nguyễn Huy Tưởng",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000103",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho hai số dương $x,\\ y$ thỏa mãn điều kiện $x+y=2$. Chứng minh rằng $x^2y^2(x^2+y^2)\\le2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu thức chỉ phụ thuộc vào tích $t=xy$ vì $x^2+y^2=(x+y)^2-2xy$ và $x+y=2$ đã biết, nên đưa bài toán về một biến $t$.\n\n**Bước 1.** Đặt $t=xy$, chứng minh $0<t\\le1$ bằng cách xét hiệu $1-xy$ rồi biến đổi về bình phương $(x-y)^2$ nhờ giả thiết $x+y=2$.\n\n**Bước 2.** Viết $x^2+y^2$ theo $t$ bằng hằng đẳng thức bình phương của một tổng, rồi thay vào vế trái để được một đa thức bậc ba của $t$.\n\n**Bước 3.** Xét hiệu $2$ trừ vế trái, phân tích đa thức bậc ba thành nhân tử (nhẩm một nghiệm của đa thức rồi chia).\n\n**Bước 4.** Xét dấu từng nhân tử với $0<t\\le1$ để kết luận hiệu không âm, rồi tìm khi nào dấu \"=\" xảy ra.\n\n**Phần 2. Trình bày**\n\nĐặt $t=xy$. Vì $x,y>0$ nên $t>0$.\n\nVì $x+y=2$ nên $\\dfrac{(x+y)^2}{4}=1$, do đó $1-t=\\dfrac{(x+y)^2}{4}-xy$.\n\nSuy ra $1-t=\\dfrac{(x+y)^2-4xy}{4}=\\dfrac{(x-y)^2}{4}\\ge0$.\n\nDo đó $0<t\\le1$.\n\nTa có $x^2+y^2=(x+y)^2-2xy=4-2t$.\n\nSuy ra $x^2y^2(x^2+y^2)=t^2(4-2t)$.\n\nXét hiệu $2-t^2(4-2t)=2t^3-4t^2+2=2(t^3-2t^2+1)$.\n\nTa có $t^3-2t^2+1=(t^3-t^2)-(t^2-1)$.\n\nSuy ra $t^3-2t^2+1=t^2(t-1)-(t-1)(t+1)=(t-1)(t^2-t-1)$.\n\nDo đó $2-t^2(4-2t)=2(t-1)(t^2-t-1)$.\n\nVì $0<t\\le1$ nên $t-1\\le0$ và $t(t-1)\\le0$, suy ra $t^2-t-1=t(t-1)-1\\le-1<0$.\n\nVậy $(t-1)$ và $(t^2-t-1)$ cùng không dương nên $(t-1)(t^2-t-1)\\ge0$.\n\nSuy ra $2-t^2(4-2t)\\ge0$, tức là $x^2y^2(x^2+y^2)\\le2$.\n\nDấu \"=\" xảy ra khi $t=1$, tức là $(x-y)^2=0$, suy ra $x=y=1$.\n\nVậy $x^2y^2(x^2+y^2)\\le2$ với mọi $x,y>0$ thoả mãn $x+y=2$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS Tây Mỗ (Hà Nội)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T109000000639",
+  "dang": "NDB01396",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "1) Chứng minh nếu $x$ là một số thực dương thì $\\dfrac{x^2}{2}+\\dfrac{1}{x}\\ge\\dfrac{3}{2}$.\n2) Cho $a$, $b$, $c$ là các số thực dương. Chứng minh $a\\left(\\dfrac{a}{2}+\\dfrac{1}{bc}\\right)+b\\left(\\dfrac{b}{2}+\\dfrac{1}{ca}\\right)+c\\left(\\dfrac{c}{2}+\\dfrac{1}{ab}\\right)\\ge\\dfrac{9}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý 1 chứng minh bằng cách xét hiệu rồi phân tích tử thức thành $(x-1)^2(x+2)$; ý 2 viết vế trái theo $a^2+b^2+c^2$ và $abc$, rồi thay $a^2+b^2+c^2$ ở phân thức thứ hai bằng $ab+bc+ca$ (không lớn hơn) để vế trái tách thành ba biểu thức đúng dạng của ý 1.\n\n**Bước 1.** Ý 1: xét hiệu hai vế, quy đồng mẫu $2x$ rồi phân tích tử thức $x^3-3x+2$ thành nhân tử (thử $x=1$ là nghiệm của tử).\n\n**Bước 2.** Ý 1: xét dấu từng nhân tử, vì $x>0$ nên $(x-1)^2\\ge0$, $x+2>0$ và $2x>0$ rồi kết luận.\n\n**Bước 3.** Ý 2: nhân phân phối vào từng ngoặc, nhận ra $\\dfrac{a}{bc}=\\dfrac{a^2}{abc}$ để vế trái viết được theo $S=a^2+b^2+c^2$ và tích $abc$.\n\n**Bước 4.** Ý 2: tự chứng minh $a^2+b^2+c^2\\ge ab+bc+ca$ từ tổng ba bình phương $(a-b)^2+(b-c)^2+(c-a)^2\\ge0$, rồi chia hai vế cho $abc>0$ để phân thức thứ hai không nhỏ hơn $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}$.\n\n**Bước 5.** Ý 2: gom vế trái thành ba nhóm $\\dfrac{a^2}{2}+\\dfrac{1}{a}$, $\\dfrac{b^2}{2}+\\dfrac{1}{b}$, $\\dfrac{c^2}{2}+\\dfrac{1}{c}$, áp dụng ý 1 cho từng số dương $a$, $b$, $c$ rồi cộng lại.\n\n**Chú ý:** dấu bằng ở ý 2 xảy ra khi $a=b=c=1$.\n\n**Phần 2. Trình bày**\n\n1) Xét $\\dfrac{x^2}{2}+\\dfrac{1}{x}-\\dfrac{3}{2}=\\dfrac{x^3+2-3x}{2x}$\n\n$=\\dfrac{x^3-3x+2}{2x}$\n\n$=\\dfrac{(x-1)^2(x+2)}{2x}$ (vì $(x-1)^2(x+2)=(x^2-2x+1)(x+2)=x^3-3x+2$).\n\nVì $x>0$ nên $2x>0$, $x+2>0$ và $(x-1)^2\\ge0$, do đó $\\dfrac{(x-1)^2(x+2)}{2x}\\ge0$.\n\nSuy ra $\\dfrac{x^2}{2}+\\dfrac{1}{x}\\ge\\dfrac{3}{2}$. Dấu \"$=$\" xảy ra khi $x=1$.\n\n2) Gọi vế trái là $VT$ và đặt $S=a^2+b^2+c^2$. Ta có\n\n$VT=\\dfrac{a^2}{2}+\\dfrac{a}{bc}+\\dfrac{b^2}{2}+\\dfrac{b}{ca}+\\dfrac{c^2}{2}+\\dfrac{c}{ab}$\n\n$=\\dfrac{S}{2}+\\dfrac{a^2}{abc}+\\dfrac{b^2}{abc}+\\dfrac{c^2}{abc}$\n\n$=\\dfrac{S}{2}+\\dfrac{S}{abc}$.\n\nTa có $(a-b)^2+(b-c)^2+(c-a)^2\\ge0$.\n\nSuy ra $2a^2+2b^2+2c^2-2ab-2bc-2ca\\ge0$, nên $S\\ge ab+bc+ca$.\n\nVì $abc>0$ nên $\\dfrac{S}{abc}\\ge\\dfrac{ab+bc+ca}{abc}=\\dfrac{1}{c}+\\dfrac{1}{a}+\\dfrac{1}{b}$.\n\nSuy ra $VT\\ge\\dfrac{a^2}{2}+\\dfrac{b^2}{2}+\\dfrac{c^2}{2}+\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}$\n\n$=\\left(\\dfrac{a^2}{2}+\\dfrac{1}{a}\\right)+\\left(\\dfrac{b^2}{2}+\\dfrac{1}{b}\\right)+\\left(\\dfrac{c^2}{2}+\\dfrac{1}{c}\\right)$.\n\nTheo ý 1, vì $a$, $b$, $c$ là các số thực dương nên $\\dfrac{a^2}{2}+\\dfrac{1}{a}\\ge\\dfrac{3}{2}$; $\\dfrac{b^2}{2}+\\dfrac{1}{b}\\ge\\dfrac{3}{2}$; $\\dfrac{c^2}{2}+\\dfrac{1}{c}\\ge\\dfrac{3}{2}$.\n\nDo đó $VT\\ge3 \\cdot \\dfrac{3}{2}=\\dfrac{9}{2}$.\n\nVậy $a\\left(\\dfrac{a}{2}+\\dfrac{1}{bc}\\right)+b\\left(\\dfrac{b}{2}+\\dfrac{1}{ca}\\right)+c\\left(\\dfrac{c}{2}+\\dfrac{1}{ab}\\right)\\ge\\dfrac{9}{2}$. Dấu \"$=$\" xảy ra khi $a=b=c$ và $a=b=c=1$, tức là $a=b=c=1$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Nguyễn Trường Tộ (phường Ô Chợ Dừa), 120 phút",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003390",
+  "dang": "NDB01387",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A=(1+x)\\left(1+\\dfrac{1}{y}\\right)+(1+y)\\left(1+\\dfrac{1}{x}\\right)$ với $x$, $y$ dương thỏa mãn $x^2+y^2=1$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "Bước 1: Khai triển $A$ và viết theo $x+y$, $xy$\n$A=2+(x+y)+\\left(\\dfrac1x+\\dfrac1y\\right)+\\left(\\dfrac xy+\\dfrac yx\\right)$\nĐặt $s=x+y$, $p=xy$ với $s>0$, $p>0$.\nTa có $\\dfrac1x+\\dfrac1y=\\dfrac sp$ và $\\dfrac xy+\\dfrac yx=\\dfrac{x^2+y^2}{xy}=\\dfrac1p$.\n$A=2+s+\\dfrac{s+1}{p}$\nBước 2: Tìm miền của $s$ và đưa $A$ về một biến\nTừ $x^2+y^2=1$ ta có $s^2=1+2p$, suy ra $p=\\dfrac{s^2-1}{2}$.\nVì $p>0$ nên $s>1$.\nVì $(x-y)^2\\ge0$ nên $s^2=x^2+y^2+2xy\\le2\\left(x^2+y^2\\right)=2$, suy ra $s\\le\\sqrt2$.\n$A=2+s+\\dfrac{2(s+1)}{s^2-1}=2+s+\\dfrac{2}{s-1}$\nĐặt $u=s-1$ với $0<u\\le\\sqrt2-1$.\n$A=3+u+\\dfrac2u$\nBước 3: Chứng minh $A\\ge4+3\\sqrt2$\nĐặt $u_0=\\sqrt2-1$. Ta có $u\\le u_0$ và $u\\cdot u_0\\le u_0^2=3-2\\sqrt2<2$.\n$\\left(u+\\dfrac2u\\right)-\\left(u_0+\\dfrac2{u_0}\\right)=(u-u_0)+\\dfrac{2(u_0-u)}{u\\cdot u_0}=\\dfrac{(u_0-u)(2-u\\cdot u_0)}{u\\cdot u_0}\\ge0$.\nDo đó $A\\ge3+u_0+\\dfrac2{u_0}$.\nTa có $\\dfrac2{u_0}=\\dfrac{2}{\\sqrt2-1}=2\\left(\\sqrt2+1\\right)$ nên $3+u_0+\\dfrac2{u_0}=3+\\sqrt2-1+2\\sqrt2+2=4+3\\sqrt2$.\nBước 4: Chỉ ra dấu \"=\" xảy ra\nDấu \"=\" xảy ra khi $u=u_0$, tức là $s=\\sqrt2$ và $(x-y)^2=0$, suy ra $x=y$.\nTừ $x^2+y^2=1$ ta có $x=y=\\dfrac{\\sqrt2}{2}$ (thoả mãn $x,y>0$).\nVậy giá trị nhỏ nhất của $A$ bằng $4+3\\sqrt2$, đạt được khi $x=y=\\dfrac{\\sqrt2}{2}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập học kì I Toán 9 năm học 2026–2027 — ALPHA School (bản phát cho học sinh)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001446",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a>b$, hãy so sánh $-3a+4$ và $-3b+4$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của bất đẳng thức với số âm thì đổi chiều, còn cộng cùng một số vào hai vế thì giữ nguyên chiều.\n\n**Bước 1.** Xuất phát từ bất đẳng thức đã cho $a>b$ và chọn phép nhân phù hợp để xuất hiện $-3a$ và $-3b$.\n\n**Bước 2.** Nhớ đổi chiều bất đẳng thức vì số nhân là số âm.\n\n**Bước 3.** Cộng $4$ vào hai vế để hoàn thành so sánh hai biểu thức cần tìm.\n\n**Phần 2. Trình bày**\n\nTa có $a>b$.\n\nNhân hai vế với $-3<0$ (đổi chiều bất đẳng thức), ta được $-3a<-3b$.\n\nCộng $4$ vào hai vế, ta được $-3a+4<-3b+4$.\n\nVậy $-3a+4<-3b+4$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001447",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a>b$, hãy so sánh $2a-3$ và $2b-4$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai biểu thức khác nhau cả ở hệ số tự do nên cần dùng một biểu thức trung gian để bắc cầu.\n\n**Bước 1.** Từ $a>b$ nhân hai vế với số dương để được $2a>2b$ và so sánh $2a-3$ với $2b-3$.\n\n**Bước 2.** So sánh $2b-3$ với $2b-4$ bằng cách để ý hai số này chỉ khác nhau ở số hạng tự do.\n\n**Bước 3.** Dùng tính chất bắc cầu của bất đẳng thức để rút ra kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $a>b$.\n\nNhân hai vế với $2>0$, ta được $2a>2b$.\n\nTrừ hai vế cho $3$, ta được $2a-3>2b-3$. (1)\n\nTa có $-3>-4$, cộng $2b$ vào hai vế, ta được $2b-3>2b-4$. (2)\n\nTừ (1) và (2) suy ra $2a-3>2b-3>2b-4$.\n\nVậy $2a-3>2b-4$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001448",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $a>b$, hãy so sánh $-a-6$ và $-b+3$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân với $-1$ làm đổi chiều bất đẳng thức, rồi dùng một biểu thức trung gian để bắc cầu.\n\n**Bước 1.** Từ $a>b$ nhân hai vế với $-1$ để được hai vế có dạng $-a$ và $-b$, nhớ đổi chiều.\n\n**Bước 2.** Cộng $-6$ vào hai vế để so sánh $-a-6$ với $-b-6$.\n\n**Bước 3.** So sánh $-b-6$ với $-b+3$ rồi bắc cầu để kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $a>b$.\n\nNhân hai vế với $-1<0$ (đổi chiều bất đẳng thức), ta được $-a<-b$.\n\nCộng $-6$ vào hai vế, ta được $-a-6<-b-6$. (1)\n\nTa có $-6<3$, cộng $-b$ vào hai vế, ta được $-b-6<-b+3$. (2)\n\nTừ (1) và (2) suy ra $-a-6<-b-6<-b+3$.\n\nVậy $-a-6<-b+3$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001449",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $0<a<b$. Hãy so sánh $a^2$ và $ab$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của bất đẳng thức $a<b$ với số dương $a$ thì chiều bất đẳng thức giữ nguyên.\n\n**Bước 1.** Dùng điều kiện $a>0$ để biết số sẽ nhân vào hai vế là số dương.\n\n**Bước 2.** Nhân hai vế của $a<b$ với $a$ để xuất hiện đúng hai biểu thức cần so sánh.\n\n**Bước 3.** Viết kết quả theo thứ tự hai biểu thức mà đề yêu cầu so sánh để kết luận.\n\n**Phần 2. Trình bày**\n\nTa có $a<b$ và $a>0$.\n\nNhân hai vế của bất đẳng thức $a<b$ với $a>0$, ta được $a\\cdot a<a\\cdot b$.\n\nVậy $a^2<ab$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001450",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $0<a<b$. Hãy so sánh $b^2$ và $ab$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai vế của $a<b$ với số dương $b$ để thu được $ab$ và $b^2$.\n\n**Bước 1.** Chú ý $b>a>0$ nên $b$ là số dương và dùng được để nhân hai vế.\n\n**Bước 2.** Nhân hai vế của bất đẳng thức $a<b$ với $b$, giữ nguyên chiều.\n\n**Bước 3.** Đọc kết quả theo thứ tự hai biểu thức mà đề yêu cầu so sánh.\n\n**Phần 2. Trình bày**\n\nTa có $a<b$ và $b>0$.\n\nNhân hai vế của bất đẳng thức $a<b$ với $b>0$, ta được $a\\cdot b<b\\cdot b$.\n\nSuy ra $ab<b^2$.\n\nVậy $b^2>ab$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001451",
+  "dang": "NDB01629",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho $0<a<b$. Hãy so sánh $a^2$ và $b^2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng $ab$ làm số trung gian, ghép hai kết quả so sánh $a^2$ với $ab$ và $ab$ với $b^2$.\n\n**Bước 1.** Nhân hai vế của $a<b$ với số dương $a$ để so sánh $a^2$ với $ab$.\n\n**Bước 2.** Nhân hai vế của $a<b$ với số dương $b$ để so sánh $ab$ với $b^2$.\n\n**Bước 3.** Bắc cầu hai bất đẳng thức vừa có để so sánh $a^2$ với $b^2$.\n\n**Phần 2. Trình bày**\n\nNhân hai vế của $a<b$ với $a>0$, ta được $a^2<ab$. (1)\n\nNhân hai vế của $a<b$ với $b>0$, ta được $ab<b^2$. (2)\n\nTừ (1) và (2) suy ra $a^2<ab<b^2$.\n\nVậy $a^2<b^2$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001452",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho các số thực $a,b,c$. Chứng minh bất đẳng thức $2(a^2+b^2)\\ge(a+b)^2$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét hiệu hai vế rồi biến đổi thành một bình phương, bình phương luôn không âm.\n\n**Bước 1.** Lập hiệu của vế trái và vế phải và khai triển các hằng đẳng thức.\n\n**Bước 2.** Thu gọn hiệu đó về dạng bình phương của một biểu thức.\n\n**Bước 3.** Dùng tính chất bình phương không âm để kết luận bất đẳng thức, nêu khi nào dấu bằng xảy ra.\n\n**Phần 2. Trình bày**\n\nXét hiệu $2(a^2+b^2)-(a+b)^2$.\n\n$=2a^2+2b^2-a^2-2ab-b^2$\n\n$=a^2-2ab+b^2$\n\n$=(a-b)^2\\ge0$.\n\nSuy ra $2(a^2+b^2)\\ge(a+b)^2$.\n\nDấu bằng xảy ra khi $a=b$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000001453",
+  "dang": "NDB01395",
+  "gan_nguon": "ai",
+  "chac": null,
+  "loai_cau": "tu_luan",
+  "de": "Cho các số thực $a,b,c$. Chứng minh bất đẳng thức $3(a^2+b^2+c^2)\\ge(a+b+c)^2\\ge3(ab+bc+ca)$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": true,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bất đẳng thức kép gồm hai bất đẳng thức, mỗi cái chứng minh bằng cách xét hiệu rồi viết thành tổng các bình phương.\n\n**Bước 1.** Tách thành hai bất đẳng thức riêng: vế đầu so với vế giữa, vế giữa so với vế cuối.\n\n**Bước 2.** Với từng bất đẳng thức, lập hiệu và khai triển $(a+b+c)^2$.\n\n**Bước 3.** Ghép các hạng tử thành tổng $(a-b)^2+(b-c)^2+(c-a)^2$ rồi kết luận bằng tính chất bình phương không âm.\n\n**Phần 2. Trình bày**\n\nXét hiệu $3(a^2+b^2+c^2)-(a+b+c)^2$.\n\n$=3a^2+3b^2+3c^2-a^2-b^2-c^2-2ab-2bc-2ca$\n\n$=2a^2+2b^2+2c^2-2ab-2bc-2ca$\n\n$=(a-b)^2+(b-c)^2+(c-a)^2\\ge0$.\n\nSuy ra $3(a^2+b^2+c^2)\\ge(a+b+c)^2$. (1)\n\nXét hiệu $(a+b+c)^2-3(ab+bc+ca)$.\n\n$=a^2+b^2+c^2+2ab+2bc+2ca-3ab-3bc-3ca$\n\n$=a^2+b^2+c^2-ab-bc-ca$\n\n$=\\dfrac{1}{2}\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]\\ge0$.\n\nSuy ra $(a+b+c)^2\\ge3(ab+bc+ca)$. (2)\n\nTừ (1) và (2) suy ra $3(a^2+b^2+c^2)\\ge(a+b+c)^2\\ge3(ab+bc+ca)$.\n\nDấu bằng xảy ra khi $a=b=c$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2024,
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000002689",
+  "dang": "NDB01388",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Một vòng dây không giãn có độ dài là $426\\ \\text{cm}$. Người ta nắn vòng dây đó thành hình chữ nhật để xếp khít các mảnh ghép hình vuông $1\\ \\text{cm}$ vào trong lòng. Hỏi khi đó xếp được nhiều nhất bao nhiêu mảnh ghép hình vuông?",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chu vi hình chữ nhật cố định nên tổng hai kích thước không đổi; số mảnh ghép là tích số mảnh theo hai cạnh, và tích lớn nhất khi hai số mảnh gần bằng nhau nhất có thể.\n\n**Bước 1.** Từ độ dài vòng dây suy ra tổng hai kích thước của hình chữ nhật.\n\n**Bước 2.** Gọi số mảnh ghép xếp dọc hai cạnh là hai số nguyên dương và lập luận tổng hai số này không vượt quá tổng hai kích thước.\n\n**Bước 3.** Biểu diễn tích của hai số qua hiệu bình phương rồi dùng bình phương của hiệu không âm để chặn tích từ trên.\n\n**Bước 4.** Vì số mảnh ghép là số nguyên nên làm tròn cận trên xuống, rồi chỉ ra một hình chữ nhật cụ thể đạt giá trị đó.\n\n**Chú ý:** hai số mảnh phải là số nguyên và tổng kích thước là số lẻ nên hai số không thể bằng nhau, cần kiểm tra giá trị chặn có đạt được hay không.\n\n**Phần 2. Trình bày**\n\nGọi hai kích thước của hình chữ nhật là $a$, $b$ ($\\text{cm}$).\n\nChu vi hình chữ nhật bằng độ dài vòng dây nên $2(a+b)=426$, suy ra $a+b=213$.\n\nGọi $m$, $n$ là số mảnh ghép hình vuông xếp theo hai cạnh của hình chữ nhật ($m$, $n$ nguyên dương).\n\nMỗi mảnh có cạnh $1\\ \\text{cm}$ và xếp trong lòng hình chữ nhật nên $m\\le a$ và $n\\le b$.\n\nSuy ra $m+n\\le a+b=213$.\n\nSố mảnh ghép xếp được là $mn$.\n\nTa có $4mn=(m+n)^2-(m-n)^2$.\n\nVì $(m-n)^2\\ge0$ nên $4mn\\le(m+n)^2$.\n\nVì $0<m+n\\le213$ nên $(m+n)^2\\le213^2=45369$.\n\nSuy ra $4mn\\le45369$, tức là $mn\\le11342{,}25$.\n\nVì $mn$ là số nguyên nên $mn\\le11342$.\n\nVới $m=106$, $n=107$ thì $mn=11342$.\n\nHình chữ nhật có hai kích thước $106\\ \\text{cm}$ và $107\\ \\text{cm}$ có chu vi $2\\cdot(106+107)=426\\ \\text{cm}$, đúng bằng độ dài vòng dây và xếp khít được $106\\cdot107=11342$ mảnh.\n\nVậy nhiều nhất xếp được $11342$ mảnh ghép hình vuông.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2025,
+    "ten": "Đề thi thử vào lớp 10 Toán năm học 2025-2026 — THCS Hà Đông (phường Hà Đông, Hà Nội) (lần 2)",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003204",
+  "dang": "NDB01380",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Một đoạn dây dài $100\\ \\text{cm}$ được cắt thành hai đoạn, một đoạn được uốn thành hình vuông và đoạn còn lại được uốn thành một hình tròn. Xác định đoạn dây này được cắt như thế nào để tổng diện tích cả hai hình là nhỏ nhất.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $a$ là độ dài đoạn uốn hình vuông, biểu diễn tổng diện tích thành tam thức bậc hai của $a$ có hệ số của $a^2$ dương, rồi hoàn thành bình phương.\n\n**Bước 1.** Đặt $a$ là độ dài đoạn uốn hình vuông, nêu điều kiện của $a$ và tính độ dài đoạn uốn hình tròn.\n\n**Bước 2.** Tính cạnh hình vuông từ chu vi và bán kính hình tròn từ chu vi, rồi viết diện tích mỗi hình theo $a$.\n\n**Bước 3.** Cộng hai diện tích, quy đồng và đưa tổng về tam thức bậc hai theo $a$.\n\n**Bước 4.** Hoàn thành bình phương để chặn dưới tổng diện tích, chỉ ra khi nào dấu bằng xảy ra và đổi về độ dài hai đoạn dây.\n\n**Chú ý:** chu vi hình tròn là $2\\pi r$ nên bán kính chứa $\\pi$ ở mẫu; giữ nguyên $\\pi$ đến bước cuối và làm tròn một lần.\n\n**Phần 2. Trình bày**\n\nGọi $a$ (cm) là độ dài đoạn dây uốn thành hình vuông, $0<a<100$.\n\nKhi đó đoạn dây uốn thành hình tròn dài $100-a$ (cm).\n\nCạnh hình vuông là $\\dfrac{a}{4}$ (cm) nên diện tích hình vuông là $\\dfrac{a^2}{16}$ ($\\text{cm}^2$).\n\nGọi $r$ (cm) là bán kính hình tròn thì $2\\pi r=100-a$.\n\nSuy ra $r=\\dfrac{100-a}{2\\pi}$ (cm).\n\nDiện tích hình tròn là $\\pi r^2=\\dfrac{(100-a)^2}{4\\pi}$ ($\\text{cm}^2$).\n\nTổng diện tích hai hình là $S=\\dfrac{a^2}{16}+\\dfrac{(100-a)^2}{4\\pi}$ ($\\text{cm}^2$).\n\n$S=\\dfrac{\\pi a^2+4(100-a)^2}{16\\pi}$\n\n$S=\\dfrac{(\\pi+4)a^2-800a+40000}{16\\pi}$\n\nTa có $(\\pi+4)a^2-800a+40000=(\\pi+4)\\left(a^2-\\dfrac{800}{\\pi+4}a\\right)+40000$.\n\n$=(\\pi+4)\\left(a-\\dfrac{400}{\\pi+4}\\right)^2-\\dfrac{160000}{\\pi+4}+40000$\n\n$=(\\pi+4)\\left(a-\\dfrac{400}{\\pi+4}\\right)^2+\\dfrac{40000\\pi}{\\pi+4}$\n\nDo đó $S=\\dfrac{\\pi+4}{16\\pi}\\left(a-\\dfrac{400}{\\pi+4}\\right)^2+\\dfrac{2500}{\\pi+4}$.\n\nVì $\\pi+4>0$ và $\\left(a-\\dfrac{400}{\\pi+4}\\right)^2\\ge0$ nên $S\\ge\\dfrac{2500}{\\pi+4}$.\n\nDấu \"=\" xảy ra khi $a=\\dfrac{400}{\\pi+4}\\approx56{,}01$ (thoả mãn $0<a<100$).\n\nKhi đó đoạn uốn hình tròn dài $100-a=\\dfrac{100\\pi}{\\pi+4}\\approx43{,}99$ (cm).\n\nVậy cắt dây thành hai đoạn dài $\\dfrac{400}{\\pi+4}$ cm (khoảng $56{,}01$ cm) để uốn hình vuông và $\\dfrac{100\\pi}{\\pi+4}$ cm (khoảng $43{,}99$ cm) để uốn hình tròn thì tổng diện tích nhỏ nhất, khoảng $350{,}06\\ \\text{cm}^2$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003206",
+  "dang": "NDB01381",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tra_loi_ngan",
+  "de": "Bác An có một mảnh đất hình chữ nhật $ABCD$ có chiều dài $AB=30\\ \\text{m}$ và chiều rộng $AD=20\\ \\text{m}$. Bác An cần đào một cái ao hình chữ nhật $CEFG$ có chu vi bằng $84\\ \\text{m}$, với $E$ thuộc cạnh $CD$, $G$ thuộc cạnh $BC$. Biết $CG=x$ (m). Tìm $x$ (đơn vị: mét) để diện tích ao lớn nhất.",
+  "lua_chon": null,
+  "dap_an": "20",
+  "anh": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/nhap_kho/2026-12/afe92a71-724d-41bf-84a7-959bec85df9f_7ca3022f_p5c5.png",
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chu vi cho tổng hai cạnh nên diện tích là tam thức bậc hai của $x$, nhưng $x$ bị giới hạn bởi kích thước mảnh đất nên phải tìm miền của $x$ trước khi tìm giá trị lớn nhất.\n\n**Bước 1.** Dùng chu vi hình chữ nhật $CEFG$ để biểu diễn cạnh $CE$ theo $x$.\n\n**Bước 2.** Dùng điều kiện $G$ thuộc $BC$ và $E$ thuộc $CD$ để tìm miền giá trị của $x$.\n\n**Bước 3.** Lập diện tích theo $x$ rồi thử giá trị ở đầu mút của miền để dự đoán giá trị lớn nhất.\n\n**Bước 4.** Xét hiệu với giá trị dự đoán, phân tích thành tích hai nhân tử rồi xét dấu từng nhân tử trên miền của $x$.\n\n**Chú ý:** điểm làm bình phương bằng $0$ có thể nằm ngoài miền của $x$, khi đó không dùng được cách hoàn thành bình phương như thường lệ.\n\n**Phần 2. Trình bày**\n\nVì $CEFG$ là hình chữ nhật có chu vi $84$ m\n\nnên $CE+CG=42$ (m).\n\nMà $CG=x$ nên $CE=42-x$ (m).\n\nVì $G$ thuộc cạnh $BC$ và $BC=AD=20$ m nên $0<x\\le20$.\n\nVì $E$ thuộc cạnh $CD$ và $CD=AB=30$ m nên $0<42-x\\le30$.\n\nSuy ra $x\\ge12$.\n\nVậy $12\\le x\\le20$.\n\nDiện tích ao là $S=x(42-x)$ ($\\text{m}^2$).\n\nThử $x=20$ thì $S=20\\cdot22=440$, nên ta xét hiệu $440-S$.\n\n$440-S=440-42x+x^2$\n\n$440-S=(x-20)(x-22)$\n\nVì $12\\le x\\le20$ nên $x-20\\le0$ và $x-22<0$.\n\nDo đó $(x-20)(x-22)\\ge0$, suy ra $S\\le440$.\n\nDấu \"=\" xảy ra khi $x=20$ (thoả mãn $12\\le x\\le20$).\n\nVậy diện tích ao lớn nhất bằng $440\\ \\text{m}^2$ khi $x=20$ m.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — Hệ thống Giáo dục Archimedes School, Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003242",
+  "dang": "NDB01390",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tra_loi_ngan",
+  "de": "Bác An dùng hết một sợi dây thép dài $7$ m để uốn thành $1$ hình vuông và $1$ hình chữ nhật có chiều rộng bằng $\\dfrac{1}{3}$ chiều dài. Tìm cạnh hình vuông để tổng diện tích hình vuông và hình chữ nhật mà bác An uốn được là nhỏ nhất.",
+  "lua_chon": null,
+  "dap_an": "0,75",
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi cạnh hình vuông là $a$ thì phần dây còn lại uốn hình chữ nhật, từ đó tính hai kích thước hình chữ nhật theo $a$, đưa tổng diện tích về tam thức bậc hai của $a$ và hoàn thành bình phương.\n\n**Bước 1.** Gọi cạnh hình vuông là $a$, tính chu vi phần dây còn lại dùng uốn hình chữ nhật và nêu điều kiện của $a$.\n\n**Bước 2.** Gọi chiều rộng hình chữ nhật là $r$, biểu diễn chiều dài theo $r$ rồi dùng chu vi để tính $r$ theo $a$.\n\n**Bước 3.** Viết tổng diện tích hai hình theo một biến $a$ và thu gọn thành tam thức bậc hai.\n\n**Bước 4.** Hoàn thành bình phương để chặn dưới tổng diện tích, tìm $a$ làm dấu bằng xảy ra và đối chiếu điều kiện của $a$.\n\n**Chú ý:** không dùng bất đẳng thức Cô-si hay công thức đỉnh parabol thuộc lòng, hãy chặn dưới bằng bình phương $\\left(a-a_0\\right)^2\\ge0$.\n\n**Phần 2. Trình bày**\n\nGọi cạnh hình vuông là $a$ (m), $a>0$.\n\nChu vi hình vuông là $4a$ (m).\n\nPhần dây còn lại dùng uốn hình chữ nhật dài $7-4a$ (m).\n\nVì phần dây này dương nên $7-4a>0$, tức là $0<a<\\dfrac{7}{4}$.\n\nGọi chiều rộng hình chữ nhật là $r$ (m) thì chiều dài là $3r$ (m).\n\nChu vi hình chữ nhật là $2(r+3r)=8r$ (m).\n\nSuy ra $8r=7-4a$ nên $r=\\dfrac{7-4a}{8}$.\n\nDiện tích hình chữ nhật là $r\\cdot3r=3r^2=\\dfrac{3(7-4a)^2}{64}$ ($\\text{m}^2$).\n\nTổng diện tích hai hình là $S=a^2+\\dfrac{3(7-4a)^2}{64}$.\n\n$S=\\dfrac{64a^2+3(49-56a+16a^2)}{64}$\n\n$S=\\dfrac{112a^2-168a+147}{64}$\n\n$S=\\dfrac{112\\left(a-\\dfrac{3}{4}\\right)^2+84}{64}$\n\nVì $\\left(a-\\dfrac{3}{4}\\right)^2\\ge0$ nên $S\\ge\\dfrac{84}{64}=\\dfrac{21}{16}$.\n\nDấu \"=\" xảy ra khi $a=\\dfrac{3}{4}$ (thỏa mãn $0<a<\\dfrac{7}{4}$).\n\nKhi đó $r=\\dfrac{7-3}{8}=\\dfrac{1}{2}$ (m) và chiều dài hình chữ nhật là $\\dfrac{3}{2}$ m.\n\nVậy tổng diện tích nhỏ nhất là $\\dfrac{21}{16}\\ \\text{m}^2$ khi cạnh hình vuông là $0{,}75$ m.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — THCS Từ Liêm 2, Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003270",
+  "dang": "NDB01393",
+  "gan_nguon": null,
+  "chac": "cao",
+  "loai_cau": "tra_loi_ngan",
+  "de": "Để gây quỹ từ thiện, câu lạc bộ thiện nguyện của một trường THPT tổ chức hoạt động bán hàng với hai mặt hàng là nước chanh và khoai chiên. Câu lạc bộ thiết kế hai thực đơn. Thực đơn 1 có giá 25 nghìn đồng, bao gồm hai cốc nước chanh và một túi khoai chiên. Thực đơn 2 có giá 40 nghìn đồng, bao gồm ba cốc nước chanh và hai túi khoai chiên. Biết rằng câu lạc bộ chỉ làm được không quá 165 cốc nước chanh và 100 túi khoai chiên. Số tiền lớn nhất mà câu lạc bộ có thể nhận được sau khi bán hết hàng bằng bao nhiêu nghìn đồng?",
+  "lua_chon": null,
+  "dap_an": "2150",
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gọi số thực đơn mỗi loại làm ẩn thì hai giới hạn nguyên liệu là hai bất đẳng thức bậc nhất; viết số tiền thu được thành tổng của hai biểu thức nguyên liệu nhân với hai số không âm rồi cộng các bất đẳng thức vế theo vế.\n\n**Bước 1.** Gọi số thực đơn 1 và số thực đơn 2 bán được là hai ẩn, ghi điều kiện rồi viết số tiền thu được theo hai ẩn đó.\n\n**Bước 2.** Tính số cốc nước chanh và số túi khoai chiên đã dùng theo hai ẩn, lập hai bất đẳng thức theo giới hạn của câu lạc bộ.\n\n**Bước 3.** Viết số tiền bằng tổng hai biểu thức nguyên liệu nhân với hai số cần tìm, đồng nhất hệ số rồi giải hệ bậc nhất hai ẩn để tìm hai số đó.\n\n**Bước 4.** Kiểm tra hai số vừa tìm không âm, nhân từng bất đẳng thức với số tương ứng rồi cộng vế theo vế để chặn số tiền.\n\n**Bước 5.** Giải hệ khi cả hai giới hạn nguyên liệu cùng được dùng hết, kiểm tra nghiệm là số tự nhiên rồi kết luận.\n\n**Chú ý:** hai số nhân vào bất đẳng thức phải không âm thì chiều bất đẳng thức mới giữ nguyên; phải chỉ ra được cặp số làm dấu \"=\" xảy ra, nếu không mới chỉ có một cận chứ chưa phải giá trị lớn nhất.\n\n**Phần 2. Trình bày**\n\nGọi $a$, $b$ lần lượt là số thực đơn 1 và số thực đơn 2 câu lạc bộ bán được ($a,b\\in\\mathbb{N}$).\n\nSố tiền thu được là $T=25a+40b$ (nghìn đồng).\n\nSố cốc nước chanh đã dùng là $2a+3b$ nên $2a+3b\\le165$ (1).\n\nSố túi khoai chiên đã dùng là $a+2b$ nên $a+2b\\le100$ (2).\n\nTa tìm $m$, $n$ sao cho $25a+40b=m(2a+3b)+n(a+2b)=(2m+n)a+(3m+2n)b$.\n\nĐồng nhất hệ số của $a$ và của $b$, ta có hệ phương trình $\\begin{cases} 2m+n=25 \\\\ 3m+2n=40 \\end{cases}$\n\nNhân hai vế của phương trình thứ nhất với $2$, ta được $4m+2n=50$.\n\nTrừ từng vế phương trình này cho phương trình thứ hai, ta được $m=10$.\n\nThay $m=10$ vào $2m+n=25$, ta được $n=5$.\n\nVậy $T=10(2a+3b)+5(a+2b)$ (3).\n\nNhân hai vế của (1) với $10>0$, ta được $10(2a+3b)\\le1650$.\n\nNhân hai vế của (2) với $5>0$, ta được $5(a+2b)\\le500$.\n\nCộng từng vế hai bất đẳng thức trên và dùng (3), ta được $T\\le1650+500=2150$.\n\nDấu \"=\" xảy ra khi $\\begin{cases} 2a+3b=165 \\\\ a+2b=100 \\end{cases}$\n\nNhân hai vế của phương trình thứ hai với $2$, ta được $2a+4b=200$.\n\nTrừ từng vế phương trình này cho phương trình thứ nhất, ta được $b=35$.\n\nThay $b=35$ vào $a+2b=100$, ta được $a=100-2\\cdot35=30$.\n\nCặp $(a;b)=(30;35)$ gồm hai số tự nhiên nên thoả mãn.\n\nVậy số tiền lớn nhất câu lạc bộ có thể nhận được là $2150$ nghìn đồng, khi bán $30$ thực đơn 1 và $35$ thực đơn 2.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — THCS Từ Liêm 2, Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ },
+ {
+  "id": "T1090000003330",
+  "dang": "NDB01396",
+  "gan_nguon": null,
+  "chac": "vua",
+  "loai_cau": "tu_luan",
+  "de": "Cho ba số dương $a,b,c$ thoả mãn $a^2+b^2+c^2=\\dfrac{5}{3}$. Chứng minh rằng: $\\dfrac{1}{a}+\\dfrac{1}{b}-\\dfrac{1}{c}<\\dfrac{1}{abc}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "da_duyet": false,
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xét hiệu hai vế rồi quy đồng để đưa bất đẳng thức về so sánh biểu thức $ac+bc-ab$ với $1$, sau đó liên hệ với tổng bình phương đã cho bằng một bình phương không âm.\n\n**Bước 1.** Vì ba số đều dương nên mẫu chung $abc$ dương, rồi xét hiệu hai vế và quy đồng.\n\n**Bước 2.** Rút gọn tử số của hiệu để chỉ còn một biểu thức đối xứng nhỏ theo $a$, $b$, $c$.\n\n**Bước 3.** Khai triển bình phương của biểu thức $a+b-c$ để tìm mối liên hệ giữa biểu thức vừa rút gọn và $a^2+b^2+c^2$.\n\n**Bước 4.** Dùng điều kiện đề cho để chặn biểu thức bởi một hằng số rồi so sánh với $1$ và kết luận dấu của hiệu.\n\n**Chú ý:** phải ghi rõ vì sao mẫu dương trước khi kết luận dấu của phân số.\n\n**Phần 2. Trình bày**\n\nVì $a,b,c>0$ nên $abc>0$.\n\nXét hiệu $H=\\dfrac{1}{abc}-\\left(\\dfrac{1}{a}+\\dfrac{1}{b}-\\dfrac{1}{c}\\right)$.\n\n$H=\\dfrac{1}{abc}-\\dfrac{bc+ac-ab}{abc}$\n\n$H=\\dfrac{1-(ac+bc-ab)}{abc}$ (1)\n\nTa có $(a+b-c)^2\\ge0$ nên $a^2+b^2+c^2+2ab-2ac-2bc\\ge0$.\n\nSuy ra $2(ac+bc-ab)\\le a^2+b^2+c^2$.\n\nMà $a^2+b^2+c^2=\\dfrac{5}{3}$ nên $2(ac+bc-ab)\\le\\dfrac{5}{3}$, suy ra $ac+bc-ab\\le\\dfrac{5}{6}$.\n\nDo đó $1-(ac+bc-ab)\\ge1-\\dfrac{5}{6}=\\dfrac{1}{6}>0$.\n\nTừ (1), tử số của $H$ dương và mẫu số $abc$ dương nên $H>0$.\n\nVậy $\\dfrac{1}{a}+\\dfrac{1}{b}-\\dfrac{1}{c}<\\dfrac{1}{abc}$.",
+  "parent_ma_cau": null,
+  "nguon": [
+   {
+    "nam": 2026,
+    "ten": "Đề cương ôn tập cuối học kì 1 Toán 9 năm 2026-2027 — THCS Tây Mỗ, Hà Nội",
+    "loai": "de_thi"
+   }
+  ]
+ }
+]
