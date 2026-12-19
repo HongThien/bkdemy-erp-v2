@@ -4,19 +4,20 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { PHAN_1, PHAN_2, NGOAI, Y_LE, HOI } from './de-xuat.data.mjs'
 import { dai, TRUNG, CU } from '../k8-hk2-loc-trung/ket-qua.mjs'
+import { that } from '../k8-hk2-loc-trung/bai-that.mjs'
 import { kiem } from './kiem.mjs'
 const katex = createRequire(import.meta.url)('katex')
 const k = kiem()
 if (k.sai.length || k.chua.length || k.chuaXep.length || k.la.length) { console.error('DỪNG: kiem.mjs chưa sạch', k); process.exit(1) }
 const MO_HINH = [...PHAN_1, ...PHAN_2]
 const BAI = JSON.parse(readFileSync('kho-rules/hinh/lo/k8-hk2-nguon/bai.json', 'utf8')), bai = new Map(BAI.map((b) => [b.id, b]))
-const DUNG = BAI.filter((b) => !CU.includes(b.id))
+const GOC = BAI.filter((b) => !CU.includes(b.id)), DUNG = GOC.filter((b) => that(b.id))
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const toan = (s) => String(s ?? '').split(/(\$[^$]+\$)/).map((x) => /^\$/.test(x) ? katex.renderToString(x.slice(1, -1), { output: 'mathml', throwOnError: false }) : esc(x)).join('')
 const LOAI = { gk2: 'giữa kì 2', ck2: 'cuối kì 2', dc_gk2: 'đề cương giữa kì 2', dc_ck2: 'đề cương cuối kì 2', hsg: 'học sinh giỏi' }
 const nhom = new Map(TRUNG.flatMap((g) => g.map((x) => [x, g])))
 const soBai = (ds) => new Set(ds.map(dai)).size
-const tro = (ds) => { const da = new Set(); return ds.filter((x) => !da.has(dai(x)) && da.add(dai(x))).map((x) => `<a class="tro" href="#${x}" title="${esc(bai.get(x).de)}">${x}</a>`).join(', ') }
+const tro = (ds) => { const da = new Set(); return ds.filter((x) => that(x) && !da.has(dai(x)) && da.add(dai(x))).map((x) => `<a class="tro" href="#${x}" title="${esc(bai.get(x).de)}">${x}</a>`).join(', ') }
 const bang = (cau) => `<table><thead><tr><th class="so">#</th><th>Câu trong chuỗi</th><th>Thêm vào hình</th><th>Công cụ chính</th><th>Có trong đề</th><th class="no"></th></tr></thead><tbody>
 ${cau.map((c, i) => { const n = soBai(c.de); return `<tr${c.nc ? ' class="nc"' : ''}><td class="so">${i + 1}</td><td contenteditable>${esc(c.cm)}${c.nc ? ' <span class="muc can">nâng cao</span>' : ''}</td><td contenteditable>${esc(c.them ?? '')}</td><td contenteditable>${esc(c.cc ?? '')}</td><td class="de5"><b>${n} bài</b> ${n > 12 ? `<details class="gon"><summary>xem mã</summary>${tro(c.de)}</details>` : tro(c.de)}${c.ghi ? `<div class="goc">${esc(c.ghi)}</div>` : ''}</td><td class="no"><button class="x" title="Gạch dòng">✕</button></td></tr>` }).join('\n')}
 </tbody></table><button class="add">＋ thêm câu</button>`
@@ -29,7 +30,7 @@ const NAM = ['2024-2025', '2025-2026'], nam = (b) => (b.de + ' ' + b.ten).match(
 const NG = [['PDF toanmath trên máy', (b) => /^[cqdg]\d/.test(b.id)], ['toanmath, đọc ngay trên bài đăng', (b) => b.id[0] === 'w'], ['tailieumontoan (3 tập đề nhiều trường)', (b) => b.id[0] === 't'], ['kho ERP', (b) => b.id[0] === 'e']]
 const phu = `<h2>Bảng phủ nguồn</h2><table class="phu5"><thead><tr><th>Nguồn</th>${Object.values(LOAI).map((l) => `<th>${l}</th>`).join('')}<th>2024–2025</th><th>2025–2026</th><th>Cộng</th></tr></thead><tbody>
 ${[...NG, ['Cộng', () => true]].map(([t, f]) => { const d = DUNG.filter(f); return `<tr><td>${t}</td>${Object.keys(LOAI).map((l) => `<td class="r">${d.filter((b) => b.loai === l).length || ''}</td>`).join('')}${NAM.map((n) => `<td class="r">${d.filter((b) => nam(b) === n).length || ''}</td>`).join('')}<td class="r"><b>${d.length}</b></td></tr>` }).join('\n')}</tbody></table>
-<p class="phu">Số bài trước khi gộp trùng. Một bài học sinh giỏi (t03-17) không in năm học nên hai cột năm cộng lại thiếu một. Đã bỏ hai bài năm 2023–2024 (${CU.join(', ')}).</p>
+<p class="phu">Chỉ gồm bài hình thật (từ 3 ý), đếm trước khi gộp trùng. Một bài học sinh giỏi (t03-17) không in năm học nên hai cột năm cộng lại thiếu một. Đã bỏ hai bài năm 2023–2024 (${CU.join(', ')}).</p>
 <p class="phu">Chỗ còn thiếu: toanmath đăng 188 bài kì 2 khối 8 từ tháng 8/2024, máy mình có PDF của 85 bài. Trang này cấm máy tải thư mục PDF, nên 103 bài còn lại chưa đọc đủ, mới lấy được 15 bài hình in ngay trên bài đăng. Các trạm đọc chưa so lại từng chữ với bản gốc; em sẽ soát khi gõ đề ở bước 7.</p>`
 const ngoai = `<h2>Bài không vào mô hình nào</h2><table><thead><tr><th>Nhóm</th><th>Bài</th><th>Ghi chú</th></tr></thead><tbody>${NGOAI.map((n) => `<tr><td>${esc(n.nhom)}</td><td>${soBai(n.de)} bài: ${tro(n.de)}</td><td contenteditable>${esc(n.ghi)}</td></tr>`).join('\n')}</tbody></table>
 <h3>Ý lẻ chưa đưa vào chuỗi</h3><p class="phu">Bài đã nằm trong một bài toán, riêng ý này chỉ một bài hỏi và không nối được vào chuỗi. Em đề xuất để trong sách bài tập.</p><table><thead><tr><th>Bài</th><th>Ý</th><th>Nội dung</th><th>Gần với</th></tr></thead><tbody>${Y_LE.map(([i, y, t, g]) => `<tr><td>${tro(i.split(' '))}</td><td>${esc(y)}</td><td>${esc(t)}</td><td><a href="#${g}">${g}</a></td></tr>`).join('\n')}</tbody></table>`
@@ -58,7 +59,7 @@ details.tc{border:1px solid var(--vien);border-radius:6px;margin:4px 0;padding:0
 <div id="doc">
 <h1>Hình 8 học kì 2: đề xuất mô hình và chuỗi câu</h1>
 <p class="phu">Claude đề xuất 19/12/2026, chờ Thùy duyệt. Chưa viết lời giải, chưa vẽ hình, chưa ghi gì vào kho.</p>
-<div class="hop"><b>${MO_HINH.length} mô hình, ${MO_HINH.reduce((a, m) => a + m.bt.length, 0)} bài toán, ${tongCau} câu.</b> Nguồn là ${DUNG.length} bài hình của đề và đề cương kì 2 từ năm học 2024–2025, gộp bài trùng còn ${soBai(DUNG.map((b) => b.id))} bài. Mọi câu chứng minh đã thử trên toạ độ ngẫu nhiên, đúng hết.<br>
+<div class="hop"><b>${MO_HINH.length} mô hình, ${MO_HINH.reduce((a, m) => a + m.bt.length, 0)} bài toán, ${tongCau} câu.</b> Nguồn là ${soBai(DUNG.map((b) => b.id))} bài hình thật của đề và đề cương kì 2 từ năm học 2024–2025 (đã gộp bài trùng). Bài hình thật là bài tự luận từ 3 ý trở lên; ${soBai(GOC.map((b) => b.id)) - soBai(DUNG.map((b) => b.id))} bài chỉ có 1–2 ý hoặc chỉ tìm x trên hình không được tính ở bất cứ số nào của trang này. Mọi câu chứng minh đã thử trên toạ độ ngẫu nhiên, đúng hết.<br>
 ${mot.length} câu chỉ có một bài nguồn, trong đó ${mot.filter((c) => c.nc).length} câu nâng cao.</div>
 <div class="hop"><b>Cách đọc.</b> Mỗi mô hình có một giả thiết gốc. Mỗi bài toán thêm một phần vào giả thiết gốc rồi hỏi một chuỗi câu, câu sau dùng câu trước. Tên điểm là tên chung của mô hình, đề gốc có thể đặt khác; bấm mã để xem đề gốc ở cuối trang. Viền cam là câu nâng cao.</div>
 <div class="hop q"><b>Cần Thùy quyết</b><ol>${HOI.map((h) => `<li contenteditable>${esc(h)}</li>`).join('')}</ol></div>
@@ -70,7 +71,7 @@ ${phu}
 <h2>Tra cứu đề gốc</h2><p class="phu">Chữ đầu của mã: g giữa kì 2 · c cuối kì 2 · d đề cương giữa kì 2 · q đề cương cuối kì 2 · t tailieumontoan · w toanmath · e kho ERP.</p>
 ${traCuu}
 <script>
-const K='k8hk2-hinh-mo-hinh-v1',doc=document.getElementById('doc'),st=document.getElementById('st'),orig=doc.innerHTML
+const K='k8hk2-hinh-mo-hinh-v2',doc=document.getElementById('doc'),st=document.getElementById('st'),orig=doc.innerHTML
 try{const s=localStorage.getItem(K);if(s){doc.innerHTML=s;st.textContent='Đã khôi phục bản bạn sửa dở'}}catch(e){}
 let t;const save=()=>{clearTimeout(t);t=setTimeout(()=>{try{localStorage.setItem(K,doc.innerHTML);st.textContent='Đã lưu '+new Date().toLocaleTimeString('vi-VN')}catch(e){}},400)}
 doc.addEventListener('input',save)

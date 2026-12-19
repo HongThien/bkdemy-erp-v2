@@ -85207,3 +85207,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Quyết định (Thùy):** chỉ tính bài Hình thật, 3–4 ý; không tính bài 1 ý và trắc nghiệm. Bài 2 ý cũng bỏ theo mốc này.
 - **Làm:** 415 bài còn 329. Mô hình H (so sánh góc, cạnh, đường xiên, bất đẳng thức tam giác) không còn bài riêng nên rời khỏi nhóm bài, đề xuất thành trang nhắc kiến thức đầu sổ. Bỏ thêm 4 câu hết bài hỏi. Còn 8 mô hình, 33 nhóm, 179 câu; phủ trọn 141/169 đề kì, Hà Nội 46/51.
 - 86 bài bị lọc vẫn giữ trong `bai-chot.json`, không xoá.
+
+## 2026-12-19 — Hình 8 học kì 2: chỉ đếm bài hình thật
+- **Quyết định (Thùy):** chỉ tính bài hình 3–4 ý; không tính câu 1 ý và câu trắc nghiệm. Hiểu là bài tự luận từ 3 ý trở lên, nên bài 2 ý cũng không tính.
+- **Làm:** `k8-hk2-loc-trung/bai-that.mjs` lọc 290 bài còn 231; mọi số bài trên trang đề xuất và bản thử sổ tay đếm lại. Bỏ 12 câu không còn bài thật nào (trong đó C1 câu 9). Còn 210 câu; 9 mô hình giữ nguyên.
+- **Bài học:** đếm "bài" làm căn cứ chọn mô hình thì phải chốt thế nào là một bài ngay từ bước gom nguồn.

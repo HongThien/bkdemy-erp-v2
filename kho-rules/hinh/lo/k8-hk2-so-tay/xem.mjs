@@ -1,4 +1,4 @@
-// BẢN THỬ "Sổ tay Hình 8 học kì 2" để Thùy duyệt mô hình: soạn đủ C1, C4, E1 (24 câu); 32 bài toán còn lại có đề, hình và danh sách câu lấy từ ../k8-hk2-mo-hinh.
+// BẢN THỬ "Sổ tay Hình 8 học kì 2" để Thùy duyệt mô hình: soạn đủ C1, C4, E1 (23 câu); 32 bài toán còn lại có đề, hình và danh sách câu lấy từ ../k8-hk2-mo-hinh.
 // Chỉ đọc file, không đụng DB. Chạy từ gốc repo: node kho-rules/hinh/lo/k8-hk2-so-tay/xem.mjs → reports/so-tay-hinh-8-hk2-thu.html
 import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -6,8 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { kiemSvg } from '../../../../scripts/anh/nhan_khong_de.mjs'
 import { ve, vuongGoc } from '../../../../scripts/so-tay/ve-hinh.mjs'
 import { dungSoTay } from '../../../../scripts/so-tay/xem.mjs'
-import { PHAN_1 } from '../k8-hk2-mo-hinh/de-xuat-1.mjs'
-import { PHAN_2 } from '../k8-hk2-mo-hinh/de-xuat-2.mjs'
+import { PHAN_1, PHAN_2 } from '../k8-hk2-mo-hinh/de-xuat.data.mjs'
 import { dai } from '../k8-hk2-loc-trung/ket-qua.mjs'
 import { MAU } from './hinh-mau.mjs'
 
@@ -69,7 +68,7 @@ let soCau = 0
 const dong = (c, i) => `Câu ${i + 1}. ${c.nc ? '(Nâng cao) ' : ''}${viet(c.cm)} (${so(c)} bài)`
 const phan = MO_HINH.map((m, i) => `# PHẦN ${i + 1}. MÔ HÌNH ${m.id} — ${m.ten.replace(/ \(mô hình mở đầu\)/, '').toUpperCase()}\n\n` + m.bt.map((b, j) => {
   const dau = `### ${i + 1}.${j + 1}. Bài toán ${b.id} — ${b.ten}`
-  if (SOAN[b.id]) { soCau += b.cau.length; return `${dau} (đã soạn thử)\n\n[ĐẾM CÂU LẠI]\n\n${readFileSync(join(DAY, SOAN[b.id]), 'utf8').replace(/\r\n/g, '\n').trim()}\n\n##NX Số bài trong đề và đề cương có hỏi\n${b.cau.map((c, k) => `câu ${k + 1}: ${so(c)}`).join(' · ')}` }
+  if (SOAN[b.id]) { soCau += b.cau.length; return `${dau} (đã soạn thử)\n\n[ĐẾM CÂU LẠI]\n\n${readFileSync(join(DAY, SOAN[b.id]), 'utf8').replace(/\r\n/g, '\n').trim()}\n\n##NX Số bài hình thật (từ 3 ý) có hỏi\n${b.cau.map((c, k) => `câu ${k + 1}: ${so(c)}`).join(' · ')}` }
   const bo = BO.includes(b.id), ds = b.cau.map((c, k) => [c, k]), sang = bo ? [] : ds.filter(([c, k]) => c.nc && so(c) === 1 && !GIU.includes(`${b.id}.${k + 1}`)), giu = ds.filter((x) => !sang.includes(x))
   if (!bo) soCau += giu.length
   const gt = /^Đổi giả thiết|^Bỏ AH/.test(b.them) ? `${b.them.startsWith('Bỏ') ? m.gt.replace(/ Kẻ AH.*$/, '') + b.them.replace('Bỏ AH.', '') : b.them.replace(/^Đổi giả thiết: /, 'Cho ')}` : /^\((không thêm|chỉ cần)/.test(b.them) ? m.gt : `${m.gt} ${b.them}`
@@ -78,7 +77,7 @@ const phan = MO_HINH.map((m, i) => `# PHẦN ${i + 1}. MÔ HÌNH ${m.id} — ${m
 const CACH_DOC = `##CY Cách đọc bản thử
 Đây là sổ tay theo đúng thứ tự sẽ làm. Ba bài toán C1, C4, E1 đã soạn đủ lời giải và hình; các bài toán khác mới có giả thiết, hình và danh sách câu.
 Trên hình của câu đã soạn: điều phải chứng minh tô đỏ, đường kẻ thêm là nét đứt đỏ.
-Số trong ngoặc sau mỗi câu là số bài trong đề và đề cương có hỏi câu đó. Câu "nâng cao, chỉ một đề hỏi" trong C1, C4, E1 được giải để Thùy xem có đáng giữ không.
+Số trong ngoặc sau mỗi câu là số bài hình thật có hỏi câu đó. Bài hình thật là bài tự luận từ 3 ý trở lên; bài 1–2 ý và câu trắc nghiệm không được tính. Câu "nâng cao, chỉ một đề hỏi" trong C1, C4, E1 được giải để Thùy xem có đáng giữ không.
 Phần 10 lấy sáu bài trong đề thật, chỉ ra từng ý ứng với câu nào của sổ tay.`
 dungSoTay({
   thuMuc: DAY, nguon: ['de-that.md'], suaNguon: (deThat) => [CACH_DOC, phan, deThat].join('\n\n'),

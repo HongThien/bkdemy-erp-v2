@@ -1,4 +1,4 @@
-// Hình của 24 câu soạn thử (C1, C4, E1). Mỗi câu một hình, toạ độ thật; mọi kết luận và mọi bước trung gian thử bằng số trước khi vẽ (sai ⇒ dừng).
+// Hình của 23 câu soạn thử (C1, C4, E1). Mỗi câu một hình, toạ độ thật; mọi kết luận và mọi bước trung gian thử bằng số trước khi vẽ (sai ⇒ dừng).
 import { XANH, DO, ve } from '../../../../scripts/so-tay/ve-hinh.mjs'
 import { d, mid, tren, chan, giao, ss, vg, goc, dt, pg, dd, vuong, song, thang } from '../k8-hk2-mo-hinh/hinh.mjs'
 const thu = (ten, ...cap) => { for (const [a, b] of cap.flat()) if (!(Math.abs(a - b) < 1e-9)) throw new Error(`${ten}: ${a} ≠ ${b}`) }
@@ -24,8 +24,6 @@ const nenC = (P = {}, vung = []) => { const b = ve({ ...V, ...P }, { cao: 270 })
   MAU['c1-c7'] = nenC({ D }, [[[H, B, D], LAM], [[H, C, A], LAM]]).net(H, D).net(B, D).vuong(B, A, D).goc(B, H, D, 1, DO).goc(C, H, A, 1, DO, 22).diem('A:90 B:180 C:-20 H:30 D:-90').xong()
   const M8 = tren(B, D, 1 / 3), N8 = tren(C, A, 1 / 3); thu('C1.8', dd(H, B, M8, H, C, N8), thang(M8, H, N8))
   MAU['c1-c8'] = nenC({ D, M: M8, N: N8 }, [[[H, B, M8], LAM], [[H, C, N8], LAM]]).net(H, D).net(B, D).do(M8, H).do(H, N8).diem('A:90 B:180 C:-20 H:100 D:-90 M:200 N:50').xong()
-  const I = tren(A, C, -0.42), K = chan(A, B, I); thu('C1.9', dd(B, K, A, B, A, I), [[d(B, H) * d(B, C), d(B, K) * d(B, I)]])
-  MAU['c1-c9'] = nenC({ I, K }, [[[B, K, A], LAM]]).net(A, I).net(B, I).net(A, K).vuong(K, A, B, DO).diem('A:60 B:200 C:-20 H:-90 I:90 K:180').xong()
 }
 
 // ═══ C4 — phân giác BD, I = BD ∩ AH ═══

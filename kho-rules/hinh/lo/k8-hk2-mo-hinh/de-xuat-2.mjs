@@ -65,7 +65,6 @@ export const PHAN_2 = [
           { cm: 'Chứng minh BF·BA + CE·CA = BC².', cc: 'BF·BA = BD·BC, CE·CA = CD·CB', de: T('q14-10 t03-24'), k: ({ A, B, C, E, F }) => [[d(B, F) * d(B, A) + d(C, E) * d(C, A), d(B, C) ** 2]] },
           { cm: 'K đối xứng với H qua D. Chứng minh △ABD ∽ △CKD và ∠BAC + ∠BKC = 180°.', them: 'K', cc: 'DK·DA = DB·DC', de: T('e04'), k: ({ A, B, C, D, H }) => { const K = dx(H, D); return [...dd(A, B, D, C, K, D), [goc(B, A, C) + goc(B, K, C), 180]] } },
           { cm: 'AD cắt EF tại K. Chứng minh AK·HD = HK·AD.', them: 'đặt lại K', nc: true, cc: 'EH, EA là phân giác trong và ngoài của △KED', de: T('d10-4 q06-3'), k: ({ A, D, E, F, H }) => { const K = giao(A, D, E, F); return [[d(A, K) * d(H, D), d(H, K) * d(A, D)]] } },
-          { cm: 'EF cắt BC tại S. Chứng minh CD·FS = CS·FD.', them: 'S', nc: true, cc: 'FC là phân giác ngoài của △FSD', de: T('t03-20'), k: ({ B, C, D, E, F }) => { const S = giao(E, F, B, C); return [[d(C, D) * d(F, S), d(C, S) * d(F, D)]] } },
           { cm: 'Chứng minh (CE/CD)·(AF/AE)·(BD/BF) = 1.', nc: true, cc: 'ba tỉ số đồng dạng CB/CA, AC/AB, AB/BC', de: T('q13-2'), ghi: 'Một đề.', k: ({ A, B, C, D, E, F }) => [[d(C, E) / d(C, D) * d(A, F) / d(A, E) * d(B, D) / d(B, F), 1]] },
           { cm: 'Chứng minh (AB + BC + CA)² ≥ 4·(AD² + BE² + CF²).', nc: true, cc: 'lấy điểm đối xứng, bất đẳng thức tam giác', de: T('t03-22 t03-24'), ghi: 'Đề HSG, đề xuất chỉ để trong sách bài tập.', k: ({ A, B, C, D, E, F }) => [(d(A, B) + d(B, C) + d(C, A)) ** 2 >= 4 * (d(A, D) ** 2 + d(B, E) ** 2 + d(C, F) ** 2)] },
         ] },
@@ -86,7 +85,6 @@ export const PHAN_2 = [
           { cm: 'Chứng minh IE·KC = IF·KB.', cc: 'IE/IF = AE/AF = AB/AC = KB/KC', de: T('c02-2 w09 q12-2'), k: ({ B, C, E, F, I, K }) => [[d(I, E) * d(K, C), d(I, F) * d(K, B)]] },
           { cm: 'Đường thẳng qua A vuông góc với EF cắt BC tại P. Chứng minh AK là phân giác của ∠DAP.', them: 'P', cc: '∠BAD = ∠CAP', de: T('c05-1'), k: ({ A, B, C, D, E, F, K }) => { const P = giao(A, vg(A, E, F), B, C); return [[goc(D, A, K), goc(P, A, K)]] } },
           { cm: 'Lấy P thuộc BE, Q thuộc CF sao cho ∠APC = ∠AQB = 90°. Chứng minh AP = AQ.', them: 'P, Q', cc: 'AP² = AE·AC, AQ² = AF·AB', de: T('w09 t03-8'), k: ({ A, B, C, E, F }) => [[Math.sqrt(d(A, E) ** 2 + d(A, E) * d(E, C)), Math.sqrt(d(A, F) ** 2 + d(A, F) * d(F, B))]] },
-          { cm: 'Phân giác của ∠FHB, ∠EHC cắt AB, AC tại P, Q. Chứng minh AP = AQ.', nc: true, cc: 'hai góc ngoài bằng nhau', de: T('t03-4'), ghi: 'Đề HSG.', k: ({ A, B, C, E, F, H }) => [[d(A, pg(H, F, B)), d(A, pg(H, E, C))]] },
         ] },
       { id: 'E5', ten: 'Hình chiếu của chân đường cao D', them: 'Kẻ DM ⊥ AB tại M, DN ⊥ AC tại N.', h: (r) => { const o = nhonH(r); return { ...o, M: chan(o.D, o.A, o.B), N: chan(o.D, o.A, o.C) } },
         cau: [
@@ -94,7 +92,6 @@ export const PHAN_2 = [
           { cm: 'Kẻ DP ⊥ BE, DQ ⊥ CF. Chứng minh PQ ∥ EF.', them: 'P, Q', cc: 'Thalès đảo', de: T('q06-3'), k: ({ B, C, D, E, F }) => song(chan(D, B, E), chan(D, C, F), E, F) },
           { cm: 'Chứng minh M, P, Q, N thẳng hàng.', nc: true, cc: 'câu 1, câu 2 và thêm MP ∥ EF', de: T('t03-15'), ghi: 'Đề HSG.', k: ({ B, C, D, E, F, M, N }) => [...thang(M, chan(D, B, E), N), ...thang(M, chan(D, C, F), N)] },
           { cm: 'Kẻ FI ⊥ AC tại I. Chứng minh FB·FC = CI·BH.', them: 'I', cc: '△FBH ∽ △ICF', de: T('d10-3'), k: ({ A, B, C, F, H }) => [[d(F, B) * d(F, C), d(C, chan(F, A, C)) * d(B, H)]] },
-          { cm: 'Qua D kẻ đường thẳng song song với EF cắt CF tại T. Chứng minh △FDT cân.', them: 'T', nc: true, cc: 'FC là phân giác của ∠DFE', de: T('t03-18'), ghi: 'Đề HSG.', k: ({ C, D, E, F }) => [[d(D, F), d(D, giao(D, ss(D, E, F), C, F))]] },
         ] },
       { id: 'E6', ten: 'Khi tam giác cân tại A', them: 'AB = AC. D là trung điểm BC, H thuộc AD.', h: (r) => { const a = 4 + r(), h = a * (1.1 + 0.5 * r()), A = [0, h], B = [-a, 0], C = [a, 0], E = chan(B, A, C), F = chan(C, A, B); return { A, B, C, D: [0, 0], E, F, H: giao(B, E, C, F) } },
         cau: [
@@ -177,7 +174,7 @@ export const PHAN_2 = [
           { cm: 'Chứng minh △BDE ∽ △DCE.', cc: 'g.g (chung góc E)', de: T('q04-10 q07-12 d02-4 q07-15 t02-14 d05-4'), ghi: 'q07-15, t02-14 kẻ từ B; d05-4 chỉ cho tam giác vuông.', k: ({ B, C, D, E }) => dd(B, D, E, D, C, E) },
           { cm: 'Chứng minh DC² = CH·DB; tính CH.', cc: '△DCH ∽ △BDC', de: T('q04-10 q07-12 d02-4 d05-4 q07-15'), k: ({ B, C, D, H }) => [[d(D, C) ** 2, d(C, H) * d(D, B)]] },
           { cm: 'OE cắt CH tại K. Chứng minh K là trung điểm CH.', them: 'K', cc: 'CH ∥ BD, O là trung điểm BD (A1 câu 3)', de: T('q04-10 q07-12 d02-4 d05-4 q07-15'), k: ({ C, E, H, O }) => trung(giao(O, E, C, H), mid(C, H)) },
-          { cm: 'Chứng minh OE, CD, BH đồng quy.', cc: 'A1 câu 4', de: T('q04-10 d02-4 q07-15'), k: ({ B, C, D, E, H, O }) => thang(O, giao(C, D, B, H), E) },
+          { cm: 'Chứng minh OE, CD, BH đồng quy.', cc: 'CH ∥ DB, hai tỉ số Thalès', de: T('q04-10 d02-4 q07-15'), k: ({ B, C, D, E, H, O }) => thang(O, giao(C, D, B, H), E) },
           { cm: 'OE cắt CD tại P. Chứng minh OB·PK = OP·KH.', them: 'P', nc: true, cc: 'CH ∥ BD, KC = KH', de: T('t02-14'), k: ({ B, C, D, E, H, O }) => { const K = giao(O, E, C, H), P = giao(O, E, C, D); return [[d(O, B) * d(P, K), d(O, P) * d(K, H)]] } },
         ] },
     ],
