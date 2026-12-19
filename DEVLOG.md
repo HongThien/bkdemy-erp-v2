@@ -85276,3 +85276,6 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy:** *"Chỗ chứng minh thẳng hàng ko phải là 3 cách — dùng 3 phương pháp. Mỗi phương pháp là 1 mục quan trọng. Đây là kiến thức quan trọng nhất lớp 7 đó."*
 - **Làm:** mục 1.3 cũ tách thành 1.3 (mở đầu) · 1.4 Phương pháp 1 — Cùng đường · 1.5 Phương pháp 2 — Cộng góc · 1.6 Phương pháp 3 — Dùng tiên đề Euclid; các mục sau dồn số thành 1.7–1.13. Mỗi phương pháp đủ: nội dung + cơ sở, các bước trình bày, lỗi hay mắc hoặc điều phải kiểm tra, ví dụ từ dễ đến khó, khi nào dùng, câu gặp lại ở Phần 3. Tổng 10 ví dụ (trước 5), thêm 5 hình; cuối mục 1.6 có phần chọn phương pháp.
 - Máy thử số toàn sổ: 214 lời giải, 0 sai. Chưa PDF, chưa ghi ERP.
+
+- (19/12) **Hình: bài tập giao khi dạy bài học vẫn ở kho chung, tính theo dạng + nhóm bài** (Thùy chốt; bản sáng ghi sai là "bài nhận biết không vào đánh giá", đã sửa). Đổi cách gọi trong `spec-hinh.md` Phần A: ba phần = Bài học · Dạng bài hình · Mô hình; "Hình học" / "Hình luyện" chỉ còn chỉ hai kho cũ (bảng đổi tên §A2). Chữ trên màn ERP chưa đổi, đi cùng đợt H2.
+  - **Luật số 0: một bài toán là duy nhất** (Thùy nhắc lại), đưa lên đầu §A3. Đo kho Hình–Học (cũ), bỏ câu đã xoá / đã rút: 97 bản thừa giống từng chữ (K7 33, K8 26, K9 14, K11 24), 28 bản đã duyệt. Thêm đợt H2c chống trùng, làm trước H3b. Chưa đụng DB.
