@@ -85234,3 +85234,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
   - **Máy kiểm mới `kiem-loi.mjs`:** đọc từng khẳng định trong đề và lời giải rồi thử số trên toạ độ của chính hình câu đó (3.190 khẳng định, 0 sai), bắt cả điểm không có trên hình, kí hiệu đặt trên đoạn chưa vẽ, thiếu Bước / Vậy, kiến thức lớp 8. Máy KHÔNG bắt được lập luận thiếu, phần này vẫn phải đọc.
   - **Lỗi trạm để lọt, sửa khi đọc lại:** 12 hình có gạch bằng nhau đặt trên đoạn chưa vẽ · dùng (cgv - gn) với góc đối chứ không phải góc kề · nhầm chiều lí do của đường trung trực · nhóm G1 (mã in G4) hai câu nâng cao viết lại cho gọn.
   - Chưa làm: PDF, ghi ERP, sách bài tập (bước 6, nhận 9 câu đã chuyển khỏi sổ tay).
+
+- (19/12) **Sổ tay Hình 8 học kì 2: viết đủ cả cuốn, chờ Thùy duyệt** (bước 5 của `spec-hinh.md` §A6b; Thùy: "cơ bản là ok hết. viết full sổ tay đi"). `reports/so-tay-hinh-8-hk2.html`, nguồn `kho-rules/hinh/lo/k8-hk2-so-tay/`.
+  - **Nội dung:** 8 phần (mô hình A B C D E F H I), 29 bài toán, 152 câu, mỗi câu một lời giải theo `Bước N:` và một hình riêng; Phần 9 thử với sáu bài trong đề thật. Theo đề xuất đã duyệt: A4, A5, C9, C10, G1, G2 và câu nâng cao chỉ một bài hỏi (trừ C8.3, F2.3) để ở sách bài tập; vì vậy C1, C4, E1 bớt 5 câu so với bản thử và số câu dồn lại.
+  - **Cách làm:** lời giải gõ bằng ký hiệu thường (△ ∠ ∽ ∥ AB/CD), `cong-cu.mjs` đổi sang công thức và thử số từng khẳng định trên toạ độ của chính hình câu đó (134 câu mới, 1.645 khẳng định, 0 sai); máy kiểm thêm điểm và đoạn được nhắc tới mà hình không có. Chạy `thu.mjs` rồi `dung-ca-cuon.mjs`.
+  - **Lỗi bắt được khi xem trang:** 14 hình thiếu điểm hoặc nét (đã sửa, còn E2.10 cố ý không vẽ BE, CF) · câu chỉ có một bước không ghi `Bước 1` thì bộ dựng chung in gạch đầu dòng thô (36 câu, đã thêm) · phân số ở hai dòng liền nhau chạm nhau (giãn dòng riêng ở cuốn này).
+  - Chưa làm: PDF, sách bài tập (bước 6), ghi ERP. Bản thử `so-tay-hinh-8-hk2-thu.html` còn giữ.
