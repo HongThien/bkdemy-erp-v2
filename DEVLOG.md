@@ -85216,3 +85216,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 ## 2026-12-19 — Hình 7 học kì 2: gộp 6 nhóm hiếm vào "Mô hình khác" (Thùy đồng ý)
 - **Quyết định:** nhóm có nhiều nhất 1 đề kì hỏi (C2, F2, F3, G1, G2, G3) gộp vào phần "Mô hình khác" sau mô hình F; mô hình G không còn. Mỗi nhóm vẫn giữ đề, hình, chuỗi câu riêng vì hình khác hẳn nhau, không trộn thành một chuỗi.
 - Sổ tay còn 6 mô hình chính A–F, Mô hình khác, học sinh giỏi; vẫn 33 nhóm nên độ phủ không đổi. Trang duyệt dựng lại, vẫn chờ Thùy duyệt.
+
+## 2026-12-19 — Game nuôi thú bản thử v10: thêm chuồng, đồ bày, chỗ đặt
+- **Yêu cầu (Thùy):** thêm mẫu chuồng và đồ bày, 10–15 mẫu chuồng nếu không ảnh hưởng hiệu suất.
+- **Làm:** thêm 12 chuồng (tổng 26), 37 đồ bày mới đủ ba bậc Hiếm / Sử thi / Huyền thoại, mỗi món 3 phối màu; chỗ đặt trên đảo từ 5 lên 12 (thêm giữa sân, góc vườn, góc chơi, bên hông nhà, cổng vào, hàng rào, lối đi). Tất cả bán ở hai shop.
+- **Hiệu suất:** món Huyền thoại trước vẽ riêng từng món, bày kín 12 chỗ lên 63 lệnh vẽ; gộp chung lưới còn 22 (bản nhẹ, 109 nghìn tam giác), 24 (bản đẹp, 163 nghìn). Số tam giác cao hơn bản v9 khi bày kín (65–73 nghìn). Chưa đo trên iPad gen 7.
+- **Sửa thêm:** cổng thu nhỏ và lùi ra, ẩn khi mở khung ngắm thú ở gần; điện thoại thì hàng nút chỗ đặt vuốt ngang.
+- **Bài học:** khung đo trên màn cộng cả lúc chụp hình nhỏ các món, lúc vừa mở khung thì số lệnh vẽ bị đội lên; đo đảo thì đợi vài giây hoặc đọc thẳng từ bộ vẽ.
+- Repo game `ban-thu-hinh` 7e1113c, trang thử `&v=10`.
