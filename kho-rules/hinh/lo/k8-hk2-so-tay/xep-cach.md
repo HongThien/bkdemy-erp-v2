@@ -2,7 +2,7 @@
 
 Nguồn: `../k8-hk2-nguon/bai.json`, 231 bài tự luận từ 3 ý trở lên, đã bỏ bài trùng và đề năm cũ. Mã `c09-1.3` = bài c09-1, ý thứ 3.
 Xếp theo lập luận cuối cùng đưa ra kết luận. Ý chỉ hỏi "tứ giác là hình gì" không tính. Phần lớn ý của đề thật xếp bằng cách nghĩ ra hướng giải, chưa viết lời giải đầy đủ.
-Cách bổ sung về sau (Thùy): giải bài mới, ý nào không xếp được vào cách nào thì đó là cách mới ⇒ thêm vào mục 1.9, 1.10, 1.11 của sổ tay.
+Cách bổ sung về sau (Thùy): giải bài mới, ý nào không xếp được vào cách nào thì đó là cách mới ⇒ thêm vào mục 4.1, 4.2, 4.3 của sổ tay.
 
 ## Thẳng hàng, đồng quy: 26 ý
 - Cộng góc, 11: c12-1.3, q04-10.4, q07-15.3, q14-7.3, q15-3.4, q01-4.4, d09-4.4, t03-2.3, t02-2.3, w02.3, e10.3

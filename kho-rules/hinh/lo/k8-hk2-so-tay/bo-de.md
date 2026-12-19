@@ -1,6 +1,6 @@
-# PHẦN 2. CÁC BỔ ĐỀ HAY DÙNG
+# PHẦN 3. BỔ ĐỀ HÌNH HỌC
 
-### 2.1. Phân giác và đường song song
+### 3.1. Phân giác và đường song song
 
 ##NX Nhận ra khi nào
 Đề có phân giác và đường song song với một cạnh của góc ⇒ có ngay tam giác cân (bổ đề 1).
@@ -20,7 +20,7 @@ Bước 1: ∠EAD = ∠EDA
 - ∠BAD = ∠EAD (AD là phân giác) ⇒ ∠EAD = ∠EDA
 Vậy △EAD cân tại E.
 
-### 2.2. Trung tuyến và cạnh huyền
+### 3.2. Trung tuyến và cạnh huyền
 
 ##NX Nhận ra khi nào
 Đề có tam giác vuông và trung điểm của cạnh huyền ⇒ có ngay ba đoạn bằng nhau và hai tam giác cân (bổ đề 2).
@@ -61,7 +61,7 @@ Bước 2: ∠BAC = 90°
 - ∠BAC + ∠ABC + ∠ACB = 180° ⇒ 2·∠BAC = 180°
 Vậy △ABC vuông tại A.
 
-### 2.3. Nhận biết đường phân giác
+### 3.3. Nhận biết đường phân giác
 
 ##NX Nhận ra khi nào
 Cần chứng minh một đường là phân giác mà khó so sánh góc ⇒ chỉ ra tỉ số hai đoạn bằng tỉ số hai cạnh kề (bổ đề 4).
@@ -85,7 +85,7 @@ Bước 2: K trùng với D
 - K và D cùng thuộc đoạn BC ⇒ K trùng với D
 Vậy AD là tia phân giác của ∠BAC.
 
-### 2.4. Cặp trung điểm
+### 3.4. Cặp trung điểm
 
 ##NX Nhận ra khi nào
 Đề có một đoạn song song với đáy của tam giác và trung điểm của một trong hai đoạn đó.
@@ -123,7 +123,7 @@ Bước 1: T trùng với K
 - K cũng là trung điểm của DE ⇒ T trùng với K
 Vậy K thuộc AM, tức A, K, M thẳng hàng.
 
-### 2.5. Hình thang
+### 3.5. Hình thang
 
 ##NX Nhận ra khi nào
 Đề có hai đoạn thẳng song song không bằng nhau, hai đường chéo cắt nhau, hai cạnh bên kéo dài cắt nhau, trung điểm hai đáy.
@@ -150,7 +150,7 @@ Bước 3: MA = MB và NC = ND
 - Nhân hai đẳng thức ⇒ MA² = MB² ⇒ MA = MB ⇒ NC = ND
 Vậy M, N lần lượt là trung điểm của AB, CD.
 
-### 2.6. Hai tam giác mẹ con
+### 3.6. Hai tam giác mẹ con
 
 ##NX Nhận ra khi nào
 Cần chứng minh hệ thức dạng BA² = BM·BC với B, M, C thẳng hàng ⇒ tìm hai tam giác chung góc B: tam giác "mẹ" BCA chứa tam giác "con" BAM.
@@ -185,7 +185,7 @@ Bước 1: △BAM ∽ △BCA
 - Chung ∠ABC ⇒ △BAM ∽ △BCA (c.g.c)
 Vậy ∠BAM = ∠ACB.
 
-### 2.7. Một cặp tam giác đồng dạng cho thêm cặp thứ hai
+### 3.7. Một cặp tam giác đồng dạng cho thêm cặp thứ hai
 
 ##NX Nhận ra khi nào
 Cần chứng minh hai góc bằng nhau mà không có sẵn cặp tam giác (g.g) ⇒ đi đường vòng: cặp (g.g) đầu tiên cho một hệ thức tích, hệ thức đó cho cặp (c.g.c) thứ hai.
@@ -225,7 +225,7 @@ Bước 2: △IAD ∽ △IBC
 - ∠AID = ∠BIC (đối đỉnh) ⇒ △IAD ∽ △IBC (c.g.c)
 Vậy IA·IC = IB·ID và △IAD ∽ △IBC.
 
-### 2.8. Các đường tương ứng và tỉ số diện tích
+### 3.8. Các đường tương ứng và tỉ số diện tích
 
 ##NX Nhận ra khi nào
 Đã có hai tam giác đồng dạng, đề hỏi về đường cao, trung tuyến, phân giác hoặc diện tích của chúng.
@@ -294,7 +294,7 @@ Bước 2: Thay bằng tỉ số đồng dạng
 - AD/MH = AB/MN (bổ đề 12), BC/NP = AB/MN
 Vậy S(ABC)/S(MNP) = AB²/MN².
 
-### 2.9. Tam giác vuông: góc nhọn chung và hệ thức lượng
+### 3.9. Tam giác vuông: góc nhọn chung và hệ thức lượng
 
 ##NX Nhận ra khi nào
 Hai tam giác vuông có chung một góc nhọn ⇒ đồng dạng ngay, cho một hệ thức tích (bổ đề 16).

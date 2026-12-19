@@ -1,4 +1,4 @@
-// Hình của Phần 1 (lý thuyết, lt-*) và Phần 2 (bổ đề, bd-*). Mã vẽ: xem cong-cu.mjs.
+// Hình của Phần 1, 2, 4 (lt-*) và Phần 3 (bổ đề, bd-*). Mã vẽ: xem cong-cu.mjs.
 import { mid, tren, dx, chan, giao, ss, pg } from '../k8-hk2-mo-hinh/hinh.mjs'
 import { bai, tg } from './cong-cu.mjs'
 const P = tg(6, 8.6, 9.6), { A, B, C } = P, T = '=AB =BC =CA', D = tren(A, B, 0.42), E = tren(A, C, 0.42), M = mid(B, C), V = { A: [3.6, 4.8], B: [0, 0], C: [10, 0] }
@@ -50,7 +50,7 @@ bai('bd', { ...P, D, E, M, K }, T, [
   ['-DE #ABC #EDC @CED', { ...V, D: D11, E: chan(D11, V.B, V.C) }, { d: 'D:50 E:-90' }],
   ['-AH #ABC #HAC', { ...V, H: [3.6, 0] }, { d: 'H:-90' }],
 ])
-// Hình nhỏ trong các bảng của Phần 1: tu = tứ giác · th = thẳng hàng · vg = vuông góc · so = song song
+// Hình nhỏ trong các bảng của Phần 1, 4: tu = tứ giác · th = thẳng hàng · vg = vuông góc · so = song song
 const C4 = '=AB =BC =CD =DA -AC -BD', g4 = { md: h4, d: 'O:90', cao: 190 }, nho = (d, them = {}) => ({ nen: '', cao: 190, d, ...them })
 const tc = { A: [2.2, 3.6], B: [6.2, 3.6], C: [8.4, 0], D: [0, 0] }, O1 = giao(tc.A, tc.C, tc.B, tc.D)
 bai('tu', {}, '', [
