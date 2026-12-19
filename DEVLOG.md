@@ -85577,3 +85577,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai / sửa:** khung Phương pháp không hiện số thứ tự (bị cắt) ⇒ mỗi dòng ghi "Bước N:". CSS `h3 span` ăn cả vào công thức trong tiêu đề ⇒ chỉ nhắm span đầu.
 - **Chưa làm:** bản in A4 thử ra 31 trang, chưa xuất chính thức. Chờ Thùy duyệt khuôn rồi soạn 4 chủ đề còn lại.
 - **Dựng lại:** `k8-hk2-so-tay/thu.mjs` → `xem.mjs`.
+
+## 19/12 — Đại 9 HK2, lượt 4: gom dạng theo lĩnh vực theo câu trả lời 39 mục của Thùy (chưa ghi DB)
+
+- **Thùy chốt:** "cùng 1 lĩnh vực thì 1 dạng thôi: bài toán lãi suất, bài toán dung dịch… chứ còn chia nhỏ hơn thì bao nhiêu dạng cho vừa". Riêng lớp 9: tăng giá và giảm giá chung, lợi nhuận tách được · không tách bài biết sẵn hai vận tốc · lãi suất một dạng · hình chữ nhật nội tiếp tam giác một dạng · giữ phần bất đẳng thức vì là nền tảng của bài thực tế · học theo Kết nối · trụ, nón, cầu đã có chủ đề riêng, không vào sách Đại · bỏ hai dạng tính giá trị hàm số, đọc đồ thị khỏi sách.
+- **Làm:** `k9-hk2-ban-do/ban-do-moi.mjs` chứa mọi thay đổi (13 dạng thêm, 8 dạng dồn, 16 tên sửa, câu đổi chỗ), `gom-cay.mjs` áp trước khi đếm. Bản hỏi trước 93 dạng, nay 82, ERP đang có 77. 813/816 câu đề thi học kì 2 đã có dạng (trước 742), không câu nào mất dạng.
+- **Claude gộp thêm ngoài câu trả lời, đã ghi rõ trên trang:** cắt góc + gấp tôn · hình chữ nhật trong nửa tròn + ghép hình tròn · xác suất hai hành động + từ ba hành động · lề, lối đi ở lại dạng cho tích hỏi tổng (bốn chỗ này Thùy đã đồng ý tách) · chuyển động cho hiệu + cho tổng thời gian · hình biết diện tích + biết đường chéo · luôn cắt + số giao điểm theo m. Thêm dạng gom "cực trị, bất đẳng thức nâng cao khác" cho 28 câu cuối đề.
+- **Sai / sửa:** lượt trước chia theo từng kiểu đề nên phình 20 dạng. Từ nay tự soát "hai dạng này có cùng lĩnh vực không" trước khi đưa Thùy.
+- **Khi ghi DB:** 61 câu kho đang nằm ở 8 dạng dồn phải chuyển trước khi xoá; 27 câu của `NDB01207` và 48 câu của `NDB01203` phải đọc lại để chia doanh thu / lợi nhuận. Phải làm được kiểu `k8-hk2-ban-do/ghi-db.mjs` (sao lưu, dồn, rồi xoá).
+- **Dựng lại:** `gom-cay.mjs` → `trang.mjs`. `viet-sua.mjs` chỉ còn là lịch sử, không chạy lại.

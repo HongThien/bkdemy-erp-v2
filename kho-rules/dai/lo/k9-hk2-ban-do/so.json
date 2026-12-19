@@ -1,19 +1,12 @@
 {
- "mo": [
-  "Đã gom **2.074 câu** Đại của Hà Nội từ năm học 2024–2025: đề thi và **23 bản đề cương Thùy vừa tải**. Lọc trùng còn **1.860 câu**, gồm 1.341 câu đề thi và 519 câu chỉ có ở đề cương.",
-  "Trong câu đề thi, **816 câu** thuộc học kì 2; 74 câu trong số đó chưa có dạng nào khớp.",
-  "Đề thi hỏi nhiều nhất: xác suất một hành động (110 câu), đọc bảng và biểu đồ ghép nhóm (101 câu), biểu thức của hai nghiệm (46 câu), năng suất (44 câu), chuyển động (40 câu). Đề cương thì nghiêng về giải phương trình và tìm $m$.",
-  "**Phân biệt hai sách:** đã gắn nhãn Kết nối hoặc Cánh Diều cho từng tài liệu và đếm tách ở bảng số câu. Kết quả chỉ làm đổi **mục 27** (thứ tự học); không dạng nào phải thêm hay bỏ vì khác sách.",
-  "**Khác bản đầu:** thêm 3 mục thêm dạng thấy nhờ đề cương (mục 1, 2, 3); đổi mục 15 và 16 (hai dạng trước đây định bỏ nay đưa vào sách). Bài nhiều ý nay tính ở dạng của từng ý, đúng luật Thùy chốt hôm nay ở lớp 8. Lọc trùng kĩ hơn nên số câu đề thi giảm từ 1.353 còn 1.341."
- ],
  "nguon": [
   "Kho đề thi trên ERP đã có đủ đề giữa kì 2, cuối kì 2 và đề vào 10 của Hà Nội mà toanmath đăng. Đề cương đã có 23 trên 24 bản; tên và đường dẫn bản còn thiếu ở dưới bảng.",
   "Mỗi đề khảo sát tháng chỉ có vài câu được trích trên trang, nên cột Khảo sát nghiêng về bài thực tế."
  ],
  "dung": [
-  "**So với 45 câu đã có người gán:** máy chắc chắn 32 câu, trùng với người 26 câu. 6 câu lệch đều là hầm biogas: người gán “Cụm 1”, máy gán “Hình hộp biết thể tích”. Hai dạng này trùng nhau (xem mục gộp ở trên).",
+  "**So với 45 câu đã có người gán:** máy chắc chắn 32 câu, trùng với người 26 câu. 6 câu lệch đều là hầm biogas: người gán “Cụm 1”, máy gán “Hình hộp biết thể tích”. Hai dạng này trùng nhau, nay đã gộp.",
   "**Claude đọc lại:** toàn bộ 478 câu đề cương, sửa 16 câu; toàn bộ 165 bài nhiều ý trong đề thi, xếp lại theo từng ý. Với các câu đề thi còn lại: 100 câu bốc ngẫu nhiên ở ba phần Phương trình bậc hai, Lập phương trình, Tần số, không thấy câu nào xếp sai rõ; đọc hết phần Bài thực tế tối ưu và các câu máy để trống, chuyển chỗ 7 câu.",
   "**Chưa chắc:** ba phần Phương trình bậc hai, Tần số, Xác suất không có câu nào do người gán để so. Câu xác suất ở đề thi do Claude xếp, chưa có người kiểm.",
-  "Còn 19 câu đề thi và 25 câu đề cương chưa có dạng, không đưa vào danh sách sửa vì mỗi câu một kiểu hoặc là cực trị hai, ba biến ở câu cuối đề."
+  "Còn 3 câu đề thi (hai câu bảng số liệu lớp dưới, một câu khối lượng riêng) và 3 câu đề cương chưa có dạng. Câu cực trị hai, ba biến ở cuối đề gom vào một dạng “Các bài toán cực trị, bất đẳng thức nâng cao khác”."
  ]
 }

@@ -2,7 +2,7 @@
  "phan": [
   {
    "ten": "Hàm số y = ax², phương trình bậc hai, định lí Viète",
-   "tong": 154,
+   "tong": 159,
    "chuyen_de": [
     {
      "ten": "Hàm số y = ax² (a ≠ 0)",
@@ -15,6 +15,9 @@
         {
          "ndb": "NDB03670",
          "ten": "Tính giá trị hàm số, lập bảng giá trị",
+         "cu": null,
+         "bo": true,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -31,6 +34,9 @@
         {
          "ndb": "NDB03671",
          "ten": "Xác định hệ số a khi biết điểm thuộc đồ thị",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 3,
           "ck2": 2,
@@ -47,6 +53,9 @@
         {
          "ndb": "NDB03672",
          "ten": "Tìm điểm thuộc parabol khi biết hoành độ hoặc tung độ",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -63,6 +72,9 @@
         {
          "ndb": "NDB03673",
          "ten": "Bài toán thực tế mô hình y = ax²",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 3,
           "ck2": 1,
@@ -86,6 +98,9 @@
         {
          "ndb": "NDB03674",
          "ten": "Vẽ đồ thị parabol y = ax²",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 2,
           "ck2": 4,
@@ -102,6 +117,9 @@
         {
          "ndb": "NDB03675",
          "ten": "Nhận biết tính chất và vị trí đồ thị",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -118,6 +136,9 @@
         {
          "ndb": "NDB03676",
          "ten": "Đọc đồ thị: tìm a, đọc tọa độ điểm",
+         "cu": null,
+         "bo": true,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -132,77 +153,6 @@
          "thieu": ""
         }
        ]
-      },
-      {
-       "ten": "Parabol và đường thẳng",
-       "lt": false,
-       "tong": 9,
-       "dang": [
-        {
-         "ndb": "NDB03677",
-         "ten": "Tìm giao điểm của (P) và (d) cho trước",
-         "n": {
-          "gk2": 3,
-          "ck2": 2,
-          "v10": 2,
-          "ks": 0,
-          "dc": 14,
-          "KN": 16,
-          "CD": 0
-         },
-         "tong": 7,
-         "mau": "T1090000003523",
-         "thieu": ""
-        },
-        {
-         "ndb": "NDB03678",
-         "ten": "Chứng minh (d) luôn cắt (P) tại hai điểm phân biệt",
-         "n": {
-          "gk2": 0,
-          "ck2": 1,
-          "v10": 0,
-          "ks": 0,
-          "dc": 5,
-          "KN": 4,
-          "CD": 0
-         },
-         "tong": 1,
-         "mau": "T1090000003506",
-         "thieu": ""
-        },
-        {
-         "ndb": "NDB03679",
-         "ten": "Tìm m để (d) cắt (P) thoả hệ thức hoành độ",
-         "n": {
-          "gk2": 0,
-          "ck2": 1,
-          "v10": 0,
-          "ks": 0,
-          "dc": 9,
-          "KN": 9,
-          "CD": 0
-         },
-         "tong": 1,
-         "mau": "T1090000003506",
-         "thieu": ""
-        },
-        {
-         "ndb": "NDB04117",
-         "ten": "Tìm m theo số giao điểm của (P) và (d)",
-         "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 1,
-          "ks": 0,
-          "dc": 2,
-          "KN": 2,
-          "CD": 0
-         },
-         "tong": 1,
-         "mau": "T1090000004189",
-         "thieu": "thiếu lý thuyết, ví dụ"
-        }
-       ]
       }
      ]
     },
@@ -212,21 +162,24 @@
       {
        "ten": "Giải phương trình bậc hai bằng công thức nghiệm",
        "lt": false,
-       "tong": 29,
+       "tong": 30,
        "dang": [
         {
          "ndb": "NDB03684",
          "ten": "Giải phương trình bậc hai bằng công thức nghiệm (Δ, Δ′)",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 20,
           "ck2": 5,
-          "v10": 4,
+          "v10": 5,
           "ks": 0,
           "dc": 40,
           "KN": 53,
           "CD": 6
          },
-         "tong": 29,
+         "tong": 30,
          "mau": "T1090000002477",
          "thieu": ""
         }
@@ -235,11 +188,14 @@
       {
        "ten": "Phương trình bậc hai chứa tham số",
        "lt": false,
-       "tong": 16,
+       "tong": 14,
        "dang": [
         {
          "ndb": "NDB03687",
          "ten": "Tìm m để phương trình có nghiệm / vô nghiệm / nghiệm kép",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 1,
           "ck2": 1,
@@ -256,6 +212,9 @@
         {
          "ndb": "NDB03688",
          "ten": "Chứng minh phương trình luôn có hai nghiệm phân biệt với mọi m",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 3,
           "ck2": 4,
@@ -268,22 +227,6 @@
          "tong": 10,
          "mau": "T1090000004252",
          "thieu": ""
-        },
-        {
-         "ndb": "NDB03689",
-         "ten": "Biết một nghiệm, tìm m và nghiệm còn lại",
-         "n": {
-          "gk2": 1,
-          "ck2": 0,
-          "v10": 1,
-          "ks": 0,
-          "dc": 17,
-          "KN": 14,
-          "CD": 3
-         },
-         "tong": 2,
-         "mau": "T1090000003960",
-         "thieu": ""
         }
        ]
       }
@@ -295,27 +238,42 @@
       {
        "ten": "Định lí Viète: tìm nghiệm còn lại, tìm hai số",
        "lt": false,
-       "tong": 14,
+       "tong": 16,
        "dang": [
         {
          "ndb": "NDB03692",
-         "ten": "Biết một nghiệm, tìm nghiệm còn lại (và tham số)",
+         "ten": "Biết một nghiệm: tìm tham số, nghiệm còn lại, giá trị biểu thức",
+         "cu": "Biết một nghiệm, tìm nghiệm còn lại (và tham số)",
+         "bo": false,
+         "cau": [
+          "T1090000004116",
+          "T1090000003619",
+          "T1090000002531",
+          "T1090000003513",
+          "T1090000003624",
+          "T1090000003728",
+          "T1090000003789",
+          "T1090000003863"
+         ],
          "n": {
-          "gk2": 2,
+          "gk2": 3,
           "ck2": 3,
-          "v10": 8,
+          "v10": 9,
           "ks": 0,
-          "dc": 2,
-          "KN": 6,
-          "CD": 2
+          "dc": 19,
+          "KN": 20,
+          "CD": 5
          },
-         "tong": 13,
+         "tong": 15,
          "mau": "T1090000004116",
          "thieu": ""
         },
         {
          "ndb": "NDB03693",
          "ten": "Tìm hai số khi biết tổng và tích",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -332,29 +290,64 @@
        ]
       },
       {
-       "ten": "Biểu thức đối xứng của hai nghiệm",
+       "ten": "Biểu thức của hai nghiệm",
        "lt": false,
-       "tong": 46,
+       "tong": 48,
        "dang": [
         {
          "ndb": "NDB03695",
          "ten": "Tính giá trị biểu thức đối xứng theo S, P",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
-          "gk2": 4,
-          "ck2": 10,
-          "v10": 33,
+          "gk2": 3,
+          "ck2": 6,
+          "v10": 26,
           "ks": 0,
           "dc": 26,
-          "KN": 29,
-          "CD": 4
+          "KN": 27,
+          "CD": 1
          },
-         "tong": 46,
+         "tong": 35,
          "mau": "T1090000004196",
          "thieu": ""
         },
         {
+         "ndb": "bt-khong-doi-xung",
+         "ten": "Tính biểu thức không đối xứng của hai nghiệm",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000002505",
+          "T1090000003581",
+          "T1090000003892",
+          "T1090000003498",
+          "T1090000004136",
+          "T1090000003676",
+          "T1090000003634",
+          "T1090000003668"
+         ],
+         "n": {
+          "gk2": 1,
+          "ck2": 4,
+          "v10": 9,
+          "ks": 0,
+          "dc": 0,
+          "KN": 2,
+          "CD": 3
+         },
+         "tong": 13,
+         "mau": "T1090000002505",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        },
+        {
          "ndb": "NDB03696",
          "ten": "Lập phương trình bậc hai có nghiệm liên quan đến nghiệm cho trước",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -373,11 +366,14 @@
       {
        "ten": "Viète với phương trình chứa tham số",
        "lt": false,
-       "tong": 49,
+       "tong": 51,
        "dang": [
         {
          "ndb": "NDB03697",
          "ten": "Tìm m để hai nghiệm thoả hệ thức đối xứng",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 9,
           "ck2": 13,
@@ -394,22 +390,57 @@
         {
          "ndb": "NDB03698",
          "ten": "Tìm m để hai nghiệm thoả hệ thức không đối xứng",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
-          "gk2": 3,
+          "gk2": 2,
           "ck2": 0,
-          "v10": 9,
+          "v10": 5,
           "ks": 0,
           "dc": 17,
-          "KN": 22,
+          "KN": 18,
           "CD": 2
          },
-         "tong": 12,
+         "tong": 7,
          "mau": "T1090000002511",
          "thieu": ""
         },
         {
+         "ndb": "hai-nghiem-theo-m",
+         "ten": "Tính được hai nghiệm theo $m$ rồi xét từng trường hợp",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000003830",
+          "T1090000003753",
+          "T1090000002472",
+          "T1090000003747",
+          "T1090000004035",
+          "dc07.11",
+          "dc07.7",
+          "dc14.9"
+         ],
+         "n": {
+          "gk2": 1,
+          "ck2": 0,
+          "v10": 4,
+          "ks": 0,
+          "dc": 8,
+          "KN": 12,
+          "CD": 0
+         },
+         "tong": 5,
+         "mau": "T1090000003830",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        },
+        {
          "ndb": "NDB03699",
          "ten": "Tìm m để hai nghiệm cùng dấu / trái dấu / cùng dương / cùng âm",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -424,8 +455,40 @@
          "thieu": ""
         },
         {
+         "ndb": "dk-khac",
+         "ten": "Điều kiện khác về hai nghiệm (so với số khác 0, nghiệm nguyên, cạnh tam giác)",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000004164",
+          "T1090000003575",
+          "dc10.43",
+          "dc11.31",
+          "dc07.10",
+          "dc07.11",
+          "dc07.9",
+          "dc06.16"
+         ],
+         "n": {
+          "gk2": 0,
+          "ck2": 1,
+          "v10": 1,
+          "ks": 0,
+          "dc": 9,
+          "KN": 8,
+          "CD": 1
+         },
+         "tong": 2,
+         "mau": "T1090000004164",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        },
+        {
          "ndb": "NDB03700",
          "ten": "Tìm hệ thức liên hệ giữa hai nghiệm không phụ thuộc m",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -438,6 +501,135 @@
          "tong": 2,
          "mau": "T1090000004252",
          "thieu": ""
+        },
+        {
+         "ndb": "m-cuc-tri",
+         "ten": "Tìm $m$ để biểu thức của hai nghiệm lớn nhất, nhỏ nhất",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "dc16.10",
+          "dc11.37",
+          "dc03.25",
+          "dc11.53",
+          "dc15.16",
+          "dc06.14",
+          "dc06.15",
+          "dc06.12"
+         ],
+         "n": {
+          "gk2": 0,
+          "ck2": 0,
+          "v10": 0,
+          "ks": 0,
+          "dc": 13,
+          "KN": 9,
+          "CD": 2
+         },
+         "tong": 0,
+         "mau": "dc16.10",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        }
+       ]
+      },
+      {
+       "ten": "Parabol và đường thẳng",
+       "lt": false,
+       "tong": 9,
+       "dang": [
+        {
+         "ndb": "NDB03677",
+         "ten": "Tìm giao điểm của (P) và (d) cho trước",
+         "cu": null,
+         "bo": false,
+         "cau": [],
+         "n": {
+          "gk2": 3,
+          "ck2": 2,
+          "v10": 1,
+          "ks": 0,
+          "dc": 14,
+          "KN": 16,
+          "CD": 0
+         },
+         "tong": 6,
+         "mau": "T1090000003523",
+         "thieu": ""
+        },
+        {
+         "ndb": "NDB03678",
+         "ten": "Số giao điểm của (P) và (d) theo $m$, gồm chứng minh luôn cắt",
+         "cu": "Chứng minh (d) luôn cắt (P) tại hai điểm phân biệt",
+         "bo": false,
+         "cau": [
+          "T1090000003506",
+          "T1090000004189",
+          "dc03.18",
+          "dc11.11",
+          "dc04.37",
+          "dc04.38",
+          "dc12.9",
+          "dc16.2"
+         ],
+         "n": {
+          "gk2": 0,
+          "ck2": 1,
+          "v10": 1,
+          "ks": 0,
+          "dc": 7,
+          "KN": 6,
+          "CD": 0
+         },
+         "tong": 2,
+         "mau": "T1090000003506",
+         "thieu": ""
+        },
+        {
+         "ndb": "NDB03679",
+         "ten": "Tìm m để (d) cắt (P) thoả hệ thức hoành độ",
+         "cu": null,
+         "bo": false,
+         "cau": [],
+         "n": {
+          "gk2": 0,
+          "ck2": 1,
+          "v10": 0,
+          "ks": 0,
+          "dc": 9,
+          "KN": 9,
+          "CD": 0
+         },
+         "tong": 1,
+         "mau": "T1090000003506",
+         "thieu": ""
+        },
+        {
+         "ndb": "pd-dien-tich",
+         "ten": "Parabol và đường thẳng: tính diện tích",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000003678",
+          "dc15.4",
+          "dc15.5",
+          "dc15.3",
+          "dc15.34",
+          "dc12.8"
+         ],
+         "n": {
+          "gk2": 0,
+          "ck2": 0,
+          "v10": 1,
+          "ks": 0,
+          "dc": 5,
+          "KN": 5,
+          "CD": 0
+         },
+         "tong": 1,
+         "mau": "T1090000003678",
+         "thieu": "thiếu lý thuyết, ví dụ"
         }
        ]
       }
@@ -447,7 +639,7 @@
   },
   {
    "ten": "Giải bài toán bằng cách lập phương trình",
-   "tong": 139,
+   "tong": 140,
    "chuyen_de": [
     {
      "ten": "Giải toán bằng cách lập phương trình",
@@ -460,6 +652,9 @@
         {
          "ndb": "NDB00732",
          "ten": "Năng suất thay đổi dẫn đến thời gian hoàn thành thay đổi",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 7,
           "ck2": 7,
@@ -478,43 +673,71 @@
       {
        "ten": "Bài toán Chuyển động",
        "lt": false,
-       "tong": 57,
+       "tong": 58,
        "dang": [
         {
          "ndb": "NDB00729",
-         "ten": "Cùng quãng đường - Cho hiệu thời gian khi vận tốc khác nhau",
+         "ten": "Chuyển động cơ bản: cùng chiều, ngược chiều, đi và về",
+         "cu": "Cùng quãng đường - Cho hiệu thời gian khi vận tốc khác nhau",
+         "bo": false,
+         "cau": [
+          "T1090000003472",
+          "T1090000004141",
+          "T1090000003539",
+          "T1090000003517",
+          "T1090000002686",
+          "T1090000003461",
+          "T1090000002657",
+          "T1090000004271"
+         ],
          "n": {
-          "gk2": 11,
-          "ck2": 7,
-          "v10": 15,
-          "ks": 12,
-          "dc": 14,
-          "KN": 23,
-          "CD": 9
+          "gk2": 9,
+          "ck2": 8,
+          "v10": 12,
+          "ks": 11,
+          "dc": 16,
+          "KN": 20,
+          "CD": 8
          },
-         "tong": 40,
+         "tong": 35,
          "mau": "T1090000003472",
          "thieu": ""
         },
         {
-         "ndb": "NDB00737",
-         "ten": "Cùng quãng đường - Cho tổng thời gian khi vận tốc khác nhau",
+         "ndb": "cd-giua-chung",
+         "ten": "Chuyển động: thay đổi giữa chừng (nghỉ, đổi vận tốc)",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000002504",
+          "T1090000002674",
+          "T1090000002581",
+          "T1090000003751",
+          "T1090000004087",
+          "T1090000002500",
+          "T1090000003734",
+          "T1090000004102"
+         ],
          "n": {
-          "gk2": 1,
-          "ck2": 1,
-          "v10": 1,
-          "ks": 1,
-          "dc": 2,
-          "KN": 1,
-          "CD": 2
+          "gk2": 3,
+          "ck2": 0,
+          "v10": 5,
+          "ks": 2,
+          "dc": 5,
+          "KN": 8,
+          "CD": 4
          },
-         "tong": 4,
-         "mau": "T1090000003517",
-         "thieu": ""
+         "tong": 10,
+         "mau": "T1090000002504",
+         "thieu": "thiếu lý thuyết, ví dụ"
         },
         {
          "ndb": "NDB00731",
          "ten": "Cho vận tốc dòng nước, quãng đường xuôi chiều - ngược chiều và tổng hiệu thời gian",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 1,
           "ck2": 3,
@@ -538,6 +761,9 @@
         {
          "ndb": "NDB00733",
          "ten": "Cho thời gian làm chung và tổng - hiệu thời gian làm riêng",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 2,
@@ -560,50 +786,30 @@
        "dang": [
         {
          "ndb": "NDB00734",
-         "ten": "Tìm lãi suất khi biết số tiền thu được sau một thời gian",
+         "ten": "Bài toán lãi suất",
+         "cu": "Tìm lãi suất khi biết số tiền thu được sau một thời gian",
+         "bo": false,
+         "cau": [
+          "T1090000004033",
+          "ks15795.2",
+          "ks16627.1",
+          "ks19960.1",
+          "T1090000004256",
+          "ks16752.1",
+          "dc10.49",
+          "dc10.48"
+         ],
          "n": {
           "gk2": 0,
           "ck2": 0,
-          "v10": 1,
-          "ks": 1,
-          "dc": 2,
-          "KN": 3,
+          "v10": 2,
+          "ks": 4,
+          "dc": 3,
+          "KN": 6,
           "CD": 1
          },
-         "tong": 2,
+         "tong": 6,
          "mau": "T1090000004033",
-         "thieu": ""
-        },
-        {
-         "ndb": "NDB00735",
-         "ten": "Tìm lãi suất khi biết số tiền phải trả sau một thời gian",
-         "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 0,
-          "ks": 3,
-          "dc": 1,
-          "KN": 3,
-          "CD": 0
-         },
-         "tong": 3,
-         "mau": "ks16627.1",
-         "thieu": ""
-        },
-        {
-         "ndb": "NDB01635",
-         "ten": "Bài toán gửi tiết kiệm – Tìm tiền gốc, lãi suất hoặc tiền lãi",
-         "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 1,
-          "ks": 0,
-          "dc": 0,
-          "KN": 0,
-          "CD": 0
-         },
-         "tong": 1,
-         "mau": "T1090000004256",
          "thieu": ""
         }
        ]
@@ -615,34 +821,30 @@
        "dang": [
         {
          "ndb": "NDB04113",
-         "ten": "Hình biết diện tích - Tìm kích thước",
+         "ten": "Hình biết diện tích hoặc đường chéo: tìm kích thước",
+         "cu": "Hình biết diện tích - Tìm kích thước",
+         "bo": false,
+         "cau": [
+          "T1090000004194",
+          "T1090000004182",
+          "T1090000002635",
+          "T1090000004277",
+          "T1090000004244",
+          "T1090000003528",
+          "T1090000002586",
+          "dc04.58"
+         ],
          "n": {
-          "gk2": 0,
+          "gk2": 2,
           "ck2": 1,
           "v10": 4,
           "ks": 0,
-          "dc": 14,
-          "KN": 11,
-          "CD": 1
+          "dc": 19,
+          "KN": 16,
+          "CD": 2
          },
-         "tong": 5,
+         "tong": 7,
          "mau": "T1090000004194",
-         "thieu": "thiếu lý thuyết, ví dụ"
-        },
-        {
-         "ndb": "NDB04114",
-         "ten": "Hình biết đường chéo (Pythagore) - Tìm kích thước",
-         "n": {
-          "gk2": 2,
-          "ck2": 0,
-          "v10": 0,
-          "ks": 0,
-          "dc": 5,
-          "KN": 5,
-          "CD": 1
-         },
-         "tong": 2,
-         "mau": "T1090000002635",
          "thieu": "thiếu lý thuyết, ví dụ"
         }
        ]
@@ -655,6 +857,9 @@
         {
          "ndb": "NDB04115",
          "ten": "Số phần thay đổi làm mỗi phần thay đổi (số xe, dãy ghế, số cây)",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 4,
           "ck2": 3,
@@ -678,6 +883,9 @@
         {
          "ndb": "NDB04116",
          "ten": "Tìm số - Lập phương trình bậc hai",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -712,6 +920,9 @@
         {
          "ndb": "NDB03701",
          "ten": "Lập bảng tần số, tần số tương đối từ dãy dữ liệu",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 1,
           "ck2": 3,
@@ -728,6 +939,9 @@
         {
          "ndb": "NDB03702",
          "ten": "Đọc bảng tần số, tần số tương đối",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 6,
           "ck2": 4,
@@ -744,6 +958,9 @@
         {
          "ndb": "NDB03703",
          "ten": "Vẽ và đọc biểu đồ tần số, tần số tương đối",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 4,
           "ck2": 5,
@@ -772,6 +989,9 @@
         {
          "ndb": "NDB03704",
          "ten": "Lập bảng tần số, tần số tương đối ghép nhóm",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 4,
           "ck2": 4,
@@ -788,6 +1008,9 @@
         {
          "ndb": "NDB03705",
          "ten": "Đọc bảng tần số ghép nhóm",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 8,
           "ck2": 9,
@@ -804,18 +1027,50 @@
         {
          "ndb": "NDB03706",
          "ten": "Vẽ và đọc biểu đồ tần số ghép nhóm dạng cột",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 8,
           "ck2": 15,
-          "v10": 24,
+          "v10": 23,
           "ks": 9,
           "dc": 25,
           "KN": 28,
-          "CD": 22
+          "CD": 21
          },
-         "tong": 52,
+         "tong": 51,
          "mau": "T1090000003585",
          "thieu": ""
+        },
+        {
+         "ndb": "tim-tong-so",
+         "ten": "Biết số liệu của một nhóm, tìm tổng số",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000003589",
+          "T1090000003614",
+          "ks18862.1",
+          "ks16836.3",
+          "ks19795.1",
+          "T1090000004045",
+          "ks19954.1",
+          "ks19886.1"
+         ],
+         "n": {
+          "gk2": 0,
+          "ck2": 2,
+          "v10": 1,
+          "ks": 5,
+          "dc": 4,
+          "KN": 3,
+          "CD": 5
+         },
+         "tong": 8,
+         "mau": "T1090000003589",
+         "thieu": "thiếu lý thuyết, ví dụ"
         }
        ]
       }
@@ -825,7 +1080,7 @@
   },
   {
    "ten": "Xác suất",
-   "tong": 145,
+   "tong": 149,
    "chuyen_de": [
     {
      "ten": "Xác suất của biến cố liên quan tới phép thử.",
@@ -833,11 +1088,14 @@
       {
        "ten": "Xác suất của biến cố liên quan tới phép thử.",
        "lt": false,
-       "tong": 145,
+       "tong": 149,
        "dang": [
         {
          "ndb": "NDB03707",
          "ten": "Mô tả không gian mẫu của phép thử",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 6,
           "ck2": 3,
@@ -854,337 +1112,104 @@
         {
          "ndb": "NDB03708",
          "ten": "Tính xác suất — một hành động",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
-          "gk2": 18,
-          "ck2": 22,
-          "v10": 56,
-          "ks": 17,
+          "gk2": 16,
+          "ck2": 21,
+          "v10": 52,
+          "ks": 13,
           "dc": 16,
-          "KN": 15,
-          "CD": 33
+          "KN": 14,
+          "CD": 30
          },
-         "tong": 110,
+         "tong": 99,
          "mau": "T1090000003476",
          "thieu": ""
         },
         {
+         "ndb": "xs-bang",
+         "ten": "Tính xác suất từ bảng, biểu đồ thống kê",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000003952",
+          "T1090000003814",
+          "T1090000003951",
+          "ks16395.1",
+          "T1090000003926",
+          "T1090000003631",
+          "ks16905.3",
+          "ks15729.1"
+         ],
+         "n": {
+          "gk2": 2,
+          "ck2": 1,
+          "v10": 4,
+          "ks": 4,
+          "dc": 3,
+          "KN": 2,
+          "CD": 4
+         },
+         "tong": 11,
+         "mau": "T1090000003952",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        },
+        {
          "ndb": "NDB03709",
-         "ten": "Tính xác suất — hai hành động",
+         "ten": "Tính xác suất — từ hai hành động trở lên",
+         "cu": "Tính xác suất — hai hành động",
+         "bo": false,
+         "cau": [
+          "T1090000002632",
+          "T1090000002497",
+          "T1090000003799",
+          "T1090000004038",
+          "T1090000003586",
+          "T1090000004167",
+          "T1090000003820",
+          "T1090000004275"
+         ],
          "n": {
           "gk2": 5,
           "ck2": 2,
           "v10": 26,
           "ks": 0,
-          "dc": 16,
-          "KN": 13,
-          "CD": 8
+          "dc": 20,
+          "KN": 15,
+          "CD": 10
          },
          "tong": 33,
          "mau": "T1090000002632",
          "thieu": ""
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ten": "Bài thực tế tìm giá trị lớn nhất, nhỏ nhất",
-   "tong": 108,
-   "chuyen_de": [
-    {
-     "ten": "Bài toán về Doanh thu - Lợi nhuận",
-     "nhom": [
-      {
-       "ten": "Bài toán tối ưu doanh thu - Lợi nhuận",
-       "lt": true,
-       "tong": 19,
-       "dang": [
+        },
         {
-         "ndb": "NDB01203",
-         "ten": "Giảm giá để tăng lượng mua – Tìm giá bán cho doanh thu lớn nhất",
-         "n": {
-          "gk2": 2,
-          "ck2": 2,
-          "v10": 7,
-          "ks": 12,
-          "dc": 3,
-          "KN": 4,
-          "CD": 5
-         },
-         "tong": 19,
-         "mau": "T1090000002612",
-         "thieu": ""
-        }
-       ]
-      },
-      {
-       "ten": "Bài toán tối ưu Doanh thu - Lợi nhuận sử dụng điều kiện biến nguyên",
-       "lt": true,
-       "tong": 2,
-       "dang": [
-        {
-         "ndb": "NDB01204",
-         "ten": "Tăng số lượng, giảm lợi nhuận mỗi đơn vị – Tìm số lượng bổ sung cho tổng lợi nhuận lớn nhất (biến nguyên)",
-         "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 1,
-          "ks": 1,
-          "dc": 0,
-          "KN": 0,
-          "CD": 0
-         },
-         "tong": 2,
-         "mau": "T1090000003662",
-         "thieu": ""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "ten": "Bài toán tối ưu chi phí",
-     "nhom": [
-      {
-       "ten": "Bài toán tối ưu chi phí sản xuất - Dạng 1 biến",
-       "lt": true,
-       "tong": 7,
-       "dang": [
-        {
-         "ndb": "NDB01205",
-         "ten": "Chi phí tăng theo số thiết bị, giảm theo thời gian – Tìm số thiết bị cho chi phí thấp nhất",
+         "ndb": "xs-nguoc",
+         "ten": "Biết xác suất, tìm số vật",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000004031",
+          "T1090000003778",
+          "T1090000003865",
+          "T1090000002652",
+          "dc10.27",
+          "dc21.10"
+         ],
          "n": {
           "gk2": 1,
           "ck2": 0,
-          "v10": 2,
-          "ks": 5,
-          "dc": 1,
+          "v10": 3,
+          "ks": 0,
+          "dc": 2,
           "KN": 2,
           "CD": 2
          },
-         "tong": 7,
-         "mau": "T1090000002537",
-         "thieu": ""
-        }
-       ]
-      },
-      {
-       "ten": "Bài toán tối ưu chi phí sản xuất - Dạng 1 biến nguyên",
-       "lt": true,
-       "tong": 2,
-       "dang": [
-        {
-         "ndb": "NDB01207",
-         "ten": "Tăng số lượng, giảm hiệu quả mỗi đơn vị – Tìm số lượng bổ sung cho tổng lớn nhất (biến nguyên)",
-         "n": {
-          "gk2": 1,
-          "ck2": 1,
-          "v10": 0,
-          "ks": 1,
-          "dc": 0,
-          "KN": 1,
-          "CD": 2
-         },
-         "tong": 2,
-         "mau": "T1090000002571",
-         "thieu": ""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "ten": "Bài toán thực tế nâng cao hình học",
-     "nhom": [
-      {
-       "ten": "Bài toán chu vi - diện tích",
-       "lt": true,
-       "tong": 19,
-       "dang": [
-        {
-         "ndb": "NDB01208",
-         "ten": "Bài toán chu vi - diện tích : Cho tổng - Hỏi GTLN của tích",
-         "n": {
-          "gk2": 1,
-          "ck2": 3,
-          "v10": 3,
-          "ks": 6,
-          "dc": 3,
-          "KN": 3,
-          "CD": 2
-         },
-         "tong": 12,
-         "mau": "T1090000004177",
-         "thieu": ""
-        },
-        {
-         "ndb": "NDB01209",
-         "ten": "Bài toán chu vi - diện tích : Cho tích - Hỏi GTNN của tổng",
-         "n": {
-          "gk2": 3,
-          "ck2": 1,
-          "v10": 2,
-          "ks": 4,
-          "dc": 2,
-          "KN": 5,
-          "CD": 1
-         },
-         "tong": 7,
-         "mau": "T1090000002462",
-         "thieu": ""
-        }
-       ]
-      },
-      {
-       "ten": "Bài toán thể tích - diện tích : Cho thể tích - hỏi diện tích",
-       "lt": true,
-       "tong": 22,
-       "dang": [
-        {
-         "ndb": "NDB00512",
-         "ten": "Cụm 1",
-         "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 0,
-          "ks": 0,
-          "dc": 0,
-          "KN": 0,
-          "CD": 0
-         },
-         "tong": 0,
-         "mau": null,
-         "thieu": "thiếu lý thuyết, ví dụ"
-        },
-        {
-         "ndb": "NDB01210",
-         "ten": "Hình hộp chữ nhật – Biết thể tích, tìm kích thước để tốn ít vật liệu nhất",
-         "n": {
-          "gk2": 7,
-          "ck2": 4,
-          "v10": 10,
-          "ks": 8,
-          "dc": 6,
-          "KN": 7,
-          "CD": 7
-         },
-         "tong": 22,
-         "mau": "T1090000002565",
-         "thieu": ""
-        }
-       ]
-      },
-      {
-       "ten": "Bài toán thể tích - diện tích : Cho diện tích - hỏi thể tích",
-       "lt": true,
-       "tong": 6,
-       "dang": [
-        {
-         "ndb": "NDB01211",
-         "ten": "Cắt góc tấm hình vuông gấp thành hộp không nắp – Tìm độ dài cắt để thể tích lớn nhất",
-         "n": {
-          "gk2": 1,
-          "ck2": 1,
-          "v10": 2,
-          "ks": 2,
-          "dc": 1,
-          "KN": 4,
-          "CD": 0
-         },
-         "tong": 6,
-         "mau": "T1090000002480",
-         "thieu": ""
-        }
-       ]
-      },
-      {
-       "ten": "Hình chữ nhật nội tiếp hình tam giác",
-       "lt": true,
-       "tong": 2,
-       "dang": [
-        {
-         "ndb": "NDB01212",
-         "ten": "Hình chữ nhật nội tiếp tam giác vuông – Tìm đường thẳng tựa góc để diện tích nhỏ nhất",
-         "n": {
-          "gk2": 1,
-          "ck2": 1,
-          "v10": 1,
-          "ks": 2,
-          "dc": 1,
-          "KN": 1,
-          "CD": 2
-         },
-         "tong": 2,
-         "mau": "T1090000002488",
-         "thieu": ""
-        }
-       ]
-      },
-      {
-       "ten": "Hình vuông nội tiếp hình vuông",
-       "lt": false,
-       "tong": 5,
-       "dang": [
-        {
-         "ndb": "NDB01630",
-         "ten": "Hình vuông nội tiếp hình vuông – Tìm vị trí đỉnh để diện tích nhỏ nhất",
-         "n": {
-          "gk2": 1,
-          "ck2": 3,
-          "v10": 1,
-          "ks": 0,
-          "dc": 2,
-          "KN": 1,
-          "CD": 3
-         },
-         "tong": 5,
-         "mau": "T1090000003546",
-         "thieu": ""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "ten": "Bài toán tối ưu doanh thu chi phí 2 biến",
-     "nhom": [
-      {
-       "ten": "Bài toán tối ưu doanh thu chi phí có miền điều kiện",
-       "lt": true,
-       "tong": 24,
-       "dang": [
-        {
-         "ndb": "NDB00513",
-         "ten": "Dùng hệ",
-         "n": {
-          "gk2": 3,
-          "ck2": 3,
-          "v10": 3,
-          "ks": 7,
-          "dc": 1,
-          "KN": 4,
-          "CD": 5
-         },
-         "tong": 16,
-         "mau": "T1090000004165",
-         "thieu": "thiếu lý thuyết, ví dụ"
-        },
-        {
-         "ndb": "NDB00514",
-         "ten": "Xét x nguyên",
-         "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 3,
-          "ks": 6,
-          "dc": 1,
-          "KN": 4,
-          "CD": 1
-         },
-         "tong": 8,
-         "mau": "T1090000004036",
+         "tong": 4,
+         "mau": "T1090000004031",
          "thieu": "thiếu lý thuyết, ví dụ"
         }
        ]
@@ -1194,8 +1219,8 @@
    ]
   },
   {
-   "ten": "Bất đẳng thức và bài nâng cao",
-   "tong": 9,
+   "ten": "Bất đẳng thức, giá trị lớn nhất và nhỏ nhất (nền tảng cho bài thực tế)",
+   "tong": 20,
    "chuyen_de": [
     {
      "ten": "Bất đẳng thức",
@@ -1208,6 +1233,9 @@
         {
          "ndb": "NDB01380",
          "ten": "GTLN - GTNN của biểu thức một biến bậc hai",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1224,6 +1252,9 @@
         {
          "ndb": "NDB01381",
          "ten": "GTLN - GTNN của biểu thức một biến có điều kiện",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1240,6 +1271,9 @@
         {
          "ndb": "NDB01382",
          "ten": "GTLN - GTNN của biểu thức bậc 3 dạng ứng dụng Cauchy chiều xuôi",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1256,6 +1290,9 @@
         {
          "ndb": "NDB01383",
          "ten": "GTLN - GTNN của biểu thức bậc 3 dạng ứng dụng Cauchy chiều ngược",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1272,6 +1309,9 @@
         {
          "ndb": "NDB01384",
          "ten": "GTLN - GTNN của biểu thức dạng phân thức ứng dụng Cauchy 2 số",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1288,6 +1328,9 @@
         {
          "ndb": "NDB01385",
          "ten": "GTLN - GTNN của biểu thức bậc hai với điều kiện x nguyên",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1304,6 +1347,9 @@
         {
          "ndb": "NDB01386",
          "ten": "GTLN - GTNN của biểu thức dạng phân thức ứng dụng Cauchy 2 số với điều kiện x nguyên",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1326,7 +1372,10 @@
        "dang": [
         {
          "ndb": "NDB01387",
-         "ten": "Tìm GLTN - GTNN của biểu thức dạng tổng",
+         "ten": "Tìm GTLN - GTNN của biểu thức dạng tổng",
+         "cu": "Tìm GLTN - GTNN của biểu thức dạng tổng",
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1342,7 +1391,10 @@
         },
         {
          "ndb": "NDB01388",
-         "ten": "Tìm GLTN - GTNN của biểu thức dạng tích",
+         "ten": "Tìm GTLN - GTNN của biểu thức dạng tích",
+         "cu": "Tìm GLTN - GTNN của biểu thức dạng tích",
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1358,7 +1410,10 @@
         },
         {
          "ndb": "NDB01389",
-         "ten": "Tìm GLTN - GTNN của biểu thức dạng tổng bình phương",
+         "ten": "Tìm GTLN - GTNN của biểu thức dạng tổng bình phương",
+         "cu": "Tìm GLTN - GTNN của biểu thức dạng tổng bình phương",
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1382,6 +1437,9 @@
         {
          "ndb": "NDB01390",
          "ten": "Tìm GTLN - GTNN của biểu thức hai biến bằng dồn biến dạng tổng",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1398,6 +1456,9 @@
         {
          "ndb": "NDB01391",
          "ten": "Tìm GTLN - GTNN của biểu thức hai biến bằng dồn biến dạng tích",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1421,6 +1482,9 @@
         {
          "ndb": "NDB01392",
          "ten": "Ứng dụng phương trình nghiệm nguyên dạng bậc nhất hai biến",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1437,6 +1501,9 @@
         {
          "ndb": "NDB01393",
          "ten": "Ứng dụng biểu diễn hệ thức bậc nhất hai biến qua các hệ thức bậc nhất khác",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1453,6 +1520,9 @@
         {
          "ndb": "NDB01394",
          "ten": "Tìm GTLN - GTNN của biểu thức hai biến có nhiều điều kiện của biến",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1471,11 +1541,14 @@
       {
        "ten": "Tính chất của bất đẳng thức",
        "lt": false,
-       "tong": 9,
+       "tong": 20,
        "dang": [
         {
          "ndb": "NDB01629",
          "ten": "So sánh hai biểu thức bằng tính chất của bất đẳng thức",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1492,6 +1565,9 @@
         {
          "ndb": "NDB01395",
          "ten": "Chứng minh bất đẳng thức dạng đa thức",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1508,6 +1584,9 @@
         {
          "ndb": "NDB01396",
          "ten": "Chứng minh bất đẳng thức dạng phân thức",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1524,6 +1603,9 @@
         {
          "ndb": "NDB01397",
          "ten": "Chứng minh bất đẳng thức dạng căn thức",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1540,6 +1622,9 @@
         {
          "ndb": "NDB01398",
          "ten": "Chứng minh bất đẳng thức có chứa dấu giá trị tuyệt đối",
+         "cu": null,
+         "bo": false,
+         "cau": [],
          "n": {
           "gk2": 0,
           "ck2": 0,
@@ -1552,6 +1637,482 @@
          "tong": 0,
          "mau": null,
          "thieu": ""
+        },
+        {
+         "ndb": "cuc-tri-khac",
+         "ten": "Các bài toán cực trị, bất đẳng thức nâng cao khác",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000003703",
+          "T1090000003698",
+          "T1090000003653",
+          "T1090000003721",
+          "T1090000004150",
+          "T1090000003714",
+          "T1090000003694",
+          "T1090000003644"
+         ],
+         "n": {
+          "gk2": 1,
+          "ck2": 0,
+          "v10": 10,
+          "ks": 0,
+          "dc": 17,
+          "KN": 13,
+          "CD": 6
+         },
+         "tong": 11,
+         "mau": "T1090000003703",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Bài thực tế tìm giá trị lớn nhất, nhỏ nhất",
+   "tong": 158,
+   "chuyen_de": [
+    {
+     "ten": "Bài toán về Doanh thu - Lợi nhuận",
+     "nhom": [
+      {
+       "ten": "Bài toán tối ưu doanh thu - Lợi nhuận",
+       "lt": true,
+       "tong": 23,
+       "dang": [
+        {
+         "ndb": "NDB01203",
+         "ten": "Doanh thu lớn nhất: tăng giá, giảm giá, thêm số lượng",
+         "cu": "Giảm giá để tăng lượng mua – Tìm giá bán cho doanh thu lớn nhất",
+         "bo": false,
+         "cau": [
+          "T1090000002612",
+          "T1090000002571",
+          "T1090000003690",
+          "T1090000003857",
+          "T1090000003541",
+          "T1090000004097",
+          "T1090000003552",
+          "T1090000003913"
+         ],
+         "n": {
+          "gk2": 2,
+          "ck2": 3,
+          "v10": 5,
+          "ks": 7,
+          "dc": 2,
+          "KN": 4,
+          "CD": 5
+         },
+         "tong": 13,
+         "mau": "T1090000002612",
+         "thieu": ""
+        },
+        {
+         "ndb": "NDB01204",
+         "ten": "Lợi nhuận lớn nhất",
+         "cu": "Tăng số lượng, giảm lợi nhuận mỗi đơn vị – Tìm số lượng bổ sung cho tổng lợi nhuận lớn nhất (biến nguyên)",
+         "bo": false,
+         "cau": [
+          "T1090000003662",
+          "ks19343.3",
+          "T1090000002493",
+          "T1090000004089",
+          "T1090000003836",
+          "ks15823.3",
+          "ks18794.3",
+          "ks18939.3"
+         ],
+         "n": {
+          "gk2": 1,
+          "ck2": 0,
+          "v10": 3,
+          "ks": 7,
+          "dc": 3,
+          "KN": 3,
+          "CD": 2
+         },
+         "tong": 10,
+         "mau": "T1090000003662",
+         "thieu": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Bài toán tối ưu chi phí",
+     "nhom": [
+      {
+       "ten": "Bài toán tối ưu chi phí sản xuất - Dạng 1 biến",
+       "lt": true,
+       "tong": 9,
+       "dang": [
+        {
+         "ndb": "NDB01205",
+         "ten": "Chi phí tăng theo số thiết bị, giảm theo thời gian – Tìm số thiết bị cho chi phí thấp nhất",
+         "cu": null,
+         "bo": false,
+         "cau": [],
+         "n": {
+          "gk2": 1,
+          "ck2": 0,
+          "v10": 2,
+          "ks": 7,
+          "dc": 1,
+          "KN": 2,
+          "CD": 2
+         },
+         "tong": 9,
+         "mau": "T1090000002537",
+         "thieu": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Bài toán thực tế nâng cao hình học",
+     "nhom": [
+      {
+       "ten": "Bài toán chu vi - diện tích",
+       "lt": true,
+       "tong": 19,
+       "dang": [
+        {
+         "ndb": "NDB01208",
+         "ten": "Bài toán chu vi - diện tích : Cho tổng - Hỏi GTLN của tích",
+         "cu": null,
+         "bo": false,
+         "cau": [],
+         "n": {
+          "gk2": 1,
+          "ck2": 3,
+          "v10": 3,
+          "ks": 6,
+          "dc": 3,
+          "KN": 3,
+          "CD": 2
+         },
+         "tong": 12,
+         "mau": "T1090000004177",
+         "thieu": ""
+        },
+        {
+         "ndb": "NDB01209",
+         "ten": "Bài toán chu vi - diện tích : Cho tích - Hỏi GTNN của tổng (gồm trang giấy có lề, đất có lối đi)",
+         "cu": "Bài toán chu vi - diện tích : Cho tích - Hỏi GTNN của tổng",
+         "bo": false,
+         "cau": [
+          "T1090000002462",
+          "ks16511.3",
+          "T1090000002542",
+          "T1090000002512",
+          "ks19940.3",
+          "ks19143.3",
+          "ks18752.3"
+         ],
+         "n": {
+          "gk2": 3,
+          "ck2": 1,
+          "v10": 2,
+          "ks": 4,
+          "dc": 2,
+          "KN": 5,
+          "CD": 1
+         },
+         "tong": 7,
+         "mau": "T1090000002462",
+         "thieu": ""
+        }
+       ]
+      },
+      {
+       "ten": "Bài toán thể tích - diện tích : Cho thể tích - hỏi diện tích",
+       "lt": true,
+       "tong": 22,
+       "dang": [
+        {
+         "ndb": "NDB01210",
+         "ten": "Hình hộp chữ nhật – Biết thể tích, tìm kích thước để tốn ít vật liệu nhất",
+         "cu": null,
+         "bo": false,
+         "cau": [],
+         "n": {
+          "gk2": 7,
+          "ck2": 4,
+          "v10": 10,
+          "ks": 8,
+          "dc": 6,
+          "KN": 7,
+          "CD": 7
+         },
+         "tong": 22,
+         "mau": "T1090000002565",
+         "thieu": ""
+        }
+       ]
+      },
+      {
+       "ten": "Bài toán thể tích - diện tích : Cho diện tích - hỏi thể tích",
+       "lt": true,
+       "tong": 14,
+       "dang": [
+        {
+         "ndb": "NDB01211",
+         "ten": "Cắt, gấp tấm bìa, tấm tôn thành hộp, máng: tìm kích thước tối ưu",
+         "cu": "Cắt góc tấm hình vuông gấp thành hộp không nắp – Tìm độ dài cắt để thể tích lớn nhất",
+         "bo": false,
+         "cau": [
+          "T1090000002480",
+          "ks19229.3",
+          "T1090000003493",
+          "T1090000004012",
+          "ks19918.3",
+          "T1090000002452",
+          "T1090000003474",
+          "T1090000002664"
+         ],
+         "n": {
+          "gk2": 5,
+          "ck2": 2,
+          "v10": 4,
+          "ks": 3,
+          "dc": 2,
+          "KN": 5,
+          "CD": 3
+         },
+         "tong": 14,
+         "mau": "T1090000002480",
+         "thieu": ""
+        }
+       ]
+      },
+      {
+       "ten": "Hình chữ nhật nội tiếp hình tam giác",
+       "lt": true,
+       "tong": 9,
+       "dang": [
+        {
+         "ndb": "NDB01212",
+         "ten": "Hình chữ nhật nội tiếp tam giác",
+         "cu": "Hình chữ nhật nội tiếp tam giác vuông – Tìm đường thẳng tựa góc để diện tích nhỏ nhất",
+         "bo": false,
+         "cau": [
+          "T1090000003790",
+          "T1090000002488",
+          "ks19051.3",
+          "T1090000003635",
+          "T1090000004082",
+          "T1090000002517",
+          "ks16796.3",
+          "ks19103.3"
+         ],
+         "n": {
+          "gk2": 2,
+          "ck2": 2,
+          "v10": 2,
+          "ks": 7,
+          "dc": 3,
+          "KN": 2,
+          "CD": 6
+         },
+         "tong": 9,
+         "mau": "T1090000003790",
+         "thieu": ""
+        }
+       ]
+      },
+      {
+       "ten": "Hình vuông nội tiếp hình vuông",
+       "lt": false,
+       "tong": 5,
+       "dang": [
+        {
+         "ndb": "NDB01630",
+         "ten": "Hình vuông nội tiếp hình vuông – Tìm vị trí đỉnh để diện tích nhỏ nhất",
+         "cu": null,
+         "bo": false,
+         "cau": [],
+         "n": {
+          "gk2": 1,
+          "ck2": 3,
+          "v10": 1,
+          "ks": 0,
+          "dc": 2,
+          "KN": 1,
+          "CD": 3
+         },
+         "tong": 5,
+         "mau": "T1090000003546",
+         "thieu": ""
+        }
+       ]
+      },
+      {
+       "ten": "Các bài hình tối ưu khác",
+       "lt": false,
+       "tong": 33,
+       "dang": [
+        {
+         "ndb": "hcn-tron",
+         "ten": "Hình chữ nhật và hình tròn",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000004218",
+          "T1090000004279",
+          "T1090000002643",
+          "T1090000003535",
+          "T1090000003524",
+          "T1090000002605",
+          "ks16752.3",
+          "T1090000003899"
+         ],
+         "n": {
+          "gk2": 2,
+          "ck2": 2,
+          "v10": 3,
+          "ks": 4,
+          "dc": 6,
+          "KN": 4,
+          "CD": 4
+         },
+         "tong": 11,
+         "mau": "T1090000004218",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        },
+        {
+         "ndb": "duong-ngan",
+         "ten": "Đường đi ngắn nhất, nhanh nhất, rẻ nhất",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1090000003742",
+          "T1090000003930",
+          "T1090000003625",
+          "T1090000004051",
+          "T1090000003620",
+          "ks19908.3",
+          "T1090000004137",
+          "T1090000003879"
+         ],
+         "n": {
+          "gk2": 0,
+          "ck2": 2,
+          "v10": 5,
+          "ks": 1,
+          "dc": 1,
+          "KN": 1,
+          "CD": 3
+         },
+         "tong": 8,
+         "mau": "T1090000003742",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        },
+        {
+         "ndb": "toi-uu-khac",
+         "ten": "Các bài toán tối ưu khác",
+         "cu": null,
+         "moi": true,
+         "bo": false,
+         "cau": [
+          "T1080000001626",
+          "T1090000004293",
+          "T1090000004246",
+          "T1090000004131",
+          "T1090000004158",
+          "T1090000003943",
+          "ks15578.3",
+          "ks16848.3"
+         ],
+         "n": {
+          "gk2": 0,
+          "ck2": 0,
+          "v10": 8,
+          "ks": 7,
+          "dc": 6,
+          "KN": 10,
+          "CD": 2
+         },
+         "tong": 14,
+         "mau": "T1080000001626",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Bài toán tối ưu doanh thu chi phí 2 biến",
+     "nhom": [
+      {
+       "ten": "Bài toán tối ưu doanh thu chi phí có miền điều kiện",
+       "lt": true,
+       "tong": 24,
+       "dang": [
+        {
+         "ndb": "NDB00513",
+         "ten": "Chọn số lượng hai loại hàng khi có nhiều giới hạn",
+         "cu": "Dùng hệ",
+         "bo": false,
+         "cau": [
+          "T1090000004165",
+          "T1090000003595",
+          "T1090000003519",
+          "T1090000002578",
+          "T1090000002524",
+          "T1090000003499",
+          "T1090000002549",
+          "T1090000003818"
+         ],
+         "n": {
+          "gk2": 3,
+          "ck2": 3,
+          "v10": 3,
+          "ks": 7,
+          "dc": 1,
+          "KN": 4,
+          "CD": 5
+         },
+         "tong": 16,
+         "mau": "T1090000004165",
+         "thieu": "thiếu lý thuyết, ví dụ"
+        },
+        {
+         "ndb": "NDB00514",
+         "ten": "Thuê hai loại xe vừa đủ chỗ, số xe nguyên",
+         "cu": "Xét x nguyên",
+         "bo": false,
+         "cau": [
+          "T1090000004036",
+          "T1090000004066",
+          "T1090000004043",
+          "ks15843.3",
+          "ks18971.3",
+          "ks19960.3",
+          "ks19795.3",
+          "ks16905.1"
+         ],
+         "n": {
+          "gk2": 0,
+          "ck2": 0,
+          "v10": 3,
+          "ks": 6,
+          "dc": 1,
+          "KN": 4,
+          "CD": 1
+         },
+         "tong": 8,
+         "mau": "T1090000004036",
+         "thieu": "thiếu lý thuyết, ví dụ"
         }
        ]
       }
@@ -1560,24 +2121,17 @@
    ]
   }
  ],
- "co_dang": 742,
+ "co_dang": 813,
  "so": {
-  "mo": [
-   "Đã gom **2.074 câu** Đại của Hà Nội từ năm học 2024–2025: đề thi và **23 bản đề cương Thùy vừa tải**. Lọc trùng còn **1.860 câu**, gồm 1.341 câu đề thi và 519 câu chỉ có ở đề cương.",
-   "Trong câu đề thi, **816 câu** thuộc học kì 2; 74 câu trong số đó chưa có dạng nào khớp.",
-   "Đề thi hỏi nhiều nhất: xác suất một hành động (110 câu), đọc bảng và biểu đồ ghép nhóm (101 câu), biểu thức của hai nghiệm (46 câu), năng suất (44 câu), chuyển động (40 câu). Đề cương thì nghiêng về giải phương trình và tìm $m$.",
-   "**Phân biệt hai sách:** đã gắn nhãn Kết nối hoặc Cánh Diều cho từng tài liệu và đếm tách ở bảng số câu. Kết quả chỉ làm đổi **mục 27** (thứ tự học); không dạng nào phải thêm hay bỏ vì khác sách.",
-   "**Khác bản đầu:** thêm 3 mục thêm dạng thấy nhờ đề cương (mục 1, 2, 3); đổi mục 15 và 16 (hai dạng trước đây định bỏ nay đưa vào sách). Bài nhiều ý nay tính ở dạng của từng ý, đúng luật Thùy chốt hôm nay ở lớp 8. Lọc trùng kĩ hơn nên số câu đề thi giảm từ 1.353 còn 1.341."
-  ],
   "nguon": [
    "Kho đề thi trên ERP đã có đủ đề giữa kì 2, cuối kì 2 và đề vào 10 của Hà Nội mà toanmath đăng. Đề cương đã có 23 trên 24 bản; tên và đường dẫn bản còn thiếu ở dưới bảng.",
    "Mỗi đề khảo sát tháng chỉ có vài câu được trích trên trang, nên cột Khảo sát nghiêng về bài thực tế."
   ],
   "dung": [
-   "**So với 45 câu đã có người gán:** máy chắc chắn 32 câu, trùng với người 26 câu. 6 câu lệch đều là hầm biogas: người gán “Cụm 1”, máy gán “Hình hộp biết thể tích”. Hai dạng này trùng nhau (xem mục gộp ở trên).",
+   "**So với 45 câu đã có người gán:** máy chắc chắn 32 câu, trùng với người 26 câu. 6 câu lệch đều là hầm biogas: người gán “Cụm 1”, máy gán “Hình hộp biết thể tích”. Hai dạng này trùng nhau, nay đã gộp.",
    "**Claude đọc lại:** toàn bộ 478 câu đề cương, sửa 16 câu; toàn bộ 165 bài nhiều ý trong đề thi, xếp lại theo từng ý. Với các câu đề thi còn lại: 100 câu bốc ngẫu nhiên ở ba phần Phương trình bậc hai, Lập phương trình, Tần số, không thấy câu nào xếp sai rõ; đọc hết phần Bài thực tế tối ưu và các câu máy để trống, chuyển chỗ 7 câu.",
    "**Chưa chắc:** ba phần Phương trình bậc hai, Tần số, Xác suất không có câu nào do người gán để so. Câu xác suất ở đề thi do Claude xếp, chưa có người kiểm.",
-   "Còn 19 câu đề thi và 25 câu đề cương chưa có dạng, không đưa vào danh sách sửa vì mỗi câu một kiểu hoặc là cực trị hai, ba biến ở câu cuối đề."
+   "Còn 3 câu đề thi (hai câu bảng số liệu lớp dưới, một câu khối lượng riêng) và 3 câu đề cương chưa có dạng. Câu cực trị hai, ba biến ở cuối đề gom vào một dạng “Các bài toán cực trị, bất đẳng thức nâng cao khác”."
   ]
  },
  "hk1": [
@@ -2145,221 +2699,11 @@
  ],
  "thieu": [
   {
-   "ma_cau": "T1080000001626",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Hình hộp biết diện tích hoặc tổng cạnh, tìm thể tích lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000002452",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000002507",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000002517",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000002532",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị ba biến chứa căn",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000002605",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Cửa sổ vòm, ghép hình tròn",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000002643",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp nửa đường tròn",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000002649",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000002652",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Biết xác suất, tìm số vật trong hộp",
-   "cd": "NCD00163"
-  },
-  {
-   "ma_cau": "T1090000002664",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003474",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Hình lăng trụ, hành lang tối ưu thể tích",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003524",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp nửa đường tròn",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003535",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp nửa đường tròn",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003575",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: tìm m để nghiệm là số tự nhiên / nguyên",
-   "cd": "NCD00161"
-  },
-  {
-   "ma_cau": "T1090000003620",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003625",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003635",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003644",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị ba biến có điều kiện hoán vị",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000003653",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức, điều kiện tổng",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000003691",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị một biến chứa căn / trị tuyệt đối",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000003692",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp parabol (cổng vòm)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003694",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị biểu thức đối xứng hai biến điều kiện bậc hai (mục D)",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000003698",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức chứa căn bậc ba",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000003703",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị nhiều biến dạng tổng bình phương phân thức",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000003714",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị bốn biến luỹ thừa, điều kiện tổng",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000003721",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức, điều kiện tổng",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000003742",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất",
-   "cd": "NCD00165"
-  },
-  {
    "ma_cau": "T1090000003743",
    "dang_bai_id": null,
    "chac": null,
    "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
    "cd": "NCD00162"
-  },
-  {
-   "ma_cau": "T1090000003754",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Họa tiết trong hình vuông, tổng diện tích nhỏ nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003778",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Biết xác suất, tìm số vật trong hộp",
-   "cd": "NCD00163"
-  },
-  {
-   "ma_cau": "T1090000003790",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)",
-   "cd": "NCD00165"
   },
   {
    "ma_cau": "T1090000003829",
@@ -2370,478 +2714,15 @@
    "hk2": true
   },
   {
-   "ma_cau": "T1090000003831",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003865",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Biết xác suất, tìm số vật trong hộp",
-   "cd": "NCD00163"
-  },
-  {
-   "ma_cau": "T1090000003879",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003899",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp đường tròn, biết diện tích, tìm phần mở rộng nhỏ nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003924",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: nhận biết phương trình bậc hai (hệ số a,b,c)",
-   "cd": "NCD00161"
-  },
-  {
-   "ma_cau": "T1090000003928",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: chứng minh đẳng thức hai nghiệm với tham số",
-   "cd": "NCD00161"
-  },
-  {
-   "ma_cau": "T1090000003930",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000003943",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Gấp góc tờ giấy, độ dài nếp gấp nhỏ nhất",
-   "cd": "NCD00165"
-  },
-  {
    "ma_cau": "T1090000003950",
    "dang_bai_id": null,
    "chac": null,
    "ly_do": "THIẾU DẠNG: tìm số liệu không hợp lí trong bảng",
    "cd": "NCD00162"
-  },
-  {
-   "ma_cau": "T1090000003953",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Hai xe chuyển động vuông góc, khoảng cách cho trước (Pythagore, ẩn thời gian)",
-   "cd": "NCD00159",
-   "hk2": true
-  },
-  {
-   "ma_cau": "T1090000003965",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: dùng nghiệm sai suy hệ số a,b,c",
-   "cd": "NCD00161"
-  },
-  {
-   "ma_cau": "T1090000004031",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Biết xác suất, tìm số vật trong hộp",
-   "cd": "NCD00163"
-  },
-  {
-   "ma_cau": "T1090000004051",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000004110",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000004131",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Hình hộp biết diện tích hoặc tổng cạnh, tìm thể tích lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000004137",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000004150",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: cực trị ba biến phân thức, điều kiện tổng",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000004158",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chi phí tam thức bậc hai theo số lượng, ẩn nguyên",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000004164",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: tìm m để nghiệm nguyên",
-   "cd": "NCD00161"
-  },
-  {
-   "ma_cau": "T1090000004218",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp đường tròn, biết diện tích, tìm phần mở rộng nhỏ nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000004239",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: giải phương trình căn bằng đánh giá bất đẳng thức",
-   "cd": "NCD00192"
-  },
-  {
-   "ma_cau": "T1090000004246",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Hình trụ, hình nón tối ưu",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000004279",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật có đường chéo cố định, diện tích lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "T1090000004293",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Quyên góp theo tỉ lệ, tổng tiền ít nhất (ax + b/x)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks19908.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Đường đi ngắn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks19870.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chi phí vận hành tàu theo tốc độ (ax + b/x)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks15805.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chi phí đặt hàng và lưu kho tối ưu (ax + b/x)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks19051.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks19421.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Robot hai khu vực, tổng vận tốc giới hạn, năng lượng nhỏ nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks19103.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks18750.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Biết tổng độ dài hai dây buộc, tìm tổng diện tích quạt tròn lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks18732.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Gấp tấm bạt, tấm nhôm tìm thể tích / tiết diện lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks16920.1",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp đường tròn, biết diện tích, tìm phần mở rộng nhỏ nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks16848.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Tam giác trong hình vuông, diện tích nhỏ nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks16796.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks16752.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Cửa sổ vòm, ghép hình tròn",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks16627.2",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Doanh thu chi phí thuế, tìm mức thuế tối ưu",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks16515.2",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp tam giác (thường, đều)",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks16355.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Biết tổng độ dài hai dây buộc, tìm tổng diện tích quạt tròn lớn nhất",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks15795.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Cửa sổ vòm, ghép hình tròn",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks15759.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Chữ nhật nội tiếp nửa đường tròn",
-   "cd": "NCD00165"
-  },
-  {
-   "ma_cau": "ks15578.3",
-   "dang_bai_id": null,
-   "chac": null,
-   "ly_do": "THIẾU DẠNG: Cắt thanh vật liệu, số thanh ít nhất",
-   "cd": "NCD00165"
   }
  ],
- "moi": {
-  "M02": [
-   "dc16.10",
-   "dc03.25",
-   "dc09.9",
-   "dc09.11",
-   "dc06.12",
-   "dc06.14",
-   "dc06.15",
-   "dc24.26",
-   "dc11.37",
-   "dc11.53",
-   "dc22.13",
-   "dc15.16",
-   "dc16.2"
-  ],
-  "M05": [
-   "dc10.43",
-   "dc07.9",
-   "dc07.11",
-   "dc14.10",
-   "dc14.11"
-  ],
-  "M31": [
-   "dc10.58",
-   "dc10.26",
-   "dc12.20",
-   "dc21.6"
-  ],
-  "M34": [
-   "dc10.27",
-   "dc21.10"
-  ],
-  "M28": [
-   "dc22.26",
-   "dc14.16"
-  ],
-  "M23": [
-   "dc01.23",
-   "dc07.15"
-  ],
-  "M06": [
-   "dc09.10",
-   "dc07.11",
-   "dc06.16"
-  ],
-  "M33": [
-   "dc10.10",
-   "dc12.22",
-   "dc19.6",
-   "dc21.13"
-  ],
-  "M32": [
-   "dc10.65",
-   "dc17.3",
-   "dc13.6"
-  ],
-  "M11": [
-   "dc04.41",
-   "dc24.13",
-   "dc12.12",
-   "dc14.14",
-   "dc21.15"
-  ],
-  "M03": [
-   "dc07.7",
-   "dc07.11",
-   "dc12.7",
-   "dc12.9",
-   "dc22.13",
-   "dc14.5",
-   "dc14.9",
-   "dc14.10"
-  ],
-  "M04": [
-   "dc07.10",
-   "dc11.31"
-  ],
-  "M24": [
-   "dc07.17",
-   "dc14.18"
-  ],
-  "M25": [
-   "dc11.21",
-   "dc11.49"
-  ],
-  "M29": [
-   "dc11.22"
-  ],
-  "M22": [
-   "dc11.33"
-  ],
-  "M07": [
-   "dc12.8",
-   "dc15.3",
-   "dc15.4",
-   "dc15.5",
-   "dc15.34"
-  ],
-  "M12": [
-   "dc22.21"
-  ]
- },
- "moi_hai": {
-  "M02": {
-   "KN": 9,
-   "CD": 2
-  },
-  "M05": {
-   "KN": 5,
-   "CD": 0
-  },
-  "M31": {
-   "KN": 3,
-   "CD": 1
-  },
-  "M34": {
-   "KN": 1,
-   "CD": 1
-  },
-  "M28": {
-   "KN": 2,
-   "CD": 0
-  },
-  "M23": {
-   "KN": 1,
-   "CD": 1
-  },
-  "M06": {
-   "KN": 2,
-   "CD": 1
-  },
-  "M33": {
-   "KN": 2,
-   "CD": 2
-  },
-  "M32": {
-   "KN": 1,
-   "CD": 1
-  },
-  "M11": {
-   "KN": 4,
-   "CD": 1
-  },
-  "M03": {
-   "KN": 8,
-   "CD": 0
-  },
-  "M04": {
-   "KN": 1,
-   "CD": 0
-  },
-  "M24": {
-   "KN": 2,
-   "CD": 0
-  },
-  "M25": {
-   "KN": 0,
-   "CD": 0
-  },
-  "M29": {
-   "KN": 0,
-   "CD": 0
-  },
-  "M22": {
-   "KN": 0,
-   "CD": 0
-  },
-  "M07": {
-   "KN": 5,
-   "CD": 0
-  },
-  "M12": {
-   "KN": 1,
-   "CD": 0
-  }
- },
+ "moi": {},
+ "moi_hai": {},
  "dc": {
   "n": 478,
   "ghi": [
@@ -2898,7 +2779,7 @@
    {
     "id": "dc10.58",
     "dang": [
-     "M31",
+     "tim-tong-so",
      "NDB03706"
     ],
     "ghi": "biểu đồ cột ghép nhóm, lập bảng, nhận định tỉ lệ",
@@ -2942,7 +2823,7 @@
    {
     "id": "dc03.18",
     "dang": [
-     "NDB04117"
+     "NDB03678"
     ],
     "ghi": "THIẾU: tìm m để đường thẳng đi qua một điểm (ý a)",
     "nhan": "HS"
@@ -2966,13 +2847,17 @@
    },
    {
     "id": "dc18.6",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị ba biến, điều kiện bậc hai, biểu thức phân thức căn",
     "nhan": "BDT"
    },
    {
     "id": "dc18.7",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị ba biến, điều kiện tổng, biểu thức căn",
     "nhan": "BDT"
    },
@@ -2987,14 +2872,16 @@
    {
     "id": "dc22.26",
     "dang": [
-     "M28"
+     "NDB01204"
     ],
     "ghi": "mô hình giảm giá (giống NDB01203) nhưng có giá vốn, hỏi lợi nhuận lớn nhất",
     "nhan": "TU"
    },
    {
     "id": "dc18.11",
-    "dang": [],
+    "dang": [
+     "toi-uu-khac"
+    ],
     "ghi": "THIẾU: tổng bình phương khối lượng ba phần của một tổng cố định, so sánh tăng giảm và tìm GTNN (gần NDB01208)",
     "nhan": "TU"
    },
@@ -3029,7 +2916,7 @@
    {
     "id": "dc09.7",
     "dang": [
-     "NDB03689",
+     "NDB03692",
      "NDB03688",
      "NDB03684"
     ],
@@ -3056,20 +2943,24 @@
    {
     "id": "dc09.14",
     "dang": [
-     "NDB00737"
+     "NDB00729"
     ],
     "ghi": "có nghỉ, cho tổng thời gian; đổi vận tốc lúc về nhưng hai lượt riêng",
     "nhan": "LPT"
    },
    {
     "id": "dc09.22",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến, điều kiện tổng, biểu thức căn",
     "nhan": "BDT"
    },
    {
     "id": "dc14.23",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến điều kiện bậc hai (mục D NCD00192, gần NDB01389)",
     "nhan": "BDT"
    },
@@ -3083,7 +2974,9 @@
    },
    {
     "id": "dc09.25",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến điều kiện bậc hai (tích xy)",
     "nhan": "BDT"
    },
@@ -3106,7 +2999,7 @@
    {
     "id": "dc10.10",
     "dang": [
-     "M33"
+     "NDB03709"
     ],
     "ghi": "lấy lần lượt ba viên cho đến hết",
     "nhan": "XS"
@@ -3162,7 +3055,7 @@
    {
     "id": "dc04.10",
     "dang": [
-     "NDB04114"
+     "NDB04113"
     ],
     "ghi": "trắc nghiệm",
     "nhan": "LPT"
@@ -3188,7 +3081,7 @@
     "id": "dc04.36",
     "dang": [
      "NDB03679",
-     "NDB04117",
+     "NDB03678",
      "NDB03677"
     ],
     "ghi": "PHÂN VÂN: ý c,d,e dấu hoành độ giao điểm của (P),(d); sổ chỉ có 03699 (PT thuần) và 03679",
@@ -3197,7 +3090,7 @@
    {
     "id": "dc04.41",
     "dang": [
-     "M11"
+     "cd-giua-chung"
     ],
     "ghi": "nghỉ giữa đường rồi tăng vận tốc (sổ NDB00729 cũng nhận kiểu này)",
     "nhan": "LPT"
@@ -3393,7 +3286,9 @@
    },
    {
     "id": "dc05.4",
-    "dang": [],
+    "dang": [
+     "duong-ngan"
+    ],
     "ghi": "THIẾU: vận tốc tối thiểu để đón xe, hình học (hệ thức lượng / sin), gần M21",
     "nhan": "TU"
    },
@@ -3417,7 +3312,7 @@
    {
     "id": "dc07.10",
     "dang": [
-     "M04",
+     "dk-khac",
      "NDB03699",
      "NDB03688"
     ],
@@ -3426,39 +3321,49 @@
    },
    {
     "id": "dc07.12",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: chứng minh BĐT từ điều kiện phương trình có nghiệm (Δ≥0), mũ cao",
     "nhan": "BDT"
    },
    {
     "id": "dc07.14",
-    "dang": [],
+    "dang": [
+     "toi-uu-khac"
+    ],
     "ghi": "THIẾU: biết tổng độ dài dây, chia ba đoạn uốn hình vuông, tổng diện tích nhỏ nhất (mục D NCD00165, gần NDB01208)",
     "nhan": "TU"
    },
    {
     "id": "dc07.17",
     "dang": [
-     "M24"
+     "hcn-tron"
     ],
     "ghi": "PHÂN VÂN: có thể M24 (HCN nội tiếp đường tròn, đường chéo = đường kính)",
     "nhan": "TU"
    },
    {
     "id": "dc23.1",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị ba biến phân thức",
     "nhan": "BDT"
    },
    {
     "id": "dc23.2",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị ba biến phân thức",
     "nhan": "BDT"
    },
    {
     "id": "dc23.3",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến biểu thức căn ở mẫu",
     "nhan": "BDT"
    },
@@ -3489,7 +3394,7 @@
    {
     "id": "dc24.13",
     "dang": [
-     "M11"
+     "cd-giua-chung"
     ],
     "ghi": "trắc nghiệm; nửa đường tăng, nửa sau giảm vận tốc, đến đúng dự định",
     "nhan": "LPT"
@@ -3564,7 +3469,7 @@
    {
     "id": "dc11.21",
     "dang": [
-     "M25"
+     "hcn-tron"
     ],
     "ghi": "PHÂN VÂN: có thể M24; HCN diện tích cố định, tìm diện tích nhỏ nhất phần hình tròn ngoài",
     "nhan": "TU"
@@ -3579,19 +3484,25 @@
    },
    {
     "id": "dc11.26",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến điều kiện chứa căn",
     "nhan": "BDT"
    },
    {
     "id": "dc11.27",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị ba biến biểu thức căn",
     "nhan": "BDT"
    },
    {
     "id": "dc11.28",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị ba biến điều kiện bậc nhất, biểu thức bậc hai",
     "nhan": "BDT"
    },
@@ -3606,7 +3517,7 @@
    {
     "id": "dc11.49",
     "dang": [
-     "M25"
+     "hcn-tron"
     ],
     "ghi": "PHÂN VÂN: có thể M24; HCN diện tích cố định, tìm cạnh để phần cỏ nhỏ nhất",
     "nhan": "TU"
@@ -3634,7 +3545,7 @@
      "NDB03698",
      "NDB03697",
      "NDB03692",
-     "M03"
+     "hai-nghiem-theo-m"
     ],
     "ghi": "ý a,e dạng không đối xứng/hạ bậc; ý b,c đối xứng; ý d biết nghiệm tính bình phương hiệu",
     "nhan": "HS"
@@ -3642,7 +3553,7 @@
    {
     "id": "dc12.12",
     "dang": [
-     "M11"
+     "cd-giua-chung"
     ],
     "ghi": "đổi vận tốc giữa đường, cho tổng thời gian",
     "nhan": "LPT"
@@ -3659,7 +3570,7 @@
    {
     "id": "dc12.22",
     "dang": [
-     "M33"
+     "NDB03709"
     ],
     "ghi": "xếp ba bạn vào ba ghế",
     "nhan": "XS"
@@ -3667,7 +3578,7 @@
    {
     "id": "dc13.6",
     "dang": [
-     "M32"
+     "xs-bang"
     ],
     "ghi": "chọn một sản phẩm từ bảng số lỗi",
     "nhan": "XS"
@@ -3683,8 +3594,7 @@
    {
     "id": "dc22.21",
     "dang": [
-     "NDB00731",
-     "M12"
+     "NDB00731"
     ],
     "ghi": "ẩn là quãng đường",
     "nhan": "LPT"
@@ -3699,14 +3609,16 @@
    },
    {
     "id": "dc22.24",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị ba biến phân thức căn",
     "nhan": "BDT"
    },
    {
     "id": "dc14.5",
     "dang": [
-     "M03",
+     "hai-nghiem-theo-m",
      "NDB03684"
     ],
     "ghi": "ý g,h: Δ là bình phương theo m, tính hai nghiệm theo m",
@@ -3718,8 +3630,8 @@
      "NDB03698",
      "NDB03699",
      "NDB03687",
-     "M03",
-     "M05"
+     "hai-nghiem-theo-m",
+     "dk-khac"
     ],
     "ghi": "ý b trái dấu và x1=4",
     "nhan": "HS"
@@ -3727,7 +3639,7 @@
    {
     "id": "dc14.14",
     "dang": [
-     "M11"
+     "cd-giua-chung"
     ],
     "ghi": "đi 1/3 quãng đường rồi giảm vận tốc, muộn 20 phút",
     "nhan": "LPT"
@@ -3735,7 +3647,7 @@
    {
     "id": "dc14.16",
     "dang": [
-     "M28"
+     "NDB01204"
     ],
     "ghi": "tăng giá, có giá vốn, lợi nhuận lớn nhất",
     "nhan": "TU"
@@ -3758,19 +3670,25 @@
    },
    {
     "id": "dc14.20",
-    "dang": [],
+    "dang": [
+     "toi-uu-khac"
+    ],
     "ghi": "THIẾU: biết tổng độ dài dây, chia ba đoạn uốn hình vuông, tổng diện tích nhỏ nhất (mục D NCD00165, gần NDB01208)",
     "nhan": "TU"
    },
    {
     "id": "dc14.21",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến biểu thức căn",
     "nhan": "BDT"
    },
    {
     "id": "dc14.22",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến đối xứng biểu thức phân thức (đặt xy), gần NDB01389",
     "nhan": "BDT"
    },
@@ -3788,7 +3706,9 @@
    },
    {
     "id": "dc15.28",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến điều kiện x+2y=3, biểu thức phân thức (Cô-si/Bunyakovsky), gần NDB01390",
     "nhan": "BDT"
    },
@@ -3826,7 +3746,9 @@
    },
    {
     "id": "dc16.16",
-    "dang": [],
+    "dang": [
+     "toi-uu-khac"
+    ],
     "ghi": "THIẾU: tổng diện tích hình vuông giữa và bốn tam giác cân, tam thức nhỏ nhất (gần NDB01630)",
     "nhan": "TU"
    },
@@ -3840,14 +3762,16 @@
    },
    {
     "id": "dc16.19",
-    "dang": [],
+    "dang": [
+     "toi-uu-khac"
+    ],
     "ghi": "THIẾU: diện tích tam giác BDE theo tỉ số đồng dạng DE∥BC, lớn nhất (tam thức)",
     "nhan": "TU"
    },
    {
     "id": "dc19.6",
     "dang": [
-     "M33"
+     "NDB03709"
     ],
     "ghi": "rút ba thẻ không hoàn lại",
     "nhan": "XS"
@@ -3871,7 +3795,7 @@
    {
     "id": "dc21.10",
     "dang": [
-     "M34"
+     "xs-nguoc"
     ],
     "ghi": "biết quan hệ giữa hai xác suất, tìm số bi mỗi màu",
     "nhan": "XS"
@@ -3887,7 +3811,7 @@
    {
     "id": "dc21.13",
     "dang": [
-     "M33"
+     "NDB03709"
     ],
     "ghi": "chọn ba đoạn thẳng, điều kiện tam giác",
     "nhan": "XS"
@@ -3895,7 +3819,7 @@
    {
     "id": "dc21.15",
     "dang": [
-     "M11"
+     "cd-giua-chung"
     ],
     "ghi": "dừng 10 phút giữa đường rồi tăng vận tốc, ẩn là quãng đường AB",
     "nhan": "LPT"
@@ -3910,7 +3834,9 @@
    },
    {
     "id": "dc21.21",
-    "dang": [],
+    "dang": [
+     "cuc-tri-khac"
+    ],
     "ghi": "THIẾU: cực trị hai biến điều kiện a²+b²=2, biểu thức phân thức",
     "nhan": "BDT"
    }

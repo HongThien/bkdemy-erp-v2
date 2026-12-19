@@ -1,3 +1,4 @@
+// LỊCH SỬ: 39 mục hỏi Thùy, đã trả lời 19/12 ⇒ bản đồ mới ở ban-do-moi.mjs. KHÔNG chạy lại (cay.json không còn mã M nên sua.json sẽ thiếu câu).
 // Chỗ nên sửa trên bản đồ Đại 9 học kì 2 (Claude viết sau khi đọc câu) → sua.json + so.json cho trang.mjs.
 // loai: 1 thêm dạng · 2 dạng không có câu Hà Nội · 3 tách, gộp · 4 thứ tự · 5 tên, mô tả · 6 lý thuyết, ví dụ
 import fs from 'node:fs'
