@@ -6,13 +6,13 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { dungSoTay } from '../../../../scripts/so-tay/xem.mjs'
 import { BIEU_DO } from './bieu-do.mjs'
-import { ghep, CAU } from './ghep.mjs'
+import { ghep, CAU, tenTruong } from './ghep.mjs'
 import { dauPhan, CSS_PHAN } from '../../../hinh/lo/k8-hk2-so-tay/dau-phan.mjs'
 const DAY = dirname(fileURLToPath(import.meta.url)), SACH = JSON.parse(readFileSync(join(DAY, '../k6-hk2-nguon/sach.json'), 'utf8')), { md, dung } = ghep()
 writeFileSync(join(DAY, 'so-tay.md'), md + '\n')
 const noiRa = (ma) => {
   const c = CAU.get(ma), ds = c.nguon_ds?.length ? c.nguon_ds : [c], hang = (n) => (n.loai === 'DC' ? 2 : 0) + (SACH[n.id.split('.')[0]]?.sach === 'Cánh Diều' ? 1 : 0) // ưu tiên đề thi, rồi trường không dùng Cánh Diều
-  const n = [...ds].sort((a, b) => hang(a) - hang(b))[0], truong = n.truong.replace(/\s*\(.*?\)/g, '').replace(/^Trường (?=THCS|THPT|TH )/, '').split(',')[0].trim()
+  const n = [...ds].sort((a, b) => hang(a) - hang(b))[0], truong = tenTruong(n.truong)
   return `${truong} — ${n.loai === 'DC' ? 'đề cương' : 'đề'} ${n.ki === 'GK2' ? 'giữa' : 'cuối'} kì 2, ${n.nam.replace('-', ' – ')}`
 }
 // dấu nhân của lớp 6 là dấu chấm: thêm khe mỏng hai bên cho khỏi lẫn với số thập phân (chỉ lúc hiển thị, nguồn .md giữ nguyên)

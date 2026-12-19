@@ -718,7 +718,7 @@ $=\dfrac{2}{3}-\dfrac{2}{3}=0$
 
 ##VD
 @nguồn n17.1
-Tính giá trị của các biểu thức sau
+Tính giá trị của biểu thức sau
 $A=\left(-1\dfrac{1}{6}\right):\left(-12\dfrac{1}{2}+14\dfrac{1}{4}\right)-\left(-\dfrac{3}{4}\right):\left(18-16\dfrac{5}{8}\right)$.
 Bài giải:
 $A=\left(-1\dfrac{1}{6}\right):\left(-12\dfrac{1}{2}+14\dfrac{1}{4}\right)-\left(-\dfrac{3}{4}\right):\left(18-16\dfrac{5}{8}\right)$
@@ -1565,7 +1565,8 @@ Vậy $x=305$.
 
 ##VD
 @nguồn c093.9
-Cho $A=\dfrac{1}{1.300}+\dfrac{1}{2.301}+\dfrac{1}{3.302}+\dots +\dfrac{1}{101.400}$ và $B=\dfrac{1}{1.102}+\dfrac{1}{2.103}+\dfrac{1}{3.104}+\dots +\dfrac{1}{299.400}$. Tính $\dfrac{A}{B}$.
+Cho $A=\dfrac{1}{1.300}+\dfrac{1}{2.301}+\dfrac{1}{3.302}+\dots +\dfrac{1}{101.400}$
+và $B=\dfrac{1}{1.102}+\dfrac{1}{2.103}+\dfrac{1}{3.104}+\dots +\dfrac{1}{299.400}$. Tính $\dfrac{A}{B}$.
 Bài giải:
 Các mẫu của $A$ có hai thừa số hơn kém nhau $299$ nên:
 $299A=\dfrac{299}{1.300}+\dfrac{299}{2.301}+\dots+\dfrac{299}{101.400}$
@@ -1800,7 +1801,9 @@ Mẫu trừ tử không đổi :: lấy $1$ trừ đi mỗi phân số, các t�
 
 ##VD
 @nguồn vNL02.14
-Tính $\dfrac{P}{Q}$, biết rằng: $P = \dfrac{1}{2} + \dfrac{1}{3} + \dfrac{1}{4} + \dots  + \dfrac{1}{499} + \dfrac{1}{500}$, $Q = \dfrac{1}{499} + \dfrac{2}{498} + \dfrac{3}{497} + \dots  + \dfrac{498}{2} + \dfrac{499}{1}$.
+Tính $\dfrac{P}{Q}$, biết rằng:
+$P = \dfrac{1}{2} + \dfrac{1}{3} + \dfrac{1}{4} + \dots  + \dfrac{1}{499} + \dfrac{1}{500}$,
+$Q = \dfrac{1}{499} + \dfrac{2}{498} + \dfrac{3}{497} + \dots  + \dfrac{498}{2} + \dfrac{499}{1}$.
 Bài giải:
 Tách $\dfrac{499}{1}=499$ thành $499$ số $1$: cộng $1$ vào mỗi phân số trong $498$ phân số còn lại, còn thừa một số $1$.
 $Q=\left(\dfrac{1}{499}+1\right)+\left(\dfrac{2}{498}+1\right)+\dots+\left(\dfrac{498}{2}+1\right)+1$
@@ -1943,7 +1946,7 @@ Vậy $\dfrac{7n+4}{5n+3}$ là phân số tối giản.
 
 ##VD
 @nguồn n34.66
-Chứng minh rằng các phân số sau là tối giản ($n\in\mathbb{N}^*$): $\dfrac{2n+3}{4n+8}$
+Chứng minh rằng phân số sau là tối giản ($n\in\mathbb{N}^*$): $\dfrac{2n+3}{4n+8}$
 Bài giải:
 Gọi $d$ là ước chung của $2n+3$ và $4n+8$.
 Ta có $(2n+3)\ \vdots\ d$ nên $2.(2n+3)\ \vdots\ d$, hay $(4n+6)\ \vdots\ d$.
@@ -2446,7 +2449,7 @@ Bước 2: Đặt tính thẳng hàng dấu phẩy rồi cộng, trừ.
 
 ##VD
 @nguồn g221.10
-Thực hiện các phép tính (Tính hợp lý nếu có thể):
+Thực hiện phép tính (Tính hợp lí nếu có thể):
 $(-12{,}245)+(-8{,}235)$
 Bài giải:
 $(-12{,}245)+(-8{,}235)$
@@ -2520,7 +2523,7 @@ Chọn D.
 
 ##VD
 @nguồn vPX02.11
-Thực hiện các phép tính (tính một cách hợp lí nếu có thể): $4.(5^2 - 3 . 4{,}6) + 1{,}25 : 5$
+Thực hiện phép tính (tính một cách hợp lí nếu có thể): $4.(5^2 - 3 . 4{,}6) + 1{,}25 : 5$
 Bài giải:
 $4.(5^2-3 . 4{,}6)+1{,}25:5$
 $=4.(25-13{,}8)+0{,}25$
@@ -2635,7 +2638,7 @@ Bước 3: Tính theo thứ tự thực hiện phép tính.
 
 ##VD
 @nguồn c002.9
-Thực hiện các phép tính sau (tính hợp lý nếu có thể): $\dfrac{2}{3}+\dfrac{-3}{4}+0{,}75$.
+Thực hiện phép tính sau (tính hợp lí nếu có thể): $\dfrac{2}{3}+\dfrac{-3}{4}+0{,}75$.
 Bài giải:
 $\dfrac{2}{3}+\dfrac{-3}{4}+0{,}75$
 $=\dfrac{2}{3}+\left(\dfrac{-3}{4}+\dfrac{3}{4}\right)$

@@ -85728,3 +85728,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai rồi sửa:** trang HTML của sách có sẵn số trang ở `@page` nên bản in ra hai số trang ⇒ bỏ `@page` khi in. Số thập phân trong sổ tay bị hở sau dấu phẩy ("0, 5") ⇒ sửa ở `k7-hk2-so-tay/xem.mjs`, dựng lại cả HTML.
 - **Kiểm:** số trang ở mục lục khớp trang thật (127 và 34 dòng), không công thức gãy dòng, đủ 1.235 bài, đã xem mẫu 18 trang mỗi cuốn.
 - **Chưa có:** bìa cho sách bài tập.
+
+### 19/12 — Đại 6 học kì 2: sách bài tập 1.205 bài, xuất PDF sổ tay (129 trang) và sách (156 trang)
+- **Thùy:** "Duyệt, làm sách" · "Xong thì xuất pdf cả 2 file nhé".
+- **Làm:** `reports/sach-bai-tap-dai-6-hk2.html` (trang duyệt, có ô Góp ý, nút Bản học sinh) từ `kho-rules/dai/lo/k6-hk2-sach-bai-tap/` (`chon.mjs` danh sách câu · `chuan.mjs` sửa chữ · `sua.mjs` đề viết lại, 19 biểu đồ · `xem.mjs` dựng và kiểm · `xuat-pdf.mjs`). Phần 1 730 bài, Phần 2 389, Phần 3 86; đủ 93 dạng; toàn bộ là câu đề Hà Nội. PDF: `reports/So-tay-Dai-so-6-hoc-ki-2.pdf` · `reports/Sach-bai-tap-Dai-so-6-hoc-ki-2.pdf` (bản học sinh) · hai bìa riêng ở `reports/bia-so-tay/`.
+- **Nhóm chưa đủ khoảng 30 câu:** 1.9 18 · 1.13 21 · 1.15 24 · 1.18 15 · 1.21 1 · 2.2 23 · 2.3 26 · 2.5 15 · 2.9 15 · 2.12 13. Chưa tự soạn câu nào.
+- **Sai rồi sửa:** đề không ghi tên trường bị in "(không ghi, 2023 – 2024)" ⇒ ghi "Đề Hà Nội" (`tenTruong` trong `k6-hk2-so-tay/ghep.mjs`, dùng cho cả hai cuốn); hai công thức dài trong sổ tay gãy dòng khi in ⇒ cho xuống dòng riêng.
+- **Câu đề sai trong kho, đã loại khỏi sách, chưa sửa kho:** n21.98 · pt001.101 · c097.17 · n28.14 · d017.5 · g061.4 (mã ở `k6-hk2-nguon`).
+- **Kiểm:** không trùng câu, không trùng câu mẫu sổ tay; mục lục khớp trang thật (144 và 43 dòng), không công thức gãy dòng; xem mắt đủ biểu đồ, bảng và một số trang mẫu. Đáp số đã nhẩm, chưa viết lời giải.
+- **Chưa làm:** ghi câu vào kho, lời giải.
