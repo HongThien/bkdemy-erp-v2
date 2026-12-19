@@ -1,0 +1,48 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nghe nhóm phụ huynh — bản thử</title>
+<style>
+:root{--nen:#f5f6f8;--the:#fff;--chu:#1c2430;--mo:#5d6878;--vien:#dde2ea;--xanh:#1f5fbf;--do:#b3261e;--cam:#9a5b00;--la:#1d7a45}
+*{box-sizing:border-box}body{margin:0;background:var(--nen);color:var(--chu);font:15px/1.5 system-ui,"Segoe UI",sans-serif}
+main{max-width:1200px;margin:0 auto;padding:16px 24px 48px}h1{font-size:20px;margin:0}h2{font-size:16px;margin:0 0 8px}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-bottom:14px}.mo{color:var(--mo)}.do{color:var(--do)}.la{color:var(--la)}
+.cot{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start}@media(max-width:900px){.cot{grid-template-columns:minmax(0,1fr)}}
+section{background:var(--the);border:1px solid var(--vien);border-radius:10px;padding:14px 16px;margin-bottom:16px}
+article{border-top:1px solid var(--vien);padding:12px 0}article:first-of-type{border-top:0}p{margin:4px 0;overflow-wrap:anywhere}
+.nhan{display:inline-block;border-radius:6px;padding:1px 8px;font-size:13px;border:1px solid currentColor;margin-right:6px}.cao{color:var(--do)}.vua{color:var(--cam)}.thap{color:var(--mo)}
+.goc{border-left:3px solid var(--vien);padding-left:10px;white-space:pre-wrap}button{font:inherit;font-size:14px;min-height:32px;padding:3px 12px;border:1px solid var(--vien);border-radius:7px;background:#fff;color:var(--chu);cursor:pointer}
+button:hover{border-color:var(--xanh)}button.bat{background:var(--xanh);border-color:var(--xanh);color:#fff}button:focus-visible{outline:2px solid var(--xanh);outline-offset:2px}
+.hang{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}.muc{padding:8px 0;border-top:1px solid var(--vien)}.muc:first-of-type{border-top:0}
+</style>
+<main><header><h1>Nghe nhóm phụ huynh — bản thử</h1><span id="may"></span><span id="so" class="mo"></span></header><p id="loi" class="do" role="alert"></p>
+<div class="cot"><div><section><h2>Cần chú ý</h2><div id="cb"></div></section><section id="khungtin" hidden><h2 id="tentin"></h2><div id="tin"></div></section></div>
+<div><section><h2>Nhóm</h2><div id="nhom"></div></section><section><h2>Ai là ai</h2><p class="mo">Gắn vai để Claude biết ai là người của trung tâm.</p><div id="nguoi"></div></section></div></div></main>
+<script>
+const THE='__THE__',$=(i)=>document.getElementById(i)
+const LOAI={hoi_chung:'Hỏi',phan_nan:'Phàn nàn',muon_nghi:'Muốn nghỉ học',hoc_phi:'Học phí',xin_nghi:'Xin nghỉ buổi',doi_lich:'Đổi lịch',khac:'Khác'}
+const VAI={phu_huynh:'Phụ huynh',nhan_su:'Trung tâm',hoc_sinh:'Học sinh',khac:'Khác'},MAY={nghe:'Máy nghe Zalo',doc:'Claude đọc'}
+const TT={chay:'đang chạy',mat_ket_noi:'mất kết nối',can_dang_nhap:'cần quét lại QR',loi:'đang lỗi'}
+function e(t,c,...con){const x=document.createElement(t);if(c)x.className=c;x.append(...con.filter(v=>v!=null));return x}
+function nut(chu,bat,f){const b=e('button',bat?'bat':'',chu);b.type='button';b.setAttribute('aria-pressed',!!bat);b.onclick=async()=>{b.disabled=true;try{await f();await ve()}catch(l){$('loi').textContent=l.message}b.disabled=false};return b}
+async function viec(t,x={}){const r=await fetch('/viec/'+t,{method:'POST',headers:{'x-the':THE},body:JSON.stringify(x)});const j=await r.json();if(!r.ok)throw new Error(j.loi||'Trang đã cũ, tải lại trang (F5)');return j}
+const gio=(s)=>new Date(s).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})
+const lau=(p)=>p<60?p+' phút':p<1440?Math.floor(p/60)+' giờ':Math.floor(p/1440)+' ngày'
+let dangXem=null
+async function ve(){
+  const b=await viec('bang');$('loi').textContent=''
+  $('may').replaceChildren(...(b.may.length?b.may:[{ma:'nghe',giay:1e9,trang_thai:'chay'}]).map(m=>{const chet=m.giay>240,ok=!chet&&m.trang_thai==='chay';return e('span',ok?'la':'do',`${MAY[m.ma]}: ${chet?'không chạy':TT[m.trang_thai]}${!ok&&m.ghi_chu?' ('+m.ghi_chu+')':''}   `)}))
+  const s=b.so;$('so').textContent=`Chờ trả lời ${s.cho} · Đúng ${s.dung} / Sai ${s.sai} · Bỏ sót ${s.bo_sot} · Rớt kết nối ${s.rot} lần`
+  $('cb').replaceChildren(...(b.canh_bao.length?b.canh_bao.map(c=>e('article','',
+    e('div','',e('span','nhan '+c.muc,LOAI[c.loai]),e('strong','',c.tom_tat)),
+    e('p','mo',`${c.nguoi} · ${c.nhom} · ${gio(c.gui_at)} · `,!c.can_tra_loi?'không cần trả lời':c.da_tra_loi?e('span','la',`đã trả lời sau ${lau(c.phut_tra_loi)}`):e('span','do',`chờ ${lau(c.phut_cho)}`)),
+    e('p','goc',c.tin),c.goi_y&&!c.da_tra_loi?e('p','',e('span','mo','Gợi ý trả lời: '),c.goi_y):null,
+    e('div','hang',nut('Đúng',c.dung===true,()=>viec('cham',{id:c.id,dung:true})),nut('Sai',c.dung===false,()=>viec('cham',{id:c.id,dung:false})),
+      c.goi_y&&!c.da_tra_loi?nut('Chép gợi ý',false,()=>navigator.clipboard.writeText(c.goi_y)):null))):[e('p','mo','Chưa có cảnh báo nào.')]))
+  $('nhom').replaceChildren(...(b.nhom.length?b.nhom.map(n=>e('div','muc',e('div','',n.ten),e('div','mo',`${n.so_thanh_vien??'?'} người · ${n.so_tin} tin đã ghi`),
+    e('div','hang',nut(n.theo_doi?'Đang theo dõi':'Bật theo dõi',n.theo_doi,()=>viec('theo_doi',{group_id:n.group_id,bat:!n.theo_doi})),n.so_tin?nut('Xem tin',dangXem?.group_id===n.group_id,async()=>{dangXem=dangXem?.group_id===n.group_id?null:n}):null))):[e('p','mo','Chưa có nhóm. Chạy "npm run dang-nhap" trước.')]))
+  $('nguoi').replaceChildren(...(b.nguoi.length?b.nguoi.map(p=>e('div','muc',e('div','',p.ten),e('div','hang',...Object.entries(VAI).map(([k,v])=>nut(v,p.vai===k,()=>viec('vai',{uid:p.uid,vai:k})))))):[e('p','mo','Chưa có ai nhắn.')]))
+  $('khungtin').hidden=!dangXem
+  if(dangXem){const g=dangXem.group_id;$('tentin').textContent='Tin trong nhóm '+dangXem.ten
+    $('tin').replaceChildren(...(await viec('tin',{group_id:g})).map(t=>e('div','muc',e('div','mo',`${t.nguoi}${t.vai?' ('+VAI[t.vai]+')':''} · ${gio(t.gui_at)}`),e('p','goc',t.tin),
+      t.co_canh_bao?e('span','la','đã cảnh báo'):t.bo_sot?e('span','do','đã ghi là bỏ sót'):nut('Đáng lẽ phải cảnh báo',false,()=>viec('bo_sot',{group_id:g,msg_id:t.msg_id})))))}
+}
+const chay=()=>ve().catch(l=>{$('loi').textContent=l.message});chay();setInterval(()=>{if(!document.hidden)chay()},60000)
+</script></html>

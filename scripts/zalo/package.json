@@ -1,0 +1,12 @@
+{
+  "name": "bk-zalo-nghe",
+  "private": true,
+  "type": "module",
+  "description": "Máy nghe nhóm Zalo phụ huynh — CHỈ ĐỌC (spec-cham-soc-ph.md). Tách khỏi package.json của app để thư viện không chính thức không lọt vào bundle.",
+  "scripts": {
+    "dang-nhap": "node dang-nhap.mjs",
+    "chay": "node chay.mjs",
+    "kiem": "node --test \"kiem/*.test.mjs\""
+  },
+  "dependencies": { "zca-js": "2.4.0" }
+}

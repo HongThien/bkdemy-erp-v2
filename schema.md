@@ -9,7 +9,7 @@
 > phải xem qua Supabase dashboard hoặc app. Sửa dứt điểm: `alter role ... bypassrls`,
 > hoặc chuyển sở hữu bảng về cùng role với các bảng còn lại.
 
-654 bảng · 44 view · 0 enum · 542 trigger · 2272 function
+666 bảng · 44 view · 0 enum · 543 trigger · 2286 function
 
 ## _app_secrets
 
@@ -5294,7 +5294,7 @@ END |  |  |
 
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
-| mon | text |  |  | PK FK→thanh_tuu.mon |  |
+| mon | text |  |  | PK FK→huy_hieu.mon |  |
 | huy_hieu_key | text |  |  | PK FK→huy_hieu.key |  |
 | thanh_tuu_key | text |  |  | PK FK→thanh_tuu.key |  |
 | vai | text |  |  |  | `chuan` · `them` |
@@ -7376,7 +7376,7 @@ END |  |  |
 | cột | kiểu | null | default | khóa | giá trị hợp lệ |
 |---|---|---|---|---|---|
 | ma | text |  |  | PK |  |
-| mon | text |  |  | FK→sotay_ct_hinh.mon |  |
+| mon | text |  |  | FK→sotay_ct_chu_de.mon |  |
 | khoi | text |  |  | FK→sotay_ct_chu_de.khoi |  |
 | chu_de | text |  |  | FK→sotay_ct_chu_de.ma |  |
 | thu_tu | smallint |  | 0 |  |  |
@@ -9255,6 +9255,129 @@ END |  |  |
 | exp | integer |  |  |  |  |
 | xu | integer |  |  |  |  |
 | cap_nhat_at | timestamp with time zone |  | now() |  |  |
+
+## zl_bo_sot
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| group_id | text |  |  | PK FK→zl_tin.group_id |  |
+| msg_id | text |  |  | PK FK→zl_tin.msg_id |  |
+| at | timestamp with time zone |  | now() |  |  |
+
+## zl_canh_bao
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | uuid |  | gen_random_uuid() | PK |  |
+| luot_id | uuid |  |  | FK→zl_luot_doc.id |  |
+| group_id | text |  |  | FK→zl_tin.group_id |  |
+| msg_id | text |  |  | FK→zl_tin.msg_id |  |
+| loai | text |  |  |  | `hoi_chung` · `phan_nan` · `muon_nghi` · `hoc_phi` · `xin_nghi` · `doi_lich` · `khac` |
+| muc | text |  |  |  | `cao` · `vua` · `thap` |
+| can_tra_loi | boolean |  |  |  |  |
+| tom_tat | text |  |  |  |  |
+| goi_y | text | Y |  |  |  |
+| at | timestamp with time zone |  | now() |  |  |
+
+## zl_danh_gia
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| canh_bao_id | uuid |  |  | PK FK→zl_canh_bao.id |  |
+| dung | boolean |  |  |  |  |
+| at | timestamp with time zone |  | now() |  |  |
+
+## zl_danh_tinh
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| uid | text |  |  | PK FK→zl_nguoi.uid |  |
+| vai | text |  |  |  | `phu_huynh` · `nhan_su` · `hoc_sinh` · `khac` |
+| phu_huynh_id | uuid | Y |  | FK→phu_huynh.id |  |
+| nhan_su_id | uuid | Y |  | FK→nhan_su.id |  |
+| xac_nhan_at | timestamp with time zone |  | now() |  |  |
+
+## zl_luot_doc
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | uuid |  | gen_random_uuid() | PK |  |
+| group_id | text |  |  | FK→zl_nhom.group_id |  |
+| tu_stt | bigint |  |  |  |  |
+| den_stt | bigint |  |  |  |  |
+| model | text |  |  |  |  |
+| at | timestamp with time zone |  | now() |  |  |
+
+## zl_may
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| ma | text |  |  | PK | `nghe` · `doc` |
+| trang_thai | text |  |  |  | `chay` · `mat_ket_noi` · `can_dang_nhap` · `loi` |
+| ghi_chu | text | Y |  |  |  |
+| alive_at | timestamp with time zone |  | now() |  |  |
+
+## zl_nguoi
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| uid | text |  |  | PK |  |
+| ten_hien_thi | text |  |  |  |  |
+| created_at | timestamp with time zone |  | now() |  |  |
+| updated_at | timestamp with time zone |  | now() |  |  |
+
+## zl_nhom
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| group_id | text |  |  | PK |  |
+| ten | text |  |  |  |  |
+| so_thanh_vien | integer | Y |  |  |  |
+| theo_doi | boolean |  | false |  |  |
+| created_at | timestamp with time zone |  | now() |  |  |
+| updated_at | timestamp with time zone |  | now() |  |  |
+
+## zl_su_co
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| id | bigint |  |  | PK |  |
+| ma | text |  |  |  | `nghe` · `doc` |
+| trang_thai | text |  |  |  |  |
+| ghi_chu | text | Y |  |  |  |
+| at | timestamp with time zone |  | now() |  |  |
+
+## zl_tin
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| group_id | text |  |  | PK FK→zl_nhom.group_id |  |
+| msg_id | text |  |  | PK |  |
+| stt | bigint |  |  |  |  |
+| uid | text |  |  | FK→zl_nguoi.uid |  |
+| loai | text |  |  |  |  |
+| noi_dung | text | Y |  |  |  |
+| co_tep | boolean |  | false |  |  |
+| tra_loi_msg | text | Y |  |  |  |
+| gui_at | timestamp with time zone |  |  |  |  |
+| ghi_at | timestamp with time zone |  | now() |  |  |
+
+## zl_tin_thu_hoi
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| group_id | text |  |  | PK |  |
+| msg_id | text |  |  | PK |  |
+| at | timestamp with time zone |  | now() |  |  |
+
+## zl_tra_loi
+
+| cột | kiểu | null | default | khóa | giá trị hợp lệ |
+|---|---|---|---|---|---|
+| canh_bao_id | uuid |  |  | PK FK→zl_canh_bao.id |  |
+| group_id | text |  |  | FK→zl_tin.group_id |  |
+| msg_id | text |  |  | FK→zl_tin.msg_id |  |
+| at | timestamp with time zone |  | now() |  |  |
 
 ## Views
 
@@ -12720,6 +12843,7 @@ WITH luot AS (
 | vi_tri | trg_vi_tri_dong_bo_team | AFTER | INSERT/DELETE/UPDATE | _trg_vi_tri_dong_bo_team |
 | viec_phu_trach_snap | viec_phu_trach_snap_bat_bien | BEFORE | DELETE/UPDATE | _viec_phu_trach_snap_bat_bien |
 | viec_van_hanh_duyet | tg_vvhd_tinh | BEFORE | INSERT/UPDATE | fn_vvhd_tinh |
+| zl_tin | zl_tin_bat_bien | BEFORE | DELETE/UPDATE | _zl_tin_bat_bien |
 
 ## Functions
 
@@ -13626,6 +13750,7 @@ WITH luot AS (
 - `_xu_nghi_ve_0(p_hs uuid DEFAULT NULL::uuid)` → integer
 - `_xu_thanh_phan_lam_moi(p_thang text[])` → integer
 - `_xu_thanh_phan_tinh(p_ym text, p_hs uuid DEFAULT NULL::uuid)` → TABLE(hoc_sinh_id uuid, mon text, nguon text, exp integer, xu integer)
+- `_zl_tin_bat_bien()` → trigger
 - `bai_lam_cau_ghi_duoc(p_bai_lam uuid, p_cau uuid)` → boolean
 - `bai_test_con_han(p_bai_test uuid)` → boolean
 - `bao_cao_ph_preset_touch()` → trigger
@@ -14863,6 +14988,19 @@ WITH luot AS (
 - `fn_xu_tong_ket(p_thang text DEFAULT NULL::text, p_hoc_sinh_id uuid DEFAULT NULL::uuid)` → TABLE(hoc_sinh_id uuid, ho_ten text, ma_hs text, khoi text, lop text, trang_thai text, et integer, btvn integer, tren_lop integer, tham_du integer, nhiem_vu integer, vong_quay integer, thanh_tuu integer, nong_trai integer, giai_thuong integer, thay_co_cong integer, thay_co_tru integer, khac integer, tong integer, da_tieu integer, so_du integer)
 - `fn_xu_tong_ket_tong(p_thang text DEFAULT NULL::text)` → TABLE(so_hs integer, et integer, btvn integer, tren_lop integer, tham_du integer, nhiem_vu integer, vong_quay integer, thanh_tuu integer, nong_trai integer, giai_thuong integer, thay_co_cong integer, thay_co_tru integer, khac integer, tong integer, da_tieu integer, so_du integer)
 - `fn_xu_tu_exp(p_exp integer)` → integer
+- `fn_zl_bang(p_ngay integer DEFAULT 14)` → jsonb
+- `fn_zl_bo_sot(p_group text, p_msg text)` → void
+- `fn_zl_cham(p_id uuid, p_dung boolean)` → void
+- `fn_zl_dat_theo_doi(p_group text, p_bat boolean)` → void
+- `fn_zl_dat_vai(p_uid text, p_vai text)` → void
+- `fn_zl_ghi(p_tin jsonb)` → integer
+- `fn_zl_ghi_nhom(p_nhom jsonb)` → void
+- `fn_zl_goi_doc(p_group text)` → jsonb
+- `fn_zl_luu_luot(p_group text, p_tu bigint, p_den bigint, p_model text, p_kq jsonb)` → integer
+- `fn_zl_nhip(p_ma text, p_trang_thai text, p_ghi_chu text DEFAULT NULL::text)` → void
+- `fn_zl_thu_hoi(p_group text, p_msg text)` → void
+- `fn_zl_tin_nhom(p_group text, p_gioi_han integer DEFAULT 100)` → jsonb
+- `fn_zl_viec_doc(p_lang integer DEFAULT 3, p_cho integer DEFAULT 15)` → TABLE(group_id text, so_tin bigint)
 - `giai_thuong_check_slot()` → trigger
 - `han_nop_bai_test(p_lop uuid, p_ngay date, p_loai text)` → timestamp with time zone
 - `hgt_cau_form_tn_kiem()` → trigger
@@ -15543,4 +15681,7 @@ WITH luot AS (
 | vatly_mcq_rule | vatly_mcq_rule_kho_chk | `CHECK ((kho = 'vatly'::text))` |
 | viec_lh_luu_moc | viec_lh_luu_moc_id_check | `CHECK ((id = 1))` |
 | xu_thanh_phan | xu_thanh_phan_thang_check | `CHECK ((thang ~ '^\d{4}-(0[1-9]\|1[0-2])$'::text))` |
+| zl_danh_tinh | zl_danh_tinh_check | `CHECK (((phu_huynh_id IS NULL) OR (vai = 'phu_huynh'::text)))` |
+| zl_danh_tinh | zl_danh_tinh_check1 | `CHECK (((nhan_su_id IS NULL) OR (vai = 'nhan_su'::text)))` |
+| zl_luot_doc | zl_luot_doc_check | `CHECK ((den_stt > tu_stt))` |
 
