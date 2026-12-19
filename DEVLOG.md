@@ -85592,3 +85592,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy xem bản thử:** "Form khá ok nhưng mà tên dạng theo t nên đặt trong 1 cái card bo tròn nhỉ". Đã sửa: số dạng nền đậm, card nền nhạt, màu theo màu của Phần (`h3.dang` ở `k8-hk2-so-tay/xem.mjs`). Đã xem trên máy tính, điện thoại và bản in.
 
 - **Thùy chốt (Đại 7 HK2, 19/12):** sổ học kì 2 lớp 7 có phần Thống kê, để cuối sổ (mục 1 trang duyệt). 22 mục còn lại chờ duyệt, chưa ghi DB.
+
+## 19/12 — Đại 9 HK2, lượt 5: ghi bản đồ lên ERP, còn 3 dạng chờ Thùy
+
+- **Đã ghi DB (Thùy: "Ghi lên ERP"):** 6 chủ đề từ 89 lên 97 dạng: thêm 13 dạng (`NDB04437`–`NDB04449`) và nhóm `NNB02469`, đổi tên 16 dạng, sửa mô tả, dồn rồi xoá 5 dạng (`NDB03689`, `NDB04117`, `NDB00735`, `NDB01635`, `NDB04114`), nhóm Parabol và đường thẳng sang sau Viète, 13 câu hỏi lợi nhuận chuyển từ `NDB01203` sang `NDB01204`. Kiểm trong cùng giao dịch: 1027 câu gán, 849 đề xuất, trạng thái duyệt và lượng lý thuyết không đổi. Sao lưu `db-truoc.json`, mã mới `ma-moi.json`.
+- **Chưa làm, chờ Thùy:** ba dạng `NDB00512`, `NDB00737`, `NDB01207` giữ nguyên cả câu. Lúc xin phép Claude chưa biết ba dạng này có lịch sử: 455 lượt trong `bai_test_cau`, 19 mục bổ trợ đang mở (`bo_tro_yeu_dang`), tham chiếu bằng chữ không có khoá ngoại nên xoá là mồ côi. Hai nhóm `NNB01080`, `NNB01082` và việc chuyển `NDB01204` sang `NNB01079` cũng để tới lúc đó.
+- **Bài học:** trước khi xin phép xoá một dạng phải đếm luôn bảng lịch sử (`bai_test_cau`, `gami_session_problems`, `bo_tro_yeu_dang`, `tu_luyen_dang_lan`, `buoi_danh_gia_dang`, `mastery_luu_san`…), không chỉ đếm câu kho. `ghi-db.mjs` nay tự dừng nếu dạng sắp xoá còn bị trỏ.
+- **Đo trước khi ghi trong giờ học:** 197 lệnh, 10 giây, chỉ khoá dòng, không khoá bảng.
+- **Sổ phân dạng K9:** 6 sổ viết lại theo bản đồ mới, sổ `NCD00158` sửa tham chiếu, `kiem.mjs 9` đạt 8/8. Dạng mới chưa có lý thuyết, ví dụ nên còn cờ ⚠, soạn cùng sổ tay.
