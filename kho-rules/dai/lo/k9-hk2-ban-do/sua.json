@@ -1,6 +1,62 @@
 [
  {
   "loai": 1,
+  "ten": "Tìm $m$ để biểu thức của hai nghiệm lớn nhất, nhỏ nhất",
+  "dang": "Chưa có dạng. Các dạng tìm $m$ hiện có đều cho sẵn một đẳng thức.",
+  "sua": "Thêm dạng **“Tìm $m$ để biểu thức của hai nghiệm lớn nhất hoặc nhỏ nhất”**, đặt sau dạng tìm $m$ theo hệ thức đối xứng.",
+  "can_cu": "**Mục mới, thấy nhờ đề cương.** Tám trường cho học sinh ôn kiểu này. Đề thi trong kho chưa có câu nào. Đề cương có **13 câu**.",
+  "cau": [
+   "dc16.10",
+   "dc03.25",
+   "dc09.9",
+   "dc09.11",
+   "dc06.12",
+   "dc06.14",
+   "dc06.15",
+   "dc24.26",
+   "dc11.37",
+   "dc11.53",
+   "dc22.13",
+   "dc15.16",
+   "dc16.2"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Điều kiện khác về hai nghiệm",
+  "dang": "Nhóm Viète chỉ có xét dấu của hai nghiệm (so với số 0) và hệ thức.",
+  "sua": "Thêm **một** dạng gom chung **“Điều kiện khác về hai nghiệm”**: so với một số khác 0, nghiệm nguyên, hai nghiệm là độ dài hai cạnh tam giác.",
+  "can_cu": "**Mục mới, thấy nhờ đề cương.** Đề thi có 1 câu nghiệm nguyên, đề thi thử trường Giảng Võ. Đề cương có thêm **9 câu**.",
+  "cau": [
+   "T1090000004164",
+   "dc07.10",
+   "dc11.31",
+   "dc10.43",
+   "dc07.9",
+   "dc07.11",
+   "dc14.10",
+   "dc14.11",
+   "dc09.10",
+   "dc06.16"
+  ]
+ },
+ {
+  "loai": 1,
+  "ten": "Parabol và đường thẳng: tính diện tích",
+  "dang": "Chưa có dạng. Câu đề thi đang để tạm ở dạng tìm giao điểm.",
+  "sua": "Thêm dạng **“Parabol và đường thẳng: tính diện tích tam giác”** vào nhóm Parabol và đường thẳng.",
+  "can_cu": "**Mục mới, thấy nhờ đề cương.** Đề thi có 1 câu, đề vào 10 trường chuyên Khoa học Xã hội và Nhân văn. Câu đề cương đều ở hai trường Đa Tốn và Ba Đình. Đề cương có thêm **5 câu**.",
+  "cau": [
+   "T1090000003678",
+   "dc12.8",
+   "dc15.3",
+   "dc15.4",
+   "dc15.5",
+   "dc15.34"
+  ]
+ },
+ {
+  "loai": 1,
   "ten": "Biểu thức không đối xứng của hai nghiệm, như $x_1^2+3x_2$",
   "dang": "Nhóm “Biểu thức đối xứng của hai nghiệm” chỉ có dạng biến đổi thẳng về tổng và tích. Câu kiểu này đang phải để tạm vào đó.",
   "sua": "Thêm dạng **“Tính biểu thức không đối xứng của hai nghiệm”**: dùng chính phương trình để thay $x_1^2$ theo $x_1$, đưa về tổng và tích. Đổi tên nhóm thành “Biểu thức của hai nghiệm”.",
@@ -43,7 +99,7 @@
   "ten": "Gấp, gò tấm tôn thành hộp, máng nước, lều",
   "dang": "Chỉ có dạng cắt bốn góc rồi gấp thành hộp không nắp.",
   "sua": "Thêm dạng **“Gấp tấm tôn, tấm bạt: tìm chỗ gấp để thể tích lớn nhất”**, đặt sau dạng cắt bốn góc.",
-  "can_cu": "8 câu.",
+  "can_cu": "8 câu. Đề cương có thêm **1 câu**.",
   "cau": [
    "T1090000002452",
    "T1090000002507",
@@ -52,7 +108,8 @@
    "T1090000003474",
    "T1090000003831",
    "T1090000004110",
-   "ks18732.3"
+   "ks18732.3",
+   "dc11.33"
   ]
  },
  {
@@ -60,7 +117,7 @@
   "ten": "Hình chữ nhật nằm trong tam giác",
   "dang": "Dạng `NDB01212` mang tên “Hình chữ nhật nội tiếp tam giác vuông” nhưng nội dung là thanh tựa góc tường. Câu cắt hình chữ nhật từ tấm tam giác chưa có chỗ.",
   "sua": "Thêm dạng **“Hình chữ nhật nằm trong tam giác: tìm diện tích lớn nhất”** (tam giác vuông, đều, thường). Dạng cũ đổi tên ở mục loại 5.",
-  "can_cu": "7 câu.",
+  "can_cu": "7 câu. Đề cương có thêm **2 câu**.",
   "cau": [
    "T1090000002517",
    "T1090000003635",
@@ -68,7 +125,9 @@
    "ks16515.2",
    "ks16796.3",
    "ks19051.3",
-   "ks19103.3"
+   "ks19103.3",
+   "dc01.23",
+   "dc07.15"
   ]
  },
  {
@@ -76,13 +135,15 @@
   "ten": "Hình chữ nhật nằm trong nửa hình tròn",
   "dang": "Chưa có dạng.",
   "sua": "Thêm dạng **“Hình chữ nhật có đường chéo hoặc bán kính cố định: tìm diện tích lớn nhất”**.",
-  "can_cu": "5 câu: 4 câu cắt từ nửa hình tròn, 1 câu cho độ dài đường chéo.",
+  "can_cu": "5 câu: 4 câu cắt từ nửa hình tròn, 1 câu cho độ dài đường chéo. Đề cương có thêm **2 câu**.",
   "cau": [
    "T1090000002643",
    "T1090000003524",
    "T1090000003535",
    "T1090000004279",
-   "ks15759.3"
+   "ks15759.3",
+   "dc07.17",
+   "dc14.18"
   ]
  },
  {
@@ -90,21 +151,23 @@
   "ten": "Hình chữ nhật ghép với hình tròn",
   "dang": "Chưa có dạng.",
   "sua": "Thêm dạng **“Cửa sổ vòm, hình chữ nhật ghép hình tròn: tìm kích thước tối ưu”**.",
-  "can_cu": "6 câu: 3 câu cửa sổ vòm, 3 câu mảnh vườn chữ nhật nằm trong hình tròn.",
+  "can_cu": "6 câu: 3 câu cửa sổ vòm, 3 câu mảnh vườn chữ nhật nằm trong hình tròn. Đề cương có thêm **2 câu**.",
   "cau": [
    "T1090000002605",
    "ks15795.3",
    "ks16752.3",
    "T1090000003899",
    "T1090000004218",
-   "ks16920.1"
+   "ks16920.1",
+   "dc11.21",
+   "dc11.49"
   ]
  },
  {
   "loai": 1,
   "ten": "Bài tối ưu chỉ gặp 1 đến 2 câu",
   "dang": "Mỗi câu một kiểu riêng, chưa có dạng.",
-  "sua": "Thêm **một** dạng gom chung “Bài tối ưu khác” ở cuối phần, không lập dạng riêng cho từng kiểu.",
+  "sua": "Thêm **một** dạng gom chung **“Các bài toán tối ưu khác”** ở cuối phần, không lập dạng riêng cho từng kiểu.",
   "can_cu": "14 câu, ví dụ hộp biết chu vi đáy, buộc dê trên vườn cỏ, mức thuế, gấp góc tờ giấy.",
   "cau": [
    "T1080000001626",
@@ -128,7 +191,7 @@
   "ten": "Biết số liệu của một nhóm, tìm tổng số",
   "dang": "Các dạng đọc bảng, đọc biểu đồ đều hỏi xuôi: cho tổng số, tìm tỉ lệ.",
   "sua": "Thêm dạng **“Biết số người và tỉ lệ của một nhóm, tìm tổng số”** vào nhóm Tần số ghép nhóm.",
-  "can_cu": "8 câu, ví dụ: 54 đại biểu ứng với 25 đến dưới 35 tuổi, hỏi có bao nhiêu đại biểu.",
+  "can_cu": "8 câu, ví dụ: 54 đại biểu ứng với 25 đến dưới 35 tuổi, hỏi có bao nhiêu đại biểu. Đề cương có thêm **4 câu**.",
   "cau": [
    "T1090000003589",
    "T1090000003614",
@@ -137,7 +200,11 @@
    "ks18862.1",
    "ks19795.1",
    "ks19886.1",
-   "ks19954.1"
+   "ks19954.1",
+   "dc10.58",
+   "dc10.26",
+   "dc12.20",
+   "dc21.6"
   ]
  },
  {
@@ -145,7 +212,7 @@
   "ten": "Tính xác suất từ bảng hoặc biểu đồ thống kê",
   "dang": "Câu kiểu này đang nằm rải ở cả phần Tần số và phần Xác suất.",
   "sua": "Thêm dạng **“Chọn ngẫu nhiên một người từ bảng, biểu đồ thống kê”** vào phần Xác suất, đặt sau “một hành động”.",
-  "can_cu": "12 câu: đọc bảng để đếm số kết quả thuận lợi.",
+  "can_cu": "12 câu: đọc bảng để đếm số kết quả thuận lợi. Đề cương có thêm **3 câu**.",
   "cau": [
    "T1090000002463",
    "T1090000002498",
@@ -158,7 +225,10 @@
    "T1090000003951",
    "T1090000003952",
    "ks15729.1",
-   "ks16905.3"
+   "ks16905.3",
+   "dc10.65",
+   "dc17.3",
+   "dc13.6"
   ]
  },
  {
@@ -166,7 +236,7 @@
   "ten": "Phép thử có từ ba hành động trở lên",
   "dang": "Bản đồ chỉ có “một hành động” và “hai hành động”.",
   "sua": "Thêm dạng **“Tính xác suất: từ ba hành động trở lên”**.",
-  "can_cu": "8 câu: gieo đồng xu ba lần, xếp ba bạn vào ba ghế, rô-bốt đi ba bước, tô màu bốn cạnh.",
+  "can_cu": "8 câu: gieo đồng xu ba lần, xếp ba bạn vào ba ghế, rô-bốt đi ba bước, tô màu bốn cạnh. Đề cương có thêm **4 câu**.",
   "cau": [
    "T1090000002680",
    "T1090000003731",
@@ -175,7 +245,11 @@
    "T1090000003995",
    "T1090000004069",
    "T1090000004160",
-   "T1090000004281"
+   "T1090000004281",
+   "dc10.10",
+   "dc12.22",
+   "dc19.6",
+   "dc21.13"
   ]
  },
  {
@@ -183,37 +257,42 @@
   "ten": "Biết xác suất, tìm số bi trong hộp",
   "dang": "Chưa có dạng: các câu hiện có đều cho số vật rồi hỏi xác suất.",
   "sua": "Thêm dạng **“Biết xác suất, tìm số vật trong hộp”**.",
-  "can_cu": "4 câu. Ít câu, nhưng đi ngược hẳn với các dạng đang có.",
+  "can_cu": "4 câu. Ít câu, nhưng đi ngược hẳn với các dạng đang có. Đề cương có thêm **2 câu**.",
   "cau": [
    "T1090000002652",
    "T1090000003778",
    "T1090000003865",
-   "T1090000004031"
+   "T1090000004031",
+   "dc10.27",
+   "dc21.10"
   ]
  },
  {
   "loai": 2,
-  "ten": "Bốn dạng mở đầu không được hỏi riêng",
-  "dang": "`NDB03670` Tính giá trị hàm số, `NDB03676` Đọc đồ thị, `NDB03678` Chứng minh đường thẳng luôn cắt parabol, `NDB03688` Chứng minh luôn có hai nghiệm: 0 câu hỏi riêng.",
+  "ten": "Hai dạng mở đầu chỉ có ở đề cương",
+  "dang": "`NDB03670` Tính giá trị hàm số, lập bảng giá trị; `NDB03676` Đọc đồ thị, tìm $a$.",
   "sua": "**Giữ** làm bước đệm, mỗi dạng 2 đến 3 câu dễ.",
-  "can_cu": "Ý chứng minh luôn có hai nghiệm vẫn xuất hiện làm ý a, xem 6 câu bên dưới.",
+  "can_cu": "Đề thi 0 câu. Đề cương có 2 câu và 1 câu. Bản trước ghi bốn dạng; đếm theo từng ý thì hai dạng chứng minh luôn có hai nghiệm, luôn cắt tại hai điểm đã có câu đề thi (10 và 1 câu) nên bỏ khỏi mục này.",
   "cau": [
-   "T1090000002594",
-   "T1090000002629",
-   "T1090000002656",
-   "T1090000003462",
-   "T1090000003506",
-   "T1090000003767"
+   "dc10.30",
+   "dc04.12",
+   "dc04.15"
   ]
  },
  {
   "loai": 2,
-  "ten": "Hai dạng không có câu nào",
+  "ten": "Hai dạng chỉ có ở đề cương",
   "dang": "`NDB03696` Lập phương trình có nghiệm liên quan đến nghiệm cho trước; `NDB04116` Tìm số.",
-  "sua": "**Không đưa vào sách bài tập.** Vẫn giữ trên ERP. Sổ tay ghi mỗi dạng một ví dụ ngắn.",
-  "can_cu": "0 câu Hà Nội ở cả 5 loại đề. Riêng kiểu “lập phương trình có hai nghiệm cho sẵn” có 1 câu, đang thuộc dạng Tìm hai số khi biết tổng và tích.",
+  "sua": "**Đưa vào sách, mỗi dạng 2 đến 3 câu.** Bản trước đề nghị bỏ vì đề thi không có câu nào; nay đề cương có nên đổi lại.",
+  "can_cu": "Đề thi 0 câu. Đề cương có 5 câu lập phương trình và 9 câu tìm số. Riêng kiểu “lập phương trình có hai nghiệm cho sẵn” có 1 câu đề thi, đang thuộc dạng Tìm hai số khi biết tổng và tích.",
   "cau": [
-   "T1090000004224"
+   "T1090000004224",
+   "dc10.44",
+   "dc06.11",
+   "dc24.25",
+   "dc10.47",
+   "dc22.14",
+   "dc04.51"
   ]
  },
  {
@@ -221,7 +300,7 @@
   "ten": "Phần Bất đẳng thức: 18 trên 21 dạng không có câu nào",
   "dang": "Chủ đề có 21 dạng. Chỉ ba dạng chứng minh bất đẳng thức (đa thức, phân thức, căn) có câu, tổng 9 câu, đều ở đề chuyên hoặc đề khảo sát của trường Nguyễn Tất Thành.",
   "sua": "Sách giữ **4 dạng công cụ** cho bài thực tế: biểu thức bậc hai một biến, bậc hai với $x$ nguyên, bậc ba chiều xuôi, phân thức dạng $ax+\\dfrac{b}{x}$. 17 dạng còn lại **không đưa vào sách đại trà**, để dành cho sách lớp chuyên. ERP giữ nguyên.",
-  "can_cu": "66 câu ở chủ đề này thì 62 câu nằm ở đề chuyên, đa số là số học và tổ hợp.",
+  "can_cu": "66 câu đề thi ở chủ đề này thì 62 câu nằm ở đề chuyên, đa số là số học và tổ hợp. Đề cương có 22 câu ở 9 bản, phần lớn là cực trị hai, ba biến, cùng loại với câu khó để dành cho học sinh giỏi.",
   "cau": [
    "T1090000003981",
    "T1090000003991",
@@ -232,9 +311,9 @@
  {
   "loai": 3,
   "ten": "Giảm giá, tăng giá, lợi nhuận đang chung một dạng",
-  "dang": "`NDB01203` “Giảm giá để tăng lượng mua” đang chứa cả ba kiểu, 20 câu.",
-  "sua": "Tách ba dạng: **giảm giá, doanh thu lớn nhất** (4 câu) · **tăng giá, doanh thu lớn nhất** (8 câu) · **có giá vốn, lợi nhuận lớn nhất** (8 câu).",
-  "can_cu": "16 trên 20 câu không khớp tên dạng hiện tại.",
+  "dang": "`NDB01203` “Giảm giá để tăng lượng mua” đang chứa cả ba kiểu, 19 câu.",
+  "sua": "Tách ba dạng: **giảm giá, doanh thu lớn nhất** (4 câu) · **tăng giá, doanh thu lớn nhất** (7 câu) · **có giá vốn, lợi nhuận lớn nhất** (8 câu).",
+  "can_cu": "15 trên 19 câu không khớp tên dạng hiện tại. Đề cương có thêm **2 câu**.",
   "cau": [
    "T1090000003857",
    "T1090000003541",
@@ -242,7 +321,9 @@
    "T1090000003552",
    "T1090000002493",
    "T1090000003836",
-   "T1090000004089"
+   "T1090000004089",
+   "dc22.26",
+   "dc14.16"
   ]
  },
  {
@@ -250,7 +331,7 @@
   "ten": "Đổi vận tốc giữa đường",
   "dang": "`NDB00729` có 40 câu, gồm cả đi một mạch và đổi vận tốc giữa đường.",
   "sua": "Tách dạng **“Đổi vận tốc giữa đường, có thể có nghỉ”**. Phần còn lại giữ tên cũ.",
-  "can_cu": "9 câu. Kiểu này phải chia quãng đường thành hai đoạn, khó hơn hẳn.",
+  "can_cu": "9 câu. Kiểu này phải chia quãng đường thành hai đoạn, khó hơn hẳn. Đề cương có thêm **5 câu**.",
   "cau": [
    "T1090000002500",
    "T1090000002504",
@@ -260,7 +341,12 @@
    "T1090000004087",
    "T1090000004102",
    "ks18710.3",
-   "ks18794.1"
+   "ks18794.1",
+   "dc04.41",
+   "dc24.13",
+   "dc12.12",
+   "dc14.14",
+   "dc21.15"
   ]
  },
  {
@@ -268,7 +354,7 @@
   "ten": "Đã biết cả hai vận tốc hoặc cả hai năng suất",
   "dang": "Nằm chung với bài phải giải phương trình bậc hai ở `NDB00729` và `NDB00732`.",
   "sua": "Tách thành một dạng mở đầu **“Biết hai vận tốc (hai năng suất), tìm quãng đường (số sản phẩm)”**, giải bằng phương trình bậc nhất.",
-  "can_cu": "8 câu: 4 câu chuyển động, 4 câu năng suất.",
+  "can_cu": "8 câu: 4 câu chuyển động, 4 câu năng suất. Đề cương có thêm **1 câu**.",
   "cau": [
    "T1090000003659",
    "T1090000003854",
@@ -277,7 +363,8 @@
    "T1090000003580",
    "T1090000004109",
    "ks15631.1",
-   "ks19793.1"
+   "ks19793.1",
+   "dc22.21"
   ]
  },
  {
@@ -285,13 +372,21 @@
   "ten": "Hệ thức không đối xứng có hai cách làm khác nhau",
   "dang": "`NDB03698` gom cả hai, 12 câu.",
   "sua": "Tách dạng **“Tính được hai nghiệm theo $m$ rồi xét từng trường hợp”**, ví dụ $x^2-(m+2)x+2m=0$ có nghiệm 2 và $m$. Phần còn lại là lập hệ với tổng hai nghiệm, hoặc dựa vào dấu của hai nghiệm.",
-  "can_cu": "5 trên 12 câu tính được hai nghiệm theo $m$.",
+  "can_cu": "5 trên 12 câu tính được hai nghiệm theo $m$. Đề cương có thêm **8 câu**.",
   "cau": [
    "T1090000002472",
    "T1090000003747",
    "T1090000003753",
    "T1090000003830",
-   "T1090000004035"
+   "T1090000004035",
+   "dc07.7",
+   "dc07.11",
+   "dc12.7",
+   "dc12.9",
+   "dc22.13",
+   "dc14.5",
+   "dc14.9",
+   "dc14.10"
   ]
  },
  {
@@ -299,21 +394,19 @@
   "ten": "Trang giấy có lề, khu đất có lối đi quanh",
   "dang": "Nằm trong `NDB01209` “Cho tích, hỏi tổng nhỏ nhất”, nhưng đại lượng cần tìm là diện tích.",
   "sua": "Tách dạng **“Hình chữ nhật có lề hoặc lối đi quanh: tìm diện tích lớn nhất, nhỏ nhất”**.",
-  "can_cu": "5 trên 9 câu của dạng này.",
+  "can_cu": "3 trên 7 câu của dạng này. Hai câu trong số đó có ở nhiều đề.",
   "cau": [
    "T1090000002462",
-   "T1090000004232",
    "T1090000002542",
-   "T1090000002676",
    "ks19143.3"
   ]
  },
  {
   "loai": 3,
   "ten": "Hai dạng “biết một nghiệm”",
-  "dang": "`NDB03689` ở nhóm Phương trình chứa tham số (1 câu) và `NDB03692` ở nhóm Viète (13 câu) trùng nhau.",
+  "dang": "`NDB03689` ở nhóm Phương trình chứa tham số (2 câu) và `NDB03692` ở nhóm Viète (13 câu) trùng nhau.",
   "sua": "Gộp vào `NDB03692`, đổi tên thành **“Biết một nghiệm: tìm tham số, nghiệm còn lại, giá trị biểu thức”**.",
-  "can_cu": "11 trên 13 câu cho một nghiệm rồi hỏi giá trị biểu thức.",
+  "can_cu": "11 trên 13 câu đề thi ở nhóm Viète cho một nghiệm rồi hỏi giá trị biểu thức. Đề cương có 17 câu hỏi tìm $m$ và nghiệm còn lại.",
   "cau": [
    "T1090000003960",
    "T1090000002611",
@@ -365,7 +458,7 @@
   "ten": "Thứ tự các phần trong sổ tay và sách",
   "dang": "Trên bản đồ, “Giải bài toán bằng cách lập phương trình” nằm ở chủ đề phương trình bậc nhất của học kì 1.",
   "sua": "Trong sách xếp: hàm số $y=ax^2$ → phương trình bậc hai → Viète → **lập phương trình** → tần số → xác suất → bài thực tế tối ưu. Không cần đổi chỗ trên ERP.",
-  "can_cu": "Hầu hết 145 câu lập phương trình dẫn tới phương trình bậc hai. Thứ tự này đúng sách Kết nối tri thức. Đa số trường Hà Nội dạy như vậy; ba trường dạy thống kê, xác suất trước vẫn dùng được vì hai phần độc lập.",
+  "can_cu": "Hầu hết 139 câu lập phương trình dẫn tới phương trình bậc hai. Thứ tự này đúng sách Kết nối tri thức. Đa số trường Hà Nội dạy như vậy; ba trường dạy thống kê, xác suất trước vẫn dùng được vì hai phần độc lập.",
   "cau": []
  },
  {
@@ -385,7 +478,7 @@
   "ten": "Hình trụ, hình nón, hình cầu",
   "dang": "Chủ đề `NCD00164` có 12 dạng đủ lý thuyết, nhưng sổ tay và sách Hình 9 kì 2 không có phần này.",
   "sua": "Đưa vào **cuối** sổ tay và sách Đại 9 kì 2, như hình chóp lớp 8.",
-  "can_cu": "Khoảng 135 câu Hà Nội: 115 câu trong kho, 20 câu ở phần trích khảo sát. 35 câu nằm ở đề cuối kì 2.",
+  "can_cu": "Khoảng 135 câu Hà Nội: 115 câu trong kho, 20 câu ở phần trích khảo sát. 35 câu nằm ở đề cuối kì 2. Đề cương có thêm 41 câu.",
   "cau": []
  },
  {
@@ -406,10 +499,9 @@
   "ten": "“Hình chữ nhật nội tiếp tam giác vuông – Tìm đường thẳng tựa góc…”",
   "dang": "Tên `NDB01212` lẫn hai bài khác nhau.",
   "sua": "Đổi thành **“Đường thẳng qua một điểm cố định trong góc vuông: tìm diện tích nhỏ nhất”**.",
-  "can_cu": "Cả 3 câu đều là đường thẳng đi qua một điểm cố định.",
+  "can_cu": "Cả 2 câu đề thi đều là đường thẳng đi qua một điểm cố định.",
   "cau": [
    "T1090000002488",
-   "T1090000003776",
    "T1090000004082"
   ]
  },
@@ -474,11 +566,13 @@
   "ten": "Bài chia đều nhưng tổng thay đổi",
   "dang": "Mô tả `NDB04115` ghi “tổng cố định”.",
   "sua": "Sửa thành “tổng cố định **hoặc thay đổi**”.",
-  "can_cu": "3 câu, ví dụ 40 chỗ ngồi tăng lên 55 chỗ.",
+  "can_cu": "3 câu đề thi, ví dụ 40 chỗ ngồi tăng lên 55 chỗ. Đề cương có thêm 2 câu.",
   "cau": [
    "T1090000003896",
    "ks16796.2",
-   "ks19343.2"
+   "ks19343.2",
+   "dc14.15",
+   "dc19.8"
   ]
  },
  {
@@ -502,7 +596,7 @@
   "ten": "Dạng chưa có lý thuyết và ví dụ",
   "dang": "`NDB04117` Số giao điểm của parabol và đường thẳng; `NDB04113`, `NDB04114` Hình học; `NDB04115` Chia đều; `NDB00513`, `NDB00514` Hai loại hàng.",
   "sua": "Viết lý thuyết và một ví dụ cho 6 dạng này, cùng các dạng mới nếu Thùy đồng ý. Ví dụ lấy từ câu Hà Nội.",
-  "can_cu": "Riêng Chia đều có 25 câu, hai dạng hai loại hàng có 24 câu.",
+  "can_cu": "Riêng Chia đều có 22 câu, hai dạng hai loại hàng có 24 câu.",
   "cau": []
  }
 ]

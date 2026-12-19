@@ -10,7 +10,7 @@
       {
        "ten": "Hàm số y = ax²",
        "lt": false,
-       "tong": 14,
+       "tong": 16,
        "dang": [
         {
          "ndb": "NDB03670",
@@ -19,22 +19,24 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 2
          },
          "tong": 0,
-         "mau": null,
+         "mau": "dc10.30",
          "thieu": ""
         },
         {
          "ndb": "NDB03671",
          "ten": "Xác định hệ số a khi biết điểm thuộc đồ thị",
          "n": {
-          "gk2": 2,
+          "gk2": 3,
           "ck2": 2,
           "v10": 2,
-          "ks": 0
+          "ks": 0,
+          "dc": 18
          },
-         "tong": 6,
+         "tong": 7,
          "mau": "T1090000002450",
          "thieu": ""
         },
@@ -44,10 +46,11 @@
          "n": {
           "gk2": 0,
           "ck2": 0,
-          "v10": 4,
-          "ks": 0
+          "v10": 5,
+          "ks": 0,
+          "dc": 22
          },
-         "tong": 4,
+         "tong": 5,
          "mau": "T1090000003972",
          "thieu": ""
         },
@@ -58,7 +61,8 @@
           "gk2": 3,
           "ck2": 1,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 14
          },
          "tong": 4,
          "mau": "T1090000002603",
@@ -69,18 +73,19 @@
       {
        "ten": "Đồ thị hàm số y = ax²",
        "lt": false,
-       "tong": 3,
+       "tong": 8,
        "dang": [
         {
          "ndb": "NDB03674",
          "ten": "Vẽ đồ thị parabol y = ax²",
          "n": {
-          "gk2": 1,
-          "ck2": 0,
+          "gk2": 2,
+          "ck2": 4,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 26
          },
-         "tong": 2,
+         "tong": 7,
          "mau": "T1090000002525",
          "thieu": ""
         },
@@ -91,7 +96,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 2
          },
          "tong": 1,
          "mau": "T1090000003811",
@@ -104,10 +110,11 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 1
          },
          "tong": 0,
-         "mau": null,
+         "mau": "dc04.15",
          "thieu": ""
         }
        ]
@@ -115,18 +122,19 @@
       {
        "ten": "Parabol và đường thẳng",
        "lt": false,
-       "tong": 6,
+       "tong": 9,
        "dang": [
         {
          "ndb": "NDB03677",
          "ten": "Tìm giao điểm của (P) và (d) cho trước",
          "n": {
-          "gk2": 1,
+          "gk2": 3,
           "ck2": 2,
-          "v10": 1,
-          "ks": 0
+          "v10": 2,
+          "ks": 0,
+          "dc": 14
          },
-         "tong": 4,
+         "tong": 7,
          "mau": "T1090000003523",
          "thieu": ""
         },
@@ -135,12 +143,13 @@
          "ten": "Chứng minh (d) luôn cắt (P) tại hai điểm phân biệt",
          "n": {
           "gk2": 0,
-          "ck2": 0,
+          "ck2": 1,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 5
          },
-         "tong": 0,
-         "mau": null,
+         "tong": 1,
+         "mau": "T1090000003506",
          "thieu": ""
         },
         {
@@ -150,7 +159,8 @@
           "gk2": 0,
           "ck2": 1,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 9
          },
          "tong": 1,
          "mau": "T1090000003506",
@@ -163,7 +173,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 2
          },
          "tong": 1,
          "mau": "T1090000004189",
@@ -179,18 +190,19 @@
       {
        "ten": "Giải phương trình bậc hai bằng công thức nghiệm",
        "lt": false,
-       "tong": 20,
+       "tong": 29,
        "dang": [
         {
          "ndb": "NDB03684",
          "ten": "Giải phương trình bậc hai bằng công thức nghiệm (Δ, Δ′)",
          "n": {
-          "gk2": 17,
-          "ck2": 2,
-          "v10": 1,
-          "ks": 0
+          "gk2": 20,
+          "ck2": 5,
+          "v10": 4,
+          "ks": 0,
+          "dc": 40
          },
-         "tong": 20,
+         "tong": 29,
          "mau": "T1090000002477",
          "thieu": ""
         }
@@ -199,18 +211,19 @@
       {
        "ten": "Phương trình bậc hai chứa tham số",
        "lt": false,
-       "tong": 2,
+       "tong": 16,
        "dang": [
         {
          "ndb": "NDB03687",
          "ten": "Tìm m để phương trình có nghiệm / vô nghiệm / nghiệm kép",
          "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 1,
-          "ks": 0
+          "gk2": 1,
+          "ck2": 1,
+          "v10": 2,
+          "ks": 0,
+          "dc": 39
          },
-         "tong": 1,
+         "tong": 4,
          "mau": "T1090000003969",
          "thieu": ""
         },
@@ -218,25 +231,27 @@
          "ndb": "NDB03688",
          "ten": "Chứng minh phương trình luôn có hai nghiệm phân biệt với mọi m",
          "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 0,
-          "ks": 0
+          "gk2": 3,
+          "ck2": 4,
+          "v10": 3,
+          "ks": 0,
+          "dc": 18
          },
-         "tong": 0,
-         "mau": null,
+         "tong": 10,
+         "mau": "T1090000004252",
          "thieu": ""
         },
         {
          "ndb": "NDB03689",
          "ten": "Biết một nghiệm, tìm m và nghiệm còn lại",
          "n": {
-          "gk2": 0,
+          "gk2": 1,
           "ck2": 0,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 17
          },
-         "tong": 1,
+         "tong": 2,
          "mau": "T1090000003960",
          "thieu": ""
         }
@@ -259,7 +274,8 @@
           "gk2": 2,
           "ck2": 3,
           "v10": 8,
-          "ks": 0
+          "ks": 0,
+          "dc": 2
          },
          "tong": 13,
          "mau": "T1090000004116",
@@ -272,7 +288,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 8
          },
          "tong": 1,
          "mau": "T1090000004224",
@@ -292,10 +309,11 @@
           "gk2": 4,
           "ck2": 10,
           "v10": 33,
-          "ks": 0
+          "ks": 0,
+          "dc": 26
          },
          "tong": 46,
-         "mau": "T1090000004238",
+         "mau": "T1090000004196",
          "thieu": ""
         },
         {
@@ -305,10 +323,11 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 5
          },
          "tong": 0,
-         "mau": null,
+         "mau": "dc10.44",
          "thieu": ""
         }
        ]
@@ -325,10 +344,11 @@
           "gk2": 9,
           "ck2": 13,
           "v10": 12,
-          "ks": 0
+          "ks": 0,
+          "dc": 26
          },
          "tong": 34,
-         "mau": "T1090000002536",
+         "mau": "T1090000002479",
          "thieu": ""
         },
         {
@@ -338,7 +358,8 @@
           "gk2": 3,
           "ck2": 0,
           "v10": 9,
-          "ks": 0
+          "ks": 0,
+          "dc": 17
          },
          "tong": 12,
          "mau": "T1090000002511",
@@ -351,7 +372,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 19
          },
          "tong": 1,
          "mau": "T1090000003816",
@@ -364,7 +386,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 2,
-          "ks": 0
+          "ks": 0,
+          "dc": 5
          },
          "tong": 2,
          "mau": "T1090000004252",
@@ -378,7 +401,7 @@
   },
   {
    "ten": "Giải bài toán bằng cách lập phương trình",
-   "tong": 145,
+   "tong": 139,
    "chuyen_de": [
     {
      "ten": "Giải toán bằng cách lập phương trình",
@@ -386,7 +409,7 @@
       {
        "ten": "Bài toán Năng suất",
        "lt": true,
-       "tong": 47,
+       "tong": 44,
        "dang": [
         {
          "ndb": "NDB00732",
@@ -395,10 +418,11 @@
           "gk2": 7,
           "ck2": 7,
           "v10": 14,
-          "ks": 23
+          "ks": 22,
+          "dc": 15
          },
-         "tong": 47,
-         "mau": "T1090000004170",
+         "tong": 44,
+         "mau": "T1090000002471",
          "thieu": ""
         }
        ]
@@ -415,7 +439,8 @@
           "gk2": 11,
           "ck2": 7,
           "v10": 15,
-          "ks": 12
+          "ks": 12,
+          "dc": 14
          },
          "tong": 40,
          "mau": "T1090000003472",
@@ -428,7 +453,8 @@
           "gk2": 1,
           "ck2": 1,
           "v10": 1,
-          "ks": 1
+          "ks": 1,
+          "dc": 2
          },
          "tong": 4,
          "mau": "T1090000003517",
@@ -441,10 +467,11 @@
           "gk2": 1,
           "ck2": 3,
           "v10": 7,
-          "ks": 3
+          "ks": 3,
+          "dc": 13
          },
          "tong": 13,
-         "mau": "T1090000003522",
+         "mau": "T1090000004291",
          "thieu": ""
         }
        ]
@@ -461,7 +488,8 @@
           "gk2": 0,
           "ck2": 2,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 6
          },
          "tong": 3,
          "mau": "T1090000003574",
@@ -481,7 +509,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 1,
-          "ks": 1
+          "ks": 1,
+          "dc": 2
          },
          "tong": 2,
          "mau": "T1090000004033",
@@ -494,7 +523,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 3
+          "ks": 3,
+          "dc": 1
          },
          "tong": 3,
          "mau": "ks16627.1",
@@ -507,7 +537,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 1,
          "mau": "T1090000004256",
@@ -527,10 +558,11 @@
           "gk2": 0,
           "ck2": 1,
           "v10": 4,
-          "ks": 0
+          "ks": 0,
+          "dc": 14
          },
          "tong": 5,
-         "mau": "T1090000004182",
+         "mau": "T1090000004194",
          "thieu": "thiếu lý thuyết, ví dụ"
         },
         {
@@ -540,7 +572,8 @@
           "gk2": 2,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 5
          },
          "tong": 2,
          "mau": "T1090000002635",
@@ -551,7 +584,7 @@
       {
        "ten": "Bài toán Chia đều",
        "lt": false,
-       "tong": 25,
+       "tong": 22,
        "dang": [
         {
          "ndb": "NDB04115",
@@ -560,10 +593,11 @@
           "gk2": 4,
           "ck2": 3,
           "v10": 6,
-          "ks": 12
+          "ks": 11,
+          "dc": 20
          },
-         "tong": 25,
-         "mau": "T1090000003841",
+         "tong": 22,
+         "mau": "T1090000003497",
          "thieu": "thiếu lý thuyết, ví dụ"
         }
        ]
@@ -580,10 +614,11 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 9
          },
          "tong": 0,
-         "mau": null,
+         "mau": "dc22.14",
          "thieu": "thiếu lý thuyết, ví dụ"
         }
        ]
@@ -611,7 +646,8 @@
           "gk2": 1,
           "ck2": 3,
           "v10": 3,
-          "ks": 1
+          "ks": 1,
+          "dc": 18
          },
          "tong": 8,
          "mau": "T1090000003500",
@@ -621,25 +657,27 @@
          "ndb": "NDB03702",
          "ten": "Đọc bảng tần số, tần số tương đối",
          "n": {
-          "gk2": 4,
+          "gk2": 6,
           "ck2": 4,
-          "v10": 15,
-          "ks": 6
+          "v10": 14,
+          "ks": 8,
+          "dc": 15
          },
-         "tong": 29,
-         "mau": "T1090000003798",
+         "tong": 32,
+         "mau": "T1090000002670",
          "thieu": ""
         },
         {
          "ndb": "NDB03703",
          "ten": "Vẽ và đọc biểu đồ tần số, tần số tương đối",
          "n": {
-          "gk2": 3,
+          "gk2": 4,
           "ck2": 5,
           "v10": 22,
-          "ks": 11
+          "ks": 11,
+          "dc": 23
          },
-         "tong": 41,
+         "tong": 42,
          "mau": "T1090000003832",
          "thieu": ""
         }
@@ -662,7 +700,8 @@
           "gk2": 4,
           "ck2": 4,
           "v10": 6,
-          "ks": 4
+          "ks": 4,
+          "dc": 20
          },
          "tong": 17,
          "mau": "T1090000003480",
@@ -674,10 +713,11 @@
          "n": {
           "gk2": 8,
           "ck2": 9,
-          "v10": 23,
-          "ks": 9
+          "v10": 24,
+          "ks": 9,
+          "dc": 20
          },
-         "tong": 49,
+         "tong": 50,
          "mau": "T1090000004105",
          "thieu": ""
         },
@@ -685,12 +725,13 @@
          "ndb": "NDB03706",
          "ten": "Vẽ và đọc biểu đồ tần số ghép nhóm dạng cột",
          "n": {
-          "gk2": 7,
+          "gk2": 8,
           "ck2": 15,
           "v10": 24,
-          "ks": 9
+          "ks": 9,
+          "dc": 25
          },
-         "tong": 51,
+         "tong": 52,
          "mau": "T1090000003585",
          "thieu": ""
         }
@@ -702,7 +743,7 @@
   },
   {
    "ten": "Xác suất",
-   "tong": 138,
+   "tong": 145,
    "chuyen_de": [
     {
      "ten": "Xác suất của biến cố liên quan tới phép thử.",
@@ -710,18 +751,19 @@
       {
        "ten": "Xác suất của biến cố liên quan tới phép thử.",
        "lt": false,
-       "tong": 138,
+       "tong": 145,
        "dang": [
         {
          "ndb": "NDB03707",
          "ten": "Mô tả không gian mẫu của phép thử",
          "n": {
-          "gk2": 0,
-          "ck2": 0,
-          "v10": 3,
-          "ks": 0
+          "gk2": 6,
+          "ck2": 3,
+          "v10": 8,
+          "ks": 1,
+          "dc": 8
          },
-         "tong": 3,
+         "tong": 18,
          "mau": "T1090000004233",
          "thieu": ""
         },
@@ -729,12 +771,13 @@
          "ndb": "NDB03708",
          "ten": "Tính xác suất — một hành động",
          "n": {
-          "gk2": 16,
-          "ck2": 21,
-          "v10": 54,
-          "ks": 14
+          "gk2": 18,
+          "ck2": 22,
+          "v10": 56,
+          "ks": 17,
+          "dc": 16
          },
-         "tong": 102,
+         "tong": 110,
          "mau": "T1090000003476",
          "thieu": ""
         },
@@ -745,7 +788,8 @@
           "gk2": 5,
           "ck2": 2,
           "v10": 26,
-          "ks": 0
+          "ks": 0,
+          "dc": 16
          },
          "tong": 33,
          "mau": "T1090000002632",
@@ -759,7 +803,7 @@
   },
   {
    "ten": "Bài thực tế tìm giá trị lớn nhất, nhỏ nhất",
-   "tong": 113,
+   "tong": 108,
    "chuyen_de": [
     {
      "ten": "Bài toán về Doanh thu - Lợi nhuận",
@@ -767,7 +811,7 @@
       {
        "ten": "Bài toán tối ưu doanh thu - Lợi nhuận",
        "lt": true,
-       "tong": 20,
+       "tong": 19,
        "dang": [
         {
          "ndb": "NDB01203",
@@ -776,9 +820,10 @@
           "gk2": 2,
           "ck2": 2,
           "v10": 7,
-          "ks": 12
+          "ks": 12,
+          "dc": 3
          },
-         "tong": 20,
+         "tong": 19,
          "mau": "T1090000002612",
          "thieu": ""
         }
@@ -796,7 +841,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 1,
-          "ks": 1
+          "ks": 1,
+          "dc": 0
          },
          "tong": 2,
          "mau": "T1090000003662",
@@ -821,7 +867,8 @@
           "gk2": 1,
           "ck2": 0,
           "v10": 2,
-          "ks": 5
+          "ks": 5,
+          "dc": 1
          },
          "tong": 7,
          "mau": "T1090000002537",
@@ -841,7 +888,8 @@
           "gk2": 1,
           "ck2": 1,
           "v10": 0,
-          "ks": 1
+          "ks": 1,
+          "dc": 0
          },
          "tong": 2,
          "mau": "T1090000002571",
@@ -857,7 +905,7 @@
       {
        "ten": "Bài toán chu vi - diện tích",
        "lt": true,
-       "tong": 21,
+       "tong": 19,
        "dang": [
         {
          "ndb": "NDB01208",
@@ -866,7 +914,8 @@
           "gk2": 1,
           "ck2": 3,
           "v10": 3,
-          "ks": 6
+          "ks": 6,
+          "dc": 3
          },
          "tong": 12,
          "mau": "T1090000004177",
@@ -879,10 +928,11 @@
           "gk2": 3,
           "ck2": 1,
           "v10": 2,
-          "ks": 4
+          "ks": 4,
+          "dc": 2
          },
-         "tong": 9,
-         "mau": "T1090000004232",
+         "tong": 7,
+         "mau": "T1090000002462",
          "thieu": ""
         }
        ]
@@ -890,7 +940,7 @@
       {
        "ten": "Bài toán thể tích - diện tích : Cho thể tích - hỏi diện tích",
        "lt": true,
-       "tong": 23,
+       "tong": 22,
        "dang": [
         {
          "ndb": "NDB00512",
@@ -899,7 +949,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -912,9 +963,10 @@
           "gk2": 7,
           "ck2": 4,
           "v10": 10,
-          "ks": 9
+          "ks": 8,
+          "dc": 6
          },
-         "tong": 23,
+         "tong": 22,
          "mau": "T1090000002565",
          "thieu": ""
         }
@@ -932,7 +984,8 @@
           "gk2": 1,
           "ck2": 1,
           "v10": 2,
-          "ks": 2
+          "ks": 2,
+          "dc": 1
          },
          "tong": 6,
          "mau": "T1090000002480",
@@ -943,7 +996,7 @@
       {
        "ten": "Hình chữ nhật nội tiếp hình tam giác",
        "lt": true,
-       "tong": 3,
+       "tong": 2,
        "dang": [
         {
          "ndb": "NDB01212",
@@ -951,11 +1004,12 @@
          "n": {
           "gk2": 1,
           "ck2": 1,
-          "v10": 2,
-          "ks": 2
+          "v10": 1,
+          "ks": 2,
+          "dc": 1
          },
-         "tong": 3,
-         "mau": "T1090000003776",
+         "tong": 2,
+         "mau": "T1090000002488",
          "thieu": ""
         }
        ]
@@ -972,7 +1026,8 @@
           "gk2": 1,
           "ck2": 3,
           "v10": 1,
-          "ks": 0
+          "ks": 0,
+          "dc": 2
          },
          "tong": 5,
          "mau": "T1090000003546",
@@ -997,7 +1052,8 @@
           "gk2": 3,
           "ck2": 3,
           "v10": 3,
-          "ks": 7
+          "ks": 7,
+          "dc": 1
          },
          "tong": 16,
          "mau": "T1090000004165",
@@ -1010,7 +1066,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 3,
-          "ks": 6
+          "ks": 6,
+          "dc": 1
          },
          "tong": 8,
          "mau": "T1090000004036",
@@ -1041,7 +1098,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1054,7 +1112,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1067,7 +1126,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1080,10 +1140,11 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 1
          },
          "tong": 0,
-         "mau": null,
+         "mau": "dc14.17",
          "thieu": ""
         },
         {
@@ -1093,7 +1154,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1106,7 +1168,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1119,7 +1182,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1139,7 +1203,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1152,7 +1217,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1165,7 +1231,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1185,7 +1252,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1198,7 +1266,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1218,7 +1287,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1231,7 +1301,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1244,7 +1315,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1264,7 +1336,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1277,7 +1350,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 2,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 2,
          "mau": "T1090000003761",
@@ -1290,7 +1364,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 5,
-          "ks": 0
+          "ks": 0,
+          "dc": 1
          },
          "tong": 5,
          "mau": "T1090000003708",
@@ -1303,7 +1378,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 2,
-          "ks": 0
+          "ks": 0,
+          "dc": 2
          },
          "tong": 2,
          "mau": "T1090000003996",
@@ -1316,7 +1392,8 @@
           "gk2": 0,
           "ck2": 0,
           "v10": 0,
-          "ks": 0
+          "ks": 0,
+          "dc": 0
          },
          "tong": 0,
          "mau": null,
@@ -1329,20 +1406,23 @@
    ]
   }
  ],
+ "co_dang": 742,
  "so": {
   "mo": [
-   "Đã gom **1.435 câu** Đại từ đề Hà Nội các năm học 2024–2025 trở đi, lọc trùng còn **1.353 câu**. **828 câu** thuộc học kì 2; 74 câu trong số đó chưa có dạng nào khớp.",
-   "Đề hỏi nhiều nhất: xác suất một hành động (102 câu), đọc bảng và biểu đồ ghép nhóm (100 câu), năng suất (47 câu), biểu thức của hai nghiệm (46 câu), chuyển động (40 câu)."
+   "Đã gom **2.074 câu** Đại của Hà Nội từ năm học 2024–2025: đề thi và **23 bản đề cương Thùy vừa tải**. Lọc trùng còn **1.860 câu**, gồm 1.341 câu đề thi và 519 câu chỉ có ở đề cương.",
+   "Trong câu đề thi, **816 câu** thuộc học kì 2; 74 câu trong số đó chưa có dạng nào khớp.",
+   "Đề thi hỏi nhiều nhất: xác suất một hành động (110 câu), đọc bảng và biểu đồ ghép nhóm (101 câu), biểu thức của hai nghiệm (46 câu), năng suất (44 câu), chuyển động (40 câu). Đề cương thì nghiêng về giải phương trình và tìm $m$.",
+   "**Khác bản trước:** thêm 3 mục thêm dạng thấy nhờ đề cương (mục 1, 2, 3); đổi mục 15 và 16 (hai dạng trước đây định bỏ nay đưa vào sách). Bài nhiều ý nay tính ở dạng của từng ý, đúng luật Thùy chốt hôm nay ở lớp 8. Lọc trùng kĩ hơn nên số câu đề thi giảm từ 1.353 còn 1.341."
   ],
   "nguon": [
-   "Kho đề thi trên ERP đã có đủ đề giữa kì 2, cuối kì 2 và đề vào 10 của Hà Nội mà toanmath đăng. Chỉ thiếu 24 đề cương: trang đó không cho máy tải, cần người bấm tải.",
+   "Kho đề thi trên ERP đã có đủ đề giữa kì 2, cuối kì 2 và đề vào 10 của Hà Nội mà toanmath đăng. Đề cương đã có 23 trên 24 bản; tên và đường dẫn bản còn thiếu ở dưới bảng.",
    "Mỗi đề khảo sát tháng chỉ có vài câu được trích trên trang, nên cột Khảo sát nghiêng về bài thực tế."
   ],
   "dung": [
    "**So với 45 câu đã có người gán:** máy chắc chắn 32 câu, trùng với người 26 câu. 6 câu lệch đều là hầm biogas: người gán “Cụm 1”, máy gán “Hình hộp biết thể tích”. Hai dạng này trùng nhau (xem mục gộp ở trên).",
-   "**Claude đọc lại:** 100 câu bốc ngẫu nhiên ở ba phần Phương trình bậc hai, Lập phương trình, Tần số, không thấy câu nào xếp sai rõ. Đọc hết phần Bài thực tế tối ưu và các câu máy để trống, chuyển chỗ 7 câu.",
-   "**Chưa chắc:** ba phần Phương trình bậc hai, Tần số, Xác suất không có câu nào do người gán để so. 142 câu xác suất do Claude xếp, chưa có người kiểm.",
-   "Còn 20 câu chưa có dạng không đưa vào danh sách sửa vì mỗi câu một kiểu hoặc chỉ có ở đề chuyên, ví dụ tìm $m$ để nghiệm là số nguyên (2 câu), cực trị ba biến (7 câu)."
+   "**Claude đọc lại:** toàn bộ 478 câu đề cương, sửa 16 câu; toàn bộ 165 bài nhiều ý trong đề thi, xếp lại theo từng ý. Với các câu đề thi còn lại: 100 câu bốc ngẫu nhiên ở ba phần Phương trình bậc hai, Lập phương trình, Tần số, không thấy câu nào xếp sai rõ; đọc hết phần Bài thực tế tối ưu và các câu máy để trống, chuyển chỗ 7 câu.",
+   "**Chưa chắc:** ba phần Phương trình bậc hai, Tần số, Xác suất không có câu nào do người gán để so. Câu xác suất ở đề thi do Claude xếp, chưa có người kiểm.",
+   "Còn 19 câu đề thi và 25 câu đề cương chưa có dạng, không đưa vào danh sách sửa vì mỗi câu một kiểu hoặc là cực trị hai, ba biến ở câu cuối đề."
   ]
  },
  "hk1": [
@@ -2429,5 +2509,1182 @@
    "ly_do": "THIẾU DẠNG: Cắt thanh vật liệu, số thanh ít nhất",
    "cd": "NCD00165"
   }
- ]
+ ],
+ "moi": {
+  "M02": [
+   "dc16.10",
+   "dc03.25",
+   "dc09.9",
+   "dc09.11",
+   "dc06.12",
+   "dc06.14",
+   "dc06.15",
+   "dc24.26",
+   "dc11.37",
+   "dc11.53",
+   "dc22.13",
+   "dc15.16",
+   "dc16.2"
+  ],
+  "M05": [
+   "dc10.43",
+   "dc07.9",
+   "dc07.11",
+   "dc14.10",
+   "dc14.11"
+  ],
+  "M31": [
+   "dc10.58",
+   "dc10.26",
+   "dc12.20",
+   "dc21.6"
+  ],
+  "M34": [
+   "dc10.27",
+   "dc21.10"
+  ],
+  "M28": [
+   "dc22.26",
+   "dc14.16"
+  ],
+  "M23": [
+   "dc01.23",
+   "dc07.15"
+  ],
+  "M06": [
+   "dc09.10",
+   "dc07.11",
+   "dc06.16"
+  ],
+  "M33": [
+   "dc10.10",
+   "dc12.22",
+   "dc19.6",
+   "dc21.13"
+  ],
+  "M32": [
+   "dc10.65",
+   "dc17.3",
+   "dc13.6"
+  ],
+  "M11": [
+   "dc04.41",
+   "dc24.13",
+   "dc12.12",
+   "dc14.14",
+   "dc21.15"
+  ],
+  "M03": [
+   "dc07.7",
+   "dc07.11",
+   "dc12.7",
+   "dc12.9",
+   "dc22.13",
+   "dc14.5",
+   "dc14.9",
+   "dc14.10"
+  ],
+  "M04": [
+   "dc07.10",
+   "dc11.31"
+  ],
+  "M24": [
+   "dc07.17",
+   "dc14.18"
+  ],
+  "M25": [
+   "dc11.21",
+   "dc11.49"
+  ],
+  "M29": [
+   "dc11.22"
+  ],
+  "M22": [
+   "dc11.33"
+  ],
+  "M07": [
+   "dc12.8",
+   "dc15.3",
+   "dc15.4",
+   "dc15.5",
+   "dc15.34"
+  ],
+  "M12": [
+   "dc22.21"
+  ]
+ },
+ "dc": {
+  "n": 478,
+  "ghi": [
+   {
+    "id": "dc10.33",
+    "dang": [
+     "NDB03677",
+     "NDB03672",
+     "NDB03674"
+    ],
+    "ghi": "THIẾU: viết PT đường thẳng song song (d) đi qua điểm thuộc (P) (ý c)",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc10.38",
+    "dang": [
+     "NDB03688"
+    ],
+    "ghi": "chứng minh luôn có nghiệm với mọi m (Δ≥0)",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc10.48",
+    "dang": [
+     "NDB00734"
+    ],
+    "ghi": "gần: tăng dân số nhập hai năm, bối cảnh không phải gửi tiền",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc10.51",
+    "dang": [
+     "NDB00729"
+    ],
+    "ghi": "PHÂN VÂN: hai xe ngược chiều gặp nhau sau 1 giờ (sổ NCD00158), nhưng ra một ẩn bậc hai; có thể NDB00729",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc10.56",
+    "dang": [
+     "NDB03704"
+    ],
+    "ghi": "dãy HDI vào 4 nhóm theo khoảng",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc10.57",
+    "dang": [
+     "NDB03704"
+    ],
+    "ghi": "ý a chọn ghép nhóm hay không",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc10.58",
+    "dang": [
+     "M31",
+     "NDB03706"
+    ],
+    "ghi": "biểu đồ cột ghép nhóm, lập bảng, nhận định tỉ lệ",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc10.60",
+    "dang": [
+     "NDB03706"
+    ],
+    "ghi": "vẽ biểu đồ đoạn thẳng từ bảng tần số tương đối",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc10.61",
+    "dang": [
+     "NDB03707"
+    ],
+    "ghi": "nhận biết phép thử ngẫu nhiên",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc03.4",
+    "dang": [
+     "NDB03671",
+     "NDB03674"
+    ],
+    "ghi": "HK1: ý b giải hệ phương trình",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc03.10",
+    "dang": [
+     "NDB00726",
+     "NDB03684",
+     "NDB00721"
+    ],
+    "ghi": "ý a A²=B² với B chứa x; ý b x² khử nhau còn bậc nhất; ý c,d ra tam thức",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc03.18",
+    "dang": [
+     "NDB04117"
+    ],
+    "ghi": "THIẾU: tìm m để đường thẳng đi qua một điểm (ý a)",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc03.19",
+    "dang": [
+     "NDB03679"
+    ],
+    "ghi": "THIẾU: tìm m để đường thẳng đi qua một điểm (ý a)",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc03.26",
+    "dang": [
+     "NDB03693",
+     "NDB04116"
+    ],
+    "ghi": "ý c,d (hiệu+tích, tổng bình phương+tích) thuộc NDB04116",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc18.6",
+    "dang": [],
+    "ghi": "THIẾU: cực trị ba biến, điều kiện bậc hai, biểu thức phân thức căn",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc18.7",
+    "dang": [],
+    "ghi": "THIẾU: cực trị ba biến, điều kiện tổng, biểu thức căn",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc18.8",
+    "dang": [
+     "NDB01210"
+    ],
+    "ghi": "bể có nắp, đáy vuông, thể tích cố định",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc22.26",
+    "dang": [
+     "M28"
+    ],
+    "ghi": "mô hình giảm giá (giống NDB01203) nhưng có giá vốn, hỏi lợi nhuận lớn nhất",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc18.11",
+    "dang": [],
+    "ghi": "THIẾU: tổng bình phương khối lượng ba phần của một tổng cố định, so sánh tăng giảm và tìm GTNN (gần NDB01208)",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc09.2",
+    "dang": [
+     "NDB03706",
+     "NDB03704"
+    ],
+    "ghi": "cỡ áo, dãy chiều cao",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc09.5",
+    "dang": [
+     "NDB03672",
+     "NDB03674"
+    ],
+    "ghi": "THIẾU: viết PT đường thẳng qua hai điểm của (P) (ý b)",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc09.6",
+    "dang": [
+     "NDB00724",
+     "NDB03684",
+     "NDB00822"
+    ],
+    "ghi": "PHÂN VÂN: ý 6 chứa căn √x, thuộc NCD00160 (NDB00822/NDB00824), chưa kiểm sổ đó",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc09.7",
+    "dang": [
+     "NDB03689",
+     "NDB03688",
+     "NDB03684"
+    ],
+    "ghi": "ý 3 nghiệm là số nguyên âm lớn nhất, rồi tìm nghiệm còn lại",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc15.17",
+    "dang": [
+     "NDB03697",
+     "NDB03688"
+    ],
+    "ghi": "ý 1 hai nghiệm đối nhau (S=0)",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc09.13",
+    "dang": [
+     "NDB00731"
+    ],
+    "ghi": "có nghỉ, cho tổng thời gian",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc09.14",
+    "dang": [
+     "NDB00737"
+    ],
+    "ghi": "có nghỉ, cho tổng thời gian; đổi vận tốc lúc về nhưng hai lượt riêng",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc09.22",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến, điều kiện tổng, biểu thức căn",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc14.23",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến điều kiện bậc hai (mục D NCD00192, gần NDB01389)",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc09.24",
+    "dang": [
+     "NDB01396"
+    ],
+    "ghi": "PHÂN VÂN: đề lỗi chữ ở điều kiện; chứng minh BĐT phân thức ba biến",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc09.25",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến điều kiện bậc hai (tích xy)",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc10.7",
+    "dang": [
+     "NDB03703"
+    ],
+    "ghi": "biểu đồ hình quạt, hình scan khó đọc",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc10.8",
+    "dang": [
+     "NDB03706"
+    ],
+    "ghi": "biểu đồ đoạn thẳng ghép nhóm",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc10.10",
+    "dang": [
+     "M33"
+    ],
+    "ghi": "lấy lần lượt ba viên cho đến hết",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc10.18",
+    "dang": [
+     "NDB03684"
+    ],
+    "ghi": "Đ/S về hệ số, tổng hệ số, dấu và tích nghiệm",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc10.19",
+    "dang": [
+     "NDB03703"
+    ],
+    "ghi": "Đúng/Sai biểu đồ cột không ghép nhóm",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc10.20",
+    "dang": [
+     "NDB03706"
+    ],
+    "ghi": "Đúng/Sai biểu đồ đoạn thẳng ghép nhóm",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc10.21",
+    "dang": [
+     "NDB03709"
+    ],
+    "ghi": "Đúng/Sai, hai vòng quay",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc10.63",
+    "dang": [
+     "NDB03708"
+    ],
+    "ghi": "liệt kê kết quả thuận lợi",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc04.4",
+    "dang": [
+     "NDB03687"
+    ],
+    "ghi": "PHÂN VÂN: điều kiện a≠0 để là PT bậc hai, sổ không có dạng riêng",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc04.10",
+    "dang": [
+     "NDB04114"
+    ],
+    "ghi": "trắc nghiệm",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.11",
+    "dang": [
+     "NDB00729"
+    ],
+    "ghi": "trắc nghiệm",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.25",
+    "dang": [
+     "NDB03695",
+     "NDB03687"
+    ],
+    "ghi": "ý a chứng minh PT cụ thể có hai nghiệm phân biệt",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc04.36",
+    "dang": [
+     "NDB03679",
+     "NDB04117",
+     "NDB03677"
+    ],
+    "ghi": "PHÂN VÂN: ý c,d,e dấu hoành độ giao điểm của (P),(d); sổ chỉ có 03699 (PT thuần) và 03679",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc04.41",
+    "dang": [
+     "M11"
+    ],
+    "ghi": "nghỉ giữa đường rồi tăng vận tốc (sổ NDB00729 cũng nhận kiểu này)",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.44",
+    "dang": [
+     "NDB00731"
+    ],
+    "ghi": "có nghỉ, cho tổng thời gian",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.51",
+    "dang": [
+     "NDB04116"
+    ],
+    "ghi": "số có hai chữ số, hiệu và tích",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.52",
+    "dang": [
+     "NDB04116"
+    ],
+    "ghi": "phân số",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.53",
+    "dang": [
+     "NDB04116"
+    ],
+    "ghi": "PHÂN VÂN: biết tổng và tổng lập phương; có thể tính tích rồi NDB03693",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.54",
+    "dang": [
+     "NDB04116"
+    ],
+    "ghi": "PHÂN VÂN: biết tổng và tổng bình phương (tích suy ra được, có thể NDB03693)",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.60",
+    "dang": [
+     "NDB04113"
+    ],
+    "ghi": "cắt góc gấp thùng biết dung tích",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.61",
+    "dang": [
+     "NDB04113"
+    ],
+    "ghi": "PHÂN VÂN: nửa chu vi 110 và tích 2856 = biết tổng và tích (NDB03693)",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.66",
+    "dang": [
+     "NDB04115"
+    ],
+    "ghi": "cây mỗi bạn, tổng 15 bạn",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.69",
+    "dang": [
+     "NDB04115"
+    ],
+    "ghi": "PHÂN VÂN: tổng ghế tăng 254 (xy cố định, PT một ẩn bậc hai) có thể NDB00716 ở NCD00158",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.71",
+    "dang": [
+     "NDB04115"
+    ],
+    "ghi": "số người đổi, ngày công cố định",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc04.78",
+    "dang": [
+     "NDB03703",
+     "NDB03702"
+    ],
+    "ghi": "ý c tính trung bình từ bảng tần số (không có dạng riêng)",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc04.79",
+    "dang": [
+     "NDB03703"
+    ],
+    "ghi": "biểu đồ cột kép so sánh hai tháng, tính tăng trưởng",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc04.83",
+    "dang": [
+     "NDB03706",
+     "NDB03704"
+    ],
+    "ghi": "THIẾU: số trung bình mẫu số liệu ghép nhóm (ý d)",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc20.3",
+    "dang": [
+     "NDB03702"
+    ],
+    "ghi": "công thức tần số tương đối",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc20.10",
+    "dang": [
+     "NDB03704"
+    ],
+    "ghi": "PHÂN VÂN: 01 hay 04 (tỉ lệ số liệu nằm trong một khoảng, không có nhóm đủ bộ)",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc20.12",
+    "dang": [
+     "NDB03706",
+     "NDB03704"
+    ],
+    "ghi": "hình quạt theo lớp ghép nhóm",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc20.15",
+    "dang": [
+     "NDB03702"
+    ],
+    "ghi": "bảng tần suất, tìm N",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc20.16",
+    "dang": [
+     "NDB03706",
+     "NDB03704"
+    ],
+    "ghi": "diện tích cột",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc20.21",
+    "dang": [
+     "NDB03705"
+    ],
+    "ghi": "số liệu cho bằng lời theo nhóm",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc20.22",
+    "dang": [
+     "NDB03704"
+    ],
+    "ghi": "hình bảng bị cắt mất dòng, thiếu số liệu",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc20.25",
+    "dang": [
+     "NDB03705"
+    ],
+    "ghi": "THIẾU: số trung bình mẫu số liệu ghép nhóm (ý c)",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc05.1",
+    "dang": [
+     "NDB03708",
+     "NDB03703"
+    ],
+    "ghi": "bài thống kê (đọc biểu đồ cột kép) + xác suất chọn một ngày",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc05.2",
+    "dang": [
+     "NDB00729"
+    ],
+    "ghi": "đề lỗi chữ (\"với vận tốc xe tải 10 km/h\" nghĩa là hơn 10 km/h); hai xe cùng đi A→B, đến cùng lúc",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc05.4",
+    "dang": [],
+    "ghi": "THIẾU: vận tốc tối thiểu để đón xe, hình học (hệ thức lượng / sin), gần M21",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc17.2",
+    "dang": [
+     "NDB03703",
+     "NDB03702"
+    ],
+    "ghi": "bảng thống kê số liệu năm, không phải tần số; có ý trung bình mỗi tháng",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc11.23",
+    "dang": [
+     "NDB01210"
+    ],
+    "ghi": "chiều cao cho sẵn, đáy ab cố định",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc07.10",
+    "dang": [
+     "M04",
+     "NDB03699",
+     "NDB03688"
+    ],
+    "ghi": "ý b x1<0≤x2 xét dấu hai nghiệm",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc07.12",
+    "dang": [],
+    "ghi": "THIẾU: chứng minh BĐT từ điều kiện phương trình có nghiệm (Δ≥0), mũ cao",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc07.14",
+    "dang": [],
+    "ghi": "THIẾU: biết tổng độ dài dây, chia ba đoạn uốn hình vuông, tổng diện tích nhỏ nhất (mục D NCD00165, gần NDB01208)",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc07.17",
+    "dang": [
+     "M24"
+    ],
+    "ghi": "PHÂN VÂN: có thể M24 (HCN nội tiếp đường tròn, đường chéo = đường kính)",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc23.1",
+    "dang": [],
+    "ghi": "THIẾU: cực trị ba biến phân thức",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc23.2",
+    "dang": [],
+    "ghi": "THIẾU: cực trị ba biến phân thức",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc23.3",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến biểu thức căn ở mẫu",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc23.4",
+    "dang": [
+     "NDB01397"
+    ],
+    "ghi": "chứng minh ba biến căn, điều kiện bậc hai (khó hơn mẫu)",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc24.5",
+    "dang": [
+     "NDB03687"
+    ],
+    "ghi": "PHÂN VÂN: điều kiện a≠0 để là PT bậc hai, sổ không có dạng riêng",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc24.11",
+    "dang": [
+     "NDB03693"
+    ],
+    "ghi": "lập PT nhận hai số cho sẵn",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc24.13",
+    "dang": [
+     "M11"
+    ],
+    "ghi": "trắc nghiệm; nửa đường tăng, nửa sau giảm vận tốc, đến đúng dự định",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc24.22",
+    "dang": [
+     "NDB03672",
+     "NDB03671"
+    ],
+    "ghi": "HK1: ý d giao điểm hai đường thẳng",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc24.23",
+    "dang": [
+     "NDB03705"
+    ],
+    "ghi": "Đúng/Sai",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc24.28",
+    "dang": [
+     "NDB00724",
+     "NDB00725"
+    ],
+    "ghi": "THIẾU: PT bậc bốn hồi quy (ý d); PHÂN VÂN: ý e,f chứa căn thuộc NCD00160 (NDB00822/NDB00824), chưa kiểm sổ đó",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc24.29",
+    "dang": [
+     "NDB04113"
+    ],
+    "ghi": "PHÂN VÂN: cắt góc gấp hộp biết diện tích; rút ra nửa chu vi 40 và tích 375 (NDB03693)",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc24.32",
+    "dang": [
+     "NDB00731"
+    ],
+    "ghi": "PHÂN VÂN: hiệu vận tốc xuôi–ngược 5 cho biết dòng nước, một ẩn; không phải NDB00712",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc11.10",
+    "dang": [
+     "NDB04113"
+    ],
+    "ghi": "chu vi + diện tích đổi nhưng xy không khử nhau, một ẩn bậc hai",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc11.14",
+    "dang": [
+     "NDB00731"
+    ],
+    "ghi": "có nghỉ, tổng thời gian suy từ giờ",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc11.15",
+    "dang": [
+     "NDB03695",
+     "NDB03687"
+    ],
+    "ghi": "ý đầu chứng minh PT cụ thể có hai nghiệm phân biệt",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc11.21",
+    "dang": [
+     "M25"
+    ],
+    "ghi": "PHÂN VÂN: có thể M24; HCN diện tích cố định, tìm diện tích nhỏ nhất phần hình tròn ngoài",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc11.25",
+    "dang": [
+     "NDB01208"
+    ],
+    "ghi": "rào ba cạnh dựa tường",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc11.26",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến điều kiện chứa căn",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc11.27",
+    "dang": [],
+    "ghi": "THIẾU: cực trị ba biến biểu thức căn",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc11.28",
+    "dang": [],
+    "ghi": "THIẾU: cực trị ba biến điều kiện bậc nhất, biểu thức bậc hai",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc11.36",
+    "dang": [
+     "NDB00731"
+    ],
+    "ghi": "có nghỉ, tổng thời gian",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc11.49",
+    "dang": [
+     "M25"
+    ],
+    "ghi": "PHÂN VÂN: có thể M24; HCN diện tích cố định, tìm cạnh để phần cỏ nhỏ nhất",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc12.3",
+    "dang": [
+     "NDB03693"
+    ],
+    "ghi": "lập PT nhận hai số cho sẵn",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc12.4",
+    "dang": [
+     "NDB03693",
+     "NDB04116"
+    ],
+    "ghi": "ý c u²+v²=13, uv=6 thuộc NDB04116",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc12.7",
+    "dang": [
+     "NDB03698",
+     "NDB03697",
+     "NDB03692",
+     "M03"
+    ],
+    "ghi": "ý a,e dạng không đối xứng/hạ bậc; ý b,c đối xứng; ý d biết nghiệm tính bình phương hiệu",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc12.12",
+    "dang": [
+     "M11"
+    ],
+    "ghi": "đổi vận tốc giữa đường, cho tổng thời gian",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc12.21",
+    "dang": [
+     "NDB03708",
+     "NDB03707"
+    ],
+    "ghi": "đề ghi 20 viên nhưng số 1 đến 30 (lệch đề)",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc12.22",
+    "dang": [
+     "M33"
+    ],
+    "ghi": "xếp ba bạn vào ba ghế",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc13.6",
+    "dang": [
+     "M32"
+    ],
+    "ghi": "chọn một sản phẩm từ bảng số lỗi",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc13.15",
+    "dang": [
+     "NDB03695"
+    ],
+    "ghi": "PHÂN VÂN: có điều kiện √(x1+x2)=x1x2 để tìm a trước rồi tính A",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc22.21",
+    "dang": [
+     "NDB00731",
+     "M12"
+    ],
+    "ghi": "ẩn là quãng đường",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc22.23",
+    "dang": [
+     "NDB01397"
+    ],
+    "ghi": "chứng minh ba biến căn, điều kiện xyz",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc22.24",
+    "dang": [],
+    "ghi": "THIẾU: cực trị ba biến phân thức căn",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc14.5",
+    "dang": [
+     "M03",
+     "NDB03684"
+    ],
+    "ghi": "ý g,h: Δ là bình phương theo m, tính hai nghiệm theo m",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc14.10",
+    "dang": [
+     "NDB03698",
+     "NDB03699",
+     "NDB03687",
+     "M03",
+     "M05"
+    ],
+    "ghi": "ý b trái dấu và x1=4",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc14.14",
+    "dang": [
+     "M11"
+    ],
+    "ghi": "đi 1/3 quãng đường rồi giảm vận tốc, muộn 20 phút",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc14.16",
+    "dang": [
+     "M28"
+    ],
+    "ghi": "tăng giá, có giá vốn, lợi nhuận lớn nhất",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc14.17",
+    "dang": [
+     "NDB01383"
+    ],
+    "ghi": "PHÂN VÂN: công thức cho sẵn, bối cảnh y học; tìm GTLN x²(15−x)",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc14.19",
+    "dang": [
+     "NDB01210"
+    ],
+    "ghi": "không nắp, chiều cao cho sẵn",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc14.20",
+    "dang": [],
+    "ghi": "THIẾU: biết tổng độ dài dây, chia ba đoạn uốn hình vuông, tổng diện tích nhỏ nhất (mục D NCD00165, gần NDB01208)",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc14.21",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến biểu thức căn",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc14.22",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến đối xứng biểu thức phân thức (đặt xy), gần NDB01389",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc14.24",
+    "dang": [],
+    "ghi": "PHÂN VÂN: giải phương trình chứa căn, thuộc NCD00160 (NDB00822/00824), ngoài ba sổ của lô",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc15.27",
+    "dang": [],
+    "ghi": "PHÂN VÂN: giải phương trình chứa căn, thuộc NCD00160 (NDB00822/00824), ngoài ba sổ của lô",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc15.28",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến điều kiện x+2y=3, biểu thức phân thức (Cô-si/Bunyakovsky), gần NDB01390",
+    "nhan": "BDT"
+   },
+   {
+    "id": "dc15.30",
+    "dang": [
+     "NDB00513"
+    ],
+    "ghi": "hai loại cây, hai ràng buộc biên, nghiệm hệ nguyên (6; 2)",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc15.31",
+    "dang": [
+     "NDB01210"
+    ],
+    "ghi": "có nắp, dài gấp đôi rộng",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc15.36",
+    "dang": [
+     "NDB01208"
+    ],
+    "ghi": "rào ba cạnh dựa tường",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc16.6",
+    "dang": [
+     "NDB03695"
+    ],
+    "ghi": "điều kiện x1=2x2 không cần dùng",
+    "nhan": "HS"
+   },
+   {
+    "id": "dc16.16",
+    "dang": [],
+    "ghi": "THIẾU: tổng diện tích hình vuông giữa và bốn tam giác cân, tam thức nhỏ nhất (gần NDB01630)",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc16.18",
+    "dang": [
+     "NDB03673"
+    ],
+    "ghi": "THIẾU: HCN nội tiếp parabol diện tích lớn nhất (cực trị bậc ba, gần M25); ý dẫn tìm parabol",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc16.19",
+    "dang": [],
+    "ghi": "THIẾU: diện tích tam giác BDE theo tỉ số đồng dạng DE∥BC, lớn nhất (tam thức)",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc19.6",
+    "dang": [
+     "M33"
+    ],
+    "ghi": "rút ba thẻ không hoàn lại",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc21.2",
+    "dang": [
+     "NDB03703"
+    ],
+    "ghi": "biểu đồ cột kép; ý b so sánh trung bình cộng",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc21.3",
+    "dang": [
+     "NDB03703"
+    ],
+    "ghi": "biểu đồ tranh",
+    "nhan": "TS"
+   },
+   {
+    "id": "dc21.10",
+    "dang": [
+     "M34"
+    ],
+    "ghi": "biết quan hệ giữa hai xác suất, tìm số bi mỗi màu",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc21.11",
+    "dang": [
+     "NDB03708"
+    ],
+    "ghi": "ý b gộp hai túi",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc21.13",
+    "dang": [
+     "M33"
+    ],
+    "ghi": "chọn ba đoạn thẳng, điều kiện tam giác",
+    "nhan": "XS"
+   },
+   {
+    "id": "dc21.15",
+    "dang": [
+     "M11"
+    ],
+    "ghi": "dừng 10 phút giữa đường rồi tăng vận tốc, ẩn là quãng đường AB",
+    "nhan": "LPT"
+   },
+   {
+    "id": "dc21.20",
+    "dang": [
+     "NDB01210"
+    ],
+    "ghi": "đáy vuông, thể tích 27",
+    "nhan": "TU"
+   },
+   {
+    "id": "dc21.21",
+    "dang": [],
+    "ghi": "THIẾU: cực trị hai biến điều kiện a²+b²=2, biểu thức phân thức",
+    "nhan": "BDT"
+   }
+  ]
+ }
 }

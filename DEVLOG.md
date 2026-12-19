@@ -85520,3 +85520,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Đo:** kiểm mù 120 ý, trùng 117.
 - **Chờ Thùy:** hai mục chưa chọn (câu thu thập dữ liệu; các dạng quá ít câu) và cho phép ghi bản đồ lên ERP, trong đó xoá 3 dạng đã dồn. Trang: `reports/ban-do-dai-8-hk2.html`.
 - **Dựng lại:** `kho-rules/dai/lo/k8-hk2-ban-do/`: `tach-y.mjs` → (trạm xếp ý theo `brief-y.md`) → `gom.mjs` → `quyet.mjs` → `trang.mjs`; thay đổi bản đồ ở `ban-do-moi.mjs`, ý sửa tay ở `y-tay.json`.
+
+## 19/12 — Đại 9 HK2, lượt 2: thêm 23 đề cương Thùy tải, đếm bài nhiều ý theo từng ý (chưa ghi DB)
+
+- **Làm:** đọc 23 bản đề cương học kì 2 (639 câu). Gom lại: 2.074 câu, lọc trùng còn 1.860, gồm 1.341 câu đề thi và 519 câu chỉ có ở đề cương. Học kì 2 có 816 câu đề thi, 74 câu chưa có dạng khớp. Trang duyệt còn 39 mục: thêm 3 mục thêm dạng thấy nhờ đề cương, đổi 2 mục về dạng trước đây định bỏ. Thêm cột Đề cương, đếm riêng.
+- **Sai / sửa:** (1) lượt 1 xếp cả bài nhiều ý vào một dạng, trái luật Thùy "3 ý thì 3 dạng" (`spec-so-tay-kien-thuc.md` §2b.4). Đọc lại 165 bài nhiều ý của đề thi, 61 bài có thêm dạng. Dạng chứng minh luôn có hai nghiệm từ 0 lên 10 câu, mô tả không gian mẫu lên 18. (2) Lọc trùng so chữ bỏ sót câu cùng số đổi lời kể: quét thêm theo bộ số, gộp thêm 21 cặp. (3) Một dòng hình bị đọc thành câu làm lệch số thứ tự của đề cương 16: `gop-dang.mjs` nay so đề trạm đã đọc với đề hiện tại.
+- **Đo:** 478 câu đề cương trạm xếp, Claude đọc lại hết, sửa 16 câu. 25 câu không có dạng. Việc xếp 165 bài nhiều ý của đề thi do Claude đọc một lượt, chưa có lượt kiểm thứ hai.
+- **Còn thiếu:** đề cương "Ôn tập giữa học kì 2 Toán 9 năm 2025–2026 trường THCS Ngọc Thụy". Chờ Thùy duyệt `reports/ban-do-dai-9-hk2.html`.
+- **Dựng lại:** `kho-rules/dai/lo/`: `k9-hk2-nguon/doc-de-cuong.mjs` → `gom.mjs` → `k9-hk2-loc-trung/so.mjs` → `k9-hk2-nguon/phu.mjs` → `k9-hk2-ban-do/dc/gop-dang.mjs` → `gom-cay.mjs` → `viet-sua.mjs` → `gom-cay.mjs` → `trang.mjs`. Dạng thêm cho bài nhiều ý: `y/them.json`.

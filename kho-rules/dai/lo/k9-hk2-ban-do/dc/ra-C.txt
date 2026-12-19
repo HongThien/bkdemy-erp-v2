@@ -1,0 +1,137 @@
+dc10.53 | NDB03701 |
+dc10.56 | NDB03704 | dãy HDI vào 4 nhóm theo khoảng
+dc10.57 | NDB03704 | ý a chọn ghép nhóm hay không
+dc10.58 | NDB03706 NDB03705 | biểu đồ cột ghép nhóm, lập bảng, nhận định tỉ lệ
+dc10.59 | NDB03706 NDB03705 |
+dc10.60 | NDB03706 | vẽ biểu đồ đoạn thẳng từ bảng tần số tương đối
+dc01.1 | NDB03705 |
+dc01.3 | NDB03706 |
+dc01.5 | NDB03705 |
+dc01.20 | NDB03705 |
+dc09.1 | NDB03703 NDB03701 |
+dc09.2 | NDB03706 NDB03704 | cỡ áo, dãy chiều cao
+dc10.2 | NDB03706 |
+dc10.3 | NDB03705 |
+dc10.4 | NDB03702 |
+dc10.5 | NDB03702 |
+dc10.6 | NDB03702 |
+dc10.7 | NDB03703 | biểu đồ hình quạt, hình scan khó đọc
+dc10.8 | NDB03706 | biểu đồ đoạn thẳng ghép nhóm
+dc10.19 | NDB03703 | Đúng/Sai biểu đồ cột không ghép nhóm
+dc10.20 | NDB03706 | Đúng/Sai biểu đồ đoạn thẳng ghép nhóm
+dc10.26 | NDB03706 |
+dc10.54 | NDB03703 |
+dc10.55 | NDB03703 |
+dc04.72 | NDB03701 |
+dc04.73 | NDB03701 |
+dc04.74 | NDB03703 |
+dc04.75 | NDB03703 NDB03701 |
+dc04.76 | NDB03701 |
+dc04.77 | NDB03701 |
+dc04.78 | NDB03703 NDB03702 | ý c tính trung bình từ bảng tần số (không có dạng riêng)
+dc04.79 | NDB03703 | biểu đồ cột kép so sánh hai tháng, tính tăng trưởng
+dc04.80 | NDB03703 |
+dc04.81 | NDB03703 |
+dc04.82 | NDB03706 NDB03704 |
+dc04.83 | NDB03706 NDB03704 | THIẾU: số trung bình mẫu số liệu ghép nhóm (ý d)
+dc20.1 | NDB03701 |
+dc20.2 | NDB03703 |
+dc20.3 | NDB03702 | công thức tần số tương đối
+dc20.4 | NDB03702 |
+dc20.5 | NDB03701 |
+dc20.6 | NDB03701 |
+dc20.7 | NDB03701 |
+dc20.8 | NDB03701 |
+dc20.9 | NDB03704 |
+dc20.10 | NDB03704 | PHÂN VÂN: 01 hay 04 (tỉ lệ số liệu nằm trong một khoảng, không có nhóm đủ bộ)
+dc20.11 | NDB03704 |
+dc20.12 | NDB03706 NDB03704 | hình quạt theo lớp ghép nhóm
+dc20.13 | NDB03705 |
+dc20.14 | NDB03705 |
+dc20.15 | NDB03702 | bảng tần suất, tìm N
+dc20.16 | NDB03706 NDB03704 | diện tích cột
+dc20.17 | NDB03701 |
+dc20.18 | NDB03706 |
+dc20.19 | NDB03704 |
+dc20.20 | NDB03704 |
+dc20.21 | NDB03705 | số liệu cho bằng lời theo nhóm
+dc20.22 | NDB03704 | hình bảng bị cắt mất dòng, thiếu số liệu
+dc20.23 | NDB03704 |
+dc20.24 | NDB03704 |
+dc20.25 | NDB03705 | THIẾU: số trung bình mẫu số liệu ghép nhóm (ý c)
+dc20.26 | NDB03706 NDB03705 |
+dc20.27 | NDB03706 |
+dc20.28 | NDB03706 NDB03705 |
+dc05.1 | NDB03708 NDB03703 | bài thống kê (đọc biểu đồ cột kép) + xác suất chọn một ngày
+dc17.2 | NDB03703 NDB03702 | bảng thống kê số liệu năm, không phải tần số; có ý trung bình mỗi tháng
+dc24.14 | NDB03701 |
+dc24.15 | NDB03704 |
+dc24.16 | NDB03702 |
+dc24.17 | NDB03702 |
+dc24.18 | NDB03701 |
+dc24.19 | NDB03706 NDB03704 |
+dc24.23 | NDB03705 | Đúng/Sai
+dc11.1 | NDB03703 NDB03702 |
+dc11.2 | NDB03706 |
+dc11.29 | NDB03706 |
+dc11.40 | NDB03705 |
+dc11.45 | NDB03706 |
+dc11.50 | NDB03705 |
+dc12.17 | NDB03706 NDB03704 |
+dc12.18 | NDB03706 NDB03705 |
+dc12.19 | NDB03703 |
+dc12.20 | NDB03703 NDB03702 |
+dc13.3 | NDB03703 |
+dc13.5 | NDB03701 |
+dc13.7 | NDB03705 |
+dc13.9 | NDB03704 |
+dc19.1 | NDB03701 |
+dc19.2 | NDB03703 NDB03701 |
+dc19.3 | NDB03704 |
+dc21.1 | NDB03703 |
+dc21.2 | NDB03703 | biểu đồ cột kép; ý b so sánh trung bình cộng
+dc21.3 | NDB03703 | biểu đồ tranh
+dc21.4 | NDB03703 NDB03702 |
+dc21.5 | NDB03706 |
+dc21.6 | NDB03705 |
+dc21.7 | NDB03706 NDB03705 |
+dc10.61 | NDB03707 | nhận biết phép thử ngẫu nhiên
+dc09.3 | NDB03709 NDB03707 |
+dc10.27 | M34 |
+dc01.2 | NDB03709 |
+dc01.6 | NDB03709 |
+dc01.21 | NDB03708 |
+dc09.4 | NDB03709 |
+dc10.9 | NDB03707 |
+dc10.10 | M33 | lấy lần lượt ba viên cho đến hết
+dc10.11 | NDB03708 |
+dc10.21 | NDB03709 | Đúng/Sai, hai vòng quay
+dc10.62 | NDB03707 |
+dc10.63 | NDB03708 | liệt kê kết quả thuận lợi
+dc10.65 | M32 |
+dc17.3 | M32 |
+dc11.3 | NDB03709 |
+dc11.4 | NDB03709 |
+dc11.5 | NDB03709 NDB03707 |
+dc11.30 | NDB03708 |
+dc11.35 | NDB03708 |
+dc11.41 | NDB03708 |
+dc11.46 | NDB03708 |
+dc11.51 | NDB03709 |
+dc12.21 | NDB03708 NDB03707 | đề ghi 20 viên nhưng số 1 đến 30 (lệch đề)
+dc12.22 | M33 | xếp ba bạn vào ba ghế
+dc12.23 | NDB03709 NDB03707 |
+dc12.24 | NDB03709 NDB03707 |
+dc13.4 | NDB03709 |
+dc13.6 | M32 | chọn một sản phẩm từ bảng số lỗi
+dc13.8 | NDB03709 |
+dc13.10 | NDB03708 |
+dc19.5 | NDB03708 |
+dc19.6 | M33 | rút ba thẻ không hoàn lại
+dc19.7 | NDB03709 |
+dc21.8 | NDB03708 |
+dc21.10 | M34 | biết quan hệ giữa hai xác suất, tìm số bi mỗi màu
+dc21.11 | NDB03708 | ý b gộp hai túi
+dc21.12 | NDB03709 |
+dc21.13 | M33 | chọn ba đoạn thẳng, điều kiện tam giác
+dc21.14 | NDB03709 |

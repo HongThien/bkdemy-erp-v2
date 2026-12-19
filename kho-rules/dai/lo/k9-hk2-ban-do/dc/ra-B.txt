@@ -1,0 +1,145 @@
+dc18.6 |  | THIẾU: cực trị ba biến, điều kiện bậc hai, biểu thức phân thức căn
+dc18.7 |  | THIẾU: cực trị ba biến, điều kiện tổng, biểu thức căn
+dc09.22 |  | THIẾU: cực trị hai biến, điều kiện tổng, biểu thức căn
+dc14.23 |  | THIẾU: cực trị hai biến điều kiện bậc hai (mục D NCD00192, gần NDB01389)
+dc09.24 | NDB01396 | PHÂN VÂN: đề lỗi chữ ở điều kiện; chứng minh BĐT phân thức ba biến
+dc09.25 |  | THIẾU: cực trị hai biến điều kiện bậc hai (tích xy)
+dc07.12 |  | THIẾU: chứng minh BĐT từ điều kiện phương trình có nghiệm (Δ≥0), mũ cao
+dc23.1 |  | THIẾU: cực trị ba biến phân thức
+dc23.2 |  | THIẾU: cực trị ba biến phân thức
+dc23.3 |  | THIẾU: cực trị hai biến biểu thức căn ở mẫu
+dc23.4 | NDB01397 | chứng minh ba biến căn, điều kiện bậc hai (khó hơn mẫu)
+dc11.26 |  | THIẾU: cực trị hai biến điều kiện chứa căn
+dc11.27 |  | THIẾU: cực trị ba biến biểu thức căn
+dc11.28 |  | THIẾU: cực trị ba biến điều kiện bậc nhất, biểu thức bậc hai
+dc22.23 | NDB01397 | chứng minh ba biến căn, điều kiện xyz
+dc22.24 |  | THIẾU: cực trị ba biến phân thức căn
+dc14.21 |  | THIẾU: cực trị hai biến biểu thức căn
+dc14.22 |  | THIẾU: cực trị hai biến đối xứng biểu thức phân thức (đặt xy), gần NDB01389
+dc14.24 |  | PHÂN VÂN: giải phương trình chứa căn, thuộc NCD00160 (NDB00822/00824), ngoài ba sổ của lô
+dc15.27 |  | PHÂN VÂN: giải phương trình chứa căn, thuộc NCD00160 (NDB00822/00824), ngoài ba sổ của lô
+dc15.28 |  | THIẾU: cực trị hai biến điều kiện x+2y=3, biểu thức phân thức (Cô-si/Bunyakovsky), gần NDB01390
+dc21.21 |  | THIẾU: cực trị hai biến điều kiện a²+b²=2, biểu thức phân thức
+dc22.14 | NDB04116 |
+dc10.47 | NDB04116 |
+dc10.48 | NDB00734 | gần: tăng dân số nhập hai năm, bối cảnh không phải gửi tiền
+dc10.49 | NDB00735 |
+dc10.50 | NDB00733 |
+dc10.51 | NDB00711 | PHÂN VÂN: hai xe ngược chiều gặp nhau sau 1 giờ (sổ NCD00158), nhưng ra một ẩn bậc hai; có thể NDB00729
+dc04.58 | NDB04113 |
+dc03.27 | NDB00732 |
+dc03.28 | NDB00729 |
+dc03.29 | NDB04113 |
+dc03.30 | NDB00733 |
+dc03.31 | NDB04115 |
+dc01.7 | NDB00732 |
+dc09.12 | NDB04113 |
+dc09.13 | NDB00731 | có nghỉ, cho tổng thời gian
+dc09.14 | NDB00737 | có nghỉ, cho tổng thời gian; đổi vận tốc lúc về nhưng hai lượt riêng
+dc09.15 | NDB04114 |
+dc09.16 | NDB00732 |
+dc09.17 | NDB04115 |
+dc04.10 | NDB04114 | trắc nghiệm
+dc04.11 | NDB00729 | trắc nghiệm
+dc04.40 | NDB00729 |
+dc04.41 | M11 | nghỉ giữa đường rồi tăng vận tốc (sổ NDB00729 cũng nhận kiểu này)
+dc04.42 | NDB00729 |
+dc04.43 | NDB00729 |
+dc04.44 | NDB00731 | có nghỉ, cho tổng thời gian
+dc04.45 | NDB00731 |
+dc04.46 | NDB00731 |
+dc04.48 | NDB00732 |
+dc04.49 | NDB00732 |
+dc04.50 | NDB00732 |
+dc04.51 | NDB04116 | số có hai chữ số, hiệu và tích
+dc04.52 | NDB04116 | phân số
+dc04.53 | NDB04116 | PHÂN VÂN: biết tổng và tổng lập phương; có thể tính tích rồi NDB03693
+dc04.54 | NDB04116 | PHÂN VÂN: biết tổng và tổng bình phương (tích suy ra được, có thể NDB03693)
+dc04.55 | NDB04116 |
+dc04.56 | NDB04113 |
+dc04.57 | NDB04114 |
+dc04.59 | NDB04114 |
+dc04.60 | NDB04113 | cắt góc gấp thùng biết dung tích
+dc04.61 | NDB04113 | PHÂN VÂN: nửa chu vi 110 và tích 2856 = biết tổng và tích (NDB03693)
+dc04.62 | NDB04115 |
+dc04.63 | NDB04115 |
+dc04.64 | NDB04115 |
+dc04.65 | NDB04115 |
+dc04.66 | NDB04115 | cây mỗi bạn, tổng 15 bạn
+dc04.67 | NDB04115 |
+dc04.68 | NDB04115 |
+dc04.69 | NDB04115 | PHÂN VÂN: tổng ghế tăng 254 (xy cố định, PT một ẩn bậc hai) có thể NDB00716 ở NCD00158
+dc04.70 | NDB04115 |
+dc04.71 | NDB04115 | số người đổi, ngày công cố định
+dc05.2 | NDB00729 | đề lỗi chữ ("với vận tốc xe tải 10 km/h" nghĩa là hơn 10 km/h); hai xe cùng đi A→B, đến cùng lúc
+dc05.3 | NDB00731 |
+dc07.2 | NDB00729 |
+dc07.3 | NDB00732 |
+dc22.15 | NDB04113 |
+dc22.22 | NDB00731 |
+dc24.13 | M11 | trắc nghiệm; nửa đường tăng, nửa sau giảm vận tốc, đến đúng dự định
+dc24.29 | NDB04113 | PHÂN VÂN: cắt góc gấp hộp biết diện tích; rút ra nửa chu vi 40 và tích 375 (NDB03693)
+dc24.30 | NDB04113 |
+dc24.31 | NDB00733 |
+dc24.32 | NDB00731 | PHÂN VÂN: hiệu vận tốc xuôi–ngược 5 cho biết dòng nước, một ẩn; không phải NDB00712
+dc24.33 | NDB00734 |
+dc11.10 | NDB04113 | chu vi + diện tích đổi nhưng xy không khử nhau, một ẩn bậc hai
+dc11.12 | NDB00732 |
+dc11.14 | NDB00731 | có nghỉ, tổng thời gian suy từ giờ
+dc11.36 | NDB00731 | có nghỉ, tổng thời gian
+dc11.52 | NDB00729 |
+dc12.11 | NDB04115 |
+dc12.12 | M11 | đổi vận tốc giữa đường, cho tổng thời gian
+dc12.13 | NDB00731 |
+dc12.14 | NDB04115 |
+dc12.15 | NDB00733 |
+dc15.26 | NDB04114 |
+dc13.12 | NDB04113 |
+dc22.17 | NDB00732 |
+dc22.21 | NDB00731 | ẩn là quãng đường
+dc14.12 | NDB04113 |
+dc14.13 | NDB04115 |
+dc14.14 | M11 | đi 1/3 quãng đường rồi giảm vận tốc, muộn 20 phút
+dc14.15 | NDB04115 |
+dc15.20 | NDB00731 |
+dc15.21 | NDB04115 |
+dc15.22 | NDB00733 |
+dc15.24 | NDB00732 |
+dc15.25 | NDB04113 |
+dc15.33 | NDB04115 |
+dc16.13 | NDB00729 |
+dc16.14 | NDB00733 |
+dc19.8 | NDB04115 |
+dc21.15 | M11 | dừng 10 phút giữa đường rồi tăng vận tốc, ẩn là quãng đường AB
+dc21.16 | NDB00731 |
+dc21.17 | NDB00729 |
+dc18.8 | NDB01210 | bể có nắp, đáy vuông, thể tích cố định
+dc22.25 | NDB01208 |
+dc22.26 | M28 | mô hình giảm giá (giống NDB01203) nhưng có giá vốn, hỏi lợi nhuận lớn nhất
+dc18.11 |  | THIẾU: tổng bình phương khối lượng ba phần của một tổng cố định, so sánh tăng giảm và tìm GTNN (gần NDB01208)
+dc01.13 | NDB01630 |
+dc01.23 | M23 |
+dc05.4 |  | THIẾU: vận tốc tối thiểu để đón xe, hình học (hệ thức lượng / sin), gần M21
+dc11.23 | NDB01210 | chiều cao cho sẵn, đáy ab cố định
+dc07.13 | NDB01209 |
+dc07.14 |  | THIẾU: biết tổng độ dài dây, chia ba đoạn uốn hình vuông, tổng diện tích nhỏ nhất (mục D NCD00165, gần NDB01208)
+dc07.15 | M23 |
+dc07.17 | M25 | PHÂN VÂN: có thể M24 (HCN nội tiếp đường tròn, đường chéo = đường kính)
+dc11.21 | M25 | PHÂN VÂN: có thể M24; HCN diện tích cố định, tìm diện tích nhỏ nhất phần hình tròn ngoài
+dc11.22 | M29 |
+dc11.25 | NDB01208 | rào ba cạnh dựa tường
+dc11.33 | M22 |
+dc11.49 | M25 | PHÂN VÂN: có thể M24; HCN diện tích cố định, tìm cạnh để phần cỏ nhỏ nhất
+dc14.16 | M28 M27 | tăng giá, có giá vốn, lợi nhuận lớn nhất
+dc14.17 | NDB01383 | PHÂN VÂN: công thức cho sẵn, bối cảnh y học; tìm GTLN x²(15−x)
+dc14.18 | M24 |
+dc14.19 | NDB01210 | không nắp, chiều cao cho sẵn
+dc14.20 |  | THIẾU: biết tổng độ dài dây, chia ba đoạn uốn hình vuông, tổng diện tích nhỏ nhất (mục D NCD00165, gần NDB01208)
+dc15.30 | NDB00513 | hai loại cây, hai ràng buộc biên, nghiệm hệ nguyên (6; 2)
+dc15.31 | NDB01210 | có nắp, dài gấp đôi rộng
+dc15.36 | NDB01208 | rào ba cạnh dựa tường
+dc16.16 |  | THIẾU: tổng diện tích hình vuông giữa và bốn tam giác cân, tam thức nhỏ nhất (gần NDB01630)
+dc16.17 | NDB01211 |
+dc16.18 | NDB03673 | THIẾU: HCN nội tiếp parabol diện tích lớn nhất (cực trị bậc ba, gần M25); ý dẫn tìm parabol
+dc16.19 |  | THIẾU: diện tích tam giác BDE theo tỉ số đồng dạng DE∥BC, lớn nhất (tam thức)
+dc21.20 | NDB01210 | đáy vuông, thể tích 27

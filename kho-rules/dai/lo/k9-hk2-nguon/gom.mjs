@@ -10,5 +10,8 @@ let bo = 0
 for (const x of ks) { const nam = +x.ngay.slice(0, 4) - 1; let n = 0
   for (const t of x.chu.replace(/TẢI XUỐNG[\s\S]*$/, '').split(/\n\s*\+\s+/).slice(1)) { n++; const s = t.replace(/\s+/g, ' ').trim(); if (s.length < 25) { bo++; continue }
     ra.push({ id: `ks${x.id}.${n}`, kho: false, de: s, loai_cau: 'trich', nguon: [{ ten: x.ten.trim(), loai: 'ks', nam, chuyen: /chuyên\)|vòng 2 đợt/i.test(x.ten), link: x.link }] }) } }
+// Đề cương (trạm chép từ ảnh, doc-de-cuong.mjs): cùng câu ở nhiều bản của một lô đã trỏ về một gốc
+const dcb = new Map(J('de-cuong.json').map(b => [b.id, b])), dc = J('de-cuong-cau.json').cau, ng = b => ({ ten: dcb.get(b).ten, loai: 'dc', nam: dcb.get(b).nam, chuyen: false, link: dcb.get(b).link })
+for (const c of dc) ra.push({ id: c.id, kho: false, de: c.de, loai_cau: c.loai_cau, lua_chon: c.lua_chon, nhan: c.nhan, bai: c.bai, nghi: c.nghi, nguon: [c.b, ...c.cung].map(ng) })
 fs.writeFileSync(new URL('cau.json', import.meta.url), JSON.stringify(ra, null, 1))
-console.log('kho', cau.length, '· trích khảo sát', ra.length - cau.length, 'câu /', ks.length, 'bài · bỏ', bo)
+console.log('kho', cau.length, '· đề cương', dc.length, '· trích khảo sát', ra.length - cau.length - dc.length, 'câu /', ks.length, 'bài · bỏ', bo)
