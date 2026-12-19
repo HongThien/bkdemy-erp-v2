@@ -85226,3 +85226,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - Repo game `ban-thu-hinh` 7e1113c, trang thử `&v=10`.
 
 - (19/12) **Trang đọc lời giải Hình 9 HK2: dòng `Bước N:` có khung như sổ tay / app** (Thùy: "phần giải bài quy ước header phải có khung cơ mà nhỉ"; luật `spec-so-tay-kien-thuc.md` §3.2). Lệch chỉ ở bộ dựng trang `k9-hk2-giai/xem.mjs` (tự viết chữ đậm trơn, không lấy kiểu của sổ tay); lời giải trong kho không đổi, app vẫn vẽ khung từ 07/12. 439 ý chia Bước, 212 ý ngắn không chia (§A6c).
+
+- (19/12) **Sổ tay Hình 7 học kì 2: bản HTML chờ Thùy duyệt** (bước 5 của `spec-hinh.md` §A6b; Thùy duyệt mô hình rồi bảo "viết Sổ tay lý thuyết đi"). `reports/so-tay-hinh-7-hk2.html`, nguồn `kho-rules/hinh/lo/k7-hk2-so-tay/`.
+  - **Nội dung:** Phần 1 nhắc kiến thức (kèm ba kết quả chứng minh một lần: cách đều hai đầu, tam giác cân, điểm trên tia phân giác) + 33 nhóm, 178 câu = 170 câu đã duyệt, 8 câu tách đôi vì phần sau dựng thêm điểm. Mỗi câu một lời giải chia Bước và một hình riêng.
+  - **Mã nhóm in ra liền mạch, khác mã trên trang duyệt mô hình:** F4 F5 F6 → F2 F3 F4 · C2 F2 F3 G1 G2 G3 → G1…G6 · A8 C3 I1 I2 I3 → H1…H5. Tệp nguồn giữ mã gốc.
+  - **Cách làm:** tôi viết khung + nhóm mẫu B1, B2, bảy trạm soạn 31 nhóm, tôi đọc lại toàn bộ lời giải và xem toàn bộ hình.
+  - **Máy kiểm mới `kiem-loi.mjs`:** đọc từng khẳng định trong đề và lời giải rồi thử số trên toạ độ của chính hình câu đó (3.190 khẳng định, 0 sai), bắt cả điểm không có trên hình, kí hiệu đặt trên đoạn chưa vẽ, thiếu Bước / Vậy, kiến thức lớp 8. Máy KHÔNG bắt được lập luận thiếu, phần này vẫn phải đọc.
+  - **Lỗi trạm để lọt, sửa khi đọc lại:** 12 hình có gạch bằng nhau đặt trên đoạn chưa vẽ · dùng (cgv - gn) với góc đối chứ không phải góc kề · nhầm chiều lí do của đường trung trực · nhóm G1 (mã in G4) hai câu nâng cao viết lại cho gọn.
+  - Chưa làm: PDF, ghi ERP, sách bài tập (bước 6, nhận 9 câu đã chuyển khỏi sổ tay).
