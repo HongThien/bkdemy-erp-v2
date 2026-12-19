@@ -1,0 +1,23 @@
+// Nhãn sách (KN Kết nối tri thức · CD Cánh Diều · '' chưa rõ) cho từng TÀI LIỆU → sach.json (Thùy 19/12: phân biệt đề dùng sách Cánh Diều và Kết nối).
+// Toán 9 tập 2: KN = chương VI hàm số y=ax², phương trình bậc hai → VII tần số → VIII xác suất; CD = chương VI thống kê và xác suất → VII hàm số y=ax², phương trình bậc hai.
+// ⇒ tài liệu GIỮA KÌ 2: có phương trình bậc hai, không thống kê/xác suất = KN; ngược lại = CD; có cả hai = chưa rõ (trừ khi tài liệu ghi tên sách, tên chương).
+// Đề khác của cùng trường lấy theo trường. Hai năm của một trường lệch nhau ⇒ chỉ lấy theo tài liệu cùng năm. Đề của Sở, phòng, phường, xã, cụm: chưa rõ, trừ khi chính đề giữa kì cho biết.
+import fs from 'node:fs'
+const J = f => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')), P = '../k9-hk2-ban-do/'
+const chinh = J('../k9-hk2-loc-trung/chinh.json'), tay = J(P + 'sua-tay.json'), them = J(P + 'y/them.json'), kq = new Map(J(P + 'luot/ket_qua.json').map(r => [r.ma_cau, { ...r, ...(tay[r.ma_cau] ?? {}) }])), dc = new Map(J(P + 'dc/dang.json').map(r => [r.id, r.dang])), B = new Map(J('ban-do.json').map(d => [d.ndb, d]))
+// Đọc tận mắt ở phần đầu đề cương (chữ trong PDF hoặc ảnh trang 1)
+const GHI = [[/2024.*Nguyễn Tất Thành/, 'KN', 'ghi “bộ sách Kết nối tri thức với cuộc sống”'], [/Lê Quý Đôn/, 'KN', 'ghi chương VI hàm số y = ax², chương IX đường tròn ngoại tiếp'], [/Đa Tốn/, 'KN', 'ghi chương VI hàm số y = ax², chương IX đường tròn ngoại tiếp'], [/giữa học kỳ 2 Toán 9 năm 2024 – 2025 trường THCS Thành Công/, 'KN', 'ghi “chương VII: Tần số và tần số tương đối”'], [/Ngô Sĩ Liên/, 'CD', 'ghi “hết chương VI: Thống kê và Xác suất”']]
+const chuong = d => { const b = B.get(d); return !b ? (/^M0/.test(d) ? 'PT' : d === 'M31' || /^M3[234]/.test(d) ? 'TK' : '') : b.ncd === 'NCD00161' ? 'PT' : /NCD0016[23]/.test(b.ncd) ? 'TK' : '' }
+const T = new Map(); for (const c of chinh) { const r = kq.get(c.id), ds = [...(dc.get(c.id) ?? []), ...(r?.dang_bai_id ? [r.dang_bai_id] : []), ...(them[c.id] ?? [])], s = new Set(ds.length ? ds.map(chuong) : [{ NCD00161: 'PT', NCD00162: 'TK', NCD00163: 'TK' }[r?.cd] ?? '']); for (const n of c.nguon) { const t = T.get(n.ten) ?? { ten: n.ten, loai: n.loai, nam: n.nam, cau: 0, PT: 0, TK: 0 }; t.cau++; for (const x of s) if (x) t[x]++; T.set(n.ten, t) } }
+const truong = ten => { if (/Amsterdam/.test(ten)) return 'Hà Nội – Amsterdam'; if (/Ban Mai/.test(ten)) return 'Ban Mai'; if (/Archimedes/.test(ten)) return 'Archimedes Đông Anh'
+  const x = ten.replace(/trường (?=THCS|THPT|chuyên)/gi, '').replace(/THCS quận/, 'quận'), m = x.match(/(?:THCS và THPT|THCS&THPT|THCS|THPT chuyên|THPT Chuyên|THPT|trường) ([^(),–—-]+?)\s*(?:\(|,|–|—|-|$)/); return m && !/quận/.test(m[1]) ? m[1].trim() : '' }
+const ra = [...T.values()].map(t => { const g = t.loai === 'dc' || t.loai === 'gk2' ? GHI.find(([r]) => r.test(t.ten)) : null, gk = t.loai === 'gk2' || t.loai === 'dc' && /giữa/i.test(t.ten); let sach = '', muc = '', vi = ''
+  if (g && t.loai === 'dc') { [, sach, vi] = g; muc = 'ghi rõ' } else if (gk && t.PT && !t.TK) { sach = 'KN'; muc = 'theo chương'; vi = `giữa kì có ${t.PT} câu phương trình bậc hai, hàm số; không có thống kê, xác suất` } else if (gk && t.TK && !t.PT) { sach = 'CD'; muc = 'theo chương'; vi = `giữa kì có ${t.TK} câu thống kê, xác suất; không có phương trình bậc hai` } else if (gk) vi = `giữa kì có cả hai phần (${t.PT} và ${t.TK} câu)`
+  return { ...t, truong: truong(t.ten), sach, muc, vi } })
+const V = new Map(); for (const t of ra) if (t.sach && t.truong) { const v = V.get(t.truong) ?? {}; (v[t.sach] ??= new Set()).add(t.nam); V.set(t.truong, v) }
+const lech = [...V].filter(([, v]) => v.KN && v.CD).map(([k]) => k)
+for (const t of ra) if (!t.sach && V.has(t.truong)) { const v = V.get(t.truong), hop = lech.includes(t.truong) ? Object.keys(v).filter(s => v[s].has(t.nam)) : Object.keys(v); if (hop.length === 1) { t.sach = hop[0]; t.muc = 'theo trường'; t.vi = `theo tài liệu giữa kì của trường ${t.truong}` } }
+fs.writeFileSync(new URL('sach.json', import.meta.url), JSON.stringify({ lech, tai_lieu: ra.sort((a, b) => a.sach.localeCompare(b.sach) || a.truong.localeCompare(b.truong, 'vi')) }, null, 1))
+const d = (f, k) => ra.filter(f).reduce((o, t) => (o[t[k] || 'chưa rõ'] = (o[t[k] || 'chưa rõ'] ?? 0) + 1, o), {})
+console.log('tài liệu', ra.length, d(() => 1, 'sach')); for (const l of ['gk2', 'ck2', 'dc', 'v10', 'thu10', 'ks']) console.log(l, d(t => t.loai === l, 'sach')); for (const s of ['KN', 'CD']) console.log(s, 'trường:', [...V].filter(([k, v]) => v[s]).map(([k]) => k).join(' · ')); console.log('lệch năm:', lech)
+if (process.argv[2]) for (const t of ra) console.log([t.loai, t.nam, t.truong, t.sach || '?', t.muc, t.ten.slice(-70)].join(' | '))

@@ -457,8 +457,8 @@
   "loai": 4,
   "ten": "Thứ tự các phần trong sổ tay và sách",
   "dang": "Trên bản đồ, “Giải bài toán bằng cách lập phương trình” nằm ở chủ đề phương trình bậc nhất của học kì 1.",
-  "sua": "Trong sách xếp: hàm số $y=ax^2$ → phương trình bậc hai → Viète → **lập phương trình** → tần số → xác suất → bài thực tế tối ưu. Không cần đổi chỗ trên ERP.",
-  "can_cu": "Hầu hết 139 câu lập phương trình dẫn tới phương trình bậc hai. Thứ tự này đúng sách Kết nối tri thức. Đa số trường Hà Nội dạy như vậy; ba trường dạy thống kê, xác suất trước vẫn dùng được vì hai phần độc lập.",
+  "sua": "Trong sách xếp: hàm số $y=ax^2$ → phương trình bậc hai → Viète → **lập phương trình** → tần số → xác suất → bài thực tế tối ưu. Đầu sách ghi rõ: **học sinh trường dùng sách Cánh Diều học phần tần số, xác suất trước**, vì đề giữa kì 2 hỏi phần đó. Không cần đổi chỗ trên ERP.",
+  "can_cu": "Hầu hết 139 câu lập phương trình dẫn tới phương trình bậc hai. Thứ tự này đúng sách Kết nối. Trong 33 đề giữa kì 2 đã rõ sách, 14 đề theo Kết nối hỏi phương trình bậc hai, 19 đề theo Cánh Diều hỏi thống kê, xác suất. Bản trước ghi “đa số trường dạy theo thứ tự Kết nối” là sai. Hai phần không cần nhau nên học phần nào trước cũng được.",
   "cau": []
  },
  {

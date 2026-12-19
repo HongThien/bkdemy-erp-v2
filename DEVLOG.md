@@ -85528,3 +85528,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Đo:** 478 câu đề cương trạm xếp, Claude đọc lại hết, sửa 16 câu. 25 câu không có dạng. Việc xếp 165 bài nhiều ý của đề thi do Claude đọc một lượt, chưa có lượt kiểm thứ hai.
 - **Còn thiếu:** đề cương "Ôn tập giữa học kì 2 Toán 9 năm 2025–2026 trường THCS Ngọc Thụy". Chờ Thùy duyệt `reports/ban-do-dai-9-hk2.html`.
 - **Dựng lại:** `kho-rules/dai/lo/`: `k9-hk2-nguon/doc-de-cuong.mjs` → `gom.mjs` → `k9-hk2-loc-trung/so.mjs` → `k9-hk2-nguon/phu.mjs` → `k9-hk2-ban-do/dc/gop-dang.mjs` → `gom-cay.mjs` → `viet-sua.mjs` → `gom-cay.mjs` → `trang.mjs`. Dạng thêm cho bài nhiều ý: `y/them.json`.
+
+## 19/12 — Đại 9 HK2, lượt 3: gắn nhãn sách Kết nối / Cánh Diều cho từng tài liệu (chưa ghi DB)
+
+- **Thùy dặn (qua phiên Đại 7):** *"cho tất cả các khối - m cần phân biệt đề dùng sách cánh diều và kết nối đấy"*.
+- **Làm:** `k9-hk2-nguon/sach.mjs` → `sach.json`, nhãn theo tài liệu. Toán 9 tập 2: Kết nối mở bằng hàm số y = ax², phương trình bậc hai (chương VI), Cánh Diều mở bằng thống kê, xác suất (chương VI). Đề giữa kì 2 chỉ hỏi một trong hai phần thì nhận ra sách; đề khác của trường lấy theo trường. 303 tài liệu: 64 Kết nối, 53 Cánh Diều, 186 chưa rõ (phần lớn là đề quận, phường, đề vào 10, khảo sát). Trang duyệt thêm hai cột số câu và bảng tài liệu theo sách.
+- **Sai / sửa:** mục 27 trước ghi "đa số trường Hà Nội dạy theo thứ tự Kết nối" là sai: 33 đề giữa kì 2 rõ sách thì 19 theo Cánh Diều, 14 theo Kết nối. Đã viết lại. Không dạng nào phải thêm hay bỏ vì khác sách.
+- **Bẫy:** không nhận sách chỉ bằng phần được hỏi. Đề cương giữa kì 2 Thành Công chỉ có tần số nhưng ghi "chương VII", tức là Kết nối. Phải đọc phần đầu đề cương trước.
+- **Chưa chắc:** trường Nghĩa Tân hai năm lệch nhau (2024–2025 theo Kết nối, 2025–2026 theo Cánh Diều); nhãn của đề cuối kì, thi thử, khảo sát là suy theo trường.
+- **Dựng lại:** chạy `k9-hk2-nguon/sach.mjs` sau `dc/gop-dang.mjs`, trước `gom-cay.mjs`.
