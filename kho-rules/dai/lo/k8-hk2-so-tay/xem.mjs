@@ -25,7 +25,9 @@ const nguon = (tho) => {
 const FILE = ['p1-phan-thuc.md']
 dungSoTay({ thuMuc: DAY, nguon: FILE, suaNguon: (...p) => nguon(p.join('\n\n')), ra: 'so-tay-dai-8-hk2.html', canh: 'so-tay-dai-8-hk2.html', title: 'Sổ tay Đại số 8 học kì 2', biaTieuDe: 'SỔ TAY ĐẠI SỐ 8 — HỌC KÌ 2', biaPhu: 'Toán 8 · Phân thức đại số', mucLuc: true })
 const CSS = `${CSS_PHAN}
-h3.dang{font-size:18px;color:#1f3a5f;margin:34px 0 6px;break-after:avoid;page-break-after:avoid}h3.dang>span:first-child{color:#2f7d5b;margin-right:8px}
+/* Tên dạng nằm trong card bo tròn, cùng màu với Phần (Thùy 19/12) */
+h3.dang{display:flex;align-items:center;gap:12px;font-size:18.5px;line-height:1.35;color:#1f3a5f;background:color-mix(in srgb,var(--m) 10%,#fff);border:1.5px solid color-mix(in srgb,var(--m) 45%,#fff);border-radius:14px;padding:9px 16px 9px 10px;margin:38px 0 10px;break-after:avoid;page-break-after:avoid;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h3.dang>span:first-child{flex:none;background:var(--m);color:#fff;border-radius:9px;padding:3px 11px;font-size:16px;-webkit-print-color-adjust:exact;print-color-adjust:exact}h3.dang>b{font-weight:bold;min-width:0}
 p.noi-ra{font:italic 13.5px/1.4 "Times New Roman",serif;color:#6b7785;margin:0 0 2px}
 .kh{gap:12px 22px}.kh>span{min-width:0}ul.gach li{margin:9px 0 3px;padding-bottom:6px}.khoi p,.khoi li,.loi-giai p{padding-bottom:6px;margin-bottom:-2px}.loi-giai p{margin-top:8px}.khoi.pp li{margin:3px 0}
 li.ml-nhom>a{font-weight:bold}li.ml-dang>a{margin-left:14px}
@@ -33,6 +35,7 @@ p.dau-hieu{margin:8px 0 10px;padding-bottom:6px;break-after:avoid;page-break-aft
 .cau>.khoi.vd,.loi-giai>p:first-child{break-after:avoid;page-break-after:avoid}
 @media screen and (max-width:640px){.kh{grid-template-columns:1fr;gap:2px}.kh>span:nth-child(even){margin-bottom:10px}}`
 for (const f of [join(DAY, 'so-tay-dai-8-hk2.html'), join(DAY, '../../../../reports/so-tay-dai-8-hk2.html')]) {
-  const h = dauPhan(readFileSync(f, 'utf8')).replace(/<h3( id="[^"]*")>(\d+\.\d+\.\d+)\.\s+([\s\S]*?)<\/h3>/g, '<h3$1 class="dang"><span>$2.</span>$3</h3>').replace(/<p>\[\[([^\]]+)\]\]<\/p>/g, '<p class="noi-ra">$1</p>').replace(/<li>(?=<a href="#m\d+"><i>(\d+\.)+<\/i>)/g, (m, a, i, t) => `<li class="ml-${/^<li><a[^>]*><i>\d+\.\d+\.<\/i>/.test(t.slice(i, i + 80)) ? 'nhom' : 'dang'}">`).replace(/<div class="khoi nx"><span class="tag">Dấu hiệu nhận ra<\/span><p>([\s\S]*?)<\/p><\/div>/g, '<p class="dau-hieu"><b>Dấu hiệu nhận ra:</b> $1</p>').replace(/<p>(?=Vậy )/g, '<p class="ket">')
+  let mau = '#2f7d5b'
+  const h = dauPhan(readFileSync(f, 'utf8')).replace(/<h1[^>]*style="--m:([^"]+)"|<h3( id="[^"]*")>(\d+\.\d+\.\d+)\.\s+([\s\S]*?)<\/h3>/g, (m, c, id, so, ten) => (c ? ((mau = c), m) : `<h3${id} class="dang" style="--m:${mau}"><span>${so}</span><b>${ten}</b></h3>`)).replace(/<p>\[\[([^\]]+)\]\]<\/p>/g, '<p class="noi-ra">$1</p>').replace(/<li>(?=<a href="#m\d+"><i>(\d+\.)+<\/i>)/g, (m, a, i, t) => `<li class="ml-${/^<li><a[^>]*><i>\d+\.\d+\.<\/i>/.test(t.slice(i, i + 80)) ? 'nhom' : 'dang'}">`).replace(/<div class="khoi nx"><span class="tag">Dấu hiệu nhận ra<\/span><p>([\s\S]*?)<\/p><\/div>/g, '<p class="dau-hieu"><b>Dấu hiệu nhận ra:</b> $1</p>').replace(/<p>(?=Vậy )/g, '<p class="ket">')
   writeFileSync(f, h.replace('</head>', () => `<style>${CSS}</style></head>`))
 }

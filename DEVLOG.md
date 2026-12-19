@@ -85586,3 +85586,7 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai / sửa:** lượt trước chia theo từng kiểu đề nên phình 20 dạng. Từ nay tự soát "hai dạng này có cùng lĩnh vực không" trước khi đưa Thùy.
 - **Khi ghi DB:** 61 câu kho đang nằm ở 8 dạng dồn phải chuyển trước khi xoá; 27 câu của `NDB01207` và 48 câu của `NDB01203` phải đọc lại để chia doanh thu / lợi nhuận. Phải làm được kiểu `k8-hk2-ban-do/ghi-db.mjs` (sao lưu, dồn, rồi xoá).
 - **Dựng lại:** `gom-cay.mjs` → `trang.mjs`. `viet-sua.mjs` chỉ còn là lịch sử, không chạy lại.
+
+## 19/12 — Sổ tay Đại 8 HK2: tên dạng đặt trong card bo tròn
+
+- **Thùy xem bản thử:** "Form khá ok nhưng mà tên dạng theo t nên đặt trong 1 cái card bo tròn nhỉ". Đã sửa: số dạng nền đậm, card nền nhạt, màu theo màu của Phần (`h3.dang` ở `k8-hk2-so-tay/xem.mjs`). Đã xem trên máy tính, điện thoại và bản in.
