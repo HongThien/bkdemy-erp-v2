@@ -5,6 +5,8 @@
 //   node scripts/so-tay/xuat-bia.mjs                         → cả bộ: lớp 1–12 × (cơ bản, nâng cao) = 24 file
 //   node scripts/so-tay/xuat-bia.mjs --khoi 6,9              → chỉ lớp 6 và 9 (cả hai loại)
 //   node scripts/so-tay/xuat-bia.mjs --khoi 9 --loai nc      → chỉ bìa nâng cao lớp 9
+//   node scripts/so-tay/xuat-bia.mjs --khoi 8 --loai cb --mon "Đại số" --phu "Học kì 2" --tua "Sách|bài tập" --nhan "916 bài" --mota "Đề Hà Nội · Xếp theo từng dạng" --cua "Sách này của" --ten Bia-Sach-bai-tap-Dai-so-8-Hoc-ki-2
+//     (tua / nhan / mota / cua: chữ thay trên bìa cho cuốn khác; ten: tên file ra, chỉ dùng khi xuất đúng một bìa)
 //   node scripts/so-tay/xuat-bia.mjs --khoi 9 --phu "Học kì 1" --mon Toán --dich reports/bia-so-tay
 // File ra: <dich>/Bia-So-tay-<Mon>-<khối>[-<dòng thêm>]-co-ban.pdf · …-nang-cao.pdf
 import { existsSync, mkdirSync, readFileSync } from 'node:fs'
@@ -21,6 +23,9 @@ const KHOI = (thamSo('khoi') ?? '1,2,3,4,5,6,7,8,9,10,11,12').split(',').map(Num
 const LOAI = thamSo('loai') ? [thamSo('loai')] : ['cb', 'nc']
 const MON = thamSo('mon') ?? 'Toán'
 const PHU = thamSo('phu') ?? ''
+const CHU = Object.fromEntries(['tua', 'nhan', 'mota', 'cua'].map(k => [k, thamSo(k)]).filter(x => x[1]))
+const TEN = thamSo('ten')
+if (TEN && KHOI.length * LOAI.length !== 1) throw new Error('--ten chỉ dùng khi xuất đúng một bìa (một --khoi và một --loai)')
 const DICH = resolve(GOC_REPO, thamSo('dich') ?? 'reports/bia-so-tay')
 
 if (!CHROME) throw new Error('Không thấy Chrome / Edge trên máy')
@@ -35,7 +40,7 @@ const trinhDuyet = await puppeteer.launch({ executablePath: CHROME, headless: 'n
 try {
   const trang = await trinhDuyet.newPage()
   for (const khoi of KHOI) for (const loai of LOAI) {
-    const q = new URLSearchParams({ khoi, loai, mon: MON, phu: PHU })
+    const q = new URLSearchParams({ khoi, loai, mon: MON, phu: PHU, ...CHU })
     await trang.goto(pathToFileURL(NGUON).href + '?' + q, { waitUntil: 'networkidle0' })
     await trang.evaluate(() => document.fonts.ready)
     // Soát trước khi xuất: phông đã tải, logo đã hiện, đúng một bìa — thiếu là dừng, không xuất bìa hỏng.
@@ -48,7 +53,7 @@ try {
       return l
     })
     if (loi.length) throw new Error(`Lớp ${khoi} ${loai}: ${loi.join(' · ')}`)
-    const ten = ['Bia-So-tay', khongDau(MON), khoi, khongDau(PHU), loai === 'nc' ? 'nang-cao' : 'co-ban'].filter(Boolean).join('-') + '.pdf'
+    const ten = TEN ? TEN + '.pdf' : ['Bia-So-tay', khongDau(MON), khoi, khongDau(PHU), loai === 'nc' ? 'nang-cao' : 'co-ban'].filter(Boolean).join('-') + '.pdf'
     const file = join(DICH, ten)
     await trang.pdf({ path: file, preferCSSPageSize: true, printBackground: true })
     const soTrang = (readFileSync(file).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length

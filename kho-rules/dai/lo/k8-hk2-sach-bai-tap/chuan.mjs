@@ -8,11 +8,12 @@ const ngoai = (s) => s
   .replace(/([a-zA-Z](?:\([a-z]\))?) ?= ?(−|-)? ?(\d+(?:[.,]\d+)?)/g, (m, a, d, n) => `$${a}=${d ? '-' : ''}${n}$`)
   .replace(/(^|[\s(])([a-z]) ?([<>]) ?(\d+)/gm, (m, a, b, c, d) => `${a}$${b}${c}${d}$`)
   .replace(new RegExp(`(?<=(?:^|[\\s(“"])(?:${TU}) )([xyzmnktSPQMNTABCDE]|AB|BC|[A-Z]\\([a-z]\\))(?=[\\s.,;:)?”"]|$)`, 'g'), '$$$1$$')
-const trong = (p) => trong(p).replace(/\bS\.(?=[A-Z]{3})/g, 'S{.}').replace(/(\d)(?:\\[,;]|\s)*(cm|dm|mm|km|kg)(?![a-z])/g, '$1\\text{ $2}')
+// Trong công thức: S.ABC không có khoảng cách, đơn vị là chữ đứng. "6m" chỉ là mét trong bài hình chóp, hình chữ nhật, chỗ khác m là ẩn.
+export const trong = (p, chop) => p.replace(/\\cdots|…/g, '...').replace(/\bS\s*\\?\.\s*(?=[A-Z]{3})/g, 'S{.}').replace(/(\d|^)(?:\\[,; ]|\s|~)*(km\/h|m\/s|cm|dm|mm|km|kg)(?![a-z])/g, (m, a, b) => (a ? a + '\\text{ ' : '\\text{') + b + '}').replace(chop ? /(\d|^)(?:\\[,; ]|\s|~)*(m)(?![a-z])/g : /(?!)/g, (m, a, b) => (a ? a + '\\text{ ' : '\\text{') + b + '}')
 const gocHinh = (s) => s.replace(/(?:ở |như |trong )?(?:hình vẽ bên|hình bên|hình vẽ dưới đây|hình dưới đây)(?= (?:mô tả|để|biểu|cho|là))/g, 'dưới đây').replace(/^Hình (?:bên|vẽ dưới đây|dưới đây|vẽ)(?= mô tả)/gm, 'Hình dưới đây').replace(/hình vẽ bên|hình bên/g, 'hình dưới đây')
 export const chuan = (m, de, coHinh) => {
   let s = de.replace(/\$\\begin\{array\}\{[^}]*\}([\s\S]*?)\\end\{array\}\$/g, bang).replace(/\[Hình:[^\]]*\]/g, '').replace(/(\d)\.(\d{3})(?=\D)/g, '$1$2')
-  s = s.split('$').map((p, i) => (i % 2 ? p.replace(/\\cdots|…/g, '...') : p.includes('|') ? p : ngoai(p))).join('$')
+  s = s.split('$').map((p, i) => (i % 2 ? (/chữ nhật/.test(de) ? trong(p, true).replace(/\(m\)/g, '(\\text{m})') : trong(p, /hình chóp/.test(de))) : p.includes('|') ? p : ngoai(p))).join('$')
   s = s.replace(/\$(\d[A-Z]\d?)\$/g, '$1') // tên lớp không phải công thức
   if (!/^\s*\(?[a-h1-9][).]\s/m.test(s) && (s.match(/\$[^$]*\$/g) ?? []).length === 1) s = s.replace(/các (phép tính|phương trình|biểu thức) sau/, '$1 sau')
   if (coHinh) { s = gocHinh(s); if (!s.includes('[[0]]')) { const d = s.split('\n'), k = d.findIndex((x) => /^\(?([a-h]|[1-9])[).]\s/.test(x.trim())); d.splice(k > 0 ? k : d.length, 0, '[[0]]'); s = d.join('\n') } }

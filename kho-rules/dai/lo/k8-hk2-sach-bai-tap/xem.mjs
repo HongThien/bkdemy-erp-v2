@@ -6,7 +6,7 @@ import { CAY, DEM, DE, M, MAU as CAU_MAU, dai, ngan } from './dang-so.mjs'
 import { TONG, BO } from './chon.mjs'
 import { SACH, IN_LAI } from './them.mjs'
 import { SUA, BD, DU_CHU } from './sua.mjs'
-import { chuan } from './chuan.mjs'
+import { chuan, trong } from './chuan.mjs'
 const MAU = { 1: '#2f7d5b', 2: '#1f6fa8', 3: '#a03468', 4: '#b8650f', 5: '#5b4a8a' }, loi = []
 const tach = (s) => s.split(' ').filter(Boolean)
 // ── Xếp bài, đánh số liên tục
@@ -20,7 +20,9 @@ const noiRa = (c) => { const d = c.de_thi.map((x) => DE.get(x)).filter(Boolean).
 // ── Chữ và công thức
 const e = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const gian = (p) => p.replace(/\\cdot|\\times/g, '.').replace(/\{,\}/g, ',').replace(/(?<=\d),(?=\d)/g, '{,}').replace(/\\frac/g, '\\dfrac').replace(/(?<=[\w)}\]])\s*\.\s*(?=[\w(\\[{])/g, '{\\,.\\,}').replace(/\\ldots|\\dots/g, '...')
-const ct = (p) => { try { return `<span class="ct">${katex.renderToString(gian(p), { throwOnError: true, strict: false, output: 'html' })}</span>` } catch (x) { loi.push('công thức ' + p + ' ' + x.message); return p } }
+// Ngoặc tròn bọc phân số ⇒ ngoặc cao bằng phân số
+const ngoacCao = (p) => { if (!p.includes('\\dfrac')) return p; const c = [], r = [...p]; r.forEach((x, i) => { if (x === '(') c.push(i); else if (x === ')' && c.length) { const j = c.pop(); if (p.slice(j, i).includes('\\dfrac') && !/\\(left|right|big+[lr]?)\s*$/i.test(p.slice(0, j)) && !/\\(left|right|big+[lr]?)\s*$/i.test(p.slice(0, i))) { r[j] = '\\left('; r[i] = '\\right)' } } }); return r.join('') }
+const ct = (p) => { try { return `<span class="ct">${katex.renderToString(ngoacCao(gian(p)), { throwOnError: true, strict: false, output: 'html' })}</span>` } catch (x) { loi.push('công thức ' + p + ' ' + x.message); return p } }
 const ngoac = (s) => { let k = 0; return s.replace(/"/g, () => (k++ % 2 ? '”' : '“')).replace(/\( (?=\S)/g, '(').replace(/\$,\$/g, '$, $') }
 const t = (s) => ngoac(s).split('$').map((p, i) => (i % 2 ? ct(p) : e(p).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/ ([;,.:?])/g, '$1').replace(/(\d),(\d)/g, '$1,$2'))).join('')
   .replace(/(<span class="ct">(?:(?!<span class="ct">).)*<\/span>)([,.;:?)”]+)/g, '<span class="nb">$1$2</span>').replace(/([(“])(<span class="(?:nb|ct)">)/g, '$2$1')
@@ -31,12 +33,15 @@ const than = (b) => {
   for (let i = 0; i < d.length; i++) {
     if (d[i][0] === '|') { const k = []; while (d[i]?.[0] === '|') k.push(d[i++]); i--; ra.push(bang(k)) }
     else if (d[i] === '[[0]]') { if (!BD[b.m]) loi.push('thiếu biểu đồ ' + b.m); ra.push(`<div class="bd">${BD[b.m]}</div>`) }
-    else { const y = d[i].match(/^\(?([a-h]|[1-9]|[A-H])([).:])\s*(.*)$/); ra.push(y ? `<p class="y"><b>${y[1]}${y[2] === ':' ? ':' : ')'}</b><span>${t(y[3])}</span></p>` : `<p>${t(d[i])}</p>`) }
+    else { const y = d[i].match(/^\(?([a-i]|[1-9]|(?:1\d|iii?)(?=\))|[A-H])([).:])\s*(.*)$/); ra.push(y ? `<p class="y"><b>${y[1]}${y[2] === ':' ? ':' : ')'}</b><span>${t(y[3])}</span></p>` : `<p>${t(d[i])}</p>`) }
   }
-  return ra.join('')
+  // Từ 4 ý ngắn liền nhau trở lên: xếp hai cột cho đỡ dài
+  const ngan2 = (x) => /^<p class="y">/.test(x ?? '') && x.replace(/<annotation[\s\S]*?<\/annotation>|<span class="katex-mathml">[\s\S]*?<\/math><\/span>/g, '').replace(/<[^>]+>/g, '').length <= 34, r = []
+  for (let i = 0; i < ra.length; ) { let j = i; while (ngan2(ra[j])) j++; if (j - i >= 4) { r.push(`<div class="yy">${ra.slice(i, j).join('')}</div>`); i = j } else r.push(ra[i++]) }
+  return r.join('')
 }
 const doDai = (s) => s.replace(/\\dfrac\{([^{}]*)\}\{([^{}]*)\}/g, (m, a, b) => (a.length > b.length ? a : b)).replace(/\\text\{([^}]*)\}/g, '$1').replace(/\\[a-zA-Z]+|[${}\\^_]/g, '').replace(/[=+<>]|(?<=\S)-(?=\S)/g, ' = ').length // dấu phép tính có khe hai bên
-const pa = (x) => { if (!x.lua_chon) return ''; const l = Object.values(x.lua_chon).map((s) => (/\\text\{ chấm\}/.test(s) ? s.replace(/\$/g, '').replace(/\\text\{ chấm\}/g, ' chấm').replace(/\\([{}])/g, '$1').replace('=', ' = ') : s).trim().replace(/[.;,]$/, '')), k = Math.max(...l.map(doDai)); return `<div class="pa c${k <= 14 ? 4 : k <= 42 ? 2 : 1}">${l.map((s, i) => `<span><b>${'ABCD'[i]}.</b> <i>${t(s)}</i></span>`).join('')}</div>` }
+const pa = (x) => { if (!x.lua_chon) return ''; const l = Object.values(x.lua_chon).map((s) => (/\\text\{ chấm\}/.test(s) ? s.replace(/\$/g, '').replace(/\\text\{ chấm\}/g, ' chấm').replace(/\\([{}])/g, '$1').replace('=', ' = ') : s).trim().replace(/[.;,]$/, '')), k = Math.max(...l.map(doDai)); return `<div class="pa c${k <= 14 && !l.some((s) => /[A-Z]{2} ?= ?[A-Z]{2} ?=/.test(s)) ? 4 : k <= 42 ? 2 : 1}">${l.map((s, i) => `<span><b>${'ABCD'[i]}.</b> <i>${t(s.split('$').map((p, j) => (j % 2 ? trong(p, /chữ nhật/.test(x.de)).replace(/\(m\)/, '(\\text{m})') : p)).join('$').replace(/\$(\d[A-Z])\$/g, '$1'))}</i></span>`).join('')}</div>` }
 const raBai = (b) => `<article class="bai" id="b${b.so}"><p class="dau"><b class="so">Bài ${b.so}.</b> <span class="ng">(${e(noiRa(b.x))})</span><em class="nhan">${b.x.so.map((d) => `<a href="#d${d.replace(/\./g, '-')}">${d}</a>`).join('')}<u>${ngan(b.x.ma_cau)}</u></em></p>${than(b)}${pa(b.x)}</article>`
 // ── Bảng phủ đầu nhóm
 const TRONG = {}; for (const d of Object.keys(DEM)) TRONG[d] = BAI.filter((b) => b.x.so.includes(d)).map((b) => b.so)

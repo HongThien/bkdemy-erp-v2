@@ -85737,3 +85737,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Câu đề sai trong kho, đã loại khỏi sách, chưa sửa kho:** n21.98 · pt001.101 · c097.17 · n28.14 · d017.5 · g061.4 (mã ở `k6-hk2-nguon`).
 - **Kiểm:** không trùng câu, không trùng câu mẫu sổ tay; mục lục khớp trang thật (144 và 43 dòng), không công thức gãy dòng; xem mắt đủ biểu đồ, bảng và một số trang mẫu. Đáp số đã nhẩm, chưa viết lời giải.
 - **Chưa làm:** ghi câu vào kho, lời giải.
+
+### 19/12 — Đại 8 học kì 2: xuất PDF in sổ tay (130 trang) và sách bài tập (174 trang)
+- **Thùy:** "làm pdf cho cả 2 đi".
+- **Làm:** `reports/So-tay-Dai-so-8-hoc-ki-2.pdf` · `reports/Sach-bai-tap-Dai-so-8-hoc-ki-2.pdf` (bản học sinh, 916 bài, không lời giải) · hai bìa riêng ở `reports/bia-so-tay/`. Công cụ: `xuat-pdf.mjs` trong `k8-hk2-so-tay/` và `k8-hk2-sach-bai-tap/`. Khuôn bìa chung thêm tham số tuỳ chọn `--tua --nhan --mota --cua --ten` (`scripts/so-tay/xuat-bia.mjs`), bỏ trống thì bìa như cũ.
+- **Sai rồi sửa (sách, cả bản HTML):** đơn vị cm, m, km/h in chữ nghiêng vì hàm `trong` không được gọi · phân số các ý chồng sát nhau · ý 10) trở đi và ý ii), iii) không thụt · bốn phương án Bài 819 tràn lề · ngoặc tròn thấp hơn phân số. Chữ của đề không đổi (so 916/916 bài với bản đã lưu).
+- **Bản in bỏ tiêu đề** hai dạng 4.2.3, 4.2.4 (chưa có câu nào); dạng 2.5.1, 3.2.5 in dòng chỉ sang bài có dạng đó.
+- **Kiểm:** mục lục khớp trang thật (97 dòng mỗi cuốn), 916/916 bài đúng thứ tự, không lộ mã câu, không chữ nào quá lề; xem mắt hết các trang (một số trang sách xem ở bản trước lần dàn cuối).
+- **Chưa làm:** ghi kho; soạn thêm câu cho nhóm thiếu: 4.1 6 bài · 4.2 4 · 4.3 15 · 2.5 10 · 5.1 25 (chờ Thùy).

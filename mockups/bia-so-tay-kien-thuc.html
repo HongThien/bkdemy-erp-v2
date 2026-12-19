@@ -189,7 +189,8 @@ function hinhNen(nc, khoi) {
   </svg>`
 }
 
-function bia({ khoi, loai, mon, phu }) {
+// tua / nhan / mota / cua: chữ thay trên bìa cho cuốn khác (vd Sách bài tập); bỏ trống ⇒ bìa sổ tay như cũ. Trong tua, dấu | là xuống dòng.
+function bia({ khoi, loai, mon, phu, tua, nhan, mota, cua }) {
   const nc = loai === 'nc'
   const sao = '<svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3 6 20.6l1.3-6.7-5-4.7 6.8-.8z"/></svg>'
   return `<section class="bia ${nc ? 'nc' : 'cb'}">
@@ -197,9 +198,9 @@ function bia({ khoi, loai, mon, phu }) {
     <div class="gay"></div>
     <div class="dau"><span class="logo"><img src="${LOGO}" alt="BK Academy"></span><span class="noi-bo">Lưu hành nội bộ</span></div>
     <div class="nhan"><i></i>${esc(mon)} · Lớp ${khoi}${phu ? ' · ' + esc(phu) : ''}</div>
-    <h1>Sổ tay<br>kiến thức</h1>
-    <div class="phan"><b>${nc ? sao + 'Phần nâng cao' : 'Phần cơ bản'}</b><span>${nc ? 'Chuyên đề nâng cao · Lời giải từng bước' : 'Kiến thức trọng tâm · Dạng bài thường gặp'}</span></div>
-    <div class="ten-hs"><em>Sổ tay này của</em><div><label>Họ và tên:</label><i></i></div><div class="lop"><label>Lớp:</label><i></i></div></div>
+    <h1>${esc(tua || 'Sổ tay|kiến thức').replace('|', '<br>')}</h1>
+    <div class="phan"><b>${nhan ? esc(nhan) : nc ? sao + 'Phần nâng cao' : 'Phần cơ bản'}</b><span>${mota ? esc(mota) : nc ? 'Chuyên đề nâng cao · Lời giải từng bước' : 'Kiến thức trọng tâm · Dạng bài thường gặp'}</span></div>
+    <div class="ten-hs"><em>${esc(cua || 'Sổ tay này của')}</em><div><label>Họ và tên:</label><i></i></div><div class="lop"><label>Lớp:</label><i></i></div></div>
     <div class="chan"><span><b>BK Academy</b> · Tel: 0963.209.309 · 17A10 KĐT Geleximco</span><span>bkacademy.edu.vn</span></div>
   </section>`
 }
@@ -238,7 +239,7 @@ addEventListener('resize', co)
 const Q = new URLSearchParams(location.search)
 if (Q.has('khoi')) {
   document.body.classList.add('mot-bia')
-  $('san').innerHTML = bia({ khoi: +Q.get('khoi'), loai: Q.get('loai') === 'nc' ? 'nc' : 'cb', mon: Q.get('mon') || 'Toán', phu: Q.get('phu') || '' })
+  $('san').innerHTML = bia({ khoi: +Q.get('khoi'), loai: Q.get('loai') === 'nc' ? 'nc' : 'cb', mon: Q.get('mon') || 'Toán', phu: Q.get('phu') || '', tua: Q.get('tua'), nhan: Q.get('nhan'), mota: Q.get('mota'), cua: Q.get('cua') })
 } else { co(); ve() }
 </script>
 </body>
