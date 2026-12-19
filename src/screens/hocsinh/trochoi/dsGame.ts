@@ -28,9 +28,4 @@ export const DS_GAME: GameHS[] = [
     id: 'nuoi_thu_bat_thu', ten: 'Nuôi thú và bắt thú', trangThai: 'sap_ra_mat', gioiThieu: true, anh: '/bk-ui/hs/cap-nhat/game-thu/o-thu.jpg',
     moTa: 'Nuôi một bé thú của riêng em, mặc đồ, làm chuồng, đi bắt thú và đem bé đi đua.',
   },
-  {
-    id: 'san_quai_vat', ten: 'Săn lùng Quái Vật', trangThai: 'sap_ra_mat',
-    moTa: 'Đi săn, thu phục và nuôi đội quái vật của riêng em.',
-    ghiChu: 'Sắp ra mắt.',
-  },
 ]
