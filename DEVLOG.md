@@ -85148,3 +85148,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Đề in sai, phát hiện nhờ thử số trên hình:** s58 ý c (EK → FK) · s68 (tia OI → tia IO) · l182269 ý c (bỏ góc 30° trái với AB = R√3) · t15879 (lớn nhất → nhỏ nhất). Chữ hỏng phải phục dựng: v28, v40, s31, s56, s29. t16887 bỏ ý b vì đề gốc mất biểu thức.
 - **Sai / sửa:** máy vẽ đánh dấu vuông mà không kiểm góc ⇒ hai hình đặt dấu vuông sai chỗ. `may.mjs` nay báo lỗi nếu góc đánh dấu không vuông hoặc hai đoạn gạch không bằng nhau.
 - **Bảng mã + nhóm bài:** `kho-rules/hinh/lo/k9-hk2-vao-kho-2/ma.json`. Trang xem: `node kho-rules/hinh/lo/k9-hk2-vao-kho-2/xem.mjs` → `reports/hinh-9-hk2-lo-2.html`.
+
+## 19/12 — Hình 7 học kì 2, bước 1: đề xuất phạm vi (chờ Thùy duyệt)
+- **Làm:** đo nguồn, viết đề xuất ở `kho-rules/hinh/lo/k7-hk2-nguon/pham-vi.md`. Chưa soạn gì, không ghi DB.
+- **Thấy:** nguồn chính không phải toanmath mà là đề đã tải sẵn ở `Downloads/GKII`, `CKII`, `Đề cương` (40 đề + 26 đề cương Toán 7, 2024–2026). Kho ERP gần như chưa có bài Hình 7 kì 2.
+- **Sai / sửa:** `pdftotext` không có `-enc UTF-8` ra chữ hỏng, phép đếm báo nhầm cả 40 đề là bản quét; chạy lại còn 14.
