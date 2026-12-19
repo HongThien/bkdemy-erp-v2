@@ -85375,3 +85375,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Mã chính mỗi bài:** `kho-rules/hinh/lo/k8-hk2-vao-kho/co-san.json` (`chinh` · `trung` · `gan_giong` · `ban_tach_y`); ưu tiên đề đúng → đã duyệt → đã tách ý → có lời giải → có hình → mã nhỏ.
 - **Chưa đánh dấu được trên ERP:** `kho_cau_trung` chỉ nhận `dai` / `hgt` (CHECK), câu Hình chưa có nhãn "Câu này đã có trong kho"; muốn có phải thêm migration. Không xoá bản thừa vì hầu hết đang nằm trong đề ở Kho đề thi.
 - **Cả kho Hình 8 (đếm bằng máy, chỉ trùng từng chữ):** 664 bài nhiều ý, 34 nhóm trùng, 45 bản thừa.
+
+## 19/12 — Sách bài tập Hình 7 HK2: lọc trùng từng ý với cả kho (Thùy: "lọc trùng đã")
+
+- **Cách dò mới `k7-hk2-vao-kho/do-trung.mjs`:** so cả bài, từng ý và câu cắt rời liền mã, với 2.684 bài tự luận Hình khối 6–8 còn sống; tên điểm quy về thứ tự xuất hiện. Thử trên 111 cặp trùng đã biết: bắt đủ 111. Ra 123 cặp nghi, đọc mắt hết.
+- **Đã bỏ:** HHB003061 + HHC027877–HHC027879 (a272, bản ghi thừa hôm nay) vào kho rác bằng `bo-trung.mjs`. Dùng bản có sẵn HHC019007–HHC019009 (đã có lời giải). Khôi phục: đặt `xoa_at = null` cho 4 dòng.
+- **Thay số ở mục trên:** 93 bài có sẵn, 41 bài mới; đã ghi 131 bài, 453 ý. Ngoài a272 không bài mới nào trùng hẳn bài trong kho, trong sách cũng không có hai bài trùng nhau.
+- **Bản trùng cũ trong kho:** 21 bài, thừa 23 câu (thêm dg34.4 ~ HHC024946, a254 ~ HHC024947, dg35.7 ~ HHC024949). Đều nằm trong đề ở Kho đề thi nên không xoá; chưa đánh dấu được vì `kho_cau_trung` chưa nhận câu Hình.
+- **Gần giống, giữ cả hai:** a001 ~ HHC021986 (ý b hỏi thêm hai tam giác bằng nhau) · dg40.4 ~ HHB001546 (thêm BE = CD, thiếu O, A, I thẳng hàng) · a283 ~ HHB001554 (đề kia cho thừa EB = AB) · a016 ~ HHC024942 (góc A < 60° thay vì = 60°) · a189 ~ HHC024581, HHC024615 (thiếu ý f) · a014 ~ HHC025793, HHC026090 (thiếu BC + BD > BE). Ba cặp đầu bản kia đã có lời giải, lúc giải đọc lại để viết khớp.

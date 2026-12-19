@@ -1297,7 +1297,8 @@
   "bai": "HHB003057",
   "san": [
    "HHC024927",
-   "HHC024934"
+   "HHC024934",
+   "HHC024946"
   ],
   "y": {
    "a": "HHC027864",
@@ -1312,7 +1313,8 @@
   "nguon": "Đề cương giữa HK2, THCS Thành Công 2024–2025",
   "bai": "HHB003058",
   "san": [
-   "HHC024959"
+   "HHC024959",
+   "HHC024947"
   ],
   "y": {
    "a": "HHC027868",
@@ -1353,13 +1355,18 @@
   "id": "a272",
   "nhom": "F3",
   "nguon": "Giữa HK2, Trường Ban Mai 2025–2026",
-  "bai": "HHB003061",
+  "bai": null,
+  "san": [
+   "HHC019007",
+   "HHC019008",
+   "HHC019009"
+  ],
+  "ghi": "kho có sẵn, cắt rời thành 3 câu, đã có lời giải; bản ghi thừa HHB003061 đã vào kho rác 19/12",
   "y": {
-   "a": "HHC027877",
-   "b": "HHC027878",
-   "c": "HHC027879"
-  },
-  "trung": "HHC019007, HHC019008, HHC019009: cùng bài này, trong kho cắt rời thành 3 câu, đã có lời giải; chờ Thùy cho bỏ bản HHB003061"
+   "a": "HHC019007",
+   "b": "HHC019008",
+   "c": "HHC019009"
+  }
  },
  {
   "id": "a326",
@@ -1408,7 +1415,8 @@
   "bai": "HHB003065",
   "san": [
    "HHC024937",
-   "HHC024955"
+   "HHC024955",
+   "HHC024949"
   ],
   "y": {
    "a": "HHC027890",

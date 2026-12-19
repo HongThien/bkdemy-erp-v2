@@ -3607,7 +3607,8 @@
   "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2025–2026",
   "co_san": [
    "HHC024927",
-   "HHC024934"
+   "HHC024934",
+   "HHC024946"
   ],
   "loi_dan": "Cho $\\triangle MNP$ vuông tại $M$. Lấy $I$ là trung điểm của $MP$.",
   "y": [
@@ -3651,7 +3652,8 @@
   "nhom": "F2",
   "nguon": "Đề cương giữa HK2, THCS Thành Công 2024–2025",
   "co_san": [
-   "HHC024959"
+   "HHC024959",
+   "HHC024947"
   ],
   "loi_dan": "Cho tam giác $ABC$ vuông tại $A$. Lấy $M$ là trung điểm của $AC$. Trên tia đối của tia $MB$ lấy điểm $D$ sao cho $MD=MB$.",
   "y": [
@@ -3757,7 +3759,11 @@
   "id": "a272",
   "nhom": "F3",
   "nguon": "Giữa HK2, Trường Ban Mai 2025–2026",
-  "co_san": null,
+  "co_san": [
+   "HHC019007",
+   "HHC019008",
+   "HHC019009"
+  ],
   "loi_dan": "Cho $\\triangle ABC$, trên tia đối của tia $AB$ lấy điểm $M$, trên tia đối của tia $AC$ lấy điểm $N$ sao cho $AM=AB$, $AN=AC$.",
   "y": [
    {
@@ -3904,7 +3910,8 @@
   "nguon": "Đề cương giữa HK2, THCS Thọ Lộc 2024–2025",
   "co_san": [
    "HHC024937",
-   "HHC024955"
+   "HHC024955",
+   "HHC024949"
   ],
   "loi_dan": "Cho tam giác $ABC$ vuông tại $A$, $AB>AC$. $M$ là trung điểm của $BC$. Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD=MA$.",
   "y": [
