@@ -8,10 +8,10 @@ const CD = ['NCD00280', 'NCD00281', 'NCD00282', 'NCD00283', 'NCD00279'], LOAI = 
 const B = J('ban-do.json'), C = new Map(J('../k8-hk2-loc-trung/cau-loc.json').map((c) => [c.ma_cau, c]))
 const DE = new Map([...J('../k8-hk2-nguon/de.json').map((d) => [d.id.slice(0, 8), d]), ...J('../k8-hk2-nguon/de-them.json').map((d) => [d.de8, d])])
 const tay = J('sua-tay.json'), KQ = new Map(J('ket_qua.json').map((r) => [r.ma_cau, r])), HK1 = new Map(J('cau-hk1.json').map((x) => [x.ma_cau, x.nhom]))
-const HK1_DANG = { LAP_BT: 'NDB01370', PT_MAU: 'M8-NHAN-TU' }, MA = Object.fromEntries(THEM.map((x) => [x.ma_tram, x.dang])), yTay = existsSync(U('y-tay.json')) ? J('y-tay.json') : {}, chon = J('mau-chon.json')
-const chuan = (d) => { d = d === 'XET_DAU' ? 'M8-KHAC' : MA[d] ?? d; return GOP[d] ?? d }
+const HK1_DANG = { LAP_BT: 'NDB01370', PT_MAU: 'NDB04407' }, MA = Object.fromEntries(THEM.map((x) => [x.ma_tram, x.dang])), yTay = existsSync(U('y-tay.json')) ? J('y-tay.json') : {}, chon = J('mau-chon.json')
+const chuan = (d) => { d = d === 'XET_DAU' ? 'NDB04410' : MA[d] ?? d; return GOP[d] ?? d }
 // Ý "rút gọn" của một bài còn hỏi tiếp giá trị, tìm x, x nguyên, lớn nhất nhỏ nhất ⇒ dạng Rút gọn biểu thức, dù trong ý chỉ có cộng trừ (giữ ranh giới C#2 đã chốt 07/12 cho phần rút gọn)
-const HOI_TIEP = new Set(['NDB03840', 'NDB03849', 'NDB03850', 'NDB03851', 'M8-KHAC']), PHEP = new Set(['NDB03845', 'NDB03846', 'NDB03847'])
+const HOI_TIEP = new Set(['NDB03840', 'NDB03849', 'NDB03850', 'NDB03851', 'NDB04410']), PHEP = new Set(['NDB03845', 'NDB03846', 'NDB03847'])
 const thucTe = (l) => l.some((x) => x.dang === 'NDB03853') ? l.map((x) => x.dang === 'NDB03840' ? { ...x, dang: 'NDB03853' } : x) : l // thay số trong bài thực tế viết phân thức: sổ 03853 đã nhận
 const rutGon = (l, hoi) => l.some((x) => HOI_TIEP.has(x.dang)) ? l.map((x, i) => PHEP.has(x.dang) && /rút gọn|thu gọn|chứng (minh|tỏ)|tính|tìm biểu thức|cho|đặt/iu.test(hoi[i]) ? { ...x, dang: 'NDB03848' } : x) : l
 // 1. mỗi câu → [{nhan, dang}] (nhan null = câu một ý)
@@ -23,7 +23,7 @@ for (const c of C.values()) {
     const y = Y.get(c.ma_cau); if (!y || y.map((x) => x.nhan).join() !== t.y.map((x) => x.nhan).join()) { loi.push(c.ma_cau); continue }
     xep.set(c.ma_cau, rutGon(thucTe(y.map((x) => ({ nhan: x.nhan, dang: chuan(yTay[`${c.ma_cau}/${x.nhan}`] ?? x.dang) }))), t.y.map((x) => x.hoi)))
   } else {
-    const h = HK1.get(c.ma_cau), d = BO_QUA.includes(c.ma_cau) ? 'BO_QUA' : CHUYEN[c.ma_cau] ?? (h ? HK1_DANG[h] ?? 'HK1' : (tay[c.ma_cau]?.thieu === 'Phương trình nhiều mẫu số, thêm bớt rồi đặt nhân tử chung' ? 'M8-NHAN-TU' : (tay[c.ma_cau] ?? KQ.get(c.ma_cau))?.dang_bai_id)) ?? 'NGOAI'
+    const h = HK1.get(c.ma_cau), d = BO_QUA.includes(c.ma_cau) ? 'BO_QUA' : CHUYEN[c.ma_cau] ?? (h ? HK1_DANG[h] ?? 'HK1' : (tay[c.ma_cau]?.thieu === 'Phương trình nhiều mẫu số, thêm bớt rồi đặt nhân tử chung' ? 'NDB04407' : (tay[c.ma_cau] ?? KQ.get(c.ma_cau))?.dang_bai_id)) ?? 'NGOAI'
     xep.set(c.ma_cau, [{ nhan: null, dang: chuan(d) }])
   }
 }

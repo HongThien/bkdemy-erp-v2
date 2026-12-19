@@ -1,39 +1,24 @@
-// Lượt 2 (sau câu trả lời của Thùy 19/12): việc còn hỏi + bảng 23 mục đã xử thế nào ⇒ quyet.json. Số đếm từ cay.json.
+// Lượt 3 (sau câu trả lời của Thùy 19/12 chiều): một việc còn hỏi (xoá 4 dạng đã trống) + việc đã làm ⇒ quyet.json. Số đếm từ cay.json, sách từ sach.json.
 import { readFileSync, writeFileSync } from 'node:fs'
-const J = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), 'utf8')), cay = J('cay.json')
+const J = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), 'utf8')), cay = J('cay.json'), sach = J('sach.json')
 const D = new Map(cay.chu_de.flatMap((c) => c.chuyen_de).flatMap((h) => h.nhom).flatMap((n) => n.dang).map((d) => [d.id, d])), n = (i) => D.get(i).tong
-const gom = (...l) => new Set(l.flatMap((i) => D.get(i).cau.map((r) => r.ma))).size, cau = (...l) => l.flatMap((i) => D.get(i).cau)
-const HOI = [
-  { ten: 'Mục 3: câu hỏi về cách thu thập dữ liệu', dang: 'Có 6 câu, chưa có dạng.', sua: 'Không mở dạng mới. Đưa vào dạng “Phân loại dữ liệu”, đổi tên thành **“Thu thập, phân loại dữ liệu”**.', cau: cau('NDB03832').filter((r) => /(3848|4382|4069|5109|2922|2923)$/.test(r.ma)) },
-  { ten: 'Mục 12: các dạng quá ít câu', dang: ['NDB03866', 'NDB03871', 'NDB03872', 'NDB03889', 'NDB03896', 'NDB03897', 'NDB03898'].map((i) => `${D.get(i).ten} (${n(i)})`).join(' · ') + '.',
-    sua: `Gom lại còn bốn chỗ:\n• Tìm số và tuổi thành một dạng **“Toán tìm số, tìm tuổi”** (${gom('NDB03866', 'NDB03871')} câu).\n• Nhận biết hàm số vào chung với nhận biết hàm số bậc nhất (${gom('NDB03872', 'NDB03875')} câu).\n• So sánh chi phí hai phương án vào “Tính giá trị trong bài toán hàm số thực tế” (${gom('NDB03888', 'NDB03889')} câu).\n• Ba dạng xác suất lẻ thành một dạng **“Các bài toán xác suất khác”** (${gom('NDB03896', 'NDB03897', 'NDB03898')} câu).`, cau: cau('NDB03866', 'NDB03871', 'NDB03872', 'NDB03889', 'NDB03896', 'NDB03897', 'NDB03898') },
-  { ten: 'Ghi bản đồ mới lên ERP', dang: 'ERP vẫn là bản đồ cũ. Chưa ghi gì.', sua: 'Ghi các thay đổi ở bảng “Đã sửa theo câu trả lời” và hai mục trên nếu đồng ý:\n• Thêm 4 dạng: phương trình dạng phân thức đặt nhân tử chung, phương trình chứa ẩn ở mẫu, tìm $m$ khi biết giao điểm, các bài toán nâng cao khác.\n• Đổi tên 6 dạng (mục 10, 14, 15, 20, 21), xếp lại thứ tự nhóm lập phương trình, sửa mô tả.\n• Xoá 3 dạng sau khi dồn sang dạng khác: `NDB03838` và `NDB03841` dồn vào `NDB03842`, `NDB03913` dồn vào `NDB03912`. Ba dạng này chưa có câu nào được gán, chỉ có 4 đề xuất của máy, sẽ chuyển theo. Mục 12 nếu đồng ý thì xoá thêm 5 dạng sau khi dồn, 1 câu đã gán ở `NDB03898` chuyển theo.', cau: [] },
+const HOI = process.argv.includes('--da-xoa') ? [] : [
+  { ten: 'Xoá 4 dạng đã trống trên ERP', dang: '4 dạng này đã gộp sang dạng khác, câu và lý thuyết đã chuyển hết. Chúng vẫn hiện trên bản đồ vì lần trước Thùy chưa thấy tên 4 dạng này trong danh sách xoá.',
+    sua: 'Xoá hẳn 4 dạng:\n• `NDB03866` Toán số học (chữ số, số tự nhiên) → đã sang “Bài toán cổ điển”.\n• `NDB03833` Nhận biết số liệu không hợp lí → đã sang “Thu thập, phân loại dữ liệu, chọn biểu đồ”.\n• `NDB03834` Chọn biểu đồ phù hợp → đã sang “Thu thập, phân loại dữ liệu, chọn biểu đồ”.\n• `NDB03837` Vẽ biểu đồ từ bảng số liệu → đã sang “Lập bảng thống kê, vẽ biểu đồ”.', cau: [] },
 ]
 const XONG = [
-  [1, 'Dùng đúng tên “Lập biểu thức đại số” `NDB01370` đã có ở học kì 1, không thêm dạng. Sách học kì 2 học lại ngay đầu nhóm lập phương trình.', n('NDB01370')],
-  [2, 'Thêm dạng “Phương trình bậc nhất dạng phân thức – đặt nhân tử chung”.', n('M8-NHAN-TU')],
-  [3, 'Chưa chọn, hỏi lại ở trên.', ''],
-  [4, 'Gom nhận biết phân thức, hai phân thức bằng nhau, đổi dấu, phân thức đối, nghịch đảo vào một dạng “Tính chất cơ bản của phân thức”.', n('NDB03842')],
-  [5, 'Câu cộng trừ điểm vào dạng “Biết tổng số lượng và tổng giá trị của hai loại”.', n('NDB03868')],
-  [6, 'Thêm dạng “Phương trình chứa ẩn ở mẫu”, có trong sách.', n('M8-AN-MAU')],
-  [7, 'Bỏ qua phương trình có dấu giá trị tuyệt đối.', 4],
-  [8, 'Vay và lãi vào “Toán lãi suất”, trộn dung dịch và giảm giá vào “Toán phần trăm”, chia tổ vào “Toán năng suất”, vận chuyển vào “hai loại”. Bài khó còn lại vào “Các bài toán nâng cao khác”.', ''],
-  [9, 'Giữ cả hai dạng. Ý lập công thức ở `NDB03887`, ý tính ở `NDB03888`, bài có cả hai ý nằm ở cả hai dạng.', `${n('NDB03887')} và ${n('NDB03888')}`],
-  [10, 'Mọi bài đồ vật thật vào một dạng “Diện tích, thể tích hình khối thực tế”. Diện tích chóp tứ giác hình thuần tuý (`NDB03909`, `NDB03910`) không có câu nào nên không đưa vào sách.', n('NDB03912')],
-  [11, 'Giữ dạng “Tính xác suất từ biểu đồ”. Tính theo ý thì dạng này đã có câu.', n('NDB03903')],
-  [12, 'Chưa chọn, hỏi lại ở trên.', ''],
-  [13, 'Tách dạng “Tìm $m$ để đường thẳng cắt trục hoặc đường khác tại điểm cho trước”.', n('M8-TIM-M')],
-  [14, 'Tách lại: hai loại biết tổng `NDB03868`, phần trăm `NDB03867`.', `${n('NDB03868')} và ${n('NDB03867')}`],
-  [15, 'Đặt tên “Toán công việc chung, riêng”.', n('NDB03865')],
-  [16, 'Bài nhiều ý tính theo từng ý, ba ý ba dạng thì bài nằm ở cả ba.', ''],
-  [17, 'Không mở dạng. Cho vào “Các bài toán nâng cao khác”, cùng các ý xét dấu, bất đẳng thức.', n('M8-KHAC')],
-  [18, 'Sách có phần ôn ba kiểu bài học kì 1.', ''],
-  [19, 'Nhóm lập phương trình xếp từ dễ đến khó, ba dạng chuyển động ở cuối.', ''],
-  [20, 'Đặt tên “Toán chuyển động: cùng chiều, ngược chiều”.', n('NDB03862')],
-  [21, 'Đổi tên `NDB03892`, `NDB03895`.', `${n('NDB03892')} và ${n('NDB03895')}`],
-  [22, 'Cho bằng lời vào `NDB03899`, cho bằng bảng vào `NDB03902`.', `${n('NDB03899')} và ${n('NDB03902')}`],
-  [23, 'Bỏ ghi chú “gặp nhiều nhất” khỏi mô tả.', ''],
+  ['Dữ liệu', 'Gộp “Phân loại dữ liệu”, “Nhận biết số liệu không hợp lí”, “Chọn biểu đồ phù hợp” và câu hỏi về cách thu thập thành **“Thu thập, phân loại dữ liệu, chọn biểu đồ”**.', n('NDB03832')],
+  ['Dữ liệu', 'Gộp “Lập bảng thống kê” và “Vẽ biểu đồ” thành **“Lập bảng thống kê, vẽ biểu đồ”**.', n('NDB03836')],
+  ['Lập phương trình', 'Gộp tìm số, tìm tuổi, hai loại biết tổng thành **“Bài toán cổ điển”**. Giữ riêng các dạng có kiến thức đặc trưng: chuyển động, năng suất, chung riêng, phần trăm và dung dịch, lãi suất, hình học.', n('NDB03868')],
+  ['Hàm số', 'Gộp nhận biết hàm số với nhận biết hàm số bậc nhất.', n('NDB03875')],
+  ['Hàm số', 'Gộp so sánh hai phương án vào “Tính giá trị trong bài toán hàm số thực tế”.', n('NDB03888')],
+  ['Xác suất', 'Gộp ba dạng lẻ thành **“Các bài toán xác suất khác”**.', n('NDB03896')],
+  ['ERP', 'Đã ghi bản đồ mới: thêm 4 dạng, đổi tên 11 dạng, sắp lại thứ tự, xoá 8 dạng trống đã nêu ở lượt trước. 139 câu đã gán và 235 đề xuất của máy còn nguyên, chuyển theo dạng mới.', ''],
+  ['ERP', 'Sổ phân dạng của 5 chủ đề đã viết lại theo bản đồ mới, kiểm đạt.', ''],
 ]
-const CU = { NDB03848: 157, NDB03849: 9, NDB03850: 7, NDB03851: 27, NDB03840: 10, NDB03877: 13 }
-writeFileSync(new URL('quyet.json', import.meta.url), JSON.stringify({ hoi: HOI, xong: XONG, doi: Object.entries(CU).map(([i, c]) => ({ id: i, ten: D.get(i).ten, cu: c, moi: n(i) })) }, null, 1))
-console.log(HOI.map((x) => x.sua).join('\n---\n')); console.log(JSON.stringify(XONG.map((x) => [x[0], x[2]])))
+const dem = (s) => sach.de.filter((x) => x.sach === s).length, truong = (s) => [...new Set(sach.de.filter((x) => x.sach === s).map((x) => x.ten.normalize('NFC').match(/(?:THCS ?(?:&|và) ?THPT|THCS|THPT chuyên|[Pp]hòng (?:GD&ĐT|Giáo dục và Đào tạo)|UBND) ?(?:(?:Thị trấn|quận|huyện) )?([^,(–:]+?)(?= – Hà Nội| – H|,| \(|$)/)?.[1]?.trim().replace('Bình Khiêm', 'Bỉnh Khiêm')).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'vi'))
+const C = new Map(JSON.parse(readFileSync(new URL('../k8-hk2-loc-trung/cau-loc.json', import.meta.url), 'utf8')).map((c) => [c.ma_cau, c])), DS = new Map(sach.de.map((x) => [x.de, x]))
+// số câu (mỗi câu đếm một lần trong một chủ đề) theo bộ sách × loại đề
+const theo = cay.chu_de.map((c) => ({ ten: c.ten, ...Object.fromEntries([['kg', 'Kết nối', 'de-gk2'], ['kc', 'Kết nối', 'de-ck2'], ['cg', 'Cánh Diều', 'de-gk2'], ['cc', 'Cánh Diều', 'de-ck2']].map(([k, b, l]) => [k, new Set(c.chuyen_de.flatMap((h) => h.nhom).flatMap((x) => x.dang).flatMap((d) => d.cau.map((r) => r.ma)).filter((ma) => C.get(ma).de_thi.some((x) => DS.get(x)?.sach === b && DS.get(x).loai === l))).size])) }))
+writeFileSync(new URL('quyet.json', import.meta.url), JSON.stringify({ hoi: HOI, xong: XONG, sach: { kn: dem('Kết nối'), cd: dem('Cánh Diều'), cr: dem('chưa rõ'), truong_kn: truong('Kết nối'), truong_cd: truong('Cánh Diều'), truong_cr: truong('chưa rõ'), theo } }, null, 1))
+console.log(truong('Kết nối').join(' · ')); console.log('CD', truong('Cánh Diều').join(' · ')); console.log('?', truong('chưa rõ').join(' · ')); console.log(theo, XONG.map((x) => x[2]))

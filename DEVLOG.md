@@ -85537,3 +85537,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Bẫy:** không nhận sách chỉ bằng phần được hỏi. Đề cương giữa kì 2 Thành Công chỉ có tần số nhưng ghi "chương VII", tức là Kết nối. Phải đọc phần đầu đề cương trước.
 - **Chưa chắc:** trường Nghĩa Tân hai năm lệch nhau (2024–2025 theo Kết nối, 2025–2026 theo Cánh Diều); nhãn của đề cuối kì, thi thử, khảo sát là suy theo trường.
 - **Dựng lại:** chạy `k9-hk2-nguon/sach.mjs` sau `dc/gop-dang.mjs`, trước `gom-cay.mjs`.
+
+## 19/12 — Đại 8 HK2, lượt 3: ghi bản đồ mới lên ERP, gộp dạng nhỏ, gắn nhãn sách cho từng đề
+
+- **Thùy trả lời lượt 2:** dữ liệu quá dễ thì gộp các dạng nhỏ lại · dạng chung chung không có kiến thức riêng thì gộp vào dạng cổ điển, chỉ để riêng dạng có kiến thức đặc trưng (chuyển động, năng suất, chung riêng, dung dịch, lãi suất) · đồng ý ghi bản đồ mới lên ERP.
+- **Đã ghi ERP** (`k8-hk2-ban-do/ghi-db.mjs`, sao lưu trước khi ghi ở `db-truoc.json`): thêm 4 dạng `NDB04407`–`NDB04410`, đổi tên 11, sửa mô tả, xếp lại thứ tự, xoá 8 dạng trống đã nêu ở lượt 2 (`NDB03838`, `03841`, `03913`, `03871`, `03872`, `03889`, `03897`, `03898`). 5 chủ đề từ 82 còn 78 dạng. 139 câu đã gán và 235 đề xuất giữ nguyên số; lý thuyết, ví dụ của dạng bị dồn nối vào dạng nhận.
+- **Sổ phân dạng:** 5 sổ `so-phan-dang/k8/NCD00279, 280, 281, 282, 283` cập nhật theo bản đồ mới (`cap-nhat-so.mjs`), `kiem.mjs 8` đạt cả 5. Sổ NCD00154, NCD00155 (học kì 1) lệch bản đồ từ trước, không thuộc việc này.
+- **Nhãn sách từng đề** (`hinh-de.mjs` → `sach.mjs` → `sach.json`): 58 Kết nối, 49 Cánh Diều, 26 chưa rõ. Dấu hiệu lớp 8: giữa kì 2 hỏi phân thức và tam giác đồng dạng là Kết nối; hỏi dữ liệu, xác suất, Thalès, đường trung bình là Cánh Diều. Hình chóp chỉ có ở đề Kết nối, dữ liệu gần như chỉ ở Cánh Diều. Nhãn của đề cuối kì phần lớn suy theo trường.
+- **Chờ Thùy:** cho xoá 4 dạng đã dồn hết nội dung (`NDB03866`, `NDB03833`, `NDB03834`, `NDB03837`): `ghi-db.mjs --xoa-4 --ghi` → `nguon.mjs 8` → `cap-nhat-so.mjs --xoa-4` → `kiem.mjs 8` → `quyet.mjs --da-xoa` → `trang.mjs`.
+- **Còn thiếu:** 44 tệp Toán 8 năm 2023–2024, thư mục tải về mới có khối 6, 7, 9. Bốn dạng mới chưa có lý thuyết, ví dụ, soạn cùng sổ tay. ERP mỗi câu chỉ giữ được một dạng, nên bài nhiều ý chỉ có mặt ở nhiều dạng trong sách, chưa có trên ERP.
