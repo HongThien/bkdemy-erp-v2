@@ -85158,3 +85158,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thấy:** bộ 2.988 bài toanmath đã tải có đủ đề Hà Nội kì 2 lớp 7; còn thiếu 81 đề tỉnh khác. Nói "không tải được" là sai: đúng ra trang ghi cấm máy tự tải, còn kĩ thuật thì tải được.
 - **Làm:** tải 53 tài liệu Toán 7 của tailieumontoan về `bk-kho-lam-viec/de-thi/tailieumontoan/k7-hk2` (ngoài git), ghi lượt xem ở `kho-rules/hinh/lo/k7-hk2-nguon/tailieumontoan.json`.
 - **Bài học:** https của trang lỗi 502 nhưng http chạy — lần trước dừng ở 502 nên bỏ sót cả nguồn. Lượt xem cao nhất rơi vào bộ cũ 2010–2022, phải đọc năm học trong tệp.
+
+## 2026-12-19 — Game thú: ăn nhiều bữa, 4 trò chơi, nhà tắm, 14 mẫu chuồng chia bậc, khung trang trí bên phải (Thùy góp ý 6 mục + "phải có cấp độ… đem bán hết")
+- **Ăn:** thú có độ no tụt dần theo giờ (14 điểm/giờ, no căng thì khoảng 4 tiếng sau đói), đói lúc nào cho ăn lúc ấy, 8 món, mỗi con một món ruột. Kinh nghiệm chỉ tính bữa đầu trong ngày.
+- **Chơi:** chọn 1 trong 4 trò, chơi thật trên sân riêng: đá bóng (thú làm thủ môn), đánh cầu, ném đĩa, bong bóng; có kỉ lục. **Tắm:** sang nhà tắm, tự xoa xà phòng → xả vòi sen → lau khăn.
+- **Chuồng 3 → 14 mẫu** (4 Huyền thoại: đền phượng hoàng, cung điện pha lê, cung trăng, hang rồng), mỗi mẫu 3 màu. Thêm 5 đồ bày và 6 phụ kiện Huyền thoại. Bậc Hiếm / Sử thi / Huyền thoại, riêng Huyền thoại có lửa, lấp lánh, vòng sáng dưới chân, ánh kim quét. Bán ở hai shop, chỉ chừa nhà gỗ và vài món cơ bản. Giá tạm.
+- **Giao diện:** trang trí là khung bên phải (máy dọc: nửa dưới), đảo hiện trọn bên cạnh, có ghim bấm vào từng chỗ; nút － ↺ ＋ trên màn, máy quay mặc định lùi xa.
+- **Sai / sửa khi thử:** sân chơi hở mép đất trên điện thoại dọc ⇒ kéo dài sân; thú đớp bong bóng quá nhanh, em không làm gì cũng có điểm ⇒ 2,6 giây một lần; loài dài làm máy quay lùi quá xa ⇒ đặt trần.
+- **Đã kiểm:** chơi hết cả 4 trò tới bảng kết, tắm đủ 3 bước, ăn tới no căng, mua + đặt thử + bỏ không mua, sổ của bản trước (đồ đang dùng tính là đã mua), 1080×810 · 810×1080 · 844×390 · 390×800, ngựa / cá / rồng mây / rùa đeo đồ Huyền thoại, trang đua, trang thật. **Chưa đo iPad gen 7.**
