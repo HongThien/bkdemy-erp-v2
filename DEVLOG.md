@@ -85762,3 +85762,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Không lấy:** đường tròn bàng tiếp, đường thẳng Steiner, hai đường tròn (học kì 1).
 - **Kiểm:** mọi điều phải chứng minh thử số trên 300 hình ngẫu nhiên mỗi bài toán, đều đúng; 0 công thức lỗi, 0 hình lỗi, 43 chỗ trỏ câu đúng câu đích; đã xem mắt 33 hình.
 - **Lưu ý:** số câu từ mô hình B trở đi dịch lên (A7 chen trước B); quyển bài tập trực tâm chỉ dùng A1–A6 nên không đổi số. Câu mới CHƯA vào kho Hình–Luyện (`k9-hk2-mo-hinh-vao-kho/ghi.mjs` chỉ đọc bảy tệp cũ).
+
+## 2026-12-19 · Sổ tay dạng bài Hình 8 học kì 2 (bản HTML, chờ Thùy duyệt)
+- **Làm:** `reports/so-tay-dang-bai-hinh-8-hk2.html` (dựng bằng `node kho-rules/hinh/lo/k8-hk2-dang-bai/xem.mjs`): 6 phần theo kiến thức, 30 dạng bài hình, 82 câu mẫu. Mỗi dạng: dấu hiệu nhận ra, phương pháp, chú ý, câu mẫu có hình, số bài để luyện trong sách bài tập.
+- **Dữ liệu:** danh mục ở `dang.mjs`; `xep.mjs` gắn dạng cho 479/481 ý của 140 bài (1c và 9c chưa có dạng hợp). Danh mục và nhãn là ĐỀ XUẤT, chưa có trong DB.
+- **Câu mẫu** lấy nguyên lời giải và hình đã kiểm, đã ghi kho (`k8-hk2-giai`), không viết lại. 48 ý của 15 bài có sẵn lời giải trong kho chỉ nằm ở phần bài tập áp dụng.
+- **Kiểm:** 0 công thức lỗi, 0 công thức tràn khung, hình minh hoạ mới qua kiểm góc vuông và góc bằng nhau, câu mẫu nằm đúng dạng đã xếp; đã xem mắt bản rộng và bản điện thoại (không xem hết từng câu). Chưa làm PDF.
