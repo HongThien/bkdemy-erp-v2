@@ -85633,3 +85633,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Claude tự quyết, chờ Thùy xem (6 dòng C trên trang):** thêm "Dãy phân số có mẫu liên tiếp" (21 câu Thùy gọi chung là bình phương nhưng không có bình phương) · dãy luỹ thừa tử thay đổi vào nâng cao khác · tỉ số hai dãy hiệu - tích về dạng hiệu - tích · số đối, nghịch đảo không chuyển sang Tính toán (S25 trái S17) · lời văn một bước về phần trăm vào dạng Toán thực tế · nhóm đổi tên "Dãy phân số".
 - **Khi ghi DB:** ba dạng sắp bỏ không có câu, đề xuất hay lịch sử nào (soát 146 cột tên có chữ "dang", `ref_ma`, `nut`). 3 câu kho và 1 đề xuất của `NDB04082` phải đọc lại để chia sang dạng mới.
 - **Dựng lại:** `tong.mjs` → `trang.mjs`.
+
+### 19/12 — Sổ tay Đại 9 HK2: bản thử chuyên đề Định lí Viète, chờ Thùy xem (chưa ghi DB)
+- **Thùy:** "Viết bản thử". Làm trọn một chuyên đề: 4 nhóm, 16 dạng, 43 câu mẫu đề Hà Nội có lời giải, 4 đồ thị vẽ bằng code. Trang: `reports/so-tay-dai-9-hk2.html`.
+- **Làm:** `kho-rules/dai/lo/k9-hk2-so-tay/` — `p1-viete.md` (nội dung) · `xem.mjs` (tên dạng lấy thẳng từ `cay.json`, số 1.1 và 1.1.1 tự đánh, nhãn trường + năm lấy từ `chinh.json`) · `hinh.mjs` (hàm `doThi` parabol và đường thẳng) · `thu.mjs` (giải lại từ đề bằng số, quét m) · `chon.mjs` (in câu theo dạng để chọn). Tách khuôn trang lớp 7 ra `scripts/so-tay/khuon-dai.mjs` để dùng chung; sổ lớp 7, 8 chưa đổi sang.
+- **Kiểm:** 43/43 đáp số khớp, đề trong sổ khớp đề gốc, trang không dòng tràn ở 900 và 760 px, đã nhìn bản điện thoại.
+- **Sai rồi sửa:** `[HÌNH: id]` phải cách khung `##VD` một dòng trống, viết liền là cả câu bị nuốt mà không báo lỗi (trang còn 39 câu); `xem.mjs` nay đếm số câu nguồn với số câu trên trang, lệch là dừng.
+- **Còn:** số mục là số tạm, sẽ lùi khi thêm hai chuyên đề đứng trước. Thùy duyệt mới soạn hết sổ.
