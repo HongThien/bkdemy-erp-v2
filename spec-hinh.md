@@ -183,6 +183,7 @@ Số đo từ sổ tay K9 kì 2 (18/12): 6 mô hình · 24 nhóm · 211 bài, m�
 | **thcs.toanmath.com** (nguồn chính) | phần trích đề trên trang, dạng chữ | API công khai `…/wp-json/wp/v2/posts?categories=<mã>&per_page=100&page=<n>`. Mã mục: K7 giữa kì 2 `65` · cuối kì 2 `18` · đề cương `85` · K8 `66` · `17` · `82` · K9 `67` · `16` · `79` · tuyển sinh 10 `13` · khảo sát K7 `7`, K8 `4`, K9 `6` · HSG K7 `40`, K8 `35`. **Cấm máy tải thư mục PDF / Word** ⇒ đề chỉ có PDF thì lập danh sách nhờ người tải |
 | **loigiaihay.com** | trang đề có chữ + công thức | đọc trang đề |
 | **vietjack.com** | đề dạng ảnh | tải ảnh đề, trạm Sonnet đọc và chép phần Hình; chỗ mờ ghi `[?]` |
+| **tailieumontoan.com** | tuyển tập đề theo năm, chuyên đề, đề học sinh giỏi (PDF) | vào mục của khối, LỌC chương trình mới rồi lấy tài liệu nhiều lượt xem nhất (lượt xem cộng dồn nên tài liệu cũ luôn đứng đầu); tải bằng nút "Tải PDF" của trang, trang báo hết hạn mức thì dừng, không lách; file Word phải mua |
 | Không dùng | thuvienhoclieu, hocmai (cấm máy) · hoatieu, giaitoan (nội dung nằm trong ảnh / file tải) | |
 
 - **Lấy mọi mô hình trong một lượt**, không lọc trước theo mô hình đang cần (19/12 chỉ bóc trực tâm, phải làm lại).
