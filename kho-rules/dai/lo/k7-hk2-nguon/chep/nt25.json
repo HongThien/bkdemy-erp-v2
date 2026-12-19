@@ -1,0 +1,234 @@
+[
+ {
+  "so": "Bài 1",
+  "trang": 1,
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán nước hoa quả đã khảo sát về các loại nước mà khách hàng ưa chuộng và thu được bảng dữ liệu sau:\n| Loại nước uống | Nước cam | Nước dứa | Nước chanh | Nước ổi |\n|---|---|---|---|---|\n| Số người chọn | 12 | 8 | 17 | 10 |\nTừ bảng thống kê trên, hãy cho biết:\na) Có bao nhiêu người tham gia cuộc khảo sát\nb) Loại nước nào ít người ưa chuộng nhất\nc) Loại nước nào được nhiều người ưa chuộng nhất"
+ },
+ {
+  "so": "Bài 2",
+  "trang": 1,
+  "loai": "tu_luan",
+  "de": "Cho dãy dữ liệu sau:\na) Các món ăn yêu thích của học sinh trong lớp: Bánh mì, Phở, Xôi, Bún….\nb) Năm sinh của các thành viên trong gia đình: 1947; 1968; 1998; 1990; 2016; 2010\nc) Nơi sinh của học sinh trong lớp 7A: Hà Tĩnh, Quãng Nam, Đà Nẵng….\nHãy cho biết mỗi dãy dữ liệu trên thuộc loại nào?"
+ },
+ {
+  "so": "Bài 3",
+  "trang": 2,
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột dưới đây biểu diễn số lượng học sinh yêu thích các nhóm nhạc Hàn Quốc của học sinh lớp 7A.\n[Hình: biểu đồ cột, trục ngang Nhóm, trục dọc Số học sinh: Black Pink 16; BTS 12; EXO 10; Twice 8]\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Nhóm nhạc nào được yêu thích nhất?\nc) Tính tỉ số phần trăm số học sinh yêu thích nhóm nhạc BTS và số học sinh yêu thích nhóm nhạc EXO?",
+  "co_hinh": true
+ },
+ {
+  "so": "Bài 4",
+  "trang": 2,
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép sau biểu diễn số sản phẩm bán được trong 2 tháng đầu khai trương của ba cửa hàng quần áo như sau:\n[Hình: biểu đồ cột kép, trục dọc Số sản phẩm, trục ngang Cửa hàng; (tháng thứ nhất, tháng thứ hai): Cửa hàng 1: 400, 502; Cửa hàng 2: 594, 628; Cửa hàng 3: 285, 306]\na) Cửa hàng quần áo nào có số sản phẩm tăng từ tháng thứ nhất sang tháng thứ hai nhiều nhất?\nb) Trong cuộc họp tổng kết 2 tháng khai trương đầu tiên, tổng giám đốc ba cửa hàng thông báo: Tỉ lệ tổng số sản phẩm cả ba cửa hàng bán được trong tháng thứ hai tăng 12,28% (làm tròn đến hàng phần trăm) so với tháng thứ nhất. Thông báo đó của tổng giám đốc có đúng không? Vì sao?.",
+  "co_hinh": true
+ },
+ {
+  "so": "Bài 5",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Kết quả kiểm tra môn Toán của học sinh lớp 7E được cho trong bảng sau:\n| Điểm | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Số học sinh | 0 | 0 | 3 | 1 | 5 | 8 | 6 | 12 | 6 | 2 |\nTừ bảng thống kê trên hãy cho biết:\na) Lớp 7E có bao nhiêu học sinh?\nb) Số học sinh đạt điểm từ 6 trở lên là bao nhiêu học sinh?\nc) Điểm nào nhiều học sinh đạt nhất?"
+ },
+ {
+  "so": "Bài 6",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Để bố trí đội ngũ nhân viên, phục vụ, Số sản phẩm quản lí của một nhà hàng đã tiến hành đếm số khách đến cửa hàng đó vào một số thời điểm trong ngày và được biểu diễn bằng biểu đồ đoạn thẳng sau:\n[Hình: biểu đồ đoạn thẳng, trục ngang Thời điểm (h), trục dọc Số lượt khách: 9h: 40; 11h: 50; 13h: 20; 15h: 35; 17h: 45]\na) Lập bảng thống kê số lượt khách hàng đến nhà hàng theo mẫu sau:\n| Thời điểm | 9 | 11 | 13 | 15 | 17 |\n|---|---|---|---|---|---|\n| Số lượt khách | ? | ? | ? | ? | ? |\nb) Trong các thời điểm này, thời điểm nào có nhiều khách hàng nhất? Thời điểm nào có ít khách hàng nhất?\nc) Tính tổng số lượt khách trong cả 5 thời điểm của cửa hàng?\nd) Số lượt khách lúc 11h đã tăng bao nhiêu phần trăm so với lúc 9h? Số lượt khách lúc 13h đã giảm bao nhiêu phần trăm so với lúc 11h?.",
+  "co_hinh": true
+ },
+ {
+  "so": "Bài 7",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Biểu đồ quạt tròn sau biểu diễn kết quả phân loại học tập (tính theo tỉ số phần trăm) của 40 học sinh lớp 7B trong HK1 vừa qua.\n[Hình: biểu đồ hình quạt tròn: Tốt 22,5%; Khá 60%; Đạt 17,5%]\nTính số học sinh ở mức Tốt, Đạt, Khá của lớp 7B.\nSau đó, hoàn thiện bảng số liệu số học sinh có kết quả phân loại học tập theo mẫu sau:\n| Kết quả phân loại | Tốt | Khá | Đạt |\n|---|---|---|---|\n| Số học sinh | ? | ? | ? |",
+  "co_hinh": true
+ },
+ {
+  "so": "Bài 8",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Có 1513 triệu người trên toàn thế giới là người hâm mộ ba cầu thủ bóng đá Cristiano Ronaldo; Lionel Messi và Neymar. Tỉ số phần trăm người hâm mộ các cầu thủ được nêu trong biểu đồ hình quạt dưới đây:\n[Hình: biểu đồ hình quạt tròn: Cristiano Ronaldo 48,1824%; Lionel Messi 30,5354%; Neymar 21,2822%]\na) Tính số người hâm mộ cầu thủ Cristiano Ronaldo?\nb) Tính số người hâm mộ cầu thủ Lionel Messi?\nc) Tính số người hâm mộ cầu thủ Neymar?\n(Lưu ý: Số liệu tính tới tháng 8 năm 2022, kết quả làm tròn tới triệu người)",
+  "co_hinh": true
+ },
+ {
+  "so": "Bài 9a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố:\nMặt xuất hiện của xúc xắc có số chấm là số lẻ."
+ },
+ {
+  "so": "Bài 9b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố:\nMặt xuất hiện của xúc xắc có số chấm là số chia 3 dư 1."
+ },
+ {
+  "so": "Bài 9c",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố:\nMặt xuất hiện của xúc xắc có số chấm là số nguyên tố."
+ },
+ {
+  "so": "Bài 9d",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố:\nMặt xuất hiện của xúc xắc có số chấm là số lớn hơn 2."
+ },
+ {
+  "so": "Bài 10",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Lớp 7A có 15 học sinh nữ và 25 học sinh nam. Chọn ra ngẫu nhiên một học sinh trong lớp. Tìm số phần tử của tập hợp $E$ gồm các kết quả có thể xảy ra đối với học sinh được chọn ra. Sau đó, hãy tính xác suất của mỗi biến cố sau:\na) \"Học sinh được chọn ra là học sinh nữ\";\nb) \"Học sinh được chọn ra là học sinh nam\""
+ },
+ {
+  "so": "Bài 11a",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x trong các tỉ lệ thức sau\n$\\dfrac{6}{-36}=\\dfrac{x}{-28}$"
+ },
+ {
+  "so": "Bài 11b",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x trong các tỉ lệ thức sau\n$1\\dfrac{1}{2}:\\dfrac{1}{2}=x:\\dfrac{1}{5}$"
+ },
+ {
+  "so": "Bài 11c",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x trong các tỉ lệ thức sau\n$2{,}5:x=0{,}75:0{,}03$"
+ },
+ {
+  "so": "Bài 11d",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x trong các tỉ lệ thức sau\n$\\dfrac{0{,}2}{2}=\\dfrac{5}{6x+8}$"
+ },
+ {
+  "so": "Bài 11e",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x trong các tỉ lệ thức sau\n$\\dfrac{12}{2|x-1|}=\\dfrac{2}{27}$"
+ },
+ {
+  "so": "Bài 11f",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x trong các tỉ lệ thức sau\n$\\dfrac{x^2}{12}=\\dfrac{27}{64}$"
+ },
+ {
+  "so": "Bài 12a",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$\\dfrac{x}{4}=\\dfrac{y}{8}$ và $x+y=36$"
+ },
+ {
+  "so": "Bài 12b",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$\\dfrac{x}{-2}=\\dfrac{y}{-3}$ và $2x-3y=10$"
+ },
+ {
+  "so": "Bài 12c",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{4}$ và $2x+3y-c=27$",
+  "nghi": "Đề in '2x+3y−c=27', có thể là 2x+3y−z=27 (chữ c thay z); không sửa"
+ },
+ {
+  "so": "Bài 12d",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$\\dfrac{x}{10}=\\dfrac{y}{6}=\\dfrac{z}{21}$ và $5x+y-2z=28$"
+ },
+ {
+  "so": "Bài 13",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán quần áo có chương trình khuyến mãi như sau: Khách hàng có thẻ thành viên sẽ được giảm 10% tổng số tiền của hóa đơn. Bạn Bình có thẻ thành viên, bạn mua hai chiếc áo sơ mi, mỗi áo đều có giá 250000 đồng và một quần Kaki với giá 420000 đồng. Bạn Bình đưa cho người thu ngân 2 tờ 500000 đồng. Hỏi bạn Bình được trả lại bao nhiêu tiền?"
+ },
+ {
+  "so": "Bài 14",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhằm kích cầu mua sắm cuối năm, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng thẻ. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó."
+ },
+ {
+  "so": "Bài 15",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Một tiệm sách nhập về 80 quyển sách với giá gốc 50 000 đồng/quyển. Tiệm bán 50 quyển với giá lãi 20% so với giá gốc và 30 quyển còn lại bán lỗ 15% so với giá gốc. Hỏi sau khi bán hết số sách, tiệm sách đó lãi bao nhiêu tiền?"
+ },
+ {
+  "so": "Đề 01 - Bài 1",
+  "trang": 6,
+  "loai": "tu_luan",
+  "de": "Để luyện tập cho giải Cầu lông mở rộng các bạn An, Bảo, Hưng, Trí đã sắp xếp thời gian luyện tập. Biểu đồ ở Hình 3 biểu diễn thời gian luyện tập trong ngày của bốn bạn đó.\n[Hình: biểu đồ cột Thời gian luyện tập trong ngày của học sinh, trục dọc thời gian (phút): Bảo 70; Hưng 60; An 50; Trí 80]\na) Nêu đối tượng thống kê và tiêu chí thống kê của biểu đồ trên.\nb) Tính tổng thời gian luyện tập của bốn bạn: Bảo, Hưng, An, Trí.\nb) Tính tỉ số thời gian luyện tập của bạn Trí so với tổng thời gian luyện tập của ba bạn An, Bảo, Hưng.\nc) Thời gian luyện tập của bạn Hưng bằng bao nhiêu phần trăm thời gian luyện tập của bạn Trí?",
+  "co_hinh": true
+ },
+ {
+  "so": "Đề 01 - Bài 2",
+  "trang": 6,
+  "loai": "tu_luan",
+  "de": "Một hộp có 50 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,..., 49, 50; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp A gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5”. Tính xác suất của biến cố trên.\nc) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5 dư 2”. Tính xác suất của biến cố trên."
+ },
+ {
+  "so": "Đề 01 - Bài 3.1a",
+  "trang": 6,
+  "loai": "tu_luan",
+  "de": "Tìm x,y biết:\n$\\dfrac{x}{4}=\\dfrac{y}{8}$ và $x+y=36$"
+ },
+ {
+  "so": "Đề 01 - Bài 3.1b",
+  "trang": 6,
+  "loai": "tu_luan",
+  "de": "Tìm x,y biết:\n$|x-1|-\\dfrac{1}{2}=\\dfrac{2}{7}$",
+  "hk1": true
+ },
+ {
+  "so": "Đề 01 - Bài 3.2",
+  "trang": 7,
+  "loai": "tu_luan",
+  "de": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhân dịp lễ, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng tiền mặt. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó."
+ },
+ {
+  "so": "Đề 01 - Bài 5",
+  "trang": 7,
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là các số khác 0 (với $a+b+c\\ne 0$), thoả mãn điều kiện:\n$\\dfrac{a+b-c}{c}=\\dfrac{a-b+c}{b}=\\dfrac{b+c-a}{a}$.\nHãy tính giá trị của biểu thức $M=\\dfrac{(a+b)(b+c)(c+a)}{abc}$"
+ },
+ {
+  "so": "Đề 02 - Bài 1",
+  "trang": 7,
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau:\n[Hình: biểu đồ đoạn thẳng Tỉ lệ gia tăng dân số của Việt Nam (%): 1991: 1,86; 1995: 1,65; 1999: 1,51; 2003: 1,17; 2007: 1,09; 2011: 1,24; 2015: 1,12; 2019: 1,15]\na) Nêu đối tượng thống kê và tiêu chí thống kê của biểu đồ trên.\nb) Lập bảng số liệu thống kê tỉ lệ gia tăng dân số của Việt Nam theo mẫu sau:\n| Năm | 1991 | 1995 | 1999 | 2003 | 2007 | 2011 | 2015 | 2019 |\n|---|---|---|---|---|---|---|---|---|\n| Tỉ lệ gia tăng dân số (%) | | | | | | | | |\nc) Tỉ lệ gia tăng dân số thấp nhất vào năm nào, là bao nhiêu?\nd) Tỉ lệ gia tăng dân số của Việt Nam từ năm 1991 đến năm 2007 có xu hướng tăng hay giảm?",
+  "co_hinh": true
+ },
+ {
+  "so": "Đề 02 - Bài 2",
+  "trang": 8,
+  "loai": "tu_luan",
+  "de": "Một hộp có 50 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,..., 49, 50; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp C gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn”. Tính xác suất của biến cố trên\nc) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn và chia hết 3”. Tính xác suất của biến cố trên"
+ },
+ {
+  "so": "Đề 02 - Bài 3.1a",
+  "trang": 8,
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$\\dfrac{x}{3}=\\dfrac{y}{9}$ và $x+y=24$"
+ },
+ {
+  "so": "Đề 02 - Bài 3.1b",
+  "trang": 8,
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$|x-1|-\\left(\\dfrac{-1}{5}\\right)=\\dfrac{4}{7}$",
+  "hk1": true
+ },
+ {
+  "so": "Đề 02 - Bài 3.2",
+  "trang": 8,
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán mặt hàng A giá 100.000 đồng, thực hiện khuyến mãi giảm giá 20% và nếu mua từ 5 sản phẩm trở lên được giảm tiếp 5% trên giá đã giảm. Hỏi mua 6 sản phẩm giá bao nhiêu?"
+ }
+]

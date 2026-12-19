@@ -1,0 +1,468 @@
+[
+ {
+  "ma_cau": "tl24-040",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2=-x^5-5x^3+4x+2$. Tìm đa thức $h(x)$ sao cho:\n$f(x)+h(x)=g(x)$"
+ },
+ {
+  "ma_cau": "tl24-041",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2=-x^5-5x^3+4x+2$. Tìm đa thức $h(x)$ sao cho:\n$g(x)+h(x)=f(x)$"
+ },
+ {
+  "ma_cau": "tl24-042",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $f(x)=3x^3+5x-4-x^3+2x^2+11$\n$g(x)=x^2+4-3x^2-(3x^2-7x^2-1)$\n1. Thu gọn và sắp xếp các đa thức $f(x), g(x)$ theo lũy thừa giảm dần của biến\n2. Tính tổng $f(x)+g(x)$\n3. Tính hiệu $f(x)-g(x)$"
+ },
+ {
+  "ma_cau": "tl24-043",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức\n$M(x)=3x+x^4-4x^3-x^2-2x^4+4x^3-x-5$\n$N(x)=2x+3$\n1. Rút gọn và sắp xếp đa thức $M(x)$ theo lũy thừa giảm dần của biến.\n2. Tính $A(x)=M(x)+N(x)$ và $B(x)=N(x)-M(x)$.\n3. Tính nghiệm của $N(x)$.\n4. Chứng minh $B(x)$ vô nghiệm."
+ },
+ {
+  "ma_cau": "tl24-044",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-7x)\\cdot(6+2x)$"
+ },
+ {
+  "ma_cau": "tl24-046",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(2y^3-y^2+y-4)\\cdot y^2$"
+ },
+ {
+  "ma_cau": "tl24-047",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-2y^3\\cdot(-y^3-y+5y-1)$"
+ },
+ {
+  "ma_cau": "tl24-048",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x^2-4)\\cdot(x+3)$"
+ },
+ {
+  "ma_cau": "tl24-049",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x+5)\\cdot(2x-7)$"
+ },
+ {
+  "ma_cau": "tl24-050",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\left(-0{,}4x-\\dfrac{1}{5}x^2\\right)\\cdot\\left(-\\dfrac{5}{2}x^4-10x^3+6\\right)$"
+ },
+ {
+  "ma_cau": "tl24-051",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\left(0{,}6x^2+\\dfrac{3}{4}x\\right)\\cdot\\left(-\\dfrac{25}{3}x^3-20x^3+4\\right)$"
+ },
+ {
+  "ma_cau": "tl24-052",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3+12x^2-5x):x$"
+ },
+ {
+  "ma_cau": "tl24-053",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-5x^4+15x^3-18x):(-5x)$"
+ },
+ {
+  "ma_cau": "tl24-054",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-x^6+5x^4-2x^3):0{,}5x^2$"
+ },
+ {
+  "ma_cau": "tl24-055",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\left(\\dfrac{1}{2}x^4-\\dfrac{1}{4}x^3+x\\right):\\left(-\\dfrac{1}{8}x\\right)$"
+ },
+ {
+  "ma_cau": "tl24-056",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ thỏa mãn: $f(x+1)=f(x)+1$ với $x$ bất kì và $f(0)=1$. Tìm $f(x)$."
+ },
+ {
+  "ma_cau": "tl24-057",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=(1-5x+3x^2)^{2017}$. Tính tổng tất cả các hệ số của đa thức $f(x)$ sau khi đã phá ngoặc."
+ },
+ {
+  "ma_cau": "tl24-058",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ thỏa mãn: $x\\cdot f(x-2)=(x-4)\\cdot f(x)$, với mọi $x\\in\\mathbb{R}$. Chứng minh đa thức $f(x)$ có ít nhất hai nghiệm."
+ },
+ {
+  "ma_cau": "tl24-061",
+  "loai": "tu_luan",
+  "de": "Tính $A=xy+x^2y^2+x^4y^4+x^6y^6+x^8y^8+\\ldots+x^{2016}y^{2016}+x^{2018}y^{2018}$ tại $x=-2,\\ y=\\dfrac{1}{2}$"
+ },
+ {
+  "ma_cau": "tl24-062",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=ax^2+bx+c$ với $a, b, c$ là các số hữu tỉ. Chứng minh rằng $f(-2)\\cdot f(3)\\le 0$. Biết $13a+b+2c=0$"
+ },
+ {
+  "ma_cau": "tl24-063",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức sau:\n$A=x^9-2024x^8+2024x^7-2024x^6+\\ldots+2024x-2024$ tại $x=2023$."
+ },
+ {
+  "ma_cau": "tl25-002",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $15x^8-2x^2+x^3-9x^5-15x^8+x-10x$ là",
+  "lua_chon": [
+   "8",
+   "5",
+   "3",
+   "2"
+  ]
+ },
+ {
+  "ma_cau": "tl25-011",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $A=2x^2y-3xy^3$ tại $x=-2$ và $y=5$"
+ },
+ {
+  "ma_cau": "tl25-012",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $B=(2x^2+x-1)-(x^2+5x-1)$ tại $x=-\\dfrac{1}{2}$"
+ },
+ {
+  "ma_cau": "tl25-013",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $A(x)=2x-9$"
+ },
+ {
+  "ma_cau": "tl25-014",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $B(x)=15-\\dfrac{5}{6}x$"
+ },
+ {
+  "ma_cau": "tl25-015",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $C(x)=x^2-16$"
+ },
+ {
+  "ma_cau": "tl25-017",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $E(x)=x^2+11x$"
+ },
+ {
+  "ma_cau": "tl25-018",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2$. Tìm đa thức $h(x)$ sao cho: $f(x)+h(x)=g(x)$"
+ },
+ {
+  "ma_cau": "tl25-019",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2$. Tìm đa thức $h(x)$ sao cho: $g(x)+h(x)=f(x)$"
+ },
+ {
+  "ma_cau": "tl25-020",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $f(x)=3x^3+5x-4-x^3+2x^2+11$\n$g(x)=x^2+4-3x^2-(3x^2-7x^3-1)$\n1. Thu gọn và sắp xếp các đa thức $f(x)$, $g(x)$ theo lũy thừa giảm dần của biến:\n2. Tính tổng $f(x)+g(x)$\n3. Tính hiệu $f(x)-g(x)$"
+ },
+ {
+  "ma_cau": "tl25-023",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $5x\\cdot(3x^2-9x-5)$"
+ },
+ {
+  "ma_cau": "tl25-024",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(2y^3-5y^2+y-4)\\cdot y^3$"
+ },
+ {
+  "ma_cau": "tl25-025",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-\\dfrac{1}{5}y^3\\cdot(-35y^3-25y+5y-10)$"
+ },
+ {
+  "ma_cau": "tl25-034",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=x+x^2+x^3+\\ldots+x^{99}+x^{100}$.\na) Chứng minh rằng $x=-1$ là nghiệm của đa thức $A(x)$.\nb) Tính giá trị của đa thức $A(x)$ tại $x=\\dfrac{1}{2}$"
+ },
+ {
+  "ma_cau": "tl25-035",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức M biết rằng: $M+(5x^2-2xy)=6x^2+9xy-y^2$. Tính giá trị của M khi x, y thỏa mãn: $(2x-5)^{2018}+(3y+4)^{2020}\\le0$."
+ },
+ {
+  "ma_cau": "tl25-037",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$ với $a,b,c\\in\\mathbb{Q}$. Chứng minh rằng $f(-2)f(3)\\le0$. Biết $13a+b+2c=0$"
+ },
+ {
+  "ma_cau": "kt25-001",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức đại số sau, biểu thức nào là đa thức một biến.",
+  "lua_chon": [
+   "$2x+1$",
+   "$x^2-5x$",
+   "$\\dfrac{2}{x}$",
+   "$x+2y$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-002",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $f(x)=6x^4+x^3-6x^4-x^2+1$ là:",
+  "lua_chon": [
+   "4",
+   "3",
+   "6",
+   "5"
+  ]
+ },
+ {
+  "ma_cau": "kt25-003",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $3x^2+x^3+2x^5-3x+6$ sắp xếp theo lũy thừa giảm dần của biến là:",
+  "lua_chon": [
+   "$x^3+3x^2+2x^5-3x+6$",
+   "$2x^5+3x^2+x^3-3x+6$",
+   "$2x^5-3x+x^3+3x^2+6$",
+   "$2x^5+x^3+3x^2-3x+6$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-004",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $5x^2+x^3+x^5-3x-10$ sắp xếp theo lũy thừa tăng dần của biến là:",
+  "lua_chon": [
+   "$x^3+x^5-3x-10+5x^2$",
+   "$5x^2+x^5-3x-10+x^3$",
+   "$5x^2+x^3+x^5-3x-10$",
+   "$-10-3x+5x^2+x^3+x^5$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-005",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $M=3x^3-x^5+9x^2+10$ là:",
+  "lua_chon": [
+   "10",
+   "$-1$",
+   "3",
+   "9"
+  ]
+ },
+ {
+  "ma_cau": "kt25-006",
+  "loai": "trac_nghiem",
+  "de": "Giá trị $x=2$ là nghiệm của đa thức:",
+  "lua_chon": [
+   "$f(x)=2+x$",
+   "$f(x)=x^2-2$",
+   "$f(x)=x-2$",
+   "$f(x)=x(x+2)$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-007",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $P(x)=x^3-4x$ có nghiệm là:",
+  "lua_chon": [
+   "$x=0$",
+   "$x=0;\\ x=2$",
+   "$x=0;\\ x=-2$",
+   "$x=0;\\ x=\\pm2$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-008",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=-2x^3+x-1+4x^2-5x+3x^3$\na) Thu gọn và sắp xếp đa thức $f(x)$ theo số mũ giảm dần của biến.\nb) Tìm hệ số tự do, hệ số cao nhất và bậc của đa thức $f(x)$."
+ },
+ {
+  "ma_cau": "kt25-009",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $M(x)=4x^3+2x^4-x^2-x^3+2x^2-x^4+1-3x^3$\na) Sắp xếp đa thức trên theo lũy thừa giảm dần của biến\nb) Tính $M(-1)$ và $M(1)$\nc) Chứng tỏ đa thức trên không có nghiệm."
+ },
+ {
+  "ma_cau": "kt25-010",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A(x)=2x^2-5x+3$ và $B(x)=x^2+4x-2$\na) Tính $A(x)+B(x)$ và $A(x)-B(x)$\nb) Chứng tỏ $x=1$ là nghiệm của đa thức $A(x)$."
+ },
+ {
+  "ma_cau": "kt25-011",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=x^2+2x-5$ và $Q(x)=x^2-9x+5$\na) Tính $M(x)=P(x)+Q(x)$; $N(x)=P(x)-Q(x)$\nb) Tìm nghiệm của $M(x)$ và $N(x)$."
+ },
+ {
+  "ma_cau": "kt25-012",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức $P(x)$ biết rằng: $P(x)+(x^3+2x^2-3x+1)=3x^3+3x^2+3x+1$"
+ },
+ {
+  "ma_cau": "kt25-013",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức $P(x)$ biết rằng: $P(x)-(x^3+x^2-x+5)=x^3+2x^2+1$"
+ },
+ {
+  "ma_cau": "kt25-014",
+  "loai": "tu_luan",
+  "de": "Cho ba đa thức $P(x)=2x^3-x-2+2x^2$; $Q(x)=x^2-2x-x^3+1$ và $H(x)=x^3-2x^2+1$. Tính: $P(x)+Q(x)+H(x)$."
+ },
+ {
+  "ma_cau": "kt25-015",
+  "loai": "tu_luan",
+  "de": "Cho ba đa thức $P(x)=2x^3-x-2+2x^2$; $Q(x)=x^2-2x-x^3+1$ và $H(x)=x^3-2x^2+1$. Tính: $P(x)-Q(x)-H(x)$."
+ },
+ {
+  "ma_cau": "kt25-016",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $2x+3$"
+ },
+ {
+  "ma_cau": "kt25-017",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $x^3-4x$"
+ },
+ {
+  "ma_cau": "kt25-018",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $3x-\\dfrac{2}{5}$"
+ },
+ {
+  "ma_cau": "kt25-019",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $(x-3)(2x+8)$"
+ },
+ {
+  "ma_cau": "kt25-020",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ đa thức sau không có nghiệm: $x^2+3$"
+ },
+ {
+  "ma_cau": "kt25-021",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ đa thức sau không có nghiệm: $3x^2+6$"
+ },
+ {
+  "ma_cau": "kt25-022",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ đa thức sau không có nghiệm: $(x-1)^2+10$"
+ },
+ {
+  "ma_cau": "kt25-023",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ đa thức sau không có nghiệm: $-x^4-2026$"
+ },
+ {
+  "ma_cau": "kt25-024",
+  "loai": "tu_luan",
+  "de": "Mỗi chiếc bút bi được bán với giá $x$ (đồng). Mỗi kẹp tóc có giá đắt hơn mỗi chiếc bút bi là 7 000 đồng, mỗi quyển truyện tranh có giá đắt gấp 5 lần mỗi chiếc bút bi. Bạn Khanh mua 4 chiếc kẹp tóc và 5 chiếc bút bi. Bạn Dung mua 1 quyển truyện tranh, 3 chiếc kẹp tóc và 10 chiếc bút bi.\na) Tính số tiền mỗi bạn phải trả theo $x$.\nb) Tính tổng số tiền mà cửa hàng nhận được từ hai bạn Khanh và Dung theo $x$.\nc) Nếu bạn Minh chỉ có 70 000 đồng và muốn mua hàng sao cho có đủ cả ba món đồ (bút bi, kẹp tóc, truyện tranh) thì bạn Minh có thể mua được nhiều nhất bao nhiêu chiếc kẹp tóc, biết giá mỗi chiếc bút bi là 5 000 đồng?"
+ },
+ {
+  "ma_cau": "kt25-025",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chiều rộng bằng $a$ (m), chiều dài hơn chiều rộng 6 m. Người ta làm lối đi rộng $x$ (m) (xem Hình minh họa). Hãy viết biểu thức biểu thị diện tích phần còn lại của mảnh vườn. Tính diện tích ấy khi $a=30$ m, $x=1$ m.\n[Hình: hình chữ nhật chiều rộng $a$, hai lối đi rộng $x$ cắt nhau theo hình chữ thập (một lối dọc, một lối ngang), chia phần còn lại thành 4 hình chữ nhật.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "kt25-026",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=ax^2+bx+c$ ($a,b,c$ là các hệ số; $x$ là biến).\na) Hãy tính $A(-1)$, biết $a+c=b-8$.\nb) Tính $a,b,c$, biết $A(0)=4$; $A(1)=9$ và $A(2)=14$.\nc) Biết $5a+b+2c=0$. Chứng tỏ rằng: $A(2).A(-1)\\le 0$."
+ },
+ {
+  "ma_cau": "kt25-027",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng đa thức $P(x)=x^3-x+5$ không có nghiệm nguyên."
+ },
+ {
+  "ma_cau": "kt25-028",
+  "loai": "tu_luan",
+  "de": "Hãy xác định các hệ số $a$ và $b$ để nghiệm của đa thức $F(x)=x^2+2x-15$ cũng là nghiệm của đa thức $G(x)=2x^2+ax+b$."
+ },
+ {
+  "ma_cau": "kt25-033",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=ax^2+bx+x$. Biết $b=5a+c$. Chứng minh rằng: $A(1).A(-3)\\le 0$."
+ },
+ {
+  "ma_cau": "kt25-036",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\dfrac{5a-b}{4a+11}+\\dfrac{5b-a}{4b-11}$ với $a\\ne-\\dfrac{11}{4};\\ b\\ne\\dfrac{11}{4}$.\nTính giá trị của $P$ khi $a-b=11$."
+ },
+ {
+  "ma_cau": "kt25-037",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^8-101x^7+101x^6-101x^5+\\ldots+101x^2-101x+25$. Tính $f(100)$?"
+ },
+ {
+  "ma_cau": "T1070000002270",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị nửa tổng của $x$ và $y$ là:",
+  "lua_chon": [
+   "$x+y$.",
+   "$\\dfrac{x}{2}+y$.",
+   "$\\dfrac{x+y}{2}$.",
+   "$x+\\dfrac{y}{2}$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"nửa tổng\" nghĩa là lấy cả tổng của hai số rồi chia cho $2$, nên phải đặt tổng trong ngoặc hoặc trên tử số.\n\n**Bước 1.** Viết biểu thức biểu thị tổng của hai đại lượng $x$ và $y$.\n\n**Bước 2.** Lấy một nửa của cả tổng đó, tức là chia toàn bộ tổng cho $2$.\n\n**Bước 3.** So sánh biểu thức vừa viết với các phương án, chú ý phương án chỉ chia đôi một số hạng.\n\n**Phần 2. Trình bày**\n\nTổng của $x$ và $y$ là $x+y$.\n\nNửa tổng của $x$ và $y$ là $\\dfrac{x+y}{2}$.\n\nPhương án B và D chỉ lấy một nửa của một số hạng nên sai.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002272",
+  "loai": "trac_nghiem",
+  "de": "Đa thức một biến nào sau đây có hệ số tự do bằng $2$?",
+  "lua_chon": [
+   "$x^2+2xy-2$.",
+   "$2x^2+xy+2$.",
+   "$2x^2-5x+1$.",
+   "$-x^2+3x+2$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức một biến chỉ chứa một biến, và hệ số tự do là số hạng không chứa biến.\n\n**Bước 1.** Loại các phương án có chứa tích $xy$ vì đó là đa thức hai biến, không phải đa thức một biến.\n\n**Bước 2.** Trong các đa thức còn lại, tìm số hạng không chứa biến để biết hệ số tự do.\n\n**Bước 3.** Chọn đa thức có hệ số tự do đúng bằng số đề cho.\n\n**Phần 2. Trình bày**\n\nPhương án A và B có chứa $xy$ nên là đa thức hai biến, không thoả mãn.\n\nPhương án C có hệ số tự do là $1$ nên không thoả mãn.\n\nPhương án D là đa thức một biến $x$ và có hệ số tự do là $2$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000002274",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây có bậc là $3$?",
+  "lua_chon": [
+   "$x^2+2x+1$.",
+   "$x^3+2x^2+x$.",
+   "$x^2-1$.",
+   "$x^4+2x-3$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bậc của đa thức một biến (đã thu gọn) là số mũ lớn nhất của biến trong đa thức.\n\n**Bước 1.** Xác định số mũ của biến ở từng hạng tử của mỗi đa thức.\n\n**Bước 2.** Lấy số mũ lớn nhất làm bậc của đa thức đó.\n\n**Bước 3.** Chọn đa thức có bậc đúng bằng số đề cho.\n\n**Phần 2. Trình bày**\n\nĐa thức ở phương án A có bậc $2$.\n\nĐa thức ở phương án B có bậc $3$.\n\nĐa thức ở phương án C có bậc $2$.\n\nĐa thức ở phương án D có bậc $4$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002277",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $A(x)=5x^5-x^3+2x^4-5x^5+1-3x$ và $B(x)=x^3-2x+2-2x^4$.\na) Thu gọn và sắp xếp đa thức $A(x)$, $B(x)$ theo lũy thừa giảm dần của biến. Xác định bậc của đa thức $A(x)$.\nb) Tính $C(x)=A(x)+B(x)$.\nc) Tìm nghiệm của đa thức $C(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các hạng tử đồng dạng, rồi cộng hai đa thức theo từng nhóm hạng tử cùng bậc; nghiệm là giá trị của biến làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: nhóm các hạng tử cùng số mũ của $x$, cộng các hệ số rồi viết theo thứ tự số mũ giảm dần.\n\n**Bước 2.** Ý a: bậc của đa thức đã thu gọn là số mũ lớn nhất còn lại của biến.\n\n**Bước 3.** Ý b: cộng hai đa thức đã sắp xếp, nhóm các hạng tử cùng bậc lại với nhau và tính từng nhóm.\n\n**Bước 4.** Ý c: cho đa thức $C(x)$ bằng $0$ rồi giải phương trình bậc nhất để tìm giá trị của $x$.\n\n**Phần 2. T"
+ },
+ {
+  "ma_cau": "T1070000002650",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $P(x)=2x+8$ có nghiệm là",
+  "lua_chon": [
+   "$x=3$",
+   "$x=-3$",
+   "$x=4$",
+   "$x=-4$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nghiệm của đa thức là giá trị của biến làm cho đa thức bằng $0$.\n\n**Bước 1.** Cho đa thức bằng $0$ để lập một phương trình theo biến $x$.\n\n**Bước 2.** Chuyển hạng tử tự do sang vế phải rồi chia hai vế cho hệ số của $x$.\n\n**Bước 3.** Đối chiếu giá trị tìm được với các phương án đã cho.\n\n**Chú ý:** chuyển vế phải đổi dấu số hạng nên số $8$ sang vế bên kia sẽ thành số đối của nó.\n\n**Phần 2. Trình bày**\n\nCho $P(x)=0$ ta có $2x+8=0$.\n\nSuy ra $2x=-8$.\n\nSuy ra $x=-8:2=-4$.\n\nVậy nghiệm của đa thức $P(x)$ là $x=-4$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000002651",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A=2x^4+3x^3-4x^2+x+7$. Hệ số tự do của đa thức $A$ là",
+  "lua_chon": [
+   "$4$",
+   "$7$",
+   "$-1$",
+   "$2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hệ số tự do là hạng tử không chứa biến của đa thức.\n\n**Bước 1.** Nhớ lại hệ số tự do là số hạng không chứa $x$ trong đa thức đã thu gọn.\n\n**Bước 2.** Nhìn vào các hạng tử của $A$ và tìm hạng tử chỉ là một số.\n\n**Bước 3.** Đối chiếu số tìm được với bốn phương án rồi chọn.\n\n**Chú ý:** hệ số cao nhất là hệ số của lũy thừa lớn nhất của $x$, không phải hệ số tự do.\n\n**Phần 2. Trình bày**\n\nĐa thức $A=2x^4+3x^3-4x^2+x+7$ đã thu gọn.\n\nHạng tử không chứa biến $x$ là $7$.\n\nVậy hệ số tự do của $A$ là $7$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002654",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=4x^2+3x^3-5x-x^2-3x^3+2$.\na) Thu gọn và sắp xếp đa thức $A(x)$ theo lũy thừa giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất, hệ số tự do của đa thức $A(x)$.\nc) Cho các số sau: $1$; $-3$. Số nào là nghiệm của đa thức $A(x)$? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các hạng tử đồng dạng, còn kiểm tra nghiệm bằng cách thay giá trị vào đa thức.\n\n**Bước 1.** Ý a: nhóm các hạng tử có cùng lũy thừa của $x$ rồi cộng hệ số và sắp xếp từ lũy thừa lớn đến nhỏ.\n\n**Bước 2.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ đa thức đã thu gọn ở ý a.\n\n**Bước 3.** Ý c: thay lần lượt từng số đã cho vào $A(x)$ rồi tính giá trị của đa thức.\n\n**Bước 4.** Ý c: số nào làm đa thức bằng $0$ thì là nghiệm, số làm đa thức khác $0$ thì không phải nghiệm.\n\n**Chú ý:** hai hạng tử $3x^3$ và $-3x^3$ là hai hạng tử đối"
+ }
+]

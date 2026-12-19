@@ -1,0 +1,545 @@
+[
+ {
+  "ma_cau": "T1070000002714",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "bóng đánh số, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002716",
+  "dang_bai_id": "NDB04023",
+  "chac": "cao",
+  "ly_do": "nêu kết quả có thể trên thẻ"
+ },
+ {
+  "ma_cau": "T1070000002717",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "tập kết quả thuận lợi: số nguyên tố"
+ },
+ {
+  "ma_cau": "T1070000002718",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "70 thẻ số, ý cuối xác suất số hai chữ số tích 12 (liệt kê được)",
+  "y": [
+   "NDB04023",
+   "NDB04025",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002721",
+  "dang_bai_id": "NDB04026",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "T1070000002722",
+  "dang_bai_id": "NDB04024",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả có thể về màu thẻ"
+ },
+ {
+  "ma_cau": "T1070000002723",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số hai chữ số nhỏ hơn 20, xác suất"
+ },
+ {
+  "ma_cau": "T1070000002724",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..12, hai ý xác suất",
+  "y": [
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003357",
+  "dang_bai_id": "NDB04036",
+  "chac": "cao",
+  "ly_do": "biết các xác suất thắng thua hoà, so sánh khả năng"
+ },
+ {
+  "ma_cau": "T1070000004010",
+  "dang_bai_id": "NDB04026",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "T1070000004011",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số lẻ"
+ },
+ {
+  "ma_cau": "T1070000004012",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số hai chữ số nhỏ hơn 25, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004244",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "xúc xắc, ý cuối xác suất",
+  "y": [
+   "NDB04025",
+   "NDB04031",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004247",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..10, hợp số"
+ },
+ {
+  "ma_cau": "T1070000004251",
+  "dang_bai_id": "NDB04032",
+  "chac": "vua",
+  "ly_do": "(c) C#2 chưa chốt: 100 thẻ, tròn chục là bội của 10",
+  "y": [
+   "NDB04032",
+   "NDB04032"
+  ],
+  "dang_bai_id_2": "NDB04035",
+  "ly_do_2": "đếm bội của 10 trên dải 100"
+ },
+ {
+  "ma_cau": "T1070000004285",
+  "dang_bai_id": "NDB04029",
+  "chac": "cao",
+  "ly_do": "đáp án đúng là gieo hai xúc xắc tổng 7 (ngẫu nhiên)"
+ },
+ {
+  "ma_cau": "T1070000004405",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "10 lá thăm đánh số, xác suất số 9"
+ },
+ {
+  "ma_cau": "T1070000004409",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số lẻ"
+ },
+ {
+  "ma_cau": "T1070000004417",
+  "dang_bai_id": "NDB04027",
+  "chac": "cao",
+  "ly_do": "xúc xắc một lần, biến cố chắc chắn"
+ },
+ {
+  "ma_cau": "T1070000004421",
+  "dang_bai_id": "NDB04033",
+  "chac": "cao",
+  "ly_do": "1 nam 5 nữ chọn một bạn"
+ },
+ {
+  "ma_cau": "T1070000004429",
+  "dang_bai_id": "NDB04029",
+  "chac": "cao",
+  "ly_do": "chọn hai bút, biến cố chắc chắn"
+ },
+ {
+  "ma_cau": "T1070000004430",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "52 thẻ số, số chẵn"
+ },
+ {
+  "ma_cau": "T1070000004434",
+  "dang_bai_id": "NDB04033",
+  "chac": "cao",
+  "ly_do": "bút theo màu, chọn một chiếc",
+  "y": [
+   "NDB04033",
+   "NDB04033"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004439",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: câu lý thuyết định nghĩa biến cố ngẫu nhiên (chọn phát biểu đúng), không có phép thử. Cách giải: nhớ định nghĩa"
+ },
+ {
+  "ma_cau": "T1070000005056",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "xúc xắc, hai ý xác suất",
+  "y": [
+   "NDB04031",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005252",
+  "dang_bai_id": "NDB04029",
+  "chac": "cao",
+  "ly_do": "lấy hai bi, biến cố không thể"
+ },
+ {
+  "ma_cau": "T1070000005739",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005746",
+  "dang_bai_id": "NDB04027",
+  "chac": "cao",
+  "ly_do": "chọn một quả cầu, biến cố ngẫu nhiên"
+ },
+ {
+  "ma_cau": "T1070000005750",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, nhỏ hơn 2"
+ },
+ {
+  "ma_cau": "T1070000005755",
+  "dang_bai_id": "NDB04027",
+  "chac": "cao",
+  "ly_do": "chọn một thẻ, biến cố không thể"
+ },
+ {
+  "ma_cau": "T1070000005759",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, nhỏ hơn 3"
+ },
+ {
+  "ma_cau": "T1070000005767",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "4 thẻ số, ý 1 loại biến cố, ý 2 xác suất",
+  "y": [
+   "NDB04027",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005783",
+  "dang_bai_id": "NDB04029",
+  "chac": "cao",
+  "ly_do": "rút ba bút, biến cố không thể"
+ },
+ {
+  "ma_cau": "T1070000005784",
+  "dang_bai_id": "NDB04033",
+  "chac": "cao",
+  "ly_do": "chọn học sinh nam nữ một bạn"
+ },
+ {
+  "ma_cau": "T1070000005794",
+  "dang_bai_id": "NDB04030",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: xác suất chọn số nguyên tố trong 5",
+  "y": [
+   "NDB010"
+  ],
+  "dang_bai_id_2": "NDB015",
+  "ly_do_2": "20 bằng 0"
+ },
+ {
+  "ma_cau": "T1070000005795",
+  "dang_bai_id": "NDB04027",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, loại biến cố"
+ },
+ {
+  "ma_cau": "T1070000005799",
+  "dang_bai_id": "NDB04033",
+  "chac": "cao",
+  "ly_do": "chọn một bạn nam nữ, ý 1 loại biến cố, ý 2 xác suất",
+  "y": [
+   "NDB04027",
+   "NDB04033"
+  ]
+ },
+ {
+  "ma_cau": "nbkc25-005",
+  "dang_bai_id": "NDB04032",
+  "chac": "vua",
+  "ly_do": "(e) đề nói xác suất thực nghiệm nhưng không có số lần thử, giải như cổ điển",
+  "dang_bai_id_2": "NDB04039",
+  "ly_do_2": "đề dùng thuật ngữ thực nghiệm"
+ },
+ {
+  "ma_cau": "nbkc25-013",
+  "dang_bai_id": "NDB04032",
+  "chac": "vua",
+  "ly_do": "(e) đề nói xác suất thực nghiệm nhưng không có số lần thử, giải như cổ điển",
+  "dang_bai_id_2": "NDB04039",
+  "ly_do_2": "đề dùng thuật ngữ thực nghiệm"
+ },
+ {
+  "ma_cau": "nbkc25-020",
+  "dang_bai_id": "NDB04032",
+  "chac": "vua",
+  "ly_do": "(e) đề nói xác suất thực nghiệm nhưng không có số lần thử, giải như cổ điển",
+  "dang_bai_id_2": "NDB04039",
+  "ly_do_2": "đề dùng thuật ngữ thực nghiệm"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài20a",
+  "dang_bai_id": "NDB04033",
+  "chac": "vua",
+  "ly_do": "quả cầu theo màu kèm điều kiện số, đỏ và chẵn",
+  "dang_bai_id_2": "NDB04032",
+  "ly_do_2": "điều kiện số học trên bóng đánh số"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài20b",
+  "dang_bai_id": "NDB04033",
+  "chac": "vua",
+  "ly_do": "quả cầu xanh hoặc số lẻ, màu kèm số",
+  "dang_bai_id_2": "NDB04032",
+  "ly_do_2": "điều kiện số học trên bóng đánh số"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài18",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "100 thẻ, tổng chữ số bằng 9 (liệt kê được)"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài19",
+  "dang_bai_id": "NDB04038",
+  "chac": "cao",
+  "ly_do": "rút hai thẻ cùng lúc, không thứ tự"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5a",
+  "dang_bai_id": "NDB04038",
+  "chac": "cao",
+  "ly_do": "lấy đồng thời hai thanh gỗ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5b",
+  "dang_bai_id": "NDB04038",
+  "chac": "cao",
+  "ly_do": "lấy đồng thời hai thanh gỗ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5c",
+  "dang_bai_id": "NDB04038",
+  "chac": "cao",
+  "ly_do": "lấy đồng thời hai thanh gỗ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5d",
+  "dang_bai_id": "NDB04038",
+  "chac": "cao",
+  "ly_do": "lấy đồng thời hai thanh gỗ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5e",
+  "dang_bai_id": "NDB04038",
+  "chac": "cao",
+  "ly_do": "lấy đồng thời hai thanh gỗ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5f",
+  "dang_bai_id": "NDB04038",
+  "chac": "cao",
+  "ly_do": "lấy đồng thời hai thanh gỗ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6a",
+  "dang_bai_id": "NDB04030",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: số nhỏ hơn 25 trên thẻ 1..20 là chắc chắn",
+  "dang_bai_id_2": "NDB04032",
+  "ly_do_2": "thẻ đánh số"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6b",
+  "dang_bai_id": "NDB04030",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: số thập phân trên thẻ là không thể",
+  "dang_bai_id_2": "NDB04032",
+  "ly_do_2": "thẻ đánh số"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6c",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20, nhỏ hơn 20"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6d",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20, lớn hơn 17"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6e",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20, số lẻ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6f",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20, chia hết cho 4"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6g",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20, số nguyên tố"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6h",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20, chia hết cho 2 và 3"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7a",
+  "dang_bai_id": "NDB04037",
+  "chac": "cao",
+  "ly_do": "gieo hai lần, tổng bằng 11"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7b",
+  "dang_bai_id": "NDB04037",
+  "chac": "cao",
+  "ly_do": "gieo hai lần, tích chẵn"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7c",
+  "dang_bai_id": "NDB04037",
+  "chac": "cao",
+  "ly_do": "gieo hai lần, tổng lẻ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7d",
+  "dang_bai_id": "NDB04037",
+  "chac": "cao",
+  "ly_do": "gieo hai lần, tổng không nhỏ hơn 10"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8a",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số nguyên dương không vượt quá 30, số chẵn"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8b",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số không vượt quá 30, nguyên tố"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8c",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số không vượt quá 30, chia hết 3"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8d",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số không vượt quá 30, nhỏ hơn 5"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8e",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số không vượt quá 30, không nhỏ hơn 28"
+ },
+ {
+  "ma_cau": "nt-gk24-Câu13",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số nguyên tố"
+ },
+ {
+  "ma_cau": "nt-gk24-Câu14",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số chính phương"
+ },
+ {
+  "ma_cau": "nt-gk24-Câu20",
+  "dang_bai_id": "NDB04027",
+  "chac": "cao",
+  "ly_do": "xúc xắc một lần, biến cố chắc chắn"
+ },
+ {
+  "ma_cau": "nt-gk24-Câu21",
+  "dang_bai_id": "NDB04027",
+  "chac": "cao",
+  "ly_do": "xúc xắc một lần, biến cố không thể"
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài6",
+  "dang_bai_id": "NDB04032",
+  "chac": "vua",
+  "ly_do": "(c)(f) ý lẫn biến cố chắc chắn / không thể (C#1 chưa chốt) và xác suất thông thường",
+  "y": [
+   "NDB04030",
+   "NDB04030",
+   "NDB04032",
+   "NDB04032",
+   "NDB04032",
+   "NDB04032",
+   "NDB04032",
+   "NDB04032"
+  ],
+  "dang_bai_id_2": "NDB04030",
+  "ly_do_2": "hai ý đầu có xác suất 1 và 0"
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài7",
+  "dang_bai_id": "NDB04037",
+  "chac": "cao",
+  "ly_do": "gieo hai lần, bốn ý xác suất",
+  "y": [
+   "NDB04037",
+   "NDB04037",
+   "NDB04037",
+   "NDB04037"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài8",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "số không vượt quá 30, năm ý xác suất",
+  "y": [
+   "NDB04032",
+   "NDB04032",
+   "NDB04032",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "nbk25-003",
+  "dang_bai_id": "NDB04023",
+  "chac": "cao",
+  "ly_do": "tập hợp kết quả có thể xúc xắc"
+ }
+]

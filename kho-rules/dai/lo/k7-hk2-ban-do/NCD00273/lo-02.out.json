@@ -1,0 +1,504 @@
+[
+ {
+  "ma_cau": "T1070000002739",
+  "dang_bai_id": "NDB03726",
+  "chac": "vua",
+  "ly_do": "(a) x:y=7:6 chưa có trong Nhận 03726; đổi sang dãy thương kèm biểu thức",
+  "dang_bai_id_2": "NDB03724",
+  "ly_do_2": "đổi x:y sang tỉ lệ thức"
+ },
+ {
+  "ma_cau": "T1070000002740",
+  "dang_bai_id": "NDB03737",
+  "chac": "cao",
+  "ly_do": "tỉ lệ nghịch cho một cặp, hỏi công thức"
+ },
+ {
+  "ma_cau": "T1070000002741",
+  "dang_bai_id": "NDB03736",
+  "chac": "cao",
+  "ly_do": "xy=a nhận biết quan hệ tỉ lệ nghịch và hệ số"
+ },
+ {
+  "ma_cau": "T1070000002742",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "tỉ lệ thuận cho một cặp, hỏi hệ số"
+ },
+ {
+  "ma_cau": "T1070000002743",
+  "dang_bai_id": "NDB03739",
+  "chac": "cao",
+  "ly_do": "tỉ lệ nghịch x=6,y=7, tìm y khi x=3"
+ },
+ {
+  "ma_cau": "T1070000002755",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/25=3/5"
+ },
+ {
+  "ma_cau": "T1070000002756",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/-16=15/20"
+ },
+ {
+  "ma_cau": "T1070000002757",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo (x-2)/3=4/5"
+ },
+ {
+  "ma_cau": "T1070000002762",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "(x-2)/-27=-3/(x-2) nhân chéo ra bình phương"
+ },
+ {
+  "ma_cau": "T1070000002767",
+  "dang_bai_id": "NDB03729",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; 2x=3y dạng tích kèm tổng",
+  "dang_bai_id_2": "NDB03726",
+  "ly_do_2": "đổi về dãy thương"
+ },
+ {
+  "ma_cau": "T1070000002771",
+  "dang_bai_id": "NDB03730",
+  "chac": "vua",
+  "ly_do": "dãy thương hai ẩn kèm tích x^2y, đặt k; tích có luỹ thừa",
+  "dang_bai_id_2": "NDB03731",
+  "ly_do_2": "đặt k, điều kiện luỹ thừa"
+ },
+ {
+  "ma_cau": "T1070000002776",
+  "dang_bai_id": "NDB03730",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm tích xyz, đặt k"
+ },
+ {
+  "ma_cau": "T1070000002801",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ tỉ lệ thức suy ra tích chéo"
+ },
+ {
+  "ma_cau": "T1070000002803",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; trắc nghiệm tính chất tỉ lệ thức",
+  "dang_bai_id_2": "NDB03745",
+  "ly_do_2": "tính chất dãy tỉ số"
+ },
+ {
+  "ma_cau": "T1070000002804",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; tỉ lệ với 2;5;3 viết dãy tỉ số"
+ },
+ {
+  "ma_cau": "T1070000002812",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "cho một tỉ số hai phần và biết một phần"
+ },
+ {
+  "ma_cau": "T1070000002815",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; trắc nghiệm tính chất tỉ lệ thức",
+  "dang_bai_id_2": "NDB03745",
+  "ly_do_2": "nhân chéo/biến đổi tỉ lệ thức"
+ },
+ {
+  "ma_cau": "T1070000002818",
+  "dang_bai_id": "NDB03740",
+  "chac": "cao",
+  "ly_do": "ba đại lượng nối qua đại lượng chung, hỏi quan hệ a với c"
+ },
+ {
+  "ma_cau": "T1070000002823",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "x^2/12=27/64 nhân chéo"
+ },
+ {
+  "ma_cau": "T1070000002824",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tỉ lệ thức có GTTĐ, nhân chéo"
+ },
+ {
+  "ma_cau": "T1070000002827",
+  "dang_bai_id": "NDB03729",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; 5x=7y dạng tích kèm biểu thức",
+  "dang_bai_id_2": "NDB03726",
+  "ly_do_2": "đổi về dãy thương"
+ },
+ {
+  "ma_cau": "T1070000002835",
+  "dang_bai_id": "NDB03731",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm tổng hiệu bình phương"
+ },
+ {
+  "ma_cau": "T1070000002836",
+  "dang_bai_id": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương tử x-1,y-2,z-3 kèm biểu thức bậc nhất"
+ },
+ {
+  "ma_cau": "T1070000002838",
+  "dang_bai_id": "NDB03729",
+  "chac": "cao",
+  "ly_do": "dãy tích 2a/3=3b/4=4c/5 kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000002851",
+  "dang_bai_id": "NDB03747",
+  "chac": "vua",
+  "ly_do": "(c) C#10 chưa chốt; dãy đối xứng 4 biến, tính biểu thức",
+  "dang_bai_id_2": "NDB03749",
+  "ly_do_2": "biến đổi trước"
+ },
+ {
+  "ma_cau": "T1070000002852",
+  "dang_bai_id": "NDB03743",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt; giả thiết dãy đơn giản, đặt k, CM đẳng thức bậc 2"
+ },
+ {
+  "ma_cau": "T1070000002856",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; đổi a:b:c=2:4:7 sang dãy"
+ },
+ {
+  "ma_cau": "T1070000002857",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; tỉ lệ với 3;4;5 viết dãy tỉ số"
+ },
+ {
+  "ma_cau": "T1070000002881",
+  "dang_bai_id": "NDB03729",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; 3x=2y dạng tích kèm tổng",
+  "dang_bai_id_2": "NDB03726",
+  "ly_do_2": "đổi về dãy thương"
+ },
+ {
+  "ma_cau": "T1070000002905",
+  "dang_bai_id": "NDB03745",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt; ý a,b,c tỉ lệ thức bậc nhất, ý d bậc 2",
+  "dang_bai_id_2": "NDB03743",
+  "ly_do_2": "ý d bậc hai đặt k",
+  "y": [
+   "NDB03745",
+   "NDB03745",
+   "NDB03745",
+   "NDB03743"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002907",
+  "dang_bai_id": "NDB03728",
+  "chac": "vua",
+  "ly_do": "(a) hai tỉ lệ thức ghép dãy nhưng không tổng hiệu, tính tỉ số biểu thức",
+  "dang_bai_id_2": "NDB03743",
+  "ly_do_2": "đặt k tính biểu thức"
+ },
+ {
+  "ma_cau": "T1070000002909",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "khối lượng bao tỉ lệ 10;6;3, đặt k, điều kiện hiệu tổng"
+ },
+ {
+  "ma_cau": "T1070000002918",
+  "dang_bai_id": "NDB03729",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; 3x=2y dạng tích kèm tổng",
+  "dang_bai_id_2": "NDB03726",
+  "ly_do_2": "đổi về dãy thương"
+ },
+ {
+  "ma_cau": "T1070000002928",
+  "dang_bai_id": "NDB03747",
+  "chac": "vua",
+  "ly_do": "hai ý khác dạng: a dãy ghép, b dãy đối xứng (C#10)",
+  "dang_bai_id_2": "NDB03728",
+  "ly_do_2": "ý a ghép hai tỉ lệ thức",
+  "y": [
+   "NDB03728",
+   "NDB03747"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002933",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tỉ lệ thức có GTTĐ, nhân chéo"
+ },
+ {
+  "ma_cau": "T1070000002950",
+  "dang_bai_id": "NDB03744",
+  "chac": "cao",
+  "ly_do": "dãy vòng kín a/b=b/c=c/d=d/a"
+ },
+ {
+  "ma_cau": "T1070000002952",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ tỉ lệ thức suy ra tích chéo"
+ },
+ {
+  "ma_cau": "T1070000002956",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; trắc nghiệm tính chất dãy tỉ số",
+  "dang_bai_id_2": "NDB03745",
+  "ly_do_2": "tính chất tử trừ tử"
+ },
+ {
+  "ma_cau": "T1070000002958",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; từ tỉ lệ thức suy ra tỉ số x/y"
+ },
+ {
+  "ma_cau": "T1070000002959",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số a, chọn công thức tỉ lệ thuận"
+ },
+ {
+  "ma_cau": "T1070000002976",
+  "dang_bai_id": "NDB03729",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; 3x=2y dạng tích kèm tổng",
+  "dang_bai_id_2": "NDB03726",
+  "ly_do_2": "đổi về dãy thương"
+ },
+ {
+  "ma_cau": "T1070000002986",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "tỉ số 5/2 kèm hiệu, lập thương bằng nhau tìm số quả"
+ },
+ {
+  "ma_cau": "T1070000003000",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "pha trộn dung dịch theo tỉ lệ, tìm thể tích"
+ },
+ {
+  "ma_cau": "T1070000003001",
+  "dang_bai_id": "NDB03749",
+  "chac": "vua",
+  "ly_do": "(c) 03749 chưa chốt; 2(x+y)=5(y+z)=3(z+x) phải biến đổi rồi CM",
+  "dang_bai_id_2": "NDB03745",
+  "ly_do_2": "kết luận là tỉ lệ thức bậc nhất"
+ },
+ {
+  "ma_cau": "T1070000003004",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; đổi x:y:z=3:4:5 sang dãy"
+ },
+ {
+  "ma_cau": "T1070000003005",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số 3, chọn công thức tỉ lệ thuận"
+ },
+ {
+  "ma_cau": "T1070000003016",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; từ tỉ lệ thức suy ra tỉ số x/y"
+ },
+ {
+  "ma_cau": "T1070000003023",
+  "dang_bai_id": "NDB03729",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; 2x=5y dạng tích kèm biểu thức",
+  "dang_bai_id_2": "NDB03726",
+  "ly_do_2": "đổi về dãy thương"
+ },
+ {
+  "ma_cau": "T1070000003030",
+  "dang_bai_id": "NDB03738",
+  "chac": "cao",
+  "ly_do": "cho hệ số, hỏi y khi x=-2"
+ },
+ {
+  "ma_cau": "T1070000003035",
+  "dang_bai_id": "NDB03742",
+  "chac": "cao",
+  "ly_do": "ba lớp số giấy bằng nhau 2a=3b=4c, tích bằng nhau"
+ },
+ {
+  "ma_cau": "T1070000003038",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số k=3, chọn phát biểu sai"
+ },
+ {
+  "ma_cau": "T1070000003047",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ tỉ lệ thức suy ra tích chéo"
+ },
+ {
+  "ma_cau": "T1070000003053",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số 2, chọn công thức"
+ },
+ {
+  "ma_cau": "T1070000003083",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 3;1;2 kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000003091",
+  "dang_bai_id": "NDB03747",
+  "chac": "vua",
+  "ly_do": "(c) C#10 chưa chốt; dãy đối xứng 4 biến, CM biểu thức nguyên",
+  "dang_bai_id_2": "NDB03749",
+  "ly_do_2": "máy cũ gán 03749"
+ },
+ {
+  "ma_cau": "T1070000003106",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số -5, chọn công thức"
+ },
+ {
+  "ma_cau": "T1070000003116",
+  "dang_bai_id": "NDB03737",
+  "chac": "cao",
+  "ly_do": "chọn công thức tỉ lệ nghịch hệ số 3"
+ },
+ {
+  "ma_cau": "T1070000003149",
+  "dang_bai_id": "NDB03742",
+  "chac": "cao",
+  "ly_do": "cạnh tỉ lệ nghịch 5;6;15 kèm tổng thể tích"
+ },
+ {
+  "ma_cau": "T1070000003150",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: biến đổi đẳng thức phân thức 1/x+1/y+1/z=1/(x+y+z) thành (x+y)(y+z)(z+x)=0 rồi tính biểu thức luỹ thừa lẻ, hai số đối nhau triệt tiêu"
+ },
+ {
+  "ma_cau": "T1070000003166",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; trắc nghiệm tính chất tỉ lệ thức"
+ },
+ {
+  "ma_cau": "T1070000003178",
+  "dang_bai_id": "NDB03749",
+  "chac": "vua",
+  "ly_do": "(c) luật riêng 03749 đề xuất; (ab+ac)/2=... hệ số nhân, đặt k tìm ab,bc,ca"
+ },
+ {
+  "ma_cau": "T1070000003189",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "không suy ra được tỉ lệ thức nào từ tích chéo"
+ },
+ {
+  "ma_cau": "T1070000003191",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "lập tỉ lệ thức từ bốn số cho sẵn"
+ },
+ {
+  "ma_cau": "T1070000003205",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "lời văn HCN tỉ số cạnh kèm chu vi"
+ },
+ {
+  "ma_cau": "T1070000003270",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "lời văn HCN tỉ lệ 8;5 kèm diện tích, đặt k"
+ },
+ {
+  "ma_cau": "T1070000003288",
+  "dang_bai_id": "NDB03742",
+  "chac": "cao",
+  "ly_do": "sau điều chỉnh tỉ lệ nghịch 4;3;2 kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000003302",
+  "dang_bai_id": "NDB03742",
+  "chac": "vua",
+  "ly_do": "(c) C#8 chưa chốt; Dũng gấp 7,5,4 lần, tích bằng nhau",
+  "dang_bai_id_2": "NDB03741",
+  "ly_do_2": "lời văn chia tỉ lệ"
+ },
+ {
+  "ma_cau": "T1070000003432",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ tỉ lệ thức suy ra tích chéo"
+ },
+ {
+  "ma_cau": "T1070000003434",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số -2, chọn công thức"
+ },
+ {
+  "ma_cau": "T1070000004095",
+  "dang_bai_id": "NDB03742",
+  "chac": "cao",
+  "ly_do": "số người – số ngày cùng việc tỉ lệ nghịch"
+ },
+ {
+  "ma_cau": "T1070000004096",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(a) tính chất dãy tỉ số, không khớp rõ dạng nào",
+  "dang_bai_id_2": "NDB03726",
+  "ly_do_2": "tính chất dãy tỉ số bằng nhau"
+ },
+ {
+  "ma_cau": "T1070000004097",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "lập tỉ lệ thức từ đẳng thức hai tích"
+ },
+ {
+  "ma_cau": "T1070000004098",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số -5, chọn công thức"
+ },
+ {
+  "ma_cau": "T1070000004099",
+  "dang_bai_id": "NDB03737",
+  "chac": "cao",
+  "ly_do": "tỉ lệ nghịch cho một cặp, hệ số, công thức, tính y",
+  "y": [
+   "NDB03737",
+   "NDB03737"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004100",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "tỉ lệ thức dạng a:b=c:3x tìm x nhân chéo"
+ }
+]

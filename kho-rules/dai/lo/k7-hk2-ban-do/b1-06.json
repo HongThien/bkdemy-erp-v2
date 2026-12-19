@@ -1,0 +1,1649 @@
+[
+ {
+  "ma_cau": "T1070000005737",
+  "loai": "trac_nghiem",
+  "de": "Tích của hai đơn thức $6x^2$ và $2x$ là:",
+  "lua_chon": [
+   "$-12x^3$;",
+   "$12x^3$;",
+   "$12x^2$;",
+   "$8x^3$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005738",
+  "loai": "trac_nghiem",
+  "de": "Trong biểu đồ dưới đây, số học sinh đạt điểm xuất sắc (điểm $9$, điểm $10$) là:",
+  "lua_chon": [
+   "$29$;",
+   "$6$;",
+   "$15$;",
+   "$9$."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000005739",
+  "loai": "tu_luan",
+  "de": "Một chiếc hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một số trong các số $1$; $2$; $3$; $4$; $\\dots$; $19$; $20$. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một chiếc thẻ trong hộp.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chia cho $2$ và $3$ đều có số dư là $1$”. Tính xác suất của biến cố đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005740",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng phong trào kế hoạch nhỏ của Liên đội, ba Chi đội $7A$, $7B$, $7C$ đã thu được tổng cộng $120$ kg giấy vụn. Biết rằng số giấy vụn thu được của ba Chi đội lần lượt tỉ lệ với $9$; $7$; $8$. Hãy tính số giấy vụn mỗi Chi đội thu được.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005741",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=x^2+x-x^4+6+3x^3$ và $Q(x)=2x^3-2x^4+x^5-2x$.\na) Sắp xếp các đa thức $P(x)$ và $Q(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $P(x)+Q(x)$; $P(x)-Q(x)$.\nc) Chứng tỏ $x=0$ không là nghiệm của đa thức $P(x)$ nhưng là nghiệm của đa thức $Q(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005742",
+  "loai": "tu_luan",
+  "de": "Cho $3^x=9^{y-1}$ và $8^y-2^{x+8}=0$. Chứng minh rằng: $\\dfrac{x}{y}=\\dfrac{5}{3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005743",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $B(x)=2x^3-3x^2+x-7x^4$ là:",
+  "lua_chon": [
+   "$-7$",
+   "$2$",
+   "$-3$",
+   "$4$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005744",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức: $2x^2-5x+1$ tại $x=2$ là:",
+  "lua_chon": [
+   "$1$",
+   "$2$",
+   "$-1$",
+   "$-2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005745",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $P(x)=x(x-2)$ là",
+  "lua_chon": [
+   "$x=0$.",
+   "$x=2$.",
+   "$x=-2$",
+   "$x\\in\\{0;2\\}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005746",
+  "loai": "trac_nghiem",
+  "de": "Một túi đựng các quả cầu được ghi số $2$; $4$; $6$; $8$; $10$; $12$. Lấy ngẫu nhiên một quả cầu trong túi. Biến cố ngẫu nhiên là",
+  "lua_chon": [
+   "Lấy được quả cầu có ghi số $2$.",
+   "Lấy được quả cầu ghi số chia hết cho $2$.",
+   "Lấy được quả cầu ghi số $3$.",
+   "Lấy được quả cầu ghi số chia hết cho $11$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005747",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=3x^3-4x^2+5x-6$ và $Q(x)=-3x^3+4x^2+3x-2$.\na) Tính: $A(x)=P(x)+Q(x)$; $B(x)=P(x)-Q(x)$.\nb) Tìm nghiệm của $A(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005748",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $A=(x+3)(2x-1)-x(x-5)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005749",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3-4x^2+7x-6):(x-2)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005750",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc đồng chất cân đối. Tìm xác suất của biến cố $A$: “Số chấm xuất hiện trên con xúc xắc nhỏ hơn $2$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005751",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $A(x)=x^3+ax^2+bx-5$ và $B(x)=x^2+x+1$. Tìm $a$ và $b$ để đa thức $A(x)$ chia hết cho đa thức $B(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005752",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $A(x)=x^4+4x^3+5x-2-x^5$ là:",
+  "lua_chon": [
+   "$4$",
+   "$5$",
+   "$-1$",
+   "$2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005753",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức: $x^2-2x+1$ tại $x=-2$ là:",
+  "lua_chon": [
+   "$1$",
+   "$9$",
+   "$7$",
+   "$8$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005754",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức: $2x(x+1)$ là",
+  "lua_chon": [
+   "$x\\in\\{0;-1\\}$",
+   "$x=1$",
+   "$x=-1$",
+   "$x=0$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005755",
+  "loai": "trac_nghiem",
+  "de": "Một túi đựng các tấm thẻ được ghi các số $1$; $3$; $5$; $7$; $9$; $11$. Lấy ngẫu nhiên một tấm thẻ trong túi. Biến cố không thể là",
+  "lua_chon": [
+   "Lấy được tấm thẻ có ghi số $3$.",
+   "Lấy được tấm thẻ ghi số chia hết cho $5$.",
+   "Lấy được tấm thẻ có ghi số lẻ.",
+   "Lấy được tấm thẻ có ghi số chẵn."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005756",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=2x^3-3x^2+5x-6$ và $Q(x)=-2x^3+3x^2-x-4$.\na) Tính: $A(x)=P(x)+Q(x)$; $B(x)=P(x)-Q(x)$.\nb) Tìm nghiệm của $A(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005757",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $A=(x+2)(x-1)-x(2x-5)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005758",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3+x^2-5x+3):(x-1)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005759",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc đồng chất cân đối. Tìm xác suất của biến cố $A$: “Số chấm xuất hiện trên con xúc xắc nhỏ hơn $3$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005760",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $M(x)=3x^3+ax^2+bx+9$ và $N(x)=x^2-9$. Tìm $a$ và $b$ để đa thức $M(x)$ chia hết cho đa thức $N(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005761",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $\\dfrac{x}{2}=\\dfrac{-1}{5}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005762",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $6(x-1)-5x=3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005763",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x+1).(x+3)+(x-2).(4+x)=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005764",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=3x^4-x+1+2x^3+x^2$ và $B(x)=6+2x+3x^4+x^3$.\na) Sắp xếp các đa thức $A(x)$ và $B(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $A(x)-B(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005765",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính $(x^4-x^3+x^2+3x):(x^2-2x+3)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005766",
+  "loai": "tu_luan",
+  "de": "Tìm $a$ để $(x^3-5x^2+x-a)\\vdots(x-5)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005767",
+  "loai": "tu_luan",
+  "de": "Một hộp có $4$ tấm thẻ cùng kích thước được in số lần lượt là $6$; $7$; $8$; $9$. Rút ra ngẫu nhiên một thẻ từ hộp.\n$A$: “Thẻ rút ra ghi số chia hết cho $5$”\n$B$: “Thẻ rút ra ghi số chẵn”\n$C$: “Thẻ rút ra ghi số lớn hơn $5$”.\n1. Cho biết các biến cố sau là biến cố ngẫu nhiên, chắc chắn hay không thể.\n2. Tính xác suất của biến cố $C$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005768",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$ (với $a$, $b$, $c$ là các hệ số, $x$ là biến). Chứng minh rằng nếu $5a-b+2c=0$ thì $f(1).f(-2)\\le 0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005769",
+  "loai": "trac_nghiem",
+  "de": "Hệ số của đơn thức $-5x^4$ là",
+  "lua_chon": [
+   "$-5$.",
+   "$5$.",
+   "$-x^5$.",
+   "$-5x$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005770",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $\\dfrac{1}{6}x^3.(-2x)^2$ là",
+  "lua_chon": [
+   "$-\\dfrac{2}{3}x^5$.",
+   "$\\dfrac{2}{3}x^5$.",
+   "$-\\dfrac{2}{3}x^6$.",
+   "$\\dfrac{2}{3}x^6$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005773",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức: $P(x)=3x^5+5x^3-x-9$ và $K(x)=7x^5+x-3x^2-8x^3-4x^5+3x^2+5+5x^3$.\na) Tìm hệ số cao nhất của đa thức $P(x)$. Tính $P(1)$.\nb) Tính $P(x)+K(x)$.\nc) Tìm $H(x)$ biết $K(x)=H(x)+P(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005774",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $A(x)=\\dfrac{-2}{3}x+3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005775",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $B(x)=(x^2+3)(4x^2-25)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005776",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $C(x)=27x^5+x^2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005777",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $A(x)=-5x(2x^3-3x^2+x-4)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005778",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $B(x)=(6x^3+4x^2-6x):(2x)+(2x-1)(x^2+5)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005779",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=ax^2+bx+c$ và $9a+2b>0$. Chứng minh trong ba số $P(-1)$, $P(2)$, $P(-3)$ có ít nhất một số dương.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005780",
+  "loai": "trac_nghiem",
+  "de": "Cho tỉ lệ thức $\\dfrac{x}{21}=\\dfrac{7}{-3}$. Khi đó giá trị của $x$ là:",
+  "lua_chon": [
+   "$49$",
+   "$14$",
+   "$-49$",
+   "$-14$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005781",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $f(x)=x^3-3x^2-1$ tại $x=1$ là:",
+  "lua_chon": [
+   "$0$",
+   "$-3$",
+   "$3$",
+   "$1$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005782",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $f(x)=6x^3+5x^4-8x^6-3x^2+2024$ là:",
+  "lua_chon": [
+   "$2024$",
+   "$6$",
+   "$4$",
+   "$3$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005783",
+  "loai": "trac_nghiem",
+  "de": "Trong một hộp bút có $3$ bút xanh, $2$ bút đỏ và $1$ bút đen. Rút ngẫu nhiên $3$ bút từ hộp, biến cố nào sau đây là biến cố không thể?",
+  "lua_chon": [
+   "“Rút được $3$ bút xanh”.",
+   "“Rút được $2$ bút xanh và $1$ bút đỏ”.",
+   "“Rút được $3$ bút đỏ”.",
+   "“Rút được $1$ bút đỏ và $1$ bút đen và $1$ bút xanh”."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005784",
+  "loai": "trac_nghiem",
+  "de": "Một tổ của lớp $7B$ có $6$ học sinh nam và $6$ học sinh nữ. Giáo viên chọn ngẫu nhiên $1$ bạn lên bảng kiểm tra bài cũ. Biến cố $A$: “Chọn được một học sinh nữ”. Xác suất của biến cố $A$ là:",
+  "lua_chon": [
+   "$1$",
+   "$0$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{3}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005785",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $6x(x^2-2x+1)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005787",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3+5x^2+11x+10):(x+2)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005788",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x.(2x-2)+2x.(11-x)=10$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005789",
+  "loai": "tu_luan",
+  "de": "Các bạn học sinh ba lớp $7A$, $7B$, $7C$ quyên góp ủng hộ hưởng ứng hội thu “Quyển vở yêu thương”. Tổng số vở quyên góp được của ba lớp là $450$ quyển. Lớp $7A$ có $52$ học sinh, lớp $7B$ có $48$ học sinh và lớp $7C$ có $50$ học sinh. Hỏi mỗi lớp quyên góp được bao nhiêu quyển vở? Biết rằng số vở quyên góp được tỉ lệ thuận với số học sinh.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005790",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $A(x)=5x^2-7x+3$ và $B(x)=-4x^2+7x-12$.\na) Tính $P(x)=A(x)+B(x)$ và $Q(x)=A(x)-B(x)$.\nb) Tìm nghiệm của đa thức $P(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005791",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của đa thức $A(x)=x^2+6x+10$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005792",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức là: $P(x)=3x^3-2x^2-3x^3+x+2024$",
+  "lua_chon": [
+   "$3$",
+   "$2$",
+   "$1$",
+   "$2024$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005794",
+  "loai": "trac_nghiem",
+  "de": "Lấy ngẫu nhiên một số từ các số $5$; $10$; $15$; $20$. Xác suất để lấy được số nguyên tố là",
+  "lua_chon": [
+   "$0$.",
+   "$1$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{4}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005795",
+  "loai": "trac_nghiem",
+  "de": "Gieo một con xúc xắc được chế tạo cân đối. Biến cố “Số chấm xuất hiện trên con xúc xắc là $2$” là biến cố",
+  "lua_chon": [
+   "chắc chắn.",
+   "không thể.",
+   "ngẫu nhiên.",
+   "không thể ngẫu nhiên."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005796",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $\\dfrac{x}{6}=\\dfrac{-3}{4}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005797",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết: $\\dfrac{x}{2}=\\dfrac{y}{3}$ và $x+y=20$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005798",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức: $A(x)=5x^4+x^3-4x+10$; $B(x)=4x^4-x^3+4x+8$.\na) Tìm giá trị của đa thức $A(-1)$.\nb) Tìm đa thức $C(x)=4.A(x)-5.B(x)$.\nc) Chứng tỏ rằng không tồn tại giá trị nào của $x$ để hai đa thức $f(x)$ và $g(x)$ có cùng giá trị âm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005799",
+  "loai": "tu_luan",
+  "de": "Đội múa có $1$ bạn nam và $5$ bạn nữ, Chọn $1$ bạn để phỏng vấn (biết khả năng được chọn của mỗi bạn là như nhau).\na) “Bạn được chọn là $1$ bạn nữ” có là biến cố chắc chắn không? vì sao?\nb) Hãy tính xác suất của biến cố bạn được chọn là nam.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000005800",
+  "loai": "tu_luan",
+  "de": "Tìm hai số dương biết tổng, hiệu, tích của chúng tỉ lệ nghịch với $35$, $210$ và $12$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000001758",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $4x(x-5)-(x-1)(4x-3)=5$",
+  "moc": "khai triển cả hai vế bằng hằng đẳng thức và quy tắc nhân đa thức; các hạng tử bậc cao giống nhau ở hai vế triệt tiêu, chỉ còn dạng $ax=b$."
+ },
+ {
+  "ma_cau": "T1080000001761",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(3x-4)(x-2)=3x(x-9)-3$",
+  "moc": "khai triển cả hai vế bằng hằng đẳng thức và quy tắc nhân đa thức; các hạng tử bậc cao giống nhau ở hai vế triệt tiêu, chỉ còn dạng $ax=b$."
+ },
+ {
+  "ma_cau": "nbkc25-001",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây là đa thức một biến?",
+  "lua_chon": [
+   "$x^2y+3x-5$.",
+   "$2xy-3x+1$.",
+   "$2x^3-3x+1$.",
+   "$2x^3-4z+1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-002",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $2x^3-5x+1$ có bậc là",
+  "lua_chon": [
+   "$4$.",
+   "$3$.",
+   "$2$.",
+   "$1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-003",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $P(x)=2x-4$ có một nghiệm là:",
+  "lua_chon": [
+   "$0$.",
+   "$1$.",
+   "$2$.",
+   "$-2$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-004",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị tổng của $x$ và bình phương của $y$ là :",
+  "lua_chon": [
+   "$(x+y)^2$.",
+   "$x+y^2$",
+   "$x^2+y^2$",
+   "$x^2+y$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-005",
+  "loai": "tu_luan",
+  "de": "Một hộp có 12 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, 4,…12; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất thực nghiệm của \"biến cố số xuất hiện trên thẻ được rút ra là số nguyên tố\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-006",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ (Hình 3) dưới đây đang thể hiện số lượng bài tập toán bạn An làm trong một tuần.\n[Hình: biểu đồ đoạn thẳng \"Số lượng bài tập toán bạn An đã làm trong một tuần\" (bài): Thứ 2: 10; Thứ 3: 15; Thứ 4: 12; Thứ 5: 20; Thứ 6: 20; Thứ 7: 24; Chủ nhật: 30]\nHỏi số bài tập toán bạn An làm ngày chủ nhật tăng bao nhiêu phần trăm so với số bài tập toán bạn An ngày thứ 6? (Làm tròn đến hàng đơn vị)",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbkc25-007",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $f(x)=x+4x^2-5+2x^3$ và $g(x)=-3x+3x^2-2x^3-4$.\na) Sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến, tìm bậc, hệ số tự do, hệ số cao nhất mỗi đa thức\nb) Tính $h(x)=f(x)+g(x)$.\nc) Chứng tỏ $x=1$ không là nghiệm của $h(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-008",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $F(x)=x^{2024}-2023x^{2023}-2023x^{2022}-...-2023x^2-2023x+1$\nTính $F(2024)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-009",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau biểu thức nào là đa thức một biến?",
+  "lua_chon": [
+   "$5x^2+x-1$.",
+   "$xy+3$.",
+   "$\\dfrac{2}{x}$.",
+   "$3x+\\dfrac{2}{5}y$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-010",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $Q(x)=4x^4-2x^2-x+5$ có bậc là",
+  "lua_chon": [
+   "$4$.",
+   "$3$.",
+   "$2$.",
+   "$1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-011",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $P(x)=5x+10$ có một nghiệm là:",
+  "lua_chon": [
+   "$0$.",
+   "$1$.",
+   "$2$.",
+   "$-2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-012",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị hiệu của $x$ và $y$ ?",
+  "lua_chon": [
+   "$x+y$.",
+   "$x-y$.",
+   "$x.y$.",
+   "$x-2y$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-013",
+  "loai": "tu_luan",
+  "de": "Một hộp có 12 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, 4,…12; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất thực nghiệm của \"biến cố số xuất hiện trên thẻ được rút ra là số chi hết cho 2\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-014",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ (Hình 3) dưới đây đang thể hiện số lượng bài tập toán bạn An làm trong một tuần.\n[Hình: biểu đồ đoạn thẳng \"Số lượng bài tập toán bạn An đã làm trong một tuần\" (bài): Thứ 2: 10; Thứ 3: 15; Thứ 4: 12; Thứ 5: 20; Thứ 6: 20; Thứ 7: 24; Chủ nhật: 30]\nHỏi số bài tập toán bạn An làm ngày thứ 3 tăng bao nhiêu phần trăm so với số bài tập toán bạn An ngày thứ 2? (Làm tròn đến hàng đơn vị)",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbkc25-015",
+  "loai": "tu_luan",
+  "de": "Cho đa thức:\n$P(x)=2x^2+x^3-4x^4-2x+1$\n$Q(x)=5-2x^2-x+4x^4-x^3$.\na) Sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến, tìm bậc, hệ số tự do, hệ số cao nhất mỗi đa thức\nb) Tính $H(x)=P(x)+Q(x)$.\nc) Chứng tỏ $x=2$ là nghiệm của $H(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-016",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau, đâu là đa thức một biến?",
+  "lua_chon": [
+   "$x-y$.",
+   "$2x^2-1$.",
+   "$xy$.",
+   "$x^3-2z$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-017",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $P(x)=5x^3-3x+7-x$ có bậc là",
+  "lua_chon": [
+   "$4$.",
+   "$3$.",
+   "$2$.",
+   "$1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-018",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $P(x)=-x+2$ có một nghiệm là:",
+  "lua_chon": [
+   "$0$.",
+   "$1$.",
+   "$2$.",
+   "$-2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-019",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số nào sau đây biểu thị bình phương của hiệu $x$ và $y$ ?",
+  "lua_chon": [
+   "$x^2-y^2$.",
+   "$x-y^2$.",
+   "$(x-y)^2$.",
+   "$x^2-y$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-020",
+  "loai": "tu_luan",
+  "de": "Một hộp có 12 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, 4,…12; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất thực nghiệm của \"biến cố số xuất hiện trên thẻ được rút ra là số chi hết cho 3\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbkc25-021",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ (Hình 3) dưới đây đang thể hiện tổng doanh thu của ngành công nghiệp ICT ở Việt Nam\n[Hình: biểu đồ cột \"Tổng doanh thu của ngành công nghiệp ICT ở Việt Nam\" (triệu USD): 2016: 3,038; 2017: 3,779; 2018: 4,447; 2019: 4,932; 2020: 5,439]\nHỏi tổng doanh thu năm 2018 tăng bao nhiêu phần trăm so với năm 2017? (Làm tròn đến hàng đơn vị)",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbkc25-022",
+  "loai": "tu_luan",
+  "de": "Cho đa thức:\n$P(x)=8x^2+1+2x$\n$Q(x)=1-8x^2+x$.\na) Sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến, tìm bậc, hệ số tự do, hệ số cao nhất mỗi đa thức\nb) Tính $H(x)=P(x)+Q(x)$.\nc) Chứng tỏ $x=1$ không là nghiệm của $H(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T108000000555",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x+3)(x^2+3x-5)$.",
+  "moc": "muốn nhân hai đa thức thì nhân **từng hạng tử** của đa thức này với **từng hạng tử** của đa thức kia, rồi cộng các hạng tử đồng dạng."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài20a",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $10$ quả cầu đỏ được đánh số từ $1$ đến $10$ và $20$ quả cầu xanh được đánh số từ $1$ đến $20$. Lấy ngẫu nhiên một quả. Tìm xác suất để quả được chọn: Màu đỏ và ghi số chẵn.\n**Ghi chú:** đề in \"đến $10,20$ quả cầu xanh\" (thiếu chữ \"và\"); đã sửa thành \"đến $10$ và $20$ quả cầu xanh\". Áp dụng cho cả câu 20b.",
+  "dap_an": "$\\dfrac{1}{6}$",
+  "moc": "lấy ngẫu nhiên một quả thì mỗi quả có cùng khả năng được chọn, nên xác suất bằng số quả thuận lợi chia cho tổng số quả."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài20b",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $10$ quả cầu đỏ được đánh số từ $1$ đến $10$ và $20$ quả cầu xanh được đánh số từ $1$ đến $20$. Lấy ngẫu nhiên một quả. Tìm xác suất để quả được chọn: Màu xanh hoặc ghi số lẻ.",
+  "dap_an": "$\\dfrac{5}{6}$",
+  "moc": "\"màu xanh hoặc ghi số lẻ\" gồm mọi quả thoả mãn ít nhất một điều kiện, nên không được đếm hai lần quả thoả mãn cả hai."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài18",
+  "loai": "tu_luan",
+  "de": "Một hộp có $100$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;99;100$ (hai thẻ khác nhau ghi hai số khác nhau). Rút ngẫu nhiên một thẻ trong hộp. Hãy tính xác suất của biến cố: “Số trên thẻ được rút ra là số có tổng các chữ số bằng $9$”.\n**Ghi chú:** đề in \"Rút nhẫu nhiên\" và thiếu dấu ngoặc đóng sau \"$100$\"; đã sửa thành \"Rút ngẫu nhiên\" và thêm dấu ngoặc đóng.",
+  "dap_an": "$\\dfrac{1}{10}$",
+  "moc": "rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên cần đếm các số từ $1$ đến $100$ có tổng các chữ số bằng $9$."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài19",
+  "loai": "tu_luan",
+  "de": "Một hộp có chứa bốn cái thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;4$. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên hai thẻ trong hộp. Tính xác suất của biến cố “Tích các số trên hai thẻ rút ra là số chẵn”.\n**Ghi chú:** đề in \"Tính xác xuất\" (sai chính tả); đã sửa thành \"Tính xác suất\".",
+  "dap_an": "$\\dfrac{5}{6}$",
+  "moc": "rút hai thẻ thì mỗi kết quả là một cặp hai số khác nhau, các cặp đồng khả năng; xác suất bằng số cặp thuận lợi chia cho tổng số cặp."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5a",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố A: “Tổng các số gắn trên hai thanh gỗ lớn hơn $2$”.\n**Ghi chú:** đề in câu hỏi \"b) Tính xác suất của các biến cố A, B, C, D, E, F\" mà không có ý a; đã tách thành sáu câu 5a–5f ứng với sáu biến cố A–F.",
+  "dap_an": "1",
+  "moc": "lấy đồng thời hai thanh gỗ thì mỗi kết quả là một cặp hai số khác nhau, các cặp đồng khả năng; xác suất bằng số cặp thuận lợi chia cho tổng số cặp."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5b",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố B: “Tích các số gắn trên hai thanh gỗ là bội của $7$”.\n**Ghi chú:** đề in \"là của $7$\" (thiếu chữ); hiểu là \"là bội của $7$\". Nếu hiểu là \"ước của $7$\" thì đáp số vẫn là $0$ (tích hai số khác nhau từ $1$ đến $6$ không bằng $1$ hay $7$).",
+  "dap_an": "0",
+  "moc": "tìm tích của từng cặp số có thể lấy được rồi xem có tích nào là bội của $7$ hay không; xác suất bằng số cặp thuận lợi chia cho tổng số cặp."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5c",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố C: “Hiệu các số gắn trên hai thanh gỗ không nhỏ hơn $1$”.\n**Ghi chú:** hiệu hai số được hiểu là số lớn trừ số bé trong hai số gắn trên hai thanh gỗ.",
+  "dap_an": "1",
+  "moc": "hiệu của hai số được tính bằng số lớn trừ số bé, nên cần xem hiệu nhỏ nhất của hai số khác nhau là bao nhiêu."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5d",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố D: “Tổng các số gắn trên hai thanh gỗ nhỏ hơn $12$”.",
+  "dap_an": "1",
+  "moc": "muốn biết mọi cặp có thoả mãn hay không, chỉ cần xét cặp có tổng lớn nhất."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5e",
+  "loai": "tu_luan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố E: “Tích các số gắn trên hai thanh gỗ bằng $4$”.",
+  "dap_an": "$\\dfrac{1}{15}$",
+  "moc": "lấy đồng thời hai thanh gỗ thì hai số phải khác nhau, nên chỉ những cặp hai số khác nhau mới được xét."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5f",
+  "loai": "tu_luan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố F: “Hai thanh gỗ lấy ra gắn số chẵn”.",
+  "dap_an": "$\\dfrac{1}{5}$",
+  "moc": "biến cố này xảy ra khi cả hai thanh gỗ lấy ra đều gắn số chẵn, nên chỉ xét các cặp gồm hai số chẵn khác nhau."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6a",
+  "loai": "tra_loi_ngan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố A: “Số xuất hiện trên thẻ nhỏ hơn $25$”.",
+  "dap_an": "1",
+  "moc": "rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6b",
+  "loai": "tra_loi_ngan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố B: “Số xuất hiện trên thẻ là số thập phân”.\n**Ghi chú:** các số ghi trên thẻ đều là số tự nhiên; \"số thập phân\" được hiểu là số có phần thập phân khác $0$ nên biến cố là biến cố không thể.",
+  "dap_an": "0",
+  "moc": "nếu không có thẻ nào thoả mãn thì biến cố là biến cố không thể và xác suất bằng $0$."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6c",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố C: “Số xuất hiện trên thẻ nhỏ hơn $20$”.",
+  "dap_an": "$\\dfrac{19}{20}$",
+  "moc": "rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6d",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố D: “Số xuất hiện trên thẻ lớn hơn $17$”.",
+  "dap_an": "$\\dfrac{3}{20}$",
+  "moc": "rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6e",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố E: “Số xuất hiện trên thẻ là số lẻ”.",
+  "dap_an": "$\\dfrac{1}{2}$",
+  "moc": "rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6f",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố F: “Số xuất hiện trên thẻ là số chia hết cho $4$”.",
+  "dap_an": "$\\dfrac{1}{4}$",
+  "moc": "rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6g",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố G: “Số xuất hiện trên thẻ là số nguyên tố”.",
+  "dap_an": "$\\dfrac{2}{5}$",
+  "moc": "rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6h",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố H: “Số xuất hiện trên thẻ là số chia hết cho cả $2$ và $3$”.",
+  "dap_an": "$\\dfrac{3}{20}$",
+  "moc": "số chia hết cho cả $2$ và $3$ là số chia hết cho $6$, nên chỉ cần liệt kê các bội của $6$ trong các số trên thẻ."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7a",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất của biến cố A: “tổng $2$ lần gieo được kết quả bằng $11$”.\n**Ghi chú:** kết quả của hai lần gieo là cặp số có thứ tự (lần $1$; lần $2$), có $36$ kết quả; áp dụng cho cả bốn câu 7a–7d.",
+  "dap_an": "$\\dfrac{1}{18}$",
+  "moc": "gieo hai lần thì mỗi kết quả là một cặp số chấm có thứ tự, cả $36$ cặp đồng khả năng; xác suất bằng số cặp thuận lợi chia cho $36$."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7b",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất của biến cố B: “tích $2$ lần gieo được kết quả là số chẵn”.",
+  "dap_an": "$\\dfrac{3}{4}$",
+  "moc": "tích của hai số là số lẻ chỉ khi cả hai số đều lẻ, nên đếm các cặp có tích lẻ rồi lấy phần còn lại trong $36$ cặp."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7c",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất của biến cố C: “tổng $2$ lần gieo được kết quả là số lẻ”.",
+  "dap_an": "$\\dfrac{1}{2}$",
+  "moc": "tổng hai số là số lẻ khi một số chẵn và một số lẻ, nên đếm các cặp có một số chẵn và một số lẻ, xét cả hai thứ tự."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7d",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất của biến cố D: “tổng $2$ lần gieo được kết quả là số không nhỏ hơn $10$”.",
+  "dap_an": "$\\dfrac{1}{6}$",
+  "moc": "\"không nhỏ hơn $10$\" nghĩa là lớn hơn hoặc bằng $10$, nên tổng bằng $10$ vẫn được tính."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8a",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố A: “số được chọn là số chẵn”.",
+  "dap_an": "$\\dfrac{1}{2}$",
+  "moc": "các số nguyên dương không lớn hơn $30$ là các số từ $1$ đến $30$, mỗi số có cùng khả năng được chọn."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8b",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố B: “số được chọn là số nguyên tố”.",
+  "dap_an": "$\\dfrac{1}{3}$",
+  "moc": "các số nguyên dương không lớn hơn $30$ là các số từ $1$ đến $30$, mỗi số có cùng khả năng được chọn."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8c",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố C: “số được chọn là chia hết cho $3$”.",
+  "dap_an": "$\\dfrac{1}{3}$",
+  "moc": "các số nguyên dương không lớn hơn $30$ là các số từ $1$ đến $30$, mỗi số có cùng khả năng được chọn."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8d",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố D: “số được chọn là số nhỏ hơn $5$”.",
+  "dap_an": "$\\dfrac{2}{15}$",
+  "moc": "các số nguyên dương không lớn hơn $30$ là các số từ $1$ đến $30$, mỗi số có cùng khả năng được chọn."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8e",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố E: “số được chọn là số không nhỏ hơn $28$”.",
+  "dap_an": "$\\dfrac{1}{10}$",
+  "moc": "\"không nhỏ hơn $28$\" nghĩa là lớn hơn hoặc bằng $28$, nên số $28$ vẫn được tính."
+ },
+ {
+  "ma_cau": "nt-gk24-Câu10",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị $^\\circ C$) của một địa phương trong năm $2022$, từ tháng $1$ đến tháng $12$ lần lượt là: $20,6$; $23,5$; $28,5$; $31$; $29,5$; $28,5$; $28$; $28$; $27,4$; $26,5$; $22$; $20$. Nhiệt độ trung bình tháng $4$ tăng bao nhiêu phần trăm so với tháng $3$ (làm tròn kết quả đến hàng phần mười)?",
+  "lua_chon": [
+   "$91,9\\%$",
+   "$8,8\\%$",
+   "$8,1\\%$",
+   "$108,8\\%$"
+  ],
+  "dap_an": "B",
+  "moc": "phần trăm tăng so với tháng trước bằng hiệu hai nhiệt độ chia cho nhiệt độ của tháng trước, nhân với $100\\%$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt-gk24-Câu11",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị $^\\circ C$) của một địa phương trong năm $2022$, từ tháng $1$ đến tháng $12$ lần lượt là: $20,6$; $23,5$; $28,5$; $31$; $29,5$; $28,5$; $28$; $28$; $27,4$; $26,5$; $22$; $20$. Nhiệt độ trung bình tháng $12$ giảm bao nhiêu phần trăm so với tháng $11$ (làm tròn kết quả đến hàng phần mười)?",
+  "lua_chon": [
+   "$10\\%$",
+   "$9,1\\%$",
+   "$90,9\\%$",
+   "$10,1\\%$"
+  ],
+  "dap_an": "B",
+  "moc": "phần trăm giảm so với tháng trước bằng mức giảm chia cho nhiệt độ của tháng trước, nhân với $100\\%$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt-gk24-Câu13",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có số chấm là số nguyên tố bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "dap_an": "A",
+  "moc": "xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể của các kết quả đồng khả năng."
+ },
+ {
+  "ma_cau": "nt-gk24-Câu14",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có số chấm là số chính phương bằng",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "dap_an": "B",
+  "moc": "xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể của các kết quả đồng khả năng."
+ },
+ {
+  "ma_cau": "nt-gk24-Câu20",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Biến cố nào dưới đây là biến cố chắc chắn?",
+  "lua_chon": [
+   "“Số chấm xuất hiện mặt trên xúc xắc là ước của $6$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc lớn hơn $1$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc nhỏ hơn $10$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc bằng $5$”."
+  ],
+  "dap_an": "C",
+  "moc": "biến cố chắc chắn là biến cố luôn xảy ra, tức là mọi kết quả có thể xảy ra đều thoả mãn biến cố."
+ },
+ {
+  "ma_cau": "nt-gk24-Câu21",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Biến cố nào dưới đây là biến cố không thể?",
+  "lua_chon": [
+   "“Số chấm xuất hiện mặt trên xúc xắc là $6$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc là bội của $7$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc là số chẵn”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc lớn hơn $0$”."
+  ],
+  "dap_an": "B",
+  "moc": "biến cố không thể là biến cố không bao giờ xảy ra, tức là không có kết quả nào thoả mãn biến cố."
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài1",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng sau đây biểu diễn số li cà phê bán được của cửa hàng vào các ngày trong tuần của một tiệm cà phê (Chủ nhật: $56$; Thứ Hai: $40$; Thứ Ba: $35$; Thứ Tư: $24$; Thứ Năm: $40$; Thứ Sáu: $52$; Thứ Bảy: $68$).\na) Số li cà phê bán được vào ngày nào ít nhất, ngày nào nhiều nhất?\nb) Trung bình mỗi ngày bán được bao nhiêu li cà phê?\nc) Số li cà phê bán được ngày Thứ Hai giảm bao nhiêu phần trăm so với số li cà phê bán được ngày Chủ nhật (kết quả làm tròn đến hàng đơn vị)?\nd) Số li cà phê bán được ngày Thứ Bảy tăng bao nhiêu phần trăm so với số li cà phê bán được ngày Thứ Sáu (kết quả làm tròn đến hàng đơn vị)?",
+  "moc": "đọc đủ bảy số liệu trên biểu đồ; trung bình là tổng chia số ngày; phần trăm tăng hay giảm bằng hiệu hai số chia cho số dùng để so sánh rồi nhân $100\\%$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài2",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng sau biểu diễn số trận đấu của Quang Hải trong giải Vô địch bóng đá Quốc gia Việt Nam (năm $2016$: $25$ trận; $2017$: $26$; $2018$: $24$; $2019$: $24$; $2020$: $17$; $2021$: $9$; $2022$: $2$).\na) Mùa giải năm $2017$ Quang Hải thi đấu bao nhiêu trận trong giải Vô địch Quốc gia Việt Nam?\nb) Quang Hải thi đấu tổng cộng bao nhiêu trận cho giải Vô địch Quốc gia Việt Nam trong $7$ mùa giải?\nc) Số trận đấu của Quang Hải trong giải Vô địch Quốc gia Việt Nam năm $2022$ giảm bao nhiêu phần trăm so với năm $2021$ (kết quả làm tròn đến hàng phần trăm)?",
+  "moc": "mỗi mốc năm trên biểu đồ cho một số trận đấu; số trận tổng cộng là tổng bảy số, phần trăm giảm bằng hiệu hai số chia cho số năm dùng để so sánh.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài3",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng biểu diễn số vụ tai nạn giao thông của nước ta trong giai đoạn từ năm $2016$ đến năm $2020$ (năm $2016$: $21589$ vụ; $2017$: $20080$; $2018$: $18736$; $2019$: $17621$; $2020$: $14510$).\na) Lập bảng số liệu thống kê số vụ tai nạn giao thông của nước ta theo mẫu sau (bảng gồm hai hàng, mỗi hàng $5$ ô):\nHàng \"Năm\": …; …; …; …; …\nHàng \"Số vụ\": …; …; …; …; …\nb) Trong giai đoạn từ năm $2016$ đến năm $2020$, năm nào có số vụ tai nạn giao thông nhiều nhất?\nc) Số vụ tai nạn giao thông năm $2019$ đã giảm bao nhiêu phần trăm so với năm $2018$ (kết quả làm tròn đến hàng đơn vị)?\nd) Số vụ tai nạn giao thông năm $2020$ đã giảm bao nhiêu phần trăm so với năm $2019$ (kết quả làm tròn đến hàng đơn vị)?",
+  "moc": "đọc số vụ ghi trên từng điểm của biểu đồ để lập bảng; phần trăm giảm bằng hiệu hai số chia cho số của năm dùng làm mốc so sánh.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài4",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép biểu diễn số tiền (đơn vị: tỉ đô la Mỹ) Việt Nam thu được khi xuất khẩu cà phê và xuất khẩu gạo trong ba năm $2019$, $2020$, $2021$ (cà phê: $2,85$; $2,74$; $3$; gạo: $2,81$; $3,07$; $3,27$ theo thứ tự các năm).\na) Tính số tiền thu được khi xuất khẩu gạo ba năm $2019$ đến $2021$.\nb) Tính tỉ lệ tiền thu được khi xuất khẩu gạo so với xuất khẩu cà phê năm $2021$.\nc) Số tiền thu được khi xuất khẩu gạo năm $2021$ tăng bao nhiêu phần trăm so với số tiền thu được khi xuất khẩu gạo năm $2019$?",
+  "moc": "đọc từng cột theo màu chú thích của loại hàng; tỉ lệ của hai số là thương của chúng, còn phần trăm tăng bằng hiệu chia cho số ở năm làm mốc.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài5",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ hình quạt tròn thống kê các nguyên nhân gây tai nạn thương tích ở trẻ em Việt Nam (Đuối nước: $38\\%$; Tai nạn giao thông: $29\\%$; Ngộ độc: $3\\%$; Thương tích khác: $30\\%$).\na) Trong biểu đồ trên, hình tròn được chia thành mấy hình quạt, mỗi hình quạt biểu diễn số liệu nào?\nb) Trong các nguyên nhân gây tai nạn thương tích ở trẻ thì nguyên nhân nào chiếm tỉ lệ cao nhất, nguyên nhân nào chiếm tỉ lệ thấp nhất?\nc) Hãy lập bảng thống kê tỉ lệ các nguyên nhân gây tai nạn thương tích ở trẻ.",
+  "moc": "mỗi hình quạt của biểu đồ hình quạt tròn ứng với một nguyên nhân và ghi tỉ lệ phần trăm của nguyên nhân đó trong tổng $100\\%$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài6",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $\\ldots$; $19$; $20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\nA: \"Số xuất hiện trên thẻ nhỏ hơn $25$\".\nB: \"Số xuất hiện trên thẻ là số thập phân\".\nC: \"Số xuất hiện trên thẻ nhỏ hơn $20$\".\nD: \"Số xuất hiện trên thẻ lớn hơn $17$\".\nE: \"Số xuất hiện trên thẻ là số lẻ\".\nF: \"Số xuất hiện trên thẻ là số chia hết cho $4$\".\nG: \"Số xuất hiện trên thẻ là số nguyên tố\".\nH: \"Số xuất hiện trên thẻ là số chia hết cho cả $2$ và $3$\".\n**Ghi chú:** biến cố B hiểu \"số thập phân\" là số có phần thập phân khác $0$; các số ghi trên thẻ đều là số tự nhiên nên biến cố B không thể xảy ra. Biến cố H dùng dấu hiệu: chia hết cho cả $2$ và $3$ là chia hết cho $6$.",
+  "moc": "các thẻ được rút đồng khả năng, nên xác suất của mỗi biến cố bằng số kết quả thuận lợi chia cho tổng số thẻ là $20$."
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài7",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất các biến cố sau:\nA: \"Tổng $2$ lần gieo được kết quả bằng $11$\".\nB: \"Tích $2$ lần gieo được kết quả là số chẵn\".\nC: \"Tổng $2$ lần gieo được kết quả là số lẻ\".\nD: \"Tổng $2$ lần gieo được kết quả là số không nhỏ hơn $10$\".",
+  "moc": "gieo hai lần có $6.6=36$ kết quả đồng khả năng (mỗi kết quả là một cặp số chấm của lần một và lần hai); xác suất bằng số cặp thuận lợi chia cho $36$."
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài8",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố sau:\nA: \"Số được chọn là số chẵn\".\nB: \"Số được chọn là số nguyên tố\".\nC: \"Số được chọn là chia hết cho $3$\".\nD: \"Số được chọn là số nhỏ hơn $5$\".\nE: \"Số được chọn là số không nhỏ hơn $28$\".\n**Ghi chú:** dòng \"Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$\" đứng ngay trước \"Bài 8\" trong bản in; đã gắn làm lời dẫn của Bài 8 (không thuộc Bài 7).",
+  "moc": "các số từ $1$ đến $30$ được chọn đồng khả năng, nên xác suất bằng số kết quả thuận lợi chia cho $30$."
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu1",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ trong hình biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Biểu đồ ở hình có dạng là",
+  "lua_chon": [
+   "biểu đồ cột.",
+   "biểu đồ đoạn thẳng.",
+   "biểu đồ hình quạt tròn.",
+   "biểu đồ cột kép."
+  ],
+  "dap_an": "C",
+  "moc": "mỗi loại biểu đồ có hình dạng riêng; biểu đồ biểu diễn các phần của một tổng $100\\%$ bằng những hình quạt của một hình tròn.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu2",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Có bao nhiêu thành phần trong biểu đồ trên?",
+  "lua_chon": [
+   "$4$.",
+   "$5$.",
+   "$3$.",
+   "$2$."
+  ],
+  "dap_an": "A",
+  "moc": "mỗi thành phần của biểu đồ hình quạt tròn ứng với đúng một hình quạt.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu3",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Môn thể thao có đông học sinh tham gia nhất là",
+  "lua_chon": [
+   "Bóng rổ",
+   "Bơi",
+   "Bóng bàn",
+   "Cầu lông"
+  ],
+  "dap_an": "B",
+  "moc": "trong cùng một biểu đồ hình quạt tròn, môn nào có tỉ số phần trăm lớn nhất thì có nhiều học sinh tham gia nhất.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu4",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Tỉ số phần trăm học sinh tham gia bơi của khối $7$ là",
+  "lua_chon": [
+   "$8\\%$",
+   "$15\\%$",
+   "$47\\%$",
+   "$30\\%$"
+  ],
+  "dap_an": "C",
+  "moc": "tỉ số phần trăm của mỗi môn được ghi ngay trên hình quạt của môn đó.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu5",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng rổ là",
+  "lua_chon": [
+   "$48$",
+   "$90$",
+   "$282$",
+   "$180$"
+  ],
+  "dap_an": "B",
+  "moc": "số học sinh của một môn bằng tổng số học sinh nhân với tỉ số phần trăm của môn đó.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu6",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng bàn ít hơn số học sinh tham gia cầu lông là",
+  "lua_chon": [
+   "$132$",
+   "$102$",
+   "$48$",
+   "$90$"
+  ],
+  "dap_an": "A",
+  "moc": "muốn biết số học sinh hai môn chênh nhau bao nhiêu, ta tính số học sinh từng môn rồi lấy hiệu, hoặc lấy hiệu hai tỉ số phần trăm rồi nhân với tổng số.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu7",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Hai môn thể thao nào sau đây có số lượng học sinh tham gia chênh lệch nhau ít nhất?",
+  "lua_chon": [
+   "Bóng rổ và bóng bàn.",
+   "Bơi và bóng bàn.",
+   "Bóng bàn và cầu lông.",
+   "Cầu lông và bơi."
+  ],
+  "dap_an": "A",
+  "moc": "vì tổng số học sinh không đổi, hai môn chênh lệch ít nhất là hai môn có hiệu hai tỉ số phần trăm nhỏ nhất.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu8",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị: $^\\circ C$) của một địa phương trong năm $2022$: tháng $1$: $20,6$; tháng $2$: $23,5$; tháng $3$: $28,5$; tháng $4$: $31$; tháng $5$: $29,5$; tháng $6$: $28,5$; tháng $7$: $28$; tháng $8$: $28$; tháng $9$: $27,4$; tháng $10$: $26,5$; tháng $11$: $22$; tháng $12$: $20$. Tháng nào có nhiệt độ trung bình thấp nhất?",
+  "lua_chon": [
+   "Tháng $1$",
+   "Tháng $4$",
+   "Tháng $8$",
+   "Tháng $12$"
+  ],
+  "dap_an": "D",
+  "moc": "tháng có nhiệt độ trung bình thấp nhất ứng với điểm thấp nhất của đường biểu diễn.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu9",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị: $^\\circ C$) của một địa phương trong năm $2022$: tháng $1$: $20,6$; tháng $2$: $23,5$; tháng $3$: $28,5$; tháng $4$: $31$; tháng $5$: $29,5$; tháng $6$: $28,5$; tháng $7$: $28$; tháng $8$: $28$; tháng $9$: $27,4$; tháng $10$: $26,5$; tháng $11$: $22$; tháng $12$: $20$. Tháng nào có nhiệt độ trung bình cao nhất?",
+  "lua_chon": [
+   "Tháng $2$",
+   "Tháng $4$",
+   "Tháng $12$",
+   "Tháng $11$"
+  ],
+  "dap_an": "B",
+  "moc": "tháng có nhiệt độ trung bình cao nhất ứng với điểm cao nhất của đường biểu diễn.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-001",
+  "loai": "trac_nghiem",
+  "de": "Số ô bánh mì bán được tại căng tin của một trường THCS trong một tuần được cho dưới dạng biểu đồ (Hình 1) dưới đây:\n[Hình: biểu đồ đoạn thẳng, trục ngang là ngày, trục dọc là số ô. Chủ nhật 48; Thứ Hai 40; Thứ Ba 33; Thứ Tư 18; Thứ Năm 30; Thứ Sáu 45; Thứ Bảy 60]\nSố ô bánh mì bán được trong ngày thứ năm là",
+  "lua_chon": [
+   "$30$.",
+   "$40$.",
+   "$33$.",
+   "$18$."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ sau đây (Hình 2) cho biết tỉ lệ các đồ ăn sáng của học sinh lớp 7B vào ngày Thứ Hai.\n[Hình: biểu đồ hình quạt tròn \"Tỉ lệ đồ ăn sáng của học sinh lớp 7B\": Xôi 30%; Bánh mì 20%; Bánh bao 23%; Phở 17%; Cơm tấm 10%]\nHai loại đồ ăn có tỉ lệ nhỏ nhất là:",
+  "lua_chon": [
+   "Xôi và bánh mì",
+   "Bánh mì và bánh bao",
+   "Bánh bao và phở.",
+   "Phở và cơm tấm"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-003",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tập hợp $B$ gồm các kết quả có thể xảy ra đối với mặt xuất hiện của xúc xắc.",
+  "lua_chon": [
+   "$B=\\{1\\text{ chấm}; 2\\text{ chấm}; 3\\text{ chấm}; 4\\text{ chấm}; 5\\text{ chấm}; 8\\text{ chấm}\\}$",
+   "$B=\\{1\\text{ chấm}; 2\\text{ chấm}; 3\\text{ chấm}; 4\\text{ chấm}; 5\\text{ chấm}; 7\\text{ chấm}\\}$.",
+   "$B=\\{1\\text{ chấm}; 2\\text{ chấm}; 3\\text{ chấm}; 4\\text{ chấm}; 5\\text{ chấm}; 6\\text{ chấm}\\}$.",
+   "$B=1\\text{ chấm}; 2\\text{ chấm}; 4\\text{ chấm}; 5\\text{ chấm}; 6\\text{ chấm}; 7\\text{ chấm}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbk25-004",
+  "loai": "trac_nghiem",
+  "de": "Quan sát biểu đồ ở Hình 3.\nNhiệt độ lúc 6h là:\n[Hình: biểu đồ đoạn thẳng nhiệt độ (°C) theo thời điểm (h), trục ngang các mốc 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24; đường gấp khúc xuất phát ở -7, xuống -8, -9 (lúc 6h), đạt -10 rồi tăng dần lên cao nhất 2, sau đó giảm về -2, -3, -3]",
+  "lua_chon": [
+   "$-7^\\circ C$",
+   "$-8^\\circ C$.",
+   "$-9^\\circ C$.",
+   "$-10^\\circ C$."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-005",
+  "loai": "trac_nghiem",
+  "de": "Có $5$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;4;5$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xét sự kiện \"Số trên thẻ là số nguyên tố\", số kết quả thuận lợi cho biến cố trên là:",
+  "lua_chon": [
+   "1",
+   "5",
+   "2",
+   "3."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbk25-006",
+  "loai": "trac_nghiem",
+  "de": "Trong hộp có $100$ viên bi có kích thước và trọng lượng bằng nhau, trong đó có $1$ viên màu đỏ và $99$ viên màu trắng. Lấy ra ngẫu nhiên $1$ bi từ hộp. Tính xác suất của biến cố viên bi lấy ra màu trắng?",
+  "lua_chon": [
+   "$100$.",
+   "$\\dfrac{99}{100}$.",
+   "$0$.",
+   "$\\dfrac{1}{100}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbk25-007",
+  "loai": "trac_nghiem",
+  "de": "Xác suất của biến cố \"Mặt xuất hiện của con xúc xắc là mặt có số chia hết cho $3$\" trong trò chơi gieo xúc xắc là",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{5}{6}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbk25-008",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ Hình 4 dưới đây và trả lời các câu hỏi.\n[Hình: biểu đồ đoạn thẳng \"BÁO CÁO DOANH SỐ 12 THÁNG CỦA HÀNG A\", trục dọc doanh số (triệu đồng), trục ngang tháng. Tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85]\na) Biểu đồ trên có tên gọi là gì?\nb) Tháng nào cửa hàng có doanh thu cao nhất? Tháng nào cửa hàng có doanh thu thấp nhất?\nc) Doanh thu của cửa hàng tháng 11 tăng bao nhiêu phần trăm so với doanh thu của cửa hàng tháng 10? (Làm tròn kết quả đến hàng đơn vị)",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-009",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $16$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1, 2, 3, ..., 15, 16$ thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\n1) Viết tập hợp A gồm các kết quả xảy ra đối với số xuất hiện trên thẻ được rút ra.\n2) a) Xét biến cố \"Số xuất hiện trên thẻ được rút ra là số chia hết cho $2$\". Tính xác suất của biến cố đó.\nb) Xét biến cố \"Số xuất hiện trên thẻ được rút ra là số lẻ\". Tính xác suất của biến cố đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbk25-010",
+  "loai": "trac_nghiem",
+  "de": "Kết quả thu thập thông tin doanh thu bán hàng và dịch vụ công viên nước Đầm Sen trong các năm 2018, 2019, 2020, 2021 như sau:\n[Hình: biểu đồ cột \"Doanh thu bán hàng và dịch vụ công viên nước Đầm Sen\" (đơn vị tỷ đồng): 2018: 216,7; 2019: 219,5; 2020: 84,3; 2021: 25,2]\nDữ liệu trên được mô tả và biểu diễn năm 2019 nhiều hơn năm 2021 là bao nhiêu?",
+  "lua_chon": [
+   "191,4",
+   "194,3",
+   "135,2",
+   "132,4"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-011",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn ở Hình 2 biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong tổng số gạo xuất khẩu (tính theo tỉ số phần trăm) trong năm $2020$, Việt Nam xuất khẩu khối lượng gạo thơm nhiều hơn khối lượng gạo nếp là bao nhiêu phần trăm?\n[Hình: biểu đồ hình quạt tròn: Gạo trắng 45,2%; Gạo thơm 26,8%; Gạo nếp 9%; Gạo khác 19%]",
+  "lua_chon": [
+   "$17{,}8\\%$.",
+   "$26{,}8\\%$.",
+   "$18{,}4\\%$.",
+   "$26{,}2\\%$."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-012",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Xác suất của biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số lẻ và chia hết cho 3\".",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{6}$.",
+   "$1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbk25-013",
+  "loai": "trac_nghiem",
+  "de": "Chọn ngẫu nhiên 1 số trong 4 số sau: $7$; $8$; $26$; $101$. Số kết quả thuận lợi cho biến cố \"chọn được số không chia hết cho $4$\" là:",
+  "lua_chon": [
+   "$0$.",
+   "$1$.",
+   "$2$.",
+   "$3$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "nbk25-014",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở Hình 1 dưới đây biểu diễn dân số (ước tính) của Việt Nam và Thái Lan ở một số năm trong giai đoạn từ năm $1979$ đến năm $2019$.\n[Hình: biểu đồ cột kép, dân số (triệu người). Việt Nam: 1979: 53; 1989: 67; 1999: 79; 2009: 87; 2019: 96. Thái Lan: 1979: 46; 1989: 56; 1999: 62; 2009: 67; 2019: 70]\na) Hoàn thành số liệu ở bảng sau:\n| Năm | 1979 | 1989 | 1999 | 2009 | 2019 |\n|---|---|---|---|---|---|\n| Dân số Việt Nam (triệu người) |  |  |  |  |  |\n| Dân số Thái Lan (triệu người) |  |  |  |  |  |\nb) Trong giai đoạn từ năm $1979$ đến năm $2019$, dân số Việt Nam năm nào có số dân nhiều nhất? Năm nào có số dân ít nhất?\nc) Ở Thái Lan số dân năm $2009$ giảm bao nhiêu phần trăm so với năm $2019$ (làm tròn kết quả đến hàng đơn vị)?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-015",
+  "loai": "tu_luan",
+  "de": "Một hộp có $5$ cái thẻ có kích thước giống nhau và được đánh số lần lượt là $1, 2, 4, 7, 9$. Rút ngẫu nhiên một thẻ trong hộp.\na. Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb. Tính xác suất của các biến cố:\n$M$: \"Rút được thẻ ghi số là số lẻ\";\n$N$: \"Rút được thẻ ghi số là hợp số\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "nt-gk24-Bài2",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng biểu diễn số vụ tai nạn giao thông của nước ta trong giai đoạn từ năm $2016$ đến năm $2020$: năm $2016$ có $21589$ vụ; năm $2017$ có $20080$ vụ; năm $2018$ có $18736$ vụ; năm $2019$ có $17621$ vụ; năm $2020$ có $14510$ vụ.\na) Lập bảng số liệu thống kê số vụ tai nạn giao thông của nước ta theo mẫu sau:\nNăm: $2016$ | $2017$ | $2018$ | $2019$ | $2020$\nSố vụ: … | … | … | … | …\nb) Trong giai đoạn từ năm $2016$ đến năm $2020$, năm nào có số vụ tai nạn giao thông nhiều nhất?\nc) Số vụ tai nạn giao thông năm $2019$ đã giảm bao nhiêu phần trăm so với năm $2018$ (kết quả làm tròn đến hàng đơn vị)?\nd) Số vụ tai nạn giao thông năm $2020$ đã giảm bao nhiêu phần trăm so với năm $2019$ (kết quả làm tròn đến hàng đơn vị)?",
+  "moc": "đọc số vụ ghi tại từng năm trên biểu đồ để điền bảng, rồi so sánh và tính phần trăm giảm so với năm làm mốc.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-001",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột trong hình bên biểu diễn số lượt khách du lịch (ước đạt) đến Ninh Bình trong các năm $2016,2017,2018$.\n[Hình: biểu đồ cột, trục tung Số lượt khách du lịch (triệu lượt): 2016: 6,44; 2017: 7,06; 2018: 7,3.]\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Tính số lượt khách du lịch chênh lệch giữa các năm. Năm nào có nhiều lượt khách du lịch nhất? Năm nào có ít lượt khách du lịch nhất?\nc) Số lượt khách du lịch đến Ninh Bình năm $2018$ tăng bao nhiêu phần trăm so với năm $2017$?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-002",
+  "loai": "tu_luan",
+  "de": "Số cân nặng của $20$ học sinh (làm tròn đến kilogam) trong một lớp được ghi lại như sau:\n\n| Số cân nặng (kg) | 28 | 30 | 31 | 32 | 36 | 45 |\n|---|---|---|---|---|---|---|\n| Số người | 3 | 3 | 5 | 6 | 2 | 1 |\n\na) Số cân nặng lớn nhất là bao nhiêu? Số cân ít nhất là bao nhiêu? Số người có cân nặng $31$ kg là bao nhiêu?\nb) Tính cân nặng trung bình của $20$ học sinh.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-003",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ biểu diễn cân nặng của bốn học sinh Huy, Hoa, Duyên, Dũng trong đợt kiểm tra sức khỏe cuối năm $2019$ và cuối năm $2020$.\n[Hình: biểu đồ cột kép, cân nặng (kg), năm 2019 / năm 2020: Huy: 47 / 51; Hoa: 50 / 52; Duyên: 45 / 53; Dũng: 49 / 46.]\na) Lập bảng biểu diễn cân nặng của bốn học sinh Huy, Hoa, Duyên, Dũng trong đợt kiểm tra sức khỏe cuối năm $2019$ và cuối năm $2020$.\nb) Tỉ số cân nặng cuối năm $2020$ và cân nặng cuối năm $2019$ của học sinh nào là lớn nhất? Nhỏ nhất?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-004",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng bên dưới biểu diễn nhiệt độ của các tháng trong năm $2020$ tại thành phố Đà Nẵng.\n[Hình: biểu đồ đoạn thẳng nhiệt độ theo tháng: T1: 23,6; T2: 23,6; T3: 26,6; T4: 26,4; T5: 29,4; T6: 30,3; T7: 29,6; T8: 29,3; T9: 29,4; T10: 25,9; T11: 25; T12: 22,3.]\na) Nêu nhiệt độ vào tháng $1$, tháng $9$, tháng $12$.\nb) Tháng nào có nhiệt độ thấp nhất? Tháng nào có nhiệt độ cao nhất?\nNhận xét về sự thay đổi nhiệt độ từ tháng $4$ đến tháng $6$ và từ tháng $9$ đến tháng $12$.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-005",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở hình bên biểu diễn các thành phần dinh dưỡng có trong một loại thực phẩm (tính theo tỉ số phần trăm).\n[Hình: biểu đồ hình quạt tròn: Chất bột đường 40%; Chất đạm $9x\\%$; Chất béo $2x\\%$; Vitamin và khoáng chất $x\\%$.]\na) Tính giá trị của $x$.\nb) Tính tỉ số phần trăm của mỗi thành phần dinh dưỡng so với tổng các lượng chất dinh dưỡng có trong loại thực phẩm trên.\nc) Giả sử loại thực phẩm trên chứa $120$ g chất bột đường. Hoàn thành số liệu ở bảng sau:\n\n| Thành phần dinh dưỡng | Chất bột đường | Chất đạm | Chất béo | Vitamin và khoáng chất |\n|---|---|---|---|---|\n| Khối lượng (g) | ? | ? | ? | ? |",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-006",
+  "loai": "tu_luan",
+  "de": "Một hộp có $50$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số: $1,2,3,\\ldots,49,50$. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp M các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Tính xác suất của biến cố: “Số xuất hiện trên thẻ được rút ra không nhỏ hơn $30$”.\nc) Tính xác suất của biến cố: “Số xuất hiện trên thẻ được rút ra là số chia cho $12$ dư $1$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-007",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau: “Mặt xuất hiện của xúc xắc có số chấm là số chẵn”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-008",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau: “Mặt xuất hiện của xúc xắc có số chấm là số lẻ”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-009",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau: “Mặt xuất hiện của xúc xắc có số chấm là ước của $6$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-010",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau: “Mặt xuất hiện của xúc xắc có số chấm là bội của $3$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-011",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau: “Mặt xuất hiện của xúc xắc có số chấm là số chia $3$ dư $2$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-012",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau: “Mặt xuất hiện của xúc xắc có số chấm là số không chia hết cho $5$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-013",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau: “Mặt xuất hiện của xúc xắc có số chấm là số nguyên tố”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-014",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố sau: “Mặt xuất hiện của xúc xắc có số chấm là hợp số”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-015",
+  "loai": "tu_luan",
+  "de": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu vàng”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-016",
+  "loai": "tu_luan",
+  "de": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu xanh”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-017",
+  "loai": "tu_luan",
+  "de": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra ghi số chẵn”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-018",
+  "loai": "tu_luan",
+  "de": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu vàng và ghi số chẵn”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-019",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là 3 số thực dương thỏa mãn $\\dfrac{a+b-c}{c}=\\dfrac{b+c-a}{a}=\\dfrac{c+a-b}{b}$.\nTính giá trị của biểu thức $M=\\left(1+\\dfrac{b}{a}\\right)\\left(1+\\dfrac{a}{c}\\right)\\left(1+\\dfrac{c}{b}\\right)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-020",
+  "loai": "tu_luan",
+  "de": "Cho ba số dương $a,b,c$. Chứng tỏ rằng $M=\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}$ không là số nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-021",
+  "loai": "tu_luan",
+  "de": "Tìm các số tự nhiên có ba chữ số, chia hết cho $9$ và các chữ số tỉ lệ nghịch với $2;3;6$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-022",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các cặp số nguyên $(a;b)$ thỏa mãn điều kiện: $3a-b+2ab-10=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "cva25-023",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $A=xy+x^2y^2+x^4y^4+x^6y^6+x^8y^8+\\ldots+x^{2026}y^{2026}$ tại $x=-2;\\ y=\\dfrac{1}{2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-01",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột kép sau đây biểu diễn diện tích gieo trồng sắn của Bình Thuận và Bình Phước từ năm 2018 đến năm 2020. Năm 2019, diện tích gieo trồng sắn của Bình Thuận hơn diện tích gieo trồng sắn của Bình Phước là bao nhiêu nghìn ha?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-02",
+  "loai": "tu_luan",
+  "de": "Biểu đồ bên biểu diễn số lượng siêu thị ở Thành phố Hồ Chí Minh trong các năm 2015; 2018; 2019; 2020; 2021.\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Trong biểu đồ trên, năm nào có số lượng siêu thị ít nhất? Những năm nào có số lượng siêu thị bằng nhau?\nc) Lập bảng số liệu thống kê số lượng siêu thị trong các năm đó.\nd) Số lượng siêu thị của năm 2020 tăng bao nhiêu phần trăm so với số lượng siêu thị năm 2019?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-03",
+  "loai": "tu_luan",
+  "de": "Một hộp có $15$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;15$; hai thẻ khác nhau thì ghi hai số khác nhau. Lấy ngẫu nhiên $1$ thẻ trong hộp.\na) Tìm số phần tử của tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố “Số xuất hiện trên thẻ được rút ra là số chia hết cho $5$”. Nêu những kết quả thuận lợi cho biến cố trên.\nc) Xét biến cố “Số xuất hiện trên thẻ được rút ra là bình phương của một số tự nhiên”. Tính xác suất của biến cố đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-04",
+  "loai": "trac_nghiem",
+  "de": "Bạn Dương tiến hành một cuộc khảo sát với các bạn trong lớp 7A. Trong các dữ liệu dưới đây có bao nhiêu dữ liệu bạn Dương thu thập là số liệu?\n(a) Thời gian (đo bằng phút) đi từ nhà tới trường của các bạn trong lớp 7A. (b) Cân nặng (đo bằng ki-lô-gam) của các bạn trong lớp 7A. (c) Giới tính (nam/nữ) của các bạn trong lớp 7A. (d) Môn thể thao yêu thích của các bạn trong lớp 7A.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-05",
+  "loai": "tu_luan",
+  "de": "Ba tổ công nhân được giao ba khối lượng công việc như nhau. Tổ thứ nhất hoàn thành công việc trong $5$ ngày, tổ thứ hai trong $6$ ngày, tổ thứ ba trong $4$ ngày. Hỏi số công nhân của mỗi tổ, biết tổ thứ nhất nhiều hơn tổ thứ hai là $2$ người (năng suất lao động của các công nhân là như nhau).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-06",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép dưới đây biểu diễn số học sinh đạt điểm tốt môn Toán và môn Ngữ Văn trong bài kiểm tra giữa học kì II của tất cả các lớp 7 một trường THCS.\na) Lớp nào có tổng số học sinh đạt điểm tốt 2 môn cao nhất và là bao nhiêu?\nb) Tính tổng số học sinh đạt điểm tốt môn Ngữ văn của cả khối 7.\nc) Tổng số học sinh đạt điểm tốt môn Ngữ văn bằng bao nhiêu phần trăm tổng số học sinh đạt điểm tốt môn Toán của cả khối 7?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-07",
+  "loai": "tu_luan",
+  "de": "Ba đội y tế tiêm ngừa vaccine Covid-19 tại 3 xã có cùng số lượng người đăng ký tiêm chủng. Đội thứ nhất tiêm xong trong $3$ ngày, đội thứ hai trong $5$ ngày và đội thứ ba trong $4$ ngày. Hỏi mỗi đội có bao nhiêu cán bộ y tế, biết cả ba đội có tất cả $47$ cán bộ y tế? (Năng suất làm việc của các cán bộ y tế là như nhau).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-08",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ Hình 4 (doanh thu của cửa hàng theo tháng) và trả lời các câu hỏi.\na) Biểu đồ trên có tên gọi là gì?\nb) Tháng nào cửa hàng có doanh thu cao nhất? Tháng nào thấp nhất?\nc) Doanh thu của cửa hàng tháng 12 tăng bao nhiêu phần trăm so với tháng 6? (Làm tròn kết quả đến hàng đơn vị).",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-09",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $16$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,\\ldots,15,16$; thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\n1) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\n2) a) Tính xác suất của biến cố “Số xuất hiện trên thẻ được rút ra là số chia hết cho $5$”. b) Tính xác suất của biến cố “Số xuất hiện trên thẻ được rút ra là số chẵn”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-12",
+  "loai": "tu_luan",
+  "de": "Một ô tô chạy từ A đến B với vận tốc trung bình $60$ km/h thì hết $2,5$ giờ. Lúc từ B về A, nếu xe vẫn chạy trên con đường đó với vận tốc trung bình $50$ km/h, thì mất bao lâu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-13",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn $40$.\na) Viết tập hợp $M$ gồm các kết quả có thể xảy ra đối với số tự nhiên được viết ra.\nb) Tính xác suất của biến cố: “Số tự nhiên được viết ra lớn hơn hoặc bằng $30$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-14",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở hình bên biểu diễn tỉ lệ phần trăm chi phí sinh hoạt một tháng của gia đình bác An.\na) Chi phí dành cho các khoản khác chiếm bao nhiêu phần trăm?\nb) Trong một tháng, gia đình bác An dành chi phí nào nhiều nhất? Chi phí nào ít nhất?\nc) Tính số tiền gia đình bác An chi tiêu cho giáo dục biết tổng chi phí sinh hoạt là $15\\,000\\,000$ đồng một tháng.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-15",
+  "loai": "tu_luan",
+  "de": "Một hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ $1$ đến $10$. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Liệt kê các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút. Có bao nhiêu kết quả có thể xảy ra?\nb) Tính xác suất của biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-16",
+  "loai": "trac_nghiem",
+  "de": "Biến cố “Khi gieo đồng xu thì được mặt ngửa” là",
+  "lua_chon": [
+   "Biến cố không thể",
+   "Biến cố chắc chắn",
+   "Biến cố ngẫu nhiên",
+   "Các đáp án trên đều đúng"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-17",
+  "loai": "tu_luan",
+  "de": "Ba chi đội 7A, 7B, 7C tham gia làm kế hoạch nhỏ và thu tổng cộng được $120$ kg giấy vụn. Tính số ki-lô-gam giấy của mỗi chi đội, biết số giấy mỗi chi đội thu được lần lượt tỉ lệ với $7;8;9$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-18",
+  "loai": "trac_nghiem",
+  "de": "Năm 2020, Việt Nam xuất khẩu (ước đạt) $6,15$ triệu tấn gạo, thu được $3,07$ tỉ đô la Mỹ. Biểu đồ hình quạt tròn ở hình vẽ biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong tổng số gạo xuất khẩu (tính theo tỉ số phần trăm). Khối lượng gạo trắng xuất khẩu chiếm bao nhiêu phần trăm?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-19",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn $20$. Tìm số phần tử của tập hợp $M$ gồm các kết quả có thể xảy ra đối với số tự nhiên được viết ra. Sau đó, hãy tính xác suất của mỗi biến cố sau:\na) “Số tự nhiên được viết ra là số chia hết cho $3$”\nb) “Số tự nhiên được viết ra là số có tổng các chữ số bằng $7$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-20",
+  "loai": "tu_luan",
+  "de": "Ba lớp 7A, 7B, 7C tham gia làm gian hàng. Biết số tiền lãi của ba lớp 7A, 7B, 7C tỉ lệ với $4$, $5$ và $2$ và số tiền lãi của lớp 7A nhiều hơn lớp 7C là $150$ nghìn đồng. Hãy tính số tiền lãi mà ba lớp đã nhận được.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-21",
+  "loai": "trac_nghiem",
+  "de": "Trong các biến cố sau, biến cố nào là biến cố chắc chắn?",
+  "lua_chon": [
+   "“Trong điều kiện thường, nước đun đến $100^\\circ$C sẽ sôi”",
+   "“Tháng hai dương lịch năm sau có $31$ ngày”",
+   "“Khi gieo hai con xúc xắc thì tổng số chấm xuất hiện trên hai con xúc xắc là $8$”",
+   "“Ngày 19/5/2023 tại thị xã Hoàng Mai sẽ có mưa”"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-22",
+  "loai": "tu_luan",
+  "de": "Nhà bạn Nam dùng mật khẩu để mở cửa nhà. Do đãng trí nên Nam đi học về và quên mật khẩu, chỉ nhớ mật khẩu là số có $3$ chữ số và các chữ số này đều là số lẻ. Tính xác suất Nam bấm $1$ lần mở được cửa.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-23",
+  "loai": "tu_luan",
+  "de": "Ba đội máy cày tổng cộng có $52$ máy (với cùng năng suất) làm việc trên $3$ cánh đồng có cùng diện tích. Đội thứ nhất hoàn thành công việc trong $2$ ngày, đội thứ hai trong $3$ ngày, đội thứ ba trong $4$ ngày. Hỏi mỗi đội có bao nhiêu máy cày?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-24",
+  "loai": "trac_nghiem",
+  "de": "Cho các dãy dữ liệu: (1) Tên của mỗi bạn học sinh trong lớp 7A. (2) Số lượng học sinh lớp 7A đạt điểm 10 môn Toán trong kì thi giữa học kì II. (3) Cân nặng của mỗi bạn học sinh lớp 7A. (4) Số lượng nhóm nhạc yêu thích của mỗi bạn học sinh trong lớp 7A. Trong các dãy dữ liệu trên, dãy dữ liệu không phải là số là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-25",
+  "loai": "tu_luan",
+  "de": "Một chiếc hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi các số $1;2;3;\\ldots;10$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Tìm số phần tử của tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố $A$: “Số xuất hiện trên thẻ được rút ra nhỏ hơn $5$”. Tính xác suất của biến cố $A$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-26",
+  "loai": "trac_nghiem",
+  "de": "Trong các biến cố sau, biến cố ngẫu nhiên là:",
+  "lua_chon": [
+   "“Trong điều kiện thường, nước đun đến $100^\\circ$C sẽ sôi”",
+   "“Tháng hai dương lịch năm sau có $31$ ngày”",
+   "“Khi gieo hai con xúc xắc thì tổng số chấm xuất hiện trên hai con xúc xắc là $6$”",
+   "“Mặt trời mọc ở phía tây”"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "tm23-27",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn tổng sản phẩm quốc nội (GDP) của nước ta trong giai đoạn từ năm 2014 đến năm 2019.\na) GDP năm 2016 là bao nhiêu?\nb) So với năm 2014, GDP năm 2019 đã tăng bao nhiêu tỉ đô la?\nc) GDP năm 2017 đã tăng bao nhiêu phần trăm so với năm 2015?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-28",
+  "loai": "tu_luan",
+  "de": "Một hộp có $100$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ $1$ đến $100$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố\na) “Số xuất hiện trên thẻ được rút ra là số có một chữ số”.\nb) “Số xuất hiện trên thẻ được rút ra là số tròn chục”.\nc) “Số xuất hiện trên thẻ được rút ra là số có tổng các chữ số bằng $10$”.",
+  "moc": ""
+ }
+]

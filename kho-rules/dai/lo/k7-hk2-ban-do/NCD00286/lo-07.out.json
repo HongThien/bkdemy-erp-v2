@@ -1,0 +1,312 @@
+[
+ {
+  "ma_cau": "T1070000005798",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(e) ý c nói f,g chưa định nghĩa, nghi đề lỗi; ý b cộng trừ có nhân số",
+  "y": [
+   "NDB03989",
+   "NDB03996",
+   null
+  ]
+ },
+ {
+  "ma_cau": "T1080000001758",
+  "dang_bai_id": "NDB04002",
+  "chac": "cao",
+  "ly_do": "tìm x, nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "T1080000001761",
+  "dang_bai_id": "NDB04002",
+  "chac": "cao",
+  "ly_do": "tìm x, nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "nbkc25-001",
+  "dang_bai_id": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn đa thức một biến"
+ },
+ {
+  "ma_cau": "nbkc25-002",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc đa thức"
+ },
+ {
+  "ma_cau": "nbkc25-003",
+  "dang_bai_id": "NDB03991",
+  "chac": "vua",
+  "ly_do": "(c) C#5 chưa chốt: nghiệm của đa thức bậc nhất có phương án",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "cho sẵn số để thử"
+ },
+ {
+  "ma_cau": "nbkc25-004",
+  "dang_bai_id": "NDB03978",
+  "chac": "cao",
+  "ly_do": "dịch lời thành biểu thức, trắc nghiệm"
+ },
+ {
+  "ma_cau": "nbkc25-007",
+  "dang_bai_id": "NDB03995",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b cộng, c kiểm tra x=1 không là nghiệm",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "ý c kiểm tra nghiệm",
+  "y": [
+   "NDB03988",
+   "NDB03995",
+   "NDB03990"
+  ]
+ },
+ {
+  "ma_cau": "nbkc25-008",
+  "dang_bai_id": "NDB04013",
+  "chac": "cao",
+  "ly_do": "hệ số 2023 = x-1 khi x=2024, số mũ lớn"
+ },
+ {
+  "ma_cau": "nbkc25-009",
+  "dang_bai_id": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn đa thức một biến"
+ },
+ {
+  "ma_cau": "nbkc25-010",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc đa thức"
+ },
+ {
+  "ma_cau": "nbkc25-011",
+  "dang_bai_id": "NDB03991",
+  "chac": "vua",
+  "ly_do": "(c) C#5 chưa chốt: nghiệm của đa thức bậc nhất có phương án",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "cho sẵn số để thử"
+ },
+ {
+  "ma_cau": "nbkc25-012",
+  "dang_bai_id": "NDB03978",
+  "chac": "cao",
+  "ly_do": "dịch lời thành biểu thức, trắc nghiệm"
+ },
+ {
+  "ma_cau": "nbkc25-015",
+  "dang_bai_id": "NDB03995",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b cộng, c chứng tỏ x=2 là nghiệm",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "ý c kiểm tra nghiệm",
+  "y": [
+   "NDB03988",
+   "NDB03995",
+   "NDB03990"
+  ]
+ },
+ {
+  "ma_cau": "nbkc25-016",
+  "dang_bai_id": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn đa thức một biến"
+ },
+ {
+  "ma_cau": "nbkc25-017",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc đa thức (phải thu gọn)"
+ },
+ {
+  "ma_cau": "nbkc25-018",
+  "dang_bai_id": "NDB03991",
+  "chac": "vua",
+  "ly_do": "(c) C#5 chưa chốt: nghiệm của đa thức bậc nhất có phương án",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "cho sẵn số để thử"
+ },
+ {
+  "ma_cau": "nbkc25-019",
+  "dang_bai_id": "NDB03978",
+  "chac": "cao",
+  "ly_do": "dịch lời thành biểu thức, trắc nghiệm"
+ },
+ {
+  "ma_cau": "nbkc25-022",
+  "dang_bai_id": "NDB03995",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b cộng, c chứng tỏ x=1 không là nghiệm",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "ý c kiểm tra nghiệm",
+  "y": [
+   "NDB03988",
+   "NDB03995",
+   "NDB03990"
+  ]
+ },
+ {
+  "ma_cau": "T108000000555",
+  "dang_bai_id": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ },
+ {
+  "ma_cau": "cva25-023",
+  "dang_bai_id": "NDB04013",
+  "chac": "vua",
+  "ly_do": "(a) hai biến, xy=-1, số mũ rất lớn; dạng 04013 là một biến",
+  "dang_bai_id_2": "NDB03979",
+  "ly_do_2": "thay số hai biến"
+ },
+ {
+  "ma_cau": "T1070000003209",
+  "dang_bai_id": "NDB03996",
+  "chac": "cao",
+  "ly_do": "có cả cộng lẫn trừ hai đa thức",
+  "y": [
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003210",
+  "dang_bai_id": "NDB03996",
+  "chac": "cao",
+  "ly_do": "Q-P+1 là trừ hai đa thức, kèm cộng hằng",
+  "y": [
+   "NDB03995",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003134",
+  "dang_bai_id": "NDB03980",
+  "chac": "cao",
+  "ly_do": "viết biểu thức tiền rồi thay số so sánh",
+  "y": [
+   "NDB03980",
+   "NDB03980"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003187",
+  "dang_bai_id": "NDB04021",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý a chia M:N, ý b tìm x nguyên để chia hết, rải hai nhóm",
+  "dang_bai_id_2": "NDB04005",
+  "ly_do_2": "ý a chia đa thức",
+  "y": [
+   "NDB04005",
+   "NDB04021"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003414",
+  "dang_bai_id": "NDB03990",
+  "chac": "cao",
+  "ly_do": "chứng tỏ số cho trước là nghiệm",
+  "y": [
+   "NDB03990",
+   "NDB03990",
+   "NDB03990"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003421",
+  "dang_bai_id": "NDB03994",
+  "chac": "cao",
+  "ly_do": "lệnh chứng minh không có nghiệm",
+  "y": [
+   "NDB03994",
+   "NDB03994",
+   "NDB03994"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003428",
+  "dang_bai_id": "NDB04001",
+  "chac": "cao",
+  "ly_do": "chứng tỏ giá trị không phụ thuộc biến",
+  "y": [
+   "NDB04001",
+   "NDB04001"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003476",
+  "dang_bai_id": "NDB04007",
+  "chac": "cao",
+  "ly_do": "vườn trừ ao: nhân chữ với chữ, đa thức thu gọn, thay số",
+  "y": [
+   "NDB04007",
+   "NDB04007"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003478",
+  "dang_bai_id": "NDB03980",
+  "chac": "cao",
+  "ly_do": "viết biểu thức tiền, thay số so sánh số tiền mang theo",
+  "y": [
+   "NDB03980",
+   "NDB03980"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003479",
+  "dang_bai_id": "NDB03980",
+  "chac": "cao",
+  "ly_do": "giảm giá x%, viết biểu thức rồi thay số",
+  "y": [
+   "NDB03980",
+   "NDB03980"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003153",
+  "dang_bai_id": "NDB04006",
+  "chac": "cao",
+  "ly_do": "biểu thức có thương đa thức, rút gọn rồi tính giá trị",
+  "y": [
+   "NDB04006",
+   "NDB04006"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003155",
+  "dang_bai_id": "NDB04007",
+  "chac": "vua",
+  "ly_do": "(c) C#4 chưa chốt: nhân chữ với chữ (m-1)(n+7), thay số",
+  "dang_bai_id_2": "NDB03980",
+  "ly_do_2": "viết biểu thức tiền rồi thay số",
+  "y": [
+   "NDB04007",
+   "NDB04007"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003363",
+  "dang_bai_id": "NDB04007",
+  "chac": "vua",
+  "ly_do": "(c) C#4 chưa chốt: nhân chữ với chữ, diện tích hình thang rồi thay số",
+  "dang_bai_id_2": "NDB03980",
+  "ly_do_2": "viết biểu thức rồi thay số",
+  "y": [
+   "NDB04007",
+   "NDB04007"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003164",
+  "dang_bai_id": "NDB04007",
+  "chac": "vua",
+  "ly_do": "(c) C#4 chưa chốt: đề gọi đa thức A(x), thu gọn, rồi thay số",
+  "dang_bai_id_2": "NDB03980",
+  "ly_do_2": "viết biểu thức tiền rồi thay số",
+  "y": [
+   "NDB04007",
+   "NDB04007"
+  ]
+ }
+]

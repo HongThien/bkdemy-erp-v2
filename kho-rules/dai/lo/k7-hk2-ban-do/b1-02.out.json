@@ -1,0 +1,1208 @@
+[
+ {
+  "ma_cau": "kt25-021",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-022",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-023",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-024",
+  "cd": "NCD00286",
+  "chac": "vua",
+  "ly_do": "viết biểu thức đại số từ lời văn, cũng NCD00151"
+ },
+ {
+  "ma_cau": "kt25-025",
+  "cd": "NCD00286",
+  "chac": "vua",
+  "ly_do": "viết biểu thức đại số từ lời văn, cũng NCD00151"
+ },
+ {
+  "ma_cau": "kt25-026",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-027",
+  "cd": "NCD00286",
+  "chac": "vua",
+  "ly_do": "nghiệm nguyên của đa thức, lập luận chia hết"
+ },
+ {
+  "ma_cau": "kt25-028",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-029",
+  "cd": "NCD00152",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-030",
+  "cd": "NCD00152",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-031",
+  "cd": "NCD00152",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-032",
+  "cd": "NCD00152",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-033",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-034",
+  "cd": "NCD00152",
+  "chac": "vua",
+  "ly_do": "đánh giá phân thức, cũng NCD00286"
+ },
+ {
+  "ma_cau": "kt25-035",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "phân thức nguyên, cũng NCD00152 (giá trị nhỏ nhất)"
+ },
+ {
+  "ma_cau": "kt25-036",
+  "cd": "NCD00286",
+  "chac": "vua",
+  "ly_do": "thay giá trị có điều kiện a-b=11"
+ },
+ {
+  "ma_cau": "kt25-037",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002267",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002268",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002269",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002270",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002271",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "tìm x bậc nhất, cũng NCD00286"
+ },
+ {
+  "ma_cau": "T1070000002272",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002273",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002274",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002275",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002276",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002277",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002278",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002279",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002280",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002281",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002282",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002283",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002284",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002285",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002286",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002287",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002288",
+  "cd": "NCD00152",
+  "chac": "vua",
+  "ly_do": "tổng giá trị tuyệt đối, tìm x"
+ },
+ {
+  "ma_cau": "T1070000002289",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002290",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002291",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002292",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002293",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002294",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002295",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002296",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002297",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002298",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002299",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002300",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002301",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002302",
+  "cd": "NCD00151",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002303",
+  "cd": "NCD00151",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002304",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002305",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002306",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002307",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002308",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002309",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002310",
+  "cd": "NCD00273",
+  "chac": "vua",
+  "ly_do": "đại lượng tỉ lệ nghịch, cũng NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002311",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002312",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002313",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002314",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002315",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002316",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002317",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002318",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002319",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002320",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002321",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002322",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002323",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002324",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002325",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002326",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002327",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002328",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002329",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002330",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002331",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002332",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002333",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002334",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002335",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002336",
+  "cd": "NCD00273",
+  "chac": "vua",
+  "ly_do": "diện tích bằng nhau, tỉ lệ nghịch, cũng NCD00151"
+ },
+ {
+  "ma_cau": "T1070000002337",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002624",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002625",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002626",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002627",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002628",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002629",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002630",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002631",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002632",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002633",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002634",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002635",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002636",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002637",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002638",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002639",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002640",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002641",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002642",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002643",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002644",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002645",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002646",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002647",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002648",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002649",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002650",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002651",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002652",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002653",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002654",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002655",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002656",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002657",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002658",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002659",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002660",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002661",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002662",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002663",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002664",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002665",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002666",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002667",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002668",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002669",
+  "cd": "NCD00273",
+  "chac": "vua",
+  "ly_do": "dãy tỉ số rồi tính biểu thức"
+ },
+ {
+  "ma_cau": "T1070000002670",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002671",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002672",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002673",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "tìm x chuyển vế, cũng NCD00286"
+ },
+ {
+  "ma_cau": "T1070000002674",
+  "cd": "NCD00152",
+  "chac": "vua",
+  "ly_do": "có giá trị tuyệt đối"
+ },
+ {
+  "ma_cau": "T1070000002675",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002676",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002677",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002678",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002679",
+  "cd": "NCD00273",
+  "chac": "vua",
+  "ly_do": "dãy tỉ số rồi tính biểu thức"
+ },
+ {
+  "ma_cau": "T1070000002680",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002681",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002682",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002683",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002685",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002686",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002687",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002688",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002689",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002690",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002691",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002692",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002693",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002694",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002695",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002696",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002697",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002698",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002699",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002700",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002701",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002702",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002703",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002704",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002705",
+  "cd": "NCD00286",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002706",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002707",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002708",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002709",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002710",
+  "cd": "NCD00273",
+  "chac": "vua",
+  "ly_do": "dãy tỉ số rồi tính biểu thức"
+ },
+ {
+  "ma_cau": "T1070000002711",
+  "cd": "NCD00151",
+  "chac": "vua",
+  "ly_do": "đọc/tính từ biểu đồ, bảng; không có chủ đề thống kê riêng"
+ },
+ {
+  "ma_cau": "T1070000002713",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002714",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002715",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002716",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002717",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002718",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002719",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002720",
+  "cd": "KHAC",
+  "chac": "vua",
+  "ly_do": "dữ liệu thống kê / tính hợp lí dữ liệu, không có chủ đề riêng"
+ },
+ {
+  "ma_cau": "T1070000002721",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002722",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002723",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002724",
+  "cd": "NCD00287",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002725",
+  "cd": "NCD00152",
+  "chac": "vua",
+  "ly_do": "GTNN với bình phương và GTTĐ"
+ },
+ {
+  "ma_cau": "T1070000002726",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002727",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002728",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002729",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002730",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002731",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002732",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002733",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002734",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002735",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002736",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002737",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002738",
+  "cd": "NCD00273",
+  "chac": "cao",
+  "ly_do": ""
+ }
+]

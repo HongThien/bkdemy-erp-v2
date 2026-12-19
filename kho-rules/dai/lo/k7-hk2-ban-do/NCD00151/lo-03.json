@@ -1,0 +1,379 @@
+[
+ {
+  "ma_cau": "nbkc25-014",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ (Hình 3) dưới đây đang thể hiện số lượng bài tập toán bạn An làm trong một tuần.\n[Hình: biểu đồ đoạn thẳng \"Số lượng bài tập toán bạn An đã làm trong một tuần\" (bài): Thứ 2: 10; Thứ 3: 15; Thứ 4: 12; Thứ 5: 20; Thứ 6: 20; Thứ 7: 24; Chủ nhật: 30]\nHỏi số bài tập toán bạn An làm ngày thứ 3 tăng bao nhiêu phần trăm so với số bài tập toán bạn An ngày thứ 2? (Làm tròn đến hàng đơn vị)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbkc25-021",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ (Hình 3) dưới đây đang thể hiện tổng doanh thu của ngành công nghiệp ICT ở Việt Nam\n[Hình: biểu đồ cột \"Tổng doanh thu của ngành công nghiệp ICT ở Việt Nam\" (triệu USD): 2016: 3,038; 2017: 3,779; 2018: 4,447; 2019: 4,932; 2020: 5,439]\nHỏi tổng doanh thu năm 2018 tăng bao nhiêu phần trăm so với năm 2017? (Làm tròn đến hàng đơn vị)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt-gk24-Câu10",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị $^\\circ C$) của một địa phương trong năm $2022$, từ tháng $1$ đến tháng $12$ lần lượt là: $20,6$; $23,5$; $28,5$; $31$; $29,5$; $28,5$; $28$; $28$; $27,4$; $26,5$; $22$; $20$. Nhiệt độ trung bình tháng $4$ tăng bao nhiêu phần trăm so với tháng $3$ (làm tròn kết quả đến hàng phần mười)?",
+  "lua_chon": [
+   "$91,9\\%$",
+   "$8,8\\%$",
+   "$8,1\\%$",
+   "$108,8\\%$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** phần trăm tăng so với tháng trước bằng hiệu hai nhiệt độ chia cho nhiệt độ của tháng trước, nhân với $100\\%$.\n\n**Bước 1.** Đọc nhiệt độ của tháng $3$ (tháng làm mốc) và của tháng $4$ trên biểu đồ.\n\n**Bước 2.** Tính mức tăng bằng cách lấy nhiệt độ tháng $4$ trừ nhiệt độ tháng $3$.\n\n**Bước 3.** Chia mức tăng cho nhiệt độ tháng $3$, đổi ra phần trăm rồi làm tròn đến hàng phần mười.\n\n**Chú ý:** mốc so sánh là tháng $3$, không phải tháng $4$.\n\n**Phần 2. Trình bày**\n\nNhiệt độ tháng $3$ là $28,5^\\circ C$, nhiệt độ tháng $4$ là $31^\\circ C$.\n\nNhiệt độ tháng $4$ tăng so với ",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt-gk24-Câu11",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị $^\\circ C$) của một địa phương trong năm $2022$, từ tháng $1$ đến tháng $12$ lần lượt là: $20,6$; $23,5$; $28,5$; $31$; $29,5$; $28,5$; $28$; $28$; $27,4$; $26,5$; $22$; $20$. Nhiệt độ trung bình tháng $12$ giảm bao nhiêu phần trăm so với tháng $11$ (làm tròn kết quả đến hàng phần mười)?",
+  "lua_chon": [
+   "$10\\%$",
+   "$9,1\\%$",
+   "$90,9\\%$",
+   "$10,1\\%$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** phần trăm giảm so với tháng trước bằng mức giảm chia cho nhiệt độ của tháng trước, nhân với $100\\%$.\n\n**Bước 1.** Đọc nhiệt độ của tháng $11$ (tháng làm mốc) và của tháng $12$ trên biểu đồ.\n\n**Bước 2.** Tính mức giảm bằng cách lấy nhiệt độ tháng $11$ trừ nhiệt độ tháng $12$.\n\n**Bước 3.** Chia mức giảm cho nhiệt độ tháng $11$, đổi ra phần trăm rồi làm tròn đến hàng phần mười.\n\n**Chú ý:** mốc so sánh là tháng $11$, nên chia cho nhiệt độ tháng $11$.\n\n**Phần 2. Trình bày**\n\nNhiệt độ tháng $11$ là $22^\\circ C$, nhiệt độ tháng $12$ là $20^\\circ C$.\n\nNhiệt độ tháng $12$ gi",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài1",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng sau đây biểu diễn số li cà phê bán được của cửa hàng vào các ngày trong tuần của một tiệm cà phê (Chủ nhật: $56$; Thứ Hai: $40$; Thứ Ba: $35$; Thứ Tư: $24$; Thứ Năm: $40$; Thứ Sáu: $52$; Thứ Bảy: $68$).\na) Số li cà phê bán được vào ngày nào ít nhất, ngày nào nhiều nhất?\nb) Trung bình mỗi ngày bán được bao nhiêu li cà phê?\nc) Số li cà phê bán được ngày Thứ Hai giảm bao nhiêu phần trăm so với số li cà phê bán được ngày Chủ nhật (kết quả làm tròn đến hàng đơn vị)?\nd) Số li cà phê bán được ngày Thứ Bảy tăng bao nhiêu phần trăm so với số li cà phê bán được ngày Thứ Sáu (kết quả làm tròn đến hàng đơn vị)?",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** đọc đủ bảy số liệu trên biểu đồ; trung bình là tổng chia số ngày; phần trăm tăng hay giảm bằng hiệu hai số chia cho số dùng để so sánh rồi nhân $100\\%$.\n\n**Bước 1.** Ý a: tìm điểm thấp nhất và điểm cao nhất của đường biểu diễn rồi đọc tên ngày tương ứng.\n\n**Bước 2.** Ý b: cộng số li cà phê của cả bảy ngày rồi chia cho $7$.\n\n**Bước 3.** Ý c: tính hiệu số li của hai ngày, chia cho số li ngày Chủ nhật rồi nhân $100\\%$ và làm tròn.\n\n**Bước 4.** Ý d: tính hiệu số li của hai ngày, chia cho số li ngày Thứ Sáu rồi nhân $100\\%$ và làm tròn.\n\n**Chú ý:** số chia luôn là số li ",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài2",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng sau biểu diễn số trận đấu của Quang Hải trong giải Vô địch bóng đá Quốc gia Việt Nam (năm $2016$: $25$ trận; $2017$: $26$; $2018$: $24$; $2019$: $24$; $2020$: $17$; $2021$: $9$; $2022$: $2$).\na) Mùa giải năm $2017$ Quang Hải thi đấu bao nhiêu trận trong giải Vô địch Quốc gia Việt Nam?\nb) Quang Hải thi đấu tổng cộng bao nhiêu trận cho giải Vô địch Quốc gia Việt Nam trong $7$ mùa giải?\nc) Số trận đấu của Quang Hải trong giải Vô địch Quốc gia Việt Nam năm $2022$ giảm bao nhiêu phần trăm so với năm $2021$ (kết quả làm tròn đến hàng phần trăm)?",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** mỗi mốc năm trên biểu đồ cho một số trận đấu; số trận tổng cộng là tổng bảy số, phần trăm giảm bằng hiệu hai số chia cho số năm dùng để so sánh.\n\n**Bước 1.** Ý a: đọc số trận ghi tại mốc năm $2017$ trên biểu đồ.\n\n**Bước 2.** Ý b: đọc số trận của cả bảy năm rồi cộng lại.\n\n**Bước 3.** Ý c: đọc số trận hai năm $2021$ và $2022$, lấy hiệu chia cho số trận năm $2021$ rồi nhân $100\\%$ và làm tròn.\n\n**Chú ý:** số chia là số trận của năm $2021$ vì đề hỏi giảm so với năm $2021$.\n\n**Phần 2. Trình bày**\n\na) Trên biểu đồ, năm $2017$ Quang Hải thi đấu $26$ trận.\n\nb) Tổng số trận ",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài3",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng biểu diễn số vụ tai nạn giao thông của nước ta trong giai đoạn từ năm $2016$ đến năm $2020$ (năm $2016$: $21589$ vụ; $2017$: $20080$; $2018$: $18736$; $2019$: $17621$; $2020$: $14510$).\na) Lập bảng số liệu thống kê số vụ tai nạn giao thông của nước ta theo mẫu sau (bảng gồm hai hàng, mỗi hàng $5$ ô):\nHàng \"Năm\": …; …; …; …; …\nHàng \"Số vụ\": …; …; …; …; …\nb) Trong giai đoạn từ năm $2016$ đến năm $2020$, năm nào có số vụ tai nạn giao thông nhiều nhất?\nc) Số vụ tai nạn giao thông năm $2019$ đã giảm bao nhiêu phần trăm so với năm $2018$ (kết quả làm tròn đến hàng đơn vị)?\nd) Số vụ tai nạn giao thông năm $2020$ đã giảm bao nhiêu phần trăm so với năm $2019$ (kết quả làm tròn đến hàng đơn vị)?",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** đọc số vụ ghi trên từng điểm của biểu đồ để lập bảng; phần trăm giảm bằng hiệu hai số chia cho số của năm dùng làm mốc so sánh.\n\n**Bước 1.** Ý a: đọc năm và số vụ tương ứng của từng điểm rồi ghi vào hai hàng của bảng.\n\n**Bước 2.** Ý b: so sánh năm số liệu để tìm số lớn nhất và đọc năm tương ứng.\n\n**Bước 3.** Ý c: lấy số vụ năm $2018$ trừ số vụ năm $2019$, chia cho số vụ năm $2018$ rồi nhân $100\\%$ và làm tròn.\n\n**Bước 4.** Ý d: lấy số vụ năm $2019$ trừ số vụ năm $2020$, chia cho số vụ năm $2019$ rồi nhân $100\\%$ và làm tròn.\n\n**Chú ý:** số chia là số vụ của năm đứng",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài4",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép biểu diễn số tiền (đơn vị: tỉ đô la Mỹ) Việt Nam thu được khi xuất khẩu cà phê và xuất khẩu gạo trong ba năm $2019$, $2020$, $2021$ (cà phê: $2,85$; $2,74$; $3$; gạo: $2,81$; $3,07$; $3,27$ theo thứ tự các năm).\na) Tính số tiền thu được khi xuất khẩu gạo ba năm $2019$ đến $2021$.\nb) Tính tỉ lệ tiền thu được khi xuất khẩu gạo so với xuất khẩu cà phê năm $2021$.\nc) Số tiền thu được khi xuất khẩu gạo năm $2021$ tăng bao nhiêu phần trăm so với số tiền thu được khi xuất khẩu gạo năm $2019$?",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** đọc từng cột theo màu chú thích của loại hàng; tỉ lệ của hai số là thương của chúng, còn phần trăm tăng bằng hiệu chia cho số ở năm làm mốc.\n\n**Bước 1.** Ý a: đọc ba cột gạo của ba năm rồi cộng lại.\n\n**Bước 2.** Ý b: đọc cột gạo và cột cà phê của năm $2021$, lấy số của gạo chia cho số của cà phê rồi đổi ra phần trăm.\n\n**Bước 3.** Ý c: đọc cột gạo năm $2019$ và năm $2021$, lấy hiệu chia cho số của năm $2019$ rồi nhân $100\\%$.\n\n**Chú ý:** phải phân biệt cột của cà phê và cột của gạo theo chú thích của biểu đồ.\n\n**Phần 2. Trình bày**\n\na) Số tiền thu được khi xuất khẩu ",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài5",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ hình quạt tròn thống kê các nguyên nhân gây tai nạn thương tích ở trẻ em Việt Nam (Đuối nước: $38\\%$; Tai nạn giao thông: $29\\%$; Ngộ độc: $3\\%$; Thương tích khác: $30\\%$).\na) Trong biểu đồ trên, hình tròn được chia thành mấy hình quạt, mỗi hình quạt biểu diễn số liệu nào?\nb) Trong các nguyên nhân gây tai nạn thương tích ở trẻ thì nguyên nhân nào chiếm tỉ lệ cao nhất, nguyên nhân nào chiếm tỉ lệ thấp nhất?\nc) Hãy lập bảng thống kê tỉ lệ các nguyên nhân gây tai nạn thương tích ở trẻ.",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** mỗi hình quạt của biểu đồ hình quạt tròn ứng với một nguyên nhân và ghi tỉ lệ phần trăm của nguyên nhân đó trong tổng $100\\%$.\n\n**Bước 1.** Ý a: đếm số hình quạt rồi nêu số liệu mà mỗi hình quạt biểu diễn.\n\n**Bước 2.** Ý b: so sánh các tỉ lệ phần trăm để tìm số lớn nhất và nhỏ nhất rồi đọc tên nguyên nhân.\n\n**Bước 3.** Ý c: ghi tên các nguyên nhân và tỉ lệ tương ứng vào một bảng gồm hai hàng.\n\n**Phần 2. Trình bày**\n\na) Hình tròn được chia thành $4$ hình quạt.\nMỗi hình quạt biểu diễn tỉ lệ phần trăm của một nguyên nhân gây tai nạn thương tích ở trẻ em: Đuối nước $38\\",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu1",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ trong hình biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Biểu đồ ở hình có dạng là",
+  "lua_chon": [
+   "biểu đồ cột.",
+   "biểu đồ đoạn thẳng.",
+   "biểu đồ hình quạt tròn.",
+   "biểu đồ cột kép."
+  ],
+  "dap_an": "C",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** mỗi loại biểu đồ có hình dạng riêng; biểu đồ biểu diễn các phần của một tổng $100\\%$ bằng những hình quạt của một hình tròn.\n\n**Bước 1.** Quan sát hình dạng chung của biểu đồ trong đề.\n\n**Bước 2.** Nhận ra biểu đồ gồm một hình tròn được chia thành các phần có số phần trăm ghi trên mỗi phần.\n\n**Bước 3.** Đối chiếu đặc điểm đó với tên bốn loại biểu đồ ở các phương án.\n\n**Phần 2. Trình bày**\n\nBiểu đồ trong hình là một hình tròn được chia thành các hình quạt.\nMỗi hình quạt ghi tỉ số phần trăm của một môn thể thao.\nDo đó đây là biểu đồ hình quạt tròn.\nChọn C.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu2",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Có bao nhiêu thành phần trong biểu đồ trên?",
+  "lua_chon": [
+   "$4$.",
+   "$5$.",
+   "$3$.",
+   "$2$."
+  ],
+  "dap_an": "A",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** mỗi thành phần của biểu đồ hình quạt tròn ứng với đúng một hình quạt.\n\n**Bước 1.** Đếm số hình quạt có trong hình tròn của biểu đồ.\n\n**Bước 2.** Kiểm tra mỗi hình quạt có tên môn và tỉ số phần trăm riêng.\n\n**Bước 3.** Đối chiếu số hình quạt vừa đếm với các phương án.\n\n**Phần 2. Trình bày**\n\nBiểu đồ có các hình quạt: Bơi, Bóng bàn, Cầu lông, Bóng rổ.\nVậy biểu đồ có $4$ thành phần.\nChọn A.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu3",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Môn thể thao có đông học sinh tham gia nhất là",
+  "lua_chon": [
+   "Bóng rổ",
+   "Bơi",
+   "Bóng bàn",
+   "Cầu lông"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** trong cùng một biểu đồ hình quạt tròn, môn nào có tỉ số phần trăm lớn nhất thì có nhiều học sinh tham gia nhất.\n\n**Bước 1.** Đọc tỉ số phần trăm ghi trên từng hình quạt.\n\n**Bước 2.** So sánh bốn tỉ số để tìm số lớn nhất.\n\n**Bước 3.** Chọn môn thể thao ứng với tỉ số lớn nhất đó.\n\n**Phần 2. Trình bày**\n\nTa có $47\\%>30\\%>15\\%>8\\%$.\nVậy môn có đông học sinh tham gia nhất là Bơi.\nChọn B.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu4",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Tỉ số phần trăm học sinh tham gia bơi của khối $7$ là",
+  "lua_chon": [
+   "$8\\%$",
+   "$15\\%$",
+   "$47\\%$",
+   "$30\\%$"
+  ],
+  "dap_an": "C",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** tỉ số phần trăm của mỗi môn được ghi ngay trên hình quạt của môn đó.\n\n**Bước 1.** Tìm hình quạt có tên môn Bơi trong biểu đồ.\n\n**Bước 2.** Đọc số phần trăm ghi trên hình quạt đó.\n\n**Bước 3.** Đối chiếu số vừa đọc với các phương án, tránh nhầm với hình quạt khác.\n\n**Phần 2. Trình bày**\n\nTrên biểu đồ, hình quạt ứng với môn Bơi ghi $47\\%$.\nVậy tỉ số phần trăm học sinh tham gia bơi của khối $7$ là $47\\%$.\nChọn C.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu5",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng rổ là",
+  "lua_chon": [
+   "$48$",
+   "$90$",
+   "$282$",
+   "$180$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** số học sinh của một môn bằng tổng số học sinh nhân với tỉ số phần trăm của môn đó.\n\n**Bước 1.** Đọc tổng số học sinh và tỉ số phần trăm của môn Bóng rổ.\n\n**Bước 2.** Nhân tổng số học sinh với tỉ số phần trăm đó.\n\n**Bước 3.** Đối chiếu kết quả với các phương án.\n\n**Phần 2. Trình bày**\n\nSố học sinh tham gia bóng rổ là:\n\n$600.15\\%=90$ (học sinh)\n\nChọn B.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu6",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng bàn ít hơn số học sinh tham gia cầu lông là",
+  "lua_chon": [
+   "$132$",
+   "$102$",
+   "$48$",
+   "$90$"
+  ],
+  "dap_an": "A",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** muốn biết số học sinh hai môn chênh nhau bao nhiêu, ta tính số học sinh từng môn rồi lấy hiệu, hoặc lấy hiệu hai tỉ số phần trăm rồi nhân với tổng số.\n\n**Bước 1.** Đọc tỉ số phần trăm của môn Cầu lông và môn Bóng bàn.\n\n**Bước 2.** Tính số học sinh của từng môn bằng cách nhân tổng số học sinh với tỉ số tương ứng.\n\n**Bước 3.** Lấy số học sinh môn đông hơn trừ số học sinh môn ít hơn.\n\n**Phần 2. Trình bày**\n\nSố học sinh tham gia cầu lông là:\n\n$600.30\\%=180$ (học sinh)\n\nSố học sinh tham gia bóng bàn là:\n\n$600.8\\%=48$ (học sinh)\n\nSố học sinh tham gia bóng bàn ít hơn số họ",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu7",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Hai môn thể thao nào sau đây có số lượng học sinh tham gia chênh lệch nhau ít nhất?",
+  "lua_chon": [
+   "Bóng rổ và bóng bàn.",
+   "Bơi và bóng bàn.",
+   "Bóng bàn và cầu lông.",
+   "Cầu lông và bơi."
+  ],
+  "dap_an": "A",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** vì tổng số học sinh không đổi, hai môn chênh lệch ít nhất là hai môn có hiệu hai tỉ số phần trăm nhỏ nhất.\n\n**Bước 1.** Với mỗi cặp môn ở các phương án, đọc hai tỉ số phần trăm tương ứng.\n\n**Bước 2.** Tính hiệu hai tỉ số của từng cặp.\n\n**Bước 3.** So sánh các hiệu để tìm cặp có hiệu nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nBóng rổ và bóng bàn: $15\\%-8\\%=7\\%$.\nBơi và bóng bàn: $47\\%-8\\%=39\\%$.\nBóng bàn và cầu lông: $30\\%-8\\%=22\\%$.\nCầu lông và bơi: $47\\%-30\\%=17\\%$.\nVì $7\\%$ là hiệu nhỏ nhất nên hai môn chênh lệch ít nhất là Bóng rổ và bóng bàn.\nChọn A.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu8",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị: $^\\circ C$) của một địa phương trong năm $2022$: tháng $1$: $20,6$; tháng $2$: $23,5$; tháng $3$: $28,5$; tháng $4$: $31$; tháng $5$: $29,5$; tháng $6$: $28,5$; tháng $7$: $28$; tháng $8$: $28$; tháng $9$: $27,4$; tháng $10$: $26,5$; tháng $11$: $22$; tháng $12$: $20$. Tháng nào có nhiệt độ trung bình thấp nhất?",
+  "lua_chon": [
+   "Tháng $1$",
+   "Tháng $4$",
+   "Tháng $8$",
+   "Tháng $12$"
+  ],
+  "dap_an": "D",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** tháng có nhiệt độ trung bình thấp nhất ứng với điểm thấp nhất của đường biểu diễn.\n\n**Bước 1.** Đọc nhiệt độ ghi tại các tháng được nêu trong phương án.\n\n**Bước 2.** So sánh các nhiệt độ đó, chú ý những tháng có nhiệt độ gần nhau.\n\n**Bước 3.** Chọn tháng có nhiệt độ nhỏ nhất.\n\n**Phần 2. Trình bày**\n\nNhiệt độ tháng $1$ là $20,6$, tháng $4$ là $31$, tháng $8$ là $28$, tháng $12$ là $20$.\nVì $20<20,6<28<31$ nên tháng $12$ có nhiệt độ thấp nhất.\nChọn D.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu9",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị: $^\\circ C$) của một địa phương trong năm $2022$: tháng $1$: $20,6$; tháng $2$: $23,5$; tháng $3$: $28,5$; tháng $4$: $31$; tháng $5$: $29,5$; tháng $6$: $28,5$; tháng $7$: $28$; tháng $8$: $28$; tháng $9$: $27,4$; tháng $10$: $26,5$; tháng $11$: $22$; tháng $12$: $20$. Tháng nào có nhiệt độ trung bình cao nhất?",
+  "lua_chon": [
+   "Tháng $2$",
+   "Tháng $4$",
+   "Tháng $12$",
+   "Tháng $11$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** tháng có nhiệt độ trung bình cao nhất ứng với điểm cao nhất của đường biểu diễn.\n\n**Bước 1.** Đọc nhiệt độ của mười hai tháng trên biểu đồ.\n\n**Bước 2.** Tìm số lớn nhất trong các nhiệt độ đã đọc.\n\n**Bước 3.** Xác định tháng ứng với số lớn nhất rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nTrong các nhiệt độ trên, số lớn nhất là $31$ và nó ứng với tháng $4$.\nVậy tháng $4$ có nhiệt độ trung bình cao nhất.\nChọn B.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-001",
+  "loai": "trac_nghiem",
+  "de": "Số ô bánh mì bán được tại căng tin của một trường THCS trong một tuần được cho dưới dạng biểu đồ (Hình 1) dưới đây:\n[Hình: biểu đồ đoạn thẳng, trục ngang là ngày, trục dọc là số ô. Chủ nhật 48; Thứ Hai 40; Thứ Ba 33; Thứ Tư 18; Thứ Năm 30; Thứ Sáu 45; Thứ Bảy 60]\nSố ô bánh mì bán được trong ngày thứ năm là",
+  "lua_chon": [
+   "$30$.",
+   "$40$.",
+   "$33$.",
+   "$18$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ sau đây (Hình 2) cho biết tỉ lệ các đồ ăn sáng của học sinh lớp 7B vào ngày Thứ Hai.\n[Hình: biểu đồ hình quạt tròn \"Tỉ lệ đồ ăn sáng của học sinh lớp 7B\": Xôi 30%; Bánh mì 20%; Bánh bao 23%; Phở 17%; Cơm tấm 10%]\nHai loại đồ ăn có tỉ lệ nhỏ nhất là:",
+  "lua_chon": [
+   "Xôi và bánh mì",
+   "Bánh mì và bánh bao",
+   "Bánh bao và phở.",
+   "Phở và cơm tấm"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-004",
+  "loai": "trac_nghiem",
+  "de": "Quan sát biểu đồ ở Hình 3.\nNhiệt độ lúc 6h là:\n[Hình: biểu đồ đoạn thẳng nhiệt độ (°C) theo thời điểm (h), trục ngang các mốc 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24; đường gấp khúc xuất phát ở -7, xuống -8, -9 (lúc 6h), đạt -10 rồi tăng dần lên cao nhất 2, sau đó giảm về -2, -3, -3]",
+  "lua_chon": [
+   "$-7^\\circ C$",
+   "$-8^\\circ C$.",
+   "$-9^\\circ C$.",
+   "$-10^\\circ C$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-008",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ Hình 4 dưới đây và trả lời các câu hỏi.\n[Hình: biểu đồ đoạn thẳng \"BÁO CÁO DOANH SỐ 12 THÁNG CỦA HÀNG A\", trục dọc doanh số (triệu đồng), trục ngang tháng. Tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85]\na) Biểu đồ trên có tên gọi là gì?\nb) Tháng nào cửa hàng có doanh thu cao nhất? Tháng nào cửa hàng có doanh thu thấp nhất?\nc) Doanh thu của cửa hàng tháng 11 tăng bao nhiêu phần trăm so với doanh thu của cửa hàng tháng 10? (Làm tròn kết quả đến hàng đơn vị)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-010",
+  "loai": "trac_nghiem",
+  "de": "Kết quả thu thập thông tin doanh thu bán hàng và dịch vụ công viên nước Đầm Sen trong các năm 2018, 2019, 2020, 2021 như sau:\n[Hình: biểu đồ cột \"Doanh thu bán hàng và dịch vụ công viên nước Đầm Sen\" (đơn vị tỷ đồng): 2018: 216,7; 2019: 219,5; 2020: 84,3; 2021: 25,2]\nDữ liệu trên được mô tả và biểu diễn năm 2019 nhiều hơn năm 2021 là bao nhiêu?",
+  "lua_chon": [
+   "191,4",
+   "194,3",
+   "135,2",
+   "132,4"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-011",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn ở Hình 2 biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong tổng số gạo xuất khẩu (tính theo tỉ số phần trăm) trong năm $2020$, Việt Nam xuất khẩu khối lượng gạo thơm nhiều hơn khối lượng gạo nếp là bao nhiêu phần trăm?\n[Hình: biểu đồ hình quạt tròn: Gạo trắng 45,2%; Gạo thơm 26,8%; Gạo nếp 9%; Gạo khác 19%]",
+  "lua_chon": [
+   "$17{,}8\\%$.",
+   "$26{,}8\\%$.",
+   "$18{,}4\\%$.",
+   "$26{,}2\\%$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk25-014",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép ở Hình 1 dưới đây biểu diễn dân số (ước tính) của Việt Nam và Thái Lan ở một số năm trong giai đoạn từ năm $1979$ đến năm $2019$.\n[Hình: biểu đồ cột kép, dân số (triệu người). Việt Nam: 1979: 53; 1989: 67; 1999: 79; 2009: 87; 2019: 96. Thái Lan: 1979: 46; 1989: 56; 1999: 62; 2009: 67; 2019: 70]\na) Hoàn thành số liệu ở bảng sau:\n| Năm | 1979 | 1989 | 1999 | 2009 | 2019 |\n|---|---|---|---|---|---|\n| Dân số Việt Nam (triệu người) |  |  |  |  |  |\n| Dân số Thái Lan (triệu người) |  |  |  |  |  |\nb) Trong giai đoạn từ năm $1979$ đến năm $2019$, dân số Việt Nam năm nào có số dân nhiều nhất? Năm nào có số dân ít nhất?\nc) Ở Thái Lan số dân năm $2009$ giảm bao nhiêu phần trăm so với năm $2019$ (làm tròn kết quả đến hàng đơn vị)?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt-gk24-Bài2",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng biểu diễn số vụ tai nạn giao thông của nước ta trong giai đoạn từ năm $2016$ đến năm $2020$: năm $2016$ có $21589$ vụ; năm $2017$ có $20080$ vụ; năm $2018$ có $18736$ vụ; năm $2019$ có $17621$ vụ; năm $2020$ có $14510$ vụ.\na) Lập bảng số liệu thống kê số vụ tai nạn giao thông của nước ta theo mẫu sau:\nNăm: $2016$ | $2017$ | $2018$ | $2019$ | $2020$\nSố vụ: … | … | … | … | …\nb) Trong giai đoạn từ năm $2016$ đến năm $2020$, năm nào có số vụ tai nạn giao thông nhiều nhất?\nc) Số vụ tai nạn giao thông năm $2019$ đã giảm bao nhiêu phần trăm so với năm $2018$ (kết quả làm tròn đến hàng đơn vị)?\nd) Số vụ tai nạn giao thông năm $2020$ đã giảm bao nhiêu phần trăm so với năm $2019$ (kết quả làm tròn đến hàng đơn vị)?",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** đọc số vụ ghi tại từng năm trên biểu đồ để điền bảng, rồi so sánh và tính phần trăm giảm so với năm làm mốc.\n\n**Bước 1.** Ý a: đọc số vụ tai nạn của từng năm trên biểu đồ và điền vào bảng theo đúng thứ tự năm.\n\n**Bước 2.** Ý b: so sánh năm số liệu trong bảng để tìm số lớn nhất rồi gọi tên năm tương ứng.\n\n**Bước 3.** Ý c: lấy số vụ giảm đi chia cho số vụ của năm $2018$ (năm làm mốc), đổi ra phần trăm rồi làm tròn.\n\n**Bước 4.** Ý d: làm tương tự ý c với năm làm mốc là năm $2019$.\n\n**Phần 2. Trình bày**\n\na) Từ biểu đồ ta có bảng thống kê số vụ tai nạn giao thông:\n\nNăm:",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-001",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột trong hình bên biểu diễn số lượt khách du lịch (ước đạt) đến Ninh Bình trong các năm $2016,2017,2018$.\n[Hình: biểu đồ cột, trục tung Số lượt khách du lịch (triệu lượt): 2016: 6,44; 2017: 7,06; 2018: 7,3.]\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Tính số lượt khách du lịch chênh lệch giữa các năm. Năm nào có nhiều lượt khách du lịch nhất? Năm nào có ít lượt khách du lịch nhất?\nc) Số lượt khách du lịch đến Ninh Bình năm $2018$ tăng bao nhiêu phần trăm so với năm $2017$?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-002",
+  "loai": "tu_luan",
+  "de": "Số cân nặng của $20$ học sinh (làm tròn đến kilogam) trong một lớp được ghi lại như sau:\n\n| Số cân nặng (kg) | 28 | 30 | 31 | 32 | 36 | 45 |\n|---|---|---|---|---|---|---|\n| Số người | 3 | 3 | 5 | 6 | 2 | 1 |\n\na) Số cân nặng lớn nhất là bao nhiêu? Số cân ít nhất là bao nhiêu? Số người có cân nặng $31$ kg là bao nhiêu?\nb) Tính cân nặng trung bình của $20$ học sinh."
+ },
+ {
+  "ma_cau": "cva25-003",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ biểu diễn cân nặng của bốn học sinh Huy, Hoa, Duyên, Dũng trong đợt kiểm tra sức khỏe cuối năm $2019$ và cuối năm $2020$.\n[Hình: biểu đồ cột kép, cân nặng (kg), năm 2019 / năm 2020: Huy: 47 / 51; Hoa: 50 / 52; Duyên: 45 / 53; Dũng: 49 / 46.]\na) Lập bảng biểu diễn cân nặng của bốn học sinh Huy, Hoa, Duyên, Dũng trong đợt kiểm tra sức khỏe cuối năm $2019$ và cuối năm $2020$.\nb) Tỉ số cân nặng cuối năm $2020$ và cân nặng cuối năm $2019$ của học sinh nào là lớn nhất? Nhỏ nhất?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-004",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng bên dưới biểu diễn nhiệt độ của các tháng trong năm $2020$ tại thành phố Đà Nẵng.\n[Hình: biểu đồ đoạn thẳng nhiệt độ theo tháng: T1: 23,6; T2: 23,6; T3: 26,6; T4: 26,4; T5: 29,4; T6: 30,3; T7: 29,6; T8: 29,3; T9: 29,4; T10: 25,9; T11: 25; T12: 22,3.]\na) Nêu nhiệt độ vào tháng $1$, tháng $9$, tháng $12$.\nb) Tháng nào có nhiệt độ thấp nhất? Tháng nào có nhiệt độ cao nhất?\nNhận xét về sự thay đổi nhiệt độ từ tháng $4$ đến tháng $6$ và từ tháng $9$ đến tháng $12$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-005",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở hình bên biểu diễn các thành phần dinh dưỡng có trong một loại thực phẩm (tính theo tỉ số phần trăm).\n[Hình: biểu đồ hình quạt tròn: Chất bột đường 40%; Chất đạm $9x\\%$; Chất béo $2x\\%$; Vitamin và khoáng chất $x\\%$.]\na) Tính giá trị của $x$.\nb) Tính tỉ số phần trăm của mỗi thành phần dinh dưỡng so với tổng các lượng chất dinh dưỡng có trong loại thực phẩm trên.\nc) Giả sử loại thực phẩm trên chứa $120$ g chất bột đường. Hoàn thành số liệu ở bảng sau:\n\n| Thành phần dinh dưỡng | Chất bột đường | Chất đạm | Chất béo | Vitamin và khoáng chất |\n|---|---|---|---|---|\n| Khối lượng (g) | ? | ? | ? | ? |",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "cva25-020",
+  "loai": "tu_luan",
+  "de": "Cho ba số dương $a,b,c$. Chứng tỏ rằng $M=\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}$ không là số nguyên."
+ },
+ {
+  "ma_cau": "cva25-022",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các cặp số nguyên $(a;b)$ thỏa mãn điều kiện: $3a-b+2ab-10=0$."
+ },
+ {
+  "ma_cau": "tm23-01",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột kép sau đây biểu diễn diện tích gieo trồng sắn của Bình Thuận và Bình Phước từ năm 2018 đến năm 2020. Năm 2019, diện tích gieo trồng sắn của Bình Thuận hơn diện tích gieo trồng sắn của Bình Phước là bao nhiêu nghìn ha?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-02",
+  "loai": "tu_luan",
+  "de": "Biểu đồ bên biểu diễn số lượng siêu thị ở Thành phố Hồ Chí Minh trong các năm 2015; 2018; 2019; 2020; 2021.\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Trong biểu đồ trên, năm nào có số lượng siêu thị ít nhất? Những năm nào có số lượng siêu thị bằng nhau?\nc) Lập bảng số liệu thống kê số lượng siêu thị trong các năm đó.\nd) Số lượng siêu thị của năm 2020 tăng bao nhiêu phần trăm so với số lượng siêu thị năm 2019?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-04",
+  "loai": "trac_nghiem",
+  "de": "Bạn Dương tiến hành một cuộc khảo sát với các bạn trong lớp 7A. Trong các dữ liệu dưới đây có bao nhiêu dữ liệu bạn Dương thu thập là số liệu?\n(a) Thời gian (đo bằng phút) đi từ nhà tới trường của các bạn trong lớp 7A. (b) Cân nặng (đo bằng ki-lô-gam) của các bạn trong lớp 7A. (c) Giới tính (nam/nữ) của các bạn trong lớp 7A. (d) Môn thể thao yêu thích của các bạn trong lớp 7A."
+ },
+ {
+  "ma_cau": "tm23-06",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép dưới đây biểu diễn số học sinh đạt điểm tốt môn Toán và môn Ngữ Văn trong bài kiểm tra giữa học kì II của tất cả các lớp 7 một trường THCS.\na) Lớp nào có tổng số học sinh đạt điểm tốt 2 môn cao nhất và là bao nhiêu?\nb) Tính tổng số học sinh đạt điểm tốt môn Ngữ văn của cả khối 7.\nc) Tổng số học sinh đạt điểm tốt môn Ngữ văn bằng bao nhiêu phần trăm tổng số học sinh đạt điểm tốt môn Toán của cả khối 7?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-08",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ Hình 4 (doanh thu của cửa hàng theo tháng) và trả lời các câu hỏi.\na) Biểu đồ trên có tên gọi là gì?\nb) Tháng nào cửa hàng có doanh thu cao nhất? Tháng nào thấp nhất?\nc) Doanh thu của cửa hàng tháng 12 tăng bao nhiêu phần trăm so với tháng 6? (Làm tròn kết quả đến hàng đơn vị).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-14",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở hình bên biểu diễn tỉ lệ phần trăm chi phí sinh hoạt một tháng của gia đình bác An.\na) Chi phí dành cho các khoản khác chiếm bao nhiêu phần trăm?\nb) Trong một tháng, gia đình bác An dành chi phí nào nhiều nhất? Chi phí nào ít nhất?\nc) Tính số tiền gia đình bác An chi tiêu cho giáo dục biết tổng chi phí sinh hoạt là $15\\,000\\,000$ đồng một tháng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-18",
+  "loai": "trac_nghiem",
+  "de": "Năm 2020, Việt Nam xuất khẩu (ước đạt) $6,15$ triệu tấn gạo, thu được $3,07$ tỉ đô la Mỹ. Biểu đồ hình quạt tròn ở hình vẽ biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong tổng số gạo xuất khẩu (tính theo tỉ số phần trăm). Khối lượng gạo trắng xuất khẩu chiếm bao nhiêu phần trăm?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-24",
+  "loai": "trac_nghiem",
+  "de": "Cho các dãy dữ liệu: (1) Tên của mỗi bạn học sinh trong lớp 7A. (2) Số lượng học sinh lớp 7A đạt điểm 10 môn Toán trong kì thi giữa học kì II. (3) Cân nặng của mỗi bạn học sinh lớp 7A. (4) Số lượng nhóm nhạc yêu thích của mỗi bạn học sinh trong lớp 7A. Trong các dãy dữ liệu trên, dãy dữ liệu không phải là số là?"
+ },
+ {
+  "ma_cau": "tm23-27",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn tổng sản phẩm quốc nội (GDP) của nước ta trong giai đoạn từ năm 2014 đến năm 2019.\na) GDP năm 2016 là bao nhiêu?\nb) So với năm 2014, GDP năm 2019 đã tăng bao nhiêu tỉ đô la?\nc) GDP năm 2017 đã tăng bao nhiêu phần trăm so với năm 2015?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000003480",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức.\na) $A=(x-2)^2+(y+1)^2+1$\nb) $B=7-(x+3)^2$\nc) $C=\\left|2x-3\\right|-13$\nd) $D=11-\\left|2x-13\\right|$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương và giá trị tuyệt đối luôn không âm, nên mỗi biểu thức bị chặn bởi một hằng số, dấu bằng xảy ra khi phần đó bằng $0$.\n\n**Bước 1.** Ý a: dùng việc mỗi bình phương luôn không âm để đánh giá tổng cộng thêm hằng số.\n\n**Bước 2.** Ý b: đổi chiều bất đẳng thức khi nhân hai vế với $-1$ rồi đánh giá hiệu của hằng số và một bình phương.\n\n**Bước 3.** Ý c và ý d: dùng giá trị tuyệt đối luôn không âm để đánh giá, chú ý dấu của giá trị tuyệt đối trong từng biểu thức.\n\n**Bước 4.** Với mỗi ý, tìm giá trị của biến làm dấu bằng xảy ra rồi mới kết luận giá trị nhỏ "
+ }
+]

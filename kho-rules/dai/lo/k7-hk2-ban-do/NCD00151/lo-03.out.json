@@ -1,0 +1,351 @@
+[
+ {
+  "ma_cau": "nbkc25-014",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbkc25-021",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nt-gk24-Câu10",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nt-gk24-Câu11",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài1",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài2",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài3",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài4",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài5",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK5"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu1",
+  "dang": "TK3",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu2",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu3",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu4",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu5",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu6",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu7",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu8",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu9",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk25-001",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk25-002",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk25-004",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk25-008",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK3",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nbk25-010",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk25-011",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk25-014",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "đề bị cắt ở ý c",
+  "y": [
+   "TK5",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nt-gk24-Bài2",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "cva25-001",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK7",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "cva25-002",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "bảng tần số cân nặng",
+  "y": [
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "cva25-003",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "cva25-004",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "cva25-005",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK5"
+  ]
+ },
+ {
+  "ma_cau": "cva25-020",
+  "dang": "THIEU",
+  "chac": "cao",
+  "ly_do": "chứng minh tổng ba phân thức không là số nguyên, đánh giá giữa hai số nguyên liên tiếp"
+ },
+ {
+  "ma_cau": "cva25-022",
+  "dang": "THIEU",
+  "chac": "cao",
+  "ly_do": "tìm nghiệm nguyên phương trình hai ẩn, đưa về tích rồi xét ước"
+ },
+ {
+  "ma_cau": "tm23-01",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "tm23-02",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "không rõ loại biểu đồ",
+  "y": [
+   "TK7",
+   "TK4C",
+   "TK5",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "tm23-04",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "tm23-06",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "tm23-08",
+  "dang": "TK4D",
+  "chac": "vua",
+  "ly_do": "hình hàng A doanh thu theo tháng, đoạn thẳng",
+  "y": [
+   "TK3",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "tm23-14",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "tm23-18",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "tm23-24",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "tm23-27",
+  "dang": "TK4D",
+  "chac": "vua",
+  "ly_do": "biểu đồ GDP đoạn thẳng",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000003480",
+  "dang": "NDB00461",
+  "chac": "cao",
+  "ly_do": "bốn ý, mỗi ý một loại"
+ }
+]

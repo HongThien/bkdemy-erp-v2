@@ -1,0 +1,1185 @@
+[
+ {
+  "id": "nt25-030",
+  "loai": "tu_luan",
+  "de": "Tìm x,y biết:\n$|x-1|-\\dfrac{1}{2}=\\dfrac{2}{7}$",
+  "hk1": true,
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "nt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Ngọc Thụy, Hà Nội",
+    "so": "Đề 01 - Bài 3.1b"
+   }
+  ]
+ },
+ {
+  "id": "nt25-036",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$|x-1|-\\left(\\dfrac{-1}{5}\\right)=\\dfrac{4}{7}$",
+  "hk1": true,
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "nt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Ngọc Thụy, Hà Nội",
+    "so": "Đề 02 - Bài 3.1b"
+   }
+  ]
+ },
+ {
+  "id": "T1070000002302",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x+\\dfrac{3}{5}=\\dfrac{-1}{10}$",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x$ là số hạng chưa biết trong một tổng, nên bằng tổng trừ đi số hạng đã biết.\n\n**Bước 1.** Nhận ra $x$ đang được cộng với $\\dfrac{3}{5}$ nên phải trừ $\\dfrac{3}{5}$ ở vế bên kia.\n\n**Bước 2.** Quy đồng hai phân số ở vế phải về cùng mẫu rồi trừ hai tử.\n\n**Bước 3.** Viết kết quả ở dạng phân số rồi thử lại vào đề.\n\n**Phần 2. Trình bày**\n\n$x+\\dfrac{3}{5}=\\dfrac{-1}{10}$\n\n$x=\\dfrac{-1}{10}-\\dfrac{3}{5}$\n\n$x=\\dfrac{-1}{10}-\\dfrac{6}{10}$\n\n$x=\\dfrac{-7}{10}$\n\nVậy $x=\\dfrac{-7}{10}$.",
+  "gan": "NDB00428",
+  "gan_nguon": "ai",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "097f0517",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2024,
+    "truong": "THCS Gia Quất, Hà Nội",
+    "so": 9
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00428"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": true
+ },
+ {
+  "id": "T1070000002303",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $0,5x-\\dfrac{3}{4}=\\dfrac{5}{8}$",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cô lập số hạng chứa $x$ bằng phép cộng trừ trước, rồi mới dùng phép nhân chia để tìm $x$.\n\n**Bước 1.** Nhận ra $0,5x$ là số bị trừ, nên lấy hiệu cộng với số trừ để được $0,5x$.\n\n**Bước 2.** Quy đồng và cộng hai phân số ở vế phải về cùng mẫu.\n\n**Bước 3.** Đổi $0,5$ thành phân số rồi chia kết quả cho $0,5$ để tìm $x$.\n\n**Chú ý:** chia cho $\\dfrac{1}{2}$ là nhân với $2$.\n\n**Phần 2. Trình bày**\n\n$0,5x-\\dfrac{3}{4}=\\dfrac{5}{8}$\n\n$0,5x=\\dfrac{5}{8}+\\dfrac{3}{4}$\n\n$0,5x=\\dfrac{5}{8}+\\dfrac{6}{8}$\n\n$0,5x=\\dfrac{11}{8}$\n\n$x=\\dfrac{11}{8}:\\dfrac{1}{2}$\n\n$x=\\dfrac{11",
+  "gan": "NDB00798",
+  "gan_nguon": "ai",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "097f0517",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2024,
+    "truong": "THCS Gia Quất, Hà Nội",
+    "so": 10
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00798"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": true
+ },
+ {
+  "id": "T1070000003292",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{3x^2-4x+1}{x^2}$.",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia từng hạng tử cho $x^2$ rồi đặt $t=\\dfrac{1}{x}$ để đưa về một tam thức bậc hai theo $t$, sau đó viết thành bình phương cộng một số.\n\n**Bước 1.** Tìm điều kiện của $x$ rồi tách phân thức thành tổng ba hạng tử.\n\n**Bước 2.** Đặt ẩn phụ $t=\\dfrac{1}{x}$ để biểu thức chỉ còn chứa $t$.\n\n**Bước 3.** Biến đổi tam thức theo $t$ thành một bình phương cộng với một hằng số.\n\n**Bước 4.** Dùng tính chất bình phương không âm để tìm giá trị nhỏ nhất và kiểm tra giá trị đó có đạt được không.\n\n**Chú ý:** phải chỉ ra giá trị của $x$ làm dấu bằng xảy ra, nếu không chưa kế",
+  "thieu": "KHÔNG THUỘC CHỦ ĐỀ: Đại số lớp 8 (GTNN phân thức bằng bình phương của hiệu).",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "0a137a88",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "Hệ thống giáo dục Archimedes School, Hà Nội",
+    "so": 66
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: GTNN của phân thức",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000002295",
+  "kho": 1,
+  "loai": "tra_loi_ngan",
+  "de": "Để chuẩn bị cho vòng chung kết giải bóng đá kỉ niệm Ngày thành lập Đoàn TNCS Hồ Chí Minh, 6 đội bóng đá của khối 7 phải thi đấu vòng loại theo thể thức vòng tròn (mỗi đội phải thi đấu 1 trận với các đội còn lại). Trong 1 trận đấu, đội thắng được 3 điểm, đội thua không được điểm nào. Nếu 2 đội hòa nhau thì mỗi đội được 1 điểm. Kết quả thi đấu vòng loại của 6 đội được cho bởi bảng sau (đội A: $10$ điểm; đội B: $5$ điểm; đội C: $6$ điểm; đội D: $5$ điểm; đội E: $8$ điểm; đội F: $3$ điểm). Hỏi trong vòng loại của khối 7 có bao nhiêu trận hòa?",
+  "dap_an": "8",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu mọi trận đều hòa thì mỗi trận cho tổng $2$ điểm, còn trận có đội thắng cho tổng $3$ điểm; so tổng điểm thực tế với tổng điểm khi mọi trận hòa sẽ biết có bao nhiêu trận có đội thắng.\n\n**Bước 1.** Tính tổng số trận của vòng loại: mỗi đội đấu với năm đội còn lại và mỗi trận được tính cho hai đội.\n\n**Bước 2.** Tính tổng điểm của các đội nếu tất cả các trận đều hòa.\n\n**Bước 3.** Cộng điểm của sáu đội để có tổng điểm thực tế rồi so với tổng ở bước 2 để biết số trận có đội thắng.\n\n**Bước 4.** Lấy tổng số trận trừ số trận có đội thắng để tìm số trận hòa.\n\n**Chú",
+  "thieu": "KHÔNG THUỘC CHỦ ĐỀ: Toán suy luận số học (đếm số trận hoà).",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "0eb2ef2e",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2024,
+    "truong": "THCS Chương Dương, quận Hoàn Kiếm, Hà Nội",
+    "so": 12
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000004289",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $-4x+16=0$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "1362a3cf",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "THCS Đại Mỗ, Phòng GD&ĐT Nam Từ Liêm",
+    "so": 12
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: tìm x chỉ chuyển vế, học kì 1",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000004290",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x^2-1)(1+5x)=0$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "1362a3cf",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "THCS Đại Mỗ, Phòng GD&ĐT Nam Từ Liêm",
+    "so": 13
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB01222"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000002673",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{11}{12}+\\dfrac{1}{12}.\\left(2x-\\dfrac{1}{4}\\right)=\\dfrac{13}{16}$.",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chuyển vế để cô lập biểu thức chứa $x$ trong ngoặc, rồi bóc dần từng tầng từ ngoài vào trong.\n\n**Bước 1.** Chuyển số hạng $\\dfrac{11}{12}$ sang vế phải rồi tính hiệu hai phân số ở vế phải.\n\n**Bước 2.** Chia vế phải cho thừa số $\\dfrac{1}{12}$ để tìm giá trị của biểu thức trong ngoặc.\n\n**Bước 3.** Chuyển số hạng $\\dfrac{1}{4}$ sang vế phải rồi chia cho hệ số $2$ để tìm $x$.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{11}{12}+\\dfrac{1}{12}.\\left(2x-\\dfrac{1}{4}\\right)=\\dfrac{13}{16}$\n\n$\\dfrac{1}{12}.\\left(2x-\\dfrac{1}{4}\\right)=\\dfrac{13}{16}-\\dfrac{11}{12}$\n\n$\\dfrac{1}{",
+  "dx": "NDB00798",
+  "dx_chac": "cao",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "147997bf",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2024,
+    "truong": "THCS Cầu Giấy, quận Cầu Giấy, Hà Nội",
+    "so": 9
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00893"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000002674",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\left|1-x\\right|-\\dfrac{9}{25}=\\left(\\dfrac{-4}{5}\\right)^2$.",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính luỹ thừa ở vế phải, cô lập giá trị tuyệt đối rồi xét hai trường hợp bỏ dấu giá trị tuyệt đối.\n\n**Bước 1.** Tính luỹ thừa $\\left(\\dfrac{-4}{5}\\right)^2$ ở vế phải.\n\n**Bước 2.** Chuyển $\\dfrac{9}{25}$ sang vế phải để đưa về dạng $\\left|1-x\\right|$ bằng một số không âm.\n\n**Bước 3.** Xét hai trường hợp biểu thức trong dấu giá trị tuyệt đối bằng số đó hoặc bằng số đối của nó.\n\n**Bước 4.** Giải từng trường hợp rồi kết luận tập các giá trị của $x$.\n\n**Phần 2. Trình bày**\n\n$\\left|1-x\\right|-\\dfrac{9}{25}=\\left(\\dfrac{-4}{5}\\right)^2$\n\n$\\left|1-x\\right|-\\dfrac{",
+  "dx": "NDB00935",
+  "dx_chac": "cao",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "147997bf",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2024,
+    "truong": "THCS Cầu Giấy, quận Cầu Giấy, Hà Nội",
+    "so": 10
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00935"
+  ],
+  "chac": "vua",
+  "ly_do": "GTTĐ chứa x, kèm luỹ thừa số",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T108000000555",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x+3)(x^2+3x-5)$.",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn nhân hai đa thức thì nhân **từng hạng tử** của đa thức này với **từng hạng tử** của đa thức kia, rồi cộng các hạng tử đồng dạng.\n\n**Bước 1.** Nhân hạng tử $x$ của thừa số thứ nhất lần lượt với từng hạng tử của $x^2+3x-5$.\n\n**Bước 2.** Nhân hạng tử $3$ của thừa số thứ nhất lần lượt với từng hạng tử của $x^2+3x-5$, chú ý hạng tử $-5$ mang dấu trừ.\n\n**Bước 3.** Viết tổng sáu tích vừa tìm được, nhóm các hạng tử đồng dạng (cùng phần biến) rồi cộng hệ số, sắp xếp theo luỹ thừa giảm của $x$.\n\n**Chú ý:** nhân hai đa thức ba hạng tử và hai hạng tử phải ra đủ sá",
+  "gan": "NDB00675",
+  "gan_nguon": "ai",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "34e4e2fe",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2025,
+    "truong": "THCS Hát Môn, Hà Nội",
+    "so": 18
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00675"
+  ],
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức",
+  "nhan": "NGOAI",
+  "nguoi": true
+ },
+ {
+  "id": "T1070000005762",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $6(x-1)-5x=3$.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "3a90d5ef",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Bắc Hồng, huyện Đông Anh, Hà Nội",
+    "so": 2
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00798"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000004248",
+  "kho": 1,
+  "loai": "trac_nghiem",
+  "de": "Các nhà khoa học đã đưa ra cách ước tính chiều cao của trẻ em khi trưởng thành dựa trên chiều cao $b$ của bố và chiều cao $m$ của mẹ ($b$, $m$ tính theo đơn vị xăng-ti-mét) như sau:\nChiều cao của con trai bằng: $\\dfrac{1}{2}.1,08(b+m)$;\nChiều cao của con gái bằng: $\\dfrac{1}{2}(0,923b+m)$\n(Nguồn: https://vietnamnet.vn)\nTheo cách ước tính trên, nếu bố cao $170$ cm, mẹ cao $160$ cm thì chiều cao ước tính của con trai và con gái khi trưởng thành lần lượt là bao nhiêu? (các kết quả làm tròn với độ chính xác $d=0,05$).",
+  "lua_chon": [
+   "$178,2$ cm và $158,5$ cm",
+   "$178$ cm và $158$ cm",
+   "$178,2$ cm và $158,46$ cm",
+   "$178,2$ cm và $158,4$ cm"
+  ],
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "429ed196",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "THCS Trần Đăng Ninh, quận Hà Đông",
+    "so": 3
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00802"
+  ],
+  "chac": "vua",
+  "ly_do": "thế số vào công thức rồi làm tròn theo độ chính xác",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000005061",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Cho $a,b\\in\\mathbb{N}^*$. Tính giá trị của biểu thức $A=\\dfrac{a^2+b^2}{ab}$ biết $A$ có giá trị nguyên.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "441340c1",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Ban Mai, Hà Nội",
+    "so": 11
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1080000001758",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $4x(x-5)-(x-1)(4x-3)=5$",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khai triển cả hai vế bằng hằng đẳng thức và quy tắc nhân đa thức; các hạng tử bậc cao giống nhau ở hai vế triệt tiêu, chỉ còn dạng $ax=b$.\n\n**Bước 1.** Khai triển từng tích và từng luỹ thừa ở mỗi vế bằng quy tắc nhân đa thức hoặc hằng đẳng thức.\n\n**Bước 2.** Bỏ ngoặc đúng dấu (nhất là sau dấu trừ) rồi thu gọn mỗi vế.\n\n**Bước 3.** Chuyển các hạng tử chứa $x$ sang một vế và các số sang vế còn lại, đổi dấu khi chuyển vế.\n\n**Bước 4.** Chia hai vế cho hệ số của $x$ để tìm $x$, rồi thử lại bằng cách thay vào đề.\n\n**Phần 2. Trình bày**\n\n$4x(x-5)-(x-1)(4x-3)=5$\n\n$4",
+  "dx": "NDB00686",
+  "dx_chac": "vua",
+  "gan": "NDB00686",
+  "gan_nguon": "ai",
+  "ban": [
+   "T108000000669"
+  ],
+  "nguon": [
+   {
+    "tl": "4bdfcab1",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2025,
+    "truong": "THCS Thành Công, Hà Nội",
+    "so": 25
+   },
+   {
+    "tl": "cc030adb",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "THCS Thành Công, Hà Nội",
+    "so": 6
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00686"
+  ],
+  "chac": "cao",
+  "ly_do": "tìm x, nhân đa thức, bậc hai triệt tiêu",
+  "nhan": "NGOAI",
+  "nguoi": true
+ },
+ {
+  "id": "T1070000003518",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x-5)(x-4)-(x+1)(x-2)=7$",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai tích ở vế trái rồi trừ, các hạng tử $x^2$ sẽ triệt tiêu để còn phương trình bậc nhất.\n\n**Bước 1.** Nhân từng cặp đa thức ở vế trái, gộp các hạng tử đồng dạng trong mỗi tích.\n\n**Bước 2.** Trừ hai kết quả bằng cách đổi dấu mọi hạng tử của tích thứ hai.\n\n**Bước 3.** Giải phương trình bậc nhất nhận được bằng quy tắc chuyển vế.\n\n**Phần 2. Trình bày**\n\n$(x-5)(x-4)-(x+1)(x-2)=7$\n$\\left(x^2-9x+20\\right)-\\left(x^2-x-2\\right)=7$\n$x^2-9x+20-x^2+x+2=7$\n$-8x+22=7$\n$-8x=-15$\n$x=\\dfrac{15}{8}$\nVậy $x=\\dfrac{15}{8}$.",
+  "dx": "NDB04002",
+  "dx_chac": "cao",
+  "gan": "NDB00686",
+  "gan_nguon": "ai",
+  "ban": [
+   "T108000000574"
+  ],
+  "nguon": [
+   {
+    "tl": "4bdfcab1",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2025,
+    "truong": "THCS Thành Công, Hà Nội",
+    "so": 27
+   },
+   {
+    "tl": "cc030adb",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "THCS Thành Công, Hà Nội",
+    "so": 45
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00686"
+  ],
+  "chac": "cao",
+  "ly_do": "tìm x, nhân đa thức, bậc hai triệt tiêu còn bậc nhất",
+  "nhan": "NGOAI",
+  "nguoi": true
+ },
+ {
+  "id": "T1070000002725",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm $x$ để biểu thức $P$ đạt giá trị nhỏ nhất, biết $P=(x+3)^2+\\left|x^2-9\\right|-15$.",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương và giá trị tuyệt đối đều không âm, nên giá trị nhỏ nhất của $P$ đạt khi cả hai số hạng đó cùng bằng $0$.\n\n**Bước 1.** Đánh giá từng số hạng chứa bình phương và giá trị tuyệt đối xem chúng không nhỏ hơn số nào.\n\n**Bước 2.** Cộng thêm hằng số còn lại để đánh giá cả biểu thức $P$ và tìm giá trị nhỏ nhất.\n\n**Bước 3.** Giải hệ hai điều kiện làm dấu bằng xảy ra để tìm giá trị của $x$ thỏa mãn đồng thời cả hai.\n\n**Chú ý:** phương trình $x^2-9=0$ có hai nghiệm nên phải đối chiếu với điều kiện còn lại để chọn $x$.\n\n**Phần 2. Trình bày**\n\nTa có: $(x+3)^2\\",
+  "dx": "NDB00808",
+  "dx_chac": "cao",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "67901d5d",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Đức Giang, Hà Nội",
+    "so": 13
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00808"
+  ],
+  "chac": "vua",
+  "ly_do": "bình phương và GTTĐ, tìm GTNN",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000003406",
+  "kho": 1,
+  "loai": "tra_loi_ngan",
+  "de": "Lan có $150$ nghìn đồng tiết kiệm. Lan mua một bộ dụng cụ học tập hết $45$ nghìn đồng và $10$ quyển vở giá $x$ nghìn đồng.\nSau khi mua một bộ dụng cụ học tập và $10$ quyển vở thì Lan còn dư $5$ nghìn đồng. Tính giá tiền của mỗi quyển vở (đơn vị: nghìn đồng).",
+  "dap_an": "10",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền còn dư bằng số tiền có ban đầu trừ số tiền đã mua, từ đó lập được phương trình có ẩn là giá một quyển vở.\n\n**Bước 1.** Viết biểu thức số tiền đã mua gồm bộ dụng cụ và $10$ quyển vở.\n\n**Bước 2.** Lập phương trình: tiền ban đầu trừ tiền đã mua bằng số tiền còn dư.\n\n**Bước 3.** Giải phương trình tìm $x$ rồi ghi đơn vị.\n\n**Phần 2. Trình bày**\n\nSố tiền Lan đã mua là $45+10x$ (nghìn đồng).\n\nSố tiền còn dư là $150-(45+10x)$ (nghìn đồng).\n\nTheo đề, còn dư $5$ nghìn đồng nên:\n\n$150-(45+10x)=5$\n\n$150-45-10x=5$\n\n$105-10x=5$\n\n$10x=100$\n\n$x=10$\n\nVậy giá tiền mỗi",
+  "dx": "NDB03980",
+  "dx_chac": "vua",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "70f6fe47",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "THCS Ngọc Lâm (quận Long Biên, Hà Nội)",
+    "so": 29
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: lời văn số hữu tỉ, học kì 1",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000002271",
+  "kho": 1,
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $2x-1$ là $4049$ khi:",
+  "lua_chon": [
+   "$x=2023$.",
+   "$x=2024$.",
+   "$x=2025$.",
+   "$x=2026$."
+  ],
+  "dap_an": "C",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cho giá trị của biểu thức bằng một số, ta được một phương trình bậc nhất với ẩn $x$ rồi giải bằng quy tắc chuyển vế.\n\n**Bước 1.** Viết phương trình cho biểu thức bằng số đã cho.\n\n**Bước 2.** Chuyển số hạng $-1$ sang vế phải để tìm giá trị của $2x$.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm $x$ rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\n$2x-1=4049$\n\n$2x=4049+1$\n\n$2x=4050$\n\n$x=4050:2$\n\n$x=2025$\n\nChọn C.",
+  "dx": "NDB00429",
+  "dx_chac": "vua",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "841b273f",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2024,
+    "truong": "THCS Uy Nỗ, huyện Đông Anh, Hà Nội",
+    "so": 8
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00798"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000003480",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức.\na) $A=(x-2)^2+(y+1)^2+1$\nb) $B=7-(x+3)^2$\nc) $C=\\left|2x-3\\right|-13$\nd) $D=11-\\left|2x-13\\right|$",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương và giá trị tuyệt đối luôn không âm, nên mỗi biểu thức bị chặn bởi một hằng số, dấu bằng xảy ra khi phần đó bằng $0$.\n\n**Bước 1.** Ý a: dùng việc mỗi bình phương luôn không âm để đánh giá tổng cộng thêm hằng số.\n\n**Bước 2.** Ý b: đổi chiều bất đẳng thức khi nhân hai vế với $-1$ rồi đánh giá hiệu của hằng số và một bình phương.\n\n**Bước 3.** Ý c và ý d: dùng giá trị tuyệt đối luôn không âm để đánh giá, chú ý dấu của giá trị tuyệt đối trong từng biểu thức.\n\n**Bước 4.** Với mỗi ý, tìm giá trị của biến làm dấu bằng xảy ra rồi mới kết luận giá trị nhỏ ",
+  "dx": "NDB00461",
+  "dx_chac": "cao",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "87a5f92d",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "THCS Ba Đình, Hà Nội",
+    "so": 67
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00461"
+  ],
+  "chac": "cao",
+  "ly_do": "bốn ý, mỗi ý một loại",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000003156",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Để tạo không khí sôi nổi cho Lễ Trưởng thành 2026, CLB Kỹ năng của trường THCS Lê Ngọc Hân quyết định tổ chức gian hàng \"Rút thăm may mắn\" gây quỹ. Ban tổ chức phát hành đúng $100$ tấm thẻ được đánh số thứ tự từ $1$ đến $100$. Thể lệ giải thưởng như sau:\n- Giải Siêu may mắn (100 000 đồng): dành cho thẻ có số vừa chia hết cho $4$, vừa chứa ít nhất một chữ số $6$.\n- Giải Khuyến khích (20 000 đồng): dành cho thẻ có số là số chính phương (bình phương của một số tự nhiên).\nNếu một thẻ thỏa mãn cả hai điều kiện, người chơi chỉ được nhận mức thưởng cao nhất. Biết tổng chi phí in ấn và vận hành gian hàng là 500 000 đồng. Hỏi mỗi phiếu thăm cần bán giá bao nhiêu để sau khi trao hết giải thưởng và trừ chi phí, gian hàng chắc chắn thu về số lãi ít nhất là 2 000 000 đồng?",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền bán phiếu phải đủ trả tiền thưởng, chi phí và số lãi tối thiểu, từ đó chia cho số phiếu để ra giá mỗi phiếu.\n\n**Bước 1.** Liệt kê các số từ $1$ đến $100$ vừa chia hết cho $4$ vừa chứa chữ số $6$ để tính tiền giải Siêu may mắn.\n\n**Bước 2.** Liệt kê các số chính phương từ $1$ đến $100$ rồi loại những số đã nhận giải cao hơn để tính tiền giải Khuyến khích.\n\n**Bước 3.** Cộng tiền thưởng, chi phí và số lãi tối thiểu để được tổng số tiền cần thu.\n\n**Bước 4.** Chia tổng số tiền cần thu cho số phiếu bán ra để tìm giá mỗi phiếu.\n\n**Chú ý:** thẻ thỏa mãn cả",
+  "dx": "NDB00891",
+  "dx_chac": "vua",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "8d4c4859",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2025,
+    "truong": "THCS Lê Ngọc Hân, Hai Bà Trưng, Hà Nội",
+    "so": 13
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000005742",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Cho $3^x=9^{y-1}$ và $8^y-2^{x+8}=0$. Chứng minh rằng: $\\dfrac{x}{y}=\\dfrac{5}{3}$.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "8e2bd81c",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "Phòng GD&ĐT Thạch Thất, Hà Nội",
+    "so": 17
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB01339"
+  ],
+  "chac": "vua",
+  "ly_do": "hai ẩn ở số mũ",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000005791",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của đa thức $A(x)=x^2+6x+10$.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "96e4c9f5",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2023,
+    "truong": "THCS Mai Dịch, quận Cầu Giấy, Hà Nội",
+    "so": 17
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: GTNN của tam thức bậc hai, nhóm GTLN, GTNN",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000002646",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Cho $a$, $b$, $c$ là độ dài ba cạnh của một tam giác. Chứng minh rằng:\n$2(ab+bc+ca)>a^2+b^2+c^2$",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết bất đẳng thức tam giác cho từng cạnh, nhân mỗi bất đẳng thức với độ dài cạnh ở vế trái rồi cộng ba bất đẳng thức lại.\n\n**Bước 1.** Viết bất đẳng thức tam giác: mỗi cạnh nhỏ hơn tổng hai cạnh còn lại.\n\n**Bước 2.** Nhân hai vế của mỗi bất đẳng thức với độ dài cạnh nằm ở vế trái để xuất hiện các bình phương.\n\n**Bước 3.** Cộng ba bất đẳng thức cùng chiều vế theo vế rồi so sánh với bất đẳng thức cần chứng minh.\n\n**Chú ý:** độ dài cạnh là số dương nên khi nhân hai vế bất đẳng thức chiều của nó không đổi.\n\n**Phần 2. Trình bày**\n\nVì $a$, $b$, $c$ là độ dài ba ",
+  "thieu": "KHÔNG THUỘC CHỦ ĐỀ: Hình học (bất đẳng thức tam giác về độ dài ba cạnh).",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "b71559a1",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Ngọc Lâm, phường Bồ Đề, Hà Nội",
+    "so": 12
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000003165",
+  "kho": 1,
+  "loai": "tra_loi_ngan",
+  "de": "Bác Hà mua tổng cộng ở cửa hàng ba mặt hàng: $200$ nghìn đồng tiền trái cây, $300$ nghìn đồng tiền thịt và $500$ nghìn đồng tiền hải sản. Tuy nhiên vì nhân dịp khuyến mãi, cửa hàng áp dụng chương trình giảm giá bán cho $3$ nhóm mặt hàng. Cụ thể chính sách giảm giá như sau:\nTrái cây được giảm giá $x\\%$.\nThịt được ưu đãi giảm giá sâu hơn trái cây $5\\%$.\nHải sản được ưu đãi giảm giá sâu hơn trái cây $10\\%$.\nSau khi tính toán, tổng số tiền bác Hà được cửa hàng giảm giá (chiết khấu) cho hóa đơn trên là $165$ nghìn đồng. Hỏi mức giảm giá của trái cây là bao nhiêu phần trăm?",
+  "dap_an": "10",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền được giảm của mỗi mặt hàng bằng giá trị mặt hàng nhân với tỉ lệ giảm, tổng ba khoản giảm bằng $165$ nghìn đồng.\n\n**Bước 1.** Viết tỉ lệ giảm giá của thịt và của hải sản theo $x$ dựa vào cụm từ \"sâu hơn\".\n\n**Bước 2.** Tính số tiền giảm của từng mặt hàng theo $x$ rồi cộng ba khoản lại.\n\n**Bước 3.** Cho tổng đó bằng số tiền giảm đề đã cho để được một đẳng thức chứa $x$.\n\n**Bước 4.** Tìm $x$ từ đẳng thức đó bằng quy tắc chuyển vế rồi kiểm tra lại với đề.\n\n**Chú ý:** \"sâu hơn $5\\%$\" là cộng thêm $5$ vào tỉ lệ phần trăm, không phải nhân thêm.\n\n**Phần 2. T",
+  "dx": "NDB00891",
+  "dx_chac": "vua",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "d3ff966a",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2025,
+    "truong": "THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội",
+    "so": 16
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00891"
+  ],
+  "chac": "vua",
+  "ly_do": "giảm giá phần trăm, lập phương trình tìm x%",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "T1070000002288",
+  "kho": 1,
+  "loai": "tra_loi_ngan",
+  "de": "Tìm số thực $x$, biết $\\left|x+1\\right|+\\left|x+2\\right|+\\left|x+3\\right|+\\ldots+\\left|x+20\\right|=21x$.",
+  "dap_an": "210",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vế trái là tổng các giá trị tuyệt đối nên không âm, suy ra $x$ không âm; khi đó mọi biểu thức trong dấu giá trị tuyệt đối đều dương và có thể bỏ dấu giá trị tuyệt đối.\n\n**Bước 1.** Nhận xét mỗi giá trị tuyệt đối ở vế trái đều không âm, từ đó tìm điều kiện cho $x$ nhờ vế phải.\n\n**Bước 2.** Với điều kiện đó, chỉ ra từng biểu thức trong dấu giá trị tuyệt đối đều dương để bỏ dấu giá trị tuyệt đối.\n\n**Bước 3.** Gom các hạng tử chứa $x$ lại, và tính tổng các số tự nhiên liên tiếp bằng cách ghép cặp đầu với cuối.\n\n**Bước 4.** Chuyển vế để tìm $x$ rồi kiểm tra $x$ ",
+  "gan": "NDB01340",
+  "gan_nguon": "ai",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "f0845fcd",
+    "loai": "GK2",
+    "ki": "GK2",
+    "nam": 2024,
+    "truong": "THCS Ban Mai (Ban Mai School), Hà Nội",
+    "so": 13
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB01340"
+  ],
+  "chac": "cao",
+  "ly_do": "nhiều GTTĐ phá dấu nhờ vế phải ≥0",
+  "nhan": "NGOAI",
+  "nguoi": true
+ },
+ {
+  "id": "T1070000003103",
+  "kho": 1,
+  "loai": "tu_luan",
+  "de": "Tìm các cặp số nguyên $(x,y)$ thoả mãn: $x-2xy+y=4$.",
+  "moc": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biến đổi phương trình hai ẩn về dạng một tích hai thừa số nguyên bằng một số nguyên cho trước rồi xét các ước của số đó.\n\n**Bước 1.** Nhân hai vế với số thích hợp để các hạng tử chứa $x$, $y$ có thể đặt thừa số chung.\n\n**Bước 2.** Thêm bớt một hằng số để đưa vế trái về tích của hai biểu thức một biến.\n\n**Bước 3.** Liệt kê các cách viết vế phải thành tích hai số nguyên rồi giải từng trường hợp.\n\n**Chú ý:** phải thử đủ cả ước dương lẫn ước âm của vế phải.\n\n**Phần 2. Trình bày**\n\n$x-2xy+y=4$\n$2x-4xy+2y=8$ (nhân hai vế với $2$)\n$4xy-2x-2y=-8$\n$4xy-2x-2y+1=-7$\n$",
+  "gan": "NDB01339",
+  "gan_nguon": "ai",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "ff4a4605",
+    "loai": "CK2",
+    "ki": "CK2",
+    "nam": 2025,
+    "truong": "THCS Ngô Gia Tự, phường Việt Hưng, Hà Nội",
+    "so": 13
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": true
+ },
+ {
+  "id": "kt25-029",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức sau: $A=(x-4)^2+1$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "kt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Khương Thượng, Hà Nội",
+    "so": "Nâng cao Bài 4A"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00461"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "kt25-030",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức sau: $B=|3x-2|-5$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "kt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Khương Thượng, Hà Nội",
+    "so": "Nâng cao Bài 4B"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00461"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "kt25-031",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức sau: $C=5-(2x-1)^4$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "kt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Khương Thượng, Hà Nội",
+    "so": "Nâng cao Bài 4C"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00461"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "kt25-032",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức sau: $D=-|x^2-1|-(x-1)^2-y^2-2023$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "kt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Khương Thượng, Hà Nội",
+    "so": "Nâng cao Bài 4D"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00808"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "kt25-034",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất của biểu thức: $A=\\dfrac{x^2+6}{x^2+1}$",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "kt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Khương Thượng, Hà Nội",
+    "so": "Nâng cao Bài 6a"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00462"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "kt25-035",
+  "loai": "tu_luan",
+  "de": "Tìm số nguyên $x$ để $B=\\dfrac{42-x}{x-15}$ nhận giá trị nhỏ nhất.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "kt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Khương Thượng, Hà Nội",
+    "so": "Nâng cao Bài 6b"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB01344"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "cva25-020",
+  "loai": "tu_luan",
+  "de": "Cho ba số dương $a,b,c$. Chứng tỏ rằng $M=\\dfrac{a}{a+b}+\\dfrac{b}{b+c}+\\dfrac{c}{c+a}$ không là số nguyên.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "cva25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Chu Văn An, Hà Nội",
+    "so": "Bài 15"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "cva25-022",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các cặp số nguyên $(a;b)$ thỏa mãn điều kiện: $3a-b+2ab-10=0$.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "cva25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Chu Văn An, Hà Nội",
+    "so": "Bài 17"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "nt25-024",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán quần áo có chương trình khuyến mãi như sau: Khách hàng có thẻ thành viên sẽ được giảm 10% tổng số tiền của hóa đơn. Bạn Bình có thẻ thành viên, bạn mua hai chiếc áo sơ mi, mỗi áo đều có giá 250000 đồng và một quần Kaki với giá 420000 đồng. Bạn Bình đưa cho người thu ngân 2 tờ 500000 đồng. Hỏi bạn Bình được trả lại bao nhiêu tiền?",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "nt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Ngọc Thụy, Hà Nội",
+    "so": "Bài 13"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00891"
+  ],
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "nt25-025",
+  "loai": "tu_luan",
+  "de": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhằm kích cầu mua sắm cuối năm, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng thẻ. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "nt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Ngọc Thụy, Hà Nội",
+    "so": "Bài 14"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00891"
+  ],
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "nt25-026",
+  "loai": "tu_luan",
+  "de": "Một tiệm sách nhập về 80 quyển sách với giá gốc 50 000 đồng/quyển. Tiệm bán 50 quyển với giá lãi 20% so với giá gốc và 30 quyển còn lại bán lỗ 15% so với giá gốc. Hỏi sau khi bán hết số sách, tiệm sách đó lãi bao nhiêu tiền?",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "nt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Ngọc Thụy, Hà Nội",
+    "so": "Bài 15"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00891"
+  ],
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "nt25-031",
+  "loai": "tu_luan",
+  "de": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhân dịp lễ, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng tiền mặt. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "nt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Ngọc Thụy, Hà Nội",
+    "so": "Đề 01 - Bài 3.2"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00891"
+  ],
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "nt25-037",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán mặt hàng A giá 100.000 đồng, thực hiện khuyến mãi giảm giá 20% và nếu mua từ 5 sản phẩm trở lên được giảm tiếp 5% trên giá đã giảm. Hỏi mua 6 sản phẩm giá bao nhiêu?",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "nt25",
+    "loai": "DC",
+    "ki": "GK2",
+    "nam": 2025,
+    "truong": "THCS Ngọc Thụy, Hà Nội",
+    "so": "Đề 02 - Bài 3.2"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00891"
+  ],
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "tl24-010",
+  "loai": "trac_nghiem",
+  "de": "Tính giá trị của biến $x$ để biểu thức $24-x^2$ có giá trị bằng $-1$. Giá trị của $x$ là:",
+  "lua_chon": [
+   "25",
+   "5",
+   "25 hoặc $-25$",
+   "5 hoặc $-5$"
+  ],
+  "ban": [
+   "tl25-005"
+  ],
+  "nguon": [
+   {
+    "tl": "tl25",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2025,
+    "truong": "THCS Thọ Lộc, Hà Nội",
+    "so": "Câu 5"
+   },
+   {
+    "tl": "tl24",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2024,
+    "truong": "THCS Thọ Lộc, Hà Nội",
+    "so": "Câu 10"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [
+   "NDB00796"
+  ],
+  "chac": "cao",
+  "ly_do": "",
+  "nhan": "NGOAI",
+  "nguoi": false
+ },
+ {
+  "id": "tl25-035",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức M biết rằng: $M+(5x^2-2xy)=6x^2+9xy-y^2$. Tính giá trị của M khi x, y thỏa mãn: $(2x-5)^{2018}+(3y+4)^{2020}\\le0$.",
+  "ban": [],
+  "nguon": [
+   {
+    "tl": "tl25",
+    "loai": "DC",
+    "ki": "CK2",
+    "nam": 2025,
+    "truong": "THCS Thọ Lộc, Hà Nội",
+    "so": "Nâng cao Bài 2"
+   }
+  ],
+  "dang": null,
+  "y": [],
+  "tk": [],
+  "ngoai": [],
+  "chac": null,
+  "ly_do": "NGOAI: đa thức hai biến, lớp 8",
+  "nhan": "NGOAI",
+  "nguoi": false
+ }
+]

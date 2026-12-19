@@ -1,0 +1,297 @@
+[
+ {
+  "so": "Câu 1",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là đơn thức một biến?",
+  "lua_chon": [
+   "$5+x^2$",
+   "$5-x^2$",
+   "$-5x^2$",
+   "$\\dfrac{5}{x}$"
+  ]
+ },
+ {
+  "so": "Câu 2",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là đa thức một biến?",
+  "lua_chon": [
+   "$\\dfrac{1}{2}x^2-3x+0{,}75$",
+   "0",
+   "$\\dfrac{-4}{x^2}-x+2$",
+   "$-5x^2$"
+  ]
+ },
+ {
+  "so": "Câu 3",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Cho biểu thức $A=-2m+3n$. Giá trị của biểu thức $A$ tại $m=-2$; $n=3$ là:",
+  "lua_chon": [
+   "5",
+   "13",
+   "$-5$",
+   "0"
+  ]
+ },
+ {
+  "so": "Câu 4",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị “nửa hiệu của hai số $a$ và $b$” là:",
+  "lua_chon": [
+   "$a-b$",
+   "$\\dfrac{a-b}{2}$",
+   "$a.b$",
+   "$a+b$"
+  ]
+ },
+ {
+  "so": "Câu 5",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Phép tính $6y-8y$ có kết quả là:",
+  "lua_chon": [
+   "$2y$",
+   "2",
+   "$-2y$",
+   "$-2$"
+  ]
+ },
+ {
+  "so": "Câu 6",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $12x^2-5x^2+x^2$ là:",
+  "lua_chon": [
+   "$8x^2$",
+   "$7x^2$",
+   "$7x^6$",
+   "$8x^6$"
+  ]
+ },
+ {
+  "so": "Câu 7",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Đa thức $4x^5-3x^4+15x^2-4x^5-9$ có bậc là:",
+  "lua_chon": [
+   "16",
+   "6",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "so": "Câu 8",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $N(y)=4y^6-5y^4+y^2-9$, tổng của hệ số cao nhất với hệ số tự do bằng:",
+  "lua_chon": [
+   "4",
+   "$-9$",
+   "13",
+   "$-5$"
+  ]
+ },
+ {
+  "so": "Câu 9",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "$x=3$ là nghiệm của đa thức nào trong các đa thức dưới đây?",
+  "lua_chon": [
+   "$A(x)=x^2-6$",
+   "$B(x)=x^2-2x-3$",
+   "$C(x)=x+3$",
+   "$D(x)=x^3+27$"
+  ]
+ },
+ {
+  "so": "Câu 10",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A(t)=t^3-4t$. Khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "$A(0)=0$",
+   "$A(2)=0$",
+   "$A(-2)=0$",
+   "$A(4)=0$"
+  ]
+ },
+ {
+  "so": "Câu 11",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Các nhà khoa học đã đưa ra công thức dự báo nhiệt độ trung bình trên bề mặt trái đất là $T=0{,}02.t+15\\ (^\\circ C)$, với $t$ là số năm kể từ năm 1950. Với công thức trên thì nhiệt độ trung bình trên bề mặt trái đất ở năm 2022 là bao nhiêu?",
+  "lua_chon": [
+   "$16{,}46^\\circ C$",
+   "$16{,}44^\\circ C$",
+   "$55{,}44^\\circ C$",
+   "$55{,}46^\\circ C$"
+  ]
+ },
+ {
+  "so": "Câu 12",
+  "trang": 2,
+  "loai": "trac_nghiem",
+  "de": "Giá trị biểu thức $M=4x^3+x-2020$ tại $x=2$ là:",
+  "lua_chon": [
+   "$M=-1986$",
+   "$M=-2054$",
+   "$M=-1968$ hoặc $M=-2054$",
+   "$M=-1986$ hoặc $M=-2054$"
+  ]
+ },
+ {
+  "so": "Dạng 1 - 1",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$A=3x^2-2x+1$ tại $x=-1$"
+ },
+ {
+  "so": "Dạng 1 - 2",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$B=\\dfrac{1}{5}(xy)^3\\cdot\\dfrac{2}{3}x^2$ tại $x=2;\\ y=-1$"
+ },
+ {
+  "so": "Dạng 1 - 3",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$C=3x^2-5x-8$ tại $x=2$"
+ },
+ {
+  "so": "Dạng 1 - 4",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$D=\\dfrac{1}{2}x^2y-2xy^2+1$ tại $x=1;\\ y=-1$"
+ },
+ {
+  "so": "Dạng 2 - Bài 1",
+  "trang": 3,
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=x^2+5x^4-3x^3+x^2+4x^4+3x^3-x+5$\n$Q(x)=x-5x^3-x^2-x^4+4x^3-x^2+3x-1$\na) Thu gọn và sắp xếp các đa thức trên theo lũy thừa giảm dần của biến.\nb) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$."
+ },
+ {
+  "so": "Dạng 2 - Bài 2",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$f(x)=2x^2-3x+x^3-4+6x-x^3-1$\n$g(x)=3-2x^3+1-x+2x^3+x^2+3x$\na) Thu gọn và sắp xếp các đa thức trên theo lũy thừa giảm dần của biến.\nb) Tìm đa thức $h(x)$ sao cho $h(x)=f(x)-g(x)$.\nc) Tính $h(2); h(-2)$."
+ },
+ {
+  "so": "Dạng 2 - Bài 3",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $f(x)=x^3-2x^2+7x-1;\\ g(x)=x^3-2x^2-x-1$\na) Tính $f(x)-g(x)$ và $f(x)+g(x)$.\nb) Tìm nghiệm của đa thức $f(x)-g(x)$.\nc) Tính giá trị của biểu thức $f(x)+g(x)$ tại $x=-\\dfrac{3}{2}$."
+ },
+ {
+  "so": "Dạng 2 - Bài 4",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $f(x)=2x^6+3x^2+5x^3-2x^2+4x^4-x^3+1-4x^3-x^4$\na) Thu gọn đa thức $f(x)$.\nb) Tính $f(-1); f(1)$.\nc) Chứng tỏ rằng đa thức $f(x)$ không có nghiệm."
+ },
+ {
+  "so": "Dạng 3 - Bài 1 (A)",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$A(x)=2x-4$"
+ },
+ {
+  "so": "Dạng 3 - Bài 1 (B)",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$B(x)=-5x-10$"
+ },
+ {
+  "so": "Dạng 3 - Bài 1 (C)",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$C(x)=x^2-4x+4$"
+ },
+ {
+  "so": "Dạng 3 - Bài 1 (D)",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$D(x)=2x^2+4x$"
+ },
+ {
+  "so": "Dạng 3 - Bài 2a",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$3x-12$"
+ },
+ {
+  "so": "Dạng 3 - Bài 2b",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$5x-\\dfrac{1}{3}$"
+ },
+ {
+  "so": "Dạng 3 - Bài 2c",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$7-2x$"
+ },
+ {
+  "so": "Dạng 3 - Bài 2d",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$3x+2{,}1$"
+ },
+ {
+  "so": "Dạng 3 - Bài 2e",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$(5x+5)(x-3)$"
+ },
+ {
+  "so": "Dạng 3 - Bài 2f",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$x(x+2)(x-4)$"
+ },
+ {
+  "so": "Dạng 3 - Bài 2g",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$x^2-16$"
+ },
+ {
+  "so": "Dạng 3 - Bài 2h",
+  "trang": 4,
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$4x^2-1$"
+ },
+ {
+  "so": "III - Bài 1",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{3a-b}{2a+7}+\\dfrac{3b-a}{2b-7}$ (với $a\\ne\\dfrac{-7}{2}$ và $b\\ne\\dfrac{7}{2}$).\nTính giá trị của biểu thức $P$ biết $a-b=7$."
+ },
+ {
+  "so": "III - Bài 2",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=ax^2+bx+c$ ($a,b,c$ là hằng số) thỏa mãn $5a-3b+2c=0$.\nChứng minh: $P(-1)\\cdot P(-2)\\le 0$."
+ },
+ {
+  "so": "III - Bài 3",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=ax^2+bx+c$ và $13a+b=0$, hỏi $f(10)\\cdot f(3)$ có thể là số âm hay không?",
+  "nghi": "Đề in '13a+b=0' (không có c), có thể thiếu hạng tử 2c; chép đúng như ảnh"
+ },
+ {
+  "so": "III - Bài 4",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ thỏa mãn điều kiện: $x\\cdot f(x+2020)=(x+2021)\\cdot f(x)$.\nChứng minh đa thức $f(x)$ có ít nhất 2 nghiệm là 0 và $(-2020)$."
+ },
+ {
+  "so": "III - Bài 5",
+  "trang": 5,
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^{10}-111x^9+111x^8-111x^7+111x^6-111x^5+\\ldots+111x^2-111x-1908$.\nTính $f(110)$."
+ }
+]

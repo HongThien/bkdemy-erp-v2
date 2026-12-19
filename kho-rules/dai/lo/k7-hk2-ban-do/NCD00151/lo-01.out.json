@@ -1,0 +1,552 @@
+[
+ {
+  "ma_cau": "ntc25-008",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nt24-001",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nt24-002",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nt24-003",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nt24-021",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nt24-022",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nt24-023",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK7",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nt24-024",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nt24-025",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nt24-026",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nt24-027",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK5"
+  ]
+ },
+ {
+  "ma_cau": "nt24-028",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu10",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu11",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "nt25-024",
+  "dang": "NDB00891",
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ"
+ },
+ {
+  "ma_cau": "nt25-025",
+  "dang": "NDB00891",
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ"
+ },
+ {
+  "ma_cau": "nt25-026",
+  "dang": "NDB00891",
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ"
+ },
+ {
+  "ma_cau": "nt25-027",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK7",
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "nt25-031",
+  "dang": "NDB00891",
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ"
+ },
+ {
+  "ma_cau": "nt25-033",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK7",
+   "TK5",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "nt25-037",
+  "dang": "NDB00891",
+  "chac": "cao",
+  "ly_do": "Toán giảm giá, lãi lỗ phần trăm không có biểu đồ"
+ },
+ {
+  "ma_cau": "tl24-001",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "hình mờ, đọc cột lượng mưa"
+ },
+ {
+  "ma_cau": "tl24-002",
+  "dang": "TK4Q",
+  "chac": "vua",
+  "ly_do": "một nhãn quạt không rõ"
+ },
+ {
+  "ma_cau": "tl24-009",
+  "dang": "NDB01222",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "tl24-010",
+  "dang": "NDB00796",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "tl24-012",
+  "dang": "NDB01222",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "tl24-020",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "tl24-021",
+  "dang": "TK4Q",
+  "chac": "vua",
+  "ly_do": "nhãn quạt thiếu",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "kt25-029",
+  "dang": "NDB00461",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-030",
+  "dang": "NDB00461",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-031",
+  "dang": "NDB00461",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-032",
+  "dang": "NDB00808",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-034",
+  "dang": "NDB00462",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "kt25-035",
+  "dang": "NDB01344",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002271",
+  "dang": "NDB00798",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002280",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002281",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002282",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002285",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002288",
+  "dang": "NDB01340",
+  "chac": "vua",
+  "ly_do": "nhiều GTTĐ phá dấu nhờ vế phải ≥0"
+ },
+ {
+  "ma_cau": "T1070000002289",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002290",
+  "dang": "TK2",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002291",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002292",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002294",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002295",
+  "dang": "THIEU",
+  "chac": "cao",
+  "ly_do": "đếm số trận, điểm vòng tròn, suy luận kết quả; lập luận tổ hợp"
+ },
+ {
+  "ma_cau": "T1070000002296",
+  "dang": "TK2",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002297",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002300",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002301",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002302",
+  "dang": "NDB00428",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002303",
+  "dang": "NDB00798",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002304",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK7",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002306",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002307",
+  "dang": "TK2",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002309",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002311",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002314",
+  "dang": "TK2",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002315",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002316",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002317",
+  "dang": "TK3",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002319",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "loại biểu đồ không nêu",
+  "y": [
+   "TK5",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002322",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "bảng số liệu theo tháng, tăng 20%"
+ },
+ {
+  "ma_cau": "T1070000002323",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002324",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "hình không có trong đề, chắc biểu đồ cột"
+ },
+ {
+  "ma_cau": "T1070000002325",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "bảng tỉ lệ phần trăm, tìm tổng số"
+ },
+ {
+  "ma_cau": "T1070000002328",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002331",
+  "dang": "TK2",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002332",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002333",
+  "dang": "TK7",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002334",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002335",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002337",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002642",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002673",
+  "dang": "NDB00893",
+  "chac": "cao",
+  "ly_do": ""
+ }
+]

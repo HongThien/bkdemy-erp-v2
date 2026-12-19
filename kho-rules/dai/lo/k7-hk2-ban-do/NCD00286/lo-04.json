@@ -1,0 +1,526 @@
+[
+ {
+  "ma_cau": "T1070000003296",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $M(x)=2x+x^4-4x^3-x^2-2x^4+4x^3-5$ và $N(x)=-4x^3-2x+\\dfrac{1}{2}x^2+4x^3+4x-\\dfrac{1}{2}x^2+3$.\na) Thu gọn và sắp xếp đa thức $M(x)$, $N(x)$ trên theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số tự do và hệ số cao nhất của đa thức $M(x)$, $N(x)$.\nc) Tìm nghiệm của đa thức $N(x)$.\nd) Tìm đa thức $B(x)$ biết $B(x)+M(x)=N(x)$. Chứng minh đa thức $B(x)$ vô nghiệm.\ne) Tìm đa thức $G(x)=M(x)-N(x).(x-2)-(-x^4+x+1)$. Tính giá trị của $G(-1)$.\nf) Tìm hệ số của $a$ để đa thức $4x^4-6x^2+a$ chia hết cho $G(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $M(x)$, $N(x)$ trước rồi dùng kết quả cho các ý sau; ý f nếu $4x^4-6x^2+a$ chia hết cho $G(x)$ thì nó triệt tiêu tại mọi nghiệm của $G(x)$.\n\n**Bước 1.** Ý a, b: gộp hạng tử đồng dạng, sắp xếp rồi đọc bậc, hệ số cao nhất và hệ số tự do.\n\n**Bước 2.** Ý c, d: giải $N(x)=0$ và tìm $B(x)$ bằng cách chuyển $M(x)$ sang vế phải, sau đó nhận xét dấu của $B(x)$.\n\n**Bước 3.** Ý e: nhân $N(x)$ với $(x-2)$, bỏ ngoặc có dấu trừ rồi thu gọn và thay $x=-1$.\n\n**Bước 4.** Ý f: tìm các nghiệm của $G(x)$, thay vào đa thức đã cho để tìm $a$ rồi xem các giá trị tìm được "
+ },
+ {
+  "ma_cau": "T1070000003299",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức $f(x)=4x^3-5x^2+3x+12+2x^2-x^3-x$ và $g(x)=3x^3+7x^2-x+4-4x^2+5x$.\na) Thu gọn đa thức trên rồi sắp xếp hai đa thức theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của mỗi đa thức.\nc) Tính $f(1)$, $g(-2)$.\nd) Chứng minh rằng đa thức $g(x)$ chia hết cho $x+1$.\ne) Tìm đa thức $M(x)$, biết $2f(x)-M(x)=g(x)$.\nf) Tìm nghiệm của đa thức $C(x)$, biết $C(x)=g(x)-f(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn hai đa thức trước rồi dùng kết quả cho mọi ý sau; ý d thực hiện phép chia, ý f phân tích đa thức thành tích các nhân tử bậc nhất để tìm nghiệm.\n\n**Bước 1.** Ý a và b: nhóm các hạng tử cùng bậc rồi sắp xếp, từ đó đọc bậc và các hệ số.\n\n**Bước 2.** Ý c: thay giá trị của biến vào đa thức đã thu gọn để tính, chú ý dấu của lũy thừa số âm.\n\n**Bước 3.** Ý d: chia $g(x)$ cho $x+1$ bằng cách lấy hạng tử bậc cao nhất của dư chia cho $x$ ở mỗi bước, đến khi dư bằng $0$.\n\n**Bước 4.** Ý e: chuyển vế để $M(x)$ bằng hiệu của $2f(x)$ và $g(x)$ rồi nhân, trừ đa thức"
+ },
+ {
+  "ma_cau": "T1070000003303",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các nghiệm của đa thức $A(x)=x^2-(3+2b)x+b^2$ biết rằng đa thức $A(x)$ nhận $x=1$ là nghiệm.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vì $x=1$ là nghiệm nên thay $x=1$ vào để tìm $b$, sau đó dùng tích hai nghiệm (hoặc phân tích thành tích) để tìm nghiệm còn lại.\n\n**Bước 1.** Thay $x=1$ vào $A(x)$ và cho bằng $0$ để lập phương trình theo $b$.\n\n**Bước 2.** Biến đổi phương trình đó về dạng bình phương của một biểu thức bằng một số, rồi lấy căn bậc hai hai vế.\n\n**Bước 3.** Với mỗi giá trị của $b$, phân tích $A(x)$ thành tích có nhân tử $x-1$.\n\n**Bước 4.** Cho từng nhân tử bằng $0$ để tìm hết các nghiệm.\n\n**Chú ý:** bình phương một số bằng $3$ thì số đó có hai giá trị đối nhau, nên có hai giá "
+ },
+ {
+  "ma_cau": "T1070000003306",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $M(x)=2x^4-3x^3-x+7x^3-5x+1$; $N(x)=-2x^3-2x^2+3x^4+5x-2x^4-6+x+3x^2$.\na) Thu gọn và sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến.\nb) Tìm đa thức $Q(x)$ biết: $Q(x)=M(x)-2N(x)$.\nc) Tìm $x$ để $Q(x)=8x^3-14x+15$.\nd) Tìm đa thức $B(x)$ biết: $B(x)-x.N(x)=M(x)$.\ne) Tìm dư khi chia $B(x)$ cho $x^2-x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các ý sau nối tiếp nhau: dùng $M(x)$, $N(x)$ đã thu gọn để tìm $Q(x)$, $B(x)$, rồi chia $B(x)$ theo từng bước.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của từng đa thức rồi xếp bậc giảm dần.\n\n**Bước 2.** Ý b: nhân $2$ với từng hạng tử của $N(x)$ rồi lấy $M(x)$ trừ đi kết quả đó.\n\n**Bước 3.** Ý c: cho $Q(x)$ bằng đa thức đã cho rồi chuyển vế để đưa về một phương trình quen thuộc.\n\n**Bước 4.** Ý d: chuyển vế để $B(x)$ bằng $M(x)$ cộng tích $x.N(x)$ rồi thu gọn.\n\n**Bước 5.** Ý e: viết đủ các hạng tử bậc cao của $B(x)$ và chia từng bước cho đa thức bậc hai, "
+ },
+ {
+  "ma_cau": "T1070000003332",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$ với $a$, $b$, $c$ là các hằng số. Biết $f(0)$; $f(1)$; $f(-1)$; $f\\left(-\\dfrac{1}{2}\\right)$ là các số nguyên. Chứng minh rằng $a$, $b$, $c$ là các số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tính $f$ tại bốn giá trị đã cho rồi biểu diễn lần lượt $c$, $2b$, $a$, $b$ qua các giá trị nguyên của $f$.\n\n**Bước 1.** Thay $x=0$ để thấy ngay $c$ bằng một giá trị nguyên đã cho.\n\n**Bước 2.** Lấy hiệu của $f(1)$ và $f(-1)$ để loại bớt ẩn, từ đó biểu diễn $2b$ qua các số nguyên.\n\n**Bước 3.** Thay $x=-\\dfrac{1}{2}$ rồi nhân hai vế với $4$ để khử mẫu và tách riêng $a$.\n\n**Bước 4.** Dùng kết quả của bước 2 để suy ra $a$ nguyên, rồi lấy $b$ từ $f(1)$.\n\n**Chú ý:** Mỗi bước chỉ được kết luận một hệ số nguyên khi vế còn lại là tổng hiệu của các số nguyên.\n\n**Phần "
+ },
+ {
+  "ma_cau": "T1070000003337",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$M(x)=2x+x^4-4x^3-x^2-2x^4+4x^3-5$\n$N(x)=-4x^3-2x+\\dfrac12x^2+4x^3+4x-\\dfrac12x^2+3$\na) Thu gọn và sắp xếp đa thức $M(x)$, $N(x)$ trên theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số tự do và hệ số cao nhất của đa thức $M(x)$, $N(x)$.\nc) Tìm nghiệm của đa thức $N(x)$.\nd) Tìm đa thức $B(x)$ biết $B(x)+M(x)=N(x)$. Chứng minh đa thức $B(x)$ vô nghiệm.\ne) Tìm đa thức $G(x)=M(x)-N(x).(x-2)-(-x^4+x+1)$. Tính giá trị của $G(-1)$.\nf) Tìm hệ số của $a$ để đa thức $4x^4-6x^2+a$ chia hết cho $G(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thu gọn $M(x)$, $N(x)$ trước; mọi ý sau chỉ là cộng trừ nhân đa thức, đọc hệ số, giải phương trình và phép chia đa thức.\n\n**Bước 1.** Ý a: nhóm các hạng tử cùng bậc rồi cộng trừ hệ số để thu gọn từng đa thức.\n\n**Bước 2.** Ý b và c: đọc bậc, hệ số tự do, hệ số cao nhất của đa thức thu gọn; cho $N(x)=0$ để tìm nghiệm.\n\n**Bước 3.** Ý d: tìm $B(x)$ bằng hiệu $N(x)-M(x)$ rồi đánh giá giá trị của $B(x)$ bằng cách dùng tính chất lũy thừa bậc chẵn không âm.\n\n**Bước 4.** Ý e: nhân $N(x)$ với $x-2$ bằng cách nhân từng hạng tử, thu gọn $G(x)$ rồi thay $x=-1$.\n\n**Bước "
+ },
+ {
+  "ma_cau": "T1070000003344",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A(x)=2x(x^2-2)-x^3+3x^2+1$ và $B(x)=-x^3+2x^2+4x+6$.\na) Thu gọn và sắp xếp đa thức $A(x)$ theo lũy thừa giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức $A(x)$.\nc) Kiểm tra xem $x=-2$ có phải là nghiệm của đa thức $A(x)$ hay không? Vì sao?\nd) Tìm đa thức $H(x)$ thỏa mãn $H(x)=A(x)+B(x)$. Chứng minh rằng đa thức $H(x)$ luôn nhận giá trị dương với mọi giá trị của $x$.\ne) Tìm đa thức $G(x)$ sao cho $G(x)+(x-1)(2x^2+2x-1)=B(x)$.\nf) Thực hiện phép chia đa thức $A(x)$ cho đa thức $(x^2+1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức với đa thức rồi thu gọn $A(x)$; tổng $H(x)$ chỉ còn các hạng tử bậc chẵn nên đánh giá được dấu.\n\n**Bước 1.** Ý a: phá ngoặc bằng cách nhân đơn thức với từng hạng tử rồi gộp hạng tử cùng bậc.\n\n**Bước 2.** Ý b và ý c: đọc đặc trưng của $A(x)$ rồi thay $x=-2$ để so sánh giá trị với $0$.\n\n**Bước 3.** Ý d: cộng hai đa thức rồi dùng tính chất bình phương không âm để đánh giá dấu.\n\n**Bước 4.** Ý e: chuyển tích sang vế phải, nhân hai đa thức rồi trừ để tìm $G(x)$.\n\n**Bước 5.** Ý f: chia từng bước theo hạng tử cao nhất cho đến khi dư có bậc nhỏ hơn $2$"
+ },
+ {
+  "ma_cau": "T1070000003368",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=3x^5-6x^2-x^4-\\dfrac{1}{2}x-3x^5+5x^2+x^4$ và $B(x)=x^2+3x-6$.\na) Thu gọn và sắp xếp các hạng tử của đa thức $A(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính giá trị của đa thức $B(x)$ khi $x=-2$.\nc) Tìm đa thức $C(x)$ và $D(x)$ biết $C(x)=A(x)+B(x)$ và $A(x)-D(x)=B(x)$.\nd) Tìm nghiệm của đa thức $C(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $A(x)$ trước rồi dùng kết quả đó cho các ý sau; nghiệm của đa thức là giá trị của biến làm đa thức bằng không.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của $A(x)$ rồi sắp xếp theo luỹ thừa giảm dần.\n\n**Bước 2.** Ý b: thay $x=-2$ vào $B(x)$ và tính giá trị.\n\n**Bước 3.** Ý c: tìm $C(x)$ bằng phép cộng, tìm $D(x)$ từ $D(x)=A(x)-B(x)$.\n\n**Bước 4.** Ý d: cho $C(x)=0$ rồi giải phương trình bậc nhất.\n\n**Phần 2. Trình bày**\n\na) $A(x)=3x^5-6x^2-x^4-\\dfrac{1}{2}x-3x^5+5x^2+x^4$\n\n$=(3x^5-3x^5)+(-x^4+x^4)+(-6x^2+5x^2)-\\dfrac{1}{2}x$\n\n$=-x^2-\\dfrac{1}{2}x$\n\nV"
+ },
+ {
+  "ma_cau": "T1070000003372",
+  "loai": "tu_luan",
+  "de": "Một nhà sách có bán một số cuốn sách tham khảo dành cho môn Toán lớp $7$ với giá bán mỗi cuốn như bảng sau:\nLoại sách \"Tự học nâng cao kiến thức\": giá bán một cuốn $76000$ đồng.\nLoại sách \"Củng cố và ôn luyện\": giá bán một cuốn $80000$ đồng.\nLoại sách \"Định hướng và phát triển năng lực\": giá bán một cuốn $79000$ đồng.\nTrong một ngày của tháng $3$, hiệu sách đã bán được $x$ cuốn sách \"Tự học nâng cao kiến thức\"; bán được $x+5$ cuốn sách \"Củng cố và ôn luyện\"; bán được $x+7$ cuốn \"Định hướng và phát triển năng lực\".\na) Viết đa thức biểu thị số tiền mỗi loại sách nhà sách bán được.\nb) Viết đa thức biểu thị tổng số tiền nhà sách đã bán được ba loại sách trên.\nc) Tính tổng số tiền nhà sách thu được khi bán được ba loại sách trên nếu nhà sách bán được $5$ cuốn sách \"Tự học nâng cao kiến thức\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền của mỗi loại sách bằng giá một cuốn nhân với số cuốn bán được; tổng số tiền là tổng ba số tiền đó.\n\n**Bước 1.** Ý a: nhân giá một cuốn với số cuốn bán được của từng loại.\n\n**Bước 2.** Ý b: cộng ba đa thức rồi gộp các hạng tử đồng dạng.\n\n**Bước 3.** Ý c: số cuốn \"Tự học nâng cao kiến thức\" bằng $5$ nghĩa là $x=5$, thay vào đa thức tổng.\n\n**Phần 2. Trình bày**\n\na) Số tiền bán sách \"Tự học nâng cao kiến thức\" là $76000.x=76000x$ (đồng).\n\nSố tiền bán sách \"Củng cố và ôn luyện\" là $80000.(x+5)=80000x+400000$ (đồng).\n\nSố tiền bán sách \"Định hướng và phát "
+ },
+ {
+  "ma_cau": "T1070000003373",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị của đa thức $A(x)=x^{15}+5x^{14}+3x^3-24$ biết $x+5=0$.",
+  "dap_an": "-399",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ điều kiện suy ra giá trị của $x$, rồi nhóm $x^{15}$ và $5x^{14}$ để các luỹ thừa lớn triệt tiêu nhau.\n\n**Bước 1.** Tìm giá trị của $x$ từ điều kiện $x+5=0$.\n\n**Bước 2.** Thay giá trị đó vào đa thức và để ý hai hạng tử có luỹ thừa cao.\n\n**Bước 3.** Tính hai hạng tử còn lại rồi cộng để được giá trị của đa thức.\n\n**Phần 2. Trình bày**\n\nVì $x+5=0$ nên $x=-5$.\n\nThay $x=-5$ vào $A(x)$ ta được:\n\n$A(-5)=(-5)^{15}+5.(-5)^{14}+3.(-5)^3-24$\n\n$=-5^{15}+5.5^{14}+3.(-125)-24$\n\n$=-5^{15}+5^{15}-375-24$\n\n$=-399$\n\nVậy $A(x)=-399$ khi $x+5=0$."
+ },
+ {
+  "ma_cau": "T1070000003374",
+  "loai": "tra_loi_ngan",
+  "de": "Cho đa thức $A(x)=ax^2+bx+c$ ($a$, $b$, $c$ là các hệ số; $x$ là biến). Hãy tính $A(-1)$, biết $a-b=12-c$.",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $A(-1)$ theo $a$, $b$, $c$ rồi biến đổi điều kiện đã cho để thay vào.\n\n**Bước 1.** Thay $x=-1$ vào đa thức để biểu diễn $A(-1)$ theo $a$, $b$, $c$.\n\n**Bước 2.** Chuyển vế điều kiện đã cho để có tổng $a-b+c$.\n\n**Bước 3.** Thay vào biểu thức của $A(-1)$ để tìm giá trị.\n\n**Phần 2. Trình bày**\n\nThay $x=-1$ vào $A(x)$ ta được:\n\n$A(-1)=a.(-1)^2+b.(-1)+c=a-b+c$\n\nVì $a-b=12-c$ nên $a-b+c=12$.\n\nSuy ra $A(-1)=12$.\n\nVậy $A(-1)=12$."
+ },
+ {
+  "ma_cau": "T1070000003375",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=ax^2+bx+c$ ($a$, $b$, $c$ là các hệ số; $x$ là biến). Tìm $a$, $b$, $c$, biết $A(0)=1$; $A(1)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay từng giá trị của $x$ vào $A(x)$ để lập các điều kiện về hệ số.\n\n**Bước 1.** Thay $x=0$ để tìm ngay hệ số $c$.\n\n**Bước 2.** Thay $x=1$ để lập mối quan hệ giữa $a$, $b$ và $c$.\n\n**Bước 3.** Đếm số điều kiện và so sánh với số ẩn để nhận xét về số nghiệm.\n\n**Phần 2. Trình bày**\n\nLưu ý: đề thiếu dữ kiện nên không xác định được duy nhất $a$, $b$, $c$; chỉ tìm được mối liên hệ giữa chúng.\n\nThay $x=0$ vào $A(x)$: $A(0)=a.0^2+b.0+c=c$.\n\nMà $A(0)=1$ nên $c=1$.\n\nThay $x=1$ vào $A(x)$: $A(1)=a+b+c$.\n\nMà $A(1)=0$ và $c=1$ nên $a+b+1=0$, suy ra $b=-1-a$.\n\nVậy $c=1$ "
+ },
+ {
+  "ma_cau": "T1070000003382",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(4x-3)(x+2)-(8x^3+6x-12x):(2x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thực hiện nhân và chia từng phần, gộp các hạng tử trong ngoặc trước khi chia cho đơn thức.\n\n**Bước 1.** Nhân hai nhị thức ở phần đầu của biểu thức.\n\n**Bước 2.** Gộp các hạng tử đồng dạng trong ngoặc rồi chia từng hạng tử cho $2x$.\n\n**Bước 3.** Trừ hai kết quả, chú ý đổi dấu khi phá ngoặc.\n\n**Phần 2. Trình bày**\n\n$(4x-3)(x+2)-(8x^3+6x-12x):(2x)$\n\n$=(4x^2+8x-3x-6)-(8x^3-6x):(2x)$\n\n$=4x^2+5x-6-(4x^2-3)$\n\n$=4x^2+5x-6-4x^2+3$\n\n$=5x-3$"
+ },
+ {
+  "ma_cau": "T1070000003385",
+  "loai": "tu_luan",
+  "de": "Cho $M(x)$ là đa thức bậc hai thoả mãn $M(0)=12$; $M(1)=6$ và $M(2)=2$. Hỏi $x=3$ có là nghiệm của đa thức $M(x)$ không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết đa thức bậc hai dạng tổng quát rồi dùng ba giá trị đã cho để tìm các hệ số.\n\n**Bước 1.** Viết đa thức bậc hai ở dạng tổng quát với các hệ số chưa biết.\n\n**Bước 2.** Thay $x=0$ vào đa thức để tìm ngay hệ số tự do.\n\n**Bước 3.** Thay $x=1$ và $x=2$ để lập hệ hai điều kiện về $a$ và $b$.\n\n**Bước 4.** Tìm $a$, $b$ rồi tính $M(3)$ để kết luận.\n\n**Phần 2. Trình bày**\n\nVì $M(x)$ là đa thức bậc hai nên $M(x)=ax^2+bx+c$ ($a\\ne0$).\n\nVì $M(0)=12$ nên $c=12$.\n\nVì $M(1)=6$ nên $a+b+12=6$, suy ra $a+b=-6$ (1).\n\nVì $M(2)=2$ nên $4a+2b+12=2$, suy ra $2a+b=-5$ (2).\n\nLấy"
+ },
+ {
+  "ma_cau": "T1070000003392",
+  "loai": "trac_nghiem",
+  "de": "Giá trị nào sau đây là nghiệm của đa thức $A=4-x^2$?",
+  "lua_chon": [
+   "$2$.",
+   "$-2$.",
+   "$0$.",
+   "Cả A và B."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số $a$ là nghiệm của đa thức khi giá trị của đa thức tại $x=a$ bằng $0$.\n\n**Bước 1.** Thay lần lượt các giá trị ở phương án vào đa thức để tính giá trị.\n\n**Bước 2.** Xét cả giá trị âm vì bình phương của hai số đối nhau bằng nhau.\n\n**Bước 3.** Kết luận những giá trị nào làm đa thức bằng $0$ rồi chọn phương án.\n\n**Phần 2. Trình bày**\n\nTại $x=2$ có $A=4-2^2=0$ nên $2$ là nghiệm.\n\nTại $x=-2$ có $A=4-(-2)^2=0$ nên $-2$ là nghiệm.\n\nTại $x=0$ có $A=4-0^2=4\\ne0$ nên $0$ không là nghiệm.\n\nVậy cả $2$ và $-2$ đều là nghiệm.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000003406",
+  "loai": "tra_loi_ngan",
+  "de": "Lan có $150$ nghìn đồng tiết kiệm. Lan mua một bộ dụng cụ học tập hết $45$ nghìn đồng và $10$ quyển vở giá $x$ nghìn đồng.\nSau khi mua một bộ dụng cụ học tập và $10$ quyển vở thì Lan còn dư $5$ nghìn đồng. Tính giá tiền của mỗi quyển vở (đơn vị: nghìn đồng).",
+  "dap_an": "10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền còn dư bằng số tiền có ban đầu trừ số tiền đã mua, từ đó lập được phương trình có ẩn là giá một quyển vở.\n\n**Bước 1.** Viết biểu thức số tiền đã mua gồm bộ dụng cụ và $10$ quyển vở.\n\n**Bước 2.** Lập phương trình: tiền ban đầu trừ tiền đã mua bằng số tiền còn dư.\n\n**Bước 3.** Giải phương trình tìm $x$ rồi ghi đơn vị.\n\n**Phần 2. Trình bày**\n\nSố tiền Lan đã mua là $45+10x$ (nghìn đồng).\n\nSố tiền còn dư là $150-(45+10x)$ (nghìn đồng).\n\nTheo đề, còn dư $5$ nghìn đồng nên:\n\n$150-(45+10x)=5$\n\n$150-45-10x=5$\n\n$105-10x=5$\n\n$10x=100$\n\n$x=10$\n\nVậy giá tiền mỗi"
+ },
+ {
+  "ma_cau": "T1070000003409",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức:\n$A(x)=x^5+x^4-3x+7-2x^4-x^5$\n$B(x)=3x^2-2x+7+2x-3x^2-6$\n$C(x)=2x^3+5-7x^4-6x^3+3x^2-x^5$\n$D(x)=2+5x^2-3x^3+4x^2-2x-x^3$\na) Thu gọn các đa thức và sắp xếp theo luỹ thừa giảm của biến.\nb) Tìm bậc, hệ số cao nhất, hệ số tự do của mỗi đa thức.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn là gộp các hạng tử đồng dạng (cùng số mũ của biến), rồi sắp xếp từ số mũ lớn đến nhỏ; bậc, hệ số cao nhất, hệ số tự do đọc trên đa thức đã thu gọn.\n\n**Bước 1.** Ý a: với mỗi đa thức, gộp các hạng tử có cùng số mũ, chú ý hạng tử triệt tiêu.\n\n**Bước 2.** Ý a: sắp xếp các hạng tử còn lại theo số mũ giảm dần, giữ nguyên dấu.\n\n**Bước 3.** Ý b: đọc số mũ lớn nhất làm bậc và hệ số của hạng tử đó làm hệ số cao nhất.\n\n**Bước 4.** Ý b: tìm hạng tử không chứa biến để lấy hệ số tự do; đa thức hằng chỉ có một số.\n\n**Phần 2. Trình bày**\n\na) $A(x)=x^5-x^5+x^4-2x^4"
+ },
+ {
+  "ma_cau": "T1070000003413",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=5x^3+3x-4x^4-2x^3+6+4x^2$ và $Q(x)=2x^4-x+3x^2-2x^3+\\dfrac{1}{4}-x^5$\na) Sắp xếp các đa thức $P(x)$, $Q(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $P(x)-Q(x)$.\nc) Chứng tỏ $x=-1$ là nghiệm của $P(x)$ nhưng không là nghiệm của $Q(x)$.\nd) Tính giá trị của $P(x)-Q(x)$ tại $x=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn và sắp xếp hai đa thức trước; số $-1$ là nghiệm khi giá trị đa thức tại $-1$ bằng $0$; giá trị của hiệu tại $-1$ là hiệu hai giá trị.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của mỗi đa thức rồi sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: viết hiệu hai đa thức đã sắp xếp, đổi dấu mọi hạng tử của $Q(x)$ rồi gộp các hạng tử đồng dạng.\n\n**Bước 3.** Ý c: tính $P(-1)$ và $Q(-1)$ rồi so sánh với $0$ để kết luận từng đa thức.\n\n**Bước 4.** Ý d: dùng kết quả ý c để tính hiệu hai giá trị.\n\n**Phần 2. Trình bày**\n\na) $P(x)=5x^3-2x^3+3x+6+4x^2-4x^4$\n\n$=-4x"
+ },
+ {
+  "ma_cau": "T1070000003419",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm nghiệm của đa thức $E(x)=x^3+8$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cho đa thức bằng $0$ rồi đưa về $x^3=a$; luỹ thừa bậc ba của một số chỉ bằng $a$ với đúng một số.\n\n**Bước 1.** Cho đa thức bằng $0$ để lập phương trình.\n\n**Bước 2.** Chuyển $8$ sang vế phải rồi viết $-8$ dưới dạng lập phương.\n\n**Bước 3.** So sánh hai lập phương bằng nhau để tìm $x$.\n\n**Phần 2. Trình bày**\n\nCho $E(x)=0$ ta có:\n\n$x^3+8=0$\n\n$x^3=-8=(-2)^3$\n\n$x=-2$\n\nVậy nghiệm của $E(x)$ là $x=-2$."
+ },
+ {
+  "ma_cau": "T1070000003435",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là biểu thức đại số.",
+  "lua_chon": [
+   "$3x^2+1$",
+   "$0$",
+   "$\\dfrac{5}{x}-2$",
+   "$-0,5-\\dfrac{3}{4}(x^3+x)$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức là tổng của các đơn thức, trong đó biến không nằm ở mẫu số.\n\n**Bước 1.** Xét từng phương án xem có phải tổng của các đơn thức hay không.\n\n**Bước 2.** Tìm phương án mà biến $x$ nằm ở mẫu số của một phân thức.\n\n**Bước 3.** Kiểm tra lại các phương án còn lại đều chỉ gồm các số hạng có luỹ thừa nguyên không âm của biến.\n\n**Phần 2. Trình bày**\n\nLưu ý: đề in \"không phải là biểu thức đại số\" nhưng cả bốn phương án đều là biểu thức đại số; theo ý đề, ta tìm biểu thức không phải là đa thức.\nPhương án A: $3x^2+1$ là đa thức.\nPhương án B: $0$ là đa thức (đa th"
+ },
+ {
+  "ma_cau": "T1070000003458",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức sau: $P(x)=9-x^5+4x-2x^3+x^2-7x^4$; $Q(x)=x^5-9+2x^3+7x^4+8x-3x$\na) Sắp xếp các đa thức sau theo số mũ giảm dần của biến\nb) Tính $A(x)=P(x)+Q(x)$; $B(x)=P(x)-Q(x)$\nc) Tính $A(0)$, $B(-2)$\nd) Tìm nghiệm của đa thức $A(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức, sắp xếp theo số mũ giảm dần rồi cộng, trừ các hạng tử đồng dạng; nghiệm là giá trị của biến làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: thu gọn $Q(x)$ bằng cách cộng các hạng tử đồng dạng rồi sắp xếp cả hai đa thức theo số mũ giảm dần.\n\n**Bước 2.** Ý b: đặt hai đa thức thẳng hàng theo từng bậc rồi cộng và trừ hệ số của các hạng tử cùng bậc, chú ý đổi dấu khi trừ.\n\n**Bước 3.** Ý c: thay giá trị của biến vào đa thức thu gọn, tính luỹ thừa của số âm cẩn thận.\n\n**Bước 4.** Ý d: cho đa thức bằng $0$, đặt thừa số chung để đưa về tích bằng $0$ rồi tìm"
+ },
+ {
+  "ma_cau": "T1070000003459",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $F(x)=3x^3-\\dfrac{1}{5}x+8x^4-2x^3+5$ và $G(x)=-8x^4+6x+8x^3+\\dfrac{1}{4}-9x^3$\na) Thu gọn và sắp xếp các hạng tử mỗi đa thức theo số mũ giảm dần của biến.\nb) Xác định bậc, hệ số cao nhất và hệ số tự do của mỗi đa thức.\nc) Tìm $H(x)=F(x)+G(x)$ và $P(x)=F(x)-G(x)$\nd) Tìm nghiệm của $H(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn trước, đọc bậc và các hệ số từ dạng đã sắp xếp, sau đó cộng trừ đa thức và tìm nghiệm của đa thức bậc nhất.\n\n**Bước 1.** Ý a: cộng các hạng tử có cùng số mũ trong mỗi đa thức rồi viết theo số mũ giảm dần.\n\n**Bước 2.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ dạng đã thu gọn của từng đa thức.\n\n**Bước 3.** Ý c: cộng và trừ hai đa thức đã thu gọn theo từng nhóm hạng tử đồng dạng, chú ý đổi dấu khi trừ.\n\n**Bước 4.** Ý d: cho $H(x)=0$ rồi giải phương trình bậc nhất bằng cách chuyển vế.\n\n**Phần 2. Trình bày**\n\na)\n\n$F(x)=8x^4+(3x^3-2x^3)-\\dfrac{1}{5}"
+ },
+ {
+  "ma_cau": "T1070000003460",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức. $P(x)=5x^3+3x-4x^4-2x^3+6+4x^2$ và $Q(x)=2x^4-x+3x^2-2x^3+\\dfrac{1}{4}-x^5$\na) Sắp xếp các đa thức $P(x)$, $Q(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $P(x)-Q(x)$.\nc) Chứng tỏ $x=-1$ là nghiệm của $P(x)$ nhưng không là nghiệm của $Q(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nghiệm của đa thức là giá trị của biến làm đa thức bằng $0$, nên chỉ cần thay $x=-1$ vào từng đa thức để kiểm tra.\n\n**Bước 1.** Ý a: thu gọn $P(x)$ rồi sắp xếp cả hai đa thức theo luỹ thừa giảm dần của biến.\n\n**Bước 2.** Ý b: trừ hai đa thức đã sắp xếp bằng cách đổi dấu mọi hạng tử của $Q(x)$ rồi cộng các hạng tử đồng dạng.\n\n**Bước 3.** Ý c: tính $P(-1)$ và $Q(-1)$ rồi so sánh từng giá trị với $0$.\n\n**Phần 2. Trình bày**\n\na)\n\n$P(x)=-4x^4+(5x^3-2x^3)+4x^2+3x+6=-4x^4+3x^3+4x^2+3x+6$\n\n$Q(x)=-x^5+2x^4-2x^3+3x^2-x+\\dfrac{1}{4}$\n\nb)\n\n$P(x)-Q(x)=(-4x^4+3x^3+4x^2+3"
+ },
+ {
+  "ma_cau": "T1070000003461",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức. $A(x)=x^4+3x^2-3x^4+1$ và $B(x)=2x^4-3x^3-4x-3x^2+4x^3-5$\na) Thu gọn và sắp xếp các đa thức trên theo số mũ giảm dần của biến.\nb) Tìm đa thức $P(x)$, biết: $P(x)=A(x)+B(x)$\nc) Tìm nghiệm của đa thức $Q(x)=P(x)-x^3+4x+x^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn từng đa thức, cộng hai đa thức đã thu gọn rồi biến đổi $Q(x)$ về dạng đơn giản để tìm nghiệm.\n\n**Bước 1.** Ý a: cộng các hạng tử đồng dạng trong mỗi đa thức rồi sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: cộng hai đa thức đã thu gọn theo từng bậc của biến.\n\n**Bước 3.** Ý c: thay $P(x)$ vào $Q(x)$, bỏ ngoặc và thu gọn để các hạng tử bậc ba triệt tiêu.\n\n**Bước 4.** Ý c: cho $Q(x)=0$ rồi tìm mọi giá trị của $x$, chú ý có hai số có bình phương bằng nhau.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=(x^4-3x^4)+3x^2+1=-2x^4+3x^2+1$\n\n$B(x)=2x^4+(-3x^3+4x^3)-3x^2-4"
+ },
+ {
+  "ma_cau": "T1070000003463",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm nghiệm của đa thức $B(x)=x^3+8$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cho đa thức bằng $0$ rồi đưa $x^3$ về dạng luỹ thừa bậc ba của một số.\n\n**Bước 1.** Cho $B(x)=0$ để lập một phương trình theo $x$.\n\n**Bước 2.** Chuyển $8$ sang vế phải và viết số đó dưới dạng luỹ thừa bậc ba.\n\n**Bước 3.** So sánh hai luỹ thừa cùng số mũ để suy ra giá trị của $x$.\n\n**Phần 2. Trình bày**\n\nCho $B(x)=0$ ta có $x^3+8=0$.\n$x^3=-8=(-2)^3$\nSuy ra $x=-2$.\nVậy nghiệm của $B(x)$ là $-2$."
+ },
+ {
+  "ma_cau": "T1070000003477",
+  "loai": "tu_luan",
+  "de": "Công ty taxi $A$ niêm yết bảng giá như sau:\nGiá mở cửa ($1$ km đầu tiên): 14 000 đồng.\nGiá km tiếp theo: 16 000 đồng.\nTừ km thứ $30$: 13 000 đồng.\na) Viết biểu thức biểu thị số tiền khách hàng phải trả nếu quãng đường đi là $x$ km ($1<x<30$)\nb) Bạn Hoa cần thuê taxi của công ty $A$ để đi quãng đường $24$ km thì phải trả bao nhiêu tiền?\nc) Nếu quãng đường bạn Hoa cần đi là $35$ km thì bạn Hoa phải trả bao nhiêu tiền?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền cước bằng giá km đầu cộng giá từng đoạn đường theo đúng mức giá của đoạn đó.\n\n**Bước 1.** Ý a: tách quãng đường thành km đầu tiên và phần còn lại, rồi tính số km thuộc mức giá thứ hai.\n\n**Bước 2.** Ý a: cộng giá mở cửa với tích của số km còn lại và giá mỗi km, rồi thu gọn.\n\n**Bước 3.** Ý b: thay $x=24$ vào biểu thức đã tìm và tính.\n\n**Bước 4.** Ý c: chia quãng đường $35$ km thành ba đoạn theo ba mức giá, tính tiền từng đoạn rồi cộng lại.\n\n**Phần 2. Trình bày**\n\na)\n\nSố km tính theo giá \"km tiếp theo\" là $x-1$ (km).\nSố tiền khách phải trả là:\n\n$14000+160"
+ },
+ {
+  "ma_cau": "T1070000003481",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $M(x)=ax^2+bx+c$. Xác định $a$, $b$, $c$ biết. $M(-2)=0$, $M(2)=0$ và $a$ là số lớn hơn $c$ ba đơn vị",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi điều kiện $M(\\ldots)=0$ cho một đẳng thức giữa $a$, $b$, $c$, rồi kết hợp với điều kiện $a=c+3$ để tìm từng hệ số.\n\n**Bước 1.** Thay $x=-2$ và $x=2$ vào đa thức để lập hai đẳng thức theo $a$, $b$, $c$.\n\n**Bước 2.** So sánh hai đẳng thức để tìm hệ số $b$.\n\n**Bước 3.** Thay $a=c+3$ vào đẳng thức còn lại để tìm $c$ rồi suy ra $a$.\n\n**Phần 2. Trình bày**\n\nVì $M(-2)=0$ nên $4a-2b+c=0$, suy ra $4a+c=2b$ (1).\nVì $M(2)=0$ nên $4a+2b+c=0$, suy ra $4a+c=-2b$ (2).\nTừ (1) và (2) ta có $2b=-2b$, nên $4b=0$, do đó $b=0$.\nKhi đó $4a+c=0$.\nVì $a$ lớn hơn $c$ ba đơn vị "
+ },
+ {
+  "ma_cau": "T1070000003483",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $P=4x^4+7x^2y^2+3y^4+5y^2$ biết $x^2+y^2=5$.",
+  "dap_an": "100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách các hạng tử để đặt thừa số chung $x^2+y^2$, rồi thay giá trị $5$ của nó.\n\n**Bước 1.** Nhóm ba hạng tử đầu thành hai nhóm sao cho mỗi nhóm có thừa số chung $x^2+y^2$.\n\n**Bước 2.** Đặt thừa số chung $x^2+y^2$ ra ngoài và thay giá trị đã cho.\n\n**Bước 3.** Gom các hạng tử còn lại để xuất hiện lại tổng $x^2+y^2$ rồi tính kết quả.\n\n**Phần 2. Trình bày**\n\n$P=(4x^4+4x^2y^2)+(3x^2y^2+3y^4)+5y^2$\n$=4x^2.(x^2+y^2)+3y^2.(x^2+y^2)+5y^2$\n$=(x^2+y^2).(4x^2+3y^2)+5y^2$\n\nThay $x^2+y^2=5$ ta được:\n\n$P=5.(4x^2+3y^2)+5y^2=20x^2+15y^2+5y^2=20x^2+20y^2=20.(x^2+y^2)=20.5=100"
+ },
+ {
+  "ma_cau": "T1070000003492",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $P(x)=2x^3+x^2+3x-16$ và $Q(x)=-7+6x^3+4x+2x^3-7x$\na) Thu gọn và sắp xếp đa thức $Q(x)$ theo số mũ giảm dần của biến.\nb) Tính $A(x)=P(x)+Q(x)$ và $B(x)=P(x)-Q(x)$\nc) Tìm nghiệm của đa thức $M(x)=P(x)-x^2-3x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $Q(x)$, cộng trừ các hạng tử đồng dạng, rồi cho $M(x)=0$ để tìm nghiệm.\n\n**Bước 1.** Ý a: cộng các hạng tử đồng dạng của $Q(x)$ rồi viết theo số mũ giảm dần.\n\n**Bước 2.** Ý b: cộng và trừ hai đa thức theo từng bậc, chú ý đổi dấu mọi hạng tử của $Q(x)$ khi trừ.\n\n**Bước 3.** Ý c: thu gọn $M(x)$ để các hạng tử bậc hai và bậc nhất triệt tiêu.\n\n**Bước 4.** Ý c: cho $M(x)=0$ rồi đưa về luỹ thừa bậc ba của một số để tìm $x$.\n\n**Phần 2. Trình bày**\n\na)\n\n$Q(x)=(6x^3+2x^3)+(4x-7x)-7=8x^3-3x-7$\n\nb)\n\n$A(x)=P(x)+Q(x)$\n$=(2x^3+8x^3)+x^2+(3x-3x)+(-16-7)$\n$=10x^3+x"
+ },
+ {
+  "ma_cau": "T1070000003494",
+  "loai": "tu_luan",
+  "de": "Cho đơn thức $A=\\left(-\\dfrac{3}{2}x\\right)^2.(-4)x^3$\na) Thu gọn và tìm bậc của đơn thức $A$.\nb) Tính giá trị của đơn thức $A$ tại $x=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đơn thức bằng cách tính luỹ thừa trước, rồi nhân hệ số với hệ số và nhân các luỹ thừa cùng cơ số $x$.\n\n**Bước 1.** Ý a: tính luỹ thừa bậc hai của tích $-\\dfrac{3}{2}x$ bằng cách luỹ thừa từng thừa số.\n\n**Bước 2.** Ý a: nhân các hệ số với nhau, nhân các luỹ thừa của $x$ bằng cách cộng số mũ, rồi đọc bậc là số mũ của $x$.\n\n**Bước 3.** Ý b: thay $x=2$ vào đơn thức đã thu gọn rồi tính luỹ thừa, sau đó nhân với hệ số.\n\n**Chú ý:** bậc của đơn thức là số mũ của biến sau khi thu gọn, không phải số mũ trong từng thừa số.\n\n**Phần 2. Trình bày**\n\na) $A=\\left(-"
+ },
+ {
+  "ma_cau": "T1070000003495",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $B(x)=-2x^2-x^3+2x^2+4x-5+x^3$\na) Thu gọn đa thức $B(x)$.\nb) Xác định các hệ số của đa thức thu gọn ở câu a.\nc) Tính giá trị của $B(x)$ tại $x=0$; $x=1$; $x=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức là cộng các hạng tử đồng dạng (cùng phần biến), rồi mới đọc hệ số và thay giá trị của biến.\n\n**Bước 1.** Ý a: nhóm các hạng tử có cùng luỹ thừa của $x$ rồi cộng các hệ số của từng nhóm.\n\n**Bước 2.** Ý b: viết đa thức thu gọn theo luỹ thừa giảm dần và đọc hệ số của từng hạng tử, kể cả hệ số tự do.\n\n**Bước 3.** Ý c: thay lần lượt từng giá trị của $x$ vào đa thức thu gọn thay vì đa thức ban đầu cho đỡ tính.\n\n**Chú ý:** hệ số của hạng tử mang dấu trừ phải ghi cả dấu.\n\n**Phần 2. Trình bày**\n\na) $B(x)=-2x^2-x^3+2x^2+4x-5+x^3$\n$=(-x^3+x^3)+(-2x^2+2"
+ },
+ {
+  "ma_cau": "T1070000003496",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=x^5-3x^2+7x^4-9x^3+x^2-\\dfrac{1}{4}x$\n$Q(x)=5x^4-x^5+x^2-2x^3+3x^2-\\dfrac{1}{4}$\na) Sắp xếp các hạng tử của mỗi đa thức trên theo luỹ thừa giảm của biến.\nb) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$.\nc) Chứng tỏ rằng $x=0$ là nghiệm của đa thức $P(x)$ nhưng không là nghiệm của $Q(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn và sắp xếp hai đa thức theo luỹ thừa giảm, rồi cộng trừ các hạng tử cùng bậc; nghiệm là giá trị làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng trong từng đa thức rồi xếp theo bậc từ cao xuống thấp.\n\n**Bước 2.** Ý b: đặt hai đa thức đã sắp xếp thẳng hàng theo từng bậc rồi cộng hoặc trừ hệ số cùng bậc.\n\n**Bước 3.** Ý c: tính giá trị của từng đa thức tại $x=0$ rồi so sánh kết quả với $0$.\n\n**Chú ý:** khi trừ đa thức phải đổi dấu mọi hạng tử của đa thức đứng sau dấu trừ.\n\n**Phần 2. Trình bày**\n\na) $P(x)=x^5+7x^4-9x^3+(-3x^2+x^2)-\\dfra"
+ },
+ {
+  "ma_cau": "T1070000003508",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức $L(x)=x^2-12x+35$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thử các giá trị nguyên là ước của hạng tử tự do để tìm một nghiệm, rồi viết đa thức thành tích bằng phép nhân đa thức để tìm nghiệm còn lại.\n\n**Bước 1.** Thử các ước nguyên dương của $35$ vào đa thức để tìm giá trị làm đa thức bằng $0$.\n\n**Bước 2.** Tìm số thứ hai sao cho tích $(x-5)(x-a)$ có hạng tử $x$ và hạng tử tự do khớp với đa thức.\n\n**Bước 3.** Nhân hai đa thức để kiểm tra tích đúng bằng $L(x)$ rồi cho từng thừa số bằng $0$.\n\n**Phần 2. Trình bày**\n\nTa có $L(5)=5^2-12.5+35=25-60+35=0$\nnên $x=5$ là một nghiệm của $L(x)$.\nXét tích $(x-5)(x-7)=x^2-7x-5x+"
+ },
+ {
+  "ma_cau": "T1070000003518",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x-5)(x-4)-(x+1)(x-2)=7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai tích ở vế trái rồi trừ, các hạng tử $x^2$ sẽ triệt tiêu để còn phương trình bậc nhất.\n\n**Bước 1.** Nhân từng cặp đa thức ở vế trái, gộp các hạng tử đồng dạng trong mỗi tích.\n\n**Bước 2.** Trừ hai kết quả bằng cách đổi dấu mọi hạng tử của tích thứ hai.\n\n**Bước 3.** Giải phương trình bậc nhất nhận được bằng quy tắc chuyển vế.\n\n**Phần 2. Trình bày**\n\n$(x-5)(x-4)-(x+1)(x-2)=7$\n$\\left(x^2-9x+20\\right)-\\left(x^2-x-2\\right)=7$\n$x^2-9x+20-x^2+x+2=7$\n$-8x+22=7$\n$-8x=-15$\n$x=\\dfrac{15}{8}$\nVậy $x=\\dfrac{15}{8}$."
+ },
+ {
+  "ma_cau": "T1070000003522",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép chia: $\\left(6x^4+4x^3+8x^2\\right):\\left(2x^3\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức chỉ chia hết cho đơn thức khi mọi hạng tử chia hết cho đơn thức đó; ở đây có hạng tử bậc thấp hơn đơn thức chia nên phải làm phép chia có dư.\n\n**Bước 1.** Chia hạng tử bậc cao nhất $6x^4$ cho $2x^3$ để được hạng tử đầu của thương, nhân ngược lại rồi trừ.\n\n**Bước 2.** Lặp lại với hạng tử bậc ba của đa thức dư vừa nhận được.\n\n**Bước 3.** So sánh bậc của đa thức dư còn lại với bậc của $2x^3$ để biết phải dừng phép chia.\n\n**Bước 4.** Viết đẳng thức bị chia bằng chia nhân thương cộng dư rồi kết luận thương và dư.\n\n**Chú ý:** phép chia dừng khi đa thức dư"
+ },
+ {
+  "ma_cau": "T1070000004014",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức sau: $P(x)=2x^2-8$ và $Q(x)=x^2+3x^4-4+x^3-2x-5x^2-5x^4+1$.\na) Tính giá trị của $P(x)$ tại $x=1$.\nb) Tìm nghiệm của đa thức $P(x)$.\nc) Thu gọn và sắp xếp đa thức $Q(x)$ theo số mũ giảm dần của biến.\nd) Xác định bậc và hệ số tự do của đa thức $Q(x)$."
+ },
+ {
+  "ma_cau": "T1070000004015",
+  "loai": "tu_luan",
+  "de": "Hãy xác định hệ số $a$ và $b$ để đa thức $f(x)=x^2+ax+b+1$ nhận các số $0$ và $-2$ làm nghiệm."
+ },
+ {
+  "ma_cau": "T1070000004019",
+  "loai": "trac_nghiem",
+  "de": "Một hình chữ nhật có chiều dài là $5$ cm, chiều rộng $3$ cm. Biểu thức nào sau đây biểu thị chu vi của hình chữ nhật đó:",
+  "lua_chon": [
+   "$5+3$",
+   "$5.3$",
+   "$2.5+3$",
+   "$2.(5+3)$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004020",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau, biểu thức nào là đơn thức một biến?",
+  "lua_chon": [
+   "$\\dfrac{2}{5}+x^2y^2$",
+   "$2x$",
+   "$1-\\dfrac{5}{9}x^2$",
+   "$3x^2y^3z$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004021",
+  "loai": "trac_nghiem",
+  "de": "Trong các số sau, số nào là nghiệm của đa thức $A(x)=2x-6$?",
+  "lua_chon": [
+   "$-3$",
+   "$0$",
+   "$3$",
+   "$4$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004024",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=-12x^4+5x^4+13x^3-6x^3+x-1+9$.\na) Thu gọn đa thức $A(x)$.\nb) Tìm bậc của đa thức $A(x)$, tìm hệ số cao nhất, tìm hệ số tự do của đa thức $A(x)$."
+ },
+ {
+  "ma_cau": "T1070000004025",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=6x^3+5x-3x^2-1$ và $Q(x)=3x^2-6x^3-2x+7$.\na) Sắp xếp các hạng tử của mỗi đa thức theo số mũ giảm dần của biến.\nb) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$."
+ },
+ {
+  "ma_cau": "T1070000004026",
+  "loai": "tra_loi_ngan",
+  "de": "Cho đa thức $f(x)=x^8-101x^7+101x^6-101x^5+\\ldots+101x^2-101x+125$ (các hệ số $101$ có dấu $-$ và $+$ đan xen nhau từ $x^7$ đến $x$). Tính $f(100)$."
+ },
+ {
+  "ma_cau": "T1070000004037",
+  "loai": "tu_luan",
+  "de": "Khu vườn của nhà bác Xuân có dạng hình vuông cạnh $x$ ($m$). Bác Xuân muốn dành một mảnh đất dạng hình chữ nhật ở góc khu vườn để trồng rau (như hình vẽ). Biết phần cạnh trên của khu vườn không thuộc mảnh đất trồng rau dài $15\\ m$, phần cạnh bên phải không thuộc mảnh đất trồng rau dài $10\\ m$.\na) Hãy viết đa thức biểu thị diện tích cả khu vườn.\nb) Hãy viết đa thức biểu thị diện tích của mảnh đất trồng rau.\nc) Nếu diện tích của mảnh đất không trồng rau bằng $475\\ m^2$ thì độ dài cạnh của khu vườn bằng bao nhiêu?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004038",
+  "loai": "tu_luan",
+  "de": "Người ta cần sơn một bức tường hình chữ nhật có kích thước như hình vẽ (chiều dài $2x+3$ mét, chiều rộng $x$ mét).\na) Viết biểu thức biểu thị diện tích tường cần sơn biết rằng trên bức tường có một cửa ra vào với diện tích là $4\\ m^2$.\nb) Tính diện tích tường cần sơn khi $x=5$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004039",
+  "loai": "tu_luan",
+  "de": "Viết biểu thức đại số $A$ biểu thị chu vi của hình thang cân trong hình sau. Biết hình thang cân có đáy nhỏ $8x$, hai cạnh bên cùng bằng $4x+1$, đáy lớn $15x-6$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004040",
+  "loai": "tu_luan",
+  "de": "Cho hình vuông cạnh $2x$ và bên trong là hình chữ nhật có độ dài hai cạnh là $x$ và $3$ như hình sau. Tìm đa thức $B$ theo biến $x$ biểu thị diện tích của phần được tô màu.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004110",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau, biểu thức nào không phải là biểu thức số?",
+  "lua_chon": [
+   "$8.2^2-27$",
+   "$x-1$",
+   "$3.2^2$",
+   "$7(2^3:4-2.3)$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004111",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây là đa thức một biến:",
+  "lua_chon": [
+   "$5xy^2+xy$",
+   "$8x^3+3z$",
+   "$xyz+x^2y+12x$",
+   "$7x^3-\\dfrac{1}{2}x^2+3x$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004112",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $P(x)=3x^4-x^2+3$ là",
+  "lua_chon": [
+   "$5$",
+   "$2$",
+   "$4$",
+   "$0$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004113",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $3x-6$ có nghiệm là:",
+  "lua_chon": [
+   "$x=-2$",
+   "$x=1$",
+   "$x=2$",
+   "$x=3$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004117",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$A(x)=2x^4+3x^2-x+1-x^2-x^4-6x^3$\n$B(x)=10x^3+3-x^4-4x^3+4x-2x^2$\na) Thu gọn đa thức $A(x)$; $B(x)$ và sắp xếp các hạng tử của mỗi đa thức theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức $A(x)$.\nc) Tính $C(x)=A(x)+B(x)$ và $D(x)=A(x)-B(x)$.\nd) Tìm nghiệm của đa thức $C(x)$."
+ },
+ {
+  "ma_cau": "T1070000004125",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=x^2-3x-1$ tại $x=-\\dfrac{1}{3}$. Khi đó ta có",
+  "lua_chon": [
+   "$A=\\dfrac{27}{9}$",
+   "$A=\\dfrac{1}{9}$",
+   "$A=\\dfrac{1}{3}$",
+   "$A=\\dfrac{-5}{3}$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004145",
+  "loai": "trac_nghiem",
+  "de": "Ông An đi siêu thị mua hoa quả. Biết ông mua $x$ kg cam và $y$ kg táo. Giá $1$ kg cam là $40000$ đồng, giá $1$ kg táo là $75000$. Biểu thức đại số chỉ tổng số tiền ông mua hoa quả là:",
+  "lua_chon": [
+   "$\\dfrac{x}{40000}+\\dfrac{y}{75000}$",
+   "$75000y-4000x$",
+   "$40000x+75000y$",
+   "$x+y$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004146",
+  "loai": "tu_luan",
+  "de": "Cho đa thức:\n$P(x)=4x^3-2x^2+5x-4x^3+3x^2-2x-x^2+0,5$\na) Thu gọn đa thức $P(x)$.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức $P(x)$.\nc) Tìm nghiệm của đa thức $P(x)$."
+ },
+ {
+  "ma_cau": "T1070000004239",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3x.(x^2-5x+7)$"
+ },
+ {
+  "ma_cau": "T1070000004240",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x+4)(x^2-6x+5)$"
+ },
+ {
+  "ma_cau": "T1070000004241",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(12x^4-6x^3+9x^2):3x^2$"
+ },
+ {
+  "ma_cau": "T1070000004242",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3-x^2-5x-3):(x-3)$"
+ },
+ {
+  "ma_cau": "T1070000004243",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức sau:\n$P(x)=-2x^2-4x^3+5x-7$ và $Q(x)=-7x+2x^2+4x^3-2$\na) Sắp xếp đa thức $P(x)$ và $Q(x)$ theo lũy thừa giảm dần của biến.\nb) Tính $H(x)=P(x)+Q(x)$ và $T(x)=P(x)-Q(x)$.\nc) Tìm nghiệm của đa thức $H(x)$."
+ },
+ {
+  "ma_cau": "T1070000004245",
+  "loai": "tu_luan",
+  "de": "Xác định giá trị $a$ và $b$ để đa thức $ax^3+bx^2+3x-9$ chia hết cho đa thức $x^2+2x-3$."
+ },
+ {
+  "ma_cau": "T1070000004249",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không là đa thức một biến?",
+  "lua_chon": [
+   "$-x^2+3x+\\dfrac{1}{4}$.",
+   "$-x^2+3x+\\dfrac{1}{4x}$.",
+   "$\\dfrac{2}{5}$.",
+   "$25y.y^3$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004250",
+  "loai": "tu_luan",
+  "de": "Các khẳng định sau đúng hay sai?\n9.a) $\\left(\\dfrac{-7}{3}x^5\\right):\\left(\\dfrac{1}{3}x\\right)=-7x^5$ …\n9.b) Bậc của đa thức $8x^8-2x^2+3x^3+x^5-7x^8+x-10$ là $8$ …"
+ },
+ {
+  "ma_cau": "T1070000004252",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức sau:\n$A(x)=2x^3-\\dfrac{2}{3}x^2+x^3-2x+1$ $\\qquad$ $B(x)=-3x^3-\\dfrac{-2}{3}x^2+\\dfrac{1}{3}x-3$\na) Tính $H(x)=A(x)+B(x)$\nb) Tìm nghiệm của đa thức $H(x)$."
+ },
+ {
+  "ma_cau": "T1070000004253",
+  "loai": "tu_luan",
+  "de": "Xét đa thức $P(x)=x^2(-x^2+x-1)-3x(x-a)+\\dfrac{1}{4}$ (với $a$ là một số)\nThu gọn đa thức $P(x)$ và tìm $a$ sao cho tổng các hệ số của đa thức $P(x)$ bằng $\\dfrac{2}{5}$."
+ },
+ {
+  "ma_cau": "T1070000004280",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đơn thức $-4x^5$ là:",
+  "lua_chon": [
+   "$-4$",
+   "$5$",
+   "$4$",
+   "$-5$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004281",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $P(x)=6x^4-2x^3+9x-6x^4+3x^3+2024$ là:",
+  "lua_chon": [
+   "$2024$",
+   "$1$",
+   "$6$",
+   "$9$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004282",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $x^2-7x+12$ tại $x=-2$ là:",
+  "lua_chon": [
+   "$2$",
+   "$22$",
+   "$30$",
+   "$-30$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004283",
+  "loai": "trac_nghiem",
+  "de": "Số nào sau đây là nghiệm của đa thức $P(x)=3x+9$?",
+  "lua_chon": [
+   "$-9$",
+   "$-3$",
+   "$-6$",
+   "$3$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004284",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây là đa thức một biến?",
+  "lua_chon": [
+   "$x^2-3x+4$.",
+   "$2xy-3x+2024$.",
+   "$2x^3-y^3+1$.",
+   "$x-2z+3y$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004286",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x^2+2x-5)-(2x^2-3x+9)$"
+ },
+ {
+  "ma_cau": "T1070000004287",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x-2)(9x^2+6x+4)$"
+ },
+ {
+  "ma_cau": "T1070000004288",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $x(x-1)-(3x^3-9x^2+6x):3x+1$"
+ },
+ {
+  "ma_cau": "T1070000004289",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $-4x+16=0$"
+ },
+ {
+  "ma_cau": "T1070000004291",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x+3)(2x-2)-2x(x-5)=22$"
+ }
+]

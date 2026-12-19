@@ -1,0 +1,176 @@
+[
+ {
+  "ma_cau": "T1070000003209",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=-5x^3-\\dfrac{1}{3}+8x^4+x^2$ và $B(x)=x^2-5x-2x^3+x^4-\\dfrac{2}{3}$.\na) Tính $A(x)+B(x)$\nb) Tính $A(x)-B(x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp hai đa thức theo luỹ thừa giảm dần của biến rồi cộng hoặc trừ các hạng tử đồng dạng.\n\n**Bước 1.** Sắp xếp $A(x)$ và $B(x)$ theo luỹ thừa giảm dần của biến.\n\n**Bước 2.** Ý a: cộng các hệ số của các hạng tử có cùng số mũ.\n\n**Bước 3.** Ý b: trừ $B(x)$ bằng cách đổi dấu mọi hạng tử của $B(x)$ rồi cộng.\n\n**Chú ý:** hạng tử thiếu số mũ nào thì coi hệ số của nó bằng $0$.\n\n**Phần 2. Trình bày**\n\nSắp xếp theo luỹ thừa giảm dần:\n$A(x)=8x^4-5x^3+x^2-\\dfrac{1}{3}$\n$B(x)=x^4-2x^3+x^2-5x-\\dfrac{2}{3}$\na)\n$A(x)+B(x)=\\left(8x^4-5x^3+x^2-\\dfrac{1}{3}\\right)+\\left(x^"
+ },
+ {
+  "ma_cau": "T1070000003210",
+  "loai": "tu_luan",
+  "de": "Cho $P(x)=-3x^5+\\dfrac{1}{2}x^4-8x^3+x^2-1009$ và $Q(x)=3x^5+\\dfrac{1}{2}x^4-2x^3+x-1010$\na) Tính $P(x)+Q(x)+2024$\nb) Tính $Q(x)-P(x)+1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng trừ các đa thức bằng cách cộng trừ các hạng tử đồng dạng, hằng số cộng thêm được gộp vào hệ số tự do.\n\n**Bước 1.** Ý a: cộng $P(x)$ với $Q(x)$ theo từng số mũ rồi cộng thêm $2024$ vào hệ số tự do.\n\n**Bước 2.** Ý b: viết $Q(x)-P(x)$ bằng cách đổi dấu các hạng tử của $P(x)$ rồi thu gọn.\n\n**Bước 3.** Cộng thêm $1$ vào hệ số tự do và kiểm tra các hạng tử triệt tiêu.\n\n**Phần 2. Trình bày**\n\na)\n$P(x)+Q(x)+2024$\n$=\\left(-3x^5+3x^5\\right)+\\left(\\dfrac{1}{2}x^4+\\dfrac{1}{2}x^4\\right)+\\left(-8x^3-2x^3\\right)+x^2+x+\\left(-1009-1010+2024\\right)$\n$=x^4-10x^3+x^2+x+"
+ },
+ {
+  "ma_cau": "T1070000003078",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $3$ viên bi màu đỏ và $6$ viên bi màu xanh có kích thước và khối lượng như nhau. Lấy ra ngẫu nhiên $1$ viên bi từ hộp. Tính xác suất để:\na) Viên bi lấy ra có màu xanh.\nb) Viên bi lấy ra có màu đỏ.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các viên bi có khả năng được lấy như nhau nên xác suất bằng số kết quả thuận lợi chia cho tổng số kết quả có thể.\n\n**Bước 1.** Đếm tổng số viên bi trong hộp để biết có bao nhiêu kết quả có thể xảy ra.\n\n**Bước 2.** Ý a: đếm số viên bi xanh rồi lập tỉ số với tổng số viên bi.\n\n**Bước 3.** Ý b: đếm số viên bi đỏ rồi lập tỉ số với tổng số viên bi.\n\n**Bước 4.** Rút gọn các phân số vừa lập về dạng tối giản.\n\n**Phần 2. Trình bày**\n\nTrong hộp có $3+6=9$ viên bi nên có $9$ kết quả đồng khả năng.\n\na)\n\nCó $6$ viên bi xanh nên có $6$ kết quả thuận lợi.\nXác suất lấy được"
+ },
+ {
+  "ma_cau": "T1070000003345",
+  "loai": "tu_luan",
+  "de": "Lớp $7A$ mở gian hàng tại Hội chợ Xuân với $3$ mặt hàng chính. Sau khi trừ chi phí nguyên liệu, số tiền lãi trên mỗi sản phẩm thu được như sau:\nMỗi cây Kẹo bông lãi $3000$ đồng.\nMỗi suất Bánh tráng lãi $4000$ đồng.\nMỗi ly Trà sữa lãi $6000$ đồng.\nCuối ngày, lớp trưởng tổng kết thấy rằng tổng số tiền lãi thu được từ mỗi loại mặt hàng là bằng nhau và cả ngày lớp đã bán được tổng cộng $180$ sản phẩm.\na) Tính số lượng mỗi loại sản phẩm lớp đã bán.\nb) Tổng số tiền lãi mà gian hàng thu được là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền lãi mỗi loại bằng nhau nên số sản phẩm tỉ lệ nghịch với tiền lãi trên mỗi sản phẩm.\n\n**Bước 1.** Ý a: gọi số lượng từng loại rồi viết đẳng thức tiền lãi của ba loại bằng nhau.\n\n**Bước 2.** Ý a: chia cho bội chung nhỏ nhất của các hệ số để được dãy tỉ số bằng nhau.\n\n**Bước 3.** Ý a: dùng tổng $180$ sản phẩm và tính chất dãy tỉ số bằng nhau để tìm số lượng.\n\n**Bước 4.** Ý b: tính tiền lãi của một loại rồi nhân với số loại hàng để được tổng lãi.\n\n**Phần 2. Trình bày**\n\na)\n\nGọi số cây kẹo bông, số suất bánh tráng, số ly trà sữa lần lượt là $a$, $b$, $c$ (s"
+ },
+ {
+  "ma_cau": "T1070000002849",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{a}{b}=\\dfrac{c}{d}$. Chứng minh rằng:\na) $\\dfrac{2a+b}{3a-b}=\\dfrac{2c+d}{3c-d}$\nb) $\\dfrac{a^2+b^2}{a^2-b^2}=\\dfrac{c^2+d^2}{c^2-d^2}$\nc) $\\left(\\dfrac{a+b}{c+d}\\right)^2=\\dfrac{a^2+b^2}{c^2+d^2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của hai tỉ số bằng $k$ rồi thay $a=bk$, $c=dk$ vào hai vế để cùng rút gọn về một biểu thức theo $k$.\n\n**Bước 1.** Ý a: thay $a$ và $c$ theo $k$ vào hai vế rồi đặt nhân tử chung ở tử và mẫu.\n\n**Bước 2.** Ý b: làm tương tự với bình phương, rút gọn nhân tử chung $b^2$ và $d^2$.\n\n**Bước 3.** Ý c: tính tỉ số $\\dfrac{a+b}{c+d}$ theo $k$ rồi bình phương và so với vế phải.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{a}{b}=\\dfrac{c}{d}=k$, suy ra $a=bk$; $c=dk$.\n\na)\n\nTa có $\\dfrac{2a+b}{3a-b}=\\dfrac{2bk+b}{3bk-b}=\\dfrac{b(2k+1)}{b(3k-1)}=\\dfrac{2k+1}{3k-1}"
+ },
+ {
+  "ma_cau": "T1070000002984",
+  "loai": "tu_luan",
+  "de": "Cho hai đại lượng $x$ và $y$ tỉ lệ thuận với nhau, và khi $x=6$ thì $y=4$.\na) Tìm hệ số tỉ lệ $k$ của $y$ đối với $x$.\nb) Hãy biểu diễn $y$ theo $x$.\nc) Tính giá trị của $y$ theo $x=9$; $x=15$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số $k$ thì $y=kx$, nên $k$ là thương của $y$ chia cho $x$.\n\n**Bước 1.** Ý a: thay cặp giá trị $x=6$, $y=4$ vào $y=kx$ để tìm $k$.\n\n**Bước 2.** Ý b: thay $k$ vừa tìm được vào công thức $y=kx$.\n\n**Bước 3.** Ý c: thay lần lượt hai giá trị của $x$ vào công thức ở ý b.\n\n**Phần 2. Trình bày**\n\na) Vì $y$ tỉ lệ thuận với $x$ nên $y=kx$.\nThay $x=6$, $y=4$ ta được $4=k.6$ nên $k=\\dfrac{4}{6}=\\dfrac{2}{3}$.\n\nb) Công thức biểu diễn $y$ theo $x$ là $y=\\dfrac{2}{3}x$.\n\nc) Với $x=9$: $y=\\dfrac{2}{3}.9=6$.\nVới $x=15$: $y=\\dfrac{2}{3}.15=10$."
+ },
+ {
+  "ma_cau": "T1070000002985",
+  "loai": "tu_luan",
+  "de": "Cho hai đại lượng $x$ và $y$ là hai đại lượng tỉ lệ nghịch với nhau. Bảng giá trị tương ứng (năm cột, mỗi cột một cặp $(x;y)$): cột 1: $x=4$, $y=9$; cột 2: $x=2$, $y=\\dots$; cột 3: $x=\\dots$, $y=6$; cột 4: $x=\\dots$, $y=-4$; cột 5: $x=6$, $y=\\dots$.\na) Viết công thức liên hệ giữa $x$ và $y$.\nb) Điền các số thích hợp vào ô trống.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ nghịch có tích $x.y$ không đổi, bằng hệ số tỉ lệ $a$.\n\n**Bước 1.** Ý a: tính $a=x.y$ từ cột đã đủ cả hai số rồi viết $y=\\dfrac{a}{x}$.\n\n**Bước 2.** Ý b: với mỗi ô trống, dùng $x.y=a$ để tính số còn thiếu.\n\n**Bước 3.** Kiểm tra lại từng ô bằng cách nhân hai số của cùng một cột.\n\n**Chú ý:** ô trống ở hàng $x$ thì chia $a$ cho $y$, ô trống ở hàng $y$ thì chia $a$ cho $x$.\n\n**Phần 2. Trình bày**\n\na) Vì $x$ và $y$ tỉ lệ nghịch nên $x.y=a$.\nTừ cột 1: $a=4.9=36$.\nVậy $y=\\dfrac{36}{x}$.\n\nb) Cột 2: $x=2$ nên $y=\\dfrac{36}{2}=18$.\nCột 3: $y=6$ nên"
+ },
+ {
+  "ma_cau": "T1070000002798",
+  "loai": "tu_luan",
+  "de": "Cho tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$ (các tỉ số đều có nghĩa). Chứng minh:\na) $\\dfrac{2a+b}{3a-b}=\\dfrac{2c+d}{3c-d}$\nb) $\\dfrac{a^2+b^2}{a^2-b^2}=\\dfrac{c^2+d^2}{c^2-d^2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của tỉ lệ thức là $k$ rồi biểu diễn $a$, $c$ theo $k$ để mỗi vế cùng bằng một biểu thức chỉ chứa $k$.\n\n**Bước 1.** Đặt $\\dfrac{a}{b}=\\dfrac{c}{d}=k$ rồi viết $a$ và $c$ theo $k$.\n\n**Bước 2.** Ý a: thay vào từng vế, đặt $b$ (hoặc $d$) làm nhân tử chung ở tử và mẫu rồi rút gọn.\n\n**Bước 3.** Ý b: thay vào từng vế, đặt $b^2$ (hoặc $d^2$) làm nhân tử chung ở tử và mẫu rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{a}{b}=\\dfrac{c}{d}=k$ thì $a=bk$; $c=dk$.\n\na)\n\nTa có $\\dfrac{2a+b}{3a-b}=\\dfrac{2bk+b}{3bk-b}=\\dfrac{b.(2k+1)}{b.(3k-1)}=\\dfrac{2k"
+ },
+ {
+  "ma_cau": "T1070000003134",
+  "loai": "tu_luan",
+  "de": "Bạn Nam dự định mua $2$ cốc trà sữa có giá $x$ đồng/cốc và $3$ lọ sữa chua có giá $8000$ đồng/lọ.\na) Hãy viết biểu thức đại số biểu thị số tiền bạn Nam phải trả khi mua $2$ cốc trà sữa và $3$ lọ sữa chua.\nb) Cửa hàng niêm yết giá $20000$ đồng cho một cốc trà sữa. Hỏi bạn Nam mang theo $60000$ đồng có đủ tiền mua $2$ cốc trà sữa và $3$ lọ sữa chua không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền phải trả bằng tổng tiền các loại hàng, mỗi loại bằng đơn giá nhân với số lượng.\n\n**Bước 1.** Ý a: tính riêng tiền của $2$ cốc trà sữa theo $x$ và tiền của $3$ lọ sữa chua.\n\n**Bước 2.** Ý a: cộng hai khoản tiền thành một biểu thức đại số theo $x$.\n\n**Bước 3.** Ý b: thay giá niêm yết của một cốc trà sữa vào biểu thức vừa lập để tính số tiền phải trả.\n\n**Bước 4.** Ý b: so sánh số tiền đó với số tiền bạn Nam mang theo rồi kết luận có đủ hay không.\n\n**Phần 2. Trình bày**\n\na)\nSố tiền mua $2$ cốc trà sữa là $2x$ (đồng).\nSố tiền mua $3$ lọ sữa chua là $3.80"
+ },
+ {
+  "ma_cau": "T1070000003112",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên một con xúc xắc một lần. Tính xác suất của mỗi biến cố sau:\na) \"Mặt xuất hiện của xúc xắc có số chấm là ước của $5$\".\nb) \"Mặt xuất hiện của xúc xắc có số chấm là số chẵn không chia hết cho $4$\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, các mặt đều có khả năng như nhau.\n\n**Bước 1.** Ý a: liệt kê các số chấm có thể xuất hiện rồi tìm các ước của $5$ trong đó.\n\n**Bước 2.** Ý a: đếm số kết quả thuận lợi và lập tỉ số với tổng số kết quả có thể.\n\n**Bước 3.** Ý b: tìm các số chẵn rồi loại những số chia hết cho $4$, đếm số kết quả còn lại.\n\n**Bước 4.** Ý b: lập tỉ số với tổng số kết quả có thể rồi rút gọn.\n\n**Phần 2. Trình bày**\n\na)\n\nCác kết quả có thể xảy ra là: $1$; $2$; $3$; $4$; $5$; $6$, có $6$ kết quả đồng khả nă"
+ },
+ {
+  "ma_cau": "T1070000003087",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên $1$ số trong tập hợp $\\{2;3;5;6;7;8;10\\}$. Điền từ thích hợp vào chỗ trống:\na) Biến cố \"Số chọn được là số chính phương\" là biến cố …\nb) Biến cố \"Số chọn được là số nhỏ hơn $11$\" là biến cố …",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biến cố luôn xảy ra là biến cố chắc chắn, biến cố không bao giờ xảy ra là biến cố không thể.\n\n**Bước 1.** Ý a: xét từng số trong tập hợp xem số nào là bình phương của một số tự nhiên.\n\n**Bước 2.** Ý a: từ kết quả đó kết luận biến cố thuộc loại nào.\n\n**Bước 3.** Ý b: so sánh từng số trong tập hợp với $11$ rồi kết luận loại biến cố.\n\n**Phần 2. Trình bày**\n\na)\n\nCác số chính phương nhỏ là $1$; $4$; $9$; $16$; …\nTrong tập hợp $\\{2;3;5;6;7;8;10\\}$ không có số nào là số chính phương\nnên biến cố không bao giờ xảy ra.\nVậy đó là biến cố không thể.\n\nb)\n\nMọi số trong t"
+ },
+ {
+  "ma_cau": "T1070000003185",
+  "loai": "tu_luan",
+  "de": "Có $10$ tấm thẻ được đánh số từ $1$ đến $10$. Rút ngẫu nhiên một tấm thẻ từ $10$ tấm trên và kiểm tra xem số ghi trên thẻ đó là bao nhiêu. Tính xác suất của biến cố:\na) $A$: \"Trên thẻ rút ra có ghi số chẵn\".\nb) $B$: \"Trên thẻ rút ra có ghi số nguyên tố\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, vì các thẻ đều có khả năng được rút như nhau.\n\n**Bước 1.** Ý a: liệt kê các số chẵn trong các số từ $1$ đến $10$ rồi đếm.\n\n**Bước 2.** Ý a: lập tỉ số số kết quả thuận lợi với tổng số thẻ và rút gọn phân số.\n\n**Bước 3.** Ý b: liệt kê các số nguyên tố trong các số từ $1$ đến $10$, nhớ rằng $1$ không phải số nguyên tố.\n\n**Bước 4.** Ý b: lập tỉ số với tổng số thẻ rồi rút gọn phân số.\n\n**Phần 2. Trình bày**\n\na)\n\nCó $10$ kết quả có thể xảy ra, đồng khả năng.\nCác số chẵn là: $2$; $4$; "
+ },
+ {
+  "ma_cau": "T1070000003187",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $M(x)=x^3-x^2-5x+4$ và $N(x)=x-3$.\na) Tính $M(x):N(x)$.\nb) Tìm giá trị nguyên của $x$ để đa thức $M(x)$ chia hết cho đa thức $N(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia đa thức một biến theo từng bước, lấy hạng tử cao nhất của số bị chia chia cho hạng tử cao nhất của số chia, còn số dư dùng để tìm điều kiện chia hết.\n\n**Bước 1.** Ý a: chia hạng tử bậc cao nhất của $M(x)$ cho $x$, nhân kết quả với $x-3$ rồi trừ để được dư mới.\n\n**Bước 2.** Ý a: lặp lại cho đến khi dư có bậc nhỏ hơn bậc của $N(x)$, rồi viết $M(x)$ bằng thương nhân số chia cộng dư.\n\n**Bước 3.** Ý b: từ đẳng thức ở ý a nhận ra $M(x)$ chia hết cho $x-3$ khi và chỉ khi số dư chia hết cho $x-3$.\n\n**Bước 4.** Ý b: tìm các ước nguyên của số dư rồi suy ra $x$, "
+ },
+ {
+  "ma_cau": "T1070000003092",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc $1$ lần. Nêu những kết quả thuận lợi cho biến cố và tính xác suất của biến cố:\na) $A$: \"Mặt xuất hiện của xúc xắc có số chấm là số lẻ\".\nb) $B$: \"Mặt xuất hiện của xúc xắc có số chấm là hợp số\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể xảy ra.\n\n**Bước 1.** Liệt kê tất cả các kết quả có thể xảy ra khi gieo một xúc xắc.\n\n**Bước 2.** Ý a: tìm các số chấm là số lẻ rồi đếm số kết quả thuận lợi.\n\n**Bước 3.** Ý b: nhớ định nghĩa hợp số rồi tìm các số chấm là hợp số và đếm.\n\n**Bước 4.** Lập tỉ số số kết quả thuận lợi trên số kết quả có thể rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nKhi gieo một xúc xắc, có $6$ kết quả có thể xảy ra: $1$; $2$; $3$; $4$; $5$; $6$ và các kết quả này đồng khả năng.\na)\nCác kết quả thuận lợi cho b"
+ },
+ {
+  "ma_cau": "T1070000003414",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ $x=-1$ là nghiệm của các đa thức sau:\na) $f(x)=x^2-1$\nb) $g(x)=1+x^3$\nc) $h(x)=x^3+3x^2+3x+1$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** để chứng tỏ một số là nghiệm của đa thức, ta thay số đó vào đa thức và chỉ ra giá trị bằng $0$.\n\n**Bước 1.** Với mỗi đa thức, thay $x=-1$ vào đa thức.\n\n**Bước 2.** Tính cẩn thận các luỹ thừa của số $-1$, chú ý luỹ thừa bậc lẻ cho kết quả âm.\n\n**Bước 3.** Kết luận giá trị bằng $0$ nên $-1$ là nghiệm.\n\n**Phần 2. Trình bày**\n\na) $f(-1)=(-1)^2-1=1-1=0$\n\nVậy $x=-1$ là nghiệm của $f(x)$.\n\nb) $g(-1)=1+(-1)^3=1-1=0$\n\nVậy $x=-1$ là nghiệm của $g(x)$.\n\nc) $h(-1)=(-1)^3+3.(-1)^2+3.(-1)+1$\n\n$=-1+3-3+1=0$\n\nVậy $x=-1$ là nghiệm của $h(x)$."
+ },
+ {
+  "ma_cau": "T1070000003421",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng các đa thức sau không có nghiệm:\na) $f(x)=x^2+7$\nb) $g(x)=(x-4)^2+\\dfrac{2}{5}$\nc) $h(x)=(x-1)^2+x^4+2024$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đánh giá đa thức bằng tổng của các bình phương (luôn không âm) và một số dương, nên đa thức luôn lớn hơn $0$ và không thể bằng $0$.\n\n**Bước 1.** Chỉ ra các số hạng có dạng bình phương hoặc luỹ thừa bậc chẵn thì không âm.\n\n**Bước 2.** Cộng thêm số dương còn lại để chặn dưới giá trị của đa thức bằng một số dương.\n\n**Bước 3.** Kết luận đa thức luôn khác $0$ với mọi $x$ nên không có nghiệm.\n\n**Phần 2. Trình bày**\n\na) Vì $x^2\\ge0$ với mọi $x$ nên $f(x)=x^2+7\\ge7>0$ với mọi $x$.\n\nDo đó $f(x)\\ne0$ với mọi $x$, nên $f(x)$ không có nghiệm.\n\nb) Vì $(x-4)^2\\ge0$ với m"
+ },
+ {
+  "ma_cau": "T1070000003428",
+  "loai": "tu_luan",
+  "de": "Chứng tỏ rằng giá trị các biểu thức sau không phụ thuộc vào biến:\na) $(x-5)(2x+3)-2x(x-3)+(x+7)$\nb) $(x^2-5x+7)(x-2)-(x^2-3x)(x-4)-5(x-2)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn biểu thức bằng cách nhân phá ngoặc và gộp các hạng tử đồng dạng; nếu kết quả là một số thì giá trị không phụ thuộc vào biến.\n\n**Bước 1.** Nhân phá ngoặc từng tích trong biểu thức, chú ý dấu trừ đứng trước các tích.\n\n**Bước 2.** Gộp các hạng tử đồng dạng theo từng luỹ thừa của biến.\n\n**Bước 3.** Kiểm tra mọi hạng tử chứa biến đều triệt tiêu, chỉ còn một số.\n\n**Phần 2. Trình bày**\n\na) $(x-5)(2x+3)-2x(x-3)+(x+7)$\n\n$=2x^2+3x-10x-15-2x^2+6x+x+7$\n\n$=(2x^2-2x^2)+(3x-10x+6x+x)+(-15+7)$\n\n$=-8$\n\nVậy giá trị của biểu thức bằng $-8$, không phụ thuộc vào biến.\n\n"
+ },
+ {
+  "ma_cau": "T1070000003476",
+  "loai": "tu_luan",
+  "de": "Nhà bạn An có một khu vườn dạng hình chữ nhật có chiều rộng là $x$ mét, chiều dài hơn chiều rộng $2$ mét. Bên trong khu vườn có đào ao thả cá với diện tích ao nhỏ hơn diện tích khu vườn là $30\\ m^2$.\na) Viết biểu thức đại số biểu thị diện tích ao cá (viết dưới dạng đa thức thu gọn).\nb) Nếu chiều rộng khu vườn là $8$ mét thì diện tích ao cá là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích ao bằng diện tích khu vườn trừ đi phần chênh lệch $30\\ m^2$, nên cần biểu thị diện tích vườn theo $x$ trước.\n\n**Bước 1.** Ý a: viết chiều dài của khu vườn theo $x$ từ điều kiện chiều dài hơn chiều rộng $2$ mét.\n\n**Bước 2.** Ý a: lập biểu thức diện tích khu vườn rồi trừ đi $30$ và thu gọn đa thức.\n\n**Bước 3.** Ý b: thay $x=8$ vào đa thức vừa tìm và tính theo thứ tự thực hiện phép tính.\n\n**Phần 2. Trình bày**\n\na)\n\nChiều dài khu vườn là $x+2$ (m).\nDiện tích khu vườn là:\n\n$x.(x+2)=x^2+2x$ ($m^2$)\n\nVì diện tích ao nhỏ hơn diện tích khu vườn $30\\ m^2$ n"
+ },
+ {
+  "ma_cau": "T1070000003478",
+  "loai": "tu_luan",
+  "de": "Bạn Khánh cần mua $4$ cái bút bi giá $x$ đồng và $3$ quyển vở, mỗi quyển vở có giá gấp $5$ lần của một cái bút bi.\na) Viết biểu thức biểu thị số tiền bạn Khánh phải trả.\nb) Bạn Khánh mang $90000$ đồng thì có đủ để mua $4$ cái bút bi và $3$ quyển vở như trên không biết giá tiền mỗi cái bút bi là $3000$ đồng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền bằng tiền mua bút cộng tiền mua vở, trong đó giá vở được biểu thị theo giá bút.\n\n**Bước 1.** Ý a: viết giá của một quyển vở theo $x$ từ điều kiện gấp $5$ lần giá bút bi.\n\n**Bước 2.** Ý a: lập tổng số tiền mua bút và mua vở rồi thu gọn biểu thức.\n\n**Bước 3.** Ý b: thay $x=3000$ vào biểu thức rồi so sánh với số tiền bạn Khánh mang theo.\n\n**Phần 2. Trình bày**\n\na)\n\nGiá một quyển vở là $5x$ (đồng).\nSố tiền bạn Khánh phải trả là:\n\n$4.x+3.5x=4x+15x=19x$ (đồng)\n\nb)\n\nVới $x=3000$ ta có số tiền phải trả là:\n\n$19.3000=57000$ (đồng)\n\nVì $57000<90000$ nên bạn"
+ },
+ {
+  "ma_cau": "T1070000003479",
+  "loai": "tu_luan",
+  "de": "Nhân dịp lễ $30/4$ một cửa hàng đưa ra chương trình khuyến mãi giảm giá cho mặt hàng áo sơ mi và áo phông. Biết áo sơ mi đúng giá là $250000$ đồng, áo phông đúng giá là $200000$ đồng\na) Nếu áo sơ mi được giảm giá $x\\%$, áo phông được giảm giá $2x\\%$. Hãy viết biểu thức biểu thị giá tiền của mỗi loại áo sau khi giảm.\nb) Bác Hùng muốn mua $2$ chiếc áo sơ mi và $3$ chiếc áo phông trong những ngày được khuyến mãi thì phải trả số tiền là bao nhiêu nếu $x=10$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá sau khi giảm $p\\%$ bằng giá gốc nhân với $(100\\%-p\\%)$.\n\n**Bước 1.** Ý a: viết tỉ lệ phần trăm còn phải trả của từng loại áo từ mức giảm của nó.\n\n**Bước 2.** Ý a: nhân giá gốc với tỉ lệ còn phải trả rồi thu gọn thành đa thức theo $x$.\n\n**Bước 3.** Ý b: thay $x=10$ để tính giá một chiếc của từng loại áo.\n\n**Bước 4.** Ý b: nhân với số lượng mua của mỗi loại rồi cộng hai khoản tiền.\n\n**Phần 2. Trình bày**\n\na)\n\nGiá áo sơ mi sau khi giảm $x\\%$ là:\n\n$250000.(100\\%-x\\%)=250000-2500x$ (đồng)\n\nGiá áo phông sau khi giảm $2x\\%$ là:\n\n$200000.(100\\%-2x\\%)=200000-400"
+ },
+ {
+  "ma_cau": "T1070000003480",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất hoặc giá trị lớn nhất của biểu thức.\na) $A=(x-2)^2+(y+1)^2+1$\nb) $B=7-(x+3)^2$\nc) $C=\\left|2x-3\\right|-13$\nd) $D=11-\\left|2x-13\\right|$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương và giá trị tuyệt đối luôn không âm, nên mỗi biểu thức bị chặn bởi một hằng số, dấu bằng xảy ra khi phần đó bằng $0$.\n\n**Bước 1.** Ý a: dùng việc mỗi bình phương luôn không âm để đánh giá tổng cộng thêm hằng số.\n\n**Bước 2.** Ý b: đổi chiều bất đẳng thức khi nhân hai vế với $-1$ rồi đánh giá hiệu của hằng số và một bình phương.\n\n**Bước 3.** Ý c và ý d: dùng giá trị tuyệt đối luôn không âm để đánh giá, chú ý dấu của giá trị tuyệt đối trong từng biểu thức.\n\n**Bước 4.** Với mỗi ý, tìm giá trị của biến làm dấu bằng xảy ra rồi mới kết luận giá trị nhỏ "
+ },
+ {
+  "ma_cau": "T1070000003153",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $A=(5x^3-3x^2-10x+6):(5x-3)-(2x^2-x+1)$.\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thực hiện phép chia hai đa thức một biến trước, sau đó bỏ ngoặc (chú ý dấu trừ đứng trước ngoặc) rồi thu gọn.\n\n**Bước 1.** Ý a: thực hiện phép chia đa thức $5x^3-3x^2-10x+6$ cho $5x-3$ bằng cách chia từng số hạng cao nhất.\n\n**Bước 2.** Ý a: thay thương vừa tìm vào $A$, bỏ ngoặc phía sau dấu trừ bằng cách đổi dấu mọi số hạng rồi cộng các số hạng đồng dạng.\n\n**Bước 3.** Ý b: thay giá trị $x=-2$ vào biểu thức đã thu gọn của ý a.\n\n**Bước 4.** Ý b: tính lần lượt luỹ thừa rồi cộng trừ các số hạng, nhớ bình phương của số âm là số dương.\n\n**Phần 2. Trình bày**\n\na)\n"
+ },
+ {
+  "ma_cau": "T1070000003154",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $20$ tấm thẻ cùng loại được đánh số từ $1$ đến $20$. Rút ngẫu nhiên một thẻ. Tính xác suất của các biến cố sau:\na) $A$: \"Số trên thẻ rút được là số chia hết cho $3$\".\nb) $B$: \"Số trên thẻ rút được là số có chữ số $1$\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, các thẻ đều có khả năng được rút như nhau.\n\n**Bước 1.** Ý a: xác định tổng số kết quả có thể rồi liệt kê các số chia hết cho $3$ trong dãy từ $1$ đến $20$.\n\n**Bước 2.** Ý a: lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n\n**Bước 3.** Ý b: liệt kê các thẻ có ít nhất một chữ số $1$ trong số viết của nó, mỗi thẻ chỉ đếm một lần.\n\n**Bước 4.** Ý b: lập tỉ số với tổng số thẻ.\n\n**Chú ý:** số $11$ có hai chữ số $1$ nhưng chỉ là một tấm thẻ nên chỉ đếm một kết quả.\n\n"
+ },
+ {
+  "ma_cau": "T1070000003155",
+  "loai": "tu_luan",
+  "de": "Giá một chiếc bánh ngọt là $m$ nghìn đồng và số bánh chị Lan cần mua cho một bữa liên hoan là $n$ chiếc. Khi chị Lan đi mua, chủ cửa hàng đã giảm giá $1$ nghìn đồng một chiếc và chị Lan đã mua nhiều hơn số bánh cần dùng là $7$ chiếc.\na) Viết biểu thức đại số biểu thị số tiền chị Lan phải trả.\nb) Tính số tiền chị Lan phải trả nếu mỗi chiếc bánh ngọt đó giá là $15$ nghìn đồng và số bánh cần mua cho bữa tiệc là $40$ chiếc.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền phải trả bằng giá một chiếc sau khi giảm nhân với số chiếc thực tế đã mua.\n\n**Bước 1.** Ý a: viết giá một chiếc bánh sau khi được giảm theo $m$.\n\n**Bước 2.** Ý a: viết số bánh thực tế chị Lan đã mua theo $n$ rồi lập tích hai biểu thức.\n\n**Bước 3.** Ý b: thay giá trị của $m$ và $n$ mà đề cho vào biểu thức vừa lập.\n\n**Bước 4.** Ý b: tính giá trị rồi ghi đúng đơn vị nghìn đồng.\n\n**Phần 2. Trình bày**\n\na)\n\nGiá một chiếc bánh sau khi giảm là $m-1$ (nghìn đồng).\nSố bánh chị Lan đã mua là $n+7$ (chiếc).\nSố tiền chị Lan phải trả là $(m-1).(n+7)$ (nghìn đồng"
+ },
+ {
+  "ma_cau": "T1070000003060",
+  "loai": "tu_luan",
+  "de": "Một hộp có $4$ tấm thẻ cùng kích thước được in số lần lượt là $6$; $7$; $8$; $9$. Rút ra ngẫu nhiên $1$ thẻ từ hộp. Tính xác suất của các biến cố sau:\na) \"Tấm thẻ rút ra ghi số lớn hơn $9$\".\nb) \"Tấm thẻ rút ra ghi số chia hết cho $3$\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố trong trò chơi rút thẻ bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, các thẻ đều có khả năng như nhau.\n\n**Bước 1.** Ý a: liệt kê các số trên thẻ và xem có thẻ nào ghi số lớn hơn $9$ hay không.\n\n**Bước 2.** Ý a: nếu không có kết quả thuận lợi nào thì nhận ra loại biến cố và xác suất tương ứng.\n\n**Bước 3.** Ý b: tìm các thẻ ghi số chia hết cho $3$ rồi đếm số kết quả thuận lợi.\n\n**Bước 4.** Ý b: lập tỉ số với tổng số thẻ rồi rút gọn phân số.\n\n**Phần 2. Trình bày**\n\na)\n\nCác kết quả có thể xảy ra là: $6$; $7$; $8$; $9$, có $4$ k"
+ },
+ {
+  "ma_cau": "T1070000003363",
+  "loai": "tu_luan",
+  "de": "Cho hình thang có các kích thước đáy lớn, đáy bé và chiều cao lần lượt là $2x+7$; $x+5$; $x$ (đơn vị: xentimet) ($x>0$).\na) Viết công thức biểu thị diện tích của hình thang.\nb) Nếu chiều cao của hình thang bằng $5\\ cm$ thì diện tích của hình thang bằng bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** diện tích hình thang bằng nửa tích của tổng hai đáy và chiều cao.\n\n**Bước 1.** Ý a: lập tổng hai đáy rồi nhân với chiều cao và chia đôi.\n\n**Bước 2.** Ý a: nhân phá ngoặc và viết diện tích dưới dạng đa thức.\n\n**Bước 3.** Ý b: chiều cao bằng $5$ nghĩa là $x=5$, thay giá trị này vào công thức.\n\n**Phần 2. Trình bày**\n\na) Diện tích hình thang là:\n\n$S=\\dfrac{1}{2}.(2x+7+x+5).x=\\dfrac{1}{2}.(3x+12).x=\\dfrac{3}{2}x^2+6x$ ($cm^2$)\n\nb) Chiều cao bằng $5\\ cm$ nên $x=5$.\n\nDiện tích hình thang là:\n\n$S=\\dfrac{3}{2}.5^2+6.5=\\dfrac{75}{2}+30=67,5$ ($cm^2$)\n\nVậy diện tích h"
+ },
+ {
+  "ma_cau": "T1070000003164",
+  "loai": "tu_luan",
+  "de": "Bạn Lan đi mua $1$ quyển sách và $3$ quyển vở. Biết rằng giá mỗi quyển vở là $x$ (nghìn đồng), còn giá một quyển sách đắt hơn giá một quyển vở $20$ nghìn đồng.\na) Viết đa thức $A(x)$ biểu thị tổng số tiền Lan phải trả, thu gọn đa thức $A(x)$.\nb) Mẹ đưa Lan $100$ nghìn đồng. Nếu giá mỗi quyển vở là $18$ nghìn đồng, hỏi số tiền mẹ đưa có đủ để Lan thanh toán chỗ sách vở định mua không?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biểu diễn giá từng món qua $x$, cộng lại thành đa thức, rồi thay $x$ bằng giá trị đã biết để so sánh với số tiền có.\n\n**Bước 1.** Ý a: viết giá một quyển sách theo $x$ và tiền ba quyển vở theo $x$.\n\n**Bước 2.** Ý a: cộng hai khoản tiền rồi thu gọn để được đa thức $A(x)$.\n\n**Bước 3.** Ý b: thay giá một quyển vở mà đề cho vào $A(x)$ để tính tổng tiền phải trả.\n\n**Bước 4.** Ý b: so sánh tổng tiền tính được với số tiền mẹ đưa rồi kết luận.\n\n**Phần 2. Trình bày**\n\na)\n\nGiá một quyển sách là $x+20$ (nghìn đồng).\nTiền $3$ quyển vở là $3x$ (nghìn đồng).\nTổng số tiền"
+ },
+ {
+  "ma_cau": "T1070000002915",
+  "loai": "tu_luan",
+  "de": "Lập các tỉ lệ thức có thể từ đẳng thức:\na) $(-3).12=4.(-9)$\nb) $18.(-20)=(-8).45$\nc) $5.125=25.25$\nd) $4,4.1,89=9,9.0,84$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ đẳng thức $a.b=c.d$ (các số khác $0$) suy ra bốn tỉ lệ thức bằng cách chọn hai thừa số của cùng một tích làm hai ngoại tỉ hoặc hai trung tỉ.\n\n**Bước 1.** Xác nhận mỗi đẳng thức đề cho đúng bằng cách tính hai tích.\n\n**Bước 2.** Với đẳng thức $a.b=c.d$, viết các tỉ lệ thức $\\dfrac{a}{c}=\\dfrac{d}{b}$, $\\dfrac{a}{d}=\\dfrac{c}{b}$, $\\dfrac{b}{c}=\\dfrac{d}{a}$, $\\dfrac{b}{d}=\\dfrac{c}{a}$.\n\n**Bước 3.** Với ý có hai thừa số bằng nhau, loại các tỉ lệ thức trùng nhau.\n\n**Chú ý:** mỗi tỉ lệ thức lập ra phải có hai tỉ số bằng nhau, nên có thể thử lại bằng tích ché"
+ },
+ {
+  "ma_cau": "T1070000003100",
+  "loai": "tu_luan",
+  "de": "Một hộp có $52$ tấm thẻ cùng loại, mỗi thẻ ghi một trong các số $1$; $2$; $3$; $4$; …; $52$; hai thẻ khác nhau ghi số khác nhau. Rút ngẫu nhiên một tấm thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\na) $A$: \"Số xuất hiện trên tấm thẻ rút ra là số nhỏ hơn $45$ và lớn hơn $19$\".\nb) $B$: \"Số xuất hiện trên tấm thẻ rút ra là bình phương của một số tự nhiên\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố trong trò chơi rút thẻ bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, các thẻ đều có khả năng như nhau.\n\n**Bước 1.** Xác định tổng số kết quả có thể, chính là số tấm thẻ trong hộp.\n\n**Bước 2.** Ý a: tìm các số nguyên nằm giữa hai mốc đề cho rồi đếm xem có bao nhiêu số.\n\n**Bước 3.** Ý b: liệt kê các bình phương của số tự nhiên không vượt quá số lớn nhất ghi trên thẻ.\n\n**Bước 4.** Lập tỉ số số kết quả thuận lợi trên tổng số kết quả cho từng ý.\n\n**Phần 2. Trình bày**\n\na)\n\nCó $52$ kết quả có thể xảy ra, đồng khả năng.\nCác số nhỏ"
+ }
+]

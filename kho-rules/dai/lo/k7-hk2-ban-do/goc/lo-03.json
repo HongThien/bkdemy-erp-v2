@@ -1,0 +1,1611 @@
+[
+ {
+  "ma_cau": "T1070000002737",
+  "loai": "trac_nghiem",
+  "de": "Cho tỉ lệ thức $\\dfrac{x}{15}=\\dfrac{-4}{5}$ thì giá trị của $x$ là:",
+  "lua_chon": [
+   "$\\dfrac{-4}{3}$",
+   "$4$",
+   "$-12$",
+   "$-10$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn tìm một số hạng của tỉ lệ thức, nhân chéo rồi chia cho số hạng còn lại.\n\n**Bước 1.** Viết đẳng thức tích chéo từ tỉ lệ thức đã cho.\n\n**Bước 2.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Bước 3.** So kết quả với các phương án để chọn đáp án.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{x}{15}=\\dfrac{-4}{5}$ ta có $x.5=15.(-4)$\n\n$5x=-60$\n\n$x=-12$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002738",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\dfrac{a}{11}=\\dfrac{b}{15}=\\dfrac{c}{22}$ và $a+b-c=-8$ thì giá trị của $a,b,c$ lần lượt là:",
+  "lua_chon": [
+   "$a=-22;b=-30;c=-60$",
+   "$a=22;b=30;c=60$",
+   "$a=-22;b=-30;c=-44$",
+   "$a=22;b=30;c=44$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất dãy tỉ số bằng nhau để tạo tổng $a+b-c$ ở tử.\n\n**Bước 1.** Áp dụng tính chất dãy tỉ số bằng nhau với tử là $a+b-c$ để tìm giá trị chung.\n\n**Bước 2.** Nhân giá trị chung với từng mẫu để tìm $a$, $b$, $c$.\n\n**Bước 3.** Đối chiếu bộ ba số với các phương án.\n\n**Phần 2. Trình bày**\n\nÁp dụng tính chất dãy tỉ số bằng nhau:\n\n$\\dfrac{a}{11}=\\dfrac{b}{15}=\\dfrac{c}{22}=\\dfrac{a+b-c}{11+15-22}=\\dfrac{-8}{4}=-2$\n\nSuy ra $a=11.(-2)=-22$; $b=15.(-2)=-30$; $c=22.(-2)=-44$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002739",
+  "loai": "trac_nghiem",
+  "de": "Biết rằng $x:y=7:6$ và $2x-y=120$. Giá trị của $x$ và $y$ bằng:",
+  "lua_chon": [
+   "$x=105;y=90$",
+   "$x=103;y=86$",
+   "$x=110;y=100$",
+   "$x=98;y=84$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi tỉ số $x:y$ thành dãy tỉ số bằng nhau rồi tạo tổ hợp $2x-y$.\n\n**Bước 1.** Viết tỉ số $x:y=7:6$ thành hai phân số bằng nhau $\\dfrac{x}{7}=\\dfrac{y}{6}$.\n\n**Bước 2.** Nhân tử và mẫu để tử trở thành $2x$ và $y$ rồi áp dụng tính chất dãy tỉ số bằng nhau.\n\n**Bước 3.** Tìm $x$, $y$ rồi đối chiếu các phương án.\n\n**Phần 2. Trình bày**\n\nTừ $x:y=7:6$ ta có $\\dfrac{x}{7}=\\dfrac{y}{6}$ nên $\\dfrac{2x}{14}=\\dfrac{y}{6}$.\n\nÁp dụng tính chất dãy tỉ số bằng nhau:\n\n$\\dfrac{2x}{14}=\\dfrac{y}{6}=\\dfrac{2x-y}{14-6}=\\dfrac{120}{8}=15$\n\nSuy ra $x=7.15=105$; $y=6.15=90$.\n\nChọ"
+ },
+ {
+  "ma_cau": "T1070000002740",
+  "loai": "trac_nghiem",
+  "de": "Cho $y$ và $x$ là hai đại lượng tỉ lệ nghịch, biết rằng khi $x=2$ thì $y=-2$. Công thức liên hệ giữa $y$ và $x$ là:",
+  "lua_chon": [
+   "$y=2x$",
+   "$y=-\\dfrac{4}{x}$",
+   "$y=-\\dfrac{2}{x}$",
+   "$y=\\dfrac{4}{x}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ nghịch có tích $xy$ không đổi, bằng hệ số tỉ lệ $a$, và $y=\\dfrac{a}{x}$.\n\n**Bước 1.** Tính hệ số tỉ lệ $a$ bằng tích của cặp giá trị đã cho.\n\n**Bước 2.** Viết công thức $y=\\dfrac{a}{x}$ với $a$ vừa tìm.\n\n**Bước 3.** Đối chiếu công thức với các phương án.\n\n**Phần 2. Trình bày**\n\nVì $y$ và $x$ tỉ lệ nghịch nên $xy=a$.\n\nKhi $x=2$ thì $y=-2$ nên $a=2.(-2)=-4$.\n\nVậy $y=-\\dfrac{4}{x}$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002741",
+  "loai": "trac_nghiem",
+  "de": "Khi có $xy=a$ với $a$ là hằng số khác $0$, ta nói (chọn khẳng định đầy đủ nhất):",
+  "lua_chon": [
+   "$y$ tỉ lệ nghịch với $x$",
+   "$y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$",
+   "$y$ tỉ lệ thuận với $x$",
+   "$x$ tỉ lệ thuận với $y$ theo hệ số tỉ lệ $a$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tích $xy$ không đổi là dấu hiệu của hai đại lượng tỉ lệ nghịch, và hằng số đó là hệ số tỉ lệ.\n\n**Bước 1.** Nhận ra $xy=a$ là định nghĩa hai đại lượng tỉ lệ nghịch.\n\n**Bước 2.** Xác định hệ số tỉ lệ chính là hằng số $a$.\n\n**Bước 3.** Chọn phương án nêu đủ cả quan hệ và hệ số.\n\n**Phần 2. Trình bày**\n\nVì $xy=a$ ($a$ là hằng số khác $0$) nên $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$.\n\nPhương án C, D sai vì tích $xy$ không đổi chứ không phải thương không đổi.\n\nPhương án A đúng nhưng chưa nêu hệ số tỉ lệ nên không đầy đủ nhất.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002742",
+  "loai": "trac_nghiem",
+  "de": "Cho biết $x$ và $y$ là hai đại lượng tỉ lệ thuận, khi $x=5$ thì $y=15$. Hệ số tỉ lệ $k$ của $y$ đối với $x$ là:",
+  "lua_chon": [
+   "$3$",
+   "$75$",
+   "$\\dfrac{1}{3}$",
+   "$10$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số $k$ thì $k=\\dfrac{y}{x}$.\n\n**Bước 1.** Viết công thức $y=kx$ rồi suy ra $k$ bằng thương của $y$ cho $x$.\n\n**Bước 2.** Thay cặp giá trị đề cho vào công thức.\n\n**Bước 3.** Đối chiếu kết quả với các phương án.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ nên $y=kx$.\n\nSuy ra $k=\\dfrac{y}{x}=\\dfrac{15}{5}=3$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002743",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$ và $y$ là hai đại lượng tỉ lệ nghịch. Khi $x=6$ thì $y=7$. Tìm $y$ khi $x=3$.",
+  "lua_chon": [
+   "$y=\\dfrac{7}{2}$",
+   "$y=\\dfrac{20}{7}$",
+   "$y=14$",
+   "$y=\\dfrac{18}{7}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ nghịch có tích $xy$ không đổi nên $x_1y_1=x_2y_2$.\n\n**Bước 1.** Tính hệ số tỉ lệ bằng tích của cặp giá trị đã biết.\n\n**Bước 2.** Viết $y$ theo $x$ bằng hệ số vừa tìm.\n\n**Bước 3.** Thay giá trị mới của $x$ để tìm $y$.\n\n**Phần 2. Trình bày**\n\nVì $x$, $y$ tỉ lệ nghịch nên $xy=6.7=42$.\n\nKhi $x=3$ thì $y=\\dfrac{42}{3}=14$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002744",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào dưới đây là đa thức một biến?",
+  "lua_chon": [
+   "$x^2+y+1$",
+   "$x^3-2x^2+3$",
+   "$xy+x^2-3$",
+   "$xyz-yz+3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức một biến là tổng các đơn thức cùng chứa một biến duy nhất.\n\n**Bước 1.** Xác định các chữ cái biến xuất hiện trong từng phương án.\n\n**Bước 2.** Loại các phương án có từ hai chữ cái biến trở lên.\n\n**Bước 3.** Chọn phương án chỉ có một biến.\n\n**Phần 2. Trình bày**\n\nPhương án A có hai biến $x$ và $y$ nên không phải.\n\nPhương án B chỉ có biến $x$ nên là đa thức một biến.\n\nPhương án C có hai biến $x$ và $y$ nên không phải.\n\nPhương án D có ba biến $x$, $y$, $z$ nên không phải.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002745",
+  "loai": "trac_nghiem",
+  "de": "Sắp xếp $6x^3+5x^4-8x^6-3x^2+4$ theo lũy thừa giảm dần của biến ta được",
+  "lua_chon": [
+   "$-8x^6+5x^4+6x^3-3x^2+4$",
+   "$-8x^6-5x^4+6x^3-3x^2+4$",
+   "$8x^6+5x^4+6x^3-3x^2+4$",
+   "$8x^6+5x^4+6x^3+3x^2+4$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giữ nguyên dấu của mỗi hạng tử khi đổi chỗ, chỉ xếp lại theo số mũ giảm dần.\n\n**Bước 1.** Liệt kê các hạng tử kèm dấu và số mũ của chúng.\n\n**Bước 2.** Xếp các hạng tử theo số mũ từ lớn đến bé, giữ nguyên dấu.\n\n**Bước 3.** So sánh kết quả với các phương án.\n\n**Phần 2. Trình bày**\n\nCác số mũ giảm dần là $6$; $4$; $3$; $2$; $0$.\n\nTa được $-8x^6+5x^4+6x^3-3x^2+4$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002746",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $7x^{12}-8x^{10}+x^{11}-x^5+6x^6+x-10$ được sắp xếp theo lũy thừa tăng dần của biến ta được:",
+  "lua_chon": [
+   "$-10+x+x^5+6x^6-8x^{10}+x^{11}+7x^{12}$",
+   "$10+x+x^5+6x^6-8x^{10}+x^{11}+7x^{12}$",
+   "$10+x-x^5+6x^6-8x^{10}+x^{11}+7x^{12}$",
+   "$-10+x-x^5+6x^6-8x^{10}+x^{11}+7x^{12}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp theo số mũ tăng dần và giữ nguyên dấu của từng hạng tử.\n\n**Bước 1.** Ghi lại từng hạng tử cùng dấu đứng trước nó.\n\n**Bước 2.** Xếp theo số mũ từ nhỏ đến lớn, bắt đầu từ hạng tử tự do.\n\n**Bước 3.** Đối chiếu dấu của từng hạng tử với các phương án.\n\n**Phần 2. Trình bày**\n\nCác số mũ tăng dần là $0$; $1$; $5$; $6$; $10$; $11$; $12$.\n\nTa được $-10+x-x^5+6x^6-8x^{10}+x^{11}+7x^{12}$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000002747",
+  "loai": "trac_nghiem",
+  "de": "Hệ số tự do của đa thức $x^2+7x-2$ là:",
+  "lua_chon": [
+   "$2$",
+   "$7$",
+   "$-2$",
+   "$9$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hệ số tự do là hạng tử không chứa biến, kể cả dấu đứng trước nó.\n\n**Bước 1.** Tìm hạng tử không chứa biến của đa thức.\n\n**Bước 2.** Lấy cả dấu đứng trước hạng tử đó.\n\n**Bước 3.** Đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nHạng tử không chứa biến của $x^2+7x-2$ là $-2$.\n\nVậy hệ số tự do là $-2$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002748",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $5x^6+6x^5+x^4-3x^2+7$ là:",
+  "lua_chon": [
+   "$6$",
+   "$7$",
+   "$4$",
+   "$5$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hệ số cao nhất là hệ số của hạng tử có số mũ lớn nhất.\n\n**Bước 1.** Tìm hạng tử có số mũ lớn nhất của đa thức.\n\n**Bước 2.** Lấy hệ số đứng trước biến của hạng tử đó.\n\n**Bước 3.** Đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nHạng tử có số mũ lớn nhất là $5x^6$.\n\nVậy hệ số cao nhất là $5$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000002749",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A=x^4-4x^3+x-3x^2+1$. Tính giá trị của $A$ tại $x=-2$.",
+  "lua_chon": [
+   "$A=-35$",
+   "$A=53$",
+   "$A=33$",
+   "$A=35$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay $x=-2$ vào từng hạng tử, đặt số âm trong ngoặc rồi cộng trừ.\n\n**Bước 1.** Thay $x=-2$ vào đa thức và đặt $(-2)$ trong ngoặc.\n\n**Bước 2.** Tính từng luỹ thừa, chú ý dấu của luỹ thừa bậc lẻ.\n\n**Bước 3.** Cộng trừ các kết quả rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nThay $x=-2$ vào $A$ ta có:\n\n$A=(-2)^4-4.(-2)^3+(-2)-3.(-2)^2+1$\n\n$=16+32-2-12+1$\n\n$=35$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000002750",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $p(x)=-3x^7+\\dfrac{1}{2}x^5+8x+2$. Câu nào sau đây là sai:",
+  "lua_chon": [
+   "Bậc của $p(x)$ là $7$",
+   "Hệ số cao nhất của $p(x)$ là $8$",
+   "Hệ số tự do của $p(x)$ là $2$",
+   "Hệ số của các lũy thừa bậc $6$, bậc $4$, bậc $3$, bậc $2$ bằng $0$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác định bậc, hệ số cao nhất, hệ số tự do và các hạng tử khuyết rồi kiểm từng câu.\n\n**Bước 1.** Tìm hạng tử có số mũ lớn nhất để biết bậc và hệ số cao nhất.\n\n**Bước 2.** Tìm hạng tử không chứa biến để biết hệ số tự do.\n\n**Bước 3.** Kiểm từng phương án rồi chọn câu sai.\n\n**Phần 2. Trình bày**\n\nHạng tử có số mũ lớn nhất là $-3x^7$ nên bậc của $p(x)$ là $7$ và hệ số cao nhất là $-3$.\n\nPhương án A đúng.\n\nPhương án B nói hệ số cao nhất là $8$, mà hệ số cao nhất là $-3$ nên sai.\n\nPhương án C đúng vì hạng tử tự do là $2$.\n\nPhương án D đúng vì đa thức không có các "
+ },
+ {
+  "ma_cau": "T1070000002751",
+  "loai": "trac_nghiem",
+  "de": "Viết một đa thức một biến có hai hạng tử mà hệ số cao nhất là $5$, hệ số tự do là $-1$.",
+  "lua_chon": [
+   "$-x^2+5$",
+   "$5x^2-x$",
+   "$5x^3-1$",
+   "A, B, C đều sai"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức cần có hạng tử bậc cao nhất với hệ số $5$ và hạng tử tự do bằng $-1$.\n\n**Bước 1.** Với mỗi phương án, tìm hệ số cao nhất.\n\n**Bước 2.** Tìm hệ số tự do của phương án đó.\n\n**Bước 3.** Chọn phương án thoả cả hai điều kiện và có đúng hai hạng tử.\n\n**Phần 2. Trình bày**\n\nPhương án A: hệ số cao nhất là $-1$ nên sai.\n\nPhương án B: không có hạng tử tự do (hệ số tự do là $0$) nên sai.\n\nPhương án C: có hai hạng tử, hệ số cao nhất là $5$, hệ số tự do là $-1$ nên đúng.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002752",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $p(x)=x^2-16x+64$. Tính giá trị của $p(x)$ tại $x=8$. Câu nào sau đây đúng:",
+  "lua_chon": [
+   "$p(8)=0$",
+   "$p(8)=64$",
+   "$p(8)=128$",
+   "Một kết quả khác A, B, C"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** giá trị của đa thức tại một số là kết quả khi thay biến bằng số đó.\n\n**Bước 1.** Thay $x=8$ vào từng hạng tử của đa thức.\n\n**Bước 2.** Tính luỹ thừa và tích rồi cộng trừ các kết quả.\n\n**Bước 3.** Đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nThay $x=8$ vào $p(x)$ ta có:\n\n$p(8)=8^2-16.8+64$\n\n$=64-128+64$\n\n$=0$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002753",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đơn thức $\\dfrac{1}{3}x^2x^3$ là:",
+  "lua_chon": [
+   "$1$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đơn thức rồi lấy số mũ của biến.\n\n**Bước 1.** Nhân các luỹ thừa cùng cơ số $x$ bằng cách cộng số mũ.\n\n**Bước 2.** Viết đơn thức dưới dạng thu gọn.\n\n**Bước 3.** Lấy số mũ của biến làm bậc.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{1}{3}x^2x^3=\\dfrac{1}{3}x^{2+3}=\\dfrac{1}{3}x^5$\n\nnên bậc của đơn thức là $5$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000002754",
+  "loai": "trac_nghiem",
+  "de": "Tính tổng $3x^3+5x^3+\\left(-\\dfrac{1}{2}\\right)x^3$",
+  "lua_chon": [
+   "$\\dfrac{15}{2}x^3$",
+   "$15x^3$",
+   "$\\dfrac{7}{2}x^3$",
+   "$7x^3$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các đơn thức cùng phần biến $x^3$ được cộng bằng cách cộng các hệ số.\n\n**Bước 1.** Nhận ra ba đơn thức đều có phần biến $x^3$.\n\n**Bước 2.** Cộng các hệ số $3$, $5$ và $-\\dfrac{1}{2}$.\n\n**Bước 3.** Giữ nguyên phần biến rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\n$3x^3+5x^3+\\left(-\\dfrac{1}{2}\\right)x^3=\\left(3+5-\\dfrac{1}{2}\\right)x^3$\n\n$=\\dfrac{15}{2}x^3$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002755",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết $\\dfrac{x}{25}=\\dfrac{3}{5}$.",
+  "dap_an": "15",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong tỉ lệ thức, tích hai ngoại tỉ bằng tích hai trung tỉ.\n\n**Bước 1.** Viết đẳng thức tích chéo từ tỉ lệ thức đã cho.\n\n**Bước 2.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Bước 3.** Viết kết luận giá trị của $x$ vừa tìm được.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{25}=\\dfrac{3}{5}$\n\n$5x=25.3$\n\n$x=15$.\n\nVậy $x=15$."
+ },
+ {
+  "ma_cau": "T1070000002756",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết $\\dfrac{x}{-16}=\\dfrac{15}{20}$.",
+  "dap_an": "-12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn vế phải rồi dùng tích chéo, hoặc nhân chéo ngay.\n\n**Bước 1.** Rút gọn phân số ở vế phải cho gọn.\n\n**Bước 2.** Viết đẳng thức tích chéo rồi chia hai vế cho hệ số của $x$.\n\n**Bước 3.** Chú ý dấu âm ở mẫu khi nhân chéo rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{-16}=\\dfrac{15}{20}=\\dfrac{3}{4}$\n\n$4x=(-16).3$\n\n$x=-12$.\n\nVậy $x=-12$."
+ },
+ {
+  "ma_cau": "T1070000002757",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết $\\dfrac{x-2}{3}=\\dfrac{4}{5}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** coi $x-2$ như một số hạng của tỉ lệ thức rồi dùng tích chéo.\n\n**Bước 1.** Viết đẳng thức tích chéo với số hạng $x-2$.\n\n**Bước 2.** Tìm $x-2$ rồi chuyển vế để tìm $x$.\n\n**Bước 3.** Quy đồng để cộng phân số với số nguyên rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x-2}{3}=\\dfrac{4}{5}$\n\n$5.(x-2)=3.4$\n\n$x-2=\\dfrac{12}{5}$\n\n$x=\\dfrac{12}{5}+2=\\dfrac{22}{5}$.\n\nVậy $x=\\dfrac{22}{5}$."
+ },
+ {
+  "ma_cau": "T1070000002762",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết $\\dfrac{x-2}{-27}=\\dfrac{-3}{x-2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân chéo cho ra bình phương của $x-2$ bằng một số, từ đó có hai trường hợp.\n\n**Bước 1.** Nhận thấy $x-2$ khác $0$ vì nằm ở mẫu.\n\n**Bước 2.** Viết đẳng thức tích chéo để được $(x-2)^2$ bằng một số.\n\n**Bước 3.** Tìm hai giá trị của $x-2$ rồi suy ra $x$.\n\n**Phần 2. Trình bày**\n\nĐiều kiện $x-2\\ne0$.\n\n$\\dfrac{x-2}{-27}=\\dfrac{-3}{x-2}$\n\n$(x-2).(x-2)=(-27).(-3)$\n\n$(x-2)^2=81$\n\n$x-2=9$ hoặc $x-2=-9$\n\n$x=11$ hoặc $x=-7$ (thoả điều kiện).\n\nVậy $x\\in\\{11;-7\\}$."
+ },
+ {
+  "ma_cau": "T1070000002767",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y$ biết $2x=3y$ và $x+y=10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi đẳng thức tích $2x=3y$ thành dãy tỉ số bằng nhau.\n\n**Bước 1.** Chia hai vế của $2x=3y$ cho $6$ để được hai tỉ số bằng nhau.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tử là $x+y$.\n\n**Bước 3.** Tìm giá trị chung rồi suy ra $x$ và $y$.\n\n**Phần 2. Trình bày**\n\nTừ $2x=3y$ ta có $\\dfrac{x}{3}=\\dfrac{y}{2}$.\n\nÁp dụng tính chất dãy tỉ số bằng nhau:\n\n$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{x+y}{3+2}=\\dfrac{10}{5}=2$\n\nSuy ra $x=3.2=6$; $y=2.2=4$.\n\nVậy $x=6$; $y=4$."
+ },
+ {
+  "ma_cau": "T1070000002771",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y$ biết $\\dfrac{x}{5}=\\dfrac{y}{4}$ và $x^2y=100$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung $k$ của hai tỉ số rồi biểu diễn $x$, $y$ theo $k$.\n\n**Bước 1.** Đặt $\\dfrac{x}{5}=\\dfrac{y}{4}=k$ để viết $x$ và $y$ theo $k$.\n\n**Bước 2.** Thay vào điều kiện $x^2y=100$ để tìm $k^3$.\n\n**Bước 3.** Tìm $k$ rồi suy ra $x$ và $y$.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{x}{5}=\\dfrac{y}{4}=k$ thì $x=5k$; $y=4k$.\n\nTừ $x^2y=100$ ta có $(5k)^2.4k=100$\n\n$25k^2.4k=100$\n\n$100k^3=100$\n\n$k^3=1$ nên $k=1$.\n\nSuy ra $x=5$; $y=4$.\n\nVậy $x=5$; $y=4$."
+ },
+ {
+  "ma_cau": "T1070000002776",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{4}$ và $x.y.z=648$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung $k$ rồi biểu diễn $x$, $y$, $z$ theo $k$.\n\n**Bước 1.** Đặt giá trị chung của ba tỉ số là $k$ để viết $x$, $y$, $z$ theo $k$.\n\n**Bước 2.** Thay vào điều kiện $x.y.z=648$ để tìm $k^3$.\n\n**Bước 3.** Tìm giá trị của $k$ rồi suy ra $x$, $y$, $z$.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{4}=k$ thì $x=2k$; $y=3k$; $z=4k$.\n\nTừ $x.y.z=648$ ta có $2k.3k.4k=648$\n\n$24k^3=648$\n\n$k^3=27$ nên $k=3$.\n\nSuy ra $x=6$; $y=9$; $z=12$.\n\nVậy $x=6$; $y=9$; $z=12$."
+ },
+ {
+  "ma_cau": "T1070000002781",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $Q(x)=-6x^3-2x+3-2x+x^2-2$.\na) Thu gọn đa thức $Q(x)$.\nb) Tìm bậc, hệ số cao nhất, hệ số tự do của đa thức $Q(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gộp các hạng tử đồng dạng rồi đọc bậc và các hệ số từ đa thức đã thu gọn.\n\n**Bước 1.** Ý a: nhóm các hạng tử cùng số mũ của $x$ và cộng các hệ số.\n\n**Bước 2.** Ý a: sắp xếp kết quả theo luỹ thừa giảm dần của biến.\n\n**Bước 3.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ đa thức đã thu gọn.\n\n**Phần 2. Trình bày**\n\na)\n\n$Q(x)=-6x^3-2x+3-2x+x^2-2$\n\n$=-6x^3+x^2+(-2x-2x)+(3-2)$\n\n$=-6x^3+x^2-4x+1$.\n\nb)\n\nĐa thức $Q(x)=-6x^3+x^2-4x+1$ có bậc là $3$.\n\nHệ số cao nhất là $-6$.\n\nHệ số tự do là $1$."
+ },
+ {
+  "ma_cau": "T1070000002790",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $M(x)=2x^3-5x^2+\\dfrac{5}{7}x-4$ và $N(x)=-2x^3+x^2-\\dfrac{5}{7}x+8$.\na) Tính $A(x)=M(x)+N(x)$; $B(x)=M(x)-N(x)$.\nb) Tìm nghiệm của $A(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng trừ đa thức bằng cách cộng trừ các hạng tử cùng số mũ, rồi cho $A(x)=0$ để tìm nghiệm.\n\n**Bước 1.** Ý a: viết tổng $M(x)+N(x)$ rồi gộp các hạng tử cùng số mũ.\n\n**Bước 2.** Ý a: viết hiệu $M(x)-N(x)$, nhớ đổi dấu mọi hạng tử của $N(x)$ khi phá ngoặc.\n\n**Bước 3.** Ý b: cho $A(x)=0$ rồi giải phương trình.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=M(x)+N(x)$\n\n$=(2x^3-2x^3)+(-5x^2+x^2)+\\left(\\dfrac{5}{7}x-\\dfrac{5}{7}x\\right)+(-4+8)$\n\n$=-4x^2+4$.\n\n$B(x)=M(x)-N(x)$\n\n$=(2x^3+2x^3)+(-5x^2-x^2)+\\left(\\dfrac{5}{7}x+\\dfrac{5}{7}x\\right)+(-4-8)$\n\n$=4x^3-6x^2+\\dfrac{10}{7}"
+ },
+ {
+  "ma_cau": "T1070000002791",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A(x)=6x^2+7x-5+2x^3-4x^2-1-3x$ và $B(x)=x^3-2x^2+2x+3x^2-3x^3+6$.\na) Thu gọn và sắp xếp các hạng tử của mỗi đa thức theo luỹ thừa giảm dần của biến.\nb) Tính $A(x)+B(x)$; $A(x)-B(x)$.\nc) Tìm nghiệm của đa thức $A(x)+B(x)$.\nd) Tìm bậc của $A(x)$ và hệ số cao nhất của $B(x)$.\ne) Tính $A(2)$; $B(-3)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn và sắp xếp từng đa thức trước, rồi dùng dạng đã sắp xếp cho mọi ý sau.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng và sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: cộng và trừ hai đa thức đã sắp xếp theo từng số mũ.\n\n**Bước 3.** Ý c: cho tổng $A(x)+B(x)$ bằng $0$ và đặt nhân tử chung để tìm nghiệm.\n\n**Bước 4.** Ý d: đọc bậc của $A(x)$ và hệ số cao nhất của $B(x)$ từ dạng đã sắp xếp.\n\n**Bước 5.** Ý e: thay giá trị của biến vào đa thức, đặt số âm trong ngoặc.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=2x^3+(6x^2-4x^2)+(7x-3x)+(-5-1)=2x^3+2x^2+4x-6$.\n\n$B(x)=(x"
+ },
+ {
+  "ma_cau": "T1070000002792",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $C(x)=2x^3-x+7-x^3+3x^2-1$ và $D(x)=-x^3-8-x^2+2x-x^2+2$.\na) Thu gọn và sắp xếp các hạng tử của mỗi đa thức theo luỹ thừa giảm dần của biến.\nb) Tìm bậc của $C(x)$ và hệ số tự do của $D(x)$.\nc) Tính $C(2)$; $D(-1)$.\nd) Tính $C(x)+D(x)$; $C(x)-D(x)$.\ne) Tìm $x$ biết $C(x)=-D(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn và sắp xếp trước, rồi chuyển điều kiện $C(x)=-D(x)$ thành $C(x)+D(x)=0$.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng và sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b, c: đọc bậc, hệ số tự do và thay giá trị của biến vào đa thức đã thu gọn.\n\n**Bước 3.** Ý d: cộng trừ hai đa thức theo từng số mũ.\n\n**Bước 4.** Ý e: chuyển vế để dùng tổng $C(x)+D(x)$ đã tính ở ý d rồi giải phương trình tích.\n\n**Phần 2. Trình bày**\n\na)\n\n$C(x)=(2x^3-x^3)+3x^2-x+(7-1)=x^3+3x^2-x+6$.\n\n$D(x)=-x^3+(-x^2-x^2)+2x+(-8+2)=-x^3-2x^2+2x-6$.\n\nb)\n\n$C(x)$ có bậc là $3$.\n\nHệ số tự do c"
+ },
+ {
+  "ma_cau": "T1070000002793",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=9-x^5+2x-2x^4-2x^3-2x^2-5x^4$ và $B(x)=x^5-3+x^2+7x^4+2x^3+x^2-4x$.\na) Sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến.\nb) Tìm đa thức $H(x)$ sao cho $H(x)-B(x)=A(x)$.\nc) Tìm đa thức $Q(x)$ sao cho $Q(x)+B(x)=A(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gộp đồng dạng rồi sắp xếp, sau đó đưa mỗi ý về một phép cộng hoặc trừ hai đa thức.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng và sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: từ $H(x)-B(x)=A(x)$ suy ra $H(x)$ bằng tổng $A(x)+B(x)$.\n\n**Bước 3.** Ý c: từ $Q(x)+B(x)=A(x)$ suy ra $Q(x)$ bằng hiệu $A(x)-B(x)$.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=-x^5+(-2x^4-5x^4)-2x^3-2x^2+2x+9=-x^5-7x^4-2x^3-2x^2+2x+9$.\n\n$B(x)=x^5+7x^4+2x^3+(x^2+x^2)-4x-3=x^5+7x^4+2x^3+2x^2-4x-3$.\n\nb)\n\nTừ $H(x)-B(x)=A(x)$ suy ra $H(x)=A(x)+B(x)$\n\n$=(-x^5+x^5)+(-7x^4+7x^4)+(-2x^3+2x^3)+(-2x^2+2x"
+ },
+ {
+  "ma_cau": "T1070000002794",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức $A(x)=2x^3-x+2+x^3+3x^2-1$ và $B(x)=-x^2+4x-2+x^3+4x^2-x+1$.\na) Thu gọn và sắp xếp các hạng tử của mỗi đa thức theo luỹ thừa giảm dần của biến.\nb) Tính $A(x)+B(x)$; $A(x)-B(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn và sắp xếp từng đa thức rồi cộng, trừ theo từng số mũ.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của từng đa thức.\n\n**Bước 2.** Ý a: sắp xếp theo số mũ giảm dần.\n\n**Bước 3.** Ý b: cộng và trừ hai đa thức đã sắp xếp, chú ý đổi dấu khi trừ.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=(2x^3+x^3)+3x^2-x+(2-1)=3x^3+3x^2-x+1$.\n\n$B(x)=x^3+(-x^2+4x^2)+(4x-x)+(-2+1)=x^3+3x^2+3x-1$.\n\nb)\n\n$A(x)+B(x)=(3x^3+x^3)+(3x^2+3x^2)+(-x+3x)+(1-1)=4x^3+6x^2+2x$.\n\n$A(x)-B(x)=(3x^3-x^3)+(3x^2-3x^2)+(-x-3x)+(1+1)=2x^3-4x+2$."
+ },
+ {
+  "ma_cau": "T1070000002795",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $M(x)=5x^2+7x-5+2x^3-x^2-1-3x$ và $N(x)=x^3-x^2+2x-3x^2-3x^3+3$.\na) Sắp xếp mỗi hạng tử của mỗi đa thức theo luỹ thừa tăng dần của biến.\nb) Tính $M(-1)$; $N(-2)$.\nc) Tính $M(x)+N(x)$; $M(x)-N(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn trước, rồi sắp xếp theo luỹ thừa tăng dần và dùng dạng đó cho các ý sau.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng rồi sắp xếp theo số mũ tăng dần.\n\n**Bước 2.** Ý b: thay giá trị của biến vào đa thức, đặt số âm trong ngoặc.\n\n**Bước 3.** Ý c: cộng trừ hai đa thức theo từng số mũ.\n\n**Phần 2. Trình bày**\n\na)\n\n$M(x)=2x^3+(5x^2-x^2)+(7x-3x)+(-5-1)=-6+4x+4x^2+2x^3$.\n\n$N(x)=(x^3-3x^3)+(-x^2-3x^2)+2x+3=3+2x-4x^2-2x^3$.\n\nb)\n\n$M(-1)=-6+4.(-1)+4.(-1)^2+2.(-1)^3=-6-4+4-2=-8$.\n\n$N(-2)=3+2.(-2)-4.(-2)^2-2.(-2)^3=3-4-16+16=-1$.\n\nc)\n\n$M(x)+N(x)=(-6+3)+(4x+2x)+(4x"
+ },
+ {
+  "ma_cau": "T1070000002796",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=1+5x^3+9x-2x^4-3x^3-2x^2+3x^4-9x+2x^2-3x^3$.\na) Sắp xếp các hạng tử của đa thức theo luỹ thừa tăng dần của biến.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức.\nc) Tính $A(-2)$; $A(3)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức trước, vì nhiều hạng tử triệt tiêu nhau, rồi dùng dạng thu gọn cho mọi ý.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng và sắp xếp theo số mũ tăng dần.\n\n**Bước 2.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ đa thức đã thu gọn.\n\n**Bước 3.** Ý c: thay giá trị của biến vào đa thức đã thu gọn, đặt số âm trong ngoặc.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=1+(5x^3-3x^3-3x^3)+(9x-9x)+(-2x^4+3x^4)+(-2x^2+2x^2)$\n\n$=1-x^3+x^4$.\n\nb)\n\nĐa thức $A(x)=x^4-x^3+1$ có bậc là $4$.\n\nHệ số cao nhất là $1$.\n\nHệ số tự do là $1$.\n\nc)\n\n$A(-2)=(-2)^4-(-2)^3+1=16+8+1=25"
+ },
+ {
+  "ma_cau": "T1070000002797",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A(x)=2x^3-x+10-5x^3+3x^2-1$ và $B(x)=x^2+6x-4+3x^3-4x^2-2x+1$.\na) Thu gọn và sắp xếp theo luỹ thừa giảm dần của biến trong mỗi đa thức.\nb) Tính $A(x)+B(x)$; $A(x)-B(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn và sắp xếp từng đa thức rồi cộng, trừ theo từng số mũ.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của từng đa thức.\n\n**Bước 2.** Ý a: sắp xếp theo số mũ giảm dần.\n\n**Bước 3.** Ý b: cộng và trừ hai đa thức đã sắp xếp, chú ý đổi dấu khi trừ.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=(2x^3-5x^3)+3x^2-x+(10-1)=-3x^3+3x^2-x+9$.\n\n$B(x)=3x^3+(x^2-4x^2)+(6x-2x)+(-4+1)=3x^3-3x^2+4x-3$.\n\nb)\n\n$A(x)+B(x)=(-3x^3+3x^3)+(3x^2-3x^2)+(-x+4x)+(9-3)=3x+6$.\n\n$A(x)-B(x)=(-3x^3-3x^3)+(3x^2+3x^2)+(-x-4x)+(9+3)=-6x^3+6x^2-5x+12$."
+ },
+ {
+  "ma_cau": "T1070000002801",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{3}{2}=\\dfrac{c}{d}$ thì:",
+  "lua_chon": [
+   "$3c=2d$.",
+   "$3d=2c$.",
+   "$3:d=2:c$",
+   "$cd=6$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ tỉ lệ thức suy ra tích chéo bằng nhau.\n\n**Bước 1.** Viết đẳng thức tích chéo của tỉ lệ thức đã cho.\n\n**Bước 2.** Viết tích chéo của từng phương án.\n\n**Bước 3.** Chọn phương án trùng với đẳng thức ở bước 1.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{3}{2}=\\dfrac{c}{d}$ ta có $3d=2c$.\n\nPhương án A cho $3c=2d$ nên sai.\n\nPhương án C cho $3c=2d$ nên sai.\n\nPhương án D không suy ra được từ tỉ lệ thức nên sai.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002803",
+  "loai": "trac_nghiem",
+  "de": "Từ tỉ lệ thức $\\dfrac{x}{y}=\\dfrac{2}{5}$ suy ra:",
+  "lua_chon": [
+   "$\\dfrac{x}{y}=\\dfrac{x+2}{y+5}$",
+   "$\\dfrac{x}{y}=\\dfrac{x+5}{y+2}$",
+   "$\\dfrac{x}{y}=\\dfrac{x+2}{y-5}$",
+   "$\\dfrac{x}{5}=\\dfrac{y}{2}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai phân số bằng nhau khi tích chéo bằng nhau, nên so tích chéo của từng phương án với điều kiện $5x=2y$.\n\n**Bước 1.** Từ tỉ lệ thức đã cho viết điều kiện tích chéo giữa $x$ và $y$.\n\n**Bước 2.** Với mỗi phương án, viết tích chéo của nó rồi rút gọn.\n\n**Bước 3.** Chọn phương án mà tích chéo luôn suy ra được từ điều kiện ở bước 1.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{x}{y}=\\dfrac{2}{5}$ ta có $5x=2y$.\n\nPhương án A: $x.(y+5)=y.(x+2)$ tương đương $5x=2y$ nên đúng.\n\nPhương án B: $x.(y+2)=y.(x+5)$ tương đương $2x=5y$ nên sai.\n\nPhương án C: $x.(y-5)=y.(x+2)$ tương đư"
+ },
+ {
+  "ma_cau": "T1070000002804",
+  "loai": "trac_nghiem",
+  "de": "Cho ba số $a$; $b$; $c$ tỉ lệ với $2;5;3$ ta có dãy tỉ số",
+  "lua_chon": [
+   "$\\dfrac{a}{2}=\\dfrac{b}{3}=\\dfrac{c}{5}$",
+   "$\\dfrac{a}{5}=\\dfrac{b}{3}=\\dfrac{c}{2}$",
+   "$\\dfrac{a}{3}=\\dfrac{b}{5}=\\dfrac{c}{2}$",
+   "$\\dfrac{a}{2}=\\dfrac{b}{5}=\\dfrac{c}{3}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các số tỉ lệ với một bộ số thì thương của mỗi số cho số tương ứng đều bằng nhau.\n\n**Bước 1.** Ghép từng số $a$, $b$, $c$ với số đứng cùng thứ tự trong dãy $2;5;3$.\n\n**Bước 2.** Viết các tỉ số bằng nhau theo thứ tự đó.\n\n**Bước 3.** Đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nVì $a$; $b$; $c$ tỉ lệ với $2;5;3$\n\nnên $\\dfrac{a}{2}=\\dfrac{b}{5}=\\dfrac{c}{3}$.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000002809",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức $A(x)=2x^2+5x^3+9-x$ và $D(x)=3x-5+2x^2+5x^3$.\na) Sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến.\nb) Tính $A(x)+D(x)$; $A(x)-D(x)$.\nc) Tìm nghiệm của đa thức $A(x)-D(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp từng đa thức, cộng trừ theo từng số mũ rồi cho hiệu bằng $0$ để tìm nghiệm.\n\n**Bước 1.** Ý a: sắp xếp các hạng tử theo số mũ giảm dần, giữ nguyên dấu.\n\n**Bước 2.** Ý b: cộng và trừ hai đa thức theo từng số mũ, nhớ đổi dấu khi trừ.\n\n**Bước 3.** Ý c: cho đa thức $A(x)-D(x)$ bằng $0$ rồi giải phương trình bậc nhất.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=5x^3+2x^2-x+9$.\n\n$D(x)=5x^3+2x^2+3x-5$.\n\nb)\n\n$A(x)+D(x)=(5x^3+5x^3)+(2x^2+2x^2)+(-x+3x)+(9-5)=10x^3+4x^2+2x+4$.\n\n$A(x)-D(x)=(5x^3-5x^3)+(2x^2-2x^2)+(-x-3x)+(9+5)=-4x+14$.\n\nc)\n\nCho $A(x)-D(x)=0$ thì $-4x+14=0"
+ },
+ {
+  "ma_cau": "T1070000002812",
+  "loai": "trac_nghiem",
+  "de": "Tỉ số của hai số là $\\dfrac{2}{3}$. Biết số bé là $6$. Số lớn là",
+  "lua_chon": [
+   "$9$",
+   "$12$",
+   "$4$",
+   "$8$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tỉ số của số bé và số lớn bằng $\\dfrac{2}{3}$ nên số bé bằng $\\dfrac{2}{3}$ số lớn.\n\n**Bước 1.** Gọi số lớn là $x$ rồi lập đẳng thức giữa tỉ số và số bé đã cho.\n\n**Bước 2.** Áp dụng tính chất của tỉ lệ thức để tính $x$.\n\n**Bước 3.** So sánh kết quả với các phương án và nhớ số lớn phải lớn hơn số bé.\n\n**Phần 2. Trình bày**\n\nGọi số lớn là $x$.\n\nSố bé là $6$ nên $\\dfrac{6}{x}=\\dfrac{2}{3}$.\n\nSuy ra $x=\\dfrac{6.3}{2}=9$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002815",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\dfrac{a}{b}=\\dfrac{c}{d}$. Khi đó ta có",
+  "lua_chon": [
+   "$\\dfrac{a}{d}=\\dfrac{c}{b}$",
+   "$\\dfrac{a}{b}=\\dfrac{ac}{bd}$",
+   "$\\dfrac{a}{b}=\\dfrac{a+c}{b-d}$",
+   "$\\dfrac{a}{b}=\\dfrac{2a-c}{2b-d}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt $\\dfrac{a}{b}=\\dfrac{c}{d}=k$ rồi biểu diễn $a$, $c$ theo $k$ để kiểm tra từng đẳng thức.\n\n**Bước 1.** Đặt giá trị chung của hai tỉ số bằng $k$ để viết $a=bk$ và $c=dk$.\n\n**Bước 2.** Thay vào vế phải của từng phương án và rút gọn xem có bằng $k$ không.\n\n**Bước 3.** Với phương án không đúng, thử một cặp số cụ thể để chỉ ra đẳng thức sai.\n\n**Chú ý:** tính chất đúng của dãy tỉ số bằng nhau là cộng hoặc trừ cùng chiều, chứ không phải cộng tử rồi trừ mẫu.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{a}{b}=\\dfrac{c}{d}=k$ nên $a=bk$, $c=dk$.\n\nKhi đó $\\dfrac{2a-c}{2b-d"
+ },
+ {
+  "ma_cau": "T1070000002818",
+  "loai": "trac_nghiem",
+  "de": "Cho $b$ tỉ lệ thuận với $a$ theo hệ số tỉ lệ $12$, $b$ tỉ lệ nghịch với $c$ theo hệ số tỉ lệ $24$. Khi đó ta có",
+  "lua_chon": [
+   "$a$ tỉ lệ thuận với $c$ theo hệ số tỉ lệ $2$.",
+   "$a$ tỉ lệ nghịch với $c$ theo hệ số tỉ lệ $2$.",
+   "$a$ tỉ lệ thuận với $c$ theo hệ số tỉ lệ $\\dfrac{1}{2}$.",
+   "$a$ tỉ lệ nghịch với $c$ theo hệ số tỉ lệ $\\dfrac{1}{2}$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết hai công thức của $b$ theo $a$ và theo $c$ rồi cho hai biểu thức của $b$ bằng nhau.\n\n**Bước 1.** Viết công thức tỉ lệ thuận của $b$ với $a$ và công thức tỉ lệ nghịch của $b$ với $c$.\n\n**Bước 2.** Cho hai vế phải bằng nhau để tìm quan hệ trực tiếp giữa $a$ và $c$.\n\n**Bước 3.** Nhận ra dạng tích hay dạng thương rồi chọn phương án.\n\n**Phần 2. Trình bày**\n\nVì $b$ tỉ lệ thuận với $a$ theo hệ số $12$ nên $b=12a$.\n\nVì $b$ tỉ lệ nghịch với $c$ theo hệ số $24$ nên $b.c=24$, tức $b=\\dfrac{24}{c}$.\n\nSuy ra $12a=\\dfrac{24}{c}$ nên $a.c=2$.\n\nVậy $a$ tỉ lệ nghịch vớ"
+ },
+ {
+  "ma_cau": "T1070000002823",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong tỉ lệ thức sau: $\\dfrac{x^2}{12}=\\dfrac{27}{64}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm $x^2$ từ tỉ lệ thức rồi khai căn, nhớ $x^2=a^2$ cho hai giá trị của $x$.\n\n**Bước 1.** Nhân chéo để tính giá trị của $x^2$ dưới dạng phân số.\n\n**Bước 2.** Viết $x^2$ thành bình phương của một phân số.\n\n**Bước 3.** Kết luận hai giá trị đối nhau của $x$.\n\n**Chú ý:** bình phương của số âm cũng là số dương nên không được bỏ sót nghiệm âm.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x^2}{12}=\\dfrac{27}{64}$\n\nSuy ra $x^2=\\dfrac{12.27}{64}=\\dfrac{81}{16}=\\left(\\dfrac{9}{4}\\right)^2$.\n\nDo đó $x=\\dfrac{9}{4}$ hoặc $x=-\\dfrac{9}{4}$.\n\nVậy $x\\in\\left\\{\\dfrac{9}{4};-\\dfrac{9}{4"
+ },
+ {
+  "ma_cau": "T1070000002824",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong tỉ lệ thức sau: $\\dfrac{12}{2\\left|x+5\\right|}=\\dfrac{2}{27}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân chéo để cô lập giá trị tuyệt đối $|x+5|$ rồi xét hai trường hợp của biểu thức trong dấu giá trị tuyệt đối.\n\n**Bước 1.** Viết tích chéo để thu được đẳng thức chứa $|x+5|$.\n\n**Bước 2.** Chia cho hệ số để tính giá trị của $|x+5|$.\n\n**Bước 3.** Phá dấu giá trị tuyệt đối theo hai trường hợp rồi giải từng phương trình.\n\n**Chú ý:** mẫu $2|x+5|$ phải khác $0$, điều này đã thoả mãn vì $|x+5|$ tìm được khác $0$.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{12}{2\\left|x+5\\right|}=\\dfrac{2}{27}$\n\nSuy ra $2.2\\left|x+5\\right|=12.27$\n\n$4\\left|x+5\\right|=324$\n\n$\\left|x+5\\right|=81"
+ },
+ {
+  "ma_cau": "T1070000002827",
+  "loai": "tu_luan",
+  "de": "Tìm hai số $x$, $y$ biết: $5x=7y$ và $2x+y=-57$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa đẳng thức $5x=7y$ về dãy tỉ số bằng nhau bằng cách chia hai vế cho một bội chung của $5$ và $7$.\n\n**Bước 1.** Chia hai vế của $5x=7y$ cho $35$ để có hai tỉ số bằng nhau.\n\n**Bước 2.** Nhân tử và mẫu để tử trở thành $2x$ và $y$.\n\n**Bước 3.** Dùng tính chất dãy tỉ số bằng nhau với tổng hai tử rồi tính $x$, $y$.\n\n**Phần 2. Trình bày**\n\nTừ $5x=7y$ suy ra $\\dfrac{x}{7}=\\dfrac{y}{5}$, do đó $\\dfrac{2x}{14}=\\dfrac{y}{5}$.\n\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n\n$\\dfrac{2x}{14}=\\dfrac{y}{5}=\\dfrac{2x+y}{14+5}=\\dfrac{-57}{19}=-3$.\n\nSuy ra $x=\\dfrac{-3.14}{2}"
+ },
+ {
+  "ma_cau": "T1070000002835",
+  "loai": "tu_luan",
+  "de": "Tìm $a$, $b$, $c$ biết: $\\dfrac{a}{3}=\\dfrac{b}{7}=\\dfrac{c}{5}$ và $a^2-b^2+c^2=-60$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung bằng $k$ rồi thay vào điều kiện bậc hai để tìm $k^2$.\n\n**Bước 1.** Đặt giá trị chung của ba tỉ số bằng $k$ và viết $a$, $b$, $c$ theo $k$.\n\n**Bước 2.** Thay vào $a^2-b^2+c^2=-60$ để lập phương trình chứa $k^2$.\n\n**Bước 3.** Xét cả hai giá trị của $k$ rồi tính các bộ ba số tương ứng.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{a}{3}=\\dfrac{b}{7}=\\dfrac{c}{5}=k$, suy ra $a=3k$; $b=7k$; $c=5k$.\n\nTừ $a^2-b^2+c^2=-60$ ta có $9k^2-49k^2+25k^2=-60$\n\n$-15k^2=-60$\n\n$k^2=4$ nên $k=2$ hoặc $k=-2$.\n\nVới $k=2$: $a=6$; $b=14$; $c=10$.\n\nVới $k=-2$: $a=-6$; $b=-1"
+ },
+ {
+  "ma_cau": "T1070000002836",
+  "loai": "tu_luan",
+  "de": "Tìm $a$, $b$, $c$ biết: $\\dfrac{a-1}{2}=\\dfrac{b-2}{3}=\\dfrac{c-3}{4}$ và $a-2b+3c=14$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân các tử $a-1$, $b-2$, $c-3$ với $1$, $-2$, $3$ để tổng hợp thành biểu thức $a-2b+3c$ cộng với một hằng số.\n\n**Bước 1.** Nhân tử và mẫu của từng tỉ số theo các hệ số của biểu thức đã cho.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau rồi tính tử đã gộp.\n\n**Bước 3.** Tìm giá trị chung, suy ra $a-1$, $b-2$, $c-3$ rồi tính $a$, $b$, $c$.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{a-1}{2}=\\dfrac{b-2}{3}=\\dfrac{c-3}{4}$ nên $\\dfrac{a-1}{2}=\\dfrac{-2(b-2)}{-6}=\\dfrac{3(c-3)}{12}$.\n\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n\n$\\dfrac{a-1}{2}=\\dfrac{-2(b-2)}{-6}"
+ },
+ {
+  "ma_cau": "T1070000002838",
+  "loai": "tu_luan",
+  "de": "Tìm $a$, $b$, $c$ biết: $\\dfrac{2a}{3}=\\dfrac{3b}{4}=\\dfrac{4c}{5}$ và $a+b+c=49$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia các tỉ số cho hệ số của $a$, $b$, $c$ để tử chỉ còn $a$, $b$, $c$ rồi dùng tính chất dãy tỉ số bằng nhau.\n\n**Bước 1.** Viết lại mỗi tỉ số dưới dạng ẩn chia cho một phân số.\n\n**Bước 2.** Quy đồng các mẫu mới để dãy tỉ số có mẫu là số nguyên.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $a+b+c$ rồi tính từng số.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{2a}{3}=\\dfrac{3b}{4}=\\dfrac{4c}{5}$ nên $a:\\dfrac{3}{2}=b:\\dfrac{4}{3}=c:\\dfrac{5}{4}$.\n\nQuy đồng mẫu với $12$: $a:\\dfrac{18}{12}=b:\\dfrac{16}{12}=c:\\dfrac{15}{12}$, suy ra $\\dfrac{a}{18}=\\dfra"
+ },
+ {
+  "ma_cau": "T1070000002851",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a+b+c+d\\ne0$ và $\\dfrac{a}{b+c+d}=\\dfrac{b}{a+c+d}=\\dfrac{c}{b+a+d}=\\dfrac{d}{c+b+a}$. Tính giá trị biểu thức $P=\\dfrac{2a+5b}{3c+4d}-\\dfrac{2b+5c}{3d+4a}-\\dfrac{2c+5d}{3a+4b}+\\dfrac{2d+5a}{3c+4b}$.",
+  "dap_an": "0",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất dãy tỉ số bằng nhau để tìm quan hệ giữa $a$, $b$, $c$, $d$ rồi thay vào biểu thức.\n\n**Bước 1.** Cộng các tử và cộng các mẫu để tính giá trị chung của bốn tỉ số, chú ý $a+b+c+d\\ne0$.\n\n**Bước 2.** Từ giá trị chung suy ra mỗi số bằng một phần tổng $a+b+c+d$ nên bốn số có quan hệ gì với nhau.\n\n**Bước 3.** Thay quan hệ đó vào từng phân số của $P$ rồi cộng trừ.\n\n**Phần 2. Trình bày**\n\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n\n$\\dfrac{a}{b+c+d}=\\dfrac{b}{a+c+d}=\\dfrac{c}{b+a+d}=\\dfrac{d}{c+b+a}=\\dfrac{a+b+c+d}{3(a+b+c+d)}=\\dfrac{1}{3}$.\n\nSuy ra $3"
+ },
+ {
+  "ma_cau": "T1070000002852",
+  "loai": "tu_luan",
+  "de": "Cho $a+b+c=a^2+b^2+c^2=1$ và $\\dfrac{x}{a}=\\dfrac{y}{b}=\\dfrac{z}{c}$ ($a,b,c\\ne0$). Chứng minh: $(x+y+z)^2=x^2+y^2+z^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của ba tỉ số bằng $k$ rồi biểu diễn $x$, $y$, $z$ theo $a$, $b$, $c$ để dùng hai điều kiện đã cho.\n\n**Bước 1.** Đặt giá trị chung bằng $k$ và viết $x=ka$, $y=kb$, $z=kc$.\n\n**Bước 2.** Biến đổi vế trái bằng cách đặt $k$ làm thừa số chung rồi dùng điều kiện $a+b+c=1$.\n\n**Bước 3.** Biến đổi vế phải tương tự với điều kiện $a^2+b^2+c^2=1$ rồi so sánh hai vế.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{x}{a}=\\dfrac{y}{b}=\\dfrac{z}{c}=k$, suy ra $x=ka$; $y=kb$; $z=kc$.\n\nTa có $(x+y+z)^2=(ka+kb+kc)^2=k^2.(a+b+c)^2=k^2.1^2=k^2$.\n\nTa có $x^2+y^2+z^2=k^2a^2+"
+ },
+ {
+  "ma_cau": "T1070000002856",
+  "loai": "trac_nghiem",
+  "de": "Biết $a:b:c=2:4:7$ thì điều nào sau đây là ĐÚNG?",
+  "lua_chon": [
+   "$\\dfrac{a}{2}=\\dfrac{b}{7}=\\dfrac{c}{4}$.",
+   "$\\dfrac{a}{7}=\\dfrac{b}{4}=\\dfrac{c}{2}$.",
+   "$\\dfrac{a}{7}=\\dfrac{b}{2}=\\dfrac{c}{4}$.",
+   "$\\dfrac{a}{2}=\\dfrac{b}{4}=\\dfrac{c}{7}$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tỉ số $a:b:c=2:4:7$ nghĩa là $a$, $b$, $c$ lần lượt tỉ lệ với $2$, $4$, $7$ nên mỗi ẩn chia cho đúng số cùng vị trí.\n\n**Bước 1.** Ghi lại thứ tự các số trong tỉ số: số thứ nhất ứng với $a$, số thứ hai ứng với $b$, số thứ ba ứng với $c$.\n\n**Bước 2.** Viết dãy tỉ số bằng nhau với mẫu số là các số tương ứng, giữ nguyên thứ tự.\n\n**Bước 3.** So sánh dãy vừa viết với từng phương án để tìm phương án đúng.\n\n**Phần 2. Trình bày**\n\nVì $a:b:c=2:4:7$ nên $\\dfrac{a}{2}=\\dfrac{b}{4}=\\dfrac{c}{7}$.\n\nPhương án A: mẫu của $b$ là $7$ và mẫu của $c$ là $4$, đảo vị trí nên sai"
+ },
+ {
+  "ma_cau": "T1070000002857",
+  "loai": "trac_nghiem",
+  "de": "Các cạnh $x,y,z$ của một tam giác tỉ lệ với $3;4;5$, điều nào sau đây là SAI?",
+  "lua_chon": [
+   "$\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{5}$.",
+   "$x:y:z=3:4:5$.",
+   "$x:3=y:4=z:5$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{4}$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $x,y,z$ tỉ lệ với $3;4;5$ nghĩa là $\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{5}$, các cách viết khác phải suy ra được từ dãy này.\n\n**Bước 1.** Viết dãy tỉ số bằng nhau từ điều kiện tỉ lệ của đề bài.\n\n**Bước 2.** Đổi dãy đó sang dạng $x:y:z$ và dạng $x:3=y:4=z:5$ để biết các cách viết nào cùng ý nghĩa.\n\n**Bước 3.** Tìm phương án mà thứ tự mẫu số không khớp với thứ tự $3;4;5$.\n\n**Phần 2. Trình bày**\n\nVì $x,y,z$ tỉ lệ với $3;4;5$ nên $\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{5}$.\n\nPhương án A chính là dãy trên nên đúng.\n\nPhương án B: $x:y:z=3:4:5$ là cách viết khác của "
+ },
+ {
+  "ma_cau": "T1070000002859",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $3,6:5,04$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân cả hai số của tỉ số với cùng một luỹ thừa của $10$ để bỏ dấu phẩy, rồi rút gọn về hai số nguyên nhỏ nhất.\n\n**Bước 1.** Nhân hai số với $100$ để hai số đều trở thành số nguyên.\n\n**Bước 2.** Tìm ước chung lớn nhất của hai số nguyên thu được.\n\n**Bước 3.** Chia cả hai số cho ước chung đó để có tỉ số tối giản giữa hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$3,6:5,04=(3,6.100):(5,04.100)$\n\n$=360:504$\n\n$=(360:72):(504:72)$\n\n$=5:7$\n\nVậy $3,6:5,04=5:7$."
+ },
+ {
+  "ma_cau": "T1070000002860",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $1\\dfrac{19}{24}:4\\dfrac{3}{8}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi hỗn số thành phân số, thực hiện phép chia hai phân số rồi viết kết quả thành tỉ số tử : mẫu.\n\n**Bước 1.** Đổi cả hai hỗn số thành phân số có mẫu dương.\n\n**Bước 2.** Chia hai phân số bằng cách nhân với phân số nghịch đảo rồi rút gọn.\n\n**Bước 3.** Viết phân số tối giản thu được thành tỉ số giữa tử và mẫu.\n\n**Phần 2. Trình bày**\n\n$1\\dfrac{19}{24}:4\\dfrac{3}{8}=\\dfrac{43}{24}:\\dfrac{35}{8}$\n\n$=\\dfrac{43}{24}.\\dfrac{8}{35}$\n\n$=\\dfrac{43}{105}$\n\nVậy $1\\dfrac{19}{24}:4\\dfrac{3}{8}=43:105$."
+ },
+ {
+  "ma_cau": "T1070000002861",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $1\\dfrac{23}{25}:0,24$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa cả hai số về phân số, chia hai phân số rồi viết kết quả thành tỉ số giữa hai số nguyên.\n\n**Bước 1.** Đổi hỗn số và số thập phân thành phân số có cùng mẫu cho dễ chia.\n\n**Bước 2.** Thực hiện phép chia hai phân số bằng cách nhân với nghịch đảo.\n\n**Bước 3.** Viết kết quả dưới dạng tỉ số của hai số nguyên, chú ý kết quả là số nguyên thì mẫu là một.\n\n**Phần 2. Trình bày**\n\n$1\\dfrac{23}{25}:0,24=\\dfrac{48}{25}:\\dfrac{6}{25}$\n\n$=\\dfrac{48}{25}.\\dfrac{25}{6}$\n\n$=8=\\dfrac{8}{1}$\n\nVậy $1\\dfrac{23}{25}:0,24=8:1$."
+ },
+ {
+  "ma_cau": "T1070000002862",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $\\dfrac{2}{9}:0,32$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thành phân số rồi chia hai phân số để được một phân số, từ đó đọc ra tỉ số hai số nguyên.\n\n**Bước 1.** Đổi số thập phân $0,32$ thành phân số rồi rút gọn.\n\n**Bước 2.** Chia phân số thứ nhất cho phân số thứ hai bằng cách nhân với nghịch đảo.\n\n**Bước 3.** Rút gọn kết quả và viết tử số, mẫu số thành tỉ số hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2}{9}:0,32=\\dfrac{2}{9}:\\dfrac{8}{25}$\n\n$=\\dfrac{2}{9}.\\dfrac{25}{8}$\n\n$=\\dfrac{25}{36}$\n\nVậy $\\dfrac{2}{9}:0,32=25:36$."
+ },
+ {
+  "ma_cau": "T1070000002881",
+  "loai": "tu_luan",
+  "de": "Tìm các số $x$, $y$ biết: $3x=2y$ và $x+y=50$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa đẳng thức $3x=2y$ về dãy tỉ số bằng nhau rồi dùng tổng $x+y$.\n\n**Bước 1.** Chia hai vế của $3x=2y$ cho tích $2.3$ để được hai phân số bằng nhau.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $x+y$ đã cho.\n\n**Bước 3.** Tính $x$ và $y$ từ tỉ số chung.\n\n**Phần 2. Trình bày**\n\nTừ $3x=2y$ suy ra $\\dfrac{x}{2}=\\dfrac{y}{3}$\n\n$\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{x+y}{2+3}=\\dfrac{50}{5}=10$\n\n$x=2.10=20$\n\n$y=3.10=30$\n\nVậy $x=20$; $y=30$."
+ },
+ {
+  "ma_cau": "T1070000002905",
+  "loai": "tu_luan",
+  "de": "Cho tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$. Chứng minh:\na) $\\dfrac{a-2b}{b}=\\dfrac{c-2d}{d}$\nb) $\\dfrac{b-a}{a}=\\dfrac{d-c}{c}$\nc) $\\dfrac{2a+b}{3a-b}=\\dfrac{2c+d}{3c-d}$\nd) $\\dfrac{a^2+b^2}{a^2-b^2}=\\dfrac{c^2+d^2}{c^2-d^2}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt tỉ số chung $\\dfrac{a}{b}=\\dfrac{c}{d}=k$ để biểu thị $a=bk$, $c=dk$, rồi thay vào hai vế mỗi đẳng thức.\n\n**Bước 1.** Đặt tỉ số chung bằng $k$ và viết $a$, $c$ theo $b$, $d$ và $k$.\n\n**Bước 2.** Thay vào vế trái của từng đẳng thức rồi đặt nhân tử chung ở tử và mẫu để rút gọn.\n\n**Bước 3.** Làm tương tự với vế phải để thấy hai vế cùng bằng một biểu thức chỉ chứa $k$.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{a}{b}=\\dfrac{c}{d}=k$ thì $a=bk$ và $c=dk$.\n\na) $\\dfrac{a-2b}{b}=\\dfrac{bk-2b}{b}=\\dfrac{b(k-2)}{b}=k-2$\n\n$\\dfrac{c-2d}{d}=\\dfrac{dk-2d}{d}=\\dfrac{d(k-2)}{"
+ },
+ {
+  "ma_cau": "T1070000002907",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{4}=\\dfrac{y}{7}$; $\\dfrac{y}{5}=\\dfrac{z}{6}$. Tính $B=\\dfrac{3x-4y+5z}{x-2y+5z}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép hai dãy tỉ số thành một dãy ba tỉ số rồi đặt tỉ số chung $k$ để thay vào biểu thức $B$.\n\n**Bước 1.** Nhân tử và mẫu để $y$ có cùng mẫu trong hai dãy rồi ghép thành dãy $x$, $y$, $z$.\n\n**Bước 2.** Đặt tỉ số chung bằng $k$ và biểu thị $x$, $y$, $z$ theo $k$.\n\n**Bước 3.** Thay vào $B$ rồi rút gọn nhân tử $k$ ở tử và mẫu.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{4}=\\dfrac{y}{7}$ nên $\\dfrac{x}{20}=\\dfrac{y}{35}$\n\n$\\dfrac{y}{5}=\\dfrac{z}{6}$ nên $\\dfrac{y}{35}=\\dfrac{z}{42}$\n\nĐặt $\\dfrac{x}{20}=\\dfrac{y}{35}=\\dfrac{z}{42}=k$ thì $x=20k$; $y=35k$; $z=42k$.\n\n$B=\\df"
+ },
+ {
+  "ma_cau": "T1070000002909",
+  "loai": "tu_luan",
+  "de": "Trong cửa hàng lương thực có $15$ bao gạo, $8$ bao đỗ, $5$ bao lạc. Khối lượng của mỗi bao gạo, mỗi bao đỗ, mỗi bao lạc tỉ lệ với các số $10;6;3$. Hỏi một bao của mỗi loại nặng bao nhiêu kg, biết rằng lượng gạo nhiều hơn lượng đỗ và lạc là $435$ kg?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt khối lượng một bao theo tỉ số chung $k$, sau đó nhân với số bao để có tổng khối lượng của từng loại.\n\n**Bước 1.** Gọi khối lượng một bao mỗi loại và đặt tỉ số chung bằng $k$.\n\n**Bước 2.** Tính tổng khối lượng từng loại bằng cách nhân khối lượng một bao với số bao.\n\n**Bước 3.** Lập phương trình theo điều kiện chênh lệch $435$ kg để tìm $k$ rồi suy ra khối lượng một bao.\n\n**Phần 2. Trình bày**\n\nGọi khối lượng một bao gạo, một bao đỗ, một bao lạc lần lượt là $x$, $y$, $z$ (kg).\n\nVì $x,y,z$ tỉ lệ với $10;6;3$ nên $\\dfrac{x}{10}=\\dfrac{y}{6}=\\dfrac{z}{3}=k$\n"
+ },
+ {
+  "ma_cau": "T1070000002911",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $3,5:5,04$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết tỉ số dưới dạng phân số rồi nhân cả tử và mẫu với cùng một số để mọi số đều thành số nguyên, sau đó rút gọn.\n\n**Bước 1.** Viết tỉ số đã cho dưới dạng một phân số có tử và mẫu là các số thập phân.\n\n**Bước 2.** Nhân cả tử và mẫu với $100$ để khử dấu phẩy ở cả hai số.\n\n**Bước 3.** Chia cả tử và mẫu cho ước chung lớn nhất để được tỉ số giữa hai số nguyên tối giản.\n\n**Phần 2. Trình bày**\n\n$3,5:5,04=\\dfrac{3,5}{5,04}$\n$=\\dfrac{350}{504}$\n$=\\dfrac{25}{36}$\nVậy $3,5:5,04=25:36$."
+ },
+ {
+  "ma_cau": "T1070000002912",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $1\\dfrac{19}{21}:4\\dfrac{2}{7}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi hỗn số ra phân số rồi chia hai phân số bằng cách nhân với phân số nghịch đảo.\n\n**Bước 1.** Đổi cả hai hỗn số thành phân số có tử lớn hơn mẫu.\n\n**Bước 2.** Chuyển phép chia thành phép nhân với phân số nghịch đảo của số chia.\n\n**Bước 3.** Rút gọn kết quả về phân số tối giản rồi viết lại thành tỉ số hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$1\\dfrac{19}{21}:4\\dfrac{2}{7}=\\dfrac{40}{21}:\\dfrac{30}{7}$\n$=\\dfrac{40}{21}.\\dfrac{7}{30}$\n$=\\dfrac{4}{9}$\nVậy $1\\dfrac{19}{21}:4\\dfrac{2}{7}=4:9$."
+ },
+ {
+  "ma_cau": "T1070000002913",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $1\\dfrac{21}{25}:0,23$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa cả hai số về phân số rồi thực hiện phép chia phân số.\n\n**Bước 1.** Đổi hỗn số và số thập phân thành phân số.\n\n**Bước 2.** Nhân số bị chia với phân số nghịch đảo của số chia.\n\n**Bước 3.** Rút gọn kết quả rồi viết dưới dạng tỉ số của hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$1\\dfrac{21}{25}:0,23=\\dfrac{46}{25}:\\dfrac{23}{100}$\n$=\\dfrac{46}{25}.\\dfrac{100}{23}$\n$=8$\nVậy $1\\dfrac{21}{25}:0,23=8:1$."
+ },
+ {
+  "ma_cau": "T1070000002914",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $\\dfrac{2}{9}:0,31$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi số thập phân thành phân số rồi chia hai phân số bằng phép nhân với nghịch đảo.\n\n**Bước 1.** Viết số thập phân $0,31$ dưới dạng phân số thập phân.\n\n**Bước 2.** Nhân phân số thứ nhất với phân số nghịch đảo của phân số thứ hai.\n\n**Bước 3.** Kiểm tra phân số nhận được đã tối giản chưa rồi viết thành tỉ số hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2}{9}:0,31=\\dfrac{2}{9}:\\dfrac{31}{100}$\n$=\\dfrac{2}{9}.\\dfrac{100}{31}$\n$=\\dfrac{200}{279}$\nVậy $\\dfrac{2}{9}:0,31=200:279$."
+ },
+ {
+  "ma_cau": "T1070000002918",
+  "loai": "tu_luan",
+  "de": "Tìm các số $x$, $y$ biết: $3x=2y$ và $x+y=11$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi đẳng thức tích $3x=2y$ thành dãy tỉ số rồi dùng tính chất dãy tỉ số bằng nhau.\n\n**Bước 1.** Chia hai vế của $3x=2y$ cho $6$ để được hai tỉ số bằng nhau.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $x+y$.\n\n**Bước 3.** Nhân giá trị chung với từng mẫu để tìm $x$, $y$.\n\n**Phần 2. Trình bày**\n\n$3x=2y$ và $x+y=11$\nTừ $3x=2y$ suy ra $\\dfrac{x}{2}=\\dfrac{y}{3}$.\nÁp dụng tính chất của dãy tỉ số bằng nhau, ta có:\n\n$\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{x+y}{2+3}=\\dfrac{11}{5}$\n\nSuy ra:\n$x=\\dfrac{11}{5}.2=\\dfrac{22}{5}$\n$y=\\dfrac{11}{5}.3=\\dfrac{33}{5}$"
+ },
+ {
+  "ma_cau": "T1070000002928",
+  "loai": "tu_luan",
+  "de": "a) Cho $\\dfrac{x}{4}=\\dfrac{y}{7}$; $\\dfrac{y}{5}=\\dfrac{z}{6}$. Tính $B=\\dfrac{3x-4y+5z}{x-2y+5z}$.\nb) Cho $3$ số thực $x$, $y$, $z$ khác $0$ thoả mãn: $\\dfrac{y+z-x}{x}=\\dfrac{z+x-y}{y}=\\dfrac{x+y-z}{z}$. Tính $C=\\left(1+\\dfrac{x}{y}\\right)\\left(1+\\dfrac{y}{z}\\right)\\left(1+\\dfrac{z}{x}\\right)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a đưa hai đẳng thức về một dãy tỉ số chung để đặt ẩn phụ $k$; ý b cộng $1$ vào các tỉ số rồi xét tổng $x+y+z$ bằng $0$ hay khác $0$.\n\n**Bước 1.** Ý a: quy đồng mẫu của $y$ ở hai đẳng thức để ghép thành $\\dfrac{x}{m}=\\dfrac{y}{n}=\\dfrac{z}{p}$ rồi đặt giá trị chung là $k$.\n\n**Bước 2.** Ý a: thay $x$, $y$, $z$ theo $k$ vào $B$ rồi rút gọn nhân tử chung.\n\n**Bước 3.** Ý b: cộng $1$ vào các tỉ số để thu được dãy ba tỉ số $\\dfrac{y+z}{x}$, $\\dfrac{z+x}{y}$, $\\dfrac{x+y}{z}$.\n\n**Bước 4.** Ý b: xét hai trường hợp của $x+y+z$ để tìm giá trị chung rồi viết $C$ theo"
+ },
+ {
+  "ma_cau": "T1070000002933",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong tỉ lệ thức sau: $\\dfrac{12}{2|x-1|}=\\dfrac{2}{27}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tích chéo để cô lập giá trị tuyệt đối $|x-1|$ rồi xét hai trường hợp phá dấu.\n\n**Bước 1.** Nêu điều kiện của $x$ để mẫu khác $0$ rồi viết đẳng thức tích chéo.\n\n**Bước 2.** Chia hai vế để tìm giá trị của $|x-1|$.\n\n**Bước 3.** Xét hai trường hợp biểu thức trong dấu giá trị tuyệt đối dương và âm.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{12}{2|x-1|}=\\dfrac{2}{27}$ (điều kiện $x\\ne1$)\n\nSuy ra $12.27=2|x-1|.2$\n\n$324=4|x-1|$\n\n$|x-1|=81$\n\nTH1: $x-1=81$ nên $x=82$.\n\nTH2: $x-1=-81$ nên $x=-80$.\n\nCả hai giá trị đều thoả mãn $x\\ne1$.\n\nVậy $x\\in\\{82;-80\\}$."
+ },
+ {
+  "ma_cau": "T1070000002948",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=5x-x^3-15+4x^2$ và $B(x)=4x^2+2x^3+17+5x$. Tính $A(x)+B(x)$ và $A(x)-B(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp hai đa thức theo luỹ thừa giảm dần rồi cộng trừ các đơn thức đồng dạng.\n\n**Bước 1.** Sắp xếp $A(x)$ và $B(x)$ theo luỹ thừa giảm dần của biến.\n\n**Bước 2.** Với tổng, bỏ ngoặc rồi cộng hệ số các số hạng cùng bậc.\n\n**Bước 3.** Với hiệu, đổi dấu mọi số hạng của $B(x)$ khi bỏ ngoặc rồi cộng trừ hệ số.\n\n**Phần 2. Trình bày**\n\nTa có $A(x)=-x^3+4x^2+5x-15$ và $B(x)=2x^3+4x^2+5x+17$.\n\n$A(x)+B(x)=(-x^3+4x^2+5x-15)+(2x^3+4x^2+5x+17)$\n\n$=-x^3+4x^2+5x-15+2x^3+4x^2+5x+17$\n\n$=(-x^3+2x^3)+(4x^2+4x^2)+(5x+5x)+(-15+17)$\n\n$=x^3+8x^2+10x+2$.\n\n$A(x)-B(x)=(-x^3+4x^2+5x-"
+ },
+ {
+  "ma_cau": "T1070000002949",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=x^3+2x^3-2x+7-x^2-x$ và $Q(x)=-3x^3+x-14-2x+x^2-1$.\na) Thu gọn hai đa thức $P(x)$; $Q(x)$.\nb) Tìm đa thức $M(x)=P(x)+Q(x)$; $N(x)=P(x)-Q(x)$ và tìm bậc của các đa thức $M(x)$, $N(x)$.\nc) Tìm nghiệm của đa thức $M(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn bằng cách cộng các đơn thức đồng dạng, rồi dùng đa thức thu gọn để cộng, trừ và tìm nghiệm.\n\n**Bước 1.** Ý a: nhóm các số hạng cùng bậc của từng đa thức rồi cộng hệ số.\n\n**Bước 2.** Ý b: cộng, trừ hai đa thức đã thu gọn, bậc là số mũ cao nhất còn lại.\n\n**Bước 3.** Ý c: cho đa thức $M(x)$ bằng $0$ rồi giải phương trình.\n\n**Phần 2. Trình bày**\n\na)\n\n$P(x)=(x^3+2x^3)-x^2+(-2x-x)+7=3x^3-x^2-3x+7$.\n\n$Q(x)=-3x^3+x^2+(x-2x)+(-14-1)=-3x^3+x^2-x-15$.\n\nb)\n\n$M(x)=P(x)+Q(x)=(3x^3-x^2-3x+7)+(-3x^3+x^2-x-15)$\n\n$=(3x^3-3x^3)+(-x^2+x^2)+(-3x-x)+(7-15)$\n\n$=-4x-8$.\n\nĐ"
+ },
+ {
+  "ma_cau": "T1070000002950",
+  "loai": "tu_luan",
+  "de": "Cho các số $a,b,c,d\\ne0$ thoả mãn $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}=\\dfrac{d}{a}$. Tính giá trị của biểu thức: $P=\\dfrac{29a^2+12ab+2023b^2}{17c^2-11cd+1981b^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của dãy tỉ số là $k$, tìm mọi $k$ có thể rồi tính $P$ trong từng trường hợp.\n\n**Bước 1.** Đặt giá trị chung bằng $k$ và biểu diễn $a$, $b$, $c$, $d$ theo $k$.\n\n**Bước 2.** Nhân các đẳng thức lại để tìm phương trình theo $k$ rồi xét các giá trị $k$ thoả mãn.\n\n**Bước 3.** Với mỗi giá trị $k$, tìm mối quan hệ giữa bốn số rồi thay vào $P$ để rút gọn.\n\n**Chú ý:** đừng kết luận ngay bốn số bằng nhau, hãy kiểm tra cả khả năng $k$ âm.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}=\\dfrac{d}{a}=k$.\n\nSuy ra $a=bk$; $b=ck$; $c=dk"
+ },
+ {
+  "ma_cau": "T1070000002952",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{m}{n}=\\dfrac{p}{q}$ thì:",
+  "lua_chon": [
+   "$m.p=n.q$",
+   "$m.n=p.q$",
+   "$m.q=p.n$",
+   "$m+p=n+q$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ một tỉ lệ thức, tích hai số ở hai đầu chéo nhau (trung tỉ và ngoại tỉ) bằng nhau.\n\n**Bước 1.** Nhận ra $\\dfrac{m}{n}=\\dfrac{p}{q}$ là một tỉ lệ thức với hai ngoại tỉ và hai trung tỉ.\n\n**Bước 2.** Dùng tính chất cơ bản của tỉ lệ thức để viết đẳng thức tích.\n\n**Bước 3.** Đối chiếu với từng phương án.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{m}{n}=\\dfrac{p}{q}$\nnên $m.q=n.p$ (tính chất của tỉ lệ thức), tức là $m.q=p.n$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002956",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{a}{-7}=\\dfrac{b}{5}$ thì:",
+  "lua_chon": [
+   "$\\dfrac{a}{-7}=\\dfrac{b}{5}=\\dfrac{b-a}{-7-5}$",
+   "$\\dfrac{a}{-7}=\\dfrac{b}{5}=\\dfrac{a-b}{-7+5}$",
+   "$\\dfrac{a}{-7}=\\dfrac{b}{5}=\\dfrac{b-a}{5-7}$",
+   "$\\dfrac{a}{-7}=\\dfrac{b}{5}=\\dfrac{b-a}{5+7}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính chất dãy tỉ số bằng nhau: tử trừ tử, mẫu trừ mẫu theo CÙNG một thứ tự.\n\n**Bước 1.** Xác định các tử là $a$, $b$ và các mẫu là $-7$, $5$.\n\n**Bước 2.** Với mỗi phương án, kiểm tra thứ tự trừ ở tử và ở mẫu có giống nhau không.\n\n**Bước 3.** Chú ý trừ một số âm làm mẫu đổi thành phép cộng.\n\n**Phần 2. Trình bày**\n\nTheo tính chất dãy tỉ số bằng nhau: $\\dfrac{a}{-7}=\\dfrac{b}{5}=\\dfrac{b-a}{5-(-7)}=\\dfrac{b-a}{5+7}$.\nCũng có $\\dfrac{a}{-7}=\\dfrac{b}{5}=\\dfrac{a-b}{-7-5}$.\nPhương án A: tử $b-a$ nhưng mẫu $-7-5$ (ngược thứ tự) nên sai.\nPhương án B: mẫu $-7+5$ kh"
+ },
+ {
+  "ma_cau": "T1070000002958",
+  "loai": "trac_nghiem",
+  "de": "Biết $\\dfrac{x}{5}=\\dfrac{y}{7}$ thì $\\dfrac{x}{y}$ là tỉ số nào sau đây?",
+  "lua_chon": [
+   "$\\dfrac{5}{7}$",
+   "$\\dfrac{7}{5}$",
+   "$\\dfrac{12}{7}$",
+   "$\\dfrac{12}{5}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi chỗ các trung tỉ của tỉ lệ thức thì được tỉ lệ thức mới.\n\n**Bước 1.** Nhận ra $x$ và $y$ đứng ở hai tử, $5$ và $7$ ở hai mẫu.\n\n**Bước 2.** Đổi chỗ để $x$ và $y$ cùng nằm ở một vế.\n\n**Bước 3.** Đọc ra giá trị của tỉ số $\\dfrac{x}{y}$ từ đẳng thức vừa có.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{x}{5}=\\dfrac{y}{7}$ suy ra $7.x=5.y$.\nDo đó $\\dfrac{x}{y}=\\dfrac{5}{7}$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002959",
+  "loai": "trac_nghiem",
+  "de": "Cho biết đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $a$ ($a\\ne0$) thì $y$ liên hệ với $x$ bởi công thức:",
+  "lua_chon": [
+   "$x=ay$",
+   "$x=\\dfrac{a}{y}$",
+   "$y=ax$",
+   "$y=-ax$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số $a$ nghĩa là $y$ bằng $a$ nhân $x$.\n\n**Bước 1.** Nhớ định nghĩa hai đại lượng tỉ lệ thuận.\n\n**Bước 2.** Loại các công thức có $y$ ở phép chia hoặc có dấu trừ không cần thiết.\n\n**Bước 3.** Đối chiếu với bốn phương án để chọn công thức đúng.\n\n**Phần 2. Trình bày**\n\nTheo định nghĩa, nếu $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $a$ thì $y=ax$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002976",
+  "loai": "tu_luan",
+  "de": "Tìm các số $x$, $y$ biết: $3x=2y$ và $x+y=10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa đẳng thức tích $3x=2y$ về dãy tỉ số bằng nhau rồi dùng tổng $x+y$.\n\n**Bước 1.** Viết $3x=2y$ thành tỉ lệ thức có $x$ và $y$ ở hai tử.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $x+y$.\n\n**Bước 3.** Tính $x$ và $y$ từ giá trị chung.\n\n**Phần 2. Trình bày**\n\nTừ $3x=2y$ suy ra $\\dfrac{x}{2}=\\dfrac{y}{3}$.\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n\n$\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{x+y}{2+3}=\\dfrac{10}{5}=2$\n\nSuy ra $x=2.2=4$; $y=3.2=6$.\nVậy $x=4$; $y=6$."
+ },
+ {
+  "ma_cau": "T1070000002986",
+  "loai": "tu_luan",
+  "de": "Trong một thùng hoa quả, tỉ số giữa số cam và số xoài là $\\dfrac{5}{2}$. Biết số quả cam nhiều hơn số quả xoài là $15$ quả. Tính số quả cam và quả xoài có trong thùng.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tỉ số cam : xoài cho dãy tỉ số bằng nhau, hiệu số quả cho giá trị của hiệu tử.\n\n**Bước 1.** Đặt ẩn là số quả cam và số quả xoài.\n\n**Bước 2.** Viết tỉ lệ thức từ tỉ số đề cho và hiệu hai số.\n\n**Bước 3.** Dùng tính chất dãy tỉ số bằng nhau với hiệu hai tử để tìm giá trị chung.\n\n**Phần 2. Trình bày**\n\nGọi số quả cam và số quả xoài lần lượt là $x$, $y$ (quả; $x,y\\in\\mathbb{N}^*$).\nTheo đề: $\\dfrac{x}{y}=\\dfrac{5}{2}$ nên $\\dfrac{x}{5}=\\dfrac{y}{2}$ và $x-y=15$.\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n\n$\\dfrac{x}{5}=\\dfrac{y}{2}=\\dfrac{x-y}{5-2}=\\dfrac{15}{3}"
+ },
+ {
+  "ma_cau": "T1070000002994",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $M(y)=y+\\dfrac{1}{3}y^4$.\na) Tìm bậc và hệ số của $M(y)$.\nb) Tính giá trị của $M(y)$ khi $y=2$.\nc) Chứng tỏ rằng $y=0$ là nghiệm của đa thức $M(y)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bậc của đa thức một biến là số mũ lớn nhất của biến; nghiệm là giá trị làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: tìm số mũ lớn nhất của $y$ rồi đọc hệ số từng hạng tử.\n\n**Bước 2.** Ý b: thay $y=2$ vào đa thức và tính luỹ thừa trước.\n\n**Bước 3.** Ý c: tính giá trị của đa thức tại $y=0$ rồi so với $0$.\n\n**Phần 2. Trình bày**\n\na) Hạng tử có số mũ lớn nhất là $\\dfrac{1}{3}y^4$ nên bậc của $M(y)$ là $4$.\nHệ số của $y^4$ là $\\dfrac{1}{3}$ (cũng là hệ số cao nhất); hệ số của $y$ là $1$; hệ số tự do là $0$.\n\nb) $M(2)=2+\\dfrac{1}{3}.2^4=2+\\dfrac{16}{3}=\\dfrac{22}{3}$."
+ },
+ {
+  "ma_cau": "T1070000002995",
+  "loai": "tu_luan",
+  "de": "Thu gọn và sắp xếp mỗi đa thức sau đây theo luỹ thừa giảm của biến rồi tìm bậc, hệ số cao nhất, hệ số tự do của mỗi đa thức đó.\na) $A(x)=-4x^3+1-3x+3x^3-x^2-3$\nb) $B(x)=-2+6x^5-x^3-6x^5+2x+3$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** gộp các hạng tử cùng luỹ thừa của $x$, rồi xếp theo số mũ giảm dần.\n\n**Bước 1.** Ý a: nhóm các hạng tử có cùng luỹ thừa của $x$ và cộng hệ số.\n\n**Bước 2.** Ý b: làm tương tự, chú ý hai hạng tử $6x^5$ và $-6x^5$ triệt tiêu nhau.\n\n**Bước 3.** Với mỗi đa thức đã thu gọn, đọc bậc, hệ số cao nhất và hệ số tự do.\n\n**Phần 2. Trình bày**\n\na) $A(x)=(-4x^3+3x^3)-x^2-3x+(1-3)=-x^3-x^2-3x-2$.\nBậc của $A(x)$ là $3$; hệ số cao nhất là $-1$; hệ số tự do là $-2$.\n\nb) $B(x)=(6x^5-6x^5)-x^3+2x+(-2+3)=-x^3+2x+1$.\nBậc của $B(x)$ là $3$; hệ số cao nhất là $-1$; hệ số tự do là $"
+ },
+ {
+  "ma_cau": "T1070000003000",
+  "loai": "tu_luan",
+  "de": "Dung dịch $1$ chứa hai chất lỏng $A$ và $B$ theo tỉ lệ $1:4$. Dung dịch $2$ chứa hai chất lỏng $A$ và $B$ theo tỉ lệ $1:1$. Ta trộn dung dịch $1$ và dung dịch $2$ theo tỉ lệ $5:1$ được dung dịch $3$. Hỏi trong $120$ lít dung dịch $3$ có bao nhiêu lít chất lỏng $A$, bao nhiêu lít chất lỏng $B$?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm thể tích mỗi dung dịch thành phần trong $120$ lít dung dịch $3$, rồi tách từng dung dịch thành hai chất theo tỉ lệ của nó.\n\n**Bước 1.** Chia $120$ lít theo tỉ lệ $5:1$ để biết lượng dung dịch $1$ và dung dịch $2$.\n\n**Bước 2.** Chia lượng dung dịch $1$ theo tỉ lệ $1:4$ để biết lượng $A$ và $B$ trong đó.\n\n**Bước 3.** Chia lượng dung dịch $2$ theo tỉ lệ $1:1$ rồi cộng lượng mỗi chất ở hai dung dịch.\n\n**Phần 2. Trình bày**\n\nGọi thể tích dung dịch $1$ và dung dịch $2$ trong $120$ lít dung dịch $3$ lần lượt là $x$, $y$ (lít).\nTheo đề: $\\dfrac{x}{5}=\\dfrac{y}{"
+ },
+ {
+  "ma_cau": "T1070000003001",
+  "loai": "tu_luan",
+  "de": "Cho $2(x+y)=5(y+z)=3(z+x)$. Chứng minh $\\dfrac{x-y}{4}=\\dfrac{x-z}{9}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của ba biểu thức bằng một ẩn rồi rút $x+y$, $y+z$, $z+x$ theo ẩn đó.\n\n**Bước 1.** Đặt $2(x+y)=5(y+z)=3(z+x)=30t$ để chia hết cho các hệ số $2$, $5$, $3$.\n\n**Bước 2.** Tính từng tổng hai biến theo ẩn $t$ vừa đặt.\n\n**Bước 3.** Lập các hiệu $x-y$ và $x-z$ từ các tổng đó rồi so sánh hai tỉ số.\n\n**Phần 2. Trình bày**\n\nĐặt $2(x+y)=5(y+z)=3(z+x)=30t$.\nSuy ra $x+y=15t$; $y+z=6t$; $z+x=10t$.\nTa có $x-y=(z+x)-(y+z)=10t-6t=4t$.\nTa có $x-z=(x+y)-(y+z)=15t-6t=9t$.\nDo đó $\\dfrac{x-y}{4}=t$ và $\\dfrac{x-z}{9}=t$.\nVậy $\\dfrac{x-y}{4}=\\dfrac{x-z}{9}$."
+ },
+ {
+  "ma_cau": "T1070000003004",
+  "loai": "trac_nghiem",
+  "de": "Từ $x:y:z=3:4:5$ ta suy ra",
+  "lua_chon": [
+   "$\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{5}$",
+   "$\\dfrac{x}{5}=\\dfrac{y}{4}=\\dfrac{z}{3}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{4}$",
+   "$\\dfrac{x}{4}=\\dfrac{y}{3}=\\dfrac{z}{5}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dãy tỉ số $x:y:z=a:b:c$ có nghĩa là $\\dfrac{x}{a}=\\dfrac{y}{b}=\\dfrac{z}{c}$, mỗi biến đứng trên số tương ứng với nó.\n\n**Bước 1.** Xác định số đứng cùng vị trí với từng biến $x$, $y$, $z$ trong dãy $3:4:5$.\n\n**Bước 2.** Viết mỗi biến chia cho số tương ứng rồi nối bằng dấu bằng.\n\n**Bước 3.** Đối chiếu dãy vừa viết với các phương án.\n\n**Phần 2. Trình bày**\n\nTrong dãy $x:y:z=3:4:5$, các số $3$, $4$, $5$ lần lượt ứng với $x$, $y$, $z$.\nDo đó $\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{5}$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000003005",
+  "loai": "trac_nghiem",
+  "de": "Đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $3$, ta có:",
+  "lua_chon": [
+   "$y=3x$",
+   "$x=3y$",
+   "$y=\\dfrac{3}{x}$",
+   "$x=\\dfrac{3}{y}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$ thì $y=k.x$.\n\n**Bước 1.** Nhớ công thức liên hệ giữa hai đại lượng tỉ lệ thuận với hệ số $k$.\n\n**Bước 2.** Thay hệ số tỉ lệ $3$ vào công thức đó.\n\n**Bước 3.** Loại các phương án có $x$ nằm ở mẫu hoặc đổi vai trò của $x$ và $y$.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $3$ nên $y=3.x$.\nPhương án B có $x=3y$ là $y=\\dfrac{x}{3}$, không đúng.\nPhương án C, D có tích hoặc thương dạng tỉ lệ nghịch, không đúng.\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000003013",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=2x^2-4x+2x+1-x^2$.\na) Hãy thu gọn và sắp xếp đa thức sau theo thứ tự giảm dần theo luỹ thừa của biến.\nb) Hỏi $x=1$ có phải là nghiệm của đa thức $P(x)$ không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các đơn thức đồng dạng; $x=a$ là nghiệm của $P(x)$ khi $P(a)=0$.\n\n**Bước 1.** Ý a: nhóm các đơn thức cùng bậc rồi cộng các hệ số.\n\n**Bước 2.** Ý a: sắp xếp các hạng tử theo số mũ giảm dần.\n\n**Bước 3.** Ý b: thay $x=1$ vào đa thức đã thu gọn và tính giá trị.\n\n**Bước 4.** Ý b: so sánh giá trị với $0$ để kết luận.\n\n**Phần 2. Trình bày**\n\na) $P(x)=2x^2-4x+2x+1-x^2$\n$=(2x^2-x^2)+(-4x+2x)+1$\n$=x^2-2x+1$\nĐa thức đã sắp xếp theo luỹ thừa giảm dần của biến là $P(x)=x^2-2x+1$.\n\nb) Thay $x=1$ vào $P(x)$, ta được:\n$P(1)=1^2-2.1+1=0$.\nVì $"
+ },
+ {
+  "ma_cau": "T1070000003016",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{5}=\\dfrac{y}{7}$. Tỉ số $\\dfrac{x}{y}$ bằng …",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$ ta suy ra tỉ lệ thức đổi chỗ hai trung tỉ $\\dfrac{a}{c}=\\dfrac{b}{d}$.\n\n**Bước 1.** Nhận ra tỉ số cần tìm có $x$ và $y$ cùng nằm ở tử, khác với tỉ lệ thức đã cho.\n\n**Bước 2.** Đổi chỗ hai trung tỉ của tỉ lệ thức để $x$ và $y$ ở cùng một vế.\n\n**Bước 3.** Đọc giá trị của tỉ số $\\dfrac{x}{y}$ từ tỉ lệ thức mới.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{x}{5}=\\dfrac{y}{7}$ suy ra $x.7=5.y$.\nVì $y\\ne0$ (đề có $\\dfrac{x}{y}$) nên chia cả hai vế cho $7y$, ta được:\n$\\dfrac{x}{y}=\\dfrac{5}{7}$\nVậy tỉ số $\\dfrac{x}{y}$ bằng $\\dfrac{"
+ },
+ {
+  "ma_cau": "T1070000003020",
+  "loai": "tu_luan",
+  "de": "Cho các đơn thức sau $A=3x^4$; $B=\\dfrac{-1}{2}x.3x^3$ và $C=5x^2.(2x)^3$\na) Thu gọn và chỉ ra phần hệ số, phần biến, bậc của các đơn thức trên.\nb) Tính $A+B$ và $A-B$.\nc) Tính giá trị của biểu thức $C$ tại $x=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đơn thức bằng cách nhân các hệ số và nhân các luỹ thừa cùng cơ số; cộng trừ hai đơn thức đồng dạng thì cộng trừ hệ số, giữ nguyên phần biến.\n\n**Bước 1.** Ý a: tính luỹ thừa của tích $(2x)^3$ rồi nhân các hệ số và các luỹ thừa của $x$ để thu gọn $B$, $C$.\n\n**Bước 2.** Ý a: đọc hệ số, phần biến và bậc của từng đơn thức đã thu gọn.\n\n**Bước 3.** Ý b: nhận ra $A$, $B$ đồng dạng rồi cộng trừ hai hệ số.\n\n**Bước 4.** Ý c: thay $x=2$ vào đơn thức $C$ đã thu gọn và tính.\n\n**Phần 2. Trình bày**\n\na) $A=3x^4$ đã thu gọn: hệ số là $3$, phần biến là $x^4$, bậc là "
+ },
+ {
+  "ma_cau": "T1070000003021",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=-9x^4+8x^3-6x^3+x-1-2x^3+9x^4$\na) Thu gọn và sắp xếp đa thức $P(x)$ theo số mũ tăng dần của biến.\nb) Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức.\nc) Tìm nghiệm của đa thức $P(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các đơn thức đồng dạng; nghiệm của $P(x)$ là giá trị của biến làm $P(x)=0$.\n\n**Bước 1.** Ý a: nhóm các đơn thức cùng bậc rồi cộng hệ số, bỏ các hạng tử có hệ số $0$.\n\n**Bước 2.** Ý a: sắp xếp các hạng tử còn lại theo số mũ tăng dần.\n\n**Bước 3.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ đa thức đã thu gọn.\n\n**Bước 4.** Ý c: cho đa thức bằng $0$ rồi giải để tìm giá trị của $x$.\n\n**Phần 2. Trình bày**\n\na) $P(x)=-9x^4+8x^3-6x^3+x-1-2x^3+9x^4$\n$=(-9x^4+9x^4)+(8x^3-6x^3-2x^3)+x-1$\n$=0+0+x-1$\n$=-1+x$\nĐa thức đã sắp xếp theo số "
+ },
+ {
+  "ma_cau": "T1070000003023",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết: $2x=5y$ và $3x+4y=46$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa $2x=5y$ về dãy tỉ số $\\dfrac{x}{5}=\\dfrac{y}{2}$, rồi biến đổi để tử của dãy là $3x+4y$.\n\n**Bước 1.** Chia hai vế của $2x=5y$ cho $10$ để có tỉ số của $x$ và $y$.\n\n**Bước 2.** Nhân tử và mẫu của từng tỉ số với số thích hợp để tử là $3x$ và $4y$.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $3x+4y$ rồi tìm $x$, $y$.\n\n**Phần 2. Trình bày**\n\nTừ $2x=5y$ suy ra $\\dfrac{x}{5}=\\dfrac{y}{2}$.\nDo đó $\\dfrac{3x}{15}=\\dfrac{4y}{8}$.\nÁp dụng tính chất của dãy tỉ số bằng nhau, ta có:\n\n$\\dfrac{3x}{15}=\\dfrac{4y}{8}=\\dfrac{3x+4y}{15+8}=\\dfrac{46}{23}=2$"
+ },
+ {
+  "ma_cau": "T1070000003030",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$ và $y$ là hai đại lượng tỉ lệ nghịch theo hệ số tỉ lệ là $4$. Nếu $x=-2$ thì giá trị của $y$ bằng",
+  "lua_chon": [
+   "$2$",
+   "$-2$",
+   "$8$",
+   "$-8$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ nghịch theo hệ số $a$ thì $x.y=a$.\n\n**Bước 1.** Viết công thức liên hệ với hệ số tỉ lệ $4$.\n\n**Bước 2.** Thay giá trị $x=-2$ vào công thức vừa viết.\n\n**Bước 3.** Tìm $y$ rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nVì $x$ và $y$ tỉ lệ nghịch theo hệ số tỉ lệ $4$ nên $x.y=4$.\nVới $x=-2$ ta có $y=4:(-2)=-2$.\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000003034",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=2x^2-x+x^3-9+4x-x^2+9-x^2$\na) Thu gọn và sắp xếp đa thức $A(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính giá trị biểu thức $A(x)$ tại $x=-3$.\nc) Tìm nghiệm của đa thức $A(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các đơn thức đồng dạng; nghiệm là giá trị của biến làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: nhóm các đơn thức cùng bậc, cộng hệ số rồi sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: thay $x=-3$ vào đa thức đã thu gọn và tính, chú ý dấu của luỹ thừa.\n\n**Bước 3.** Ý c: đặt $x$ làm nhân tử chung của đa thức đã thu gọn.\n\n**Bước 4.** Ý c: xét từng nhân tử bằng $0$ và loại nhân tử luôn dương.\n\n**Phần 2. Trình bày**\n\na) $A(x)=2x^2-x+x^3-9+4x-x^2+9-x^2$\n$=x^3+(2x^2-x^2-x^2)+(-x+4x)+(-9+9)$\n$=x^3+3x$\nVậy $A(x)=x^3+3x$.\n\nb) Thay $x=-3$ v"
+ },
+ {
+  "ma_cau": "T1070000003035",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng phong trào kế hoạch nhỏ, ba lớp 7A, 7B, 7C có $130$ học sinh tham gia. Mỗi học sinh lớp 7A góp $2$ kg, mỗi học sinh lớp 7B góp $3$ kg, mỗi học sinh lớp 7C góp $4$ kg. Tính số học sinh tham gia phong trào của mỗi lớp biết số giấy thu được của ba lớp đó bằng nhau.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số giấy mỗi lớp bằng số học sinh nhân số kilôgam mỗi em góp, và ba số giấy bằng nhau nên ta có $2a=3b=4c$.\n\n**Bước 1.** Gọi số học sinh ba lớp là $a$, $b$, $c$ và lập hai hệ thức từ đề bài.\n\n**Bước 2.** Chia các tích bằng nhau cho bội chung nhỏ nhất của $2$, $3$, $4$ để được dãy tỉ số.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $a+b+c=130$.\n\n**Bước 4.** Nhân tỉ số chung với từng số để tìm số học sinh mỗi lớp.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh tham gia của lớp 7A, 7B, 7C lần lượt là $a$, $b$, $c$ ($a,b,c\\in\\mathbb{N}^*$).\nVì ba lớp có "
+ },
+ {
+  "ma_cau": "T1070000003038",
+  "loai": "trac_nghiem",
+  "de": "Biết $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k=3$. Khi đó phát biểu nào sau đây là sai?",
+  "lua_chon": [
+   "$y=3x$",
+   "$y=\\dfrac{3}{x}$",
+   "$x=\\dfrac{1}{3}y$",
+   "$\\dfrac{y}{x}=3$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số $k$ thì $y=k.x$, hay $\\dfrac{y}{x}=k$ và $x=\\dfrac{1}{k}y$.\n\n**Bước 1.** Viết công thức của hai đại lượng tỉ lệ thuận với $k=3$.\n\n**Bước 2.** Biến đổi công thức đó thành các dạng tương đương.\n\n**Bước 3.** Chọn phát biểu không suy ra được từ công thức.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $3$ nên $y=3x$ (A đúng).\nTừ $y=3x$ suy ra $x=\\dfrac{1}{3}y$ (C đúng) và $\\dfrac{y}{x}=3$ (D đúng).\nPhương án B có $y=\\dfrac{3}{x}$ là công thức của hai đại lượng tỉ lệ nghịch nên sai.\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000003045",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $B(x)=2x^3+x^2+5-3x+3x^2-2x^3-4x^2+1$\na) Thu gọn và tìm bậc, tìm hệ số cao nhất, hệ số tự do của đa thức $B(x)$.\nb) Tìm giá trị của $x$ để $B(x)=8$.\nc) Hỏi $x=2$ có phải là nghiệm của đa thức $B(x)$ không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các đơn thức đồng dạng; $x=a$ là nghiệm của $B(x)$ khi $B(a)=0$.\n\n**Bước 1.** Ý a: nhóm các đơn thức cùng bậc rồi cộng hệ số để thu gọn.\n\n**Bước 2.** Ý a: đọc bậc, hệ số cao nhất và hệ số tự do của đa thức đã thu gọn.\n\n**Bước 3.** Ý b: thay $B(x)$ bằng dạng thu gọn rồi giải phương trình $B(x)=8$.\n\n**Bước 4.** Ý c: tính $B(2)$ rồi so sánh với $0$ để kết luận.\n\n**Phần 2. Trình bày**\n\na) $B(x)=2x^3+x^2+5-3x+3x^2-2x^3-4x^2+1$\n$=(2x^3-2x^3)+(x^2+3x^2-4x^2)-3x+(5+1)$\n$=-3x+6$\nĐa thức $B(x)=-3x+6$ có bậc là $1$,\nhệ số cao nhất là $-3"
+ },
+ {
+  "ma_cau": "T1070000003047",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{a}{b}=\\dfrac{m}{n}$ thì:",
+  "lua_chon": [
+   "$m.n=a.b$",
+   "$m.a=n.b$",
+   "$a.n=b.m$",
+   "$m+a=n+b$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ một tỉ lệ thức ta có tích hai ngoại tỉ bằng tích hai trung tỉ.\n\n**Bước 1.** Xác định hai ngoại tỉ và hai trung tỉ của tỉ lệ thức.\n\n**Bước 2.** Viết đẳng thức tích hai ngoại tỉ bằng tích hai trung tỉ.\n\n**Bước 3.** Đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nTrong tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{m}{n}$, hai ngoại tỉ là $a$ và $n$, hai trung tỉ là $b$ và $m$.\nDo đó $a.n=b.m$.\nCác phương án A, B, D không suy ra được từ tỉ lệ thức đã cho.\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000003052",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $P(x)=7x^3+3x^4-x^2+5x^2-6x^3-2x^4+2017-x^3$\na) Thu gọn và sắp xếp các hạng tử của $P(x)$ theo luỹ thừa giảm dần của biến.\nb) Chỉ ra bậc, hệ số cao nhất và hệ số tự do của đa thức $P(x)$.\nc) Tính $P(0)$; $P(1)$; $P(-1)$.\nd) Chứng minh rằng: $P(-a)=P(a)$ với mọi $a$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các đơn thức đồng dạng; muốn tính giá trị thì thay biến bằng số; số mũ chẵn nên $P(-a)$ và $P(a)$ bằng nhau.\n\n**Bước 1.** Ý a: nhóm các đơn thức cùng bậc, cộng hệ số rồi sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ đa thức đã thu gọn.\n\n**Bước 3.** Ý c: thay lần lượt $x=0$, $x=1$, $x=-1$ vào đa thức đã thu gọn.\n\n**Bước 4.** Ý d: thay $x=-a$ vào đa thức, dùng luỹ thừa bậc chẵn của số đối nhau để so với $P(a)$.\n\n**Phần 2. Trình bày**\n\na) $P(x)=7x^3+3x^4-x^2+5x^2-6x^3-2x^4+2017-x^3$\n$=(3"
+ },
+ {
+  "ma_cau": "T1070000003053",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$, $y$ là hai đại lượng tỉ lệ thuận theo hệ số tỉ lệ $2$. Công thức biểu diễn $y$ theo $x$ là:",
+  "lua_chon": [
+   "$y=-\\dfrac{2}{x}$",
+   "$y=\\dfrac{x}{2}$",
+   "$y=\\dfrac{1}{-2}x$",
+   "$y=2x$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ thuận theo hệ số $k$ thì liên hệ với nhau bằng công thức $y=kx$.\n\n**Bước 1.** Nhớ lại dạng công thức của hai đại lượng tỉ lệ thuận và vai trò của hệ số tỉ lệ.\n\n**Bước 2.** Thay hệ số tỉ lệ mà đề cho vào công thức đó để viết được $y$ theo $x$.\n\n**Bước 3.** Đối chiếu với bốn phương án, loại những công thức có $x$ ở mẫu hoặc có hệ số khác.\n\n**Phần 2. Trình bày**\n\nVì $x$, $y$ tỉ lệ thuận theo hệ số tỉ lệ $2$ nên $y=2x$.\nPhương án A có $x$ ở mẫu nên là tỉ lệ nghịch, loại.\nPhương án B có hệ số $\\dfrac{1}{2}$, phương án C có hệ số $-\\dfrac{1}{2"
+ },
+ {
+  "ma_cau": "T1070000003061",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$A(x)=x-2x^2+3x^5+x^4+x+x^2$,\n$B(x)=-2x^2+x-2-x^4+3x^2-3x^5$.\na) Thu gọn và sắp xếp hai đa thức trên theo luỹ thừa giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất của đa thức $B(x)$.\nc) Tìm nghiệm của đa thức $M(x)=A(x)+B(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các số hạng đồng dạng, rồi mới xác định bậc, hệ số và cộng trừ đa thức.\n\n**Bước 1.** Ý a: nhóm các số hạng cùng số mũ của biến, cộng hệ số rồi sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: nhìn vào đa thức $B(x)$ đã thu gọn để lấy số mũ lớn nhất và hệ số của số hạng đó.\n\n**Bước 3.** Ý c: cộng hai đa thức đã thu gọn bằng cách cộng các số hạng cùng bậc.\n\n**Bước 4.** Ý c: cho đa thức tổng bằng $0$ rồi giải phương trình bậc nhất để tìm nghiệm.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=x-2x^2+3x^5+x^4+x+x^2$\n$=3x^5+x^4+(-2x^2+x^2)+(x+x)$\n"
+ },
+ {
+  "ma_cau": "T1070000003063",
+  "loai": "trac_nghiem",
+  "de": "Một hình chữ nhật có chiều dài là $6$ cm, chiều rộng là $4$ cm. Biểu thức nào sau đây dùng để biểu thị chu vi hình chữ nhật đó?",
+  "lua_chon": [
+   "$6.4$ (cm).",
+   "$2.(6-4)$ (cm).",
+   "$6+4$ (cm).",
+   "$2.(6+4)$ (cm)."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chu vi hình chữ nhật bằng hai lần tổng của chiều dài và chiều rộng, nên phải viết đúng thứ tự phép toán trong biểu thức.\n\n**Bước 1.** Nhớ công thức chu vi hình chữ nhật theo chiều dài và chiều rộng.\n\n**Bước 2.** Thay chiều dài $6$ cm và chiều rộng $4$ cm vào công thức để lập biểu thức số.\n\n**Bước 3.** Đối chiếu biểu thức vừa lập với bốn phương án, loại phương án chỉ ra diện tích, hiệu hoặc nửa chu vi.\n\n**Phần 2. Trình bày**\n\nChu vi hình chữ nhật bằng hai lần tổng của chiều dài và chiều rộng.\nChu vi hình chữ nhật đó là: $2.(6+4)$ (cm).\nPhương án A là biểu th"
+ },
+ {
+  "ma_cau": "T1070000003069",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=-x^3+x^2-5x+7+2x^2$\n$Q(x)=6x^2-2x-3x^2+1-x^3$\na) Thu gọn và sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến.\nb) Đặt $T(x)=P(x)-Q(x)$. Tính $T(x)$. Xác định bậc của đa thức, hệ số cao nhất và hệ số tự do của đa thức $T(x)$.\nc) Chứng minh $x=2$ là nghiệm của đa thức $T(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn mỗi đa thức bằng cách cộng các hạng tử đồng dạng trước, sau đó mới trừ hai đa thức và xét bậc, hệ số, nghiệm của kết quả.\n\n**Bước 1.** Ý a: nhóm các hạng tử cùng bậc của mỗi đa thức rồi sắp xếp theo thứ tự bậc giảm dần.\n\n**Bước 2.** Ý b: viết hiệu hai đa thức đã thu gọn, bỏ ngoặc có dấu trừ phía trước bằng cách đổi dấu từng hạng tử.\n\n**Bước 3.** Ý b: cộng các hạng tử đồng dạng rồi đọc bậc, hệ số cao nhất và hệ số tự do của $T(x)$.\n\n**Bước 4.** Ý c: thay $x=2$ vào $T(x)$ và kiểm tra giá trị nhận được có bằng $0$ hay không.\n\n**Chú ý:** khi bỏ ngoặc có"
+ },
+ {
+  "ma_cau": "T1070000003083",
+  "loai": "trac_nghiem",
+  "de": "Số điểm $10$ trong kì kiểm tra học kì I của ba bạn Giang, Hoài, Thương tỉ lệ với $3$; $1$; $2$. Số điểm $10$ của cả ba bạn đạt được là $12$. Số điểm $10$ của bạn Hoài đạt được là:",
+  "lua_chon": [
+   "$6$",
+   "$4$",
+   "$8$",
+   "$2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba số tỉ lệ với $3$; $1$; $2$ lập thành dãy tỉ số bằng nhau, dùng tính chất dãy tỉ số bằng nhau với tổng ba số đã cho.\n\n**Bước 1.** Gọi số điểm $10$ của mỗi bạn bằng một chữ cái rồi lập dãy tỉ số bằng nhau theo đề.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng ba số và tổng ba số trong tỉ lệ.\n\n**Bước 3.** Tìm giá trị chung của các tỉ số rồi suy ra số điểm $10$ của Hoài.\n\n**Phần 2. Trình bày**\n\nGọi số điểm $10$ của Giang, Hoài, Thương lần lượt là $a$, $b$, $c$.\nTheo đề: $\\dfrac{a}{3}=\\dfrac{b}{1}=\\dfrac{c}{2}$ và $a+b+c=12$.\nÁp dụng tính chất d"
+ },
+ {
+  "ma_cau": "T1070000003084",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu đơn thức trong các biểu thức sau: $2x$; $8+4x$; $5x^6$; $5xy$; $\\dfrac{1}{3x-1}$?",
+  "lua_chon": [
+   "$5$",
+   "$4$",
+   "$3$",
+   "$2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đơn thức là biểu thức chỉ gồm một số, hoặc một biến, hoặc tích của các số và các biến.\n\n**Bước 1.** Xét từng biểu thức xem có phải là một số, một biến hay tích của các số và biến hay không.\n\n**Bước 2.** Loại các biểu thức có phép cộng giữa các số hạng hoặc có biến ở mẫu.\n\n**Bước 3.** Đếm số biểu thức còn lại rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\n$2x$ là tích của số $2$ và biến $x$ nên là đơn thức.\n$8+4x$ là tổng hai số hạng nên không là đơn thức.\n$5x^6$ là tích của số $5$ và luỹ thừa của $x$ nên là đơn thức.\n$5xy$ là tích của số $5$ và cá"
+ },
+ {
+  "ma_cau": "T1070000003088",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=x^5-2x^4+4x^3-5-x^5-7x^3+2x+17$.\na) Thu gọn và sắp xếp các hạng tử của đa thức theo luỹ thừa giảm dần của biến.\nb) Kiểm tra xem $x=-2$ có là nghiệm của đa thức $P(x)$ không.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các số hạng đồng dạng; $x=a$ là nghiệm của $P(x)$ khi $P(a)=0$.\n\n**Bước 1.** Ý a: nhóm các hạng tử có cùng số mũ của biến rồi cộng hệ số của chúng.\n\n**Bước 2.** Ý a: sắp xếp các hạng tử còn lại theo số mũ giảm dần.\n\n**Bước 3.** Ý b: thay $x=-2$ vào đa thức đã thu gọn và tính giá trị.\n\n**Bước 4.** Ý b: so sánh giá trị tìm được với $0$ để kết luận.\n\n**Phần 2. Trình bày**\n\na)\n\n$P(x)=x^5-2x^4+4x^3-5-x^5-7x^3+2x+17$\n$=(x^5-x^5)-2x^4+(4x^3-7x^3)+2x+(-5+17)$\n$=-2x^4-3x^3+2x+12$.\n\nb)\n\nThay $x=-2$ vào $P(x)$:\n$P(-2)=-2.(-2)^4-3.(-2)^3+"
+ },
+ {
+  "ma_cau": "T1070000003091",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{y+z+t}=\\dfrac{y}{z+t+x}=\\dfrac{z}{t+x+y}=\\dfrac{t}{x+y+z}$ (giả thiết các tỉ số đều có nghĩa). Chứng minh biểu thức $A=\\dfrac{x+y}{z+t}+\\dfrac{y+z}{t+x}+\\dfrac{z+t}{x+y}+\\dfrac{t+x}{y+z}$ có giá trị là một số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất dãy tỉ số bằng nhau với tổng bốn số $x+y+z+t$, xét hai trường hợp tổng này khác $0$ và bằng $0$.\n\n**Bước 1.** Cộng các tử và cộng các mẫu của dãy tỉ số để biểu diễn giá trị chung theo tổng bốn số.\n\n**Bước 2.** Trường hợp tổng khác $0$: tìm giá trị chung rồi suy ra bốn số bằng nhau và thay vào $A$.\n\n**Bước 3.** Trường hợp tổng bằng $0$: viết mỗi tổng hai số theo tổng hai số còn lại rồi thay vào $A$.\n\n**Bước 4.** Kết luận $A$ là số nguyên trong cả hai trường hợp.\n\n**Phần 2. Trình bày**\n\nTrường hợp 1: $x+y+z+t\\ne0$.\nÁp dụng tính chất dãy tỉ số b"
+ },
+ {
+  "ma_cau": "T1070000003093",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=x-3+2x^2$ và $Q(x)=-2x^2-5+3x$.\na) Sắp xếp các đa thức theo luỹ thừa giảm dần của biến, xác định bậc của đa thức, hệ số tự do, hệ số cao nhất.\nb) Tính $P(x)+Q(x)$ và $Q(x)-P(x)$.\nc) Chứng minh $x=2$ là nghiệm của đa thức $P(x)+Q(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa mỗi đa thức về dạng thu gọn sắp xếp theo luỹ thừa giảm dần rồi cộng, trừ các đơn thức đồng dạng.\n\n**Bước 1.** Ý a: viết lại từng đa thức theo thứ tự luỹ thừa của biến giảm dần rồi đọc bậc, hệ số tự do, hệ số cao nhất.\n\n**Bước 2.** Ý b: viết tổng và hiệu trong ngoặc, bỏ ngoặc cẩn thận về dấu rồi nhóm các số hạng cùng bậc.\n\n**Bước 3.** Ý c: thay giá trị $x=2$ vào đa thức vừa tìm được ở ý b để xem giá trị có bằng $0$ hay không.\n\n**Phần 2. Trình bày**\n\na)\n$P(x)=2x^2+x-3$;\n$Q(x)=-2x^2+3x-5$.\nĐa thức $P(x)$ có bậc $2$, hệ số tự do là $-3$, hệ số cao nhất là $"
+ },
+ {
+  "ma_cau": "T1070000003101",
+  "loai": "tu_luan",
+  "de": "a) Thu gọn, sắp xếp đa thức $-3x^2+2x^5-5x-x^5+3x-7+5x^2$ theo số mũ giảm dần của biến.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các hạng tử đồng dạng, rồi viết các hạng tử theo số mũ giảm dần để đọc bậc và các hệ số.\n\n**Bước 1.** Ý a: nhóm các hạng tử có cùng số mũ của biến lại với nhau.\n\n**Bước 2.** Ý a: cộng các hệ số trong từng nhóm rồi viết các hạng tử theo số mũ giảm dần.\n\n**Bước 3.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ đa thức đã sắp xếp.\n\n**Phần 2. Trình bày**\n\na)\n\n$-3x^2+2x^5-5x-x^5+3x-7+5x^2$\n$=(2x^5-x^5)+(-3x^2+5x^2)+(-5x+3x)-7$\n$=x^5+2x^2-2x-7$.\n\nb)\n\nĐa thức $x^5+2x^2-2x-7$ có số mũ lớn nhất của biến là $5$ nên bậc của đa thức là "
+ },
+ {
+  "ma_cau": "T1070000003102",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức sau:\n$A(x)=5x^3+7x^2-5x-1$\n$B(x)=-5x^3-7x^2+9x+13$\na) Tính $P(x)=A(x)+B(x)$.\nb) Tính $Q(x)=A(x)-B(x)$.\nc) Tìm nghiệm của đa thức $P(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng hay trừ hai đa thức bằng cách phá ngoặc rồi gộp các hạng tử đồng dạng; nghiệm là giá trị làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: viết tổng hai đa thức trong ngoặc, bỏ ngoặc rồi gộp các hạng tử cùng số mũ.\n\n**Bước 2.** Ý b: khi bỏ ngoặc có dấu trừ đứng trước thì phải đổi dấu mọi hạng tử trong ngoặc.\n\n**Bước 3.** Ý c: dùng kết quả ý a, cho $P(x)=0$ rồi giải phương trình bậc nhất một ẩn.\n\n**Phần 2. Trình bày**\n\na)\n\n$P(x)=A(x)+B(x)$\n$=(5x^3+7x^2-5x-1)+(-5x^3-7x^2+9x+13)$\n$=5x^3+7x^2-5x-1-5x^3-7x^2+9x+13$\n$=(5x^3-5x^3)+(7x^2-7x^2)+(-5x+9x)+(-1+13)$\n$=4x+12$"
+ },
+ {
+  "ma_cau": "T1070000003103",
+  "loai": "tu_luan",
+  "de": "Tìm các cặp số nguyên $(x,y)$ thoả mãn: $x-2xy+y=4$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biến đổi phương trình hai ẩn về dạng một tích hai thừa số nguyên bằng một số nguyên cho trước rồi xét các ước của số đó.\n\n**Bước 1.** Nhân hai vế với số thích hợp để các hạng tử chứa $x$, $y$ có thể đặt thừa số chung.\n\n**Bước 2.** Thêm bớt một hằng số để đưa vế trái về tích của hai biểu thức một biến.\n\n**Bước 3.** Liệt kê các cách viết vế phải thành tích hai số nguyên rồi giải từng trường hợp.\n\n**Chú ý:** phải thử đủ cả ước dương lẫn ước âm của vế phải.\n\n**Phần 2. Trình bày**\n\n$x-2xy+y=4$\n$2x-4xy+2y=8$ (nhân hai vế với $2$)\n$4xy-2x-2y=-8$\n$4xy-2x-2y+1=-7$\n$"
+ },
+ {
+  "ma_cau": "T1070000003104",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu đơn thức trong các biểu thức sau: $2x$; $8+4x$; $5xy$; $-12$; $\\dfrac{3}{x}$?",
+  "lua_chon": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đơn thức là biểu thức chỉ gồm một số, một biến hoặc một tích của các số và các biến.\n\n**Bước 1.** Nhớ lại định nghĩa đơn thức để biết biểu thức nào được chấp nhận.\n\n**Bước 2.** Xét từng biểu thức: có phép cộng hoặc biến ở mẫu thì không phải đơn thức.\n\n**Bước 3.** Đếm số biểu thức thoả định nghĩa rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\n$2x$ là tích của một số và một biến nên là đơn thức.\n$8+4x$ có phép cộng nên không phải đơn thức.\n$5xy$ là tích của một số và các biến nên là đơn thức.\n$-12$ là một số nên là đơn thức.\n$\\dfrac{3}{x}$ có biến ở"
+ },
+ {
+  "ma_cau": "T1070000003106",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$, $y$ là hai đại lượng tỉ lệ thuận theo hệ số tỉ lệ $-5$. Công thức biểu diễn $y$ theo $x$ là:",
+  "lua_chon": [
+   "$y=\\dfrac{-5}{x}$",
+   "$y=\\dfrac{x}{5}$",
+   "$y=-\\dfrac{1}{5}x$",
+   "$y=-5x$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ thuận theo hệ số $k$ thì liên hệ với nhau bằng công thức $y=kx$.\n\n**Bước 1.** Nhớ lại dạng công thức của hai đại lượng tỉ lệ thuận.\n\n**Bước 2.** Thay hệ số tỉ lệ mà đề cho vào công thức để viết $y$ theo $x$.\n\n**Bước 3.** Đối chiếu với bốn phương án, loại công thức có $x$ ở mẫu hoặc có hệ số khác.\n\n**Phần 2. Trình bày**\n\nVì $x$, $y$ tỉ lệ thuận theo hệ số tỉ lệ $-5$ nên $y=-5x$.\nPhương án A có $x$ ở mẫu nên là tỉ lệ nghịch, loại.\nPhương án B có hệ số $\\dfrac{1}{5}$, phương án C có hệ số $-\\dfrac{1}{5}$, đều khác $-5$, loại.\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000003114",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=5x^3+3x+2x^2+1$,\n$Q(x)=-2x^2-5x^3+3+2x$.\na) Sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến.\nb) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sắp xếp đa thức theo số mũ giảm dần trước, rồi cộng hoặc trừ các số hạng cùng bậc.\n\n**Bước 1.** Ý a: đổi chỗ các số hạng của mỗi đa thức sao cho số mũ của biến giảm dần.\n\n**Bước 2.** Ý b: viết tổng hai đa thức rồi bỏ ngoặc, giữ nguyên dấu các số hạng.\n\n**Bước 3.** Ý b: viết hiệu hai đa thức, bỏ ngoặc có dấu trừ đứng trước nên phải đổi dấu mọi số hạng trong ngoặc.\n\n**Bước 4.** Ý b: nhóm các số hạng cùng bậc rồi cộng trừ hệ số.\n\n**Phần 2. Trình bày**\n\na)\n\n$P(x)=5x^3+3x+2x^2+1$\n$=5x^3+2x^2+3x+1$\n$Q(x)=-2x^2-5x^3+3+2x$\n$=-5x^3-2x^2+2x+3$\n\nb)\n\n$P(x)+Q(x)=(5x^3+2"
+ },
+ {
+  "ma_cau": "T1070000003116",
+  "loai": "trac_nghiem",
+  "de": "Trong các công thức sau, công thức nào cho biết: Đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ $3$.",
+  "lua_chon": [
+   "$y=x-3$",
+   "$y=\\dfrac{3}{x}$",
+   "$y=3x$",
+   "$y=\\dfrac{x}{3}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ nghịch theo hệ số $a$ thì liên hệ bởi công thức $y=\\dfrac{a}{x}$.\n\n**Bước 1.** Nhớ lại dạng công thức của hai đại lượng tỉ lệ nghịch và vai trò của hệ số tỉ lệ.\n\n**Bước 2.** Thay hệ số tỉ lệ mà đề cho vào công thức đó để viết được $y$ theo $x$.\n\n**Bước 3.** Đối chiếu với bốn phương án, loại các công thức không có $x$ ở mẫu.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $3$\nnên $y=\\dfrac{3}{x}$.\nPhương án A không phải là tỉ lệ nghịch vì không có dạng $\\dfrac{a}{x}$.\nPhương án C, D có dạng $y=kx$ nên là tỉ lệ thuận, "
+ },
+ {
+  "ma_cau": "T1070000003122",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=3x-2$.\na) Xác định bậc, hệ số tự do, hệ số cao nhất của đa thức $A(x)$.\nb) Tìm nghiệm của đa thức $A(x)$.\nc) Tìm đa thức $B(x)$ biết $A(x)+B(x)=3x^2+x-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bậc, hệ số đọc trực tiếp từ đa thức đã thu gọn, nghiệm là giá trị của biến làm đa thức bằng $0$, còn $B(x)$ tìm bằng phép trừ đa thức.\n\n**Bước 1.** Ý a: xác định số mũ lớn nhất của biến rồi đọc hệ số của số hạng đó và số hạng không chứa biến.\n\n**Bước 2.** Ý b: cho $A(x)=0$ rồi tìm $x$ bằng quy tắc chuyển vế.\n\n**Bước 3.** Ý c: viết $B(x)$ bằng tổng đã cho trừ đi $A(x)$.\n\n**Bước 4.** Ý c: bỏ ngoặc có dấu trừ phía trước rồi cộng trừ các số hạng đồng dạng.\n\n**Phần 2. Trình bày**\n\na)\n\nĐa thức $A(x)=3x-2$ có số mũ lớn nhất của biến là $1$.\nVậy $A(x)$ có bậc $1$, "
+ },
+ {
+  "ma_cau": "T1070000003135",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=5x-9+5x^3-3x+7x^2-5x^3$.\na) Thu gọn và sắp xếp đa thức $P(x)$ theo luỹ thừa giảm dần của biến.\nb) Tìm bậc và hệ số tự do của $P(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các số hạng đồng dạng, rồi mới xác định bậc và hệ số tự do.\n\n**Bước 1.** Ý a: nhóm các số hạng có cùng số mũ của biến và cộng các hệ số của chúng.\n\n**Bước 2.** Ý a: bỏ số hạng có hệ số bằng $0$ rồi viết các số hạng theo số mũ giảm dần.\n\n**Bước 3.** Ý b: nhìn đa thức đã thu gọn để lấy số mũ lớn nhất của biến làm bậc.\n\n**Bước 4.** Ý b: tìm số hạng không chứa biến để xác định hệ số tự do, giữ nguyên dấu.\n\n**Phần 2. Trình bày**\n\na)\n$P(x)=5x-9+5x^3-3x+7x^2-5x^3$\n$=(5x^3-5x^3)+7x^2+(5x-3x)-9$\n$=7x^2+2x-9$.\nb)\nĐa thức $P(x)=7x^2+2x-9"
+ },
+ {
+  "ma_cau": "T1070000003136",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$A(x)=5x^3-2x^2+6x+9$,\n$B(x)=-5x^3+2x^2-8x-2$.\na) Tìm đa thức $M(x)=A(x)+B(x)$.\nb) Tìm đa thức $N(x)=A(x)-B(x)$.\nc) Tìm nghiệm của đa thức $M(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng hoặc trừ hai đa thức bằng cách cộng hoặc trừ các số hạng đồng dạng, còn nghiệm là giá trị của biến làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: bỏ ngoặc rồi nhóm các số hạng cùng số mũ để cộng các hệ số.\n\n**Bước 2.** Ý b: bỏ ngoặc có dấu trừ đứng trước bằng cách đổi dấu mọi số hạng trong ngoặc rồi nhóm tương tự.\n\n**Bước 3.** Ý c: cho đa thức $M(x)$ đã tìm ở ý a bằng $0$ để lập phương trình một ẩn.\n\n**Bước 4.** Ý c: giải phương trình đó bằng quy tắc chuyển vế và chia hai vế cho hệ số của $x$.\n\n**Chú ý:** ở ý b, dấu trừ trước ngoặc làm đổi dấu cả bốn số hạng "
+ },
+ {
+  "ma_cau": "T1070000003144",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức:\n$P(x)=-4x^4+2x-1+2x^4+3x^3+2-x$,\n$N(x)=2x^3+x^2-5$,\n$M(x)=x^2-4$.\na) Thu gọn đa thức $P(x)$, sắp xếp đa thức theo luỹ thừa giảm dần của biến. Xác định hệ số cao nhất, hệ số tự do của đa thức $P(x)$.\nb) Tính $N(x)-M(x)$.\nc) Tính $N(x).M(x)$.\nd) Tìm nghiệm của đa thức $M(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các số hạng đồng dạng rồi mới xác định hệ số, thực hiện phép trừ, phép nhân và tìm nghiệm.\n\n**Bước 1.** Ý a: nhóm các số hạng cùng số mũ, cộng hệ số rồi sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: bỏ ngoặc có dấu trừ phía trước bằng cách đổi dấu từng số hạng rồi thu gọn.\n\n**Bước 3.** Ý c: nhân từng số hạng của đa thức thứ hai với cả đa thức thứ nhất rồi thu gọn kết quả.\n\n**Bước 4.** Ý d: cho đa thức $M(x)$ bằng $0$ rồi giải phương trình, nhớ phương trình có thể có hai nghiệm.\n\n**Phần 2. Trình bày**\n\na)\n\n$P(x)=-4x^4+2x-1+2x^"
+ },
+ {
+  "ma_cau": "T1070000003146",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức $P(x)=x^3-(3x-1)(x-2)-13x$ và $Q(x)=\\dfrac{1}{2}x^3-x(x+2)+5$.\na) Thu gọn, sắp xếp các đa thức theo luỹ thừa giảm dần của biến.\nb) Tìm các đa thức $M(x)=P(x)-2Q(x)$ và $N(x)=(2-x).P(x)$.\nc) Chứng minh đa thức $M(x)$ vô nghiệm và tìm thương của phép chia $N(x)$ cho đa thức $G(x)=x^2-x-2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn bằng cách nhân phá ngoặc rồi cộng các số hạng đồng dạng; muốn chứng minh đa thức vô nghiệm thì viết nó dưới dạng một biểu thức luôn khác $0$.\n\n**Bước 1.** Ý a: nhân $(3x-1)(x-2)$, bỏ ngoặc có dấu trừ phía trước rồi cộng các số hạng đồng dạng của $P(x)$ và $Q(x)$.\n\n**Bước 2.** Ý b: thay hai đa thức đã thu gọn vào $M(x)$ và $N(x)$, nhân phân phối rồi nhóm các số hạng cùng bậc.\n\n**Bước 3.** Ý c: đưa $M(x)$ về dạng số âm nhân với tổng của một bình phương và một số dương để thấy nó không bao giờ bằng $0$.\n\n**Bước 4.** Ý c: đặt phép chia $N(x)$ cho $G(x)$"
+ },
+ {
+  "ma_cau": "T1070000003149",
+  "loai": "tu_luan",
+  "de": "Người ta xây ba bể nước có dạng hình lập phương, có các cạnh tỉ lệ nghịch với $5$; $6$; $15$. Biết tổng thể tích ba bể nước là $75384$ $m^3$. Tìm độ dài cạnh của mỗi bể nước.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cạnh tỉ lệ nghịch với $5$; $6$; $15$ nghĩa là tích mỗi cạnh với số tương ứng bằng nhau; đưa về dãy tỉ số bằng nhau rồi dùng thể tích tổng.\n\n**Bước 1.** Gọi ba cạnh là $a$, $b$, $c$ rồi viết điều kiện tỉ lệ nghịch thành các tích bằng nhau.\n\n**Bước 2.** Chia các tích cho bội chung nhỏ nhất của $5$, $6$, $15$ để thu được dãy tỉ số bằng nhau với các số nguyên.\n\n**Bước 3.** Đặt giá trị chung của dãy tỉ số là $k$ rồi biểu diễn mỗi cạnh theo $k$.\n\n**Bước 4.** Viết tổng thể tích theo $k$, tìm $k^3$ rồi suy ra $k$ và ba cạnh.\n\n**Phần 2. Trình bày**\n\nGọi độ dài cạnh "
+ },
+ {
+  "ma_cau": "T1070000003150",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số thực $x,y,z$ thỏa mãn $\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=\\dfrac{1}{x+y+z}$. Tính giá trị biểu thức $P=\\dfrac{1}{x^n+y^n+z^n}-\\left(\\dfrac{1}{x^n}+\\dfrac{1}{y^n}+\\dfrac{1}{z^n}\\right)+2025$, với $n$ là một số tự nhiên lẻ.",
+  "dap_an": "2025",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biến đổi điều kiện đã cho thành tích $(x+y)(y+z)(z+x)=0$, nghĩa là có hai số đối nhau; khi đó luỹ thừa bậc lẻ của hai số này cũng đối nhau và các số hạng của $P$ triệt tiêu.\n\n**Bước 1.** Quy đồng vế trái của điều kiện rồi nhân chéo để bỏ các mẫu số.\n\n**Bước 2.** Nhân phá các ngoặc và so sánh với khai triển của $(x+y)(y+z)(z+x)$ để nhận ra tích này bằng $0$.\n\n**Bước 3.** Từ tích bằng $0$ suy ra có hai số đối nhau, rồi dùng tính chất luỹ thừa bậc lẻ của số đối.\n\n**Bước 4.** Thay vào biểu thức $P$ để các phân số triệt tiêu từng đôi một.\n\n**Chú ý:** nếu $n$ là "
+ },
+ {
+  "ma_cau": "T1070000003156",
+  "loai": "tu_luan",
+  "de": "Để tạo không khí sôi nổi cho Lễ Trưởng thành 2026, CLB Kỹ năng của trường THCS Lê Ngọc Hân quyết định tổ chức gian hàng \"Rút thăm may mắn\" gây quỹ. Ban tổ chức phát hành đúng $100$ tấm thẻ được đánh số thứ tự từ $1$ đến $100$. Thể lệ giải thưởng như sau:\n- Giải Siêu may mắn (100 000 đồng): dành cho thẻ có số vừa chia hết cho $4$, vừa chứa ít nhất một chữ số $6$.\n- Giải Khuyến khích (20 000 đồng): dành cho thẻ có số là số chính phương (bình phương của một số tự nhiên).\nNếu một thẻ thỏa mãn cả hai điều kiện, người chơi chỉ được nhận mức thưởng cao nhất. Biết tổng chi phí in ấn và vận hành gian hàng là 500 000 đồng. Hỏi mỗi phiếu thăm cần bán giá bao nhiêu để sau khi trao hết giải thưởng và trừ chi phí, gian hàng chắc chắn thu về số lãi ít nhất là 2 000 000 đồng?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền bán phiếu phải đủ trả tiền thưởng, chi phí và số lãi tối thiểu, từ đó chia cho số phiếu để ra giá mỗi phiếu.\n\n**Bước 1.** Liệt kê các số từ $1$ đến $100$ vừa chia hết cho $4$ vừa chứa chữ số $6$ để tính tiền giải Siêu may mắn.\n\n**Bước 2.** Liệt kê các số chính phương từ $1$ đến $100$ rồi loại những số đã nhận giải cao hơn để tính tiền giải Khuyến khích.\n\n**Bước 3.** Cộng tiền thưởng, chi phí và số lãi tối thiểu để được tổng số tiền cần thu.\n\n**Bước 4.** Chia tổng số tiền cần thu cho số phiếu bán ra để tìm giá mỗi phiếu.\n\n**Chú ý:** thẻ thỏa mãn cả"
+ },
+ {
+  "ma_cau": "T1070000003160",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=3x^2+x^3-x+5+x^4-5x^2+x^3-x^4$.\na) Thu gọn đa thức $P(x)$ rồi sắp xếp đa thức $P(x)$ theo số mũ giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức $P(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách cộng các hạng tử cùng số mũ, bậc và các hệ số đọc trên đa thức đã thu gọn.\n\n**Bước 1.** Ý a: nhóm các hạng tử có cùng số mũ của biến rồi cộng các hệ số, bỏ hạng tử có hệ số bằng $0$.\n\n**Bước 2.** Ý a: viết các hạng tử còn lại theo số mũ giảm dần của biến.\n\n**Bước 3.** Ý b: lấy số mũ lớn nhất của biến trong đa thức đã thu gọn làm bậc của đa thức.\n\n**Bước 4.** Ý b: đọc hệ số của hạng tử có số mũ lớn nhất và hạng tử không chứa biến.\n\n**Phần 2. Trình bày**\n\na)\n\n$P(x)=3x^2+x^3-x+5+x^4-5x^2+x^3-x^4$\n$=(x^4-x^4)+(x^3+x^3)+(3x^2-5x^2)-x+5$"
+ },
+ {
+  "ma_cau": "T1070000003165",
+  "loai": "tra_loi_ngan",
+  "de": "Bác Hà mua tổng cộng ở cửa hàng ba mặt hàng: $200$ nghìn đồng tiền trái cây, $300$ nghìn đồng tiền thịt và $500$ nghìn đồng tiền hải sản. Tuy nhiên vì nhân dịp khuyến mãi, cửa hàng áp dụng chương trình giảm giá bán cho $3$ nhóm mặt hàng. Cụ thể chính sách giảm giá như sau:\nTrái cây được giảm giá $x\\%$.\nThịt được ưu đãi giảm giá sâu hơn trái cây $5\\%$.\nHải sản được ưu đãi giảm giá sâu hơn trái cây $10\\%$.\nSau khi tính toán, tổng số tiền bác Hà được cửa hàng giảm giá (chiết khấu) cho hóa đơn trên là $165$ nghìn đồng. Hỏi mức giảm giá của trái cây là bao nhiêu phần trăm?",
+  "dap_an": "10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền được giảm của mỗi mặt hàng bằng giá trị mặt hàng nhân với tỉ lệ giảm, tổng ba khoản giảm bằng $165$ nghìn đồng.\n\n**Bước 1.** Viết tỉ lệ giảm giá của thịt và của hải sản theo $x$ dựa vào cụm từ \"sâu hơn\".\n\n**Bước 2.** Tính số tiền giảm của từng mặt hàng theo $x$ rồi cộng ba khoản lại.\n\n**Bước 3.** Cho tổng đó bằng số tiền giảm đề đã cho để được một đẳng thức chứa $x$.\n\n**Bước 4.** Tìm $x$ từ đẳng thức đó bằng quy tắc chuyển vế rồi kiểm tra lại với đề.\n\n**Chú ý:** \"sâu hơn $5\\%$\" là cộng thêm $5$ vào tỉ lệ phần trăm, không phải nhân thêm.\n\n**Phần 2. T"
+ },
+ {
+  "ma_cau": "T1070000003166",
+  "loai": "trac_nghiem",
+  "de": "Cho tỉ lệ thức $\\dfrac{m}{7}=\\dfrac{n}{-2}$ ($m\\ne0$, $n\\ne0$), khẳng định nào sau đây là đúng?",
+  "lua_chon": [
+   "$\\dfrac{m}{n}=\\dfrac{2}{7}$",
+   "$\\dfrac{7}{n}=\\dfrac{m}{-2}$",
+   "$-2m=7n$",
+   "$\\dfrac{m}{-7}=\\dfrac{n}{-2}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong một tỉ lệ thức, tích hai ngoại tỉ bằng tích hai trung tỉ.\n\n**Bước 1.** Viết đẳng thức hai phân số đề cho rồi áp dụng tính chất nhân chéo của tỉ lệ thức.\n\n**Bước 2.** Rút ra hệ thức giữa $m$ và $n$ không còn mẫu số.\n\n**Bước 3.** Đối chiếu hệ thức đó với bốn phương án, chú ý dấu của $-2$ và $-7$.\n\n**Phần 2. Trình bày**\n\nVì $\\dfrac{m}{7}=\\dfrac{n}{-2}$\nnên $m.(-2)=7.n$ (tính chất của tỉ lệ thức).\nSuy ra $-2m=7n$.\nPhương án A: $\\dfrac{m}{n}=\\dfrac{7}{-2}$ (hoán vị hai trung tỉ) nên khác $\\dfrac{2}{7}$, loại.\nPhương án B suy ra $7.(-2)=m.n$, không đúng, lo"
+ },
+ {
+  "ma_cau": "T1070000003172",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=x^3+4x^2-1$ và đa thức $B(x)=x^3+7x^2-4x+5-4x^2-3$.\na) Tính giá trị của đa thức $A(x)$ khi $x=-2$.\nb) Thu gọn đa thức $B(x)$.\nc) Tính $A(x)+B(x)$ và $A(x)-B(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay giá trị của biến để tính giá trị đa thức; thu gọn bằng cách cộng các hạng tử đồng dạng; cộng trừ đa thức bằng cách bỏ ngoặc rồi gộp hạng tử đồng dạng.\n\n**Bước 1.** Ý a: thay $x=-2$ vào $A(x)$ và tính từng luỹ thừa trước, chú ý dấu của số âm.\n\n**Bước 2.** Ý b: nhóm các hạng tử cùng số mũ của biến rồi cộng hệ số của chúng.\n\n**Bước 3.** Ý c: với phép cộng, bỏ ngoặc giữ nguyên dấu các hạng tử rồi gộp hạng tử đồng dạng.\n\n**Bước 4.** Ý c: với phép trừ, bỏ ngoặc sau dấu \"−\" bằng cách đổi dấu mọi hạng tử trong ngoặc rồi gộp hạng tử đồng dạng.\n\n**Phần 2. Trình "
+ },
+ {
+  "ma_cau": "T1070000003178",
+  "loai": "tu_luan",
+  "de": "Tìm các số $a,b,c$ khác $0$ thỏa mãn $\\dfrac{ab+ac}{2}=\\dfrac{bc+ba}{3}=\\dfrac{ca+cb}{4}$ và $a+b+c=23$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của ba tỉ số bằng $k$ để tính ba tích $ab$, $bc$, $ca$ theo $k$, từ đó tìm quan hệ giữa $a$, $b$, $c$.\n\n**Bước 1.** Đặt giá trị chung của ba tỉ số bằng $k$ rồi viết ba đẳng thức theo $k$.\n\n**Bước 2.** Cộng ba đẳng thức đó để tính tổng $ab+bc+ca$, sau đó tính riêng từng tích theo $k$.\n\n**Bước 3.** So sánh các tích với nhau, chia hai vế cho số khác $0$ để tìm quan hệ giữa $a$, $b$, $c$.\n\n**Bước 4.** Thay quan hệ vừa tìm vào $a+b+c=23$ để tính từng số, rồi thử lại với đề.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{ab+ac}{2}=\\dfrac{bc+ba}{3}=\\dfrac{c"
+ },
+ {
+  "ma_cau": "T1070000003183",
+  "loai": "tu_luan",
+  "de": "Kết quả của phép tính $\\left(\\dfrac{1}{2}x^2y^5\\right)^3.4x^3$ là:",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** luỹ thừa của một tích bằng tích các luỹ thừa, sau đó nhân các đơn thức bằng cách nhân hệ số với hệ số và nhân các luỹ thừa cùng cơ số.\n\n**Bước 1.** Nâng từng thừa số của tích trong ngoặc lên luỹ thừa $3$, nhân các số mũ của $x$ và $y$.\n\n**Bước 2.** Nhân hệ số của hai đơn thức với nhau rồi rút gọn.\n\n**Bước 3.** Nhân các luỹ thừa của $x$ bằng cách cộng số mũ, giữ nguyên luỹ thừa của $y$.\n\n**Phần 2. Trình bày**\n\n$\\left(\\dfrac{1}{2}x^2y^5\\right)^3.4x^3$\n$=\\left(\\dfrac{1}{2}\\right)^3.(x^2)^3.(y^5)^3.4x^3$\n$=\\dfrac{1}{8}x^6y^{15}.4x^3$\n$=\\left(\\dfrac{1}{8}.4\\righ"
+ },
+ {
+  "ma_cau": "T1070000003186",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức:\n$P(x)=5x^3+x^2-7x-5$,\n$Q(x)=2x(x^2+3x-2)-8x^2-x+2$.\na) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức $P(x)$.\nb) Thu gọn và sắp xếp đa thức $Q(x)$ theo luỹ thừa giảm của biến.\nc) Tính tổng hai đa thức $P(x)$ và $Q(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bậc, hệ số cao nhất và hệ số tự do đọc từ đa thức đã thu gọn và sắp xếp; cộng đa thức bằng cách cộng các số hạng đồng dạng.\n\n**Bước 1.** Ý a: tìm số mũ lớn nhất của biến để có bậc, rồi đọc hệ số của số hạng đó và số hạng không chứa biến.\n\n**Bước 2.** Ý b: phá ngoặc bằng cách nhân $2x$ với từng số hạng trong ngoặc rồi cộng các số hạng cùng số mũ.\n\n**Bước 3.** Ý c: viết tổng $P(x)+Q(x)$ rồi nhóm các số hạng cùng số mũ của biến.\n\n**Bước 4.** Ý c: cộng hệ số của từng nhóm và viết đa thức tổng theo luỹ thừa giảm dần.\n\n**Phần 2. Trình bày**\n\na)\n\nĐa thức $P(x)=5x^"
+ },
+ {
+  "ma_cau": "T1070000003189",
+  "loai": "trac_nghiem",
+  "de": "Từ tỉ lệ thức $\\dfrac{5}{9}=\\dfrac{35}{63}$ ta không thể suy ra được tỉ lệ thức nào sau đây?",
+  "lua_chon": [
+   "$\\dfrac{5}{35}=\\dfrac{9}{63}$",
+   "$\\dfrac{63}{9}=\\dfrac{35}{5}$",
+   "$\\dfrac{35}{9}=\\dfrac{63}{5}$",
+   "$\\dfrac{63}{35}=\\dfrac{9}{5}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tỉ số bằng nhau khi tích chéo bằng nhau, nên mọi tỉ lệ thức suy ra được đều có cùng một đẳng thức tích.\n\n**Bước 1.** Tính tích chéo của tỉ lệ thức gốc để có đẳng thức $5.63=9.35$.\n\n**Bước 2.** Với từng phương án, tính tích chéo rồi so với kết quả gốc.\n\n**Bước 3.** Chọn phương án có hai tích chéo khác nhau vì đề hỏi phương án không suy ra được.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{5}{9}=\\dfrac{35}{63}$ ta có $5.63=9.35=315$.\nPhương án A: $5.63=315$ và $35.9=315$ nên suy ra được.\nPhương án B: $63.5=315$ và $9.35=315$ nên suy ra được.\nPhương án C: $35.5=175$"
+ },
+ {
+  "ma_cau": "T1070000003191",
+  "loai": "trac_nghiem",
+  "de": "Có thể lập được bao nhiêu tỉ lệ thức từ các số sau $5$; $25$; $125$; $625$?",
+  "lua_chon": [
+   "$6$",
+   "$0$",
+   "$8$",
+   "$4$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bốn số lập được tỉ lệ thức khi chia được thành hai cặp có tích bằng nhau; từ một đẳng thức $a.d=b.c$ (các số khác $0$) lập được đúng bốn tỉ lệ thức.\n\n**Bước 1.** Tìm hai cặp số có tích bằng nhau trong bốn số đã cho.\n\n**Bước 2.** Kiểm tra các cách ghép cặp còn lại để chắc chỉ có một đẳng thức tích.\n\n**Bước 3.** Từ đẳng thức tích đó viết các tỉ lệ thức theo tính chất của tỉ lệ thức rồi đếm.\n\n**Chú ý:** $\\dfrac{a}{b}=\\dfrac{c}{d}$ và $\\dfrac{c}{d}=\\dfrac{a}{b}$ chỉ là một tỉ lệ thức viết đổi chỗ hai vế, không đếm hai lần.\n\n**Phần 2. Trình bày**\n\nTa có $5.625=3"
+ },
+ {
+  "ma_cau": "T1070000003198",
+  "loai": "trac_nghiem",
+  "de": "Tìm tất cả các nghiệm của đa thức $P(x)=x(x+3)$",
+  "lua_chon": [
+   "$x=0$",
+   "$x=1$",
+   "$x=3$",
+   "$x\\in\\{1;-3\\}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nghiệm của đa thức là giá trị của biến làm đa thức bằng $0$; tích hai thừa số bằng $0$ khi có một thừa số bằng $0$.\n\n**Bước 1.** Cho đa thức $P(x)$ bằng $0$ để tìm các giá trị của biến là nghiệm.\n\n**Bước 2.** Tách thành hai trường hợp từ tích hai thừa số.\n\n**Bước 3.** So các nghiệm tìm được với từng phương án.\n\n**Phần 2. Trình bày**\n\nLưu ý: đề in sai, không có phương án nào nêu đủ mọi nghiệm; nghiệm của $P(x)$ là $x=0$ và $x=-3$.\n$P(x)=0$ khi $x(x+3)=0$.\nTrường hợp 1: $x=0$.\nTrường hợp 2: $x+3=0$ nên $x=-3$.\nVậy $P(x)$ có hai nghiệm $x=0$ và $x=-3$.\nPhương "
+ },
+ {
+  "ma_cau": "T1070000003205",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm diện tích (đơn vị $m^2$) của một hình chữ nhật biết rằng tỉ số giữa hai cạnh của nó bằng $\\dfrac{3}{4}$ và chu vi bằng $56$ m.",
+  "dap_an": "192",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tỉ số hai cạnh cho dãy tỉ số bằng nhau; nửa chu vi là tổng hai cạnh.\n\n**Bước 1.** Đặt hai cạnh là $a$, $b$ và viết tỉ số của chúng.\n\n**Bước 2.** Tính tổng hai cạnh bằng nửa chu vi.\n\n**Bước 3.** Dùng tính chất dãy tỉ số bằng nhau tìm hai cạnh rồi tính diện tích.\n\n**Phần 2. Trình bày**\n\nGọi hai cạnh của hình chữ nhật là $a$, $b$ (m, $a,b>0$).\nVì tỉ số hai cạnh bằng $\\dfrac{3}{4}$ nên $\\dfrac{a}{3}=\\dfrac{b}{4}$.\nNửa chu vi là $56:2=28$ nên $a+b=28$.\nÁp dụng tính chất của dãy tỉ số bằng nhau, ta có:\n\n$\\dfrac{a}{3}=\\dfrac{b}{4}=\\dfrac{a+b}{3+4}=\\dfrac{28}{7}=4$"
+ },
+ {
+  "ma_cau": "T1070000003211",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=-2x^3-3x^2-x+7+2x^3+x^2$ và $B(x)=-2x-x^2+4x^3+3x^2+4-x-5$\na) Thu gọn và sắp xếp đa thức $A(x)$ và $B(x)$.\nb) Tính $A(x)+B(x)$\nc) Tính $B(x)-A(x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức bằng cách gộp các hạng tử đồng dạng rồi sắp xếp theo luỹ thừa giảm dần, sau đó mới cộng trừ.\n\n**Bước 1.** Ý a: gộp các hạng tử cùng số mũ trong từng đa thức.\n\n**Bước 2.** Ý b: cộng hai đa thức đã thu gọn theo từng số mũ.\n\n**Bước 3.** Ý c: trừ $A(x)$ khỏi $B(x)$ bằng cách đổi dấu các hạng tử của $A(x)$ rồi cộng.\n\n**Phần 2. Trình bày**\n\na)\n$A(x)=\\left(-2x^3+2x^3\\right)+\\left(-3x^2+x^2\\right)-x+7$\n$=-2x^2-x+7$\n$B(x)=4x^3+\\left(-x^2+3x^2\\right)+\\left(-2x-x\\right)+\\left(4-5\\right)$\n$=4x^3+2x^2-3x-1$\nb)\n$A(x)+B(x)=\\left(-2x^2-x+7\\right)+\\left(4x^3"
+ },
+ {
+  "ma_cau": "T1070000003212",
+  "loai": "tu_luan",
+  "de": "Cho $P(x)=2x^2-3x^3+x^2+3x^3-x-1-3x$ và $Q(x)=-3x^2+2x^3-x-2x^3-3x-2$\na) Thu gọn và sắp xếp $P(x)$, $Q(x)$\nb) Tính $P(x)-Q(x)$\nc) Tính $P(x)-Q(x)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn rồi sắp xếp các đa thức trước, sau đó trừ hai đa thức bằng cách đổi dấu đa thức bị trừ và cộng các hạng tử đồng dạng.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của $P(x)$ và $Q(x)$ rồi sắp xếp giảm dần.\n\n**Bước 2.** Ý b: trừ $Q(x)$ khỏi $P(x)$ theo từng số mũ.\n\n**Bước 3.** Ý c: đề in lặp lại phép tính ý b nên làm lại đúng phép $P(x)-Q(x)$.\n\n**Phần 2. Trình bày**\n\na)\n$P(x)=\\left(2x^2+x^2\\right)+\\left(-3x^3+3x^3\\right)+\\left(-x-3x\\right)-1$\n$=3x^2-4x-1$\n$Q(x)=-3x^2+\\left(2x^3-2x^3\\right)+\\left(-x-3x\\right)-2$\n$=-3x^2-4x-2$\nb)\n$P(x)-Q(x)=\\left(3x^2-4"
+ },
+ {
+  "ma_cau": "T1070000003213",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức\n$M(x)=-5x^4+3x^5+x\\left(x^2+5\\right)+14x^4-6x^5-x^3+x-1$\n$N(x)=x^4x-5-3x^3+3x+2x^5-4x^4+3x^3-5$\na) Thu gọn và sắp xếp $2$ đa thức trên theo luỹ thừa giảm dần của biến\nb) Tính $H(x)=M(x)+N(x)$; $G(x)=M(x)-N(x)$\nc) Tìm hệ số cao nhất và hệ số tự do của $H(x)$ và $G(x)$\nd) Tính $H(-1)$; $H(1)$; $G(1)$; $G(0)$\ne) Tìm nghiệm của đa thức $H(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn rồi sắp xếp từng đa thức, sau đó cộng trừ các hạng tử đồng dạng và thay giá trị của biến để tính giá trị đa thức.\n\n**Bước 1.** Ý a: phá ngoặc, gộp các hạng tử đồng dạng, sắp xếp theo luỹ thừa giảm dần.\n\n**Bước 2.** Ý b và c: cộng trừ hai đa thức rồi đọc hệ số cao nhất và hệ số tự do.\n\n**Bước 3.** Ý d: thay từng giá trị của $x$ vào $H(x)$ hoặc $G(x)$ để tính.\n\n**Bước 4.** Ý e: cho $H(x)=0$ rồi thử các giá trị nguyên đơn giản để xem có nghiệm hay không.\n\n**Chú ý:** ở ý e phải xét cả điều kiện nghiệm; đề không giải được hết trong chương trình lớp 7.\n\n*"
+ },
+ {
+  "ma_cau": "T1070000003241",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(2x+5)(x-4)=(3x-5)(x+4)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đa thức ở hai vế rồi chuyển vế; hệ số của $x^2$ khác nhau nên được phương trình tích.\n\n**Bước 1.** Nhân các đa thức ở hai vế.\n\n**Bước 2.** Chuyển tất cả các hạng tử sang một vế và thu gọn.\n\n**Bước 3.** Phân tích thành tích $x(x+10)=0$ rồi tìm các giá trị của $x$.\n\n**Chú ý:** phương trình này có hai nghiệm, không được chia hai vế cho $x$.\n\n**Phần 2. Trình bày**\n\n$(2x+5)(x-4)=(3x-5)(x+4)$\n$2x^2-8x+5x-20=3x^2+12x-5x-20$\n$2x^2-3x-20=3x^2+7x-20$\n$0=3x^2-2x^2+7x+3x$\n$x^2+10x=0$\n$x(x+10)=0$\nTrường hợp 1: $x=0$.\nTrường hợp 2: $x+10=0$ nên $x=-10$.\nVậy $x\\in\\{0"
+ },
+ {
+  "ma_cau": "T1070000003253",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $P(x)=2x^2-3x^3+x^2+3x^3-x-1-3x$ và $Q(x)=-3x^2+2x^3-x-2x^3-3x-2$.\na) Thu gọn và sắp xếp hai đa thức $P(x)$, $Q(x)$ theo lũy thừa giảm dần của biến.\nb) Tính $F(x)=Q(x)-3x.P(x)$ và $G(x)=P(x)-Q(x)$.\nc) Tính $F(-2)$, $Q(3)$.\nd) Tính $G(x).(6x^2-1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn trước bằng cách cộng các hạng tử đồng dạng, các ý sau dùng ngay hai đa thức đã thu gọn ở ý a.\n\n**Bước 1.** Ý a: nhóm các hạng tử cùng lũy thừa của $x$ rồi cộng hệ số, sắp xếp từ bậc cao xuống thấp.\n\n**Bước 2.** Ý b: nhân đơn thức $3x$ với đa thức $P(x)$ trước, rồi trừ đa thức, nhớ đổi dấu mọi hạng tử trong ngoặc phía sau dấu trừ.\n\n**Bước 3.** Ý c: thay giá trị của biến vào đa thức đã thu gọn rồi tính từng lũy thừa một.\n\n**Bước 4.** Ý d: nhân từng hạng tử của $G(x)$ với từng hạng tử của đa thức thứ hai rồi thu gọn các hạng tử đồng dạng.\n\n**Chú ý:** l"
+ },
+ {
+  "ma_cau": "T1070000003254",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A(x)=10x^2-3x^3+6x-6x^2+8x^2-2x^3$ và $B(x)=3x(x+1)-2(4-x^2)$.\na) Thu gọn và sắp xếp hai đa thức $A(x)$, $B(x)$ theo lũy thừa giảm dần của biến.\nb) Tìm bậc, hệ số tự do và hệ số cao nhất của $A(x)$.\nc) Tính $A(1)+B(-1)$.\nd) Tìm nghiệm của đa thức $B(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn hai đa thức rồi đọc bậc, hệ số trực tiếp từ dạng thu gọn; nghiệm tìm bằng cách phân tích đa thức thành tích.\n\n**Bước 1.** Ý a: bỏ ngoặc ở $B(x)$ bằng cách nhân phân phối, rồi cộng các hạng tử đồng dạng của cả hai đa thức.\n\n**Bước 2.** Ý b: nhìn dạng đã sắp xếp để lấy số mũ lớn nhất, hệ số của hạng tử đó và hạng tử không chứa biến.\n\n**Bước 3.** Ý c: tính riêng $A(1)$ và $B(-1)$ rồi cộng hai kết quả lại.\n\n**Bước 4.** Ý d: tách hạng tử giữa của $B(x)$ để nhóm thành tích hai nhân tử, mỗi nhân tử cho bằng $0$.\n\n**Chú ý:** đa thức không có hạng tử không c"
+ },
+ {
+  "ma_cau": "T1070000003255",
+  "loai": "tu_luan",
+  "de": "Cho 2 đa thức: $M(x)=2x^4-3x^3-x+7x^3-5x+1$; $N(x)=-2x^3-2x^2+3x^4+5x-2x^4-6+x+3x^2$.\na) Thu gọn và sắp xếp các đa thức trên theo lũy thừa giảm dần của biến.\nb) Tìm đa thức $Q(x)$ biết: $Q(x)=M(x)-2N(x)$.\nc) Tìm $x$ để $Q(x)=8x^3-14x+15$.\nd) Tìm đa thức $B(x)$ biết: $B(x)-x.N(x)=M(x)$.\ne) Tìm dư khi chia $B(x)$ cho $(x^2-x+1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $M(x)$, $N(x)$ trước, rồi các ý sau là cộng trừ nhân đa thức; ý e dùng phép chia đa thức đã sắp xếp theo lũy thừa giảm dần.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của mỗi đa thức rồi sắp xếp từ bậc cao xuống thấp.\n\n**Bước 2.** Ý b và d: chuyển vế để biểu diễn $B(x)$ qua $M(x)$ và $N(x)$, rồi thực hiện phép nhân, phép cộng đa thức.\n\n**Bước 3.** Ý c: lập phương trình từ hai đa thức bằng nhau, chuyển hết về một vế rồi phân tích thành tích để tìm $x$.\n\n**Bước 4.** Ý e: chia từng bước, mỗi bước lấy hạng tử bậc cao nhất của dư chia cho hạng tử bậc ca"
+ },
+ {
+  "ma_cau": "T1070000003256",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $C(x)=5x^2+3x^4-3x^2-x-x^4-12x^3+16x^2+3$.\na) Tìm đa thức $D(x)$ biết: $(x-3).D(x)=C(x)$.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức $D(x)$.\nc) Tính $D(-0,5)$.\nd) Tìm đa thức $E(x)=C(x)-(1-x)D(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $C(x)$ rồi chia cho $x-3$ để được $D(x)$; ý d nhận ra $C(x)=(x-3).D(x)$ để gộp thừa số chung $D(x)$.\n\n**Bước 1.** Ý a: thu gọn và sắp xếp $C(x)$, sau đó chia cho $x-3$ bằng phép chia đa thức một biến.\n\n**Bước 2.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ đa thức $D(x)$ vừa tìm.\n\n**Bước 3.** Ý c: thay $x=-0,5$ vào $D(x)$ và tính các lũy thừa trước.\n\n**Bước 4.** Ý d: thay $C(x)$ bằng $(x-3).D(x)$, đặt $D(x)$ làm thừa số chung rồi nhân với đa thức còn lại.\n\n**Chú ý:** ở ý a, khi dư chưa có hạng tử bậc cần thiết thì hệ số của hạng tử đó trong thươ"
+ },
+ {
+  "ma_cau": "T1070000003257",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $P(x)=-2-2x^4-x-5x^3+10x-17x^2+\\dfrac{1}{2}x^3-5+x^3$.\na) Thu gọn đa thức trên rồi sắp xếp theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức $P(x)$. Tính $P(-2)$.\nc) Tìm đa thức $Q(x)$ sao cho $Q(x)-P(x)=2x^4-\\dfrac{1}{2}x^3-19x-1$.\nd) Tìm đa thức dư trong phép chia $P(x):(2-x)$.\ne) Tìm nghiệm đa thức $A(x)=Q(x)+(8+31x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $P(x)$ trước; $Q(x)$ tìm bằng chuyển vế; ý d chia đa thức, ý e phân tích $A(x)$ thành tích các nhân tử bậc nhất.\n\n**Bước 1.** Ý a và b: cộng các hạng tử đồng dạng, sắp xếp rồi đọc bậc cùng các hệ số, thay $x=-2$ để tính giá trị.\n\n**Bước 2.** Ý c: chuyển $P(x)$ sang vế phải để $Q(x)$ bằng tổng hai đa thức đã biết.\n\n**Bước 3.** Ý d: chia bằng cách lấy hạng tử bậc cao nhất của dư chia cho $-x$ ở mỗi bước, đến khi dư là hằng số.\n\n**Bước 4.** Ý e: cộng $Q(x)$ với $8+31x$, đặt nhân tử chung $x$ rồi tách hạng tử để phân tích phần còn lại.\n\n**Chú ý:** khi s"
+ },
+ {
+  "ma_cau": "T1070000003270",
+  "loai": "tu_luan",
+  "de": "Một khu đất hình chữ nhật có chiều dài và chiều rộng tỉ lệ với $8$ và $5$. Diện tích khu đất đó bằng $360$ $m^2$. Tính chiều dài và chiều rộng của khu đất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của hai tỉ số là $k$ rồi biểu diễn cả hai kích thước theo $k$, sau đó dùng diện tích để tìm $k$.\n\n**Bước 1.** Gọi chiều dài, chiều rộng là hai ẩn rồi viết tỉ lệ thức theo đề bài.\n\n**Bước 2.** Đặt giá trị chung của hai tỉ số bằng $k$ và biểu diễn mỗi kích thước theo $k$.\n\n**Bước 3.** Thay vào công thức diện tích hình chữ nhật để lập phương trình theo $k$.\n\n**Bước 4.** Giải ra $k$, chú ý $k>0$ vì kích thước là số dương, rồi tính hai kích thước.\n\n**Phần 2. Trình bày**\n\nGọi chiều dài và chiều rộng khu đất lần lượt là $a$ và $b$ (m, $a>b>0$).\n\n"
+ },
+ {
+  "ma_cau": "T1070000003277",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$. Biết $f(-1),f(0),f(1)$ đều nhận giá trị là các số nguyên, chứng minh rằng $f(x)$ nhận giá trị là số nguyên với mọi giá trị nguyên của $x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $ax^2+bx$ theo hai biểu thức $a+b$ và $a-b$ (là các số nguyên) nhân với các tích hai số nguyên liên tiếp chia đôi, vì tích đó luôn nguyên.\n\n**Bước 1.** Từ $f(0)$ biết $c$ nguyên, rồi từ $f(1)$ và $f(-1)$ biết $a+b$ và $a-b$ đều nguyên.\n\n**Bước 2.** Tách $ax^2+bx$ thành tổng của $\\dfrac{a+b}{2}$ nhân $(x^2+x)$ và $\\dfrac{a-b}{2}$ nhân $(x^2-x)$.\n\n**Bước 3.** Đổi thành $(a+b)$ nhân $\\dfrac{x(x+1)}{2}$ cộng $(a-b)$ nhân $\\dfrac{x(x-1)}{2}$.\n\n**Bước 4.** Chứng tỏ $\\dfrac{x(x+1)}{2}$ và $\\dfrac{x(x-1)}{2}$ là số nguyên khi $x$ nguyên rồi kết luận.\n\n**Chú ý:"
+ },
+ {
+  "ma_cau": "T1070000003280",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=a.x^2+bx+c$, xác định các hệ số $a,b,c$ biết:\na) $f(0)=2$; $f(1)=7$; $f(-2)=-14$.\nb) $f(-2)=0$, $f(2)=0$ và $a$ lớn hơn $c$ là năm đơn vị.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay từng giá trị của $x$ vào $f(x)$ để lập hệ phương trình bậc nhất với các hệ số $a,b,c$ rồi giải bằng phép cộng, phép thế.\n\n**Bước 1.** Ý a: thay $x=0$ để có ngay một hệ số.\n\n**Bước 2.** Ý a: thay $x=1$ và $x=-2$ rồi dùng hệ số vừa tìm để còn hai ẩn $a,b$.\n\n**Bước 3.** Ý a: giải hệ hai ẩn bằng cách cộng hai phương trình đã rút gọn.\n\n**Bước 4.** Ý b: thay $x=-2$ và $x=2$ rồi trừ hai phương trình để tìm $b$.\n\n**Bước 5.** Ý b: dùng điều kiện $a-c=5$ để tìm $a$ và $c$.\n\n**Chú ý:** ghi lại điều kiện \"lớn hơn năm đơn vị\" thành $a-c=5$, không viết ngược.\n\n**Phầ"
+ },
+ {
+  "ma_cau": "T1070000003284",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)$ với hệ số nguyên. Biết $P(1),P(2),P(3),\\dots,P(2023)$ chia hết cho $2023$. Chứng minh rằng $P(x)$ chia hết cho $2023$ với mọi giá trị nguyên của $x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** với mọi số nguyên $x$ ta luôn tìm được số $r$ trong dãy $1,2,\\dots,2023$ sao cho $x-r$ chia hết cho $2023$, rồi so sánh $P(x)$ với $P(r)$.\n\n**Bước 1.** Với $x$ nguyên, chia $x$ cho $2023$ để chọn $r$ thuộc $\\{1,2,\\dots,2023\\}$ cùng số dư.\n\n**Bước 2.** Chia $P(x)$ cho $x-r$ để thấy $P(x)-P(r)$ chia hết cho $x-r$.\n\n**Bước 3.** Suy ra $P(x)-P(r)$ chia hết cho $2023$.\n\n**Bước 4.** Cộng với $P(r)$ chia hết cho $2023$ để kết luận.\n\n**Chú ý:** hệ số nguyên và số chia $x-r$ có hệ số cao nhất bằng $1$ nên thương của phép chia cũng có hệ số nguyên.\n\n**Phần 2. Trình b"
+ },
+ {
+  "ma_cau": "T1070000003287",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $M(x)=2x^4+2x^3-5x-10+3x^2+2x^3$ và $N(x)=4x^4-7+4x^3-x(2x^3+5)+9$.\na) Thu gọn đa thức $M(x)$, $N(x)$ và sắp xếp các hạng tử của mỗi đa thức theo lũy thừa giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất, hệ số tự do của đa thức $M(x)$.\nc) Tính $M(x)+N(x)$.\nd) Tính $Q(x)=M(x)-N(x)$.\ne) Tìm nghiệm của đa thức $Q(x)$.\nf) Tìm thương và dư trong phép chia $M(x)$ cho $(x^2-2x+1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn hai đa thức trước rồi dùng chính kết quả đã thu gọn cho mọi ý sau; ý e cô lập $x^2$, ý f thực hiện phép chia theo từng bước hạ bậc.\n\n**Bước 1.** Ý a: nhân đơn thức $-x$ vào ngoặc của $N(x)$, rồi cộng các hạng tử đồng dạng và sắp xếp từ bậc cao xuống bậc thấp.\n\n**Bước 2.** Ý b: nhìn đa thức $M(x)$ đã thu gọn để đọc bậc, hệ số của hạng tử bậc cao nhất và hệ số tự do.\n\n**Bước 3.** Ý c, d: cộng hoặc trừ hai đa thức đã thu gọn, khi trừ phải đổi dấu mọi hạng tử của đa thức đứng sau.\n\n**Bước 4.** Ý e: cho $Q(x)=0$, đưa về $x^2$ bằng một số rồi tìm mọi giá "
+ },
+ {
+  "ma_cau": "T1070000003288",
+  "loai": "tu_luan",
+  "de": "Cuối năm, lớp $7A$ có $39$ học sinh được xếp loại học lực gồm $3$ loại Tốt, Khá, Đạt. Nếu loại Tốt bớt đi $3$ học sinh, loại Khá thêm $1$ học sinh, loại Đạt thêm $2$ học sinh thì số học sinh loại Tốt, Khá, Đạt tỉ lệ nghịch với $4$; $3$; $2$. Tính số học sinh ở mỗi loại của lớp $7A$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** sau khi thêm bớt, ba số mới tỉ lệ nghịch với $4$; $3$; $2$ và tổng ba số mới vẫn bằng $39$, nên đưa về dãy tỉ số bằng nhau.\n\n**Bước 1.** Gọi số học sinh ba loại ban đầu là ẩn rồi viết ba số mới sau khi thêm bớt.\n\n**Bước 2.** Tính tổng ba số mới để biết nó có thay đổi hay không so với sĩ số lớp.\n\n**Bước 3.** Đổi quan hệ tỉ lệ nghịch thành các tích bằng nhau rồi chia cho bội chung nhỏ nhất của các hệ số để được dãy tỉ số bằng nhau.\n\n**Bước 4.** Áp dụng tính chất dãy tỉ số bằng nhau để tìm ba số mới, sau đó trở về số học sinh ban đầu.\n\n**Chú ý:** phải trả lại "
+ },
+ {
+  "ma_cau": "T1070000003290",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $P(x)=4x^4-2x+5-3x^3-x+1-x^3$ và $Q(x)=6-2x+x^4-2x^2+3x+2x^2$.\na) Thu gọn hai đa thức và sắp xếp theo lũy thừa giảm dần của biến.\nb) Tìm các đa thức $A(x)=P(x)+Q(x)$ và $B(x)=P(x)-Q(x)$.\nc) Tìm nghiệm của đa thức $C(x)=Q(x)-(x^4-3x+2)$.\nd) Chứng minh rằng đa thức $Q(x)-x$ luôn dương với mọi $x$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn hai đa thức bằng cách gộp các hạng tử đồng dạng, rồi các ý sau chỉ cộng trừ các đa thức đã thu gọn; ý d đánh giá đa thức bằng lũy thừa bậc chẵn không âm.\n\n**Bước 1.** Ý a: gộp các hạng tử có cùng lũy thừa của $x$ và sắp xếp từ bậc cao xuống bậc thấp.\n\n**Bước 2.** Ý b: cộng hoặc trừ hai đa thức đã thu gọn, khi trừ nhớ đổi dấu mọi hạng tử của $Q(x)$.\n\n**Bước 3.** Ý c: bỏ ngoặc có dấu trừ phía trước, thu gọn rồi giải phương trình bậc nhất để tìm nghiệm.\n\n**Bước 4.** Ý d: rút gọn $Q(x)-x$ và dùng tính chất lũy thừa bậc chẵn của một số thì không âm để so"
+ },
+ {
+  "ma_cau": "T1070000003292",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{3x^2-4x+1}{x^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia từng hạng tử cho $x^2$ rồi đặt $t=\\dfrac{1}{x}$ để đưa về một tam thức bậc hai theo $t$, sau đó viết thành bình phương cộng một số.\n\n**Bước 1.** Tìm điều kiện của $x$ rồi tách phân thức thành tổng ba hạng tử.\n\n**Bước 2.** Đặt ẩn phụ $t=\\dfrac{1}{x}$ để biểu thức chỉ còn chứa $t$.\n\n**Bước 3.** Biến đổi tam thức theo $t$ thành một bình phương cộng với một hằng số.\n\n**Bước 4.** Dùng tính chất bình phương không âm để tìm giá trị nhỏ nhất và kiểm tra giá trị đó có đạt được không.\n\n**Chú ý:** phải chỉ ra giá trị của $x$ làm dấu bằng xảy ra, nếu không chưa kế"
+ },
+ {
+  "ma_cau": "T1070000003293",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$M(x)=-5x^4+3x^5+x(x^2+5)+14x^4-6x^5-x^3+x-1$\n$N(x)=x^4(x-5)-3x^3+3x+2x^5-4x^4+3x^3-5$\na) Thu gọn và sắp xếp hai đa thức trên theo lũy thừa giảm dần của biến.\nb) Tính $H(x)=M(x)+N(x)$; $G(x)=M(x)-N(x)$. Tìm hệ số cao nhất và hệ số tự do của $H(x)$ và $G(x)$.\nc) Chứng tỏ $x=-1$ không là nghiệm của đa thức $G(x)$.\nd) Tìm nghiệm của đa thức $H(x)$.\ne) Tìm đa thức thương và dư trong phép chia đa thức $G(x)$ cho đa thức $(x^2-x+1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức vào ngoặc rồi gộp hạng tử đồng dạng để thu gọn; các ý sau dùng ngay hai đa thức đã thu gọn, riêng ý e thực hiện phép chia từng bước.\n\n**Bước 1.** Ý a: phá ngoặc bằng cách nhân đơn thức với từng hạng tử rồi gộp các hạng tử cùng bậc.\n\n**Bước 2.** Ý b: cộng và trừ hai đa thức đã thu gọn, chú ý các hạng tử bậc cao có thể triệt tiêu nhau.\n\n**Bước 3.** Ý c: thay $x=-1$ vào $G(x)$ và so kết quả với $0$.\n\n**Bước 4.** Ý d: cho $H(x)=0$ rồi giải phương trình bậc nhất để tìm nghiệm.\n\n**Bước 5.** Ý e: chia lần lượt từng hạng tử bậc cao nhất, nhớ viết các "
+ },
+ {
+  "ma_cau": "T1070000003296",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $M(x)=2x+x^4-4x^3-x^2-2x^4+4x^3-5$ và $N(x)=-4x^3-2x+\\dfrac{1}{2}x^2+4x^3+4x-\\dfrac{1}{2}x^2+3$.\na) Thu gọn và sắp xếp đa thức $M(x)$, $N(x)$ trên theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số tự do và hệ số cao nhất của đa thức $M(x)$, $N(x)$.\nc) Tìm nghiệm của đa thức $N(x)$.\nd) Tìm đa thức $B(x)$ biết $B(x)+M(x)=N(x)$. Chứng minh đa thức $B(x)$ vô nghiệm.\ne) Tìm đa thức $G(x)=M(x)-N(x).(x-2)-(-x^4+x+1)$. Tính giá trị của $G(-1)$.\nf) Tìm hệ số của $a$ để đa thức $4x^4-6x^2+a$ chia hết cho $G(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $M(x)$, $N(x)$ trước rồi dùng kết quả cho các ý sau; ý f nếu $4x^4-6x^2+a$ chia hết cho $G(x)$ thì nó triệt tiêu tại mọi nghiệm của $G(x)$.\n\n**Bước 1.** Ý a, b: gộp hạng tử đồng dạng, sắp xếp rồi đọc bậc, hệ số cao nhất và hệ số tự do.\n\n**Bước 2.** Ý c, d: giải $N(x)=0$ và tìm $B(x)$ bằng cách chuyển $M(x)$ sang vế phải, sau đó nhận xét dấu của $B(x)$.\n\n**Bước 3.** Ý e: nhân $N(x)$ với $(x-2)$, bỏ ngoặc có dấu trừ rồi thu gọn và thay $x=-1$.\n\n**Bước 4.** Ý f: tìm các nghiệm của $G(x)$, thay vào đa thức đã cho để tìm $a$ rồi xem các giá trị tìm được "
+ },
+ {
+  "ma_cau": "T1070000003299",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức $f(x)=4x^3-5x^2+3x+12+2x^2-x^3-x$ và $g(x)=3x^3+7x^2-x+4-4x^2+5x$.\na) Thu gọn đa thức trên rồi sắp xếp hai đa thức theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của mỗi đa thức.\nc) Tính $f(1)$, $g(-2)$.\nd) Chứng minh rằng đa thức $g(x)$ chia hết cho $x+1$.\ne) Tìm đa thức $M(x)$, biết $2f(x)-M(x)=g(x)$.\nf) Tìm nghiệm của đa thức $C(x)$, biết $C(x)=g(x)-f(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn hai đa thức trước rồi dùng kết quả cho mọi ý sau; ý d thực hiện phép chia, ý f phân tích đa thức thành tích các nhân tử bậc nhất để tìm nghiệm.\n\n**Bước 1.** Ý a và b: nhóm các hạng tử cùng bậc rồi sắp xếp, từ đó đọc bậc và các hệ số.\n\n**Bước 2.** Ý c: thay giá trị của biến vào đa thức đã thu gọn để tính, chú ý dấu của lũy thừa số âm.\n\n**Bước 3.** Ý d: chia $g(x)$ cho $x+1$ bằng cách lấy hạng tử bậc cao nhất của dư chia cho $x$ ở mỗi bước, đến khi dư bằng $0$.\n\n**Bước 4.** Ý e: chuyển vế để $M(x)$ bằng hiệu của $2f(x)$ và $g(x)$ rồi nhân, trừ đa thức"
+ },
+ {
+  "ma_cau": "T1070000003302",
+  "loai": "tra_loi_ngan",
+  "de": "Trong quý 3 năm 2024, tại một siêu thị điện máy, người ta thấy số lượng ti vi bán ra của bốn nhân viên Nam, Khánh, Châu và Dũng như sau: Số lượng ti vi Dũng bán được gấp 7 lần Nam, gấp Khánh 5 lần, gấp Châu 4 lần. Tổng cộng 4 người bán được 669 chiếc ti vi. Hỏi số ti vi mà Dũng bán được là bao nhiêu?",
+  "dap_an": "420",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số ti vi của Dũng bằng $7$ lần Nam, $5$ lần Khánh, $4$ lần Châu nên ta viết được một dãy bằng nhau rồi đưa về dãy tỉ số bằng nhau có tổng cho trước.\n\n**Bước 1.** Gọi số ti vi của bốn người là các ẩn và viết các đẳng thức Dũng gấp mỗi người bao nhiêu lần.\n\n**Bước 2.** Chia các vế cho bội chung nhỏ nhất của $7$, $5$, $4$ để mỗi ẩn nằm trên tử của một tỉ số.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng của bốn ẩn và tổng các mẫu số.\n\n**Bước 4.** Từ giá trị chung của các tỉ số tính số ti vi của Dũng.\n\n**Chú ý:** phải cộng cả số ti vi của Dũng vào"
+ },
+ {
+  "ma_cau": "T1070000003303",
+  "loai": "tu_luan",
+  "de": "Tìm tất cả các nghiệm của đa thức $A(x)=x^2-(3+2b)x+b^2$ biết rằng đa thức $A(x)$ nhận $x=1$ là nghiệm.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vì $x=1$ là nghiệm nên thay $x=1$ vào để tìm $b$, sau đó dùng tích hai nghiệm (hoặc phân tích thành tích) để tìm nghiệm còn lại.\n\n**Bước 1.** Thay $x=1$ vào $A(x)$ và cho bằng $0$ để lập phương trình theo $b$.\n\n**Bước 2.** Biến đổi phương trình đó về dạng bình phương của một biểu thức bằng một số, rồi lấy căn bậc hai hai vế.\n\n**Bước 3.** Với mỗi giá trị của $b$, phân tích $A(x)$ thành tích có nhân tử $x-1$.\n\n**Bước 4.** Cho từng nhân tử bằng $0$ để tìm hết các nghiệm.\n\n**Chú ý:** bình phương một số bằng $3$ thì số đó có hai giá trị đối nhau, nên có hai giá "
+ },
+ {
+  "ma_cau": "T1070000003306",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $M(x)=2x^4-3x^3-x+7x^3-5x+1$; $N(x)=-2x^3-2x^2+3x^4+5x-2x^4-6+x+3x^2$.\na) Thu gọn và sắp xếp các đa thức trên theo luỹ thừa giảm dần của biến.\nb) Tìm đa thức $Q(x)$ biết: $Q(x)=M(x)-2N(x)$.\nc) Tìm $x$ để $Q(x)=8x^3-14x+15$.\nd) Tìm đa thức $B(x)$ biết: $B(x)-x.N(x)=M(x)$.\ne) Tìm dư khi chia $B(x)$ cho $x^2-x+1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các ý sau nối tiếp nhau: dùng $M(x)$, $N(x)$ đã thu gọn để tìm $Q(x)$, $B(x)$, rồi chia $B(x)$ theo từng bước.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của từng đa thức rồi xếp bậc giảm dần.\n\n**Bước 2.** Ý b: nhân $2$ với từng hạng tử của $N(x)$ rồi lấy $M(x)$ trừ đi kết quả đó.\n\n**Bước 3.** Ý c: cho $Q(x)$ bằng đa thức đã cho rồi chuyển vế để đưa về một phương trình quen thuộc.\n\n**Bước 4.** Ý d: chuyển vế để $B(x)$ bằng $M(x)$ cộng tích $x.N(x)$ rồi thu gọn.\n\n**Bước 5.** Ý e: viết đủ các hạng tử bậc cao của $B(x)$ và chia từng bước cho đa thức bậc hai, "
+ },
+ {
+  "ma_cau": "T1070000003332",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$ với $a$, $b$, $c$ là các hằng số. Biết $f(0)$; $f(1)$; $f(-1)$; $f\\left(-\\dfrac{1}{2}\\right)$ là các số nguyên. Chứng minh rằng $a$, $b$, $c$ là các số nguyên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Tính $f$ tại bốn giá trị đã cho rồi biểu diễn lần lượt $c$, $2b$, $a$, $b$ qua các giá trị nguyên của $f$.\n\n**Bước 1.** Thay $x=0$ để thấy ngay $c$ bằng một giá trị nguyên đã cho.\n\n**Bước 2.** Lấy hiệu của $f(1)$ và $f(-1)$ để loại bớt ẩn, từ đó biểu diễn $2b$ qua các số nguyên.\n\n**Bước 3.** Thay $x=-\\dfrac{1}{2}$ rồi nhân hai vế với $4$ để khử mẫu và tách riêng $a$.\n\n**Bước 4.** Dùng kết quả của bước 2 để suy ra $a$ nguyên, rồi lấy $b$ từ $f(1)$.\n\n**Chú ý:** Mỗi bước chỉ được kết luận một hệ số nguyên khi vế còn lại là tổng hiệu của các số nguyên.\n\n**Phần "
+ },
+ {
+  "ma_cau": "T1070000003337",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$M(x)=2x+x^4-4x^3-x^2-2x^4+4x^3-5$\n$N(x)=-4x^3-2x+\\dfrac12x^2+4x^3+4x-\\dfrac12x^2+3$\na) Thu gọn và sắp xếp đa thức $M(x)$, $N(x)$ trên theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số tự do và hệ số cao nhất của đa thức $M(x)$, $N(x)$.\nc) Tìm nghiệm của đa thức $N(x)$.\nd) Tìm đa thức $B(x)$ biết $B(x)+M(x)=N(x)$. Chứng minh đa thức $B(x)$ vô nghiệm.\ne) Tìm đa thức $G(x)=M(x)-N(x).(x-2)-(-x^4+x+1)$. Tính giá trị của $G(-1)$.\nf) Tìm hệ số của $a$ để đa thức $4x^4-6x^2+a$ chia hết cho $G(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thu gọn $M(x)$, $N(x)$ trước; mọi ý sau chỉ là cộng trừ nhân đa thức, đọc hệ số, giải phương trình và phép chia đa thức.\n\n**Bước 1.** Ý a: nhóm các hạng tử cùng bậc rồi cộng trừ hệ số để thu gọn từng đa thức.\n\n**Bước 2.** Ý b và c: đọc bậc, hệ số tự do, hệ số cao nhất của đa thức thu gọn; cho $N(x)=0$ để tìm nghiệm.\n\n**Bước 3.** Ý d: tìm $B(x)$ bằng hiệu $N(x)-M(x)$ rồi đánh giá giá trị của $B(x)$ bằng cách dùng tính chất lũy thừa bậc chẵn không âm.\n\n**Bước 4.** Ý e: nhân $N(x)$ với $x-2$ bằng cách nhân từng hạng tử, thu gọn $G(x)$ rồi thay $x=-1$.\n\n**Bước "
+ },
+ {
+  "ma_cau": "T1070000003344",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A(x)=2x(x^2-2)-x^3+3x^2+1$ và $B(x)=-x^3+2x^2+4x+6$.\na) Thu gọn và sắp xếp đa thức $A(x)$ theo lũy thừa giảm dần của biến.\nb) Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức $A(x)$.\nc) Kiểm tra xem $x=-2$ có phải là nghiệm của đa thức $A(x)$ hay không? Vì sao?\nd) Tìm đa thức $H(x)$ thỏa mãn $H(x)=A(x)+B(x)$. Chứng minh rằng đa thức $H(x)$ luôn nhận giá trị dương với mọi giá trị của $x$.\ne) Tìm đa thức $G(x)$ sao cho $G(x)+(x-1)(2x^2+2x-1)=B(x)$.\nf) Thực hiện phép chia đa thức $A(x)$ cho đa thức $(x^2+1)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân đơn thức với đa thức rồi thu gọn $A(x)$; tổng $H(x)$ chỉ còn các hạng tử bậc chẵn nên đánh giá được dấu.\n\n**Bước 1.** Ý a: phá ngoặc bằng cách nhân đơn thức với từng hạng tử rồi gộp hạng tử cùng bậc.\n\n**Bước 2.** Ý b và ý c: đọc đặc trưng của $A(x)$ rồi thay $x=-2$ để so sánh giá trị với $0$.\n\n**Bước 3.** Ý d: cộng hai đa thức rồi dùng tính chất bình phương không âm để đánh giá dấu.\n\n**Bước 4.** Ý e: chuyển tích sang vế phải, nhân hai đa thức rồi trừ để tìm $G(x)$.\n\n**Bước 5.** Ý f: chia từng bước theo hạng tử cao nhất cho đến khi dư có bậc nhỏ hơn $2$"
+ },
+ {
+  "ma_cau": "T1070000003357",
+  "loai": "tu_luan",
+  "de": "Các bạn trong hai lớp dự đoán kết quả trận thi đấu kéo co của hai lớp $7A$ và $7B$ như sau: xác suất thắng của đội $A$ là $65\\%$, xác suất thua của đội $A$ là $30\\%$ và xác suất hoà là $5\\%$. Theo dự đoán trên, đội nào có khả năng thắng cao hơn?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đội $A$ thua nghĩa là đội $B$ thắng nên hai xác suất này cùng một trận.\n\n**Bước 1.** Xác định xác suất thắng của đội $A$ theo đề bài.\n\n**Bước 2.** Suy ra xác suất thắng của đội còn lại từ xác suất thua của đội $A$.\n\n**Bước 3.** So sánh hai xác suất để chọn đội có khả năng thắng cao hơn.\n\n**Phần 2. Trình bày**\n\nXác suất thắng của đội $A$ là $65\\%$.\n\nĐội $A$ thua tức là đội $B$ thắng nên xác suất thắng của đội $B$ là $30\\%$.\n\nVì $65\\%>30\\%$ nên đội $A$ có khả năng thắng cao hơn.\n\nVậy đội $A$ có khả năng thắng cao hơn."
+ },
+ {
+  "ma_cau": "T1070000003368",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=3x^5-6x^2-x^4-\\dfrac{1}{2}x-3x^5+5x^2+x^4$ và $B(x)=x^2+3x-6$.\na) Thu gọn và sắp xếp các hạng tử của đa thức $A(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính giá trị của đa thức $B(x)$ khi $x=-2$.\nc) Tìm đa thức $C(x)$ và $D(x)$ biết $C(x)=A(x)+B(x)$ và $A(x)-D(x)=B(x)$.\nd) Tìm nghiệm của đa thức $C(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $A(x)$ trước rồi dùng kết quả đó cho các ý sau; nghiệm của đa thức là giá trị của biến làm đa thức bằng không.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của $A(x)$ rồi sắp xếp theo luỹ thừa giảm dần.\n\n**Bước 2.** Ý b: thay $x=-2$ vào $B(x)$ và tính giá trị.\n\n**Bước 3.** Ý c: tìm $C(x)$ bằng phép cộng, tìm $D(x)$ từ $D(x)=A(x)-B(x)$.\n\n**Bước 4.** Ý d: cho $C(x)=0$ rồi giải phương trình bậc nhất.\n\n**Phần 2. Trình bày**\n\na) $A(x)=3x^5-6x^2-x^4-\\dfrac{1}{2}x-3x^5+5x^2+x^4$\n\n$=(3x^5-3x^5)+(-x^4+x^4)+(-6x^2+5x^2)-\\dfrac{1}{2}x$\n\n$=-x^2-\\dfrac{1}{2}x$\n\nV"
+ },
+ {
+  "ma_cau": "T1070000003372",
+  "loai": "tu_luan",
+  "de": "Một nhà sách có bán một số cuốn sách tham khảo dành cho môn Toán lớp $7$ với giá bán mỗi cuốn như bảng sau:\nLoại sách \"Tự học nâng cao kiến thức\": giá bán một cuốn $76000$ đồng.\nLoại sách \"Củng cố và ôn luyện\": giá bán một cuốn $80000$ đồng.\nLoại sách \"Định hướng và phát triển năng lực\": giá bán một cuốn $79000$ đồng.\nTrong một ngày của tháng $3$, hiệu sách đã bán được $x$ cuốn sách \"Tự học nâng cao kiến thức\"; bán được $x+5$ cuốn sách \"Củng cố và ôn luyện\"; bán được $x+7$ cuốn \"Định hướng và phát triển năng lực\".\na) Viết đa thức biểu thị số tiền mỗi loại sách nhà sách bán được.\nb) Viết đa thức biểu thị tổng số tiền nhà sách đã bán được ba loại sách trên.\nc) Tính tổng số tiền nhà sách thu được khi bán được ba loại sách trên nếu nhà sách bán được $5$ cuốn sách \"Tự học nâng cao kiến thức\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền của mỗi loại sách bằng giá một cuốn nhân với số cuốn bán được; tổng số tiền là tổng ba số tiền đó.\n\n**Bước 1.** Ý a: nhân giá một cuốn với số cuốn bán được của từng loại.\n\n**Bước 2.** Ý b: cộng ba đa thức rồi gộp các hạng tử đồng dạng.\n\n**Bước 3.** Ý c: số cuốn \"Tự học nâng cao kiến thức\" bằng $5$ nghĩa là $x=5$, thay vào đa thức tổng.\n\n**Phần 2. Trình bày**\n\na) Số tiền bán sách \"Tự học nâng cao kiến thức\" là $76000.x=76000x$ (đồng).\n\nSố tiền bán sách \"Củng cố và ôn luyện\" là $80000.(x+5)=80000x+400000$ (đồng).\n\nSố tiền bán sách \"Định hướng và phát "
+ },
+ {
+  "ma_cau": "T1070000003373",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị của đa thức $A(x)=x^{15}+5x^{14}+3x^3-24$ biết $x+5=0$.",
+  "dap_an": "-399",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ điều kiện suy ra giá trị của $x$, rồi nhóm $x^{15}$ và $5x^{14}$ để các luỹ thừa lớn triệt tiêu nhau.\n\n**Bước 1.** Tìm giá trị của $x$ từ điều kiện $x+5=0$.\n\n**Bước 2.** Thay giá trị đó vào đa thức và để ý hai hạng tử có luỹ thừa cao.\n\n**Bước 3.** Tính hai hạng tử còn lại rồi cộng để được giá trị của đa thức.\n\n**Phần 2. Trình bày**\n\nVì $x+5=0$ nên $x=-5$.\n\nThay $x=-5$ vào $A(x)$ ta được:\n\n$A(-5)=(-5)^{15}+5.(-5)^{14}+3.(-5)^3-24$\n\n$=-5^{15}+5.5^{14}+3.(-125)-24$\n\n$=-5^{15}+5^{15}-375-24$\n\n$=-399$\n\nVậy $A(x)=-399$ khi $x+5=0$."
+ },
+ {
+  "ma_cau": "T1070000003374",
+  "loai": "tra_loi_ngan",
+  "de": "Cho đa thức $A(x)=ax^2+bx+c$ ($a$, $b$, $c$ là các hệ số; $x$ là biến). Hãy tính $A(-1)$, biết $a-b=12-c$.",
+  "dap_an": "12",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết $A(-1)$ theo $a$, $b$, $c$ rồi biến đổi điều kiện đã cho để thay vào.\n\n**Bước 1.** Thay $x=-1$ vào đa thức để biểu diễn $A(-1)$ theo $a$, $b$, $c$.\n\n**Bước 2.** Chuyển vế điều kiện đã cho để có tổng $a-b+c$.\n\n**Bước 3.** Thay vào biểu thức của $A(-1)$ để tìm giá trị.\n\n**Phần 2. Trình bày**\n\nThay $x=-1$ vào $A(x)$ ta được:\n\n$A(-1)=a.(-1)^2+b.(-1)+c=a-b+c$\n\nVì $a-b=12-c$ nên $a-b+c=12$.\n\nSuy ra $A(-1)=12$.\n\nVậy $A(-1)=12$."
+ },
+ {
+  "ma_cau": "T1070000003375",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=ax^2+bx+c$ ($a$, $b$, $c$ là các hệ số; $x$ là biến). Tìm $a$, $b$, $c$, biết $A(0)=1$; $A(1)=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay từng giá trị của $x$ vào $A(x)$ để lập các điều kiện về hệ số.\n\n**Bước 1.** Thay $x=0$ để tìm ngay hệ số $c$.\n\n**Bước 2.** Thay $x=1$ để lập mối quan hệ giữa $a$, $b$ và $c$.\n\n**Bước 3.** Đếm số điều kiện và so sánh với số ẩn để nhận xét về số nghiệm.\n\n**Phần 2. Trình bày**\n\nLưu ý: đề thiếu dữ kiện nên không xác định được duy nhất $a$, $b$, $c$; chỉ tìm được mối liên hệ giữa chúng.\n\nThay $x=0$ vào $A(x)$: $A(0)=a.0^2+b.0+c=c$.\n\nMà $A(0)=1$ nên $c=1$.\n\nThay $x=1$ vào $A(x)$: $A(1)=a+b+c$.\n\nMà $A(1)=0$ và $c=1$ nên $a+b+1=0$, suy ra $b=-1-a$.\n\nVậy $c=1$ "
+ },
+ {
+  "ma_cau": "T1070000003382",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(4x-3)(x+2)-(8x^3+6x-12x):(2x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thực hiện nhân và chia từng phần, gộp các hạng tử trong ngoặc trước khi chia cho đơn thức.\n\n**Bước 1.** Nhân hai nhị thức ở phần đầu của biểu thức.\n\n**Bước 2.** Gộp các hạng tử đồng dạng trong ngoặc rồi chia từng hạng tử cho $2x$.\n\n**Bước 3.** Trừ hai kết quả, chú ý đổi dấu khi phá ngoặc.\n\n**Phần 2. Trình bày**\n\n$(4x-3)(x+2)-(8x^3+6x-12x):(2x)$\n\n$=(4x^2+8x-3x-6)-(8x^3-6x):(2x)$\n\n$=4x^2+5x-6-(4x^2-3)$\n\n$=4x^2+5x-6-4x^2+3$\n\n$=5x-3$"
+ },
+ {
+  "ma_cau": "T1070000003385",
+  "loai": "tu_luan",
+  "de": "Cho $M(x)$ là đa thức bậc hai thoả mãn $M(0)=12$; $M(1)=6$ và $M(2)=2$. Hỏi $x=3$ có là nghiệm của đa thức $M(x)$ không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết đa thức bậc hai dạng tổng quát rồi dùng ba giá trị đã cho để tìm các hệ số.\n\n**Bước 1.** Viết đa thức bậc hai ở dạng tổng quát với các hệ số chưa biết.\n\n**Bước 2.** Thay $x=0$ vào đa thức để tìm ngay hệ số tự do.\n\n**Bước 3.** Thay $x=1$ và $x=2$ để lập hệ hai điều kiện về $a$ và $b$.\n\n**Bước 4.** Tìm $a$, $b$ rồi tính $M(3)$ để kết luận.\n\n**Phần 2. Trình bày**\n\nVì $M(x)$ là đa thức bậc hai nên $M(x)=ax^2+bx+c$ ($a\\ne0$).\n\nVì $M(0)=12$ nên $c=12$.\n\nVì $M(1)=6$ nên $a+b+12=6$, suy ra $a+b=-6$ (1).\n\nVì $M(2)=2$ nên $4a+2b+12=2$, suy ra $2a+b=-5$ (2).\n\nLấy"
+ },
+ {
+  "ma_cau": "T1070000003392",
+  "loai": "trac_nghiem",
+  "de": "Giá trị nào sau đây là nghiệm của đa thức $A=4-x^2$?",
+  "lua_chon": [
+   "$2$.",
+   "$-2$.",
+   "$0$.",
+   "Cả A và B."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số $a$ là nghiệm của đa thức khi giá trị của đa thức tại $x=a$ bằng $0$.\n\n**Bước 1.** Thay lần lượt các giá trị ở phương án vào đa thức để tính giá trị.\n\n**Bước 2.** Xét cả giá trị âm vì bình phương của hai số đối nhau bằng nhau.\n\n**Bước 3.** Kết luận những giá trị nào làm đa thức bằng $0$ rồi chọn phương án.\n\n**Phần 2. Trình bày**\n\nTại $x=2$ có $A=4-2^2=0$ nên $2$ là nghiệm.\n\nTại $x=-2$ có $A=4-(-2)^2=0$ nên $-2$ là nghiệm.\n\nTại $x=0$ có $A=4-0^2=4\\ne0$ nên $0$ không là nghiệm.\n\nVậy cả $2$ và $-2$ đều là nghiệm.\n\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000003406",
+  "loai": "tra_loi_ngan",
+  "de": "Lan có $150$ nghìn đồng tiết kiệm. Lan mua một bộ dụng cụ học tập hết $45$ nghìn đồng và $10$ quyển vở giá $x$ nghìn đồng.\nSau khi mua một bộ dụng cụ học tập và $10$ quyển vở thì Lan còn dư $5$ nghìn đồng. Tính giá tiền của mỗi quyển vở (đơn vị: nghìn đồng).",
+  "dap_an": "10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền còn dư bằng số tiền có ban đầu trừ số tiền đã mua, từ đó lập được phương trình có ẩn là giá một quyển vở.\n\n**Bước 1.** Viết biểu thức số tiền đã mua gồm bộ dụng cụ và $10$ quyển vở.\n\n**Bước 2.** Lập phương trình: tiền ban đầu trừ tiền đã mua bằng số tiền còn dư.\n\n**Bước 3.** Giải phương trình tìm $x$ rồi ghi đơn vị.\n\n**Phần 2. Trình bày**\n\nSố tiền Lan đã mua là $45+10x$ (nghìn đồng).\n\nSố tiền còn dư là $150-(45+10x)$ (nghìn đồng).\n\nTheo đề, còn dư $5$ nghìn đồng nên:\n\n$150-(45+10x)=5$\n\n$150-45-10x=5$\n\n$105-10x=5$\n\n$10x=100$\n\n$x=10$\n\nVậy giá tiền mỗi"
+ },
+ {
+  "ma_cau": "T1070000003409",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức:\n$A(x)=x^5+x^4-3x+7-2x^4-x^5$\n$B(x)=3x^2-2x+7+2x-3x^2-6$\n$C(x)=2x^3+5-7x^4-6x^3+3x^2-x^5$\n$D(x)=2+5x^2-3x^3+4x^2-2x-x^3$\na) Thu gọn các đa thức và sắp xếp theo luỹ thừa giảm của biến.\nb) Tìm bậc, hệ số cao nhất, hệ số tự do của mỗi đa thức.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn là gộp các hạng tử đồng dạng (cùng số mũ của biến), rồi sắp xếp từ số mũ lớn đến nhỏ; bậc, hệ số cao nhất, hệ số tự do đọc trên đa thức đã thu gọn.\n\n**Bước 1.** Ý a: với mỗi đa thức, gộp các hạng tử có cùng số mũ, chú ý hạng tử triệt tiêu.\n\n**Bước 2.** Ý a: sắp xếp các hạng tử còn lại theo số mũ giảm dần, giữ nguyên dấu.\n\n**Bước 3.** Ý b: đọc số mũ lớn nhất làm bậc và hệ số của hạng tử đó làm hệ số cao nhất.\n\n**Bước 4.** Ý b: tìm hạng tử không chứa biến để lấy hệ số tự do; đa thức hằng chỉ có một số.\n\n**Phần 2. Trình bày**\n\na) $A(x)=x^5-x^5+x^4-2x^4"
+ },
+ {
+  "ma_cau": "T1070000003413",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=5x^3+3x-4x^4-2x^3+6+4x^2$ và $Q(x)=2x^4-x+3x^2-2x^3+\\dfrac{1}{4}-x^5$\na) Sắp xếp các đa thức $P(x)$, $Q(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $P(x)-Q(x)$.\nc) Chứng tỏ $x=-1$ là nghiệm của $P(x)$ nhưng không là nghiệm của $Q(x)$.\nd) Tính giá trị của $P(x)-Q(x)$ tại $x=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn và sắp xếp hai đa thức trước; số $-1$ là nghiệm khi giá trị đa thức tại $-1$ bằng $0$; giá trị của hiệu tại $-1$ là hiệu hai giá trị.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng của mỗi đa thức rồi sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: viết hiệu hai đa thức đã sắp xếp, đổi dấu mọi hạng tử của $Q(x)$ rồi gộp các hạng tử đồng dạng.\n\n**Bước 3.** Ý c: tính $P(-1)$ và $Q(-1)$ rồi so sánh với $0$ để kết luận từng đa thức.\n\n**Bước 4.** Ý d: dùng kết quả ý c để tính hiệu hai giá trị.\n\n**Phần 2. Trình bày**\n\na) $P(x)=5x^3-2x^3+3x+6+4x^2-4x^4$\n\n$=-4x"
+ },
+ {
+  "ma_cau": "T1070000003419",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm nghiệm của đa thức $E(x)=x^3+8$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cho đa thức bằng $0$ rồi đưa về $x^3=a$; luỹ thừa bậc ba của một số chỉ bằng $a$ với đúng một số.\n\n**Bước 1.** Cho đa thức bằng $0$ để lập phương trình.\n\n**Bước 2.** Chuyển $8$ sang vế phải rồi viết $-8$ dưới dạng lập phương.\n\n**Bước 3.** So sánh hai lập phương bằng nhau để tìm $x$.\n\n**Phần 2. Trình bày**\n\nCho $E(x)=0$ ta có:\n\n$x^3+8=0$\n\n$x^3=-8=(-2)^3$\n\n$x=-2$\n\nVậy nghiệm của $E(x)$ là $x=-2$."
+ },
+ {
+  "ma_cau": "T1070000003432",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{3}{2}=\\dfrac{c}{d}$ ($d\\ne0$) thì:",
+  "lua_chon": [
+   "$3d=2c$",
+   "$3c=2d$",
+   "$3:d=2:c$",
+   "$cd=6$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ một tỉ lệ thức, nhân chéo thì tích hai ngoại tỉ bằng tích hai trung tỉ.\n\n**Bước 1.** Nhận ra đẳng thức đề cho là một tỉ lệ thức, gồm hai tỉ số bằng nhau.\n\n**Bước 2.** Nhân chéo để đưa tỉ lệ thức về một đẳng thức giữa các tích.\n\n**Bước 3.** Đối chiếu với từng phương án; phương án C viết dưới dạng phân số rồi mới nhân chéo.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{3}{2}=\\dfrac{c}{d}$ suy ra $3d=2c$ (tính chất của tỉ lệ thức).\nPhương án B cho $\\dfrac{c}{d}=\\dfrac{2}{3}$, khác $\\dfrac{3}{2}$ nên sai.\nPhương án C là $\\dfrac{3}{d}=\\dfrac{2}{c}$, nhân chéo được $3c=2"
+ },
+ {
+  "ma_cau": "T1070000003434",
+  "loai": "trac_nghiem",
+  "de": "Cho $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $-2$. Công thức biểu diễn $y$ theo $x$ là",
+  "lua_chon": [
+   "$x=-2.y$",
+   "$y=\\dfrac{-2}{x}$",
+   "$y=-2.x$",
+   "$y=\\dfrac{x}{-2}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$ nghĩa là $y=k.x$.\n\n**Bước 1.** Xác định hệ số tỉ lệ $k$ mà đề đã cho.\n\n**Bước 2.** Viết công thức $y$ theo $x$ đúng chiều \"y bằng hệ số nhân với x\".\n\n**Bước 3.** Loại các phương án viết ngược vai trò của $x$, $y$ hoặc có $x$ nằm ở mẫu.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $-2$ nên $y=-2.x$.\nPhương án A viết $x$ theo $y$ nên không phải công thức của $y$ theo $x$.\nPhương án B là $y$ tỉ lệ nghịch với $x$.\nPhương án D là $y=-\\dfrac{1}{2}.x$, hệ số tỉ lệ là $-\\dfrac{1}{2}$ chứ không phải"
+ },
+ {
+  "ma_cau": "T1070000003435",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là biểu thức đại số.",
+  "lua_chon": [
+   "$3x^2+1$",
+   "$0$",
+   "$\\dfrac{5}{x}-2$",
+   "$-0,5-\\dfrac{3}{4}(x^3+x)$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức là tổng của các đơn thức, trong đó biến không nằm ở mẫu số.\n\n**Bước 1.** Xét từng phương án xem có phải tổng của các đơn thức hay không.\n\n**Bước 2.** Tìm phương án mà biến $x$ nằm ở mẫu số của một phân thức.\n\n**Bước 3.** Kiểm tra lại các phương án còn lại đều chỉ gồm các số hạng có luỹ thừa nguyên không âm của biến.\n\n**Phần 2. Trình bày**\n\nLưu ý: đề in \"không phải là biểu thức đại số\" nhưng cả bốn phương án đều là biểu thức đại số; theo ý đề, ta tìm biểu thức không phải là đa thức.\nPhương án A: $3x^2+1$ là đa thức.\nPhương án B: $0$ là đa thức (đa th"
+ },
+ {
+  "ma_cau": "T1070000003458",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức sau: $P(x)=9-x^5+4x-2x^3+x^2-7x^4$; $Q(x)=x^5-9+2x^3+7x^4+8x-3x$\na) Sắp xếp các đa thức sau theo số mũ giảm dần của biến\nb) Tính $A(x)=P(x)+Q(x)$; $B(x)=P(x)-Q(x)$\nc) Tính $A(0)$, $B(-2)$\nd) Tìm nghiệm của đa thức $A(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức, sắp xếp theo số mũ giảm dần rồi cộng, trừ các hạng tử đồng dạng; nghiệm là giá trị của biến làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: thu gọn $Q(x)$ bằng cách cộng các hạng tử đồng dạng rồi sắp xếp cả hai đa thức theo số mũ giảm dần.\n\n**Bước 2.** Ý b: đặt hai đa thức thẳng hàng theo từng bậc rồi cộng và trừ hệ số của các hạng tử cùng bậc, chú ý đổi dấu khi trừ.\n\n**Bước 3.** Ý c: thay giá trị của biến vào đa thức thu gọn, tính luỹ thừa của số âm cẩn thận.\n\n**Bước 4.** Ý d: cho đa thức bằng $0$, đặt thừa số chung để đưa về tích bằng $0$ rồi tìm"
+ },
+ {
+  "ma_cau": "T1070000003459",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $F(x)=3x^3-\\dfrac{1}{5}x+8x^4-2x^3+5$ và $G(x)=-8x^4+6x+8x^3+\\dfrac{1}{4}-9x^3$\na) Thu gọn và sắp xếp các hạng tử mỗi đa thức theo số mũ giảm dần của biến.\nb) Xác định bậc, hệ số cao nhất và hệ số tự do của mỗi đa thức.\nc) Tìm $H(x)=F(x)+G(x)$ và $P(x)=F(x)-G(x)$\nd) Tìm nghiệm của $H(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn trước, đọc bậc và các hệ số từ dạng đã sắp xếp, sau đó cộng trừ đa thức và tìm nghiệm của đa thức bậc nhất.\n\n**Bước 1.** Ý a: cộng các hạng tử có cùng số mũ trong mỗi đa thức rồi viết theo số mũ giảm dần.\n\n**Bước 2.** Ý b: đọc bậc, hệ số cao nhất và hệ số tự do từ dạng đã thu gọn của từng đa thức.\n\n**Bước 3.** Ý c: cộng và trừ hai đa thức đã thu gọn theo từng nhóm hạng tử đồng dạng, chú ý đổi dấu khi trừ.\n\n**Bước 4.** Ý d: cho $H(x)=0$ rồi giải phương trình bậc nhất bằng cách chuyển vế.\n\n**Phần 2. Trình bày**\n\na)\n\n$F(x)=8x^4+(3x^3-2x^3)-\\dfrac{1}{5}"
+ },
+ {
+  "ma_cau": "T1070000003460",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức. $P(x)=5x^3+3x-4x^4-2x^3+6+4x^2$ và $Q(x)=2x^4-x+3x^2-2x^3+\\dfrac{1}{4}-x^5$\na) Sắp xếp các đa thức $P(x)$, $Q(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $P(x)-Q(x)$.\nc) Chứng tỏ $x=-1$ là nghiệm của $P(x)$ nhưng không là nghiệm của $Q(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nghiệm của đa thức là giá trị của biến làm đa thức bằng $0$, nên chỉ cần thay $x=-1$ vào từng đa thức để kiểm tra.\n\n**Bước 1.** Ý a: thu gọn $P(x)$ rồi sắp xếp cả hai đa thức theo luỹ thừa giảm dần của biến.\n\n**Bước 2.** Ý b: trừ hai đa thức đã sắp xếp bằng cách đổi dấu mọi hạng tử của $Q(x)$ rồi cộng các hạng tử đồng dạng.\n\n**Bước 3.** Ý c: tính $P(-1)$ và $Q(-1)$ rồi so sánh từng giá trị với $0$.\n\n**Phần 2. Trình bày**\n\na)\n\n$P(x)=-4x^4+(5x^3-2x^3)+4x^2+3x+6=-4x^4+3x^3+4x^2+3x+6$\n\n$Q(x)=-x^5+2x^4-2x^3+3x^2-x+\\dfrac{1}{4}$\n\nb)\n\n$P(x)-Q(x)=(-4x^4+3x^3+4x^2+3"
+ },
+ {
+  "ma_cau": "T1070000003461",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức. $A(x)=x^4+3x^2-3x^4+1$ và $B(x)=2x^4-3x^3-4x-3x^2+4x^3-5$\na) Thu gọn và sắp xếp các đa thức trên theo số mũ giảm dần của biến.\nb) Tìm đa thức $P(x)$, biết: $P(x)=A(x)+B(x)$\nc) Tìm nghiệm của đa thức $Q(x)=P(x)-x^3+4x+x^2$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn từng đa thức, cộng hai đa thức đã thu gọn rồi biến đổi $Q(x)$ về dạng đơn giản để tìm nghiệm.\n\n**Bước 1.** Ý a: cộng các hạng tử đồng dạng trong mỗi đa thức rồi sắp xếp theo số mũ giảm dần.\n\n**Bước 2.** Ý b: cộng hai đa thức đã thu gọn theo từng bậc của biến.\n\n**Bước 3.** Ý c: thay $P(x)$ vào $Q(x)$, bỏ ngoặc và thu gọn để các hạng tử bậc ba triệt tiêu.\n\n**Bước 4.** Ý c: cho $Q(x)=0$ rồi tìm mọi giá trị của $x$, chú ý có hai số có bình phương bằng nhau.\n\n**Phần 2. Trình bày**\n\na)\n\n$A(x)=(x^4-3x^4)+3x^2+1=-2x^4+3x^2+1$\n\n$B(x)=2x^4+(-3x^3+4x^3)-3x^2-4"
+ },
+ {
+  "ma_cau": "T1070000003463",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm nghiệm của đa thức $B(x)=x^3+8$.",
+  "dap_an": "-2",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cho đa thức bằng $0$ rồi đưa $x^3$ về dạng luỹ thừa bậc ba của một số.\n\n**Bước 1.** Cho $B(x)=0$ để lập một phương trình theo $x$.\n\n**Bước 2.** Chuyển $8$ sang vế phải và viết số đó dưới dạng luỹ thừa bậc ba.\n\n**Bước 3.** So sánh hai luỹ thừa cùng số mũ để suy ra giá trị của $x$.\n\n**Phần 2. Trình bày**\n\nCho $B(x)=0$ ta có $x^3+8=0$.\n$x^3=-8=(-2)^3$\nSuy ra $x=-2$.\nVậy nghiệm của $B(x)$ là $-2$."
+ },
+ {
+  "ma_cau": "T1070000003477",
+  "loai": "tu_luan",
+  "de": "Công ty taxi $A$ niêm yết bảng giá như sau:\nGiá mở cửa ($1$ km đầu tiên): 14 000 đồng.\nGiá km tiếp theo: 16 000 đồng.\nTừ km thứ $30$: 13 000 đồng.\na) Viết biểu thức biểu thị số tiền khách hàng phải trả nếu quãng đường đi là $x$ km ($1<x<30$)\nb) Bạn Hoa cần thuê taxi của công ty $A$ để đi quãng đường $24$ km thì phải trả bao nhiêu tiền?\nc) Nếu quãng đường bạn Hoa cần đi là $35$ km thì bạn Hoa phải trả bao nhiêu tiền?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tiền cước bằng giá km đầu cộng giá từng đoạn đường theo đúng mức giá của đoạn đó.\n\n**Bước 1.** Ý a: tách quãng đường thành km đầu tiên và phần còn lại, rồi tính số km thuộc mức giá thứ hai.\n\n**Bước 2.** Ý a: cộng giá mở cửa với tích của số km còn lại và giá mỗi km, rồi thu gọn.\n\n**Bước 3.** Ý b: thay $x=24$ vào biểu thức đã tìm và tính.\n\n**Bước 4.** Ý c: chia quãng đường $35$ km thành ba đoạn theo ba mức giá, tính tiền từng đoạn rồi cộng lại.\n\n**Phần 2. Trình bày**\n\na)\n\nSố km tính theo giá \"km tiếp theo\" là $x-1$ (km).\nSố tiền khách phải trả là:\n\n$14000+160"
+ },
+ {
+  "ma_cau": "T1070000003481",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $M(x)=ax^2+bx+c$. Xác định $a$, $b$, $c$ biết. $M(-2)=0$, $M(2)=0$ và $a$ là số lớn hơn $c$ ba đơn vị",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi điều kiện $M(\\ldots)=0$ cho một đẳng thức giữa $a$, $b$, $c$, rồi kết hợp với điều kiện $a=c+3$ để tìm từng hệ số.\n\n**Bước 1.** Thay $x=-2$ và $x=2$ vào đa thức để lập hai đẳng thức theo $a$, $b$, $c$.\n\n**Bước 2.** So sánh hai đẳng thức để tìm hệ số $b$.\n\n**Bước 3.** Thay $a=c+3$ vào đẳng thức còn lại để tìm $c$ rồi suy ra $a$.\n\n**Phần 2. Trình bày**\n\nVì $M(-2)=0$ nên $4a-2b+c=0$, suy ra $4a+c=2b$ (1).\nVì $M(2)=0$ nên $4a+2b+c=0$, suy ra $4a+c=-2b$ (2).\nTừ (1) và (2) ta có $2b=-2b$, nên $4b=0$, do đó $b=0$.\nKhi đó $4a+c=0$.\nVì $a$ lớn hơn $c$ ba đơn vị "
+ },
+ {
+  "ma_cau": "T1070000003483",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $P=4x^4+7x^2y^2+3y^4+5y^2$ biết $x^2+y^2=5$.",
+  "dap_an": "100",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tách các hạng tử để đặt thừa số chung $x^2+y^2$, rồi thay giá trị $5$ của nó.\n\n**Bước 1.** Nhóm ba hạng tử đầu thành hai nhóm sao cho mỗi nhóm có thừa số chung $x^2+y^2$.\n\n**Bước 2.** Đặt thừa số chung $x^2+y^2$ ra ngoài và thay giá trị đã cho.\n\n**Bước 3.** Gom các hạng tử còn lại để xuất hiện lại tổng $x^2+y^2$ rồi tính kết quả.\n\n**Phần 2. Trình bày**\n\n$P=(4x^4+4x^2y^2)+(3x^2y^2+3y^4)+5y^2$\n$=4x^2.(x^2+y^2)+3y^2.(x^2+y^2)+5y^2$\n$=(x^2+y^2).(4x^2+3y^2)+5y^2$\n\nThay $x^2+y^2=5$ ta được:\n\n$P=5.(4x^2+3y^2)+5y^2=20x^2+15y^2+5y^2=20x^2+20y^2=20.(x^2+y^2)=20.5=100"
+ },
+ {
+  "ma_cau": "T1070000003492",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $P(x)=2x^3+x^2+3x-16$ và $Q(x)=-7+6x^3+4x+2x^3-7x$\na) Thu gọn và sắp xếp đa thức $Q(x)$ theo số mũ giảm dần của biến.\nb) Tính $A(x)=P(x)+Q(x)$ và $B(x)=P(x)-Q(x)$\nc) Tìm nghiệm của đa thức $M(x)=P(x)-x^2-3x$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn $Q(x)$, cộng trừ các hạng tử đồng dạng, rồi cho $M(x)=0$ để tìm nghiệm.\n\n**Bước 1.** Ý a: cộng các hạng tử đồng dạng của $Q(x)$ rồi viết theo số mũ giảm dần.\n\n**Bước 2.** Ý b: cộng và trừ hai đa thức theo từng bậc, chú ý đổi dấu mọi hạng tử của $Q(x)$ khi trừ.\n\n**Bước 3.** Ý c: thu gọn $M(x)$ để các hạng tử bậc hai và bậc nhất triệt tiêu.\n\n**Bước 4.** Ý c: cho $M(x)=0$ rồi đưa về luỹ thừa bậc ba của một số để tìm $x$.\n\n**Phần 2. Trình bày**\n\na)\n\n$Q(x)=(6x^3+2x^3)+(4x-7x)-7=8x^3-3x-7$\n\nb)\n\n$A(x)=P(x)+Q(x)$\n$=(2x^3+8x^3)+x^2+(3x-3x)+(-16-7)$\n$=10x^3+x"
+ },
+ {
+  "ma_cau": "T1070000003494",
+  "loai": "tu_luan",
+  "de": "Cho đơn thức $A=\\left(-\\dfrac{3}{2}x\\right)^2.(-4)x^3$\na) Thu gọn và tìm bậc của đơn thức $A$.\nb) Tính giá trị của đơn thức $A$ tại $x=2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đơn thức bằng cách tính luỹ thừa trước, rồi nhân hệ số với hệ số và nhân các luỹ thừa cùng cơ số $x$.\n\n**Bước 1.** Ý a: tính luỹ thừa bậc hai của tích $-\\dfrac{3}{2}x$ bằng cách luỹ thừa từng thừa số.\n\n**Bước 2.** Ý a: nhân các hệ số với nhau, nhân các luỹ thừa của $x$ bằng cách cộng số mũ, rồi đọc bậc là số mũ của $x$.\n\n**Bước 3.** Ý b: thay $x=2$ vào đơn thức đã thu gọn rồi tính luỹ thừa, sau đó nhân với hệ số.\n\n**Chú ý:** bậc của đơn thức là số mũ của biến sau khi thu gọn, không phải số mũ trong từng thừa số.\n\n**Phần 2. Trình bày**\n\na) $A=\\left(-"
+ },
+ {
+  "ma_cau": "T1070000003495",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $B(x)=-2x^2-x^3+2x^2+4x-5+x^3$\na) Thu gọn đa thức $B(x)$.\nb) Xác định các hệ số của đa thức thu gọn ở câu a.\nc) Tính giá trị của $B(x)$ tại $x=0$; $x=1$; $x=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn đa thức là cộng các hạng tử đồng dạng (cùng phần biến), rồi mới đọc hệ số và thay giá trị của biến.\n\n**Bước 1.** Ý a: nhóm các hạng tử có cùng luỹ thừa của $x$ rồi cộng các hệ số của từng nhóm.\n\n**Bước 2.** Ý b: viết đa thức thu gọn theo luỹ thừa giảm dần và đọc hệ số của từng hạng tử, kể cả hệ số tự do.\n\n**Bước 3.** Ý c: thay lần lượt từng giá trị của $x$ vào đa thức thu gọn thay vì đa thức ban đầu cho đỡ tính.\n\n**Chú ý:** hệ số của hạng tử mang dấu trừ phải ghi cả dấu.\n\n**Phần 2. Trình bày**\n\na) $B(x)=-2x^2-x^3+2x^2+4x-5+x^3$\n$=(-x^3+x^3)+(-2x^2+2"
+ },
+ {
+  "ma_cau": "T1070000003496",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=x^5-3x^2+7x^4-9x^3+x^2-\\dfrac{1}{4}x$\n$Q(x)=5x^4-x^5+x^2-2x^3+3x^2-\\dfrac{1}{4}$\na) Sắp xếp các hạng tử của mỗi đa thức trên theo luỹ thừa giảm của biến.\nb) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$.\nc) Chứng tỏ rằng $x=0$ là nghiệm của đa thức $P(x)$ nhưng không là nghiệm của $Q(x)$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thu gọn và sắp xếp hai đa thức theo luỹ thừa giảm, rồi cộng trừ các hạng tử cùng bậc; nghiệm là giá trị làm đa thức bằng $0$.\n\n**Bước 1.** Ý a: gộp các hạng tử đồng dạng trong từng đa thức rồi xếp theo bậc từ cao xuống thấp.\n\n**Bước 2.** Ý b: đặt hai đa thức đã sắp xếp thẳng hàng theo từng bậc rồi cộng hoặc trừ hệ số cùng bậc.\n\n**Bước 3.** Ý c: tính giá trị của từng đa thức tại $x=0$ rồi so sánh kết quả với $0$.\n\n**Chú ý:** khi trừ đa thức phải đổi dấu mọi hạng tử của đa thức đứng sau dấu trừ.\n\n**Phần 2. Trình bày**\n\na) $P(x)=x^5+7x^4-9x^3+(-3x^2+x^2)-\\dfra"
+ },
+ {
+  "ma_cau": "T1070000003508",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức $L(x)=x^2-12x+35$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thử các giá trị nguyên là ước của hạng tử tự do để tìm một nghiệm, rồi viết đa thức thành tích bằng phép nhân đa thức để tìm nghiệm còn lại.\n\n**Bước 1.** Thử các ước nguyên dương của $35$ vào đa thức để tìm giá trị làm đa thức bằng $0$.\n\n**Bước 2.** Tìm số thứ hai sao cho tích $(x-5)(x-a)$ có hạng tử $x$ và hạng tử tự do khớp với đa thức.\n\n**Bước 3.** Nhân hai đa thức để kiểm tra tích đúng bằng $L(x)$ rồi cho từng thừa số bằng $0$.\n\n**Phần 2. Trình bày**\n\nTa có $L(5)=5^2-12.5+35=25-60+35=0$\nnên $x=5$ là một nghiệm của $L(x)$.\nXét tích $(x-5)(x-7)=x^2-7x-5x+"
+ },
+ {
+  "ma_cau": "T1070000003518",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x-5)(x-4)-(x+1)(x-2)=7$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai tích ở vế trái rồi trừ, các hạng tử $x^2$ sẽ triệt tiêu để còn phương trình bậc nhất.\n\n**Bước 1.** Nhân từng cặp đa thức ở vế trái, gộp các hạng tử đồng dạng trong mỗi tích.\n\n**Bước 2.** Trừ hai kết quả bằng cách đổi dấu mọi hạng tử của tích thứ hai.\n\n**Bước 3.** Giải phương trình bậc nhất nhận được bằng quy tắc chuyển vế.\n\n**Phần 2. Trình bày**\n\n$(x-5)(x-4)-(x+1)(x-2)=7$\n$\\left(x^2-9x+20\\right)-\\left(x^2-x-2\\right)=7$\n$x^2-9x+20-x^2+x+2=7$\n$-8x+22=7$\n$-8x=-15$\n$x=\\dfrac{15}{8}$\nVậy $x=\\dfrac{15}{8}$."
+ },
+ {
+  "ma_cau": "T1070000003522",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép chia: $\\left(6x^4+4x^3+8x^2\\right):\\left(2x^3\\right)$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức chỉ chia hết cho đơn thức khi mọi hạng tử chia hết cho đơn thức đó; ở đây có hạng tử bậc thấp hơn đơn thức chia nên phải làm phép chia có dư.\n\n**Bước 1.** Chia hạng tử bậc cao nhất $6x^4$ cho $2x^3$ để được hạng tử đầu của thương, nhân ngược lại rồi trừ.\n\n**Bước 2.** Lặp lại với hạng tử bậc ba của đa thức dư vừa nhận được.\n\n**Bước 3.** So sánh bậc của đa thức dư còn lại với bậc của $2x^3$ để biết phải dừng phép chia.\n\n**Bước 4.** Viết đẳng thức bị chia bằng chia nhân thương cộng dư rồi kết luận thương và dư.\n\n**Chú ý:** phép chia dừng khi đa thức dư"
+ },
+ {
+  "ma_cau": "T1070000004004",
+  "loai": "trac_nghiem",
+  "de": "Thu thập số liệu về hứng thú học tập các bộ môn của học sinh lớp 7A được kết quả như bảng sau:\nTỉ lệ học sinh yêu thích từng môn: Toán $50\\%$; Ngữ Văn $30\\%$; Khoa học tự nhiên $45\\%$; Lịch sử và Địa lý $30\\%$; Tin học $30\\%$; Giáo dục công dân $40\\%$; Ngoại ngữ $60\\%$; Công nghệ $30\\%$.\nMôn học được học sinh lớp 7A yêu thích nhất là:",
+  "lua_chon": [
+   "Toán",
+   "Hoạt động trải nghiệm, hướng nghiệp",
+   "Giáo dục thể chất",
+   "Ngoại ngữ"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004005",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ sau (biểu đồ đoạn thẳng về dân số Việt Nam qua 5 lần tổng điều tra, đơn vị: triệu người). Em hãy cho biết dân số của Việt Nam từ năm 1979 đến năm 2019 tăng bao nhiêu?\nSố liệu trên biểu đồ: năm 1979: $54,7$; năm 1989: $64,4$; năm 1999: $76,3$; năm 2009: $85,8$; năm 2019: $96,2$.",
+  "lua_chon": [
+   "$43,5$ triệu dân",
+   "$41,5$ triệu dân",
+   "$40,5$ triệu dân",
+   "$42,5$ triệu dân"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004006",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng biểu diễn lượng mưa trung bình các tháng năm 2019 ở TP.HCM như sau. Trong mỗi ý a), b) hãy chọn Đúng hoặc Sai.\nSố liệu lượng mưa đọc từ biểu đồ: tháng 1: $14$; tháng 2: $4$; tháng 3: $9$; tháng 4: $51$; tháng 5: $213$; tháng 6: $309$; tháng 7: $295$; tháng 8: $271$; tháng 9: $342$; tháng 10: $260$; tháng 11: $119$; tháng 12: $47$.\na) Tháng có lượng mưa cao nhất là tháng 9.\nb) Đơn vị của lượng mưa là tháng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004007",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây biểu diễn sản lượng khai thác thủy sản của nước ta trong các năm $2017$; $2018$; $2019$; $2020$.\nSố liệu trên biểu đồ (sản lượng, đơn vị triệu tấn): năm $2017$: $3,389$; năm $2018$: $3,59$; năm $2019$: $3,77$; năm $2020$: $3,85$.\na) Hãy lập bảng số liệu thống kê từ biểu đồ theo mẫu sau: hàng Năm gồm $2017$; $2018$; $2019$; $2020$, hàng Sản lượng (triệu tấn) gồm $?$; $?$; $?$; $?$.\nb) Tính tổng sản lượng khai thác thủy sản của nước ta trong giai đoạn từ năm $2017$ đến năm $2020$.\nc) Từ năm $2019$ đến năm $2020$, sản lượng khai thác thủy sản tăng bao nhiêu triệu tấn?\nd) Sản lượng khai thác thủy sản năm $2020$ tăng bao nhiêu phần trăm so với năm $2018$ (làm tròn kết quả đến hàng phần mười).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004008",
+  "loai": "trac_nghiem",
+  "de": "Dữ liệu sau thuộc loại nào: Số điểm môn Toán của các bạn trong tổ.",
+  "lua_chon": [
+   "Dữ liệu không là số, có thể sắp thứ tự.",
+   "Dữ liệu không là số, không thể sắp thứ tự.",
+   "Dữ liệu là số.",
+   "Dữ liệu không là số."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004009",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ dưới đây cho biết nhiệt độ trung bình các tháng năm 2020 tại Thành phố Hồ Chí Minh. Nhiệt độ giảm trong khoảng thời gian nào?",
+  "lua_chon": [
+   "Từ tháng 3 đến tháng 5.",
+   "Từ tháng 3 đến tháng 4.",
+   "Từ tháng 7 đến tháng 8.",
+   "Từ tháng 10 đến tháng 12."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004010",
+  "loai": "trac_nghiem",
+  "de": "Viết ngẫu nhiên một số tự nhiên từ 1, 2, 3, …, 14. Xét biến cố \"Số tự nhiên được viết ra là số chia hết cho 3\". Có bao nhiêu kết quả thuận lợi cho biến cố đó?",
+  "lua_chon": [
+   "5",
+   "4",
+   "3",
+   "15"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004011",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần, kết quả có thể xảy ra đối với mặt xuất hiện là mặt 1 chấm, mặt 2 chấm, mặt 3 chấm, mặt 4 chấm, mặt 5 chấm, mặt 6 chấm. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số lẻ\" thì xác suất của biến cố này là:",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{5}{6}$.",
+   "$\\dfrac{1}{2}$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004012",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn 25.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số tự nhiên được viết ra.\nb) Tính xác suất của biến cố: \"Số tự nhiên được viết ra lớn hơn hoặc bằng 20\"."
+ },
+ {
+  "ma_cau": "T1070000004013",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn sau cho biết tỉ lệ thí sinh được trao huy chương các loại trong một cuộc thi Toán.\na) Hỏi tỉ lệ thí sinh không có huy chương chiếm bao nhiêu phần trăm?\nb) Hãy lập bảng thống kê tỉ lệ thí sinh được trao huy chương các loại trong cuộc thi Toán.\nc) Tỉ lệ huy chương loại nào có ít nhất?\nd) Biết rằng có 84 thí sinh được trao huy chương bạc. Hỏi cuộc thi có tất cả bao nhiêu thí sinh tham gia?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004014",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức sau: $P(x)=2x^2-8$ và $Q(x)=x^2+3x^4-4+x^3-2x-5x^2-5x^4+1$.\na) Tính giá trị của $P(x)$ tại $x=1$.\nb) Tìm nghiệm của đa thức $P(x)$.\nc) Thu gọn và sắp xếp đa thức $Q(x)$ theo số mũ giảm dần của biến.\nd) Xác định bậc và hệ số tự do của đa thức $Q(x)$."
+ },
+ {
+  "ma_cau": "T1070000004015",
+  "loai": "tu_luan",
+  "de": "Hãy xác định hệ số $a$ và $b$ để đa thức $f(x)=x^2+ax+b+1$ nhận các số $0$ và $-2$ làm nghiệm."
+ },
+ {
+  "ma_cau": "T1070000004016",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng biểu diễn số li trà sữa bán được trong tuần của cửa hàng (Thứ hai: $42$; Thứ ba: $35$; Thứ tư: $20$; Thứ năm: $35$; Thứ sáu: $48$; Thứ bảy: $62$; Chủ nhật: $50$).\nSố lượng trà sữa bán được nhiều nhất vào ngày thứ mấy trong tuần?",
+  "lua_chon": [
+   "Thứ hai",
+   "Thứ bảy",
+   "Thứ ba",
+   "Thứ tư"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004018",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào bảng số liệu sau, hãy cho biết trong năm 2019, ngành dệt may Việt Nam đạt kim ngạch xuất khẩu là bao nhiêu?\nNăm: $2017$; $2018$; $2019$; $2020$.\nNgành dệt may: $31,8$; $36,2$; $38,8$; $35,0$.",
+  "lua_chon": [
+   "$31,8$",
+   "$36,2$",
+   "$38,8$",
+   "$35,0$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004019",
+  "loai": "trac_nghiem",
+  "de": "Một hình chữ nhật có chiều dài là $5$ cm, chiều rộng $3$ cm. Biểu thức nào sau đây biểu thị chu vi của hình chữ nhật đó:",
+  "lua_chon": [
+   "$5+3$",
+   "$5.3$",
+   "$2.5+3$",
+   "$2.(5+3)$"
+  ]
+ }
+]

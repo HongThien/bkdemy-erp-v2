@@ -1,0 +1,684 @@
+[
+ {
+  "ma_cau": "T1070000002674",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\left|1-x\\right|-\\dfrac{9}{25}=\\left(\\dfrac{-4}{5}\\right)^2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính luỹ thừa ở vế phải, cô lập giá trị tuyệt đối rồi xét hai trường hợp bỏ dấu giá trị tuyệt đối.\n\n**Bước 1.** Tính luỹ thừa $\\left(\\dfrac{-4}{5}\\right)^2$ ở vế phải.\n\n**Bước 2.** Chuyển $\\dfrac{9}{25}$ sang vế phải để đưa về dạng $\\left|1-x\\right|$ bằng một số không âm.\n\n**Bước 3.** Xét hai trường hợp biểu thức trong dấu giá trị tuyệt đối bằng số đó hoặc bằng số đối của nó.\n\n**Bước 4.** Giải từng trường hợp rồi kết luận tập các giá trị của $x$.\n\n**Phần 2. Trình bày**\n\n$\\left|1-x\\right|-\\dfrac{9}{25}=\\left(\\dfrac{-4}{5}\\right)^2$\n\n$\\left|1-x\\right|-\\dfrac{"
+ },
+ {
+  "ma_cau": "T1070000002683",
+  "loai": "trac_nghiem",
+  "de": "Học sinh lớp 7A trong giờ ra chơi tham gia các hoạt động được ghi lại trong bảng sau (số học sinh tham gia: Đọc sách $10$; Nhảy dây $3$; Đá cầu $9$; Bóng rổ $13$). Cho biết hoạt động nào thu hút nhiều bạn nhất?",
+  "lua_chon": [
+   "Đọc sách",
+   "Đá cầu",
+   "Nhảy dây",
+   "Bóng rổ"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hoạt động thu hút nhiều bạn nhất là hoạt động có số học sinh tham gia lớn nhất trong bảng thống kê.\n\n**Bước 1.** Đọc số học sinh tham gia ở từng cột của bảng thống kê.\n\n**Bước 2.** So sánh bốn số liệu với nhau để tìm số lớn nhất.\n\n**Bước 3.** Đối chiếu hoạt động ứng với số lớn nhất đó với bốn phương án.\n\n**Chú ý:** câu hỏi cần tên hoạt động chứ không phải số học sinh tham gia hoạt động đó.\n\n**Phần 2. Trình bày**\n\nSố học sinh tham gia: Đọc sách $10$; Nhảy dây $3$; Đá cầu $9$; Bóng rổ $13$.\n\nVì $3<9<10<13$\n\nnên Bóng rổ có số học sinh tham gia nhiều nhất.\n\nChọ"
+ },
+ {
+  "ma_cau": "T1070000002685",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng số liệu sau (dân số Việt Nam, đơn vị triệu người: năm 1979: $53$; năm 1989: $67$; năm 1999: $79$; năm 2019: $96$. Dân số Thái Lan, đơn vị triệu người: năm 1979: $46$; năm 1989: $56$; năm 1999: $62$; năm 2019: $70$). Trong các năm trên dân số Việt Nam và dân số Thái Lan nhỏ nhất ở năm nào?",
+  "lua_chon": [
+   "1979",
+   "1989",
+   "1999",
+   "2019"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tìm năm mà dân số của từng nước nhỏ nhất, rồi xem hai nước có cùng năm đó hay không.\n\n**Bước 1.** Đọc dãy số liệu dân số của Việt Nam qua các năm rồi tìm số nhỏ nhất.\n\n**Bước 2.** Làm tương tự với dãy số liệu dân số của Thái Lan.\n\n**Bước 3.** Đối chiếu năm của hai số nhỏ nhất vừa tìm với bốn phương án.\n\n**Chú ý:** câu hỏi cần năm chứ không phải số triệu người.\n\n**Phần 2. Trình bày**\n\nDân số Việt Nam: $53$; $67$; $79$; $96$ (triệu người).\n\nVì $53<67<79<96$ nên dân số Việt Nam nhỏ nhất ở năm 1979.\n\nDân số Thái Lan: $46$; $56$; $62$; $70$ (triệu người).\n\nVì $4"
+ },
+ {
+  "ma_cau": "T1070000002707",
+  "loai": "trac_nghiem",
+  "de": "Trong các dữ liệu sau, dữ liệu nào không phải là số liệu?",
+  "lua_chon": [
+   "Cân nặng của trẻ sơ sinh (đơn vị tính là gam)",
+   "Quốc tịch của các học sinh trong một trường quốc tế",
+   "Chiều cao của các bạn trong lớp 7A (đơn vị tính là mét)",
+   "Số học sinh đạt loại giỏi môn Toán (đơn vị tính là học sinh)"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số liệu là dữ liệu có thể đo hoặc đếm và viết được bằng số; dữ liệu là tên gọi, loại thì không phải số liệu.\n\n**Bước 1.** Xét từng phương án và hỏi các giá trị thu thập được là con số hay là tên gọi.\n\n**Bước 2.** Với phương án có đơn vị đo (gam, mét, học sinh), kiểm tra xem đó là kết quả đo hay đếm.\n\n**Bước 3.** Chọn phương án mà giá trị thu được chỉ là tên gọi, không cộng trừ hay so sánh bằng số được.\n\n**Chú ý:** nhìn vào bản chất của giá trị thu được, không nhìn vào việc câu có nhắc đến một con số hay không.\n\n**Phần 2. Trình bày**\n\nCân nặng của trẻ sơ sin"
+ },
+ {
+  "ma_cau": "T1070000002711",
+  "loai": "trac_nghiem",
+  "de": "Thống kê khối lượng hoa bán được trong ngày tại một cửa hàng được cho trong bảng dữ liệu sau (số lượng bông): hồng $250$; ly $120$; cúc $160$.\nTính tổng số lượng bông hoa cửa hàng đã bán được trong ngày?",
+  "lua_chon": [
+   "$530$",
+   "$520$",
+   "$500$",
+   "$510$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số bông hoa bán được là tổng số lượng của ba loại hoa trong bảng.\n\n**Bước 1.** Đọc số lượng của từng loại hoa trong bảng dữ liệu.\n\n**Bước 2.** Cộng ba số lượng đó lại với nhau.\n\n**Bước 3.** Đối chiếu kết quả với các phương án.\n\n**Phần 2. Trình bày**\n\nTổng số bông hoa cửa hàng đã bán được trong ngày là:\n\n$250+120+160=530$ (bông)\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002715",
+  "loai": "trac_nghiem",
+  "de": "Một cửa hàng bán nước hoa quả đã khảo sát về các loại nước mà khách hàng ưa chuộng và thu được bảng dữ liệu sau (số người chọn: nước cam $12$; nước dứa $8$; nước chanh $17$; nước ổi $10$).\nDữ liệu nào dưới đây là dữ liệu không phải là số?",
+  "lua_chon": [
+   "Nước cam",
+   "$17$",
+   "$12$",
+   "$4$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu không phải là số là dữ liệu mô tả bằng tên gọi, nhãn hoặc loại chứ không phải số đếm hay số đo.\n\n**Bước 1.** Nhớ lại cách phân biệt dữ liệu là số (đếm được, đo được) với dữ liệu không phải là số (tên, màu sắc, xếp loại).\n\n**Bước 2.** Xét lần lượt từng phương án xem nó là tên một loại hay là một con số.\n\n**Bước 3.** Chọn phương án duy nhất không phải là con số.\n\n**Chú ý:** các số trong bảng là số người chọn nên chúng là dữ liệu số, dù đứng trong bảng cùng với tên các loại nước.\n\n**Phần 2. Trình bày**\n\nDữ liệu không phải là số là dữ liệu cho bằng tên,"
+ },
+ {
+  "ma_cau": "T1070000002719",
+  "loai": "trac_nghiem",
+  "de": "Thống kê kết quả kiểm tra sức khỏe của học sinh gồm có: tên, chiều cao, cân nặng, độ cận thị, viễn thị. Kết quả không là số liệu là:",
+  "lua_chon": [
+   "Độ cận thị",
+   "Cân nặng",
+   "Độ viễn thị",
+   "Họ tên"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số liệu là dữ liệu có thể đo hoặc đếm được bằng một con số, còn dữ liệu mô tả bằng chữ thì không phải số liệu.\n\n**Bước 1.** Xét từng đại lượng trong bốn phương án xem kết quả của nó được ghi bằng số hay bằng chữ.\n\n**Bước 2.** Loại các đại lượng mà kết quả đo được là một con số cụ thể.\n\n**Bước 3.** Chọn đại lượng còn lại có kết quả chỉ ghi bằng chữ rồi đối chiếu với phương án.\n\n**Chú ý:** câu hỏi tìm đại lượng KHÔNG phải số liệu nên phải chọn dữ liệu không đo được bằng số.\n\n**Phần 2. Trình bày**\n\nĐộ cận thị, cân nặng, độ viễn thị đều là các số đo\nnên kết quả"
+ },
+ {
+  "ma_cau": "T1070000002720",
+  "loai": "trac_nghiem",
+  "de": "Bác Hải ghi lại số liệu dân số của 1 nước các năm 2019, 2020, 2021, 2022 lần lượt như sau: $96,21$; $97,20$; $78,28$; $99,20$ (đơn vị triệu người). Hỏi số liệu của năm nào là giá trị không hợp lí?",
+  "lua_chon": [
+   "Năm 2019",
+   "Năm 2020",
+   "Năm 2021",
+   "Năm 2022"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dân số một nước thay đổi từ từ qua các năm, nên số liệu lệch hẳn khỏi các số còn lại là số liệu không hợp lí.\n\n**Bước 1.** Sắp xếp bốn số liệu theo thứ tự các năm và quan sát mức thay đổi giữa hai năm liền nhau.\n\n**Bước 2.** Tìm số liệu làm dân số giảm hoặc tăng đột ngột so với các năm kề nó.\n\n**Bước 3.** Đối chiếu năm của số liệu bất thường đó với bốn phương án.\n\n**Chú ý:** câu hỏi cần năm chứ không phải giá trị dân số của năm đó.\n\n**Phần 2. Trình bày**\n\nDân số các năm 2019, 2020, 2022 lần lượt là $96,21$; $97,20$; $99,20$ (triệu người).\nCác số liệu này ch"
+ },
+ {
+  "ma_cau": "T1070000002725",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ để biểu thức $P$ đạt giá trị nhỏ nhất, biết $P=(x+3)^2+\\left|x^2-9\\right|-15$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** bình phương và giá trị tuyệt đối đều không âm, nên giá trị nhỏ nhất của $P$ đạt khi cả hai số hạng đó cùng bằng $0$.\n\n**Bước 1.** Đánh giá từng số hạng chứa bình phương và giá trị tuyệt đối xem chúng không nhỏ hơn số nào.\n\n**Bước 2.** Cộng thêm hằng số còn lại để đánh giá cả biểu thức $P$ và tìm giá trị nhỏ nhất.\n\n**Bước 3.** Giải hệ hai điều kiện làm dấu bằng xảy ra để tìm giá trị của $x$ thỏa mãn đồng thời cả hai.\n\n**Chú ý:** phương trình $x^2-9=0$ có hai nghiệm nên phải đối chiếu với điều kiện còn lại để chọn $x$.\n\n**Phần 2. Trình bày**\n\nTa có: $(x+3)^2\\"
+ },
+ {
+  "ma_cau": "T1070000002859",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $3,6:5,04$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân cả hai số của tỉ số với cùng một luỹ thừa của $10$ để bỏ dấu phẩy, rồi rút gọn về hai số nguyên nhỏ nhất.\n\n**Bước 1.** Nhân hai số với $100$ để hai số đều trở thành số nguyên.\n\n**Bước 2.** Tìm ước chung lớn nhất của hai số nguyên thu được.\n\n**Bước 3.** Chia cả hai số cho ước chung đó để có tỉ số tối giản giữa hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$3,6:5,04=(3,6.100):(5,04.100)$\n\n$=360:504$\n\n$=(360:72):(504:72)$\n\n$=5:7$\n\nVậy $3,6:5,04=5:7$."
+ },
+ {
+  "ma_cau": "T1070000002860",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $1\\dfrac{19}{24}:4\\dfrac{3}{8}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi hỗn số thành phân số, thực hiện phép chia hai phân số rồi viết kết quả thành tỉ số tử : mẫu.\n\n**Bước 1.** Đổi cả hai hỗn số thành phân số có mẫu dương.\n\n**Bước 2.** Chia hai phân số bằng cách nhân với phân số nghịch đảo rồi rút gọn.\n\n**Bước 3.** Viết phân số tối giản thu được thành tỉ số giữa tử và mẫu.\n\n**Phần 2. Trình bày**\n\n$1\\dfrac{19}{24}:4\\dfrac{3}{8}=\\dfrac{43}{24}:\\dfrac{35}{8}$\n\n$=\\dfrac{43}{24}.\\dfrac{8}{35}$\n\n$=\\dfrac{43}{105}$\n\nVậy $1\\dfrac{19}{24}:4\\dfrac{3}{8}=43:105$."
+ },
+ {
+  "ma_cau": "T1070000002861",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $1\\dfrac{23}{25}:0,24$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa cả hai số về phân số, chia hai phân số rồi viết kết quả thành tỉ số giữa hai số nguyên.\n\n**Bước 1.** Đổi hỗn số và số thập phân thành phân số có cùng mẫu cho dễ chia.\n\n**Bước 2.** Thực hiện phép chia hai phân số bằng cách nhân với nghịch đảo.\n\n**Bước 3.** Viết kết quả dưới dạng tỉ số của hai số nguyên, chú ý kết quả là số nguyên thì mẫu là một.\n\n**Phần 2. Trình bày**\n\n$1\\dfrac{23}{25}:0,24=\\dfrac{48}{25}:\\dfrac{6}{25}$\n\n$=\\dfrac{48}{25}.\\dfrac{25}{6}$\n\n$=8=\\dfrac{8}{1}$\n\nVậy $1\\dfrac{23}{25}:0,24=8:1$."
+ },
+ {
+  "ma_cau": "T1070000002862",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $\\dfrac{2}{9}:0,32$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết số thập phân thành phân số rồi chia hai phân số để được một phân số, từ đó đọc ra tỉ số hai số nguyên.\n\n**Bước 1.** Đổi số thập phân $0,32$ thành phân số rồi rút gọn.\n\n**Bước 2.** Chia phân số thứ nhất cho phân số thứ hai bằng cách nhân với nghịch đảo.\n\n**Bước 3.** Rút gọn kết quả và viết tử số, mẫu số thành tỉ số hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2}{9}:0,32=\\dfrac{2}{9}:\\dfrac{8}{25}$\n\n$=\\dfrac{2}{9}.\\dfrac{25}{8}$\n\n$=\\dfrac{25}{36}$\n\nVậy $\\dfrac{2}{9}:0,32=25:36$."
+ },
+ {
+  "ma_cau": "T1070000002911",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $3,5:5,04$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** viết tỉ số dưới dạng phân số rồi nhân cả tử và mẫu với cùng một số để mọi số đều thành số nguyên, sau đó rút gọn.\n\n**Bước 1.** Viết tỉ số đã cho dưới dạng một phân số có tử và mẫu là các số thập phân.\n\n**Bước 2.** Nhân cả tử và mẫu với $100$ để khử dấu phẩy ở cả hai số.\n\n**Bước 3.** Chia cả tử và mẫu cho ước chung lớn nhất để được tỉ số giữa hai số nguyên tối giản.\n\n**Phần 2. Trình bày**\n\n$3,5:5,04=\\dfrac{3,5}{5,04}$\n$=\\dfrac{350}{504}$\n$=\\dfrac{25}{36}$\nVậy $3,5:5,04=25:36$."
+ },
+ {
+  "ma_cau": "T1070000002912",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $1\\dfrac{19}{21}:4\\dfrac{2}{7}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi hỗn số ra phân số rồi chia hai phân số bằng cách nhân với phân số nghịch đảo.\n\n**Bước 1.** Đổi cả hai hỗn số thành phân số có tử lớn hơn mẫu.\n\n**Bước 2.** Chuyển phép chia thành phép nhân với phân số nghịch đảo của số chia.\n\n**Bước 3.** Rút gọn kết quả về phân số tối giản rồi viết lại thành tỉ số hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$1\\dfrac{19}{21}:4\\dfrac{2}{7}=\\dfrac{40}{21}:\\dfrac{30}{7}$\n$=\\dfrac{40}{21}.\\dfrac{7}{30}$\n$=\\dfrac{4}{9}$\nVậy $1\\dfrac{19}{21}:4\\dfrac{2}{7}=4:9$."
+ },
+ {
+  "ma_cau": "T1070000002913",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $1\\dfrac{21}{25}:0,23$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa cả hai số về phân số rồi thực hiện phép chia phân số.\n\n**Bước 1.** Đổi hỗn số và số thập phân thành phân số.\n\n**Bước 2.** Nhân số bị chia với phân số nghịch đảo của số chia.\n\n**Bước 3.** Rút gọn kết quả rồi viết dưới dạng tỉ số của hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$1\\dfrac{21}{25}:0,23=\\dfrac{46}{25}:\\dfrac{23}{100}$\n$=\\dfrac{46}{25}.\\dfrac{100}{23}$\n$=8$\nVậy $1\\dfrac{21}{25}:0,23=8:1$."
+ },
+ {
+  "ma_cau": "T1070000002914",
+  "loai": "tu_luan",
+  "de": "Thay tỉ số sau đây bằng tỉ số giữa các số nguyên: $\\dfrac{2}{9}:0,31$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi số thập phân thành phân số rồi chia hai phân số bằng phép nhân với nghịch đảo.\n\n**Bước 1.** Viết số thập phân $0,31$ dưới dạng phân số thập phân.\n\n**Bước 2.** Nhân phân số thứ nhất với phân số nghịch đảo của phân số thứ hai.\n\n**Bước 3.** Kiểm tra phân số nhận được đã tối giản chưa rồi viết thành tỉ số hai số nguyên.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2}{9}:0,31=\\dfrac{2}{9}:\\dfrac{31}{100}$\n$=\\dfrac{2}{9}.\\dfrac{100}{31}$\n$=\\dfrac{200}{279}$\nVậy $\\dfrac{2}{9}:0,31=200:279$."
+ },
+ {
+  "ma_cau": "T1070000003156",
+  "loai": "tu_luan",
+  "de": "Để tạo không khí sôi nổi cho Lễ Trưởng thành 2026, CLB Kỹ năng của trường THCS Lê Ngọc Hân quyết định tổ chức gian hàng \"Rút thăm may mắn\" gây quỹ. Ban tổ chức phát hành đúng $100$ tấm thẻ được đánh số thứ tự từ $1$ đến $100$. Thể lệ giải thưởng như sau:\n- Giải Siêu may mắn (100 000 đồng): dành cho thẻ có số vừa chia hết cho $4$, vừa chứa ít nhất một chữ số $6$.\n- Giải Khuyến khích (20 000 đồng): dành cho thẻ có số là số chính phương (bình phương của một số tự nhiên).\nNếu một thẻ thỏa mãn cả hai điều kiện, người chơi chỉ được nhận mức thưởng cao nhất. Biết tổng chi phí in ấn và vận hành gian hàng là 500 000 đồng. Hỏi mỗi phiếu thăm cần bán giá bao nhiêu để sau khi trao hết giải thưởng và trừ chi phí, gian hàng chắc chắn thu về số lãi ít nhất là 2 000 000 đồng?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng tiền bán phiếu phải đủ trả tiền thưởng, chi phí và số lãi tối thiểu, từ đó chia cho số phiếu để ra giá mỗi phiếu.\n\n**Bước 1.** Liệt kê các số từ $1$ đến $100$ vừa chia hết cho $4$ vừa chứa chữ số $6$ để tính tiền giải Siêu may mắn.\n\n**Bước 2.** Liệt kê các số chính phương từ $1$ đến $100$ rồi loại những số đã nhận giải cao hơn để tính tiền giải Khuyến khích.\n\n**Bước 3.** Cộng tiền thưởng, chi phí và số lãi tối thiểu để được tổng số tiền cần thu.\n\n**Bước 4.** Chia tổng số tiền cần thu cho số phiếu bán ra để tìm giá mỗi phiếu.\n\n**Chú ý:** thẻ thỏa mãn cả"
+ },
+ {
+  "ma_cau": "T1070000003165",
+  "loai": "tra_loi_ngan",
+  "de": "Bác Hà mua tổng cộng ở cửa hàng ba mặt hàng: $200$ nghìn đồng tiền trái cây, $300$ nghìn đồng tiền thịt và $500$ nghìn đồng tiền hải sản. Tuy nhiên vì nhân dịp khuyến mãi, cửa hàng áp dụng chương trình giảm giá bán cho $3$ nhóm mặt hàng. Cụ thể chính sách giảm giá như sau:\nTrái cây được giảm giá $x\\%$.\nThịt được ưu đãi giảm giá sâu hơn trái cây $5\\%$.\nHải sản được ưu đãi giảm giá sâu hơn trái cây $10\\%$.\nSau khi tính toán, tổng số tiền bác Hà được cửa hàng giảm giá (chiết khấu) cho hóa đơn trên là $165$ nghìn đồng. Hỏi mức giảm giá của trái cây là bao nhiêu phần trăm?",
+  "dap_an": "10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số tiền được giảm của mỗi mặt hàng bằng giá trị mặt hàng nhân với tỉ lệ giảm, tổng ba khoản giảm bằng $165$ nghìn đồng.\n\n**Bước 1.** Viết tỉ lệ giảm giá của thịt và của hải sản theo $x$ dựa vào cụm từ \"sâu hơn\".\n\n**Bước 2.** Tính số tiền giảm của từng mặt hàng theo $x$ rồi cộng ba khoản lại.\n\n**Bước 3.** Cho tổng đó bằng số tiền giảm đề đã cho để được một đẳng thức chứa $x$.\n\n**Bước 4.** Tìm $x$ từ đẳng thức đó bằng quy tắc chuyển vế rồi kiểm tra lại với đề.\n\n**Chú ý:** \"sâu hơn $5\\%$\" là cộng thêm $5$ vào tỉ lệ phần trăm, không phải nhân thêm.\n\n**Phần 2. T"
+ },
+ {
+  "ma_cau": "T1070000003292",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{3x^2-4x+1}{x^2}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia từng hạng tử cho $x^2$ rồi đặt $t=\\dfrac{1}{x}$ để đưa về một tam thức bậc hai theo $t$, sau đó viết thành bình phương cộng một số.\n\n**Bước 1.** Tìm điều kiện của $x$ rồi tách phân thức thành tổng ba hạng tử.\n\n**Bước 2.** Đặt ẩn phụ $t=\\dfrac{1}{x}$ để biểu thức chỉ còn chứa $t$.\n\n**Bước 3.** Biến đổi tam thức theo $t$ thành một bình phương cộng với một hằng số.\n\n**Bước 4.** Dùng tính chất bình phương không âm để tìm giá trị nhỏ nhất và kiểm tra giá trị đó có đạt được không.\n\n**Chú ý:** phải chỉ ra giá trị của $x$ làm dấu bằng xảy ra, nếu không chưa kế"
+ },
+ {
+  "ma_cau": "T1070000004004",
+  "loai": "trac_nghiem",
+  "de": "Thu thập số liệu về hứng thú học tập các bộ môn của học sinh lớp 7A được kết quả như bảng sau:\nTỉ lệ học sinh yêu thích từng môn: Toán $50\\%$; Ngữ Văn $30\\%$; Khoa học tự nhiên $45\\%$; Lịch sử và Địa lý $30\\%$; Tin học $30\\%$; Giáo dục công dân $40\\%$; Ngoại ngữ $60\\%$; Công nghệ $30\\%$.\nMôn học được học sinh lớp 7A yêu thích nhất là:",
+  "lua_chon": [
+   "Toán",
+   "Hoạt động trải nghiệm, hướng nghiệp",
+   "Giáo dục thể chất",
+   "Ngoại ngữ"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004005",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ sau (biểu đồ đoạn thẳng về dân số Việt Nam qua 5 lần tổng điều tra, đơn vị: triệu người). Em hãy cho biết dân số của Việt Nam từ năm 1979 đến năm 2019 tăng bao nhiêu?\nSố liệu trên biểu đồ: năm 1979: $54,7$; năm 1989: $64,4$; năm 1999: $76,3$; năm 2009: $85,8$; năm 2019: $96,2$.",
+  "lua_chon": [
+   "$43,5$ triệu dân",
+   "$41,5$ triệu dân",
+   "$40,5$ triệu dân",
+   "$42,5$ triệu dân"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004006",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng biểu diễn lượng mưa trung bình các tháng năm 2019 ở TP.HCM như sau. Trong mỗi ý a), b) hãy chọn Đúng hoặc Sai.\nSố liệu lượng mưa đọc từ biểu đồ: tháng 1: $14$; tháng 2: $4$; tháng 3: $9$; tháng 4: $51$; tháng 5: $213$; tháng 6: $309$; tháng 7: $295$; tháng 8: $271$; tháng 9: $342$; tháng 10: $260$; tháng 11: $119$; tháng 12: $47$.\na) Tháng có lượng mưa cao nhất là tháng 9.\nb) Đơn vị của lượng mưa là tháng.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004007",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây biểu diễn sản lượng khai thác thủy sản của nước ta trong các năm $2017$; $2018$; $2019$; $2020$.\nSố liệu trên biểu đồ (sản lượng, đơn vị triệu tấn): năm $2017$: $3,389$; năm $2018$: $3,59$; năm $2019$: $3,77$; năm $2020$: $3,85$.\na) Hãy lập bảng số liệu thống kê từ biểu đồ theo mẫu sau: hàng Năm gồm $2017$; $2018$; $2019$; $2020$, hàng Sản lượng (triệu tấn) gồm $?$; $?$; $?$; $?$.\nb) Tính tổng sản lượng khai thác thủy sản của nước ta trong giai đoạn từ năm $2017$ đến năm $2020$.\nc) Từ năm $2019$ đến năm $2020$, sản lượng khai thác thủy sản tăng bao nhiêu triệu tấn?\nd) Sản lượng khai thác thủy sản năm $2020$ tăng bao nhiêu phần trăm so với năm $2018$ (làm tròn kết quả đến hàng phần mười).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004008",
+  "loai": "trac_nghiem",
+  "de": "Dữ liệu sau thuộc loại nào: Số điểm môn Toán của các bạn trong tổ.",
+  "lua_chon": [
+   "Dữ liệu không là số, có thể sắp thứ tự.",
+   "Dữ liệu không là số, không thể sắp thứ tự.",
+   "Dữ liệu là số.",
+   "Dữ liệu không là số."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004009",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ dưới đây cho biết nhiệt độ trung bình các tháng năm 2020 tại Thành phố Hồ Chí Minh. Nhiệt độ giảm trong khoảng thời gian nào?",
+  "lua_chon": [
+   "Từ tháng 3 đến tháng 5.",
+   "Từ tháng 3 đến tháng 4.",
+   "Từ tháng 7 đến tháng 8.",
+   "Từ tháng 10 đến tháng 12."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004013",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn sau cho biết tỉ lệ thí sinh được trao huy chương các loại trong một cuộc thi Toán.\na) Hỏi tỉ lệ thí sinh không có huy chương chiếm bao nhiêu phần trăm?\nb) Hãy lập bảng thống kê tỉ lệ thí sinh được trao huy chương các loại trong cuộc thi Toán.\nc) Tỉ lệ huy chương loại nào có ít nhất?\nd) Biết rằng có 84 thí sinh được trao huy chương bạc. Hỏi cuộc thi có tất cả bao nhiêu thí sinh tham gia?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004016",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng biểu diễn số li trà sữa bán được trong tuần của cửa hàng (Thứ hai: $42$; Thứ ba: $35$; Thứ tư: $20$; Thứ năm: $35$; Thứ sáu: $48$; Thứ bảy: $62$; Chủ nhật: $50$).\nSố lượng trà sữa bán được nhiều nhất vào ngày thứ mấy trong tuần?",
+  "lua_chon": [
+   "Thứ hai",
+   "Thứ bảy",
+   "Thứ ba",
+   "Thứ tư"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004018",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào bảng số liệu sau, hãy cho biết trong năm 2019, ngành dệt may Việt Nam đạt kim ngạch xuất khẩu là bao nhiêu?\nNăm: $2017$; $2018$; $2019$; $2020$.\nNgành dệt may: $31,8$; $36,2$; $38,8$; $35,0$.",
+  "lua_chon": [
+   "$31,8$",
+   "$36,2$",
+   "$38,8$",
+   "$35,0$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004022",
+  "loai": "tu_luan",
+  "de": "Cân nặng của 20 học sinh (làm tròn đến kg) trong một lớp được ghi lại như sau:\nSố người: $3$; $3$; $5$; $6$; $2$; $1$.\nCân nặng (kg): $28$; $30$; $31$; $32$; $36$; $45$.\na) Cân nặng lớn nhất là bao nhiêu? Nhỏ nhất là bao nhiêu? Số học sinh có cân nặng dưới $35$ kg là bao nhiêu?"
+ },
+ {
+  "ma_cau": "T1070000004023",
+  "loai": "tu_luan",
+  "de": "Cân nặng của 20 học sinh (làm tròn đến kg) trong một lớp được ghi lại như sau:\nSố người: $3$; $3$; $5$; $6$; $2$; $1$.\nCân nặng (kg): $28$; $30$; $31$; $32$; $36$; $45$.\nb) Chọn ngẫu nhiên một học sinh trong số $20$ học sinh trên, tính xác suất của biến cố $A$: \"Chọn được học sinh có cân nặng $31$ kg\"."
+ },
+ {
+  "ma_cau": "T1070000004027",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào biểu đồ cột sau đây, em hãy cho biết tổng doanh thu của ngành công nghiệp ICT ở Việt Nam năm 2019 đạt bao nhiêu triệu USD? (Biểu đồ cột biểu diễn tổng doanh thu của ngành công nghiệp ICT ở Việt Nam, đơn vị triệu USD: năm 2016: 3,038; năm 2017: 3,779; năm 2018: 4,447; năm 2019: 4,932; năm 2020: 5,439.)",
+  "lua_chon": [
+   "3,038",
+   "3,779",
+   "4,447",
+   "4,932"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004028",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng biểu diễn doanh thu trong 12 tháng của cửa hàng $A$ (đơn vị: triệu đồng; từ tháng 1 đến tháng 12 lần lượt là: 52; 54; 56; 68; 50; 64; 60; 70; 62; 52; 70; 85). Nhận xét nào sau đây là sai?",
+  "lua_chon": [
+   "Doanh thu tháng 1 thấp hơn doanh thu tháng 3.",
+   "Doanh thu tháng 4 cao hơn doanh thu tháng 8.",
+   "Doanh thu tháng 5 là thấp nhất.",
+   "Doanh thu tháng 12 là cao nhất."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004029",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở hình bên biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn môn thể thao ưa thích nhất trong bốn môn: bóng đá, cầu lông, bóng rổ, bóng chuyền của $180$ học sinh khối 7 ở một trường Trung học cơ sở. Biết bóng chuyền chiếm $20\\%$, bóng rổ chiếm $25\\%$, cầu lông chiếm $15\\%$.\nHỏi có bao nhiêu phần trăm học sinh ưa thích tham gia môn bóng đá? Có bao nhiêu học sinh ưa thích tham gia môn bóng đá?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004030",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào biểu đồ sau đây em hãy cho biết tổng doanh thu của ngành công nghiệp ICT ở Việt Nam năm 2019 đạt bao nhiêu triệu USD?",
+  "lua_chon": [
+   "$3,038$.",
+   "$3,779$.",
+   "$4,447$.",
+   "$4,932$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004031",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng ở hình vẽ biểu diễn doanh thu trong $12$ tháng của cửa hàng $A$. Nhận xét nào sau đây là **sai**?",
+  "lua_chon": [
+   "Doanh thu tháng $1$ thấp hơn doanh thu tháng $3$.",
+   "Doanh thu tháng $4$ cao hơn doanh thu tháng $8$.",
+   "Doanh thu tháng $5$ là thấp nhất.",
+   "Doanh thu tháng $12$ là cao nhất."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004032",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở hình vẽ biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn môn thể thao ưa thích nhất trong bốn môn: bóng đá, cầu lông, bóng rổ, bóng chuyền của $180$ học sinh khối $7$ ở một trường Trung học cơ sở.\nHỏi có bao nhiêu phần trăm học sinh ưa thích tham gia môn bóng đá? Có bao nhiêu học sinh ưa thích tham gia môn bóng đá?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004033",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình quạt tròn biểu diễn tỉ lệ phần trăm các môn thể thao yêu thích của $40$ học sinh lớp 7A (hình bên). Số học sinh thích bóng đá là:",
+  "lua_chon": [
+   "$12$ học sinh",
+   "$4$ học sinh",
+   "$7$ học sinh",
+   "$16$ học sinh"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004034",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng biểu diễn số li trà sữa bán được của cửa hàng $A$ trong bốn tuần của tháng $5$ như hình bên. Số li trà sữa tuần $3$ bán nhiều hơn tuần $2$ là:",
+  "lua_chon": [
+   "$40$ li",
+   "$7$ li",
+   "$25$ li",
+   "$16$ li"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004035",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn dưới đây biểu diễn tỉ lệ các nguồn nhập khẩu xăng dầu của Việt Nam trong hai tháng đầu năm 2026.\nBiết: Thái Lan $7\\%$; Trung Quốc $10\\%$; Malaysia $24\\%$; Hàn Quốc $23\\%$; Singapore $36\\%$.\nTrong hai tháng đầu năm 2026, Việt Nam nhập khẩu xăng dầu nhiều nhất từ quốc gia",
+  "lua_chon": [
+   "Thái Lan",
+   "Trung Quốc",
+   "Malaysia",
+   "Singapore"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004036",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn thứ hạng của đội tuyển bóng đá nam Việt Nam trên thế giới (bảng xếp hạng FIFA) trong giai đoạn từ năm 2022 đến năm 2025.\nBiết: năm 2022 xếp hạng $96$; năm 2023 xếp hạng $94$; năm 2024 xếp hạng $114$; năm 2025 xếp hạng $107$.\nTrong khoảng thời gian từ năm 2024 đến năm 2025, thứ hạng đội tuyển bóng đá nam Việt Nam đã tăng",
+  "lua_chon": [
+   "$7$ bậc",
+   "$107$ bậc",
+   "$114$ bậc",
+   "$6$ bậc"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004041",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Tỉ lệ phần trăm sách tham khảo là",
+  "lua_chon": [
+   "$12\\%$",
+   "$18\\%$",
+   "$30\\%$",
+   "$40\\%$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004042",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Trong thư viện, loại sách có số lượng nhiều nhất là",
+  "lua_chon": [
+   "Sách khác",
+   "Sách truyện",
+   "Sách tham khảo",
+   "Sách giáo khoa."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004043",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Tỉ số phần trăm của sách tham khảo và sách giáo khoa là",
+  "lua_chon": [
+   "$7,5\\%$",
+   "$75\\%$",
+   "$13,3\\%$",
+   "$133,3\\%$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004044",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Nếu tổng số sách trong thư viện trường học là $4500$ quyển thì số lượng sách tham khảo là",
+  "lua_chon": [
+   "$1350$ quyển",
+   "$1800$ quyển",
+   "$540$ quyển",
+   "$810$ quyển."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004045",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn số huy chương vàng của đoàn thể thao Việt Nam tại các kì SEA Games trong giai đoạn từ năm 2015 đến năm 2025 (số huy chương vàng các năm $2015$; $2017$; $2019$; $2021$; $2023$; $2025$ lần lượt là $73$; $58$; $98$; $205$; $136$; $87$).\na) Tại kì SEA Games 30 diễn ra vào năm $2019$, đoàn thể thao Việt Nam đạt được bao nhiêu huy chương vàng?\nb) Tính số huy chương vàng trung bình đoàn thể thao Việt Nam đạt được tại các kì SEA Games trong giai đoạn từ năm $2015$ đến năm $2025$ (kết quả làm tròn đến hàng đơn vị).\nc) Số huy chương vàng SEA Games của đoàn thể thao Việt Nam năm $2021$ tăng bao nhiêu phần trăm so với năm $2019$ (kết quả làm tròn đến hàng đơn vị).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004046",
+  "loai": "trac_nghiem",
+  "de": "Tỉ số phần trăm các hoạt động của học sinh khối 7 của một trường THCS trong thời gian rảnh rỗi được cho bởi biểu đồ cột sau (mỗi học sinh chỉ chọn 1 hoạt động yêu thích nhất; biểu đồ cột: Nghe nhạc $20\\%$; Xem ti vi $10\\%$; Chơi thể thao $30\\%$; Đọc sách $25\\%$; Hoạt động khác $15\\%$). Số học sinh thích nghe nhạc trong thời gian rảnh rỗi chiếm bao nhiêu phần trăm so với tổng số học sinh khối 7 của trường đó?",
+  "lua_chon": [
+   "$20\\%$",
+   "$10\\%$",
+   "$30\\%$",
+   "$25\\%$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004047",
+  "loai": "trac_nghiem",
+  "de": "Tỉ số phần trăm các hoạt động của học sinh khối 7 của một trường THCS trong thời gian rảnh rỗi được cho bởi biểu đồ cột sau (mỗi học sinh chỉ chọn 1 hoạt động yêu thích nhất; biểu đồ cột: Nghe nhạc $20\\%$; Xem ti vi $10\\%$; Chơi thể thao $30\\%$; Đọc sách $25\\%$; Hoạt động khác $15\\%$). Biết khối 7 của trường THCS đó có $450$ học sinh. Tính số học sinh khối 7 thích chơi thể thao trong thời gian rảnh rỗi.",
+  "lua_chon": [
+   "$45$ học sinh",
+   "$90$ học sinh",
+   "$1500$ học sinh",
+   "$135$ học sinh"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004048",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng sau biểu diễn số học sinh THCS của cả nước từ năm $2016$ đến năm $2021$ (đơn vị: triệu người; số liệu ghi trên biểu đồ: năm $2016$: $2,47$; năm $2017$: $2,50$; năm $2018$: $5,37$; năm $2019$: $5,45$; năm $2020$: $5,59$; năm $2021$: $5,91$). Em hãy thống kê số lượng học sinh THCS của cả nước từ năm $2016$ đến năm $2021$ bằng cách hoàn thành bảng sau:\nNăm: $2016$ | $2017$ | $2018$ | $2019$ | $2020$ | $2021$\nSố học sinh (triệu người): $2,47$ | … | … | … | … | …",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004049",
+  "loai": "tra_loi_ngan",
+  "de": "Biểu đồ đoạn thẳng sau biểu diễn số học sinh THCS của cả nước từ năm $2016$ đến năm $2021$ (đơn vị: triệu người; số liệu ghi trên biểu đồ: năm $2016$: $2,47$; năm $2017$: $2,50$; năm $2018$: $5,37$; năm $2019$: $5,45$; năm $2020$: $5,59$; năm $2021$: $5,91$). Số học sinh THCS của cả nước năm $2021$ tăng bao nhiêu phần trăm so với số học sinh THCS của cả nước năm $2018$? (làm tròn kết quả đến hàng phần mười, đơn vị: %)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004050",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột kép biểu diễn số học sinh giỏi và số học sinh khá của các lớp 7A, 7B, 7C, 7D (lớp 7A: giỏi $20$, khá $30$; lớp 7B: giỏi $18$, khá $29$; lớp 7C: giỏi $15$, khá $31$; lớp 7D: giỏi $23$, khá $26$).\nSố học sinh khá nhiều hơn số học sinh giỏi của lớp 7B là:",
+  "lua_chon": [
+   "$11$",
+   "$10$",
+   "$18$",
+   "$29$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004051",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong tổng số gạo xuất khẩu (tính theo tỉ số phần trăm) trong năm 2020 (gạo trắng chiếm $45,2\\%$; gạo thơm chiếm $26,8\\%$; gạo nếp chiếm $9\\%$; gạo khác chiếm $19\\%$). Việt Nam xuất khẩu khối lượng gạo trắng nhiều hơn khối lượng gạo thơm là bao nhiêu phần trăm?",
+  "lua_chon": [
+   "$45,2\\%$",
+   "$26,8\\%$",
+   "$18,4\\%$",
+   "$26,2\\%$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004052",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng sau biểu diễn số học sinh mẫu giáo ở nước ta trong giai đoạn từ năm 2015 đến năm 2018 (nghìn học sinh: năm 2015 là $3979$; năm 2016 là $4410$; năm 2017 là $4600$; năm 2018 là $4415$).\na) Hoàn thiện bảng số liệu thống kê số học sinh mẫu giáo của nước ta theo mẫu sau (bảng có hai hàng: hàng \"Năm\" ghi $2015$; $2016$; $2017$; $2018$ và hàng \"Số học sinh (nghìn học sinh)\" để trống).\nb) Trong giai đoạn từ năm 2015 đến năm 2018, năm nào có số học sinh mẫu giáo nhiều nhất? Năm nào có số học sinh mẫu giáo ít nhất?\nc) Số học sinh mẫu giáo năm 2018 giảm bao nhiêu phần trăm so với năm 2017 (làm tròn kết quả đến hàng đơn vị)?\n(Nguồn: Tổng cục thống kê)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004053",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng biểu diễn tỉ lệ học sinh THCS nghiện điện thoại di động (năm 2017: $5\\%$; năm 2018: $7\\%$; năm 2019: $8\\%$; năm 2020: $10\\%$; năm 2021: $15\\%$). Năm nào có tỉ lệ học sinh THCS nghiện điện thoại cao nhất?",
+  "lua_chon": [
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004054",
+  "loai": "trac_nghiem",
+  "de": "Quan sát biểu đồ hình quạt tròn biểu diễn tỉ lệ phần trăm của các loại gạo (gạo trắng $45,2\\%$; gạo thơm $26,8\\%$; gạo khác $19\\%$; còn lại là gạo nếp). Cho biết tỉ lệ phần trăm của gạo nếp trong các loại gạo trên:",
+  "lua_chon": [
+   "$10\\%$",
+   "$26,8\\%$",
+   "$25\\%$",
+   "$9\\%$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004055",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng bên dưới biểu diễn số học sinh mẫu giáo ở nước ta trong giai đoạn từ năm 2015 đến năm 2018 (đơn vị nghìn học sinh: năm 2015: $3979$; năm 2016: $4410$; năm 2017: $4600$; năm 2018: $4415$).\na) Trong giai đoạn từ năm 2015 đến năm 2018, năm nào có số học sinh mẫu giáo nhiều nhất? Năm nào có số học sinh mẫu giáo ít nhất?\nb) Hoàn thiện bảng số liệu thống kê số học sinh mẫu giáo của nước ta theo mẫu sau: hàng thứ nhất ghi Năm (2015; 2016; 2017; 2018), hàng thứ hai ghi Số học sinh (nghìn học sinh) của từng năm.\nc) Số học sinh mẫu giáo năm 2018 giảm bao nhiêu phần trăm so với năm 2017 (làm tròn kết quả đến hàng đơn vị)?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004056",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ ở Hình 1 (trên hình ghi: Đi bộ $30\\%$; Xe máy $15\\%$; Xe đạp $45\\%$; Ô tô $10\\%$) là",
+  "lua_chon": [
+   "Biểu đồ cột.",
+   "Biểu đồ đoạn thẳng.",
+   "Biểu đồ hình quạt.",
+   "Biểu đồ cột kép."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004057",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ thống kê tỉ lệ phần trăm điểm khá giỏi môn Toán của mỗi tổ so với cả lớp (Hình 2: tổ 1 chiếm $30\\%$; tổ 2 chiếm $30\\%$; tổ 3 chiếm $40\\%$). Những tổ có số điểm khá giỏi bằng nhau là:",
+  "lua_chon": [
+   "Tổ 1 và tổ 2",
+   "Tổ 2 và tổ 3",
+   "Tổ 1 và tổ 3",
+   "Không có tổ nào"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004058",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng (Hình 3) biểu diễn sản lượng gạo xuất khẩu của Việt Nam giai đoạn 2006 – 2016 (đơn vị: triệu tấn; các năm 2006 đến 2016 lần lượt là $4,6$; $5,1$; $5,8$; $6,2$; $6,9$; $7$; $8,1$; $6,6$; $6$; $6,5$; $4,9$). Tiêu chí thống kê là:",
+  "lua_chon": [
+   "Giai đoạn 2006 – 2016",
+   "Sản lượng gạo xuất khẩu của Việt Nam giai đoạn 2006 – 2016 (triệu tấn)",
+   "Gạo",
+   "Các năm: 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004059",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng (Hình 3) biểu diễn sản lượng gạo xuất khẩu của Việt Nam giai đoạn 2006 – 2016 (đơn vị: triệu tấn; các năm 2006 đến 2016 lần lượt là $4,6$; $5,1$; $5,8$; $6,2$; $6,9$; $7$; $8,1$; $6,6$; $6$; $6,5$; $4,9$). Tỉ số phần trăm giữa sản lượng gạo xuất khẩu của Việt Nam năm 2009 so với năm 2011 (làm tròn đến hàng phần mười) là:",
+  "lua_chon": [
+   "$88\\%$",
+   "$88,5\\%$",
+   "$88,6\\%$",
+   "$89\\%$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004060",
+  "loai": "tu_luan",
+  "de": "Số học sinh đạt điểm giỏi môn Toán trong 4 tháng học kì I của khối lớp 7 được biểu diễn bởi biểu đồ đoạn thẳng sau (tháng 9: $16$; tháng 10: $25$; tháng 11: $21$; tháng 12: $40$ học sinh):\na) Lập bảng dữ liệu theo mẫu sau (hàng trên ghi tháng $9$, $10$, $11$, $12$; hàng dưới ghi số học sinh đạt điểm giỏi môn Toán tương ứng, để trống chờ điền).\nb) Tháng nào có nhiều nhất học sinh đạt điểm giỏi môn Toán của khối 7?\nc) Từ tháng 9 đến tháng 10, số học sinh đạt điểm giỏi môn Toán của khối lớp 7 tăng bao nhiêu học sinh?\nd) Số học sinh đạt điểm giỏi môn Toán tháng 10 giảm bao nhiêu phần trăm so với tháng 11?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004061",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại kem bán được trong một ngày (kem sôcôla $36\\%$; kem sữa dừa $25\\%$; kem ốc quế $25\\%$; kem đậu xanh $14\\%$).\na) Chỉ ra các thành phần của biểu đồ trên.\nb) Hãy lập bảng thống kê tỉ lệ các loại kem bán được trong một ngày.\nc) Nếu mỗi ngày cửa hàng bán được $400$ que kem thì số kem sữa dừa bán được là bao nhiêu?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004062",
+  "loai": "tu_luan",
+  "de": "Thông tin về thời gian làm một bài toán của học sinh lớp 7A được cho trong biểu đồ đoạn thẳng (thời gian $5$ phút có $2$ học sinh; $7$ phút có $6$ học sinh; $9$ phút có $8$ học sinh; $11$ phút có $10$ học sinh).\na) Số học sinh làm hết nhiều thời gian nhất là bao nhiêu bạn và nhiều hơn số học sinh làm ít thời gian nhất là bao nhiêu bạn?\nb) Cho biết lớp 7A có bao nhiêu học sinh, biết rằng mỗi bạn học sinh chỉ được thống kê thời gian làm bài một lần?\nc) Tính tỉ số phần trăm giữa số học sinh làm bài nhanh nhất so với số học sinh cả lớp? (làm tròn đến hàng phần trăm)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004063",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng biểu diễn thu nhập bình quân đầu người/năm của Việt Nam (tính theo đô la Mỹ) ở một số năm trong giai đoạn từ năm $1986$ đến năm $2020$ (năm $1986$: $423$; năm $1991$: $138$; năm $2010$: $1318$; năm $2017$: $2366$; năm $2018$: $2566$; năm $2019$: $2715$; năm $2020$: $2786$).\nEm hãy cho biết năm nào Việt Nam có thu nhập thấp nhất?",
+  "lua_chon": [
+   "$2020$",
+   "$1986$",
+   "$1991$",
+   "$2017$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004064",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn cho biết tỉ lệ xếp loại học lực của học sinh khối $6$ của một trường THCS: loại Giỏi chiếm $25x\\%$; loại Đạt chiếm $15x\\%$; loại Khá chiếm $60\\%$.\na) Tính $x$.\nb) Tính tỉ số phần trăm của số lượng học sinh Giỏi, Đạt so với học sinh của khối $6$.\nc) Biết rằng số học sinh xếp loại học lực Khá là $120$ học sinh. Hỏi số học sinh Giỏi, Đạt là bao nhiêu học sinh?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004065",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép dưới đây biểu diễn số ti vi bán được của 2 cửa hàng A và B trong 6 tháng cuối năm 2024 (đơn vị: cái). Cửa hàng A: tháng 7: $12$; tháng 8: $15$; tháng 9: $14$; tháng 10: $20$; tháng 11: $31$; tháng 12: $35$. Cửa hàng B: tháng 7: $8$; tháng 8: $10$; tháng 9: $15$; tháng 10: $22$; tháng 11: $27$; tháng 12: $30$.\na) Tính số ti vi cửa hàng B bán được trong 6 tháng cuối năm 2024.\nb) Số ti vi cửa hàng A bán được vào tháng 8 tăng bao nhiêu phần trăm so với số ti vi cửa hàng A bán được trong tháng 7?\nc) Trong cả 6 tháng cuối năm 2024, cửa hàng nào bán được nhiều ti vi hơn và nhiều hơn bao nhiêu cái?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004246",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ sau:\nSố tiền nuôi heo đất của lớp $7A$ trong tháng $3$ đã giảm so với tháng $2$ là: (Làm tròn đến hàng phần trăm)",
+  "lua_chon": [
+   "$2,3\\%$.",
+   "$2,28\\%$.",
+   "$2,29\\%$.",
+   "$2,2\\%$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004248",
+  "loai": "trac_nghiem",
+  "de": "Các nhà khoa học đã đưa ra cách ước tính chiều cao của trẻ em khi trưởng thành dựa trên chiều cao $b$ của bố và chiều cao $m$ của mẹ ($b$, $m$ tính theo đơn vị xăng-ti-mét) như sau:\nChiều cao của con trai bằng: $\\dfrac{1}{2}.1,08(b+m)$;\nChiều cao của con gái bằng: $\\dfrac{1}{2}(0,923b+m)$\n(Nguồn: https://vietnamnet.vn)\nTheo cách ước tính trên, nếu bố cao $170$ cm, mẹ cao $160$ cm thì chiều cao ước tính của con trai và con gái khi trưởng thành lần lượt là bao nhiêu? (các kết quả làm tròn với độ chính xác $d=0,05$).",
+  "lua_chon": [
+   "$178,2$ cm và $158,5$ cm",
+   "$178$ cm và $158$ cm",
+   "$178,2$ cm và $158,46$ cm",
+   "$178,2$ cm và $158,4$ cm"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004290",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x^2-1)(1+5x)=0$"
+ },
+ {
+  "ma_cau": "T1070000005061",
+  "loai": "tu_luan",
+  "de": "Cho $a,b\\in\\mathbb{N}^*$. Tính giá trị của biểu thức $A=\\dfrac{a^2+b^2}{ab}$ biết $A$ có giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1070000005738",
+  "loai": "trac_nghiem",
+  "de": "Trong biểu đồ dưới đây, số học sinh đạt điểm xuất sắc (điểm $9$, điểm $10$) là:",
+  "lua_chon": [
+   "$29$;",
+   "$6$;",
+   "$15$;",
+   "$9$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000005742",
+  "loai": "tu_luan",
+  "de": "Cho $3^x=9^{y-1}$ và $8^y-2^{x+8}=0$. Chứng minh rằng: $\\dfrac{x}{y}=\\dfrac{5}{3}$."
+ },
+ {
+  "ma_cau": "T1070000005762",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $6(x-1)-5x=3$."
+ },
+ {
+  "ma_cau": "T1070000005791",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của đa thức $A(x)=x^2+6x+10$."
+ },
+ {
+  "ma_cau": "nbkc25-006",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ (Hình 3) dưới đây đang thể hiện số lượng bài tập toán bạn An làm trong một tuần.\n[Hình: biểu đồ đoạn thẳng \"Số lượng bài tập toán bạn An đã làm trong một tuần\" (bài): Thứ 2: 10; Thứ 3: 15; Thứ 4: 12; Thứ 5: 20; Thứ 6: 20; Thứ 7: 24; Chủ nhật: 30]\nHỏi số bài tập toán bạn An làm ngày chủ nhật tăng bao nhiêu phần trăm so với số bài tập toán bạn An ngày thứ 6? (Làm tròn đến hàng đơn vị)",
+  "co_hinh": true
+ }
+]

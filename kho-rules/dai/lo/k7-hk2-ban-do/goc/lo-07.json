@@ -1,0 +1,34 @@
+[
+ {
+  "ma_cau": "tm23-24",
+  "loai": "trac_nghiem",
+  "de": "Cho các dãy dữ liệu: (1) Tên của mỗi bạn học sinh trong lớp 7A. (2) Số lượng học sinh lớp 7A đạt điểm 10 môn Toán trong kì thi giữa học kì II. (3) Cân nặng của mỗi bạn học sinh lớp 7A. (4) Số lượng nhóm nhạc yêu thích của mỗi bạn học sinh trong lớp 7A. Trong các dãy dữ liệu trên, dãy dữ liệu không phải là số là?"
+ },
+ {
+  "ma_cau": "tm23-25",
+  "loai": "tu_luan",
+  "de": "Một chiếc hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi các số $1;2;3;\\ldots;10$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Tìm số phần tử của tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố $A$: “Số xuất hiện trên thẻ được rút ra nhỏ hơn $5$”. Tính xác suất của biến cố $A$."
+ },
+ {
+  "ma_cau": "tm23-26",
+  "loai": "trac_nghiem",
+  "de": "Trong các biến cố sau, biến cố ngẫu nhiên là:",
+  "lua_chon": [
+   "“Trong điều kiện thường, nước đun đến $100^\\circ$C sẽ sôi”",
+   "“Tháng hai dương lịch năm sau có $31$ ngày”",
+   "“Khi gieo hai con xúc xắc thì tổng số chấm xuất hiện trên hai con xúc xắc là $6$”",
+   "“Mặt trời mọc ở phía tây”"
+  ]
+ },
+ {
+  "ma_cau": "tm23-27",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn tổng sản phẩm quốc nội (GDP) của nước ta trong giai đoạn từ năm 2014 đến năm 2019.\na) GDP năm 2016 là bao nhiêu?\nb) So với năm 2014, GDP năm 2019 đã tăng bao nhiêu tỉ đô la?\nc) GDP năm 2017 đã tăng bao nhiêu phần trăm so với năm 2015?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tm23-28",
+  "loai": "tu_luan",
+  "de": "Một hộp có $100$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ $1$ đến $100$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố\na) “Số xuất hiện trên thẻ được rút ra là số có một chữ số”.\nb) “Số xuất hiện trên thẻ được rút ra là số tròn chục”.\nc) “Số xuất hiện trên thẻ được rút ra là số có tổng các chữ số bằng $10$”."
+ }
+]

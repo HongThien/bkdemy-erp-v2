@@ -1,0 +1,767 @@
+[
+ {
+  "a": "T1070000003214",
+  "b": "T1070000003512",
+  "giong": 0.6,
+  "de_a": "Thực hiện phép tính: $3x.\\left(5x^2-2x-1\\right)$",
+  "de_b": "Thực hiện phép nhân: $-3x\\left(5x^2-2x-1\\right)$"
+ },
+ {
+  "a": "T1070000004292",
+  "b": "T1070000005751",
+  "giong": 0.62,
+  "de_a": "Cho $2$ đa thức $A=x^3+x^2-5x+m$ và $B=x-1$. Tìm $m$ để đa thức $A$ chia hết cho đa thức $B$.",
+  "de_b": "Cho hai đa thức: $A(x)=x^3+ax^2+bx-5$ và $B(x)=x^2+x+1$. Tìm $a$ và $b$ để đa thức $A(x)$ chia hết cho đa thức $B(x)$."
+ },
+ {
+  "a": "T1070000003512",
+  "b": "T1070000003517",
+  "giong": 0.6,
+  "de_a": "Thực hiện phép nhân: $-3x\\left(5x^2-2x-1\\right)$",
+  "de_b": "Thực hiện phép nhân: $(5x+2)\\left(-x^2+3x+1\\right)$"
+ },
+ {
+  "a": "T1070000003232",
+  "b": "T1070000004454",
+  "giong": 0.63,
+  "de_a": "Thực hiện phép tính: $(x-3).(2x+5)$",
+  "de_b": "Thực hiện phép tính sau:\n$(x+3).(2x+5)$"
+ },
+ {
+  "a": "T1070000004041",
+  "b": "T1070000004042",
+  "giong": 0.77,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Tỉ lệ phần trăm sách tham khảo là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Trong thư viện, loại sách có số lượng nhiều nhất là",
+  "lc_a": [
+   "$12\\%$",
+   "$18\\%$",
+   "$30\\%$",
+   "$40\\%$"
+  ],
+  "lc_b": [
+   "Sách khác",
+   "Sách truyện",
+   "Sách tham khảo",
+   "Sách giáo khoa."
+  ]
+ },
+ {
+  "a": "T1070000004041",
+  "b": "T1070000004043",
+  "giong": 0.91,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Tỉ lệ phần trăm sách tham khảo là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Tỉ số phần trăm của sách tham khảo và sách giáo khoa là",
+  "lc_a": [
+   "$12\\%$",
+   "$18\\%$",
+   "$30\\%$",
+   "$40\\%$"
+  ],
+  "lc_b": [
+   "$7,5\\%$",
+   "$75\\%$",
+   "$13,3\\%$",
+   "$133,3\\%$."
+  ]
+ },
+ {
+  "a": "T1070000004042",
+  "b": "T1070000004043",
+  "giong": 0.76,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Trong thư viện, loại sách có số lượng nhiều nhất là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Tỉ số phần trăm của sách tham khảo và sách giáo khoa là",
+  "lc_a": [
+   "Sách khác",
+   "Sách truyện",
+   "Sách tham khảo",
+   "Sách giáo khoa."
+  ],
+  "lc_b": [
+   "$7,5\\%$",
+   "$75\\%$",
+   "$13,3\\%$",
+   "$133,3\\%$."
+  ]
+ },
+ {
+  "a": "T1070000002636",
+  "b": "T1070000002638",
+  "giong": 0.7,
+  "de_a": "Một hộp có $15$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1; 2; 3; \\ldots; 15$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tập hợp các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra là",
+  "de_b": "Một hộp có $15$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1; 2; 3; \\ldots; 15$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra là hợp số\" là",
+  "lc_a": [
+   "$\\{1,2,3,\\ldots,15\\}$",
+   "$\\{1;2;3;\\ldots;15\\}$",
+   "$(1;2;3;\\ldots;15)$",
+   "$[1;2;3;\\ldots;15]$."
+  ],
+  "lc_b": [
+   "$8$",
+   "$\\dfrac{8}{15}$",
+   "$\\dfrac{7}{15}$",
+   "$\\dfrac{3}{5}$."
+  ]
+ },
+ {
+  "a": "T1070000004055",
+  "b": "T1070000004052",
+  "giong": 0.84,
+  "de_a": "Biểu đồ đoạn thẳng bên dưới biểu diễn số học sinh mẫu giáo ở nước ta trong giai đoạn từ năm 2015 đến năm 2018 (đơn vị nghìn học sinh: năm 2015: $3979$; năm 2016: $4410$; năm 2017: $4600$; năm 2018: $4415$).\na) Trong giai đoạn từ năm 2015 đến năm 2018, năm nào có số học sinh mẫu giáo nhiều nhất? Năm nào có số học sinh mẫu giáo ít nhất?\nb) Hoàn thiện bảng số liệu thống kê số học sinh mẫu giáo của nước ta theo mẫu sau: hàng thứ nhất ghi Năm (2015; 2016; 2017; 2018), hàng thứ hai ghi Số học sinh (nghìn học sinh) của từng năm.\nc) Số học sinh mẫu giáo năm 2018 giảm bao nhiêu phần trăm so với năm 2017 (làm tròn kết quả đến hàng đơn vị)?",
+  "de_b": "Biểu đồ đoạn thẳng sau biểu diễn số học sinh mẫu giáo ở nước ta trong giai đoạn từ năm 2015 đến năm 2018 (nghìn học sinh: năm 2015 là $3979$; năm 2016 là $4410$; năm 2017 là $4600$; năm 2018 là $4415$).\na) Hoàn thiện bảng số liệu thống kê số học sinh mẫu giáo của nước ta theo mẫu sau (bảng có hai hàng: hàng \"Năm\" ghi $2015$; $2016$; $2017$; $2018$ và hàng \"Số học sinh (nghìn học sinh)\" để trống).\nb) Trong giai đoạn từ năm 2015 đến năm 2018, năm nào có số học sinh mẫu giáo nhiều nhất? Năm nào có số học sinh mẫu giáo ít nhất?\nc) Số học sinh mẫu giáo năm 2018 giảm bao nhiêu phần trăm so với năm 2017 (làm tròn kết quả đến hàng đơn vị)?\n(Nguồn: Tổng cục thống kê)"
+ },
+ {
+  "a": "T1070000002681",
+  "b": "nbk25-013",
+  "giong": 0.95,
+  "de_a": "Chọn ngẫu nhiên $1$ số trong $4$ số sau: $7$; $8$; $26$; $101$. Số kết quả thuận lợi cho biến cố \"số được chọn là số chia hết cho $4$\" là:",
+  "de_b": "Chọn ngẫu nhiên 1 số trong 4 số sau: $7$; $8$; $26$; $101$. Số kết quả thuận lợi cho biến cố \"chọn được số không chia hết cho $4$\" là:",
+  "lc_a": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$4$"
+  ],
+  "lc_b": [
+   "$0$.",
+   "$1$.",
+   "$2$.",
+   "$3$."
+  ]
+ },
+ {
+  "a": "T1070000002682",
+  "b": "nbk25-015",
+  "giong": 0.91,
+  "de_a": "Một hộp có $5$ cái thẻ có kích thước giống nhau và được đánh số lần lượt là $1$; $2$; $4$; $7$; $9$. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Tính xác suất của các biến cố:\n$M$: \"Rút được thẻ ghi số là số chẵn\";\n$N$: \"Rút được thẻ ghi số là số nguyên tố\".",
+  "de_b": "Một hộp có $5$ cái thẻ có kích thước giống nhau và được đánh số lần lượt là $1, 2, 4, 7, 9$. Rút ngẫu nhiên một thẻ trong hộp.\na. Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb. Tính xác suất của các biến cố:\n$M$: \"Rút được thẻ ghi số là số lẻ\";\n$N$: \"Rút được thẻ ghi số là hợp số\"."
+ },
+ {
+  "a": "T1070000004993",
+  "b": "T1070000003169",
+  "giong": 0.8,
+  "de_a": "Hệ số cao nhất của đa thức $P(x)=-3x^2+2x^3-5x^4+x$ là:",
+  "de_b": "Hệ số cao nhất của đa thức $-2x^3+3x^2-4x+5$ là:",
+  "lc_a": [
+   "$-3$",
+   "$2$",
+   "$-5$",
+   "$1$"
+  ],
+  "lc_b": [
+   "$-2$",
+   "$3$",
+   "$-4$",
+   "$5$"
+  ]
+ },
+ {
+  "a": "T1070000002936",
+  "b": "T1070000002828",
+  "giong": 0.75,
+  "de_a": "Tìm hai số $x$; $y$ biết: $7.x=3.y$ và $x^2+y^2=58$.",
+  "de_b": "Tìm hai số $x$, $y$ biết: $\\dfrac{x}{3}=\\dfrac{y}{7}$ và $x^2+y^2=58$."
+ },
+ {
+  "a": "T1070000002945",
+  "b": "T1070000002946",
+  "giong": 0.71,
+  "de_a": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$. Tính $A(x)+B(x)$.",
+  "de_b": "Cho $A(x)=-2x^3-2x^2+6x-2$ và $B(x)=x^3-2x+1$. Tính $A(x)-B(x)$."
+ },
+ {
+  "a": "T1070000002974",
+  "b": "T1070000004330",
+  "giong": 0.71,
+  "de_a": "Tìm các số $x$, $y$ biết: $\\dfrac{x}{4}=\\dfrac{y}{3}$ và $x+y=21$.",
+  "de_b": "Tìm $x$, $y$ biết\n$\\dfrac{x}{3}=\\dfrac{y}{4}$ và $x+y=21$"
+ },
+ {
+  "a": "T1070000002974",
+  "b": "T1070000002879",
+  "giong": 0.75,
+  "de_a": "Tìm các số $x$, $y$ biết: $\\dfrac{x}{4}=\\dfrac{y}{3}$ và $x+y=21$.",
+  "de_b": "Tìm các số $x$, $y$ biết: $\\dfrac{x}{4}=\\dfrac{y}{3}$ và $x+y=-21$"
+ },
+ {
+  "a": "T1070000002767",
+  "b": "T1070000002658",
+  "giong": 0.67,
+  "de_a": "Tìm $x,y$ biết $2x=3y$ và $x+y=10$.",
+  "de_b": "Tìm $x$, $y$ biết $2x=3y$ và $x-y=-10$."
+ },
+ {
+  "a": "T1070000003128",
+  "b": "T1070000004247",
+  "giong": 0.86,
+  "de_a": "Một hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $\\ldots$; $10$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố \"Số xuất hiện trên thẻ rút ra là số chẵn\".",
+  "de_b": "Một hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;...;10$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xác suất của biến cố “Số xuất hiện trên thẻ được rút ra là hợp số” bằng:",
+  "lc_a": [
+   "$0$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{10}$.",
+   "$\\dfrac{10}{9}$."
+  ],
+  "lc_b": [
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{6}{10}$.",
+   "$\\dfrac{2}{5}$.",
+   "$\\dfrac{7}{10}$."
+  ]
+ },
+ {
+  "a": "T1070000004326",
+  "b": "T1070000004194",
+  "giong": 0.79,
+  "de_a": "Cho $x$; $y$; $z$ lần lượt tỉ lệ với $3$; $4$; $5$ ta có dãy tỉ số bằng nhau là:",
+  "de_b": "Cho ba số $a;b;c$ tỉ lệ với $3;5;4$. Ta có dãy tỉ số bằng nhau là:",
+  "lc_a": [
+   "$\\dfrac{x}{4}=\\dfrac{y}{3}=\\dfrac{z}{5}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{4}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{5}$",
+   "$\\dfrac{x}{5}=\\dfrac{y}{4}=\\dfrac{z}{3}$"
+  ],
+  "lc_b": [
+   "$\\dfrac{a}{3}=\\dfrac{b}{4}=\\dfrac{c}{5}$",
+   "$\\dfrac{a}{3}=\\dfrac{b}{5}=\\dfrac{c}{4}$",
+   "$\\dfrac{a}{4}=\\dfrac{b}{5}=\\dfrac{c}{3}$",
+   "$\\dfrac{a}{5}=\\dfrac{b}{4}=\\dfrac{c}{3}$"
+  ]
+ },
+ {
+  "a": "T1070000003132",
+  "b": "T1070000004437",
+  "giong": 0.67,
+  "de_a": "Kết quả của phép tính $-3x^2+x^2$ là:",
+  "de_b": "Kết quả của phép tính $(3x^2).(-2x)$ là:",
+  "lc_a": [
+   "$2x^2$",
+   "$-2x^2$",
+   "$4x^2$",
+   "$-4x^2$"
+  ],
+  "lc_b": [
+   "$6x^3$",
+   "$-6x^3$",
+   "$-6x^2$",
+   "$3x^3$"
+  ]
+ },
+ {
+  "a": "T1070000003132",
+  "b": "T1070000003097",
+  "giong": 0.75,
+  "de_a": "Kết quả của phép tính $-3x^2+x^2$ là:",
+  "de_b": "Kết quả của phép tính $-3x^2-x^2$ là:",
+  "lc_a": [
+   "$2x^2$",
+   "$-2x^2$",
+   "$4x^2$",
+   "$-4x^2$"
+  ],
+  "lc_b": [
+   "$-2$",
+   "$-2x^2$",
+   "$-3x^2$",
+   "$-4x^2$"
+  ]
+ },
+ {
+  "a": "T1070000004437",
+  "b": "T1070000003097",
+  "giong": 0.67,
+  "de_a": "Kết quả của phép tính $(3x^2).(-2x)$ là:",
+  "de_b": "Kết quả của phép tính $-3x^2-x^2$ là:",
+  "lc_a": [
+   "$6x^3$",
+   "$-6x^3$",
+   "$-6x^2$",
+   "$3x^3$"
+  ],
+  "lc_b": [
+   "$-2$",
+   "$-2x^2$",
+   "$-3x^2$",
+   "$-4x^2$"
+  ]
+ },
+ {
+  "a": "T1070000005796",
+  "b": "T1070000002730",
+  "giong": 0.75,
+  "de_a": "Tìm $x$ biết: $\\dfrac{x}{6}=\\dfrac{-3}{4}$.",
+  "de_b": "Tìm $x$ biết: $\\dfrac{x}{6}=\\dfrac{3}{4}$."
+ },
+ {
+  "a": "T1070000004127",
+  "b": "T1070000003031",
+  "giong": 0.8,
+  "de_a": "Tìm $x$ biết:\n$\\dfrac{3}{x-1}=\\dfrac{5}{7}$",
+  "de_b": "Tìm $x$ biết $\\dfrac{x-1}{3}=\\dfrac{-7}{5}$"
+ },
+ {
+  "a": "T1070000004128",
+  "b": "T1070000002276",
+  "giong": 0.67,
+  "de_a": "Tìm $x$, $y$ biết:\n$\\dfrac{x}{3}=\\dfrac{y}{5}$ và $x+y=-24$",
+  "de_b": "Tìm $x$, $y$ biết $\\dfrac{x}{3}=\\dfrac{y}{5}$ và $x+y=24$."
+ },
+ {
+  "a": "T1070000004444",
+  "b": "kt25-011",
+  "giong": 0.67,
+  "de_a": "Cho hai đa thức: $P(x)=x^2-2x+5$ và $Q(x)=x^2-9x+5$\na) Tính $M(x)=P(x)+Q(x)$\nb) Tính $N(x)=P(x)-Q(x)$",
+  "de_b": "Cho hai đa thức: $P(x)=x^2+2x-5$ và $Q(x)=x^2-9x+5$\na) Tính $M(x)=P(x)+Q(x)$; $N(x)=P(x)-Q(x)$\nb) Tìm nghiệm của $M(x)$ và $N(x)$."
+ },
+ {
+  "a": "T1070000004023",
+  "b": "cva25-002",
+  "giong": 0.61,
+  "de_a": "Cân nặng của 20 học sinh (làm tròn đến kg) trong một lớp được ghi lại như sau:\nSố người: $3$; $3$; $5$; $6$; $2$; $1$.\nCân nặng (kg): $28$; $30$; $31$; $32$; $36$; $45$.\nb) Chọn ngẫu nhiên một học sinh trong số $20$ học sinh trên, tính xác suất của biến cố $A$: \"Chọn được học sinh có cân nặng $31$ kg\".",
+  "de_b": "Số cân nặng của $20$ học sinh (làm tròn đến kilogam) trong một lớp được ghi lại như sau:\n\n| Số cân nặng (kg) | 28 | 30 | 31 | 32 | 36 | 45 |\n|---|---|---|---|---|---|---|\n| Số người | 3 | 3 | 5 | 6 | 2 | 1 |\n\na) Số cân nặng lớn nhất là bao nhiêu? Số cân ít nhất là bao nhiêu? Số người có cân nặng $31$ kg là bao nhiêu?\nb) Tính cân nặng trung bình của $20$ học sinh."
+ },
+ {
+  "a": "T1070000003416",
+  "b": "tl24-036",
+  "giong": 0.6,
+  "de_a": "Tìm nghiệm của đa thức $B(x)=3x-\\dfrac{5}{6}$.",
+  "de_b": "Tìm nghiệm của các đa thức sau:\n$B(x)=3-\\dfrac{5}{6}x$"
+ },
+ {
+  "a": "T1070000005740",
+  "b": "tm23-17",
+  "giong": 0.68,
+  "de_a": "Hưởng ứng phong trào kế hoạch nhỏ của Liên đội, ba Chi đội $7A$, $7B$, $7C$ đã thu được tổng cộng $120$ kg giấy vụn. Biết rằng số giấy vụn thu được của ba Chi đội lần lượt tỉ lệ với $9$; $7$; $8$. Hãy tính số giấy vụn mỗi Chi đội thu được.",
+  "de_b": "Ba chi đội 7A, 7B, 7C tham gia làm kế hoạch nhỏ và thu tổng cộng được $120$ kg giấy vụn. Tính số ki-lô-gam giấy của mỗi chi đội, biết số giấy mỗi chi đội thu được lần lượt tỉ lệ với $7;8;9$."
+ },
+ {
+  "a": "T1070000004329",
+  "b": "T1070000004318",
+  "giong": 0.8,
+  "de_a": "Tìm $x$ biết\n$\\dfrac{x}{-3}=\\dfrac{12}{9}$",
+  "de_b": "Tìm $x$ biết\n$\\dfrac{x}{3}=\\dfrac{12}{9}$"
+ },
+ {
+  "a": "T1070000004332",
+  "b": "T1070000004321",
+  "giong": 0.7,
+  "de_a": "Ba lớp $7A$, $7B$, $7C$ gom được tất cả $80$ kg giấy vụn. Biết số kilogam giấy vụn ba lớp thu gom được lần lượt tỉ lệ với $2$; $3$; $5$. Tính số kilogam giấy vụn của mỗi lớp thu gom được?",
+  "de_b": "Ba lớp $7A$, $7B$, $7C$ trồng được tất cả $80$ cây. Biết số cây ba lớp trồng được lần lượt tỉ lệ với $2$; $3$; $5$. Tính số cây của mỗi lớp trồng được?"
+ },
+ {
+  "a": "T1070000002895",
+  "b": "T1070000002920",
+  "giong": 0.65,
+  "de_a": "Cho biết $m$ và $n$ là hai đại lượng tỉ lệ thuận. Điền số thích hợp vào bảng sau (các cột lần lượt từ trái sang phải, dấu … là ô trống phải điền):\n$m$: $9$; $-12$; $27$; …; …\n$n$: $-3$; …; …; $-5$; $-6$\nViết công thức mô tả mối quan hệ phụ thuộc giữa hai đại lượng $m$ và $n$.",
+  "de_b": "Cho biết $m$ và $n$ là hai đại lượng tỉ lệ thuận. Điền số thích hợp vào bảng sau:\nHàng $m$: $9$; $12$; $-27$; …; …\nHàng $n$: $-3$; …; …; $5$; $-6$\nViết công thức mô tả mối quan hệ phụ thuộc giữa hai đại lượng $m$ và $n$."
+ },
+ {
+  "a": "T1070000002320",
+  "b": "nbkc25-005",
+  "giong": 0.64,
+  "de_a": "Một hộp có $12$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$, $2$, $3$, $4$, …, $12$. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Tìm số phần tử của tập hợp $B$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Tính xác suất của biến cố “Số xuất hiện trên thẻ được rút là số chẵn”.",
+  "de_b": "Một hộp có 12 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, 4,…12; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất thực nghiệm của \"biến cố số xuất hiện trên thẻ được rút ra là số nguyên tố\"."
+ },
+ {
+  "a": "nbk-gk24-Câu1",
+  "b": "nbk-gk24-Câu2",
+  "giong": 0.81,
+  "de_a": "Biểu đồ trong hình biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Biểu đồ ở hình có dạng là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Có bao nhiêu thành phần trong biểu đồ trên?",
+  "lc_a": [
+   "biểu đồ cột.",
+   "biểu đồ đoạn thẳng.",
+   "biểu đồ hình quạt tròn.",
+   "biểu đồ cột kép."
+  ],
+  "lc_b": [
+   "$4$.",
+   "$5$.",
+   "$3$.",
+   "$2$."
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu1",
+  "b": "nbk-gk24-Câu3",
+  "giong": 0.85,
+  "de_a": "Biểu đồ trong hình biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Biểu đồ ở hình có dạng là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Môn thể thao có đông học sinh tham gia nhất là",
+  "lc_a": [
+   "biểu đồ cột.",
+   "biểu đồ đoạn thẳng.",
+   "biểu đồ hình quạt tròn.",
+   "biểu đồ cột kép."
+  ],
+  "lc_b": [
+   "Bóng rổ",
+   "Bơi",
+   "Bóng bàn",
+   "Cầu lông"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu1",
+  "b": "nbk-gk24-Câu5",
+  "giong": 0.87,
+  "de_a": "Biểu đồ trong hình biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Biểu đồ ở hình có dạng là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng rổ là",
+  "lc_a": [
+   "biểu đồ cột.",
+   "biểu đồ đoạn thẳng.",
+   "biểu đồ hình quạt tròn.",
+   "biểu đồ cột kép."
+  ],
+  "lc_b": [
+   "$48$",
+   "$90$",
+   "$282$",
+   "$180$"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu1",
+  "b": "nbk-gk24-Câu6",
+  "giong": 0.83,
+  "de_a": "Biểu đồ trong hình biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Biểu đồ ở hình có dạng là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng bàn ít hơn số học sinh tham gia cầu lông là",
+  "lc_a": [
+   "biểu đồ cột.",
+   "biểu đồ đoạn thẳng.",
+   "biểu đồ hình quạt tròn.",
+   "biểu đồ cột kép."
+  ],
+  "lc_b": [
+   "$132$",
+   "$102$",
+   "$48$",
+   "$90$"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu1",
+  "b": "nbk-gk24-Câu7",
+  "giong": 0.69,
+  "de_a": "Biểu đồ trong hình biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Biểu đồ ở hình có dạng là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Hai môn thể thao nào sau đây có số lượng học sinh tham gia chênh lệch nhau ít nhất?",
+  "lc_a": [
+   "biểu đồ cột.",
+   "biểu đồ đoạn thẳng.",
+   "biểu đồ hình quạt tròn.",
+   "biểu đồ cột kép."
+  ],
+  "lc_b": [
+   "Bóng rổ và bóng bàn.",
+   "Bơi và bóng bàn.",
+   "Bóng bàn và cầu lông.",
+   "Cầu lông và bơi."
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu2",
+  "b": "nbk-gk24-Câu3",
+  "giong": 0.82,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Có bao nhiêu thành phần trong biểu đồ trên?",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Môn thể thao có đông học sinh tham gia nhất là",
+  "lc_a": [
+   "$4$.",
+   "$5$.",
+   "$3$.",
+   "$2$."
+  ],
+  "lc_b": [
+   "Bóng rổ",
+   "Bơi",
+   "Bóng bàn",
+   "Cầu lông"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu2",
+  "b": "nbk-gk24-Câu5",
+  "giong": 0.83,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Có bao nhiêu thành phần trong biểu đồ trên?",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng rổ là",
+  "lc_a": [
+   "$4$.",
+   "$5$.",
+   "$3$.",
+   "$2$."
+  ],
+  "lc_b": [
+   "$48$",
+   "$90$",
+   "$282$",
+   "$180$"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu2",
+  "b": "nbk-gk24-Câu6",
+  "giong": 0.8,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Có bao nhiêu thành phần trong biểu đồ trên?",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng bàn ít hơn số học sinh tham gia cầu lông là",
+  "lc_a": [
+   "$4$.",
+   "$5$.",
+   "$3$.",
+   "$2$."
+  ],
+  "lc_b": [
+   "$132$",
+   "$102$",
+   "$48$",
+   "$90$"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu2",
+  "b": "nbk-gk24-Câu7",
+  "giong": 0.71,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Có bao nhiêu thành phần trong biểu đồ trên?",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Hai môn thể thao nào sau đây có số lượng học sinh tham gia chênh lệch nhau ít nhất?",
+  "lc_a": [
+   "$4$.",
+   "$5$.",
+   "$3$.",
+   "$2$."
+  ],
+  "lc_b": [
+   "Bóng rổ và bóng bàn.",
+   "Bơi và bóng bàn.",
+   "Bóng bàn và cầu lông.",
+   "Cầu lông và bơi."
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu3",
+  "b": "nbk-gk24-Câu5",
+  "giong": 0.92,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Môn thể thao có đông học sinh tham gia nhất là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng rổ là",
+  "lc_a": [
+   "Bóng rổ",
+   "Bơi",
+   "Bóng bàn",
+   "Cầu lông"
+  ],
+  "lc_b": [
+   "$48$",
+   "$90$",
+   "$282$",
+   "$180$"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu3",
+  "b": "nbk-gk24-Câu6",
+  "giong": 0.88,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Môn thể thao có đông học sinh tham gia nhất là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng bàn ít hơn số học sinh tham gia cầu lông là",
+  "lc_a": [
+   "Bóng rổ",
+   "Bơi",
+   "Bóng bàn",
+   "Cầu lông"
+  ],
+  "lc_b": [
+   "$132$",
+   "$102$",
+   "$48$",
+   "$90$"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu3",
+  "b": "nbk-gk24-Câu7",
+  "giong": 0.77,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Môn thể thao có đông học sinh tham gia nhất là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Hai môn thể thao nào sau đây có số lượng học sinh tham gia chênh lệch nhau ít nhất?",
+  "lc_a": [
+   "Bóng rổ",
+   "Bơi",
+   "Bóng bàn",
+   "Cầu lông"
+  ],
+  "lc_b": [
+   "Bóng rổ và bóng bàn.",
+   "Bơi và bóng bàn.",
+   "Bóng bàn và cầu lông.",
+   "Cầu lông và bơi."
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu5",
+  "b": "nbk-gk24-Câu6",
+  "giong": 0.95,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng rổ là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng bàn ít hơn số học sinh tham gia cầu lông là",
+  "lc_a": [
+   "$48$",
+   "$90$",
+   "$282$",
+   "$180$"
+  ],
+  "lc_b": [
+   "$132$",
+   "$102$",
+   "$48$",
+   "$90$"
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu5",
+  "b": "nbk-gk24-Câu7",
+  "giong": 0.74,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng rổ là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Hai môn thể thao nào sau đây có số lượng học sinh tham gia chênh lệch nhau ít nhất?",
+  "lc_a": [
+   "$48$",
+   "$90$",
+   "$282$",
+   "$180$"
+  ],
+  "lc_b": [
+   "Bóng rổ và bóng bàn.",
+   "Bơi và bóng bàn.",
+   "Bóng bàn và cầu lông.",
+   "Cầu lông và bơi."
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu6",
+  "b": "nbk-gk24-Câu7",
+  "giong": 0.75,
+  "de_a": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Số học sinh tham gia bóng bàn ít hơn số học sinh tham gia cầu lông là",
+  "de_b": "Biểu đồ hình quạt tròn biểu diễn tỉ số phần trăm học sinh tham gia các môn thể thao của $600$ học sinh khối $7$ của một trường THCS (mỗi học sinh chỉ tham gia $1$ môn): Bơi $47\\%$; Bóng bàn $8\\%$; Cầu lông $30\\%$; Bóng rổ $15\\%$. Hai môn thể thao nào sau đây có số lượng học sinh tham gia chênh lệch nhau ít nhất?",
+  "lc_a": [
+   "$132$",
+   "$102$",
+   "$48$",
+   "$90$"
+  ],
+  "lc_b": [
+   "Bóng rổ và bóng bàn.",
+   "Bơi và bóng bàn.",
+   "Bóng bàn và cầu lông.",
+   "Cầu lông và bơi."
+  ]
+ },
+ {
+  "a": "nbk-gk24-Câu8",
+  "b": "nbk-gk24-Câu9",
+  "giong": 0.95,
+  "de_a": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị: $^\\circ C$) của một địa phương trong năm $2022$: tháng $1$: $20,6$; tháng $2$: $23,5$; tháng $3$: $28,5$; tháng $4$: $31$; tháng $5$: $29,5$; tháng $6$: $28,5$; tháng $7$: $28$; tháng $8$: $28$; tháng $9$: $27,4$; tháng $10$: $26,5$; tháng $11$: $22$; tháng $12$: $20$. Tháng nào có nhiệt độ trung bình thấp nhất?",
+  "de_b": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị: $^\\circ C$) của một địa phương trong năm $2022$: tháng $1$: $20,6$; tháng $2$: $23,5$; tháng $3$: $28,5$; tháng $4$: $31$; tháng $5$: $29,5$; tháng $6$: $28,5$; tháng $7$: $28$; tháng $8$: $28$; tháng $9$: $27,4$; tháng $10$: $26,5$; tháng $11$: $22$; tháng $12$: $20$. Tháng nào có nhiệt độ trung bình cao nhất?",
+  "lc_a": [
+   "Tháng $1$",
+   "Tháng $4$",
+   "Tháng $8$",
+   "Tháng $12$"
+  ],
+  "lc_b": [
+   "Tháng $2$",
+   "Tháng $4$",
+   "Tháng $12$",
+   "Tháng $11$"
+  ]
+ },
+ {
+  "a": "nt-gk24-Bài6e",
+  "b": "nt-gk24-Bài6g",
+  "giong": 0.92,
+  "de_a": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố E: “Số xuất hiện trên thẻ là số lẻ”.",
+  "de_b": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố G: “Số xuất hiện trên thẻ là số nguyên tố”."
+ },
+ {
+  "a": "nt-gk24-Bài6e",
+  "b": "tl24-023",
+  "giong": 0.86,
+  "de_a": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố E: “Số xuất hiện trên thẻ là số lẻ”.",
+  "de_b": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; ...; 19; 20. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\nB: \"Số xuất hiện trên thẻ là số thập phân\"."
+ },
+ {
+  "a": "nt-gk24-Bài6g",
+  "b": "tl24-023",
+  "giong": 0.84,
+  "de_a": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố G: “Số xuất hiện trên thẻ là số nguyên tố”.",
+  "de_b": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; ...; 19; 20. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\nB: \"Số xuất hiện trên thẻ là số thập phân\"."
+ },
+ {
+  "a": "nt-gk24-Bài6h",
+  "b": "tl24-029",
+  "giong": 0.85,
+  "de_a": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố H: “Số xuất hiện trên thẻ là số chia hết cho cả $2$ và $3$”.",
+  "de_b": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; ...; 19; 20. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\nH: \"Số xuất hiện trên thẻ là số chia cho 3 dư 2\"."
+ },
+ {
+  "a": "kt25-014",
+  "b": "kt25-015",
+  "giong": 0.69,
+  "de_a": "Cho ba đa thức $P(x)=2x^3-x-2+2x^2$; $Q(x)=x^2-2x-x^3+1$ và $H(x)=x^3-2x^2+1$. Tính: $P(x)+Q(x)+H(x)$.",
+  "de_b": "Cho ba đa thức $P(x)=2x^3-x-2+2x^2$; $Q(x)=x^2-2x-x^3+1$ và $H(x)=x^3-2x^2+1$. Tính: $P(x)-Q(x)-H(x)$."
+ },
+ {
+  "a": "cva25-015",
+  "b": "cva25-016",
+  "giong": 1,
+  "de_a": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu vàng”.",
+  "de_b": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu xanh”."
+ },
+ {
+  "a": "cva25-015",
+  "b": "cva25-017",
+  "giong": 0.95,
+  "de_a": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu vàng”.",
+  "de_b": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra ghi số chẵn”."
+ },
+ {
+  "a": "cva25-015",
+  "b": "cva25-018",
+  "giong": 0.95,
+  "de_a": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu vàng”.",
+  "de_b": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu vàng và ghi số chẵn”."
+ },
+ {
+  "a": "cva25-016",
+  "b": "cva25-017",
+  "giong": 0.95,
+  "de_a": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu xanh”.",
+  "de_b": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra ghi số chẵn”."
+ },
+ {
+  "a": "cva25-016",
+  "b": "cva25-018",
+  "giong": 0.95,
+  "de_a": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu xanh”.",
+  "de_b": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu vàng và ghi số chẵn”."
+ },
+ {
+  "a": "cva25-017",
+  "b": "cva25-018",
+  "giong": 1,
+  "de_a": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra ghi số chẵn”.",
+  "de_b": "Một hộp có $10$ quả bóng đánh số từ $1$ đến $10$, đồng thời các quả bóng từ $1$ đến $6$ được sơn màu vàng và các quả bóng còn lại được sơn màu xanh; các quả bóng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên một quả bóng trong hộp. Tính xác suất của biến cố sau: “Quả bóng được chọn ra màu vàng và ghi số chẵn”."
+ },
+ {
+  "a": "nt25-025",
+  "b": "nt25-031",
+  "giong": 0.74,
+  "de_a": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhằm kích cầu mua sắm cuối năm, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng thẻ. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó.",
+  "de_b": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhân dịp lễ, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng tiền mặt. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó."
+ },
+ {
+  "a": "tl25-018",
+  "b": "tl25-019",
+  "giong": 0.82,
+  "de_a": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2$. Tìm đa thức $h(x)$ sao cho: $f(x)+h(x)=g(x)$",
+  "de_b": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2$. Tìm đa thức $h(x)$ sao cho: $g(x)+h(x)=f(x)$"
+ },
+ {
+  "a": "tl24-040",
+  "b": "tl24-041",
+  "giong": 0.82,
+  "de_a": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2=-x^5-5x^3+4x+2$. Tìm đa thức $h(x)$ sao cho:\n$f(x)+h(x)=g(x)$",
+  "de_b": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2=-x^5-5x^3+4x+2$. Tìm đa thức $h(x)$ sao cho:\n$g(x)+h(x)=f(x)$"
+ }
+]

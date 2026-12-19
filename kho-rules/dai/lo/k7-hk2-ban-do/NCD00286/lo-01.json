@@ -1,0 +1,485 @@
+[
+ {
+  "ma_cau": "ntc25-010",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$M=5.(a+b)$ tại $a=1;b=2$"
+ },
+ {
+  "ma_cau": "ntc25-011",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$C=7xy+3x^2y+1$ tại $x=1;y=-1$"
+ },
+ {
+  "ma_cau": "ntc25-012",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$D=-5xyz+8xy$ tại $x=0;y=3;z=-1$"
+ },
+ {
+  "ma_cau": "ntc25-013",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$E=4m^3t+4mt+2$ tại $m=-2;t=1$"
+ },
+ {
+  "ma_cau": "ntc25-014",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính: (Tính hợp lí nếu có thể)\n$\\dfrac{-3}{x}+\\left(\\dfrac{2}{y}+\\dfrac{3}{x}\\right)$ với $x=17;y=3$"
+ },
+ {
+  "ma_cau": "ntc25-015",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính: (Tính hợp lí nếu có thể)\n$\\dfrac{-5}{x}+\\dfrac{3}{y}+\\dfrac{-1}{z}+\\dfrac{-2}{x}+\\dfrac{1}{y}$ với $x=7;y=4;z=5$"
+ },
+ {
+  "ma_cau": "ntc25-016",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính: (Tính hợp lí nếu có thể)\n$a.b-b.c-\\dfrac{5}{32}$ với $a=\\dfrac{13}{23};b=\\dfrac{37}{32};c=\\dfrac{-10}{23}$"
+ },
+ {
+  "ma_cau": "ntc25-017",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính: (Tính hợp lí nếu có thể)\n$\\dfrac{\\dfrac{a}{11}+\\dfrac{a}{13}-\\dfrac{a}{15}-\\dfrac{a}{17}}{\\dfrac{b}{11}+\\dfrac{b}{13}-\\dfrac{b}{15}-\\dfrac{b}{17}}$ với $a=2;b=7$"
+ },
+ {
+  "ma_cau": "ntc25-018",
+  "loai": "tu_luan",
+  "de": "Một người đi ô tô với vận tốc 40 km/h trong x giờ, sau đó tiếp tục đi bộ với vận tốc 5 km/h trong y giờ\na) Hãy viết biểu thức biểu thị tổng quãng đường người đó đi được.\nb) Tính giá trị của biểu thức trong câu a khi x = 2,5 (giờ) và y = 0,5 (giờ)"
+ },
+ {
+  "ma_cau": "ntc25-019",
+  "loai": "tu_luan",
+  "de": "Nho là một đặc sản của Ninh Thuận. Năm 2020, giá mua nho đỏ Red Cardinal là 40 000 đồng/kg, nho xanh NH01 - 48 là 85 000 đồng/kg, nho ba màu NH01 - 152 là 150 000 đồng/kg.\na) Viết biểu thức tính số tiền khi mua x (kg) nho đỏ Red Cardinal, y (kg) nho xanh NH01 - 48 và t (kg) nho ba màu NH01 - 152.\nb) Tính số tiền khi mua 200 kg nho đỏ Red Cardinal, 230 kg nho xanh NH01 - 48 và 105 kg nho ba màu NH01 - 152."
+ },
+ {
+  "ma_cau": "ntc25-020",
+  "loai": "tu_luan",
+  "de": "Viết biểu thức đại số biểu thị\nDiện tích của hình thang có hai đáy a và b, chiều cao là h (a, b và h có cùng đơn vị đo) và tính biểu thức tại $a=5,b=10,h=7$"
+ },
+ {
+  "ma_cau": "ntc25-021",
+  "loai": "tu_luan",
+  "de": "Viết biểu thức đại số biểu thị\nChu vi của hình chữ nhật có chiều rộng là x (cm) và chiều dài hơn chiều rộng 3 cm và tính biểu thức tại $x=22,y=14$"
+ },
+ {
+  "ma_cau": "ntc25-022",
+  "loai": "tu_luan",
+  "de": "Viết biểu thức đại số biểu thị\nDiện tích hình thoi có hai đường chéo $x_1;x_2$ (cm) và tính biểu thức tại $x_1=x_2=4$"
+ },
+ {
+  "ma_cau": "ntc25-023",
+  "loai": "tu_luan",
+  "de": "a) Lãi suất ngân hàng quy định cho kì hạn 1 năm là r%/năm. Viết biểu thức đại số biểu thị số tiền lãi khi hết kì hạn 1 năm nếu gửi ngân hàng A đồng.\nb) Cô Nga gửi ngân hàng 300 triệu đồng với lãi suất 5%/năm. Hết kì hạn 1 năm, cô Nga được số tiền lãi là bao nhiêu?"
+ },
+ {
+  "ma_cau": "ntc25-024",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của $f(x)=x^6-2023x^5+2023x^4-2023x^3+2023x^2-2023x+1$ tại $x=2022$."
+ },
+ {
+  "ma_cau": "ntc25-027",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính (Tính hợp lí nếu có thể)\n$\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{14}{a}+\\dfrac{8}{b}$ với $a=5;b=3$"
+ },
+ {
+  "ma_cau": "ntc25-028",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính (Tính hợp lí nếu có thể)\n$\\dfrac{\\dfrac{a}{4}+\\dfrac{a}{5}+\\dfrac{a}{7}-\\dfrac{a}{11}}{\\dfrac{b}{4}+\\dfrac{b}{5}+\\dfrac{b}{7}-\\dfrac{b}{11}}$ với $a=3;b=6$"
+ },
+ {
+  "ma_cau": "ntc25-029",
+  "loai": "tu_luan",
+  "de": "Một khu vườn có dạng hình chữ nhật có chiều dài $a(m)$, chiều rộng ngắn hơn chiều dài $8$ (m). Trên khu vườn ấy, bác An đào một cái ao hình vuông có cạnh là $b(m)$ $(b<a-8)$.\na) Viết biểu thức biểu thị diện tích còn lại của khu vườn đó.\nb) Tính diện tích còn lại của khu vườn đó khi $a=50;b=10$."
+ },
+ {
+  "ma_cau": "ntc25-030",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $R(x)=ax^2+bx+c$. Chứng minh $R(1).R(5)$ là một số không âm biết: $5a-c=0$."
+ },
+ {
+  "ma_cau": "ntc25-032",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính (Tính hợp lí nếu có thể)\n$\\dfrac{9}{a}-\\dfrac{6}{b}+\\dfrac{3}{a}+\\dfrac{1}{b}$ với $a=12;b=5$"
+ },
+ {
+  "ma_cau": "ntc25-033",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính (Tính hợp lí nếu có thể)\n$\\dfrac{\\dfrac{a}{3}+\\dfrac{a}{5}-\\dfrac{a}{7}-\\dfrac{a}{11}}{2+\\dfrac{b}{5}-\\dfrac{b}{7}-\\dfrac{b}{11}}$ với $a=2;b=6$"
+ },
+ {
+  "ma_cau": "ntc25-034",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn có dạng hình chữ nhật với chiều dài $x(m)$, chiều rộng bằng $\\dfrac{3}{5}$ chiều dài. Ở giữa vườn người ta xây một cái bể hình tròn đường kính $d(m)$.\na) Viết biểu thức biểu thị diện tích phần đất còn lại của mảnh vườn đó (lấy $\\pi=3{,}14$).\nb) Tính diện tích phần đất còn lại của mảnh vườn đó biết $x=35;d=4$."
+ },
+ {
+  "ma_cau": "ntc25-035",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $R(x)=ax^2+bx+c$. Chứng minh $R(1).R(7)$ là một số không âm biết: $7a-c=0$"
+ },
+ {
+  "ma_cau": "gt24-001",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là đơn thức một biến?",
+  "lua_chon": [
+   "$5+x^2$",
+   "$5-x^2$",
+   "$-5x^2$",
+   "$\\dfrac{5}{x}$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là đa thức một biến?",
+  "lua_chon": [
+   "$\\dfrac{1}{2}x^2-3x+0{,}75$",
+   "0",
+   "$\\dfrac{-4}{x^2}-x+2$",
+   "$-5x^2$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-003",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu thức $A=-2m+3n$. Giá trị của biểu thức $A$ tại $m=-2$; $n=3$ là:",
+  "lua_chon": [
+   "5",
+   "13",
+   "$-5$",
+   "0"
+  ]
+ },
+ {
+  "ma_cau": "gt24-004",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị “nửa hiệu của hai số $a$ và $b$” là:",
+  "lua_chon": [
+   "$a-b$",
+   "$\\dfrac{a-b}{2}$",
+   "$a.b$",
+   "$a+b$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-005",
+  "loai": "trac_nghiem",
+  "de": "Phép tính $6y-8y$ có kết quả là:",
+  "lua_chon": [
+   "$2y$",
+   "2",
+   "$-2y$",
+   "$-2$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-006",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $12x^2-5x^2+x^2$ là:",
+  "lua_chon": [
+   "$8x^2$",
+   "$7x^2$",
+   "$7x^6$",
+   "$8x^6$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-007",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $4x^5-3x^4+15x^2-4x^5-9$ có bậc là:",
+  "lua_chon": [
+   "16",
+   "6",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "ma_cau": "gt24-008",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $N(y)=4y^6-5y^4+y^2-9$, tổng của hệ số cao nhất với hệ số tự do bằng:",
+  "lua_chon": [
+   "4",
+   "$-9$",
+   "13",
+   "$-5$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-009",
+  "loai": "trac_nghiem",
+  "de": "$x=3$ là nghiệm của đa thức nào trong các đa thức dưới đây?",
+  "lua_chon": [
+   "$A(x)=x^2-6$",
+   "$B(x)=x^2-2x-3$",
+   "$C(x)=x+3$",
+   "$D(x)=x^3+27$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-010",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A(t)=t^3-4t$. Khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "$A(0)=0$",
+   "$A(2)=0$",
+   "$A(-2)=0$",
+   "$A(4)=0$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-011",
+  "loai": "trac_nghiem",
+  "de": "Các nhà khoa học đã đưa ra công thức dự báo nhiệt độ trung bình trên bề mặt trái đất là $T=0{,}02.t+15\\ (^\\circ C)$, với $t$ là số năm kể từ năm 1950. Với công thức trên thì nhiệt độ trung bình trên bề mặt trái đất ở năm 2022 là bao nhiêu?",
+  "lua_chon": [
+   "$16{,}46^\\circ C$",
+   "$16{,}44^\\circ C$",
+   "$55{,}44^\\circ C$",
+   "$55{,}46^\\circ C$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-012",
+  "loai": "trac_nghiem",
+  "de": "Giá trị biểu thức $M=4x^3+x-2020$ tại $x=2$ là:",
+  "lua_chon": [
+   "$M=-1986$",
+   "$M=-2054$",
+   "$M=-1968$ hoặc $M=-2054$",
+   "$M=-1986$ hoặc $M=-2054$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-013",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$A=3x^2-2x+1$ tại $x=-1$"
+ },
+ {
+  "ma_cau": "gt24-014",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$B=\\dfrac{1}{5}(xy)^3\\cdot\\dfrac{2}{3}x^2$ tại $x=2;\\ y=-1$"
+ },
+ {
+  "ma_cau": "gt24-015",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$C=3x^2-5x-8$ tại $x=2$"
+ },
+ {
+  "ma_cau": "gt24-016",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$D=\\dfrac{1}{2}x^2y-2xy^2+1$ tại $x=1;\\ y=-1$"
+ },
+ {
+  "ma_cau": "gt24-017",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=x^2+5x^4-3x^3+x^2+4x^4+3x^3-x+5$\n$Q(x)=x-5x^3-x^2-x^4+4x^3-x^2+3x-1$\na) Thu gọn và sắp xếp các đa thức trên theo lũy thừa giảm dần của biến.\nb) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$."
+ },
+ {
+  "ma_cau": "gt24-018",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$f(x)=2x^2-3x+x^3-4+6x-x^3-1$\n$g(x)=3-2x^3+1-x+2x^3+x^2+3x$\na) Thu gọn và sắp xếp các đa thức trên theo lũy thừa giảm dần của biến.\nb) Tìm đa thức $h(x)$ sao cho $h(x)=f(x)-g(x)$.\nc) Tính $h(2); h(-2)$."
+ },
+ {
+  "ma_cau": "gt24-019",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $f(x)=x^3-2x^2+7x-1;\\ g(x)=x^3-2x^2-x-1$\na) Tính $f(x)-g(x)$ và $f(x)+g(x)$.\nb) Tìm nghiệm của đa thức $f(x)-g(x)$.\nc) Tính giá trị của biểu thức $f(x)+g(x)$ tại $x=-\\dfrac{3}{2}$."
+ },
+ {
+  "ma_cau": "gt24-020",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $f(x)=2x^6+3x^2+5x^3-2x^2+4x^4-x^3+1-4x^3-x^4$\na) Thu gọn đa thức $f(x)$.\nb) Tính $f(-1); f(1)$.\nc) Chứng tỏ rằng đa thức $f(x)$ không có nghiệm."
+ },
+ {
+  "ma_cau": "gt24-021",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$A(x)=2x-4$"
+ },
+ {
+  "ma_cau": "gt24-022",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$B(x)=-5x-10$"
+ },
+ {
+  "ma_cau": "gt24-023",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$C(x)=x^2-4x+4$"
+ },
+ {
+  "ma_cau": "gt24-024",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$D(x)=2x^2+4x$"
+ },
+ {
+  "ma_cau": "gt24-025",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$3x-12$"
+ },
+ {
+  "ma_cau": "gt24-026",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$5x-\\dfrac{1}{3}$"
+ },
+ {
+  "ma_cau": "gt24-027",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$7-2x$"
+ },
+ {
+  "ma_cau": "gt24-028",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$3x+2{,}1$"
+ },
+ {
+  "ma_cau": "gt24-029",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$(5x+5)(x-3)$"
+ },
+ {
+  "ma_cau": "gt24-030",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$x(x+2)(x-4)$"
+ },
+ {
+  "ma_cau": "gt24-031",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$x^2-16$"
+ },
+ {
+  "ma_cau": "gt24-032",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$4x^2-1$"
+ },
+ {
+  "ma_cau": "gt24-033",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{3a-b}{2a+7}+\\dfrac{3b-a}{2b-7}$ (với $a\\ne\\dfrac{-7}{2}$ và $b\\ne\\dfrac{7}{2}$).\nTính giá trị của biểu thức $P$ biết $a-b=7$."
+ },
+ {
+  "ma_cau": "gt24-034",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=ax^2+bx+c$ ($a,b,c$ là hằng số) thỏa mãn $5a-3b+2c=0$.\nChứng minh: $P(-1)\\cdot P(-2)\\le 0$."
+ },
+ {
+  "ma_cau": "gt24-035",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=ax^2+bx+c$ và $13a+b=0$, hỏi $f(10)\\cdot f(3)$ có thể là số âm hay không?"
+ },
+ {
+  "ma_cau": "gt24-036",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ thỏa mãn điều kiện: $x\\cdot f(x+2020)=(x+2021)\\cdot f(x)$.\nChứng minh đa thức $f(x)$ có ít nhất 2 nghiệm là 0 và $(-2020)$."
+ },
+ {
+  "ma_cau": "gt24-037",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^{10}-111x^9+111x^8-111x^7+111x^6-111x^5+\\ldots+111x^2-111x-1908$.\nTính $f(110)$."
+ },
+ {
+  "ma_cau": "tl24-006",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A=-3x^2+5x^6-7x$. Tính giá trị của $A$ tại $x=-1$.",
+  "lua_chon": [
+   "$A=-9$",
+   "$A=-15$",
+   "$A=-5$",
+   "$A=9$"
+  ]
+ },
+ {
+  "ma_cau": "tl24-007",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $8x^8-x^2+x^3+x^5-8x^8+x-10$ là",
+  "lua_chon": [
+   "8",
+   "5",
+   "3",
+   "2"
+  ]
+ },
+ {
+  "ma_cau": "tl24-008",
+  "loai": "trac_nghiem",
+  "de": "Cho hai đa thức $f(x)=3x^2+2x-5$ và $g(x)=-3x^2-2x+2$.\nTính $h(x)=f(x)+g(x)$ và tìm bậc của $h(x)$.",
+  "lua_chon": [
+   "$h(x)=-6x^2-4x-3$ và bậc của $h(x)$ là 2.",
+   "$h(x)=-3$ và bậc của $h(x)$ là 1.",
+   "$h(x)=4x-3$ và bậc của $h(x)$ là 1",
+   "$h(x)=-3$ và bậc của $h(x)$ là 0."
+  ]
+ },
+ {
+  "ma_cau": "tl24-011",
+  "loai": "trac_nghiem",
+  "de": "Kết quả thu gọn đa thức $(5x^2-4x+3)-(4x^2+4x+3)$ là:",
+  "lua_chon": [
+   "$9x^2-8x$",
+   "$x^2-8x$",
+   "$x^2+6$",
+   "$9x^2-8x+6$"
+  ]
+ },
+ {
+  "ma_cau": "tl24-013",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $h(x)=x^3-8$ là:",
+  "lua_chon": [
+   "9",
+   "2",
+   "-2",
+   "-8"
+  ]
+ },
+ {
+  "ma_cau": "tl24-015",
+  "loai": "trac_nghiem",
+  "de": "Nếu $x=a$ là nghiệm của đa thức $f(x)$ thì:",
+  "lua_chon": [
+   "$f(a)=0$",
+   "$f(a)>0$",
+   "$f(a)<0$",
+   "$f(a)\\ne 0$"
+  ]
+ },
+ {
+  "ma_cau": "tl24-018",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm hệ số $m$ biết đa thức $g(x)=x^2+2mx-3$ có nghiệm $x=3$."
+ },
+ {
+  "ma_cau": "tl24-019",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hai đa thức $f(x)=(x-1)(x+3)$ và $g(x)=x^3-ax^2+bx-3$. Biết rằng nghiệm của đa thức $f(x)$ cũng là nghiệm của đa thức $g(x)$. Tính tổng của hai hệ số $a,b$ của đa thức $g(x)$."
+ },
+ {
+  "ma_cau": "tl24-033",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $A-2x^2y-3xy$ tại $x=-2$ và $y=4$"
+ },
+ {
+  "ma_cau": "tl24-034",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $B=(2x^2+x-1)-(x^2+5x-1)$ tại $x=-2$"
+ },
+ {
+  "ma_cau": "tl24-035",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$A(x)=2x-1$"
+ },
+ {
+  "ma_cau": "tl24-036",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$B(x)=3-\\dfrac{5}{6}x$"
+ },
+ {
+  "ma_cau": "tl24-037",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$C(x)=x^2-1$"
+ },
+ {
+  "ma_cau": "tl24-038",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$D(x)=8x^3+27$"
+ },
+ {
+  "ma_cau": "tl24-039",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$E(x)=x^2+2x$"
+ }
+]

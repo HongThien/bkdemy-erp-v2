@@ -85481,3 +85481,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Đo:** mẫu 45 câu người gán: máy mức cao 32, trùng 26; 6 câu lệch đều là `NDB00512` "Cụm 1" trùng nội dung với `NDB01210`. Claude đọc lại 100 câu bốc ngẫu nhiên, không thấy câu xếp sai rõ. Phương trình bậc hai, tần số, xác suất không có câu người gán để so.
 - **Còn thiếu:** 24 đề cương học kì 2 Hà Nội (toanmath cấm máy tải, danh sách có trong trang). Chờ Thùy duyệt rồi mới làm bước 5.
 - **Dựng lại:** `kho-rules/dai/lo/k9-hk2-ban-do/`: `gom-cay.mjs` → `viet-sua.mjs` → `trang.mjs`.
+
+## 19/12 — Đại 7 HK2: gom câu Hà Nội, lọc trùng, dò bản đồ, trang duyệt 22 chỗ sửa (bước 1–4 của `spec-so-tay-kien-thuc.md` §2b)
+
+- **Làm:** gom câu Đại từ 95 tài liệu Hà Nội ở Kho đề thi và 12 đề cương chưa ở ERP (10 gõ từ PDF, 2 đã gõ sẵn); lọc trùng còn 1.748 câu. 1.686 câu có dạng, 22 câu chưa có dạng, 40 câu ngoài học kì 2. Trang duyệt: `reports/ban-do-dai-7-hk2.html`. DB chỉ đọc, chưa ghi gì.
+- **Đề xuất chính:** tách Thống kê (150 câu, 31 đề thi) thành chủ đề riêng 6 dạng · thêm nhóm "Bài tổng hợp về đa thức một biến" (103 câu, 45 đề thi) · thêm dạng tính chất dãy tỉ số bằng nhau (22 câu) · gộp NDB04016 vào NDB03994 · đổi tên 4 dạng, chốt 7 ranh giới · 20 nhóm chưa có lý thuyết chung, viết khi soạn sổ tay. Tỉ lệ thức giữ nguyên cấu trúc, chỉ thêm 1 dạng.
+- **Đo:** so với 56 câu người gán khớp 52 (3 câu nhãn cũ ở chủ đề lớp 8, 1 câu học kì 1); so với 90 câu máy gán mức cao khớp 88. 1 trong 91 dạng không có câu nào: NDB03727.
+- **Đối chiếu nguồn:** 40/40 đề thi có PDF ở Downloads đều đã ở ERP. Còn thiếu 31 tài liệu năm 2023–2024 (18 đề thi, 13 đề cương) cần người tải, danh sách có trong trang.
+- **Để ý:** chương X (hình hộp, lăng trụ) chưa nằm ở sổ Đại lẫn sổ Hình 7. 5 đề nghi in sai ghi cuối trang, chưa sửa.
+- **Dựng lại:** `kho-rules/dai/lo/k7-hk2-ban-do/`: `dem.mjs` → `dung.mjs`; đề xuất ở `de-xuat.data.mjs`, câu xếp tay ở `sua-tay.json`. Chờ Thùy duyệt rồi mới làm bước 5.

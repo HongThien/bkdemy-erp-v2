@@ -1,0 +1,1860 @@
+[
+ {
+  "ma_cau": "T1070000004023",
+  "loai": "tu_luan",
+  "de": "Cân nặng của 20 học sinh (làm tròn đến kg) trong một lớp được ghi lại như sau:\nSố người: $3$; $3$; $5$; $6$; $2$; $1$.\nCân nặng (kg): $28$; $30$; $31$; $32$; $36$; $45$.\nb) Chọn ngẫu nhiên một học sinh trong số $20$ học sinh trên, tính xác suất của biến cố $A$: \"Chọn được học sinh có cân nặng $31$ kg\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004024",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=-12x^4+5x^4+13x^3-6x^3+x-1+9$.\na) Thu gọn đa thức $A(x)$.\nb) Tìm bậc của đa thức $A(x)$, tìm hệ số cao nhất, tìm hệ số tự do của đa thức $A(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004025",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=6x^3+5x-3x^2-1$ và $Q(x)=3x^2-6x^3-2x+7$.\na) Sắp xếp các hạng tử của mỗi đa thức theo số mũ giảm dần của biến.\nb) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004026",
+  "loai": "tra_loi_ngan",
+  "de": "Cho đa thức $f(x)=x^8-101x^7+101x^6-101x^5+\\ldots+101x^2-101x+125$ (các hệ số $101$ có dấu $-$ và $+$ đan xen nhau từ $x^7$ đến $x$). Tính $f(100)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004027",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào biểu đồ cột sau đây, em hãy cho biết tổng doanh thu của ngành công nghiệp ICT ở Việt Nam năm 2019 đạt bao nhiêu triệu USD? (Biểu đồ cột biểu diễn tổng doanh thu của ngành công nghiệp ICT ở Việt Nam, đơn vị triệu USD: năm 2016: 3,038; năm 2017: 3,779; năm 2018: 4,447; năm 2019: 4,932; năm 2020: 5,439.)",
+  "lua_chon": [
+   "3,038",
+   "3,779",
+   "4,447",
+   "4,932"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004028",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng biểu diễn doanh thu trong 12 tháng của cửa hàng $A$ (đơn vị: triệu đồng; từ tháng 1 đến tháng 12 lần lượt là: 52; 54; 56; 68; 50; 64; 60; 70; 62; 52; 70; 85). Nhận xét nào sau đây là sai?",
+  "lua_chon": [
+   "Doanh thu tháng 1 thấp hơn doanh thu tháng 3.",
+   "Doanh thu tháng 4 cao hơn doanh thu tháng 8.",
+   "Doanh thu tháng 5 là thấp nhất.",
+   "Doanh thu tháng 12 là cao nhất."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004029",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở hình bên biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn môn thể thao ưa thích nhất trong bốn môn: bóng đá, cầu lông, bóng rổ, bóng chuyền của $180$ học sinh khối 7 ở một trường Trung học cơ sở. Biết bóng chuyền chiếm $20\\%$, bóng rổ chiếm $25\\%$, cầu lông chiếm $15\\%$.\nHỏi có bao nhiêu phần trăm học sinh ưa thích tham gia môn bóng đá? Có bao nhiêu học sinh ưa thích tham gia môn bóng đá?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004030",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào biểu đồ sau đây em hãy cho biết tổng doanh thu của ngành công nghiệp ICT ở Việt Nam năm 2019 đạt bao nhiêu triệu USD?",
+  "lua_chon": [
+   "$3,038$.",
+   "$3,779$.",
+   "$4,447$.",
+   "$4,932$."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004031",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng ở hình vẽ biểu diễn doanh thu trong $12$ tháng của cửa hàng $A$. Nhận xét nào sau đây là **sai**?",
+  "lua_chon": [
+   "Doanh thu tháng $1$ thấp hơn doanh thu tháng $3$.",
+   "Doanh thu tháng $4$ cao hơn doanh thu tháng $8$.",
+   "Doanh thu tháng $5$ là thấp nhất.",
+   "Doanh thu tháng $12$ là cao nhất."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004032",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn ở hình vẽ biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn môn thể thao ưa thích nhất trong bốn môn: bóng đá, cầu lông, bóng rổ, bóng chuyền của $180$ học sinh khối $7$ ở một trường Trung học cơ sở.\nHỏi có bao nhiêu phần trăm học sinh ưa thích tham gia môn bóng đá? Có bao nhiêu học sinh ưa thích tham gia môn bóng đá?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004033",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình quạt tròn biểu diễn tỉ lệ phần trăm các môn thể thao yêu thích của $40$ học sinh lớp 7A (hình bên). Số học sinh thích bóng đá là:",
+  "lua_chon": [
+   "$12$ học sinh",
+   "$4$ học sinh",
+   "$7$ học sinh",
+   "$16$ học sinh"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004034",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng biểu diễn số li trà sữa bán được của cửa hàng $A$ trong bốn tuần của tháng $5$ như hình bên. Số li trà sữa tuần $3$ bán nhiều hơn tuần $2$ là:",
+  "lua_chon": [
+   "$40$ li",
+   "$7$ li",
+   "$25$ li",
+   "$16$ li"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004035",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn dưới đây biểu diễn tỉ lệ các nguồn nhập khẩu xăng dầu của Việt Nam trong hai tháng đầu năm 2026.\nBiết: Thái Lan $7\\%$; Trung Quốc $10\\%$; Malaysia $24\\%$; Hàn Quốc $23\\%$; Singapore $36\\%$.\nTrong hai tháng đầu năm 2026, Việt Nam nhập khẩu xăng dầu nhiều nhất từ quốc gia",
+  "lua_chon": [
+   "Thái Lan",
+   "Trung Quốc",
+   "Malaysia",
+   "Singapore"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004036",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn thứ hạng của đội tuyển bóng đá nam Việt Nam trên thế giới (bảng xếp hạng FIFA) trong giai đoạn từ năm 2022 đến năm 2025.\nBiết: năm 2022 xếp hạng $96$; năm 2023 xếp hạng $94$; năm 2024 xếp hạng $114$; năm 2025 xếp hạng $107$.\nTrong khoảng thời gian từ năm 2024 đến năm 2025, thứ hạng đội tuyển bóng đá nam Việt Nam đã tăng",
+  "lua_chon": [
+   "$7$ bậc",
+   "$107$ bậc",
+   "$114$ bậc",
+   "$6$ bậc"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004037",
+  "loai": "tu_luan",
+  "de": "Khu vườn của nhà bác Xuân có dạng hình vuông cạnh $x$ ($m$). Bác Xuân muốn dành một mảnh đất dạng hình chữ nhật ở góc khu vườn để trồng rau (như hình vẽ). Biết phần cạnh trên của khu vườn không thuộc mảnh đất trồng rau dài $15\\ m$, phần cạnh bên phải không thuộc mảnh đất trồng rau dài $10\\ m$.\na) Hãy viết đa thức biểu thị diện tích cả khu vườn.\nb) Hãy viết đa thức biểu thị diện tích của mảnh đất trồng rau.\nc) Nếu diện tích của mảnh đất không trồng rau bằng $475\\ m^2$ thì độ dài cạnh của khu vườn bằng bao nhiêu?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004038",
+  "loai": "tu_luan",
+  "de": "Người ta cần sơn một bức tường hình chữ nhật có kích thước như hình vẽ (chiều dài $2x+3$ mét, chiều rộng $x$ mét).\na) Viết biểu thức biểu thị diện tích tường cần sơn biết rằng trên bức tường có một cửa ra vào với diện tích là $4\\ m^2$.\nb) Tính diện tích tường cần sơn khi $x=5$.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004039",
+  "loai": "tu_luan",
+  "de": "Viết biểu thức đại số $A$ biểu thị chu vi của hình thang cân trong hình sau. Biết hình thang cân có đáy nhỏ $8x$, hai cạnh bên cùng bằng $4x+1$, đáy lớn $15x-6$.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004040",
+  "loai": "tu_luan",
+  "de": "Cho hình vuông cạnh $2x$ và bên trong là hình chữ nhật có độ dài hai cạnh là $x$ và $3$ như hình sau. Tìm đa thức $B$ theo biến $x$ biểu thị diện tích của phần được tô màu.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004041",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Tỉ lệ phần trăm sách tham khảo là",
+  "lua_chon": [
+   "$12\\%$",
+   "$18\\%$",
+   "$30\\%$",
+   "$40\\%$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004042",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Trong thư viện, loại sách có số lượng nhiều nhất là",
+  "lua_chon": [
+   "Sách khác",
+   "Sách truyện",
+   "Sách tham khảo",
+   "Sách giáo khoa."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004043",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Tỉ số phần trăm của sách tham khảo và sách giáo khoa là",
+  "lua_chon": [
+   "$7,5\\%$",
+   "$75\\%$",
+   "$13,3\\%$",
+   "$133,3\\%$."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004044",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại sách ở một thư viện trường học (sách giáo khoa $40\\%$; sách tham khảo $30\\%$; sách truyện $18\\%$; sách khác $12\\%$). Nếu tổng số sách trong thư viện trường học là $4500$ quyển thì số lượng sách tham khảo là",
+  "lua_chon": [
+   "$1350$ quyển",
+   "$1800$ quyển",
+   "$540$ quyển",
+   "$810$ quyển."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004045",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng dưới đây biểu diễn số huy chương vàng của đoàn thể thao Việt Nam tại các kì SEA Games trong giai đoạn từ năm 2015 đến năm 2025 (số huy chương vàng các năm $2015$; $2017$; $2019$; $2021$; $2023$; $2025$ lần lượt là $73$; $58$; $98$; $205$; $136$; $87$).\na) Tại kì SEA Games 30 diễn ra vào năm $2019$, đoàn thể thao Việt Nam đạt được bao nhiêu huy chương vàng?\nb) Tính số huy chương vàng trung bình đoàn thể thao Việt Nam đạt được tại các kì SEA Games trong giai đoạn từ năm $2015$ đến năm $2025$ (kết quả làm tròn đến hàng đơn vị).\nc) Số huy chương vàng SEA Games của đoàn thể thao Việt Nam năm $2021$ tăng bao nhiêu phần trăm so với năm $2019$ (kết quả làm tròn đến hàng đơn vị).",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004046",
+  "loai": "trac_nghiem",
+  "de": "Tỉ số phần trăm các hoạt động của học sinh khối 7 của một trường THCS trong thời gian rảnh rỗi được cho bởi biểu đồ cột sau (mỗi học sinh chỉ chọn 1 hoạt động yêu thích nhất; biểu đồ cột: Nghe nhạc $20\\%$; Xem ti vi $10\\%$; Chơi thể thao $30\\%$; Đọc sách $25\\%$; Hoạt động khác $15\\%$). Số học sinh thích nghe nhạc trong thời gian rảnh rỗi chiếm bao nhiêu phần trăm so với tổng số học sinh khối 7 của trường đó?",
+  "lua_chon": [
+   "$20\\%$",
+   "$10\\%$",
+   "$30\\%$",
+   "$25\\%$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004047",
+  "loai": "trac_nghiem",
+  "de": "Tỉ số phần trăm các hoạt động của học sinh khối 7 của một trường THCS trong thời gian rảnh rỗi được cho bởi biểu đồ cột sau (mỗi học sinh chỉ chọn 1 hoạt động yêu thích nhất; biểu đồ cột: Nghe nhạc $20\\%$; Xem ti vi $10\\%$; Chơi thể thao $30\\%$; Đọc sách $25\\%$; Hoạt động khác $15\\%$). Biết khối 7 của trường THCS đó có $450$ học sinh. Tính số học sinh khối 7 thích chơi thể thao trong thời gian rảnh rỗi.",
+  "lua_chon": [
+   "$45$ học sinh",
+   "$90$ học sinh",
+   "$1500$ học sinh",
+   "$135$ học sinh"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004048",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng sau biểu diễn số học sinh THCS của cả nước từ năm $2016$ đến năm $2021$ (đơn vị: triệu người; số liệu ghi trên biểu đồ: năm $2016$: $2,47$; năm $2017$: $2,50$; năm $2018$: $5,37$; năm $2019$: $5,45$; năm $2020$: $5,59$; năm $2021$: $5,91$). Em hãy thống kê số lượng học sinh THCS của cả nước từ năm $2016$ đến năm $2021$ bằng cách hoàn thành bảng sau:\nNăm: $2016$ | $2017$ | $2018$ | $2019$ | $2020$ | $2021$\nSố học sinh (triệu người): $2,47$ | … | … | … | … | …",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004049",
+  "loai": "tra_loi_ngan",
+  "de": "Biểu đồ đoạn thẳng sau biểu diễn số học sinh THCS của cả nước từ năm $2016$ đến năm $2021$ (đơn vị: triệu người; số liệu ghi trên biểu đồ: năm $2016$: $2,47$; năm $2017$: $2,50$; năm $2018$: $5,37$; năm $2019$: $5,45$; năm $2020$: $5,59$; năm $2021$: $5,91$). Số học sinh THCS của cả nước năm $2021$ tăng bao nhiêu phần trăm so với số học sinh THCS của cả nước năm $2018$? (làm tròn kết quả đến hàng phần mười, đơn vị: %)",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004050",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột kép biểu diễn số học sinh giỏi và số học sinh khá của các lớp 7A, 7B, 7C, 7D (lớp 7A: giỏi $20$, khá $30$; lớp 7B: giỏi $18$, khá $29$; lớp 7C: giỏi $15$, khá $31$; lớp 7D: giỏi $23$, khá $26$).\nSố học sinh khá nhiều hơn số học sinh giỏi của lớp 7B là:",
+  "lua_chon": [
+   "$11$",
+   "$10$",
+   "$18$",
+   "$29$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004051",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn khối lượng xuất khẩu của mỗi loại gạo trong tổng số gạo xuất khẩu (tính theo tỉ số phần trăm) trong năm 2020 (gạo trắng chiếm $45,2\\%$; gạo thơm chiếm $26,8\\%$; gạo nếp chiếm $9\\%$; gạo khác chiếm $19\\%$). Việt Nam xuất khẩu khối lượng gạo trắng nhiều hơn khối lượng gạo thơm là bao nhiêu phần trăm?",
+  "lua_chon": [
+   "$45,2\\%$",
+   "$26,8\\%$",
+   "$18,4\\%$",
+   "$26,2\\%$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004052",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng sau biểu diễn số học sinh mẫu giáo ở nước ta trong giai đoạn từ năm 2015 đến năm 2018 (nghìn học sinh: năm 2015 là $3979$; năm 2016 là $4410$; năm 2017 là $4600$; năm 2018 là $4415$).\na) Hoàn thiện bảng số liệu thống kê số học sinh mẫu giáo của nước ta theo mẫu sau (bảng có hai hàng: hàng \"Năm\" ghi $2015$; $2016$; $2017$; $2018$ và hàng \"Số học sinh (nghìn học sinh)\" để trống).\nb) Trong giai đoạn từ năm 2015 đến năm 2018, năm nào có số học sinh mẫu giáo nhiều nhất? Năm nào có số học sinh mẫu giáo ít nhất?\nc) Số học sinh mẫu giáo năm 2018 giảm bao nhiêu phần trăm so với năm 2017 (làm tròn kết quả đến hàng đơn vị)?\n(Nguồn: Tổng cục thống kê)",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004053",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng biểu diễn tỉ lệ học sinh THCS nghiện điện thoại di động (năm 2017: $5\\%$; năm 2018: $7\\%$; năm 2019: $8\\%$; năm 2020: $10\\%$; năm 2021: $15\\%$). Năm nào có tỉ lệ học sinh THCS nghiện điện thoại cao nhất?",
+  "lua_chon": [
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004054",
+  "loai": "trac_nghiem",
+  "de": "Quan sát biểu đồ hình quạt tròn biểu diễn tỉ lệ phần trăm của các loại gạo (gạo trắng $45,2\\%$; gạo thơm $26,8\\%$; gạo khác $19\\%$; còn lại là gạo nếp). Cho biết tỉ lệ phần trăm của gạo nếp trong các loại gạo trên:",
+  "lua_chon": [
+   "$10\\%$",
+   "$26,8\\%$",
+   "$25\\%$",
+   "$9\\%$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004055",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng bên dưới biểu diễn số học sinh mẫu giáo ở nước ta trong giai đoạn từ năm 2015 đến năm 2018 (đơn vị nghìn học sinh: năm 2015: $3979$; năm 2016: $4410$; năm 2017: $4600$; năm 2018: $4415$).\na) Trong giai đoạn từ năm 2015 đến năm 2018, năm nào có số học sinh mẫu giáo nhiều nhất? Năm nào có số học sinh mẫu giáo ít nhất?\nb) Hoàn thiện bảng số liệu thống kê số học sinh mẫu giáo của nước ta theo mẫu sau: hàng thứ nhất ghi Năm (2015; 2016; 2017; 2018), hàng thứ hai ghi Số học sinh (nghìn học sinh) của từng năm.\nc) Số học sinh mẫu giáo năm 2018 giảm bao nhiêu phần trăm so với năm 2017 (làm tròn kết quả đến hàng đơn vị)?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004056",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ ở Hình 1 (trên hình ghi: Đi bộ $30\\%$; Xe máy $15\\%$; Xe đạp $45\\%$; Ô tô $10\\%$) là",
+  "lua_chon": [
+   "Biểu đồ cột.",
+   "Biểu đồ đoạn thẳng.",
+   "Biểu đồ hình quạt.",
+   "Biểu đồ cột kép."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004057",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ thống kê tỉ lệ phần trăm điểm khá giỏi môn Toán của mỗi tổ so với cả lớp (Hình 2: tổ 1 chiếm $30\\%$; tổ 2 chiếm $30\\%$; tổ 3 chiếm $40\\%$). Những tổ có số điểm khá giỏi bằng nhau là:",
+  "lua_chon": [
+   "Tổ 1 và tổ 2",
+   "Tổ 2 và tổ 3",
+   "Tổ 1 và tổ 3",
+   "Không có tổ nào"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004058",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng (Hình 3) biểu diễn sản lượng gạo xuất khẩu của Việt Nam giai đoạn 2006 – 2016 (đơn vị: triệu tấn; các năm 2006 đến 2016 lần lượt là $4,6$; $5,1$; $5,8$; $6,2$; $6,9$; $7$; $8,1$; $6,6$; $6$; $6,5$; $4,9$). Tiêu chí thống kê là:",
+  "lua_chon": [
+   "Giai đoạn 2006 – 2016",
+   "Sản lượng gạo xuất khẩu của Việt Nam giai đoạn 2006 – 2016 (triệu tấn)",
+   "Gạo",
+   "Các năm: 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004059",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ đoạn thẳng (Hình 3) biểu diễn sản lượng gạo xuất khẩu của Việt Nam giai đoạn 2006 – 2016 (đơn vị: triệu tấn; các năm 2006 đến 2016 lần lượt là $4,6$; $5,1$; $5,8$; $6,2$; $6,9$; $7$; $8,1$; $6,6$; $6$; $6,5$; $4,9$). Tỉ số phần trăm giữa sản lượng gạo xuất khẩu của Việt Nam năm 2009 so với năm 2011 (làm tròn đến hàng phần mười) là:",
+  "lua_chon": [
+   "$88\\%$",
+   "$88,5\\%$",
+   "$88,6\\%$",
+   "$89\\%$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004060",
+  "loai": "tu_luan",
+  "de": "Số học sinh đạt điểm giỏi môn Toán trong 4 tháng học kì I của khối lớp 7 được biểu diễn bởi biểu đồ đoạn thẳng sau (tháng 9: $16$; tháng 10: $25$; tháng 11: $21$; tháng 12: $40$ học sinh):\na) Lập bảng dữ liệu theo mẫu sau (hàng trên ghi tháng $9$, $10$, $11$, $12$; hàng dưới ghi số học sinh đạt điểm giỏi môn Toán tương ứng, để trống chờ điền).\nb) Tháng nào có nhiều nhất học sinh đạt điểm giỏi môn Toán của khối 7?\nc) Từ tháng 9 đến tháng 10, số học sinh đạt điểm giỏi môn Toán của khối lớp 7 tăng bao nhiêu học sinh?\nd) Số học sinh đạt điểm giỏi môn Toán tháng 10 giảm bao nhiêu phần trăm so với tháng 11?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004061",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ hình quạt tròn biểu diễn tỉ lệ các loại kem bán được trong một ngày (kem sôcôla $36\\%$; kem sữa dừa $25\\%$; kem ốc quế $25\\%$; kem đậu xanh $14\\%$).\na) Chỉ ra các thành phần của biểu đồ trên.\nb) Hãy lập bảng thống kê tỉ lệ các loại kem bán được trong một ngày.\nc) Nếu mỗi ngày cửa hàng bán được $400$ que kem thì số kem sữa dừa bán được là bao nhiêu?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004062",
+  "loai": "tu_luan",
+  "de": "Thông tin về thời gian làm một bài toán của học sinh lớp 7A được cho trong biểu đồ đoạn thẳng (thời gian $5$ phút có $2$ học sinh; $7$ phút có $6$ học sinh; $9$ phút có $8$ học sinh; $11$ phút có $10$ học sinh).\na) Số học sinh làm hết nhiều thời gian nhất là bao nhiêu bạn và nhiều hơn số học sinh làm ít thời gian nhất là bao nhiêu bạn?\nb) Cho biết lớp 7A có bao nhiêu học sinh, biết rằng mỗi bạn học sinh chỉ được thống kê thời gian làm bài một lần?\nc) Tính tỉ số phần trăm giữa số học sinh làm bài nhanh nhất so với số học sinh cả lớp? (làm tròn đến hàng phần trăm)",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004063",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng biểu diễn thu nhập bình quân đầu người/năm của Việt Nam (tính theo đô la Mỹ) ở một số năm trong giai đoạn từ năm $1986$ đến năm $2020$ (năm $1986$: $423$; năm $1991$: $138$; năm $2010$: $1318$; năm $2017$: $2366$; năm $2018$: $2566$; năm $2019$: $2715$; năm $2020$: $2786$).\nEm hãy cho biết năm nào Việt Nam có thu nhập thấp nhất?",
+  "lua_chon": [
+   "$2020$",
+   "$1986$",
+   "$1991$",
+   "$2017$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004064",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn cho biết tỉ lệ xếp loại học lực của học sinh khối $6$ của một trường THCS: loại Giỏi chiếm $25x\\%$; loại Đạt chiếm $15x\\%$; loại Khá chiếm $60\\%$.\na) Tính $x$.\nb) Tính tỉ số phần trăm của số lượng học sinh Giỏi, Đạt so với học sinh của khối $6$.\nc) Biết rằng số học sinh xếp loại học lực Khá là $120$ học sinh. Hỏi số học sinh Giỏi, Đạt là bao nhiêu học sinh?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004065",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép dưới đây biểu diễn số ti vi bán được của 2 cửa hàng A và B trong 6 tháng cuối năm 2024 (đơn vị: cái). Cửa hàng A: tháng 7: $12$; tháng 8: $15$; tháng 9: $14$; tháng 10: $20$; tháng 11: $31$; tháng 12: $35$. Cửa hàng B: tháng 7: $8$; tháng 8: $10$; tháng 9: $15$; tháng 10: $22$; tháng 11: $27$; tháng 12: $30$.\na) Tính số ti vi cửa hàng B bán được trong 6 tháng cuối năm 2024.\nb) Số ti vi cửa hàng A bán được vào tháng 8 tăng bao nhiêu phần trăm so với số ti vi cửa hàng A bán được trong tháng 7?\nc) Trong cả 6 tháng cuối năm 2024, cửa hàng nào bán được nhiều ti vi hơn và nhiều hơn bao nhiêu cái?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004095",
+  "loai": "trac_nghiem",
+  "de": "Một nhóm gồm $5$ người cùng làm chung một công việc thì hoàn thành trong $6$ ngày. Nếu có $15$ người làm với cùng năng suất như trên thì công việc sẽ được hoàn thành trong bao nhiêu ngày?",
+  "lua_chon": [
+   "$2$ ngày.",
+   "$5$ ngày.",
+   "$8$ ngày.",
+   "$4$ ngày."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004096",
+  "loai": "trac_nghiem",
+  "de": "Tỉ số thích hợp điền vào chỗ chấm $\\dfrac{a}{b}=\\dfrac{c}{d}=\\ldots..$ $(b;d\\ne 0)$ là",
+  "lua_chon": [
+   "$\\dfrac{a.d}{b.c}$.",
+   "$\\dfrac{a+c}{b+d}$.",
+   "$\\dfrac{a-d}{b-c}$.",
+   "$\\dfrac{a+d}{b+c}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004097",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $4.(-6)=(-12).2$, ta lập được tỉ lệ thức",
+  "lua_chon": [
+   "$\\dfrac{4}{-6}=\\dfrac{-12}{2}$.",
+   "$\\dfrac{4}{2}=\\dfrac{-12}{-6}$.",
+   "$\\dfrac{-6}{4}=\\dfrac{2}{-12}$.",
+   "$\\dfrac{4}{2}=\\dfrac{-6}{-12}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004098",
+  "loai": "trac_nghiem",
+  "de": "Biết $y$ tỉ lệ thuận với $x$, hệ số tỉ lệ $-5$. Viết $y$ theo $x$ ta được",
+  "lua_chon": [
+   "$y=\\dfrac{x}{-5}$.",
+   "$y=\\dfrac{-5}{x}$.",
+   "$y=(-5).x$.",
+   "$y=x-5$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004099",
+  "loai": "tu_luan",
+  "de": "Biết rằng $x$ và $y$ là hai đại lượng tỉ lệ nghịch với nhau và khi $x=9$ thì $y=-2$.\na) Tìm hệ số tỉ lệ $a$ của $y$ đối với $x$. Viết công thức tính $y$ theo $x$.\nb) Tính giá trị của $y$ khi $x=-6$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004100",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết:\n$\\dfrac{9}{16}:\\dfrac{27}{8}=-4:3x$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004101",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết:\n$\\dfrac{x}{y}=\\dfrac{11}{7}$ và $x+y=-36$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004102",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$ biết:\n$\\dfrac{x}{8}=\\dfrac{y}{3}=\\dfrac{z}{4}$ và $x-4y+2z=12$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004103",
+  "loai": "tu_luan",
+  "de": "Nhân dịp chào mừng ngày Sách và Văn hóa đọc Việt Nam $21/4$, ba lớp $7A1$, $7A2$, $7A3$ của trường THCS Trần Duy Hưng đã chuẩn bị một số quyển sách để giới thiệu, trưng bày. Biết số quyển sách của ba lớp chuẩn bị lần lượt tỉ lệ với $7$; $6$; $4$. Tính số quyển sách mỗi lớp đã chuẩn bị, biết rằng số quyển sách lớp $7A1$ chuẩn bị nhiều hơn lớp $7A3$ là $45$ quyển.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004104",
+  "loai": "tu_luan",
+  "de": "Bốn bạn An, Bình, Cường, Dũng có một số viên bi. Biết tổng số viên bi của An và Cường bằng hai lần số viên bi của Bình. Tổng số viên bi của Bình và Dũng nhân với số viên bi của Cường bằng hai lần tích số viên bi của Bình và Dũng. Chứng minh tỉ số số viên bi của An và Bình bằng tỉ số số viên bi của Cường và Dũng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004105",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{a}{b}=\\dfrac{c}{d}$ thì ta suy ra đẳng thức nào sau đây?",
+  "lua_chon": [
+   "$ac=bd$",
+   "$ad=bc$",
+   "$ab=bc$",
+   "$a:d=b:c$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004106",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $15.7=3.35$, ta có tỉ lệ thức:",
+  "lua_chon": [
+   "$\\dfrac{15}{7}=\\dfrac{3}{35}$.",
+   "$\\dfrac{15}{3}=\\dfrac{7}{35}$.",
+   "$\\dfrac{15}{3}=\\dfrac{35}{7}$.",
+   "$\\dfrac{3}{15}=\\dfrac{35}{7}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004107",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $x$ trong tỉ lệ thức: $\\dfrac{x}{3}=\\dfrac{12}{6}$ là:",
+  "lua_chon": [
+   "$12$",
+   "$6$",
+   "$-6$",
+   "$4$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004108",
+  "loai": "trac_nghiem",
+  "de": "Cho biết và $x$ và $y$ là $2$ đại lượng tỉ lệ nghịch, cách viết nào sau đây đúng?",
+  "lua_chon": [
+   "$\\dfrac{x_1}{x_2}=\\dfrac{y_2}{y_1}$",
+   "$\\dfrac{x_1}{y_2}=\\dfrac{y_1}{x_2}$",
+   "$\\dfrac{y_2}{x_2}=\\dfrac{x_1}{y_1}$",
+   "$\\dfrac{x_1}{x_2}=\\dfrac{y_1}{y_2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004109",
+  "loai": "trac_nghiem",
+  "de": "$y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$ ($k$ là hằng số khác $0$) theo công thức:",
+  "lua_chon": [
+   "$y=kx$",
+   "$y=\\dfrac{k}{x}$",
+   "$x=ky$",
+   "$y=\\dfrac{x}{k}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004110",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau, biểu thức nào không phải là biểu thức số?",
+  "lua_chon": [
+   "$8.2^2-27$",
+   "$x-1$",
+   "$3.2^2$",
+   "$7(2^3:4-2.3)$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004111",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây là đa thức một biến:",
+  "lua_chon": [
+   "$5xy^2+xy$",
+   "$8x^3+3z$",
+   "$xyz+x^2y+12x$",
+   "$7x^3-\\dfrac{1}{2}x^2+3x$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004112",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $P(x)=3x^4-x^2+3$ là",
+  "lua_chon": [
+   "$5$",
+   "$2$",
+   "$4$",
+   "$0$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004113",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $3x-6$ có nghiệm là:",
+  "lua_chon": [
+   "$x=-2$",
+   "$x=1$",
+   "$x=2$",
+   "$x=3$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004114",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$\\dfrac{x}{-8}=\\dfrac{3}{12}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004115",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết\n$\\dfrac{x}{2}=\\dfrac{y}{3}$ và $x+y=25$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004116",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng văn phòng phẩm bán ba loại bút bi đỏ, xanh và đen tỉ lệ với các số $4;6;7$. Tổng số bút bi mà cửa hàng nhập về bán là $340$ chiếc. Tính số bút bi mỗi loại.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004117",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$A(x)=2x^4+3x^2-x+1-x^2-x^4-6x^3$\n$B(x)=10x^3+3-x^4-4x^3+4x-2x^2$\na) Thu gọn đa thức $A(x)$; $B(x)$ và sắp xếp các hạng tử của mỗi đa thức theo lũy thừa giảm dần của biến.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức $A(x)$.\nc) Tính $C(x)=A(x)+B(x)$ và $D(x)=A(x)-B(x)$.\nd) Tìm nghiệm của đa thức $C(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004118",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{y+z+t}=\\dfrac{y}{z+t+x}=\\dfrac{z}{t+x+y}=\\dfrac{t}{x+y+z}$. Chứng minh rằng biểu thức sau có giá trị nguyên:\n$A=\\dfrac{x+y}{z+t}+\\dfrac{y+z}{t+x}+\\dfrac{z+t}{x+y}+\\dfrac{t+z}{y+z}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004119",
+  "loai": "trac_nghiem",
+  "de": "Nếu $a.d=b.c$ và $a,b,c,d\\ne 0$ thì",
+  "lua_chon": [
+   "$\\dfrac{a}{b}=\\dfrac{d}{c}$.",
+   "$\\dfrac{a}{d}=\\dfrac{b}{c}$.",
+   "$\\dfrac{a}{c}=\\dfrac{b}{d}$.",
+   "$\\dfrac{c}{d}=\\dfrac{b}{a}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004120",
+  "loai": "trac_nghiem",
+  "de": "Trong các phát biểu sau, phát biểu đúng là",
+  "lua_chon": [
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{a+c}{b+d}=\\dfrac{a-c}{d-b}$",
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{c+a}{b+d}=\\dfrac{a-c}{b-d}$",
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{c-a}{b+d}=\\dfrac{a-c}{b-d}$",
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{a+c}{b-d}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004121",
+  "loai": "trac_nghiem",
+  "de": "Hai đại lượng $x$ và $y$ tỉ lệ thuận. Giá trị $x_2$ trong bảng sau bằng ?\n$\\begin{array}{|c|c|c|}\\hline x & x_1=2 & x_2=? \\\\ \\hline y & y_1=-1 & y_2=5 \\\\ \\hline\\end{array}$",
+  "lua_chon": [
+   "$x_2=-10$",
+   "$x_2=10$",
+   "$x_2=2,5$",
+   "$x_2=-2,5$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004122",
+  "loai": "trac_nghiem",
+  "de": "Số $x$ thỏa mãn $\\dfrac{-2x}{6}=\\dfrac{10}{-3}$ là số:",
+  "lua_chon": [
+   "$x=5$",
+   "$x=-5$",
+   "$x=10$",
+   "$x=-10$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004123",
+  "loai": "trac_nghiem",
+  "de": "Viết $a:b:c=2:4:3$ thì điều nào sau đây là đúng?",
+  "lua_chon": [
+   "$\\dfrac{a}{2}=\\dfrac{b}{3}=\\dfrac{c}{4}$",
+   "$\\dfrac{a}{2}=\\dfrac{b}{4}=\\dfrac{c}{3}$",
+   "$\\dfrac{a}{3}=\\dfrac{b}{4}=\\dfrac{c}{2}$",
+   "$a:2=b:3=c:4$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004124",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ $k=-2$. Hệ thức liên hệ của $y$ và $x$ là:",
+  "lua_chon": [
+   "$xy=2$.",
+   "$y=-2x$.",
+   "$y=\\dfrac{x}{-2}$.",
+   "$y=\\dfrac{-2}{x}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004125",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A=x^2-3x-1$ tại $x=-\\dfrac{1}{3}$. Khi đó ta có",
+  "lua_chon": [
+   "$A=\\dfrac{27}{9}$",
+   "$A=\\dfrac{1}{9}$",
+   "$A=\\dfrac{1}{3}$",
+   "$A=\\dfrac{-5}{3}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004126",
+  "loai": "tu_luan",
+  "de": "Hãy lập tất cả các tỉ lệ thức có được từ các số sau: $-2$; $5$; $1$; $-10$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004127",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết:\n$\\dfrac{3}{x-1}=\\dfrac{5}{7}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004128",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết:\n$\\dfrac{x}{3}=\\dfrac{y}{5}$ và $x+y=-24$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004129",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$ biết:\n$\\dfrac{x}{2}=\\dfrac{y}{5}=\\dfrac{z}{3}$ và $2x+y-z=12$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004130",
+  "loai": "tu_luan",
+  "de": "Ba chi đội $7A$, $7B$, $7C$ tham gia làm kế hoạch nhỏ thu nhặt giấy vụn. Ba chi đội thu nhặt tổng cộng được $120$ kg giấy vụn. Tính số kg giấy vụn mỗi chi đội thu được, biết rằng số giấy $3$ chi đội $7A$, $7B$, $7C$ thu được lần lượt tỉ lệ với $7$; $8$; $9$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004131",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là ba số khác $0$ thỏa mãn $-a+2b+2c\\ne 0$; $2a-b+2c\\ne 0$; $2a+2b-c\\ne 0$ và $\\dfrac{a}{-a+2b+2c}=\\dfrac{b}{2a-b+2c}=\\dfrac{c}{2a+2b-c}$.\nTính giá trị của biểu thức: $P=\\left(1+\\dfrac{b}{a}\\right)\\left(1+\\dfrac{a}{c}\\right)\\left(1+\\dfrac{c}{b}\\right)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004142",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng giá trị tương ứng:\n$\\begin{array}{|c|c|c|c|c|c|}\\hline x & -2 & 1 & 2 & 3 & 4 \\\\ \\hline y & 4 & -2 & -4 & -6 & -8 \\\\ \\hline\\end{array}$\nKhẳng định nào sau đây là đúng:",
+  "lua_chon": [
+   "$y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $2$",
+   "$y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $-2$",
+   "$y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $-8$",
+   "$y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $-2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004143",
+  "loai": "trac_nghiem",
+  "de": "Biết đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ và cho bảng sau:\n$\\begin{array}{|c|c|c|}\\hline x & 4 & 5 \\\\ \\hline y & 6 & ? \\\\ \\hline\\end{array}$\nSố thích hợp điền vào dấu ? là:",
+  "lua_chon": [
+   "$4$",
+   "$6$",
+   "$4,8$",
+   "$5,2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004144",
+  "loai": "trac_nghiem",
+  "de": "Biết một đội $8$ công nhân sản xuất được $20$ sản phẩm. Vậy $12$ công nhân sản xuất được số sản phẩm là:",
+  "lua_chon": [
+   "$25$",
+   "$30$",
+   "$36$",
+   "$40$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004145",
+  "loai": "trac_nghiem",
+  "de": "Ông An đi siêu thị mua hoa quả. Biết ông mua $x$ kg cam và $y$ kg táo. Giá $1$ kg cam là $40000$ đồng, giá $1$ kg táo là $75000$. Biểu thức đại số chỉ tổng số tiền ông mua hoa quả là:",
+  "lua_chon": [
+   "$\\dfrac{x}{40000}+\\dfrac{y}{75000}$",
+   "$75000y-4000x$",
+   "$40000x+75000y$",
+   "$x+y$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004146",
+  "loai": "tu_luan",
+  "de": "Cho đa thức:\n$P(x)=4x^3-2x^2+5x-4x^3+3x^2-2x-x^2+0,5$\na) Thu gọn đa thức $P(x)$.\nb) Xác định bậc, hệ số cao nhất, hệ số tự do của đa thức $P(x)$.\nc) Tìm nghiệm của đa thức $P(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004147",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết:\n$\\dfrac{x}{3,2}=\\dfrac{5}{8}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004148",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết:\n$\\dfrac{x-5}{4}=\\dfrac{9}{x-5}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004149",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$ biết:\n$\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{7}$ và $x-y+z=12$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004150",
+  "loai": "tu_luan",
+  "de": "Để hưởng ứng phong trào trường học SÁNG – XANH – SẠCH – ĐẸP, ba lớp $7A$, $7B$, $7C$ được giao nhiệm vụ chăm sóc cây xanh. Biết rằng ba lớp cần chăm sóc tổng cộng $30$ cây và số cây mỗi lớp cần chăm sóc tỉ lệ thuận với số học sinh của mỗi lớp. Hỏi mỗi lớp cần chăm sóc bao nhiêu cây xanh? Biết số học sinh của $3$ lớp $7A$, $7B$ và $7C$ lần lượt là $36$ học sinh; $40$ học sinh và $44$ học sinh.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004151",
+  "loai": "tu_luan",
+  "de": "Cho $3$ số $x$, $y$, $z$ tỉ lệ với $3,4,5$. Tính: $M=\\dfrac{2023x-2022y+z}{2x+2025y-2024z}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004152",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{a+4b+3c}=\\dfrac{y}{2a+2b-3c}=\\dfrac{z}{4a-8b+3c}$,\nChứng minh rằng: $\\dfrac{a}{x+2y+z}=\\dfrac{2b}{2x+y-z}=\\dfrac{3c}{4x-4y+z}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004192",
+  "loai": "trac_nghiem",
+  "de": "Hai tỉ số nào sau đây lập được thành tỉ lệ thức?",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$ và $\\dfrac{4}{5}$.",
+   "$\\dfrac{1}{3}$ và $\\dfrac{2}{6}$.",
+   "$\\dfrac{2}{6}$ và $\\dfrac{4}{5}$.",
+   "$\\dfrac{2}{6}$ và $\\dfrac{4}{3}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004193",
+  "loai": "trac_nghiem",
+  "de": "Tìm $x$, biết: $\\dfrac{1}{x-1}=\\dfrac{x-1}{4}$.",
+  "lua_chon": [
+   "$x\\in\\{3;-5\\}$.",
+   "$x=5$.",
+   "$x\\in\\{-1;3\\}$.",
+   "$x=-3$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004194",
+  "loai": "trac_nghiem",
+  "de": "Cho ba số $a;b;c$ tỉ lệ với $3;5;4$. Ta có dãy tỉ số bằng nhau là:",
+  "lua_chon": [
+   "$\\dfrac{a}{3}=\\dfrac{b}{4}=\\dfrac{c}{5}$",
+   "$\\dfrac{a}{3}=\\dfrac{b}{5}=\\dfrac{c}{4}$",
+   "$\\dfrac{a}{4}=\\dfrac{b}{5}=\\dfrac{c}{3}$",
+   "$\\dfrac{a}{5}=\\dfrac{b}{4}=\\dfrac{c}{3}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004195",
+  "loai": "trac_nghiem",
+  "de": "Nếu $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $\\dfrac{-1}{2}$ thì $x$ tỉ lệ thuận với $y$ theo hệ số tỉ lệ là:",
+  "lua_chon": [
+   "$-2$",
+   "$-\\dfrac{1}{2}$",
+   "$2$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004196",
+  "loai": "trac_nghiem",
+  "de": "Hai đại lượng $x$ và $y$ tỉ lệ nghịch. Giá trị $y_2$ trong bảng sau bằng bao nhiêu?\n$x$: $x_1=3$; $x_2=6$\n$y$: $y_1=1$; $y_2$ (ô trống)",
+  "lua_chon": [
+   "$y_2=3$",
+   "$y_2=12$",
+   "$y_2=2$",
+   "$y_2=\\dfrac{1}{2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004197",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{-25}{8}=\\dfrac{x}{32}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004198",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{x+5}{6}=\\dfrac{-7}{3}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004199",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết: $\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{4}$ và $x+y+z=-54$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004200",
+  "loai": "tu_luan",
+  "de": "Tìm $x,y,z$ biết: $2x=3y=5z$ và $x+y-z=38$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004201",
+  "loai": "tu_luan",
+  "de": "Trong đợt quyên góp sách ủng hộ học sinh vùng lũ lụt của nhà trường vừa qua, số quyển sách quyên góp được của ba lớp $7A$, $7B$, $7C$ lần lượt tỉ lệ với $6$; $7$; $9$. Biết tổng số sách của hai lớp $7A$ và $7B$ là $65$ quyển. Tính số quyển sách mà mỗi lớp đã quyên góp được.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004202",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{a}{2021}=\\dfrac{b}{2023}=\\dfrac{c}{2025}$. Chứng minh rằng: $\\dfrac{(a-c)^2}{4}=(a-b)(b-c)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004239",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3x.(x^2-5x+7)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004240",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x+4)(x^2-6x+5)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004241",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(12x^4-6x^3+9x^2):3x^2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004242",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3-x^2-5x-3):(x-3)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004243",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức sau:\n$P(x)=-2x^2-4x^3+5x-7$ và $Q(x)=-7x+2x^2+4x^3-2$\na) Sắp xếp đa thức $P(x)$ và $Q(x)$ theo lũy thừa giảm dần của biến.\nb) Tính $H(x)=P(x)+Q(x)$ và $T(x)=P(x)-Q(x)$.\nc) Tìm nghiệm của đa thức $H(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004244",
+  "loai": "tu_luan",
+  "de": "Mỗi xúc xắc có $6$ mặt, số chấm ở mỗi mặt là một trong các số $1;2;3;4;5;6$. Gieo ngẫu nhiên xúc xắc một lần.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với mặt xúc xắc có số chấm nhỏ hơn $5$.\nb) Tính xác suất của các biến cố sau:\n$A$: “Số chấm xuất hiện mặt có số chấm lẻ”\n$B$: “Số chấm xuất hiện mặt có số chấm chia hết cho $3$”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004245",
+  "loai": "tu_luan",
+  "de": "Xác định giá trị $a$ và $b$ để đa thức $ax^3+bx^2+3x-9$ chia hết cho đa thức $x^2+2x-3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004246",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ sau:\nSố tiền nuôi heo đất của lớp $7A$ trong tháng $3$ đã giảm so với tháng $2$ là: (Làm tròn đến hàng phần trăm)",
+  "lua_chon": [
+   "$2,3\\%$.",
+   "$2,28\\%$.",
+   "$2,29\\%$.",
+   "$2,2\\%$."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1070000004247",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;...;10$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xác suất của biến cố “Số xuất hiện trên thẻ được rút ra là hợp số” bằng:",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{6}{10}$.",
+   "$\\dfrac{2}{5}$.",
+   "$\\dfrac{7}{10}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004248",
+  "loai": "trac_nghiem",
+  "de": "Các nhà khoa học đã đưa ra cách ước tính chiều cao của trẻ em khi trưởng thành dựa trên chiều cao $b$ của bố và chiều cao $m$ của mẹ ($b$, $m$ tính theo đơn vị xăng-ti-mét) như sau:\nChiều cao của con trai bằng: $\\dfrac{1}{2}.1,08(b+m)$;\nChiều cao của con gái bằng: $\\dfrac{1}{2}(0,923b+m)$\n(Nguồn: https://vietnamnet.vn)\nTheo cách ước tính trên, nếu bố cao $170$ cm, mẹ cao $160$ cm thì chiều cao ước tính của con trai và con gái khi trưởng thành lần lượt là bao nhiêu? (các kết quả làm tròn với độ chính xác $d=0,05$).",
+  "lua_chon": [
+   "$178,2$ cm và $158,5$ cm",
+   "$178$ cm và $158$ cm",
+   "$178,2$ cm và $158,46$ cm",
+   "$178,2$ cm và $158,4$ cm"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004249",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không là đa thức một biến?",
+  "lua_chon": [
+   "$-x^2+3x+\\dfrac{1}{4}$.",
+   "$-x^2+3x+\\dfrac{1}{4x}$.",
+   "$\\dfrac{2}{5}$.",
+   "$25y.y^3$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004250",
+  "loai": "tu_luan",
+  "de": "Các khẳng định sau đúng hay sai?\n9.a) $\\left(\\dfrac{-7}{3}x^5\\right):\\left(\\dfrac{1}{3}x\\right)=-7x^5$ …\n9.b) Bậc của đa thức $8x^8-2x^2+3x^3+x^5-7x^8+x-10$ là $8$ …",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004251",
+  "loai": "tu_luan",
+  "de": "Một hộp có $100$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ $1$ đến $100$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố\na) $A$: “Số xuất hiện trên thẻ được rút ra là số có một chữ số”.\nb) $B$: “Số xuất hiện trên thẻ được rút ra là số tròn chục”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004252",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức sau:\n$A(x)=2x^3-\\dfrac{2}{3}x^2+x^3-2x+1$ $\\qquad$ $B(x)=-3x^3-\\dfrac{-2}{3}x^2+\\dfrac{1}{3}x-3$\na) Tính $H(x)=A(x)+B(x)$\nb) Tìm nghiệm của đa thức $H(x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004253",
+  "loai": "tu_luan",
+  "de": "Xét đa thức $P(x)=x^2(-x^2+x-1)-3x(x-a)+\\dfrac{1}{4}$ (với $a$ là một số)\nThu gọn đa thức $P(x)$ và tìm $a$ sao cho tổng các hệ số của đa thức $P(x)$ bằng $\\dfrac{2}{5}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004280",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đơn thức $-4x^5$ là:",
+  "lua_chon": [
+   "$-4$",
+   "$5$",
+   "$4$",
+   "$-5$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004281",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $P(x)=6x^4-2x^3+9x-6x^4+3x^3+2024$ là:",
+  "lua_chon": [
+   "$2024$",
+   "$1$",
+   "$6$",
+   "$9$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004282",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $x^2-7x+12$ tại $x=-2$ là:",
+  "lua_chon": [
+   "$2$",
+   "$22$",
+   "$30$",
+   "$-30$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004283",
+  "loai": "trac_nghiem",
+  "de": "Số nào sau đây là nghiệm của đa thức $P(x)=3x+9$?",
+  "lua_chon": [
+   "$-9$",
+   "$-3$",
+   "$-6$",
+   "$3$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004284",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây là đa thức một biến?",
+  "lua_chon": [
+   "$x^2-3x+4$.",
+   "$2xy-3x+2024$.",
+   "$2x^3-y^3+1$.",
+   "$x-2z+3y$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004285",
+  "loai": "trac_nghiem",
+  "de": "Trong các biến cố sau, biến cố nào là biến cố ngẫu nhiên?",
+  "lua_chon": [
+   "Gieo hai con xúc xắc $1$ lần, tổng số chấm xuất hiện trên hai con xúc xắc là $7$.",
+   "Tháng tư có $30$ ngày.",
+   "Gieo một con xúc xắc $1$ lần, số chấm xuất hiện trên mặt con xúc xắc là $7$.",
+   "Trong điều kiện thường nước sôi ở $100^\\circ C$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004286",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x^2+2x-5)-(2x^2-3x+9)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004287",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x-2)(9x^2+6x+4)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004288",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $x(x-1)-(3x^3-9x^2+6x):3x+1$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004289",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $-4x+16=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004290",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x^2-1)(1+5x)=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004291",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $(x+3)(2x-2)-2x(x-5)=22$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004292",
+  "loai": "tu_luan",
+  "de": "Cho $2$ đa thức $A=x^3+x^2-5x+m$ và $B=x-1$. Tìm $m$ để đa thức $A$ chia hết cho đa thức $B$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004293",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $Q(x)=(x^4+16)(27x^3+512^2)(x^2-3)+2023$. Tìm tất cả các giá trị của biến $x$ để đa thức $Q(x)$ có giá trị bằng $2023$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004294",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{b}{c}=\\dfrac{a}{d}$ thì:",
+  "lua_chon": [
+   "$a=c$",
+   "$a.c=b.d$",
+   "$a.d=b.c$",
+   "$b=d$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004295",
+  "loai": "trac_nghiem",
+  "de": "Cho biết $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$ và khi $x=-5$ thì $y=15$. Hệ số tỉ lệ $k$ là:",
+  "lua_chon": [
+   "$-3$",
+   "$3$",
+   "$5$",
+   "$10$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004296",
+  "loai": "trac_nghiem",
+  "de": "Từ tỉ lệ thức $\\dfrac{x}{4}=\\dfrac{y}{7}$ thì tỉ số $\\dfrac{x}{y}=$ ?",
+  "lua_chon": [
+   "$\\dfrac{11}{4}$",
+   "$\\dfrac{11}{7}$",
+   "$\\dfrac{4}{7}$",
+   "$\\dfrac{7}{4}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004297",
+  "loai": "trac_nghiem",
+  "de": "Biết $\\dfrac{x}{12}=\\dfrac{1}{3}$, giá trị của $x$ là:",
+  "lua_chon": [
+   "$x=1$",
+   "$x=36$",
+   "$x=4$",
+   "$x=3$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004298",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết:\n$\\dfrac{x}{36}=\\dfrac{-5}{6}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004299",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết:\n$\\dfrac{x}{9}=\\dfrac{y}{5}$ và $x-y=12$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004300",
+  "loai": "tu_luan",
+  "de": "Ba bạn An, Hoài và Tuấn ủng hộ học sinh miền núi tất cả $84$ quyển vở. Biết số vở ủng hộ của An, Hoài và Tuấn lần lượt tỉ lệ với $7$; $6$ và $8$. Tính số vở ủng hộ của mỗi bạn?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004311",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $3.(-15)=(-9).5$ ta có thể lập được tỉ lệ thức:",
+  "lua_chon": [
+   "$\\dfrac{3}{-9}=\\dfrac{5}{-15}$",
+   "$\\dfrac{3}{5}=\\dfrac{-15}{-9}$",
+   "$\\dfrac{5}{3}=\\dfrac{-9}{-15}$",
+   "$\\dfrac{3}{5}=\\dfrac{15}{9}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004312",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{a}{b}=\\dfrac{c}{d}$ thì",
+  "lua_chon": [
+   "$a=c$",
+   "$a.c=b.d$",
+   "$a.d=b.c$",
+   "$b=d$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004313",
+  "loai": "trac_nghiem",
+  "de": "Tìm $x$ biết $\\dfrac{x}{12}=\\dfrac{-2}{8}$",
+  "lua_chon": [
+   "$x=3$",
+   "$x=-3$",
+   "$x=-2$",
+   "$x=8$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004314",
+  "loai": "trac_nghiem",
+  "de": "Đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ là $2$. Biết $x=-3$ thì $y$ nhận giá trị là bao nhiêu?",
+  "lua_chon": [
+   "$6$",
+   "$-6$",
+   "$-3$",
+   "$2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004316",
+  "loai": "trac_nghiem",
+  "de": "Biết $x$ và $y$ là hai đại lượng tỉ lệ nghịch theo hệ số tỉ lệ $a$ và khi $x=4$ thì $y=-4$. Hệ số tỉ lệ $a$ là",
+  "lua_chon": [
+   "$4$",
+   "$-4$",
+   "$0$",
+   "$-16$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004318",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$\\dfrac{x}{3}=\\dfrac{12}{9}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004320",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=5x^4+3x^3-5x^4-3x^3+2x-4$\na) Thu gọn đa thức $P(x)$ rồi tìm hệ số cao nhất, hệ số tự do của đa thức.\nb) Tính $P(0)$; $P(3)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004321",
+  "loai": "tu_luan",
+  "de": "Ba lớp $7A$, $7B$, $7C$ trồng được tất cả $80$ cây. Biết số cây ba lớp trồng được lần lượt tỉ lệ với $2$; $3$; $5$. Tính số cây của mỗi lớp trồng được?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004322",
+  "loai": "tu_luan",
+  "de": "Cho $a$, $b$, $c$ lần lượt tỉ lệ với $m$, $n$, $p$.\nChứng minh rằng biểu thức $M=\\dfrac{ax+by+c}{mx+ny+p}$ không phụ thuộc vào giá trị của $x$ và $y$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004323",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $4.(-15)=(-12).5$ ta có thể lập được tỉ lệ thức:",
+  "lua_chon": [
+   "$\\dfrac{4}{-12}=\\dfrac{5}{-15}$",
+   "$\\dfrac{4}{5}=\\dfrac{-15}{-12}$",
+   "$\\dfrac{5}{4}=\\dfrac{-12}{-15}$",
+   "$\\dfrac{4}{5}=\\dfrac{15}{-12}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004324",
+  "loai": "trac_nghiem",
+  "de": "Tìm $x$ biết $\\dfrac{x}{14}=\\dfrac{-2}{7}$",
+  "lua_chon": [
+   "$x=4$",
+   "$x=-4$",
+   "$x=-2$",
+   "$x=7$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004325",
+  "loai": "trac_nghiem",
+  "de": "Đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ là $3$. Biết $x=-4$ thì $y$ nhận giá trị là bao nhiêu?",
+  "lua_chon": [
+   "$12$",
+   "$-12$",
+   "$-3$",
+   "$4$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004326",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$; $y$; $z$ lần lượt tỉ lệ với $3$; $4$; $5$ ta có dãy tỉ số bằng nhau là:",
+  "lua_chon": [
+   "$\\dfrac{x}{4}=\\dfrac{y}{3}=\\dfrac{z}{5}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{4}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{4}=\\dfrac{z}{5}$",
+   "$\\dfrac{x}{5}=\\dfrac{y}{4}=\\dfrac{z}{3}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004327",
+  "loai": "trac_nghiem",
+  "de": "Biết $x$ và $y$ là hai đại lượng tỉ lệ nghịch theo hệ số tỉ lệ $a$ và khi $x=5$ thì $y=-4$. Hệ số tỉ lệ $a$ là",
+  "lua_chon": [
+   "$4$",
+   "$-4$",
+   "$0$",
+   "$-20$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004328",
+  "loai": "trac_nghiem",
+  "de": "Đa thức nào sau đây có bậc là $3$?",
+  "lua_chon": [
+   "$x^2+2x+1$",
+   "$3x^3+2x^2+x$",
+   "$2x^2-1$",
+   "$x^4+2x-3$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004329",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết\n$\\dfrac{x}{-3}=\\dfrac{12}{9}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004330",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết\n$\\dfrac{x}{3}=\\dfrac{y}{4}$ và $x+y=21$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004331",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=4x^4+2x^3-4x^4-2x^3+3x-6$\na) Thu gọn đa thức $P(x)$ rồi sau đó tìm hệ số cao nhất, hệ số tự do?\nb) Tính $P(0)$; $P(3)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004332",
+  "loai": "tu_luan",
+  "de": "Ba lớp $7A$, $7B$, $7C$ gom được tất cả $80$ kg giấy vụn. Biết số kilogam giấy vụn ba lớp thu gom được lần lượt tỉ lệ với $2$; $3$; $5$. Tính số kilogam giấy vụn của mỗi lớp thu gom được?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004333",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $6.34=17.12$ ta có tỉ lệ thức",
+  "lua_chon": [
+   "$\\dfrac{6}{34}=\\dfrac{17}{12}$.",
+   "$\\dfrac{6}{17}=\\dfrac{12}{34}$.",
+   "$\\dfrac{12}{34}=\\dfrac{17}{6}$.",
+   "$\\dfrac{12}{17}=\\dfrac{6}{34}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004334",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{x}{3}=\\dfrac{y}{7}$ và $x-y=64$ thì",
+  "lua_chon": [
+   "$x=-48$; $y=112$.",
+   "$x=48$; $y=112$",
+   "$x=48$; $y=-112$.",
+   "$x=-48$; $y=-112$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004335",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ bằng $10$. Khi $x=-5$ thì $y$ bằng",
+  "lua_chon": [
+   "$-50$.",
+   "$-2$.",
+   "$\\dfrac{-1}{2}$.",
+   "$50$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004336",
+  "loai": "trac_nghiem",
+  "de": "Cho hai đại lượng $x$ và $y$ tỉ lệ nghịch với nhau theo hệ số tỉ lệ $a$ và khi $x=-2$ thì $y=\\dfrac{1}{4}$. Giá trị của $a$ là",
+  "lua_chon": [
+   "$-8$",
+   "$\\dfrac{1}{2}$",
+   "$-\\dfrac{1}{2}$",
+   "$\\dfrac{-1}{8}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004337",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $\\dfrac{6}{x}=\\dfrac{27}{-18}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004338",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết $2x=3y$ và $x+y=-100$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004339",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$ biết $\\dfrac{x}{4}=\\dfrac{y}{3}$; $\\dfrac{y}{5}=\\dfrac{z}{2}$ và $x-y+z=220$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004340",
+  "loai": "tu_luan",
+  "de": "Ba xưởng in được giao chỉ tiêu in số lượng sách như nhau. Xưởng thứ nhất hoàn thành công việc trong $4$ ngày, xưởng thứ hai trong $5$ ngày và xưởng thứ ba trong $6$ ngày. Hỏi mỗi xưởng có mấy chiếc máy in? Biết xưởng thứ nhất nhiều hơn xưởng thứ hai là $3$ máy và công suất in của các máy là như nhau.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004341",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{a+2b+c}=\\dfrac{y}{2a+b-c}=\\dfrac{z}{4a-4b+c}$ (với $abc\\ne 0$ và các mẫu khác $0$).\nChứng minh rằng: $\\dfrac{a}{x+2y+z}=\\dfrac{b}{2x+y-z}=\\dfrac{c}{4x-4y+z}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004343",
+  "loai": "trac_nghiem",
+  "de": "Nếu $ad=bc$ (với $a,b,c,d\\ne 0$) thì",
+  "lua_chon": [
+   "$\\dfrac{a}{d}=\\dfrac{b}{c}$.",
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}$.",
+   "$\\dfrac{d}{a}=\\dfrac{c}{b}$.",
+   "$\\dfrac{a}{c}=\\dfrac{d}{b}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004344",
+  "loai": "trac_nghiem",
+  "de": "Cho dãy tỉ số bằng nhau $\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{e}{f}$. Phát biểu nào sau đây là đúng?",
+  "lua_chon": [
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{e}{f}=\\dfrac{a+c-e}{b-d+f}$.",
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{e}{f}=\\dfrac{a-c+e}{b+d-f}$.",
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{e}{f}=\\dfrac{a-e}{b-f}$.",
+   "$\\dfrac{a}{b}=\\dfrac{c}{d}=\\dfrac{e}{f}=\\dfrac{a+c}{b+f}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004345",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là biểu thức số?",
+  "lua_chon": [
+   "$\\left(\\dfrac{1}{2}\\right)^3.4+\\dfrac{3}{4}$.",
+   "$3x^2-1$.",
+   "$2a+7$.",
+   "$3x-\\dfrac{y}{2}+1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004346",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $P(x)=\\dfrac{1}{2}x+2$ là",
+  "lua_chon": [
+   "$x=4$.",
+   "$x=-4$.",
+   "$x=\\dfrac{1}{4}$.",
+   "$x=-\\dfrac{1}{4}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004347",
+  "loai": "trac_nghiem",
+  "de": "Trong các đa thức sau, đa thức một biến là",
+  "lua_chon": [
+   "$-\\dfrac{1}{2}x+y$.",
+   "$x^2+xy$.",
+   "$2x^2+x+1$.",
+   "$xy^2+1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004348",
+  "loai": "trac_nghiem",
+  "de": "Hai tỉ số nào sau đây **không** lập thành tỉ lệ thức?",
+  "lua_chon": [
+   "$10:15$ và $\\dfrac{2}{7}:\\dfrac{3}{7}$.",
+   "$0,5:1,25$ và $\\dfrac{3}{5}:\\dfrac{3}{2}$.",
+   "$2,5:6,25$ và $\\dfrac{3}{5}:\\dfrac{3}{2}$.",
+   "$\\dfrac{2}{5}:0,3$ và $\\dfrac{1}{3}:2$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004349",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị \"Hiệu các bình phương của hai số $a$ và $b$\" là",
+  "lua_chon": [
+   "$a^2-b^2$.",
+   "$(a-b)^2$.",
+   "$a^2-b$.",
+   "$a-b^2$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004350",
+  "loai": "trac_nghiem",
+  "de": "Nếu đại lượng $y$ liên hệ với đại lượng $x$ theo công thức $y=\\dfrac{a}{x}$ ($a$ là một hằng số khác $0$) thì",
+  "lua_chon": [
+   "$y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $\\dfrac{1}{a}$.",
+   "$y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $a$.",
+   "$y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $\\dfrac{1}{a}$.",
+   "$y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004351",
+  "loai": "trac_nghiem",
+  "de": "Đơn thức $-9$ có bậc là",
+  "lua_chon": [
+   "$-9$.",
+   "$0$.",
+   "$1$.",
+   "$9$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004352",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $2x^4-5x^2+x-1$ có các hạng tử là",
+  "lua_chon": [
+   "$2x^4$; $5x^2$; $x$; $1$.",
+   "$x^4$; $x^2$; $x$.",
+   "$2x^4$; $-5x^2$; $x$; $-1$.",
+   "$2x^4$; $-5x^2$; $x$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004353",
+  "loai": "trac_nghiem",
+  "de": "Từ bốn số $15$; $42$; $21$; $30$ ta lập được tỉ lệ thức nào sau đây?",
+  "lua_chon": [
+   "$\\dfrac{15}{21}=\\dfrac{30}{42}$.",
+   "$\\dfrac{15}{42}=\\dfrac{30}{21}$.",
+   "$\\dfrac{15}{21}=\\dfrac{42}{30}$.",
+   "$\\dfrac{21}{15}=\\dfrac{30}{42}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004354",
+  "loai": "trac_nghiem",
+  "de": "Biết đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $a=4$. Biểu diễn mối liên hệ của hai đại lượng là",
+  "lua_chon": [
+   "$y=-4x$.",
+   "$xy=4$.",
+   "$y=4x$.",
+   "$xy=-4$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004355",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong tỉ lệ thức sau:\n$\\dfrac{x}{4}=\\dfrac{-10}{8}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004356",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ trong tỉ lệ thức sau:\n$\\dfrac{2}{9}=\\dfrac{-x}{45}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004357",
+  "loai": "tu_luan",
+  "de": "Tính:\n$20x^3:4x$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004358",
+  "loai": "tu_luan",
+  "de": "Tính:\n$\\left(-\\dfrac{3}{5}x^4\\right):\\dfrac{3}{2}x^3$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004359",
+  "loai": "tu_luan",
+  "de": "Ba bạn Đức, Loan và Hà góp tổng cộng được $120$ nghìn đồng ủng hộ các bạn học sinh có hoàn cảnh khó khăn mua sách vở nhân dịp năm học mới. Hỏi mỗi bạn đã góp bao nhiêu tiền? Biết rằng số tiền ba bạn góp lần lượt tỉ lệ với $2$; $1$; $3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004360",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$A=x^4-5x^3+4x-5$\n$B=-x^4+3x^2+2x+1$\na) Tính giá trị của đa thức $A$ tại $x=2$.\nb) Tính $A+B$. Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức nhận được.\nc) Tính $A-B$. Tìm bậc, hệ số cao nhất và hệ số tự do của đa thức nhận được.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004361",
+  "loai": "tu_luan",
+  "de": "Tìm số $m$ sao cho đa thức $2x^3-3x^2+x+m$ chia hết cho đa thức $x+2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004362",
+  "loai": "trac_nghiem",
+  "de": "Tìm $x$, biết: $\\dfrac{-4}{9}=\\dfrac{x}{27}$.",
+  "lua_chon": [
+   "$x=12$",
+   "$x=-12$",
+   "$x=-3$",
+   "$x=\\dfrac{1}{3}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004363",
+  "loai": "trac_nghiem",
+  "de": "Tìm $x$, biết: $\\dfrac{x}{9}=\\dfrac{4}{x}$.",
+  "lua_chon": [
+   "$x=36$",
+   "$x\\in\\{-36;36\\}$",
+   "$x=6$",
+   "$x\\in\\{-6;6\\}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004364",
+  "loai": "trac_nghiem",
+  "de": "Tìm hai số $x$, $y$, biết: $\\dfrac{x}{4}=\\dfrac{y}{3}$ và $y-x=2$",
+  "lua_chon": [
+   "$x=4$; $y=3$",
+   "$x=8$; $y=6$",
+   "$x=-8$; $y=-6$",
+   "$x=y=\\dfrac{2}{7}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004365",
+  "loai": "trac_nghiem",
+  "de": "Cho biết đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $\\dfrac{-1}{2}$. Hãy biểu diễn $y$ theo $x$:",
+  "lua_chon": [
+   "$y=-2x$",
+   "$y=-\\dfrac{1}{2}x$",
+   "$y=2x$",
+   "$y=\\dfrac{1}{2}x$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004366",
+  "loai": "trac_nghiem",
+  "de": "Cho biết $x$ và $y$ là hai đại lượng tỉ lệ nghịch, khi $x=-2$ thì $y=5$. Hệ số tỉ lệ là:",
+  "lua_chon": [
+   "$\\dfrac{-2}{5}$",
+   "$\\dfrac{-5}{2}$",
+   "$-10$",
+   "$5$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004367",
+  "loai": "trac_nghiem",
+  "de": "Một mảnh vườn hình chữ nhật với tỉ số giữa độ dài hai cạnh của nó bằng $3:5$ và nửa chu vi bằng $24$ m. Chiều dài của mảnh vườn là:",
+  "lua_chon": [
+   "$15$ m",
+   "$9$ m",
+   "$6$ m",
+   "$3$ m"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004368",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $\\dfrac{-15}{7}=\\dfrac{x}{21}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004369",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, biết: $\\dfrac{x}{3}=\\dfrac{y}{5}$ và $x+y=16$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004370",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, biết: $3x=7y$ và $y-x=24$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004371",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$, biết: $\\dfrac{x}{6}=\\dfrac{y}{15}=\\dfrac{z}{2}$ và $x+y-z=57$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004372",
+  "loai": "tu_luan",
+  "de": "Ba lớp $7A$, $7B$, $7C$ thi đua làm hoa giấy nhân ngày quốc tế phụ nữ $8$ tháng $3$. Tính số hoa giấy mỗi lớp làm được, biết số hoa của ba lớp $7A$, $7B$, $7C$ theo thứ tự tỉ lệ với $3$; $5$; $7$ và số hoa lớp $7C$ làm được nhiều hơn lớp $7A$ là $28$ bông.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004373",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là $3$ số khác $0$, thỏa mãn $\\dfrac{ab}{a+b}=\\dfrac{bc}{b+c}=\\dfrac{ca}{c+a}$ (với giả thiết các tỉ số đều có nghĩa). Tính giá trị của biểu thức $M=\\dfrac{ab+bc+ca}{a^2+b^2+c^2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004384",
+  "loai": "trac_nghiem",
+  "de": "Cho $12:a=6:b$ $(a,b\\ne 0)$ tỉ lệ thức **sai** là:",
+  "lua_chon": [
+   "$\\dfrac{a}{6}=\\dfrac{b}{12}$.",
+   "$\\dfrac{a}{12}=\\dfrac{b}{6}$.",
+   "$\\dfrac{12}{a}=\\dfrac{6}{b}$.",
+   "$\\dfrac{a}{b}=\\dfrac{12}{6}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004386",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $k=-3$. Hệ thức liên hệ của $y$ và $x$ là",
+  "lua_chon": [
+   "$xy=-3$.",
+   "$y=-3x$.",
+   "$y=\\dfrac{x}{-3}$.",
+   "$y=\\dfrac{-3}{x}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004387",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị chu vi của hình chữ nhật có hai kích thước $x$ và $y$ là",
+  "lua_chon": [
+   "$x+y$",
+   "$2(x+y)$",
+   "$\\dfrac{x+y}{2}$",
+   "$xy$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1070000004388",
+  "loai": "tu_luan",
+  "de": "Tìm số hữu tỉ $x$ trong tỉ lệ thức sau:\n$\\dfrac{x}{0,9}=\\dfrac{5}{6}$",
+  "moc": ""
+ }
+]

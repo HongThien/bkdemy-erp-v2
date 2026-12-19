@@ -1,0 +1,567 @@
+[
+ {
+  "ma_cau": "T1070000005024",
+  "dang_bai_id": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số cao nhất"
+ },
+ {
+  "ma_cau": "T1070000005028",
+  "dang_bai_id": "NDB03985",
+  "chac": "cao",
+  "ly_do": "lệnh thu gọn và sắp xếp"
+ },
+ {
+  "ma_cau": "T1070000005029",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý a cộng trừ, b nghiệm bậc nhất",
+  "dang_bai_id_2": "NDB03991",
+  "ly_do_2": "ý b nghiệm C bậc nhất",
+  "y": [
+   "NDB03996",
+   "NDB03991"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005054",
+  "dang_bai_id": "NDB03991",
+  "chac": "vua",
+  "ly_do": "(c) C#5 chưa chốt: nghiệm của 2x-1 có phương án",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "cho sẵn số để thử"
+ },
+ {
+  "ma_cau": "T1070000005055",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc đa thức"
+ },
+ {
+  "ma_cau": "T1070000005057",
+  "dang_bai_id": "NDB03980",
+  "chac": "cao",
+  "ly_do": "viết biểu thức tiền rồi thay số so sánh",
+  "y": [
+   "NDB03980",
+   "NDB03980"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005058",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b cộng trừ, c nghiệm x^2-1",
+  "dang_bai_id_2": "NDB03992",
+  "ly_do_2": "ý c nghiệm dạng ax^2+c",
+  "y": [
+   "NDB03988",
+   "NDB03996",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005059",
+  "dang_bai_id": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "T1070000005170",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc đa thức"
+ },
+ {
+  "ma_cau": "T1070000005171",
+  "dang_bai_id": "NDB03991",
+  "chac": "vua",
+  "ly_do": "(c) C#5 chưa chốt: nghiệm của 2x-8 có phương án",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "cho sẵn số để thử"
+ },
+ {
+  "ma_cau": "T1070000005172",
+  "dang_bai_id": "NDB03989",
+  "chac": "cao",
+  "ly_do": "giá trị của đa thức tại x=2"
+ },
+ {
+  "ma_cau": "T1070000005173",
+  "dang_bai_id": "NDB03989",
+  "chac": "cao",
+  "ly_do": "tính f(0), g(1) rồi so sánh"
+ },
+ {
+  "ma_cau": "T1070000005174",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý c cộng trừ, a b phụ",
+  "y": [
+   "NDB03985",
+   "NDB03988",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005175",
+  "dang_bai_id": "NDB03990",
+  "chac": "cao",
+  "ly_do": "chứng minh các số là nghiệm, kiểm tra không là nghiệm"
+ },
+ {
+  "ma_cau": "T1070000005177",
+  "dang_bai_id": "NDB03980",
+  "chac": "cao",
+  "ly_do": "viết biểu thức tiền rồi thay số so sánh",
+  "y": [
+   "NDB03980",
+   "NDB03980"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005178",
+  "dang_bai_id": "NDB04017",
+  "chac": "cao",
+  "ly_do": "hệ thức đúng mọi x, chọn x để ra nghiệm",
+  "y": [
+   "NDB04017",
+   "NDB04017"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005192",
+  "dang_bai_id": "NDB03995",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b cộng, c nghiệm bậc nhất",
+  "dang_bai_id_2": "NDB03991",
+  "ly_do_2": "ý c nghiệm C=2x-13",
+  "y": [
+   "NDB03985",
+   "NDB03995",
+   "NDB03991"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005247",
+  "dang_bai_id": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức diện tích từ chữ, trắc nghiệm"
+ },
+ {
+  "ma_cau": "T1070000005248",
+  "dang_bai_id": "NDB03989",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt: kí hiệu G(t), không nói đa thức hay biểu thức",
+  "dang_bai_id_2": "NDB03979",
+  "ly_do_2": "thay số vào biểu thức"
+ },
+ {
+  "ma_cau": "T1070000005249",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc đa thức"
+ },
+ {
+  "ma_cau": "T1070000005250",
+  "dang_bai_id": "NDB03984",
+  "chac": "cao",
+  "ly_do": "chọn không phải đa thức một biến"
+ },
+ {
+  "ma_cau": "T1070000005251",
+  "dang_bai_id": "NDB03990",
+  "chac": "vua",
+  "ly_do": "(c) C#5 chưa chốt: số nào là nghiệm của 4x-20",
+  "dang_bai_id_2": "NDB03991",
+  "ly_do_2": "đa thức bậc nhất"
+ },
+ {
+  "ma_cau": "T1070000005253",
+  "dang_bai_id": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "T1070000005254",
+  "dang_bai_id": "NDB03999",
+  "chac": "cao",
+  "ly_do": "đa thức nhân đa thức"
+ },
+ {
+  "ma_cau": "T1070000005255",
+  "dang_bai_id": "NDB04005",
+  "chac": "cao",
+  "ly_do": "đặt tính chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "T1070000005257",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý a cộng trừ, b nghiệm x^2+2x đặt nhân tử chung",
+  "dang_bai_id_2": "NDB03993",
+  "ly_do_2": "ý b nghiệm x^2+2x",
+  "y": [
+   "NDB03996",
+   "NDB03993"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005608",
+  "dang_bai_id": "NDB03978",
+  "chac": "cao",
+  "ly_do": "viết biểu thức chu vi từ chữ, trắc nghiệm"
+ },
+ {
+  "ma_cau": "T1070000005611",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b cộng trừ, a thu gọn phụ",
+  "y": [
+   "NDB03985",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005612",
+  "dang_bai_id": "NDB03990",
+  "chac": "vua",
+  "ly_do": "(a) giải thích x=1 là nghiệm vì a+b+c=P(1)=0; gần tổng hệ số",
+  "dang_bai_id_2": "NDB04015",
+  "ly_do_2": "tổng hệ số bằng P(1)"
+ },
+ {
+  "ma_cau": "T1070000005698",
+  "dang_bai_id": "NDB03978",
+  "chac": "cao",
+  "ly_do": "dịch lời nửa tổng thành biểu thức, trắc nghiệm"
+ },
+ {
+  "ma_cau": "T1070000005699",
+  "dang_bai_id": "NDB03979",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt: đề gọi biểu thức, thay số",
+  "dang_bai_id_2": "NDB03989",
+  "ly_do_2": "thay số vào đa thức"
+ },
+ {
+  "ma_cau": "T1070000005700",
+  "dang_bai_id": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số cao nhất"
+ },
+ {
+  "ma_cau": "T1070000005701",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "bậc, hạng tử bậc cao triệt tiêu"
+ },
+ {
+  "ma_cau": "T1070000005702",
+  "dang_bai_id": "NDB03995",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b cộng, c kiểm tra nghiệm, d nghiệm -8x^2+2",
+  "dang_bai_id_2": "NDB03992",
+  "ly_do_2": "ý d nghiệm dạng ax^2+c",
+  "y": [
+   "NDB03985",
+   "NDB03995",
+   "NDB03990",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005703",
+  "dang_bai_id": "NDB04007",
+  "chac": "vua",
+  "ly_do": "(c) C#4 chưa chốt: đề gọi đa thức F(x); ý b tìm giá từ F(x)=670000",
+  "dang_bai_id_2": "NDB03980",
+  "ly_do_2": "viết biểu thức tiền rồi thay số",
+  "y": [
+   "NDB04007",
+   "NDB03991"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005704",
+  "dang_bai_id": "NDB04017",
+  "chac": "cao",
+  "ly_do": "hệ thức đúng mọi x, chọn x để ra nghiệm"
+ },
+ {
+  "ma_cau": "T1070000005735",
+  "dang_bai_id": "NDB03981",
+  "chac": "vua",
+  "ly_do": "(a) đề hỏi đơn thức, không nói một biến"
+ },
+ {
+  "ma_cau": "T1070000005736",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc đa thức"
+ },
+ {
+  "ma_cau": "T1070000005737",
+  "dang_bai_id": "NDB03983",
+  "chac": "cao",
+  "ly_do": "nhân hai đơn thức"
+ },
+ {
+  "ma_cau": "T1070000005741",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b cộng trừ, c kiểm tra nghiệm",
+  "dang_bai_id_2": "NDB03990",
+  "ly_do_2": "ý c x=0 nghiệm của Q không của P",
+  "y": [
+   "NDB03986",
+   "NDB03996",
+   "NDB03990"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005743",
+  "dang_bai_id": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số cao nhất"
+ },
+ {
+  "ma_cau": "T1070000005744",
+  "dang_bai_id": "NDB03979",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt: đề gọi biểu thức, thay số",
+  "dang_bai_id_2": "NDB03989",
+  "ly_do_2": "thay số vào đa thức"
+ },
+ {
+  "ma_cau": "T1070000005745",
+  "dang_bai_id": "NDB03993",
+  "chac": "cao",
+  "ly_do": "tìm nghiệm đa thức là tích có sẵn"
+ },
+ {
+  "ma_cau": "T1070000005747",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý a cộng trừ, b nghiệm bậc nhất",
+  "dang_bai_id_2": "NDB03991",
+  "ly_do_2": "ý b nghiệm 8x-8",
+  "y": [
+   "NDB03996",
+   "NDB03991"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005748",
+  "dang_bai_id": "NDB04000",
+  "chac": "cao",
+  "ly_do": "rút gọn tích đa thức trừ tích"
+ },
+ {
+  "ma_cau": "T1070000005749",
+  "dang_bai_id": "NDB04005",
+  "chac": "cao",
+  "ly_do": "đặt tính chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "T1070000005751",
+  "dang_bai_id": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm a,b để chia hết cho x^2+x+1"
+ },
+ {
+  "ma_cau": "T1070000005752",
+  "dang_bai_id": "NDB03988",
+  "chac": "cao",
+  "ly_do": "đọc hệ số cao nhất (phải sắp xếp)"
+ },
+ {
+  "ma_cau": "T1070000005753",
+  "dang_bai_id": "NDB03979",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt: đề gọi biểu thức, thay số",
+  "dang_bai_id_2": "NDB03989",
+  "ly_do_2": "thay số vào đa thức"
+ },
+ {
+  "ma_cau": "T1070000005754",
+  "dang_bai_id": "NDB03993",
+  "chac": "cao",
+  "ly_do": "tìm nghiệm đa thức là tích có sẵn"
+ },
+ {
+  "ma_cau": "T1070000005756",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý a cộng trừ, b nghiệm bậc nhất",
+  "dang_bai_id_2": "NDB03991",
+  "ly_do_2": "ý b nghiệm 4x-10",
+  "y": [
+   "NDB03996",
+   "NDB03991"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005757",
+  "dang_bai_id": "NDB04000",
+  "chac": "cao",
+  "ly_do": "rút gọn tích đa thức trừ tích"
+ },
+ {
+  "ma_cau": "T1070000005758",
+  "dang_bai_id": "NDB04005",
+  "chac": "cao",
+  "ly_do": "đặt tính chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "T1070000005760",
+  "dang_bai_id": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm a,b để chia hết cho x^2-9"
+ },
+ {
+  "ma_cau": "T1070000005763",
+  "dang_bai_id": "NDB04002",
+  "chac": "vua",
+  "ly_do": "(e) nghi đề lỗi: nhân ra 2x^2+6x-5=0 không còn bậc nhất, nghiệm vô tỉ"
+ },
+ {
+  "ma_cau": "T1070000005764",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý b trừ đa thức, a sắp xếp phụ",
+  "y": [
+   "NDB03986",
+   "NDB03996"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005765",
+  "dang_bai_id": "NDB04005",
+  "chac": "cao",
+  "ly_do": "đặt tính chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "T1070000005766",
+  "dang_bai_id": "NDB04012",
+  "chac": "cao",
+  "ly_do": "tìm a để chia hết cho x-5"
+ },
+ {
+  "ma_cau": "T1070000005768",
+  "dang_bai_id": "NDB04014",
+  "chac": "cao",
+  "ly_do": "quan hệ hệ số suy ra f(1).f(-2)<=0"
+ },
+ {
+  "ma_cau": "T1070000005769",
+  "dang_bai_id": "NDB03982",
+  "chac": "cao",
+  "ly_do": "hệ số của một đơn thức"
+ },
+ {
+  "ma_cau": "T1070000005770",
+  "dang_bai_id": "NDB03983",
+  "chac": "cao",
+  "ly_do": "lũy thừa đơn thức rồi nhân đơn thức"
+ },
+ {
+  "ma_cau": "T1070000005773",
+  "dang_bai_id": "NDB03997",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý c tìm H từ K=H+P, b cộng",
+  "dang_bai_id_2": "NDB03995",
+  "ly_do_2": "ý b cộng hai đa thức",
+  "y": [
+   "NDB03989",
+   "NDB03995",
+   "NDB03997"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005774",
+  "dang_bai_id": "NDB03991",
+  "chac": "cao",
+  "ly_do": "tìm nghiệm ax+b"
+ },
+ {
+  "ma_cau": "T1070000005775",
+  "dang_bai_id": "NDB03993",
+  "chac": "cao",
+  "ly_do": "đa thức đã là tích, x^2+3 vô nghiệm, 4x^2-25 dạng x^2=k"
+ },
+ {
+  "ma_cau": "T1070000005776",
+  "dang_bai_id": "NDB03993",
+  "chac": "vua",
+  "ly_do": "(a) đặt nhân tử chung x^2 nhưng thừa số còn 27x^3+1 cần x^3=k, không phải x^2=k"
+ },
+ {
+  "ma_cau": "T1070000005777",
+  "dang_bai_id": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "T1070000005778",
+  "dang_bai_id": "NDB04006",
+  "chac": "cao",
+  "ly_do": "thương cộng tích đa thức: chia trước rồi thu gọn"
+ },
+ {
+  "ma_cau": "T1070000005779",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: từ bất đẳng thức giữa hệ số suy ra một trong các giá trị P(a) dương; lập tổ hợp P(-1),P(2),P(-3) triệt c"
+ },
+ {
+  "ma_cau": "T1070000005781",
+  "dang_bai_id": "NDB03979",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt: đề gọi biểu thức, kí hiệu f(x)",
+  "dang_bai_id_2": "NDB03989",
+  "ly_do_2": "thay số vào đa thức"
+ },
+ {
+  "ma_cau": "T1070000005782",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "tìm bậc đa thức"
+ },
+ {
+  "ma_cau": "T1070000005785",
+  "dang_bai_id": "NDB03998",
+  "chac": "cao",
+  "ly_do": "đơn thức nhân đa thức"
+ },
+ {
+  "ma_cau": "T1070000005787",
+  "dang_bai_id": "NDB04005",
+  "chac": "cao",
+  "ly_do": "đặt tính chia đa thức cho đa thức"
+ },
+ {
+  "ma_cau": "T1070000005788",
+  "dang_bai_id": "NDB04002",
+  "chac": "cao",
+  "ly_do": "tìm x, nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "T1070000005790",
+  "dang_bai_id": "NDB03996",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: ý a cộng trừ, b nghiệm x^2-9",
+  "dang_bai_id_2": "NDB03992",
+  "ly_do_2": "ý b nghiệm dạng ax^2+c",
+  "y": [
+   "NDB03996",
+   "NDB03992"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005792",
+  "dang_bai_id": "NDB03987",
+  "chac": "cao",
+  "ly_do": "bậc đa thức, hạng tử bậc cao triệt tiêu"
+ }
+]

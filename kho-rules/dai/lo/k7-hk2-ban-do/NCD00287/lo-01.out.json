@@ -1,0 +1,543 @@
+[
+ {
+  "ma_cau": "ntc25-001",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số chẵn"
+ },
+ {
+  "ma_cau": "ntc25-002",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, chia hết 2 và 3"
+ },
+ {
+  "ma_cau": "ntc25-003",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "13 bóng đánh số, chia hết cho 5"
+ },
+ {
+  "ma_cau": "ntc25-026",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ số, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "ntc25-031",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ số, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "nt24-015",
+  "dang_bai_id": "NDB04024",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả có thể đồng xu"
+ },
+ {
+  "ma_cau": "nt24-016",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "viết biến cố số chấm chẵn thành tập hợp"
+ },
+ {
+  "ma_cau": "nt24-020",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "tập kết quả thuận lợi tổng chữ số 4"
+ },
+ {
+  "ma_cau": "nt24-030",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, chia 3 dư 1"
+ },
+ {
+  "ma_cau": "nt24-032",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, lớn hơn 2"
+ },
+ {
+  "ma_cau": "nt24-033",
+  "dang_bai_id": "NDB04033",
+  "chac": "cao",
+  "ly_do": "chọn học sinh theo nhóm nam/nữ, ý cuối xác suất",
+  "y": [
+   "NDB04024",
+   "NDB04033",
+   "NDB04033"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu12",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, mặt 5 chấm"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu13",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số chẵn"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu14",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số nguyên tố"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu15",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số chính phương"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu16",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, chia hết cho 3"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu17",
+  "dang_bai_id": "NDB04030",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: xúc xắc, lớn hơn 6 là biến cố không thể",
+  "dang_bai_id_2": "NDB04031",
+  "ly_do_2": "đề hỏi xác suất trên xúc xắc, có thể xếp dạng xúc xắc"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu18",
+  "dang_bai_id": "NDB04030",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: xúc xắc, nhỏ hơn 2023 là chắc chắn",
+  "dang_bai_id_2": "NDB04031",
+  "ly_do_2": "đề hỏi xác suất trên xúc xắc"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu19",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, không lớn hơn 2"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu20",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, không nhỏ hơn 4"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu21",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "viết tập kết quả thuận lợi: ước của 8"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu22",
+  "dang_bai_id": "NDB04025",
+  "chac": "vua",
+  "ly_do": "(e) đề in sai: không phương án nào đúng, đáp án E={2",
+  "y": [
+   "NDB05}"
+  ]
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu23",
+  "dang_bai_id": "NDB04033",
+  "chac": "cao",
+  "ly_do": "chọn học sinh theo khối lớp, một người"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu24",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một đồng xu, mặt ngửa"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu25",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "tập kết quả thuận lợi: tổng chữ số 4"
+ },
+ {
+  "ma_cau": "nt25-028",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "50 thẻ số, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "nt25-034",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "50 thẻ số, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "tl24-003",
+  "dang_bai_id": "NDB04024",
+  "chac": "cao",
+  "ly_do": "hỏi mấy kết quả có thể khi rút bút màu"
+ },
+ {
+  "ma_cau": "tl24-004",
+  "dang_bai_id": "NDB04030",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: chọn số trong 4 số, xác suất chia hết 5 là 0",
+  "dang_bai_id_2": "NDB04032",
+  "ly_do_2": "chọn một số trong tập đánh số"
+ },
+ {
+  "ma_cau": "tl24-005",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số chẵn"
+ },
+ {
+  "ma_cau": "tl24-016",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề",
+  "y": [
+   "NDB04027",
+   "NDB04027",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "tl24-023",
+  "dang_bai_id": "NDB04030",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt: số thập phân trong thẻ nguyên là biến cố không thể",
+  "dang_bai_id_2": "NDB04032",
+  "ly_do_2": "thẻ đánh số 1..20"
+ },
+ {
+  "ma_cau": "tl24-029",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..20, chia 3 dư 2"
+ },
+ {
+  "ma_cau": "tl24-030",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "tập kết quả thuận lợi chia 3 dư 2"
+ },
+ {
+  "ma_cau": "tl24-031",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "nêu kết quả thuận lợi rồi xác suất mặt 5 chấm",
+  "y": [
+   "NDB04025",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "tl24-032",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số nguyên tố"
+ },
+ {
+  "ma_cau": "T1070000002283",
+  "dang_bai_id": "NDB04023",
+  "chac": "cao",
+  "ly_do": "tập hợp kết quả có thể về màu thẻ"
+ },
+ {
+  "ma_cau": "T1070000002284",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, lớn hơn 4"
+ },
+ {
+  "ma_cau": "T1070000002286",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, nhỏ hơn 3"
+ },
+ {
+  "ma_cau": "T1070000002287",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số lẻ"
+ },
+ {
+  "ma_cau": "T1070000002298",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số chẵn"
+ },
+ {
+  "ma_cau": "T1070000002299",
+  "dang_bai_id": "NDB04023",
+  "chac": "cao",
+  "ly_do": "tập hợp kết quả có thể của xúc xắc"
+ },
+ {
+  "ma_cau": "T1070000002305",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "ý cuối nêu kết quả thuận lợi trên thẻ",
+  "y": [
+   "NDB04023",
+   "NDB04025",
+   "NDB04025",
+   "NDB04025"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002308",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "kết quả thuận lợi: lập phương hai chữ số"
+ },
+ {
+  "ma_cau": "T1070000002312",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "liệt kê kết quả rồi xác suất chia 3 dư 1",
+  "y": [
+   "NDB04023",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002313",
+  "dang_bai_id": "NDB04037",
+  "chac": "cao",
+  "ly_do": "hai người mỗi người một xúc xắc, hơn nhau đúng 3"
+ },
+ {
+  "ma_cau": "T1070000002318",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "5 bi đánh số, bi số 4"
+ },
+ {
+  "ma_cau": "T1070000002320",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "12 thẻ số, ý cuối xác suất chẵn",
+  "y": [
+   "NDB04024",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002321",
+  "dang_bai_id": "NDB04037",
+  "chac": "cao",
+  "ly_do": "hai người gieo hai xúc xắc, hiệu bằng 3"
+ },
+ {
+  "ma_cau": "T1070000002326",
+  "dang_bai_id": "NDB04023",
+  "chac": "cao",
+  "ly_do": "viết tập hợp kết quả có thể về màu bóng"
+ },
+ {
+  "ma_cau": "T1070000002327",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, số chia hết cho 2"
+ },
+ {
+  "ma_cau": "T1070000002329",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "hai ý xác suất trên một xúc xắc",
+  "y": [
+   "NDB04031",
+   "NDB04031"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002636",
+  "dang_bai_id": "NDB04023",
+  "chac": "cao",
+  "ly_do": "viết tập hợp kết quả có thể thẻ 1..15"
+ },
+ {
+  "ma_cau": "T1070000002637",
+  "dang_bai_id": "NDB04026",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "T1070000002638",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "thẻ 1..15, xác suất hợp số"
+ },
+ {
+  "ma_cau": "T1070000002639",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "tập kết quả thuận lợi: bội của 3"
+ },
+ {
+  "ma_cau": "T1070000002640",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "ý b,c xác suất trên dải số 2..14",
+  "y": [
+   "NDB04024",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002641",
+  "dang_bai_id": "NDB04038",
+  "chac": "cao",
+  "ly_do": "chọn hai bạn cùng lúc 4 nữ 3 nam"
+ },
+ {
+  "ma_cau": "T1070000002643",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "kết quả thuận lợi: số nguyên tố"
+ },
+ {
+  "ma_cau": "T1070000002644",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "lấy số trong 1..8, ước của 6"
+ },
+ {
+  "ma_cau": "T1070000002645",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "32 thẻ số, ý cuối xác suất",
+  "y": [
+   "NDB04024",
+   "NDB04025",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002670",
+  "dang_bai_id": "NDB04026",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "T1070000002671",
+  "dang_bai_id": "NDB04031",
+  "chac": "cao",
+  "ly_do": "một xúc xắc, chia 3 dư 1"
+ },
+ {
+  "ma_cau": "T1070000002676",
+  "dang_bai_id": "NDB04023",
+  "chac": "cao",
+  "ly_do": "viết tập hợp kết quả có thể 52 thẻ"
+ },
+ {
+  "ma_cau": "T1070000002677",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "52 thẻ số, chia hết cho 5"
+ },
+ {
+  "ma_cau": "T1070000002680",
+  "dang_bai_id": "NDB04024",
+  "chac": "cao",
+  "ly_do": "hỏi số phần tử tập kết quả có thể"
+ },
+ {
+  "ma_cau": "T1070000002681",
+  "dang_bai_id": "NDB04026",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "T1070000002682",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "5 thẻ số, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002686",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "nêu kết quả thuận lợi: số nguyên tố"
+ },
+ {
+  "ma_cau": "T1070000002687",
+  "dang_bai_id": "NDB04034",
+  "chac": "cao",
+  "ly_do": "bảng số lượng bút từng màu, chọn một bút"
+ },
+ {
+  "ma_cau": "T1070000002688",
+  "dang_bai_id": "NDB04023",
+  "chac": "cao",
+  "ly_do": "tập hợp kết quả có thể về màu"
+ },
+ {
+  "ma_cau": "T1070000002689",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "18 thẻ số, ý cuối xác suất",
+  "y": [
+   "NDB04024",
+   "NDB04025",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002708",
+  "dang_bai_id": "NDB04025",
+  "chac": "cao",
+  "ly_do": "kết quả thuận lợi: số nhỏ hơn 5"
+ },
+ {
+  "ma_cau": "T1070000002709",
+  "dang_bai_id": "NDB04032",
+  "chac": "cao",
+  "ly_do": "28 thẻ số, ý cuối xác suất",
+  "y": [
+   "NDB04023",
+   "NDB04025",
+   "NDB04032",
+   "NDB04032"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002713",
+  "dang_bai_id": "NDB04024",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả có thể của đồng xu"
+ }
+]

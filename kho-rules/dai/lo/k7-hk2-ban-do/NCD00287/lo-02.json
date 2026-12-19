@@ -1,0 +1,612 @@
+[
+ {
+  "ma_cau": "T1070000002714",
+  "loai": "tu_luan",
+  "de": "Một hộp có $7$ quả bóng có kích thước giống nhau và được đánh số lần lượt là $1$; $2$; $3$; $4$; $5$; $6$; $7$. Rút ngẫu nhiên một quả bóng trong hộp.\na) Viết tập hợp $M$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên quả bóng được rút ra.\nb) Tính xác suất của các biến cố:\n$A$: \"Rút được thẻ ghi số là số chẵn\";\n$B$: \"Rút được thẻ ghi số là số chia cho $5$ dư $2$\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kết quả có thể là các số ghi trên quả bóng; xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể vì các quả bóng đồng khả năng.\n\n**Bước 1.** Ý a: liệt kê mọi số ghi trên các quả bóng thành một tập hợp.\n\n**Bước 2.** Ý b: với mỗi biến cố, chọn trong tập hợp $M$ các số thoả điều kiện của biến cố đó.\n\n**Bước 3.** Ý b: lập tỉ số số kết quả thuận lợi trên tổng số kết quả có thể.\n\n**Chú ý:** số chia cho $5$ dư $2$ có dạng $5k+2$ nên phải xét cả số $2$ với $k=0$.\n\n**Phần 2. Trình bày**\n\na) Các kết quả có thể xảy ra là các số ghi trên quả b"
+ },
+ {
+  "ma_cau": "T1070000002716",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $5$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $4$; $5$, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ. Nêu những kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra?",
+  "lua_chon": [
+   "$5$",
+   "$1;2;3;4;5$",
+   "$1;2;3$",
+   "$1;2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kết quả có thể xảy ra của phép thử là mọi số có thể xuất hiện trên thẻ được rút ra.\n\n**Bước 1.** Xác định các số được ghi trên $5$ chiếc thẻ trong hộp.\n\n**Bước 2.** Nhận ra mỗi thẻ đều có thể được rút nên mỗi số đó đều là một kết quả có thể.\n\n**Bước 3.** So sánh danh sách đã liệt kê với từng phương án để chọn phương án đủ và đúng.\n\n**Chú ý:** phương án thiếu bất kì số nào trên thẻ đều chưa liệt kê đủ các kết quả có thể.\n\n**Phần 2. Trình bày**\n\nHộp có $5$ thẻ ghi các số khác nhau $1$; $2$; $3$; $4$; $5$.\nMỗi thẻ đều có thể được rút ra nên các kết quả có thể "
+ },
+ {
+  "ma_cau": "T1070000002717",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc cân đối và đồng chất một lần. Tập hợp các kết quả thuận lợi của biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số nguyên tố\" là:",
+  "lua_chon": [
+   "$\\{1;2;3;5\\}$",
+   "$\\{2;3;5\\}$",
+   "$\\{2;5;6\\}$",
+   "$\\{1;3;5\\}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kết quả thuận lợi của biến cố là những kết quả có thể thoả đúng điều kiện của biến cố đó.\n\n**Bước 1.** Liệt kê các số chấm có thể xuất hiện khi gieo một xúc xắc.\n\n**Bước 2.** Chọn trong các số đó những số là số nguyên tố.\n\n**Bước 3.** Viết các số vừa chọn thành một tập hợp rồi đối chiếu với các phương án.\n\n**Chú ý:** số $1$ không phải là số nguyên tố, còn $4$ và $6$ là hợp số.\n\n**Phần 2. Trình bày**\n\nCác số chấm có thể xuất hiện là $1$; $2$; $3$; $4$; $5$; $6$.\nTrong đó $2$; $3$; $5$ là số nguyên tố.\nSố $1$ không là số nguyên tố; $4=2.2$ và $6=2.3$ là hợp s"
+ },
+ {
+  "ma_cau": "T1070000002718",
+  "loai": "tu_luan",
+  "de": "Một hộp có $70$ chiếc thẻ cùng loại được đánh số từ $1$; $2$; $3$; $\\ldots$; $70$. Rút ngẫu nhiên một chiếc thẻ trong số đó.\na) Viết tập hợp $M$ gồm các kết quả có thể xảy ra đối với thẻ được rút ra.\nb) Xét biến cố: \"Số xuất hiện trên thẻ rút ra là số có hai chữ số\". Nêu những kết quả thuận lợi của biến cố đó.\nc) Xét biến cố: \"Số xuất hiện trên thẻ được rút ra là số có hai chữ số và tích các chữ số bằng $12$\". Tính xác suất của biến cố đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kết quả có thể là các số ghi trên thẻ; xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể vì các thẻ đồng khả năng.\n\n**Bước 1.** Ý a: liệt kê mọi số ghi trên các thẻ thành một tập hợp.\n\n**Bước 2.** Ý b: chọn trong tập hợp $M$ các số có đúng hai chữ số.\n\n**Bước 3.** Ý c: tìm các cặp chữ số có tích bằng $12$ rồi ghép thành số có hai chữ số không vượt quá $70$.\n\n**Bước 4.** Ý c: lập tỉ số số kết quả thuận lợi trên tổng số kết quả rồi rút gọn.\n\n**Chú ý:** chữ số chỉ là $0$ đến $9$, nên không thể tách $12=1.12$; phải kiểm tra từng số "
+ },
+ {
+  "ma_cau": "T1070000002721",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên viên xúc xắc một lần. Xét biến cố \"Mặt xuất hiện có số chấm là số lẻ\". Số các kết quả thuận lợi cho biến cố đó là:",
+  "lua_chon": [
+   "$2$",
+   "$3$",
+   "$6$",
+   "$4$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kết quả thuận lợi cho biến cố là những kết quả làm cho biến cố xảy ra trong các kết quả có thể của phép thử.\n\n**Bước 1.** Liệt kê các kết quả có thể xảy ra khi gieo một viên xúc xắc.\n\n**Bước 2.** Chọn trong đó những số chấm là số lẻ, tức là những kết quả làm biến cố xảy ra.\n\n**Bước 3.** Đếm các kết quả vừa chọn rồi đối chiếu với bốn phương án.\n\n**Chú ý:** chỉ đếm số kết quả thuận lợi chứ không tính xác suất của biến cố.\n\n**Phần 2. Trình bày**\n\nKhi gieo một viên xúc xắc, số chấm có thể là $1;2;3;4;5;6$.\nCác số chấm là số lẻ là $1;3;5$.\nVậy có $3$ kết quả thu"
+ },
+ {
+  "ma_cau": "T1070000002722",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 5 chiếc thẻ cùng loại, trong đó có 1 thẻ màu xanh; 2 thẻ màu vàng và 2 thẻ màu trắng. Rút ngẫu nhiên một thẻ trong hộp. Số kết quả có thể xảy ra đối với màu của thẻ được lấy ra là:",
+  "lua_chon": [
+   "$1$",
+   "$3$",
+   "$2$",
+   "$5$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** kết quả có thể xảy ra được xét theo đại lượng đề hỏi, ở đây là màu của thẻ, nên hai thẻ cùng màu chỉ cho một kết quả.\n\n**Bước 1.** Xác định đại lượng được quan sát sau khi rút thẻ là màu của thẻ.\n\n**Bước 2.** Liệt kê các màu khác nhau mà thẻ rút ra có thể mang.\n\n**Bước 3.** Đếm số màu đã liệt kê rồi đối chiếu với các phương án.\n\n**Chú ý:** không lấy số thẻ trong hộp làm số kết quả, vì nhiều thẻ có thể cùng màu.\n\n**Phần 2. Trình bày**\n\nMàu của thẻ rút ra có thể là xanh, vàng hoặc trắng.\nVậy có $3$ kết quả có thể xảy ra đối với màu của thẻ.\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002723",
+  "loai": "trac_nghiem",
+  "de": "Chọn ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn $20$. Xác suất của biến cố \"Số được chọn chia hết cho $5$ nhưng không chia hết cho $2$\" là:",
+  "lua_chon": [
+   "$0,1$",
+   "$0,2$",
+   "$2$",
+   "$1$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, khi các kết quả đồng khả năng.\n\n**Bước 1.** Liệt kê các số tự nhiên có hai chữ số nhỏ hơn $20$ để biết tổng số kết quả có thể.\n\n**Bước 2.** Chọn trong đó những số chia hết cho $5$ rồi loại các số chia hết cho $2$.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên tổng số kết quả rồi đổi ra số thập phân.\n\n**Chú ý:** xác suất luôn nằm trong khoảng từ $0$ đến $1$ nên các phương án lớn hơn $1$ bị loại ngay.\n\n**Phần 2. Trình bày**\n\nCác số tự nhiên có hai chữ số nhỏ hơn $20$ là $10;11;"
+ },
+ {
+  "ma_cau": "T1070000002724",
+  "loai": "tu_luan",
+  "de": "Trong hộp có các thẻ đồng chất đánh số lần lượt từ $1$ đến $12$. Rút ngẫu nhiên từ trong hộp một thẻ. Hãy tính xác suất của các biến cố sau:\na) $A$: \"Thẻ được rút ra ghi số nguyên tố\".\nb) $B$: \"Thẻ được rút ra ghi số chia cho $5$ dư $1$\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể, khi các thẻ được rút đồng khả năng.\n\n**Bước 1.** Xác định tổng số kết quả có thể xảy ra khi rút một thẻ từ hộp.\n\n**Bước 2.** Ý a: liệt kê các thẻ ghi số nguyên tố, chú ý số $1$ không là số nguyên tố, rồi đếm kết quả thuận lợi.\n\n**Bước 3.** Ý b: liệt kê các thẻ ghi số chia cho $5$ dư $1$ rồi đếm kết quả thuận lợi.\n\n**Bước 4.** Lập tỉ số số kết quả thuận lợi trên tổng số kết quả cho mỗi biến cố và rút gọn nếu được.\n\n**Chú ý:** số chia cho $5$ dư $1$ có dạng $5k+1$, bắt đầu từ số $"
+ },
+ {
+  "ma_cau": "T1070000003357",
+  "loai": "tu_luan",
+  "de": "Các bạn trong hai lớp dự đoán kết quả trận thi đấu kéo co của hai lớp $7A$ và $7B$ như sau: xác suất thắng của đội $A$ là $65\\%$, xác suất thua của đội $A$ là $30\\%$ và xác suất hoà là $5\\%$. Theo dự đoán trên, đội nào có khả năng thắng cao hơn?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đội $A$ thua nghĩa là đội $B$ thắng nên hai xác suất này cùng một trận.\n\n**Bước 1.** Xác định xác suất thắng của đội $A$ theo đề bài.\n\n**Bước 2.** Suy ra xác suất thắng của đội còn lại từ xác suất thua của đội $A$.\n\n**Bước 3.** So sánh hai xác suất để chọn đội có khả năng thắng cao hơn.\n\n**Phần 2. Trình bày**\n\nXác suất thắng của đội $A$ là $65\\%$.\n\nĐội $A$ thua tức là đội $B$ thắng nên xác suất thắng của đội $B$ là $30\\%$.\n\nVì $65\\%>30\\%$ nên đội $A$ có khả năng thắng cao hơn.\n\nVậy đội $A$ có khả năng thắng cao hơn."
+ },
+ {
+  "ma_cau": "T1070000004010",
+  "loai": "trac_nghiem",
+  "de": "Viết ngẫu nhiên một số tự nhiên từ 1, 2, 3, …, 14. Xét biến cố \"Số tự nhiên được viết ra là số chia hết cho 3\". Có bao nhiêu kết quả thuận lợi cho biến cố đó?",
+  "lua_chon": [
+   "5",
+   "4",
+   "3",
+   "15"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004011",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần, kết quả có thể xảy ra đối với mặt xuất hiện là mặt 1 chấm, mặt 2 chấm, mặt 3 chấm, mặt 4 chấm, mặt 5 chấm, mặt 6 chấm. Xét biến cố \"Mặt xuất hiện của xúc xắc có số chấm là số lẻ\" thì xác suất của biến cố này là:",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{5}{6}$.",
+   "$\\dfrac{1}{2}$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004012",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn 25.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số tự nhiên được viết ra.\nb) Tính xác suất của biến cố: \"Số tự nhiên được viết ra lớn hơn hoặc bằng 20\"."
+ },
+ {
+  "ma_cau": "T1070000004244",
+  "loai": "tu_luan",
+  "de": "Mỗi xúc xắc có $6$ mặt, số chấm ở mỗi mặt là một trong các số $1;2;3;4;5;6$. Gieo ngẫu nhiên xúc xắc một lần.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với mặt xúc xắc có số chấm nhỏ hơn $5$.\nb) Tính xác suất của các biến cố sau:\n$A$: “Số chấm xuất hiện mặt có số chấm lẻ”\n$B$: “Số chấm xuất hiện mặt có số chấm chia hết cho $3$”."
+ },
+ {
+  "ma_cau": "T1070000004247",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;...;10$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xác suất của biến cố “Số xuất hiện trên thẻ được rút ra là hợp số” bằng:",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{6}{10}$.",
+   "$\\dfrac{2}{5}$.",
+   "$\\dfrac{7}{10}$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004251",
+  "loai": "tu_luan",
+  "de": "Một hộp có $100$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ $1$ đến $100$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố\na) $A$: “Số xuất hiện trên thẻ được rút ra là số có một chữ số”.\nb) $B$: “Số xuất hiện trên thẻ được rút ra là số tròn chục”."
+ },
+ {
+  "ma_cau": "T1070000004285",
+  "loai": "trac_nghiem",
+  "de": "Trong các biến cố sau, biến cố nào là biến cố ngẫu nhiên?",
+  "lua_chon": [
+   "Gieo hai con xúc xắc $1$ lần, tổng số chấm xuất hiện trên hai con xúc xắc là $7$.",
+   "Tháng tư có $30$ ngày.",
+   "Gieo một con xúc xắc $1$ lần, số chấm xuất hiện trên mặt con xúc xắc là $7$.",
+   "Trong điều kiện thường nước sôi ở $100^\\circ C$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004405",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $10$ lá thăm có kích thước giống nhau và được đánh số từ $1$ đến $10$. Lấy ngẫu nhiên một lá thăm từ hộp. Xác suất của biến cố lấy được lá thăm ghi số $9$ là:",
+  "lua_chon": [
+   "$\\dfrac{1}{10}$.",
+   "$\\dfrac{9}{10}$.",
+   "$\\dfrac{10}{9}$.",
+   "$1$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000004409",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc được chế tạo cân đối. Tìm xác suất của biến cố \"Mặt xuất hiện của con xúc xắc có số chấm là số lẻ\"."
+ },
+ {
+  "ma_cau": "T1070000004417",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần rồi quan sát số chấm xuất hiện trên mặt con xúc xắc, biến cố nào sau đây là biến cố chắc chắn:",
+  "lua_chon": [
+   "\"Gieo được mặt có số chấm là số chẵn\"",
+   "\"Gieo được mặt có số chấm là số chia hết cho $3$\"",
+   "\"Gieo được mặt có số chấm là số không bé hơn $1$\"",
+   "\"Gieo được mặt có số chấm lớn hơn $2$\""
+  ]
+ },
+ {
+  "ma_cau": "T1070000004421",
+  "loai": "tu_luan",
+  "de": "Đội múa có $1$ bạn nam và $5$ bạn nữ, chọn ngẫu nhiên $1$ bạn để phỏng vấn (biết khả năng được chọn của mỗi bạn là như nhau). Hãy tính xác suất của biến cố bạn được chọn là nam."
+ },
+ {
+  "ma_cau": "T1070000004429",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $5$ cây bút xanh và $1$ cây bút đỏ. Lan chọn ngẫu nhiên $2$ cây bút từ hộp bút trên. Trong các biến cố sau, biến cố nào là biến cố chắc chắn?",
+  "lua_chon": [
+   "Hai bút lấy ra đều có màu xanh.",
+   "Hai bút lấy ra đều có màu đỏ.",
+   "Có ít nhất một cây bút xanh trong hai bút lấy ra.",
+   "Có một bút xanh và một bút đỏ"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004430",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $52$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1,2,3,\\ldots,51,52$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra là số chẵn\" là:",
+  "lua_chon": [
+   "$\\dfrac{1}{52}$",
+   "$\\dfrac{1}{2}$",
+   "$2$",
+   "$1$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004434",
+  "loai": "tu_luan",
+  "de": "Một hộp bút có $10$ chiếc bút gồm $5$ chiếc màu xanh, $3$ chiếc màu đen, $2$ chiếc màu đỏ. Lấy ra ngẫu nhiên $1$ chiếc bút từ hộp. Tính xác suất của các biến cố:\na. $A$: \"Chiếc bút lấy ra có màu đỏ\".\nb. $B$: \"Chiếc bút lấy ra có màu xanh hoặc đen\"."
+ },
+ {
+  "ma_cau": "T1070000004439",
+  "loai": "trac_nghiem",
+  "de": "Biến cố ngẫu nhiên là:",
+  "lua_chon": [
+   "Biến cố chắc chắn",
+   "Biến cố không thể",
+   "Biến cố luôn luôn xảy ra",
+   "Biến cố không thể biết trước là có xảy ra hay không."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005056",
+  "loai": "tu_luan",
+  "de": "Một con xúc xắc nhiều màu, số chấm ở mỗi mặt là một trong các số $1;2;3;4;5;6$. Gieo ngẫu nhiên con xúc xắc một lần. Tính xác suất của mỗi biến cố sau:\na) \"Mặt xuất hiện của xúc xắc có số chấm là ước của $6$\".\nb) \"Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho $5$ dư $1$\"."
+ },
+ {
+  "ma_cau": "T1070000005252",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 2 bi đỏ, 3 bi xanh và 1 bi vàng. Lấy ngẫu nhiên 2 bi. Biến cố nào sau đây là biến cố không thể?",
+  "lua_chon": [
+   "\"Lấy được 2 bi vàng.\"",
+   "\"Lấy được 1 bi đỏ và 1 bi xanh.\"",
+   "\"Lấy được 2 bi đỏ.\"",
+   "\"Lấy được 1 bi đỏ và 1 bi vàng.\""
+  ]
+ },
+ {
+  "ma_cau": "T1070000005739",
+  "loai": "tu_luan",
+  "de": "Một chiếc hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một số trong các số $1$; $2$; $3$; $4$; $\\dots$; $19$; $20$. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một chiếc thẻ trong hộp.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chia cho $2$ và $3$ đều có số dư là $1$”. Tính xác suất của biến cố đó."
+ },
+ {
+  "ma_cau": "T1070000005746",
+  "loai": "trac_nghiem",
+  "de": "Một túi đựng các quả cầu được ghi số $2$; $4$; $6$; $8$; $10$; $12$. Lấy ngẫu nhiên một quả cầu trong túi. Biến cố ngẫu nhiên là",
+  "lua_chon": [
+   "Lấy được quả cầu có ghi số $2$.",
+   "Lấy được quả cầu ghi số chia hết cho $2$.",
+   "Lấy được quả cầu ghi số $3$.",
+   "Lấy được quả cầu ghi số chia hết cho $11$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005750",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc đồng chất cân đối. Tìm xác suất của biến cố $A$: “Số chấm xuất hiện trên con xúc xắc nhỏ hơn $2$”."
+ },
+ {
+  "ma_cau": "T1070000005755",
+  "loai": "trac_nghiem",
+  "de": "Một túi đựng các tấm thẻ được ghi các số $1$; $3$; $5$; $7$; $9$; $11$. Lấy ngẫu nhiên một tấm thẻ trong túi. Biến cố không thể là",
+  "lua_chon": [
+   "Lấy được tấm thẻ có ghi số $3$.",
+   "Lấy được tấm thẻ ghi số chia hết cho $5$.",
+   "Lấy được tấm thẻ có ghi số lẻ.",
+   "Lấy được tấm thẻ có ghi số chẵn."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005759",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc đồng chất cân đối. Tìm xác suất của biến cố $A$: “Số chấm xuất hiện trên con xúc xắc nhỏ hơn $3$”."
+ },
+ {
+  "ma_cau": "T1070000005767",
+  "loai": "tu_luan",
+  "de": "Một hộp có $4$ tấm thẻ cùng kích thước được in số lần lượt là $6$; $7$; $8$; $9$. Rút ra ngẫu nhiên một thẻ từ hộp.\n$A$: “Thẻ rút ra ghi số chia hết cho $5$”\n$B$: “Thẻ rút ra ghi số chẵn”\n$C$: “Thẻ rút ra ghi số lớn hơn $5$”.\n1. Cho biết các biến cố sau là biến cố ngẫu nhiên, chắc chắn hay không thể.\n2. Tính xác suất của biến cố $C$."
+ },
+ {
+  "ma_cau": "T1070000005783",
+  "loai": "trac_nghiem",
+  "de": "Trong một hộp bút có $3$ bút xanh, $2$ bút đỏ và $1$ bút đen. Rút ngẫu nhiên $3$ bút từ hộp, biến cố nào sau đây là biến cố không thể?",
+  "lua_chon": [
+   "“Rút được $3$ bút xanh”.",
+   "“Rút được $2$ bút xanh và $1$ bút đỏ”.",
+   "“Rút được $3$ bút đỏ”.",
+   "“Rút được $1$ bút đỏ và $1$ bút đen và $1$ bút xanh”."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005784",
+  "loai": "trac_nghiem",
+  "de": "Một tổ của lớp $7B$ có $6$ học sinh nam và $6$ học sinh nữ. Giáo viên chọn ngẫu nhiên $1$ bạn lên bảng kiểm tra bài cũ. Biến cố $A$: “Chọn được một học sinh nữ”. Xác suất của biến cố $A$ là:",
+  "lua_chon": [
+   "$1$",
+   "$0$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{3}$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005794",
+  "loai": "trac_nghiem",
+  "de": "Lấy ngẫu nhiên một số từ các số $5$; $10$; $15$; $20$. Xác suất để lấy được số nguyên tố là",
+  "lua_chon": [
+   "$0$.",
+   "$1$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{4}$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005795",
+  "loai": "trac_nghiem",
+  "de": "Gieo một con xúc xắc được chế tạo cân đối. Biến cố “Số chấm xuất hiện trên con xúc xắc là $2$” là biến cố",
+  "lua_chon": [
+   "chắc chắn.",
+   "không thể.",
+   "ngẫu nhiên.",
+   "không thể ngẫu nhiên."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005799",
+  "loai": "tu_luan",
+  "de": "Đội múa có $1$ bạn nam và $5$ bạn nữ, Chọn $1$ bạn để phỏng vấn (biết khả năng được chọn của mỗi bạn là như nhau).\na) “Bạn được chọn là $1$ bạn nữ” có là biến cố chắc chắn không? vì sao?\nb) Hãy tính xác suất của biến cố bạn được chọn là nam."
+ },
+ {
+  "ma_cau": "nbkc25-005",
+  "loai": "tu_luan",
+  "de": "Một hộp có 12 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, 4,…12; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất thực nghiệm của \"biến cố số xuất hiện trên thẻ được rút ra là số nguyên tố\"."
+ },
+ {
+  "ma_cau": "nbkc25-013",
+  "loai": "tu_luan",
+  "de": "Một hộp có 12 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, 4,…12; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất thực nghiệm của \"biến cố số xuất hiện trên thẻ được rút ra là số chi hết cho 2\"."
+ },
+ {
+  "ma_cau": "nbkc25-020",
+  "loai": "tu_luan",
+  "de": "Một hộp có 12 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3, 4,…12; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất thực nghiệm của \"biến cố số xuất hiện trên thẻ được rút ra là số chi hết cho 3\"."
+ },
+ {
+  "ma_cau": "nt-gk24-Bài20a",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $10$ quả cầu đỏ được đánh số từ $1$ đến $10$ và $20$ quả cầu xanh được đánh số từ $1$ đến $20$. Lấy ngẫu nhiên một quả. Tìm xác suất để quả được chọn: Màu đỏ và ghi số chẵn.\n**Ghi chú:** đề in \"đến $10,20$ quả cầu xanh\" (thiếu chữ \"và\"); đã sửa thành \"đến $10$ và $20$ quả cầu xanh\". Áp dụng cho cả câu 20b.",
+  "dap_an": "$\\dfrac{1}{6}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** lấy ngẫu nhiên một quả thì mỗi quả có cùng khả năng được chọn, nên xác suất bằng số quả thuận lợi chia cho tổng số quả.\n\n**Bước 1.** Tính tổng số quả cầu trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Đếm các quả thoả mãn cả hai điều kiện: màu đỏ và ghi số chẵn.\n\n**Bước 3.** Lập tỉ số giữa số quả thuận lợi và tổng số quả rồi rút gọn.\n\n**Chú ý:** điều kiện \"màu đỏ và ghi số chẵn\" yêu cầu quả cầu thoả mãn đồng thời cả hai điều kiện.\n\n**Phần 2. Trình bày**\n\nTổng số quả cầu trong hộp là $10+20=30$ nên có $30$ kết quả có thể xảy ra và đồng khả năng.\n\nCác quả cầu"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài20b",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $10$ quả cầu đỏ được đánh số từ $1$ đến $10$ và $20$ quả cầu xanh được đánh số từ $1$ đến $20$. Lấy ngẫu nhiên một quả. Tìm xác suất để quả được chọn: Màu xanh hoặc ghi số lẻ.",
+  "dap_an": "$\\dfrac{5}{6}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** \"màu xanh hoặc ghi số lẻ\" gồm mọi quả thoả mãn ít nhất một điều kiện, nên không được đếm hai lần quả thoả mãn cả hai.\n\n**Bước 1.** Tính tổng số quả cầu trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Đếm tất cả quả cầu xanh, rồi đếm thêm các quả đỏ ghi số lẻ (những quả này chưa được đếm ở nhóm quả xanh).\n\n**Bước 3.** Cộng hai số đếm được rồi lập tỉ số với tổng số quả và rút gọn.\n\n**Chú ý:** quả xanh ghi số lẻ đã nằm trong nhóm quả xanh, không đếm lại.\n\n**Phần 2. Trình bày**\n\nTổng số quả cầu trong hộp là $10+20=30$ nên có $30$ kết quả có thể xảy ra và đồng kh"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài18",
+  "loai": "tu_luan",
+  "de": "Một hộp có $100$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;99;100$ (hai thẻ khác nhau ghi hai số khác nhau). Rút ngẫu nhiên một thẻ trong hộp. Hãy tính xác suất của biến cố: “Số trên thẻ được rút ra là số có tổng các chữ số bằng $9$”.\n**Ghi chú:** đề in \"Rút nhẫu nhiên\" và thiếu dấu ngoặc đóng sau \"$100$\"; đã sửa thành \"Rút ngẫu nhiên\" và thêm dấu ngoặc đóng.",
+  "dap_an": "$\\dfrac{1}{10}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên cần đếm các số từ $1$ đến $100$ có tổng các chữ số bằng $9$.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số có một chữ số và các số có hai chữ số có tổng các chữ số bằng $9$, rồi xét riêng số $100$.\n\n**Bước 3.** Đếm số thẻ thuận lợi rồi lập tỉ số với tổng số thẻ và rút gọn.\n\n**Phần 2. Trình bày**\n\nHộp có $100$ thẻ nên có $100$ kết quả có thể xảy ra và đồng khả năng.\n\nSố có một chữ số và có tổng các chữ số bằng $9$: $9$.\n\nCác số có hai chữ số và"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài19",
+  "loai": "tu_luan",
+  "de": "Một hộp có chứa bốn cái thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;4$. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên hai thẻ trong hộp. Tính xác suất của biến cố “Tích các số trên hai thẻ rút ra là số chẵn”.\n**Ghi chú:** đề in \"Tính xác xuất\" (sai chính tả); đã sửa thành \"Tính xác suất\".",
+  "dap_an": "$\\dfrac{5}{6}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** rút hai thẻ thì mỗi kết quả là một cặp hai số khác nhau, các cặp đồng khả năng; xác suất bằng số cặp thuận lợi chia cho tổng số cặp.\n\n**Bước 1.** Liệt kê tất cả các cặp hai số khác nhau từ $1;2;3;4$ và đếm số cặp.\n\n**Bước 2.** Tính tích của từng cặp rồi chọn các cặp có tích là số chẵn.\n\n**Bước 3.** Lập tỉ số giữa số cặp thuận lợi và tổng số cặp rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCác kết quả có thể xảy ra là các cặp: $(1;2),(1;3),(1;4),(2;3),(2;4),(3;4)$.\n\nCó $6$ kết quả có thể xảy ra và đồng khả năng.\n\nTích của các cặp lần lượt là: $2;3;4;6;8;12$.\n\nCác tích là số "
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5a",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố A: “Tổng các số gắn trên hai thanh gỗ lớn hơn $2$”.\n**Ghi chú:** đề in câu hỏi \"b) Tính xác suất của các biến cố A, B, C, D, E, F\" mà không có ý a; đã tách thành sáu câu 5a–5f ứng với sáu biến cố A–F.",
+  "dap_an": "1",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** lấy đồng thời hai thanh gỗ thì mỗi kết quả là một cặp hai số khác nhau, các cặp đồng khả năng; xác suất bằng số cặp thuận lợi chia cho tổng số cặp.\n\n**Bước 1.** Liệt kê tất cả các cặp hai số khác nhau lấy từ $1;2;3;4;5;6$ và đếm số cặp.\n\n**Bước 2.** Xét tổng của hai số trong từng cặp, đặc biệt tổng nhỏ nhất, để biết cặp nào thuận lợi.\n\n**Bước 3.** Lập tỉ số giữa số cặp thuận lợi và tổng số cặp rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nLấy đồng thời hai thanh gỗ nên các kết quả có thể xảy ra là các cặp số: $(1;2),(1;3),(1;4),(1;5),(1;6),(2;3),(2;4),(2;5),(2;6),(3;4),(3;5)"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5b",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố B: “Tích các số gắn trên hai thanh gỗ là bội của $7$”.\n**Ghi chú:** đề in \"là của $7$\" (thiếu chữ); hiểu là \"là bội của $7$\". Nếu hiểu là \"ước của $7$\" thì đáp số vẫn là $0$ (tích hai số khác nhau từ $1$ đến $6$ không bằng $1$ hay $7$).",
+  "dap_an": "0",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** tìm tích của từng cặp số có thể lấy được rồi xem có tích nào là bội của $7$ hay không; xác suất bằng số cặp thuận lợi chia cho tổng số cặp.\n\n**Bước 1.** Liệt kê tất cả các cặp hai số khác nhau từ $1$ đến $6$ và đếm số cặp.\n\n**Bước 2.** Tính tích của từng cặp rồi kiểm tra xem tích đó có chia hết cho $7$ không.\n\n**Bước 3.** Đếm số cặp thuận lợi rồi lập tỉ số với tổng số cặp.\n\n**Phần 2. Trình bày**\n\nCác kết quả có thể xảy ra là các cặp: $(1;2),(1;3),(1;4),(1;5),(1;6),(2;3),(2;4),(2;5),(2;6),(3;4),(3;5),(3;6),(4;5),(4;6),(5;6)$.\n\nCó $15$ kết quả có thể xảy ra và đồng kh"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5c",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố C: “Hiệu các số gắn trên hai thanh gỗ không nhỏ hơn $1$”.\n**Ghi chú:** hiệu hai số được hiểu là số lớn trừ số bé trong hai số gắn trên hai thanh gỗ.",
+  "dap_an": "1",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** hiệu của hai số được tính bằng số lớn trừ số bé, nên cần xem hiệu nhỏ nhất của hai số khác nhau là bao nhiêu.\n\n**Bước 1.** Liệt kê tất cả các cặp hai số khác nhau từ $1$ đến $6$ và đếm số cặp.\n\n**Bước 2.** Xét hiệu của hai số trong mỗi cặp (số lớn trừ số bé) để tìm hiệu nhỏ nhất.\n\n**Bước 3.** Kết luận có bao nhiêu cặp thuận lợi rồi lập tỉ số với tổng số cặp.\n\n**Phần 2. Trình bày**\n\nCác kết quả có thể xảy ra là các cặp: $(1;2),(1;3),(1;4),(1;5),(1;6),(2;3),(2;4),(2;5),(2;6),(3;4),(3;5),(3;6),(4;5),(4;6),(5;6)$.\n\nCó $15$ kết quả có thể xảy ra và đồng khả năng.\n\nHai số"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5d",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố D: “Tổng các số gắn trên hai thanh gỗ nhỏ hơn $12$”.",
+  "dap_an": "1",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** muốn biết mọi cặp có thoả mãn hay không, chỉ cần xét cặp có tổng lớn nhất.\n\n**Bước 1.** Liệt kê tất cả các cặp hai số khác nhau từ $1$ đến $6$ và đếm số cặp.\n\n**Bước 2.** Tìm cặp có tổng lớn nhất rồi so sánh tổng đó với $12$.\n\n**Bước 3.** Kết luận số cặp thuận lợi rồi lập tỉ số với tổng số cặp.\n\n**Phần 2. Trình bày**\n\nCác kết quả có thể xảy ra là các cặp: $(1;2),(1;3),(1;4),(1;5),(1;6),(2;3),(2;4),(2;5),(2;6),(3;4),(3;5),(3;6),(4;5),(4;6),(5;6)$.\n\nCó $15$ kết quả có thể xảy ra và đồng khả năng.\n\nHai số khác nhau nên tổng lớn nhất là $5+6=11<12$.\n\nDo đó cả $15$ kết q"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5e",
+  "loai": "tu_luan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố E: “Tích các số gắn trên hai thanh gỗ bằng $4$”.",
+  "dap_an": "$\\dfrac{1}{15}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** lấy đồng thời hai thanh gỗ thì hai số phải khác nhau, nên chỉ những cặp hai số khác nhau mới được xét.\n\n**Bước 1.** Liệt kê tất cả các cặp hai số khác nhau từ $1$ đến $6$ và đếm số cặp.\n\n**Bước 2.** Tìm các cặp có tích bằng $4$, nhớ rằng hai số trong cặp phải khác nhau.\n\n**Bước 3.** Lập tỉ số giữa số cặp thuận lợi và tổng số cặp.\n\n**Chú ý:** cặp $(2;2)$ có tích bằng $4$ nhưng không lấy được vì chỉ có một thanh gỗ gắn số $2$.\n\n**Phần 2. Trình bày**\n\nCác kết quả có thể xảy ra là các cặp: $(1;2),(1;3),(1;4),(1;5),(1;6),(2;3),(2;4),(2;5),(2;6),(3;4),(3;5),(3;6),(4;5),(4"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài5f",
+  "loai": "tu_luan",
+  "de": "Trong hộp có sáu thanh gỗ được gắn số từ $1$ đến $6$. Lấy ra ngẫu nhiên đồng thời hai thanh gỗ từ hộp trên. Tính xác suất của biến cố F: “Hai thanh gỗ lấy ra gắn số chẵn”.",
+  "dap_an": "$\\dfrac{1}{5}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** biến cố này xảy ra khi cả hai thanh gỗ lấy ra đều gắn số chẵn, nên chỉ xét các cặp gồm hai số chẵn khác nhau.\n\n**Bước 1.** Liệt kê tất cả các cặp hai số khác nhau từ $1$ đến $6$ và đếm số cặp.\n\n**Bước 2.** Tìm các số chẵn trong các số từ $1$ đến $6$ rồi lập các cặp gồm hai số chẵn khác nhau.\n\n**Bước 3.** Lập tỉ số giữa số cặp thuận lợi và tổng số cặp rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCác kết quả có thể xảy ra là các cặp: $(1;2),(1;3),(1;4),(1;5),(1;6),(2;3),(2;4),(2;5),(2;6),(3;4),(3;5),(3;6),(4;5),(4;6),(5;6)$.\n\nCó $15$ kết quả có thể xảy ra và đồng khả năng.\n\nC"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6a",
+  "loai": "tra_loi_ngan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố A: “Số xuất hiện trên thẻ nhỏ hơn $25$”.",
+  "dap_an": "1",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Tìm các thẻ có số thoả mãn điều kiện nêu ra rồi đếm số thẻ đó.\n\n**Bước 3.** Lập tỉ số giữa số thẻ thuận lợi và tổng số thẻ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nHộp có $20$ thẻ nên có $20$ kết quả có thể xảy ra và đồng khả năng.\n\nMọi số từ $1$ đến $20$ đều nhỏ hơn $25$ nên cả $20$ thẻ đều thuận lợi.\n\nXác suất của biến cố A là $\\dfrac{20}{20}=1$.\n\nVậy xác suất củ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6b",
+  "loai": "tra_loi_ngan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố B: “Số xuất hiện trên thẻ là số thập phân”.\n**Ghi chú:** các số ghi trên thẻ đều là số tự nhiên; \"số thập phân\" được hiểu là số có phần thập phân khác $0$ nên biến cố là biến cố không thể.",
+  "dap_an": "0",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** nếu không có thẻ nào thoả mãn thì biến cố là biến cố không thể và xác suất bằng $0$.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp và nhận xét các số ghi trên thẻ thuộc loại số nào.\n\n**Bước 2.** Kiểm tra xem có thẻ nào ghi số thập phân (có phần thập phân khác $0$) hay không.\n\n**Bước 3.** Lập tỉ số giữa số thẻ thuận lợi và tổng số thẻ.\n\n**Phần 2. Trình bày**\n\nHộp có $20$ thẻ nên có $20$ kết quả có thể xảy ra và đồng khả năng.\n\nCác số ghi trên thẻ là $1;2;\\ldots;20$ đều là số tự nhiên, không có số nào là số thập phân (có phần thập phân khác $0$).\n\nNên có $0$ thẻ thuận l"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6c",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố C: “Số xuất hiện trên thẻ nhỏ hơn $20$”.",
+  "dap_an": "$\\dfrac{19}{20}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Tìm các thẻ có số nhỏ hơn $20$ và đếm số thẻ đó, chú ý số $20$ không được tính.\n\n**Bước 3.** Lập tỉ số giữa số thẻ thuận lợi và tổng số thẻ rồi rút gọn.\n\n**Chú ý:** \"nhỏ hơn $20$\" không bao gồm số $20$.\n\n**Phần 2. Trình bày**\n\nHộp có $20$ thẻ nên có $20$ kết quả có thể xảy ra và đồng khả năng.\n\nCác thẻ có số nhỏ hơn $20$ là các thẻ ghi $1;2;\\ldots;19$, nên có $"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6d",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố D: “Số xuất hiện trên thẻ lớn hơn $17$”.",
+  "dap_an": "$\\dfrac{3}{20}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số lớn hơn $17$ trong các số từ $1$ đến $20$ rồi đếm, chú ý số $17$ không được tính.\n\n**Bước 3.** Lập tỉ số giữa số thẻ thuận lợi và tổng số thẻ rồi rút gọn.\n\n**Chú ý:** \"lớn hơn $17$\" không bao gồm số $17$.\n\n**Phần 2. Trình bày**\n\nHộp có $20$ thẻ nên có $20$ kết quả có thể xảy ra và đồng khả năng.\n\nCác thẻ có số lớn hơn $17$ là các thẻ ghi $18;19;2"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6e",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố E: “Số xuất hiện trên thẻ là số lẻ”.",
+  "dap_an": "$\\dfrac{1}{2}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số lẻ trong các số từ $1$ đến $20$ rồi đếm.\n\n**Bước 3.** Lập tỉ số giữa số thẻ thuận lợi và tổng số thẻ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nHộp có $20$ thẻ nên có $20$ kết quả có thể xảy ra và đồng khả năng.\n\nCác thẻ ghi số lẻ là $1;3;5;7;9;11;13;15;17;19$, nên có $10$ kết quả thuận lợi.\n\nXác suất của biến cố E là $\\dfrac{10}{20}=\\dfrac{1}{2}$.\n\nVậ"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6f",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố F: “Số xuất hiện trên thẻ là số chia hết cho $4$”.",
+  "dap_an": "$\\dfrac{1}{4}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số chia hết cho $4$ trong các số từ $1$ đến $20$ rồi đếm.\n\n**Bước 3.** Lập tỉ số giữa số thẻ thuận lợi và tổng số thẻ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nHộp có $20$ thẻ nên có $20$ kết quả có thể xảy ra và đồng khả năng.\n\nCác thẻ ghi số chia hết cho $4$ là $4;8;12;16;20$, nên có $5$ kết quả thuận lợi.\n\nXác suất của biến cố F là $\\dfrac{5}{20}=\\dfr"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6g",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố G: “Số xuất hiện trên thẻ là số nguyên tố”.",
+  "dap_an": "$\\dfrac{2}{5}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** rút ngẫu nhiên một thẻ thì mỗi thẻ có cùng khả năng được rút, nên xác suất bằng số thẻ thuận lợi chia cho tổng số thẻ.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số nguyên tố trong các số từ $1$ đến $20$ rồi đếm, chú ý số $1$ không phải số nguyên tố.\n\n**Bước 3.** Lập tỉ số giữa số thẻ thuận lợi và tổng số thẻ rồi rút gọn.\n\n**Chú ý:** số $1$ không phải là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nHộp có $20$ thẻ nên có $20$ kết quả có thể xảy ra và đồng khả năng.\n\nCác số nguyên tố từ $1$ đến $20$ là $2;3;5;7;11;1"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài6h",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;2;3;\\ldots;19;20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố H: “Số xuất hiện trên thẻ là số chia hết cho cả $2$ và $3$”.",
+  "dap_an": "$\\dfrac{3}{20}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** số chia hết cho cả $2$ và $3$ là số chia hết cho $6$, nên chỉ cần liệt kê các bội của $6$ trong các số trên thẻ.\n\n**Bước 1.** Xác định tổng số thẻ trong hộp, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Đổi điều kiện \"chia hết cho cả $2$ và $3$\" thành \"chia hết cho $6$\" rồi liệt kê các số thoả mãn từ $1$ đến $20$.\n\n**Bước 3.** Lập tỉ số giữa số thẻ thuận lợi và tổng số thẻ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nHộp có $20$ thẻ nên có $20$ kết quả có thể xảy ra và đồng khả năng.\n\nSố chia hết cho cả $2$ và $3$ là số chia hết cho $6$ (vì $2$ và $3$ nguyên tố cùng nhau).\n"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7a",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất của biến cố A: “tổng $2$ lần gieo được kết quả bằng $11$”.\n**Ghi chú:** kết quả của hai lần gieo là cặp số có thứ tự (lần $1$; lần $2$), có $36$ kết quả; áp dụng cho cả bốn câu 7a–7d.",
+  "dap_an": "$\\dfrac{1}{18}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** gieo hai lần thì mỗi kết quả là một cặp số chấm có thứ tự, cả $36$ cặp đồng khả năng; xác suất bằng số cặp thuận lợi chia cho $36$.\n\n**Bước 1.** Lập bảng hoặc liệt kê các cặp (lần $1$; lần $2$) rồi đếm tổng số cặp.\n\n**Bước 2.** Tìm các cặp có tổng bằng $11$, nhớ xét cả hai thứ tự của mỗi cặp.\n\n**Bước 3.** Lập tỉ số giữa số cặp thuận lợi và tổng số cặp rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nMỗi lần gieo có $6$ kết quả nên gieo hai lần có $6.6=36$ kết quả có thể xảy ra và đồng khả năng, mỗi kết quả là một cặp (lần $1$; lần $2$).\n\nCác cặp có tổng bằng $11$ là $(5;6)$ và "
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7b",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất của biến cố B: “tích $2$ lần gieo được kết quả là số chẵn”.",
+  "dap_an": "$\\dfrac{3}{4}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** tích của hai số là số lẻ chỉ khi cả hai số đều lẻ, nên đếm các cặp có tích lẻ rồi lấy phần còn lại trong $36$ cặp.\n\n**Bước 1.** Xác định tổng số kết quả có thể xảy ra khi gieo hai lần, mỗi kết quả là một cặp số có thứ tự.\n\n**Bước 2.** Đếm số cặp có cả hai số đều lẻ, đó là các cặp có tích lẻ.\n\n**Bước 3.** Lấy tổng số cặp trừ số cặp có tích lẻ để được số cặp có tích chẵn rồi lập tỉ số.\n\n**Phần 2. Trình bày**\n\nGieo hai lần có $6.6=36$ kết quả có thể xảy ra và đồng khả năng.\n\nTích hai số là số lẻ khi và chỉ khi cả hai số đều lẻ; mỗi lần gieo có $3$ số lẻ ($1;3;5$) nên c"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7c",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất của biến cố C: “tổng $2$ lần gieo được kết quả là số lẻ”.",
+  "dap_an": "$\\dfrac{1}{2}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** tổng hai số là số lẻ khi một số chẵn và một số lẻ, nên đếm các cặp có một số chẵn và một số lẻ, xét cả hai thứ tự.\n\n**Bước 1.** Xác định tổng số kết quả có thể xảy ra khi gieo hai lần, mỗi kết quả là một cặp số có thứ tự.\n\n**Bước 2.** Đếm số cặp có lần một chẵn lần hai lẻ và số cặp có lần một lẻ lần hai chẵn.\n\n**Bước 3.** Cộng hai số đếm được rồi lập tỉ số với tổng số cặp và rút gọn.\n\n**Phần 2. Trình bày**\n\nGieo hai lần có $6.6=36$ kết quả có thể xảy ra và đồng khả năng.\n\nTổng hai số là số lẻ khi một số chẵn và một số lẻ.\n\nCó $3.3=9$ cặp (chẵn; lẻ) và $3.3=9$ cặp (l"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài7d",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất của biến cố D: “tổng $2$ lần gieo được kết quả là số không nhỏ hơn $10$”.",
+  "dap_an": "$\\dfrac{1}{6}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** \"không nhỏ hơn $10$\" nghĩa là lớn hơn hoặc bằng $10$, nên tổng bằng $10$ vẫn được tính.\n\n**Bước 1.** Xác định tổng số kết quả có thể xảy ra khi gieo hai lần, mỗi kết quả là một cặp số có thứ tự.\n\n**Bước 2.** Liệt kê các cặp có tổng bằng $10$, bằng $11$ và bằng $12$, nhớ xét cả hai thứ tự.\n\n**Bước 3.** Đếm số cặp thuận lợi rồi lập tỉ số với tổng số cặp và rút gọn.\n\n**Chú ý:** \"không nhỏ hơn $10$\" bao gồm cả tổng bằng $10$.\n\n**Phần 2. Trình bày**\n\nGieo hai lần có $6.6=36$ kết quả có thể xảy ra và đồng khả năng.\n\nCác cặp có tổng bằng $10$: $(4;6),(5;5),(6;4)$.\n\nCác cặp"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8a",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố A: “số được chọn là số chẵn”.",
+  "dap_an": "$\\dfrac{1}{2}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** các số nguyên dương không lớn hơn $30$ là các số từ $1$ đến $30$, mỗi số có cùng khả năng được chọn.\n\n**Bước 1.** Xác định các số nguyên dương không lớn hơn $30$ và đếm xem có bao nhiêu số, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Liệt kê các số chẵn trong các số đó rồi đếm.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCác số nguyên dương không lớn hơn $30$ là $1;2;3;\\ldots;30$, có $30$ kết quả có thể xảy ra và đồng khả năng.\n\nCác số chẵn là $2;4;6;\\ldots;30$, có $(30-2):2+1=15$ số, nên có $15$ kết quả "
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8b",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố B: “số được chọn là số nguyên tố”.",
+  "dap_an": "$\\dfrac{1}{3}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** các số nguyên dương không lớn hơn $30$ là các số từ $1$ đến $30$, mỗi số có cùng khả năng được chọn.\n\n**Bước 1.** Xác định số kết quả có thể xảy ra là $30$ số từ $1$ đến $30$.\n\n**Bước 2.** Liệt kê các số nguyên tố trong các số đó rồi đếm, chú ý số $1$ không phải số nguyên tố.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n\n**Chú ý:** số $1$ không phải là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nCó $30$ kết quả có thể xảy ra và đồng khả năng: $1;2;3;\\ldots;30$.\n\nCác số nguyên tố từ $1$ đến $30$ là $2;3;5;7;11;13;17;19;23;29$, nên có $10"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8c",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố C: “số được chọn là chia hết cho $3$”.",
+  "dap_an": "$\\dfrac{1}{3}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** các số nguyên dương không lớn hơn $30$ là các số từ $1$ đến $30$, mỗi số có cùng khả năng được chọn.\n\n**Bước 1.** Xác định số kết quả có thể xảy ra là $30$ số từ $1$ đến $30$.\n\n**Bước 2.** Liệt kê các số chia hết cho $3$ trong các số đó rồi đếm.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCó $30$ kết quả có thể xảy ra và đồng khả năng: $1;2;3;\\ldots;30$.\n\nCác số chia hết cho $3$ là $3;6;9;\\ldots;30$, có $30:3=10$ số, nên có $10$ kết quả thuận lợi.\n\nXác suất của biến cố C là $\\dfrac{10}{30}=\\dfrac{1}{3}$.\n\n"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8d",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố D: “số được chọn là số nhỏ hơn $5$”.",
+  "dap_an": "$\\dfrac{2}{15}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** các số nguyên dương không lớn hơn $30$ là các số từ $1$ đến $30$, mỗi số có cùng khả năng được chọn.\n\n**Bước 1.** Xác định số kết quả có thể xảy ra là $30$ số từ $1$ đến $30$.\n\n**Bước 2.** Liệt kê các số nguyên dương nhỏ hơn $5$ rồi đếm, chú ý số $5$ không được tính.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n\n**Chú ý:** \"nhỏ hơn $5$\" không bao gồm số $5$ và số nguyên dương bắt đầu từ $1$.\n\n**Phần 2. Trình bày**\n\nCó $30$ kết quả có thể xảy ra và đồng khả năng: $1;2;3;\\ldots;30$.\n\nCác số nguyên dương nhỏ hơn $5$ là $1;2;3;4$, nên"
+ },
+ {
+  "ma_cau": "nt-gk24-Bài8e",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố E: “số được chọn là số không nhỏ hơn $28$”.",
+  "dap_an": "$\\dfrac{1}{10}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** \"không nhỏ hơn $28$\" nghĩa là lớn hơn hoặc bằng $28$, nên số $28$ vẫn được tính.\n\n**Bước 1.** Xác định số kết quả có thể xảy ra là $30$ số từ $1$ đến $30$.\n\n**Bước 2.** Liệt kê các số từ $1$ đến $30$ lớn hơn hoặc bằng $28$ rồi đếm.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n\n**Chú ý:** \"không nhỏ hơn $28$\" bao gồm cả số $28$.\n\n**Phần 2. Trình bày**\n\nCó $30$ kết quả có thể xảy ra và đồng khả năng: $1;2;3;\\ldots;30$.\n\nCác số không nhỏ hơn $28$ là $28;29;30$, nên có $3$ kết quả thuận lợi.\n\nXác suất của biến cố E là $\\dfrac{3}{30}=\\"
+ },
+ {
+  "ma_cau": "nt-gk24-Câu13",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có số chấm là số nguyên tố bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể của các kết quả đồng khả năng.\n\n**Bước 1.** Liệt kê sáu kết quả có thể xảy ra khi gieo xúc xắc một lần.\n\n**Bước 2.** Chọn trong các số chấm từ $1$ đến $6$ những số là số nguyên tố, chú ý số $1$ không phải số nguyên tố.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n\n**Chú ý:** số $1$ không phải là số nguyên tố.\n\n**Phần 2. Trình bày**\n\nKhi gieo xúc xắc một lần có $6$ kết quả có thể xảy ra và đồng khả năng: mặt $1$ chấm, $2$ chấm, $3$ chấm, $4$ chấm, $5$ ch"
+ },
+ {
+  "ma_cau": "nt-gk24-Câu14",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có số chấm là số chính phương bằng",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể của các kết quả đồng khả năng.\n\n**Bước 1.** Liệt kê sáu kết quả có thể xảy ra khi gieo xúc xắc một lần.\n\n**Bước 2.** Tìm trong các số chấm từ $1$ đến $6$ những số là bình phương của một số tự nhiên.\n\n**Bước 3.** Lập tỉ số giữa số kết quả thuận lợi và tổng số kết quả rồi rút gọn.\n\n**Chú ý:** số $1=1^2$ cũng là số chính phương.\n\n**Phần 2. Trình bày**\n\nKhi gieo xúc xắc một lần có $6$ kết quả có thể xảy ra và đồng khả năng: mặt $1$ chấm, $2$ chấm, $3$ chấm, $4$ chấm, $5$ chấm, $6$ chấm.\n\nCác "
+ },
+ {
+  "ma_cau": "nt-gk24-Câu20",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Biến cố nào dưới đây là biến cố chắc chắn?",
+  "lua_chon": [
+   "“Số chấm xuất hiện mặt trên xúc xắc là ước của $6$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc lớn hơn $1$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc nhỏ hơn $10$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc bằng $5$”."
+  ],
+  "dap_an": "C",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** biến cố chắc chắn là biến cố luôn xảy ra, tức là mọi kết quả có thể xảy ra đều thoả mãn biến cố.\n\n**Bước 1.** Liệt kê các kết quả có thể xảy ra khi gieo xúc xắc: các số chấm từ $1$ đến $6$.\n\n**Bước 2.** Với mỗi phương án, tìm xem có kết quả nào không thoả mãn điều kiện nêu ra hay không.\n\n**Bước 3.** Chọn phương án mà không có kết quả nào bị loại.\n\n**Phần 2. Trình bày**\n\nCác kết quả có thể xảy ra là $1;2;3;4;5;6$.\n\nPhương án A: ước của $6$ là $1;2;3;6$, số chấm $4$ và $5$ không thoả mãn nên không chắc chắn xảy ra.\n\nPhương án B: số chấm $1$ không lớn hơn $1$ nên không"
+ },
+ {
+  "ma_cau": "nt-gk24-Câu21",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Biến cố nào dưới đây là biến cố không thể?",
+  "lua_chon": [
+   "“Số chấm xuất hiện mặt trên xúc xắc là $6$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc là bội của $7$”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc là số chẵn”.",
+   "“Số chấm xuất hiện mặt trên xúc xắc lớn hơn $0$”."
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** biến cố không thể là biến cố không bao giờ xảy ra, tức là không có kết quả nào thoả mãn biến cố.\n\n**Bước 1.** Liệt kê các kết quả có thể xảy ra khi gieo xúc xắc: các số chấm từ $1$ đến $6$.\n\n**Bước 2.** Với mỗi phương án, tìm xem có ít nhất một kết quả thoả mãn điều kiện hay không.\n\n**Bước 3.** Chọn phương án mà không có kết quả nào thoả mãn.\n\n**Phần 2. Trình bày**\n\nCác kết quả có thể xảy ra là $1;2;3;4;5;6$.\n\nPhương án A: mặt $6$ chấm có thể xảy ra nên không phải biến cố không thể.\n\nPhương án B: bội của $7$ là $0;7;14;\\ldots$, không có số nào trong các số $1;2;3;4;"
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài6",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $\\ldots$; $19$; $20$, hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\nA: \"Số xuất hiện trên thẻ nhỏ hơn $25$\".\nB: \"Số xuất hiện trên thẻ là số thập phân\".\nC: \"Số xuất hiện trên thẻ nhỏ hơn $20$\".\nD: \"Số xuất hiện trên thẻ lớn hơn $17$\".\nE: \"Số xuất hiện trên thẻ là số lẻ\".\nF: \"Số xuất hiện trên thẻ là số chia hết cho $4$\".\nG: \"Số xuất hiện trên thẻ là số nguyên tố\".\nH: \"Số xuất hiện trên thẻ là số chia hết cho cả $2$ và $3$\".\n**Ghi chú:** biến cố B hiểu \"số thập phân\" là số có phần thập phân khác $0$; các số ghi trên thẻ đều là số tự nhiên nên biến cố B không thể xảy ra. Biến cố H dùng dấu hiệu: chia hết cho cả $2$ và $3$ là chia hết cho $6$.",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** các thẻ được rút đồng khả năng, nên xác suất của mỗi biến cố bằng số kết quả thuận lợi chia cho tổng số thẻ là $20$.\n\n**Bước 1.** Với mỗi biến cố, liệt kê các số trong dãy từ $1$ đến $20$ thoả mãn điều kiện, kể cả khi không có số nào hoặc có tất cả các số.\n\n**Bước 2.** Đếm số kết quả thuận lợi của từng biến cố.\n\n**Bước 3.** Lập tỉ số với $20$ rồi rút gọn.\n\n**Chú ý:** số $1$ không phải số nguyên tố; biến cố không thể xảy ra có xác suất $0$, biến cố chắc chắn xảy ra có xác suất $1$.\n\n**Phần 2. Trình bày**\n\nCó $20$ kết quả có thể xảy ra, đồng khả năng: các số từ $1$ đế"
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài7",
+  "loai": "tu_luan",
+  "de": "Gieo $2$ lần một con xúc xắc cân đối đồng chất. Tính xác suất các biến cố sau:\nA: \"Tổng $2$ lần gieo được kết quả bằng $11$\".\nB: \"Tích $2$ lần gieo được kết quả là số chẵn\".\nC: \"Tổng $2$ lần gieo được kết quả là số lẻ\".\nD: \"Tổng $2$ lần gieo được kết quả là số không nhỏ hơn $10$\".",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** gieo hai lần có $6.6=36$ kết quả đồng khả năng (mỗi kết quả là một cặp số chấm của lần một và lần hai); xác suất bằng số cặp thuận lợi chia cho $36$.\n\n**Bước 1.** Lập bảng có $6$ hàng, $6$ cột hoặc liệt kê các cặp số chấm có thể xảy ra, tổng cộng $36$ cặp.\n\n**Bước 2.** Biến cố A và D: liệt kê các cặp có tổng bằng $11$, và có tổng từ $10$ trở lên.\n\n**Bước 3.** Biến cố B: tích là số chẵn khi ít nhất một số chấm chẵn; dễ nhất là đếm các cặp có tích lẻ (cả hai số lẻ) rồi lấy tổng trừ đi.\n\n**Bước 4.** Biến cố C: tổng là số lẻ khi hai số chấm khác tính chẵn lẻ; đếm các cặ"
+ },
+ {
+  "ma_cau": "nbk-gk24-Bài8",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$. Tính xác suất của biến cố sau:\nA: \"Số được chọn là số chẵn\".\nB: \"Số được chọn là số nguyên tố\".\nC: \"Số được chọn là chia hết cho $3$\".\nD: \"Số được chọn là số nhỏ hơn $5$\".\nE: \"Số được chọn là số không nhỏ hơn $28$\".\n**Ghi chú:** dòng \"Chọn ngẫu nhiên một số nguyên dương không lớn hơn $30$\" đứng ngay trước \"Bài 8\" trong bản in; đã gắn làm lời dẫn của Bài 8 (không thuộc Bài 7).",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** các số từ $1$ đến $30$ được chọn đồng khả năng, nên xác suất bằng số kết quả thuận lợi chia cho $30$.\n\n**Bước 1.** Viết tập các kết quả có thể là các số nguyên dương từ $1$ đến $30$.\n\n**Bước 2.** Với mỗi biến cố, liệt kê hoặc đếm các số thoả mãn điều kiện.\n\n**Bước 3.** Lập tỉ số với $30$ rồi rút gọn.\n\n**Chú ý:** \"không nhỏ hơn $28$\" nghĩa là lớn hơn hoặc bằng $28$, nên phải kể cả số $28$.\n\n**Phần 2. Trình bày**\n\nCó $30$ kết quả có thể xảy ra, đồng khả năng: các số từ $1$ đến $30$.\nBiến cố A: các số chẵn là $2$; $4$; $\\ldots$; $30$, có $15$ kết quả thuận lợi.\nXác suấ"
+ },
+ {
+  "ma_cau": "nbk25-003",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tập hợp $B$ gồm các kết quả có thể xảy ra đối với mặt xuất hiện của xúc xắc.",
+  "lua_chon": [
+   "$B=\\{1\\text{ chấm}; 2\\text{ chấm}; 3\\text{ chấm}; 4\\text{ chấm}; 5\\text{ chấm}; 8\\text{ chấm}\\}$",
+   "$B=\\{1\\text{ chấm}; 2\\text{ chấm}; 3\\text{ chấm}; 4\\text{ chấm}; 5\\text{ chấm}; 7\\text{ chấm}\\}$.",
+   "$B=\\{1\\text{ chấm}; 2\\text{ chấm}; 3\\text{ chấm}; 4\\text{ chấm}; 5\\text{ chấm}; 6\\text{ chấm}\\}$.",
+   "$B=1\\text{ chấm}; 2\\text{ chấm}; 4\\text{ chấm}; 5\\text{ chấm}; 6\\text{ chấm}; 7\\text{ chấm}$."
+  ]
+ }
+]

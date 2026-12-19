@@ -1,0 +1,134 @@
+{
+ "T1070000002859": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000002860": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000002861": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000002862": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000002911": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000002912": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000002913": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000002914": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000005000": {
+  "dang": null,
+  "y": null,
+  "ly_do": "THIẾU DẠNG: đổi tỉ số của các số hữu tỉ về tỉ số của hai số nguyên"
+ },
+ "T1070000004023": {
+  "dang": "NDB04034",
+  "y": null,
+  "ly_do": "xác suất từ bảng số liệu"
+ },
+ "tl24-009": {
+  "dang": "NDB03993",
+  "y": null,
+  "ly_do": "tích bằng 0, hỏi số nghiệm"
+ },
+ "tl24-012": {
+  "dang": "NDB03993",
+  "y": [
+   "NDB03993",
+   "NDB03979"
+  ],
+  "ly_do": "tích bằng 0 rồi thay vào tính"
+ },
+ "T1070000005791": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: GTNN của tam thức bậc hai, nhóm GTLN, GTNN"
+ },
+ "T1070000003292": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: GTNN của phân thức"
+ },
+ "T1070000002295": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "T1070000003156": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "T1070000005061": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "cva25-020": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "cva25-022": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "T1070000002646": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "T1070000003103": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: bài khó riêng, không thuộc ba chủ đề"
+ },
+ "tl25-035": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: đa thức hai biến, lớp 8"
+ },
+ "nbk25-014": {
+  "dang": "TK4C",
+  "y": [
+   "TK5",
+   "TK4C",
+   "TK4C"
+  ],
+  "ly_do": ""
+ },
+ "T1070000004289": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: tìm x chỉ chuyển vế, học kì 1"
+ },
+ "T1070000003406": {
+  "dang": null,
+  "y": null,
+  "ly_do": "NGOAI: lời văn số hữu tỉ, học kì 1"
+ }
+}

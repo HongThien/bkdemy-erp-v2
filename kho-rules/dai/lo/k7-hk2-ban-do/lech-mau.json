@@ -1,0 +1,20 @@
+[
+ {
+  "ma_cau": "T1070000003518",
+  "may": "NDB04002",
+  "nguoi": "NDB00686",
+  "ly_do": "tìm x, nhân đa thức, bậc hai triệt tiêu còn bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000001758",
+  "may": "NDB04002",
+  "nguoi": "NDB00686",
+  "ly_do": "tìm x, nhân đa thức, bậc hai triệt tiêu"
+ },
+ {
+  "ma_cau": "T108000000555",
+  "may": "NDB03999",
+  "nguoi": "NDB00675",
+  "ly_do": "đa thức nhân đa thức"
+ }
+]

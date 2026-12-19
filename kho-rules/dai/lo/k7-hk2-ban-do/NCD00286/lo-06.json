@@ -1,0 +1,563 @@
+[
+ {
+  "ma_cau": "T1070000005024",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $P(x)=5x^6-6x^5+7x+8x^2+9$ là:",
+  "lua_chon": [
+   "$9$",
+   "$7$",
+   "$8$",
+   "$5$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005028",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $Q(x)=6x^4+7x^3-2x+\\dfrac{1}{2}x+3-5x^3+0,5x-10-8x^5$\nThu gọn và sắp xếp đa thức trên theo lũy thừa giảm dần của biến."
+ },
+ {
+  "ma_cau": "T1070000005029",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức: $A(x)=-2x^3+4x^2+5x-15$; $B(x)=2x^3-4x^2+\\dfrac{1}{3}x-1$\na) Tính $C(x)=A(x)+B(x)$ và $D(x)=A(x)-B(x)$.\nb) Tìm nghiệm của $C(x)$."
+ },
+ {
+  "ma_cau": "T1070000005054",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $2x-1$ là",
+  "lua_chon": [
+   "$2$.",
+   "$\\dfrac{1}{2}$.",
+   "$0$.",
+   "$\\dfrac{-1}{2}$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005055",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $2x^2-3x^3+1$ là",
+  "lua_chon": [
+   "$2$.",
+   "$3$.",
+   "$1$.",
+   "$5$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005057",
+  "loai": "tu_luan",
+  "de": "Bạn An dự định mua $10$ chiếc bút bi có giá $x$ đồng/chiếc và $5$ quyển vở có giá $y$ đồng/quyển.\na) Em hãy viết biểu thức đại số biểu thị số tiền bạn An sẽ trả.\nb) Biết $x=4500$; $y=9500$, bạn An mang theo $95000$ đồng. Hỏi An có đủ tiền để trả số bút và vở trên không?"
+ },
+ {
+  "ma_cau": "T1070000005058",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=x^2+3x-x^3+1$ và $Q(x)=3x-x^3+2$\na) Sắp xếp các đa thức trên theo số mũ giảm dần của biến. Xác định bậc, hệ số cao nhất, hệ số tự do của từng đa thức trên.\nb) Tính $M(x)=P(x)+Q(x)$; $N(x)=P(x)-Q(x)$.\nc) Tìm nghiệm của đa thức $N(x)$."
+ },
+ {
+  "ma_cau": "T1070000005059",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $3x^4\\left(x^2-x+\\dfrac{1}{3}\\right)$."
+ },
+ {
+  "ma_cau": "T1070000005170",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $2023x^3+20x^2+4x-15$ là bậc mấy?",
+  "lua_chon": [
+   "$1$.",
+   "$2$.",
+   "$0$.",
+   "$3$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005171",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $2x-8$ là.",
+  "lua_chon": [
+   "$4$.",
+   "$2$.",
+   "$0$.",
+   "$6$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005172",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của đa thức $P(x)=x^2-4x+4$ tại $x=2$ là",
+  "lua_chon": [
+   "$16$.",
+   "$4$.",
+   "$0$.",
+   "$-2$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005173",
+  "loai": "trac_nghiem",
+  "de": "Cho hai đa thức $f(x)=x+3$ và $g(x)=3x^3-2x+4$. So sánh $f(0)$ và $g(1)$.",
+  "lua_chon": [
+   "$f(0)=g(1)$.",
+   "$f(0)>g(1)$.",
+   "$f(0)\\geq g(1)$.",
+   "$f(0)<g(1)$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005174",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=2x^3-3x+5x^2+2+x$ và $Q(x)=-x^3-3x^2+2x+6-2x^2$\na) Thu gọn và sắp sếp các đa thức theo lũy thừa giảm dần của biến.\nb) Chỉ ra hệ số cao nhất, hệ số tự do, bậc của từng đa thức\nc) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$"
+ },
+ {
+  "ma_cau": "T1070000005175",
+  "loai": "tu_luan",
+  "de": "Cho 2 đa thức $A(x)=5x(x^2-2x+1)$ và $B(x)=(x-1)(x^2+x+1)$. Chứng minh rằng $x=1$ là nghiệm của 2 đa thức, $x=0$ là nghiệm của đa thức $A(x)$ nhưng không là nghiệm của đa thức $B(x)$."
+ },
+ {
+  "ma_cau": "T1070000005177",
+  "loai": "tu_luan",
+  "de": "Bạn Nam dự định mua 5 cốc trà sữa với giá $x$ đồng/cốc và 3 lọ sữa chua có giá $y$ đồng/lọ.\na) Viết biểu thức biểu thị số tiền mà bạn Nam phải trả?\nb) Bạn Nam mang theo $200000$ đồng. Số tiền này có đủ để mua lượng trà sữa và sữa chua không? Nếu giá tiền 1 cốc trà sữa là $30000$đ, giá tiền 1 lọ sữa chua là $15000$đ."
+ },
+ {
+  "ma_cau": "T1070000005178",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ xác định với mọi $x$ thỏa mãn: $x.f(x+2)=(x^2-9)f(x)$\na) Tính $f(5)$\nb) Chứng minh rằng: $f(x)$ có ít nhất 3 nghiệm."
+ },
+ {
+  "ma_cau": "T1070000005192",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$M(x)=-3x^2-2x^4-7x-2+5x-6$ và $N(x)=2x^4+3x^2+4x-5$\na) Thu gọn và sắp xếp đa thức $M(x)$.\nb) Tính $C(x)=M(x)+N(x)$.\nc) Tìm nghiệm của đa thức $C(x)$."
+ },
+ {
+  "ma_cau": "T1070000005247",
+  "loai": "trac_nghiem",
+  "de": "Diện tích hình chữ nhật có chiều dài $b(cm)$ và chiều rộng $7(cm)$ là",
+  "lua_chon": [
+   "$7b\\ (cm)$",
+   "$7b\\ cm^2$",
+   "$2(b+7)\\ (cm)$",
+   "$2(b+7)\\ cm^2$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005248",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $G(t)=t^3-2t^2+5$ tại $t=-1$ bằng",
+  "lua_chon": [
+   "$8$",
+   "$0$",
+   "$2$",
+   "$-8$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005249",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $H(x)=9x^5-4x^7+11x^3-6$ là",
+  "lua_chon": [
+   "$3$",
+   "$5$",
+   "$7$",
+   "$11$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005250",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào không phải đa thức một biến?",
+  "lua_chon": [
+   "$2x^2-5x+1$",
+   "$\\dfrac{4}{y}$",
+   "$7z^4-3$",
+   "$5u^3+u$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005251",
+  "loai": "trac_nghiem",
+  "de": "Số nào sau đây là nghiệm của đa thức $Q(x)=4x-20$ ?",
+  "lua_chon": [
+   "$5$",
+   "$-5$",
+   "$20$",
+   "$4$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005253",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$2x(x^2+3x-2)$"
+ },
+ {
+  "ma_cau": "T1070000005254",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$(x+3)(2x^2-x+5)$"
+ },
+ {
+  "ma_cau": "T1070000005255",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$(4x^3+4x^2-x-1):(2x+1)$"
+ },
+ {
+  "ma_cau": "T1070000005257",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $A(x)=6x^2-2x+1$ và $B(x)=-5x^2+4x-1$\na) Tính $P(x)=A(x)+B(x)$ và $Q(x)=A(x)-B(x)$\nb) Tìm nghiệm của đa thức $P(x)$."
+ },
+ {
+  "ma_cau": "T1070000005608",
+  "loai": "trac_nghiem",
+  "de": "Viết biểu thức đại số nào sau đây biểu thị chu vi hình chữ nhật có chiều dài bằng $5$ (cm) và chiều rộng bằng $x$ (cm).",
+  "lua_chon": [
+   "$5x$;",
+   "$5+x$;",
+   "$(5+x).2$;",
+   "$(5+x):2$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005611",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P=2x^3-3x+5x^2+2+x$\n$Q=-x^3-3x^2+2x+6-2x^2$\na) Thu gọn và sắp xếp các hạng tử của hai đa thức theo lũy thừa giảm dần.\nb) Tính $P+Q$ và $P-Q$."
+ },
+ {
+  "ma_cau": "T1070000005612",
+  "loai": "tu_luan",
+  "de": "Cho đa thức bậc hai $P(x)=ax^2+bx+c$. Trong đó: $a,b$ và $c$ là các số cho trước và $a\\ne 0$. Cho biết $a+b+c=0$. Giải thích tại sao $x=1$ là một nghiệm của đa thức $P(x)$?"
+ },
+ {
+  "ma_cau": "T1070000005698",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị nửa tổng của hai số $x$ và $y$ là",
+  "lua_chon": [
+   "$\\dfrac{x+y}{2}$.",
+   "$2(x+y)$.",
+   "$\\dfrac{x-y}{2}$.",
+   "$\\dfrac{x}{2}+y$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005699",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $A(x)=x^2-2x+1$ tại $x=-0,5$ là",
+  "lua_chon": [
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{-1}{4}$.",
+   "$\\dfrac{9}{4}$.",
+   "$\\dfrac{7}{4}$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005700",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $A(x)=5x^6+6x^5-x^4-3x^2+2$ là",
+  "lua_chon": [
+   "$5$.",
+   "$6$.",
+   "$2$.",
+   "$9$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005701",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $-2x^3+4x^2+2x^3-6x+1$ là:",
+  "lua_chon": [
+   "$3$.",
+   "$2$.",
+   "$1$.",
+   "$0$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005702",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A(x)=x^4+x^3-6x-3x^2-x^4+5$ và $B(x)=x^3+5x^2-6x+3$.\na) Thu gọn và sắp xếp đa thức $A(x)$ theo lũy thừa giảm dần của biến.\nb) Tìm đa thức $M(x)$ sao cho $M(x)=A(x)+B(x)$.\nc) Kiểm tra xem $x=0$; $x=1$; $x=-1$ có là nghiệm của đa thức $M(x)$ không?\nd) Tìm nghiệm của đa thức $N(x)$ biết $N(x)=A(x)-B(x)$."
+ },
+ {
+  "ma_cau": "T1070000005703",
+  "loai": "tu_luan",
+  "de": "Bác An đã mua $5$ chai dung dịch sát khuẩn và $3$ hộp khẩu trang. Biết rằng giá của mỗi chai dung dịch sát khuẩn là $80000$ đồng, giá của mỗi hộp khẩu trang là $x$ đồng.\na) Viết đa thức $F(x)$ biểu thị tổng số tiền bác An phải thanh toán.\nb) Tính giá tiền mỗi hộp khẩu trang biết bác An đã phải thanh toán $670000$ đồng."
+ },
+ {
+  "ma_cau": "T1070000005704",
+  "loai": "tu_luan",
+  "de": "Cho biết $(x-1)f(x)=(x+4)f(x+8)$ với mọi $x$. Chứng minh rằng $f(x)$ có ít nhất hai nghiệm."
+ },
+ {
+  "ma_cau": "T1070000005735",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu đơn thức trong các biểu thức sau $-x.\\dfrac{3}{4}.x^3$; $2+x$; $6x^2$; $x$; $\\dfrac{x}{x-1}$:",
+  "lua_chon": [
+   "$3$;",
+   "$4$;",
+   "$1$;",
+   "$2$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005736",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $x^3-x^2+7x-9$:",
+  "lua_chon": [
+   "$1$;",
+   "$2$;",
+   "$7$;",
+   "$3$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005737",
+  "loai": "trac_nghiem",
+  "de": "Tích của hai đơn thức $6x^2$ và $2x$ là:",
+  "lua_chon": [
+   "$-12x^3$;",
+   "$12x^3$;",
+   "$12x^2$;",
+   "$8x^3$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005741",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=x^2+x-x^4+6+3x^3$ và $Q(x)=2x^3-2x^4+x^5-2x$.\na) Sắp xếp các đa thức $P(x)$ và $Q(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $P(x)+Q(x)$; $P(x)-Q(x)$.\nc) Chứng tỏ $x=0$ không là nghiệm của đa thức $P(x)$ nhưng là nghiệm của đa thức $Q(x)$."
+ },
+ {
+  "ma_cau": "T1070000005743",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $B(x)=2x^3-3x^2+x-7x^4$ là:",
+  "lua_chon": [
+   "$-7$",
+   "$2$",
+   "$-3$",
+   "$4$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005744",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức: $2x^2-5x+1$ tại $x=2$ là:",
+  "lua_chon": [
+   "$1$",
+   "$2$",
+   "$-1$",
+   "$-2$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005745",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $P(x)=x(x-2)$ là",
+  "lua_chon": [
+   "$x=0$.",
+   "$x=2$.",
+   "$x=-2$",
+   "$x\\in\\{0;2\\}$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005747",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=3x^3-4x^2+5x-6$ và $Q(x)=-3x^3+4x^2+3x-2$.\na) Tính: $A(x)=P(x)+Q(x)$; $B(x)=P(x)-Q(x)$.\nb) Tìm nghiệm của $A(x)$."
+ },
+ {
+  "ma_cau": "T1070000005748",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $A=(x+3)(2x-1)-x(x-5)$."
+ },
+ {
+  "ma_cau": "T1070000005749",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3-4x^2+7x-6):(x-2)$."
+ },
+ {
+  "ma_cau": "T1070000005751",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $A(x)=x^3+ax^2+bx-5$ và $B(x)=x^2+x+1$. Tìm $a$ và $b$ để đa thức $A(x)$ chia hết cho đa thức $B(x)$."
+ },
+ {
+  "ma_cau": "T1070000005752",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $A(x)=x^4+4x^3+5x-2-x^5$ là:",
+  "lua_chon": [
+   "$4$",
+   "$5$",
+   "$-1$",
+   "$2$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005753",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức: $x^2-2x+1$ tại $x=-2$ là:",
+  "lua_chon": [
+   "$1$",
+   "$9$",
+   "$7$",
+   "$8$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005754",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức: $2x(x+1)$ là",
+  "lua_chon": [
+   "$x\\in\\{0;-1\\}$",
+   "$x=1$",
+   "$x=-1$",
+   "$x=0$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005756",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=2x^3-3x^2+5x-6$ và $Q(x)=-2x^3+3x^2-x-4$.\na) Tính: $A(x)=P(x)+Q(x)$; $B(x)=P(x)-Q(x)$.\nb) Tìm nghiệm của $A(x)$."
+ },
+ {
+  "ma_cau": "T1070000005757",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $A=(x+2)(x-1)-x(2x-5)$."
+ },
+ {
+  "ma_cau": "T1070000005758",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3+x^2-5x+3):(x-1)$."
+ },
+ {
+  "ma_cau": "T1070000005760",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $M(x)=3x^3+ax^2+bx+9$ và $N(x)=x^2-9$. Tìm $a$ và $b$ để đa thức $M(x)$ chia hết cho đa thức $N(x)$."
+ },
+ {
+  "ma_cau": "T1070000005763",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $(x+1).(x+3)+(x-2).(4+x)=0$."
+ },
+ {
+  "ma_cau": "T1070000005764",
+  "loai": "tu_luan",
+  "de": "Cho $A(x)=3x^4-x+1+2x^3+x^2$ và $B(x)=6+2x+3x^4+x^3$.\na) Sắp xếp các đa thức $A(x)$ và $B(x)$ theo luỹ thừa giảm dần của biến.\nb) Tính $A(x)-B(x)$."
+ },
+ {
+  "ma_cau": "T1070000005765",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính $(x^4-x^3+x^2+3x):(x^2-2x+3)$."
+ },
+ {
+  "ma_cau": "T1070000005766",
+  "loai": "tu_luan",
+  "de": "Tìm $a$ để $(x^3-5x^2+x-a)\\vdots(x-5)$."
+ },
+ {
+  "ma_cau": "T1070000005768",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$ (với $a$, $b$, $c$ là các hệ số, $x$ là biến). Chứng minh rằng nếu $5a-b+2c=0$ thì $f(1).f(-2)\\le 0$."
+ },
+ {
+  "ma_cau": "T1070000005769",
+  "loai": "trac_nghiem",
+  "de": "Hệ số của đơn thức $-5x^4$ là",
+  "lua_chon": [
+   "$-5$.",
+   "$5$.",
+   "$-x^5$.",
+   "$-5x$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005770",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $\\dfrac{1}{6}x^3.(-2x)^2$ là",
+  "lua_chon": [
+   "$-\\dfrac{2}{3}x^5$.",
+   "$\\dfrac{2}{3}x^5$.",
+   "$-\\dfrac{2}{3}x^6$.",
+   "$\\dfrac{2}{3}x^6$."
+  ]
+ },
+ {
+  "ma_cau": "T1070000005773",
+  "loai": "tu_luan",
+  "de": "Cho các đa thức: $P(x)=3x^5+5x^3-x-9$ và $K(x)=7x^5+x-3x^2-8x^3-4x^5+3x^2+5+5x^3$.\na) Tìm hệ số cao nhất của đa thức $P(x)$. Tính $P(1)$.\nb) Tính $P(x)+K(x)$.\nc) Tìm $H(x)$ biết $K(x)=H(x)+P(x)$."
+ },
+ {
+  "ma_cau": "T1070000005774",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $A(x)=\\dfrac{-2}{3}x+3$."
+ },
+ {
+  "ma_cau": "T1070000005775",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $B(x)=(x^2+3)(4x^2-25)$."
+ },
+ {
+  "ma_cau": "T1070000005776",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $C(x)=27x^5+x^2$."
+ },
+ {
+  "ma_cau": "T1070000005777",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $A(x)=-5x(2x^3-3x^2+x-4)$."
+ },
+ {
+  "ma_cau": "T1070000005778",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $B(x)=(6x^3+4x^2-6x):(2x)+(2x-1)(x^2+5)$."
+ },
+ {
+  "ma_cau": "T1070000005779",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=ax^2+bx+c$ và $9a+2b>0$. Chứng minh trong ba số $P(-1)$, $P(2)$, $P(-3)$ có ít nhất một số dương."
+ },
+ {
+  "ma_cau": "T1070000005781",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của biểu thức $f(x)=x^3-3x^2-1$ tại $x=1$ là:",
+  "lua_chon": [
+   "$0$",
+   "$-3$",
+   "$3$",
+   "$1$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005782",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $f(x)=6x^3+5x^4-8x^6-3x^2+2024$ là:",
+  "lua_chon": [
+   "$2024$",
+   "$6$",
+   "$4$",
+   "$3$"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005785",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $6x(x^2-2x+1)$."
+ },
+ {
+  "ma_cau": "T1070000005787",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3+5x^2+11x+10):(x+2)$."
+ },
+ {
+  "ma_cau": "T1070000005788",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết: $x.(2x-2)+2x.(11-x)=10$."
+ },
+ {
+  "ma_cau": "T1070000005790",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $A(x)=5x^2-7x+3$ và $B(x)=-4x^2+7x-12$.\na) Tính $P(x)=A(x)+B(x)$ và $Q(x)=A(x)-B(x)$.\nb) Tìm nghiệm của đa thức $P(x)$."
+ },
+ {
+  "ma_cau": "T1070000005792",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức là: $P(x)=3x^3-2x^2-3x^3+x+2024$",
+  "lua_chon": [
+   "$3$",
+   "$2$",
+   "$1$",
+   "$2024$"
+  ]
+ }
+]

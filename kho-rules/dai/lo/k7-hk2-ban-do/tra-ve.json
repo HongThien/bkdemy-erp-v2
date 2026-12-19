@@ -1,0 +1,20 @@
+[
+ {
+  "ma_cau": "tl25-035",
+  "tu": "NCD00286",
+  "ve": "NCD0015",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: K8 NCD0015x (đa thức nhiều biến x,y, cộng trừ rồi thay giá trị từ điều kiện bình phương)."
+ },
+ {
+  "ma_cau": "T1070000003406",
+  "tu": "NCD00286",
+  "ve": "NCD00151",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00151 (NDB00891, chỉ hỏi một số, giải bằng số học)"
+ },
+ {
+  "ma_cau": "T1070000004289",
+  "tu": "NCD00286",
+  "ve": "NCD00151",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00151 (tìm x chỉ số và x, chuyển vế)"
+ }
+]

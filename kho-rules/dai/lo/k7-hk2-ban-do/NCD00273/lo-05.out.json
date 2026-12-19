@@ -1,0 +1,446 @@
+[
+ {
+  "ma_cau": "T1070000004989",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; tỉ lệ với 5;7;9 viết dãy"
+ },
+ {
+  "ma_cau": "T1070000004990",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số tỉ lệ thuận, chọn công thức"
+ },
+ {
+  "ma_cau": "T1070000004991",
+  "dang_bai_id": "NDB03737",
+  "chac": "cao",
+  "ly_do": "tỉ lệ nghịch cho một cặp, hỏi hệ số"
+ },
+ {
+  "ma_cau": "T1070000004994",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/-10,5=-2/3"
+ },
+ {
+  "ma_cau": "T1070000004995",
+  "dang_bai_id": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương hai ẩn kèm biểu thức bậc nhất"
+ },
+ {
+  "ma_cau": "T1070000004996",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 11;14 kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000004999",
+  "dang_bai_id": "NDB03743",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt; dãy đơn giản, đặt k, CM đẳng thức bậc hai"
+ },
+ {
+  "ma_cau": "T1070000005000",
+  "dang_bai_id": "NDB03723",
+  "chac": "vua",
+  "ly_do": "(a) chỉ rút gọn tỉ số về số nguyên, không lập tỉ lệ thức"
+ },
+ {
+  "ma_cau": "T1070000005001",
+  "dang_bai_id": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương hai ẩn kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005002",
+  "dang_bai_id": "NDB03735",
+  "chac": "cao",
+  "ly_do": "bảng hai hàng tỉ lệ thuận, một ô trống"
+ },
+ {
+  "ma_cau": "T1070000005003",
+  "dang_bai_id": "NDB03737",
+  "chac": "cao",
+  "ly_do": "tỉ lệ nghịch cho một cặp, hỏi hệ số"
+ },
+ {
+  "ma_cau": "T1070000005005",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo (2x+3)/9=5/3"
+ },
+ {
+  "ma_cau": "T1070000005006",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "(x-2)/4=9/(x-2) nhân chéo"
+ },
+ {
+  "ma_cau": "T1070000005007",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "tìm hệ số, công thức, tính y (hai ý)",
+  "y": [
+   "NDB03733",
+   "NDB03733"
+  ]
+ },
+ {
+  "ma_cau": "T1070000005008",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 8;10;11 kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005009",
+  "dang_bai_id": "NDB03747",
+  "chac": "vua",
+  "ly_do": "(c) C#10 chưa chốt; dãy đối xứng vòng, tính tích biểu thức",
+  "dang_bai_id_2": "NDB03749",
+  "ly_do_2": "biến đổi trước"
+ },
+ {
+  "ma_cau": "T1070000005018",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số 3, chọn công thức"
+ },
+ {
+  "ma_cau": "T1070000005019",
+  "dang_bai_id": "NDB03737",
+  "chac": "cao",
+  "ly_do": "tỉ lệ nghịch cho một cặp, hỏi hệ số"
+ },
+ {
+  "ma_cau": "T1070000005025",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/8=9/6"
+ },
+ {
+  "ma_cau": "T1070000005026",
+  "dang_bai_id": "NDB03729",
+  "chac": "vua",
+  "ly_do": "(c) C#3 chưa chốt; 3x=2y dạng tích kèm hiệu",
+  "dang_bai_id_2": "NDB03726",
+  "ly_do_2": "đổi về dãy thương"
+ },
+ {
+  "ma_cau": "T1070000005027",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 39;42;45 kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005126",
+  "dang_bai_id": "NDB03723",
+  "chac": "cao",
+  "ly_do": "cặp tỉ số nào lập thành tỉ lệ thức"
+ },
+ {
+  "ma_cau": "T1070000005187",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/8=-3/6"
+ },
+ {
+  "ma_cau": "T1070000005188",
+  "dang_bai_id": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương hai ẩn kèm hiệu"
+ },
+ {
+  "ma_cau": "T1070000005189",
+  "dang_bai_id": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương ba ẩn kèm biểu thức bậc nhất"
+ },
+ {
+  "ma_cau": "T1070000005190",
+  "dang_bai_id": "NDB03731",
+  "chac": "cao",
+  "ly_do": "dãy thương kèm tổng bình phương"
+ },
+ {
+  "ma_cau": "T1070000005193",
+  "dang_bai_id": "NDB03747",
+  "chac": "vua",
+  "ly_do": "(c) C#10 chưa chốt; dãy đối xứng vòng, tính biểu thức",
+  "dang_bai_id_2": "NDB03749",
+  "ly_do_2": "biến đổi trước"
+ },
+ {
+  "ma_cau": "T1070000005194",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ tỉ lệ thức suy ra tích chéo"
+ },
+ {
+  "ma_cau": "T1070000005195",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho một cặp, tìm hệ số tỉ lệ thuận"
+ },
+ {
+  "ma_cau": "T1070000005196",
+  "dang_bai_id": "NDB03724",
+  "chac": "vua",
+  "ly_do": "(c) C#1 chưa chốt; từ tỉ lệ thức suy ra x/y"
+ },
+ {
+  "ma_cau": "T1070000005197",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo 6/x=3/5"
+ },
+ {
+  "ma_cau": "T1070000005198",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/12=-3/4"
+ },
+ {
+  "ma_cau": "T1070000005199",
+  "dang_bai_id": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương hai ẩn kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005200",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 7;8;9 kèm hiệu"
+ },
+ {
+  "ma_cau": "T1070000005245",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo y/28=7/-4"
+ },
+ {
+  "ma_cau": "T1070000005246",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ 5p=2q lập tỉ lệ thức"
+ },
+ {
+  "ma_cau": "T1070000005256",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 19;7;5 kèm tổng hiệu"
+ },
+ {
+  "ma_cau": "T1070000005606",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ tỉ lệ thức suy ra tích chéo"
+ },
+ {
+  "ma_cau": "T1070000005607",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "cho hệ số -3, chọn hệ thức"
+ },
+ {
+  "ma_cau": "T1070000005609",
+  "dang_bai_id": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương ba ẩn kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005610",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ theo số học sinh kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005731",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo 4/x=-10/5"
+ },
+ {
+  "ma_cau": "T1070000005732",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "chọn công thức tỉ lệ thuận hệ số 3"
+ },
+ {
+  "ma_cau": "T1070000005733",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "từ ad=bc chọn tỉ lệ thức sai"
+ },
+ {
+  "ma_cau": "T1070000005740",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 9;7;8 kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005761",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/2=-1/5"
+ },
+ {
+  "ma_cau": "T1070000005780",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/21=7/-3"
+ },
+ {
+  "ma_cau": "T1070000005789",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ theo số học sinh kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005796",
+  "dang_bai_id": "NDB03725",
+  "chac": "cao",
+  "ly_do": "nhân chéo x/6=-3/4"
+ },
+ {
+  "ma_cau": "T1070000005797",
+  "dang_bai_id": "NDB03726",
+  "chac": "cao",
+  "ly_do": "dãy thương hai ẩn kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000005800",
+  "dang_bai_id": "NDB03742",
+  "chac": "vua",
+  "ly_do": "tỉ lệ nghịch với 35,210,12 (tích bằng nhau) nhưng còn tổng, hiệu, tích của hai số",
+  "dang_bai_id_2": "NDB03749",
+  "ly_do_2": "phải biến đổi thêm"
+ },
+ {
+  "ma_cau": "cva25-019",
+  "dang_bai_id": "NDB03747",
+  "chac": "vua",
+  "ly_do": "(c) C#10 chưa chốt; dãy đối xứng vòng, tính tích biểu thức",
+  "dang_bai_id_2": "NDB03749",
+  "ly_do_2": "biến đổi trước"
+ },
+ {
+  "ma_cau": "cva25-021",
+  "dang_bai_id": "NDB03742",
+  "chac": "vua",
+  "ly_do": "(e) ràng buộc chữ số, chia hết 9; các chữ số tỉ lệ nghịch 2;3;6 (tích bằng nhau)",
+  "dang_bai_id_2": "NDB03729",
+  "ly_do_2": "dãy tích 2a=3b=6c"
+ },
+ {
+  "ma_cau": "tm23-05",
+  "dang_bai_id": "NDB03742",
+  "chac": "cao",
+  "ly_do": "ba tổ cùng việc, số người – số ngày tỉ lệ nghịch kèm hiệu"
+ },
+ {
+  "ma_cau": "tm23-07",
+  "dang_bai_id": "NDB03742",
+  "chac": "cao",
+  "ly_do": "ba đội cùng việc, số người – số ngày tỉ lệ nghịch kèm tổng"
+ },
+ {
+  "ma_cau": "tm23-12",
+  "dang_bai_id": "NDB03742",
+  "chac": "vua",
+  "ly_do": "(c) C#11 chưa chốt; vận tốc – thời gian cùng quãng đường",
+  "dang_bai_id_2": "NDB00891",
+  "ly_do_2": "nếu coi là tính quãng đường (NCD00151)"
+ },
+ {
+  "ma_cau": "tm23-17",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 7;8;9 kèm tổng"
+ },
+ {
+  "ma_cau": "tm23-20",
+  "dang_bai_id": "NDB03741",
+  "chac": "cao",
+  "ly_do": "chia tỉ lệ 4;5;2 kèm hiệu"
+ },
+ {
+  "ma_cau": "tm23-23",
+  "dang_bai_id": "NDB03742",
+  "chac": "cao",
+  "ly_do": "ba đội cùng diện tích, số máy – số ngày tỉ lệ nghịch kèm tổng"
+ },
+ {
+  "ma_cau": "T1070000003345",
+  "dang_bai_id": "NDB03742",
+  "chac": "vua",
+  "ly_do": "(c) C#8 chưa chốt; lãi mỗi loại bằng nhau, tích bằng nhau; ý b chỉ tính tổng",
+  "dang_bai_id_2": "NDB03741",
+  "ly_do_2": "lời văn",
+  "y": [
+   "NDB03742",
+   null
+  ]
+ },
+ {
+  "ma_cau": "T1070000002849",
+  "dang_bai_id": "NDB03743",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt; ý a bậc nhất, ý b c bậc hai",
+  "dang_bai_id_2": "NDB03745",
+  "ly_do_2": "ý a bậc nhất",
+  "y": [
+   "NDB03745",
+   "NDB03743",
+   "NDB03743"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002984",
+  "dang_bai_id": "NDB03733",
+  "chac": "cao",
+  "ly_do": "tìm hệ số, công thức, tính y (ba ý)",
+  "y": [
+   "NDB03733",
+   "NDB03733",
+   "NDB03733"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002985",
+  "dang_bai_id": "NDB03738",
+  "chac": "vua",
+  "ly_do": "(f) ý a công thức, ý b điền bảng tỉ lệ nghịch",
+  "dang_bai_id_2": "NDB03737",
+  "ly_do_2": "ý a công thức",
+  "y": [
+   "NDB03737",
+   "NDB03738"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002798",
+  "dang_bai_id": "NDB03743",
+  "chac": "vua",
+  "ly_do": "(c) C#9 chưa chốt; ý a bậc nhất, ý b bậc hai",
+  "dang_bai_id_2": "NDB03745",
+  "ly_do_2": "ý a bậc nhất",
+  "y": [
+   "NDB03745",
+   "NDB03743"
+  ]
+ },
+ {
+  "ma_cau": "T1070000002915",
+  "dang_bai_id": "NDB03724",
+  "chac": "cao",
+  "ly_do": "lập tỉ lệ thức từ đẳng thức hai tích (bốn ý)",
+  "y": [
+   "NDB03724",
+   "NDB03724",
+   "NDB03724",
+   "NDB03724"
+  ]
+ }
+]

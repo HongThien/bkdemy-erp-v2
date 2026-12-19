@@ -1,0 +1,1380 @@
+[
+ {
+  "ma_cau": "ntc25-001",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên một con xúc xắc. Tính xác suất của biến cố sau:\nA: \"Số chấm xuất hiện là số chẵn\"."
+ },
+ {
+  "ma_cau": "ntc25-002",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên một con xúc xắc. Tính xác suất của biến cố sau:\nB: \"Số chấm xuất hiện là số vừa chia hết cho 2, vừa chia hết cho 3\"."
+ },
+ {
+  "ma_cau": "ntc25-003",
+  "loai": "tu_luan",
+  "de": "Trong buổi lễ khai giảng năm học mới, học sinh khối Bảy cùng mua một chùm bóng bay gồm 13 quả bóng được đánh số 1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; 13 đại diện cho 13 lớp của khối. Bạn An lấy ngẫu nhiên một quả để kiểm tra chất lượng. Tính xác suất của biến cố: \"Quả bóng được lấy là số chia hết cho 5\"."
+ },
+ {
+  "ma_cau": "ntc25-008",
+  "loai": "tu_luan",
+  "de": "Quan sát biểu đồ dưới đây và trả lời câu hỏi sau:\n[Hình: biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A\", trục dọc triệu đồng, trục ngang tháng. Tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85]\na) Tháng nào cửa hàng có doanh thu cao nhất?\nb) Tháng nào cửa hàng có doanh thu thấp nhất?\nc) Doanh thu của cửa hàng tăng trong những khoảng thời gian nào?\nd) Doanh thu của cửa hàng giảm trong những khoảng thời gian nào?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "ntc25-010",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$M=5.(a+b)$ tại $a=1;b=2$"
+ },
+ {
+  "ma_cau": "ntc25-011",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$C=7xy+3x^2y+1$ tại $x=1;y=-1$"
+ },
+ {
+  "ma_cau": "ntc25-012",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$D=-5xyz+8xy$ tại $x=0;y=3;z=-1$"
+ },
+ {
+  "ma_cau": "ntc25-013",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức:\n$E=4m^3t+4mt+2$ tại $m=-2;t=1$"
+ },
+ {
+  "ma_cau": "ntc25-014",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính: (Tính hợp lí nếu có thể)\n$\\dfrac{-3}{x}+\\left(\\dfrac{2}{y}+\\dfrac{3}{x}\\right)$ với $x=17;y=3$"
+ },
+ {
+  "ma_cau": "ntc25-015",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính: (Tính hợp lí nếu có thể)\n$\\dfrac{-5}{x}+\\dfrac{3}{y}+\\dfrac{-1}{z}+\\dfrac{-2}{x}+\\dfrac{1}{y}$ với $x=7;y=4;z=5$"
+ },
+ {
+  "ma_cau": "ntc25-016",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính: (Tính hợp lí nếu có thể)\n$a.b-b.c-\\dfrac{5}{32}$ với $a=\\dfrac{13}{23};b=\\dfrac{37}{32};c=\\dfrac{-10}{23}$"
+ },
+ {
+  "ma_cau": "ntc25-017",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính: (Tính hợp lí nếu có thể)\n$\\dfrac{\\dfrac{a}{11}+\\dfrac{a}{13}-\\dfrac{a}{15}-\\dfrac{a}{17}}{\\dfrac{b}{11}+\\dfrac{b}{13}-\\dfrac{b}{15}-\\dfrac{b}{17}}$ với $a=2;b=7$"
+ },
+ {
+  "ma_cau": "ntc25-018",
+  "loai": "tu_luan",
+  "de": "Một người đi ô tô với vận tốc 40 km/h trong x giờ, sau đó tiếp tục đi bộ với vận tốc 5 km/h trong y giờ\na) Hãy viết biểu thức biểu thị tổng quãng đường người đó đi được.\nb) Tính giá trị của biểu thức trong câu a khi x = 2,5 (giờ) và y = 0,5 (giờ)"
+ },
+ {
+  "ma_cau": "ntc25-019",
+  "loai": "tu_luan",
+  "de": "Nho là một đặc sản của Ninh Thuận. Năm 2020, giá mua nho đỏ Red Cardinal là 40 000 đồng/kg, nho xanh NH01 - 48 là 85 000 đồng/kg, nho ba màu NH01 - 152 là 150 000 đồng/kg.\na) Viết biểu thức tính số tiền khi mua x (kg) nho đỏ Red Cardinal, y (kg) nho xanh NH01 - 48 và t (kg) nho ba màu NH01 - 152.\nb) Tính số tiền khi mua 200 kg nho đỏ Red Cardinal, 230 kg nho xanh NH01 - 48 và 105 kg nho ba màu NH01 - 152."
+ },
+ {
+  "ma_cau": "ntc25-020",
+  "loai": "tu_luan",
+  "de": "Viết biểu thức đại số biểu thị\nDiện tích của hình thang có hai đáy a và b, chiều cao là h (a, b và h có cùng đơn vị đo) và tính biểu thức tại $a=5,b=10,h=7$"
+ },
+ {
+  "ma_cau": "ntc25-021",
+  "loai": "tu_luan",
+  "de": "Viết biểu thức đại số biểu thị\nChu vi của hình chữ nhật có chiều rộng là x (cm) và chiều dài hơn chiều rộng 3 cm và tính biểu thức tại $x=22,y=14$"
+ },
+ {
+  "ma_cau": "ntc25-022",
+  "loai": "tu_luan",
+  "de": "Viết biểu thức đại số biểu thị\nDiện tích hình thoi có hai đường chéo $x_1;x_2$ (cm) và tính biểu thức tại $x_1=x_2=4$"
+ },
+ {
+  "ma_cau": "ntc25-023",
+  "loai": "tu_luan",
+  "de": "a) Lãi suất ngân hàng quy định cho kì hạn 1 năm là r%/năm. Viết biểu thức đại số biểu thị số tiền lãi khi hết kì hạn 1 năm nếu gửi ngân hàng A đồng.\nb) Cô Nga gửi ngân hàng 300 triệu đồng với lãi suất 5%/năm. Hết kì hạn 1 năm, cô Nga được số tiền lãi là bao nhiêu?"
+ },
+ {
+  "ma_cau": "ntc25-024",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của $f(x)=x^6-2023x^5+2023x^4-2023x^3+2023x^2-2023x+1$ tại $x=2022$."
+ },
+ {
+  "ma_cau": "ntc25-026",
+  "loai": "tu_luan",
+  "de": "Một hộp có 10 thẻ cùng loại, mỗi thẻ được ghi một trong các số $2;4;6;....;18;20$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp A gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: \"Số xuất hiện trên thẻ được rút ra là số chia hết cho $4$\". Tính xác suất của biến cố trên.\nc) Xét biến cố: \"Số xuất hiện trên thẻ được rút ra là số nguyên tố\". Tính xác suất của biến cố trên."
+ },
+ {
+  "ma_cau": "ntc25-027",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính (Tính hợp lí nếu có thể)\n$\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{14}{a}+\\dfrac{8}{b}$ với $a=5;b=3$"
+ },
+ {
+  "ma_cau": "ntc25-028",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính (Tính hợp lí nếu có thể)\n$\\dfrac{\\dfrac{a}{4}+\\dfrac{a}{5}+\\dfrac{a}{7}-\\dfrac{a}{11}}{\\dfrac{b}{4}+\\dfrac{b}{5}+\\dfrac{b}{7}-\\dfrac{b}{11}}$ với $a=3;b=6$"
+ },
+ {
+  "ma_cau": "ntc25-029",
+  "loai": "tu_luan",
+  "de": "Một khu vườn có dạng hình chữ nhật có chiều dài $a(m)$, chiều rộng ngắn hơn chiều dài $8$ (m). Trên khu vườn ấy, bác An đào một cái ao hình vuông có cạnh là $b(m)$ $(b<a-8)$.\na) Viết biểu thức biểu thị diện tích còn lại của khu vườn đó.\nb) Tính diện tích còn lại của khu vườn đó khi $a=50;b=10$."
+ },
+ {
+  "ma_cau": "ntc25-030",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $R(x)=ax^2+bx+c$. Chứng minh $R(1).R(5)$ là một số không âm biết: $5a-c=0$."
+ },
+ {
+  "ma_cau": "ntc25-031",
+  "loai": "tu_luan",
+  "de": "Một hộp có 10 thẻ cùng loại, mỗi thẻ được ghi một trong các số $1;3;5;.....;19;21$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp A gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: \"Số xuất hiện trên thẻ được rút ra là số chia hết cho $5$\". Tính xác suất của biến cố trên.\nc) Xét biến cố: \"Số xuất hiện trên thẻ được rút ra là hợp số\". Tính xác suất của biến cố trên."
+ },
+ {
+  "ma_cau": "ntc25-032",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính (Tính hợp lí nếu có thể)\n$\\dfrac{9}{a}-\\dfrac{6}{b}+\\dfrac{3}{a}+\\dfrac{1}{b}$ với $a=12;b=5$"
+ },
+ {
+  "ma_cau": "ntc25-033",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính (Tính hợp lí nếu có thể)\n$\\dfrac{\\dfrac{a}{3}+\\dfrac{a}{5}-\\dfrac{a}{7}-\\dfrac{a}{11}}{2+\\dfrac{b}{5}-\\dfrac{b}{7}-\\dfrac{b}{11}}$ với $a=2;b=6$"
+ },
+ {
+  "ma_cau": "ntc25-034",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn có dạng hình chữ nhật với chiều dài $x(m)$, chiều rộng bằng $\\dfrac{3}{5}$ chiều dài. Ở giữa vườn người ta xây một cái bể hình tròn đường kính $d(m)$.\na) Viết biểu thức biểu thị diện tích phần đất còn lại của mảnh vườn đó (lấy $\\pi=3{,}14$).\nb) Tính diện tích phần đất còn lại của mảnh vườn đó biết $x=35;d=4$."
+ },
+ {
+  "ma_cau": "ntc25-035",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $R(x)=ax^2+bx+c$. Chứng minh $R(1).R(7)$ là một số không âm biết: $7a-c=0$"
+ },
+ {
+  "ma_cau": "gt24-001",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây là đơn thức một biến?",
+  "lua_chon": [
+   "$5+x^2$",
+   "$5-x^2$",
+   "$-5x^2$",
+   "$\\dfrac{5}{x}$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-002",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là đa thức một biến?",
+  "lua_chon": [
+   "$\\dfrac{1}{2}x^2-3x+0{,}75$",
+   "0",
+   "$\\dfrac{-4}{x^2}-x+2$",
+   "$-5x^2$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-003",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu thức $A=-2m+3n$. Giá trị của biểu thức $A$ tại $m=-2$; $n=3$ là:",
+  "lua_chon": [
+   "5",
+   "13",
+   "$-5$",
+   "0"
+  ]
+ },
+ {
+  "ma_cau": "gt24-004",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức đại số biểu thị “nửa hiệu của hai số $a$ và $b$” là:",
+  "lua_chon": [
+   "$a-b$",
+   "$\\dfrac{a-b}{2}$",
+   "$a.b$",
+   "$a+b$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-005",
+  "loai": "trac_nghiem",
+  "de": "Phép tính $6y-8y$ có kết quả là:",
+  "lua_chon": [
+   "$2y$",
+   "2",
+   "$-2y$",
+   "$-2$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-006",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $12x^2-5x^2+x^2$ là:",
+  "lua_chon": [
+   "$8x^2$",
+   "$7x^2$",
+   "$7x^6$",
+   "$8x^6$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-007",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $4x^5-3x^4+15x^2-4x^5-9$ có bậc là:",
+  "lua_chon": [
+   "16",
+   "6",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "ma_cau": "gt24-008",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $N(y)=4y^6-5y^4+y^2-9$, tổng của hệ số cao nhất với hệ số tự do bằng:",
+  "lua_chon": [
+   "4",
+   "$-9$",
+   "13",
+   "$-5$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-009",
+  "loai": "trac_nghiem",
+  "de": "$x=3$ là nghiệm của đa thức nào trong các đa thức dưới đây?",
+  "lua_chon": [
+   "$A(x)=x^2-6$",
+   "$B(x)=x^2-2x-3$",
+   "$C(x)=x+3$",
+   "$D(x)=x^3+27$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-010",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A(t)=t^3-4t$. Khẳng định nào sau đây là sai?",
+  "lua_chon": [
+   "$A(0)=0$",
+   "$A(2)=0$",
+   "$A(-2)=0$",
+   "$A(4)=0$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-011",
+  "loai": "trac_nghiem",
+  "de": "Các nhà khoa học đã đưa ra công thức dự báo nhiệt độ trung bình trên bề mặt trái đất là $T=0{,}02.t+15\\ (^\\circ C)$, với $t$ là số năm kể từ năm 1950. Với công thức trên thì nhiệt độ trung bình trên bề mặt trái đất ở năm 2022 là bao nhiêu?",
+  "lua_chon": [
+   "$16{,}46^\\circ C$",
+   "$16{,}44^\\circ C$",
+   "$55{,}44^\\circ C$",
+   "$55{,}46^\\circ C$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-012",
+  "loai": "trac_nghiem",
+  "de": "Giá trị biểu thức $M=4x^3+x-2020$ tại $x=2$ là:",
+  "lua_chon": [
+   "$M=-1986$",
+   "$M=-2054$",
+   "$M=-1968$ hoặc $M=-2054$",
+   "$M=-1986$ hoặc $M=-2054$"
+  ]
+ },
+ {
+  "ma_cau": "gt24-013",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$A=3x^2-2x+1$ tại $x=-1$"
+ },
+ {
+  "ma_cau": "gt24-014",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$B=\\dfrac{1}{5}(xy)^3\\cdot\\dfrac{2}{3}x^2$ tại $x=2;\\ y=-1$"
+ },
+ {
+  "ma_cau": "gt24-015",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$C=3x^2-5x-8$ tại $x=2$"
+ },
+ {
+  "ma_cau": "gt24-016",
+  "loai": "tu_luan",
+  "de": "Tính giá trị biểu thức.\n$D=\\dfrac{1}{2}x^2y-2xy^2+1$ tại $x=1;\\ y=-1$"
+ },
+ {
+  "ma_cau": "gt24-017",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$P(x)=x^2+5x^4-3x^3+x^2+4x^4+3x^3-x+5$\n$Q(x)=x-5x^3-x^2-x^4+4x^3-x^2+3x-1$\na) Thu gọn và sắp xếp các đa thức trên theo lũy thừa giảm dần của biến.\nb) Tính $P(x)+Q(x)$ và $P(x)-Q(x)$."
+ },
+ {
+  "ma_cau": "gt24-018",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức:\n$f(x)=2x^2-3x+x^3-4+6x-x^3-1$\n$g(x)=3-2x^3+1-x+2x^3+x^2+3x$\na) Thu gọn và sắp xếp các đa thức trên theo lũy thừa giảm dần của biến.\nb) Tìm đa thức $h(x)$ sao cho $h(x)=f(x)-g(x)$.\nc) Tính $h(2); h(-2)$."
+ },
+ {
+  "ma_cau": "gt24-019",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $f(x)=x^3-2x^2+7x-1;\\ g(x)=x^3-2x^2-x-1$\na) Tính $f(x)-g(x)$ và $f(x)+g(x)$.\nb) Tìm nghiệm của đa thức $f(x)-g(x)$.\nc) Tính giá trị của biểu thức $f(x)+g(x)$ tại $x=-\\dfrac{3}{2}$."
+ },
+ {
+  "ma_cau": "gt24-020",
+  "loai": "tu_luan",
+  "de": "Cho đa thức: $f(x)=2x^6+3x^2+5x^3-2x^2+4x^4-x^3+1-4x^3-x^4$\na) Thu gọn đa thức $f(x)$.\nb) Tính $f(-1); f(1)$.\nc) Chứng tỏ rằng đa thức $f(x)$ không có nghiệm."
+ },
+ {
+  "ma_cau": "gt24-021",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$A(x)=2x-4$"
+ },
+ {
+  "ma_cau": "gt24-022",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$B(x)=-5x-10$"
+ },
+ {
+  "ma_cau": "gt24-023",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$C(x)=x^2-4x+4$"
+ },
+ {
+  "ma_cau": "gt24-024",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=-2$ có là nghiệm của đa thức sau hay không?\n$D(x)=2x^2+4x$"
+ },
+ {
+  "ma_cau": "gt24-025",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$3x-12$"
+ },
+ {
+  "ma_cau": "gt24-026",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$5x-\\dfrac{1}{3}$"
+ },
+ {
+  "ma_cau": "gt24-027",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$7-2x$"
+ },
+ {
+  "ma_cau": "gt24-028",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$3x+2{,}1$"
+ },
+ {
+  "ma_cau": "gt24-029",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$(5x+5)(x-3)$"
+ },
+ {
+  "ma_cau": "gt24-030",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$x(x+2)(x-4)$"
+ },
+ {
+  "ma_cau": "gt24-031",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$x^2-16$"
+ },
+ {
+  "ma_cau": "gt24-032",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$4x^2-1$"
+ },
+ {
+  "ma_cau": "gt24-033",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{3a-b}{2a+7}+\\dfrac{3b-a}{2b-7}$ (với $a\\ne\\dfrac{-7}{2}$ và $b\\ne\\dfrac{7}{2}$).\nTính giá trị của biểu thức $P$ biết $a-b=7$."
+ },
+ {
+  "ma_cau": "gt24-034",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $P(x)=ax^2+bx+c$ ($a,b,c$ là hằng số) thỏa mãn $5a-3b+2c=0$.\nChứng minh: $P(-1)\\cdot P(-2)\\le 0$."
+ },
+ {
+  "ma_cau": "gt24-035",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=ax^2+bx+c$ và $13a+b=0$, hỏi $f(10)\\cdot f(3)$ có thể là số âm hay không?"
+ },
+ {
+  "ma_cau": "gt24-036",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ thỏa mãn điều kiện: $x\\cdot f(x+2020)=(x+2021)\\cdot f(x)$.\nChứng minh đa thức $f(x)$ có ít nhất 2 nghiệm là 0 và $(-2020)$."
+ },
+ {
+  "ma_cau": "gt24-037",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^{10}-111x^9+111x^8-111x^7+111x^6-111x^5+\\ldots+111x^2-111x-1908$.\nTính $f(110)$."
+ },
+ {
+  "ma_cau": "nt24-001",
+  "loai": "trac_nghiem",
+  "de": "Cho các dữ liệu sau đây, dữ liệu nào không phải là dữ liệu số?",
+  "lua_chon": [
+   "Thời gian tự học ở nhà (đơn vị giờ) của các bạn trong lớp;",
+   "Lượng mưa trung bình (đơn vị mm) của các tháng trong năm 2024 tại Hà Nội;",
+   "Môn thể thao yêu thích nhất của các bạn lớp 8A;",
+   "Số học sinh nữ của mỗi lớp trong khối 8."
+  ]
+ },
+ {
+  "ma_cau": "nt24-002",
+  "loai": "trac_nghiem",
+  "de": "Dự báo quy mô dân số của Trung Quốc và Ấn Độ qua các năm được biểu diễn như sau. Nhận xét nào trong các nhận xét sau đây là đúng?\n[Hình: biểu đồ đoạn thẳng kép, trục tung Số dân (tỉ người), trục hoành Năm. Trung Quốc: 2000: 1.29; 2010: 1.37; 2020: 1.44; 2030: 1.5; 2040: 1.45; 2050: 1.39. Ấn Độ: 2000: 1.06; 2010: 1.23; 2020: 1.38; 2030: 1.46; 2040: 1.51; 2050: 1.64.]",
+  "lua_chon": [
+   "Dân số Trung Quốc luôn thấp hơn dân số Ấn Độ;",
+   "Dân số Trung Quốc luôn cao hơn dân số Ấn Độ;",
+   "Hiện tại dân số Trung Quốc cao hơn nhưng sẽ thấp hơn dân số Ấn Độ trong tương lai;",
+   "Hiện tại dân số Trung Quốc thấp hơn nhưng sẽ cao hơn dân số Ấn Độ trong tương lai."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt24-003",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ dưới đây, tổng sản lượng khai thác thủy sản năm 2000 và năm 2016 là\n[Hình: biểu đồ cột Sản lượng khai thác thủy sản giai đoạn 2000 – 2016, đơn vị nghìn tấn: 2000: 1660.9; 2005: 1987.9; 2010: 2414.4; 2016: 3226.1.]",
+  "lua_chon": [
+   "$4887$.",
+   "$4878$.",
+   "$4880$.",
+   "$48800$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt24-015",
+  "loai": "trac_nghiem",
+  "de": "Khi tung một đồng xu cân đối một lần và quan sát mặt xuất hiện của nó. Số kết quả có thể xảy ra đối với mặt xuất hiện của đồng xu là:",
+  "lua_chon": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ },
+ {
+  "ma_cau": "nt24-016",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc cân đối và đồng chất một lần. Biến cố mặt xuất hiện của xúc xắc có số chấm chẵn là (viết bằng tập hợp):",
+  "lua_chon": [
+   "$\\{1;2;3\\}$.",
+   "$\\{2;4;5\\}$.",
+   "$\\{2;4;6\\}$.",
+   "$\\{1;3;5\\}$."
+  ]
+ },
+ {
+  "ma_cau": "nt24-020",
+  "loai": "trac_nghiem",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số. Viết tập hợp T gồm các kết quả “Số tự nhiên được viết ra là số có tổng các chữ số bằng 4”.",
+  "lua_chon": [
+   "$T=\\{13;22\\}$",
+   "$T=\\{13;22;40\\}$",
+   "$T=\\{13;31\\}$",
+   "$T=\\{13;22;40;31\\}$"
+  ]
+ },
+ {
+  "ma_cau": "nt24-021",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán nước hoa quả đã khảo sát về các loại nước mà khách hàng ưa chuộng và thu được bảng dữ liệu sau:\n\n| Loại nước uống | Nước cam | Nước dứa | Nước chanh | Nước ổi |\n|---|---|---|---|---|\n| Số người chọn | 12 | 8 | 17 | 10 |\n\nTừ bảng thống kê trên, hãy cho biết:\na) Có bao nhiêu người tham gia cuộc khảo sát\nb) Loại nước nào ít người ưa chuộng nhất\nc) Loại nước nào được nhiều người ưa chuộng nhất"
+ },
+ {
+  "ma_cau": "nt24-022",
+  "loai": "tu_luan",
+  "de": "Cho dãy dữ liệu sau:\na) Các món ăn yêu thích của học sinh trong lớp: Bánh mì, Phở, Xôi, Bún….\nb) Năm sinh của các thành viên trong gia đình: 1947; 1968; 1998; 1990; 2016; 2010\nc) Nơi sinh của học sinh trong lớp 7A: Hà Tĩnh, Quảng Nam, Đà Nẵng….\nHãy cho biết mỗi dãy dữ liệu trên thuộc loại nào?"
+ },
+ {
+  "ma_cau": "nt24-023",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột dưới đây biểu diễn số lượng học sinh yêu thích các nhóm nhạc Hàn Quốc của học sinh lớp 7A.\n[Hình: biểu đồ cột, trục tung Số học sinh, trục hoành Nhóm: Black Pink: 16; BTS: 12; EXO: 10; Twice: 8.]\na) Nêu đối tượng thống kê và tiêu chí thống kê.\nb) Nhóm nhạc nào được yêu thích nhất?\nc) Tính tỉ số phần trăm số học sinh yêu thích nhóm nhạc BTS và số học sinh yêu thích nhóm nhạc EXO?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt24-024",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột kép sau biểu diễn số sản phẩm bán được trong 2 tháng đầu khai trương của ba cửa hàng quần áo như sau:\n[Hình: biểu đồ cột kép, số sản phẩm. Cửa hàng 1: tháng thứ nhất 400, tháng thứ hai 502; Cửa hàng 2: tháng thứ nhất 594, tháng thứ hai 628; Cửa hàng 3: tháng thứ nhất 285, tháng thứ hai 306.]\na) Cửa hàng quần áo nào có số sản phẩm tăng từ tháng thứ nhất sang tháng thứ hai nhiều nhất?\nb) Trong cuộc họp tổng kết 2 tháng khai trương đầu tiên, tổng giám đốc ba cửa hàng thông báo: Tỉ lệ tổng số sản phẩm cả ba cửa hàng bán được trong tháng thứ hai tăng $12{,}28\\%$ (làm tròn đến hàng phần trăm) so với tháng thứ nhất. Thông báo đó của tổng giám đốc có đúng không? Vì sao?.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt24-025",
+  "loai": "tu_luan",
+  "de": "Kết quả kiểm tra môn Toán của học sinh lớp 7E được cho trong bảng sau:\n\n| Điểm | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Số học sinh | 0 | 0 | 3 | 1 | 5 | 8 | 6 | 12 | 6 | 2 |\n\nTừ bảng thống kê trên hãy cho biết:\na) Lớp 7E có bao nhiêu học sinh?\nb) Số học sinh đạt điểm từ 6 trở lên là bao nhiêu học sinh?\nc) Điểm nào nhiều học sinh đạt nhất?"
+ },
+ {
+  "ma_cau": "nt24-026",
+  "loai": "tu_luan",
+  "de": "Để bố trí đội ngũ nhân viên, phục vụ, quản lí của một nhà hàng đã tiến hành đếm số khách đến cửa hàng đó vào một số thời điểm trong ngày và được biểu diễn bằng biểu đồ đoạn thẳng sau:\n[Hình: biểu đồ đoạn thẳng, trục tung Số lượt khách, trục hoành Thời điểm (h): 9h: 40; 11h: 50; 13h: 20; 15h: 35; 17h: 45.]\na) Lập bảng thống kê số lượt khách hàng đến nhà hàng theo mẫu sau:\n\n| Thời điểm | 9 | 11 | 13 | 15 | 17 |\n|---|---|---|---|---|---|\n| Số lượt khách | ? | ? | ? | ? | ? |\n\nb) Trong các thời điểm này, thời điểm nào có nhiều khách hàng nhất? Thời điểm nào có ít khách hàng nhất?\nc) Tính tổng số lượt khách trong cả 5 thời điểm của cửa hàng?\nd) Số lượt khách lúc $11h$ đã tăng bao nhiêu phần trăm so với lúc $9h$? Số lượt khách lúc $13h$ đã giảm bao nhiêu phần trăm so với lúc $11h$?.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt24-027",
+  "loai": "tu_luan",
+  "de": "Biểu đồ quạt tròn sau biểu diễn kết quả phân loại học tập (tính theo tỉ số phần trăm) của 40 học sinh lớp 7B trong HK1 vừa qua.\n[Hình: biểu đồ quạt tròn: Tốt 22,5%; Khá 60%; Đạt 17,5%.]\nTính số học sinh ở mức Tốt, Đạt, Khá của lớp 7B.\nSau đó, hoàn thiện bảng số liệu số học sinh có kết quả phân loại học tập theo mẫu sau:\n\n| Kết quả phân loại | Tốt | Khá | Đạt |\n|---|---|---|---|\n| Số học sinh | ? | ? | ? |",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt24-028",
+  "loai": "tu_luan",
+  "de": "Có $1513$ triệu người trên toàn thế giới là người hâm mộ ba cầu thủ bóng đá Cristiano Ronaldo, Lionel Messi và Neymar. Tỉ số phần trăm người hâm mộ các cầu thủ được nêu trong biểu đồ hình quạt dưới đây:\n[Hình: biểu đồ hình quạt tròn: Cristiano Ronaldo 48,1824%; Lionel Messi 30,5354%; Neymar 21,2822%.]\na) Tính số người hâm mộ cầu thủ Cristiano Ronaldo?\nb) Tính số người hâm mộ cầu thủ Lionel Messi?\nc) Tính số người hâm mộ cầu thủ Neymar?\n(Lưu ý: Số liệu tính tới tháng 8 năm 2022, kết quả làm tròn tới triệu người)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt24-030",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố: Mặt xuất hiện của xúc xắc có số chấm là số chia 3 dư 1."
+ },
+ {
+  "ma_cau": "nt24-032",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của biến cố: Mặt xuất hiện của xúc xắc có số chấm là số lớn hơn 2."
+ },
+ {
+  "ma_cau": "nt24-033",
+  "loai": "tu_luan",
+  "de": "Lớp 7A có 15 học sinh nữ và 25 học sinh nam. Chọn ra ngẫu nhiên một học sinh trong lớp. Tìm số phần tử của tập hợp $E$ gồm các kết quả có thể xảy ra đối với học sinh được chọn ra. Sau đó, hãy tính xác suất của mỗi biến cố sau:\na) \"Học sinh được chọn ra là học sinh nữ\";\nb) \"Học sinh được chọn ra là học sinh nam\""
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu10",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị: $^\\circ C$) của một địa phương trong năm $2022$: tháng $1$: $20,6$; tháng $2$: $23,5$; tháng $3$: $28,5$; tháng $4$: $31$; tháng $5$: $29,5$; tháng $6$: $28,5$; tháng $7$: $28$; tháng $8$: $28$; tháng $9$: $27,4$; tháng $10$: $26,5$; tháng $11$: $22$; tháng $12$: $20$. Nhiệt độ trung bình tháng $4$ tăng bao nhiêu phần trăm so với tháng $3$ (làm tròn kết quả đến hàng phần mười)?",
+  "lua_chon": [
+   "$91,9\\%$",
+   "$8,8\\%$",
+   "$8,1\\%$",
+   "$108,8\\%$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** phần trăm tăng so với tháng trước bằng hiệu hai nhiệt độ chia cho nhiệt độ của tháng trước, rồi nhân $100\\%$.\n\n**Bước 1.** Đọc nhiệt độ tháng $3$ và tháng $4$ trên biểu đồ.\n\n**Bước 2.** Tính hiệu hai nhiệt độ rồi chia cho nhiệt độ tháng $3$.\n\n**Bước 3.** Nhân kết quả với $100\\%$ và làm tròn đến hàng phần mười.\n\n**Chú ý:** số chia là nhiệt độ của tháng dùng để so sánh (tháng $3$), không phải của tháng $4$.\n\n**Phần 2. Trình bày**\n\nNhiệt độ tháng $3$ là $28,5$, tháng $4$ là $31$.\nNhiệt độ tháng $4$ tăng so với tháng $3$ số phần trăm là:\n\n$\\dfrac{31-28,5}{28,5}.100\\%\\ap",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu11",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ đoạn thẳng cho biết nhiệt độ trung bình (đơn vị: $^\\circ C$) của một địa phương trong năm $2022$: tháng $1$: $20,6$; tháng $2$: $23,5$; tháng $3$: $28,5$; tháng $4$: $31$; tháng $5$: $29,5$; tháng $6$: $28,5$; tháng $7$: $28$; tháng $8$: $28$; tháng $9$: $27,4$; tháng $10$: $26,5$; tháng $11$: $22$; tháng $12$: $20$. Nhiệt độ trung bình tháng $12$ giảm bao nhiêu phần trăm so với tháng $11$ (làm tròn kết quả đến hàng phần mười)?",
+  "lua_chon": [
+   "$10\\%$",
+   "$9,1\\%$",
+   "$90,9\\%$",
+   "$10,1\\%$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** phần trăm giảm so với tháng trước bằng hiệu hai nhiệt độ chia cho nhiệt độ của tháng trước, rồi nhân $100\\%$.\n\n**Bước 1.** Đọc nhiệt độ tháng $11$ và tháng $12$ trên biểu đồ.\n\n**Bước 2.** Tính hiệu hai nhiệt độ rồi chia cho nhiệt độ tháng $11$.\n\n**Bước 3.** Nhân kết quả với $100\\%$ và làm tròn đến hàng phần mười.\n\n**Chú ý:** số chia là nhiệt độ tháng $11$, vì đề hỏi so với tháng $11$.\n\n**Phần 2. Trình bày**\n\nNhiệt độ tháng $11$ là $22$, tháng $12$ là $20$.\nNhiệt độ tháng $12$ giảm so với tháng $11$ số phần trăm là:\n\n$\\dfrac{22-20}{22}.100\\%\\approx9,1\\%$\n\nChọn B.\n\n",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu12",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt $5$ chấm bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{5}{6}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** xúc xắc cân đối nên các mặt đồng khả năng, và xác suất của biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả có thể.\n\n**Bước 1.** Liệt kê các kết quả có thể xảy ra khi gieo một con xúc xắc.\n\n**Bước 2.** Đếm số kết quả thuận lợi cho biến cố \"gieo được mặt $5$ chấm\".\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên tổng số kết quả rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nGieo một con xúc xắc có $6$ kết quả có thể xảy ra, đồng khả năng: $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCó $1$ kết quả thuận lợi cho biến cố \"gieo được mặt $5$ chấm\".\nXác suất của biến c"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu13",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt chẵn chấm bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{5}{6}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** đếm số mặt có số chấm chẵn rồi chia cho $6$ mặt của xúc xắc.\n\n**Bước 1.** Liệt kê sáu kết quả có thể có của xúc xắc.\n\n**Bước 2.** Chọn ra các kết quả có số chấm là số chẵn.\n\n**Bước 3.** Lập tỉ số rồi rút gọn để đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nCó $6$ kết quả có thể xảy ra, đồng khả năng: $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCác kết quả thuận lợi là $2$; $4$; $6$ chấm, có $3$ kết quả.\nXác suất của biến cố đó là:\n\n$\\dfrac{3}{6}=\\dfrac{1}{2}$\n\nChọn C.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu14",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có chấm là số nguyên tố bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** số nguyên tố là số tự nhiên lớn hơn $1$ chỉ có hai ước là $1$ và chính nó; số $1$ không phải số nguyên tố.\n\n**Bước 1.** Liệt kê sáu kết quả có thể có của xúc xắc.\n\n**Bước 2.** Kiểm tra từng số từ $1$ đến $6$ xem số nào là số nguyên tố.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên $6$ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCó $6$ kết quả có thể xảy ra, đồng khả năng: $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCác số nguyên tố trong các số đó là $2$; $3$; $5$, có $3$ kết quả thuận lợi.\nXác suất của biến cố đó là:\n\n$\\dfrac{3}{6}=\\dfrac{1}{2}$\n\nChọn A.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu15",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có chấm là số chính phương bằng",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{3}{4}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** số chính phương là bình phương của một số tự nhiên; cần xét xem số nào trong $1$ đến $6$ có dạng đó.\n\n**Bước 1.** Liệt kê sáu kết quả có thể có của xúc xắc.\n\n**Bước 2.** Viết các số chính phương nhỏ nhất ($0^2$, $1^2$, $2^2$, …) rồi chọn những số nằm trong $1$ đến $6$.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên $6$ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCó $6$ kết quả có thể xảy ra, đồng khả năng: $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCác số chính phương trong các số đó là $1=1^2$ và $4=2^2$, có $2$ kết quả thuận lợi.\nXác suất của biến cố đó là:\n\n$\\dfrac{2}{6}=\\dfr"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu16",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có chấm là số chia hết cho $3$ bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{4}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** chọn trong sáu mặt của xúc xắc những số là bội của $3$ rồi lập tỉ số với $6$.\n\n**Bước 1.** Liệt kê sáu kết quả có thể có của xúc xắc.\n\n**Bước 2.** Tìm các số từ $1$ đến $6$ chia hết cho $3$.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên $6$ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCó $6$ kết quả có thể xảy ra, đồng khả năng: $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCác số chia hết cho $3$ là $3$ và $6$, có $2$ kết quả thuận lợi.\nXác suất của biến cố đó là:\n\n$\\dfrac{2}{6}=\\dfrac{1}{3}$\n\nChọn A.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu17",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có chấm là số lớn hơn $6$ bằng",
+  "lua_chon": [
+   "$1$",
+   "$0$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{2}{3}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** nếu không có kết quả nào thuận lợi thì biến cố không thể xảy ra và xác suất của nó bằng $0$.\n\n**Bước 1.** Liệt kê các số chấm có thể xuất hiện trên một con xúc xắc.\n\n**Bước 2.** Tìm trong các số đó số nào thoả mãn điều kiện của biến cố.\n\n**Bước 3.** Nếu không có số nào, kết luận số kết quả thuận lợi và xác suất tương ứng.\n\n**Phần 2. Trình bày**\n\nSố chấm lớn nhất trên một mặt xúc xắc là $6$.\nKhông có mặt nào có số chấm lớn hơn $6$ nên có $0$ kết quả thuận lợi.\nXác suất của biến cố đó là:\n\n$\\dfrac{0}{6}=0$\n\nChọn B.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu18",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có chấm là số nhỏ hơn $2023$ bằng",
+  "lua_chon": [
+   "$1$",
+   "$0$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{2023}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** nếu mọi kết quả đều thuận lợi thì biến cố chắc chắn xảy ra và xác suất của nó bằng $1$.\n\n**Bước 1.** Liệt kê các số chấm có thể xuất hiện trên một con xúc xắc.\n\n**Bước 2.** So sánh từng số đó với $2023$.\n\n**Bước 3.** Nhận xét số kết quả thuận lợi so với tổng số kết quả rồi suy ra xác suất.\n\n**Phần 2. Trình bày**\n\nCác số chấm có thể xuất hiện là $1$; $2$; $3$; $4$; $5$; $6$, đều nhỏ hơn $2023$.\nDo đó có $6$ kết quả thuận lợi trên tổng số $6$ kết quả.\nXác suất của biến cố đó là:\n\n$\\dfrac{6}{6}=1$\n\nChọn A.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu19",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có chấm là số không lớn hơn $2$ bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{2}{3}$",
+   "$1$"
+  ],
+  "dap_an": "A",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** \"không lớn hơn $2$\" nghĩa là nhỏ hơn hoặc bằng $2$, nên phải kể cả số $2$.\n\n**Bước 1.** Liệt kê sáu kết quả có thể có của xúc xắc.\n\n**Bước 2.** Chọn các số nhỏ hơn hoặc bằng $2$.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên $6$ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCó $6$ kết quả có thể xảy ra, đồng khả năng: $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCác số không lớn hơn $2$ là $1$ và $2$, có $2$ kết quả thuận lợi.\nXác suất của biến cố đó là:\n\n$\\dfrac{2}{6}=\\dfrac{1}{3}$\n\nChọn A.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu20",
+  "loai": "trac_nghiem",
+  "de": "Gieo $1$ con xúc xắc cân đối đồng chất $1$ lần. Xác suất của biến cố gieo được mặt có chấm là số không nhỏ hơn $4$ bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** \"không nhỏ hơn $4$\" nghĩa là lớn hơn hoặc bằng $4$, nên phải kể cả số $4$.\n\n**Bước 1.** Liệt kê sáu kết quả có thể có của xúc xắc.\n\n**Bước 2.** Chọn các số lớn hơn hoặc bằng $4$.\n\n**Bước 3.** Lập tỉ số số kết quả thuận lợi trên $6$ rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nCó $6$ kết quả có thể xảy ra, đồng khả năng: $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nCác số không nhỏ hơn $4$ là $4$; $5$; $6$, có $3$ kết quả thuận lợi.\nXác suất của biến cố đó là:\n\n$\\dfrac{3}{6}=\\dfrac{1}{2}$\n\nChọn B.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu21",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Viết tập hợp $A$ gồm các kết quả thuận lợi cho biến cố \"Mặt xuất hiện của xúc xắc là ước của $8$\".",
+  "lua_chon": [
+   "$A=\\{2;4;6\\}$",
+   "$A=\\{1;2;4;8\\}$",
+   "$A=\\{1;2;4\\}$",
+   "$A=\\{2;4\\}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** kết quả thuận lợi phải vừa là mặt của xúc xắc (từ $1$ đến $6$ chấm) vừa là ước của $8$.\n\n**Bước 1.** Liệt kê tất cả các ước của $8$.\n\n**Bước 2.** Giữ lại những ước có thể là số chấm của một mặt xúc xắc.\n\n**Bước 3.** Viết các kết quả đó thành một tập hợp rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nCác ước của $8$ là $1$; $2$; $4$; $8$.\nMặt xúc xắc chỉ có từ $1$ đến $6$ chấm nên loại số $8$.\nVậy $A=\\{1;2;4\\}$.\nChọn C.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu22",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Viết tập hợp $E$ gồm các kết quả thuận lợi cho biến cố \"Mặt xuất hiện của xúc xắc là số chia $3$ dư $2$\".\n(Đề cương in kèm bốn phương án: A. $E=\\{3;4;5\\}$; B. $E=\\{5\\}$; C. $E=\\{3;5\\}$; D. $E=\\{2;3\\}$.)\n**Ghi chú:** đề sai: không phương án in nào đúng, kết quả đúng là $E=\\{2;5\\}$. Giữ nguyên chữ in của đề và bốn phương án, không thay phương án nên đưa về tự luận, không đặt đáp án trắc nghiệm.",
+  "dap_an": "$E=\\{2;5\\}$",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** số chia $3$ dư $2$ có dạng $3k+2$, và kết quả phải là số chấm từ $1$ đến $6$.\n\n**Bước 1.** Liệt kê các mặt có thể có của xúc xắc.\n\n**Bước 2.** Tính số dư khi chia từng số đó cho $3$.\n\n**Bước 3.** Giữ các số có số dư bằng $2$ rồi viết thành tập hợp.\n\n**Phần 2. Trình bày**\n\nLưu ý: đề gốc là câu trắc nghiệm nhưng cả bốn phương án in đều sai; ở đây ta viết thẳng tập hợp đúng.\nCác kết quả có thể xảy ra là $1$; $2$; $3$; $4$; $5$; $6$ chấm.\nTa có: $1=3.0+1$; $2=3.0+2$; $3=3.1+0$; $4=3.1+1$; $5=3.1+2$; $6=3.2+0$.\nCác số chia $3$ dư $2$ là $2$ và $5$.\nVậy $E=\\{2;5\\}$.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu23",
+  "loai": "trac_nghiem",
+  "de": "Một nhóm học sinh gồm $4$ học sinh khối $12$, $5$ học sinh khối $11$ và $6$ học sinh khối $10$. Chọn ngẫu nhiên $1$ học sinh. Tính xác suất biến cố \"Học sinh được chọn không học lớp $11$\".",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{5}{11}$",
+   "$\\dfrac{5}{22}$",
+   "$\\dfrac{2}{3}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** xác suất bằng số học sinh thuận lợi chia cho tổng số học sinh trong nhóm; học sinh không học lớp $11$ là học sinh khối $12$ hoặc khối $10$.\n\n**Bước 1.** Tính tổng số học sinh trong nhóm, đó là số kết quả có thể xảy ra.\n\n**Bước 2.** Đếm số học sinh không thuộc khối $11$, đó là số kết quả thuận lợi.\n\n**Bước 3.** Lập tỉ số rồi rút gọn để đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nTổng số học sinh của nhóm là: $4+5+6=15$ (học sinh).\nSố học sinh không học lớp $11$ là: $4+6=10$ (học sinh).\nXác suất của biến cố đó là:\n\n$\\dfrac{10}{15}=\\dfrac{2}{3}$\n\nChọn D.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu24",
+  "loai": "trac_nghiem",
+  "de": "Tung ngẫu nhiên một đồng xu. Tính xác suất của biến cố \"Mặt xuất hiện của đồng xu là mặt ngửa\".",
+  "lua_chon": [
+   "$2$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** đồng xu có hai mặt đồng khả năng, và xác suất của một mặt bằng số kết quả thuận lợi chia cho tổng số kết quả.\n\n**Bước 1.** Liệt kê các kết quả có thể xảy ra khi tung đồng xu.\n\n**Bước 2.** Đếm kết quả thuận lợi cho biến cố \"mặt ngửa\".\n\n**Bước 3.** Lập tỉ số rồi đối chiếu phương án, chú ý xác suất không bao giờ lớn hơn $1$.\n\n**Phần 2. Trình bày**\n\nTung một đồng xu có $2$ kết quả có thể xảy ra, đồng khả năng: mặt sấp và mặt ngửa.\nCó $1$ kết quả thuận lợi là mặt ngửa.\nXác suất của biến cố đó là:\n\n$\\dfrac{1}{2}$\n\nChọn D.\n\n"
+ },
+ {
+  "ma_cau": "nbk-gk24-Câu25",
+  "loai": "trac_nghiem",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số. Viết tập hợp $T$ gồm các kết quả \"Số tự nhiên được viết ra là số có tổng các chữ số bằng $4$\".",
+  "lua_chon": [
+   "$T=\\{13;22\\}$",
+   "$T=\\{13;22;40\\}$",
+   "$T=\\{13;31\\}$",
+   "$T=\\{13;22;31;40\\}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": " Hướng dẫn**\n\n**Mấu chốt:** số có hai chữ số $\\overline{ab}$ phải có chữ số hàng chục $a\\ne0$ và tổng $a+b=4$; liệt kê theo từng chữ số hàng chục để không sót.\n\n**Bước 1.** Cho chữ số hàng chục lần lượt bằng $1$; $2$; $3$; $4$ (không thể bằng $0$).\n\n**Bước 2.** Với mỗi chữ số hàng chục, tìm chữ số hàng đơn vị để tổng bằng $4$.\n\n**Bước 3.** Gom các số tìm được thành một tập hợp rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nGọi số cần tìm là $\\overline{ab}$ với $a\\ne0$ và $a+b=4$.\nVới $a=1$ thì $b=3$, ta được $13$.\nVới $a=2$ thì $b=2$, ta được $22$.\nVới $a=3$ thì $b=1$, ta được $31$.\nVới $a=4"
+ },
+ {
+  "ma_cau": "nt25-024",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán quần áo có chương trình khuyến mãi như sau: Khách hàng có thẻ thành viên sẽ được giảm 10% tổng số tiền của hóa đơn. Bạn Bình có thẻ thành viên, bạn mua hai chiếc áo sơ mi, mỗi áo đều có giá 250000 đồng và một quần Kaki với giá 420000 đồng. Bạn Bình đưa cho người thu ngân 2 tờ 500000 đồng. Hỏi bạn Bình được trả lại bao nhiêu tiền?"
+ },
+ {
+  "ma_cau": "nt25-025",
+  "loai": "tu_luan",
+  "de": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhằm kích cầu mua sắm cuối năm, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng thẻ. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó."
+ },
+ {
+  "ma_cau": "nt25-026",
+  "loai": "tu_luan",
+  "de": "Một tiệm sách nhập về 80 quyển sách với giá gốc 50 000 đồng/quyển. Tiệm bán 50 quyển với giá lãi 20% so với giá gốc và 30 quyển còn lại bán lỗ 15% so với giá gốc. Hỏi sau khi bán hết số sách, tiệm sách đó lãi bao nhiêu tiền?"
+ },
+ {
+  "ma_cau": "nt25-027",
+  "loai": "tu_luan",
+  "de": "Để luyện tập cho giải Cầu lông mở rộng các bạn An, Bảo, Hưng, Trí đã sắp xếp thời gian luyện tập. Biểu đồ ở Hình 3 biểu diễn thời gian luyện tập trong ngày của bốn bạn đó.\n[Hình: biểu đồ cột Thời gian luyện tập trong ngày của học sinh, trục dọc thời gian (phút): Bảo 70; Hưng 60; An 50; Trí 80]\na) Nêu đối tượng thống kê và tiêu chí thống kê của biểu đồ trên.\nb) Tính tổng thời gian luyện tập của bốn bạn: Bảo, Hưng, An, Trí.\nb) Tính tỉ số thời gian luyện tập của bạn Trí so với tổng thời gian luyện tập của ba bạn An, Bảo, Hưng.\nc) Thời gian luyện tập của bạn Hưng bằng bao nhiêu phần trăm thời gian luyện tập của bạn Trí?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt25-028",
+  "loai": "tu_luan",
+  "de": "Một hộp có 50 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,..., 49, 50; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp A gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5”. Tính xác suất của biến cố trên.\nc) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5 dư 2”. Tính xác suất của biến cố trên."
+ },
+ {
+  "ma_cau": "nt25-031",
+  "loai": "tu_luan",
+  "de": "Giá niêm yết của một chiếc tivi ở cửa hàng là 20 triệu đồng. Nhân dịp lễ, cửa hàng giảm giá 5% và giảm thêm 2% nếu khách hàng thanh toán bằng tiền mặt. Hỏi khách hàng phải thanh toán bao nhiêu tiền mặt cho chiếc tivi đó."
+ },
+ {
+  "ma_cau": "nt25-032",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là các số khác 0 (với $a+b+c\\ne 0$), thoả mãn điều kiện:\n$\\dfrac{a+b-c}{c}=\\dfrac{a-b+c}{b}=\\dfrac{b+c-a}{a}$.\nHãy tính giá trị của biểu thức $M=\\dfrac{(a+b)(b+c)(c+a)}{abc}$"
+ },
+ {
+  "ma_cau": "nt25-033",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau:\n[Hình: biểu đồ đoạn thẳng Tỉ lệ gia tăng dân số của Việt Nam (%): 1991: 1,86; 1995: 1,65; 1999: 1,51; 2003: 1,17; 2007: 1,09; 2011: 1,24; 2015: 1,12; 2019: 1,15]\na) Nêu đối tượng thống kê và tiêu chí thống kê của biểu đồ trên.\nb) Lập bảng số liệu thống kê tỉ lệ gia tăng dân số của Việt Nam theo mẫu sau:\n| Năm | 1991 | 1995 | 1999 | 2003 | 2007 | 2011 | 2015 | 2019 |\n|---|---|---|---|---|---|---|---|---|\n| Tỉ lệ gia tăng dân số (%) | | | | | | | | |\nc) Tỉ lệ gia tăng dân số thấp nhất vào năm nào, là bao nhiêu?\nd) Tỉ lệ gia tăng dân số của Việt Nam từ năm 1991 đến năm 2007 có xu hướng tăng hay giảm?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "nt25-034",
+  "loai": "tu_luan",
+  "de": "Một hộp có 50 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1, 2, 3,..., 49, 50; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp C gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ được rút ra.\nb) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn”. Tính xác suất của biến cố trên\nc) Xét biến cố: “Số xuất hiện trên thẻ được rút ra là số chẵn và chia hết 3”. Tính xác suất của biến cố trên"
+ },
+ {
+  "ma_cau": "nt25-035",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$\\dfrac{x}{3}=\\dfrac{y}{9}$ và $x+y=24$"
+ },
+ {
+  "ma_cau": "nt25-037",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng bán mặt hàng A giá 100.000 đồng, thực hiện khuyến mãi giảm giá 20% và nếu mua từ 5 sản phẩm trở lên được giảm tiếp 5% trên giá đã giảm. Hỏi mua 6 sản phẩm giá bao nhiêu?"
+ },
+ {
+  "ma_cau": "tl24-001",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ sau biểu diễn lượng mưa tại trạm khí tượng Huế trong 6 tháng cuối năm dương lịch. Trong các tháng trên tháng nào có lượng mưa nhiều nhất?\n[Hình: biểu đồ cột lượng mưa các tháng 7 đến 12; nhãn số trên các cột rất nhỏ và mờ, đọc được tạm: 66,1; 84,8; 473,3; 766,4; 580,8; 207,4 [?] — không xác định chắc cột nào ứng với tháng nào]",
+  "lua_chon": [
+   "Tháng 7",
+   "Tháng 8",
+   "Tháng 10",
+   "Tháng 12"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tl24-002",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình quạt tròn về các loại hình giao thông của nước ta năm 2010. Tỉ lệ loại hình giao thông đường sông là bao nhiêu?\n[Hình: biểu đồ hình quạt tròn năm 2010, chú giải: Đường sắt, Đường bộ, Đường sông, Đường biển; các nhãn đọc được: 73%, 18%, 8% và một nhãn nhỏ (có thể 1% hoặc 3%) [?]]",
+  "lua_chon": [
+   "1%.",
+   "8%.",
+   "18%.",
+   "73%"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tl24-003",
+  "loai": "trac_nghiem",
+  "de": "Một hộp bút màu có các cây bút màu: màu xanh, màu vàng, màu đỏ, màu đen, màu hồng, màu cam. Hỏi nếu rút bất kỳ một cây bút màu thì có thể xảy ra mấy kết quả?",
+  "lua_chon": [
+   "3.",
+   "4.",
+   "5.",
+   "6."
+  ]
+ },
+ {
+  "ma_cau": "tl24-004",
+  "loai": "trac_nghiem",
+  "de": "Chọn ngẫu nhiên 1 số trong 4 số sau: $7; 8; 26; 101$. Xác suất của biến cố \"số chọn được là số chia hết cho 5\" là:",
+  "lua_chon": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ]
+ },
+ {
+  "ma_cau": "tl24-005",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên một con xúc xắc một lần. Tính xác suất của biến cố \"mặt xuất hiện của xúc xắc có số chấm là số chẵn\".",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{6}$"
+  ]
+ },
+ {
+  "ma_cau": "tl24-006",
+  "loai": "trac_nghiem",
+  "de": "Cho đa thức $A=-3x^2+5x^6-7x$. Tính giá trị của $A$ tại $x=-1$.",
+  "lua_chon": [
+   "$A=-9$",
+   "$A=-15$",
+   "$A=-5$",
+   "$A=9$"
+  ]
+ },
+ {
+  "ma_cau": "tl24-007",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $8x^8-x^2+x^3+x^5-8x^8+x-10$ là",
+  "lua_chon": [
+   "8",
+   "5",
+   "3",
+   "2"
+  ]
+ },
+ {
+  "ma_cau": "tl24-008",
+  "loai": "trac_nghiem",
+  "de": "Cho hai đa thức $f(x)=3x^2+2x-5$ và $g(x)=-3x^2-2x+2$.\nTính $h(x)=f(x)+g(x)$ và tìm bậc của $h(x)$.",
+  "lua_chon": [
+   "$h(x)=-6x^2-4x-3$ và bậc của $h(x)$ là 2.",
+   "$h(x)=-3$ và bậc của $h(x)$ là 1.",
+   "$h(x)=4x-3$ và bậc của $h(x)$ là 1",
+   "$h(x)=-3$ và bậc của $h(x)$ là 0."
+  ]
+ },
+ {
+  "ma_cau": "tl24-009",
+  "loai": "trac_nghiem",
+  "de": "Có bao nhiêu giá trị của $x$ để biểu thức $B=(x^2-4)(2x+1)$ có giá trị bằng 0?",
+  "lua_chon": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "ma_cau": "tl24-010",
+  "loai": "trac_nghiem",
+  "de": "Tính giá trị của biến $x$ để biểu thức $24-x^2$ có giá trị bằng $-1$. Giá trị của $x$ là:",
+  "lua_chon": [
+   "25",
+   "5",
+   "25 hoặc $-25$",
+   "5 hoặc $-5$"
+  ]
+ },
+ {
+  "ma_cau": "tl24-011",
+  "loai": "trac_nghiem",
+  "de": "Kết quả thu gọn đa thức $(5x^2-4x+3)-(4x^2+4x+3)$ là:",
+  "lua_chon": [
+   "$9x^2-8x$",
+   "$x^2-8x$",
+   "$x^2+6$",
+   "$9x^2-8x+6$"
+  ]
+ },
+ {
+  "ma_cau": "tl24-012",
+  "loai": "trac_nghiem",
+  "de": "Tại $x$ thỏa mãn $(2x^2+7)(x+2)=0$ thì giá trị của biểu thức $x^2+3x+1$ bằng:",
+  "lua_chon": [
+   "10",
+   "1",
+   "-1",
+   "11"
+  ]
+ },
+ {
+  "ma_cau": "tl24-013",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của đa thức $h(x)=x^3-8$ là:",
+  "lua_chon": [
+   "9",
+   "2",
+   "-2",
+   "-8"
+  ]
+ },
+ {
+  "ma_cau": "tl24-015",
+  "loai": "trac_nghiem",
+  "de": "Nếu $x=a$ là nghiệm của đa thức $f(x)$ thì:",
+  "lua_chon": [
+   "$f(a)=0$",
+   "$f(a)>0$",
+   "$f(a)<0$",
+   "$f(a)\\ne 0$"
+  ]
+ },
+ {
+  "ma_cau": "tl24-016",
+  "loai": "dung_sai",
+  "de": "Trong một hộp có 20 thẻ gồm 4 thẻ được đánh số 1; 4 thẻ được đánh số 2; 6 thẻ được đánh số 3; 3 thẻ được đánh số 4 và 3 thẻ được đánh số 5. Rút ngẫu nhiên một thẻ trong hộp.\na) Biến cố “Thẻ rút ra được đánh số lớn hơn 1” là biến cố ngẫu nhiên.\nb) Biến cố “Thẻ rút ra được đánh số nhỏ hơn 6” là biến cố không thể.\nc) Xác suất của biến cố “Thẻ rút ra được đánh số lẻ” là $\\dfrac{1}{10}$.\nd) Xác suất của biến cố “Thẻ rút ra trong hộp được đánh số không lớn hơn 4” là $\\dfrac{17}{20}$."
+ },
+ {
+  "ma_cau": "tl24-017",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biết 12 công nhân hoàn thành một công việc trong 16 ngày. Hỏi cần phải tăng thêm bao nhiêu công nhân nữa để có thể hoàn thành công việc trong 12 ngày (năng suất của các công nhân như nhau)."
+ },
+ {
+  "ma_cau": "tl24-018",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm hệ số $m$ biết đa thức $g(x)=x^2+2mx-3$ có nghiệm $x=3$."
+ },
+ {
+  "ma_cau": "tl24-019",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hai đa thức $f(x)=(x-1)(x+3)$ và $g(x)=x^3-ax^2+bx-3$. Biết rằng nghiệm của đa thức $f(x)$ cũng là nghiệm của đa thức $g(x)$. Tính tổng của hai hệ số $a,b$ của đa thức $g(x)$."
+ },
+ {
+  "ma_cau": "tl24-020",
+  "loai": "tu_luan",
+  "de": "Biểu đồ bên biểu diễn số trận đấu của cầu thủ Quang Hải trong giải Vô địch bóng đá Quốc gia Việt Nam.\n[Hình: biểu đồ đoạn thẳng, trục ngang năm 2016 đến 2022, trục dọc số trận đấu; số trận theo năm: 2016: 25; 2017: 26; 2018: 24; 2019: 24; 2020: 17; 2021: 9; 2022: 2]\na) Mùa giải năm 2017, Quang Hải thi đấu bao nhiêu trận trong giải Vô địch Quốc gia Việt Nam?\nb) Quang Hải thi đấu tổng cộng bao nhiêu trận cho giải Vô địch Quốc gia Việt Nam trong 7 mùa giải?\nc) Số trận đấu của Quang Hải trong giải Vô địch Quốc gia Việt Nam năm 2022 giảm bao nhiêu phần trăm so với năm 2021 (kết quả làm tròn đến hàng phần trăm)?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tl24-021",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt sau đây biểu diễn kết quả đánh giá xếp loại học sinh cuối học kì I của học sinh khối 7. Quan sát các dữ liệu trên biểu đồ và trả lời các câu hỏi sau đây:\n[Hình: biểu đồ hình quạt tròn, các nhãn đọc được: 2%, 28%, 46%; phần còn lại không có nhãn; không thấy chú giải tên các loại xếp loại [?]]\na) Tỉ lệ học sinh xếp loại Đạt của khối 7?\nb) Số học sinh xếp loại Giỏi gấp bao nhiêu lần số học sinh xếp loại Chưa đạt?\nc) Tổng số học sinh xếp loại Khá, Giỏi chiếm bao nhiêu phần trăm tổng số học sinh khối 7?\nd) Cho biết khối 7 có 350 học sinh. Hãy tính xem khối 7 có bao nhiêu học sinh xếp loại Giỏi?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "tl24-023",
+  "loai": "tu_luan",
+  "de": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; ...; 19; 20. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\nB: \"Số xuất hiện trên thẻ là số thập phân\"."
+ },
+ {
+  "ma_cau": "tl24-029",
+  "loai": "tu_luan",
+  "de": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; ...; 19; 20. Hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\nH: \"Số xuất hiện trên thẻ là số chia cho 3 dư 2\"."
+ },
+ {
+  "ma_cau": "tl24-030",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc cân đối đồng chất 1 lần.\nViết tập hợp A gồm các kết quả thuận lợi cho biến cố \"số chấm trên mặt xuất hiện của xúc xắc là số chia 3 dư 2\"."
+ },
+ {
+  "ma_cau": "tl24-031",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc cân đối đồng chất 1 lần.\nNêu các kết quả thuận lợi của biến cố gieo được mặt 5 chấm. Xác suất của biến cố gieo được mặt 5 chấm bằng bao nhiêu?"
+ },
+ {
+  "ma_cau": "tl24-032",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc cân đối đồng chất 1 lần.\nTính xác suất của biến cố gieo được mặt có chấm là số nguyên tố."
+ },
+ {
+  "ma_cau": "tl24-033",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $A-2x^2y-3xy$ tại $x=-2$ và $y=4$"
+ },
+ {
+  "ma_cau": "tl24-034",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $B=(2x^2+x-1)-(x^2+5x-1)$ tại $x=-2$"
+ },
+ {
+  "ma_cau": "tl24-035",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$A(x)=2x-1$"
+ },
+ {
+  "ma_cau": "tl24-036",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$B(x)=3-\\dfrac{5}{6}x$"
+ },
+ {
+  "ma_cau": "tl24-037",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$C(x)=x^2-1$"
+ },
+ {
+  "ma_cau": "tl24-038",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$D(x)=8x^3+27$"
+ },
+ {
+  "ma_cau": "tl24-039",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của các đa thức sau:\n$E(x)=x^2+2x$"
+ },
+ {
+  "ma_cau": "tl24-040",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2=-x^5-5x^3+4x+2$. Tìm đa thức $h(x)$ sao cho:\n$f(x)+h(x)=g(x)$"
+ },
+ {
+  "ma_cau": "tl24-041",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2=-x^5-5x^3+4x+2$. Tìm đa thức $h(x)$ sao cho:\n$g(x)+h(x)=f(x)$"
+ },
+ {
+  "ma_cau": "tl24-042",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $f(x)=3x^3+5x-4-x^3+2x^2+11$\n$g(x)=x^2+4-3x^2-(3x^2-7x^2-1)$\n1. Thu gọn và sắp xếp các đa thức $f(x), g(x)$ theo lũy thừa giảm dần của biến\n2. Tính tổng $f(x)+g(x)$\n3. Tính hiệu $f(x)-g(x)$"
+ },
+ {
+  "ma_cau": "tl24-043",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức\n$M(x)=3x+x^4-4x^3-x^2-2x^4+4x^3-x-5$\n$N(x)=2x+3$\n1. Rút gọn và sắp xếp đa thức $M(x)$ theo lũy thừa giảm dần của biến.\n2. Tính $A(x)=M(x)+N(x)$ và $B(x)=N(x)-M(x)$.\n3. Tính nghiệm của $N(x)$.\n4. Chứng minh $B(x)$ vô nghiệm."
+ },
+ {
+  "ma_cau": "tl24-044",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-7x)\\cdot(6+2x)$"
+ },
+ {
+  "ma_cau": "tl24-046",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(2y^3-y^2+y-4)\\cdot y^2$"
+ },
+ {
+  "ma_cau": "tl24-047",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-2y^3\\cdot(-y^3-y+5y-1)$"
+ },
+ {
+  "ma_cau": "tl24-048",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x^2-4)\\cdot(x+3)$"
+ },
+ {
+  "ma_cau": "tl24-049",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(3x+5)\\cdot(2x-7)$"
+ },
+ {
+  "ma_cau": "tl24-050",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\left(-0{,}4x-\\dfrac{1}{5}x^2\\right)\\cdot\\left(-\\dfrac{5}{2}x^4-10x^3+6\\right)$"
+ },
+ {
+  "ma_cau": "tl24-051",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\left(0{,}6x^2+\\dfrac{3}{4}x\\right)\\cdot\\left(-\\dfrac{25}{3}x^3-20x^3+4\\right)$"
+ },
+ {
+  "ma_cau": "tl24-052",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(x^3+12x^2-5x):x$"
+ },
+ {
+  "ma_cau": "tl24-053",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-5x^4+15x^3-18x):(-5x)$"
+ },
+ {
+  "ma_cau": "tl24-054",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(-x^6+5x^4-2x^3):0{,}5x^2$"
+ },
+ {
+  "ma_cau": "tl24-055",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\left(\\dfrac{1}{2}x^4-\\dfrac{1}{4}x^3+x\\right):\\left(-\\dfrac{1}{8}x\\right)$"
+ },
+ {
+  "ma_cau": "tl24-056",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ thỏa mãn: $f(x+1)=f(x)+1$ với $x$ bất kì và $f(0)=1$. Tìm $f(x)$."
+ },
+ {
+  "ma_cau": "tl24-057",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=(1-5x+3x^2)^{2017}$. Tính tổng tất cả các hệ số của đa thức $f(x)$ sau khi đã phá ngoặc."
+ },
+ {
+  "ma_cau": "tl24-058",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)$ thỏa mãn: $x\\cdot f(x-2)=(x-4)\\cdot f(x)$, với mọi $x\\in\\mathbb{R}$. Chứng minh đa thức $f(x)$ có ít nhất hai nghiệm."
+ },
+ {
+  "ma_cau": "tl24-059",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{a}{c}=\\dfrac{a-b}{b-c}$ ($a,c\\ne 0$; $a\\ne b$; $b\\ne c$). Chứng minh rằng: $\\dfrac{1}{a}+\\dfrac{1}{a-b}=\\dfrac{1}{b-c}-\\dfrac{1}{c}$."
+ },
+ {
+  "ma_cau": "tl24-060",
+  "loai": "tu_luan",
+  "de": "Cho dãy tỉ số bằng nhau:\n$\\dfrac{2a+b+c+d}{a}=\\dfrac{a+2b+c+d}{b}=\\dfrac{a+b+2c+d}{c}=\\dfrac{a+b+c+2d}{d}$\nTính $M=\\dfrac{a+b}{c+d}+\\dfrac{b+c}{d+a}+\\dfrac{c+d}{a+b}+\\dfrac{d+a}{b+c}$."
+ },
+ {
+  "ma_cau": "tl24-061",
+  "loai": "tu_luan",
+  "de": "Tính $A=xy+x^2y^2+x^4y^4+x^6y^6+x^8y^8+\\ldots+x^{2016}y^{2016}+x^{2018}y^{2018}$ tại $x=-2,\\ y=\\dfrac{1}{2}$"
+ },
+ {
+  "ma_cau": "tl24-062",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=ax^2+bx+c$ với $a, b, c$ là các số hữu tỉ. Chứng minh rằng $f(-2)\\cdot f(3)\\le 0$. Biết $13a+b+2c=0$"
+ },
+ {
+  "ma_cau": "tl24-063",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức sau:\n$A=x^9-2024x^8+2024x^7-2024x^6+\\ldots+2024x-2024$ tại $x=2023$."
+ },
+ {
+  "ma_cau": "tl25-002",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $15x^8-2x^2+x^3-9x^5-15x^8+x-10x$ là",
+  "lua_chon": [
+   "8",
+   "5",
+   "3",
+   "2"
+  ]
+ },
+ {
+  "ma_cau": "tl25-011",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $A=2x^2y-3xy^3$ tại $x=-2$ và $y=5$"
+ },
+ {
+  "ma_cau": "tl25-012",
+  "loai": "tu_luan",
+  "de": "Tính giá trị của biểu thức: $B=(2x^2+x-1)-(x^2+5x-1)$ tại $x=-\\dfrac{1}{2}$"
+ },
+ {
+  "ma_cau": "tl25-013",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $A(x)=2x-9$"
+ },
+ {
+  "ma_cau": "tl25-014",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $B(x)=15-\\dfrac{5}{6}x$"
+ },
+ {
+  "ma_cau": "tl25-015",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $C(x)=x^2-16$"
+ },
+ {
+  "ma_cau": "tl25-017",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $E(x)=x^2+11x$"
+ },
+ {
+  "ma_cau": "tl25-018",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2$. Tìm đa thức $h(x)$ sao cho: $f(x)+h(x)=g(x)$"
+ },
+ {
+  "ma_cau": "tl25-019",
+  "loai": "tu_luan",
+  "de": "Cho $f(x)=x^5-3x^2+2x-1$ và $g(x)=-x^5+4x-5x^3+2$. Tìm đa thức $h(x)$ sao cho: $g(x)+h(x)=f(x)$"
+ },
+ {
+  "ma_cau": "tl25-020",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $f(x)=3x^3+5x-4-x^3+2x^2+11$\n$g(x)=x^2+4-3x^2-(3x^2-7x^3-1)$\n1. Thu gọn và sắp xếp các đa thức $f(x)$, $g(x)$ theo lũy thừa giảm dần của biến:\n2. Tính tổng $f(x)+g(x)$\n3. Tính hiệu $f(x)-g(x)$"
+ },
+ {
+  "ma_cau": "tl25-023",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $5x\\cdot(3x^2-9x-5)$"
+ },
+ {
+  "ma_cau": "tl25-024",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $(2y^3-5y^2+y-4)\\cdot y^3$"
+ },
+ {
+  "ma_cau": "tl25-025",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $-\\dfrac{1}{5}y^3\\cdot(-35y^3-25y+5y-10)$"
+ },
+ {
+  "ma_cau": "tl25-034",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $A(x)=x+x^2+x^3+\\ldots+x^{99}+x^{100}$.\na) Chứng minh rằng $x=-1$ là nghiệm của đa thức $A(x)$.\nb) Tính giá trị của đa thức $A(x)$ tại $x=\\dfrac{1}{2}$"
+ },
+ {
+  "ma_cau": "tl25-035",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức M biết rằng: $M+(5x^2-2xy)=6x^2+9xy-y^2$. Tính giá trị của M khi x, y thỏa mãn: $(2x-5)^{2018}+(3y+4)^{2020}\\le0$."
+ },
+ {
+  "ma_cau": "tl25-037",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=ax^2+bx+c$ với $a,b,c\\in\\mathbb{Q}$. Chứng minh rằng $f(-2)f(3)\\le0$. Biết $13a+b+2c=0$"
+ },
+ {
+  "ma_cau": "kt25-001",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức đại số sau, biểu thức nào là đa thức một biến.",
+  "lua_chon": [
+   "$2x+1$",
+   "$x^2-5x$",
+   "$\\dfrac{2}{x}$",
+   "$x+2y$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-002",
+  "loai": "trac_nghiem",
+  "de": "Bậc của đa thức $f(x)=6x^4+x^3-6x^4-x^2+1$ là:",
+  "lua_chon": [
+   "4",
+   "3",
+   "6",
+   "5"
+  ]
+ },
+ {
+  "ma_cau": "kt25-003",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $3x^2+x^3+2x^5-3x+6$ sắp xếp theo lũy thừa giảm dần của biến là:",
+  "lua_chon": [
+   "$x^3+3x^2+2x^5-3x+6$",
+   "$2x^5+3x^2+x^3-3x+6$",
+   "$2x^5-3x+x^3+3x^2+6$",
+   "$2x^5+x^3+3x^2-3x+6$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-004",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $5x^2+x^3+x^5-3x-10$ sắp xếp theo lũy thừa tăng dần của biến là:",
+  "lua_chon": [
+   "$x^3+x^5-3x-10+5x^2$",
+   "$5x^2+x^5-3x-10+x^3$",
+   "$5x^2+x^3+x^5-3x-10$",
+   "$-10-3x+5x^2+x^3+x^5$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-005",
+  "loai": "trac_nghiem",
+  "de": "Hệ số cao nhất của đa thức $M=3x^3-x^5+9x^2+10$ là:",
+  "lua_chon": [
+   "10",
+   "$-1$",
+   "3",
+   "9"
+  ]
+ },
+ {
+  "ma_cau": "kt25-006",
+  "loai": "trac_nghiem",
+  "de": "Giá trị $x=2$ là nghiệm của đa thức:",
+  "lua_chon": [
+   "$f(x)=2+x$",
+   "$f(x)=x^2-2$",
+   "$f(x)=x-2$",
+   "$f(x)=x(x+2)$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-007",
+  "loai": "trac_nghiem",
+  "de": "Đa thức $P(x)=x^3-4x$ có nghiệm là:",
+  "lua_chon": [
+   "$x=0$",
+   "$x=0;\\ x=2$",
+   "$x=0;\\ x=-2$",
+   "$x=0;\\ x=\\pm2$"
+  ]
+ },
+ {
+  "ma_cau": "kt25-008",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $f(x)=-2x^3+x-1+4x^2-5x+3x^3$\na) Thu gọn và sắp xếp đa thức $f(x)$ theo số mũ giảm dần của biến.\nb) Tìm hệ số tự do, hệ số cao nhất và bậc của đa thức $f(x)$."
+ },
+ {
+  "ma_cau": "kt25-009",
+  "loai": "tu_luan",
+  "de": "Cho đa thức $M(x)=4x^3+2x^4-x^2-x^3+2x^2-x^4+1-3x^3$\na) Sắp xếp đa thức trên theo lũy thừa giảm dần của biến\nb) Tính $M(-1)$ và $M(1)$\nc) Chứng tỏ đa thức trên không có nghiệm."
+ },
+ {
+  "ma_cau": "kt25-010",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức $A(x)=2x^2-5x+3$ và $B(x)=x^2+4x-2$\na) Tính $A(x)+B(x)$ và $A(x)-B(x)$\nb) Chứng tỏ $x=1$ là nghiệm của đa thức $A(x)$."
+ },
+ {
+  "ma_cau": "kt25-011",
+  "loai": "tu_luan",
+  "de": "Cho hai đa thức: $P(x)=x^2+2x-5$ và $Q(x)=x^2-9x+5$\na) Tính $M(x)=P(x)+Q(x)$; $N(x)=P(x)-Q(x)$\nb) Tìm nghiệm của $M(x)$ và $N(x)$."
+ },
+ {
+  "ma_cau": "kt25-012",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức $P(x)$ biết rằng: $P(x)+(x^3+2x^2-3x+1)=3x^3+3x^2+3x+1$"
+ },
+ {
+  "ma_cau": "kt25-013",
+  "loai": "tu_luan",
+  "de": "Tìm đa thức $P(x)$ biết rằng: $P(x)-(x^3+x^2-x+5)=x^3+2x^2+1$"
+ },
+ {
+  "ma_cau": "kt25-014",
+  "loai": "tu_luan",
+  "de": "Cho ba đa thức $P(x)=2x^3-x-2+2x^2$; $Q(x)=x^2-2x-x^3+1$ và $H(x)=x^3-2x^2+1$. Tính: $P(x)+Q(x)+H(x)$."
+ },
+ {
+  "ma_cau": "kt25-015",
+  "loai": "tu_luan",
+  "de": "Cho ba đa thức $P(x)=2x^3-x-2+2x^2$; $Q(x)=x^2-2x-x^3+1$ và $H(x)=x^3-2x^2+1$. Tính: $P(x)-Q(x)-H(x)$."
+ },
+ {
+  "ma_cau": "kt25-016",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $2x+3$"
+ },
+ {
+  "ma_cau": "kt25-017",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $x^3-4x$"
+ },
+ {
+  "ma_cau": "kt25-018",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $3x-\\dfrac{2}{5}$"
+ },
+ {
+  "ma_cau": "kt25-019",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm của đa thức sau: $(x-3)(2x+8)$"
+ }
+]

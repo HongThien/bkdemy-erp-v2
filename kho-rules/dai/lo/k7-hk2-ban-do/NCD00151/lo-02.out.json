@@ -1,0 +1,517 @@
+[
+ {
+  "ma_cau": "T1070000002674",
+  "dang": "NDB00935",
+  "chac": "vua",
+  "ly_do": "GTTĐ chứa x, kèm luỹ thừa số"
+ },
+ {
+  "ma_cau": "T1070000002683",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002685",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002707",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002711",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002715",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002719",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002720",
+  "dang": "TK2",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000002725",
+  "dang": "NDB00808",
+  "chac": "vua",
+  "ly_do": "bình phương và GTTĐ, tìm GTNN"
+ },
+ {
+  "ma_cau": "T1070000002859",
+  "dang": "NCD00273",
+  "chac": "cao",
+  "ly_do": "đổi tỉ số thành tỉ số các số nguyên"
+ },
+ {
+  "ma_cau": "T1070000002860",
+  "dang": "NCD00273",
+  "chac": "cao",
+  "ly_do": "đổi tỉ số thành tỉ số các số nguyên"
+ },
+ {
+  "ma_cau": "T1070000002861",
+  "dang": "NCD00273",
+  "chac": "cao",
+  "ly_do": "đổi tỉ số thành tỉ số các số nguyên"
+ },
+ {
+  "ma_cau": "T1070000002862",
+  "dang": "NCD00273",
+  "chac": "cao",
+  "ly_do": "đổi tỉ số thành tỉ số các số nguyên"
+ },
+ {
+  "ma_cau": "T1070000002911",
+  "dang": "NCD00273",
+  "chac": "cao",
+  "ly_do": "đổi tỉ số thành tỉ số các số nguyên"
+ },
+ {
+  "ma_cau": "T1070000002912",
+  "dang": "NCD00273",
+  "chac": "cao",
+  "ly_do": "đổi tỉ số thành tỉ số các số nguyên"
+ },
+ {
+  "ma_cau": "T1070000002913",
+  "dang": "NCD00273",
+  "chac": "cao",
+  "ly_do": "đổi tỉ số thành tỉ số các số nguyên"
+ },
+ {
+  "ma_cau": "T1070000002914",
+  "dang": "NCD00273",
+  "chac": "cao",
+  "ly_do": "đổi tỉ số thành tỉ số các số nguyên"
+ },
+ {
+  "ma_cau": "T1070000003156",
+  "dang": "THIEU",
+  "chac": "cao",
+  "ly_do": "đếm thẻ theo điều kiện chia hết, chính phương rồi tính giá vé hoà vốn"
+ },
+ {
+  "ma_cau": "T1070000003165",
+  "dang": "NDB00891",
+  "chac": "vua",
+  "ly_do": "giảm giá phần trăm, lập phương trình tìm x%"
+ },
+ {
+  "ma_cau": "T1070000003292",
+  "dang": "THIEU",
+  "chac": "cao",
+  "ly_do": "GTNN phân thức (3x²-4x+1)/x², đặt ẩn phụ 1/x đưa về tam thức"
+ },
+ {
+  "ma_cau": "T1070000004004",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "bảng tỉ lệ, đọc giá trị lớn nhất"
+ },
+ {
+  "ma_cau": "T1070000004005",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004006",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004007",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "loại biểu đồ không nêu rõ",
+  "y": [
+   "TK5",
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004008",
+  "dang": "TK1",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004009",
+  "dang": "TK4D",
+  "chac": "vua",
+  "ly_do": "biểu đồ nhiệt độ theo tháng"
+ },
+ {
+  "ma_cau": "T1070000004013",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK5",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004016",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004018",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004022",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "bảng tần số cân nặng, đọc lớn nhất nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1070000004023",
+  "dang": "NCD00287",
+  "chac": "cao",
+  "ly_do": "xác suất từ bảng số liệu"
+ },
+ {
+  "ma_cau": "T1070000004027",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004028",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004029",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004030",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "không có hình, cùng đề với ICT biểu đồ cột"
+ },
+ {
+  "ma_cau": "T1070000004031",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004032",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004033",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004034",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004035",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004036",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004041",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004042",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004043",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004044",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004045",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004046",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004047",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004048",
+  "dang": "TK5",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004049",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004050",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004051",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004052",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004053",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004054",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004055",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK5",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004056",
+  "dang": "TK3",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004057",
+  "dang": "TK4Q",
+  "chac": "vua",
+  "ly_do": "biểu đồ tỉ lệ các tổ, chắc quạt"
+ },
+ {
+  "ma_cau": "T1070000004058",
+  "dang": "TK7",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004059",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004060",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK5",
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004061",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK7",
+   "TK5",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004062",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4D",
+   "TK4D",
+   "TK4D"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004063",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000004064",
+  "dang": "TK4Q",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4Q",
+   "TK4Q",
+   "TK4Q"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004065",
+  "dang": "TK4C",
+  "chac": "cao",
+  "ly_do": "",
+  "y": [
+   "TK4C",
+   "TK4C",
+   "TK4C"
+  ]
+ },
+ {
+  "ma_cau": "T1070000004246",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "không rõ loại biểu đồ"
+ },
+ {
+  "ma_cau": "T1070000004248",
+  "dang": "NDB00802",
+  "chac": "vua",
+  "ly_do": "thế số vào công thức rồi làm tròn theo độ chính xác"
+ },
+ {
+  "ma_cau": "T1070000004290",
+  "dang": "NDB01222",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000005061",
+  "dang": "THIEU",
+  "chac": "cao",
+  "ly_do": "số học: A nguyên với a,b nguyên dương, chia hết để tìm giá trị"
+ },
+ {
+  "ma_cau": "T1070000005738",
+  "dang": "TK4C",
+  "chac": "vua",
+  "ly_do": "biểu đồ điểm, đọc số học sinh"
+ },
+ {
+  "ma_cau": "T1070000005742",
+  "dang": "NDB01339",
+  "chac": "vua",
+  "ly_do": "hai ẩn ở số mũ"
+ },
+ {
+  "ma_cau": "T1070000005762",
+  "dang": "NDB00798",
+  "chac": "cao",
+  "ly_do": ""
+ },
+ {
+  "ma_cau": "T1070000005791",
+  "dang": "NCD00286",
+  "chac": "vua",
+  "ly_do": "GTNN của đa thức bậc hai, có thể ghép bình phương"
+ },
+ {
+  "ma_cau": "nbkc25-006",
+  "dang": "TK4D",
+  "chac": "cao",
+  "ly_do": ""
+ }
+]

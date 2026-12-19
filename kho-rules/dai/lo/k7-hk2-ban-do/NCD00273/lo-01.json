@@ -1,0 +1,639 @@
+[
+ {
+  "ma_cau": "nt25-032",
+  "loai": "tu_luan",
+  "de": "Cho $a,b,c$ là các số khác 0 (với $a+b+c\\ne 0$), thoả mãn điều kiện:\n$\\dfrac{a+b-c}{c}=\\dfrac{a-b+c}{b}=\\dfrac{b+c-a}{a}$.\nHãy tính giá trị của biểu thức $M=\\dfrac{(a+b)(b+c)(c+a)}{abc}$"
+ },
+ {
+  "ma_cau": "nt25-035",
+  "loai": "tu_luan",
+  "de": "Tìm x, y, z biết:\n$\\dfrac{x}{3}=\\dfrac{y}{9}$ và $x+y=24$"
+ },
+ {
+  "ma_cau": "tl24-017",
+  "loai": "tra_loi_ngan",
+  "de": "Cho biết 12 công nhân hoàn thành một công việc trong 16 ngày. Hỏi cần phải tăng thêm bao nhiêu công nhân nữa để có thể hoàn thành công việc trong 12 ngày (năng suất của các công nhân như nhau)."
+ },
+ {
+  "ma_cau": "tl24-059",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{a}{c}=\\dfrac{a-b}{b-c}$ ($a,c\\ne 0$; $a\\ne b$; $b\\ne c$). Chứng minh rằng: $\\dfrac{1}{a}+\\dfrac{1}{a-b}=\\dfrac{1}{b-c}-\\dfrac{1}{c}$."
+ },
+ {
+  "ma_cau": "tl24-060",
+  "loai": "tu_luan",
+  "de": "Cho dãy tỉ số bằng nhau:\n$\\dfrac{2a+b+c+d}{a}=\\dfrac{a+2b+c+d}{b}=\\dfrac{a+b+2c+d}{c}=\\dfrac{a+b+c+2d}{d}$\nTính $M=\\dfrac{a+b}{c+d}+\\dfrac{b+c}{d+a}+\\dfrac{c+d}{a+b}+\\dfrac{d+a}{b+c}$."
+ },
+ {
+  "ma_cau": "T1070000002267",
+  "loai": "trac_nghiem",
+  "de": "Cho $x;y;z$ tỉ lệ với $1;2;3$. Khẳng định nào sau đây đúng?",
+  "lua_chon": [
+   "$x=\\dfrac{y}{2}=\\dfrac{z}{3}$.",
+   "$\\dfrac{x}{2}=\\dfrac{y}{1}=\\dfrac{z}{3}$.",
+   "$\\dfrac{x}{3}=\\dfrac{y}{2}=\\dfrac{z}{1}$.",
+   "$\\dfrac{x}{3}=\\dfrac{y}{1}=\\dfrac{z}{2}$."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"$x;y;z$ tỉ lệ với $a;b;c$\" nghĩa là mỗi biến chia cho số đứng cùng thứ tự với nó thì được các tỉ số bằng nhau.\n\n**Bước 1.** Viết dãy tỉ số bằng nhau theo đúng thứ tự: biến thứ nhất chia cho số thứ nhất, biến thứ hai chia cho số thứ hai, biến thứ ba chia cho số thứ ba.\n\n**Bước 2.** Đối chiếu dãy vừa viết với từng phương án, chú ý mẫu số của mỗi tỉ số có đúng thứ tự đã cho hay không.\n\n**Bước 3.** Nhớ rằng chia cho $1$ thì không đổi nên một phương án có thể không ghi mẫu số $1$ mà vẫn đúng.\n\n**Chú ý:** các phương án sai thường là các phương án đổi chỗ mẫu số,"
+ },
+ {
+  "ma_cau": "T1070000002268",
+  "loai": "trac_nghiem",
+  "de": "Nếu đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ là $3$ thì",
+  "lua_chon": [
+   "$y=\\dfrac{1}{3}x$.",
+   "$y=3x$.",
+   "$y=\\dfrac{3}{x}$.",
+   "$y=-3x$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ nghịch thì liên hệ bằng công thức $y=\\dfrac{a}{x}$ với $a$ là hệ số tỉ lệ khác $0$.\n\n**Bước 1.** Nhớ lại công thức của đại lượng tỉ lệ nghịch và phân biệt với công thức tỉ lệ thuận $y=ax$.\n\n**Bước 2.** Thay hệ số tỉ lệ mà đề cho vào công thức tỉ lệ nghịch để viết ra biểu thức của $y$ theo $x$.\n\n**Bước 3.** Loại các phương án có dạng $y=ax$ vì đó là công thức của đại lượng tỉ lệ thuận.\n\n**Chú ý:** tỉ lệ nghịch thì tích $x.y$ luôn không đổi, tỉ lệ thuận thì thương $\\dfrac{y}{x}$ không đổi.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ nghịch với $x"
+ },
+ {
+  "ma_cau": "T1070000002269",
+  "loai": "trac_nghiem",
+  "de": "Từ $2x=3y$, với $x,y\\ne0$, ta suy ra:",
+  "lua_chon": [
+   "$\\dfrac{x}{2}=\\dfrac{y}{3}$.",
+   "$\\dfrac{2}{x}=\\dfrac{y}{3}$.",
+   "$\\dfrac{3}{y}=\\dfrac{2}{x}$.",
+   "$\\dfrac{x}{3}=\\dfrac{y}{2}$."
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ đẳng thức dạng $a.d=b.c$ ta lập được tỉ lệ thức bằng cách chia hai vế cho tích của hai số thích hợp.\n\n**Bước 1.** Chia cả hai vế của đẳng thức đã cho cho $6$ để các hệ số $2$ và $3$ chuyển xuống mẫu số.\n\n**Bước 2.** Rút gọn từng vế rồi viết kết quả dưới dạng một tỉ lệ thức.\n\n**Bước 3.** Với mỗi phương án còn lại, nhân chéo để đưa về dạng tích rồi so sánh với đẳng thức ban đầu.\n\n**Chú ý:** điều kiện $x,y\\ne0$ cho phép chia hai vế cho $x$, $y$ mà không mất nghiệm.\n\n**Phần 2. Trình bày**\n\n$2x=3y$\n\n$\\dfrac{2x}{6}=\\dfrac{3y}{6}$\n\n$\\dfrac{x}{3}=\\dfrac{y}{2}$\n\n"
+ },
+ {
+  "ma_cau": "T1070000002273",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$ và $y$ là hai đại lượng tỉ lệ thuận với nhau. Khi $x=\\dfrac{-1}{2}$ và $y=8$. Khi đó hệ số tỉ lệ $a$ của $y$ và $x$ là:",
+  "lua_chon": [
+   "$a=4$.",
+   "$a=8$.",
+   "$a=-16$.",
+   "$a=-4$."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu $y$ tỉ lệ thuận với $x$ thì $y=ax$, suy ra hệ số tỉ lệ là $a=\\dfrac{y}{x}$.\n\n**Bước 1.** Viết công thức liên hệ của hai đại lượng tỉ lệ thuận, trong đó $y$ bằng hệ số tỉ lệ nhân với $x$.\n\n**Bước 2.** Thay cặp giá trị tương ứng của $x$ và $y$ mà đề cho vào công thức.\n\n**Bước 3.** Tính hệ số tỉ lệ bằng phép chia phân số, chú ý dấu của thương.\n\n**Phần 2. Trình bày**\n\nVì $y$ và $x$ tỉ lệ thuận nên $y=ax$.\n\nThay $x=\\dfrac{-1}{2}$ và $y=8$ ta được $8=a.\\dfrac{-1}{2}$.\n\n$a=8:\\dfrac{-1}{2}$\n\n$a=8.(-2)$\n\n$a=-16$\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002275",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết $\\dfrac{-6}{x}=\\dfrac{9}{-15}$.",
+  "dap_an": "10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong một tỉ lệ thức, tích hai số hạng ngoài bằng tích hai số hạng trong, nên ta nhân chéo để đưa về phương trình bậc nhất.\n\n**Bước 1.** Nhận ra hai vế là hai tỉ số bằng nhau và $x$ nằm ở mẫu số của vế trái.\n\n**Bước 2.** Nhân chéo để được một đẳng thức không còn mẫu số.\n\n**Bước 3.** Tính tích ở vế phải rồi chia hai vế cho hệ số của $x$.\n\n**Chú ý:** điều kiện $x\\ne0$ vì $x$ là mẫu số.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{-6}{x}=\\dfrac{9}{-15}$ (với $x\\ne0$)\n\n$9.x=(-6).(-15)$\n\n$9x=90$\n\n$x=90:9$\n\n$x=10$\n\nVậy $x=10$."
+ },
+ {
+  "ma_cau": "T1070000002276",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết $\\dfrac{x}{3}=\\dfrac{y}{5}$ và $x+y=24$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biết tỉ số của hai số và tổng của chúng thì dùng tính chất của dãy tỉ số bằng nhau để tìm giá trị chung của các tỉ số.\n\n**Bước 1.** Nhận ra đề cho hai tỉ số bằng nhau cùng với tổng $x+y$.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau để cộng tử với tử, mẫu với mẫu rồi tính giá trị chung.\n\n**Bước 3.** Từ giá trị chung đó tính từng số $x$ và $y$ rồi viết kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{3}=\\dfrac{y}{5}$ và $x+y=24$\n\nÁp dụng tính chất của dãy tỉ số bằng nhau ta có:\n\n$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{x+y}{3+5}=\\dfrac{24}{8}=3$\n\nTừ $\\dfrac{x}{3}"
+ },
+ {
+  "ma_cau": "T1070000002278",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng dịp \"Tết trồng cây\" đầu năm Ất Tỵ, ba lớp $7A$, $7B$, $7C$ tham gia trồng cây, trồng được số cây tỉ lệ với $4;5;6$. Tính số cây trồng được của mỗi lớp biết tổng số cây trồng được của $7A$, $7B$ nhiều hơn $7C$ là $9$ cây.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số cây của ba lớp tỉ lệ với $4;5;6$ nên lập được dãy tỉ số bằng nhau, rồi dùng điều kiện về \"tổng nhiều hơn\" để tìm giá trị chung của các tỉ số.\n\n**Bước 1.** Gọi số cây của ba lớp là ba ẩn và viết dãy tỉ số bằng nhau theo đúng thứ tự các lớp.\n\n**Bước 2.** Dịch câu \"tổng của $7A$, $7B$ nhiều hơn $7C$ là $9$ cây\" thành một đẳng thức giữa các ẩn.\n\n**Bước 3.** Dùng tính chất dãy tỉ số bằng nhau với tổ hợp $x+y-z$ để tìm giá trị chung của các tỉ số.\n\n**Bước 4.** Tính số cây của từng lớp, kiểm tra điều kiện của đề rồi viết kết luận.\n\n**Phần 2. Trình bày**\n\nGọi số"
+ },
+ {
+  "ma_cau": "T1070000002279",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{x}{a+2b+c}=\\dfrac{y}{2a+b-c}=\\dfrac{z}{4a-4b+c}$.\nChứng minh rằng $\\dfrac{a}{x+2y+z}=\\dfrac{b}{2x+y-z}=\\dfrac{c}{4x-4y+z}$ (với $a,b,c$ và các mẫu đều khác $0$).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của dãy tỉ số là $k$ để biểu diễn $x,y,z$ theo $a,b,c$, rồi thay vào ba mẫu số cần xét.\n\n**Bước 1.** Đặt giá trị chung của ba tỉ số đã cho bằng $k$ và rút $x$, $y$, $z$ theo $k$ và $a,b,c$.\n\n**Bước 2.** Thay $x,y,z$ vào từng mẫu số ở vế cần chứng minh và rút gọn các hạng tử.\n\n**Bước 3.** Nhận ra mỗi mẫu số chỉ còn một chữ trong $a,b,c$ nhân với cùng một hệ số, nên ba tỉ số bằng nhau.\n\n**Chú ý:** phải nói rõ $k\\ne0$ vì các mẫu số ở vế cần chứng minh khác $0$.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{x}{a+2b+c}=\\dfrac{y}{2a+b-c}=\\dfrac{z}{4a-4b+c"
+ },
+ {
+  "ma_cau": "T1070000002293",
+  "loai": "tu_luan",
+  "de": "Ba tổ công nhân được giao ba khối lượng công việc như nhau. Tổ thứ nhất hoàn thành công việc trong 10 ngày, tổ thứ hai hoàn thành công việc trong 5 ngày và tổ thứ ba hoàn thành công việc trong 6 ngày. Hỏi mỗi tổ có bao nhiêu công nhân, biết rằng ba tổ có tất cả 70 công nhân? (Năng suất làm việc của mỗi công nhân như nhau).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** khối lượng công việc bằng nhau và năng suất mỗi người như nhau thì số công nhân và số ngày hoàn thành tỉ lệ nghịch, nên tích hai số này của ba tổ bằng nhau; biến đẳng thức tích thành dãy tỉ số bằng nhau để tìm.\n\n**Bước 1.** Đặt ẩn là số công nhân của từng tổ và ghi điều kiện của các ẩn.\n\n**Bước 2.** Vì số công nhân và số ngày là hai đại lượng tỉ lệ nghịch, viết đẳng thức cho tích của số công nhân với số ngày của ba tổ.\n\n**Bước 3.** Chia ba tích cho bội chung nhỏ nhất của $10$, $5$ và $6$ để đưa về dãy tỉ số bằng nhau.\n\n**Bước 4.** Dùng tính chất dãy tỉ số b"
+ },
+ {
+  "ma_cau": "T1070000002310",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe ô tô từ $A$ đến $B$ với tốc độ trung bình là $60$ km/h thì hết $120$ phút. Hỏi người đó đi xe máy cũng từ $A$ đến $B$ với tốc độ trung bình là $40$ km/h thì hết bao lâu?\nTrả lời: Người đó đi xe máy từ $A$ đến $B$ với vận tốc trung bình $40$ km/h với thời gian là … (giờ).",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cùng đi một quãng đường $AB$ thì vận tốc và thời gian là hai đại lượng tỉ lệ nghịch, tích của chúng không đổi.\n\n**Bước 1.** Đổi thời gian đi ô tô từ phút sang giờ để cùng đơn vị với vận tốc tính bằng km/h.\n\n**Bước 2.** Viết đẳng thức hai tích vận tốc nhân thời gian của ô tô và của xe máy bằng nhau.\n\n**Bước 3.** Giải đẳng thức đó để tìm thời gian đi xe máy.\n\n**Chú ý:** đề hỏi đáp số tính bằng giờ nên phải đổi $120$ phút trước khi tính.\n\n**Phần 2. Trình bày**\n\nĐổi $120$ phút $=2$ giờ.\n\nCùng đi quãng đường $AB$ nên vận tốc và thời gian là hai đại lượng tỉ lệ n"
+ },
+ {
+  "ma_cau": "T1070000002330",
+  "loai": "tu_luan",
+  "de": "Cho các số $a,b,c,d\\ne0$ và thỏa mãn $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}$. Chứng minh rằng $\\left(\\dfrac{a+b+c}{b+c+d}\\right)^3=\\dfrac{a}{d}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Đặt giá trị chung của ba tỉ số bằng $k$, biểu diễn $a,b,c$ qua $d$ và $k$ rồi tính từng vế.\n\n**Bước 1.** Đặt $\\dfrac{a}{b}=\\dfrac{b}{c}=\\dfrac{c}{d}=k$ và viết $a,b,c$ lần lượt theo $k$ và số đứng sau nó.\n\n**Bước 2.** Thế liên tiếp để biểu diễn cả $a$, $b$, $c$ theo $d$ và $k$, từ đó tính tỉ số $\\dfrac{a}{d}$.\n\n**Bước 3.** Tính tổng $a+b+c$ và $b+c+d$ theo $d$ và $k$, đặt thừa số chung rồi rút gọn phân số.\n\n**Bước 4.** Nâng kết quả rút gọn lên luỹ thừa ba và so sánh với tỉ số $\\dfrac{a}{d}$ đã tính.\n\n**Chú ý:** chỉ được rút gọn khi mẫu khác $0$; đề bài đã c"
+ },
+ {
+  "ma_cau": "T1070000002336",
+  "loai": "tu_luan",
+  "de": "Ba thửa ruộng hình chữ nhật có diện tích bằng nhau, chiều rộng của các thửa ruộng thứ nhất, thứ hai, thứ ba lần lượt là $22$ m, $20$ m, $25$ m. Biết chiều dài thửa ruộng thứ nhất kém chiều dài thửa ruộng thứ hai là $5$ m. Tính chu vi của mỗi thửa ruộng đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Khi diện tích bằng nhau thì chiều dài và chiều rộng là hai đại lượng tỉ lệ nghịch; dùng dãy tỉ số bằng nhau với hiệu hai chiều dài đã biết.\n\n**Bước 1.** Gọi ba chiều dài là $x$, $y$, $z$ và lập các đẳng thức diện tích bằng nhau với chiều rộng đã cho.\n\n**Bước 2.** Chia các đẳng thức cho một bội chung của $22$, $20$, $25$ để đưa về dãy tỉ số bằng nhau của $x$, $y$, $z$.\n\n**Bước 3.** Dùng tính chất dãy tỉ số bằng nhau với hiệu $y-x$ đã biết để tìm giá trị chung rồi tìm từng chiều dài.\n\n**Bước 4.** Tính chu vi từng thửa bằng công thức nửa chu vi nhân hai.\n\n**Ph"
+ },
+ {
+  "ma_cau": "T1070000002624",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $3.(-30)=-9.10$, ta có thể lập được tỉ lệ thức nào?",
+  "lua_chon": [
+   "$\\dfrac{3}{-30}=\\dfrac{-9}{10}$",
+   "$\\dfrac{3}{10}=\\dfrac{-30}{-9}$",
+   "$\\dfrac{3}{-9}=\\dfrac{10}{-30}$",
+   "$\\dfrac{3}{9}=\\dfrac{-30}{10}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$ suy ra $a.d=b.c$, nên tích hai số ở hai đầu bằng tích hai số ở giữa.\n\n**Bước 1.** Nhận ra đẳng thức đề cho có hai tích bằng nhau, mỗi tích gồm hai thừa số.\n\n**Bước 2.** Với từng phương án, tính tích chéo của hai vế rồi so sánh hai tích đó với nhau.\n\n**Bước 3.** Chọn phương án mà hai tích chéo bằng nhau, loại các phương án còn lại bằng lý do tích khác nhau.\n\n**Chú ý:** phải nhân đúng dấu của các số âm trước khi so sánh hai tích.\n\n**Phần 2. Trình bày**\n\nMột tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$ đúng khi $a.d=b.c$.\nPh"
+ },
+ {
+  "ma_cau": "T1070000002625",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $x$ trong tỉ lệ thức $\\dfrac{2}{x}=\\dfrac{-5}{3}$ là:",
+  "lua_chon": [
+   "$\\dfrac{3}{-10}$",
+   "$\\dfrac{-6}{5}$",
+   "$\\dfrac{-10}{3}$",
+   "$\\dfrac{-5}{6}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất của tỉ lệ thức, tích hai số ngoại bằng tích hai số trung, để đưa về phương trình một ẩn.\n\n**Bước 1.** Viết điều kiện $x\\ne0$ rồi nhân chéo hai vế của tỉ lệ thức.\n\n**Bước 2.** Đưa về dạng một tích có chứa $x$ bằng một số đã biết.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ rồi rút gọn phân số kết quả để đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2}{x}=\\dfrac{-5}{3}$ ($x\\ne0$)\nSuy ra $2.3=x.(-5)$\n$6=-5x$\n$x=6:(-5)$\n$x=\\dfrac{-6}{5}$\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002626",
+  "loai": "trac_nghiem",
+  "de": "Cho $x$; $y$; $z$ lần lượt tỉ lệ với $2$; $4$; $5$, ta có dãy tỉ số bằng nhau là:",
+  "lua_chon": [
+   "$\\dfrac{x}{4}=\\dfrac{y}{2}=\\dfrac{z}{5}$",
+   "$\\dfrac{x}{2}=\\dfrac{y}{5}=\\dfrac{z}{4}$",
+   "$\\dfrac{x}{2}=\\dfrac{y}{4}=\\dfrac{z}{5}$",
+   "$\\dfrac{x}{5}=\\dfrac{y}{4}=\\dfrac{z}{2}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"$x$; $y$; $z$ tỉ lệ với $a$; $b$; $c$\" nghĩa là $\\dfrac{x}{a}=\\dfrac{y}{b}=\\dfrac{z}{c}$, thứ tự các số phải khớp thứ tự các biến.\n\n**Bước 1.** Ghép mỗi biến với số tương ứng theo đúng thứ tự \"lần lượt\".\n\n**Bước 2.** Viết mỗi biến trên tử và số tương ứng với nó ở mẫu.\n\n**Bước 3.** Đối chiếu với từng phương án để chọn dãy có mẫu số đúng thứ tự $2$; $4$; $5$.\n\n**Phần 2. Trình bày**\n\nVì $x$; $y$; $z$ lần lượt tỉ lệ với $2$; $4$; $5$\nnên $\\dfrac{x}{2}=\\dfrac{y}{4}=\\dfrac{z}{5}$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002627",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $k=-3$. Công thức liên hệ của $y$ và $x$ là:",
+  "lua_chon": [
+   "$xy=-3$",
+   "$y=-3.x$",
+   "$y=\\dfrac{x}{-3}$",
+   "$y=\\dfrac{-3}{x}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ thuận liên hệ với nhau bằng công thức $y=k.x$, còn tỉ lệ nghịch thì $y=\\dfrac{a}{x}$.\n\n**Bước 1.** Nhớ lại công thức của đại lượng tỉ lệ thuận với hệ số tỉ lệ $k$.\n\n**Bước 2.** Thay hệ số $k$ đề cho vào công thức đó.\n\n**Bước 3.** Loại các phương án có dạng tích $xy$ hoặc có $x$ ở mẫu vì đó là dạng tỉ lệ nghịch.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k=-3$ nên $y=k.x=-3.x$.\nPhương án A ($xy=-3$) và D ($y=\\dfrac{-3}{x}$) là công thức của đại lượng tỉ lệ nghịch.\nPhương án C cho $y=-\\dfrac{1}{3}.x$, hệ số tỉ lệ "
+ },
+ {
+  "ma_cau": "T1070000002628",
+  "loai": "trac_nghiem",
+  "de": "Cho $y$ tỉ lệ nghịch với $x$ theo công thức $y=\\dfrac{9}{x}$. Khi đó hệ số tỉ lệ là:",
+  "lua_chon": [
+   "$9$",
+   "$-9$",
+   "$\\dfrac{1}{9}$",
+   "$\\dfrac{-1}{9}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$ thì $y=\\dfrac{a}{x}$, tức là $x.y=a$.\n\n**Bước 1.** Nhớ lại dạng công thức của hai đại lượng tỉ lệ nghịch.\n\n**Bước 2.** So sánh công thức đề cho với dạng đó để đọc ra hệ số ở tử số.\n\n**Bước 3.** Kiểm tra lại bằng cách tính tích $x.y$ với một giá trị của $x$.\n\n**Phần 2. Trình bày**\n\nVì $y=\\dfrac{9}{x}$ nên $x.y=9$.\nVậy $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $9$.\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002629",
+  "loai": "trac_nghiem",
+  "de": "Cho $y$ tỉ lệ thuận với $x$. Tìm giá trị $m$ trong bảng sau:\nGiá trị của $x$: $1$; $3$; $2$.\nGiá trị tương ứng của $y$: $-2$; $m$; $-4$.",
+  "lua_chon": [
+   "$6$",
+   "$1,5$",
+   "$-6$",
+   "$-1,5$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu $y$ tỉ lệ thuận với $x$ thì $\\dfrac{y}{x}$ không đổi và bằng hệ số tỉ lệ $k$.\n\n**Bước 1.** Chọn một cặp giá trị đã biết đủ hai số để tìm hệ số tỉ lệ $k$.\n\n**Bước 2.** Dùng cặp còn lại để kiểm tra hệ số vừa tìm.\n\n**Bước 3.** Thay $x=3$ vào công thức $y=k.x$ để tính $m$ rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ nên $y=k.x$.\nVới $x=1$, $y=-2$ ta có $k=\\dfrac{-2}{1}=-2$.\nKiểm tra với $x=2$: $y=(-2).2=-4$, khớp với bảng.\nVới $x=3$ ta có $m=(-2).3=-6$.\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002630",
+  "loai": "trac_nghiem",
+  "de": "Cho $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $12$. Tính giá trị của $x$ khi $y=6$?",
+  "lua_chon": [
+   "$72$",
+   "$\\dfrac{1}{2}$",
+   "$-2$",
+   "$2$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$ thì $x.y=a$, nên $x=a:y$.\n\n**Bước 1.** Viết công thức liên hệ của hai đại lượng tỉ lệ nghịch với hệ số $12$.\n\n**Bước 2.** Thay giá trị $y$ đề cho vào công thức.\n\n**Bước 3.** Chia hệ số tỉ lệ cho $y$ để tìm $x$ rồi so với các phương án.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $12$ nên $x.y=12$.\nVới $y=6$ ta có $x=12:6=2$.\nChọn D."
+ },
+ {
+  "ma_cau": "T1070000002631",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $\\dfrac{6}{x}=\\dfrac{-9}{15}$",
+  "dap_an": "-10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$ suy ra $a.d=b.c$, rồi tìm thừa số chưa biết trong một tích.\n\n**Bước 1.** Ghi điều kiện của $x$ để tỉ lệ thức có nghĩa.\n\n**Bước 2.** Nhân chéo hai vế để đưa về một tích có chứa $x$.\n\n**Bước 3.** Chia số đã biết cho thừa số còn lại để tìm $x$ rồi thử lại vào đề.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{6}{x}=\\dfrac{-9}{15}$ ($x\\ne0$)\nSuy ra $x.(-9)=6.15$\n$x.(-9)=90$\n$x=90:(-9)$\n$x=-10$\nVậy $x=-10$."
+ },
+ {
+  "ma_cau": "T1070000002632",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $\\dfrac{x-6}{8}=\\dfrac{5}{2}$",
+  "dap_an": "26",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân chéo tỉ lệ thức để đưa về phương trình bậc nhất của $x-6$, rồi mới tìm $x$.\n\n**Bước 1.** Nhân chéo hai vế của tỉ lệ thức, coi $x-6$ là một thừa số.\n\n**Bước 2.** Tính tích ở vế phải rồi tìm giá trị của $x-6$ bằng phép chia.\n\n**Bước 3.** Chuyển $6$ sang vế phải để tìm $x$ rồi thử lại.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x-6}{8}=\\dfrac{5}{2}$\nSuy ra $(x-6).2=8.5$\n$(x-6).2=40$\n$x-6=40:2$\n$x-6=20$\n$x=20+6$\n$x=26$\nVậy $x=26$."
+ },
+ {
+  "ma_cau": "T1070000002633",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$, biết: $\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{8}$ và $x-y+z=-36$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** áp dụng tính chất của dãy tỉ số bằng nhau để gộp ba tỉ số thành một tỉ số có tử là biểu thức đã cho tổng.\n\n**Bước 1.** Chọn tổ hợp $x-y+z$ ở tử, đúng như điều kiện đề cho.\n\n**Bước 2.** Lấy mẫu tương ứng với cùng các dấu rồi tính tỉ số chung.\n\n**Bước 3.** Nhân tỉ số chung với từng mẫu để tìm $x$, $y$, $z$.\n\n**Chú ý:** dấu trước mỗi số ở mẫu phải giống dấu trước biến tương ứng ở tử.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{8}$ và $x-y+z=-36$\nÁp dụng tính chất của dãy tỉ số bằng nhau, ta có:\n\n$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{8}=\\dfrac{x"
+ },
+ {
+  "ma_cau": "T1070000002634",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$, biết: $\\dfrac{2}{3}x=\\dfrac{3}{4}y=\\dfrac{1}{2}z$ và $x+y-z=30$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa ba biểu thức bằng nhau về dãy tỉ số có $x$, $y$, $z$ ở tử, rồi mới áp dụng tính chất của dãy tỉ số bằng nhau.\n\n**Bước 1.** Tìm một số chia hết cho các mẫu $3$, $4$, $2$ để chia cả ba biểu thức cho số đó.\n\n**Bước 2.** Viết lại thành $\\dfrac{x}{a}=\\dfrac{y}{b}=\\dfrac{z}{c}$ với $a$, $b$, $c$ là các số nguyên.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổ hợp $x+y-z$ để tìm tỉ số chung.\n\n**Bước 4.** Tính $x$, $y$, $z$ từ tỉ số chung rồi thử lại điều kiện đề.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{2}{3}x=\\dfrac{3}{4}y=\\dfrac{1}{2}z$ và $x+y-z=30$\nChia "
+ },
+ {
+  "ma_cau": "T1070000002635",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng phong trào \"Kế hoạch nhỏ\" của trường, ba lớp 7A, 7B, 7C tham gia thu gom giấy vụn. Số giấy vụn thu được của lớp 7A, 7B, 7C lần lượt tỉ lệ với $6$; $4$; $5$. Tính số ki-lô-gam giấy vụn mỗi lớp thu gom, biết rằng lượng giấy vụn của lớp 7A và 7B nhiều hơn lớp 7C là $105$ kg.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt ẩn cho số giấy của ba lớp, lập dãy tỉ số bằng nhau từ điều kiện tỉ lệ và lập hiệu $x+y-z$ từ điều kiện \"nhiều hơn\".\n\n**Bước 1.** Đặt ẩn $x$, $y$, $z$ là số ki-lô-gam giấy vụn của lớp 7A, 7B, 7C và ghi điều kiện của ẩn.\n\n**Bước 2.** Viết dãy tỉ số bằng nhau theo các số $6$; $4$; $5$ và hệ thức về số giấy 7A và 7B hơn 7C.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổ hợp $x+y-z$ để tìm tỉ số chung.\n\n**Bước 4.** Nhân tỉ số chung với từng số để tìm số giấy của mỗi lớp rồi kiểm tra điều kiện đề.\n\n**Phần 2. Trình bày**\n\nGọi số ki-lô-gam giấy vụn t"
+ },
+ {
+  "ma_cau": "T1070000002647",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $a=-3$. Công thức liên hệ của $y$ theo $x$ là",
+  "lua_chon": [
+   "$xy=-3$",
+   "$x=-3y$",
+   "$y=-3x$",
+   "$y=x-3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ thuận thì đại lượng này bằng hệ số tỉ lệ nhân với đại lượng kia.\n\n**Bước 1.** Nhớ lại công thức của hai đại lượng tỉ lệ thuận là $y=a.x$ với $a$ là hệ số tỉ lệ.\n\n**Bước 2.** Xác định đại lượng nào đứng một mình ở vế trái theo cách đề nói \"$y$ theo $x$\".\n\n**Bước 3.** Thay hệ số tỉ lệ đề cho vào công thức rồi đối chiếu với các phương án.\n\n**Chú ý:** công thức có dạng $xy=k$ là của hai đại lượng tỉ lệ nghịch, không phải tỉ lệ thuận.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $a=-3$\n\nnên $y=a.x=(-3).x$, tức là $y=-3x"
+ },
+ {
+  "ma_cau": "T1070000002648",
+  "loai": "trac_nghiem",
+  "de": "Đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo công thức $y=\\dfrac{4}{x}$. Khi $y=-2$ thì giá trị của $x$ là",
+  "lua_chon": [
+   "$2$",
+   "$-2$",
+   "$-8$",
+   "$8$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thay giá trị đã cho của $y$ vào công thức rồi giải ra $x$.\n\n**Bước 1.** Viết lại công thức $y=\\dfrac{4}{x}$ và thay $y$ bằng giá trị đề cho.\n\n**Bước 2.** Từ đẳng thức nhận được, tìm $x$ bằng cách chia $4$ cho giá trị của $y$.\n\n**Bước 3.** Chú ý dấu của số âm khi thực hiện phép chia rồi chọn phương án trùng khớp.\n\n**Chú ý:** từ $y=\\dfrac{4}{x}$ ta có $x=\\dfrac{4}{y}$ nên không nhân $4$ với $y$.\n\n**Phần 2. Trình bày**\n\nThay $y=-2$ vào $y=\\dfrac{4}{x}$ ta được $-2=\\dfrac{4}{x}$.\n\nSuy ra $x=4:(-2)=-2$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002649",
+  "loai": "trac_nghiem",
+  "de": "Nếu $3x=8y$ thì tỉ lệ thức nào sau đây là sai?",
+  "lua_chon": [
+   "$\\dfrac{x}{8}=\\dfrac{y}{3}$",
+   "$\\dfrac{x}{y}=\\dfrac{8}{3}$",
+   "$\\dfrac{8}{x}=\\dfrac{3}{y}$",
+   "$\\dfrac{x}{3}=\\dfrac{y}{8}$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ một tỉ lệ thức viết được đẳng thức tích chéo, nên tỉ lệ thức đúng khi tích chéo của nó trùng với $3x=8y$.\n\n**Bước 1.** Với mỗi phương án, viết đẳng thức tích chéo của tỉ lệ thức đó.\n\n**Bước 2.** So sánh đẳng thức tích chéo với đẳng thức đề cho là $3x=8y$.\n\n**Bước 3.** Chọn phương án có tích chéo khác $3x=8y$, vì đề hỏi tỉ lệ thức sai.\n\n**Chú ý:** đổi chỗ hai vế của đẳng thức như $8y=3x$ vẫn là cùng một đẳng thức.\n\n**Phần 2. Trình bày**\n\nPhương án A: $\\dfrac{x}{8}=\\dfrac{y}{3}$ suy ra $3x=8y$ nên đúng.\n\nPhương án B: $\\dfrac{x}{y}=\\dfrac{8}{3}$ suy ra $3x="
+ },
+ {
+  "ma_cau": "T1070000002652",
+  "loai": "tu_luan",
+  "de": "Cho biết $x$ và $y$ là hai đại lượng tỉ lệ thuận. Biết $x=2$ thì $y=-6$.\na) Tìm hệ số tỉ lệ $a$ của $y$ đối với $x$.\nb) Hãy viết công thức biểu diễn $y$ theo $x$.\nc) Tính giá trị của $y$ khi $x=-1$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ thuận thì tỉ số $y:x$ không đổi và bằng hệ số tỉ lệ $a$.\n\n**Bước 1.** Ý a: dùng cặp giá trị đã cho của $x$ và $y$ để tính tỉ số $y:x$ chính là hệ số tỉ lệ.\n\n**Bước 2.** Ý b: thay hệ số tỉ lệ vừa tìm vào công thức tổng quát của hai đại lượng tỉ lệ thuận.\n\n**Bước 3.** Ý c: thay giá trị mới của $x$ vào công thức ở ý b rồi tính $y$.\n\n**Chú ý:** khi thay số âm vào công thức nhớ đặt số đó trong ngoặc để không nhầm dấu.\n\n**Phần 2. Trình bày**\n\na)\n\nVì $x$ và $y$ là hai đại lượng tỉ lệ thuận nên $y=a.x$.\n\nVới $x=2$ thì $y=-6$ nên $-6=a.2$.\n\nSuy r"
+ },
+ {
+  "ma_cau": "T1070000002653",
+  "loai": "tu_luan",
+  "de": "Ba nhóm bạn trong câu lạc bộ STEM cùng tham gia thử thách lắp ráp các bộ robot giống hệt nhau. Nhóm I hoàn thành nhiệm vụ trong $4$ ngày, nhóm II hoàn thành trong $5$ ngày, nhóm III hoàn thành trong $6$ ngày. Tính số thành viên của mỗi nhóm, biết rằng số thành viên nhóm I nhiều hơn nhóm II là $3$ bạn (giả sử khả năng thao tác của mỗi bạn là như nhau).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cùng một khối lượng công việc thì số người và số ngày hoàn thành là hai đại lượng tỉ lệ nghịch.\n\n**Bước 1.** Gọi số thành viên của ba nhóm là ba ẩn rồi lập đẳng thức tích số người với số ngày bằng nhau.\n\n**Bước 2.** Chia các vế của đẳng thức cho bội chung nhỏ nhất của các số ngày để đưa về dãy tỉ số bằng nhau.\n\n**Bước 3.** Dùng tính chất dãy tỉ số bằng nhau với hiệu số thành viên của nhóm I và nhóm II đề đã cho.\n\n**Bước 4.** Từ giá trị chung của các tỉ số tìm số thành viên từng nhóm rồi kiểm tra điều kiện đề bài.\n\n**Chú ý:** các nhóm làm các bộ robot giống "
+ },
+ {
+  "ma_cau": "T1070000002655",
+  "loai": "tu_luan",
+  "de": "Tìm các số $a,b,c$ thỏa mãn $\\dfrac{3a-2b}{5}=\\dfrac{2c-5a}{3}=\\dfrac{5b-3c}{2}$ và $abc=240$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân ba tử số với các thừa số thích hợp để khi cộng lại các biến triệt tiêu hết, từ đó tìm được giá trị chung của ba tỉ số.\n\n**Bước 1.** Đặt giá trị chung của ba tỉ số là $k$ rồi biểu diễn mỗi tử số theo $k$.\n\n**Bước 2.** Nhân ba đẳng thức với các số thích hợp sao cho tổng ba vế trái bằng $0$ và tìm $k$.\n\n**Bước 3.** Suy ra từng tử số bằng $0$ để lập các tỉ lệ giữa $a$, $b$, $c$ rồi đặt thừa số chung.\n\n**Bước 4.** Thay vào điều kiện $abc=240$ để tìm thừa số chung rồi tìm $a$, $b$, $c$ và thử lại.\n\n**Chú ý:** phải kiểm tra $abc=240$ cho cả ba số tìm được vì "
+ },
+ {
+  "ma_cau": "T1070000002656",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết $\\dfrac{x}{16}=\\dfrac{-5}{8}$.",
+  "dap_an": "-10",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai phân số bằng nhau lập thành một tỉ lệ thức, nên tích hai ngoại tỉ bằng tích hai trung tỉ.\n\n**Bước 1.** Nhận ra đề cho một tỉ lệ thức có chứa số cần tìm ở một tử số.\n\n**Bước 2.** Viết tích chéo của tỉ lệ thức để đưa về một phương trình bậc nhất của $x$.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm số cần tìm.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{16}=\\dfrac{-5}{8}$\n\nSuy ra $x.8=16.(-5)$\n\n$8x=-80$\n\n$x=-80:8=-10$\n\nVậy $x=-10$."
+ },
+ {
+  "ma_cau": "T1070000002657",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết $\\dfrac{x}{2}=\\dfrac{y}{3}$ và $x+y=15$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tỉ số bằng nhau cho một dãy tỉ số, và tính chất dãy tỉ số bằng nhau cho phép dùng tổng $x+y$ đã biết.\n\n**Bước 1.** Nhận ra đề cho dãy tỉ số bằng nhau và tổng của hai số cần tìm.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau để tìm giá trị chung của các tỉ số.\n\n**Bước 3.** Từ giá trị chung đó suy ra từng số $x$ và $y$.\n\n**Chú ý:** các mẫu $2$ và $3$ cộng lại để được mẫu của tỉ số mới, không trừ.\n\n**Phần 2. Trình bày**\n\nÁp dụng tính chất của dãy tỉ số bằng nhau ta có:\n\n$\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{x+y}{2+3}=\\dfrac{15}{5}=3$\n\nTừ $\\dfrac{x}{2}=3$ "
+ },
+ {
+  "ma_cau": "T1070000002658",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết $2x=3y$ và $x-y=-10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đưa đẳng thức $2x=3y$ về một tỉ lệ thức rồi dùng tính chất dãy tỉ số bằng nhau với hiệu $x-y$ đã biết.\n\n**Bước 1.** Chia hai vế của $2x=3y$ cho một số thích hợp để được hai tỉ số bằng nhau chứa $x$ và $y$.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với hiệu của hai tử số để tìm giá trị chung.\n\n**Bước 3.** Từ giá trị chung đó tính từng số $x$ và $y$.\n\n**Chú ý:** khi dùng hiệu, các mẫu cũng phải lấy hiệu theo cùng thứ tự với các tử số.\n\n**Phần 2. Trình bày**\n\nVì $2x=3y$ nên $\\dfrac{x}{3}=\\dfrac{y}{2}$.\n\nÁp dụng tính chất của dãy tỉ số bằng nhau ta có:"
+ },
+ {
+  "ma_cau": "T1070000002659",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$ biết $\\dfrac{x}{2}=\\dfrac{y}{3}=\\dfrac{z}{4}$ và $2x+y-z=12$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn dùng tổ hợp $2x+y-z$ thì phải biến đổi sao cho các tử số của dãy tỉ số có đúng hệ số $2$, $1$, $-1$.\n\n**Bước 1.** Nhân cả tử và mẫu của tỉ số thứ nhất với $2$ để tử số trở thành $2x$.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với tổ hợp $2x+y-z$ để tìm giá trị chung.\n\n**Bước 3.** Từ giá trị chung đó tính lần lượt $x$, $y$, $z$.\n\n**Chú ý:** các mẫu phải lấy theo cùng phép tính $+$, $+$, $-$ với các tử số, tức là $4+3-4$.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{x}{2}=\\dfrac{2x}{4}$ nên $\\dfrac{2x}{4}=\\dfrac{y}{3}=\\dfrac{z}{4}$.\n\nÁp dụng tính chất "
+ },
+ {
+  "ma_cau": "T1070000002660",
+  "loai": "tu_luan",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$, biết $x=3$ thì $y=-6$.\na) Tìm hệ số tỉ lệ $a$ trong công thức $y=ax$. Từ đó viết công thức tính $y$ theo $x$.\nb) Tìm giá trị của $y$ khi $x=5$; $x=-3$.\nc) Tìm giá trị của $x$ khi $y=0,8$; $y=10$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ thuận thì đại lượng này bằng hệ số tỉ lệ nhân với đại lượng kia, và hệ số tỉ lệ không đổi.\n\n**Bước 1.** Ý a: thay cặp giá trị đã cho vào $y=ax$ để tìm hệ số $a$, rồi viết lại công thức với hệ số đó.\n\n**Bước 2.** Ý b: thay từng giá trị của $x$ vào công thức vừa viết để tính $y$ tương ứng.\n\n**Bước 3.** Ý c: thay từng giá trị của $y$ vào công thức rồi chia để tìm $x$ tương ứng.\n\n**Chú ý:** hệ số tỉ lệ là số âm nên $x$ và $y$ luôn trái dấu, dùng để kiểm tra từng kết quả.\n\n**Phần 2. Trình bày**\n\na)\n\nVì $y$ tỉ lệ thuận với $x$ nên $y=ax$.\n\nKhi"
+ },
+ {
+  "ma_cau": "T1070000002661",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng phong trào “Kế hoạch nhỏ” của Liên đội tổ chức. Cả ba chi đội $7A$, $7B$, $7C$ đã thu được $240$ kg giấy vụn. Biết rằng khối lượng giấy vụn thu được của ba chi đội $7A$, $7B$, $7C$ lần lượt tỉ lệ với $3$; $4$; $5$. Tính khối lượng giấy vụn thu được của mỗi chi đội $7A$, $7B$, $7C$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ba khối lượng tỉ lệ với ba số cho trước tạo thành một dãy tỉ số bằng nhau, và tổng ba khối lượng là số đã biết.\n\n**Bước 1.** Gọi khối lượng giấy vụn của từng chi đội là các ẩn rồi viết dãy tỉ số theo đề bài.\n\n**Bước 2.** Viết thêm điều kiện về tổng khối lượng của ba chi đội.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau để tìm giá trị chung rồi tính từng khối lượng.\n\n**Chú ý:** nhớ ghi đơn vị kilôgam và kiểm tra tổng ba kết quả có đúng bằng số đề cho.\n\n**Phần 2. Trình bày**\n\nGọi khối lượng giấy vụn thu được của chi đội $7A$, $7B$, $7C$ lần lượt là $a$,"
+ },
+ {
+  "ma_cau": "T1070000002662",
+  "loai": "tu_luan",
+  "de": "Từ tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$ hãy suy ra tỉ lệ thức $\\dfrac{a}{2a+b}=\\dfrac{c}{2c+d}$ (giả thiết các tỉ lệ thức đều có nghĩa).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đặt giá trị chung của hai tỉ số ở giả thiết là $k$ rồi biểu diễn $a$ và $c$ theo $k$ để hai vế của kết luận cùng bằng một biểu thức của $k$.\n\n**Bước 1.** Đặt giá trị chung của hai tỉ số bằng nhau ở giả thiết là một số $k$ và biểu diễn $a$, $c$ qua $k$.\n\n**Bước 2.** Thay $a$ vào vế trái của kết luận rồi đặt thừa số chung để rút gọn.\n\n**Bước 3.** Làm tương tự với vế phải rồi so sánh hai kết quả để kết luận.\n\n**Chú ý:** phải nhờ điều kiện \"các tỉ lệ thức đều có nghĩa\" để biết các mẫu khác $0$ trước khi rút gọn.\n\n**Phần 2. Trình bày**\n\nĐặt $\\dfrac{a}{b}=\\dfrac{"
+ },
+ {
+  "ma_cau": "T1070000002663",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$ biết: $\\dfrac{x}{10}=\\dfrac{22}{5}$.",
+  "dap_an": "44",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tỉ số bằng nhau thì tích chéo bằng nhau, từ đó tìm được số chưa biết.\n\n**Bước 1.** Nhận ra đề cho một tỉ lệ thức có một số hạng chưa biết là $x$.\n\n**Bước 2.** Viết tích hai số hạng ở hai đường chéo bằng nhau để có phép nhân chứa $x$.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{10}=\\dfrac{22}{5}$\n\nSuy ra $x.5=10.22$ (tính chất của tỉ lệ thức)\n\n$x.5=220$\n\n$x=220:5$\n\n$x=44$\n\nVậy $x=44$."
+ },
+ {
+  "ma_cau": "T1070000002664",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $\\dfrac{x}{2}=\\dfrac{8}{x}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tích chéo của tỉ lệ thức đưa bài toán về dạng $x^2=a$ rồi lấy cả hai giá trị của $x$.\n\n**Bước 1.** Chú ý $x$ nằm ở mẫu nên điều kiện là $x\\ne0$.\n\n**Bước 2.** Viết tích chéo bằng nhau để được một phương trình chứa $x.x$.\n\n**Bước 3.** Tìm số có bình phương bằng số vừa tính, nhớ xét cả số âm lẫn số dương.\n\n**Bước 4.** Đối chiếu điều kiện $x\\ne0$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{2}=\\dfrac{8}{x}$ (điều kiện $x\\ne0$)\n\nSuy ra $x.x=2.8$\n\n$x^2=16$\n\nVì $4^2=16$ và $(-4)^2=16$ nên $x=4$ hoặc $x=-4$ (đều thoả mãn $x\\ne0$).\n\nVậy $x\\in\\{-4;4\\}$."
+ },
+ {
+  "ma_cau": "T1070000002665",
+  "loai": "tu_luan",
+  "de": "Tìm hai số $x$, $y$ biết: $\\dfrac{x}{5}=\\dfrac{y}{3}$ và $x+y=32$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dãy tỉ số bằng nhau cho phép cộng các tử và cộng các mẫu để dùng được tổng $x+y$.\n\n**Bước 1.** Nhận ra đề cho hai tỉ số bằng nhau và tổng của hai số cần tìm.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau để tìm giá trị chung của các tỉ số.\n\n**Bước 3.** Từ giá trị chung suy ngược ra từng số $x$ và $y$.\n\n**Phần 2. Trình bày**\n\nÁp dụng tính chất của dãy tỉ số bằng nhau ta có:\n\n$\\dfrac{x}{5}=\\dfrac{y}{3}=\\dfrac{x+y}{5+3}=\\dfrac{32}{8}=4$\n\nDo đó $\\dfrac{x}{5}=4$ nên $x=4.5=20$\n\n$\\dfrac{y}{3}=4$ nên $y=4.3=12$\n\nVậy $x=20$; $y=12$."
+ },
+ {
+  "ma_cau": "T1070000002666",
+  "loai": "tu_luan",
+  "de": "Tìm hai số $x$, $y$ biết: $7x=5y$ và $x-y=6$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi đẳng thức $7x=5y$ thành tỉ lệ thức rồi dùng dãy tỉ số bằng nhau với hiệu của hai số.\n\n**Bước 1.** Viết $7x=5y$ thành hai tỉ số bằng nhau bằng cách chia cả hai vế cho tích $5.7$.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau với hiệu các tử và hiệu các mẫu.\n\n**Bước 3.** Tính giá trị chung của các tỉ số, chú ý hiệu các mẫu là số âm.\n\n**Bước 4.** Suy ra từng số $x$ và $y$ rồi kết luận.\n\n**Chú ý:** hiệu các mẫu phải lấy cùng thứ tự với hiệu các tử.\n\n**Phần 2. Trình bày**\n\nTừ $7x=5y$ suy ra $\\dfrac{x}{5}=\\dfrac{y}{7}$.\n\nÁp dụng tính chất của dãy tỉ số b"
+ },
+ {
+  "ma_cau": "T1070000002667",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng phong trào \"Cùng chung tay đẩy lùi dịch bệnh Covid-19\", Liên đội trường THCS Trần Hưng Đạo phát động các lớp ủng hộ các lực lượng nơi tuyến đầu chống dịch. Tổng số khẩu trang y tế mà ba lớp 7A; 7B; 7C đã ủng hộ được là $1200$ chiếc. Biết số khẩu trang của mỗi lớp ủng hộ tỉ lệ thuận với $3$, $4$, $5$. Tìm số khẩu trang mỗi lớp đã ủng hộ?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các đại lượng tỉ lệ thuận với $3$, $4$, $5$ thì tỉ số của chúng với các số đó bằng nhau, rồi dùng tổng đã cho.\n\n**Bước 1.** Đặt ẩn là số khẩu trang của từng lớp và viết điều kiện cho các ẩn.\n\n**Bước 2.** Lập dãy tỉ số bằng nhau từ điều kiện tỉ lệ thuận và lập đẳng thức về tổng.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau để tìm giá trị chung của các tỉ số.\n\n**Bước 4.** Tính số khẩu trang của từng lớp, đối chiếu điều kiện rồi kết luận.\n\n**Phần 2. Trình bày**\n\nGọi số khẩu trang của các lớp $7A$; $7B$; $7C$ ủng hộ lần lượt là $x$, $y$, $z$ (chiếc; $x,y,"
+ },
+ {
+  "ma_cau": "T1070000002669",
+  "loai": "tra_loi_ngan",
+  "de": "Cho các số $a,b,c,d$ thỏa mãn điều kiện $\\dfrac{a}{3b}=\\dfrac{b}{3c}=\\dfrac{c}{3d}=\\dfrac{d}{3a}$ và $a,b,c,d\\ne0$, $a+b+c+d\\ne0$. Tính $S=\\dfrac{a+2b+3c+4d}{4a+3b+2c+d}$.",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng các tử và các mẫu của dãy tỉ số để tìm giá trị chung, từ đó suy ra bốn số bằng nhau.\n\n**Bước 1.** Nhận ra điều kiện $a+b+c+d\\ne0$ cho phép dùng tính chất dãy tỉ số bằng nhau với tổng bốn tử.\n\n**Bước 2.** Cộng các tử và cộng các mẫu để tìm giá trị chung của bốn tỉ số.\n\n**Bước 3.** Từ giá trị chung viết từng tỉ số thành một đẳng thức giữa hai biến để suy ra quan hệ của $a,b,c,d$.\n\n**Bước 4.** Thay các số bằng nhau vào biểu thức $S$ rồi rút gọn, chú ý các số đều khác $0$.\n\n**Phần 2. Trình bày**\n\nVì $a+b+c+d\\ne0$ nên áp dụng tính chất của dãy tỉ số bằng nh"
+ },
+ {
+  "ma_cau": "T1070000002672",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $-2$. Khi đó đại lượng $x$ tỉ lệ thuận với đại lượng $y$ theo hệ số tỉ lệ là:",
+  "lua_chon": [
+   "$2$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{-1}{2}$",
+   "$-2$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nếu $y=k.x$ với $k\\ne0$ thì $x=\\dfrac{1}{k}.y$, nên hệ số tỉ lệ của $x$ theo $y$ là số nghịch đảo của $k$.\n\n**Bước 1.** Viết công thức liên hệ giữa $y$ và $x$ từ hệ số tỉ lệ đã cho.\n\n**Bước 2.** Biểu diễn $x$ theo $y$ bằng cách chia hai vế của công thức cho hệ số tỉ lệ.\n\n**Bước 3.** Đọc hệ số đứng trước $y$ rồi chọn phương án tương ứng.\n\n**Chú ý:** hệ số mới là số nghịch đảo và vẫn giữ nguyên dấu của hệ số cũ.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $-2$ nên $y=-2.x$.\n\nSuy ra $x=y:(-2)=\\dfrac{-1}{2}.y$.\n\nVậy $x$ tỉ lệ thuận với $"
+ },
+ {
+  "ma_cau": "T1070000002675",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$, $z$, biết: $x:y:z=5:4:6$ và $x-2y+z=-6$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đổi tỉ lệ $x:y:z$ thành dãy tỉ số bằng nhau rồi tạo ra tổ hợp $x-2y+z$ ở tử để dùng tính chất dãy tỉ số bằng nhau.\n\n**Bước 1.** Viết $x:y:z=5:4:6$ thành dãy tỉ số bằng nhau $\\dfrac{x}{5}=\\dfrac{y}{4}=\\dfrac{z}{6}$.\n\n**Bước 2.** Nhân tử và mẫu của tỉ số chứa $y$ với $-2$ để tử của ba tỉ số khớp với $x-2y+z$.\n\n**Bước 3.** Áp dụng tính chất của dãy tỉ số bằng nhau để tìm giá trị chung của các tỉ số.\n\n**Bước 4.** Suy ra từng số $x$, $y$, $z$ từ giá trị chung đó.\n\n**Phần 2. Trình bày**\n\nVì $x:y:z=5:4:6$ nên $\\dfrac{x}{5}=\\dfrac{y}{4}=\\dfrac{z}{6}$.\n\nSuy ra $\\dfr"
+ },
+ {
+  "ma_cau": "T1070000002678",
+  "loai": "tu_luan",
+  "de": "Trong đợt phát động phong trào \"Lớp học sạch – Trường học xanh\", ba lớp 7A, 7B, 7C cử ra mỗi lớp một nhóm học sinh để hoàn thiện ba công trình măng non giống nhau. Biết nhóm lớp 7A hoàn thiện trong $4$ ngày, nhóm lớp 7B hoàn thiện trong $8$ ngày, nhóm lớp 7C hoàn thiện trong $6$ ngày. Hỏi mỗi lớp cử ra bao nhiêu học sinh, biết nhóm lớp 7A nhiều hơn nhóm lớp 7C là $4$ bạn và năng suất của mỗi học sinh là như nhau.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** công việc giống nhau và năng suất mỗi học sinh như nhau nên số học sinh và số ngày hoàn thành là hai đại lượng tỉ lệ nghịch.\n\n**Bước 1.** Gọi số học sinh của ba nhóm rồi lập tích số học sinh với số ngày, các tích này bằng nhau.\n\n**Bước 2.** Chia các tích bằng nhau cho bội chung nhỏ nhất của các số ngày để đưa về dãy tỉ số bằng nhau.\n\n**Bước 3.** Dùng hiệu số học sinh của nhóm 7A và nhóm 7C và tính chất dãy tỉ số bằng nhau để tìm giá trị chung.\n\n**Bước 4.** Tính số học sinh từng nhóm rồi kiểm tra lại với đề bài.\n\n**Phần 2. Trình bày**\n\nGọi số học sinh của nh"
+ },
+ {
+  "ma_cau": "T1070000002679",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $x$, $y$, $z$ là ba số dương thoả mãn $\\dfrac{x}{y+z}=\\dfrac{y}{x+z}=\\dfrac{z}{x+y}$. Tính giá trị của biểu thức $A=\\dfrac{y+z}{x}+\\dfrac{x+z}{y}+\\dfrac{x+y}{z}$.",
+  "dap_an": "6",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất dãy tỉ số bằng nhau để tìm giá trị chung của ba tỉ số đã cho, rồi viết mỗi phân số của $A$ là số nghịch đảo của một tỉ số đó.\n\n**Bước 1.** Cộng các tử và cộng các mẫu của ba tỉ số để áp dụng tính chất dãy tỉ số bằng nhau.\n\n**Bước 2.** Rút gọn thừa số $x+y+z$ chung nhờ ba số đều dương để tìm giá trị chung của các tỉ số.\n\n**Bước 3.** Lấy nghịch đảo từng tỉ số để tìm giá trị của ba phân số trong biểu thức $A$.\n\n**Bước 4.** Cộng ba giá trị đó để được giá trị của $A$.\n\n**Chú ý:** phải có $x+y+z\\ne0$, điều này đúng vì $x$, $y$, $z$ đều dương.\n\n**Ph"
+ },
+ {
+  "ma_cau": "T1070000002692",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $3.x=(-7).y$ ta có thể lập được tỉ lệ thức là:",
+  "lua_chon": [
+   "$\\dfrac{x}{3}=\\dfrac{y}{-7}$.",
+   "$\\dfrac{x}{-7}=\\dfrac{y}{3}$.",
+   "$\\dfrac{x}{y}=\\dfrac{3}{-7}$.",
+   "$\\dfrac{x}{3}=\\dfrac{-7}{y}$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ $a.d=b.c$ ta lập được tỉ lệ thức bằng cách chuyển hai thừa số của một vế làm tử và mẫu ở hai phân số.\n\n**Bước 1.** Xác định hai tích ở hai vế của đẳng thức đã cho để biết cặp thừa số nào nhân với nhau.\n\n**Bước 2.** Với mỗi phương án, nhân chéo tử của phân số này với mẫu của phân số kia để được đẳng thức mới.\n\n**Bước 3.** So sánh đẳng thức mới với $3.x=(-7).y$ rồi chọn phương án trùng khớp.\n\n**Phần 2. Trình bày**\n\nPhương án A: nhân chéo được $x.(-7)=3.y$, khác $3.x=(-7).y$ nên loại.\n\nPhương án B: nhân chéo được $x.3=(-7).y$, chính là $3.x=(-7).y$ nên nhận"
+ },
+ {
+  "ma_cau": "T1070000002693",
+  "loai": "trac_nghiem",
+  "de": "Đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $k$. Biết $x=3$ thì $y=6$. Khi đó:",
+  "lua_chon": [
+   "$k=9$.",
+   "$k=2$.",
+   "$k=18$.",
+   "$k=\\dfrac{1}{2}$."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai đại lượng tỉ lệ thuận thì $y=k.x$, nên hệ số tỉ lệ bằng thương của $y$ chia cho $x$.\n\n**Bước 1.** Viết công thức liên hệ giữa $y$ và $x$ của hai đại lượng tỉ lệ thuận.\n\n**Bước 2.** Thay cặp giá trị đã biết của $x$ và $y$ vào công thức để lập đẳng thức chứa $k$.\n\n**Bước 3.** Tìm $k$ từ đẳng thức đó rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$ nên $y=k.x$.\n\nThay $x=3$, $y=6$ ta được $6=k.3$.\n\nSuy ra $k=6:3=2$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002694",
+  "loai": "trac_nghiem",
+  "de": "Dùng $10$ máy tiêu thụ hết $80$ lít xăng. Hỏi $13$ máy (cùng loại) thì tiêu thụ hết bao nhiêu lít xăng?",
+  "lua_chon": [
+   "$140$ lít.",
+   "$110$ lít.",
+   "$104$ lít.",
+   "$130$ lít."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các máy cùng loại chạy như nhau thì số máy càng nhiều, lượng xăng tiêu thụ càng nhiều theo cùng tỉ lệ (tỉ lệ thuận).\n\n**Bước 1.** Nhận ra số máy và lượng xăng là hai đại lượng tỉ lệ thuận rồi gọi ẩn là lượng xăng cần tìm.\n\n**Bước 2.** Lập tỉ lệ thức giữa hai số máy và hai lượng xăng tương ứng.\n\n**Bước 3.** Tìm ẩn từ tỉ lệ thức rồi đối chiếu với các phương án.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số lít xăng $13$ máy tiêu thụ.\n\nVì số máy và lượng xăng là hai đại lượng tỉ lệ thuận nên $\\dfrac{x}{80}=\\dfrac{13}{10}$.\n\nSuy ra $x=\\dfrac{80.13}{10}=104$ (lít).\n\nChọ"
+ },
+ {
+  "ma_cau": "T1070000002696",
+  "loai": "trac_nghiem",
+  "de": "Số điểm $10$ trong kì kiểm tra học kì I của ba bạn Tài, Thảo, Ngân lần lượt tỉ lệ với $3$; $1$; $2$. Tổng số điểm $10$ của cả ba bạn đạt được là $24$. Số điểm $10$ của bạn Ngân đạt được là:",
+  "lua_chon": [
+   "$6$ điểm.",
+   "$7$ điểm.",
+   "$8$ điểm.",
+   "$9$ điểm."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số điểm của ba bạn tỉ lệ với $3$; $1$; $2$ nên lập được dãy tỉ số bằng nhau rồi dùng tổng để tìm hệ số chung.\n\n**Bước 1.** Gọi số điểm $10$ của mỗi bạn bằng một ẩn rồi viết dãy tỉ số bằng nhau theo đề.\n\n**Bước 2.** Áp dụng tính chất của dãy tỉ số bằng nhau với tổng các tử và tổng các mẫu.\n\n**Bước 3.** Từ giá trị chung của các tỉ số suy ra số điểm của Ngân.\n\n**Phần 2. Trình bày**\n\nGọi số điểm $10$ của Tài, Thảo, Ngân lần lượt là $a$, $b$, $c$.\n\nTheo đề: $\\dfrac{a}{3}=\\dfrac{b}{1}=\\dfrac{c}{2}$ và $a+b+c=24$.\n\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n\n$\\dfr"
+ },
+ {
+  "ma_cau": "T1070000002701",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $\\dfrac{-8}{x}=\\dfrac{x}{-18}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong tỉ lệ thức, tích hai số hạng ở hai đầu bằng tích hai số hạng ở giữa, từ đó đưa về phương trình $x^2$ bằng một số.\n\n**Bước 1.** Chú ý điều kiện mẫu số khác $0$ rồi dùng tính chất tỉ lệ thức để nhân chéo.\n\n**Bước 2.** Tính tích hai số đã biết để được $x^2$ bằng một số dương.\n\n**Bước 3.** Tìm mọi số có bình phương bằng số đó và kiểm tra điều kiện.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{-8}{x}=\\dfrac{x}{-18}$ (điều kiện $x\\ne0$)\n\nSuy ra $x.x=(-8).(-18)$\n\n$x^2=144$\n\nnên $x=12$ hoặc $x=-12$ (thoả mãn $x\\ne0$).\n\nVậy $x=12$ hoặc $x=-12$."
+ },
+ {
+  "ma_cau": "T1070000002702",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết: $\\dfrac{x}{9}=\\dfrac{y}{11}$ và $x+y=-60$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** có tổng $x+y$ đã biết và tỉ số $\\dfrac{x}{9}=\\dfrac{y}{11}$ nên áp dụng tính chất của dãy tỉ số bằng nhau với tổng các tử và tổng các mẫu.\n\n**Bước 1.** Viết tỉ lệ thức đã cho thành dãy tỉ số bằng nhau và ghi lại điều kiện về tổng.\n\n**Bước 2.** Áp dụng tính chất của dãy tỉ số bằng nhau để tìm giá trị chung của hai tỉ số.\n\n**Bước 3.** Từ giá trị chung tính lần lượt $x$ và $y$.\n\n**Phần 2. Trình bày**\n\nÁp dụng tính chất của dãy tỉ số bằng nhau:\n\n$\\dfrac{x}{9}=\\dfrac{y}{11}=\\dfrac{x+y}{9+11}=\\dfrac{-60}{20}=-3$.\n\nSuy ra $x=9.(-3)=-27$.\n\nSuy ra $y=11.(-3)=-33$.\n\n"
+ },
+ {
+  "ma_cau": "T1070000002703",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, $y$ biết: $3x=2y$ và $xy=24$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia hai vế của $3x=2y$ cho cùng một số để đưa về tỉ lệ thức, rồi đặt giá trị chung của các tỉ số bằng $k$ để dùng điều kiện về tích.\n\n**Bước 1.** Chia hai vế của đẳng thức $3x=2y$ cho $6$ để được hai tỉ số bằng nhau.\n\n**Bước 2.** Đặt giá trị chung của hai tỉ số bằng $k$ rồi biểu diễn $x$ và $y$ theo $k$.\n\n**Bước 3.** Thay vào điều kiện $xy=24$ để tìm $k$, sau đó tính $x$ và $y$ cho từng trường hợp.\n\n**Phần 2. Trình bày**\n\nTừ $3x=2y$ suy ra $\\dfrac{3x}{6}=\\dfrac{2y}{6}$ nên $\\dfrac{x}{2}=\\dfrac{y}{3}$.\n\nĐặt $\\dfrac{x}{2}=\\dfrac{y}{3}=k$ thì $x=2k$ và $y=3k$"
+ },
+ {
+  "ma_cau": "T1070000002704",
+  "loai": "tu_luan",
+  "de": "Ba đội máy cày trên ba cánh đồng có diện tích như nhau. Đội I hoàn thành công việc trong $3$ ngày, đội II trong $5$ ngày, đội III trong $6$ ngày. Hỏi mỗi đội có bao nhiêu máy cày, biết rằng đội II nhiều hơn đội III là $1$ máy và công suất các máy như nhau.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cùng khối lượng công việc và công suất các máy như nhau thì số máy và số ngày hoàn thành là hai đại lượng tỉ lệ nghịch.\n\n**Bước 1.** Gọi số máy của ba đội rồi nhận ra mối quan hệ tỉ lệ nghịch giữa số máy và số ngày.\n\n**Bước 2.** Viết các tích số máy nhân số ngày bằng nhau rồi đổi thành dãy tỉ số bằng nhau.\n\n**Bước 3.** Dùng điều kiện đội II hơn đội III một máy để tìm giá trị chung của các tỉ số.\n\n**Bước 4.** Tính số máy của từng đội và trả lời.\n\n**Phần 2. Trình bày**\n\nGọi số máy cày của đội I, II, III lần lượt là $a$, $b$, $c$ (máy; $a,b,c\\in\\mathbb{N}^*$)."
+ },
+ {
+  "ma_cau": "T1070000002706",
+  "loai": "tu_luan",
+  "de": "Cho tỉ lệ thức $\\dfrac{3a+2b+c}{a+2b-c}=\\dfrac{3a-2b+c}{a-2b-c}$ ($b\\ne0$). Chứng minh rằng $a+c=0$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tử và hai mẫu của hai phân số chỉ khác nhau ở dấu của số hạng $2b$, nên lấy hiệu các tử chia hiệu các mẫu để làm xuất hiện giá trị chung của hai tỉ số.\n\n**Bước 1.** Nhận xét hiệu của hai tử và hiệu của hai mẫu để thấy hai hiệu này liên quan đến $b$.\n\n**Bước 2.** Áp dụng tính chất của dãy tỉ số bằng nhau với hiệu các tử và hiệu các mẫu để tìm giá trị chung.\n\n**Bước 3.** Cho tử bằng mẫu ở một phân số rồi rút gọn để được quan hệ giữa $a$ và $c$.\n\n**Phần 2. Trình bày**\n\nÁp dụng tính chất của dãy tỉ số bằng nhau (hiệu các tử và hiệu các mẫu):\n\n$\\dfrac{3a+2b+"
+ },
+ {
+  "ma_cau": "T1070000002710",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $x$, $y$, $z$ là ba số dương thoả mãn $\\dfrac{x}{2y+z}=\\dfrac{y}{2z+x}=\\dfrac{z}{2x+y}$. Tính giá trị của biểu thức $A=\\dfrac{2y+z}{x}+\\dfrac{2z+x}{y}+\\dfrac{2x+y}{z}$.",
+  "dap_an": "9",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** cộng các tử và cộng các mẫu của dãy tỉ số để tìm giá trị chung, rồi dùng giá trị này cho từng số hạng của biểu thức.\n\n**Bước 1.** Nhận ra các số dương nên tổng $x+y+z$ khác $0$, cho phép dùng tính chất dãy tỉ số bằng nhau.\n\n**Bước 2.** Cộng ba tử và ba mẫu, rút gọn thừa số chung để tìm giá trị chung của ba tỉ số.\n\n**Bước 3.** Lấy nghịch đảo giá trị chung để biết từng số hạng của $A$ bằng bao nhiêu.\n\n**Bước 4.** Cộng ba số hạng lại để có giá trị của $A$.\n\n**Phần 2. Trình bày**\n\nVì $x$, $y$, $z$ dương nên $x+y+z>0$.\nÁp dụng tính chất của dãy tỉ số bằng nhau t"
+ },
+ {
+  "ma_cau": "T1070000002726",
+  "loai": "trac_nghiem",
+  "de": "Từ đẳng thức $4.(-12)=(-6).8$, ta có thể lập được tỉ lệ thức nào sau đây?",
+  "lua_chon": [
+   "$\\dfrac{4}{-6}=\\dfrac{-12}{8}$",
+   "$\\dfrac{8}{-6}=\\dfrac{-12}{4}$",
+   "$\\dfrac{-12}{8}=\\dfrac{-6}{4}$",
+   "$\\dfrac{8}{-12}=\\dfrac{-6}{4}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ đẳng thức hai tích $a.d=b.c$ ta lập được các tỉ lệ thức mà tích hai số hạng ở hai đường chéo bằng nhau.\n\n**Bước 1.** Xác định bốn số $4$, $-12$, $-6$, $8$ nằm ở vị trí nào trong hai tích của đẳng thức.\n\n**Bước 2.** Nhớ rằng hai ngoại tỉ và hai trung tỉ của tỉ lệ thức lấy từ hai thừa số của mỗi tích.\n\n**Bước 3.** Với từng phương án, so sánh hai tích chéo để loại phương án có hai tích chéo khác nhau.\n\n**Chú ý:** phải kiểm cả dấu của các số hạng, vì đổi chỗ hai số hạng làm đổi cả tích chéo.\n\n**Phần 2. Trình bày**\n\nXét phương án A: $4.8=32$ và $(-6).(-12)=72"
+ },
+ {
+  "ma_cau": "T1070000002727",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ bằng $\\dfrac{3}{5}$. Công thức nào cho sau đây là đúng?",
+  "lua_chon": [
+   "$y=\\dfrac{3}{5x}$",
+   "$x=\\dfrac{3}{5}y$",
+   "$y=\\dfrac{5}{3}x$",
+   "$y=\\dfrac{3}{5}x$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số $k$ nghĩa là $y$ bằng $k$ nhân với $x$.\n\n**Bước 1.** Nhớ công thức của hai đại lượng tỉ lệ thuận để biết đại lượng nào đứng ở vế trái.\n\n**Bước 2.** Thay hệ số tỉ lệ đề cho vào công thức vừa nhớ.\n\n**Bước 3.** Đối chiếu kết quả với bốn phương án, chú ý đại lượng nào được tính theo đại lượng nào.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k=\\dfrac{3}{5}$ nên $y=k.x=\\dfrac{3}{5}x$.\nPhương án A có $y$ tỉ lệ nghịch với $x$ nên sai.\nPhương án B viết $x$ theo $y$ với cùng hệ số $\\dfrac{3}{5}$ nên sai.\nPhư"
+ },
+ {
+  "ma_cau": "T1070000002728",
+  "loai": "trac_nghiem",
+  "de": "Đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ là $-15$. Hỏi khi $y=5$ thì $x$ bằng bao nhiêu?",
+  "lua_chon": [
+   "$3$",
+   "$-3$",
+   "$\\dfrac{1}{15}$",
+   "$\\dfrac{-1}{15}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ nghịch với $x$ theo hệ số $a$ nghĩa là tích $x.y$ luôn bằng $a$.\n\n**Bước 1.** Viết công thức liên hệ giữa $x$ và $y$ khi hai đại lượng tỉ lệ nghịch.\n\n**Bước 2.** Thay hệ số tỉ lệ và giá trị của $y$ mà đề cho vào công thức.\n\n**Bước 3.** Tìm $x$ rồi đối chiếu với các phương án, chú ý dấu của kết quả.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $-15$ nên $x.y=-15$.\nKhi $y=5$ thì $x.5=-15$.\nSuy ra $x=(-15):5=-3$.\nChọn B."
+ },
+ {
+  "ma_cau": "T1070000002729",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội công nhân $12$ người hoàn thành công việc trong $8$ ngày. Hỏi để hoàn thành công việc đó trong $6$ ngày thì số công nhân là bao nhiêu người? (Năng suất của các công nhân là như nhau).",
+  "dap_an": "16",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** năng suất mọi người như nhau thì số người và số ngày hoàn thành cùng một việc là hai đại lượng tỉ lệ nghịch.\n\n**Bước 1.** Gọi ẩn là số công nhân cần tìm và nhận ra mối quan hệ giữa số người với số ngày.\n\n**Bước 2.** Viết đẳng thức hai tích bằng nhau cho hai trường hợp của công việc.\n\n**Bước 3.** Giải đẳng thức đó để tìm số công nhân.\n\n**Phần 2. Trình bày**\n\nGọi $x$ là số công nhân cần để hoàn thành công việc trong $6$ ngày ($x\\in\\mathbb{N}^*$).\nVì năng suất như nhau nên số công nhân và số ngày hoàn thành công việc là hai đại lượng tỉ lệ nghịch.\nDo đó $12.8="
+ },
+ {
+  "ma_cau": "T1070000002730",
+  "loai": "tu_luan",
+  "de": "Tìm $x$ biết: $\\dfrac{x}{6}=\\dfrac{3}{4}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai tỉ số bằng nhau thì tích chéo bằng nhau, từ đó tìm được số chưa biết.\n\n**Bước 1.** Nhận ra đề cho một tỉ lệ thức có một số hạng chưa biết là $x$.\n\n**Bước 2.** Viết tích của hai số hạng ở hai đường chéo bằng nhau để có phép nhân chứa $x$.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ rồi kết luận.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{x}{6}=\\dfrac{3}{4}$\nSuy ra $x.4=6.3$ (tính chất của tỉ lệ thức)\n$x.4=18$\n$x=18:4$\n$x=\\dfrac{9}{2}$\nVậy $x=\\dfrac{9}{2}$."
+ },
+ {
+  "ma_cau": "T1070000002731",
+  "loai": "tu_luan",
+  "de": "Tìm ba số $x$, $y$, $z$ biết: $\\dfrac{x}{7}=\\dfrac{y}{2}=\\dfrac{z}{5}$ và $x-3y+z=48$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dãy tỉ số bằng nhau cho phép ghép tử với tử và mẫu với mẫu theo đúng dấu của biểu thức đã cho.\n\n**Bước 1.** Nhìn biểu thức $x-3y+z$ để biết các tử cần lấy với hệ số nào.\n\n**Bước 2.** Biến đổi tỉ số của $y$ sao cho tử là $3y$ mà vẫn giữ nguyên giá trị của tỉ số.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau để tìm giá trị chung của các tỉ số.\n\n**Bước 4.** Từ giá trị chung suy ngược ra từng số $x$, $y$, $z$.\n\n**Phần 2. Trình bày**\n\nTa có $\\dfrac{y}{2}=\\dfrac{3y}{6}$ nên $\\dfrac{x}{7}=\\dfrac{3y}{6}=\\dfrac{z}{5}$.\nÁp dụng tính chất của dãy tỉ số bằng nhau "
+ },
+ {
+  "ma_cau": "T1070000002732",
+  "loai": "tu_luan",
+  "de": "Tìm ba số $a$, $b$, $c$ biết: $2a=4b=5c$ và $a+b+c=76$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia các tích bằng nhau cho cùng một số chung để đưa về dãy tỉ số bằng nhau của $a$, $b$, $c$.\n\n**Bước 1.** Tìm bội chung nhỏ nhất của các hệ số $2$, $4$, $5$ để chia ba vế cho số đó.\n\n**Bước 2.** Rút gọn từng tỉ số để được dãy tỉ số có tử là $a$, $b$, $c$.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau với tổng $a+b+c$ để tìm giá trị chung.\n\n**Bước 4.** Suy ra từng số $a$, $b$, $c$ từ giá trị chung.\n\n**Phần 2. Trình bày**\n\nVì $2a=4b=5c$ nên chia cả ba vế cho $20$ (là BCNN của $2$, $4$, $5$) ta được:\n$\\dfrac{2a}{20}=\\dfrac{4b}{20}=\\dfrac{5c}{20}$\nhay $\\"
+ },
+ {
+  "ma_cau": "T1070000002733",
+  "loai": "tu_luan",
+  "de": "Hưởng ứng chương trình thiện nguyện \"Xuân vùng cao - Trao hơi ấm\", một trường THCS trên địa bàn thành phố Hà Nội đã trao $250$ suất quà cho ba trường học ở một vùng khó khăn của xã Lâm Bình, tỉnh Tuyên Quang. Biết rằng số suất quà được trao cho trường thứ nhất, trường thứ hai, trường thứ ba theo thứ tự tỉ lệ với $2$; $3$; $5$. Tính số suất quà mà mỗi trường đã nhận được?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số suất quà tỉ lệ với $2$; $3$; $5$ nên tỉ số giữa số suất quà và các số đó bằng nhau, rồi dùng tổng $250$.\n\n**Bước 1.** Đặt ẩn là số suất quà của từng trường và ghi điều kiện của các ẩn.\n\n**Bước 2.** Lập dãy tỉ số bằng nhau từ điều kiện tỉ lệ và đẳng thức về tổng số suất quà.\n\n**Bước 3.** Áp dụng tính chất dãy tỉ số bằng nhau để tìm giá trị chung của các tỉ số.\n\n**Bước 4.** Tính số suất quà của từng trường rồi đối chiếu điều kiện.\n\n**Phần 2. Trình bày**\n\nGọi số suất quà của trường thứ nhất, thứ hai, thứ ba lần lượt là $x$, $y$, $z$ (suất; $x,y,z\\in\\mathbb{"
+ },
+ {
+  "ma_cau": "T1070000002734",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{bz-cy}{a}=\\dfrac{cx-az}{b}=\\dfrac{ay-bx}{c}$ ($a,b,c,x,y,z\\ne0$). Chứng minh rằng: $\\dfrac{a}{x}=\\dfrac{b}{y}=\\dfrac{c}{z}$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân tử và mẫu của từng tỉ số với $a$, $b$, $c$ để ba mẫu đều là số dương rồi dùng tính chất dãy tỉ số bằng nhau.\n\n**Bước 1.** Nhân cả tử và mẫu của tỉ số thứ nhất, thứ hai, thứ ba lần lượt với $a$, $b$, $c$.\n\n**Bước 2.** Áp dụng tính chất dãy tỉ số bằng nhau rồi xem tử số của tỉ số tổng có rút gọn được không.\n\n**Bước 3.** Từ giá trị chung tìm được, suy ra ba đẳng thức giữa các tích của $a$, $b$, $c$, $x$, $y$, $z$.\n\n**Bước 4.** Chia mỗi đẳng thức cho tích của hai số khác $0$ để đưa về các tỉ số $\\dfrac{x}{a}$, $\\dfrac{y}{b}$, $\\dfrac{z}{c}$ rồi lấy nghịch "
+ },
+ {
+  "ma_cau": "T1070000002735",
+  "loai": "trac_nghiem",
+  "de": "Từ tỉ lệ thức $\\dfrac{a}{b}=\\dfrac{c}{d}$ ($a,b,c,d\\ne0$) ta suy ra:",
+  "lua_chon": [
+   "$\\dfrac{a}{c}=\\dfrac{d}{b}$",
+   "$\\dfrac{c}{b}=\\dfrac{a}{d}$",
+   "$\\dfrac{a}{c}=\\dfrac{b}{d}$",
+   "$\\dfrac{d}{a}=\\dfrac{b}{c}$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** từ tỉ lệ thức suy ra đẳng thức tích chéo, rồi so với tích chéo của từng phương án.\n\n**Bước 1.** Viết tỉ lệ thức đã cho thành đẳng thức tích chéo giữa hai vế.\n\n**Bước 2.** Với mỗi phương án, viết tích chéo của nó rồi so sánh với đẳng thức ở bước 1.\n\n**Bước 3.** Chọn phương án có đẳng thức tích chéo trùng với đẳng thức đã có.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{a}{b}=\\dfrac{c}{d}$ ta có $ad=bc$.\n\nPhương án A cho $ab=cd$, không trùng nên sai.\n\nPhương án B cho $cd=ab$, không trùng nên sai.\n\nPhương án C: $\\dfrac{a}{c}=\\dfrac{b}{d}$ cho $ad=bc$, trùng nên đúng.\n\nP"
+ },
+ {
+  "ma_cau": "T1070000002736",
+  "loai": "trac_nghiem",
+  "de": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $-2$. Công thức liên hệ giữa $y$ và $x$ là:",
+  "lua_chon": [
+   "$y=-2x$",
+   "$y=2x$",
+   "$y=\\dfrac{1}{2}x$",
+   "$y=-\\dfrac{1}{2}x$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** $y$ tỉ lệ thuận với $x$ theo hệ số $k$ thì $y=kx$.\n\n**Bước 1.** Nhớ công thức của hai đại lượng tỉ lệ thuận.\n\n**Bước 2.** Thay hệ số tỉ lệ đề cho vào công thức đó.\n\n**Bước 3.** Đối chiếu kết quả với các phương án để chọn.\n\n**Phần 2. Trình bày**\n\nVì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $-2$\n\nnên $y=(-2).x=-2x$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1070000002737",
+  "loai": "trac_nghiem",
+  "de": "Cho tỉ lệ thức $\\dfrac{x}{15}=\\dfrac{-4}{5}$ thì giá trị của $x$ là:",
+  "lua_chon": [
+   "$\\dfrac{-4}{3}$",
+   "$4$",
+   "$-12$",
+   "$-10$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn tìm một số hạng của tỉ lệ thức, nhân chéo rồi chia cho số hạng còn lại.\n\n**Bước 1.** Viết đẳng thức tích chéo từ tỉ lệ thức đã cho.\n\n**Bước 2.** Chia hai vế cho hệ số của $x$ để tìm $x$.\n\n**Bước 3.** So kết quả với các phương án để chọn đáp án.\n\n**Phần 2. Trình bày**\n\nTừ $\\dfrac{x}{15}=\\dfrac{-4}{5}$ ta có $x.5=15.(-4)$\n\n$5x=-60$\n\n$x=-12$.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1070000002738",
+  "loai": "trac_nghiem",
+  "de": "Cho $\\dfrac{a}{11}=\\dfrac{b}{15}=\\dfrac{c}{22}$ và $a+b-c=-8$ thì giá trị của $a,b,c$ lần lượt là:",
+  "lua_chon": [
+   "$a=-22;b=-30;c=-60$",
+   "$a=22;b=30;c=60$",
+   "$a=-22;b=-30;c=-44$",
+   "$a=22;b=30;c=44$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dùng tính chất dãy tỉ số bằng nhau để tạo tổng $a+b-c$ ở tử.\n\n**Bước 1.** Áp dụng tính chất dãy tỉ số bằng nhau với tử là $a+b-c$ để tìm giá trị chung.\n\n**Bước 2.** Nhân giá trị chung với từng mẫu để tìm $a$, $b$, $c$.\n\n**Bước 3.** Đối chiếu bộ ba số với các phương án.\n\n**Phần 2. Trình bày**\n\nÁp dụng tính chất dãy tỉ số bằng nhau:\n\n$\\dfrac{a}{11}=\\dfrac{b}{15}=\\dfrac{c}{22}=\\dfrac{a+b-c}{11+15-22}=\\dfrac{-8}{4}=-2$\n\nSuy ra $a=11.(-2)=-22$; $b=15.(-2)=-30$; $c=22.(-2)=-44$.\n\nChọn C."
+ }
+]
