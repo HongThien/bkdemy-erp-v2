@@ -85224,3 +85224,5 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sửa thêm:** cổng thu nhỏ và lùi ra, ẩn khi mở khung ngắm thú ở gần; điện thoại thì hàng nút chỗ đặt vuốt ngang.
 - **Bài học:** khung đo trên màn cộng cả lúc chụp hình nhỏ các món, lúc vừa mở khung thì số lệnh vẽ bị đội lên; đo đảo thì đợi vài giây hoặc đọc thẳng từ bộ vẽ.
 - Repo game `ban-thu-hinh` 7e1113c, trang thử `&v=10`.
+
+- (19/12) **Trang đọc lời giải Hình 9 HK2: dòng `Bước N:` có khung như sổ tay / app** (Thùy: "phần giải bài quy ước header phải có khung cơ mà nhỉ"; luật `spec-so-tay-kien-thuc.md` §3.2). Lệch chỉ ở bộ dựng trang `k9-hk2-giai/xem.mjs` (tự viết chữ đậm trơn, không lấy kiểu của sổ tay); lời giải trong kho không đổi, app vẫn vẽ khung từ 07/12. 439 ý chia Bước, 212 ý ngắn không chia (§A6c).
