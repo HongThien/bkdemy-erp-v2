@@ -11,12 +11,12 @@ import { kiemSvg } from '../../../../scripts/anh/nhan_khong_de.mjs'
 import { dungSoTay } from '../../../../scripts/so-tay/xem.mjs'
 
 const DAY = dirname(fileURLToPath(import.meta.url))
-const THU_TU = ['bo-de', 'a1', 'a2', 'b1', 'b2', 'c', 'd', 'ef']
+const THU_TU = ['bo-de', 'a1', 'a2', 'a7', 'b1', 'b2', 'b7', 'c', 'c6', 'd', 'd3', 'ef']
 const chon = process.argv[2] ? [...new Set(['bo-de', ...process.argv[2].split(',')])] : THU_TU
 const nguon = chon.filter((n) => existsSync(join(DAY, n + '.md'))).map((n) => n + '.md')
 const hinh = {}, loiHinh = []
 for (const f of readdirSync(DAY).filter((f) => /^hinh-.*\.mjs$/.test(f))) {
-  if (process.argv[2] && !chon.includes(f.slice(5, -4))) continue
+  if (process.argv[2] && f !== 'hinh-them.mjs' && !chon.includes(f.slice(5, -4))) continue   // hinh-them.mjs = hình của a7, b7, c6, d3
   const m = await import(pathToFileURL(join(DAY, f)).href)
   for (const v of Object.values(m)) if (v && typeof v === 'object') for (const [id, svg] of Object.entries(v)) {
     if (hinh[id]) loiHinh.push('trùng id hình ' + id)
