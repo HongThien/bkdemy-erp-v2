@@ -85665,3 +85665,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thiếu câu:** dạng 1.2.4 không có câu Hà Nội nào (Thùy đã duyệt là bước đệm) nên không có bài. 2.9.3, 2.12.4, 3.3.7, 3.4.3 chỉ có một câu và câu đó đã là câu mẫu, sách in lại. 15 dạng khác chỉ có 1 hoặc 2 bài.
 - **Kiểm:** 0 trùng câu, 0 câu nghi, 0 công thức lỗi, không tràn ở 900, 760 và 375 px. Đáp số mới nhẩm tay khi chọn, chưa kiểm bằng máy (bước 8 giải đủ).
 - **Câu đề sai trong kho, không dùng, chưa sửa:** 5779 · gt24-036 · 3377 · 3085 · tc23dc-070 · 2950 có hai đáp số (tỉ số chung bằng 1 hoặc −1) · 5794 gán nhầm dạng, đúng là 3.3.3 rút thẻ.
+
+### 19/12 — Sổ tay Đại 9 HK2: soạn xong cả cuốn, chờ Thùy duyệt (chưa ghi DB)
+- **Thùy:** "Duyệt, soạn hết". Cả cuốn 6 phần, 80 dạng, 173 câu mẫu, in thử 160 trang. Trang: `reports/so-tay-dai-9-hk2.html`.
+- **Làm:** `kho-rules/dai/lo/k9-hk2-so-tay/` — thêm `p1-ham-so.md`, `p2-lap-phuong-trinh.md`, `p3-tan-so.md`, `p4-xac-suat.md`, `p5-bat-dang-thuc.md`, `p6-thuc-te.md` · `dien.mjs` (chép đề gốc theo mã câu) · `bieu-do.mjs` (8 biểu đồ) · `hinh-thuc-te.mjs` (hình bài thực tế) · `kho-them.json` (7 câu lấy thêm từ kho, chỉ đọc).
+- **Kiểm:** máy tính lại 174/174 đáp số đúng trên đủ 173 câu; đề khớp đề gốc, trừ `ks16836.3` thiếu ô trống trong bảng nên dựng lại có dấu "?"; 0 công thức lỗi, 0 dòng tràn, 131 link mục lục chạy; đã xem bản máy tính, vài mục bản điện thoại, khoảng 30 trang bản in.
+- **Thiếu câu đề:** Phần Bất đẳng thức có 23 câu lấy từ ví dụ trên ERP (ghi "Câu của BKdemy") vì đề Hà Nội học kì 2 không hỏi riêng các dạng đó.
+- **Hai dạng không đưa vào sổ:** `NDB03670`, `NDB03676`.
+- **Còn khi in thật:** `xuat-pdf.mjs` với sổ này cho số trang ở mục lục lệch một trang từ khoảng mục 1.8 (mục lục ghi 45, trang thật 46), trang 1 chỉ có chữ Mục lục. Công cụ chung, chưa sửa.

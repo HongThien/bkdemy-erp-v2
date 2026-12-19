@@ -1,4 +1,5 @@
 // Đồ thị của sổ tay Đại 9 HK2, vẽ bằng code: parabol y = ax² và đường thẳng y = mx + n trên lưới đơn vị thật.
+import { HINH_TT } from './hinh-thuc-te.mjs'
 const so = (x) => (Number.isInteger(x) ? String(x) : null), am = (t) => String(t).replace('-', '−')
 /** x, y = [từ, đến]; a = hệ số parabol; d = [m, n]; diem = [{ t, x, y, dx, dy }]; to = đa giác tô; do = các đoạn nét đứt [[x1,y1,x2,y2]] */
 export function doThi({ x: [x0, x1], y: [y0, y1], a, d, diem = [], to, doan = [], dut = [], vachX, vachY, nhanP, nhanD, u = 30, uy = u, w = 40 }) {
@@ -22,4 +23,8 @@ export const HINH = {
   h3678: doThi({ x: [-3, 3], y: [-1, 4], a: 0.5, d: [0, 2], vachX: [-2, 2], to: [[0, 0], [-2, 2], [2, 2]], diem: [{ t: 'A', x: -2, y: 2, dx: -8, dy: -9 }, { t: 'B', x: 2, y: 2, dx: 9, dy: -9 }, { t: 'C', x: 0, y: 2, dx: 11, dy: -8 }], dut: [[-2, 0, -2, 2], [2, 0, 2, 2]], nhanP: [-2.2, 3.6], nhanD: [2.85, 1.5], w: 38 }),
   'h15-5': doThi({ x: [-4, 3], y: [-1, 7], a: 3, d: [1, 4], vachX: [-4, -1, 1], to: [[0, 0], [-1, 3], [4 / 3, 16 / 3]], doan: [[0, 0, 0, 4]], diem: [{ t: 'A', x: -1, y: 3, dx: -13, dy: 4 }, { t: 'B', x: 4 / 3, y: 16 / 3, dx: 13, dy: 8 }, { t: 'C', x: 0, y: 4, dx: -9, dy: -8 }], dut: [[-1, 0, -1, 3]], nhanP: [-2, 6.3], nhanD: [-2.9, 1.9], w: 40 }),
   'h15-4': doThi({ x: [-4, 3], y: [-1, 10], a: 1, d: [-2, 3], vachX: [], vachY: [1, 3, 9], to: [[1, 0], [1, 1], [-3, 9], [-3, 0]], diem: [{ t: 'A', x: 1, y: 1, dx: 13, dy: 0 }, { t: 'B', x: -3, y: 9, dx: -12, dy: 4 }, { t: 'M', x: 1, y: 0, dx: 6, dy: 19 }, { t: 'N', x: -3, y: 0, dx: 0, dy: 19 }], nhanP: [1.9, 7.5, 'y = x²'], nhanD: [-1.3, 8.3, 'y = -2x + 3'], w: 38 }),
+  cong: doThi({ x: [-6, 6], y: [-9, 0], a: -0.25, vachX: [], vachY: [-9], to: null, diem: [{ t: 'A', x: 6, y: -9, dx: 13, dy: 4 }, { t: 'B', x: -6, y: -9, dx: -13, dy: 4 }], dut: [[-6, -9, 6, -9], [6, 0, 6, -9], [-6, 0, -6, -9]], u: 22, w: 38 }),
+  h2525: doThi({ x: [-3, 3], y: [-1, 5], a: 0.5, vachX: [-2, -1, 1, 2], vachY: [2], diem: [{ x: -2, y: 2 }, { x: -1, y: 0.5 }, { x: 0, y: 0 }, { x: 1, y: 0.5 }, { x: 2, y: 2 }], dut: [[-2, 0, -2, 2], [-2, 2, 2, 2], [2, 0, 2, 2]], w: 36 }),
+  h3782: doThi({ x: [-3, 3], y: [-5, 1], a: -0.5, vachX: [], vachY: [-2], diem: [{ x: -2, y: -2 }, { x: -1, y: -0.5 }, { x: 0, y: 0 }, { x: 1, y: -0.5 }, { x: 2, y: -2 }], dut: [[-2, 0, -2, -2], [-2, -2, 2, -2], [2, 0, 2, -2]], w: 36 }),
+  ...HINH_TT,
 }

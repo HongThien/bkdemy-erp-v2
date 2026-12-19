@@ -1,0 +1,100 @@
+[
+ {
+  "id": "T109000000064",
+  "de": "Cho $a,\\ b,\\ c$ là các số thực. Chứng minh bất đẳng thức: $ab\\le\\left(\\dfrac{a+b}{2}\\right)^2\\le\\dfrac{a^2+b^2}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "ten": "Đề cương ôn tập giữa học kì I Toán 9 — THCS & THPT Nguyễn Siêu (Hà Nội) 2026–2027",
+    "loai": "dc",
+    "nam": 2026
+   }
+  ]
+ },
+ {
+  "id": "T1090000001446",
+  "de": "Cho $a>b$, hãy so sánh $-3a+4$ và $-3b+4$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "dc",
+    "nam": null
+   }
+  ]
+ },
+ {
+  "id": "T1090000001447",
+  "de": "Cho $a>b$, hãy so sánh $2a-3$ và $2b-4$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "ten": "Đề cương ôn tập cuối học kì I Toán 9 — THCS Giảng Võ 2 (Hà Nội) · phần Đại số",
+    "loai": "dc",
+    "nam": null
+   }
+  ]
+ },
+ {
+  "id": "T109000000193",
+  "de": "Cho $0<x<2$. Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{x}{2-x}+\\dfrac{8}{x}$.",
+  "lua_chon": null,
+  "dap_an": "8",
+  "anh": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2024-2025 — THCS Ngô Sĩ Liên (Toán 9A5)",
+    "loai": "gk1",
+    "nam": 2024
+   }
+  ]
+ },
+ {
+  "id": "T109000000456",
+  "de": "Cho $a+b=1$ và $a$, $b>0$. Tìm giá trị nhỏ nhất của biểu thức $P=\\left(1+\\dfrac{1}{a}\\right)^2+\\left(1+\\dfrac{1}{b}\\right)^2$.",
+  "lua_chon": null,
+  "dap_an": "18",
+  "anh": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra giữa học kì 1 Toán 9 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề (mã đề T902)",
+    "loai": "gk1",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "id": "T109000000632",
+  "de": "Cho $a$, $b$, $c$ là ba số thực dương thoả mãn điều kiện $a+b+c=1$. Chứng minh rằng: $\\sqrt{\\dfrac{ab}{c+ab}}+\\sqrt{\\dfrac{bc}{a+bc}}+\\sqrt{\\dfrac{ca}{b+ca}}\\le\\dfrac{3}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Marie Curie",
+    "loai": "ck1",
+    "nam": 2025
+   }
+  ]
+ },
+ {
+  "id": "T109000000639",
+  "de": "1) Chứng minh nếu $x$ là một số thực dương thì $\\dfrac{x^2}{2}+\\dfrac{1}{x}\\ge\\dfrac{3}{2}$.\n2) Cho $a$, $b$, $c$ là các số thực dương. Chứng minh $a\\left(\\dfrac{a}{2}+\\dfrac{1}{bc}\\right)+b\\left(\\dfrac{b}{2}+\\dfrac{1}{ca}\\right)+c\\left(\\dfrac{c}{2}+\\dfrac{1}{ab}\\right)\\ge\\dfrac{9}{2}$.",
+  "lua_chon": null,
+  "dap_an": null,
+  "anh": null,
+  "nguon": [
+   {
+    "ten": "Đề kiểm tra cuối học kì 1 Toán 9 năm 2025-2026 — THCS Nguyễn Trường Tộ (phường Ô Chợ Dừa), 120 phút",
+    "loai": "ck1",
+    "nam": 2025
+   }
+  ]
+ }
+]

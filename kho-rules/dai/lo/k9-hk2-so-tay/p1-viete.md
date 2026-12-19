@@ -1,4 +1,3 @@
-# PHẦN 1. HÀM SỐ Y = AX², PHƯƠNG TRÌNH BẬC HAI, ĐỊNH LÍ VIÈTE
 
 ## Định lí Viète và ứng dụng
 
