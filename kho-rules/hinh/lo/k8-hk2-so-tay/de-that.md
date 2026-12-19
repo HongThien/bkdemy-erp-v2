@@ -1,9 +1,9 @@
-# PHẦN 9. THỬ VỚI ĐỀ THẬT
+# PHẦN 11. THỬ VỚI ĐỀ THẬT
 
 ##CY Cách đọc
 Sáu bài lấy nguyên từ đề thi và đề cương. Sau mỗi ý ghi câu của sổ tay dạy ý đó. Sách bài tập sẽ gồm những bài như thế này.
 
-### 9.1. Bài của nhóm C1 và C4 (tam giác vuông có đường cao)
+### 11.1. Bài của nhóm C1 và C4 (tam giác vuông có đường cao)
 
 ##TC THCS Uy Nỗ, giữa kì 2, 2024–2025
 Cho $\triangle ABC$ vuông tại $A$, có $AH$ là đường cao và $BD$ là đường phân giác. Gọi $I$ là giao điểm của $AH$ và $BD$.
@@ -29,7 +29,7 @@ a) Biết $AB=6$ cm, $AC=8$ cm. Tính độ dài cạnh $BC$. → C1, câu 4
 b) Kẻ đường cao $AH$ ($H\in BC$). Chứng minh $\triangle ABH\backsim\triangle CBA$, từ đó chứng minh $AB^2=BH\cdot BC$. → C1, câu 1 và 2
 c) Chứng minh $\dfrac{1}{AH^2}=\dfrac{1}{AB^2}+\dfrac{1}{AC^2}$. → trong sách bài tập (câu nâng cao chỉ đề này hỏi)
 
-### 9.2. Bài của nhóm E1 (tam giác nhọn có hai đường cao)
+### 11.2. Bài của nhóm E1 (tam giác nhọn có hai đường cao)
 
 ##TC THCS Phúc Lợi, cuối kì 2, 2024–2025
 Cho tam giác $ABC$ nhọn có các đường cao $BE$ và $CF$.

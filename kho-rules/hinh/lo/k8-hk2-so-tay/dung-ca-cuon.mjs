@@ -1,4 +1,4 @@
-// Dựng SỔ TAY HÌNH 8 HỌC KÌ 2 (đủ 29 bài toán, 152 câu). Chỉ đọc file, không đụng DB.
+// Dựng SỔ TAY HÌNH 8 HỌC KÌ 2 (Lý thuyết cơ bản – Bổ đề – Mô hình; 29 bài toán, 152 câu). Chỉ đọc file, không đụng DB.
 // Chạy từ gốc repo: node kho-rules/hinh/lo/k8-hk2-so-tay/dung-ca-cuon.mjs → reports/so-tay-hinh-8-hk2.html. Thử số lời giải trước: node …/thu.mjs
 import { readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -9,6 +9,7 @@ import { PHAN_1, PHAN_2 } from '../k8-hk2-mo-hinh/de-xuat.data.mjs'
 import { MAU } from './hinh-mau.mjs'
 import { HINH as H2, chu, loi } from './cong-cu.mjs'
 import './hinh.mjs'
+import './hinh-nen.mjs'
 const DAY = dirname(fileURLToPath(import.meta.url)), CU = ['C1', 'C4', 'E1'], BO = ['A4', 'A5', 'G1', 'G2', 'C9', 'C10'] // BO: Thùy duyệt 19/12 — chỉ để ở sách bài tập
 const HINH = { ...MAU, ...H2 }, dung_ = new Set(); let soCau = 0, soBt = 0
 const doc = (id) => {
@@ -17,15 +18,12 @@ const doc = (id) => {
   let i = 0; return s.split('\n').map((l) => (l === '##VD' ? `[HÌNH: ${id.toLowerCase()}-${++i}]\n\n##VD` : chu(l))).join('\n')
 }
 const MO_HINH = [...PHAN_1, ...PHAN_2].map((m) => ({ ...m, bt: m.bt.filter((b) => !BO.includes(b.id)) })).filter((m) => m.bt.length)
-const phan = MO_HINH.map((m, i) => `# PHẦN ${i + 1}. MÔ HÌNH ${m.id} — ${m.ten.replace(/ \(mô hình mở đầu\)/, '').toUpperCase()}\n\n` + m.bt.map((b, j) => `### ${i + 1}.${j + 1}. Bài toán ${b.id} — ${b.ten}\n\n[ĐẾM CÂU LẠI]\n\n${doc(b.id)}`).join('\n\n')).join('\n\n')
-const CACH_DOC = `##CY Cách dùng
-Mỗi bài toán là một hình cho sẵn và chuỗi câu hỏi hay gặp trên hình đó, câu sau dùng kết quả câu trước.
-Ghi "(câu 2)" là câu 2 của cùng bài toán; "(C1, câu 2)" là câu 2 của bài toán C1.
-Trên hình, điều phải chứng minh tô đỏ; đường kẻ thêm là nét đứt đỏ.`
+const nen = ['ly-thuyet.md', 'bo-de.md'].map((f) => readFileSync(join(DAY, f), 'utf8').replace(/\r\n/g, '\n').trim().split('\n').map((l) => (/^(#|\[|$)/.test(l) && !/^##(TC|VD|CY|NX)/.test(l) ? l : chu(l))).join('\n')).join('\n\n')
+const phan = nen + '\n\n' + MO_HINH.map((m, i) => `# PHẦN ${i + 3}. MÔ HÌNH ${m.id} — ${m.ten.replace(/ \(mô hình mở đầu\)/, '').toUpperCase()}\n\n` + m.bt.map((b, j) => `### ${i + 3}.${j + 1}. Bài toán ${b.id} — ${b.ten}\n\n[ĐẾM CÂU LẠI]\n\n${doc(b.id)}`).join('\n\n')).join('\n\n')
 for (const m of phan.matchAll(/\[HÌNH: ([^\]]+)\]/g)) { dung_.add(m[1]); if (!HINH[m[1]]) loi.push('thiếu hình ' + m[1]) }
 for (const id of dung_) { const l = kiemSvg(HINH[id] ?? ''); if (l.length) loi.push(`${id}: ${JSON.stringify(l).slice(0, 160)}`) }
 dungSoTay({
-  thuMuc: DAY, nguon: ['de-that.md'], suaNguon: (deThat) => [CACH_DOC, phan, deThat].join('\n\n'),
+  thuMuc: DAY, nguon: ['de-that.md'], suaNguon: (deThat) => [phan, deThat].join('\n\n'),
   ra: 'so-tay-hinh-8-hk2.html', canh: 'so-tay-hinh-8-hk2.html',
   title: 'Sổ tay Hình 8 học kì 2', biaTieuDe: 'SỔ TAY HÌNH 8 — HỌC KÌ 2', biaPhu: 'Toán 8 · Tam giác đồng dạng và định lí Pythagore', hinh: HINH, mucLuc: true,
 })

@@ -53,7 +53,7 @@ export const chu = (dong) => {
     ra.push(truoc + ct(t) + sau); g = []
   }
   w.forEach((x, i) => {
-    const thamChieu = /^\(?[A-I]\d,?$/.test(x) && /^câu/.test(w[i + 1] ?? ''), soDon = /^\(?(câu|Bước|và)$/.test(w[i - 1] ?? '') && /^\d[.,;:)]*$/.test(x) || /^\(?\d+(\.\d+)?[.,;:)]*$/.test(x) && !g.length && !OP.test(w[i + 1] ?? '')
+    const thamChieu = /^\(?[A-I]\d,?$/.test(x) && /^câu/.test(w[i + 1] ?? ''), soDon = (/^\(?(câu|Bước|và|đề|Câu|lớp|Phần)$/.test(w[i - 1] ?? '') || /^\d,$/.test(w[i - 1] ?? '')) && /^\d+[.,;:)]*$/.test(x) || /^\(?\d+(\.\d+)?[.,;:)]*$/.test(x) && !g.length && !OP.test(w[i + 1] ?? '')
     if (laToan(x) && !thamChieu && !soDon) { if (x === '⇒' || (x[0] === '(' && g.length && !OP.test(g.at(-1)))) xa(); g.push(x); if (/[.,;:]$/.test(x) || (/\)$/.test(x) && !g.join(' ').includes('('))) xa() } else { xa(); ra.push(x) }
   })
   xa(); return (m0[1] ?? '') + ra.join(' ')
