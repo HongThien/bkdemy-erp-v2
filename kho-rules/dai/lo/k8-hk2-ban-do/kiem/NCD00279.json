@@ -1,0 +1,164 @@
+[
+ {
+  "ma_cau": "T1080000004070",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng thống kê các loại màu sắc được yêu thích nhất của học sinh lớp 8B:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Màu sắc} & \\text{Xanh} & \\text{Đỏ} & \\text{Vàng} & \\text{Các màu khác} \\\\ \\hline \\text{Số học sinh yêu thích} & 10 & 15 & 6 & 8 \\\\ \\hline\\end{array}$\nMàu nào được học sinh lớp 8B yêu thích nhất?",
+  "lua_chon": [
+   "Xanh.",
+   "Đỏ.",
+   "Các màu khác.",
+   "Vàng."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004071",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ sau:\nTỉ lệ số học sinh có kết quả rèn luyện từ Khá trở lên chiếm khoảng bao nhiêu phần trăm so với cả lớp khoảng:",
+  "lua_chon": [
+   "$\\approx25{,}78\\%$.",
+   "$\\approx25{,}87\\%$.",
+   "$\\approx80{,}56\\%$.",
+   "$\\approx52{,}78\\%$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004076",
+  "loai": "tu_luan",
+  "de": "Biểu đồ sau biểu diễn số lượng người yêu thích một số loại nước uống giải khát vào mùa hè khi được hỏi ý kiến tại địa điểm $A$.\n1) Loại đồ uống nào được nhiều người yêu thích nhất? Ít người ưa thích nhất?\n2) Lập bảng thống kê biểu diễn dữ liệu của biểu đồ trên.\n3) Tính tỉ lệ phần trăm số người thích mỗi món đó so với tổng số người được hỏi."
+ },
+ {
+  "ma_cau": "T1080000004190",
+  "loai": "trac_nghiem",
+  "de": "Cho các dữ liệu sau đây, dữ liệu nào không phải số liệu?",
+  "lua_chon": [
+   "Thời gian tự học ở nhà (đơn vị: giờ) của các bạn trong lớp;",
+   "Lượng mưa trung bình (đơn vị mm) của các tháng trong năm 2022 tại Thành Phố Hồ Chí Minh;",
+   "Xếp loại học tập của học sinh lớp 8A",
+   "Số học sinh nữ của mỗi lớp trong khối 8."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004191",
+  "loai": "trac_nghiem",
+  "de": "Cho các loại dữ liệu sau:\n– Học lực của một số bạn học sinh trong lớp: Giỏi, Khá, Đạt, Chưa đạt\n– Các loại cây trong một khu vườn: cam, mít, xoài, ổi, táo,...\n– Điểm kiểm tra môn Toán của các bạn Hà, Trang, Bình, An: $9$; $7$; $8$; $7$\nDữ liệu định lượng trong các dữ liệu trên là:",
+  "lua_chon": [
+   "Học lực của một số bạn học sinh trong lớp;",
+   "Các loại cây trong một khu vườn",
+   "Điểm kiểm tra môn Toán của các bạn Hà, Trang, Bình, An",
+   "Không có dữ liệu định lượng trong các dữ liệu trên."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004192",
+  "loai": "trac_nghiem",
+  "de": "Thảo ghi chiều cao (cm) của các bạn học sinh tổ 1 lớp 7A như sau: $155$; $141$; $-150$; $130$.\nSố liệu không hợp lí là:",
+  "lua_chon": [
+   "$155$",
+   "$141$",
+   "$-150$",
+   "$130$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004193",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ biểu diễn tổng doanh thu du lịch (ước đạt) (đơn vị: tỉ đồng) của tỉnh Khánh Hoà trong các năm 2018, 2019, 2020.\nTổng doanh thu du lịch trong năm 2020 giảm bao nhiêu so với năm 2019?",
+  "lua_chon": [
+   "$20153{,}6$ tỉ đồng",
+   "$20153{,}8$ tỉ đồng",
+   "$20154$ tỉ đồng",
+   "$20153$ tỉ đồng"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004197",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lượng học sinh từng lớp ở khối 8 của một trường THCS dự thi giữa HK2 môn Toán được ghi ở bảng sau:\nLớp 8A: sĩ số $40$, số học sinh dự thi $40$;\nLớp 8B: sĩ số $41$, số học sinh dự thi $40$;\nLớp 8C: sĩ số $43$, số học sinh dự thi $39$;\nLớp 8D: sĩ số $44$, số học sinh dự thi $50$.\nSố liệu trong bảng không hợp lý là:",
+  "lua_chon": [
+   "Số học sinh dự thi lớp 8A",
+   "Số học sinh dự thi lớp 8B",
+   "Số học sinh dự thi lớp 8C",
+   "Số học sinh dự thi lớp 8D"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004200",
+  "loai": "trac_nghiem",
+  "de": "Thời gian tự luyện tập piano ở nhà các ngày trong tuần của $2$ bạn Trang và Huy cho bởi bảng dưới đây (đơn vị: phút):\nTrang: Thứ 2: $80$; Thứ 3: $90$; Thứ 4: $50$; Thứ 5: $80$; Thứ 6: $120$; Thứ 7: $100$; Chủ nhật: $60$.\nHuy: Thứ 2: $70$; Thứ 3: $80$; Thứ 4: $70$; Thứ 5: $70$; Thứ 6: $100$; Thứ 7: $90$; Chủ nhật: $50$.\nVới bảng thống kê trên, theo em biểu đồ nào sẽ phù hợp nhất để biểu diễn các dữ liệu trên:",
+  "lua_chon": [
+   "Biểu đồ cột đơn",
+   "Biểu đồ cột kép",
+   "Biểu đồ tranh",
+   "Biểu đồ quạt tròn"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004208",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau biểu diễn hiện trạng sử dụng đất ở Hà Nội và Hải Dương tính đến ngày $31$ tháng $12$ năm $2020$ đối với đất sản xuất nông nghiệp, đất lâm nghiệp, đất ở.\na) Em hãy cho biết dữ liệu nào là dữ liệu định lượng?\nb) Lập bảng thống kê diện tích các loại đất theo mẫu sau (hai hàng Hà Nội, Hải Dương; ba cột diện tích đất sản xuất nông nghiệp, diện tích đất lâm nghiệp, diện tích đất ở, đơn vị nghìn ha)\nc) Tính tổng số diện tích các loại đất của Hà Nội?\nd) Một bài báo có nêu thông tin: theo thống kê năm $2020$, diện tích đất ở của Hải Dương chỉ bằng $20{,}67\\%$ diện tích đất sản xuất nông nghiệp. Thông tin của bài báo đó có chính xác không?"
+ },
+ {
+  "ma_cau": "T1080000004323",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng trong hình dưới đây biểu diễn số lượt người nước ngoài đến Việt Nam trong các năm 2018, 2019, 2020, 2021 (đơn vị: nghìn lượt người).\na) Lập bảng số liệu thống kê số lượt người nước ngoài đến Việt Nam theo mẫu sau: hàng thứ nhất ghi Năm (2018, 2019, 2020, 2021); hàng thứ hai ghi Số lượt người nước ngoài đến Việt Nam (nghìn lượt người), các ô để trống.\nb) Số lượt người nước ngoài đến Việt Nam năm 2019 hơn năm 2018 là bao nhiêu?\nc) Một bài báo có nêu thông tin \"Số lượt khách quốc tế đến Việt Nam năm 2020 giảm $14161{,}3$ nghìn lượt người so với năm 2019\". Thông tin bài báo có chính xác không? Theo em, tại sao có sự sụt giảm lớn như vậy?"
+ },
+ {
+  "ma_cau": "T1080000004373",
+  "loai": "trac_nghiem",
+  "de": "Trong các dãy dữ liệu sau đây, dữ liệu nào là số liên tục?",
+  "lua_chon": [
+   "Số học sinh của mỗi lớp khối $8$.",
+   "Tên các bạn tổ $1$ của lớp $8A$.",
+   "Tuổi nghề của các công nhân trong một phân xưởng.",
+   "Nhiệt độ trung bình (độ C) của các ngày trong năm."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004375",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng thống kê các loại mẫu vật trong bảo tàng sinh vật của môi trường đại học về những lớp động vật có xương sống: Cá, Lưỡng cư, Bò sát, Chim, Thú.\n$\\begin{array}{|c|c|}\\hline \\text{Lớp động vật} & \\text{Tỉ lệ mẫu vật } (\\%) \\\\ \\hline \\text{Cá} & 15\\% \\\\ \\hline \\text{Lưỡng cư} & 10\\% \\\\ \\hline \\text{Bò sát} & 20\\% \\\\ \\hline \\text{Chim} & 25\\% \\\\ \\hline \\text{Thú} & 30\\% \\\\ \\hline \\text{Tổng} & 101\\% \\\\ \\hline\\end{array}$\nGiá trị chưa hợp lí trong bảng dữ liệu là:",
+  "lua_chon": [
+   "Dữ liệu về tên các lớp động vật.",
+   "Dữ liệu về tỉ lệ mẫu vật.",
+   "Cả A và B đều đúng.",
+   "Cả A và B đều sai."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004379",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây thể hiện số lượng học sinh tham gia đăng kí hai câu lạc bộ cầu lông và cờ vua của trường.\na) Lập bảng thống kê cho biểu đồ trên và vẽ biểu đồ phù hợp khác để biểu diễn số học sinh tham gia đăng kí hai câu lạc bộ trên của trường.\nb) Biết lớp $8A1$ có số lượng học sinh tham gia câu lạc bộ cầu lông chiếm $25\\%$ tổng số học sinh cả lớp. Hỏi lớp $8A1$ có bao nhiêu học sinh? Cho biết sự khác nhau về việc tham gia đăng kí hai câu lạc bộ cầu lông và cờ vua của hai lớp $8A3$ và $8A4$."
+ },
+ {
+  "ma_cau": "T1080000004388",
+  "loai": "trac_nghiem",
+  "de": "Bạn Minh muốn lập biểu đồ về tỉ lệ số học sinh của lớp $8A$ xếp loại học lực Tốt, Khá, Đạt, Chưa đạt ở cuối học kì I. Hỏi bạn Minh nên sử dụng biểu đồ nào sau đây?",
+  "lua_chon": [
+   "Biểu đồ tranh.",
+   "Biểu đồ cột.",
+   "Biểu đồ hình quạt tròn.",
+   "Biểu đồ đoạn thẳng."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004693",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn dưới đây cho biết tỉ lệ mỗi loại quả bán được của một cửa hàng.\na) Loại quả nào được bán nhiều nhất? Loại quả nào được bán ít nhất?\nb) Giả sử cửa hàng bán được $300$ kg quả các loại. Lập bảng thống kê cho biết khối lượng mỗi loại quả cửa hàng bán được.\nc) Vẽ biểu đồ cột biểu diễn bảng thống kê này."
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-3",
+  "loai": "trac_nghiem",
+  "de": "Thống kê tỉ lệ % học sinh lớp 8B chọn môn thể thao yêu thích (mỗi em chọn 1 môn), được cho trong bảng sau:\n\n| Môn thể thao | Bóng đá | Cầu lông | Bóng chuyền | Bóng bàn |\n|---|---|---|---|---|\n| Tỉ lệ % | 50% | 25% | 12,5% | 12,5% |\n\nBiểu đồ thích hợp để biểu diễn dữ liệu từ bảng thống kê trên là:",
+  "lua_chon": [
+   "Biểu đồ cột và biểu đồ đoạn thẳng",
+   "Biểu đồ hình quạt tròn",
+   "Biểu đồ cột",
+   "Biểu đồ đoạn thẳng"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003417",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn cho biết tỉ lệ mỗi loại quả bán được của một cửa hàng.\na) Loại quả nào được bán nhiều nhất? Loại quả nào được bán ít nhất?\nb) Giả sử cửa hàng bán được 300 kg quả các loại. Lập bảng thống kê cho biết khối lượng mỗi loại quả cửa hàng bán được.\nc) Vẽ biểu đồ cột biểu diễn bảng thống kê này."
+ }
+]

@@ -1,0 +1,9 @@
+// Lấy mẫu câu mức cao để xếp lại mù (Opus): xuat <NCD> <cỡ> ⇒ kiem/<NCD>.json (không kèm dạng cũ) · so ⇒ so với lo-*.out.json
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs'
+const U = (f) => new URL(f, import.meta.url), J = (f) => JSON.parse(readFileSync(U(f), 'utf8')), C = new Map(J('goc/lo-01.json').map((c) => [c.ma_cau, c]))
+const ra = (cd) => readdirSync(U(cd + '/')).filter((f) => /out\.json$/.test(f)).flatMap((f) => J(`${cd}/${f}`))
+mkdirSync(U('kiem/'), { recursive: true })
+if (process.argv[2] === 'xuat') { const [, , , cd, co] = process.argv; const cao = ra(cd).filter((r) => r.chac === 'cao' && r.dang_bai_id), nh = [...Map.groupBy(cao, (r) => r.dang_bai_id).values()], bam = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 99991, 7); nh.forEach((l) => l.sort((a, b) => bam(a.ma_cau) - bam(b.ma_cau)))
+  const chon = []; for (let i = 0; chon.length < +co && nh.some((l) => l[i]); i++) for (const l of nh.sort((a, b) => b.length - a.length)) if (l[i] && chon.length < +co) chon.push(l[i].ma_cau)
+  chon.sort((a, b) => bam(a) - bam(b)); writeFileSync(U(`kiem/${cd}.json`), JSON.stringify(chon.map((m) => { const c = C.get(m); return Object.fromEntries(Object.entries(c).filter(([k]) => ['ma_cau', 'loai', 'de', 'lua_chon', 'dap_an', 'loi_giai'].includes(k))) }), null, 1)); console.log(cd, chon.length) }
+else { let d = 0, n = 0; for (const f of readdirSync(U('kiem/')).filter((x) => /out\.json$/.test(x))) { const cd = f.slice(0, 8), g = new Map(ra(cd).map((r) => [r.ma_cau, r])); let a = 0, b = 0; for (const r of J('kiem/' + f)) { b++; const x = g.get(r.ma_cau); if (x.dang_bai_id === r.dang_bai_id) a++; else console.log(r.ma_cau, x.dang_bai_id, '→', r.dang_bai_id, r.chac, r.ly_do, '|', C.get(r.ma_cau).de.replace(/\n/g, '⏎').slice(0, 200)) } console.log(cd, a + '/' + b); d += a; n += b } console.log('cộng', d + '/' + n) }

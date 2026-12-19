@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000004993",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004994",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ },
+ {
+  "ma_cau": "T1080000004995",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức"
+ },
+ {
+  "ma_cau": "T1080000003975",
+  "dang_bai_id": "NDB03838",
+  "chac": "cao",
+  "ly_do": "Nhận biết phân thức"
+ },
+ {
+  "ma_cau": "T1080000003976",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000003977",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức"
+ },
+ {
+  "ma_cau": "T1080000003978",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "Thay giá trị vào phân thức"
+ },
+ {
+  "ma_cau": "T1080000003981",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000003982",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000003983",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000003984",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004063",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000003000",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phân thức nghịch đảo"
+ },
+ {
+  "ma_cau": "T1080000003001",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000003002",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Đồng nhất hệ số phân thức — tìm A,B từ đẳng thức phân thức đúng với mọi x"
+ },
+ {
+  "ma_cau": "T1080000003003",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Hai phân thức bằng nhau"
+ },
+ {
+  "ma_cau": "T1080000003006",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000005047",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000005048",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức"
+ },
+ {
+  "ma_cau": "T1080000005052",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000005053",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức"
+ },
+ {
+  "ma_cau": "T1080000004083",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004086",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Giải phương trình chứa ẩn ở mẫu"
+ },
+ {
+  "ma_cau": "T1080000004089",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004092",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Giải phương trình chứa ẩn ở mẫu"
+ },
+ {
+  "ma_cau": "T1080000004093",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Giải phương trình chứa ẩn ở mẫu"
+ },
+ {
+  "ma_cau": "T1080000004095",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Giải phương trình chứa ẩn ở mẫu"
+ },
+ {
+  "ma_cau": "T1080000004096",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004101",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức"
+ },
+ {
+  "ma_cau": "T1080000003986",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phân thức đối"
+ },
+ {
+  "ma_cau": "T1080000003987",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000003988",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000003989",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Hai phân thức bằng nhau"
+ },
+ {
+  "ma_cau": "T1080000003991",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000003993",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "điều kiện chứa phân thức, dùng cách nhân với x+y+z (chưa có luật riêng)"
+ },
+ {
+  "ma_cau": "T1080000004044",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002952",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức"
+ },
+ {
+  "ma_cau": "T1080000002956",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004079",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002961",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002973",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Điều kiện giữa các biến, quy đồng mẫu"
+ },
+ {
+  "ma_cau": "T1080000004049",
+  "dang_bai_id": "NDB03838",
+  "chac": "cao",
+  "ly_do": "Nhận biết phân thức"
+ },
+ {
+  "ma_cau": "T1080000004051",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "Thay giá trị vào phân thức"
+ },
+ {
+  "ma_cau": "T1080000004052",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức"
+ },
+ {
+  "ma_cau": "T1080000004053",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Quy đồng / mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000004054",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004055",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004056",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ },
+ {
+  "ma_cau": "T1080000004057",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "cộng hai tổng, khai thác điều kiện giữa các biến"
+ },
+ {
+  "ma_cau": "T1080000003994",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000003995",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "Thay giá trị vào phân thức"
+ },
+ {
+  "ma_cau": "T1080000003996",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Đa thức chưa biết / tính chất cơ bản"
+ },
+ {
+  "ma_cau": "T1080000003997",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000003998",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000003999",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000004000",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004001",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004002",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000004003",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Có chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004004",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004005",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức"
+ },
+ {
+  "ma_cau": "T1080000002974",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000002975",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000002976",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002984",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002985",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ },
+ {
+  "ma_cau": "T1080000002987",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000002988",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000002989",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002990",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ }
+]

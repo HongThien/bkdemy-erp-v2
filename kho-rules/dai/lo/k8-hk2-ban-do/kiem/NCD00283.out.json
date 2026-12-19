@@ -1,0 +1,74 @@
+[
+ {
+  "ma_cau": "X-CK26-DaTon-De02-5",
+  "dang_bai_id": "NDB03912",
+  "chac": "cao",
+  "ly_do": "Vật thật, hỏi lượng giấy phủ xung quanh"
+ },
+ {
+  "ma_cau": "X-TM13415-2",
+  "dang_bai_id": "NDB03912",
+  "chac": "cao",
+  "ly_do": "Vật thật, hỏi lượng giấy phủ xung quanh"
+ },
+ {
+  "ma_cau": "HHC025197",
+  "dang_bai_id": "NDB03904",
+  "chac": "cao",
+  "ly_do": "Mặt bên của hình chóp tam giác đều là tam giác gì"
+ },
+ {
+  "ma_cau": "HHC025200",
+  "dang_bai_id": "NDB03904",
+  "chac": "cao",
+  "ly_do": "Gọi tên mặt bên của hình chóp đáy tam giác"
+ },
+ {
+  "ma_cau": "HHC025206",
+  "dang_bai_id": "NDB03911",
+  "chac": "cao",
+  "ly_do": "Biết cạnh đáy, trung đoạn; tính chiều cao bằng Pythagore"
+ },
+ {
+  "ma_cau": "HHC025238",
+  "dang_bai_id": "NDB03905",
+  "chac": "cao",
+  "ly_do": "Chóp tam giác đều, hỏi thẳng diện tích xung quanh của vật (C#1)"
+ },
+ {
+  "ma_cau": "HHC025239",
+  "dang_bai_id": "NDB03913",
+  "chac": "cao",
+  "ly_do": "Bể dạng chóp, hỏi sức chứa nước"
+ },
+ {
+  "ma_cau": "HHC025715",
+  "dang_bai_id": "NDB03907",
+  "chac": "cao",
+  "ly_do": "Mặt bên của hình chóp tứ giác đều là hình gì"
+ },
+ {
+  "ma_cau": "HHC025716",
+  "dang_bai_id": "NDB03908",
+  "chac": "cao",
+  "ly_do": "Chóp tứ giác đều, biết chiều cao và cạnh đáy, tính V"
+ },
+ {
+  "ma_cau": "T1080000003155",
+  "dang_bai_id": "NDB03907",
+  "chac": "cao",
+  "ly_do": "Đáy của hình chóp tứ giác đều là hình gì"
+ },
+ {
+  "ma_cau": "T1080000003206",
+  "dang_bai_id": "NDB03905",
+  "chac": "cao",
+  "ly_do": "Chóp tam giác đều, biết cạnh đáy và trung đoạn, tính Sxq"
+ },
+ {
+  "ma_cau": "T1080000003424",
+  "dang_bai_id": "NDB03906",
+  "chac": "cao",
+  "ly_do": "Cùng một hình, ý Sxq rồi V, số đo cho sẵn ⇒ dạng sau (C#4, C#1)"
+ }
+]

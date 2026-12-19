@@ -1,0 +1,6 @@
+[
+{"so":"Bài I","loai":"tu_luan","de":"Cho hai biểu thức: $M=\\dfrac{x}{x+3}$ và $N=\\dfrac{2}{x+2}-\\dfrac{2x^2+8}{x^2-4}+\\dfrac{2x}{x-2}$ với $x\\ne -3;x\\ne \\pm 2$\n1) Tính giá trị biểu thức M khi $x=-1$\n2) Chứng minh $N=\\dfrac{6}{x+2}$\n3) Tìm giá trị của x để $2.M.N=1$","lua_chon":null,"menh_de":null,"co_hinh":false,"hinh_ta":null},
+{"so":"Bài II","loai":"tu_luan","de":"Cho hàm số $y=-x+m$:\n1) Tìm giá trị của $m$ để đồ thị hàm số đi qua $A(-1;3)$. Vẽ đồ thị hàm số với $m$ vừa tìm được?\n2) Gọi giao điểm của đồ thị hàm số với trục hoành và trục tung lần lượt là A và B. Tính diện tích và tính chu vi $\\Delta OAB$?","lua_chon":null,"menh_de":null,"co_hinh":false,"hinh_ta":null},
+{"so":"Bài III","loai":"tu_luan","de":"Một người dự định xe máy từ A đến B với vận tốc x km/h. Lúc về, do thời tiết xấu nên người đó đã đi với vận tốc kém hơn lúc đi là 10 km/h, nên thời gian lúc về nhiều hơn thời gian lúc đi là 30 phút. Nếu gọi vận lúc về mà người đó đã di chuyển là y km/h.\n1) Hãy biểu diễn y theo x ?\n2) Nếu lúc đi người đó di chuyển với vận tốc 50 km/h, khi đó hãy tính độ dài quãng đường s từ A đến B ?","lua_chon":null,"menh_de":null,"co_hinh":false,"hinh_ta":null},
+{"so":"Bài V","loai":"tu_luan","de":"Tìm $x, y$ biết rằng $x^2+y^2+\\dfrac{1}{x^2}+\\dfrac{1}{y^2}=4$.","lua_chon":null,"menh_de":null,"co_hinh":false,"hinh_ta":null}
+]

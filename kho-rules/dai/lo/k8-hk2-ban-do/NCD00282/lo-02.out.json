@@ -1,0 +1,428 @@
+[
+ {
+  "ma_cau": "T1080000004194",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "tung đồng xu, xác suất lí thuyết"
+ },
+ {
+  "ma_cau": "T1080000004209",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "đĩa 8 phần ghi số, kim chỉ"
+ },
+ {
+  "ma_cau": "T1080000004210",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "số lần các màu cho bằng lời, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004211",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "gieo n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004212",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "gieo n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004213",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "gieo n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004214",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "gieo n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004215",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "gieo n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004216",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "gieo n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004217",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "chọn số tự nhiên hai chữ số, điều kiện trên số"
+ },
+ {
+  "ma_cau": "T1080000002911",
+  "dang_bai_id": "NDB03898",
+  "chac": "cao",
+  "ly_do": "lấy ít nhất để chắc chắn đủ số lượng, xấu nhất cộng 1"
+ },
+ {
+  "ma_cau": "T1080000004218",
+  "dang_bai_id": "NDB03897",
+  "chac": "cao",
+  "ly_do": "cho sẵn xác suất, tìm số bóng đen sau khi thêm bóng"
+ },
+ {
+  "ma_cau": "T1080000004671",
+  "dang_bai_id": "NDB03890",
+  "chac": "cao",
+  "ly_do": "hỏi số kết quả có thể của việc lấy bút"
+ },
+ {
+  "ma_cau": "T1080000004672",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "tung đồng xu, xác suất lí thuyết"
+ },
+ {
+  "ma_cau": "T1080000004673",
+  "dang_bai_id": "NDB03894",
+  "chac": "vua",
+  "ly_do": "(e) đĩa 8 phần nhưng chỉ hỏi công thức k/n, không biến cố cụ thể"
+ },
+ {
+  "ma_cau": "T1080000004674",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 30, chia hết cho 5"
+ },
+ {
+  "ma_cau": "T1080000004675",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 30, chia hết cho cả 2 và 5"
+ },
+ {
+  "ma_cau": "T1080000004676",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "đồng xu n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004677",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "đồng xu n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004691",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "đồng xu n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004692",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "xúc xắc n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004365",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "ý a thực nghiệm, ý b dự đoán số viên trúng"
+ },
+ {
+  "ma_cau": "T1080000004361",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "đồng xu n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004362",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "đồng xu n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004363",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "xúc xắc n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004364",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "xúc xắc n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004367",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số, tính chất của số chẵn"
+ },
+ {
+  "ma_cau": "T1080000004371",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 52, số có hai chữ số"
+ },
+ {
+  "ma_cau": "T1080000004377",
+  "dang_bai_id": "NDB03891",
+  "chac": "cao",
+  "ly_do": "chỉ hỏi kết quả thuận lợi cho biến cố"
+ },
+ {
+  "ma_cau": "T1080000004378",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo xúc xắc, xác suất lí thuyết"
+ },
+ {
+  "ma_cau": "T1080000004380",
+  "dang_bai_id": "NDB03902",
+  "chac": "cao",
+  "ly_do": "bảng số lần rút 100 lần, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004390",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo xúc xắc, số chấm hợp số, chẵn"
+ },
+ {
+  "ma_cau": "T1080000004391",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "chọn số tự nhiên ba chữ số, điều kiện trên số"
+ },
+ {
+  "ma_cau": "T1080000004399",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo xúc xắc, số chấm nhỏ hơn 4, chẵn"
+ },
+ {
+  "ma_cau": "T1080000004400",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "chọn số tự nhiên ba chữ số, điều kiện trên số"
+ },
+ {
+  "ma_cau": "T1080000004420",
+  "dang_bai_id": "NDB03895",
+  "chac": "vua",
+  "ly_do": "khẳng định đúng sai về xác suất bút theo màu, dùng nhầm chữ thực nghiệm",
+  "dang_bai_id_2": "NDB03899",
+  "ly_do_2": "đề ghi xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004421",
+  "dang_bai_id": "NDB03891",
+  "chac": "vua",
+  "ly_do": "khẳng định đúng sai về kết quả thuận lợi, không hỏi tính",
+  "dang_bai_id_2": "NDB03892",
+  "ly_do_2": "thẻ đánh số, chia hết cho 2"
+ },
+ {
+  "ma_cau": "T1080000005255",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "bi chia theo màu, một viên"
+ },
+ {
+  "ma_cau": "T1080000005259",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 12, ý a kết quả có thể, ý b số nguyên tố"
+ },
+ {
+  "ma_cau": "T1080000003175",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "bi chia theo màu, cộng nhóm"
+ },
+ {
+  "ma_cau": "T1080000003126",
+  "dang_bai_id": "NDB03891",
+  "chac": "cao",
+  "ly_do": "đĩa 12 phần, hỏi số kết quả thuận lợi, không hỏi xác suất"
+ },
+ {
+  "ma_cau": "T1080000003132",
+  "dang_bai_id": "NDB03896",
+  "chac": "vua",
+  "ly_do": "ý a chọn một CLB theo quốc gia, ý b chọn hai CLB",
+  "dang_bai_id_2": "NDB03895",
+  "ly_do_2": "ý a chọn một đối tượng"
+ },
+ {
+  "ma_cau": "T1080000005356",
+  "dang_bai_id": "NDB03902",
+  "chac": "cao",
+  "ly_do": "bảng số lỗi và số sản phẩm, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003193",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "kẹo chia theo màu, một viên"
+ },
+ {
+  "ma_cau": "T1080000003194",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo xúc xắc, xác suất lí thuyết"
+ },
+ {
+  "ma_cau": "T1080000003269",
+  "dang_bai_id": "NDB03891",
+  "chac": "cao",
+  "ly_do": "bóng đánh số, hỏi số kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "T1080000003276",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "màn hình chia theo khu vực, tổng trừ"
+ },
+ {
+  "ma_cau": "T1080000003237",
+  "dang_bai_id": "NDB03902",
+  "chac": "cao",
+  "ly_do": "bảng số lần từng mặt xúc xắc, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003243",
+  "dang_bai_id": "NDB03900",
+  "chac": "cao",
+  "ly_do": "xác suất thực nghiệm rồi số thực gần tiến tới khi lặp nhiều"
+ },
+ {
+  "ma_cau": "T1080000003137",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 10, số nhỏ hơn 5"
+ },
+ {
+  "ma_cau": "T1080000003256",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 8, không là số nguyên tố"
+ },
+ {
+  "ma_cau": "T1080000003178",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "đồng xu n lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003179",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 6, lớn hơn 4"
+ },
+ {
+  "ma_cau": "T1080000003184",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 11 đến 20, ý a kết quả có thể, ý b xác suất"
+ },
+ {
+  "ma_cau": "T1080000003142",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "bóng chia theo màu, phần còn lại"
+ },
+ {
+  "ma_cau": "T1080000003219",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một bạn trong lớp nam nữ"
+ },
+ {
+  "ma_cau": "T1080000003223",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "đĩa 8 phần ghi số, kim chỉ"
+ },
+ {
+  "ma_cau": "T1080000003261",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 25, ý a kết quả có thể, ý b số hai chữ số"
+ },
+ {
+  "ma_cau": "T1080000003292",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo hai xúc xắc, tổng số chấm"
+ },
+ {
+  "ma_cau": "T1080000003934",
+  "dang_bai_id": "NDB03902",
+  "chac": "cao",
+  "ly_do": "bảng kết quả 10 lần tung, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003936",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "đĩa 8 phần ghi số, kim chỉ"
+ },
+ {
+  "ma_cau": "T1080000004072",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "bi chia theo màu, một viên"
+ },
+ {
+  "ma_cau": "T1080000004073",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "thẻ chia theo màu, không phải màu vàng"
+ },
+ {
+  "ma_cau": "T1080000004074",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "quả cầu đánh số ba chữ số, điều kiện trên số"
+ },
+ {
+  "ma_cau": "T1080000004077",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "chọn số tự nhiên trong khoảng, điều kiện trên số"
+ },
+ {
+  "ma_cau": "T1080000003946",
+  "dang_bai_id": "NDB03896",
+  "chac": "vua",
+  "ly_do": "chọn hai điểm trong mặt phẳng toạ độ, đếm cặp có điều kiện hình học"
+ },
+ {
+  "ma_cau": "T1080000002903",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "quả cầu chia theo màu, một quả"
+ },
+ {
+  "ma_cau": "T1080000002905",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "đồng xu 20 lần, số lần cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000002906",
+  "dang_bai_id": "NDB03890",
+  "chac": "cao",
+  "ly_do": "tung đồng xu, hỏi kết quả có thể"
+ },
+ {
+  "ma_cau": "T1080000002909",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "đĩa 8 phần ghi số, kim chỉ"
+ }
+]

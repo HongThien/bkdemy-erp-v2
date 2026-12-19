@@ -1,0 +1,213 @@
+[
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-6",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn ở hình bên biểu diễn cơ cấu thị trường xuất khẩu máy móc và phụ tùng năm 2020 của Việt Nam (tính theo tỉ số phần trăm). Em hãy cho biết thị trường xuất khẩu máy móc và phụ tùng đến Trung Quốc của Việt Nam năm 2020 chiếm:\n[Hình: Biểu đồ quạt tròn cơ cấu thị trường xuất khẩu máy móc và phụ tùng 2020: Hoa Kỳ 44,90%; EU 12,10%; Hàn Quốc 7,50%; ASEAN 6,80%; Trung Quốc x%; Nhật Bản [?]7,50%; Thị trường khác [?]11,50% (hai nhãn cuối mờ).]",
+  "lua_chon": [
+   "8,8%",
+   "9,7%",
+   "10,7%",
+   "11,9%"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-8",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng ở hình 6 biểu diễn tuổi thọ trung bình của người Việt Nam qua 30 năm (từ năm 1989 đến năm 2019)\na) Lập bảng thống kê tuổi thọ trung bình của người Việt Nam trong các năm theo mẫu sau:\n\n| Năm | 1989 | 1999 | 2009 | 2019 |\n|---|---|---|---|---|\n| Tuổi thọ trung bình (tuổi) | | | | |\n\nb) Trong các năm 1989, 1999, 2009, 2019, năm nào có tuổi thọ trung bình cao nhất?\nc) Tính tỉ số phần trăm của tuổi thọ trung bình năm 2019 và năm 1999.\nd) Căn cứ vào biểu đồ, một bài báo đã nêu ra nhận định: “So với năm 1999, tuổi thọ trung bình của người Việt Nam năm 2019 đã tăng lên xấp xỉ 15%”. Em hãy cho biết nhận định của bài báo có chính xác không? Vì sao?\n[Hình: Biểu đồ đoạn thẳng \"Tuổi thọ trung bình\" (Nguồn: Tổng cục Thống kê): 1989: 65,2; 1999: 68,2; 2009: 72,8; 2019: 73,6.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-1",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng số liệu thống kê sau:\n\n| Loại mì tôm | Hảo hảo | Omachi | Miliket | Kokomi |\n|---|---|---|---|---|\n| Số người mua | 163 | 75 | 46 | 102 |\n\nDữ liệu định lượng trong bảng là",
+  "lua_chon": [
+   "món ăn ưa thích: Hảo hảo, Omachi, Miliket, Kokomi",
+   "số người mua: 163, 75, 46, 102",
+   "Hảo hảo, Omachi, Miliket, Kokomi 163,75,46,102",
+   "Hảo hảo, Omachi, Miliket, Kokomi"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-2",
+  "loai": "trac_nghiem",
+  "de": "Một số môn thể thao được ưa thích trong nhà trường: Bóng đá, Cầu lông, Đá cầu, Toán, Bóng rổ. Dữ liệu nào **không** hợp lý trong dãy dữ liệu trên?",
+  "lua_chon": [
+   "Cầu lông.",
+   "Bóng đá.",
+   "Toán.",
+   "Bóng rổ."
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-3",
+  "loai": "trac_nghiem",
+  "de": "Cho các loại dữ liệu sau đây, dữ liệu nào là dữ liệu định tính?",
+  "lua_chon": [
+   "Môn thể thao yêu thích của học sinh lớp 8A: bóng đá, cầu lông, bóng bàn, …",
+   "Chiều cao (tính bằng cm) của học sinh lớp 8A: 151,5; 149,4; 159,7; …",
+   "Cân nặng (tính bằng kg) của học sinh lớp 8A: 55,8; 56,7; 60,4; …",
+   "Khoảng cách từ nhà đến trường (tính theo km) của học sinh lớp 8A: 0,7; 1; 2,4;"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-4",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lượng học sinh thích các môn thể thao ở lớp 8A được cho trong bảng sau:\n\n| STT | Môn thể thao | Số học sinh |\n|---|---|---|\n| 1 | Bóng đá | 26 |\n| 2 | Cầu lông | 14 |\n| 3 | Bóng chuyền | 7 |\n| 4 | Bóng rổ | 97 |\n\nDữ liệu **không** hợp lí trong bảng là",
+  "lua_chon": [
+   "26",
+   "14",
+   "7",
+   "97"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-7",
+  "loai": "tu_luan",
+  "de": "Một trường THCS có 20 lớp, trong đợt thi văn nghệ chào mừng ngày 8/3, các thầy cô đã thống kê được số tiết mục biểu diễn của từng khối trong bảng sau:\n\n| Khối | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|\n| Số tiết mục | 6 | 6 | 5 | $x$ |\n\nTính tỉ số phần trăm số tiết mục của khối 7 và khối 9 so với cả trường."
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-8",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau biểu diễn hiện trạng sử dụng đất ở Hà Nội và Hải Dương tính đến ngày 31 tháng 12 năm 2020 đối với đất sản xuất nông nghiệp, đất lâm nghiệp, đất ở.\na) Lập bảng thống kê diện tích các loại đất theo mẫu sau?\n\n| | Diện tích đất sản xuất nông nghiệp (nghìn ha) | Diện tích đất lâm nghiệp (nghìn ha) | Diện tích đất ở (nghìn ha) |\n|---|---|---|---|\n| Hà Nội | | | |\n| Hải Dương | | | |\n\nb) Tính tổng số diện tích các loại đất của Hà Nội?\nc) Một bài báo có nêu thông tin: theo thống kê năm 2020, diện tích đất ở của Hải Dương chỉ bằng 20,67% diện tích đất sản xuất nông nghiệp. Thông tin của bài báo đó có chính xác không?\n[Hình: Biểu đồ cột kép (Diện tích, nghìn ha; cột đen = Hà Nội, cột trắng = Hải Dương): Đất sản xuất nông nghiệp: Hà Nội 156, Hải Dương 83,7; Đất lâm nghiệp: Hà Nội 20,3, Hải Dương 9; Đất ở: Hà Nội 39,8, Hải Dương 17,3.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-7",
+  "loai": "tu_luan",
+  "de": "Bác Nhung đã trồng trong vườn các loại cây sau: cây cam; cây bồ công anh; cây sài đất; cây mít;.\nHãy giúp bác Nhung phân nhóm những cây đã trồng trong vườn theo những tiêu chí sau:\n\n| Nhóm 1 | Tên loại cây ăn quả (liệt kê cụ thể) |\n|---|---|\n| Nhóm 2 | Tên loại cây thuốc dùng để trị bệnh (liệt kê cụ thể) |"
+ },
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-8",
+  "loai": "tu_luan",
+  "de": "Thống kê tổng số giờ nắng của các tháng trong năm 2022 tại trạm quan trắc Nam Định từ tháng 1 đến tháng 12 lần lượt là:\n34,4; 27,5; 49,4; 108,2; 88,8; 186,6; 190,7; 151,7; 133,2; 165,0; 126,2; 102,1\n(đơn vị: giờ) (Nguồn: Tổng cục thống kê).\na) Lập bảng số liệu thống kê số giờ nắng của các tháng trong năm 2022 tại trạm quan trắc Nam Định theo mẫu sau:\n\n| Tháng | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Tổng số giờ nắng (h) | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |\n\nb) Tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng nào cao nhất? Thấp nhất?\nc) Một bài báo có nêu thông tin: “So với tháng 9, tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng 10 tăng lên xấp xỉ 14%”. Thông tin của bài báo đó có chính xác không? Vì sao?"
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-2",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phong trào thi đua chào mừng ngày Nhà Giáo Việt Nam 20/11 của lớp 8A, các bạn tổ 2 đã nỗ lực thi đua và giành được rất nhiều phần thưởng được thống kê trong biểu đồ sau.\nHỏi trong tháng 11 tổ 2 được thưởng nhiều hơn so với tháng 10 bao nhiêu thước?\n[Hình: Biểu đồ cột kép “Số phần thưởng trong hai tháng”, trục tung số phần thưởng (0–20), chú giải: Vở (cột sọc), Thước (cột chấm). Tháng 10: Vở 13, Thước 14. Tháng 11: Vở 16, Thước 15.]",
+  "lua_chon": [
+   "1 thước.",
+   "3 thước.",
+   "2 thước.",
+   "4 thước."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-9",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của 120 học sinh khối 8 theo mỗi loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt.\na) Lập bảng thống kê số học sinh 8A yêu thích từng loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt theo mẫu sau:\n\n| Loại trái cây | Quả chuối | Quả cam | Quả lê | Quả măng cụt |\n|---|---|---|---|---|\n| Số học sinh | ? | ? | ? | ? |\n\nb) Số học sinh yêu thích quả lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?\n[Hình: Biểu đồ hình quạt tròn: Măng cụt 30%, Chuối 20%, Cam 20%, Lê 30%.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-9",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của 150 học sinh khối 8 theo mỗi loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt.\na) Lập bảng thống kê số học sinh 8A yêu thích từng loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt theo mẫu sau:\n\n| Loại trái cây | Quả chuối | Quả cam | Quả lê | Quả măng cụt |\n|---|---|---|---|---|\n| Số học sinh | ? | ? | ? | ? |\n\nb) Số học sinh yêu thích quả lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?\n[Hình: Biểu đồ hình quạt tròn: Măng cụt 30%, Chuối 20%, Cam 20%, Lê 30%.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-1",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào bảng thống kê số lượng học sinh từng lớp ở khối 8 của một trường trung học cơ sở đăng kí tham gia hoạt động ngoại khoá. Số liệu của lớp nào không hợp lý?\n\n| Lớp | Sĩ số | Số học sinh đăng kí tham gia hoạt động ngoại khoá |\n|---|---|---|\n| 8A1 | 36 | 35 |\n| 8A2 | 40 | 39 |\n| 8A3 | 42 | 44 |\n| 8A4 | 45 | 44 |",
+  "lua_chon": [
+   "Lớp 8A1",
+   "Lớp 8A2",
+   "Lớp 8A3",
+   "Lớp 8A4."
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-2",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột ở hình 1 biểu diễn số lượng đôi dép bán ra theo cỡ dép của một cửa hàng trong sáu ngày. Cỡ dép bán được nhiều nhất là:\n[Hình: Biểu đồ cột \"Số lượng bán ra\" (Hình 1): Cỡ 34: 20; Cỡ 35: 24; Cỡ 36: 34; Cỡ 37: 42; Cỡ 38: 16; Cỡ 39: 14.]",
+  "lua_chon": [
+   "Cỡ 36.",
+   "Cỡ 35.",
+   "Cỡ 37.",
+   "Cỡ 38."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-3",
+  "loai": "trac_nghiem",
+  "de": "Dùng biểu đồ cột ở hình 1 (số lượng đôi dép bán ra theo cỡ dép của một cửa hàng trong sáu ngày). Tổng số lượng dép bán ra là:\n[Hình: Biểu đồ cột \"Số lượng bán ra\" (Hình 1): Cỡ 34: 20; Cỡ 35: 24; Cỡ 36: 34; Cỡ 37: 42; Cỡ 38: 16; Cỡ 39: 14.]",
+  "lua_chon": [
+   "120.",
+   "130.",
+   "140.",
+   "150."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-6",
+  "loai": "tra_loi_ngan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 3 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) lực lượng lao động (từ 15 tuổi trở lên) phân theo trình độ chuyên môn kĩ thuật (CMKT) của nước ta năm 2020. Giá trị của x là: …\n[Hình: Biểu đồ quạt tròn (Hình 3): Cao đẳng x%; Đại học trở lên 11,1%; Trung cấp 4,4%; Sơ cấp 4,7%; Không có trình độ CMKT 76,0%.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-8",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho thông tin về số li trà sữa đã bán được vào các ngày trong một tuần (từ thứ Hai đến Chủ nhật) tại tiệm Trân Châu:\n\na) Lập bảng thống kê số li trà sữa bán ra trong các ngày theo mẫu sau:\n\n| Thứ | Chủ nhật | Thứ hai | Thứ ba | Thứ tư | Thứ năm | Thứ sáu | Thứ bảy |\n|---|---|---|---|---|---|---|---|\n| Số li (li) | | | | | | | |\n\nb) Chênh lệch giữa ngày bán được nhiều nhất so với ngày ít nhất là bao nhiêu li?\nc) Tính tỉ số phần trăm của số li bán được trong ngày thứ sáu và số li bán được trong ngày thứ tư .\nd) Theo tính toán, nếu trong tuần trung bình mỗi ngày bán được trên 39 li thì việc kinh doanh sẽ có lãi. Cửa hàng trưởng thông báo: “ Trong tuần việc kinh doanh của cửa hàng có lãi”. Theo em thông báo của cửa hàng trưởng đó đúng hay sai?\n[Hình: Biểu đồ đoạn thẳng \"Số li trà sữa bán được trong tuần của tiệm Trân Châu\": Chủ nhật 50; Thứ Hai 42; Thứ Ba 35; Thứ Tư 20; Thứ Năm 35; Thứ Sáu 48; Thứ Bảy 62.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-4",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê sản lượng sản xuất than ở tỉnh Quảng Ninh trong các năm 2017; 2018; 2019; 2020 người ta có biểu đồ cột dưới đây:\n(Nguồn: Báo cáo của Bộ Công thương từ năm 2017 đến năm 2020)\na) Sản lượng sản xuất than của năm 2018 chiếm bao nhiêu phần trăm so với tổng sản lượng của 4 năm 2017; 2018; 2019; 2020?\nb) Sản lượng than năm 2019 so với năm 2017 là tăng hay giảm, bao nhiêu phần trăm? (Làm tròn các kết quả đến hàng phần mười)\n[Hình: Biểu đồ cột “Sản lượng sản xuất than ở Quảng Ninh”, trục tung sản lượng (triệu tấn) 0–50, trục hoành năm: 2017: 35,5; 2018: 38; 2019: 42,9; 2020: 47,5.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-TM13281-3",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ biểu diễn tổng doanh thu du lịch (ước đạt) (đơn vị: tỉ đồng) của tỉnh Khánh Hoà trong các năm 2018, 2019, 2020. Tổng doanh thu du lịch trong năm 2020 giảm bao nhiêu so với năm 2019?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-TM12968-2",
+  "loai": "trac_nghiem",
+  "de": "Bạn lớp trưởng lớp 8A của một trường THCS thu thập được một số thông tin của học sinh lớp 8A như sau: Điểm kiểm tra môn Văn của một số bạn lớp 8A. Chiều cao (tính bằng cm) của một số bạn học sinh lớp 8A. Xếp loại học tập của một số bạn học sinh lớp 8A. Điểm kiểm tra môn Toán của một số bạn học sinh lớp 8A. Trong các dữ liệu thu thập được, đâu là dữ liệu định tính?",
+  "lua_chon": [
+   "Điểm kiểm tra môn Toán và chiều cao của một số bạn học sinh",
+   "Xếp loại học tập của một số bạn học sinh",
+   "Điểm kiểm tra môn Toán của một số bạn học sinh",
+   "Chiều cao của một số bạn học sinh."
+  ]
+ },
+ {
+  "ma_cau": "X-TM12968-3",
+  "loai": "tu_luan",
+  "de": "Thống kê số lớp của 4 trường THCS trong một quận năm học 2022 – 2023 được cho trong bảng sau. Tổng số lớp học của hai trường THCS C và trường THCS D nhiều hơn trường THCS A là bao nhiêu lớp?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-TM14056-1",
+  "loai": "trac_nghiem",
+  "de": "Nam đun nước và đo nhiệt độ của nước tại một số thời điểm sau khi bắt đầu đun thu được kết quả trong bảng. Nam đã thu thập dữ liệu trên bằng cách nào?",
+  "lua_chon": [
+   "Phỏng vấn.",
+   "Làm thí nghiệm.",
+   "Lập bảng hỏi.",
+   "Thu thập từ các nguồn có sẵn như: sách, báo, internet."
+  ]
+ },
+ {
+  "ma_cau": "X-TM13927-1",
+  "loai": "tu_luan",
+  "de": "Một công ty kinh doanh vật liệu xây dựng có bốn kho hàng, mỗi kho hàng có 50 tấn hàng. Biểu đồ cột kép dưới đây biểu diễn số lượng vật liệu đã xuất bán và số lượng vật liệu còn tồn lại trong kho sau tuần lễ kinh doanh đầu tiên. Kế toán đã ghi nhầm số liệu của một kho trong biểu đồ cột kép. Theo em kế toán đã ghi nhầm số liệu ở kho nào?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-TM13495-1",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột kép thường được sử dụng để:",
+  "lua_chon": [
+   "Biểu diễn dữ liệu có hai đối tượng thống kê.",
+   "Biểu diễn dữ liệu có một đối tượng thống kê.",
+   "Biểu diễn sự thay đổi của dữ liệu theo thời gian.",
+   "Biểu diễn tỉ lệ phần trăm số liệu của một đối tượng thống kê."
+  ]
+ }
+]

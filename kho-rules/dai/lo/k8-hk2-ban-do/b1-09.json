@@ -1,0 +1,1630 @@
+[
+ {
+  "ma_cau": "T1080000004060",
+  "loai": "tu_luan",
+  "de": "Một hộp có $30$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $4$; $5$; …; $30$, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra có số nguyên tố\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004061",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê sản lượng sản xuất than ở tỉnh Quảng Ninh trong các năm $2017$; $2018$; $2019$; $2020$ người ta có biểu đồ cột dưới đây (nguồn: Báo cáo của Bộ Công thương từ năm 2017 đến năm 2020):\na) Sản lượng sản xuất than của năm $2019$ chiếm bao nhiêu phần trăm so với tổng sản lượng của $4$ năm $2017$; $2018$; $2019$; $2020$?\nb) Sản lượng than năm $2020$ so với năm $2017$ là tăng hay giảm, bao nhiêu phần trăm? (Làm tròn các kết quả đến hàng phần mười)",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004062",
+  "loai": "tu_luan",
+  "de": "Một người có một mảnh đất hình tam giác vuông cân $ABC$ có cạnh huyền $BC=20$ cm (xem hình vẽ). Chủ đất muốn dựng một căn nhà có nền $MNPQ$ là một hình chữ nhật như hình vẽ. Hỏi phải xác định các điểm $P$, $Q$, $M$, $N$ như thế nào để diện tích nền nhà là lớn nhất và diện tích nền nhà lớn nhất đó là bao nhiêu?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002941",
+  "loai": "tu_luan",
+  "de": "Biểu đồ tranh dưới đây thể hiện số sách trong tủ sách của bạn An.\n1) Tính tổng số quyển sách bạn An có trong tủ sách.\n2) Số sách Toán và Khoa học nhiều hơn số sách Lịch sử bao nhiêu quyển? Số tác phẩm văn học chiếm bao nhiêu % so với tổng số sách?\n3) Lấy một quyển sách bất kì trên giá sách. Tính xác suất của biến cố: \"Quyển sách lấy được không phải truyện tranh cũng không phải sách Tiếng Anh\".",
+  "moc": "mỗi biểu tượng ứng với $4$ quyển sách nên mọi số sách đều bằng số biểu tượng nhân $4$; xác suất ở ý $3$ là tỉ số giữa số quyển thuận lợi và tổng số quyển.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002942",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất: $y=2x+3$ có đồ thị là $(d)$.\n1) Vẽ đồ thị $(d)$ của hàm số $y=2x+3$ trên mặt phẳng tọa độ $Oxy$.\n2) Hàm số $y=(m-2)x+m-3$ có đồ thị là $(d')$. Xác định $m$ để $(d')$ song song với $(d)$.\n3) Tìm $m$ để $(d)$ và $(d')$ cắt nhau tại $1$ điểm nằm trên trục hoành.",
+  "moc": "hai đường thẳng $y=ax+b$ và $y=a'x+b'$ song song khi $a=a'$ và $b\\neq b'$; ở ý 3 giao điểm nằm trên trục hoành nên cũng là điểm chung của $(d)$ với trục hoành."
+ },
+ {
+  "ma_cau": "T1080000002943",
+  "loai": "tu_luan",
+  "de": "Anh Bình là công nhân của công ty may mặc. Lương mỗi tháng mà anh nhận được gồm $5000000$ đồng tiền lương cơ bản và cứ hoàn thành một cái áo anh sẽ nhận thêm $20000$ đồng tiền công.\n1) Viết công thức biểu diễn $y$ (đồng) anh Bình nhận được sau một tháng nếu trong tháng đó anh Bình hoàn thành được $x$ (cái áo).\n2) Hết tháng 3, anh Bình muốn nhận $10000000$ đồng tiền lương. Hỏi trong tháng 3, anh Bình phải hoàn thành bao nhiêu cái áo?",
+  "moc": "số tiền nhận được bằng tiền lương cơ bản cộng tiền công của từng cái áo, nên $y$ là hàm số bậc nhất của $x$; ý 2 là tìm $x$ khi biết $y$."
+ },
+ {
+  "ma_cau": "T1080000002944",
+  "loai": "tu_luan",
+  "de": "Mười vận động viên tham gia cuộc thi đấu pickleball. Cứ hai người trong số họ chơi với nhau đúng một trận. Người thứ nhất thắng $x_1$ trận, thua $y_1$ trận, người thứ hai thắng $x_2$ trận, thua $y_2$ trận…, tương tự cho đến người thứ mười thắng $x_{10}$ trận, thua $y_{10}$ trận. Biết rằng trong các trận đấu, không có trận hoà. Chứng minh rằng tổng bình phương các trận thắng bằng tổng bình phương các trận thua.",
+  "moc": "mỗi người đấu đúng $9$ trận và không hoà nên $x_i+y_i=9$; tổng số trận thắng bằng tổng số trận thua, rồi dùng hằng đẳng thức hiệu hai bình phương cho từng cặp $x_i^2-y_i^2$."
+ },
+ {
+  "ma_cau": "T1080000002945",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)=2x-4$ thì $f(1)=$?",
+  "lua_chon": [
+   "$-2$",
+   "$2$",
+   "$0$",
+   "$4$"
+  ],
+  "dap_an": "A",
+  "moc": "$f(1)$ là giá trị của hàm số khi biến $x$ nhận giá trị $1$, nên chỉ cần thay $x=1$ vào công thức của $f(x)$."
+ },
+ {
+  "ma_cau": "T1080000002946",
+  "loai": "trac_nghiem",
+  "de": "Đường thẳng $(d)$: $y=-2x+1$ song song với đường thẳng nào sau đây?",
+  "lua_chon": [
+   "$(d_1)$: $y=2x-1$",
+   "$(d_2)$: $y=x+1$",
+   "$(d_3)$: $y=-2x+3$",
+   "$(d_4)$: $y=3x-4$"
+  ],
+  "dap_an": "C",
+  "moc": "hai đường thẳng $y=ax+b$ và $y=a'x+b'$ song song khi hệ số góc bằng nhau và tung độ gốc khác nhau."
+ },
+ {
+  "ma_cau": "T1080000002947",
+  "loai": "trac_nghiem",
+  "de": "Các món ăn yêu thích của học sinh lớp 8A được ghi lại trong bảng sau:\nMón ăn: Gà rán; Bánh mì; Mì trộn; Kimbap\nSố bạn yêu thích: $15$; $8$; $12$; $10$\nDữ liệu định lượng trong bảng là:",
+  "lua_chon": [
+   "Món ăn yêu thích: Gà rán, bánh mì, mì trộn, kimbap.",
+   "Số bạn yêu thích: $15$; $8$; $12$; $10$",
+   "Gà rán, bánh mì, mì trộn, kimbap, $15$, $8$, $12$, $10$.",
+   "Gà rán, bánh mì, mì trộn, kimbap."
+  ],
+  "dap_an": "B",
+  "moc": "dữ liệu định lượng là dữ liệu cho bởi số (đếm hoặc đo được), còn dữ liệu định tính là dữ liệu không phải số, thường là tên hay loại."
+ },
+ {
+  "ma_cau": "T1080000002948",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8B có $40$ học sinh, kết quả học tập cuối học kì 1 được thống kê trong bảng sau:\nXếp loại học lực: Tốt; Khá; Đạt; Chưa đạt\nSố học sinh: $12$; $20$; $42$; $3$\nDữ liệu KHÔNG hợp lí trong bảng là:",
+  "lua_chon": [
+   "$12$",
+   "$20$",
+   "$42$",
+   "$3$"
+  ],
+  "dap_an": "C",
+  "moc": "số học sinh của một loại không thể lớn hơn sĩ số cả lớp, và tổng số học sinh các loại phải đúng bằng sĩ số của lớp."
+ },
+ {
+  "ma_cau": "T1080000002949",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=x+2$ có đồ thị là đường thẳng $(d)$.\na) Vẽ đồ thị $(d)$ của hàm số đã cho.\nb) Xác định $m$ để đường thẳng $(d')$: $y=(2m-5)x+3$ song song với đường thẳng $(d)$.\nc) Với giá trị $m$ vừa tìm được, gọi $C$ và $D$ lần lượt là giao điểm của $(d')$ và trục $Ox$, $Oy$. Khi đó $\\triangle OCD$ là tam giác gì? Vì sao?",
+  "moc": "hai đường thẳng song song có cùng hệ số góc và khác tung độ gốc; ở ý c, giao điểm với trục hoành có tung độ $0$ và với trục tung có hoành độ $0$."
+ },
+ {
+  "ma_cau": "T1080000002950",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn bên cho biết tỉ lệ mỗi loại quả bán được của một cửa hàng.\na) Loại quả nào được bán nhiều nhất? Loại quả nào được bán ít nhất?\nb) Giả sử cửa hàng bán được $300$ kg quả các loại. Lập bảng thống kê cho biết khối lượng mỗi loại quả cửa hàng bán được.\nQuả: Lê; Cam; Ổi; Táo\nKhối lượng (kg): ?; ?; ?; ?\nc) Nếu cửa hàng thu được $9$ triệu đồng từ việc bán cam (biết giá cam là $30000$ đồng/kg) thì tổng khối lượng quả cửa hàng đã bán là bao nhiêu?",
+  "moc": "tỉ lệ phần trăm trên biểu đồ cho biết mỗi loại quả chiếm bao nhiêu phần của tổng khối lượng, nên khối lượng của một loại bằng tổng nhân tỉ lệ của loại đó.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002951",
+  "loai": "tu_luan",
+  "de": "Cô Lan mở một quầy bán trà sữa gần trường học. Khi bán với giá $30000$ đồng/cốc thì trung bình mỗi ngày cô bán được $40$ cốc. Qua khảo sát, cô nhận thấy rằng: Nếu cứ giảm $2000$ đồng/cốc thì số cốc bán được mỗi ngày sẽ tăng thêm $8$ cốc. Gọi $x$ (lần) là số lần giảm giá một cốc trà sữa ($x$ nguyên dương). Hỏi cô Lan nên bán mỗi cốc trà sữa với giá bao nhiêu để doanh thu mỗi ngày là lớn nhất?",
+  "moc": "gọi $x$ là số lần giảm giá thì giá bán và số cốc bán được đều là biểu thức bậc nhất của $x$, nên doanh thu là một tam thức bậc hai của $x$; đưa về dạng hằng số trừ một bình phương để tìm giá trị lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000002932",
+  "loai": "trac_nghiem",
+  "de": "Tung hai đồng xu cân đối trong $100$ lần ta được kết quả như sau:\nHai đồng sấp: $20$ lần\nMột đồng sấp, một đồng ngửa: $48$ lần\nHai đồng ngửa: $32$ lần\nXác suất của biến cố $E$: \"Có một đồng xu sấp, một đồng xu ngửa\" là",
+  "lua_chon": [
+   "$4{,}8\\%$.",
+   "$32\\%$.",
+   "$20\\%$.",
+   "$48\\%$."
+  ],
+  "dap_an": "D",
+  "moc": "đây là xác suất thực nghiệm nên chỉ cần lấy số lần biến cố xảy ra chia cho tổng số lần thực hiện phép thử."
+ },
+ {
+  "ma_cau": "T1080000002933",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của phương trình $3x-6=x-2$ là",
+  "lua_chon": [
+   "$x=2$.",
+   "$x=-2$.",
+   "$x=4$.",
+   "$x=-4$."
+  ],
+  "dap_an": "A",
+  "moc": "phương trình có ẩn ở hai vế nên chuyển các hạng tử chứa $x$ về một vế, hằng số về vế còn lại rồi đưa về dạng $ax=b$."
+ },
+ {
+  "ma_cau": "T1080000002934",
+  "loai": "tu_luan",
+  "de": "Số lượng giỏ trái cây bán được trong mùa hè vừa qua của sáu cửa hàng được biểu diễn trong biểu đồ sau (mỗi biểu tượng giỏ nguyên là $100$ giỏ trái cây, mỗi biểu tượng nửa giỏ là $50$ giỏ trái cây):\na) Lập bảng số liệu theo biểu đồ tranh trên.\nb) Nếu mỗi giỏ trái cây cửa hàng bán được thu lãi $100000$ đồng thì cửa hàng Bốn mùa thu lãi bao nhiêu tiền trong mùa hè?\nc) Tính tỉ số phần trăm số tiền lãi của cửa hàng Quả Ngọt thu được so với số tiền lãi của cửa hàng Phù Sa thu được? (làm tròn kết quả đến hàng phần mười).",
+  "moc": "số giỏ của mỗi cửa hàng bằng $100$ nhân số biểu tượng nguyên cộng $50$ cho mỗi biểu tượng nửa; các ý b và c đều dùng lại số liệu của bảng ở ý a.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002935",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần ngẫu nhiên.\nTính xác suất của các biến cố sau:\na) \"Mũi tên chỉ vào hình quạt ghi số lớn hơn $3$\".\nb) \"Mũi tên chỉ vào hình quạt ghi số nguyên tố\".\nc) \"Mũi tên chỉ vào hình quạt ghi số là ước của $10$\".",
+  "moc": "tám hình quạt bằng nhau nên tám kết quả đồng khả năng, và xác suất mỗi biến cố bằng số kết quả thuận lợi chia cho tổng số kết quả.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002936",
+  "loai": "tu_luan",
+  "de": "Cho $a$, $b$, $c\\neq0$; $a+b+c=0$.\nRút gọn biểu thức: $A=\\dfrac{a^2}{a^2-b^2-c^2}+\\dfrac{b^2}{b^2-c^2-a^2}+\\dfrac{c^2}{c^2-a^2-b^2}$.",
+  "moc": "từ $a+b+c=0$ suy ra mỗi mẫu của $A$ gọn thành một tích hai biến, nên quy đồng được thành tổng ba lập phương chia cho một đơn thức."
+ },
+ {
+  "ma_cau": "T1080000002937",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{2x^2}{x^2-4}+\\dfrac{2}{x-2}-\\dfrac{x}{x+2}$; $B=\\dfrac{4}{x+2}$ (với $x\\neq2$; $x\\neq-2$).\na) Tính giá trị của biểu thức $B$ tại $x=3$.\nb) Rút gọn biểu thức $A$.\nc) Cho $P=A\\cdot B$. Tìm các giá trị nguyên của $x$ để biểu thức $P$ có giá trị nguyên dương.",
+  "moc": "phân tích $x^2-4$ thành tích để có mẫu chung $(x-2)(x+2)$; ở ý c nhân $A$ với $B$ được phân thức có tử là hằng số nên chỉ cần xét ước của hằng số đó."
+ },
+ {
+  "ma_cau": "T1080000002938",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $3x-1=-x+29$.",
+  "moc": "phương trình có ẩn ở cả hai vế nên dùng quy tắc chuyển vế để dồn các hạng tử chứa $x$ về một vế, hằng số về vế còn lại."
+ },
+ {
+  "ma_cau": "T1080000002939",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $A=\\dfrac{1}{x^2-6x+5}$ (với $x\\neq1$; $x\\neq5$) và $B=\\dfrac{x+5}{2x}-\\dfrac{x-6}{5-x}-\\dfrac{2x^2-2x-50}{2x^2-10x}$ (với $x\\neq0$; $x\\neq5$).\na) Tính giá trị của $A$ khi $x^2-3x=0$.\nb) Rút gọn $B$.\nc) Tính $P=A\\cdot B$. Tìm $x$ để $\\dfrac{1}{P}$ đạt giá trị nhỏ nhất.",
+  "moc": "ý a có hai giá trị của $x$ nên phải tính $A$ ở cả hai; ý b đổi dấu mẫu $5-x$ để cùng mẫu chung $2x(x-5)$; ý c đưa $\\dfrac{1}{P}$ về dạng bình phương cộng hằng số."
+ },
+ {
+  "ma_cau": "T1080000002940",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{x+3}{5}-\\dfrac{2}{3}x=\\dfrac{3}{10}$.",
+  "moc": "phương trình chứa các phân số nên quy đồng rồi nhân hai vế với mẫu chung để khử mẫu, đưa về phương trình bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000002993",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}$",
+  "dap_an": "7",
+  "moc": "hai phân thức có cùng mẫu thì cộng hai tử thức, giữ nguyên mẫu, rồi rút gọn nhân tử chung của tử và mẫu."
+ },
+ {
+  "ma_cau": "T1080000002994",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{3x}{x^2-9}-\\dfrac{9}{x^2-9}$",
+  "moc": "trừ hai phân thức cùng mẫu thì trừ hai tử thức, giữ nguyên mẫu; sau đó phân tích tử và mẫu thành nhân tử để rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002995",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{x^2-25}{2x+4}\\cdot\\dfrac{2}{x-5}$",
+  "moc": "nhân hai phân thức thì nhân tử với tử, mẫu với mẫu; nên phân tích các đa thức thành nhân tử trước để rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002996",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{2x+10}{(x-6)^2}:\\dfrac{(x+5)^2}{x^2-36}$",
+  "moc": "chia cho một phân thức bằng nhân với phân thức nghịch đảo của nó; điều kiện phải đủ để cả mẫu và số chia đều khác $0$."
+ },
+ {
+  "ma_cau": "T1080000002997",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức:\n$A=\\dfrac{x}{x+5}-\\dfrac{3}{x-5}+\\dfrac{40-2x}{x^2-25}$ và $B=\\dfrac{x-5}{x-2}$ với $x\\neq\\pm5$; $x\\neq2$.\na) Tính giá trị biểu thức $B$ khi $x=6$.\nb) Rút gọn $A$.\nc) Cho $P=A:B$. Tìm các giá trị nguyên của $x$ để biểu thức $P$ nhận giá trị nguyên lớn nhất.",
+  "moc": "rút gọn $A$ bằng cách quy đồng; với $P$ thì viết $P$ thành một số nguyên cộng một phân thức có tử là hằng số rồi dùng ước của hằng số đó."
+ },
+ {
+  "ma_cau": "T1080000002998",
+  "loai": "tu_luan",
+  "de": "Một xe ô tô di chuyển từ $A$ đến $B$ dài $x$ (km) với vận tốc $50$ km/h. Sau đó, ô tô từ $B$ quay trở về $A$ với vận tốc nhỏ hơn vận tốc lúc đi là $10$ km/h.\na) Viết phân thức biểu thị theo $x$ thời gian ô tô đi từ $A$ đến $B$ và thời gian ô tô đi từ $B$ về $A$.\nb) Viết phân thức biểu thị theo $x$ thời gian ô tô đi từ $A$ đến $B$ và quay trở về $A$. Biết quãng đường $AB$ dài $20$ km, hãy tính tổng thời gian cả đi lẫn về của người đó.",
+  "moc": "thời gian bằng quãng đường chia cho vận tốc; vận tốc lúc về bằng vận tốc lúc đi trừ $10$ km/h."
+ },
+ {
+  "ma_cau": "T1080000002999",
+  "loai": "tu_luan",
+  "de": "Xưa kia có một vị tể tướng nổi tiếng thông thái. Đến khi tể tướng muốn cáo quan về quê, nhà vua liền ban thưởng bằng cách đưa cho tể tướng một đoạn dây dài $400$ mét và nói: \"Ngươi hãy căng sợi dây này thành một hình chữ nhật, sao cho hai đầu dây chạm vào nhau. Khi đó, mảnh đất hình chữ nhật sẽ thuộc về ngươi\". Hỏi tể tướng sẽ căng sợi dây như thế nào để mảnh đất có diện tích lớn nhất.",
+  "moc": "chu vi cố định nên đặt một cạnh làm ẩn, lập diện tích thành tam thức bậc hai rồi đưa về dạng một số trừ đi một bình phương để tìm giá trị lớn nhất."
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-1",
+  "loai": "trac_nghiem",
+  "de": "Ngày rằm tháng riêng năm 2025, một cửa hàng nhập 4 loại quả mỗi loại 45kg gồm cam, táo, ổi, xoài về bán. Biểu đồ cột kép dưới đây biểu diễn số kilogam đã bán và số kilogam còn tồn lại của 4 loại hoa quả đó sau ngày rằm.\nCô chủ cửa hàng đã ghi nhầm số liệu của một loại quả trong biểu đồ cột kép. Theo em cô chủ cửa hàng đã ghi nhầm số liệu của loại quả nào?\n[Hình: Biểu đồ cột kép (Kg; cột trắng = Bán ra, cột xám đậm = Tồn hàng): Cam: bán ra 25, tồn hàng 20; Táo: bán ra 30, tồn hàng 15; Ổi: bán ra 38, tồn hàng 8; Xoài: bán ra 40, tồn hàng 5.]",
+  "lua_chon": [
+   "Cam",
+   "Táo",
+   "Ổi",
+   "Xoài"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-2",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên một con xúc xắc 6 mặt 30 lần ta được kết quả sau\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần | 4 | 5 | 3 | 10 | 2 | 6 |\n\nXác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc có số chấm là lẻ” bằng:",
+  "lua_chon": [
+   "0,4.",
+   "0,3.",
+   "0,7.",
+   "0,5"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-3",
+  "loai": "trac_nghiem",
+  "de": "Phương trình $3x + 4 = 13$ có nghiệm là:",
+  "lua_chon": [
+   "$x = 3$",
+   "$x = 4$",
+   "$x = 5$",
+   "$x = 2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-4",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$x^2 + x = 0$.",
+   "$\\dfrac{2}{x} + 3x = 0$.",
+   "$5x - 7y = 0$.",
+   "$2x - 5 = 0$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-5",
+  "loai": "trac_nghiem",
+  "de": "Giá trị $x = -2$ là nghiệm của phương trình:",
+  "lua_chon": [
+   "$x^2 = 9$",
+   "$4x - 1 = 3x - 2$",
+   "$2(x-3) = x - 8$",
+   "$x^2 + 1 = 3$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-6",
+  "loai": "trac_nghiem",
+  "de": "Một tổ sản xuất mỗi ngày cần phải làm $x$ sản phẩm theo kế hoạch. Nhờ cải tiến kĩ thuật, mỗi ngày tổ làm được nhiều hơn 15 sản phẩm so với kế hoạch. Khi đó, số sản phẩm sản xuất được mỗi ngày theo thực tế là:",
+  "lua_chon": [
+   "$15x$ (sản phẩm).",
+   "$x - 15$ (sản phẩm).",
+   "$x + 15$ (sản phẩm).",
+   "$\\dfrac{x}{15}$ (sản phẩm)."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-7",
+  "loai": "tu_luan",
+  "de": "Một hộp có 1 quả bóng màu xanh, 1 quả bóng màu đỏ, 1 quả bóng màu vàng; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Hùng lấy ngẫu nhiên 1 quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Trong 45 lần lấy bóng liên tiếp, quả bóng màu xanh xuất hiện 13 lần, quả bóng màu vàng xuất hiện 18 lần.\na) Tính xác suất thực nghiệm của biến cố: “Quả bóng lấy ra là quả bóng màu đỏ”.\nb) Khi số lần lấy ra ngẫu nhiên một quả bóng ngày càng lớn thì xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu đỏ” ngày càng gần với số thực nào?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-8",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau:\na) $3 + 5x = x - 7$.\nb) $1 - (11x + 7) = 2(8 - 3x)$\nc) $\\dfrac{2x+1}{3} - \\dfrac{x-4}{15} = \\dfrac{x+7}{5}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-9",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình.\nMột người đi xe máy từ A đến B với vận tốc 40km/h . Lúc về, cũng trên quãng đường đó xe máy đi với vận tốc 48km/h nên thời gian về ít hơn thời gian đi là 15 phút. Tính độ dài quãng đường AB.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-10",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $m^2x + 3m - 6 = 4x$ (1) ($m$ là tham số). Tìm $m$ để phương trình (1) là phương trình bậc nhất ẩn $x$ và có nghiệm là số nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-1",
+  "loai": "trac_nghiem",
+  "de": "Phương trình bậc nhất một ẩn $-3 + 7x = 0$ có hệ số $a$ và $b$ là",
+  "lua_chon": [
+   "$a = 7, b = 3$.",
+   "$a = 7, b = -3$.",
+   "$a = -3, b = 7$.",
+   "$a = 3, b = -7$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-2",
+  "loai": "trac_nghiem",
+  "de": "Số nào dưới đây là nghiệm của phương trình $-2x - 8 = 0$?",
+  "lua_chon": [
+   "$-4$",
+   "$4$",
+   "$\\dfrac{-1}{4}$",
+   "$\\dfrac{1}{4}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-3",
+  "loai": "trac_nghiem",
+  "de": "Để đảm bảo kì thi cuối HKII lớp 8 một cách khách quan nhà trường chia phòng và chuẩn bị đề kiểm tra trắc nghiệm cho mỗi học sinh với mã đề khác nhau. Bảng thống kê số học sinh và số đề kiểm tra ở mỗi lớp như sau:\n\n| Lớp | Số học sinh | Số bài kiểm tra |\n|---|---|---|\n| 8A | 38 | 38 |\n| 8B | 35 | 36 |\n| 8C | 36 | 36 |\n| 8D | 39 | 39 |\n\nDữ liệu **không hợp lí** ở lớp",
+  "lua_chon": [
+   "8A.",
+   "8B.",
+   "8C.",
+   "8D."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-4",
+  "loai": "trac_nghiem",
+  "de": "Đánh giá kết quả học tập trong học kì II của học sinh lớp 8C được thống kê trong bảng sau:\n\n| Mức | Tốt | Khá | Đạt | Chưa đạt |\n|---|---|---|---|---|\n| Số học sinh | 15 | 13 | 14 | 14 |\n\nTổng số học sinh được khen thưởng (là học sinh đạt mức tốt và khá) là:",
+  "lua_chon": [
+   "15.",
+   "13",
+   "28",
+   "38"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-5",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$0x + 3 = 0$.",
+   "$\\dfrac{3}{x} - 1 = 0$.",
+   "$2x + 1 = 0$.",
+   "$-x^2 + 5 = 0$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-6",
+  "loai": "trac_nghiem",
+  "de": "Kiểm tra xem $x = \\dfrac{3}{4}$ là nghiệm của phương trình nào dưới đây?",
+  "lua_chon": [
+   "$4x - 3 = 0$.",
+   "$3x - 4 = 0$.",
+   "$4x + 3 = 0$.",
+   "$3x + 4 = 0$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-7",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau\na) $3x - 36 = 0$\nb) $3(x-2) = 6(2x-1) + 54$\nc) $\\dfrac{x+2}{3} = \\dfrac{3x-1}{4} - 1$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-8",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa 36 viên bi gồm: 12 viên bi xanh, 6 viên bi đỏ và 18 viên bi vàng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên 1 viên bi từ hộp. Tính xác suất của các biến cố sau:\na) $A$: “Viên bi lấy ra có màu xanh”\nb) $B$: “Viên bi lấy ra có màu đỏ hoặc vàng”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-9",
+  "loai": "tu_luan",
+  "de": "Một tổ dự định mỗi ngày may 50 cái áo. Khi thực hiện mỗi ngày may được 55 chiếc áo. Vì vậy tổ đã may xong trước thời hạn 2 ngày và còn dư ra 15 chiếc áo. Tính số áo mà tổ phải may theo dự định.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-10",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{210-x}{90} + \\dfrac{284-x}{82} + \\dfrac{315-x}{65} + \\dfrac{168-x}{12} = 10$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-1",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M = \\dfrac{x+1}{x+2}$ và $N = \\dfrac{x}{x+2} + \\dfrac{3}{x-2} + \\dfrac{3x-2}{x^2-4}$ với $x \\ne \\pm 2$.\na) Tính giá trị của biểu thức $M$ tại $x = 1$.\nb) Chứng minh rằng $N = \\dfrac{x+2}{x-2}$.\nc) Cho $A = M.N$, tìm x để $A = \\dfrac{3}{2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-2",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau.\na) $4x - 7 = 0$.\nb) $x^2 + 5x - 6 = x(x+2)$.\nc) $\\dfrac{x-2}{6} + \\dfrac{x+3}{18} = \\dfrac{5+2x}{3}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-3",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất có đồ thị là đường thẳng $(d): y = (2m-3)x + 2$ với $m \\ne \\dfrac{3}{2}$.\na) Tìm giá trị của $m$ biết đường thẳng $(d)$ đi qua điểm $M(1;3)$.\nb) Với giá trị m vừa tìm được ở câu a, hãy vẽ đồ thị hàm số đó.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-4",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình.\nMột người đi ô tô từ $A$ đến $B$ với vận tốc $50\\ km/h$. Khi đến $B$ người đó nghỉ 20 phút rồi quay trở về $A$ với vận tốc $60\\ km/h$. Tính quãng đường $AB$ biết thời gian cả đi lẫn về và nghỉ là 4 giờ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-5",
+  "loai": "tu_luan",
+  "de": "Bạn Minh dùng giấy kirigami để trang trí xung quanh chụp đèn có dạng hình chóp tứ giác đều, độ dài cạnh đáy 18 cm, độ dài trung đoạn là 25 cm. Tính diện tích giấy bạn Minh dùng. (coi như mép dán không đáng kể).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-1",
+  "loai": "trac_nghiem",
+  "de": "Bạn Hùng tung một đồng xu cân đối và đồng chất 50 lần, có 23 lần xuất hiện mặt ngửa. Xác suất thực nghiệm của biến cố “Mặt xuất hiện là mặt sấp” là",
+  "lua_chon": [
+   "$\\dfrac{23}{50}$.",
+   "$\\dfrac{50}{23}$.",
+   "$\\dfrac{50}{27}$.",
+   "$\\dfrac{27}{50}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-2",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có 6 tấm thẻ cùng loại được đánh số lần lượt: 8; 9; 10; 11; 12; 13. Rút ngẫu nhiên một thẻ từ hộp, xác suất của biến cố “Rút được tấm thẻ ghi số có một chữ số” là",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$ .",
+   "$\\dfrac{1}{2}$ .",
+   "1.",
+   "$\\dfrac{1}{3}$ ."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-3",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$0x + 1 = 0$.",
+   "$x - 2 = 0$.",
+   "$x^2 - 4 = 0$",
+   "$\\dfrac{1}{x} - 7 = 0$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-4",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây nhận $x = 1$ là nghiệm?",
+  "lua_chon": [
+   "$x + 3 = 0$.",
+   "$x + 2 = 5$.",
+   "$x^2 - 1 = 0$.",
+   "$2x + 1 = 2$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-5",
+  "loai": "trac_nghiem",
+  "de": "Một hình vuông có cạnh là $y$ (cm), chu vi của hình vuông đó là:",
+  "lua_chon": [
+   "$y + 4$ (cm).",
+   "$4.y$ (cm).",
+   "$y : 4$ (cm).",
+   "$y^2$ (cm)."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-6",
+  "loai": "tu_luan",
+  "de": "Số lượng học sinh tham gia câu lạc bộ Vẽ của một trường được biểu diễn ở biểu đồ sau:\na) Tổng số học sinh nữ của câu lạc bộ Vẽ trường đó là bao nhiêu em?\nb) Số lượng học sinh nam lớp 9 nhiều hơn bao nhiêu phần trăm so với số lượng học sinh nam lớp 8 của câu lạc bộ Vẽ trường đó (làm tròn kết quả đến hàng phần mười)?\n[Hình: Biểu đồ cột kép \"Số học sinh\" (cột đen = Nam, cột trắng = Nữ): Lớp 6: Nam 4, Nữ 6; Lớp 7: Nam 8, Nữ 7; Lớp 8: Nam 9, Nữ 10; Lớp 9: Nam 12, Nữ 15.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-7",
+  "loai": "tu_luan",
+  "de": "Một hộp có 20 quả bóng cùng loại, mỗi quả bóng được ghi một trong các số 21; 22; 23; 24; 25; …; 40 hai quả bóng khác nhau thì ghi số khác nhau.\na) Viết tập hợp M tất cả các kết quả có thể xảy ra đối với số được ghi trên quả bóng khi lấy ngẫu nhiên một quả bóng trong hộp.\nb) Tính xác suất của mỗi biến cố sau:\nA: “Số xuất hiện trên quả bóng được lấy ra là số chia hết cho 3”\nB: “Số xuất hiện trên quả bóng được lấy ra là số nguyên tố”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-8",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau:\na) $3x - 1 = 5$\nb) $x(x+5) - 3x = (x+4)(x-4)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-9",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x+1}{2024} + \\dfrac{x+2}{2025} + \\dfrac{x+3}{2026} + \\dfrac{x+4}{2027} + \\dfrac{x+5}{2028} = 5$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-1",
+  "loai": "trac_nghiem",
+  "de": "Bảng 1 thống kê số lượng học sinh tham gia phong trào thể dục thể thao của từng lớp ở khối 8 của một trường trung học cơ sở. Biết sĩ số của mỗi lớp đều là 50 học sinh. Số liệu nào trong Bảng 1 là không hợp lí?\n\n| Lớp | Sĩ số | Số học sinh tham gia |\n|---|---|---|\n| 8A | 50 | 29 |\n| 8B | 50 | 38 |\n| 8C | 50 | 52 |\n| 8D | 50 | 45 |",
+  "lua_chon": [
+   "52",
+   "38",
+   "29",
+   "45"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-3",
+  "loai": "trac_nghiem",
+  "de": "Thống kê tỉ lệ % học sinh lớp 8B chọn môn thể thao yêu thích (mỗi em chọn 1 môn), được cho trong bảng sau:\n\n| Môn thể thao | Bóng đá | Cầu lông | Bóng chuyền | Bóng bàn |\n|---|---|---|---|---|\n| Tỉ lệ % | 50% | 25% | 12,5% | 12,5% |\n\nBiểu đồ thích hợp để biểu diễn dữ liệu từ bảng thống kê trên là:",
+  "lua_chon": [
+   "Biểu đồ cột và biểu đồ đoạn thẳng",
+   "Biểu đồ hình quạt tròn",
+   "Biểu đồ cột",
+   "Biểu đồ đoạn thẳng"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-4",
+  "loai": "trac_nghiem",
+  "de": "Bạn An gieo một con xúc xắc 20 lần và thống kê kết quả các lần gieo ở bảng sau:\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần xuất hiện | 3 | 2 | 3 | 5 | 4 | 3 |\n\nXác suất thực nghiệm của biến cố “Gieo được mặt 4 chấm” là:",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{20}$",
+   "4"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-5",
+  "loai": "tra_loi_ngan",
+  "de": "Nếu tung một đồng xu 30 lần liên tiếp, có 12 lần xuất hiện mặt S thì xác suất thực nghiệm của biến cố “Mặt xuất hiện của đồng xu là mặt N” bằng bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-6",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8B có 40 học sinh trong đó có 20 nữ. Lớp phó lao động chọn một bạn để trực nhật trong một buổi học. Xác suất thực nghiệm của biến cố “Một bạn nữ trực nhật lớp” là:",
+  "lua_chon": [
+   "1",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{2}{3}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-7",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-3}{x+5}$ và $B=\\dfrac{2x}{x-3}+\\dfrac{x}{x+3}-\\dfrac{3x^2-9}{x^2-9}$, ĐKXĐ: $x\\ne -5,\\ x\\ne \\pm 3$.\na) Tính giá trị của biểu thức $A$ tại $x=5$.\nb) Rút gọn biểu thức $B$.\nc) Tìm $x$ nguyên để biểu thức $P=A.B$ có giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-8",
+  "loai": "tu_luan",
+  "de": "Biểu đồ kép (hình bên) biểu diễn số công nhân xếp loại Tốt trong quý III và quý IV của 4 đội công nhân.\na) Lập bảng thống kê số công nhân xếp loại Tốt trong quý III và quý IV và vẽ bảng vào giấy kiểm tra\n\n| Đội | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Quý III | ? | ? | ? | ? |\n| Quý IV | ? | ? | ? | ? |\n\nb) Tổng số công nhân xếp loại Tốt quý IV tăng hay giảm bao nhiêu phần trăm so với quý III?\nc) Để chọn ra 1 công nhân tiêu biểu của quý IV. Tính xác suất để chọn ra được công nhân tiêu biểu của đội 1?\n[Hình: Biểu đồ cột kép (trục tung: Số người, 0–60), chú giải: Quý III (cột đỏ đậm), Quý IV (cột trắng). Đội 1: Quý III 50, Quý IV 30. Đội 2: Quý III 48, Quý IV 18. Đội 3: Quý III 12, Quý IV 25. Đội 4: Quý III 18, Quý IV 52.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-9",
+  "loai": "tu_luan",
+  "de": "Bác bảo vệ theo dõi số khách đến cơ quan mỗi ngày trong một tháng. Kết quả thu được như bảng sau:\n\n| Số khách | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| Số ngày | 3 | 6 | 5 | 9 | 3 | 2 | 1 | 1 |\n\na) Gọi $A$ là biến cố “Trong một ngày có từ 3 khách trở lên đến cơ quan”. Hỏi có bao nhiêu ngày biến cố $A$ xảy ra?\nb) Tính xác suất thực nghiệm của biến cố $A$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-1",
+  "loai": "trac_nghiem",
+  "de": "Ta thường sử dụng biểu đồ nào để biểu thị tỉ lệ phần trăm của từng loại số liệu so với toàn thể?",
+  "lua_chon": [
+   "Biểu đồ cột",
+   "Biểu đồ cột kép.",
+   "Biểu đồ đoạn thẳng.",
+   "Biểu đồ hình quạt tròn."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-2",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên một con xúc xắc cân đối đồng chất. Số kết quả có thể là:",
+  "lua_chon": [
+   "4.",
+   "5.",
+   "6.",
+   "7."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-3",
+  "loai": "trac_nghiem",
+  "de": "Đánh giá kết quả học tập trong học kì I của học sinh lớp 8C ở một trường THCS được thống kê trong bảng sau:\n\n| Mức | Tốt | Khá | Đạt | Chưa đạt |\n|---|---|---|---|---|\n| Số học sinh | 15 | 13 | 8 | 2 |\n\nTổng số học sinh được khen thưởng (là học sinh đạt mức tốt và khá) là:",
+  "lua_chon": [
+   "15",
+   "13",
+   "28",
+   "38"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-4",
+  "loai": "trac_nghiem",
+  "de": "Bạn An gieo một xúc xắc cân đối và đồng chất 20 lần thu được kết quả như sau:\n\n| Kết quả | Mặt 1 chấm | Mặt 2 chấm | Mặt 3 chấm | Mặt 4 chấm | Mặt 5 chấm | Mặt 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần XH | 2 | 4 | 6 | 1 | 5 | 2 |\n\nXác suất thực nghiệm của biến cố A “Mặt xuất hiện của con xúc xắc có số chấm lớn hơn 3”",
+  "lua_chon": [
+   "$\\dfrac{5}{20}$",
+   "$\\dfrac{1}{10}$",
+   "$\\dfrac{2}{5}$",
+   "$\\dfrac{3}{10}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-5",
+  "loai": "trac_nghiem",
+  "de": "Thống kê môn thể thao yêu thích của học sinh lớp 8A được cho trong bảng sau:\n\n| Môn yêu thích | Cầu lông | Bóng rổ | Đá cầu | Nhảy dây |\n|---|---|---|---|---|\n| Số học sinh | 25 | 10 | 5 | 2 |\n\nMôn thể thao nào học sinh yêu thích nhiều nhất?",
+  "lua_chon": [
+   "Cầu lông",
+   "Bóng rổ",
+   "Đá cầu",
+   "Nhảy dây"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-7",
+  "loai": "trac_nghiem",
+  "de": "Tung đồng xu một lần. Xác suất của biến cố “Mặt xuất hiện của đồng xu là mặt S” bằng:",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-8",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $A=\\dfrac{x}{x-1}-\\dfrac{3}{x+1}+\\dfrac{x-3}{x^2-1}$ và $B=\\dfrac{x-1}{x+1}$ với $(x\\ne \\pm 1)$\na) Tính giá trị biểu thức $B$ khi $x=-3$.\nb) Chứng minh $A=\\dfrac{x}{x+1}$.\nc) Tìm số nguyên $x$ để $C=A:B$ đạt giá trị lớn nhất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-9",
+  "loai": "tu_luan",
+  "de": "Danh sách tham dự kì thi “Hùng biện về bạo lực học đường” của lớp 8A có 10 bạn được xếp theo thứ tự từ 1 đến 10. Bạn Hùng đứng ở vị trí thứ 8 trong danh sách đó. Cô giáo chọn ngẫu nhiên 1 bạn làm đội trưởng.\na) Tính xác suất của biến cố “Số thứ tự của học sinh được chọn ra làm đội trưởng là số chia hết cho 3”\nb) Tính xác suất của biến cố “Số thứ tự của học sinh được chọn ra làm đội trưởng là số lớn hơn số thứ tự của bạn Hùng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-10",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt sau biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) màu sắc yêu thích nhất trong năm loại: Đỏ, Vàng, Xanh, Tím, trắng của 400 học sinh khối lớp 7 của một trường trung học cơ sở. Mỗi học sinh chỉ được chọn một màu sắc khi được hỏi ý kiến.\na. Lập bảng số liệu thống kê tỉ lệ học sinh yêu thích theo mỗi màu theo mẫu sau:\n\n| Màu sắc | Trắng | Vàng | Đỏ | Tím | Xanh |\n|---|---|---|---|---|---|\n| Tỉ lệ học sinh chọn (tính theo tỉ số phần trăm) | ? | ? | ? | ? | ? |\n\nb. Tính số học sinh yêu thích mỗi màu sắc: Trắng, Vàng, Đỏ, Tím, Xanh?\nc. Số học sinh yêu thích màu đỏ bằng bao nhiêu phần trăm số học sinh yêu màu vàng?\n[Hình: Biểu đồ hình quạt tròn: Xanh 35%, Trắng 15%, Tím 10%, Vàng 25%, Đỏ 15%.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-2",
+  "loai": "trac_nghiem",
+  "de": "Thống kê môn thể thao yêu thích của học sinh lớp 8D được cho trong bảng sau:\n\n| STT | Môn | Số học sinh |\n|---|---|---|\n| 1 | Cầu lông | 15 |\n| 2 | Bóng rổ | 20 |\n| 3 | Đá cầu | 5 |\n| 4 | Nhảy dây | 6 |\n\nMôn thể thao nào học sinh yêu thích nhiều nhất?",
+  "lua_chon": [
+   "Cầu lông",
+   "Bóng rổ",
+   "Đá cầu",
+   "Nhảy dây"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-3",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng số liệu về dân số thế giới từ năm 1804 đến năm 1987:\n\n| Năm | 1804 | 1927 | 1959 | 1974 | 1987 |\n|---|---|---|---|---|---|\n| Dân số (tỉ người) | 1 | 2 | 3 | 4 | 5 |\n\nDựa vào bảng số liệu trên, cho biết giai đoạn nào mất nhiều thời gian nhất để dân số thế giới tăng thêm 1 tỉ người?",
+  "lua_chon": [
+   "Giai đoạn 1804 – 1927;",
+   "Giai đoạn 1927 – 1959;",
+   "Giai đoạn 1959 – 1974;",
+   "Giai đoạn 1974 – 1987."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-4",
+  "loai": "trac_nghiem",
+  "de": "Một hộp chứa 6 tấm thẻ như nhau được đánh số từ 3 đến 8. Rút ngẫu nhiên một tấm thẻ từ hộp. Có bao nhiêu kết quả có thể xảy ra?",
+  "lua_chon": [
+   "3.",
+   "5.",
+   "6.",
+   "8."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-5",
+  "loai": "trac_nghiem",
+  "de": "Tung đồng xu một lần. Xác suất của biến cố “Mặt xuất hiện của đồng xu là mặt ngửa” bằng:",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-6",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Xét biến cố “Mặt xuất hiện của xúc xắc có số chấm là số lớn hơn 2”. Xác suất của biến cố trên là:",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{5}{6}$",
+   "$\\dfrac{2}{3}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-7",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{6}{x+2};\\ B=\\dfrac{x}{x^2-4}+\\dfrac{2}{2-x}+\\dfrac{1}{x+2}\\ (x\\ne \\pm 2)$\na) Tính giá trị của $A$ khi $x=1$.\nb) Rút gọn biểu thức $P=B:A$.\nc) Tìm các số nguyên $x$ để biểu thức $P$ cũng nhận giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-8",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ dưới đây thể hiện sĩ số học sinh khối lớp 8 đăng kí tham gia câu lạc bộ vẽ từng lớp.\na) Đây là loại biểu đồ gì? Lập bảng thống kê cho biểu đồ đó.\nb) Tổng số học sinh khối 8 đăng kí tham gia cau lạc bộ vẽ là bao nhiêu?\nc) Tính tỉ số phần trăm số học sinh đăng kí tham gia học vẽ của 8A và 8B so với tổng số học sinh cả khối đăng kí tham gia câu lạc bộ vẽ (làm tròn đến hàng phần trăm).\n[Hình: Biểu đồ cột, trục tung “Học sinh” (0–40), trục hoành “Lớp”: 8A: 34; 8B: 28; 8C: 27; 8D: 25; 8E: 34.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-9",
+  "loai": "tu_luan",
+  "de": "Một chiếc hộp có 10 tấm thẻ cùng loại được đánh số từ 1 đến 10. Chọn ngẫu nhiên 1 thẻ trong hộp.\na) Tính xác suất của biến cố “Số trên thẻ được rút ra là số chia hết cho 2”\nb) Có bao nhiêu phần trăm rút được thẻ ghi số là lập phương của một số tự nhiên?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-10",
+  "loai": "tu_luan",
+  "de": "Với các số thực không âm thỏa mãn $x^2+y^2=1$. Tìm giá trị nhỏ nhất của biểu thức $P=x+3y$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-1",
+  "loai": "trac_nghiem",
+  "de": "Thống kê tỉ lệ % kết quả cuối năm của lớp 8A được cho trong bảng sau:\n\n| Xếp loại học lực | Tỉ lệ % |\n|---|---|\n| Tốt | 40% |\n| Khá | 35% |\n| Đạt | 25% |\n\nKết quả học sinh xếp loại học lực đạt nhiều hơn học sinh xếp loại học lực tốt là bao nhiêu % ?",
+  "lua_chon": [
+   "25%",
+   "40%",
+   "15%",
+   "70%"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-2",
+  "loai": "trac_nghiem",
+  "de": "Lấy ngẫu nhiên 1 thẻ từ 1 hộp 30 thẻ được đánh số từ 1 đến 30. Tính xác suất để thẻ được lấy ghi số 9",
+  "lua_chon": [
+   "$\\dfrac{1}{30}$",
+   "$\\dfrac{1}{5}$",
+   "6",
+   "$\\dfrac{1}{6}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-3",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho bởi bảng sau:\n\n| STT | Môn thể thao | Số học sinh |\n|---|---|---|\n| 1 | Bóng đá | 12 |\n| 2 | Cầu lông | 10 |\n| 3 | Bóng chuyền | 13 |\n| 4 | Bóng bàn | 5 |\n\nSố học sinh thích cầu lông chiếm bao nhiêu % số học sinh cả lớp?",
+  "lua_chon": [
+   "10%",
+   "25%",
+   "20%",
+   "40%"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-4",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) kế hoạch chi tiêu hàng tháng của gia đình bác An. Số tiền chi tiêu hàng tháng của gia đình bác An dành cho chi phí đi lại là bao nhiêu phần trăm?\n[Hình: Biểu đồ quạt tròn \"Chi tiêu hàng tháng\": Tiết kiệm (20%), Ăn uống (35%), Chi phí sinh hoạt (30%), Đi lại (15%).]",
+  "lua_chon": [
+   "30%",
+   "35%",
+   "20%",
+   "15%"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-5",
+  "loai": "dung_sai",
+  "de": "Hệ số góc của đường thẳng $y = -5x + 2$ là $-5$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-6",
+  "loai": "dung_sai",
+  "de": "Hai đường thẳng $(d)$: $y = -3x + 1$ và $(d')$: $y = -3x + 2$ cắt nhau.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-7",
+  "loai": "tu_luan",
+  "de": "Lớp trưởng lớp 8A thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho trong bảng sau (mỗi học sinh chỉ chọn 1 môn và tất cả học sinh của lớp đều lựa chọn):\n\n| STT | Môn thể thao | Số học sinh |\n|---|---|---|\n| 1 | Bóng đá | 12 |\n| 2 | Bóng chuyền | 5 |\n| 3 | Bóng bàn | 8 |\n| 4 | Cầu lông | 15 |\n\na) Lớp 8A có bao nhiêu học sinh\nb) Môn thể thao nào có học sinh đăng kí nhiều nhất?\nc) Số học sinh thích bóng chuyền chiếm bao nhiêu % số học sinh cả lớp?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-8",
+  "loai": "tu_luan",
+  "de": "Bạn An gieo một con xúc xắc 40 lần liên tiếp và thống kê kết quả các lần gieo ở bảng sau:\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần xuất hiện | 8 | 10 | 6 | 2 | 4 | 10 |\n\nTính xác suất thực nghiệm của biến cố:\na) “Mặt xuất hiện của xúc xắc là mặt có số chấm là số lẻ”\nb) “Mặt xuất hiện của xúc xắc là mặt có số chấm là số nguyên tố”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-9",
+  "loai": "tu_luan",
+  "de": "a) Vẽ đồ thị của hàm số $y = x + 3$.\nb) Tìm $m$ để đường thẳng $y = (m-3)x + 5$ song song với đường thẳng $y = x + 3$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-1",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào bảng thống kê số lượng học sinh từng lớp ở khối 8 của một trường trung học cơ sở dự thi hết học kì I môn Toán. Số liệu của lớp nào không hợp lý?\n\n| Lớp | Sĩ số | Số học sinh dự thi |\n|---|---|---|\n| 8A1 | 45 | 44 |\n| 8A2 | 43 | 43 |\n| 8A3 | 44 | 45 |\n| 8A4 | 45 | 45 |",
+  "lua_chon": [
+   "Lớp 8A1",
+   "Lớp 8A2",
+   "Lớp 8A3",
+   "Lớp 8A4."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-2",
+  "loai": "trac_nghiem",
+  "de": "Dùng biểu đồ doanh thu trong 12 tháng của cửa hàng A. Doanh thu cửa hàng A trong tháng 5 là:\n[Hình: Biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A\" (đơn vị triệu đồng): tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85.]",
+  "lua_chon": [
+   "50 triệu đồng.",
+   "54 triệu đồng.",
+   "56 triệu đồng.",
+   "70 triệu đồng."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-3",
+  "loai": "trac_nghiem",
+  "de": "Dùng biểu đồ doanh thu trong 12 tháng của cửa hàng A. Tháng có doanh thu cao nhất là:\n[Hình: Biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A\" (đơn vị triệu đồng): tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85.]",
+  "lua_chon": [
+   "Tháng 3.",
+   "Tháng 4.",
+   "Tháng 11.",
+   "Tháng 12."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-4",
+  "loai": "trac_nghiem",
+  "de": "Trong trò chơi tung đồng xu. Xác suất của biến cố “Mặt xuất hiện của đồng xu là mặt S” bằng :",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$.",
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{2}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-5",
+  "loai": "trac_nghiem",
+  "de": "Bạn An gieo một con xúc xắc 50 lần và thống kê kết quả các lần gieo ở bảng sau:\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần xuất hiện | 10 | 8 | 6 | 12 | 4 | 10 |\n\nXác suất thực nghiệm của biến cố “Gieo được mặt số chấm chẵn” là",
+  "lua_chon": [
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{4}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-6",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn ở hình bên biểu diễn cơ cấu thị trường xuất khẩu máy móc và phụ tùng năm 2020 của Việt Nam (tính theo tỉ số phần trăm). Em hãy cho biết thị trường xuất khẩu máy móc và phụ tùng đến Trung Quốc của Việt Nam năm 2020 chiếm:\n[Hình: Biểu đồ quạt tròn cơ cấu thị trường xuất khẩu máy móc và phụ tùng 2020: Hoa Kỳ 44,90%; EU 12,10%; Hàn Quốc 7,50%; ASEAN 6,80%; Trung Quốc x%; Nhật Bản [?]7,50%; Thị trường khác [?]11,50% (hai nhãn cuối mờ).]",
+  "lua_chon": [
+   "8,8%",
+   "9,7%",
+   "10,7%",
+   "11,9%"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-7",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\na) Viết tập hợp M gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại.\nb) Tính xác suất của biến cố A: “Chiếc kim chỉ vào hình quạt ghi số lẻ”.\nc) Tính xác suất của biến cố B: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho 3”.\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau ghi các số 1 đến 8 theo chiều kim đồng hồ bắt đầu từ quạt phía trên bên phải; kim gắn ở tâm.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-8",
+  "loai": "tu_luan",
+  "de": "Biểu đồ đoạn thẳng ở hình 6 biểu diễn tuổi thọ trung bình của người Việt Nam qua 30 năm (từ năm 1989 đến năm 2019)\na) Lập bảng thống kê tuổi thọ trung bình của người Việt Nam trong các năm theo mẫu sau:\n\n| Năm | 1989 | 1999 | 2009 | 2019 |\n|---|---|---|---|---|\n| Tuổi thọ trung bình (tuổi) | | | | |\n\nb) Trong các năm 1989, 1999, 2009, 2019, năm nào có tuổi thọ trung bình cao nhất?\nc) Tính tỉ số phần trăm của tuổi thọ trung bình năm 2019 và năm 1999.\nd) Căn cứ vào biểu đồ, một bài báo đã nêu ra nhận định: “So với năm 1999, tuổi thọ trung bình của người Việt Nam năm 2019 đã tăng lên xấp xỉ 15%”. Em hãy cho biết nhận định của bài báo có chính xác không? Vì sao?\n[Hình: Biểu đồ đoạn thẳng \"Tuổi thọ trung bình\" (Nguồn: Tổng cục Thống kê): 1989: 65,2; 1999: 68,2; 2009: 72,8; 2019: 73,6.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-9",
+  "loai": "tu_luan",
+  "de": "Tủ sách của lớp 8A có 32 cuốn sách, trong đó có một số cuốn sách tham khảo môn Toán. Cô giáo đã bổ sung thêm 8 cuốn sách tham khảo môn Toán. Chọn ngẫu nhiên một cuốn thì xác suất lấy được cuốn sách tham khảo môn Toán là 30% . Tính số sách tham khảo Toán có trong tủ trước khi cô giáo bổ sung thêm 8 cuốn sách tham khảo môn Toán.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-1",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng số liệu thống kê sau:\n\n| Loại mì tôm | Hảo hảo | Omachi | Miliket | Kokomi |\n|---|---|---|---|---|\n| Số người mua | 163 | 75 | 46 | 102 |\n\nDữ liệu định lượng trong bảng là",
+  "lua_chon": [
+   "món ăn ưa thích: Hảo hảo, Omachi, Miliket, Kokomi",
+   "số người mua: 163, 75, 46, 102",
+   "Hảo hảo, Omachi, Miliket, Kokomi 163,75,46,102",
+   "Hảo hảo, Omachi, Miliket, Kokomi"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-2",
+  "loai": "trac_nghiem",
+  "de": "Một số môn thể thao được ưa thích trong nhà trường: Bóng đá, Cầu lông, Đá cầu, Toán, Bóng rổ. Dữ liệu nào **không** hợp lý trong dãy dữ liệu trên?",
+  "lua_chon": [
+   "Cầu lông.",
+   "Bóng đá.",
+   "Toán.",
+   "Bóng rổ."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-3",
+  "loai": "trac_nghiem",
+  "de": "Cho các loại dữ liệu sau đây, dữ liệu nào là dữ liệu định tính?",
+  "lua_chon": [
+   "Môn thể thao yêu thích của học sinh lớp 8A: bóng đá, cầu lông, bóng bàn, …",
+   "Chiều cao (tính bằng cm) của học sinh lớp 8A: 151,5; 149,4; 159,7; …",
+   "Cân nặng (tính bằng kg) của học sinh lớp 8A: 55,8; 56,7; 60,4; …",
+   "Khoảng cách từ nhà đến trường (tính theo km) của học sinh lớp 8A: 0,7; 1; 2,4;"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-4",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lượng học sinh thích các môn thể thao ở lớp 8A được cho trong bảng sau:\n\n| STT | Môn thể thao | Số học sinh |\n|---|---|---|\n| 1 | Bóng đá | 26 |\n| 2 | Cầu lông | 14 |\n| 3 | Bóng chuyền | 7 |\n| 4 | Bóng rổ | 97 |\n\nDữ liệu **không** hợp lí trong bảng là",
+  "lua_chon": [
+   "26",
+   "14",
+   "7",
+   "97"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-5",
+  "loai": "trac_nghiem",
+  "de": "Một hộp chứa các quả bóng giống nhau có các màu xanh dương, cam và vàng. Trong 40 lần lấy bóng liên tiếp, quả bóng cam xuất hiện 10 lần, bóng xanh dương xuất hiện 16 lần. Xác suất thực nghiệm của biến cố: “Quả bóng lấy ra là quả bóng màu vàng” là",
+  "lua_chon": [
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{2}{5}$.",
+   "$\\dfrac{7}{20}$.",
+   "$\\dfrac{1}{2}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-6",
+  "loai": "trac_nghiem",
+  "de": "Nếu tung một đồng xu 27 lần liên tiếp, có 14 lần đồng xu xuất hiện mặt N thì xác suất của biến cố “Mặt xuất hiện của đồng xu là mặt S” bằng",
+  "lua_chon": [
+   "$\\dfrac{14}{27}$.",
+   "$\\dfrac{27}{14}$.",
+   "$\\dfrac{13}{27}$.",
+   "$\\dfrac{27}{13}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-7",
+  "loai": "tu_luan",
+  "de": "Một trường THCS có 20 lớp, trong đợt thi văn nghệ chào mừng ngày 8/3, các thầy cô đã thống kê được số tiết mục biểu diễn của từng khối trong bảng sau:\n\n| Khối | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|\n| Số tiết mục | 6 | 6 | 5 | $x$ |\n\nTính tỉ số phần trăm số tiết mục của khối 7 và khối 9 so với cả trường.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-8",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau biểu diễn hiện trạng sử dụng đất ở Hà Nội và Hải Dương tính đến ngày 31 tháng 12 năm 2020 đối với đất sản xuất nông nghiệp, đất lâm nghiệp, đất ở.\na) Lập bảng thống kê diện tích các loại đất theo mẫu sau?\n\n| | Diện tích đất sản xuất nông nghiệp (nghìn ha) | Diện tích đất lâm nghiệp (nghìn ha) | Diện tích đất ở (nghìn ha) |\n|---|---|---|---|\n| Hà Nội | | | |\n| Hải Dương | | | |\n\nb) Tính tổng số diện tích các loại đất của Hà Nội?\nc) Một bài báo có nêu thông tin: theo thống kê năm 2020, diện tích đất ở của Hải Dương chỉ bằng 20,67% diện tích đất sản xuất nông nghiệp. Thông tin của bài báo đó có chính xác không?\n[Hình: Biểu đồ cột kép (Diện tích, nghìn ha; cột đen = Hà Nội, cột trắng = Hải Dương): Đất sản xuất nông nghiệp: Hà Nội 156, Hải Dương 83,7; Đất lâm nghiệp: Hà Nội 20,3, Hải Dương 9; Đất ở: Hà Nội 39,8, Hải Dương 17,3.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-9",
+  "loai": "tu_luan",
+  "de": "Một đĩa hình tròn bằng bìa cứng được chưa thành 8 phần bằng nhau và ghi các số: 1; 2; 3;...; 8. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay tròn một lần.\na) Tính xác suất của biến cố: “Mũi tên chỉ vào hình quạt ghi số chia hết cho 3”.\nb) Tính xác suất của biến cố: “Số xuất hiện trên thẻ là số chia 3 dư 2”.\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau ghi các số 1 đến 8 theo chiều kim đồng hồ bắt đầu từ quạt phía trên bên phải; kim gắn ở tâm.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-7",
+  "loai": "tu_luan",
+  "de": "Bác Nhung đã trồng trong vườn các loại cây sau: cây cam; cây bồ công anh; cây sài đất; cây mít;.\nHãy giúp bác Nhung phân nhóm những cây đã trồng trong vườn theo những tiêu chí sau:\n\n| Nhóm 1 | Tên loại cây ăn quả (liệt kê cụ thể) |\n|---|---|\n| Nhóm 2 | Tên loại cây thuốc dùng để trị bệnh (liệt kê cụ thể) |",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-8",
+  "loai": "tu_luan",
+  "de": "Thống kê tổng số giờ nắng của các tháng trong năm 2022 tại trạm quan trắc Nam Định từ tháng 1 đến tháng 12 lần lượt là:\n34,4; 27,5; 49,4; 108,2; 88,8; 186,6; 190,7; 151,7; 133,2; 165,0; 126,2; 102,1\n(đơn vị: giờ) (Nguồn: Tổng cục thống kê).\na) Lập bảng số liệu thống kê số giờ nắng của các tháng trong năm 2022 tại trạm quan trắc Nam Định theo mẫu sau:\n\n| Tháng | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Tổng số giờ nắng (h) | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |\n\nb) Tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng nào cao nhất? Thấp nhất?\nc) Một bài báo có nêu thông tin: “So với tháng 9, tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng 10 tăng lên xấp xỉ 14%”. Thông tin của bài báo đó có chính xác không? Vì sao?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-9",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc 6 mặt 100 lần được kết quả như sau:\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần xuất hiện | 16 | 14 | 19 | 15 | 17 | 19 |\n\nHãy tính xác suất thực nghiệm của mỗi biến cố sau:\na) “Gieo được mặt có 3 chấm”\nb) “Gieo được mặt có số chẵn chấm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-1",
+  "loai": "trac_nghiem",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1; 2; 3; 4; 5; 6; 7; 8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nXác suất của biến cố “Mũi tên chỉ vào hình quạt ghi số lẻ” là :\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau, ghi các số 1 đến 8 (theo chiều kim đồng hồ từ trên: 1, 2, 3, 4, 5, 6, 7, 8); kim cố định ở tâm.]",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-2",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phong trào thi đua chào mừng ngày Nhà Giáo Việt Nam 20/11 của lớp 8A, các bạn tổ 2 đã nỗ lực thi đua và giành được rất nhiều phần thưởng được thống kê trong biểu đồ sau.\nHỏi trong tháng 11 tổ 2 được thưởng nhiều hơn so với tháng 10 bao nhiêu thước?\n[Hình: Biểu đồ cột kép “Số phần thưởng trong hai tháng”, trục tung số phần thưởng (0–20), chú giải: Vở (cột sọc), Thước (cột chấm). Tháng 10: Vở 13, Thước 14. Tháng 11: Vở 16, Thước 15.]",
+  "lua_chon": [
+   "1 thước.",
+   "3 thước.",
+   "2 thước.",
+   "4 thước."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-5",
+  "loai": "trac_nghiem",
+  "de": "Điểm nào dưới đây thuộc đồ thị hàm số $y=-2x+6$?",
+  "lua_chon": [
+   "$M(2;-1)$",
+   "$N(2;1)$",
+   "$P(2;2)$",
+   "$Q(-2;8)$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-6",
+  "loai": "trac_nghiem",
+  "de": "Hàm số $y=-5x+2$ có hệ số góc bằng:",
+  "lua_chon": [
+   "5",
+   "2",
+   "$-2$",
+   "$-5$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-7",
+  "loai": "tu_luan",
+  "de": "Cho hàm số (d): $y=x+5$\nCho hàm số (d’): $y=(3m+1)x-2\\ \\left(m\\ne \\dfrac{-1}{3}\\right)$\n1. Vẽ đồ thị hàm số (d): $y=x+5$.\n2. Tìm $m$ để (d’) song song với (d)",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-8",
+  "loai": "tu_luan",
+  "de": "Một hộp có 24 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; 5; …; 24, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\nTính xác suất của biến cố “Số xuất hiện trên thẻ được rút ra là số nguyên tố”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-9",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của 120 học sinh khối 8 theo mỗi loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt.\na) Lập bảng thống kê số học sinh 8A yêu thích từng loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt theo mẫu sau:\n\n| Loại trái cây | Quả chuối | Quả cam | Quả lê | Quả măng cụt |\n|---|---|---|---|---|\n| Số học sinh | ? | ? | ? | ? |\n\nb) Số học sinh yêu thích quả lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?\n[Hình: Biểu đồ hình quạt tròn: Măng cụt 30%, Chuối 20%, Cam 20%, Lê 30%.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-4",
+  "loai": "trac_nghiem",
+  "de": "Một hộp chứa 8 tấm thẻ như nhau được đánh số từ 1 đến 8. Rút ngẫu nhiên một tấm thẻ từ hộp. Có bao nhiêu kết quả có thể xảy ra?",
+  "lua_chon": [
+   "3.",
+   "5.",
+   "6.",
+   "8."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-5",
+  "loai": "trac_nghiem",
+  "de": "Điểm nào dưới đây thuộc đồ thị hàm số $y=-2x+7$?",
+  "lua_chon": [
+   "$M(2;-1)$",
+   "$N(2;1)$",
+   "$P(2;3)$",
+   "$Q(-2;8)$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-6",
+  "loai": "trac_nghiem",
+  "de": "Hàm số $y=-2x+2$ có hệ số góc bằng:",
+  "lua_chon": [
+   "5",
+   "2",
+   "$-2$",
+   "$-5$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-7",
+  "loai": "tu_luan",
+  "de": "Cho hàm số (d): $y=x+6$\nCho hàm số (d’): $y=(3m-5)x-2\\ \\left(m\\ne \\dfrac{5}{3}\\right)$\n1. Vẽ đồ thị hàm số (d): $y=x+6$.\n2. Tìm $m$ để (d’) song song với (d)",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-8",
+  "loai": "tu_luan",
+  "de": "Một hộp có 25 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; 5; …; 25, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\nTính xác suất của biến cố “Số xuất hiện trên thẻ được rút ra là số nguyên tố”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-9",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của 150 học sinh khối 8 theo mỗi loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt.\na) Lập bảng thống kê số học sinh 8A yêu thích từng loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt theo mẫu sau:\n\n| Loại trái cây | Quả chuối | Quả cam | Quả lê | Quả măng cụt |\n|---|---|---|---|---|\n| Số học sinh | ? | ? | ? | ? |\n\nb) Số học sinh yêu thích quả lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?\n[Hình: Biểu đồ hình quạt tròn: Măng cụt 30%, Chuối 20%, Cam 20%, Lê 30%.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-1",
+  "loai": "trac_nghiem",
+  "de": "Kết quả rút gọn của phân thức $\\dfrac{-5x}{5-5x}$ là",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$.",
+   "$\\dfrac{-x}{x-1}$.",
+   "$\\dfrac{x}{1-x}$.",
+   "$\\dfrac{x}{x-1}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-2",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x-4}{x-2024}$ là",
+  "lua_chon": [
+   "$x = 4$.",
+   "$x \\ne 4$.",
+   "$x \\ne 2024$.",
+   "$x \\ne -2024$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-3",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của phương trình: $-x + 5 = 12$ là:",
+  "lua_chon": [
+   "$x = 5$.",
+   "$x = 7$.",
+   "$x = -7$.",
+   "$x = -17$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-4",
+  "loai": "trac_nghiem",
+  "de": "Tổng của hai số là $-15$. Nếu gọi số thứ hai là $x$ thì số thứ nhất là",
+  "lua_chon": [
+   "$x - 15$.",
+   "$15 - x$.",
+   "$-15 - x$.",
+   "$-15 + x$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-6",
+  "loai": "tu_luan",
+  "de": "Giải phương trình :\na) $3(x-1) + 2 = x + 5$\nb) $\\dfrac{2x-1}{4} - \\dfrac{x-2}{3} = \\dfrac{x+5}{12}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De2-1",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x^2+x}{x^2-2x+1}$ và $B=\\dfrac{x+1}{x}+\\dfrac{1}{x-1}+\\dfrac{2-x^2}{x^2-x}$ với $x\\ne 0;\\ x\\ne 1$\n1) Tính giá trị của biểu thức A tại $x=-2$.\n2) Chứng minh biểu thức $B=\\dfrac{x+1}{x(x-1)}$\n3) Cho $P=A:B$ với $x\\ne 0;\\ x\\ne \\pm 1$, tìm $x$ là số nguyên dương để biểu thức P nhận giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De2-2",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=(m-1)x+2m-1$ với $m\\ne 1$\n1) Tìm m để đồ thị hàm số (1) đi qua điểm A(-1;2). Vẽ đồ thị hàm số với m tìm được.\n2) Tính chu vi tam giác được tạo thành bởi đồ thị hàm số ở phần 1 và hai trục tọa độ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De2-3",
+  "loai": "tu_luan",
+  "de": "Một tiệm trà sữa có chương trình khuyến mãi như sau: nếu khách hàng mua từ 5 ly trở lên thì từ ly thứ 5 sẽ được giảm giá 10% so với giá ban đầu. Gọi y (đồng) là số tiền khách hàng phải trả khi mua x ly trà sữa với $x>5$.\n1) Lập hàm số y theo x, biết giá ban đầu của một ly trà sữa là 25,000 đồng.\n2) Bạn Tâm đến tiệm trà sữa mua 7 ly trà sữa thì phải trả bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De2-4",
+  "loai": "tu_luan",
+  "de": "Trên một mảnh đất hình tam giác vuông có độ dài 2 cạnh góc vuông là 20m và 30m, người ta đào một cái ao hình chữ nhật như hình vẽ. Tìm GTLN của diện tích ao.\n[Hình: Tam giác ABC vuông tại A (A góc dưới trái, B phía trên, C bên phải); hình chữ nhật AFDE nội tiếp với F thuộc AB, E thuộc AC, D thuộc BC.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De3-1",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $M=\\dfrac{x}{x+3}$ và $N=\\dfrac{2}{x+2}-\\dfrac{2x^2+8}{x^2-4}+\\dfrac{2x}{x-2}$ với $x\\ne -3;x\\ne \\pm 2$\n1) Tính giá trị biểu thức M khi $x=-1$\n2) Chứng minh $N=\\dfrac{6}{x+2}$\n3) Tìm giá trị của x để $2.M.N=1$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De3-2",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=-x+m$:\n1) Tìm giá trị của $m$ để đồ thị hàm số đi qua $A(-1;3)$. Vẽ đồ thị hàm số với $m$ vừa tìm được?\n2) Gọi giao điểm của đồ thị hàm số với trục hoành và trục tung lần lượt là A và B. Tính diện tích và tính chu vi $\\Delta OAB$?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De3-3",
+  "loai": "tu_luan",
+  "de": "Một người dự định xe máy từ A đến B với vận tốc x km/h. Lúc về, do thời tiết xấu nên người đó đã đi với vận tốc kém hơn lúc đi là 10 km/h, nên thời gian lúc về nhiều hơn thời gian lúc đi là 30 phút. Nếu gọi vận lúc về mà người đó đã di chuyển là y km/h.\n1) Hãy biểu diễn y theo x ?\n2) Nếu lúc đi người đó di chuyển với vận tốc 50 km/h, khi đó hãy tính độ dài quãng đường s từ A đến B ?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De3-4",
+  "loai": "tu_luan",
+  "de": "Tìm $x, y$ biết rằng $x^2+y^2+\\dfrac{1}{x^2}+\\dfrac{1}{y^2}=4$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De4-1",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{2x+1}{2x-1}$ và $B=\\dfrac{2x-1}{2x+1}+\\dfrac{x}{1-2x}+\\dfrac{4x-2}{4x^2-1}$ với $x\\ne \\dfrac{1}{2};x\\ne -\\dfrac{1}{2}$\n1) Tính giá trị biểu thức $A$ tại $x=\\dfrac{3}{2}$\n2) Rút gọn biểu thức $B$\n3) Cho $P=A:B$. Tìm giá trị của $x$ để $|P|=4$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De4-2",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $(d): y=(m^2-3)x+m-5$\n1) Tìm giá trị của $m$ để đường thẳng $(d)$ song song với đường thẳng $y=x-3$.\n2) Với giá trị $m$ tìm được ở câu trên, hãy\n- Vẽ đồ thị hàm số trên mặt phẳng $Oxy$.\n- Gọi $A$ và $B$ lần lượt là giao điểm của đồ thị hàm số với hai trục $Ox$ và $Oy$. Tính $S_{\\Delta OAB}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De4-3",
+  "loai": "tu_luan",
+  "de": "Một cửa hàng gạo nhập vào kho 480 tấn. Mỗi ngày bán đi 20 tấn. Gọi $y$ (tấn) là số gạo còn lại sau $x$ (ngày) bán.\n1) Viết công thức biểu diễn $y$ theo $x$. Hỏi $y$ có là hàm số bậc nhất của $x$ không?\n2) Tính số gạo còn lại sau 10 ngày bán.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De4-4",
+  "loai": "tu_luan",
+  "de": "Một hàng ăn dự định mỗi ngày sẽ bán 50 suất ăn với giá 80 nghìn/suất. Tuy nhiên do giá thuê mặt bằng tăng nên người chủ muốn tăng giá bán. Người chủ cửa hàng thử nghiệm mỗi ngày sẽ tăng giá một mức khác nhau là bội số của 10 nghìn. Sau một thời gian chủ cửa hàng quan sát được rằng cứ mỗi 10 nghìn tăng lên đi thì lượng khách ngày hôm đó sẽ giảm đi thêm 5 khách. Hỏi cửa hàng nên tăng giá thêm bao nhiêu tiền để thu được lợi nhuận tối đa và lợi nhuận tối đa bằng bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-1",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào bảng thống kê số lượng học sinh từng lớp ở khối 8 của một trường trung học cơ sở đăng kí tham gia hoạt động ngoại khoá. Số liệu của lớp nào không hợp lý?\n\n| Lớp | Sĩ số | Số học sinh đăng kí tham gia hoạt động ngoại khoá |\n|---|---|---|\n| 8A1 | 36 | 35 |\n| 8A2 | 40 | 39 |\n| 8A3 | 42 | 44 |\n| 8A4 | 45 | 44 |",
+  "lua_chon": [
+   "Lớp 8A1",
+   "Lớp 8A2",
+   "Lớp 8A3",
+   "Lớp 8A4."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-2",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột ở hình 1 biểu diễn số lượng đôi dép bán ra theo cỡ dép của một cửa hàng trong sáu ngày. Cỡ dép bán được nhiều nhất là:\n[Hình: Biểu đồ cột \"Số lượng bán ra\" (Hình 1): Cỡ 34: 20; Cỡ 35: 24; Cỡ 36: 34; Cỡ 37: 42; Cỡ 38: 16; Cỡ 39: 14.]",
+  "lua_chon": [
+   "Cỡ 36.",
+   "Cỡ 35.",
+   "Cỡ 37.",
+   "Cỡ 38."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-3",
+  "loai": "trac_nghiem",
+  "de": "Dùng biểu đồ cột ở hình 1 (số lượng đôi dép bán ra theo cỡ dép của một cửa hàng trong sáu ngày). Tổng số lượng dép bán ra là:\n[Hình: Biểu đồ cột \"Số lượng bán ra\" (Hình 1): Cỡ 34: 20; Cỡ 35: 24; Cỡ 36: 34; Cỡ 37: 42; Cỡ 38: 16; Cỡ 39: 14.]",
+  "lua_chon": [
+   "120.",
+   "130.",
+   "140.",
+   "150."
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-4",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8A có 24 nam và 18 nữ. Lớp phó lao động chọn một bạn để trực nhật trong một buổi học. Xác suất của biến cố “Một bạn nam trực nhật lớp trong một buổi học” là :",
+  "lua_chon": [
+   "$\\dfrac{4}{7}$.",
+   "$\\dfrac{4}{3}$.",
+   "$\\dfrac{3}{4}$.",
+   "1."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-5",
+  "loai": "dung_sai",
+  "de": "Trong hộp có 6 tấm thẻ cùng loại được đánh số lần lượt là 2; 3; 5; 6; 11; 17. Lấy ngẫu nhiên một tấm thẻ từ hộp. Xác suất của biến cố “Số ghi trên thẻ là số lẻ” là:",
+  "menh_de": [
+   "A. $\\dfrac{1}{2}$",
+   "B. $\\dfrac{2}{3}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-6",
+  "loai": "tra_loi_ngan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 3 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) lực lượng lao động (từ 15 tuổi trở lên) phân theo trình độ chuyên môn kĩ thuật (CMKT) của nước ta năm 2020. Giá trị của x là: …\n[Hình: Biểu đồ quạt tròn (Hình 3): Cao đẳng x%; Đại học trở lên 11,1%; Trung cấp 4,4%; Sơ cấp 4,7%; Không có trình độ CMKT 76,0%.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-7",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\na) Viết tập hợp M gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại.\nb) Tính xác suất của biến cố B: “Chiếc kim chỉ vào hình quạt ghi số lớn hơn 5”.\nc) Tính xác suất của biến cố C: “Chiếc kim chỉ vào hình quạt ghi số là ước của 6”.\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau ghi các số 1 đến 8 theo chiều kim đồng hồ bắt đầu từ quạt phía trên bên phải (1, 2, 3, 4, 5, 6, 7, 8); kim gắn ở tâm.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-8",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho thông tin về số li trà sữa đã bán được vào các ngày trong một tuần (từ thứ Hai đến Chủ nhật) tại tiệm Trân Châu:\n\na) Lập bảng thống kê số li trà sữa bán ra trong các ngày theo mẫu sau:\n\n| Thứ | Chủ nhật | Thứ hai | Thứ ba | Thứ tư | Thứ năm | Thứ sáu | Thứ bảy |\n|---|---|---|---|---|---|---|---|\n| Số li (li) | | | | | | | |\n\nb) Chênh lệch giữa ngày bán được nhiều nhất so với ngày ít nhất là bao nhiêu li?\nc) Tính tỉ số phần trăm của số li bán được trong ngày thứ sáu và số li bán được trong ngày thứ tư .\nd) Theo tính toán, nếu trong tuần trung bình mỗi ngày bán được trên 39 li thì việc kinh doanh sẽ có lãi. Cửa hàng trưởng thông báo: “ Trong tuần việc kinh doanh của cửa hàng có lãi”. Theo em thông báo của cửa hàng trưởng đó đúng hay sai?\n[Hình: Biểu đồ đoạn thẳng \"Số li trà sữa bán được trong tuần của tiệm Trân Châu\": Chủ nhật 50; Thứ Hai 42; Thứ Ba 35; Thứ Tư 20; Thứ Năm 35; Thứ Sáu 48; Thứ Bảy 62.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-9",
+  "loai": "tu_luan",
+  "de": "Cho $abc = 2026$. Tính giá trị của biểu thức $A = \\dfrac{2026a}{ab+2026a+2026} + \\dfrac{b}{bc+b+2026} + \\dfrac{c}{ac+c+1}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-1",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{6}{x+2}$ và $B=\\dfrac{x}{x-2}-\\dfrac{10-x}{4-x^2}+\\dfrac{3}{x+2}$ với $x\\ne 2,\\ x\\ne -2$.\na) Tính giá trị của $A$ tại $x=-6$\nb) Chứng minh rằng $B=\\dfrac{x+2}{x-2}$.\nc) Tìm các số nguyên $x$ sao cho biểu thức $Q=A.B$ có giá trị là số nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-2",
+  "loai": "tu_luan",
+  "de": "Cho hàm số (d): $y=x+2$\na. Vẽ đồ thị hàm số (d): $y=x+2$\nb. Tìm $m$ để (d’): $y=(m+3)x-5,\\ (m\\ne -3)$ song song với (d)\nc. Tìm hệ số $a, b$ của hàm số $y=ax+b\\ (a\\ne 0)$ biết đồ thị hàm số có hệ số góc bằng 5 và đi qua điểm $A(-1;3)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-3",
+  "loai": "tu_luan",
+  "de": "Một hộp có 40 thẻ cùng loại, mỗi thẻ được ghi một trong các số 1; 2; 3; 4; 5; …; 40, hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố “Số xuất hiện trên thẻ được rút ra chia hết cho 5”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-4",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê sản lượng sản xuất than ở tỉnh Quảng Ninh trong các năm 2017; 2018; 2019; 2020 người ta có biểu đồ cột dưới đây:\n(Nguồn: Báo cáo của Bộ Công thương từ năm 2017 đến năm 2020)\na) Sản lượng sản xuất than của năm 2018 chiếm bao nhiêu phần trăm so với tổng sản lượng của 4 năm 2017; 2018; 2019; 2020?\nb) Sản lượng than năm 2019 so với năm 2017 là tăng hay giảm, bao nhiêu phần trăm? (Làm tròn các kết quả đến hàng phần mười)\n[Hình: Biểu đồ cột “Sản lượng sản xuất than ở Quảng Ninh”, trục tung sản lượng (triệu tấn) 0–50, trục hoành năm: 2017: 35,5; 2018: 38; 2019: 42,9; 2020: 47,5.]",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-TM13281-3",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ biểu diễn tổng doanh thu du lịch (ước đạt) (đơn vị: tỉ đồng) của tỉnh Khánh Hoà trong các năm 2018, 2019, 2020. Tổng doanh thu du lịch trong năm 2020 giảm bao nhiêu so với năm 2019?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-TM13008-1",
+  "loai": "tu_luan",
+  "de": "Bạn Hải đi xe đạp từ nhà đến trường với vận tốc trung bình là $x$ (km/h). Khi về vẫn trên con đường đó bạn đi với vận tốc trung bình lớn hơn vận tốc lúc đi là $3$ (km/h). Biết quãng đường từ nhà đến trường dài $4$ km.\na) Hãy viết biểu thức theo $x$ biểu thị: thời gian bạn Hải đi từ nhà đến trường; thời gian bạn Hải đi từ trường về nhà; tổng thời gian khi bạn Hải đi từ nhà đến trường và từ trường về nhà.\nb) Bạn Hải đi từ nhà đến trường và từ trường về nhà hết tổng cộng bao nhiêu phút nếu vận tốc trung bình lúc đi từ nhà đến trường của Hải là $12$ (km/h)?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13008-2",
+  "loai": "tu_luan",
+  "de": "Trong một hộp đựng các viên bi giống hệt nhau, chỉ khác màu, trong đó có 8 viên bi vàng, 7 viên bi xanh và 10 viên bi đỏ.\na) Bạn Thái lấy ngẫu nhiên một viên bi trong hộp. Hãy tính xác suất của biến cố \"Thái lấy được viên bi màu đỏ\".\nb) Bạn Thái lấy ngẫu nhiên một viên bi trong hộp, ghi lại màu của viên bi lấy ra và bỏ lại viên bi vào trong hộp đó. Sau 30 lần lấy bi liên tiếp, Thái đã ghi lại được bảng sau:\n| Màu viên bi | Vàng | Xanh | Đỏ |\n|---|---|---|---|\n| Số lần lấy được | 7 | 10 | 13 |\nHãy tính xác suất thực nghiệm của biến cố \"Thái lấy được viên bi không phải màu xanh\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM12968-2",
+  "loai": "trac_nghiem",
+  "de": "Bạn lớp trưởng lớp 8A của một trường THCS thu thập được một số thông tin của học sinh lớp 8A như sau: Điểm kiểm tra môn Văn của một số bạn lớp 8A. Chiều cao (tính bằng cm) của một số bạn học sinh lớp 8A. Xếp loại học tập của một số bạn học sinh lớp 8A. Điểm kiểm tra môn Toán của một số bạn học sinh lớp 8A. Trong các dữ liệu thu thập được, đâu là dữ liệu định tính?",
+  "lua_chon": [
+   "Điểm kiểm tra môn Toán và chiều cao của một số bạn học sinh",
+   "Xếp loại học tập của một số bạn học sinh",
+   "Điểm kiểm tra môn Toán của một số bạn học sinh",
+   "Chiều cao của một số bạn học sinh."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM12968-3",
+  "loai": "tu_luan",
+  "de": "Thống kê số lớp của 4 trường THCS trong một quận năm học 2022 – 2023 được cho trong bảng sau. Tổng số lớp học của hai trường THCS C và trường THCS D nhiều hơn trường THCS A là bao nhiêu lớp?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-TM12854-1",
+  "loai": "tu_luan",
+  "de": "Một ô tô và một xe máy cùng khởi hành từ địa điểm A và đi đến địa điểm B. Xe máy đi với vận tốc là $x$ (km/h), ô tô đi với vận tốc lớn hơn vận tốc của xe máy là $20$ km/h. Biết quãng đường AB dài $80$ km. (Giả định rằng vận tốc mỗi xe là không đổi trên toàn bộ quãng đường AB).\na) Viết phân thức đại số biểu thị thời gian đi hết quãng đường AB của ô tô và xe máy.\nb) Viết biểu thức đại số biểu thị hiệu thời gian đi hết quãng đường AB của ô tô và xe máy.\nc) Biết rằng thời gian xe máy đi hết quãng đường AB là $2$ giờ. Hỏi ô tô đến B sớm hơn xe máy bao nhiêu phút?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM12848-1",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=2x-1$ có đồ thị là đường thẳng $d$.\na) Trong các điểm $A(-2;-3)$, $B(0;-1)$, $C(-1;3)$, điểm nào thuộc đồ thị của hàm số?\nb) Vẽ đồ thị hàm số trên.\nc) Gọi đường thẳng $d'$ là đồ thị của hàm bậc nhất $y=(1-m)x+2$. Xác định $m$ để đường thẳng $d$ song song với đường thẳng $d'$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM12818-1",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy từ A đến B với vận tốc $35$ km/h. Sau đó quay trở về A với vận tốc lớn hơn vận tốc lúc đi là $5$ km/h. Biết quãng đường AB dài $x$ (km).\na) Viết phân thức biểu thị theo $x$ thời gian xe máy đi từ B về A.\nb) Viết phân thức biểu thị theo $x$ tổng thời gian người đó đi từ A đến B và quay trở về A.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM12816-1",
+  "loai": "tu_luan",
+  "de": "Một người đi từ A đến B cách nhau $20$ km với vận tốc $x$ km/h. Khi từ B về A đường vắng hơn nên người đó đi với vận tốc lớn hơn vận tốc lúc đi là $5$ km/h.\na) Viết các phân thức theo $x$ biểu thị thời gian lúc đi, thời gian lúc về.\nb) Tính tổng thời gian người đó di chuyển cả đi và về, biết vận tốc khi đi là $25$ km/h.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM14056-1",
+  "loai": "trac_nghiem",
+  "de": "Nam đun nước và đo nhiệt độ của nước tại một số thời điểm sau khi bắt đầu đun thu được kết quả trong bảng. Nam đã thu thập dữ liệu trên bằng cách nào?",
+  "lua_chon": [
+   "Phỏng vấn.",
+   "Làm thí nghiệm.",
+   "Lập bảng hỏi.",
+   "Thu thập từ các nguồn có sẵn như: sách, báo, internet."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM14056-2",
+  "loai": "tu_luan",
+  "de": "Trong hộp có 12 viên bi gồm 3 viên bi màu xanh, 4 viên bi màu đỏ, 5 viên bi màu vàng. Các viên bi có hình dạng và kích thước giống hệt nhau. Chọn ngẫu nhiên một viên bi. Xác suất của biến cố \"Viên bi được chọn có màu đỏ\" bằng bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13927-1",
+  "loai": "tu_luan",
+  "de": "Một công ty kinh doanh vật liệu xây dựng có bốn kho hàng, mỗi kho hàng có 50 tấn hàng. Biểu đồ cột kép dưới đây biểu diễn số lượng vật liệu đã xuất bán và số lượng vật liệu còn tồn lại trong kho sau tuần lễ kinh doanh đầu tiên. Kế toán đã ghi nhầm số liệu của một kho trong biểu đồ cột kép. Theo em kế toán đã ghi nhầm số liệu ở kho nào?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-TM13927-2",
+  "loai": "tu_luan",
+  "de": "Một ô tô đi từ Cần Thơ đến Bạc Liêu với vận tốc trung bình là $40$ km/h. Lúc từ Bạc Liêu về Cần Thơ vẫn trên cùng tuyến đường, ô tô đi với vận tốc $60$ km/h. Vì vậy tổng thời gian cả đi và về hết tất cả $5$ giờ. Tính quãng đường mà ô tô đi từ Cần Thơ đến Bạc Liêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13927-3",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa các viên bi màu trắng và đen có kích thước và khối lượng như nhau. Mai lấy ra ngẫu nhiên một viên bi từ hộp, xem màu rồi trả lại hộp. Lặp lại thử nghiệm đó 80 lần, Mai thấy có 24 lần lấy được viên bi màu trắng. Hãy tính xác suất thực nghiệm của biến cố \"Lấy được viên bi màu đen\" sau 80 lần thử.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13676-1",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành 8 phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định. Quay đĩa tròn một lần rồi kiểm tra chiếc kim chỉ vào hình quạt ghi số nào trên đĩa tròn khi đĩa dừng lại. Số các kết quả thuận lợi của biến cố \"Chiếc kim chỉ vào hình quạt ghi số lớn hơn 3\" là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13676-2",
+  "loai": "tu_luan",
+  "de": "Một ô tô đi từ A đến B với vận tốc $45$ km/h. Khi ô tô đó đi từ B về A đã chọn một con đường khác dài hơn đường cũ là $10$ km nhưng dễ đi hơn, do đó khi về ô tô đã đi với vận tốc $50$ km/h. Tính chiều dài quãng đường từ A đến B, biết rằng thời gian ô tô đi từ B về A ít hơn thời gian ô tô đi từ A đến B là $30$ phút.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13676-3",
+  "loai": "tu_luan",
+  "de": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số nguyên dương không vượt quá 20, hai thẻ khác nhau thì ghi hai số khác nhau. Lấy ngẫu nhiên một chiếc thẻ từ trong hộp, ghi lại số thẻ lấy ra và bỏ lại thẻ đó vào hộp. Tính xác suất của biến cố \"Thẻ lấy ra ghi số là ước của 21\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13656-1",
+  "loai": "tu_luan",
+  "de": "Một đội sản xuất dự định mỗi ngày làm được $30$ chi tiết máy. Khi thực hiện mỗi ngày đội làm vượt mức so với dự định $10$ chi tiết máy, vì vậy đội không những đã hoàn thành xong trước kế hoạch $2$ ngày mà còn làm thêm được $45$ chi tiết máy. Tính số chi tiết máy mà đội phải sản xuất theo kế hoạch.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13620-1",
+  "loai": "tu_luan",
+  "de": "Một xe máy khởi hành từ A đến B với vận tốc $40$ km/h. Sau khi xe máy đi được $30$ phút, trên cùng tuyến đường đó, một ô tô khởi hành từ B về A với vận tốc $50$ km/h. Biết quãng đường AB dài $110$ km. Hỏi sau bao lâu kể từ khi ô tô khởi hành thì hai xe gặp nhau? Vị trí gặp nhau cách B bao nhiêu km?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13606-1",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình: Một người đi ô tô từ A đến B với vận tốc $35$ km/h. Lúc từ B về A người đó đi với vận tốc lớn hơn vận tốc lúc đi $7$ km/h nên thời gian về ít hơn thời gian đi là $30$ phút. Tính quãng đường AB.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13573-1",
+  "loai": "tu_luan",
+  "de": "Một người đi ô tô từ A đến B với vận tốc $60$ km/h. Sau khi đến B và nghỉ lại ở đó $30$ phút, ô tô lại đi từ B về A với vận tốc $40$ km/h. Tổng thời gian cả đi lẫn về là $8$ giờ $15$ phút (bao gồm cả thời gian nghỉ). Tính quãng đường AB.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13541-1",
+  "loai": "tu_luan",
+  "de": "Để chào mừng ngày Tết Độc lập, một cửa hàng bán quần áo đã giảm giá nhiều mặt hàng. Tổng giá niêm yết của một chiếc áo kiểu A và một chiếc áo kiểu B là $900$ nghìn đồng. Theo chương trình của cửa hàng thì chiếc áo kiểu A được giảm $25\\%$ và chiếc áo kiểu B được giảm $40\\%$. Bác Mai mua một chiếc áo kiểu A và một chiếc áo kiểu B trong chương trình giảm giá nói trên với tổng số tiền là $615$ nghìn đồng. Hỏi giá niêm yết của mỗi chiếc áo loại A và mỗi chiếc áo loại B là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13541-2",
+  "loai": "tu_luan",
+  "de": "Lấy ngẫu nhiên một chữ cái trong cụm từ \"GIANG VO LA NHA\". Hỏi có tất cả bao nhiêu kết quả có thể?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13521-1",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình: Hai công nhân được giao làm một số lượng sản phẩm bằng nhau. Trong một ngày, người thứ nhất làm được $24$ sản phẩm, người thứ hai làm được $28$ sản phẩm. Sau khi làm một số ngày như nhau, người thứ nhất còn phải làm thêm $31$ sản phẩm nữa và người thứ hai phải làm thêm $7$ sản phẩm nữa mới đủ số lượng được giao. Tính số lượng sản phẩm mỗi người được giao làm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13521-2",
+  "loai": "tu_luan",
+  "de": "Cho hình chóp tam giác đều $S.ABC$. Biết độ dài cạnh đáy là $12$ cm và chiều cao của hình chóp là $SO=10$ cm. Tính thể tích hình chóp.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13521-3",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên 2 con xúc xắc. Tính xác suất để số chấm xuất hiện trên hai con xúc xắc có tổng bằng 4.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13495-1",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột kép thường được sử dụng để:",
+  "lua_chon": [
+   "Biểu diễn dữ liệu có hai đối tượng thống kê.",
+   "Biểu diễn dữ liệu có một đối tượng thống kê.",
+   "Biểu diễn sự thay đổi của dữ liệu theo thời gian.",
+   "Biểu diễn tỉ lệ phần trăm số liệu của một đối tượng thống kê."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13495-2",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chu vi $56$ m. Nếu tăng chiều dài $4$ m và giảm chiều rộng $2$ m thì diện tích tăng $8\\ m^2$. Tìm chiều dài của hình chữ nhật?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "X-TM13415-2",
+  "loai": "tu_luan",
+  "de": "Bạn Minh muốn dùng giấy kirigami (một loại giấy nghệ thuật của Nhật Bản) để trang trí xung quanh chiếc chụp đèn có dạng hình chóp tam giác đều, độ dài cạnh đáy $18$ cm, độ dài trung đoạn là $25$ cm. Tính diện tích giấy bạn Minh cần dùng (mép dán không đáng kể).",
+  "moc": ""
+ }
+]

@@ -1,0 +1,412 @@
+[
+ {
+  "ma_cau": "T1080000004081",
+  "loai": "tu_luan",
+  "de": "Bạn Nam mang theo $100000$ đồng và đạp xe đến nhà sách để mua vở. Biết giá mỗi quyển vở là $7000$ đồng, phí gửi xe đạp là $3000$ đồng.\n1) Viết công thức biểu thị tổng số tiền $y$ (đồng) bạn Nam cần phải trả cho việc gửi xe đạp và mua $x$ quyển vở.\n2) Với số tiền trên, bạn Nam có thể mua được $15$ quyển vở hay không? Vì sao?"
+ },
+ {
+  "ma_cau": "T1080000004082",
+  "loai": "tu_luan",
+  "de": "Một trường học có kế hoạch mua bảng thông minh cho các phòng học và đang cân nhắc giữa hai nhà cung cấp $A$ và $B$ với chính sách giá như sau:\nNhà cung cấp $A$:\nNếu mua ít hơn $70$ bảng, tổng chi phí (triệu đồng) là: $C_A=7x+10$.\nNếu mua từ $70$ bảng, trung tâm được giảm $20$ triệu đồng trên tổng chi phí, khi đó: $C_A=7x-10$.\nNhà cung cấp $B$: Tổng chi phí (triệu đồng) luôn được tính theo công thức: $C_B=6{,}8x+24$.\nTrong đó $x$ ($x\\in\\mathbb{N}^*$) là số bảng thông minh mua. Biết trường học dự định mua ít nhất $55$ bảng, hỏi trường học nên chọn nhà cung cấp nào để tổng chi phí là thấp nhất?"
+ },
+ {
+  "ma_cau": "T1080000004085",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $\\dfrac{2x-1}{6}+\\dfrac{x-5}{4}=\\dfrac{3x+2}{12}-x-2$."
+ },
+ {
+  "ma_cau": "T1080000004087",
+  "loai": "tra_loi_ngan",
+  "de": "Một công ty cho thuê xe ô tô (có lái xe), cách tính phí như sau: phí cố định là $900$ nghìn đồng một ngày và $10$ nghìn đồng cho mỗi kilômét di chuyển. Bác Hà thuê $1$ chiếc xe trong hai ngày và phải trả $4{,}5$ triệu đồng. Tính quãng đường mà bác Hà đã di chuyển bằng chiếc ô tô này trong hai ngày đó."
+ },
+ {
+  "ma_cau": "T1080000004090",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $\\dfrac{x}{2}-\\dfrac{2x}{3}=\\dfrac{5}{12}$."
+ },
+ {
+  "ma_cau": "T1080000004094",
+  "loai": "tra_loi_ngan",
+  "de": "Một phân xưởng theo kế hoạch cần phải sản xuất $630$ sản phẩm trong một số ngày quy định. Do mỗi ngày xưởng đó sản xuất vượt mức $5$ sản phẩm nên phân xưởng đã hoàn thành sớm hơn thời gian quy định $3$ ngày. Hỏi theo kế hoạch, mỗi ngày phân xưởng phải sản xuất được bao nhiêu sản phẩm?"
+ },
+ {
+  "ma_cau": "T1080000004097",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $3-4x(25-2x)=8x^2+x-300$."
+ },
+ {
+  "ma_cau": "T1080000004127",
+  "loai": "trac_nghiem",
+  "de": "Trong các phương trình sau, phương trình nào là phương trình bậc nhất 1 ẩn?",
+  "lua_chon": [
+   "$1-x^2=0$",
+   "$2x-5=0$",
+   "$\\dfrac{2}{x-3}+1=0$",
+   "$x^3-x+2=0$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004128",
+  "loai": "trac_nghiem",
+  "de": "Với $m=-1$ thì phương trình $(2m^2-2)x=m+1$",
+  "lua_chon": [
+   "Vô nghiệm.",
+   "Vô số nghiệm.",
+   "Có nghiệm duy nhất là $x=m-1$.",
+   "Có 1 nghiệm là $x=\\dfrac{1}{m-1}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004145",
+  "loai": "tu_luan",
+  "de": "Tìm hai số biết tổng của chúng bằng 100, nếu tăng số thứ nhất lên 2 lần và cộng thêm số thứ hai 5 đơn vị thì số thứ nhất gấp 5 lần số thứ hai."
+ },
+ {
+  "ma_cau": "T1080000004149",
+  "loai": "tra_loi_ngan",
+  "de": "Một hình chữ nhật có chu vi bằng 100 m. Nếu tăng chiều rộng thêm 10 m và giảm chiều dài đi 10 m thì diện tích của hình chữ nhật không đổi. Tính diện tích lúc đầu của hình chữ nhật. (đơn vị: $\\text{m}^2$)"
+ },
+ {
+  "ma_cau": "T1080000004183",
+  "loai": "trac_nghiem",
+  "de": "Trong các phương trình sau, phương trình bậc nhất một ẩn là:",
+  "lua_chon": [
+   "$x+x^2=0$",
+   "$\\dfrac{1}{x}+1=0$",
+   "$1-5x=4$",
+   "$x(x-2)=0$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004184",
+  "loai": "trac_nghiem",
+  "de": "Phương trình $2x-3=12-3x$ có bao nhiêu nghiệm?",
+  "lua_chon": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004185",
+  "loai": "trac_nghiem",
+  "de": "Phương trình $2x+1=x-5$ có nghiệm là:",
+  "lua_chon": [
+   "$-6$",
+   "$-4$",
+   "$4$",
+   "$6$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004196",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)=3-2x$, có đồ thị là đường thẳng $(d)$. Khẳng định nào sau đây đúng?",
+  "lua_chon": [
+   "$f(-1)=1$",
+   "Hệ số góc của đường thẳng $(d)$ là $3$",
+   "Đường thẳng $(d)$ cắt trục $Ox$ tại điểm có hoành độ là $1{,}5$",
+   "Đường thẳng $(d)$ cắt trục $Oy$ tại điểm có tung độ là $-2$"
+  ]
+ },
+ {
+  "ma_cau": "X-TM13656-1",
+  "loai": "tu_luan",
+  "de": "Một đội sản xuất dự định mỗi ngày làm được $30$ chi tiết máy. Khi thực hiện mỗi ngày đội làm vượt mức so với dự định $10$ chi tiết máy, vì vậy đội không những đã hoàn thành xong trước kế hoạch $2$ ngày mà còn làm thêm được $45$ chi tiết máy. Tính số chi tiết máy mà đội phải sản xuất theo kế hoạch."
+ },
+ {
+  "ma_cau": "T1080000004201",
+  "loai": "trac_nghiem",
+  "de": "Cho đường thẳng $(d)$: $y=x+\\dfrac{2}{3}$ khi đó $(d)$ tạo với trục $Ox$ một góc:",
+  "lua_chon": [
+   "góc bẹt",
+   "góc tù",
+   "góc vuông",
+   "góc nhọn"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004202",
+  "loai": "trac_nghiem",
+  "de": "Điểm thuộc đồ thị của hàm số $y=0{,}5x$ là:",
+  "lua_chon": [
+   "$(3;0)$",
+   "$(0;-3)$",
+   "$(0;0)$",
+   "$(1;3)$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004204",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=f(x)=2x^2-3$. Tính $f(-1)$ và $f(1)$."
+ },
+ {
+  "ma_cau": "T1080000004205",
+  "loai": "tu_luan",
+  "de": "Tìm điều kiện của $m$ để hàm số $y=(2m-5)x-3$ là hàm số bậc nhất?"
+ },
+ {
+  "ma_cau": "T1080000004206",
+  "loai": "tra_loi_ngan",
+  "de": "Cho đường thẳng $(d)$: $y=(m-2)x-1$. Với giá trị nào của $m$ thì đường thẳng $(d)$: $y=(m-2)x-1$ song song với đường thẳng $(d_1)$: $y=-3x+7$?"
+ },
+ {
+  "ma_cau": "T1080000004345",
+  "loai": "trac_nghiem",
+  "de": "Đồ thị của hàm số $y=3x-1$ giao với trục tung tại điểm $A$ có tọa độ là",
+  "lua_chon": [
+   "$A(3;-1)$",
+   "$(0;3)$",
+   "$A(-1;0)$",
+   "$A(0;-1)$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004346",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=-2x+3$. Đồ thị của hàm số đi qua điểm nào sau đây?",
+  "lua_chon": [
+   "$(-5;4)$",
+   "$\\left(\\dfrac{1}{2};0\\right)$",
+   "$\\left(\\dfrac{3}{4};-3\\right)$",
+   "$\\left(\\dfrac{9}{2};-6\\right)$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004347",
+  "loai": "trac_nghiem",
+  "de": "Góc tạo bởi đường thẳng $y=-x+1$ với trục $Ox$ là?",
+  "lua_chon": [
+   "Góc nhọn",
+   "Góc vuông",
+   "Góc tù",
+   "Góc bẹt"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004349",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $m$ để đường thẳng $y=(m+1)x+2$ song song với đường thẳng $y=-2x$ là",
+  "lua_chon": [
+   "$m=-3$",
+   "$m=-2$",
+   "$m=2$",
+   "$m=1$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004355",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=f(x)=2x-3$. Tính $f(-2)$; $f(-1)$; $f(0)$; $f(3)$."
+ },
+ {
+  "ma_cau": "T1080000004358",
+  "loai": "tu_luan",
+  "de": "Tìm $a$, $b$ để $(d):y=ax+b$ đi qua $A(1;-2)$ và song song với $(d'):y=-2x+1$."
+ },
+ {
+  "ma_cau": "T1080000004397",
+  "loai": "trac_nghiem",
+  "de": "Cho hai đường thẳng $y=-x+3$ và $y=5x+3$. Hai đường thẳng đã cho",
+  "lua_chon": [
+   "Song song nhau",
+   "Cắt nhau tại điểm có hoành độ là $3$",
+   "Cắt nhau tại điểm có tung độ là $3$",
+   "Trùng nhau"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004419",
+  "loai": "trac_nghiem",
+  "de": "Cho hai đường thẳng $y=-2x+3$ và $y=-2x-5$. Khẳng định nào sau đây là đúng:",
+  "lua_chon": [
+   "Hai đường thẳng đã cho song song",
+   "Hai đường thẳng đã cho cắt nhau",
+   "Hai đường thẳng đã cho trùng nhau",
+   "Hai đường thẳng đã cho song song hoặc trùng nhau."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004425",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $2(x-4)+5(x-1)=-3x+7$"
+ },
+ {
+  "ma_cau": "T1080000004427",
+  "loai": "tu_luan",
+  "de": "Năm nay, tuổi của bố gấp $4$ lần tuổi của Hoàng. Nếu $5$ năm nữa thì tuổi của bố Hoàng chỉ còn gấp $3$ lần tuổi của Hoàng. Hỏi năm nay Hoàng bao nhiêu tuổi?"
+ },
+ {
+  "ma_cau": "T1080000004442",
+  "loai": "tu_luan",
+  "de": "Một khu vườn hình chữ nhật có chu vi là $450m$. Nếu giảm chiều dài đi $\\dfrac{1}{5}$ chiều dài cũ và tăng chiều rộng thêm $\\dfrac{1}{4}$ chiều rộng cũ thì chu vi hình chữ nhật không đổi. Tính chiều dài và chiều rộng khu vườn."
+ },
+ {
+  "ma_cau": "T1080000004444",
+  "loai": "tu_luan",
+  "de": "Một ca nô xuôi dòng từ bến $A$ đến bến $B$ mất $4$ giờ và ngược dòng từ bến $B$ về bến $A$ mất $5$ giờ. Tính khoảng cách giữa hai bến $A$ và $B$, biết vận tốc của dòng nước là $10km/h$."
+ },
+ {
+  "ma_cau": "T1080000004445",
+  "loai": "tu_luan",
+  "de": "Nhân dịp khai trương, một siêu thị điện máy đã giảm giá nhiều mặt hàng để thu hút khách hàng. Tổng giá niêm yết của một chiếc ti vi loại $A$ và một chiếc tủ lạnh loại $B$ là $36,8$ triệu đồng. Trong dịp này, ti vi loại $A$ được giảm $30\\%$ và tủ lạnh loại $B$ được giảm $25\\%$ nên bác Cường đã mua một chiếc ti vi và một chiếc tủ lạnh nói trên với tổng số tiền là $26,805$ triệu đồng. Hỏi giá niêm yết của mỗi chiếc ti vi loại $A$ và mỗi chiếc tủ lạnh loại $B$ là bao nhiêu?"
+ },
+ {
+  "ma_cau": "T1080000004459",
+  "loai": "tu_luan",
+  "de": "Kiểm tra xem $x=3$ có là nghiệm của mỗi phương trình bậc nhất sau hay không?\na) $-3x+9=0$\nb) $8x-16=0$\nc) $x+3=0$"
+ },
+ {
+  "ma_cau": "T1080000004475",
+  "loai": "tu_luan",
+  "de": "Một người đi xe ô tô từ $A$ đến $B$ với vận tốc $60km/h$. Đến $B$ người đó làm việc trong $1,5$ giờ rồi quay về $A$ với vận tốc $45km/h$, biết thời gian tổng cộng hết $6$ giờ $24$ phút. Tính quãng đường $AB$."
+ },
+ {
+  "ma_cau": "T1080000004496",
+  "loai": "tu_luan",
+  "de": "Một người đi xe đạp từ $A$ đến $B$ với vận tốc trung bình $12km/h$. Lúc từ $B$ về $A$ người đó đi với vận tốc trung bình $10km/h$. Vì thế, thời gian về nhiều hơn thời gian đi $30$ phút. Tính quãng đường $AB$?"
+ },
+ {
+  "ma_cau": "T1080000004499",
+  "loai": "tu_luan",
+  "de": "Hai người đi bộ khởi hành ở hai địa điểm cách nhau $4,18km$, đi ngược chiều để gặp nhau. Người thứ nhất mỗi giờ đi được $5,7km$, còn người thứ hai mỗi giờ đi được $6,3km$, nhưng xuất phát sau người thứ nhất $4$ phút. Hỏi người thứ hai đi trong bao lâu thì gặp người thứ nhất?"
+ },
+ {
+  "ma_cau": "T1080000004500",
+  "loai": "tu_luan",
+  "de": "Một ca nô xuôi dòng từ $A$ đến $B$ mất $4$ giờ và ngược dòng từ $B$ về $A$ mất $5$ giờ. Tính khoảng cách $AB$ biết vận tốc dòng nước là $2km/h$."
+ },
+ {
+  "ma_cau": "T1080000004612",
+  "loai": "tu_luan",
+  "de": "Hai xe khởi hành cùng một lúc từ hai địa điểm $A$ và $B$ cách nhau $70km$ và sau $1$ giờ thì gặp nhau. Biết xe đi từ $A$ có vận tốc lớn hơn xe đi từ $B$ là $10km/h$, tính vận tốc mỗi xe?"
+ },
+ {
+  "ma_cau": "T1080000004663",
+  "loai": "tu_luan",
+  "de": "Bác Hà đầu tư $300$ triệu đồng vào hai khoản: mua trái phiếu doanh nghiệp với lãi suất $8\\%$/năm và gửi tiết kiệm ngân hàng với lãi suất $6\\%$/năm. Sau một năm, tổng số tiền lãi bác Hà nhận được là $22$ triệu đồng. Hỏi bác Hà đã đầu tư vào mỗi khoản bao nhiêu tiền?"
+ },
+ {
+  "ma_cau": "T1080000004686",
+  "loai": "tu_luan",
+  "de": "Tìm $a$, $b$ để $(d): y=ax+b$ đi qua $A(1;-8)$ và song song với $(d'): y=-3x+9$."
+ },
+ {
+  "ma_cau": "T1080000004998",
+  "loai": "trac_nghiem",
+  "de": "Hàm số nào sau đây là hàm số bậc nhất?",
+  "lua_chon": [
+   "$y=x^2+3$.",
+   "$y=-2$.",
+   "$y=4x-5$.",
+   "$y=0x+5$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005007",
+  "loai": "trac_nghiem",
+  "de": "Một hình lập phương có độ dài cạnh là $x$ (cm) và thể tích là $V$ ($cm^3$). Chọn khẳng định đúng.",
+  "lua_chon": [
+   "$V=x^2$, $V$ là hàm số của biến số $x$.",
+   "$V=x^2$, $V$ không là hàm số của biến số $x$.",
+   "$V=x^3$, $V$ là hàm số của biến số $x$.",
+   "$V=x^3$, $V$ không là hàm số của biến số $x$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005018",
+  "loai": "trac_nghiem",
+  "de": "Giá trị $x=-4$ là nghiệm của phương trình nào dưới đây?",
+  "lua_chon": [
+   "$-\\dfrac{5}{2}x=-10$",
+   "$-\\dfrac{5}{2}x+1=11$.",
+   "$3x-8=0$.",
+   "$3x-1=x+7$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005080",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình\nĐầu năm học mới, thư viện nhà trường mua thêm $40$ quyển sách cùng loại bao gồm sách giáo khoa và sách tham khảo hết tổng cộng $810$ nghìn đồng. Biết giá mỗi quyển sách giáo khoa là $18$ nghìn đồng, giá mỗi quyển sách tham khảo là $24$ nghìn đồng. Tính số quyển sách giáo khoa và sách tham khảo thư viện đã mua."
+ },
+ {
+  "ma_cau": "T1080000002907",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=x+3$ có đồ thị là đường thẳng $(d)$.\nVẽ đồ thị hàm số trên.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đồ thị của hàm số bậc nhất là một đường thẳng nên chỉ cần xác định hai điểm phân biệt thuộc đồ thị rồi vẽ đường thẳng đi qua hai điểm đó.\n\n**Bước 1.** Nhận ra $y=x+3$ là hàm số bậc nhất nên đồ thị là một đường thẳng.\n\n**Bước 2.** Chọn hai giá trị của biến dễ tính, thường là giao điểm của đường thẳng với hai trục tọa độ.\n\n**Bước 3.** Lập bảng giá trị để tìm hai điểm rồi đánh dấu chúng trên mặt phẳng tọa độ $Oxy$.\n\n**Bước 4.** Vẽ đường thẳng đi qua hai điểm đã đánh dấu và ghi tên đường thẳng $(d)$.\n\n**Chú ý:** hệ trục phải có chiều mũi tên, gốc $O$ và đơn vị chia đều trên mỗi trục.\n\n**Phần 2. Trình bày**\n\nHàm số $y=x+3$ là hàm số bậc nhất nên đồ thị của nó là một đường thẳng.\n\nCho $x=0$ thì $y=3$, ta được điểm $(0;3)$.\n\nCho $y=0$ thì $x=-3$, ta được điểm $(-3;0)$.\n\n$\\begin{array}{|c|c|c|}\\hline x & 0 & -3 \\\\ \\hline y=x+3 & 3 & 0 \\\\ \\hline\\end{array}$\n\nV"
+ },
+ {
+  "ma_cau": "T1080000002920",
+  "loai": "tu_luan",
+  "de": "Vẽ đồ thị của hàm số $y=x+2$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đồ thị của hàm số bậc nhất là một đường thẳng nên chỉ cần hai điểm phân biệt thuộc đồ thị rồi vẽ đường thẳng đi qua chúng.\n\n**Bước 1.** Nhận ra $y=x+2$ là hàm số bậc nhất nên đồ thị là một đường thẳng.\n\n**Bước 2.** Chọn hai điểm dễ tính nhất, thường là giao điểm với trục tung và trục hoành.\n\n**Bước 3.** Đánh dấu hai điểm trên mặt phẳng tọa độ $Oxy$ rồi vẽ đường thẳng đi qua hai điểm đó.\n\n**Chú ý:** nhớ vẽ hệ trục có mũi tên, ghi gốc $O$ và chia đơn vị đều trên mỗi trục.\n\n**Phần 2. Trình bày**\n\nHàm số $y=x+2$ là hàm số bậc nhất nên đồ thị của nó là một đường thẳng.\n\nCho $x=0$ thì $y=2$, ta được điểm $(0;2)$.\n\nCho $y=0$ thì $x=-2$, ta được điểm $(-2;0)$.\n\n$\\begin{array}{|c|c|c|}\\hline x & 0 & -2 \\\\ \\hline y=x+2 & 2 & 0 \\\\ \\hline\\end{array}$\n\nVẽ hệ trục tọa độ $Oxy$, đánh dấu hai điểm $(0;2)$ và $(-2;0)$ rồi vẽ đường thẳng đi qua hai điểm đó.\n\nĐường thẳn"
+ },
+ {
+  "ma_cau": "T1080000003153",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $m$ để phương trình $\\dfrac{1}{2}x+m=0$ có nghiệm $x=-4$ là",
+  "lua_chon": [
+   "$m=-4$.",
+   "$m=4$.",
+   "$m=-2$.",
+   "$m=2$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003232",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình:\nÔng Hùng có $300$ triệu đồng chia làm hai khoản để gửi tiết kiệm với kì hạn $1$ năm tại hai ngân hàng khác nhau. Lãi suất của ngân hàng $A$ là $6\\%$ một năm, lãi suất của ngân hàng $B$ là $5{,}8\\%$ một năm. Sau $1$ năm ông Hùng rút hết cả hai khoản và nhận được $17{,}72$ triệu tiền lãi. Hỏi ông Hùng gửi bao nhiêu tiền tại ngân hàng $A$ và bao nhiêu tiền tại ngân hàng $B$?"
+ },
+ {
+  "ma_cau": "T1080000003395",
+  "loai": "tu_luan",
+  "de": "Tìm hàm số bậc nhất $y=ax+b$ ($a\\neq0$) trong trường hợp sau: đồ thị hàm số đi qua điểm $M(1;3)$ và có hệ số góc bằng $-2$."
+ },
+ {
+  "ma_cau": "T1080000003438",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị hàm số đi qua $A(-1;2)$, $B(2;-3)$."
+ },
+ {
+  "ma_cau": "T1080000003439",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị hàm số có hệ số góc là $2$ và cắt trục tung tại điểm có tung độ là $2$."
+ },
+ {
+  "ma_cau": "T1080000003440",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị hàm số đi qua gốc tọa độ và điểm $A(-1;3)$."
+ },
+ {
+  "ma_cau": "T1080000003451",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2-m)x+m+1$ ($m$ là tham số, $m\\neq 2$) có đồ thị là đường thẳng $d$. Tìm $m$ để $d$ cùng với các trục tọa độ $Ox$, $Oy$ tạo thành một tam giác có diện tích bằng $2$."
+ },
+ {
+  "ma_cau": "T1080000003472",
+  "loai": "tu_luan",
+  "de": "Hai tổ sản xuất phải dệt $140$ áo len. Trong thực tế, tổ $1$ đã vượt mức $10\\%$ so với kế hoạch của mình, tổ $2$ vượt mức $5\\%$ kế hoạch nên cả hai tổ dệt được $150$ áo len. Hỏi theo kế hoạch, mỗi tổ phải dệt bao nhiêu áo len?"
+ },
+ {
+  "ma_cau": "T1080000003473",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch hai tổ sản xuất $600$ sản phẩm trong một thời gian nhất định. Do áp dụng kĩ thuật mới nên tổ I đã sản xuất vượt mức kế hoạch $18\\%$ và tổ II vượt mức $21\\%$. Vì vậy, trong thời gian quy định họ đã hoàn thành vượt mức $120$ sản phẩm. Hỏi số sản phẩm được giao của mỗi tổ là bao nhiêu?"
+ },
+ {
+  "ma_cau": "T1080000003539",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $mx+(2-3m)y+m-1=0$ $(d)$. Tìm $m$ để đường thẳng $(d)$ cắt các trục tọa độ $Ox$, $Oy$ lần lượt tại $A$, $B$ sao cho tam giác $OAB$ cân."
+ },
+ {
+  "ma_cau": "T1080000003609",
+  "loai": "tu_luan",
+  "de": "Hai đội máy cày cùng cày trên một cánh đồng hết $12$ ngày, nếu đội $1$ làm một mình $8$ ngày rồi nghỉ, đội $2$ làm tiếp một mình thì $15$ ngày nữa là cày xong. Hỏi nếu mỗi đội cày trên cánh đồng đó thì hết bao nhiêu ngày?"
+ },
+ {
+  "ma_cau": "T1080000003791",
+  "loai": "tu_luan",
+  "de": "Biểu diễn các điểm sau trên cùng một mặt phẳng toạ độ $Oxy$: $A(-2;1)$; $B(-3;0)$; $C(0;4)$; $D(1;-3)$."
+ }
+]

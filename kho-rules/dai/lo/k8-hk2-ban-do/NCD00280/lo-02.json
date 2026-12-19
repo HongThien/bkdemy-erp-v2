@@ -1,0 +1,381 @@
+[
+ {
+  "ma_cau": "T18T000000404",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x+2}{x-2}-\\dfrac{1}{x}=\\dfrac{2}{x(x-2)}$.",
+  "dap_an": "$S=\\{-1\\}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Mẫu vế phải $x(x-2)$ là mẫu chung của hai phân thức vế trái, nên quy đồng và khử mẫu được ngay; sau đó ra phương trình bậc hai đưa về dạng tích.\n\n**Bước 1.** Đặt điều kiện $x\\ne0$ và $x\\ne2$ vì hai giá trị này làm mẫu bằng $0$.\n\n**Bước 2.** Quy đồng, khử mẫu và thu gọn để được phương trình bậc hai có hạng tử tự do triệt tiêu.\n\n**Bước 3.** Đặt nhân tử chung đưa về phương trình tích, giải rồi loại nghiệm vi phạm điều kiện.\n\n**Phần 2. Trình bày**\n\nĐKXĐ: $x\\ne0$ và $x\\ne2$.\n\n$\\dfrac{x+2}{x-2}-\\dfrac{1}{x}=\\dfrac{2}{x(x-2)}$\n\n$\\Rightarrow x(x+2)-(x-2)=2$\n\n$\\Leftrightarrow x^2+x=0$\n\n$\\Leftrightarrow x(x+1)=0$\n\n$\\Leftrightarrow x=0$ hoặc $x=-1$\n\n$x=0$ không thỏa ĐKXĐ (loại); $x=-1$ thỏa ĐKXĐ (nhận).\n\nVậy $S=\\{-1\\}$."
+ },
+ {
+  "ma_cau": "T1080000003594",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^2-3x+4-\\dfrac{3}{x}+\\dfrac{1}{x^2}=0$."
+ },
+ {
+  "ma_cau": "T1080000003611",
+  "loai": "tu_luan",
+  "de": "Cho hai số thực dương phân biệt $a$, $b$. Chứng minh rằng: $\\dfrac{a}{b^2}+\\dfrac{b}{a^2}+\\dfrac{16}{a+b}\\ge5\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)$."
+ },
+ {
+  "ma_cau": "T1080000003612",
+  "loai": "tu_luan",
+  "de": "Cho $3$ số thực $a$, $b$, $c$ khác $0$ thỏa mãn $\\dfrac{bc}{a}+\\dfrac{ac}{b}+\\dfrac{ab}{c}=a+b+c$. Tính giá trị của biểu thức:\n$A=\\dfrac{a^2+b^2}{(a+c)(b+c)}+\\dfrac{b^2+c^2}{(b+a)(c+a)}+\\dfrac{c^2+a^2}{(c+b)(a+b)}$."
+ },
+ {
+  "ma_cau": "T1080000003619",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{x^2-3}{x^2-9}+\\dfrac{1}{x-3}\\right):\\dfrac{x}{x+3}$ ($x\\ne\\pm3$).\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=4$.\nc) Tìm $x$ sao cho $A=3$."
+ },
+ {
+  "ma_cau": "T1080000003620",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\left(\\dfrac{x^2-2}{x^2+2x}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$ với $x\\ne0$; $x\\ne-2$; $x\\ne-1$.\na) Rút gọn biểu thức $P$.\nb) Tìm $x$ để $P=\\dfrac{5}{2}$.\nc) Tìm giá trị nguyên của $x$ để biểu thức $P$ có giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000003621",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{a+2}{a+1}-\\dfrac{a-2}{a-1}\\right)\\cdot\\dfrac{a+1}{a}$ và $B=\\dfrac{3}{a^2-1}$ với $a\\ne0$; $a\\ne1$; $a\\ne-1$.\na) Rút gọn biểu thức $A$.\nb) Tìm $a$ để $B=1$.\nc) Tìm giá trị của $a$ để $A=2\\cdot B$."
+ },
+ {
+  "ma_cau": "T1080000003622",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{3}{2x+4}+\\dfrac{x}{x-2}+\\dfrac{2x^2+3}{x^2-4}$; $B=\\dfrac{2x-1}{4x-8}$ với $x\\ne\\pm2$; $x\\ne\\dfrac{1}{2}$.\na) Rút gọn biểu thức $A$.\nb) Cho $P=A:B$. Tính giá trị biểu thức $P$ biết $|x-1|=3$.\nc) Tìm $x$ để $|P|=1$."
+ },
+ {
+  "ma_cau": "T1080000003623",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{4}{x+2}+\\dfrac{3}{x-2}+\\dfrac{-5x-2}{x^2-4}$ và $B=\\dfrac{x+4}{x+2}$ với $x\\ne\\pm2$; $x\\ne\\dfrac{1}{2}$.\na) Tính giá trị biểu thức $B$ biết $x=-6$.\nb) Rút gọn biểu thức $A$.\nc) Cho $C=A:B$. Tìm $x$ để $C\\left(x^2-16\\right)=5x+7$."
+ },
+ {
+  "ma_cau": "T1080000003624",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $B=\\dfrac{x}{x+3}+\\dfrac{2x}{x-3}-\\dfrac{9-3x^2}{9-x^2}$ với $x\\ne\\pm3$.\na) Rút gọn biểu thức $B$.\nb) Tính giá trị biểu thức $B$ khi $x$ thỏa mãn $|2x+1|=5$.\nc) Tìm $x$ để $B\\cdot(x+10)-6=0$."
+ },
+ {
+  "ma_cau": "T1080000003625",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+1}{x-2}+\\dfrac{x-1}{x+2}+\\dfrac{x^2+4x}{4-x^2}$ với $x\\ne\\pm2$.\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=4$.\nc) Tìm $x$ để $A\\cdot(x+2)+5x+3=7$."
+ },
+ {
+  "ma_cau": "T1080000003626",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x^2+6x+5}{3x+2}$ và $B=\\dfrac{1}{3x-2}-\\dfrac{1}{3x+2}+\\dfrac{3x-6}{9x^2-4}$ với $x\\ne\\pm\\dfrac{2}{3}$.\na) Tính giá trị của biểu thức $A$ khi $x=1$.\nb) Chứng minh $B=\\dfrac{1}{3x+2}$.\nc) Tìm $x$ để $B=\\dfrac{-1}{7}$.\nd) Tìm giá trị nhỏ nhất của biểu thức $P=A:B$."
+ },
+ {
+  "ma_cau": "T1080000003627",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{4}{x-5}+\\dfrac{3x-1}{x^2-25}-\\dfrac{1}{x+5}$; $B=\\dfrac{x^2+5x}{x+4}$ với $x\\ne-4$; $x\\ne-5$; $x\\ne5$.\na) Tính giá trị biểu thức $B$ tại $x=1$.\nb) Chứng minh $A=\\dfrac{6x+24}{x^2-25}$.\nc) Cho $P=A\\cdot B$. Tìm $x$ để $P=\\dfrac{3}{4}$."
+ },
+ {
+  "ma_cau": "T1080000003681",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $A=\\dfrac{6}{4x^2+4x+3}$."
+ },
+ {
+  "ma_cau": "T1080000003682",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $B=\\dfrac{x^2-4x+1}{x^2}$ (điều kiện $x\\ne0$)."
+ },
+ {
+  "ma_cau": "T1080000003683",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $C=\\dfrac{x^2-3x+3}{x^2-2x+1}$ ($x\\ne1$)."
+ },
+ {
+  "ma_cau": "T1080000003684",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $D=x+\\dfrac{1}{x}$ với $x\\ge4$."
+ },
+ {
+  "ma_cau": "T1080000003686",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $Q=\\dfrac{12x+34}{x^2+2}$."
+ },
+ {
+  "ma_cau": "T1080000003687",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\left(x+\\dfrac{1}{x}\\right)^2+2\\left(x+\\dfrac{1}{x}\\right)-8=0$."
+ },
+ {
+  "ma_cau": "T1080000003834",
+  "loai": "tu_luan",
+  "de": "Với giá trị nào của $a$ thì phương trình sau có nghiệm duy nhất\n$x-ax^2-\\dfrac{1}{1-x^2}+a=\\dfrac{x^2}{x^2-1}$"
+ },
+ {
+  "ma_cau": "T1080000003758",
+  "loai": "tu_luan",
+  "de": "Cho $x+y+z=1$ và biểu thức $P=\\dfrac{(x+y)^2}{xy+z}\\cdot\\dfrac{(y+z)^2}{yz+x}\\cdot\\dfrac{(z+x)^2}{zx+y}$. Chứng minh rằng giá trị biểu thức $P$ không phụ thuộc vào giá trị của biến."
+ },
+ {
+  "ma_cau": "T1080000003759",
+  "loai": "tu_luan",
+  "de": "Cho $a$, $b$, $c$ đôi một khác nhau và $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}=0$. Tính giá trị biểu thức $P=\\dfrac{a^2}{a^2+2bc}+\\dfrac{b^2}{b^2+2ac}+\\dfrac{c^2}{c^2+2ab}$."
+ },
+ {
+  "ma_cau": "T1080000004405",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\dfrac{x^2+2x}{2x+10}+\\dfrac{x-5}{x}+\\dfrac{50-5x}{2x(x+5)}$.\na) Tìm điều kiện xác định của $P$.\nb) Rút gọn biểu thức $P$.\nc) Tìm giá trị của $x$ để $P=0$; $P=\\dfrac{1}{4}$.\nd) Tìm giá trị của $x$ để $P>0$; $P<0$."
+ },
+ {
+  "ma_cau": "T1080000004700",
+  "loai": "tu_luan",
+  "de": "Hôm qua, Thanh long được bán với giá $a$ đồng mỗi kilôgam. Hôm nay, người ta đã giảm giá $1000$ đồng cho mỗi kilôgam Thanh long.\na) Với số tiền $b$ đồng thì hôm nay mua được bao nhiêu kilôgam Thanh long?\nb) Với cùng số tiền $b$ đồng thì hôm nay mua được nhiều hơn bao nhiêu kilôgam thanh long so với hôm qua?"
+ },
+ {
+  "ma_cau": "T1080000004701",
+  "loai": "tu_luan",
+  "de": "Một tàu tuần tra chạy ngược dòng $120$ km, sau đó chạy xuôi dòng $96$ km trên cùng một dòng sông có vận tốc dòng nước là $3$ km/h. Gọi vận tốc của tàu tuần tra khi nước yên lặng là $x$ ($x>2$), biết thời gian xuôi dòng ít hơn thời gian ngược dòng là $60$ phút. Viết phân thức biểu thị theo $x$\na) Thời gian xuôi dòng\nb) Thời gian ngược dòng.\nc) Thời gian tàu chạy xuôi dòng ít hơn thời gian ngược dòng."
+ },
+ {
+  "ma_cau": "T1080000004702",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ với vận tốc $35$ km/h. Khi đến $B$ người đó nghỉ $10$ phút rồi quay trở về $A$ với vận tốc lớn hơn vận tốc lúc đi là $5$ km/h. Biết quãng đường $AB$ dài $x$ (km).\na) Hãy viết các phân thức biểu thị theo $x$ thời gian đi từ $A$ đến $B$, thời gian đi từ $B$ về $A$ và tổng thời gian người đó đã đi.\nb) Tính tổng thời gian xe máy chạy khi quãng đường $AB$ dài $140$ km."
+ },
+ {
+  "ma_cau": "T1080000004703",
+  "loai": "tu_luan",
+  "de": "Hằng ngày bạn Hoa đi học bằng xe đạp, quãng đường từ nhà đến trường dài $4$ km. Hôm nay, xe đạp hỏng nên Hoa nhờ bố chở đi đến trường bằng xe máy với vận tốc lớn hơn vận tốc khi đi xe đạp là $20$ km/h. Gọi vận tốc của bạn Hoa khi đi xe đạp từ nhà tới trường là $x$ (km/h). Viết phân thức biểu thị theo $x$ :\na) Thời gian Hoa đi xe đạp từ nhà đến trường.\nb) Thời gian bố chở Hoa đi học bằng xe máy từ nhà đến trường.\nc) Nếu hàng ngày, Hoa đi xe đạp với vận tốc $16$ km/h thì ngày hôm nay Hoa đi từ nhà đến trường mất bao nhiêu thời gian?"
+ },
+ {
+  "ma_cau": "T1080000004704",
+  "loai": "tu_luan",
+  "de": "Một xí nghiệp dự định sản xuất $360$ chiếc áo trong một số ngày nhất định. Nhờ cải tiến kỹ thuật, xí nghiệp may được mỗi ngày nhiều hơn kế hoạch $20$ chiếc áo nên đã hoàn thành trước thời hạn $3$ ngày và còn may thêm được $20$ chiếc nữa. Gọi $x$ là số chiếc áo mà xí nghiệp phải may mỗi ngày theo kế hoạch ($x\\in\\mathbb{N}^*$; $x>20$). Viết phân thức biểu thị theo $x$\na) Thời gian xí nghiệp phải hoàn thành công việc theo dự định.\nb) Thời gian xí nghiệp phải hoàn thành công việc theo thực tế.\nc) Thời gian xí nghiệp phải hoàn thành công việc theo thực tế ít hơn thời gian xí nghiệp phải hoàn thành công việc theo dự định."
+ },
+ {
+  "ma_cau": "T1080000004705",
+  "loai": "tu_luan",
+  "de": "Một đơn vị vận tải theo kế hoạch cần vận chuyển $140$ tấn hàng trong thời gian $x$ ngày. Khi thực hiện, đơn vị đã hoàn thành sớm hơn thời gian quy định $1$ ngày và còn chở thêm được $10$ tấn hàng nữa. Viết biểu thức biểu thị theo $x$ :\na) Số tấn hàng đơn vị phải vận chuyển trong một ngày theo kế hoạch.\nb) Số tấn hàng đơn vị vận chuyển được trong một ngày trên thực tế\nc) Tính tỉ số của số hàng đơn vị chuyển trong một ngày trên thực tế và số hàng đơn vị chuyển trong một ngày theo kế hoạch."
+ },
+ {
+  "ma_cau": "T1080000004219",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức:\n$\\dfrac{3x(1-x)}{2(x-1)}$"
+ },
+ {
+  "ma_cau": "T1080000004220",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức:\n$\\dfrac{3(x-y)(x-z)^2}{6(x-y)(x-z)}$"
+ },
+ {
+  "ma_cau": "T1080000004221",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức:\n$\\dfrac{x^2-16}{4x-x^2}$ ($x\\ne0$, $x\\ne4$)"
+ },
+ {
+  "ma_cau": "T1080000004222",
+  "loai": "tu_luan",
+  "de": "Rút gọn, rồi tính giá trị phân thức sau:\n$A=\\dfrac{(2x^2+2x)(x-2)^2}{(x^3-4x)(x+1)}$ với $x=\\dfrac{1}{2}$"
+ },
+ {
+  "ma_cau": "T1080000004223",
+  "loai": "tu_luan",
+  "de": "Rút gọn, rồi tính giá trị phân thức sau:\n$B=\\dfrac{x^3-x^2y+xy^2}{x^3+y^3}$ với $x=-5$, $y=10$"
+ },
+ {
+  "ma_cau": "T1080000004224",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{1}{1-x}+\\dfrac{2x}{x^2-1}$"
+ },
+ {
+  "ma_cau": "T1080000002425",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{3}{2x+6}-\\dfrac{x-6}{2x^2+6x}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích hai mẫu thức thành nhân tử để tìm mẫu thức chung, quy đồng rồi trừ; dấu trừ làm đổi dấu cả tử thức thứ hai.\n\n**Bước 1.** Phân tích từng mẫu thức thành nhân tử: $2x+6=2(x+3)$ và $2x^2+6x=2x(x+3)$.\n\n**Bước 2.** Nhận thấy mẫu thứ hai chia hết cho mẫu thứ nhất nên mẫu thức chung là $2x(x+3)$.\n\n**Bước 3.** Quy đồng phân thức thứ nhất, viết hiệu hai tử thức trong ngoặc để không quên đổi dấu.\n\n**Bước 4.** Thu gọn tử thức rồi rút gọn phân thức.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{3}{2x+6}-\\dfrac{x-6}{2x^2+6x}=\\dfrac{3}{2(x+3)}-\\dfrac{x-6}{2x(x+3)}$\n\n$=\\dfrac{3x}{2x(x+3)}-\\dfrac{x-6}{2x(x+3)}$\n\n$=\\dfrac{3x-(x-6)}{2x(x+3)}$\n\n$=\\dfrac{2x+6}{2x(x+3)}$\n\n$=\\dfrac{2(x+3)}{2x(x+3)}$\n\n$=\\dfrac{1}{x}$"
+ },
+ {
+  "ma_cau": "T1080000004225",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{1}{xy-x^2}-\\dfrac{1}{y^2-xy}$"
+ },
+ {
+  "ma_cau": "T1080000004226",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{5x+10}{4x-8}\\cdot\\dfrac{4-2x}{x+2}$"
+ },
+ {
+  "ma_cau": "T1080000004227",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{1-4x^2}{x^2+4x}:\\dfrac{2-4x}{3x}$"
+ },
+ {
+  "ma_cau": "T1080000004228",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{5x-15}{4x+4}:\\dfrac{x^2-9}{x^2+2x+1}$"
+ },
+ {
+  "ma_cau": "T1080000004229",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{2x}{x^2+2xy}+\\dfrac{y}{xy-2y^2}+\\dfrac{4}{x^2-4y^2}$"
+ },
+ {
+  "ma_cau": "T1080000004230",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\left(\\dfrac{3x}{1-3x}+\\dfrac{2x}{3x+1}\\right):\\dfrac{6x^2+10x}{1-6x+9x^2}$"
+ },
+ {
+  "ma_cau": "T1080000004231",
+  "loai": "tu_luan",
+  "de": "Cho phân thức: $A=\\dfrac{2x-1}{x^2-x}$\na) Tìm điều kiện để giá trị của phân thức $A$ được xác định.\nb) Tính giá trị của phân thức khi $x=0$ và khi $x=3$."
+ },
+ {
+  "ma_cau": "T1080000004232",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{3}{x+3}+\\dfrac{1}{x-3}-\\dfrac{18}{9-x^2}$ với ($x\\ne-3$, $x\\ne3$)\na) Rút gọn $A$.\nb) Tìm $x$ để $A=4$.\nc) Tìm giá trị nguyên của $x$ để $A$ nhận giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000004233",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$\na) Tìm điều kiện của $x$ để $A$ có nghĩa.\nb) Rút gọn $A$.\nc) Tìm $x$ để $A=-\\dfrac{3}{4}$.\nd) Tính giá trị của biểu thức $A$ khi $x^2-9=0$.\ne) Tìm giá trị nguyên của $x$ để biểu thức $A$ có giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000004234",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x}{2x-4}-\\dfrac{x-2}{2x+4}+\\dfrac{8}{x^2-4}$\na) Tìm điều kiện xác định và rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=-4$.\nc) Tìm giá trị nguyên của $x$ để biểu thức $A$ có giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000004235",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x}{x-3}-\\dfrac{x+1}{x+3}+\\dfrac{3x-3}{9-x^2}$ và $B=\\dfrac{x+1}{x-3}$ (với $x\\ne\\pm3$)\na) Tính giá trị của $B$ biết $|x-4|=1$.\nb) Rút gọn biểu thức $A$.\nc) Tìm $x$ để $M=5$, biết $M=B:A$.\nd) Tìm giá trị nguyên của $x$ để $N$ có giá trị nguyên, biết $N=B-A$."
+ },
+ {
+  "ma_cau": "T1080000004236",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $P=\\dfrac{x+3}{x-2}$ và $Q=\\dfrac{x-1}{x+2}+\\dfrac{5x-2}{x^2-4}$ với $x>0$; $x\\ne\\pm2$\na) Tính giá trị của biểu thức $P$ khi $x=-3$.\nb) Chứng minh: $Q=\\dfrac{x}{x-2}$.\nc) Tìm giá trị nguyên của $x$ để biểu thức $\\dfrac{Q}{P}$ có giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000002187",
+  "loai": "tu_luan",
+  "de": "Công ty da giày Hải Phòng nhận sản xuất $10000$ đôi giày cho một đối tác nước ngoài với thời hạn là $x$ ngày. Do cải tiến kĩ thuật, công ty không những hoàn thành trước kế hoạch đề ra một ngày mà còn sản xuất thêm được $200$ đôi giày.\na) Hãy biểu diễn qua $x$:\ni) Số lượng đôi giày công ty phải sản xuất trong một ngày theo kế hoạch.\nii) Số lượng đôi giày thực tế công ty đã sản xuất được trong một ngày.\niii) Số lượng đôi giày làm thêm trong một ngày.\nb) Tính số lượng đôi giày mà công ty làm thêm trong một ngày với $x=25$.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số giày mỗi ngày bằng tổng số giày chia cho số ngày làm; thực tế thì cả tổng số giày và số ngày đều thay đổi.\n\n**Bước 1.** Ý i: lấy tổng số giày theo kế hoạch chia cho số ngày theo kế hoạch.\n\n**Bước 2.** Ý ii: tìm tổng số giày thực tế và số ngày làm thực tế (ít hơn kế hoạch một ngày) rồi chia.\n\n**Bước 3.** Ý iii: số giày làm thêm trong một ngày là hiệu của số giày mỗi ngày thực tế và số giày mỗi ngày theo kế hoạch.\n\n**Bước 4.** Ý b: thay $x=25$ vào biểu thức ý iii rồi tính từng phân thức.\n\n**Chú ý:** nhớ điều kiện $x>1$ để số ngày thực tế $x-1$ là số dương.\n\n**Phần 2. Trình bày**\n\na) i) Số đôi giày phải sản xuất trong một ngày theo kế hoạch là $\\dfrac{10000}{x}$ (đôi).\n\nii) Thời gian làm thực tế là $x-1$ (ngày); số giày thực tế sản xuất được là $10000+200=10200$ (đôi).\n\nSố đôi giày thực tế sản xuất trong một ngày là $\\dfrac{10200}{x-1}$ (đôi).\n\niii) S"
+ },
+ {
+  "ma_cau": "T1080000004237",
+  "loai": "tu_luan",
+  "de": "Một tàu thủy du lịch đi từ Hà Nội tới Việt Trì, sau đó nó nghỉ lại tại Việt Trì $2$ giờ trước khi quay trở lại Hà Nội. Quãng đường từ Hà Nội tới Việt Trì là $70$ km. Vận tốc của dòng nước là $5$ km/h. Gọi vận tốc thực của tàu là $x$ km/h.\na) Hãy biểu diễn:\ni) Thời gian tàu đi ngược dòng từ Hà Nội tới Việt Trì.\nii) Thời gian tàu đi xuôi dòng từ Việt Trì tới Hà Nội.\niii) Thời gian kể từ lúc tàu xuất phát đến khi tàu quay trở về Hà Nội.\nb) Tính thời gian kể từ lúc xuất phát đến khi tàu về tới Hà Nội, biết rằng vận tốc lúc ngược dòng của tàu là $20$ km/h."
+ },
+ {
+  "ma_cau": "T1080000004238",
+  "loai": "tu_luan",
+  "de": "Để hưởng ứng phong trào Tết trồng cây, chi đoàn thanh niên dự định trồng $150$ cây xanh. Khi bắt đầu thực hiện, chi đoàn được tăng cường thêm $3$ đoàn viên. Gọi $x$ là số đoàn viên ban đầu của chi đoàn và giả sử số cây mỗi đoàn viên trồng là như nhau. Viết phân thức biểu thị theo $x$:\na) Số cây mỗi đoàn viên trồng theo dự định;\nb) Số cây mỗi đoàn viên trồng theo thực tế;\nc) Số cây mỗi đoàn viên trồng theo dự định nhiều hơn số cây mỗi đoàn viên trồng theo thực tế."
+ },
+ {
+  "ma_cau": "T1080000004239",
+  "loai": "tu_luan",
+  "de": "Một xí nghiệp theo kế hoạch cần phải sản xuất $120$ tấn hàng trong một số ngày quy định. Do cải tiến kĩ thuật nên xí nghiệp đã hoàn thành kế hoạch sớm hơn quy định $1$ ngày và làm thêm được $5$ tấn hàng. Gọi $x$ là số ngày xí nghiệp cần làm theo quy định. Viết phân thức biểu thị theo $x$:\na) Số tấn hàng xí nghiệp làm trong $1$ ngày theo dự định;\nb) Số tấn hàng xí nghiệp làm trong $1$ ngày trên thực tế;\nc) Tỉ số tấn hàng xí nghiệp làm trong $1$ ngày trên thực tế và số tấn hàng xí nghiệp làm trong $1$ ngày theo dự định."
+ },
+ {
+  "ma_cau": "T1080000004240",
+  "loai": "tu_luan",
+  "de": "Cho $x;y;z$ đôi một khác nhau thỏa mãn: $\\dfrac{x^2}{x+y}+\\dfrac{y^2}{y+z}+\\dfrac{z^2}{z+x}=2024$. Tính giá trị biểu thức:\n$P=\\dfrac{y^2}{x+y}+\\dfrac{z^2}{y+z}+\\dfrac{x^2}{z+x}-2023$"
+ },
+ {
+  "ma_cau": "T1080000004129",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{9}{x-3}+\\dfrac{3x}{3-x}$."
+ },
+ {
+  "ma_cau": "T1080000004130",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{xy}{x^2-y^2}-\\dfrac{x^2}{y^2-x^2}$."
+ },
+ {
+  "ma_cau": "T1080000004131",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+5}{2x-3}-\\dfrac{2x-7}{3-2x}-\\dfrac{x+4}{3-2x}$."
+ },
+ {
+  "ma_cau": "T1080000002229",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{4-x^2}{x-3}+\\dfrac{2x-2x^2}{3-x}+\\dfrac{5-4x}{x-3}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai mẫu $x-3$ và $3-x$ là hai biểu thức đối nhau; đổi dấu để đưa về cùng mẫu $x-3$ rồi cộng tử.\n\n**Bước 1.** Đổi dấu phân thức thứ hai: $\\dfrac{2x-2x^2}{3-x}=\\dfrac{-(2x-2x^2)}{x-3}$.\n\n**Bước 2.** Cộng ba tử thức trên cùng mẫu $x-3$ và gộp hạng tử đồng dạng.\n\n**Bước 3.** Nhận ra tử thức là bình phương của một hiệu rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 3$:\n\n$\\dfrac{4-x^2}{x-3}+\\dfrac{2x-2x^2}{3-x}+\\dfrac{5-4x}{x-3}$\n\n$=\\dfrac{4-x^2}{x-3}-\\dfrac{2x-2x^2}{x-3}+\\dfrac{5-4x}{x-3}$\n\n$=\\dfrac{4-x^2-2x+2x^2+5-4x}{x-3}$\n\n$=\\dfrac{x^2-6x+9}{x-3}$\n\n$=\\dfrac{(x-3)^2}{x-3}=x-3$."
+ },
+ {
+  "ma_cau": "T1080000004133",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2x^2-20x+50}{3x+3}\\cdot\\dfrac{x^2-1}{4(x-5)^3}$."
+ },
+ {
+  "ma_cau": "T1080000004134",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x-2}{x+1}:\\dfrac{x^2-5x+6}{x^2-2x-3}$."
+ },
+ {
+  "ma_cau": "T1080000004522",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{3}{x+3}+\\dfrac{1}{x-3}-\\dfrac{18}{9-x^2}$.\na) Viết điều kiện xác định của biểu thức $A$.\nb) Rút gọn biểu thức $P$.\nc) Tính giá trị của biểu thức $P$ khi $x=-1$.\nd) Tìm giá trị của $x$ để $P=-4$."
+ },
+ {
+  "ma_cau": "T1080000004523",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{x+1}{x-1}-\\dfrac{x-1}{x+1}+\\dfrac{4}{1-x^2}$.\na) Viết điều kiện xác định của biểu thức $P$.\nb) Chứng minh $P=\\dfrac{4}{x+1}$.\nc) Tính giá trị của biểu thức $P$ tại $x=-\\dfrac{1}{2}$.\nd) Tìm các số nguyên $x$ để giá trị của biểu thức $P$ là số nguyên."
+ },
+ {
+  "ma_cau": "T1080000004537",
+  "loai": "tu_luan",
+  "de": "a) Tìm giá trị lớn nhất của phân thức $P=\\dfrac{14}{x^2-2x+4}$.\nb) Tìm giá trị nhỏ nhất của phân thức $Q=\\dfrac{11}{12-4x-x^2}$."
+ },
+ {
+  "ma_cau": "T1080000004152",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}=1$. Chứng minh rằng $\\dfrac{a^2}{b+c}+\\dfrac{b^2}{c+a}+\\dfrac{c^2}{a+b}=0$."
+ },
+ {
+  "ma_cau": "T1080000004153",
+  "loai": "tu_luan",
+  "de": "Biết $x\\ne-y$; $y\\ne-z$; $z\\ne-x$, rút gọn biểu thức sau: $A=\\dfrac{x^2-yz}{(x+y)(x+z)}+\\dfrac{y^2-xz}{(y+x)(y+z)}+\\dfrac{z^2-xy}{(z+x)(z+y)}$."
+ },
+ {
+  "ma_cau": "T1080000004154",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $B=(ab+bc+ca)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)-abc\\left(\\dfrac{1}{a^2}+\\dfrac{1}{b^2}+\\dfrac{1}{c^2}\\right)$."
+ },
+ {
+  "ma_cau": "T1080000004155",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a+b+c=0$, hãy tính giá trị của biểu thức: $C=\\left(\\dfrac{a-b}{c}+\\dfrac{b-c}{a}+\\dfrac{c-a}{b}\\right)\\left(\\dfrac{c}{a-b}+\\dfrac{a}{b-c}+\\dfrac{b}{c-a}\\right)$."
+ },
+ {
+  "ma_cau": "T1080000004538",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào **không phải** là phân thức đại số?",
+  "lua_chon": [
+   "$\\dfrac{6xz^2}{y}$",
+   "$\\dfrac{x}{x+1}$",
+   "$x-2$",
+   "$\\dfrac{y+z}{0}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004539",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x+1}{x-2}$ là",
+  "lua_chon": [
+   "$x\\ne 0$",
+   "$x\\ne -1$; $x\\ne 2$",
+   "$x\\ne -1$",
+   "$x\\ne 2$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004241",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{2x+1}{x+5}$ là:",
+  "lua_chon": [
+   "$2x+1\\ne0$",
+   "$2x+1\\ne0$ và $x+5\\ne0$",
+   "$x+5\\ne0$",
+   "$2x+1\\ne0$ hoặc $x+5\\ne0$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004242",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{2x+1}{x^3-x}$ là:",
+  "lua_chon": [
+   "$x\\ne0$",
+   "$x\\ne1$",
+   "$x\\ne0$; $x\\ne1$",
+   "$x\\ne0$; $x\\ne\\pm1$"
+  ]
+ }
+]

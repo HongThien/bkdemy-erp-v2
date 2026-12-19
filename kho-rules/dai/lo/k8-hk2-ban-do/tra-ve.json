@@ -1,0 +1,56 @@
+[
+ {
+  "ma_cau": "T1080000004450",
+  "tu": "NCD00281",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (xác suất thực nghiệm)."
+ },
+ {
+  "ma_cau": "T1080000004451",
+  "tu": "NCD00281",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (xác suất thực nghiệm)."
+ },
+ {
+  "ma_cau": "T1080000004452",
+  "tu": "NCD00281",
+  "ve": "NCD00153",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00153 (diện tích x(x-3)=4 không bậc nhất; đáp án nghi lỗi)."
+ },
+ {
+  "ma_cau": "T1080000003563",
+  "tu": "NCD00280",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC"
+ },
+ {
+  "ma_cau": "T1080000003856",
+  "tu": "NCD00281",
+  "ve": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC (suy luận tổ hợp, nghiệm nguyên nhiều ẩn)"
+ },
+ {
+  "ma_cau": "T1080000004249",
+  "tu": "NCD00280",
+  "ve": "NCD00154",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00154 — biết x/(x²+x+1) suy x+1/x rồi tính x²+1/x² (NDB01424)"
+ },
+ {
+  "ma_cau": "T1080000004175",
+  "tu": "NCD00280",
+  "ve": "NCD00281",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00281 — lập phương trình tìm quãng đường"
+ },
+ {
+  "ma_cau": "T1080000004176",
+  "tu": "NCD00280",
+  "ve": "NCD00281",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00281 — lập phương trình/hệ về lãi suất"
+ },
+ {
+  "ma_cau": "T1080000004187",
+  "tu": "NCD00280",
+  "ve": "NCD00281",
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: NCD00281 — lập phương trình tìm quãng đường"
+ }
+]

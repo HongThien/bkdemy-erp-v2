@@ -1,0 +1,354 @@
+[
+ {
+  "ma_cau": "T1080000003317",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $5x-2=0$"
+ },
+ {
+  "ma_cau": "T1080000003318",
+  "loai": "tra_loi_ngan",
+  "de": "Giải các phương trình sau: $12-6x=0$"
+ },
+ {
+  "ma_cau": "T1080000003319",
+  "loai": "tra_loi_ngan",
+  "de": "Giải các phương trình sau: $-2x+14=0$"
+ },
+ {
+  "ma_cau": "T1080000004440",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $0,25x+1,5=0$"
+ },
+ {
+  "ma_cau": "T1080000004441",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $6,36-5,2x=0$"
+ },
+ {
+  "ma_cau": "T1080000003322",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $3x-11=0$"
+ },
+ {
+  "ma_cau": "T1080000003323",
+  "loai": "tra_loi_ngan",
+  "de": "Giải các phương trình sau: $2x+x+12=0$"
+ },
+ {
+  "ma_cau": "T1080000003324",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $3x+(-5+x)=7-(5x-4)$"
+ },
+ {
+  "ma_cau": "T1080000003325",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $2(x-3)+5+6-(4-4x)$"
+ },
+ {
+  "ma_cau": "T1080000003326",
+  "loai": "tra_loi_ngan",
+  "de": "Giải các phương trình sau: $2(x+5)-9x=12-4(2x-3)$"
+ },
+ {
+  "ma_cau": "T1080000003327",
+  "loai": "tra_loi_ngan",
+  "de": "Giải các phương trình sau: $x-(3x+1)=-(x+1)+21$"
+ },
+ {
+  "ma_cau": "T1080000003328",
+  "loai": "tra_loi_ngan",
+  "de": "Giải các phương trình sau: $\\dfrac{x-1}{3}=\\dfrac{x-2}{2}$"
+ },
+ {
+  "ma_cau": "T1080000003329",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{1-24x}{4}=\\dfrac{5+x}{6}$"
+ },
+ {
+  "ma_cau": "T1080000003330",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{7x+15}{3}=\\dfrac{6x-5}{31}$"
+ },
+ {
+  "ma_cau": "T1080000003331",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{x}{3}-\\dfrac{2x+1}{4}=\\dfrac{5x}{6}-3x$"
+ },
+ {
+  "ma_cau": "T1080000003332",
+  "loai": "tra_loi_ngan",
+  "de": "Giải các phương trình:  $x^2-2x(3x+1)=-5(x^2+1)+21$"
+ },
+ {
+  "ma_cau": "T1080000004442",
+  "loai": "tu_luan",
+  "de": "Một khu vườn hình chữ nhật có chu vi là $450m$. Nếu giảm chiều dài đi $\\dfrac{1}{5}$ chiều dài cũ và tăng chiều rộng thêm $\\dfrac{1}{4}$ chiều rộng cũ thì chu vi hình chữ nhật không đổi. Tính chiều dài và chiều rộng khu vườn."
+ },
+ {
+  "ma_cau": "T1080000004443",
+  "loai": "tu_luan",
+  "de": "Khi mới nhận lớp $8A$, cô giáo chủ nhiệm dự định chia lớp thành $3$ tổ có số học sinh như nhau. Nhưng sau đó lớp nhận thêm $4$ học sinh nữa. Do đó cô chủ nhiệm đã chia đều số học sinh của lớp thành $4$ tổ. Hỏi lớp $8A$ hiện có bao nhiêu học sinh, biết rằng so với phương án dự định ban đầu, số học sinh của mỗi tổ hiện nay có ít hơn $2$ học sinh."
+ },
+ {
+  "ma_cau": "T1080000004444",
+  "loai": "tu_luan",
+  "de": "Một ca nô xuôi dòng từ bến $A$ đến bến $B$ mất $4$ giờ và ngược dòng từ bến $B$ về bến $A$ mất $5$ giờ. Tính khoảng cách giữa hai bến $A$ và $B$, biết vận tốc của dòng nước là $10km/h$."
+ },
+ {
+  "ma_cau": "T1080000003339",
+  "loai": "tra_loi_ngan",
+  "de": "Anh Bình tiêu hao $14$ calo cho mỗi phút bơi và $10$ calo cho mỗi phút chạy bộ. Trong $40$ phút với hai hoạt động trên, anh Bình đã tiêu hao $500$ calo. Tính thời gian chạy bộ của anh Bình."
+ },
+ {
+  "ma_cau": "T1080000004445",
+  "loai": "tu_luan",
+  "de": "Nhân dịp khai trương, một siêu thị điện máy đã giảm giá nhiều mặt hàng để thu hút khách hàng. Tổng giá niêm yết của một chiếc ti vi loại $A$ và một chiếc tủ lạnh loại $B$ là $36,8$ triệu đồng. Trong dịp này, ti vi loại $A$ được giảm $30\\%$ và tủ lạnh loại $B$ được giảm $25\\%$ nên bác Cường đã mua một chiếc ti vi và một chiếc tủ lạnh nói trên với tổng số tiền là $26,805$ triệu đồng. Hỏi giá niêm yết của mỗi chiếc ti vi loại $A$ và mỗi chiếc tủ lạnh loại $B$ là bao nhiêu?"
+ },
+ {
+  "ma_cau": "T1080000003341",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $m$ để hàm số $y=f(x)=(m^2-m)x^2+mx+2$ là hàm số bậc nhất."
+ },
+ {
+  "ma_cau": "T1080000003342",
+  "loai": "tu_luan",
+  "de": "a) Vẽ đồ thị của các hàm số $d_1:y=-x+4$ và $d_2:y=x-4$ trong cùng một mặt phẳng tọa độ.\nb) Gọi $A$, $B$ lần lượt là giao điểm của đường thẳng $d_1$, $d_2$ với trục tung và giao điểm của hai đường thẳng là $C$. Tìm tọa độ giao điểm $A$, $B$, $C$.\nc) Tính diện tích tam giác $ABC$."
+ },
+ {
+  "ma_cau": "T1080000003344",
+  "loai": "tu_luan",
+  "de": "Cho hai đường thẳng: $(d_1):y=2x+1$; $(d_2):y=x+1$.\na) Chứng tỏ rằng hai đường thẳng $(d_1)$; $(d_2)$ cắt nhau.\nb) Vẽ hai đường thẳng này trên cùng một hệ trục tọa độ. Từ đó xác định tọa độ giao điểm $A$ của hai đường thẳng đó.\nc) Xác định đường thẳng $(d):y=ax+b$ ($a\\ne0$) đi qua $A$ và song song với đường thẳng $y=-4x+1$.\nd) Xác định đường thẳng $(d'):y=ax+b$ ($a\\ne0$) đi qua $A$ và song song với đường thẳng $y=\\dfrac{1}{2}x+9$."
+ },
+ {
+  "ma_cau": "T1080000003584",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x}{2}-\\dfrac{6-x}{5}=\\dfrac{x+3}{4}-x+1$."
+ },
+ {
+  "ma_cau": "T1080000003585",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x-1}{2}+\\dfrac{1-3x}{3}=\\dfrac{2x+5}{4}-2+x$."
+ },
+ {
+  "ma_cau": "T1080000003589",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $|x+3|=2x-1$."
+ },
+ {
+  "ma_cau": "T1080000003590",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $|2-3x|+5=2x$."
+ },
+ {
+  "ma_cau": "T1080000003591",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $2x-3+2|x+1|=0$."
+ },
+ {
+  "ma_cau": "T1080000003592",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $|2x+1|=|x-3|$."
+ },
+ {
+  "ma_cau": "T1080000003595",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(m-3)x+5$.\na) Xác định giá trị của $m$ để hàm số đi qua điểm $A(1;2)$.\nb) Vẽ đồ thị của hàm số ứng với giá trị của $m$ tìm được ở câu trên."
+ },
+ {
+  "ma_cau": "T1080000003596",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $y=(1-4m)x+m-2$ $(d)$.\na) Với giá trị nào của $m$ thì đường thẳng $(d)$ đi qua gốc tọa độ?\nb) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục tung tại một điểm có tung độ bằng $\\dfrac{3}{2}$.\nc) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục hoành tại một điểm có hoành độ bằng $\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003597",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: có hệ số góc là $-2$ và đi qua điểm $C(1;5)$."
+ },
+ {
+  "ma_cau": "T1080000003598",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị hàm số đi qua gốc tọa độ và điểm $D(-1;3)$."
+ },
+ {
+  "ma_cau": "T1080000003600",
+  "loai": "tu_luan",
+  "de": "Tìm hàm số có đồ thị thỏa mãn điều kiện sau: đồ thị của hàm số vuông góc với đường thẳng $y=\\dfrac{-1}{3}x+1$ và đi qua $A(2;5)$."
+ },
+ {
+  "ma_cau": "T1080000003601",
+  "loai": "tu_luan",
+  "de": "Cho hai đường thẳng $y=3x+m-1$ và $y=(m^2-1)x+2m-3$. Tìm điều kiện của $m$ để:\na) Hai đường thẳng cắt nhau.\nb) Hai đường thẳng song song với nhau.\nc) Hai đường thẳng trùng nhau."
+ },
+ {
+  "ma_cau": "T1080000003603",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2-m)x+m+1$ ($m$ là tham số, $m\\ne2$) có đồ thị là đường thẳng $d$.\na) Tìm $m$ để $d$ cắt đường thẳng $y=2x-5$ tại điểm có hoành độ bằng $2$.\nb) Tìm $m$ để $d$ cùng với các trục tọa độ $Ox$, $Oy$ tạo thành một tam giác có diện tích bằng $2$."
+ },
+ {
+  "ma_cau": "T1080000003604",
+  "loai": "tu_luan",
+  "de": "Cho 3 đường thẳng $(d_1)$: $y=2x+3$; $(d_2)$: $y=-x+4$; $(d_3)$: $y=mx+m-1$.\na) Vẽ hai đường thẳng $(d_1)$; $(d_2)$ trên cùng một mặt phẳng tọa độ.\nb) Tìm tọa độ giao điểm của $(d_1)$ và $(d_2)$.\nc) Tìm $m$ để ba đường thẳng $(d_1)$; $(d_2)$; $(d_3)$ đồng quy."
+ },
+ {
+  "ma_cau": "T1080000003605",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $(d)$: $y=\\dfrac{m}{2m-3}x+m-2$ $\\left(m\\ne\\dfrac{3}{2}\\right)$. Tìm $m$ để đường thẳng $(d)$ cắt các trục tọa độ $Ox$, $Oy$ lần lượt tại $A$, $B$ sao cho tam giác $OAB$ cân."
+ },
+ {
+  "ma_cau": "T1080000003606",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $(d)$: $y=(m+1)x+2m-2$.\na) Tìm $m$ để đường thẳng $d$ đi qua điểm $M(1;5)$.\nb) Tìm tọa độ giao điểm $M$ của $(d)$ với đường thẳng $(d')$: $y=-4x-5$.\nc) Gọi $A$, $B$ là giao điểm của $(d)$ và $(d')$ với trục $Oy$. Tính diện tích tam giác $MAB$."
+ },
+ {
+  "ma_cau": "T1080000003607",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ với vận tốc $50$ km/h. Sau khi đến $B$, người đó quay trở về $A$ theo đường khác dài hơn $2$ km với vận tốc giảm $10$ km/h, nên thời gian về nhiều hơn thời gian đi $18$ phút. Tính quãng đường lúc đi từ $A$ đến $B$ (đơn vị: km)."
+ },
+ {
+  "ma_cau": "T1080000003608",
+  "loai": "tu_luan",
+  "de": "Lúc $7$ giờ sáng, một người đi xe đạp khởi hành từ $A$ với vận tốc $10$ km/h. Sau đó lúc $8$ giờ $40$ phút, một người khác đi xe máy khởi hành từ $A$ đuổi theo với vận tốc $30$ km/h. Hỏi hai người gặp nhau lúc mấy giờ?"
+ },
+ {
+  "ma_cau": "T1080000003609",
+  "loai": "tu_luan",
+  "de": "Hai đội máy cày cùng cày trên một cánh đồng hết $12$ ngày, nếu đội $1$ làm một mình $8$ ngày rồi nghỉ, đội $2$ làm tiếp một mình thì $15$ ngày nữa là cày xong. Hỏi nếu mỗi đội cày trên cánh đồng đó thì hết bao nhiêu ngày?"
+ },
+ {
+  "ma_cau": "T1080000003637",
+  "loai": "tu_luan",
+  "de": "Trong các phương trình sau, phương trình nào là phương trình bậc nhất một ẩn?\na) $1+x=0$\nb) $x+x^2=0$\nc) $1-2t=0$\nd) $3y=0$\ne) $0x-3=0$\nf) $(x^2+1)(x-1)=0$\ng) $0{,}5x-3{,}5x=0$\nh) $-2x^2+5x=0$"
+ },
+ {
+  "ma_cau": "T1080000003638",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $3x-6=0$"
+ },
+ {
+  "ma_cau": "T109020101043",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $4x + 12 = 0$",
+  "dap_an": "-3",
+  "loi_giai": "$4x + 12 = 0$\\n$4x = -12$\\n$x = -3$\\nVậy phương trình có nghiệm $x = -3$."
+ },
+ {
+  "ma_cau": "T1080000003639",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $7-2x=0$"
+ },
+ {
+  "ma_cau": "T1080000003640",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $8{,}4-1{,}2x=0$"
+ },
+ {
+  "ma_cau": "T1080000003641",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{4}{5}x+\\dfrac{2}{15}=0$"
+ },
+ {
+  "ma_cau": "T1080000003642",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{4}{9}+2\\dfrac{2}{3}x=0$"
+ },
+ {
+  "ma_cau": "T1080000003643",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $1{,}25+0{,}25x=0$"
+ },
+ {
+  "ma_cau": "T1080000003644",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $0{,}2x+\\dfrac{6}{5}=0$"
+ },
+ {
+  "ma_cau": "T1080000003647",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $8x-5=2x+13$"
+ },
+ {
+  "ma_cau": "T1080000003648",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(3x-2)\\cdot3-5=(x+2)\\cdot2$"
+ },
+ {
+  "ma_cau": "T1080000003649",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $6x-4+x=3\\cdot(x+4)$"
+ },
+ {
+  "ma_cau": "T1080000003650",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $2x+(5-3x)=15-5(x-2)$"
+ },
+ {
+  "ma_cau": "T1080000003651",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x-2(x+3)-4=4x-(8+3x)$"
+ },
+ {
+  "ma_cau": "T1080000003652",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $3(x-4)-(x+5)=6x-(5+2x)$"
+ },
+ {
+  "ma_cau": "T1080000003653",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{4x-5}{3}=\\dfrac{1+3x}{2}$"
+ },
+ {
+  "ma_cau": "T1080000003654",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x+1}{4}=\\dfrac{-x-5}{6}$"
+ },
+ {
+  "ma_cau": "T1080000003656",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{10x+3}{12}-1=\\dfrac{6x+8}{9}$"
+ },
+ {
+  "ma_cau": "T1080000003657",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{3(x-11)}{4}=\\dfrac{3(x+1)}{5}+\\dfrac{2x+5}{10}$"
+ },
+ {
+  "ma_cau": "T1080000003658",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{7x-1}{6}+2x=\\dfrac{16-x}{5}$"
+ },
+ {
+  "ma_cau": "T1080000003659",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{3(x+3)}{4}+\\dfrac{1}{2}=\\dfrac{5x+9}{3}-\\dfrac{7x-9}{4}$"
+ },
+ {
+  "ma_cau": "T1080000003662",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{7-3x}{12}+\\dfrac{3}{4}=2(x-2)+\\dfrac{5(5-2x)}{6}$"
+ },
+ {
+  "ma_cau": "T1080000003665",
+  "loai": "tra_loi_ngan",
+  "de": "Anh Xuân đi ô tô từ nhà lúc 6 giờ 15 phút với vận tốc 50 km/h để đến địa điểm A giao hàng. Anh giao hàng và nghỉ lại A mất 1 giờ 30 phút rồi quay về nhà. Khi đi về đến nhà anh thấy đã là 14 giờ 30 phút. Biết vận tốc lúc về chậm hơn vận tốc lúc đi là 10 km/h. Tính quãng đường anh Xuân đi giao hàng (đơn vị: km)."
+ },
+ {
+  "ma_cau": "T1080000003666",
+  "loai": "tu_luan",
+  "de": "Một xe máy khởi hành từ A đến B với vận tốc 30 km/h. Sau khi xe máy đi được 20 phút, trên cùng tuyến đường đó, một ô tô khởi hành từ B về A với vận tốc 45 km/h. Biết quãng đường AB dài 90 km. Hỏi sau bao lâu kể từ khi ô tô xuất phát thì hai xe gặp nhau. Vị trí gặp nhau cách A bao xa."
+ },
+ {
+  "ma_cau": "T1080000003667",
+  "loai": "tra_loi_ngan",
+  "de": "Lúc 7 giờ sáng một chiếc ca nô xuôi dòng từ bến A và đến bến B lúc 8 giờ 30 phút. Sau khi nghỉ 15 phút tại bến B, ca nô quay trở về và đến bến A lúc 11 giờ 45 phút. Tính khoảng cách giữa hai bến A và B, biết vận tốc nước chảy là 6 km/h (đơn vị: km)."
+ },
+ {
+  "ma_cau": "T1080000003668",
+  "loai": "tra_loi_ngan",
+  "de": "Một khu vườn hình chữ nhật có chu vi là 56 m. Nếu tăng chiều dài thêm 3 m và giảm chiều rộng 1 m thì diện tích khu vườn tăng thêm $5\\ \\text{m}^2$. Tính diện tích của khu vườn (đơn vị: $\\text{m}^2$)."
+ },
+ {
+  "ma_cau": "T1080000003671",
+  "loai": "tra_loi_ngan",
+  "de": "Hai người công nhân cùng làm 1 loại sản phẩm. Mỗi ngày người thứ hai làm được nhiều hơn người thứ nhất 5 sản phẩm. Họ cùng làm trong 8 ngày thì người thứ nhất nghỉ, người thứ 2 làm tiếp 2 ngày nữa, cuối cùng cả hai người làm được 140 sản phẩm. Hỏi mỗi ngày cả hai người làm được bao nhiêu sản phẩm (đơn vị: sản phẩm)."
+ }
+]

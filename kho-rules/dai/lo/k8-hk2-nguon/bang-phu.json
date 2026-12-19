@@ -1,0 +1,110 @@
+[
+ {
+  "loai": "Đề giữa kì 2",
+  "nam": "2023–2024",
+  "erp": 0,
+  "ma_de_them": 0,
+  "trich": 8,
+  "can_tai": 11,
+  "cau": 13
+ },
+ {
+  "loai": "Đề giữa kì 2",
+  "nam": "2024–2025",
+  "erp": 22,
+  "ma_de_them": 9,
+  "trich": 0,
+  "can_tai": 0,
+  "cau": 309
+ },
+ {
+  "loai": "Đề giữa kì 2",
+  "nam": "2025–2026",
+  "erp": 17,
+  "ma_de_them": 7,
+  "trich": 0,
+  "can_tai": 0,
+  "cau": 162
+ },
+ {
+  "loai": "Đề cuối kì 2",
+  "nam": "2023–2024",
+  "erp": 0,
+  "ma_de_them": 0,
+  "trich": 12,
+  "can_tai": 16,
+  "cau": 24
+ },
+ {
+  "loai": "Đề cuối kì 2",
+  "nam": "2024–2025",
+  "erp": 10,
+  "ma_de_them": 2,
+  "trich": 0,
+  "can_tai": 0,
+  "cau": 129
+ },
+ {
+  "loai": "Đề cuối kì 2",
+  "nam": "2025–2026",
+  "erp": 11,
+  "ma_de_them": 2,
+  "trich": 0,
+  "can_tai": 0,
+  "cau": 111
+ },
+ {
+  "loai": "Đề cương giữa kì 2",
+  "nam": "2023–2024",
+  "erp": 0,
+  "ma_de_them": 0,
+  "trich": 0,
+  "can_tai": 11,
+  "cau": 0
+ },
+ {
+  "loai": "Đề cương giữa kì 2",
+  "nam": "2024–2025",
+  "erp": 8,
+  "ma_de_them": 0,
+  "trich": 0,
+  "can_tai": 0,
+  "cau": 273
+ },
+ {
+  "loai": "Đề cương giữa kì 2",
+  "nam": "2025–2026",
+  "erp": 10,
+  "ma_de_them": 0,
+  "trich": 0,
+  "can_tai": 0,
+  "cau": 322
+ },
+ {
+  "loai": "Đề cương cuối kì 2",
+  "nam": "2023–2024",
+  "erp": 0,
+  "ma_de_them": 0,
+  "trich": 0,
+  "can_tai": 6,
+  "cau": 0
+ },
+ {
+  "loai": "Đề cương cuối kì 2",
+  "nam": "2024–2025",
+  "erp": 8,
+  "ma_de_them": 0,
+  "trich": 0,
+  "can_tai": 0,
+  "cau": 441
+ },
+ {
+  "loai": "Đề cương cuối kì 2",
+  "nam": "2025–2026",
+  "erp": 7,
+  "ma_de_them": 0,
+  "trich": 0,
+  "can_tai": 0,
+  "cau": 429
+ }
+]

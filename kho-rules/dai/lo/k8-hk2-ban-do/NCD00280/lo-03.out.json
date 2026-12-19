@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000004540",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Đa thức chưa biết / quy tắc đổi dấu của tính chất cơ bản"
+ },
+ {
+  "ma_cau": "T1080000004160",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004541",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Chọn phân thức bằng phân thức cho trước / định nghĩa AD=BC (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004542",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Tìm mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000004543",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000001495",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Chọn phân thức bằng phân thức cho trước / định nghĩa AD=BC (C#1)"
+ },
+ {
+  "ma_cau": "T1080000002204",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Tìm mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000002205",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Chọn phân thức bằng phân thức cho trước / định nghĩa AD=BC (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004544",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Chọn phân thức bằng phân thức cho trước / định nghĩa AD=BC (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004545",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Tìm mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000004546",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004547",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Tìm mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000004548",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000002206",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Đa thức chưa biết / quy tắc đổi dấu của tính chất cơ bản"
+ },
+ {
+  "ma_cau": "T1080000004549",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004550",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004551",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Phép chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004552",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004553",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004554",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000004555",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Phép chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004556",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Chọn phân thức bằng phân thức cho trước / định nghĩa AD=BC (C#1)"
+ },
+ {
+  "ma_cau": "T1080000001497",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi ĐKXĐ"
+ },
+ {
+  "ma_cau": "T1080000004557",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004558",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004559",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004560",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004561",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004562",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004563",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004564",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004565",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004566",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004567",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004568",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000004569",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004570",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004571",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004572",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Phép chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004573",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004574",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004575",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Tổng dãy phân thức tách hiệu (khử liên tiếp)"
+ },
+ {
+  "ma_cau": "T1080000004576",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN phân thức có mẫu tam thức"
+ },
+ {
+  "ma_cau": "T1080000001498",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000001501",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000002228",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000002230",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000001499",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000001502",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000001500",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000001503",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000002231",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000002232",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004583",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000002234",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004585",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004586",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004587",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004588",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000001508",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004590",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004591",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004592",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức trộn phép tính/có ngoặc hoặc nhiều ý có rút gọn (C#2,3)"
+ },
+ {
+  "ma_cau": "T1080000004596",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "x+y+z=0 viết lại mẫu rồi tính; cùng kiểu câu 4479"
+ },
+ {
+  "ma_cau": "T1080000004618",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Chọn phân thức bằng phân thức cho trước / định nghĩa AD=BC (C#1)"
+ },
+ {
+  "ma_cau": "T1080000002953",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi ĐKXĐ"
+ },
+ {
+  "ma_cau": "T1080000004620",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "Thay x=-1 vào phân thức, đối chiếu ĐKXĐ"
+ },
+ {
+  "ma_cau": "T1080000004621",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Tìm x để phân thức bằng 0"
+ },
+ {
+  "ma_cau": "T1080000004622",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Tìm mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000004623",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Đa thức chưa biết / quy tắc đổi dấu của tính chất cơ bản"
+ }
+]

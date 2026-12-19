@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000002918",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tổng, lớn nhất, tỉ số %"
+ },
+ {
+  "ma_cau": "T1080000004011",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số liệu dự thi vượt sĩ số"
+ },
+ {
+  "ma_cau": "T1080000004012",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, lấy giá trị tháng 5"
+ },
+ {
+  "ma_cau": "T1080000004013",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tháng cao nhất"
+ },
+ {
+  "ma_cau": "T1080000004016",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, giá trị %"
+ },
+ {
+  "ma_cau": "T1080000004018",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "có ý lập bảng, không vẽ; còn ý đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000003947",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định tính"
+ },
+ {
+  "ma_cau": "T1080000003948",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính tổng hiệu số lớp"
+ },
+ {
+  "ma_cau": "T1080000003953",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tính số lần gấp"
+ },
+ {
+  "ma_cau": "T1080000003954",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra tổng tỉ lệ 101% không hợp lí"
+ },
+ {
+  "ma_cau": "T1080000004020",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định lượng"
+ },
+ {
+  "ma_cau": "T1080000004021",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra cá voi không sống trên cạn"
+ },
+ {
+  "ma_cau": "T1080000004022",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định tính"
+ },
+ {
+  "ma_cau": "T1080000004023",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số dự thi vượt sĩ số"
+ },
+ {
+  "ma_cau": "T1080000004026",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tìm x, tính tỉ số %"
+ },
+ {
+  "ma_cau": "T1080000004027",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "có ý lập bảng, không vẽ; còn ý đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000003960",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, giá trị năm 2019"
+ },
+ {
+  "ma_cau": "T1080000003961",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tính mức tăng"
+ },
+ {
+  "ma_cau": "T1080000003962",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột kép, tính tổng và hiệu"
+ },
+ {
+  "ma_cau": "T1080000003963",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra chiều cao âm vô lí"
+ },
+ {
+  "ma_cau": "T1080000003969",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ quạt, rồi tính tấn (C#1)"
+ },
+ {
+  "ma_cau": "T1080000005109",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu"
+ },
+ {
+  "ma_cau": "T1080000005110",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định tính"
+ },
+ {
+  "ma_cau": "T1080000005113",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ, rồi tính % (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004030",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, hiệu số quyển"
+ },
+ {
+  "ma_cau": "T1080000004031",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "chọn biểu đồ cho tỉ lệ xếp loại, chỉ chọn không vẽ"
+ },
+ {
+  "ma_cau": "T1080000004037",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ quạt, rồi so sánh (C#1)"
+ },
+ {
+  "ma_cau": "T1080000002922",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu"
+ },
+ {
+  "ma_cau": "T1080000002923",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu"
+ },
+ {
+  "ma_cau": "T1080000002924",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, môn nhiều nhất"
+ },
+ {
+  "ma_cau": "T1080000002925",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số tiết mục vượt quy định"
+ },
+ {
+  "ma_cau": "T1080000002926",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng nam nữ, chênh lệch lớn nhất"
+ },
+ {
+  "ma_cau": "T1080000002927",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "tìm tổ ghi nhầm số liệu biểu đồ"
+ },
+ {
+  "ma_cau": "T1080000002928",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phân nhóm dữ liệu theo tiêu chí"
+ },
+ {
+  "ma_cau": "T1080000002929",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ dãy số liệu, rồi đọc tính kiểm nhận định (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004038",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra Thiết kế đồ hoạ không phải môn THCS"
+ },
+ {
+  "ma_cau": "T1080000004039",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc dãy số liệu, tính số lần gấp"
+ },
+ {
+  "ma_cau": "T1080000004042",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính tỉ lệ %"
+ },
+ {
+  "ma_cau": "T1080000002965",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra doanh thu ngày 3 không hợp lí"
+ },
+ {
+  "ma_cau": "T1080000002966",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, xã nhiều nhất"
+ },
+ {
+  "ma_cau": "T1080000002967",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tổng số máy cày"
+ },
+ {
+  "ma_cau": "T1080000002970",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, tìm giá trị x"
+ },
+ {
+  "ma_cau": "T1080000002972",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "có ý lập bảng, không vẽ; còn ý đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004061",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột, tính % và xu thế"
+ },
+ {
+  "ma_cau": "T1080000002941",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "đọc biểu đồ tranh, tổng, %; ý 3 là xác suất thuộc NCD00282 (C#5)"
+ },
+ {
+  "ma_cau": "T1080000002947",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định lượng"
+ },
+ {
+  "ma_cau": "T1080000002948",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số học sinh vượt sĩ số"
+ },
+ {
+  "ma_cau": "T1080000002950",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ quạt, rồi tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000002934",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ tranh, rồi tính (C#1)"
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-1",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "tìm loại quả ghi nhầm vì bán cộng tồn khác 45"
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-3",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số bài kiểm tra khác số học sinh"
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-4",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính tổng hai mức"
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-6",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột kép, tính tổng và % (hơn)"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-1",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số tham gia vượt sĩ số"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-3",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "chọn biểu đồ cho tỉ lệ %, chỉ chọn"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-8",
+  "dang_bai_id": "NDB03836",
+  "chac": "vua",
+  "ly_do": "có ý lập bảng; ý c là xác suất thuộc NCD00282 (C#5)"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-1",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "hỏi dùng biểu đồ nào biểu thị tỉ lệ phần trăm"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-3",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính tổng hai mức"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-5",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, môn nhiều nhất"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-10",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ quạt, rồi tính số học sinh (C#1)"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-2",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, môn nhiều nhất"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-3",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, so sánh khoảng thời gian"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-8",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "gọi tên biểu đồ và lập bảng, rồi tính (C#1)"
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-1",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng tỉ lệ, hiệu số %"
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-3",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính % của cả lớp"
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-4",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, giá trị %"
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-7",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tổng, lớn nhất, tỉ số %"
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-1",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số dự thi vượt sĩ số"
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-2",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, lấy giá trị tháng 5"
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-3",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tháng cao nhất"
+ }
+]

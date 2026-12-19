@@ -1,0 +1,215 @@
+[
+ {
+  "ma_cau": "T1080000004072",
+  "loai": "trac_nghiem",
+  "de": "Một túi kín chứa $5$ viên bi có kích thước và khối lượng bằng nhau, trong hộp có chứa $2$ bi trắng và $3$ bi đen. Lấy ngẫu nhiên $1$ quả bi trong túi. Xác suất để lấy được $1$ bi trắng là",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{3}{2}$.",
+   "$\\dfrac{2}{5}$.",
+   "$\\dfrac{3}{5}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004073",
+  "loai": "trac_nghiem",
+  "de": "Một hộp kín đựng các thẻ màu cùng kích thước và khối lượng, trong đó $5$ thẻ màu xanh và $4$ thẻ màu đỏ và $3$ thẻ màu vàng. Chọn ngẫu nhiên $1$ thẻ trong túi. Xác suất để lấy được $1$ thẻ không phải là màu vàng là",
+  "lua_chon": [
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{7}{12}$.",
+   "$\\dfrac{3}{4}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004074",
+  "loai": "trac_nghiem",
+  "de": "Trong hộp cầu đựng các quả cầu được đánh số đều là số có $3$ chữ số từ $100$ đến $999$. Chọn ngẫu nhiên một quả cầu trong hộp. Xác suất để lấy được một quả cầu có đúng ba chữ số giống nhau là",
+  "lua_chon": [
+   "$0{,}01$.",
+   "$0{,}02$.",
+   "$0{,}1$.",
+   "$0{,}2$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004077",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên lớn hơn $9$ và nhỏ hơn $200$. Tính xác suất của mỗi biến cố sau:\n1) \"Số tự nhiên được viết ra là số chia hết cho $2$ và $5$\"\n2) \"Số tự nhiên được viết ra là bình phương của một số tự nhiên\"."
+ },
+ {
+  "ma_cau": "T1080000004194",
+  "loai": "trac_nghiem",
+  "de": "Trong trò chơi tung đồng xu. Xác suất của biến cố “Mặt xuất hiện của đồng xu là mặt sấp” là",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{5}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004209",
+  "loai": "tu_luan",
+  "de": "Một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nTính xác suất của biến cố sau: “Chiếc kim chỉ vào hình quạt ghi số nhỏ hơn $7$”."
+ },
+ {
+  "ma_cau": "T1080000004210",
+  "loai": "tu_luan",
+  "de": "Một hộp có $1$ quả bóng xanh, $1$ quả bóng hồng và $1$ quả bóng tím; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Bình lấy ngẫu nhiên $1$ quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Sau $30$ lần lấy bóng liên tiếp, bạn Bình đếm được quả bóng xanh xuất hiện $14$ lần; quả bóng hồng xuất hiện $12$ lần.\nTính xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu tím”."
+ },
+ {
+  "ma_cau": "T1080000004211",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $40$ lần liên tiếp, có $22$ lần xuất hiện mặt $4$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $4$ chấm”"
+ },
+ {
+  "ma_cau": "T1080000004212",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $18$ lần liên tiếp, có $10$ lần xuất hiện mặt $6$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $6$ chấm”"
+ },
+ {
+  "ma_cau": "T1080000004217",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn $200$.\na) Có bao nhiêu cách viết ngẫu nhiên một số tự nhiên như vậy?\nb) Tính xác suất của mỗi biến cố sau:\n– “Số tự nhiên được viết ra là số chia hết cho $2$ và $5$”\n– “Số tự nhiên được viết ra là số tròn trăm”\n– “Số tự nhiên được viết ra là bình phương của một số tự nhiên”."
+ },
+ {
+  "ma_cau": "T1080000004218",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một hộp kín đựng $15$ quả bóng khác màu nhau có cùng kích thước để tham gia trò chơi, trong đó quả bóng màu đen là quả bóng của người được giải đặc biệt. Do số lượng người chơi tăng thêm $5$ người nên ban tổ chức đã bỏ vào trong hộp thêm $5$ quả bóng nữa. Người chơi chọn ngẫu nhiên một quả trong hộp. Biết rằng xác suất được quả bóng màu đen là $\\dfrac{1}{10}$. Hỏi trong hộp có bao nhiêu quả bóng màu đen"
+ },
+ {
+  "ma_cau": "T1080000004365",
+  "loai": "tu_luan",
+  "de": "Một xạ thủ bắn $200$ viên đạn vào một mục tiêu và thấy có $148$ viên trúng đích.\na) Tính xác suất thực nghiệm của biến cố \"Xạ thủ bắn trúng mục tiêu\".\nb) Giả sử xạ thủ chỉ bắn $80$ viên đạn. Dự đoán xem xạ thủ bắn trúng bao nhiêu viên."
+ },
+ {
+  "ma_cau": "T1080000004377",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $4$ tấm thẻ được đánh số lần lượt là: $2$; $3$; $4$; $5$. Chọn ngẫu nhiên một thẻ từ hộp, kết quả thuận lợi cho biến cố \"Số ghi trên thẻ chia hết cho $3$\" là thẻ",
+  "lua_chon": [
+   "ghi số $3$.",
+   "ghi số $4$.",
+   "ghi số $5$.",
+   "ghi số $2$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004378",
+  "loai": "trac_nghiem",
+  "de": "Gieo một con xúc xắc cân đối và đồng chất. Xác suất lí thuyết của biến cố \"Gieo được mặt có hai chấm\" là",
+  "lua_chon": [
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{2}$.",
+   "$1$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004380",
+  "loai": "tra_loi_ngan",
+  "de": "Một hộp có $12$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ $1$ đến $12$, hai thẻ khác nhau được ghi hai số khác nhau. Lấy ngẫu nhiên chiếc thẻ từ trong hộp, ghi lại số của thẻ được lấy ra và bỏ lại thẻ đó vào hộp. Sau $100$ lần lấy thẻ liên tiếp, kết quả thu được ghi trong bảng sau:\n$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}\\hline \\text{Số ghi trên thẻ} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\\\ \\hline \\text{Số lần rút được thẻ} & 8 & 10 & 11 & 8 & 7 & 10 & 5 & 4 & 11 & 10 & 6 & 10 \\\\ \\hline\\end{array}$\nTính xác suất của biến cố \"Thẻ lấy ra ghi số là bình phương của một số tự nhiên\"."
+ },
+ {
+  "ma_cau": "T1080000004390",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của các biến cố sau:\n1) \"Mặt xuất hiện của xúc xắc có số chấm là hợp số\".\n2) \"Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho $2$\"."
+ },
+ {
+  "ma_cau": "T1080000004448",
+  "loai": "tu_luan",
+  "de": "Bác Hà còn một miếng đất trống để trồng cây gồm có $8$ loại cây cho bác trồng: Cây ngô; Cây chè; Cây cao cao; Cây cao su; Cây sắn; Cây cà phê; Cây điều; Cây củ cải đường. Mảnh đất này chỉ trồng đúng $1$ loại cây. Chọn ra ngẫu nhiên một cây trong các cây trên.\nTính xác suất mỗi biến cố sau :\na) “Cây được chọn ra là cây lương thực”.\nb) “Cây được chọn ra là cây công nghiệp”."
+ },
+ {
+  "ma_cau": "T1080000004671",
+  "loai": "trac_nghiem",
+  "de": "Một hộp đựng $10$ chiếc bút bi gồm $3$ màu xanh, $4$ màu đen và $3$ màu đỏ. Không nhìn và lấy ngẫu nhiên một chiếc bút. Có bao nhiêu kết quả có thể xảy ra",
+  "lua_chon": [
+   "$10$.",
+   "$4$.",
+   "$3$.",
+   "$6$."
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-1",
+  "loai": "trac_nghiem",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1; 2; 3; 4; 5; 6; 7; 8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nXác suất của biến cố “Mũi tên chỉ vào hình quạt ghi số lẻ” là :\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau, ghi các số 1 đến 8 (theo chiều kim đồng hồ từ trên: 1, 2, 3, 4, 5, 6, 7, 8); kim cố định ở tâm.]",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-9",
+  "loai": "tu_luan",
+  "de": "Một đĩa hình tròn bằng bìa cứng được chưa thành 8 phần bằng nhau và ghi các số: 1; 2; 3;...; 8. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay tròn một lần.\na) Tính xác suất của biến cố: “Mũi tên chỉ vào hình quạt ghi số chia hết cho 3”.\nb) Tính xác suất của biến cố: “Số xuất hiện trên thẻ là số chia 3 dư 2”.\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau ghi các số 1 đến 8 theo chiều kim đồng hồ bắt đầu từ quạt phía trên bên phải; kim gắn ở tâm.]"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-4",
+  "loai": "trac_nghiem",
+  "de": "Bạn An gieo một con xúc xắc 20 lần và thống kê kết quả các lần gieo ở bảng sau:\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần xuất hiện | 3 | 2 | 3 | 5 | 4 | 3 |\n\nXác suất thực nghiệm của biến cố “Gieo được mặt 4 chấm” là:",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{20}$",
+   "4"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-9",
+  "loai": "tu_luan",
+  "de": "Bác bảo vệ theo dõi số khách đến cơ quan mỗi ngày trong một tháng. Kết quả thu được như bảng sau:\n\n| Số khách | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| Số ngày | 3 | 6 | 5 | 9 | 3 | 2 | 1 | 1 |\n\na) Gọi $A$ là biến cố “Trong một ngày có từ 3 khách trở lên đến cơ quan”. Hỏi có bao nhiêu ngày biến cố $A$ xảy ra?\nb) Tính xác suất thực nghiệm của biến cố $A$."
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-2",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên một con xúc xắc cân đối đồng chất. Số kết quả có thể là:",
+  "lua_chon": [
+   "4.",
+   "5.",
+   "6.",
+   "7."
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-9",
+  "loai": "tu_luan",
+  "de": "Tủ sách của lớp 8A có 32 cuốn sách, trong đó có một số cuốn sách tham khảo môn Toán. Cô giáo đã bổ sung thêm 8 cuốn sách tham khảo môn Toán. Chọn ngẫu nhiên một cuốn thì xác suất lấy được cuốn sách tham khảo môn Toán là 30% . Tính số sách tham khảo Toán có trong tủ trước khi cô giáo bổ sung thêm 8 cuốn sách tham khảo môn Toán."
+ },
+ {
+  "ma_cau": "T1080000002911",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có $20$ viên bi vàng, $18$ viên bi xanh, $26$ viên bi đỏ có kích thước giống hệt nhau. Không nhìn vào hộp, cần bốc ra ít nhất bao nhiêu viên để chắc chắn trong số các viên bi lấy ra có ít nhất $13$ viên vàng, $10$ viên xanh và $9$ viên đỏ.",
+  "dap_an": "57",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn chắc chắn thì phải xét trường hợp xấu nhất, tức là cách bốc được nhiều viên nhất mà vẫn chưa đủ yêu cầu, rồi cộng thêm một viên.\n\n**Bước 1.** Hiểu \"chắc chắn\" nghĩa là yêu cầu phải được thỏa mãn với mọi cách bốc, kể cả cách bốc kém may mắn nhất.\n\n**Bước 2.** Với mỗi màu, tính số viên nhiều nhất có thể bốc ra mà vẫn thiếu yêu cầu của màu đó, bằng cách bốc hết các màu còn lại.\n\n**Bước 3.** Lấy trường hợp xấu nhất có số viên lớn nhất, đó là số viên bốc mà vẫn có thể chưa đủ.\n\n**Bước 4.** Cộng thêm một viên rồi kiểm tra lại rằng mọi yêu cầu đều được thỏa mãn.\n\n**Chú ý:** phải xét cả ba màu, không chỉ màu có yêu cầu lớn nhất.\n\n**Phần 2. Trình bày**\n\nTrường hợp xấu nhất thiếu bi vàng: bốc nhiều nhất $12$ bi vàng (chưa đủ $13$) cùng toàn bộ bi xanh và bi đỏ, được $12+18+26=56$ (viên).\n\nTrường hợp xấu nhất thiếu bi xanh: bốc nhiều nhất $9$ bi xanh cùng t"
+ },
+ {
+  "ma_cau": "X-TM13676-1",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành 8 phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định. Quay đĩa tròn một lần rồi kiểm tra chiếc kim chỉ vào hình quạt ghi số nào trên đĩa tròn khi đĩa dừng lại. Số các kết quả thuận lợi của biến cố \"Chiếc kim chỉ vào hình quạt ghi số lớn hơn 3\" là bao nhiêu?"
+ },
+ {
+  "ma_cau": "T1080000003005",
+  "loai": "tu_luan",
+  "de": "Hàng năm cứ đến dịp Tết, trường Lương Thế Vinh tổ chức chương trình Tết sẻ chia và trong đó có hoạt động gói bánh chưng truyền thống. Nhà trường muốn chọn một số học sinh tham gia gói bánh chưng cùng với các thầy cô giáo nên đã làm một cuộc khảo sát kỹ năng gói bánh chưng đối với $150$ học sinh của các lớp và thu được kết quả như sau:\nKỹ năng gói bánh | Thành thạo | Biết gói cơ bản | Không biết gói\nSố học sinh | 35 | 60 | 55\nChọn ngẫu nhiên một học sinh và gọi $A$ là biến cố: \"Học sinh đó biết gói bánh chưng (gói thành thạo hoặc gói cơ bản)\".\na) Tính số kết quả thuận lợi cho biến cố $A$.\nb) Tính xác suất thực nghiệm của biến cố $A$.\nc) Nếu khảo sát với $1400$ học sinh trong trường thì em dự đoán có khoảng bao nhiêu học sinh biết gói bánh chưng?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** biến cố $A$ gồm hai nhóm học sinh; xác suất thực nghiệm là tỉ số giữa số lần biến cố xảy ra và tổng số lần thử, rồi dùng tỉ lệ đó để dự đoán.\n\n**Bước 1.** Ý a: xác định các nhóm học sinh làm cho biến cố $A$ xảy ra rồi cộng số học sinh của các nhóm đó.\n\n**Bước 2.** Ý b: lấy số kết quả thuận lợi chia cho tổng số học sinh được khảo sát rồi rút gọn phân số.\n\n**Bước 3.** Ý c: coi tỉ lệ học sinh biết gói trong mẫu khảo sát là tỉ lệ chung của cả trường.\n\n**Bước 4.** Ý c: nhân tỉ lệ đó với số học sinh của trường rồi làm tròn đến số nguyên vì số học sinh là số nguyên.\n\n**Chú ý:** kết quả ở ý c chỉ là giá trị dự đoán gần đúng nên phải làm tròn.\n\n**Phần 2. Trình bày**\n\na) Số học sinh biết gói bánh chưng là $35+60=95$ (học sinh).\n\nVậy có $95$ kết quả thuận lợi cho biến cố $A$.\n\nb) Xác suất thực nghiệm của biến cố $A$ là $\\dfrac{95}{150}=\\dfrac{19}{30}$.\n\nc) Nếu k"
+ },
+ {
+  "ma_cau": "T1080000003243",
+  "loai": "tu_luan",
+  "de": "Một hộp có $1$ quả bóng màu xanh, $1$ quả bóng màu đỏ, $1$ quả bóng màu vàng; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Hùng lấy ngẫu nhiên $1$ quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Trong $40$ lần lấy bóng liên tiếp, quả bóng màu xanh xuất hiện $12$ lần, quả bóng màu đỏ xuất hiện $17$ lần.\na) Tính xác suất thực nghiệm của biến cố: “Quả bóng lấy ra là quả bóng màu vàng”.\nb) Khi số lần lấy ra ngẫu nhiên một quả bóng ngày càng lớn thì xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu vàng” ngày càng gần với số thực nào?"
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-7",
+  "loai": "tu_luan",
+  "de": "Một hộp có 1 quả bóng màu xanh, 1 quả bóng màu đỏ, 1 quả bóng màu vàng; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Hùng lấy ngẫu nhiên 1 quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Trong 45 lần lấy bóng liên tiếp, quả bóng màu xanh xuất hiện 13 lần, quả bóng màu vàng xuất hiện 18 lần.\na) Tính xác suất thực nghiệm của biến cố: “Quả bóng lấy ra là quả bóng màu đỏ”.\nb) Khi số lần lấy ra ngẫu nhiên một quả bóng ngày càng lớn thì xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu đỏ” ngày càng gần với số thực nào?"
+ },
+ {
+  "ma_cau": "T1080000003845",
+  "loai": "tu_luan",
+  "de": "Một bó hoa gồm $3$ bông màu đỏ và $4$ bông màu vàng. Bạn Bình chọn ngẫu nhiên $2$ bông hoa từ bó hoa đó. Tính xác suất của biến cố $A$: “Trong hai bông hoa được chọn ra, có ít nhất $1$ bông hoa màu đỏ”."
+ }
+]

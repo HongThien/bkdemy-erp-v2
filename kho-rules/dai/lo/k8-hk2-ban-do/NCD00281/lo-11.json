@@ -1,0 +1,42 @@
+[
+ {
+  "ma_cau": "X-TM13676-2",
+  "loai": "tu_luan",
+  "de": "Một ô tô đi từ A đến B với vận tốc $45$ km/h. Khi ô tô đó đi từ B về A đã chọn một con đường khác dài hơn đường cũ là $10$ km nhưng dễ đi hơn, do đó khi về ô tô đã đi với vận tốc $50$ km/h. Tính chiều dài quãng đường từ A đến B, biết rằng thời gian ô tô đi từ B về A ít hơn thời gian ô tô đi từ A đến B là $30$ phút."
+ },
+ {
+  "ma_cau": "X-TM13656-1",
+  "loai": "tu_luan",
+  "de": "Một đội sản xuất dự định mỗi ngày làm được $30$ chi tiết máy. Khi thực hiện mỗi ngày đội làm vượt mức so với dự định $10$ chi tiết máy, vì vậy đội không những đã hoàn thành xong trước kế hoạch $2$ ngày mà còn làm thêm được $45$ chi tiết máy. Tính số chi tiết máy mà đội phải sản xuất theo kế hoạch."
+ },
+ {
+  "ma_cau": "X-TM13620-1",
+  "loai": "tu_luan",
+  "de": "Một xe máy khởi hành từ A đến B với vận tốc $40$ km/h. Sau khi xe máy đi được $30$ phút, trên cùng tuyến đường đó, một ô tô khởi hành từ B về A với vận tốc $50$ km/h. Biết quãng đường AB dài $110$ km. Hỏi sau bao lâu kể từ khi ô tô khởi hành thì hai xe gặp nhau? Vị trí gặp nhau cách B bao nhiêu km?"
+ },
+ {
+  "ma_cau": "X-TM13606-1",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình: Một người đi ô tô từ A đến B với vận tốc $35$ km/h. Lúc từ B về A người đó đi với vận tốc lớn hơn vận tốc lúc đi $7$ km/h nên thời gian về ít hơn thời gian đi là $30$ phút. Tính quãng đường AB."
+ },
+ {
+  "ma_cau": "X-TM13573-1",
+  "loai": "tu_luan",
+  "de": "Một người đi ô tô từ A đến B với vận tốc $60$ km/h. Sau khi đến B và nghỉ lại ở đó $30$ phút, ô tô lại đi từ B về A với vận tốc $40$ km/h. Tổng thời gian cả đi lẫn về là $8$ giờ $15$ phút (bao gồm cả thời gian nghỉ). Tính quãng đường AB."
+ },
+ {
+  "ma_cau": "X-TM13541-1",
+  "loai": "tu_luan",
+  "de": "Để chào mừng ngày Tết Độc lập, một cửa hàng bán quần áo đã giảm giá nhiều mặt hàng. Tổng giá niêm yết của một chiếc áo kiểu A và một chiếc áo kiểu B là $900$ nghìn đồng. Theo chương trình của cửa hàng thì chiếc áo kiểu A được giảm $25\\%$ và chiếc áo kiểu B được giảm $40\\%$. Bác Mai mua một chiếc áo kiểu A và một chiếc áo kiểu B trong chương trình giảm giá nói trên với tổng số tiền là $615$ nghìn đồng. Hỏi giá niêm yết của mỗi chiếc áo loại A và mỗi chiếc áo loại B là bao nhiêu?"
+ },
+ {
+  "ma_cau": "X-TM13521-1",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình: Hai công nhân được giao làm một số lượng sản phẩm bằng nhau. Trong một ngày, người thứ nhất làm được $24$ sản phẩm, người thứ hai làm được $28$ sản phẩm. Sau khi làm một số ngày như nhau, người thứ nhất còn phải làm thêm $31$ sản phẩm nữa và người thứ hai phải làm thêm $7$ sản phẩm nữa mới đủ số lượng được giao. Tính số lượng sản phẩm mỗi người được giao làm?"
+ },
+ {
+  "ma_cau": "X-TM13495-2",
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chu vi $56$ m. Nếu tăng chiều dài $4$ m và giảm chiều rộng $2$ m thì diện tích tăng $8\\ m^2$. Tìm chiều dài của hình chữ nhật?"
+ }
+]

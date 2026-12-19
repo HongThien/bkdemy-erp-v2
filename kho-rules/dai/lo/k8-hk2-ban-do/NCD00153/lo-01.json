@@ -1,0 +1,172 @@
+[
+ {
+  "ma_cau": "T1080000003864",
+  "loai": "trac_nghiem",
+  "de": "Một mảnh vườn hình chữ nhật có chiều rộng là $x$ ($m$), chiều dài hơn chiều rộng $20$ $m$. Khi đó chiều dài của hình chữ nhật là:",
+  "lua_chon": [
+   "$x+20$ ($m$).",
+   "$x-20$ ($m$).",
+   "$x\\cdot20$ ($m$).",
+   "$20-x$ ($m$)."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003865",
+  "loai": "trac_nghiem",
+  "de": "Hai xe khởi hành cùng một lúc từ $A$ để đến $B$, xe thứ nhất đến $B$ sớm hơn xe thứ hai $4$ giờ. Nếu gọi thời gian đi của xe thứ nhất là $x$ giờ thì thời gian đi của xe thứ hai là:",
+  "lua_chon": [
+   "$x+4$ (giờ).",
+   "$x-4$ (giờ).",
+   "$x:4$ (giờ).",
+   "$4x$ (giờ)."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004457",
+  "loai": "trac_nghiem",
+  "de": "Hiện nay, mẹ Lan hơn Lan $20$ tuổi. Sau $5$ năm nữa, nếu số tuổi của Lan là $x$ (tuổi) thì số tuổi của mẹ Lan hiện nay là:",
+  "lua_chon": [
+   "$x+15$.",
+   "$x+20$.",
+   "$x+25$.",
+   "$x-25$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004487",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $x^2=2x$"
+ },
+ {
+  "ma_cau": "T1080000004491",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $(x-5)(6x+3)=(2x-7)(3x+5)$"
+ },
+ {
+  "ma_cau": "T1080000003882",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $4x(2x+3)+3x(5-4x)=0$."
+ },
+ {
+  "ma_cau": "T1080000005352",
+  "loai": "trac_nghiem",
+  "de": "Xe thứ nhất chở $x$ người, xe thứ hai chở số người nhiều hơn xe thứ nhất là $8$ người. Số người xe thứ hai chở tính theo $x$ là:",
+  "lua_chon": [
+   "$x-8$",
+   "$x+8$",
+   "$8x$",
+   "$8:x$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005355",
+  "loai": "tu_luan",
+  "de": "Các khẳng định sau đúng hay sai? Chọn đáp án thích hợp:\na) Một thửa đất hình chữ nhật có chu vi là $56$ m. Gọi $x$ là chiều rộng, biểu thức biểu thị diện tích thửa đất hình chữ nhật là: $x(28-x)$ $(m^2)$. …\nb) Nếu $\\triangle RSK$ và $\\triangle PQM$ có $\\dfrac{RS}{PQ}=\\dfrac{SK}{PM}=\\dfrac{RK}{QM}$ thì $\\triangle RSK\\backsim\\triangle PQM$. …\nTrả lời: a) …… b) ……"
+ },
+ {
+  "ma_cau": "T1080000003238",
+  "loai": "trac_nghiem",
+  "de": "Một tổ sản xuất mỗi ngày cần phải làm $x$ sản phẩm theo kế hoạch. Nhờ cải tiến kĩ thuật, mỗi ngày tổ làm được nhiều hơn $3$ sản phẩm so với kế hoạch. Khi đó, số sản phẩm sản xuất được mỗi ngày theo thực tế là:",
+  "lua_chon": [
+   "$3x$ (sản phẩm).",
+   "$x+3$ (sản phẩm).",
+   "$x-3$ (sản phẩm).",
+   "$\\dfrac{x}{3}$ (sản phẩm)."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003280",
+  "loai": "trac_nghiem",
+  "de": "Để chuẩn bị cho quỹ từ thiện, một nhóm học sinh trường Lương Thế Vinh quyên góp được $A$ triệu đồng. Sau khi tổ chức hội chợ, số tiền tăng thêm $r\\%$ so với ban đầu. Tổng số tiền nhóm có được là:",
+  "lua_chon": [
+   "$A\\cdot r$ triệu đồng",
+   "$A+\\dfrac{r}{100}$ triệu đồng",
+   "$A+r$ triệu đồng",
+   "$A(1+r\\%)$ triệu đồng"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003182",
+  "loai": "trac_nghiem",
+  "de": "Vận tốc của một xe lửa là $y$ (km/h), quãng đường xe lửa đi được trong thời gian $5$ giờ là:",
+  "lua_chon": [
+   "$y+5$ (km).",
+   "$5y$ (km).",
+   "$5:y$ (km).",
+   "$y:5$ (km)."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005076",
+  "loai": "trac_nghiem",
+  "de": "Xe máy và ô tô cùng đi trên một con đường. Biết vận tốc của xe máy là $x$ ($km/h$) và ô tô đi với vận tốc nhanh hơn xe máy $20$ $km/h$. Biểu thức biểu thị vận tốc ô tô theo $x$ là:",
+  "lua_chon": [
+   "$20x$ ($km/h$)",
+   "$\\dfrac{x}{20}$ ($km/h$)",
+   "$x-20$ ($km/h$)",
+   "$x+20$ ($km/h$)"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005019",
+  "loai": "trac_nghiem",
+  "de": "Một mảnh vườn hình chữ nhật có chiều rộng $x$ (m) và chiều dài hơn chiều rộng $12$ m. Biểu thức biểu thị diện tích hình chữ nhật đó là",
+  "lua_chon": [
+   "$2(2x+12)$",
+   "$x(x+12)$",
+   "$12x^2$",
+   "$x(x-12)$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005050",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết:\n$x^2-x=(x-1)(x+3)$"
+ },
+ {
+  "ma_cau": "T1080000002955",
+  "loai": "trac_nghiem",
+  "de": "Hiện nay, mẹ Lan hơn Lan 20 tuổi. Nếu số tuổi của Lan là $x$ (tuổi) thì số tuổi của mẹ Lan hiện nay là",
+  "lua_chon": [
+   "$20-x$",
+   "$x+20$",
+   "$x+25$",
+   "$x-20$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** \"hơn\" nghĩa là lớn hơn, nên số tuổi của người lớn tuổi hơn bằng số tuổi người nhỏ cộng thêm số tuổi chênh lệch.\n\n**Bước 1.** Xác định ai là người lớn tuổi hơn và số tuổi chênh lệch giữa hai người.\n\n**Bước 2.** Viết số tuổi cần tìm bằng số tuổi đã biết theo $x$ cộng với số tuổi chênh lệch.\n\n**Bước 3.** Đối chiếu biểu thức vừa lập với các phương án.\n\n**Phần 2. Trình bày**\n\nMẹ Lan hơn Lan 20 tuổi nên số tuổi của mẹ Lan bằng số tuổi của Lan cộng thêm 20 tuổi.\n\nSố tuổi của Lan là $x$ (tuổi) nên số tuổi của mẹ Lan là $x+20$ (tuổi).\n\nChọn B."
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-6",
+  "loai": "trac_nghiem",
+  "de": "Một tổ sản xuất mỗi ngày cần phải làm $x$ sản phẩm theo kế hoạch. Nhờ cải tiến kĩ thuật, mỗi ngày tổ làm được nhiều hơn 15 sản phẩm so với kế hoạch. Khi đó, số sản phẩm sản xuất được mỗi ngày theo thực tế là:",
+  "lua_chon": [
+   "$15x$ (sản phẩm).",
+   "$x - 15$ (sản phẩm).",
+   "$x + 15$ (sản phẩm).",
+   "$\\dfrac{x}{15}$ (sản phẩm)."
+  ]
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-5",
+  "loai": "trac_nghiem",
+  "de": "Một hình vuông có cạnh là $y$ (cm), chu vi của hình vuông đó là:",
+  "lua_chon": [
+   "$y + 4$ (cm).",
+   "$4.y$ (cm).",
+   "$y : 4$ (cm).",
+   "$y^2$ (cm)."
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-4",
+  "loai": "trac_nghiem",
+  "de": "Tổng của hai số là $-15$. Nếu gọi số thứ hai là $x$ thì số thứ nhất là",
+  "lua_chon": [
+   "$x - 15$.",
+   "$15 - x$.",
+   "$-15 - x$.",
+   "$-15 + x$."
+  ]
+ }
+]

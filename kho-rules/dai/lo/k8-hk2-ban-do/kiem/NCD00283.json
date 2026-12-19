@@ -1,0 +1,86 @@
+[
+ {
+  "ma_cau": "X-CK26-DaTon-De02-5",
+  "loai": "tu_luan",
+  "de": "Bạn Minh dùng giấy kirigami để trang trí xung quanh chụp đèn có dạng hình chóp tứ giác đều, độ dài cạnh đáy 18 cm, độ dài trung đoạn là 25 cm. Tính diện tích giấy bạn Minh dùng. (coi như mép dán không đáng kể)."
+ },
+ {
+  "ma_cau": "X-TM13415-2",
+  "loai": "tu_luan",
+  "de": "Bạn Minh muốn dùng giấy kirigami (một loại giấy nghệ thuật của Nhật Bản) để trang trí xung quanh chiếc chụp đèn có dạng hình chóp tam giác đều, độ dài cạnh đáy $18$ cm, độ dài trung đoạn là $25$ cm. Tính diện tích giấy bạn Minh cần dùng (mép dán không đáng kể)."
+ },
+ {
+  "ma_cau": "HHC025197",
+  "loai": "trac_nghiem",
+  "de": "Hình chóp tam giác đều có mặt bên là tam giác",
+  "lua_chon": [
+   "cân.",
+   "đều.",
+   "vuông.",
+   "vuông cân."
+  ]
+ },
+ {
+  "ma_cau": "HHC025200",
+  "loai": "trac_nghiem",
+  "de": "Những mặt bên của hình chóp $S.DEF$ là",
+  "lua_chon": [
+   "$SDE,SEF,DEF$.",
+   "$SDE,SDF,SEF$.",
+   "$DEF,SFE,SDF$.",
+   "$SDF,SDE,DEF$."
+  ]
+ },
+ {
+  "ma_cau": "HHC025206",
+  "loai": "tu_luan",
+  "de": "Một hộp quà có dạng là một hình chóp tứ giác đều có cạnh đáy bằng $10cm$, trung đoạn bằng $13cm$. Tính chiều cao của hộp quà."
+ },
+ {
+  "ma_cau": "HHC025238",
+  "loai": "tu_luan",
+  "de": "Một giỏ hoa gỗ mini có dạng hình chóp tam giác đều (như hình bên) có độ dài cạnh đáy là $10cm$ và độ dài trung đoạn bằng $20cm$. Tính diện tích xung quanh giỏ hoa gỗ mini đó."
+ },
+ {
+  "ma_cau": "HHC025239",
+  "loai": "tu_luan",
+  "de": "Một cái bể lọc chứa nước có dạng hình chóp tứ giác đều với chiều cao là $6m$ và độ dài cạnh đáy là $5m$. Hỏi bể có thể chứa được tối đa là bao nhiêu $m^3$ nước?"
+ },
+ {
+  "ma_cau": "HHC025715",
+  "loai": "trac_nghiem",
+  "de": "Mặt bên của hình chóp tứ giác đều là hình gì?",
+  "lua_chon": [
+   "Tam giác đều.",
+   "Tam giác cân.",
+   "Tam giác vuông.",
+   "Tam giác vuông cân."
+  ]
+ },
+ {
+  "ma_cau": "HHC025716",
+  "loai": "tu_luan",
+  "de": "Tính thể tích của hình chóp tứ giác đều $S.ABCD$ (hình vẽ bên) biết chiều cao $SO=12\\,cm$ và độ dài cạnh đáy $CD=6{,}5\\,cm$."
+ },
+ {
+  "ma_cau": "T1080000003155",
+  "loai": "trac_nghiem",
+  "de": "Đáy của hình chóp tứ giác đều là",
+  "lua_chon": [
+   "Hình bình hành.",
+   "Hình chữ nhật",
+   "Hình vuông",
+   "Hình thoi."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003206",
+  "loai": "tu_luan",
+  "de": "Bộ nam châm xếp hình có dạng hình chóp tam giác đều có độ dài cạnh đáy $12$ cm và độ dài trung đoạn là $6\\sqrt{3}$ cm. Tính diện tích xung quanh bộ nam châm xếp hình đó."
+ },
+ {
+  "ma_cau": "T1080000003424",
+  "loai": "tu_luan",
+  "de": "Một khối rubik có dạng hình chóp tam giác đều (các mặt của khối rubik là các tam giác đều bằng nhau), có chu vi đáy bằng $C=234$ mm, đường cao của mặt bên hình chóp là $67{,}5$ mm.\na) Tính diện tích xung quanh của khối rubik đó.\nb) Biết chiều cao của khối rubik là $63{,}7$ mm. Tính thể tích của khối rubik đó."
+ }
+]

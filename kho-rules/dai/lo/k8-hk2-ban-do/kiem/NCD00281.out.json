@@ -1,0 +1,364 @@
+[
+ {
+  "ma_cau": "T1080000004081",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Thực tế: lập công thức rồi xét đủ tiền mua 15 quyển (C#3)"
+ },
+ {
+  "ma_cau": "T1080000004082",
+  "dang_bai_id": "NDB03889",
+  "chac": "cao",
+  "ly_do": "Hai hàm chi phí, chọn nhà cung cấp theo khoảng x"
+ },
+ {
+  "ma_cau": "T1080000004085",
+  "dang_bai_id": "NDB03858",
+  "chac": "cao",
+  "ly_do": "Mẫu là số, quy đồng khử mẫu"
+ },
+ {
+  "ma_cau": "T1080000004087",
+  "dang_bai_id": "NDB03888",
+  "chac": "cao",
+  "ly_do": "Phí cố định + đơn giá theo km, biết tiền tìm số km"
+ },
+ {
+  "ma_cau": "T1080000004090",
+  "dang_bai_id": "NDB03858",
+  "chac": "cao",
+  "ly_do": "Mẫu là số, quy đồng khử mẫu"
+ },
+ {
+  "ma_cau": "T1080000004094",
+  "dang_bai_id": "NDB03864",
+  "chac": "vua",
+  "ly_do": "Năng suất kế hoạch – thực tế; nhưng (a) phương trình ra bậc hai / ẩn ở mẫu, không phải bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000004097",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Đơn thức nhân ngoặc, x² hai vế triệt tiêu ra bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000004127",
+  "dang_bai_id": "NDB03854",
+  "chac": "cao",
+  "ly_do": "Chọn phương trình bậc nhất một ẩn"
+ },
+ {
+  "ma_cau": "T1080000004128",
+  "dang_bai_id": "NDB03860",
+  "chac": "cao",
+  "ly_do": "Phương trình chứa tham số, cho m hỏi số nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004145",
+  "dang_bai_id": "NDB03866",
+  "chac": "cao",
+  "ly_do": "Tìm hai số biết tổng và quan hệ sau biến đổi"
+ },
+ {
+  "ma_cau": "T1080000004149",
+  "dang_bai_id": "NDB03870",
+  "chac": "cao",
+  "ly_do": "Hình chữ nhật đổi kích thước, diện tích không đổi"
+ },
+ {
+  "ma_cau": "T1080000004183",
+  "dang_bai_id": "NDB03854",
+  "chac": "cao",
+  "ly_do": "Chọn phương trình bậc nhất một ẩn"
+ },
+ {
+  "ma_cau": "T1080000004184",
+  "dang_bai_id": "NDB03856",
+  "chac": "cao",
+  "ly_do": "ax+b=cx+d không ngoặc, giải ra một nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004185",
+  "dang_bai_id": "NDB03856",
+  "chac": "cao",
+  "ly_do": "ax+b=cx+d, chuyển vế tìm nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004196",
+  "dang_bai_id": "NDB03884",
+  "chac": "cao",
+  "ly_do": "Phương án đúng: giao điểm với trục Ox có hoành độ 1,5"
+ },
+ {
+  "ma_cau": "X-TM13656-1",
+  "dang_bai_id": "NDB03864",
+  "chac": "cao",
+  "ly_do": "Năng suất dự định – thực tế, xong sớm và làm thêm"
+ },
+ {
+  "ma_cau": "T1080000004201",
+  "dang_bai_id": "NDB03878",
+  "chac": "cao",
+  "ly_do": "Góc tạo với Ox theo dấu hệ số góc"
+ },
+ {
+  "ma_cau": "T1080000004202",
+  "dang_bai_id": "NDB03876",
+  "chac": "cao",
+  "ly_do": "Chọn điểm thuộc đồ thị"
+ },
+ {
+  "ma_cau": "T1080000004204",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(a) của hàm số cho trước"
+ },
+ {
+  "ma_cau": "T1080000004205",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Tìm m để là hàm số bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000004206",
+  "dang_bai_id": "NDB03882",
+  "chac": "cao",
+  "ly_do": "Tham số + song song, tìm m"
+ },
+ {
+  "ma_cau": "T1080000004345",
+  "dang_bai_id": "NDB03884",
+  "chac": "cao",
+  "ly_do": "Giao điểm của đồ thị với trục tung"
+ },
+ {
+  "ma_cau": "T1080000004346",
+  "dang_bai_id": "NDB03876",
+  "chac": "cao",
+  "ly_do": "Chọn điểm đồ thị đi qua"
+ },
+ {
+  "ma_cau": "T1080000004347",
+  "dang_bai_id": "NDB03878",
+  "chac": "cao",
+  "ly_do": "Góc tạo với Ox theo dấu hệ số góc"
+ },
+ {
+  "ma_cau": "T1080000004349",
+  "dang_bai_id": "NDB03882",
+  "chac": "cao",
+  "ly_do": "Tham số + song song, tìm m"
+ },
+ {
+  "ma_cau": "T1080000004355",
+  "dang_bai_id": "NDB03873",
+  "chac": "cao",
+  "ly_do": "Tính f(a) tại các giá trị cho trước"
+ },
+ {
+  "ma_cau": "T1080000004358",
+  "dang_bai_id": "NDB03883",
+  "chac": "cao",
+  "ly_do": "Song song đường cho trước + đi qua điểm, tìm a, b"
+ },
+ {
+  "ma_cau": "T1080000004397",
+  "dang_bai_id": "NDB03884",
+  "chac": "vua",
+  "ly_do": "Phương án đúng nêu giao điểm có tung độ 3",
+  "dang_bai_id_2": "NDB03881",
+  "ly_do_2": "Hệ số cụ thể, hỏi vị trí hai đường thẳng"
+ },
+ {
+  "ma_cau": "T1080000004419",
+  "dang_bai_id": "NDB03881",
+  "chac": "cao",
+  "ly_do": "Hệ số cụ thể, nhận biết song song"
+ },
+ {
+  "ma_cau": "T1080000004425",
+  "dang_bai_id": "NDB03857",
+  "chac": "cao",
+  "ly_do": "Bỏ ngoặc số nhân ngoặc, đưa về bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000004427",
+  "dang_bai_id": "NDB03871",
+  "chac": "cao",
+  "ly_do": "Tuổi nay và sau 5 năm, gấp số lần"
+ },
+ {
+  "ma_cau": "T1080000004442",
+  "dang_bai_id": "NDB03870",
+  "chac": "cao",
+  "ly_do": "Hình chữ nhật đổi hai cạnh, chu vi không đổi"
+ },
+ {
+  "ma_cau": "T1080000004444",
+  "dang_bai_id": "NDB03863",
+  "chac": "cao",
+  "ly_do": "Ca nô xuôi dòng, ngược dòng"
+ },
+ {
+  "ma_cau": "T1080000004445",
+  "dang_bai_id": "NDB03868",
+  "chac": "cao",
+  "ly_do": "Giá niêm yết hai mặt hàng giảm p%, lập phương trình"
+ },
+ {
+  "ma_cau": "T1080000004459",
+  "dang_bai_id": "NDB03855",
+  "chac": "cao",
+  "ly_do": "Cho sẵn x=3, kiểm tra có là nghiệm"
+ },
+ {
+  "ma_cau": "T1080000004475",
+  "dang_bai_id": "NDB03861",
+  "chac": "cao",
+  "ly_do": "Một xe đi, nghỉ rồi về, theo tổng thời gian"
+ },
+ {
+  "ma_cau": "T1080000004496",
+  "dang_bai_id": "NDB03861",
+  "chac": "cao",
+  "ly_do": "Một người đi rồi về, theo hiệu thời gian"
+ },
+ {
+  "ma_cau": "T1080000004499",
+  "dang_bai_id": "NDB03862",
+  "chac": "cao",
+  "ly_do": "Hai người ngược chiều gặp nhau, xuất phát lệch giờ"
+ },
+ {
+  "ma_cau": "T1080000004500",
+  "dang_bai_id": "NDB03863",
+  "chac": "cao",
+  "ly_do": "Ca nô xuôi dòng, ngược dòng"
+ },
+ {
+  "ma_cau": "T1080000004612",
+  "dang_bai_id": "NDB03862",
+  "chac": "cao",
+  "ly_do": "Hai xe ngược chiều gặp nhau"
+ },
+ {
+  "ma_cau": "T1080000004663",
+  "dang_bai_id": "NDB03869",
+  "chac": "cao",
+  "ly_do": "Hai khoản đầu tư, lãi suất khác nhau, biết tổng lãi"
+ },
+ {
+  "ma_cau": "T1080000004686",
+  "dang_bai_id": "NDB03883",
+  "chac": "cao",
+  "ly_do": "Song song đường cho trước + đi qua điểm, tìm a, b"
+ },
+ {
+  "ma_cau": "T1080000004998",
+  "dang_bai_id": "NDB03875",
+  "chac": "cao",
+  "ly_do": "Chọn hàm số bậc nhất"
+ },
+ {
+  "ma_cau": "T1080000005007",
+  "dang_bai_id": "NDB03872",
+  "chac": "cao",
+  "ly_do": "Nhận biết V=x³ là hàm số của x"
+ },
+ {
+  "ma_cau": "T1080000005018",
+  "dang_bai_id": "NDB03855",
+  "chac": "cao",
+  "ly_do": "Cho x=-4, hỏi phương trình nào nhận làm nghiệm (C#6)"
+ },
+ {
+  "ma_cau": "T1080000005080",
+  "dang_bai_id": "NDB03868",
+  "chac": "cao",
+  "ly_do": "Đơn giá × số lượng hai loại sách, biết tổng tiền"
+ },
+ {
+  "ma_cau": "T1080000002907",
+  "dang_bai_id": "NDB03877",
+  "chac": "cao",
+  "ly_do": "Vẽ đồ thị y=ax+b"
+ },
+ {
+  "ma_cau": "T1080000002920",
+  "dang_bai_id": "NDB03877",
+  "chac": "cao",
+  "ly_do": "Vẽ đồ thị y=ax+b"
+ },
+ {
+  "ma_cau": "T1080000003153",
+  "dang_bai_id": "NDB03859",
+  "chac": "cao",
+  "ly_do": "Cho nghiệm x=-4, tìm m"
+ },
+ {
+  "ma_cau": "T1080000003232",
+  "dang_bai_id": "NDB03869",
+  "chac": "cao",
+  "ly_do": "Hai khoản gửi, lãi suất khác nhau, biết tổng lãi"
+ },
+ {
+  "ma_cau": "T1080000003395",
+  "dang_bai_id": "NDB03879",
+  "chac": "cao",
+  "ly_do": "Biết hệ số góc và một điểm"
+ },
+ {
+  "ma_cau": "T1080000003438",
+  "dang_bai_id": "NDB03880",
+  "chac": "cao",
+  "ly_do": "Đồ thị đi qua hai điểm, tìm a, b"
+ },
+ {
+  "ma_cau": "T1080000003439",
+  "dang_bai_id": "NDB03879",
+  "chac": "cao",
+  "ly_do": "Biết hệ số góc và tung độ gốc"
+ },
+ {
+  "ma_cau": "T1080000003440",
+  "dang_bai_id": "NDB03880",
+  "chac": "cao",
+  "ly_do": "Đi qua gốc toạ độ và một điểm, tìm a, b"
+ },
+ {
+  "ma_cau": "T1080000003451",
+  "dang_bai_id": "NDB03885",
+  "chac": "cao",
+  "ly_do": "Tam giác tạo với hai trục, biết diện tích tìm m"
+ },
+ {
+  "ma_cau": "T1080000003472",
+  "dang_bai_id": "NDB03867",
+  "chac": "cao",
+  "ly_do": "Hai tổ chia tổng, vượt mức p% khác nhau"
+ },
+ {
+  "ma_cau": "T1080000003473",
+  "dang_bai_id": "NDB03867",
+  "chac": "cao",
+  "ly_do": "Hai tổ chia tổng, vượt mức p% khác nhau"
+ },
+ {
+  "ma_cau": "T1080000003539",
+  "dang_bai_id": "NDB03885",
+  "chac": "cao",
+  "ly_do": "Tam giác OAB cân tạo với hai trục, tìm m"
+ },
+ {
+  "ma_cau": "T1080000003609",
+  "dang_bai_id": "NDB03865",
+  "chac": "cao",
+  "ly_do": "Hai đội làm chung, làm nối tiếp, hỏi làm riêng"
+ },
+ {
+  "ma_cau": "T1080000003791",
+  "dang_bai_id": "NDB03874",
+  "chac": "cao",
+  "ly_do": "Biểu diễn điểm trên mặt phẳng toạ độ"
+ }
+]

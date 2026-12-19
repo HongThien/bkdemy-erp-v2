@@ -1,0 +1,227 @@
+[
+ {
+  "toanmath": 13281,
+  "loai": "trac_nghiem",
+  "de": "Cho các dữ liệu sau đây, dữ liệu nào không phải số liệu?",
+  "lua_chon": [
+   "Thời gian tự học ở nhà (đơn vị: giờ) của các bạn trong lớp.",
+   "Lượng mưa trung bình (đơn vị mm) của các tháng trong năm 2022 tại Thành phố Hồ Chí Minh.",
+   "Xếp loại học tập của học sinh lớp 8A.",
+   "Số học sinh nữ của mỗi lớp trong khối 8."
+  ]
+ },
+ {
+  "toanmath": 13281,
+  "loai": "trac_nghiem",
+  "de": "Cho các loại dữ liệu sau:\n– Học lực của một số bạn học sinh trong lớp: Giỏi, Khá, Đạt, Chưa đạt.\n– Các loại cây trong một khu vườn: Cam, Mít, Xoài, Ổi, Táo.\n– Điểm kiểm tra môn Toán của các bạn Hà, Trang, Bình, An: $9, 7, 8, 7$.\nDữ liệu định lượng trong các dữ liệu trên là:",
+  "lua_chon": [
+   "Học lực của một số bạn học sinh trong lớp.",
+   "Các loại cây trong một khu vườn.",
+   "Điểm kiểm tra môn Toán của các bạn Hà, Trang, Bình, An.",
+   "Không có dữ liệu định lượng trong các dữ liệu trên."
+  ]
+ },
+ {
+  "toanmath": 13281,
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ biểu diễn tổng doanh thu du lịch (ước đạt) (đơn vị: tỉ đồng) của tỉnh Khánh Hoà trong các năm 2018, 2019, 2020. Tổng doanh thu du lịch trong năm 2020 giảm bao nhiêu so với năm 2019?",
+  "thieu_hinh": true
+ },
+ {
+  "toanmath": 13032,
+  "loai": "tu_luan",
+  "de": "Biểu đồ kép (hình bên) biểu diễn số công nhân xếp loại Tốt trong quý III và quý IV của 4 đội công nhân.\na) Lập bảng thống kê số công nhân xếp loại Tốt trong quý III và quý IV.\nb) Tổng số công nhân xếp loại Tốt quý IV tăng hay giảm bao nhiêu phần trăm so với quý III?\nc) Để chọn ra 1 công nhân tiêu biểu của quý IV. Tính xác suất để chọn ra được công nhân tiêu biểu của đội 1?",
+  "thieu_hinh": true
+ },
+ {
+  "toanmath": 13008,
+  "loai": "tu_luan",
+  "de": "Bạn Hải đi xe đạp từ nhà đến trường với vận tốc trung bình là $x$ (km/h). Khi về vẫn trên con đường đó bạn đi với vận tốc trung bình lớn hơn vận tốc lúc đi là $3$ (km/h). Biết quãng đường từ nhà đến trường dài $4$ km.\na) Hãy viết biểu thức theo $x$ biểu thị: thời gian bạn Hải đi từ nhà đến trường; thời gian bạn Hải đi từ trường về nhà; tổng thời gian khi bạn Hải đi từ nhà đến trường và từ trường về nhà.\nb) Bạn Hải đi từ nhà đến trường và từ trường về nhà hết tổng cộng bao nhiêu phút nếu vận tốc trung bình lúc đi từ nhà đến trường của Hải là $12$ (km/h)?"
+ },
+ {
+  "toanmath": 13008,
+  "loai": "tu_luan",
+  "de": "Trong một hộp đựng các viên bi giống hệt nhau, chỉ khác màu, trong đó có 8 viên bi vàng, 7 viên bi xanh và 10 viên bi đỏ.\na) Bạn Thái lấy ngẫu nhiên một viên bi trong hộp. Hãy tính xác suất của biến cố \"Thái lấy được viên bi màu đỏ\".\nb) Bạn Thái lấy ngẫu nhiên một viên bi trong hộp, ghi lại màu của viên bi lấy ra và bỏ lại viên bi vào trong hộp đó. Sau 30 lần lấy bi liên tiếp, Thái đã ghi lại được bảng sau:\n| Màu viên bi | Vàng | Xanh | Đỏ |\n|---|---|---|---|\n| Số lần lấy được | 7 | 10 | 13 |\nHãy tính xác suất thực nghiệm của biến cố \"Thái lấy được viên bi không phải màu xanh\"."
+ },
+ {
+  "toanmath": 12968,
+  "loai": "trac_nghiem",
+  "de": "Hôm nay, lớp bạn Minh trực cổng trường. Bạn Minh ngồi trước cổng trường để nhìn và hỏi tên rồi ghi lại các bạn học sinh đi học trễ. Hỏi bạn Minh đã thu thập dữ liệu theo phương pháp nào sau đây?",
+  "lua_chon": [
+   "Từ nguồn có sẵn.",
+   "Quan sát và phỏng vấn.",
+   "Lập bảng hỏi.",
+   "Nghiên cứu."
+  ]
+ },
+ {
+  "toanmath": 12968,
+  "loai": "trac_nghiem",
+  "de": "Bạn lớp trưởng lớp 8A của một trường THCS thu thập được một số thông tin của học sinh lớp 8A như sau: Điểm kiểm tra môn Văn của một số bạn lớp 8A. Chiều cao (tính bằng cm) của một số bạn học sinh lớp 8A. Xếp loại học tập của một số bạn học sinh lớp 8A. Điểm kiểm tra môn Toán của một số bạn học sinh lớp 8A. Trong các dữ liệu thu thập được, đâu là dữ liệu định tính?",
+  "lua_chon": [
+   "Điểm kiểm tra môn Toán và chiều cao của một số bạn học sinh",
+   "Xếp loại học tập của một số bạn học sinh",
+   "Điểm kiểm tra môn Toán của một số bạn học sinh",
+   "Chiều cao của một số bạn học sinh."
+  ]
+ },
+ {
+  "toanmath": 12968,
+  "loai": "tu_luan",
+  "de": "Thống kê số lớp của 4 trường THCS trong một quận năm học 2022 – 2023 được cho trong bảng sau. Tổng số lớp học của hai trường THCS C và trường THCS D nhiều hơn trường THCS A là bao nhiêu lớp?",
+  "thieu_hinh": true
+ },
+ {
+  "toanmath": 12854,
+  "loai": "tu_luan",
+  "de": "Một ô tô và một xe máy cùng khởi hành từ địa điểm A và đi đến địa điểm B. Xe máy đi với vận tốc là $x$ (km/h), ô tô đi với vận tốc lớn hơn vận tốc của xe máy là $20$ km/h. Biết quãng đường AB dài $80$ km. (Giả định rằng vận tốc mỗi xe là không đổi trên toàn bộ quãng đường AB).\na) Viết phân thức đại số biểu thị thời gian đi hết quãng đường AB của ô tô và xe máy.\nb) Viết biểu thức đại số biểu thị hiệu thời gian đi hết quãng đường AB của ô tô và xe máy.\nc) Biết rằng thời gian xe máy đi hết quãng đường AB là $2$ giờ. Hỏi ô tô đến B sớm hơn xe máy bao nhiêu phút?"
+ },
+ {
+  "toanmath": 12848,
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=2x-1$ có đồ thị là đường thẳng $d$.\na) Trong các điểm $A(-2;-3)$, $B(0;-1)$, $C(-1;3)$, điểm nào thuộc đồ thị của hàm số?\nb) Vẽ đồ thị hàm số trên.\nc) Gọi đường thẳng $d'$ là đồ thị của hàm bậc nhất $y=(1-m)x+2$. Xác định $m$ để đường thẳng $d$ song song với đường thẳng $d'$."
+ },
+ {
+  "toanmath": 12818,
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy từ A đến B với vận tốc $35$ km/h. Sau đó quay trở về A với vận tốc lớn hơn vận tốc lúc đi là $5$ km/h. Biết quãng đường AB dài $x$ (km).\na) Viết phân thức biểu thị theo $x$ thời gian xe máy đi từ B về A.\nb) Viết phân thức biểu thị theo $x$ tổng thời gian người đó đi từ A đến B và quay trở về A."
+ },
+ {
+  "toanmath": 12816,
+  "loai": "tu_luan",
+  "de": "Một người đi từ A đến B cách nhau $20$ km với vận tốc $x$ km/h. Khi từ B về A đường vắng hơn nên người đó đi với vận tốc lớn hơn vận tốc lúc đi là $5$ km/h.\na) Viết các phân thức theo $x$ biểu thị thời gian lúc đi, thời gian lúc về.\nb) Tính tổng thời gian người đó di chuyển cả đi và về, biết vận tốc khi đi là $25$ km/h."
+ },
+ {
+  "toanmath": 14056,
+  "loai": "trac_nghiem",
+  "de": "Nam đun nước và đo nhiệt độ của nước tại một số thời điểm sau khi bắt đầu đun thu được kết quả trong bảng. Nam đã thu thập dữ liệu trên bằng cách nào?",
+  "lua_chon": [
+   "Phỏng vấn.",
+   "Làm thí nghiệm.",
+   "Lập bảng hỏi.",
+   "Thu thập từ các nguồn có sẵn như: sách, báo, internet."
+  ]
+ },
+ {
+  "toanmath": 14056,
+  "loai": "tu_luan",
+  "de": "Trong hộp có 12 viên bi gồm 3 viên bi màu xanh, 4 viên bi màu đỏ, 5 viên bi màu vàng. Các viên bi có hình dạng và kích thước giống hệt nhau. Chọn ngẫu nhiên một viên bi. Xác suất của biến cố \"Viên bi được chọn có màu đỏ\" bằng bao nhiêu?"
+ },
+ {
+  "toanmath": 14056,
+  "loai": "tu_luan",
+  "de": "Bốn đấu thủ là An, Bách, Cường, Dũng thi bắn tên. Mỗi người bắn 11 phát và đều bắn trúng vào các vòng 10 điểm, 9 điểm, 8 điểm, mỗi người đều đạt 100 điểm. Ban giám khảo đã quyết định trao giải cao cho người có nhiều mũi tên trúng vào vòng 10 điểm. Kết quả là An đạt giải nhất, Bách đạt giải nhì, Cường đạt giải ba và Dũng đạt giải tư. Tính số mũi tên trúng vào vòng 10 điểm, 9 điểm, 8 điểm của từng người."
+ },
+ {
+  "toanmath": 13927,
+  "loai": "tu_luan",
+  "de": "Một công ty kinh doanh vật liệu xây dựng có bốn kho hàng, mỗi kho hàng có 50 tấn hàng. Biểu đồ cột kép dưới đây biểu diễn số lượng vật liệu đã xuất bán và số lượng vật liệu còn tồn lại trong kho sau tuần lễ kinh doanh đầu tiên. Kế toán đã ghi nhầm số liệu của một kho trong biểu đồ cột kép. Theo em kế toán đã ghi nhầm số liệu ở kho nào?",
+  "thieu_hinh": true
+ },
+ {
+  "toanmath": 13927,
+  "loai": "tu_luan",
+  "de": "Một ô tô đi từ Cần Thơ đến Bạc Liêu với vận tốc trung bình là $40$ km/h. Lúc từ Bạc Liêu về Cần Thơ vẫn trên cùng tuyến đường, ô tô đi với vận tốc $60$ km/h. Vì vậy tổng thời gian cả đi và về hết tất cả $5$ giờ. Tính quãng đường mà ô tô đi từ Cần Thơ đến Bạc Liêu?"
+ },
+ {
+  "toanmath": 13927,
+  "loai": "tu_luan",
+  "de": "Một hộp chứa các viên bi màu trắng và đen có kích thước và khối lượng như nhau. Mai lấy ra ngẫu nhiên một viên bi từ hộp, xem màu rồi trả lại hộp. Lặp lại thử nghiệm đó 80 lần, Mai thấy có 24 lần lấy được viên bi màu trắng. Hãy tính xác suất thực nghiệm của biến cố \"Lấy được viên bi màu đen\" sau 80 lần thử."
+ },
+ {
+  "toanmath": 13676,
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành 8 phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định. Quay đĩa tròn một lần rồi kiểm tra chiếc kim chỉ vào hình quạt ghi số nào trên đĩa tròn khi đĩa dừng lại. Số các kết quả thuận lợi của biến cố \"Chiếc kim chỉ vào hình quạt ghi số lớn hơn 3\" là bao nhiêu?"
+ },
+ {
+  "toanmath": 13676,
+  "loai": "tu_luan",
+  "de": "Một ô tô đi từ A đến B với vận tốc $45$ km/h. Khi ô tô đó đi từ B về A đã chọn một con đường khác dài hơn đường cũ là $10$ km nhưng dễ đi hơn, do đó khi về ô tô đã đi với vận tốc $50$ km/h. Tính chiều dài quãng đường từ A đến B, biết rằng thời gian ô tô đi từ B về A ít hơn thời gian ô tô đi từ A đến B là $30$ phút."
+ },
+ {
+  "toanmath": 13676,
+  "loai": "tu_luan",
+  "de": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số nguyên dương không vượt quá 20, hai thẻ khác nhau thì ghi hai số khác nhau. Lấy ngẫu nhiên một chiếc thẻ từ trong hộp, ghi lại số thẻ lấy ra và bỏ lại thẻ đó vào hộp. Tính xác suất của biến cố \"Thẻ lấy ra ghi số là ước của 21\"."
+ },
+ {
+  "toanmath": 13656,
+  "loai": "tu_luan",
+  "de": "Một đội sản xuất dự định mỗi ngày làm được $30$ chi tiết máy. Khi thực hiện mỗi ngày đội làm vượt mức so với dự định $10$ chi tiết máy, vì vậy đội không những đã hoàn thành xong trước kế hoạch $2$ ngày mà còn làm thêm được $45$ chi tiết máy. Tính số chi tiết máy mà đội phải sản xuất theo kế hoạch."
+ },
+ {
+  "toanmath": 13656,
+  "loai": "tu_luan",
+  "de": "Một giỏ hoa gỗ mini có dạng hình chóp tam giác đều, biết độ dài cạnh đáy là $10$ cm và độ dài trung đoạn bằng $20$ cm. Tính diện tích xung quanh giỏ hoa gỗ mini đó."
+ },
+ {
+  "toanmath": 13622,
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình: Một người đi xe máy từ A đến B với vận tốc $40$ km/h. Lúc đi từ B về A người đó đi với vận tốc là $30$ km/h nên thời gian về hết nhiều hơn thời gian đi là $45$ phút. Tính quãng đường AB?"
+ },
+ {
+  "toanmath": 13620,
+  "loai": "tu_luan",
+  "de": "Một xe máy khởi hành từ A đến B với vận tốc $40$ km/h. Sau khi xe máy đi được $30$ phút, trên cùng tuyến đường đó, một ô tô khởi hành từ B về A với vận tốc $50$ km/h. Biết quãng đường AB dài $110$ km. Hỏi sau bao lâu kể từ khi ô tô khởi hành thì hai xe gặp nhau? Vị trí gặp nhau cách B bao nhiêu km?"
+ },
+ {
+  "toanmath": 13606,
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình: Một người đi ô tô từ A đến B với vận tốc $35$ km/h. Lúc từ B về A người đó đi với vận tốc lớn hơn vận tốc lúc đi $7$ km/h nên thời gian về ít hơn thời gian đi là $30$ phút. Tính quãng đường AB."
+ },
+ {
+  "toanmath": 13573,
+  "loai": "tu_luan",
+  "de": "Một người đi ô tô từ A đến B với vận tốc $60$ km/h. Sau khi đến B và nghỉ lại ở đó $30$ phút, ô tô lại đi từ B về A với vận tốc $40$ km/h. Tổng thời gian cả đi lẫn về là $8$ giờ $15$ phút (bao gồm cả thời gian nghỉ). Tính quãng đường AB."
+ },
+ {
+  "toanmath": 13541,
+  "loai": "tu_luan",
+  "de": "Để chào mừng ngày Tết Độc lập, một cửa hàng bán quần áo đã giảm giá nhiều mặt hàng. Tổng giá niêm yết của một chiếc áo kiểu A và một chiếc áo kiểu B là $900$ nghìn đồng. Theo chương trình của cửa hàng thì chiếc áo kiểu A được giảm $25\\%$ và chiếc áo kiểu B được giảm $40\\%$. Bác Mai mua một chiếc áo kiểu A và một chiếc áo kiểu B trong chương trình giảm giá nói trên với tổng số tiền là $615$ nghìn đồng. Hỏi giá niêm yết của mỗi chiếc áo loại A và mỗi chiếc áo loại B là bao nhiêu?"
+ },
+ {
+  "toanmath": 13541,
+  "loai": "tu_luan",
+  "de": "Lấy ngẫu nhiên một chữ cái trong cụm từ \"GIANG VO LA NHA\". Hỏi có tất cả bao nhiêu kết quả có thể?"
+ },
+ {
+  "toanmath": 13521,
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình: Hai công nhân được giao làm một số lượng sản phẩm bằng nhau. Trong một ngày, người thứ nhất làm được $24$ sản phẩm, người thứ hai làm được $28$ sản phẩm. Sau khi làm một số ngày như nhau, người thứ nhất còn phải làm thêm $31$ sản phẩm nữa và người thứ hai phải làm thêm $7$ sản phẩm nữa mới đủ số lượng được giao. Tính số lượng sản phẩm mỗi người được giao làm?"
+ },
+ {
+  "toanmath": 13521,
+  "loai": "tu_luan",
+  "de": "Cho hình chóp tam giác đều $S.ABC$. Biết độ dài cạnh đáy là $12$ cm và chiều cao của hình chóp là $SO=10$ cm. Tính thể tích hình chóp."
+ },
+ {
+  "toanmath": 13521,
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên 2 con xúc xắc. Tính xác suất để số chấm xuất hiện trên hai con xúc xắc có tổng bằng 4."
+ },
+ {
+  "toanmath": 13495,
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột kép thường được sử dụng để:",
+  "lua_chon": [
+   "Biểu diễn dữ liệu có hai đối tượng thống kê.",
+   "Biểu diễn dữ liệu có một đối tượng thống kê.",
+   "Biểu diễn sự thay đổi của dữ liệu theo thời gian.",
+   "Biểu diễn tỉ lệ phần trăm số liệu của một đối tượng thống kê."
+  ]
+ },
+ {
+  "toanmath": 13495,
+  "loai": "tu_luan",
+  "de": "Một mảnh vườn hình chữ nhật có chu vi $56$ m. Nếu tăng chiều dài $4$ m và giảm chiều rộng $2$ m thì diện tích tăng $8\\ m^2$. Tìm chiều dài của hình chữ nhật?"
+ },
+ {
+  "toanmath": 13415,
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Một ô tô đi từ A đến B với vận tốc $50$ km/h. Khi đến B người đó giao hàng trong $20$ phút rồi quay trở về A với vận tốc $60$ km/h. Tổng thời gian cả đi lẫn về (kể cả thời gian giao hàng) là $4$ giờ. Tính độ dài quãng đường AB."
+ },
+ {
+  "toanmath": 13415,
+  "loai": "tu_luan",
+  "de": "Bạn Minh muốn dùng giấy kirigami (một loại giấy nghệ thuật của Nhật Bản) để trang trí xung quanh chiếc chụp đèn có dạng hình chóp tam giác đều, độ dài cạnh đáy $18$ cm, độ dài trung đoạn là $25$ cm. Tính diện tích giấy bạn Minh cần dùng (mép dán không đáng kể)."
+ }
+]

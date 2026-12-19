@@ -1,0 +1,212 @@
+[
+ {
+  "ma_cau": "T1080000004075",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài nhiều ý cùng biểu thức, có ý chứng minh B rút gọn (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004078",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "Một yêu cầu GTLN của thương có biến ở mẫu"
+ },
+ {
+  "ma_cau": "T1080000004079",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài nhiều ý cùng biểu thức, có ý rút gọn B (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004083",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài nhiều ý cùng biểu thức, có ý rút gọn B (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004101",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN của thương hai tam thức"
+ },
+ {
+  "ma_cau": "T1080000004103",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức, nhóm rồi chia nhân tử chung"
+ },
+ {
+  "ma_cau": "T1080000004105",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức, phân tích tử và mẫu"
+ },
+ {
+  "ma_cau": "T1080000004106",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức, phân tích hai tam thức"
+ },
+ {
+  "ma_cau": "T1080000004115",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết thời gian tàu chạy thành phân thức theo x"
+ },
+ {
+  "ma_cau": "T1080000004123",
+  "dang_bai_id": "NDB03838",
+  "chac": "cao",
+  "ly_do": "Chọn biểu thức không phải phân thức"
+ },
+ {
+  "ma_cau": "T1080000004126",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ một phép nhân hai phân thức"
+ },
+ {
+  "ma_cau": "T1080000004129",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Cộng hai phân thức có mẫu đối nhau"
+ },
+ {
+  "ma_cau": "T1080000004130",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Trừ hai phân thức có mẫu đối nhau"
+ },
+ {
+  "ma_cau": "T1080000004131",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Trừ nhiều phân thức có mẫu đối nhau"
+ },
+ {
+  "ma_cau": "T1080000004133",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân, phân tích tử mẫu rồi rút gọn"
+ },
+ {
+  "ma_cau": "T1080000004134",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Chỉ phép chia hai phân thức"
+ },
+ {
+  "ma_cau": "T1080000004156",
+  "dang_bai_id": "NDB03838",
+  "chac": "cao",
+  "ly_do": "Chọn cách viết không phải phân thức (mẫu bằng 0)"
+ },
+ {
+  "ma_cau": "T1080000004157",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Chọn phân thức bằng phân thức cho trước (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004158",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Tìm đa thức M chưa biết trong đẳng thức hai phân thức"
+ },
+ {
+  "ma_cau": "T1080000004159",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000004161",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Tìm mẫu chung của hai phân thức"
+ },
+ {
+  "ma_cau": "T1080000004163",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Chia và nhân nối tiếp, không cộng trừ, không ngoặc (C#3)"
+ },
+ {
+  "ma_cau": "T1080000004181",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000004182",
+  "dang_bai_id": "NDB03842",
+  "chac": "cao",
+  "ly_do": "Tìm đa thức M chưa biết trong đẳng thức hai phân thức"
+ },
+ {
+  "ma_cau": "T1080000004231",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "Điều kiện xác định kèm tính giá trị một phân thức, loại x=0"
+ },
+ {
+  "ma_cau": "T1080000004237",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết thời gian xuôi, ngược dòng theo x rồi thay giá trị"
+ },
+ {
+  "ma_cau": "T1080000004238",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết số cây mỗi đoàn viên thành phân thức theo x"
+ },
+ {
+  "ma_cau": "T1080000004241",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "T1080000004243",
+  "dang_bai_id": "NDB03841",
+  "chac": "cao",
+  "ly_do": "Chọn phân thức bằng phân thức cho trước (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004252",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Cho abc=2, biến đổi từng mẫu rồi cộng"
+ },
+ {
+  "ma_cau": "T1080000004256",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "Thay giá trị số của x vào một phân thức"
+ },
+ {
+  "ma_cau": "T1080000004257",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Tìm x để phân thức bằng 0"
+ },
+ {
+  "ma_cau": "T1080000004258",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Tìm mẫu thức chung của hai phân thức"
+ },
+ {
+  "ma_cau": "T1080000004480",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Dùng xy+yz+zx=0 viết lại từng mẫu rồi quy đồng"
+ },
+ {
+  "ma_cau": "T1080000004621",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Tìm x để phân thức bằng 0"
+ }
+]

@@ -1,0 +1,214 @@
+[
+ {
+  "ma_cau": "T1080000003776",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x-5}{15}+\\dfrac{x-5}{14}=\\dfrac{x-5}{13}+\\dfrac{x-5}{12}$."
+ },
+ {
+  "ma_cau": "T1080000003777",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x-105}{5}+\\dfrac{x-103}{7}+\\dfrac{x-101}{9}+\\dfrac{x-99}{11}=4$."
+ },
+ {
+  "ma_cau": "T1080000003510",
+  "loai": "tu_luan",
+  "de": "Cho hai số nguyên tố $p,q$ lớn hơn $5$. Chứng minh rằng $p^4+2024q^4$ chia hết cho $15$."
+ },
+ {
+  "ma_cau": "T1080000003353",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $2x(x+1)-3(x+1)=0$."
+ },
+ {
+  "ma_cau": "T1080000003356",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(x-6)(x^2-4)=0$."
+ },
+ {
+  "ma_cau": "T1080000003357",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(2x+5)(4x^2-9)=0$."
+ },
+ {
+  "ma_cau": "T1080000003358",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(x-2)^2(x-9)=0$."
+ },
+ {
+  "ma_cau": "T1080000003361",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(x+1)(x+2)=(2-x)(x+2)$."
+ },
+ {
+  "ma_cau": "T1080000003362",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $(x^2+1)(x-1)=0$."
+ },
+ {
+  "ma_cau": "T1080000004488",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $(2x-1)\\cdot x^2+9(1-2x)=0$"
+ },
+ {
+  "ma_cau": "T1080000004489",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $(2x-1)^2-(x+3)^2=0$"
+ },
+ {
+  "ma_cau": "T1080000004490",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $4x^2-1+(1-2x)(x+11)=0$"
+ },
+ {
+  "ma_cau": "T1080000004492",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $3x^2-7x+4=0$"
+ },
+ {
+  "ma_cau": "T1080000004511",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{x-2012}{1}+\\dfrac{x-2011}{2}+\\dfrac{x-2010}{3}+\\cdots+\\dfrac{x-1}{2012}+\\dfrac{x}{2013}=2013$"
+ },
+ {
+  "ma_cau": "T1080000003579",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(3x^2-7)(x+3)=15+5x$."
+ },
+ {
+  "ma_cau": "T1080000003580",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $6x^2+x-2=0$."
+ },
+ {
+  "ma_cau": "T1080000003582",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^3-4x^2-3x+18=0$."
+ },
+ {
+  "ma_cau": "T1080000003583",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2-2x+1=\\dfrac{2x-2}{5}$."
+ },
+ {
+  "ma_cau": "T1080000003593",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(x^2-x-1)(x^2-x)-2=0$."
+ },
+ {
+  "ma_cau": "T1080000003614",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm nguyên của phương trình: $y^2=x(x+1)(x+7)(x+8)$."
+ },
+ {
+  "ma_cau": "T1080000003827",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x-3}{2023}+\\dfrac{x-2}{2024}=\\dfrac{x-2022}{4}+\\dfrac{x-2023}{3}$."
+ },
+ {
+  "ma_cau": "T1080000003828",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x+1}{9}+\\dfrac{x+3}{7}=\\dfrac{x+5}{5}+\\dfrac{x+7}{3}$."
+ },
+ {
+  "ma_cau": "T1080000003832",
+  "loai": "tu_luan",
+  "de": "Giải phương trình với $a$, $b$, $c$ là các tham số:\n$\\dfrac{x-a}{b+c}+\\dfrac{x-b}{c+a}+\\dfrac{x-c}{a+b}=3$"
+ },
+ {
+  "ma_cau": "T1080000003833",
+  "loai": "tu_luan",
+  "de": "Giải phương trình với $a$, $b$, $c$ là các tham số:\n$\\dfrac{a+b-x}{c}+\\dfrac{a+c-x}{b}+\\dfrac{b+c-x}{a}=1-\\dfrac{4x}{a+b+c}$"
+ },
+ {
+  "ma_cau": "T1080000003844",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x(x+1)(x-5)(x-6)=91$."
+ },
+ {
+  "ma_cau": "T1080000003715",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $x^2-4-(x-2)(3-2x)=0$"
+ },
+ {
+  "ma_cau": "T1080000003732",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{x+1}{15}+\\dfrac{x+2}{14}=\\dfrac{x+3}{13}+\\dfrac{x+4}{12}$"
+ },
+ {
+  "ma_cau": "T1080000003733",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{x-1}{2023}+\\dfrac{x-3}{2021}=\\dfrac{x-5}{2019}+\\dfrac{x-7}{2017}$"
+ },
+ {
+  "ma_cau": "T1080000003753",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $\\dfrac{x-b-c}{a}+\\dfrac{x-c-a}{b}+\\dfrac{x-a-b}{c}=3$"
+ },
+ {
+  "ma_cau": "T1080000003754",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $2x^4+5x^2+2=0$"
+ },
+ {
+  "ma_cau": "T1080000003755",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $x(x-1)(x+1)(x+2)-3=0$"
+ },
+ {
+  "ma_cau": "T1080000003756",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $(x^2+4x+8)^2+3x(x^2+4x+8)+2x^2=0$"
+ },
+ {
+  "ma_cau": "T1080000003757",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $2x^4-5x^3-27x^2+25x+50=0$"
+ },
+ {
+  "ma_cau": "T1080000002200",
+  "loai": "trac_nghiem",
+  "de": "Phân tích đa thức $x^3-x^2-4x+4$ thành nhân tử ta được:",
+  "lua_chon": [
+   "$x^2(x-1)$",
+   "$(x-1)(x-2)(x+2)$",
+   "$(x-1)(x-4)$",
+   "$(x-1)(x-2)^2$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đa thức có bốn hạng tử, thử **nhóm hạng tử** sao cho mỗi nhóm đặt được một nhân tử chung và xuất hiện thừa số chung $(x-1)$.\n\n**Bước 1.** Nhóm hai hạng tử đầu và hai hạng tử cuối.\n\n**Bước 2.** Đặt nhân tử chung ở từng nhóm để lộ ra thừa số chung của cả hai nhóm.\n\n**Bước 3.** Đặt thừa số chung ra ngoài, rồi phân tích tiếp thừa số còn lại bằng hằng đẳng thức hiệu hai bình phương.\n\n**Phần 2. Trình bày**\n\n$x^3-x^2-4x+4=(x^3-x^2)-(4x-4)$\n\n$=x^2(x-1)-4(x-1)$\n\n$=(x-1)(x^2-4)$\n\n$=(x-1)(x-2)(x+2)$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000004254",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức: $P=\\dfrac{(1^4+4)(5^4+4)(9^4+4)\\cdots(21^4+4)}{(3^4+4)(7^4+4)(11^4+4)\\cdots(23^4+4)}$"
+ },
+ {
+  "ma_cau": "T1080000003203",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $3x^2-3x=(x-1)(x+3)$."
+ },
+ {
+  "ma_cau": "T1080000003145",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $x(x-1)-2x+2=0$."
+ },
+ {
+  "ma_cau": "T1080000005051",
+  "loai": "tu_luan",
+  "de": "Tìm $x$, biết:\n$x(x+1)-3x-15=0$"
+ },
+ {
+  "ma_cau": "T1080000002980",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a$, $b$, $c$ đôi một khác nhau thỏa mãn $ab+bc+ca=1$. Tính giá trị của biểu thức $M=\\dfrac{(a^2+2bc-1)(b^2+2ac-1)(c^2+2ab-1)}{(a-b)^2(b-c)^2(c-a)^2}$.",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thay hằng số $1$ trong mỗi thừa số ở tử bằng $ab+bc+ca$ để mỗi thừa số phân tích được thành tích hai hiệu giống nhân tử ở mẫu.\n\n**Bước 1.** Thay $1=ab+bc+ca$ vào thừa số $a^2+2bc-1$ rồi thu gọn để chuẩn bị nhóm hạng tử.\n\n**Bước 2.** Nhóm hạng tử và đặt nhân tử chung để phân tích thừa số này thành tích hai nhân tử, rồi làm tương tự hai thừa số còn lại.\n\n**Bước 3.** Nhân ba tích với nhau và đổi dấu các hiệu như $b-a$ thành $-(a-b)$ để so sánh với mẫu.\n\n**Bước 4.** Rút gọn tử với mẫu, chú ý mẫu khác $0$ vì $a$, $b$, $c$ đôi một khác nhau.\n\n**Phần 2. Trình bày**\n\nVì $ab+bc+ca=1$ nên:\n\n$a^2+2bc-1=a^2+2bc-(ab+bc+ca)$\n\n$=a^2-ab-ca+bc$\n\n$=a(a-b)-c(a-b)$\n\n$=(a-b)(a-c)$.\n\nTương tự:\n\n$b^2+2ac-1=b^2+2ac-(ab+bc+ca)=b^2-ab-bc+ac=(b-a)(b-c)$.\n\n$c^2+2ab-1=c^2+2ab-(ab+bc+ca)=c^2-ca-bc+ab=(c-a)(c-b)$.\n\nDo đó tử thức của $M$ là:\n\n$(a-b)(a-c)(b-a)(b-c)(c-a)(c-b)$\n\n$=[(a-"
+ },
+ {
+  "ma_cau": "T1080000002982",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm $x$, biết: $(4+3x)(x^2+1)=-x^3-x$.",
+  "dap_an": "-1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Vế phải đặt được $-x$ làm nhân tử chung nên xuất hiện nhân tử $x^2+1$ giống vế trái; chuyển vế để đưa về một tích bằng $0$.\n\n**Bước 1.** Viết vế phải $-x^3-x$ thành $-x(x^2+1)$ để thấy nhân tử chung $x^2+1$ với vế trái.\n\n**Bước 2.** Chuyển hạng tử ở vế phải sang vế trái rồi đặt nhân tử chung $x^2+1$ ra ngoài thành một tích bằng $0$.\n\n**Bước 3.** Xét từng nhân tử bằng $0$ và nhận xét nhân tử $x^2+1$ luôn dương nên không cho nghiệm.\n\n**Bước 4.** Giải phương trình bậc nhất còn lại rồi kết luận.\n\n**Chú ý:** Không chia hai vế cho nhân tử chứa $x$ khi chưa chắc nó khác $0$.\n\n**Phần 2. Trình bày**\n\n$(4+3x)(x^2+1)=-x^3-x$\n\n$(4+3x)(x^2+1)=-x(x^2+1)$\n\n$(4+3x)(x^2+1)+x(x^2+1)=0$\n\n$(x^2+1)(4+3x+x)=0$\n\n$(x^2+1)(4x+4)=0$\n\n$4(x^2+1)(x+1)=0$\n\nVì $x^2\\geq0$ nên $x^2+1\\geq1>0$.\n\nDo đó $x+1=0$, suy ra $x=-1$.\n\nVậy $x=-1$."
+ }
+]

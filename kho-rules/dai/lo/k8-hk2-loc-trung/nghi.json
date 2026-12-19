@@ -1,0 +1,605 @@
+[
+ {
+  "a": "T1080000003870",
+  "b": "T1080000003591",
+  "tl": 0.89,
+  "de_a": "Giải phương trình: $(x+2)^2-(x-1)(x+3)=0$.",
+  "de_b": "Giải phương trình: $2x-3+2|x+1|=0$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004462",
+  "b": "T1080000003717",
+  "tl": 0.63,
+  "de_a": "Giải các phương trình sau: $4x-3=2x+1$.",
+  "de_b": "Giải phương trình sau: $-2[x+3(x-1)]=4+x$",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003770",
+  "b": "T1080000004489",
+  "tl": 0.9,
+  "de_a": "Giải phương trình: $\\dfrac{x-2}{3}+\\dfrac{2x+1}{2}=0$.",
+  "de_b": "Giải các phương trình sau: $(2x-1)^2-(x+3)^2=0$",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003770",
+  "b": "T1080000004526",
+  "tl": 0.9,
+  "de_a": "Giải phương trình: $\\dfrac{x-2}{3}+\\dfrac{2x+1}{2}=0$.",
+  "de_b": "Giải các phương trình sau: $\\dfrac{2}{3}x+2\\dfrac{1}{2}=0$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004489",
+  "b": "T1080000004526",
+  "tl": 0.89,
+  "de_a": "Giải các phương trình sau: $(2x-1)^2-(x+3)^2=0$",
+  "de_b": "Giải các phương trình sau: $\\dfrac{2}{3}x+2\\dfrac{1}{2}=0$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003517",
+  "b": "T1080000003908",
+  "tl": 0.65,
+  "de_a": "Cho hàm số $y=(2m-1)x-m+2$\na) Tìm $m$ để đồ thị hàm số đi qua điểm $A(1;-1)$.\nb) Với $m$ tìm được ở câu a, vẽ đồ thị hàm số.",
+  "de_b": "Cho hàm số $y=(m-1)x+2$ với $m\\neq1$. Tìm $m$, biết đồ thị hàm số đã cho đi qua điểm $(1;-2)$.",
+  "la": "tu_luan",
+  "lb": "tra_loi_ngan"
+ },
+ {
+  "a": "T1080000004225",
+  "b": "T1080000004569",
+  "tl": 0.64,
+  "de_a": "Thực hiện phép tính:\n$\\dfrac{1}{xy-x^2}-\\dfrac{1}{y^2-xy}$",
+  "de_b": "Kết quả của phép tính $x+\\dfrac{x^2-1}{x+y}+y+\\dfrac{1-y^2}{x+y}$ là?",
+  "la": "tu_luan",
+  "lb": "tra_loi_ngan"
+ },
+ {
+  "a": "T1080000004551",
+  "b": "T1080000004620",
+  "tl": 0.64,
+  "de_a": "Biểu thức rút gọn của $\\dfrac{x-1}{x-2}:\\dfrac{x+1}{x-2}$ là",
+  "de_b": "Giá trị của phân thức $\\dfrac{x^2-1}{x-2}$ tại $x=-1$ là:",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$\\dfrac{x-1}{x+1}$",
+   "$\\dfrac{x^2-1}{x+1}$",
+   "$\\dfrac{x^2+1}{x+1}$",
+   "$\\dfrac{x^2-1}{(x-2)^2}$"
+  ],
+  "pa_b": [
+   "$0$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{-2}{3}$",
+   "Không tính được"
+  ]
+ },
+ {
+  "a": "T1080000003536",
+  "b": "T1080000003445",
+  "tl": 0.77,
+  "de_a": "Cho hai đường thẳng $y=2x+3m$ và $y=(2m+1)x+2m-3$. Tìm điều kiện của $m$ để:\na) Hai đường thẳng cắt nhau.\nb) Hai đường thẳng song song với nhau.\nc) Hai đường thẳng trùng nhau.",
+  "de_b": "Cho hai đường thẳng $y=2x+3m$ và $y=(2m+1)x+2m-3$. Tìm điều kiện của $m$ để hai đường thẳng cắt nhau.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003809",
+  "b": "X-TM13521-2",
+  "tl": 0.65,
+  "de_a": "Tính diện tích xung quanh và thể tích của khối chóp tam giác đều có độ dài cạnh đáy là 10 cm, chiều cao của mặt bên xuất phát từ đỉnh của hình chóp tam giác đều là 12 cm.",
+  "de_b": "Cho hình chóp tam giác đều $S.ABC$. Biết độ dài cạnh đáy là $12$ cm và chiều cao của hình chóp là $SO=10$ cm. Tính thể tích hình chóp.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003388",
+  "b": "T1080000002908",
+  "tl": 0.72,
+  "de_a": "Cho hai hàm số bậc nhất $y=mx+5$ và $y=(2m+1)x+3$. Tìm các giá trị của $m$ để đồ thị của hai hàm số là hai đường thẳng song song với nhau.",
+  "de_b": "Cho hàm số bậc nhất $y=x+3$ có đồ thị là đường thẳng $(d)$. Gọi $(d')$ là đồ thị của hàm số bậc nhất $y=(2m-5)x-1$.\nXác định $m$ để đường thẳng $(d)$ song song với đường thẳng $(d')$.",
+  "la": "tra_loi_ngan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003818",
+  "b": "T1080000002957",
+  "tl": 0.63,
+  "de_a": "Giải phương trình $3x+1=5x+2$.",
+  "de_b": "Giải phương trình: $3(x-1)+2=x+5$",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004159",
+  "b": "T1080000003995",
+  "tl": 0.71,
+  "de_a": "Điều kiện xác định của phân thức $\\dfrac{2x^2+1}{x(x-3)}$ là:",
+  "de_b": "Giá trị của phân thức $\\dfrac{x-2}{2x+1}$ tại $x=3$ là:",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$x\\ne0$; $x\\ne3$",
+   "$x\\ne0$; $x\\ne-3$",
+   "$x\\ne0$",
+   "$x\\ne3$"
+  ],
+  "pa_b": [
+   "$\\dfrac{-1}{7}$.",
+   "$\\dfrac{1}{7}$.",
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{1}{4}$."
+  ]
+ },
+ {
+  "a": "T1080000003541",
+  "b": "T1080000003596",
+  "tl": 0.88,
+  "de_a": "Cho đường thẳng $y=(1-4m)x+m-2$ $(d)$.\na) Với giá trị nào của $m$ thì đường thẳng $(d)$ đi qua gốc tọa độ?\nb) Với giá trị nào của $m$ thì đường thẳng $(d)$ tạo với trục $Ox$ một góc nhọn? Góc tù?\nc) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục tung tại một điểm có tung độ bằng $\\dfrac{3}{2}$.\nd) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục hoành tại một điểm có hoành độ bằng $\\dfrac{1}{2}$.",
+  "de_b": "Cho đường thẳng $y=(1-4m)x+m-2$ $(d)$.\na) Với giá trị nào của $m$ thì đường thẳng $(d)$ đi qua gốc tọa độ?\nb) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục tung tại một điểm có tung độ bằng $\\dfrac{3}{2}$.\nc) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục hoành tại một điểm có hoành độ bằng $\\dfrac{1}{2}$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003543",
+  "b": "T1080000003544",
+  "tl": 0.79,
+  "de_a": "Cho đường thẳng $y=(m-2)x+n$ $(m\\ne2)$ $(d)$. Tìm các giá trị của $m$ và $n$ trong trường hợp sau: đường thẳng $(d)$ cắt đường thẳng $y=\\dfrac{1}{2}x-\\dfrac{3}{2}$. Tìm tọa độ giao điểm của hai đường thẳng.",
+  "de_b": "Cho đường thẳng $y=(m-2)x+n$ $(m\\ne2)$ $(d)$. Tìm các giá trị của $m$ và $n$ trong trường hợp sau: đường thẳng $(d)$ song song với đường thẳng $y=-\\dfrac{3}{2}x+\\dfrac{1}{2}$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004517",
+  "b": "T1080000003590",
+  "tl": 0.71,
+  "de_a": "Giải các phương trình sau: $5(x+2)-x^2=x(3-x)$",
+  "de_b": "Giải phương trình: $|2-3x|+5=2x$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004517",
+  "b": "T1080000003230",
+  "tl": 0.88,
+  "de_a": "Giải các phương trình sau: $5(x+2)-x^2=x(3-x)$",
+  "de_b": "Giải phương trình: $3(x-2)+5=2x$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004517",
+  "b": "T1080000003186",
+  "tl": 0.86,
+  "de_a": "Giải các phương trình sau: $5(x+2)-x^2=x(3-x)$",
+  "de_b": "Giải phương trình sau: $x(x+3)-5x=(x+2)(x-2)$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003590",
+  "b": "T1080000003230",
+  "tl": 0.75,
+  "de_a": "Giải phương trình: $|2-3x|+5=2x$.",
+  "de_b": "Giải phương trình: $3(x-2)+5=2x$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003230",
+  "b": "T1080000003186",
+  "tl": 0.75,
+  "de_a": "Giải phương trình: $3(x-2)+5=2x$.",
+  "de_b": "Giải phương trình sau: $x(x+3)-5x=(x+2)(x-2)$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003353",
+  "b": "T1080000003755",
+  "tl": 0.7,
+  "de_a": "Giải phương trình: $2x(x+1)-3(x+1)=0$.",
+  "de_b": "Giải các phương trình ẩn $x$ sau: $x(x-1)(x+1)(x+2)-3=0$",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003366",
+  "b": "T1080000003584",
+  "tl": 0.91,
+  "de_a": "Giải phương trình: $1+\\dfrac{2x-5}{6}=\\dfrac{3-x}{4}$.",
+  "de_b": "Giải phương trình: $\\dfrac{x}{2}-\\dfrac{6-x}{5}=\\dfrac{x+3}{4}-x+1$.",
+  "la": "tra_loi_ngan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003390",
+  "b": "X-GK26-NghiaTan-De3-2",
+  "tl": 0.72,
+  "de_a": "Cho hàm số bậc nhất $y=(m+2)x+3$.\na) Tìm $m$ để đồ thị của hàm số song song với đường thẳng $y=-x$.\nb) Vẽ đồ thị hàm số với giá trị $m$ vừa tìm được ở câu a.\nc) Tìm giao điểm $A$ của đồ thị hàm số tìm được ở câu a và đồ thị hàm số $y=x+1$. Tính diện tích của $\\triangle OAB$ trong đó $B$ là giao điểm của đồ thị hàm số $y=x+1$ với trục $Ox$.",
+  "de_b": "Cho hàm số $y=-x+m$:\n1) Tìm giá trị của $m$ để đồ thị hàm số đi qua $A(-1;3)$. Vẽ đồ thị hàm số với $m$ vừa tìm được?\n2) Gọi giao điểm của đồ thị hàm số với trục hoành và trục tung lần lượt là A và B. Tính diện tích và tính chu vi $\\Delta OAB$?",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004528",
+  "b": "T1080000005078",
+  "tl": 0.67,
+  "de_a": "Giải các phương trình sau: $3(x-2)-(2x-4)=x+1$.",
+  "de_b": "Giải phương trình:\n$4x-2(x+1)=3x+2$",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004520",
+  "b": "X-CK26-DaTon-De02-4",
+  "tl": 0.78,
+  "de_a": "Giải bài toán sau bằng cách lập phương trình:\nMột ô tô đi từ $A$ đến $B$ với vận tốc $50km/h$. Khi đến $B$ người đó giao hàng trong $20$ phút rồi quay trở về $A$ với vận tốc $60km/h$. Tổng thời gian cả đi lẫn về (kể cả thời gian giao hàng) là $4$ giờ. Tính độ dài quãng đường $AB$.",
+  "de_b": "Giải bài toán bằng cách lập phương trình.\nMột người đi ô tô từ $A$ đến $B$ với vận tốc $50\\ km/h$. Khi đến $B$ người đó nghỉ 20 phút rồi quay trở về $A$ với vận tốc $60\\ km/h$. Tính quãng đường $AB$ biết thời gian cả đi lẫn về và nghỉ là 4 giờ.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003331",
+  "b": "T1080000003251",
+  "tl": 0.83,
+  "de_a": "Giải các phương trình sau: $\\dfrac{x}{3}-\\dfrac{2x+1}{4}=\\dfrac{5x}{6}-3x$",
+  "de_b": "Giải phương trình sau: $\\dfrac{3-2x}{6}-\\dfrac{5}{4}=\\dfrac{x+1}{3}$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T18T000000404",
+  "b": "T1080000004093",
+  "tl": 0.88,
+  "de_a": "Giải phương trình: $\\dfrac{x+2}{x-2}-\\dfrac{1}{x}=\\dfrac{2}{x(x-2)}$.",
+  "de_b": "Giải phương trình $\\dfrac{x}{x-2}+\\dfrac{2}{x^2-2x}=\\dfrac{1}{x}$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003658",
+  "b": "T1080000004530",
+  "tl": 1,
+  "de_a": "Giải phương trình: $\\dfrac{7x-1}{6}+2x=\\dfrac{16-x}{5}$",
+  "de_b": "Giải các phương trình sau: $\\dfrac{7x-1}{6}=\\dfrac{16-x}{5}-2x$",
+  "la": "tra_loi_ngan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003820",
+  "b": "T1080000003851",
+  "tl": 1,
+  "de_a": "Giải phương trình $5(x-3)-4=2(x-1)+7$.",
+  "de_b": "Giải phương trình: $7(x-1)-3=5(x-2)+4$.",
+  "la": "tra_loi_ngan",
+  "lb": "tra_loi_ngan"
+ },
+ {
+  "a": "T1080000003820",
+  "b": "T1080000004425",
+  "tl": 0.9,
+  "de_a": "Giải phương trình $5(x-3)-4=2(x-1)+7$.",
+  "de_b": "Giải phương trình: $2(x-4)+5(x-1)=-3x+7$",
+  "la": "tra_loi_ngan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003851",
+  "b": "T1080000004425",
+  "tl": 0.9,
+  "de_a": "Giải phương trình: $7(x-1)-3=5(x-2)+4$.",
+  "de_b": "Giải phương trình: $2(x-4)+5(x-1)=-3x+7$",
+  "la": "tra_loi_ngan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003825",
+  "b": "T1080000003711",
+  "tl": 0.78,
+  "de_a": "Giải phương trình $\\dfrac{5x-3}{4}=\\dfrac{x+2}{3}$.",
+  "de_b": "Giải phương trình sau: $2x-(3-5x)=4(x+3)$",
+  "la": "tu_luan",
+  "lb": "tra_loi_ngan"
+ },
+ {
+  "a": "T1080000003897",
+  "b": "T1080000005359",
+  "tl": 0.62,
+  "de_a": "Một xí nghiệp kí hợp đồng dệt một số tấm thảm trong 20 ngày. Do cải cách kĩ thuật, năng suất của xí nghiệp đã tăng 20% so với dự kiến. Bởi vậy chỉ trong 18 ngày không những xí nghiệp đã hoàn thành số thảm mà còn dệt 24 tấm nữa. Tính số thảm mà xí nghiệp phải dệt theo hợp đồng.",
+  "de_b": "Giải bài toán bằng cách lập phương trình:\nMột tổ sản xuất của công ty may bác Lộc kí hợp đồng may một số áo cờ đỏ sao vàng trong $20$ ngày. Do cải tiến kĩ thuật, năng suất của tổ sản xuất đó đã tăng $20\\%$. Bởi vậy chỉ tron $18$ ngày, không những tổ đã hoàn thành số áo cần may mà còn may thêm được $24$ cái nữa. Tính số áo mà tổ cần phải may theo hợp đồng.",
+  "la": "tra_loi_ngan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004208",
+  "b": "X-GK25-PhucDong-802-8",
+  "tl": 0.8,
+  "de_a": "Cho biểu đồ sau biểu diễn hiện trạng sử dụng đất ở Hà Nội và Hải Dương tính đến ngày $31$ tháng $12$ năm $2020$ đối với đất sản xuất nông nghiệp, đất lâm nghiệp, đất ở.\na) Em hãy cho biết dữ liệu nào là dữ liệu định lượng?\nb) Lập bảng thống kê diện tích các loại đất theo mẫu sau (hai hàng Hà Nội, Hải Dương; ba cột diện tích đất sản xuất nông nghiệp, diện tích đất lâm nghiệp, diện tích đất ở, đơn vị nghìn ha)\nc) Tính tổng số diện tích các loại đất của Hà Nội?\nd) Một bài báo có nêu thông tin: theo thống kê năm $2020$, diện tích đất ở của Hải Dương chỉ bằng $20{,}67\\%$ diện tích đất sản xuất nông nghiệp. Thông tin của bài báo đó có chính xác không?",
+  "de_b": "Cho biểu đồ sau biểu diễn hiện trạng sử dụng đất ở Hà Nội và Hải Dương tính đến ngày 31 tháng 12 năm 2020 đối với đất sản xuất nông nghiệp, đất lâm nghiệp, đất ở.\na) Lập bảng thống kê diện tích các loại đất theo mẫu sau?\n\n| | Diện tích đất sản xuất nông nghiệp (nghìn ha) | Diện tích đất lâm nghiệp (nghìn ha) | Diện tích đất ở (nghìn ha) |\n|---|---|---|---|\n| Hà Nội | | | |\n| Hải Dương | | | |\n\nb) Tính tổng số diện tích các loại đất của Hà Nội?\nc) Một bài báo có nêu thông tin: theo thống kê năm 2020, diện tích đất ở của Hải Dương chỉ bằng 20,67% diện tích đất sản xuất nông nghiệp. Thông tin của bài báo đó có chính xác không?\n[Hình: Biểu đồ cột kép (Diện tích, nghìn ha; cột đen = Hà Nội, cột trắng = Hải Dương): Đất sản xuất nông nghiệp: Hà Nội 156, Hải Dương 83,7; Đất lâm nghiệp: Hà Nội 20,3, Hải Dương 9; Đất ở: Hà Nội 39,8, Hải Dương 17,3.]",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003945",
+  "b": "X-CK26-DaTon-De02-3",
+  "tl": 0.61,
+  "de_a": "Cho hàm số bậc nhất $y=x+3$ có đồ thị là đường thẳng $(d)$.\n1) Vẽ đồ thị $(d)$ của hàm số đã cho.\n2) Xác định $m$ để đường thẳng $(d')$: $y=(3-2m)x+2$ song song với đường thẳng $(d)$.\n3) Với giá trị $m$ vừa tìm được, gọi $A$ và $B$ là giao điểm của $(d')$ với các trục $Ox$, $Oy$. Khi đó $\\triangle OAB$ là tam giác gì? Vì sao?",
+  "de_b": "Cho hàm số bậc nhất có đồ thị là đường thẳng $(d): y = (2m-3)x + 2$ với $m \\ne \\dfrac{3}{2}$.\na) Tìm giá trị của $m$ biết đường thẳng $(d)$ đi qua điểm $M(1;3)$.\nb) Với giá trị m vừa tìm được ở câu a, hãy vẽ đồ thị hàm số đó.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000004673",
+  "b": "T1080000004029",
+  "tl": 0.77,
+  "de_a": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1; 2; 3; 4; 5; 6; 7; 8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Nếu $k$ là số kết quả thuận lợi cho biến cố thì xác suất của biến cố đó là",
+  "de_b": "Một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nXác suất của biến cố \"Mũi tên chỉ vào hình quạt ghi số chẵn\" là",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$\\dfrac{k}{5}$.",
+   "$\\dfrac{k}{8}$.",
+   "$\\dfrac{k}{4}$.",
+   "$\\dfrac{k}{7}$."
+  ],
+  "pa_b": [
+   "$\\dfrac{1}{5}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{1}{2}$."
+  ]
+ },
+ {
+  "a": "T1080000004673",
+  "b": "X-GK25-VietHung-De02-1",
+  "tl": 0.83,
+  "de_a": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1; 2; 3; 4; 5; 6; 7; 8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Nếu $k$ là số kết quả thuận lợi cho biến cố thì xác suất của biến cố đó là",
+  "de_b": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1; 2; 3; 4; 5; 6; 7; 8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nXác suất của biến cố “Mũi tên chỉ vào hình quạt ghi số lẻ” là :\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau, ghi các số 1 đến 8 (theo chiều kim đồng hồ từ trên: 1, 2, 3, 4, 5, 6, 7, 8); kim cố định ở tâm.]",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$\\dfrac{k}{5}$.",
+   "$\\dfrac{k}{8}$.",
+   "$\\dfrac{k}{4}$.",
+   "$\\dfrac{k}{7}$."
+  ],
+  "pa_b": [
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$"
+  ]
+ },
+ {
+  "a": "T1080000004029",
+  "b": "X-GK25-VietHung-De02-1",
+  "tl": 0.92,
+  "de_a": "Một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nXác suất của biến cố \"Mũi tên chỉ vào hình quạt ghi số chẵn\" là",
+  "de_b": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1; 2; 3; 4; 5; 6; 7; 8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nXác suất của biến cố “Mũi tên chỉ vào hình quạt ghi số lẻ” là :\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau, ghi các số 1 đến 8 (theo chiều kim đồng hồ từ trên: 1, 2, 3, 4, 5, 6, 7, 8); kim cố định ở tâm.]",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$\\dfrac{1}{5}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{1}{2}$."
+  ],
+  "pa_b": [
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$"
+  ]
+ },
+ {
+  "a": "T1080000004375",
+  "b": "T1080000003954",
+  "tl": 0.98,
+  "de_a": "Cho bảng thống kê các loại mẫu vật trong bảo tàng sinh vật của môi trường đại học về những lớp động vật có xương sống: Cá, Lưỡng cư, Bò sát, Chim, Thú.\n$\\begin{array}{|c|c|}\\hline \\text{Lớp động vật} & \\text{Tỉ lệ mẫu vật } (\\%) \\\\ \\hline \\text{Cá} & 15\\% \\\\ \\hline \\text{Lưỡng cư} & 10\\% \\\\ \\hline \\text{Bò sát} & 20\\% \\\\ \\hline \\text{Chim} & 25\\% \\\\ \\hline \\text{Thú} & 30\\% \\\\ \\hline \\text{Tổng} & 101\\% \\\\ \\hline\\end{array}$\nGiá trị chưa hợp lí trong bảng dữ liệu là:",
+  "de_b": "Cho bảng thống kê tỉ lệ các loại mẫu vật trong bảo tàng sinh vật của một trường đại học về những lớp động vật có xương sống: Cá, Lưỡng cư, Bò sát, Chim, Thú. Giá trị chưa hợp lí trong bảng dữ liệu là:\n$\\begin{array}{|c|c|}\\hline \\text{Lớp động vật} & \\text{Tỉ lệ mẫu vật } (\\%) \\\\ \\hline \\text{Cá} & 15\\% \\\\ \\hline \\text{Lưỡng cư} & 10\\% \\\\ \\hline \\text{Bò sát} & 20\\% \\\\ \\hline \\text{Chim} & 25\\% \\\\ \\hline \\text{Thú} & 30\\% \\\\ \\hline \\text{Tổng} & 101\\% \\\\ \\hline\\end{array}$",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "Dữ liệu về tên các lớp động vật.",
+   "Dữ liệu về tỉ lệ mẫu vật.",
+   "Cả A và B đều đúng.",
+   "Cả A và B đều sai."
+  ],
+  "pa_b": [
+   "Dữ liệu về tỉ lệ mẫu vật lớp Cá",
+   "Dữ liệu về tỉ lệ mẫu vật lớp Bò sát",
+   "Dữ liệu về tỉ lệ mẫu vật lớp Thú",
+   "Dữ liệu về tổng tỉ lệ mẫu vật"
+  ]
+ },
+ {
+  "a": "T1080000003202",
+  "b": "T1080000003231",
+  "tl": 0.91,
+  "de_a": "Giải phương trình: $\\dfrac{2x}{3}+\\dfrac{3x-1}{6}=\\dfrac{x}{2}$.",
+  "de_b": "Giải phương trình: $\\dfrac{x-2}{3}+\\dfrac{2x-3}{6}=1$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003237",
+  "b": "X-CK25-NgocLam-802-2",
+  "tl": 0.86,
+  "de_a": "Gieo ngẫu nhiên một con xúc xắc $6$ mặt $30$ lần ta được kết quả sau\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Mặt} & \\text{1 chấm} & \\text{2 chấm} & \\text{3 chấm} & \\text{4 chấm} & \\text{5 chấm} & \\text{6 chấm} \\\\ \\hline \\text{Số lần} & 4 & 5 & 3 & 10 & 2 & 6 \\\\ \\hline\\end{array}$\nXác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc có số chấm là chẵn” bằng:",
+  "de_b": "Gieo ngẫu nhiên một con xúc xắc 6 mặt 30 lần ta được kết quả sau\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần | 4 | 5 | 3 | 10 | 2 | 6 |\n\nXác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc có số chấm là lẻ” bằng:",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$0{,}4$.",
+   "$0{,}3$.",
+   "$0{,}7$.",
+   "$0{,}5$."
+  ],
+  "pa_b": [
+   "0,4.",
+   "0,3.",
+   "0,7.",
+   "0,5"
+  ]
+ },
+ {
+  "a": "T1080000003246",
+  "b": "T1080000003211",
+  "tl": 1,
+  "de_a": "Giải phương trình sau: $\\dfrac{x+1}{3}-\\dfrac{x-7}{4}=\\dfrac{3+2x}{12}$.",
+  "de_b": "Giải phương trình: $\\dfrac{x+1}{3}+\\dfrac{x-7}{4}=\\dfrac{3+2x}{12}$.",
+  "la": "tra_loi_ngan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000003252",
+  "b": "T1080000004091",
+  "tl": 0.8,
+  "de_a": "Giải phương trình sau: $(x+2)^2-4(x-1)=(x-3)(x+3)$.",
+  "de_b": "Giải phương trình $\\dfrac{x-2}{3}-\\dfrac{2x-3}{4}=x-1$.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000002909",
+  "b": "X-GK25-NgocLam-T802-7",
+  "tl": 0.68,
+  "de_a": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1;2;3;4;5;6;7;8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Tính xác suất của mỗi biến cố sau:\na) $A$: “Mũi tên chỉ vào hình quạt ghi số nhỏ hơn $3$”.\nb) $B$: “Mũi tên chỉ vào hình quạt ghi số nguyên tố”.",
+  "de_b": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành tám phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\na) Viết tập hợp M gồm các kết quả có thể xảy ra đối với số ghi ở hình quạt mà chiếc kim chỉ vào khi đĩa dừng lại.\nb) Tính xác suất của biến cố A: “Chiếc kim chỉ vào hình quạt ghi số lẻ”.\nc) Tính xác suất của biến cố B: “Chiếc kim chỉ vào hình quạt ghi số chia hết cho 3”.\n[Hình: Đĩa tròn chia 8 hình quạt bằng nhau ghi các số 1 đến 8 theo chiều kim đồng hồ bắt đầu từ quạt phía trên bên phải; kim gắn ở tâm.]",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000002912",
+  "b": "X-GK25-LySon-T802-1",
+  "tl": 0.84,
+  "de_a": "Thống kê tỉ lệ % kết quả cuối năm của lớp 8A được cho trong bảng sau:\n$\\begin{array}{|l|c|}\\hline \\text{Xếp loại học lực} & \\text{Tỉ lệ }\\% \\\\ \\hline \\text{Tốt} & 40\\% \\\\ \\hline \\text{Khá} & 35\\% \\\\ \\hline \\text{Đạt} & 25\\% \\\\ \\hline\\end{array}$\nKết quả học sinh xếp loại học lực tốt nhiều hơn học sinh xếp loại học lực đạt là bao nhiêu %?",
+  "de_b": "Thống kê tỉ lệ % kết quả cuối năm của lớp 8A được cho trong bảng sau:\n\n| Xếp loại học lực | Tỉ lệ % |\n|---|---|\n| Tốt | 40% |\n| Khá | 35% |\n| Đạt | 25% |\n\nKết quả học sinh xếp loại học lực đạt nhiều hơn học sinh xếp loại học lực tốt là bao nhiêu % ?",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$25\\%$",
+   "$40\\%$",
+   "$15\\%$",
+   "$70\\%$"
+  ],
+  "pa_b": [
+   "25%",
+   "40%",
+   "15%",
+   "70%"
+  ]
+ },
+ {
+  "a": "T1080000002914",
+  "b": "X-GK25-LySon-T802-3",
+  "tl": 0.86,
+  "de_a": "Thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho bởi bảng sau:\n$\\begin{array}{|c|l|c|}\\hline \\text{STT} & \\text{Môn thể thao} & \\text{Số học sinh} \\\\ \\hline 1 & \\text{Bóng đá} & 10 \\\\ \\hline 2 & \\text{Cầu lông} & 12 \\\\ \\hline 3 & \\text{Bóng chuyền} & 13 \\\\ \\hline 4 & \\text{Bóng bàn} & 5 \\\\ \\hline\\end{array}$\nSố học sinh thích bóng đá chiếm bao nhiêu % số học sinh cả lớp?",
+  "de_b": "Thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho bởi bảng sau:\n\n| STT | Môn thể thao | Số học sinh |\n|---|---|---|\n| 1 | Bóng đá | 12 |\n| 2 | Cầu lông | 10 |\n| 3 | Bóng chuyền | 13 |\n| 4 | Bóng bàn | 5 |\n\nSố học sinh thích cầu lông chiếm bao nhiêu % số học sinh cả lớp?",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$10\\%$",
+   "$25\\%$",
+   "$20\\%$",
+   "$40\\%$"
+  ],
+  "pa_b": [
+   "10%",
+   "25%",
+   "20%",
+   "40%"
+  ]
+ },
+ {
+  "a": "T1080000004030",
+  "b": "X-GK25-VietHung-De02-2",
+  "tl": 0.98,
+  "de_a": "Thực hiện phong trào thi đua chào mừng ngày Nhà Giáo Việt Nam $20/11$ của lớp $8A$, các bạn tổ $2$ đã nỗ lực thi đua và giành được rất nhiều phần thưởng được thống kê trong biểu đồ sau.\nHỏi trong tháng $11$ tổ $2$ được thưởng nhiều hơn so với tháng $10$ bao nhiêu vở?",
+  "de_b": "Thực hiện phong trào thi đua chào mừng ngày Nhà Giáo Việt Nam 20/11 của lớp 8A, các bạn tổ 2 đã nỗ lực thi đua và giành được rất nhiều phần thưởng được thống kê trong biểu đồ sau.\nHỏi trong tháng 11 tổ 2 được thưởng nhiều hơn so với tháng 10 bao nhiêu thước?\n[Hình: Biểu đồ cột kép “Số phần thưởng trong hai tháng”, trục tung số phần thưởng (0–20), chú giải: Vở (cột sọc), Thước (cột chấm). Tháng 10: Vở 13, Thước 14. Tháng 11: Vở 16, Thước 15.]",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$1$ quyển.",
+   "$3$ quyển.",
+   "$2$ quyển.",
+   "$4$ quyển."
+  ],
+  "pa_b": [
+   "1 thước.",
+   "3 thước.",
+   "2 thước.",
+   "4 thước."
+  ]
+ },
+ {
+  "a": "T1080000002924",
+  "b": "X-GK25-AiMo-De3-5",
+  "tl": 0.65,
+  "de_a": "Bảng dưới đây thống kê số lượng học sinh yêu thích các môn thể thao của lớp 8A:\n$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Môn thể thao} & \\text{Bóng đá} & \\text{Cầu lông} & \\text{Bóng chuyền} & \\text{Bóng bàn} \\\\ \\hline \\text{Số học sinh} & 25 & 10 & 5 & 2 \\\\ \\hline\\end{array}$\nMôn thể thao được học sinh yêu thích nhất là:",
+  "de_b": "Thống kê môn thể thao yêu thích của học sinh lớp 8A được cho trong bảng sau:\n\n| Môn yêu thích | Cầu lông | Bóng rổ | Đá cầu | Nhảy dây |\n|---|---|---|---|---|\n| Số học sinh | 25 | 10 | 5 | 2 |\n\nMôn thể thao nào học sinh yêu thích nhiều nhất?",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "Bóng đá.",
+   "Cầu lông.",
+   "Bóng bàn.",
+   "Bóng chuyền."
+  ],
+  "pa_b": [
+   "Cầu lông",
+   "Bóng rổ",
+   "Đá cầu",
+   "Nhảy dây"
+  ]
+ },
+ {
+  "a": "T1080000002930",
+  "b": "X-GK25-PhucLoi-De2-9",
+  "tl": 0.87,
+  "de_a": "Gieo một con xúc xắc $6$ mặt $100$ lần được kết quả như sau:\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Mặt} & \\text{1 chấm} & \\text{2 chấm} & \\text{3 chấm} & \\text{4 chấm} & \\text{5 chấm} & \\text{6 chấm} \\\\ \\hline \\text{Số lần xuất hiện} & 16 & 14 & 17 & 15 & 19 & 19 \\\\ \\hline\\end{array}$\nHãy tính xác suất thực nghiệm của mỗi biến cố sau:\na) “Gieo được mặt có $3$ chấm”\nb) “Gieo được mặt có số lẻ chấm”.",
+  "de_b": "Gieo một con xúc xắc 6 mặt 100 lần được kết quả như sau:\n\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n|---|---|---|---|---|---|---|\n| Số lần xuất hiện | 16 | 14 | 19 | 15 | 17 | 19 |\n\nHãy tính xác suất thực nghiệm của mỗi biến cố sau:\na) “Gieo được mặt có 3 chấm”\nb) “Gieo được mặt có số chẵn chấm.",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ },
+ {
+  "a": "T1080000002968",
+  "b": "X-GK26-NgocLam-802-4",
+  "tl": 1,
+  "de_a": "Lớp 8A có 24 nam và 18 nữ. Lớp phó lao động chọn một bạn để trực nhật trong một buổi học. Xác suất của biến cố \"Một bạn nữ trực nhật lớp trong một buổi học\" là:",
+  "de_b": "Lớp 8A có 24 nam và 18 nữ. Lớp phó lao động chọn một bạn để trực nhật trong một buổi học. Xác suất của biến cố “Một bạn nam trực nhật lớp trong một buổi học” là :",
+  "la": "trac_nghiem",
+  "lb": "trac_nghiem",
+  "pa_a": [
+   "$\\dfrac{3}{7}$",
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{3}{4}$",
+   "$1$"
+  ],
+  "pa_b": [
+   "$\\dfrac{4}{7}$.",
+   "$\\dfrac{4}{3}$.",
+   "$\\dfrac{3}{4}$.",
+   "1."
+  ]
+ },
+ {
+  "a": "X-CK26-DaTon-De02-5",
+  "b": "X-TM13415-2",
+  "tl": 0.77,
+  "de_a": "Bạn Minh dùng giấy kirigami để trang trí xung quanh chụp đèn có dạng hình chóp tứ giác đều, độ dài cạnh đáy 18 cm, độ dài trung đoạn là 25 cm. Tính diện tích giấy bạn Minh dùng. (coi như mép dán không đáng kể).",
+  "de_b": "Bạn Minh muốn dùng giấy kirigami (một loại giấy nghệ thuật của Nhật Bản) để trang trí xung quanh chiếc chụp đèn có dạng hình chóp tam giác đều, độ dài cạnh đáy $18$ cm, độ dài trung đoạn là $25$ cm. Tính diện tích giấy bạn Minh cần dùng (mép dán không đáng kể).",
+  "la": "tu_luan",
+  "lb": "tu_luan"
+ }
+]

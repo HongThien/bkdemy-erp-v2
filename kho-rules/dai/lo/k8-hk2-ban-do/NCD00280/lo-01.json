@@ -1,0 +1,361 @@
+[
+ {
+  "ma_cau": "T1080000004453",
+  "loai": "trac_nghiem",
+  "de": "Giờ thể dục chạy cự ly ngắn $100m$, bạn $A$ chạy quãng đường trong $x$ phút. Hãy viết biểu thức theo biến $x$ biểu thị vận tốc của bạn $A$ theo đơn vị mét/phút:",
+  "lua_chon": [
+   "$\\dfrac{100}{x}$",
+   "$\\dfrac{x}{100}$",
+   "$\\dfrac{5}{3x}$",
+   "$\\dfrac{3x}{5}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004479",
+  "loai": "tu_luan",
+  "de": "Cho các số thực thay đổi $x$, $y$, $z\\ne 0$ thoả mãn $x+y+z=0$. Chứng minh:\n$\\dfrac{x^2}{x^2-y^2-z^2}+\\dfrac{y^2}{y^2-x^2-z^2}+\\dfrac{z^2}{z^2-x^2-y^2}=\\dfrac{3}{2}$"
+ },
+ {
+  "ma_cau": "T1080000004480",
+  "loai": "tu_luan",
+  "de": "Với $x$, $y$, $z$ là ba số thực thay đổi đôi một khác nhau thoả mãn $xy+yz+zx=0$, tính giá trị của biểu thức: $P=\\dfrac{x^2}{x^2+2yz}+\\dfrac{y^2}{y^2+2xz}+\\dfrac{z^2}{z^2+2xy}$."
+ },
+ {
+  "ma_cau": "T1080000003526",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+1}{x-1}+\\dfrac{x-1}{x+1}-\\dfrac{3x+1}{x^2-1}$ với $x\\geq 0$, $x\\neq 1$.\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của $A$ khi $x=3$.\nc) Tìm giá trị của $x$ để $A=\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003527",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $E=\\dfrac{x^2+x}{x^2-2x+1}:\\left(\\dfrac{x+1}{x}-\\dfrac{1}{1-x}+\\dfrac{2-x^2}{x^2-x}\\right)$\na) Rút gọn biểu thức $E$.\nb) Tính $E$ tại $\\left|2x+1\\right|=5$.\nc) Tìm $x$ để $E=\\dfrac{9}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003528",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $B=\\left(\\dfrac{x}{x+3}-\\dfrac{2}{x-3}+\\dfrac{x^2-1}{9-x^2}\\right):\\left(2-\\dfrac{x+5}{3+x}\\right)$ với $x\\neq 3$; $x\\neq -3$; $x\\neq -1$.\na) Rút gọn biểu thức $B$;\nb) Tính giá trị của biểu thức $B$ biết $\\left|x\\right|=1$;\nc) Tìm các giá trị của $x$ để biểu thức $B=\\dfrac{3x-2}{5-x}$."
+ },
+ {
+  "ma_cau": "T1080000003529",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{2x-9}{x^2-5x+6}-\\dfrac{x+3}{x-2}-\\dfrac{2x+1}{3-x}$ với $x\\neq 2$; $x\\neq 3$.\na) Rút gọn $P$;\nb) Tìm $x\\in\\mathbb{Z}$ để $P$ nhận giá trị nguyên;\nc) Tính giá trị của $P$ khi $\\left|x+1\\right|=3$;\nd) Tìm $x$ để $P=\\dfrac{1}{x-2}$."
+ },
+ {
+  "ma_cau": "T1080000003530",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$ với $x\\neq -3$; $x\\neq 2$\na) Chứng minh $M=\\dfrac{x-4}{x-2}$.\nb) Tìm $x$ biết $M=-3$.\nc) Tính giá trị của $M$ biết $x^2+2x+1=(3x-5)^2$."
+ },
+ {
+  "ma_cau": "T1080000003531",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $Q=\\left(1-\\dfrac{x-11}{x+1}\\right):\\left(\\dfrac{3+x}{x-3}-\\dfrac{36}{9-x^2}-\\dfrac{x-3}{x+3}\\right)$ với $x\\neq 3$; $x\\neq -3$\na) Rút gọn $Q$.\nb) Tính giá trị của $Q$ biết $2x^2+6x=0$\nc) Tìm $x$ để $Q=-x$"
+ },
+ {
+  "ma_cau": "T1080000003532",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\left(\\dfrac{2+x}{2-x}-\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{2+x}\\right):\\dfrac{x^2-3x}{2x^2-x^3}$ với $x\\neq -2$; $x\\neq 0$; $x\\neq 2$; $x\\neq 3$\na) Rút gọn $P$.\nb) Tính giá trị của $P$ biết $\\left|x-5\\right|=2$\nc) Tìm $x$ thỏa mãn $P=-8$."
+ },
+ {
+  "ma_cau": "T1080000003533",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\left(\\dfrac{x-1}{x^2-2x}+\\dfrac{x+1}{x^2+2x}-\\dfrac{4}{x^3-4x}\\right):\\left(1-\\dfrac{2}{x}\\right)$\na) Tìm điều kiện xác định và rút gọn biểu thức $P$.\nb) Tính giá trị của biểu thức $P$ biết $x$ là số thực thỏa mãn điều kiện $\\left|2x-1\\right|=5$."
+ },
+ {
+  "ma_cau": "T1080000003534",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\left(\\dfrac{x+1}{x}-\\dfrac{1}{1-x}+\\dfrac{2-x^2}{x^2-x}\\right):\\dfrac{x}{x-1}$\na) Tìm điều kiện của $x$ để giá trị của $P$ xác định và chứng minh $P=\\dfrac{x+1}{x^2}$\nb) Tính giá trị của $P$ với $x$ thỏa mãn $\\left|2x-1\\right|=3$.\nc) Tìm $x$ để $P=\\dfrac{3}{x+2}$"
+ },
+ {
+  "ma_cau": "T1080000003535",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{x^2-3x+2}{x^2-6x+9}:\\left(\\dfrac{x-1}{x-2}-\\dfrac{1}{3-x}+\\dfrac{-x^2+4x-2}{x^2-5x+6}\\right)$\na) Rút gọn $P$\nb) Tính giá trị của $P$ khi $x^2-2x=3$.\nc) Tìm $x$ để $P=6$"
+ },
+ {
+  "ma_cau": "T1080000003486",
+  "loai": "tra_loi_ngan",
+  "de": "Cho ba số thực $a$, $b$, $c$ khác $0$ thỏa mãn $abc=1$ và $a+b+c=\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}$. Tính giá trị biểu thức $P=(a-1)(b-1)(c-1)$."
+ },
+ {
+  "ma_cau": "T1080000003487",
+  "loai": "tu_luan",
+  "de": "Cho các số nguyên dương $a$, $b$, $c$ thỏa mãn $\\dfrac{a^2}{a^2+b^2}+\\dfrac{c^2}{a^2+c^2}=\\dfrac{2c}{b+c}$. Chứng minh rằng $bc$ là số chính phương."
+ },
+ {
+  "ma_cau": "T1080000003489",
+  "loai": "tu_luan",
+  "de": "Cho các số thực $a$, $b$, $c$ đôi một phân biệt, khác $0$ thỏa mãn $a+\\dfrac{1}{b}=b+\\dfrac{1}{c}=c+\\dfrac{1}{a}$. Tính giá trị của biểu thức $P=abc$."
+ },
+ {
+  "ma_cau": "T1080000003556",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{4x^2-6x+3}{2x^2-3x+2}$."
+ },
+ {
+  "ma_cau": "T1080000003557",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $B=\\dfrac{3x^2-8x+6}{x^2-2x+1}$."
+ },
+ {
+  "ma_cau": "T1080000003496",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+2}{x^2-4x+3}+\\dfrac{x}{3-x}+\\dfrac{x}{x-1}$ ($x\\ne1;3$)\na) Rút gọn biểu thức $A$.\nb) Tính giá trị biểu thức $A$ khi $x^2-9=0$.\nc) Tìm $x$ để $A=\\dfrac{-2}{3}$."
+ },
+ {
+  "ma_cau": "T1080000003501",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$ với $x\\ne-3;x\\ne2$\na) Chứng minh $M=\\dfrac{x-4}{x-2}$.\nb) Tìm $x$ để $M=-1$."
+ },
+ {
+  "ma_cau": "T1080000003561",
+  "loai": "tu_luan",
+  "de": "Cho các số thực phân biệt $x,y$ thỏa mãn $\\dfrac{1}{x^2+4}+\\dfrac{1}{y^2+4}=\\dfrac{2}{xy+4}$. Tính giá trị của biểu thức:\n$P=\\dfrac{1}{x^2y^2+4}+\\dfrac{4}{xy+4}$."
+ },
+ {
+  "ma_cau": "T1080000003562",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{2+x}{2-x}-\\dfrac{2-x}{2+x}-\\dfrac{4x^2}{x^2-4}\\right):\\dfrac{x^2-6x+9}{(2-x)(x-3)}$ với $x\\ne\\pm2$; $x\\ne3$.\na) Rút gọn biểu thức $A$.\nb) Tìm $x$ nguyên để $A\\vdots4$."
+ },
+ {
+  "ma_cau": "T1080000003563",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=2x+4$.\na) Vẽ đồ thị hàm số.\nb) Tìm $m$ để đồ thị hàm số $y=(m-1)x+m+2$ cắt đồ thị hàm số $y=2x+4$ tại một điểm thuộc trục tung."
+ },
+ {
+  "ma_cau": "T1080000003511",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{x}{x+1}+\\dfrac{2x-1}{1-x^2}-\\dfrac{x+1}{x-1}\\right):\\dfrac{2x}{x^2-1}$ ($x\\ne\\pm1;x\\ne0$)\na) Rút gọn biểu thức $A$.\nb) Tìm tất cả các số thực $x$ để $A=7$."
+ },
+ {
+  "ma_cau": "T1080000003515",
+  "loai": "tra_loi_ngan",
+  "de": "Tính giá trị biểu thức $P$ sau, biết $abc=2024$.\n$P=\\dfrac{2bc-2024}{3c-2bc+2024}-\\dfrac{2b}{3-2b+ab}+\\dfrac{4048-3ac}{3ac-4048+2024a}$."
+ },
+ {
+  "ma_cau": "T1080000003516",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{x-1}{2x+1}+\\dfrac{2x+2}{2x-1}-\\dfrac{3}{4x^2-1}$ và $B=\\dfrac{2x-1}{x+1}$ với $x\\ne-1;x\\ne-\\dfrac{1}{2};x\\ne\\dfrac{1}{2}$.\na) Tính giá trị của $B$ khi biết $|x+3|=2$.\nb) Rút gọn biểu thức $A$.\nc) Cho $M=A\\cdot B$. Tìm $x$ nguyên để $M$ nhận giá trị nguyên dương."
+ },
+ {
+  "ma_cau": "T1080000003568",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức: $A=\\dfrac{x-3}{x^2-x+1}-\\dfrac{1}{x+1}+\\dfrac{4x+4}{x^3+1}$ và $B=\\dfrac{1}{x+1}$ ($x\\ne-1$)\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $B$ khi $|x+2|=1$."
+ },
+ {
+  "ma_cau": "T1080000003525",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất và nhỏ nhất của biểu thức $A=\\dfrac{27-12x}{x^2+9}$."
+ },
+ {
+  "ma_cau": "T1080000003369",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2}{x+3}+\\dfrac{x}{3-x}-\\dfrac{x-x^2}{x^2-9}$."
+ },
+ {
+  "ma_cau": "T1080000001504",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{1}{x+4}+\\dfrac{8}{x^2-16}\\right):\\dfrac{x+1}{x-4}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tính trong ngoặc trước bằng quy đồng, sau đó chia bằng cách nhân với phân thức nghịch đảo.\n\n**Bước 1.** Phân tích $x^2-16$ để tìm mẫu chung của hai phân thức trong ngoặc.\n\n**Bước 2.** Cộng hai phân thức rồi rút gọn kết quả trong ngoặc.\n\n**Bước 3.** Đổi phép chia thành nhân với phân thức nghịch đảo rồi rút gọn.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\ne 4$, $x\\ne -4$, $x\\ne -1$.\n\n$\\dfrac{1}{x+4}+\\dfrac{8}{x^2-16}=\\dfrac{x-4}{(x+4)(x-4)}+\\dfrac{8}{(x+4)(x-4)}=\\dfrac{x+4}{(x+4)(x-4)}=\\dfrac{1}{x-4}$\n\n$\\left(\\dfrac{1}{x+4}+\\dfrac{8}{x^2-16}\\right):\\dfrac{x+1}{x-4}=\\dfrac{1}{x-4} \\cdot \\dfrac{x-4}{x+1}$\n\n$=\\dfrac{1}{x+1}$"
+ },
+ {
+  "ma_cau": "T1080000003371",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{x^2-2}{x^2+2x}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$."
+ },
+ {
+  "ma_cau": "T1080000003372",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{-x^2-2}{x^3-1}+\\dfrac{1}{x^2+x+1}+\\dfrac{1}{x-1}$."
+ },
+ {
+  "ma_cau": "T1080000003373",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{x}{x+2}+\\dfrac{x+1}{x}$.\na) Tìm điều kiện xác định của biểu thức $A$.\nb) Tìm giá trị của $x$ để $A=2$."
+ },
+ {
+  "ma_cau": "T1080000003374",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{3x-2}{x}-\\dfrac{x-7}{x-5}-\\dfrac{10}{x^2-5x}$ $(x\\neq0;\\ x\\neq5)$.\na) Rút gọn biểu thức $A$.\nb) Tìm các giá trị nguyên của $x$ để $B=A\\cdot\\dfrac{x+1}{x-1}$ có giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000003375",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{4}{x+1}-1$ và $B=\\dfrac{9-x^2}{x^2+2x+1}$ với $(x\\neq\\pm3,\\ x\\neq-1)$.\na) Tính giá trị của biểu thức $A$ khi $x=1$.\nb) Rút gọn biểu thức $P=\\dfrac{A}{B}$.\nc) Tìm $x$ nguyên để $P$ nhận giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000003376",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\dfrac{x^2+2x}{2x+10}+\\dfrac{x-5}{x}+\\dfrac{50-5x}{2x(x+5)}$.\na) Tìm điều kiện xác định của $P$.\nb) Rút gọn biểu thức $P$.\nc) Tìm giá trị của $x$ để $P=0$; $P=\\dfrac{1}{4}$."
+ },
+ {
+  "ma_cau": "T1080000003377",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$.\na) Tìm điều kiện xác định của $P$.\nb) Rút gọn biểu thức $P$.\nc) Tìm $x$ để $P=-\\dfrac{3}{4}$.\nd) Tìm các giá trị nguyên của $x$ để biểu thức $P$ có giá trị nguyên dương."
+ },
+ {
+  "ma_cau": "T1080000003378",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-1}{x^2}$ và $B=\\dfrac{1}{x}-\\dfrac{x}{2x+1}+\\dfrac{2x^2-3x-1}{x(2x+1)}$ với $x\\neq0$; $x\\neq-\\dfrac{1}{2}$; $x\\neq1$.\na) Tính giá trị của biểu thức $A$ tại $x=3$;\nb) Rút gọn biểu thức $B$;\nc) Đặt $C=A:B$. Chứng minh: $C\\ge-1$."
+ },
+ {
+  "ma_cau": "T1080000003379",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức $A=\\dfrac{x}{x-4}$ và $B=\\dfrac{2x-1}{x+1}-\\dfrac{x+1}{x-1}-\\dfrac{4}{1-x^2}$ với $x\\neq1$; $x\\neq-1$; $x\\neq4$.\na) Tính giá trị của biểu thức $A$ khi $x=2$.\nb) Chứng minh biểu thức $B=\\dfrac{x-4}{x+1}$.\nc) Tìm các giá trị nguyên của $x$ để biểu thức $P=A\\cdot B$ có giá trị là số nguyên."
+ },
+ {
+  "ma_cau": "T1080000003380",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+1}{x-2}+\\dfrac{x-1}{x+2}+\\dfrac{x^2+4x}{4-x^2}$ với $x\\neq\\pm2$.\na) Rút gọn biểu thức $A$;\nb) Tính giá trị biểu thức $A$ khi $x=4$;\nc) Tìm giá trị nguyên của $x$ để biểu thức $A$ nhận giá trị nguyên dương."
+ },
+ {
+  "ma_cau": "T1080000003381",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{2x}{x^3+x-x^2-1}-\\dfrac{1}{x-1}\\right):\\left(1+\\dfrac{x}{x^2+1}\\right)$.\na) Rút gọn biểu thức $A$.\nb) Tìm giá trị lớn nhất của biểu thức $B=\\dfrac{A}{1-x}$."
+ },
+ {
+  "ma_cau": "T1080000003382",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $P=\\dfrac{x^2+x}{x+3}$ và $Q=\\dfrac{1}{x-1}+\\dfrac{1}{x+1}-\\dfrac{3-x}{x^2-1}$ với $x\\neq\\pm1$, $x\\neq-3$.\na) Tính giá trị của biểu thức $P$ khi $x=2$\nb) Rút gọn biểu thức $Q$\nc) Đặt $M=P\\cdot Q$. Tìm các giá trị của $x$ để $\\left|M\\right|=\\dfrac{3}{2}$.\nd) Tìm giá trị nhỏ nhất của $M$ với $x\\in\\mathbb{Z}$."
+ },
+ {
+  "ma_cau": "T1080000003383",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+1}{x^2-2x}$ và $B=\\dfrac{x+2}{x-2}-\\dfrac{x-2}{x+2}-\\dfrac{16}{4-x^2}$ với $x\\neq\\pm2$; $x\\neq-1$.\na) Tính giá trị của $A$ khi $\\left|x-2\\right|=1$.\nb) Chứng minh $B=\\dfrac{8}{x-2}$.\nc) Đặt $P=B:A$. Rút gọn biểu thức $P$.\nd) Tìm $x$ nguyên âm để $P$ nhận giá trị lớn nhất.\ne) Tìm $x$ nguyên dương để $P$ là số tự nhiên."
+ },
+ {
+  "ma_cau": "T1080000003384",
+  "loai": "tra_loi_ngan",
+  "de": "Tìm giá trị lớn nhất của biểu thức $A=\\dfrac{2x^2-4x+7}{x^2-2x+2}$."
+ },
+ {
+  "ma_cau": "T1080000003432",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $Q=\\left(1-\\dfrac{x-11}{x+1}\\right):\\left(\\dfrac{3+x}{x-3}-\\dfrac{36}{9-x^2}-\\dfrac{x-3}{x+3}\\right)$ với $x\\neq 3$; $x\\neq -3$; $x\\neq -1$.\na) Rút gọn $Q$.\nb) Tính giá trị của $Q$ biết $2x^2+6x=0$.\nc) Tìm $x$ để $Q=-x$."
+ },
+ {
+  "ma_cau": "T1080000003493",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của biểu thức $A=\\dfrac{4x^2-6x+3}{2x^2-3x+2}$ và $B=\\dfrac{3x^2-8x+6}{x^2-2x+1}$."
+ },
+ {
+  "ma_cau": "T1080000004482",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{2+x}{2-x}-\\dfrac{2-x}{2+x}-\\dfrac{4x^2}{x^2-4}$; $B=\\dfrac{x-3}{2-x}$ với $x\\ne \\pm 2$\na) Tính $B$ khi $(x-2)(x+3)=0$\nb) Rút gọn $A$.\nc) Tìm $x$ nguyên để $M=A:B$ nguyên"
+ },
+ {
+  "ma_cau": "T1080000004483",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{6}{x^2-9}-\\dfrac{5x}{3x-x^2}+\\dfrac{1}{x+3}\\right):\\dfrac{2x-1}{x^2-3x}$\na) Rút gọn $A$.\nb) Tính giá trị của $A$ biết $x=\\dfrac{1}{3}$; $|x|=2$;\nc) Tìm $x$ nguyên để $A$ nhận giá trị nguyên.\nd) Tìm $x$ biết $A=\\dfrac{-2}{3}$"
+ },
+ {
+  "ma_cau": "T1080000004484",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x^3+2}{x-2}$ và $B=\\dfrac{x-1}{x+2}+\\dfrac{2-5x}{4-x^2}$\na) Tính $A$ khi $x=5$\nb) Rút gọn $B$\nc) Tìm $x$ biết $B=\\dfrac{-3}{4}$\nd) Tìm $x$ nguyên để biểu thức $B$ có giá trị nguyên\ne) Tìm $x$ để biểu thức $P=A-5B$ đạt GTNN."
+ },
+ {
+  "ma_cau": "T1080000004485",
+  "loai": "tu_luan",
+  "de": "Cho các biểu thức $M=\\dfrac{x-3}{x^2-x+1}-\\dfrac{1}{x+1}+\\dfrac{4x+4}{x^3+1}$ và $N=\\dfrac{1}{x+1}$ với $x\\ne -1$\na) Rút gọn biểu thức $M$.\nb) Tính giá trị của biểu thức $N$ khi $|x+2|=1$\nc) Cho biểu thức $P=\\dfrac{M}{N}$. Tìm $x$ biết $P=\\dfrac{6}{7}$"
+ },
+ {
+  "ma_cau": "T1080000004509",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{2a-b}{3a-b}+\\dfrac{5b-a}{3a+b}$. Tính giá trị của biểu thức $A$, biết $b>a>0$ và $10a^2-3b^2+ab=0$."
+ },
+ {
+  "ma_cau": "T1080000004510",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của các biểu thức sau.\na) $A=\\dfrac{6}{4x^2+4x+3}$\nb) $B=\\dfrac{-4}{6+4x+x^2}$\nc) $C=\\dfrac{x^2-3x+3}{x^2-2x+1}$ (cho $x\\ne 1$)"
+ },
+ {
+  "ma_cau": "T1080000004512",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{1}{x^2+3x+2}+\\dfrac{1}{x^2+5x+6}+\\dfrac{1}{x^2+7x+12}+\\dfrac{1}{x^2+9x+20}=\\dfrac{1}{8}$"
+ },
+ {
+  "ma_cau": "T1080000004513",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $\\dfrac{1-21a}{x+7}=1-3a$ ($a$ là tham số). Tìm giá trị của $a$ để phương trình trên có nghiệm âm."
+ },
+ {
+  "ma_cau": "T1080000004515",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+3}{x^2}$ và $B=\\dfrac{x-6}{x^2-4}+\\dfrac{3}{x-2}+\\dfrac{x}{x+2}$ với $x\\ne \\pm 2$, $x\\ne 0$\na) Tính giá trị biểu thức $A$ khi $x=5$.\nb) Rút gọn biểu thức $B$.\nc) Cho biểu thức $P=A\\cdot B$, tìm tất cả các giá trị của $x$ để $P=\\dfrac{1}{x+2}$"
+ },
+ {
+  "ma_cau": "T1080000004521",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất của biểu thức $A=\\dfrac{3+8x}{4x^2+1}$"
+ },
+ {
+  "ma_cau": "T1080000003311",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{2x-4}{5}+\\dfrac{3x+14}{5}$"
+ },
+ {
+  "ma_cau": "T1080000002227",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-5}+\\dfrac{x-18}{x-5}+\\dfrac{x+2}{x-5}$",
+  "dap_an": "3",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các phân thức có cùng mẫu thức nên cộng các tử thức, giữ nguyên mẫu thức, rồi rút gọn.\n\n**Bước 1.** Nhận ra ba phân thức cùng mẫu $x-5$ (điều kiện $x\\neq 5$).\n\n**Bước 2.** Cộng ba tử thức lại với nhau và gộp hạng tử đồng dạng.\n\n**Bước 3.** Đặt nhân tử chung ở tử rồi rút gọn với mẫu.\n\n**Phần 2. Trình bày**\n\nVới $x\\neq 5$:\n\n$\\dfrac{x+1}{x-5}+\\dfrac{x-18}{x-5}+\\dfrac{x+2}{x-5}$\n\n$=\\dfrac{x+1+x-18+x+2}{x-5}$\n\n$=\\dfrac{3x-15}{x-5}$\n\n$=\\dfrac{3(x-5)}{x-5}=3$."
+ },
+ {
+  "ma_cau": "T1080000003312",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{2x^2-x}{x-1}+\\dfrac{x+1}{1-x}+\\dfrac{2-x^2}{x-1}$"
+ },
+ {
+  "ma_cau": "T1080000003313",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{2}{x+1}-\\dfrac{4}{1-x}+\\dfrac{5x+1}{1-x^2}$"
+ },
+ {
+  "ma_cau": "T1080000004438",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{1}{x+2}-\\dfrac{2x}{4-x^2}+\\dfrac{3}{x-2}\\right)$ và $B=\\dfrac{x+2}{3x+2}$ với $x\\ne \\pm 2$; $x\\ne \\dfrac{-2}{3}$\na) Tính giá trị biểu thức $B$ khi $x=-3$\nb) Rút gọn biểu thức $M=A\\cdot B$\nc) Tìm giá trị nhỏ nhất của biểu thức $N=M\\cdot(x^3-x^2-2x)$."
+ },
+ {
+  "ma_cau": "T1080000004439",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{x}{x^2-4}+\\dfrac{1}{x+2}-\\dfrac{2}{x-2}\\right):\\left(1-\\dfrac{x}{x+2}\\right)$\na) Tìm điều kiện xác định của $A$ và rút gọn $A$.\nb) Tính giá trị của $A$ khi $x=-4$\nc) Tìm giá trị nguyên của $x$ để $A$ đạt giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000003571",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+1}{x-1}+\\dfrac{x-1}{x+1}-\\dfrac{3x+1}{x^2-1}$ với $x\\neq -1$, $x\\neq 1$.\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của $A$ khi $x=3$.\nc) Tìm giá trị của $x$ để $A=\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003572",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $B=\\left(\\dfrac{x}{x+3}-\\dfrac{2}{x-3}+\\dfrac{x^2-1}{9-x^2}\\right):\\left(2-\\dfrac{x+5}{3+x}\\right)$ với $x\\neq 3$; $x\\neq -3$; $x\\neq -1$.\na) Rút gọn biểu thức $B$.\nb) Tính giá trị của biểu thức $B$ biết $\\left|x\\right|=1$.\nc) Tìm các giá trị của $x$ để biểu thức $B=\\dfrac{3x-2}{2-x}$."
+ },
+ {
+  "ma_cau": "T1080000003573",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\left(\\dfrac{2+x}{2-x}-\\dfrac{4x^2}{x^2-4}-\\dfrac{2-x}{2+x}\\right):\\dfrac{x^2-3x}{2x^2-x^3}$ với $x\\neq -2$; $x\\neq 0$; $x\\neq 2$; $x\\neq 3$.\na) Rút gọn $P$.\nb) Tính giá trị của $P$ biết $\\left|x-5\\right|=2$.\nc) Tìm $x$ thỏa mãn $P=-8$.\nd) Tìm các giá trị nguyên của $x$ để giá trị của $P$ chia hết cho $4$.\ne) Tìm giá trị nhỏ nhất của $P$ với $x>3$.\nf) Tìm $x$ để biểu thức $P(x-3)+x$ đạt giá trị nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1080000003574",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\left(\\dfrac{x+1}{x}-\\dfrac{1}{1-x}+\\dfrac{2-x^2}{x^2-x}\\right):\\dfrac{x}{x-1}$ với $x\\neq 0$; $x\\neq 1$.\na) Tìm điều kiện của $x$ để giá trị của $P$ xác định và chứng minh $P=\\dfrac{x+1}{x^2}$.\nb) Tính giá trị của $P$ với $x$ thỏa mãn $\\left|2x-1\\right|=3$.\nc) Tìm $x$ để $P=\\dfrac{3}{x+2}$."
+ },
+ {
+  "ma_cau": "T1080000003575",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{x^2-3x+2}{x^2-6x+9}:\\left(\\dfrac{x-1}{x-2}-\\dfrac{1}{3-x}+\\dfrac{-x^2+4x-2}{x^2-5x+6}\\right)$ với $x\\neq 1$; $x\\neq 2$; $x\\neq 3$.\na) Rút gọn $P$.\nb) Tính giá trị của $P$ khi $x^2-2x=3$.\nc) Tìm $x$ để $P=4$."
+ },
+ {
+  "ma_cau": "T1080000003576",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{3x}{x-2}+\\dfrac{2}{x+2}-\\dfrac{14x-4}{x^2-4}\\right):\\dfrac{x(x-1)}{x+2}$ với $x\\neq -2$; $x\\neq 0$; $x\\neq 1$; $x\\neq 2$.\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của $A$ khi $x^2-6x=-9$.\nc) Tính giá trị của $A$ khi $3x-1-\\left|x-3\\right|=x+6$.\nd) Tìm các giá trị nguyên của $x$ để $A$ có giá trị nguyên.\ne) Tìm $x$ để $A^2-A+1$ đạt giá trị nhỏ nhất."
+ },
+ {
+  "ma_cau": "T1080000003587",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{3x-1}{x-1}-\\dfrac{2x+5}{x-3}=\\dfrac{13-21x}{2(x^2-4x+3)}$."
+ },
+ {
+  "ma_cau": "T1080000003588",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x}{x-1}+\\dfrac{2-x}{x+1}=\\dfrac{7x+2}{1-x^2}$."
+ }
+]

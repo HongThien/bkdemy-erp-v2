@@ -1,0 +1,1355 @@
+[
+ {
+  "ma_cau": "T1080000003578",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(x-1)(x+1)-3(x-2)^2=(1-2x)(x+1)-3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003579",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(3x^2-7)(x+3)=15+5x$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003580",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $6x^2+x-2=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003581",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^3-3x^2+3x=9$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003582",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^3-4x^2-3x+18=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003583",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2-2x+1=\\dfrac{2x-2}{5}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003584",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x}{2}-\\dfrac{6-x}{5}=\\dfrac{x+3}{4}-x+1$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003585",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x-1}{2}+\\dfrac{1-3x}{3}=\\dfrac{2x+5}{4}-2+x$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003586",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{(2x-3)(2x+3)}{3}=\\dfrac{5(x-1)^2}{6}+\\dfrac{(x-3)^2}{2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003587",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{3x-1}{x-1}-\\dfrac{2x+5}{x-3}=\\dfrac{13-21x}{2(x^2-4x+3)}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003588",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x}{x-1}+\\dfrac{2-x}{x+1}=\\dfrac{7x+2}{1-x^2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T18T000000404",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x+2}{x-2}-\\dfrac{1}{x}=\\dfrac{2}{x(x-2)}$.",
+  "dap_an": "$S=\\{-1\\}$",
+  "moc": "Mẫu vế phải $x(x-2)$ là mẫu chung của hai phân thức vế trái, nên quy đồng và khử mẫu được ngay; sau đó ra phương trình bậc hai đưa về dạng tích."
+ },
+ {
+  "ma_cau": "T1080000003589",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $|x+3|=2x-1$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003590",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $|2-3x|+5=2x$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003591",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $2x-3+2|x+1|=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003592",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $|2x+1|=|x-3|$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003593",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(x^2-x-1)(x^2-x)-2=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003594",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^2-3x+4-\\dfrac{3}{x}+\\dfrac{1}{x^2}=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003595",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(m-3)x+5$.\na) Xác định giá trị của $m$ để hàm số đi qua điểm $A(1;2)$.\nb) Vẽ đồ thị của hàm số ứng với giá trị của $m$ tìm được ở câu trên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003596",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $y=(1-4m)x+m-2$ $(d)$.\na) Với giá trị nào của $m$ thì đường thẳng $(d)$ đi qua gốc tọa độ?\nb) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục tung tại một điểm có tung độ bằng $\\dfrac{3}{2}$.\nc) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục hoành tại một điểm có hoành độ bằng $\\dfrac{1}{2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003597",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: có hệ số góc là $-2$ và đi qua điểm $C(1;5)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003598",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị hàm số đi qua gốc tọa độ và điểm $D(-1;3)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003600",
+  "loai": "tu_luan",
+  "de": "Tìm hàm số có đồ thị thỏa mãn điều kiện sau: đồ thị của hàm số vuông góc với đường thẳng $y=\\dfrac{-1}{3}x+1$ và đi qua $A(2;5)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003601",
+  "loai": "tu_luan",
+  "de": "Cho hai đường thẳng $y=3x+m-1$ và $y=(m^2-1)x+2m-3$. Tìm điều kiện của $m$ để:\na) Hai đường thẳng cắt nhau.\nb) Hai đường thẳng song song với nhau.\nc) Hai đường thẳng trùng nhau.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003603",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2-m)x+m+1$ ($m$ là tham số, $m\\ne2$) có đồ thị là đường thẳng $d$.\na) Tìm $m$ để $d$ cắt đường thẳng $y=2x-5$ tại điểm có hoành độ bằng $2$.\nb) Tìm $m$ để $d$ cùng với các trục tọa độ $Ox$, $Oy$ tạo thành một tam giác có diện tích bằng $2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003604",
+  "loai": "tu_luan",
+  "de": "Cho 3 đường thẳng $(d_1)$: $y=2x+3$; $(d_2)$: $y=-x+4$; $(d_3)$: $y=mx+m-1$.\na) Vẽ hai đường thẳng $(d_1)$; $(d_2)$ trên cùng một mặt phẳng tọa độ.\nb) Tìm tọa độ giao điểm của $(d_1)$ và $(d_2)$.\nc) Tìm $m$ để ba đường thẳng $(d_1)$; $(d_2)$; $(d_3)$ đồng quy.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003605",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $(d)$: $y=\\dfrac{m}{2m-3}x+m-2$ $\\left(m\\ne\\dfrac{3}{2}\\right)$. Tìm $m$ để đường thẳng $(d)$ cắt các trục tọa độ $Ox$, $Oy$ lần lượt tại $A$, $B$ sao cho tam giác $OAB$ cân.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003606",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $(d)$: $y=(m+1)x+2m-2$.\na) Tìm $m$ để đường thẳng $d$ đi qua điểm $M(1;5)$.\nb) Tìm tọa độ giao điểm $M$ của $(d)$ với đường thẳng $(d')$: $y=-4x-5$.\nc) Gọi $A$, $B$ là giao điểm của $(d)$ và $(d')$ với trục $Oy$. Tính diện tích tam giác $MAB$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003607",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ với vận tốc $50$ km/h. Sau khi đến $B$, người đó quay trở về $A$ theo đường khác dài hơn $2$ km với vận tốc giảm $10$ km/h, nên thời gian về nhiều hơn thời gian đi $18$ phút. Tính quãng đường lúc đi từ $A$ đến $B$ (đơn vị: km).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003608",
+  "loai": "tu_luan",
+  "de": "Lúc $7$ giờ sáng, một người đi xe đạp khởi hành từ $A$ với vận tốc $10$ km/h. Sau đó lúc $8$ giờ $40$ phút, một người khác đi xe máy khởi hành từ $A$ đuổi theo với vận tốc $30$ km/h. Hỏi hai người gặp nhau lúc mấy giờ?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003609",
+  "loai": "tu_luan",
+  "de": "Hai đội máy cày cùng cày trên một cánh đồng hết $12$ ngày, nếu đội $1$ làm một mình $8$ ngày rồi nghỉ, đội $2$ làm tiếp một mình thì $15$ ngày nữa là cày xong. Hỏi nếu mỗi đội cày trên cánh đồng đó thì hết bao nhiêu ngày?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003611",
+  "loai": "tu_luan",
+  "de": "Cho hai số thực dương phân biệt $a$, $b$. Chứng minh rằng: $\\dfrac{a}{b^2}+\\dfrac{b}{a^2}+\\dfrac{16}{a+b}\\ge5\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003612",
+  "loai": "tu_luan",
+  "de": "Cho $3$ số thực $a$, $b$, $c$ khác $0$ thỏa mãn $\\dfrac{bc}{a}+\\dfrac{ac}{b}+\\dfrac{ab}{c}=a+b+c$. Tính giá trị của biểu thức:\n$A=\\dfrac{a^2+b^2}{(a+c)(b+c)}+\\dfrac{b^2+c^2}{(b+a)(c+a)}+\\dfrac{c^2+a^2}{(c+b)(a+b)}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003613",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(2023-x)^3+(2025-x)^3+(2x-4048)^3=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003614",
+  "loai": "tu_luan",
+  "de": "Tìm nghiệm nguyên của phương trình: $y^2=x(x+1)(x+7)(x+8)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003615",
+  "loai": "tu_luan",
+  "de": "Ban quản lý một bãi tắm biển dùng 300 m dây phao bao quanh một khu vực hình chữ nhật trên bãi biển để tạo thành \"khu vực tắm biển an toàn\". Bờ biển sẽ tạo thành một cạnh của hình chữ nhật đó còn dây phao tạo thành ba cạnh của hình chữ nhật. Để đảm bảo an toàn người tắm biển chỉ được bơi cách bờ biển không quá 25 m. Tính diện tích \"khu vực tắm biển an toàn\" lớn nhất mà ban quản lý bãi tắm có thể quây được, khi đó chiều dài bờ biển của \"khu vực tắm biển an toàn\" là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003619",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{x^2-3}{x^2-9}+\\dfrac{1}{x-3}\\right):\\dfrac{x}{x+3}$ ($x\\ne\\pm3$).\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=4$.\nc) Tìm $x$ sao cho $A=3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003620",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\left(\\dfrac{x^2-2}{x^2+2x}+\\dfrac{1}{x+2}\\right):\\dfrac{x+1}{x}$ với $x\\ne0$; $x\\ne-2$; $x\\ne-1$.\na) Rút gọn biểu thức $P$.\nb) Tìm $x$ để $P=\\dfrac{5}{2}$.\nc) Tìm giá trị nguyên của $x$ để biểu thức $P$ có giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003621",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\left(\\dfrac{a+2}{a+1}-\\dfrac{a-2}{a-1}\\right)\\cdot\\dfrac{a+1}{a}$ và $B=\\dfrac{3}{a^2-1}$ với $a\\ne0$; $a\\ne1$; $a\\ne-1$.\na) Rút gọn biểu thức $A$.\nb) Tìm $a$ để $B=1$.\nc) Tìm giá trị của $a$ để $A=2\\cdot B$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003622",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{3}{2x+4}+\\dfrac{x}{x-2}+\\dfrac{2x^2+3}{x^2-4}$; $B=\\dfrac{2x-1}{4x-8}$ với $x\\ne\\pm2$; $x\\ne\\dfrac{1}{2}$.\na) Rút gọn biểu thức $A$.\nb) Cho $P=A:B$. Tính giá trị biểu thức $P$ biết $|x-1|=3$.\nc) Tìm $x$ để $|P|=1$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003623",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{4}{x+2}+\\dfrac{3}{x-2}+\\dfrac{-5x-2}{x^2-4}$ và $B=\\dfrac{x+4}{x+2}$ với $x\\ne\\pm2$; $x\\ne\\dfrac{1}{2}$.\na) Tính giá trị biểu thức $B$ biết $x=-6$.\nb) Rút gọn biểu thức $A$.\nc) Cho $C=A:B$. Tìm $x$ để $C\\left(x^2-16\\right)=5x+7$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003624",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $B=\\dfrac{x}{x+3}+\\dfrac{2x}{x-3}-\\dfrac{9-3x^2}{9-x^2}$ với $x\\ne\\pm3$.\na) Rút gọn biểu thức $B$.\nb) Tính giá trị biểu thức $B$ khi $x$ thỏa mãn $|2x+1|=5$.\nc) Tìm $x$ để $B\\cdot(x+10)-6=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003625",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+1}{x-2}+\\dfrac{x-1}{x+2}+\\dfrac{x^2+4x}{4-x^2}$ với $x\\ne\\pm2$.\na) Rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=4$.\nc) Tìm $x$ để $A\\cdot(x+2)+5x+3=7$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003626",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x^2+6x+5}{3x+2}$ và $B=\\dfrac{1}{3x-2}-\\dfrac{1}{3x+2}+\\dfrac{3x-6}{9x^2-4}$ với $x\\ne\\pm\\dfrac{2}{3}$.\na) Tính giá trị của biểu thức $A$ khi $x=1$.\nb) Chứng minh $B=\\dfrac{1}{3x+2}$.\nc) Tìm $x$ để $B=\\dfrac{-1}{7}$.\nd) Tìm giá trị nhỏ nhất của biểu thức $P=A:B$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003627",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{4}{x-5}+\\dfrac{3x-1}{x^2-25}-\\dfrac{1}{x+5}$; $B=\\dfrac{x^2+5x}{x+4}$ với $x\\ne-4$; $x\\ne-5$; $x\\ne5$.\na) Tính giá trị biểu thức $B$ tại $x=1$.\nb) Chứng minh $A=\\dfrac{6x+24}{x^2-25}$.\nc) Cho $P=A\\cdot B$. Tìm $x$ để $P=\\dfrac{3}{4}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003628",
+  "loai": "tu_luan",
+  "de": "Nhà Điệp ở Ninh Bình có nuôi một đàn dê. Trong đàn 45 con gồm 15 con dê đen, 18 con dê xám, còn lại là dê nâu. Mỗi buổi sáng, Điệp thường ra của chuồng để lùa dê ra trang trại. Điệp mở một cánh cửa để dễ kiểm đếm từng con dê đi ra khỏi chuồng.\na) Tính xác suất của biến cố: \"Con dê đi ra đầu tiên là màu đen\".\nb) Tính xác suất của biến cố: \"Con dê đi ra đầu tiên là màu xám\".\nc) Tính xác suất của biến cố: \"Con dê đi ra đầu tiên không phải là màu xám\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003629",
+  "loai": "tu_luan",
+  "de": "Một trung tâm du học xuất khẩu ra nước ngoài gồm có 60 học sinh, trong đó có 25 học sinh học tiếng Trung, 25 học sinh học tiếng Nhật, 10 học sinh học tiếng Hàn. Chọn ngẫu nhiên một học sinh từ trung tâm đó. Tính xác suất của các biến cố sau:\na) \"Học sinh được chọn học tiếng Trung\".\nb) \"Học sinh được chọn học tiếng Nhật\".\nc) \"Học sinh được chọn học tiếng Hàn\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003630",
+  "loai": "tu_luan",
+  "de": "Phút thứ 40 trong một trận bóng đá của trường, đội bóng lớp 10A được hưởng một quả đá penalty do cầu thủ đội bạn để bóng chạm tay trong vòng cấm địa. Đang có 11 người thi đấu trên sân với 2 tiền đạo, 4 tiền vệ, 4 hậu vệ và 1 thủ môn. Huấn luyện viên lựa chọn ngẫu nhiên một cầu thủ để thực hiện sút phạt. Tính xác suất để:\na) Cầu thủ được chọn là một hậu vệ.\nb) Cầu thủ được chọn là một tiền đạo.\nc) Cầu thủ được chọn không phải là thủ môn và hậu vệ.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003631",
+  "loai": "tu_luan",
+  "de": "Thành phố A đã thống kê lại số phương tiện gây tai nạn giao thông như sau: ô tô gây $43$ vụ, xe máy gây $187$ vụ, xe đạp gây $11$ vụ, phương tiện khác gây $9$ vụ.\na) Tính xác suất thực nghiệm của phương tiện gây ra là xe máy.\nb) Tính xác suất thực nghiệm của phương tiện gây ra không phải ô tô.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003632",
+  "loai": "tu_luan",
+  "de": "Một hộp có 10 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số nguyên dương không vượt quá 10, hai thẻ khác nhau thì ghi hai số khác nhau. Lấy ngẫu nhiên một chiếc thẻ từ trong hộp, ghi lại số của thẻ lấy ra và bỏ lại thẻ đó vào hộp. Sau 48 lần lấy thẻ liên tiếp, thẻ ghi số 1 được lấy ra 12 lần.\na) Tính xác suất thực nghiệm của biến cố \"Thẻ lấy ra ghi số 1\".\nb) Nêu mối liên hệ giữa xác suất thực nghiệm của biến cố \"Thẻ rút ra ghi số là hợp số\" với xác suất của biến cố đó khi số lần rút thẻ ngày càng lớn.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003633",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số có hai chữ số. Tính xác suất của biến cố sau:\na) Số được chọn chứa chữ số $5$;\nb) Số được chọn có hai chữ số giống nhau;\nc) Số được chọn lớn hơn $70$;\nd) Số được chọn chia $5$ dư $1$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003635",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn dưới đây thống kê cơ cấu nguồn của hệ thống điện quốc gia theo năng lượng sơ cấp năm 2015 (tính theo tỉ số phần trăm).\na) Tổng lượng cung cấp điện của nước ta đến từ nhiệt điện dầu và nhiệt điện than là bao nhiêu phần trăm?\nb) Lượng cung cấp điện đến từ thuỷ điện của nước ta gấp bao nhiêu lần lượng cung cấp đến từ tua bin khí trong năm 2015?\nc) Một bài báo đưa tin rằng: \"Tổng lượng cung cấp điện đến từ tua bin khí gấp 2,5 lần so với tổng lượng cung cấp điện đến từ nguồn nhiệt điện dầu và nhập khẩu trong năm 2015\". Theo em nhận định có đúng không? Vì sao?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003636",
+  "loai": "tu_luan",
+  "de": "Số cây được trồng trong vườn nhà bác Hoàng là: nhãn $20$ cây, xoài $35$ cây, mận $25$ cây, dừa $10$ cây, ổi $120$ cây.\na) Tính tổng số cây trong vườn nhà bác Hoàng.\nb) Hỏi cây dừa chiếm bao nhiêu phần trăm số cây trong vườn?\nc) Số cây ổi gấp mấy lần số cây còn lại? (làm tròn đến hàng chục)\nd) Bạn Nhàn có nhận định sau \"Số cây mận trong vườn nhà bác Hoàng ít hơn 79.2% so với số cây ổi\". Theo em nhận định như thế có chính xác không?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003637",
+  "loai": "tu_luan",
+  "de": "Trong các phương trình sau, phương trình nào là phương trình bậc nhất một ẩn?\na) $1+x=0$\nb) $x+x^2=0$\nc) $1-2t=0$\nd) $3y=0$\ne) $0x-3=0$\nf) $(x^2+1)(x-1)=0$\ng) $0{,}5x-3{,}5x=0$\nh) $-2x^2+5x=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003638",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $3x-6=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T109020101043",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $4x + 12 = 0$",
+  "dap_an": "-3",
+  "moc": "$4x + 12 = 0$\\n$4x = -12$\\n$x = -3$\\nVậy phương trình có nghiệm $x = -3$."
+ },
+ {
+  "ma_cau": "T1080000003639",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $7-2x=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003640",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $8{,}4-1{,}2x=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003641",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{4}{5}x+\\dfrac{2}{15}=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003642",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{4}{9}+2\\dfrac{2}{3}x=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003643",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $1{,}25+0{,}25x=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003644",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $0{,}2x+\\dfrac{6}{5}=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003647",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $8x-5=2x+13$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003648",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $(3x-2)\\cdot3-5=(x+2)\\cdot2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003649",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $6x-4+x=3\\cdot(x+4)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003650",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $2x+(5-3x)=15-5(x-2)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003651",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x-2(x+3)-4=4x-(8+3x)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003652",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $3(x-4)-(x+5)=6x-(5+2x)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003653",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{4x-5}{3}=\\dfrac{1+3x}{2}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003654",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x+1}{4}=\\dfrac{-x-5}{6}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003656",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{10x+3}{12}-1=\\dfrac{6x+8}{9}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003657",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{3(x-11)}{4}=\\dfrac{3(x+1)}{5}+\\dfrac{2x+5}{10}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003658",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{7x-1}{6}+2x=\\dfrac{16-x}{5}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003659",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{3(x+3)}{4}+\\dfrac{1}{2}=\\dfrac{5x+9}{3}-\\dfrac{7x-9}{4}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003662",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{7-3x}{12}+\\dfrac{3}{4}=2(x-2)+\\dfrac{5(5-2x)}{6}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003665",
+  "loai": "tra_loi_ngan",
+  "de": "Anh Xuân đi ô tô từ nhà lúc 6 giờ 15 phút với vận tốc 50 km/h để đến địa điểm A giao hàng. Anh giao hàng và nghỉ lại A mất 1 giờ 30 phút rồi quay về nhà. Khi đi về đến nhà anh thấy đã là 14 giờ 30 phút. Biết vận tốc lúc về chậm hơn vận tốc lúc đi là 10 km/h. Tính quãng đường anh Xuân đi giao hàng (đơn vị: km).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003666",
+  "loai": "tu_luan",
+  "de": "Một xe máy khởi hành từ A đến B với vận tốc 30 km/h. Sau khi xe máy đi được 20 phút, trên cùng tuyến đường đó, một ô tô khởi hành từ B về A với vận tốc 45 km/h. Biết quãng đường AB dài 90 km. Hỏi sau bao lâu kể từ khi ô tô xuất phát thì hai xe gặp nhau. Vị trí gặp nhau cách A bao xa.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003667",
+  "loai": "tra_loi_ngan",
+  "de": "Lúc 7 giờ sáng một chiếc ca nô xuôi dòng từ bến A và đến bến B lúc 8 giờ 30 phút. Sau khi nghỉ 15 phút tại bến B, ca nô quay trở về và đến bến A lúc 11 giờ 45 phút. Tính khoảng cách giữa hai bến A và B, biết vận tốc nước chảy là 6 km/h (đơn vị: km).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003668",
+  "loai": "tra_loi_ngan",
+  "de": "Một khu vườn hình chữ nhật có chu vi là 56 m. Nếu tăng chiều dài thêm 3 m và giảm chiều rộng 1 m thì diện tích khu vườn tăng thêm $5\\ \\text{m}^2$. Tính diện tích của khu vườn (đơn vị: $\\text{m}^2$).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003671",
+  "loai": "tra_loi_ngan",
+  "de": "Hai người công nhân cùng làm 1 loại sản phẩm. Mỗi ngày người thứ hai làm được nhiều hơn người thứ nhất 5 sản phẩm. Họ cùng làm trong 8 ngày thì người thứ nhất nghỉ, người thứ 2 làm tiếp 2 ngày nữa, cuối cùng cả hai người làm được 140 sản phẩm. Hỏi mỗi ngày cả hai người làm được bao nhiêu sản phẩm (đơn vị: sản phẩm).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003672",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội công nhân nhà máy quạt phải ráp một số quạt trong 118 ngày. Vì đã vượt định mức mỗi ngày 48 chiếc nên chỉ sau 110 ngày đội công nhân đã ráp xong số quạt được giao và còn ráp thêm được 272 chiếc quạt nữa. Hỏi theo định mức mỗi ngày đội phải ráp được bao nhiêu chiếc quạt? (đơn vị: chiếc)",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003673",
+  "loai": "tra_loi_ngan",
+  "de": "Một đội thợ mỏ lập kế hoạch khai thác than, theo đó mỗi ngày phải khai thác 40 tấn than. Nhưng khi thực hiện, mỗi ngày đội khai thác được 45 tấn than. Do đó đội đã hoàn thành kế hoạch trước 2 ngày và còn vượt mức 10 tấn than. Hỏi theo kế hoạch đội phải khai thác bao nhiêu tấn than? (đơn vị: tấn)",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003675",
+  "loai": "tu_luan",
+  "de": "Nhân dịp Black Friday, một cửa hàng đã thực hiện chương trình giảm giá 20% tất cả sản phẩm quần, áo, váy và giảm giá 30% với các sản phẩm là phụ kiện trong cửa hàng. Chị Trang mua tại cửa hàng này một chiếc váy và một túi xách với tổng giá niêm yết là 800 nghìn đồng. Thực tế, khi thanh toán, chị chỉ phải trả 605 nghìn đồng. Tính giá niêm yết của hai sản phẩm chị Trang đã mua.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003676",
+  "loai": "tu_luan",
+  "de": "Trong tuần lễ khai trương cơ sở mới, một cửa hàng Pizza đã thực hiện chương trình khuyến mãi như sau: Giảm giá 30% với combo Phát Tài và giảm giá 50% với combo Phát Lộc. Cô Xuân mua ở cửa hàng này 2 combo Phát Tài và 1 combo Phát Lộc thì thấy trên hóa đơn ghi giá niêm yết là 680 nghìn đồng và số tiền cô phải trả là 412 nghìn đồng. Hỏi giá niêm yết của mỗi loại combo là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003677",
+  "loai": "tu_luan",
+  "de": "Bác Nam mang 600 triệu đồng, chia làm hai khoản để gửi tiết kiệm tại một ngân hàng. Khoản thứ nhất bác gửi trong 6 tháng với lãi suất 7,2% một năm, gốc quay vòng (nghĩa là không cộng lãi vào gốc ở chu kì tiếp theo). Khoản thứ hai bác trong 1 năm gửi với lãi suất 7,7% một năm, gốc quay vòng. Sau một năm, bác Nam thu được 44,2 triệu đồng tiền lãi. Hỏi bác Nam đã gửi tiết kiệm mỗi khoản bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003678",
+  "loai": "tu_luan",
+  "de": "Một công ty vận chuyển nhận hai đơn vận chuyển tại hai kho hàng. Tại kho A, công ty điều động 18 xe loại I và 24 xe loại II. Tại kho B, công ty điều động 12 xe loại I và 34 xe loại II. Biết xe loại II tải trọng 3 tấn, khối lượng hàng vận chuyển ở hai kho là như nhau và tất cả các chuyến xe đều chở tối đa theo tải trọng của xe.\na) Gọi x (tấn) (x > 0) là tải trọng của xe loại I. Viết phương trình biểu thị khối lượng vận chuyển ở hai kho là như nhau.\nb) Giải phương trình nhận được ở câu a để tìm tải trọng của xe loại I.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003679",
+  "loai": "tu_luan",
+  "de": "An hỏi Bình \"Năm nay cha mẹ của anh bao nhiêu tuổi?\". Bình trả lời \"Cha tôi hơn mẹ tôi 4 tuổi\". Trước đây khi tổng số tuổi của cha và mẹ tôi là 104 tuổi thì tuổi của ba anh em tôi là 14; 10 và 6 tuổi. Hiện nay tổng số tuổi của cha và mẹ tôi gấp hai lần tổng số tuổi của ba anh em chúng tôi\". Tính xem tuổi của cha và mẹ Bình là bao nhiêu?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003681",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $A=\\dfrac{6}{4x^2+4x+3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003682",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $B=\\dfrac{x^2-4x+1}{x^2}$ (điều kiện $x\\ne0$).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003683",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $C=\\dfrac{x^2-3x+3}{x^2-2x+1}$ ($x\\ne1$).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003684",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $D=x+\\dfrac{1}{x}$ với $x\\ge4$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003685",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $E=|x-1|+2|x-2|+|x-3|+4$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003686",
+  "loai": "tu_luan",
+  "de": "Tìm GTLN, GTNN (nếu có) của biểu thức $Q=\\dfrac{12x+34}{x^2+2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003687",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\left(x+\\dfrac{1}{x}\\right)^2+2\\left(x+\\dfrac{1}{x}\\right)-8=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003688",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x^4-4x^3+6x^2-4x+1=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003812",
+  "loai": "tu_luan",
+  "de": "Một túi đựng $20$ quả bóng giống nhau được ghi số $1;2;3;\\dots;20$. Bạn Mai lấy ngẫu nhiên một quả bóng từ trong túi. Tính xác suất của biến cố sau:\na) \"Lấy được quả bóng ghi số lẻ\"\nb) \"Lấy được quả bóng ghi số không phải là số nguyên tố\"\nc) \"Lấy được quả bóng ghi số chia hết cho $4$\"\nd) \"Lấy được quả bóng ghi số chia cho $4$ dư $2$\"\ne) \"Lấy được quả bóng ghi số là số chính phương\"",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003813",
+  "loai": "tu_luan",
+  "de": "Một xạ thủ bắn $250$ viên đạn vào một mục tiêu và thấy có $155$ viên trúng đích.\na) Tính xác suất thực nghiệm của biến cố \"Xạ thủ bắn trúng mục tiêu\".\nb) Giả sử xạ thủ chỉ bắn $200$ viên đạn, dự đoán xem xạ thủ bắn trúng bao nhiêu viên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003814",
+  "loai": "tu_luan",
+  "de": "Trong một lớp học có $15$ bạn học sinh lớp $8A$ (gồm $8$ nam và $7$ nữ) và $12$ bạn học sinh lớp $8B$ (gồm $5$ nam và $7$ nữ). Chọn ngẫu nhiên một học sinh trong phòng làm nhiệm vụ trực nhật. Tính xác suất của biến cố sau:\na) \"Chọn được một học sinh nữ\"\nb) \"Chọn được một học sinh nam\"\nc) \"Chọn được một học sinh nam lớp $8B$\"",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003815",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $2x-11=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003816",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $12-4x=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003817",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $2x=7+x$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003818",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $3x+1=5x+2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003819",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $2x(x-2)-x(1+2x)=3x-40$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003820",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $5(x-3)-4=2(x-1)+7$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003821",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $(2x-3)-2(x-4)=-3x-2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003822",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $(x-1)^3-x(x+1)^2=5x(2-x)-11(x+2)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003823",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x+4}{4}-\\dfrac{x-3}{6}=\\dfrac{x}{3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003825",
+  "loai": "tu_luan",
+  "de": "Giải phương trình $\\dfrac{5x-3}{4}=\\dfrac{x+2}{3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003826",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x-2}{6}-\\dfrac{x}{2}=\\dfrac{5-2x}{3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003827",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x-3}{2023}+\\dfrac{x-2}{2024}=\\dfrac{x-2022}{4}+\\dfrac{x-2023}{3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003828",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{x+1}{9}+\\dfrac{x+3}{7}=\\dfrac{x+5}{5}+\\dfrac{x+7}{3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003829",
+  "loai": "tu_luan",
+  "de": "Gia đình bác Châu quyết định vay nợ ngân hàng để mua nhà trả góp. Hợp đồng tín dụng giữa đại diện ngân hàng (bên cho vay) và gia đình bác Châu (bên vay) nêu rõ những điều khoản sau:\nTổng số tiền ngân hàng cho vay một lần là $900$ triệu đồng.\nThời hạn cho vay là $48$ tháng tính từ ngày gia đình bác Châu nhận được khoản tiền vay trên. Lãi suất cho vay là $9{,}75\\%$/năm và không thay đổi trong suốt thời hạn hợp đồng ($48$ tháng) và tính lãi theo dư nợ ban đầu.\nTheo đó:\nLãi trả hằng tháng là $0{,}8125\\%$ của số tiền vay $900$ triệu đồng;\nTrả nợ gốc hằng tháng là $\\dfrac{1}{48}$ của số tiền vay $900$ triệu đồng.\nHỏi gia đình bác Châu mỗi tháng phải trả cho ngân hàng tổng cộng bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003830",
+  "loai": "tu_luan",
+  "de": "Gia đình anh Nam vay ngân hàng Agribank số tiền $1{,}2$ tỷ đồng để mua căn hộ chung cư. Theo chính sách ưu đãi hiện tại (tháng $04/2026$), lãi suất cho vay là $6{,}6\\%$/năm và không thay đổi trong suốt thời hạn hợp đồng. Thời hạn vay là $60$ tháng ($5$ năm). Tiền lãi được tính theo dư nợ gốc ban đầu.\nTheo đó:\nLãi suất hằng tháng là: $6{,}6\\%:12=0{,}55\\%$\nTiền trả nợ gốc hằng tháng là $\\dfrac{1}{60}$ của tổng số tiền vay.\nHỏi mỗi tháng gia đình anh Nam phải trả cho ngân hàng tổng cộng bao nhiêu tiền?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003831",
+  "loai": "tu_luan",
+  "de": "Hiện tại (năm $2026$), ông Năm có $1$ tỷ đồng tiền mặt. Ông đã gửi tiết kiệm toàn bộ $1$ tỷ đồng vào ngân hàng với lãi suất $8{,}9\\%$/năm, lãi nhập gốc hằng năm (lãi kép). Dự kiến sau $3$ năm, vào năm $2029$, ông sẽ rút toàn bộ tiền để mua một mảnh đất nhỏ, hiện tại mảnh đất đó đang có giá $1$ tỷ $200$ triệu đồng.\nHỏi:\na) Sau $3$ năm gửi ngân hàng, tổng số tiền (cả gốc và lãi) ông Năm nhận được là bao nhiêu?\nb) Tại thời điểm $3$ năm sau, giá của mảnh đất đó là bao nhiêu? (Giả định: Trong $3$ năm tới, do lạm phát và thị trường biến động, giá bất động sản dự kiến tăng trung bình $7\\%$/năm)\nc) Khi ấy ông Năm có đủ tiền mua mảnh đất đó không? Nếu không, ông cần lãi suất ngân hàng tối thiểu là bao nhiêu mỗi năm để có đủ tiền mua mảnh đất sau $3$ năm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003832",
+  "loai": "tu_luan",
+  "de": "Giải phương trình với $a$, $b$, $c$ là các tham số:\n$\\dfrac{x-a}{b+c}+\\dfrac{x-b}{c+a}+\\dfrac{x-c}{a+b}=3$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003833",
+  "loai": "tu_luan",
+  "de": "Giải phương trình với $a$, $b$, $c$ là các tham số:\n$\\dfrac{a+b-x}{c}+\\dfrac{a+c-x}{b}+\\dfrac{b+c-x}{a}=1-\\dfrac{4x}{a+b+c}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003834",
+  "loai": "tu_luan",
+  "de": "Với giá trị nào của $a$ thì phương trình sau có nghiệm duy nhất\n$x-ax^2-\\dfrac{1}{1-x^2}+a=\\dfrac{x^2}{x^2-1}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003835",
+  "loai": "trac_nghiem",
+  "de": "Trong hộp có $11$ viên bi gồm $2$ viên bi màu xanh, $4$ viên bi màu đỏ, $5$ viên bi màu vàng. Các viên bi có hình dạng và kích thước giống hệt nhau. Chọn ngẫu nhiên một viên bi. Xác suất của biến cố “Viên bi được chọn có màu vàng” bằng:",
+  "lua_chon": [
+   "$\\dfrac{2}{11}$.",
+   "$\\dfrac{4}{11}$.",
+   "$\\dfrac{5}{11}$.",
+   "$\\dfrac{6}{11}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003836",
+  "loai": "trac_nghiem",
+  "de": "Tỉ lệ học sinh bị cận thị ở một trường trung học cơ sở là $26\\%$. Gặp ngẫu nhiên một học sinh của trường thì xác suất học sinh đó không bị cận thị là:",
+  "lua_chon": [
+   "$0{,}74$.",
+   "$0{,}84$.",
+   "$0{,}26$.",
+   "$0{,}5$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003837",
+  "loai": "trac_nghiem",
+  "de": "Phương trình bậc nhất một ẩn là:",
+  "lua_chon": [
+   "$3x+2y-6=0$.",
+   "$x^2=4$.",
+   "$3x+6=0$.",
+   "$y^2-x+1=0$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003838",
+  "loai": "trac_nghiem",
+  "de": "Nghiệm của phương trình $5x+3=18$ là:",
+  "lua_chon": [
+   "$x=-3$.",
+   "$x=-5$.",
+   "$x=5$.",
+   "$x=3$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003839",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $3x-4=5$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003840",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $5x-8=7x+24$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003841",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $9-(2x-8)=5(3-2x)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003842",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{5x-1}{6}+\\dfrac{3-4x}{2}=2-\\dfrac{x+7}{3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003843",
+  "loai": "tu_luan",
+  "de": "Bác Tô đi siêu thị mua 15 kg trái cây gồm 2 loại cam và xoài. Biết cam có giá 20 000 đồng/1 kg và xoài có giá 35 000 đồng/1 kg. Hỏi bác Tô đã mua bao nhiêu kg cam, bao nhiêu kg xoài? Biết tổng số tiền bác Tô phải trả là 420 000 đồng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003844",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x(x+1)(x-5)(x-6)=91$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003845",
+  "loai": "tu_luan",
+  "de": "Một bó hoa gồm $3$ bông màu đỏ và $4$ bông màu vàng. Bạn Bình chọn ngẫu nhiên $2$ bông hoa từ bó hoa đó. Tính xác suất của biến cố $A$: “Trong hai bông hoa được chọn ra, có ít nhất $1$ bông hoa màu đỏ”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003846",
+  "loai": "trac_nghiem",
+  "de": "Hệ số góc của đường thẳng $y=-3+2x$ là:",
+  "lua_chon": [
+   "$2$.",
+   "$3$.",
+   "$-3$.",
+   "$-2$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003847",
+  "loai": "trac_nghiem",
+  "de": "Cho hai đường thẳng $y=2x+3$ và $y=mx-4$. Điều kiện để hai đường thẳng đã cho cắt nhau là:",
+  "lua_chon": [
+   "$m=2$.",
+   "$m=4$.",
+   "$m\\ne2$.",
+   "$m\\ne3$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003848",
+  "loai": "trac_nghiem",
+  "de": "Nam đun nước và đo nhiệt độ của nước tại một số thời điểm sau khi bắt đầu đun thu được kết quả như sau:\nThời điểm (phút): $5$; $6$; $7$; $8$; $9$; $10$.\nNhiệt độ ($^\\circ$C): $41$; $76$; $84$; $94$; $99$; $100$.\nNam đã thu thập dữ liệu trên bằng cách nào?",
+  "lua_chon": [
+   "Phỏng vấn.",
+   "Làm thí nghiệm.",
+   "Lập bảng hỏi.",
+   "Thu thập từ các nguồn có sẵn như: sách, báo, internet."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003849",
+  "loai": "trac_nghiem",
+  "de": "Trong hộp có $12$ viên bi gồm $3$ viên bi màu xanh, $4$ viên bi màu đỏ, $5$ viên bi màu vàng. Các viên bi có hình dạng và kích thước giống hệt nhau. Chọn ngẫu nhiên một viên bi. Xác suất của biến cố “Viên bi được chọn có màu đỏ” bằng",
+  "lua_chon": [
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{1}{12}$.",
+   "$\\dfrac{1}{3}$.",
+   "$4$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003850",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$0x+13=0$.",
+   "$2024x=0$.",
+   "$\\dfrac{15}{x}+13=0$.",
+   "$x^2-1=0$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003851",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $7(x-1)-3=5(x-2)+4$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003852",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x-2}{4}+\\dfrac{2x-3}{3}=\\dfrac{x-18}{6}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003853",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $7-(2x+4)=-(x+4)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003855",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình: Lúc 6 giờ một người đi xe máy khởi hành từ $A$ với vận tốc 45 km/giờ. Sau đó một giờ, người thứ hai cũng đi xe máy từ $A$ đuổi theo với vận tốc 60 km/giờ. Hỏi đến mấy giờ người thứ hai mới đuổi kịp người thứ nhất? Nơi gặp nhau cách $A$ bao nhiêu km?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003856",
+  "loai": "tu_luan",
+  "de": "Bốn đấu thủ là An, Bách, Cường, Dũng thi bắn tên. Mỗi người bắn 11 phát và đều bắn trúng vào các vòng 10 điểm, 9 điểm, 8 điểm, mỗi người đều đạt 100 điểm. Ban giám khảo đã quyết định trao giải cao cho người có nhiều mũi tên trúng vào vòng 10 điểm. Kết quả là An đạt giải nhất, Bách đạt giải nhì, Cường đạt giải ba và Dũng đạt giải tư. Tính số mũi tên trúng vào vòng 10 điểm, 9 điểm, 8 điểm của từng người.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003689",
+  "loai": "trac_nghiem",
+  "de": "Phương trình bậc nhất một ẩn là phương trình có dạng:",
+  "lua_chon": [
+   "$ax+b=0$ $(a\\neq0)$.",
+   "$ax+b=0$.",
+   "$ax^2+b=0$.",
+   "$ax+by=0$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003690",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$\\dfrac{1}{x}+2=0$.",
+   "$2x^2+3=0$.",
+   "$0x-5=0$.",
+   "$x+1=0$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003691",
+  "loai": "trac_nghiem",
+  "de": "Giá trị $x=-2$ là nghiệm của phương trình",
+  "lua_chon": [
+   "$5x-2=4x$",
+   "$x+5=2x-2$.",
+   "$3x+3=x-1$.",
+   "$x+4=2x-2$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003692",
+  "loai": "trac_nghiem",
+  "de": "Phương trình $5x-3=2x+6$ có tập nghiệm là",
+  "lua_chon": [
+   "$S=\\{1\\}$.",
+   "$S=\\{2\\}$.",
+   "$S=\\{3\\}$.",
+   "$S=\\{-3\\}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003693",
+  "loai": "trac_nghiem",
+  "de": "Phương trình $7-3x=9-x$ có tập nghiệm là",
+  "lua_chon": [
+   "$S=\\{-1\\}$.",
+   "$S=\\{1\\}$.",
+   "$S=\\{-5\\}$.",
+   "$S=\\{5\\}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003694",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)=x+5$, điểm nào sau đây thuộc đồ thị hàm số?",
+  "lua_chon": [
+   "$A(0;3)$",
+   "$B(1;5)$",
+   "$C(5;1)$",
+   "$D(2;7)$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003695",
+  "loai": "trac_nghiem",
+  "de": "Để đồ thị của hàm số $y=f(x)=mx+2$ đi qua điểm $A(-3;-4)$ thì giá trị của $m$ là:",
+  "lua_chon": [
+   "$-3$",
+   "$2$",
+   "$-4$",
+   "$0$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003696",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau, hàm số nào là hàm số bậc nhất?",
+  "lua_chon": [
+   "$y=\\dfrac{-1}{x+2}$",
+   "$y=\\dfrac{1}{2}x-3$",
+   "$y=x^2-1$",
+   "$y=5-\\dfrac{6}{x}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003697",
+  "loai": "trac_nghiem",
+  "de": "Đồ thị của hàm số $y=3x-1$ giao với trục tung tại điểm có tọa độ là",
+  "lua_chon": [
+   "$(3;-1)$",
+   "$(0;3)$",
+   "$(-1;0)$",
+   "$(0;-1)$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003698",
+  "loai": "trac_nghiem",
+  "de": "Góc tạo bởi đường thẳng $y=3x-4$ với trục $Ox$ là góc gì?",
+  "lua_chon": [
+   "Góc nhọn",
+   "Góc vuông",
+   "Góc tù",
+   "Góc bẹt"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003699",
+  "loai": "trac_nghiem",
+  "de": "Góc tạo bởi trục $Ox$ và đường thẳng nào sau đây là góc tù?",
+  "lua_chon": [
+   "$y=3x-1$",
+   "$y=-3+x$",
+   "$y=-2(x-1)$",
+   "$y=4x$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003700",
+  "loai": "trac_nghiem",
+  "de": "Khi muốn lập biểu đồ để biểu thị số học sinh tham gia các câu lạc bộ thể dục thể thao của hai lớp 8A và 8B thì nên sử dụng loại biểu đồ nào sau đây?",
+  "lua_chon": [
+   "Biểu đồ cột",
+   "Biểu đồ cột kép",
+   "Biểu đồ đoạn thẳng",
+   "Biểu đồ quạt tròn"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003701",
+  "loai": "trac_nghiem",
+  "de": "Khi gieo một con xúc xắc, có bao nhiêu kết quả có thể xảy ra",
+  "lua_chon": [
+   "$1$",
+   "$2$",
+   "$5$",
+   "$6$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003702",
+  "loai": "trac_nghiem",
+  "de": "Tỉ lệ học sinh nam ở một trường là $51\\%$. Gặp ngẫu nhiên một học sinh của trường thì xác suất người gặp được là học sinh nữ là:",
+  "lua_chon": [
+   "$0{,}51$",
+   "$0{,}49$",
+   "$\\dfrac{49}{50}$",
+   "$\\dfrac{1}{100}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003703",
+  "loai": "trac_nghiem",
+  "de": "Một bộ câu hỏi trắc nghiệm có $5$ câu hỏi về môn Toán, $7$ câu hỏi về môn Khoa học tự nhiên và $3$ câu hỏi về môn tiếng Anh. Cô giáo chọn ngẫu nhiên một câu hỏi để học sinh trả lời. Xác suất của biến cố: \"Câu hỏi chọn ra là câu hỏi môn tiếng Anh\" là:",
+  "lua_chon": [
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{3}{7}$",
+   "$\\dfrac{5}{7}$",
+   "$\\dfrac{1}{5}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003704",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $1$ quả bóng màu xanh, một quả bóng màu đỏ, một quả bóng màu vàng có kích thước và khối lượng như nhau. Mỗi lần bạn An lấy ra một quả bóng trong hộp và ghi lại màu của quả bóng đó (xanh ghi: x; đỏ ghi: đ; vàng ghi: v) rồi lại để quả bóng vào hộp. Sau $15$ lần lấy liên tiếp bạn An ghi lại được kết quả như sau (theo thứ tự lần lấy từ $1$ đến $15$): x, x, đ, x, v, x, v, v, đ, x, đ, đ, x, v, đ.\nXác suất thực nghiệm của biến cố: \"Quả bóng lấy ra có màu vàng\" là:",
+  "lua_chon": [
+   "$\\dfrac{4}{15}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{2}{5}$",
+   "$\\dfrac{7}{15}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003705",
+  "loai": "tu_luan",
+  "de": "Một siêu thị mới khai trương tổ chức chương trình quay số may mắn dành cho $10$ khách hàng đầu tiên, mỗi khách hàng được phát một phiếu dự thưởng được đánh số từ $1$ đến $10$. Ban tổ chức sẽ quay số ngẫu nhiên để chọn ra một con số may mắn và trao quà cho vị khách hàng có con số đó.\na) Viết tập hợp $A$ các kết quả có thể xảy ra đối với số quay được.\nb) Liệt kê các kết quả thuận lợi cho biến cố sau:\nA: \"Con số may mắn lớn hơn hoặc bằng $5$\".\nB: \"Con số may mắn chia hết cho $4$\".\nC: \"Con số may mắn chia hết cho $3$ và khi chia cho $2$ có số dư là $1$\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003706",
+  "loai": "tu_luan",
+  "de": "Lớp $8A$ có $44$ học sinh, trong đó có $32$ bạn học lực giỏi, $8$ bạn học lực khá còn lại là đạt. Cô giáo gọi ngẫu nhiên một bạn lên bảng làm bài. Tính xác suất của các biến cố sau:\na) A: \"Bạn được gọi là bạn có học lực giỏi\".\nb) B: \"Bạn được gọi là bạn có học lực đạt\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003707",
+  "loai": "tu_luan",
+  "de": "Một hộp phấn màu có $10$ viên phấn cùng kích thước trong đó có $3$ viên màu vàng, $3$ viên màu đỏ, $2$ viên màu xanh dương và $2$ viên màu xanh lá. Cô giáo lấy ngẫu nhiên một viên phấn trong hộp. Tính xác suất của các biến cố sau:\na) Cô giáo lấy được viên phấn màu vàng.\nb) Cô giáo lấy được viên phấn màu đỏ hoặc màu xanh dương.\nc) Cô giáo không lấy được viên phấn màu xanh lá.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003708",
+  "loai": "tu_luan",
+  "de": "Đội cờ đỏ theo dõi và thống kê số học sinh đi học muộn mỗi ngày. Sau $2$ tháng theo dõi, kết quả thu được như sau:\nSố học sinh đi muộn: $0$; $1$; $2$; $3$; $4$; $5$; $6$.\nSố ngày tương ứng: $4$; $15$; $12$; $11$; $8$; $7$; $3$.\na) Tính xác suất thực nghiệm của biến cố A: \"Trong một ngày chỉ có $2$ học sinh đi học muộn\".\nb) Tính xác suất thực nghiệm của biến cố B: \"Trong một ngày có nhiều hơn $3$ học sinh đi học muộn\".\nc) Tính xác suất thực nghiệm của biến cố C: \"Trong một ngày có nhiều nhất $2$ học sinh đi học muộn\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003709",
+  "loai": "tu_luan",
+  "de": "Bạn An làm thí nghiệm gieo $100$ hạt đậu và theo dõi số hạt nảy mầm sau $1$ ngày, $2$ ngày, $3$ ngày, $4$ ngày, $5$ ngày. Kết quả thu được như sau:\nSố ngày: $1$; $2$; $3$; $4$; $5$.\nSố hạt nảy mầm: $15$; $29$; $32$; $13$; $11$.\nNếu bạn An gieo $450$ hạt đậu, hãy dự đoán:\na) Số hạt đậu sẽ nảy mầm sau $1$ ngày.\nb) Số hạt đậu sẽ nảy mầm sau ít nhất $3$ ngày.\nc) Số hạt đậu sẽ nảy mầm trong vòng $4$ ngày sau khi gieo hạt.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003710",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $2+3x=5x-3$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003711",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $2x-(3-5x)=4(x+3)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003712",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $5-(6-x)=4(3-2x)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003714",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $5(2x+5)-4=3(2x+1)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003715",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $x^2-4-(x-2)(3-2x)=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003716",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $(3x-5)-2(2x+1)=x+2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003717",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $-2[x+3(x-1)]=4+x$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003718",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $-5[2x-2(x+1)]=6-x$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003719",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $4+\\dfrac{x}{5}=\\dfrac{5}{3}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003720",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{x}{4}=2-\\dfrac{x}{3}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003721",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{2x-1}{5}-\\dfrac{x+1}{2}=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003722",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{2x}{3}-\\dfrac{2x+5}{6}=\\dfrac{1}{2}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003723",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{x+2}{3}-\\dfrac{3x-1}{5}=-2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003724",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{x}{20}-\\dfrac{x-10}{25}=-2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003729",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{8x-3}{4}-\\dfrac{3x-2}{2}=\\dfrac{2x-1}{2}+\\dfrac{x+3}{4}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003730",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{x+1}{11}-\\dfrac{2x-5}{15}=\\dfrac{3x-47}{17}-\\dfrac{4x-59}{19}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003732",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{x+1}{15}+\\dfrac{x+2}{14}=\\dfrac{x+3}{13}+\\dfrac{x+4}{12}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003733",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{x-1}{2023}+\\dfrac{x-3}{2021}=\\dfrac{x-5}{2019}+\\dfrac{x-7}{2017}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003734",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Bác thợ cả và anh công nhân cùng làm việc. Mỗi ngày bác thợ cả làm được nhiều hơn anh công nhân $10$ sản phẩm. Sau ba ngày làm việc cả hai người làm được $930$ sản phẩm. Hỏi mỗi người trong một ngày làm được bao nhiêu sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003735",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Một đội máy cày dự định mỗi ngày cày $40\\text{ ha}$. Khi thực hiện, mỗi ngày đội cày được $52\\text{ ha}$, vì vậy đội đã cày xong trước thời hạn hai ngày và còn cày thêm được $4\\text{ ha}$ nữa. Tính diện tích mà đội phải cày theo kế hoạch (đơn vị $\\text{ha}$).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003736",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Một đội thợ mỏ theo kế hoạch cần khai thác $30$ tấn than mỗi ngày. Do cải tiến kĩ thuật nên trên thực tế đội đã khai thác được $42$ tấn mỗi ngày, do đó đội không những hoàn thành trước $12$ tiếng mà còn làm vượt chỉ tiêu thêm $3$ tấn nữa. Hỏi kế hoạch đội cần khai thác bao nhiêu tấn than?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003737",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Hai tổ công nhân trong một công xưởng, sản xuất được $600$ sản phẩm trong tháng đầu. Sang tháng thứ hai, tổ I làm vượt mức $25\\%$, tổ II vượt mức $15\\%$ do đó cuối tháng cả hai tổ sản xuất được $725$ sản phẩm. Hỏi trong tháng đầu mỗi tổ sản xuất được bao nhiêu sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003738",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Trong tháng đầu hai tổ công nhân sản xuất được $420$ chi tiết máy. Sang tháng thứ hai, tổ I sản xuất vượt mức $15\\%$, tổ II vượt mức $10\\%$. Do đó cuối tháng cả hai tổ sản xuất được $473$ chi tiết máy. Hỏi rằng trong tháng đầu mỗi tổ sản xuất được bao nhiêu chi tiết máy?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003739",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Một xe vận tải đi từ tỉnh A đến tỉnh B, cả đi lẫn về mất $10$ giờ $30$ phút. Biết vận tốc lúc đi là $40\\text{ km/h}$, vận tốc lúc về là $30\\text{ km/h}$, tính độ dài quãng đường $AB$ (đơn vị $\\text{km}$).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003740",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Đoạn đường $AB$ dài $180\\text{ km}$. Cùng một lúc, một xe máy đi từ $A$ về $B$ còn ô tô đi từ $B$ về $A$. Hai xe gặp nhau tại địa điểm $C$ cách $A$ một khoảng là $80\\text{ km}$. Tính vận tốc của ô tô và xe máy biết vận tốc của ô tô lớn hơn vận tốc của xe máy là $10\\text{ km/h}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003741",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Lúc $6$ giờ sáng, một xe khách khởi hành từ $A$ để đi đến $B$. Đến $7$ giờ $30$ phút một xe con cũng khởi hành từ $A$ để đi đến $B$ với vận tốc lớn hơn vận tốc của xe khách là $30\\text{ km/h}$. Hai xe cùng đến $B$ lúc $9$ giờ. Tính vận tốc của mỗi xe.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003743",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình: Một tàu thủy chạy trên một khúc sông dài $80\\text{ km}$, cả đi lẫn về mất $8$ giờ $20$ phút. Tính vận tốc của tàu thủy khi nước yên lặng, biết rằng vận tốc riêng của dòng nước là $4\\text{ km/h}$ (đơn vị $\\text{km/h}$).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003744",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=f(x)=5-2x$.\na) Tính $f(2)$; $f(-1)$; $f(0)$; $f(3)$.\nb) Tìm giá trị của $x$ khi $f(x)=5$; $f(x)=3$; $f(x)=-1$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003745",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=ax+b$ có đồ thị là đường thẳng $(d)$. Tìm giá trị của $a$ và $b$ biết: $(d)$ có hệ số góc bằng $-3$ và đi qua điểm $A(2;2)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003746",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=ax+b$ có đồ thị là đường thẳng $(d)$. Tìm giá trị của $a$ và $b$ biết: $(d)$ có hệ số góc bằng $7$ và cắt trục tung tại điểm có tung độ $-4$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003747",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=ax+b$ có đồ thị là đường thẳng $(d)$. Tìm giá trị của $a$ và $b$ biết: $(d)$ có hệ số góc là $2$ và đi qua điểm $A(-4;5)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003748",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=ax+b$ có đồ thị là đường thẳng $(d)$. Tìm giá trị của $a$ và $b$ biết: $(d)$ đi qua điểm $A(2;1)$ và cắt trục tung tại điểm có tung độ là $5$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003749",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=ax+b$ có đồ thị là đường thẳng $(d)$. Tìm giá trị của $a$ và $b$ biết: $(d)$ đi qua điểm $A(1;-8)$ và song song với đường thẳng $(d')$: $y=-3x+9$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003750",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=(m+2)x+3$\na) Tìm $m$ để đồ thị của hàm số song song với đường thẳng $y=-x$.\nb) Vẽ đồ thị hàm số với giá trị $m$ vừa tìm được ở câu a.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003751",
+  "loai": "tu_luan",
+  "de": "Cho hai đường thẳng $(d_1)$: $y=\\dfrac{1}{2}x+2$ và $(d_2)$: $y=-x+2$.\na) Tìm tọa độ giao điểm của $(d_1)$ và $(d_2)$ bằng tính toán.\nb) Vẽ $(d_1)$ và $(d_2)$ trên cùng một mặt phẳng tọa độ.\nc) Gọi giao của $(d_1)$ và $(d_2)$ là $A$, giao của $(d_1)$ và $(d_2)$ với trục $Ox$ lần lượt là $B$ và $C$. Tính diện tích của $\\triangle ABC$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003752",
+  "loai": "tu_luan",
+  "de": "Cho ba đường thẳng $(d_1)$: $y=x+2$, $(d_2)$: $y=3x+2$; $(d_3)$: $y=(4-m)x+m+1$.\na) Tìm tọa độ giao điểm của $(d_1)$ và $(d_2)$.\nb) Tìm giá trị của $m$ để $3$ đường thẳng trên đồng quy tại một điểm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003753",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $\\dfrac{x-b-c}{a}+\\dfrac{x-c-a}{b}+\\dfrac{x-a-b}{c}=3$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003754",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $2x^4+5x^2+2=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003755",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $x(x-1)(x+1)(x+2)-3=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003756",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $(x^2+4x+8)^2+3x(x^2+4x+8)+2x^2=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003757",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình ẩn $x$ sau: $2x^4-5x^3-27x^2+25x+50=0$",
+  "moc": ""
+ }
+]

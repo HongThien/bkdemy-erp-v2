@@ -1,0 +1,38 @@
+[
+ {
+  "ma_cau": "T1090000001985",
+  "may": "NDB03858",
+  "nguoi": "NDB00721",
+  "ly_do": "Hai vế phân số mẫu 3 và 2, khử mẫu."
+ },
+ {
+  "ma_cau": "T109020101043",
+  "may": "NDB03856",
+  "nguoi": "NDB00721",
+  "ly_do": "4x+12=0 chuyển vế."
+ },
+ {
+  "ma_cau": "T1080000002919",
+  "may": "NDB03902",
+  "nguoi": "NDB03899",
+  "ly_do": "bảng số lần từng mặt, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003003",
+  "may": "NDB03841",
+  "nguoi": "NDB03843",
+  "ly_do": "Hai phân thức bằng nhau"
+ },
+ {
+  "ma_cau": "T1080000003006",
+  "may": "NDB03848",
+  "nguoi": "NDB03850",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002930",
+  "may": "NDB03902",
+  "nguoi": "NDB03899",
+  "ly_do": "bảng số lần từng mặt, xác suất thực nghiệm"
+ }
+]

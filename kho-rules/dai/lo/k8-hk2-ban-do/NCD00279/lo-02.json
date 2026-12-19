@@ -1,0 +1,708 @@
+[
+ {
+  "ma_cau": "T1080000002918",
+  "loai": "tu_luan",
+  "de": "Lớp trưởng lớp 8A thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho trong bảng sau (mỗi học sinh chỉ chọn $1$ môn và tất cả học sinh của lớp đều lựa chọn):\n$\\begin{array}{|c|l|c|}\\hline \\text{STT} & \\text{Môn thể thao} & \\text{Số học sinh} \\\\ \\hline 1 & \\text{Bóng đá} & 10 \\\\ \\hline 2 & \\text{Bóng chuyền} & 6 \\\\ \\hline 3 & \\text{Bóng bàn} & 8 \\\\ \\hline 4 & \\text{Cầu lông} & 16 \\\\ \\hline\\end{array}$\na) Lớp 8A có bao nhiêu học sinh?\nb) Môn thể thao nào có học sinh đăng kí nhiều nhất?\nc) Số học sinh thích bóng bàn chiếm bao nhiêu % số học sinh cả lớp?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** vì mỗi học sinh chỉ chọn một môn và cả lớp đều chọn nên sĩ số bằng tổng số học sinh của các môn; ba ý đều dùng số liệu của cùng một bảng.\n\n**Bước 1.** Ý a: cộng số học sinh của cả bốn môn để được sĩ số của lớp.\n\n**Bước 2.** Ý b: so sánh các số học sinh ở cột cuối của bảng để tìm giá trị lớn nhất, rồi đọc tên môn tương ứng.\n\n**Bước 3.** Ý c: lấy số học sinh thích bóng bàn chia cho sĩ số vừa tìm ở ý a.\n\n**Bước 4.** Đổi tỉ số ở ý c sang phần trăm bằng cách nhân với $100\\%$.\n\n**Chú ý:** ở ý b câu trả lời là tên môn thể thao, không phải số học sinh.\n\n**Phần 2. Trình bày**\n\na) Số học sinh của lớp 8A là $10+6+8+16=40$ (học sinh).\n\nb) Trong các số $10$; $6$; $8$; $16$ thì $16$ lớn nhất.\n\nVậy môn cầu lông có học sinh đăng kí nhiều nhất.\n\nc) Số học sinh thích bóng bàn là $8$ học sinh.\n\nTỉ lệ cần tìm là $\\dfrac{8}{40}\\cdot100\\%=20\\%$.\n\nVậy số học sinh thích bóng"
+ },
+ {
+  "ma_cau": "T1080000004011",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào bảng thống kê số lượng học sinh từng lớp ở khối 8 của một trường trung học cơ sở dự thi hết học kì I môn Toán. Số liệu của lớp nào không hợp lý?\nBảng thống kê (lớp; sĩ số; số học sinh dự thi): $8A$; $40$; $40$ — $8B$; $40$; $41$ — $8C$; $42$; $41$ — $8D$; $39$; $39$.",
+  "lua_chon": [
+   "Lớp $8A$.",
+   "Lớp $8B$.",
+   "Lớp $8C$.",
+   "Lớp $8D$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004012",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ biểu diễn doanh thu trong 9 tháng đầu năm của cửa hàng Gà Rán. Doanh thu của cửa hàng Gà Rán trong tháng 5 là:",
+  "lua_chon": [
+   "$50$ triệu đồng.",
+   "$55$ triệu đồng.",
+   "$53$ triệu đồng.",
+   "$462$ triệu đồng."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004013",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ biểu diễn doanh thu trong 9 tháng đầu năm của cửa hàng Gà Rán. Tháng có doanh thu cao nhất là:",
+  "lua_chon": [
+   "Tháng $1$.",
+   "Tháng $7$.",
+   "Tháng $8$.",
+   "Tháng $9$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004016",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ dưới đây thể hiện chế độ dinh dưỡng đủ chất và vệ sinh an toàn thực phẩm. Trên biểu đồ, các loại rau, củ, quả chiếm số phần trăm là:",
+  "lua_chon": [
+   "$20\\%$",
+   "$30\\%$",
+   "$35\\%$",
+   "$10\\%$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004018",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột dưới đây biểu diễn sản lượng sản xuất than ở tỉnh Quảng Ninh trong các năm từ năm $2017$ đến năm $2020$.\na) Lập bảng thống kê sản lượng than sản xuất ở tỉnh Quảng Ninh trong các năm theo mẫu sau:\nNăm: $2017$; $2018$; $2019$; $2020$\nSản lượng (triệu tấn): …; …; …; …\nb) Tính tổng sản lượng sản xuất than ở tỉnh Quảng Ninh từ năm $2017$ đến năm $2020$.\nc) Tính tỉ số phần trăm của sản lượng sản xuất than ở tỉnh Quảng Ninh năm $2020$ và năm $2018$.\nd) Căn cứ vào biểu đồ, một bài báo đã nêu ra nhận định: \"So với năm $2018$, sản lượng sản xuất than ở tỉnh Quảng Ninh trong năm $2020$ đã tăng $25\\%$\". Em hãy cho biết nhận định của bài báo có chính xác không? Vì sao?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003947",
+  "loai": "trac_nghiem",
+  "de": "Bạn lớp trưởng lớp $8A$ của một trường THCS thu thập được một số thông tin của học sinh lớp $8A$ như sau:\n- Môn thể thao yêu thích của một số bạn học sinh lớp $8A$: Bơi lội, Cờ vua, Bóng rổ, …\n- Chiều cao (tính bằng cm) của một số bạn học sinh lớp $8A$: $121{,}5$; $139{,}4$; $119{,}7$; …\n- Điểm kiểm tra môn Sinh của một số bạn lớp $8A$: $7$; $8$; $9{,}5$; $4$; $3{,}25$; …\n- Điểm kiểm tra môn Toán của một số bạn học sinh lớp $8A$: $9$; $5$; $10$; $8$; …\nTrong các dữ liệu thu thập được, đâu là dữ liệu định tính?",
+  "lua_chon": [
+   "Điểm kiểm tra môn toán và chiều cao của một số bạn học sinh",
+   "Môn thể thao yêu thích của một số bạn học sinh",
+   "Điểm kiểm tra môn toán của một số bạn học sinh",
+   "Chiều cao của một số bạn học sinh"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003948",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lớp của $4$ trường THCS trong một quận năm học $2024-2025$ được cho trong bảng sau:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Trường} & \\text{THCS A} & \\text{THCS B} & \\text{THCS C} & \\text{THCS D} \\\\ \\hline \\text{Số lớp} & 23 & 21 & 22 & 19 \\\\ \\hline\\end{array}$\nTổng số lớp học của hai trường THCS B và trường THCS D nhiều hơn trường THCS A là bao nhiêu lớp?",
+  "lua_chon": [
+   "$17$",
+   "$18$",
+   "$19$",
+   "$20$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003953",
+  "loai": "trac_nghiem",
+  "de": "Quan sát biểu đồ sau. Sản lượng gạo xuất khẩu của Việt Nam sang các nước khác gấp mấy lần sản lượng gạo xuất khẩu của Việt Nam sang Ba Lan?",
+  "lua_chon": [
+   "$3$ lần.",
+   "$3{,}4$ lần.",
+   "$8{,}7$ lần.",
+   "$7{,}8$ lần"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003954",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng thống kê tỉ lệ các loại mẫu vật trong bảo tàng sinh vật của một trường đại học về những lớp động vật có xương sống: Cá, Lưỡng cư, Bò sát, Chim, Thú. Giá trị chưa hợp lí trong bảng dữ liệu là:\n$\\begin{array}{|c|c|}\\hline \\text{Lớp động vật} & \\text{Tỉ lệ mẫu vật } (\\%) \\\\ \\hline \\text{Cá} & 15\\% \\\\ \\hline \\text{Lưỡng cư} & 10\\% \\\\ \\hline \\text{Bò sát} & 20\\% \\\\ \\hline \\text{Chim} & 25\\% \\\\ \\hline \\text{Thú} & 30\\% \\\\ \\hline \\text{Tổng} & 101\\% \\\\ \\hline\\end{array}$",
+  "lua_chon": [
+   "Dữ liệu về tỉ lệ mẫu vật lớp Cá",
+   "Dữ liệu về tỉ lệ mẫu vật lớp Bò sát",
+   "Dữ liệu về tỉ lệ mẫu vật lớp Thú",
+   "Dữ liệu về tổng tỉ lệ mẫu vật"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004020",
+  "loai": "trac_nghiem",
+  "de": "Các món ăn yêu thích của học sinh lớp 8A ghi lại trong bảng sau:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Món ăn ưa thích} & \\text{Gà rán} & \\text{Xúc xích} & \\text{Chân gà} & \\text{Bánh mì que} \\\\ \\hline \\text{Số bạn yêu thích} & 5 & 8 & 15 & 2 \\\\ \\hline\\end{array}$\nDữ liệu định lượng trong bảng là",
+  "lua_chon": [
+   "món ăn ưa thích: Gà rán, xúc xích, chân gà, bánh mì que.",
+   "số bạn yêu thích: 5; 8; 15; 2.",
+   "gà rán, xúc xích, chân gà, bánh mì que, 5, 8, 15, 2.",
+   "gà rán, xúc xích, chân gà, bánh mì que."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004021",
+  "loai": "trac_nghiem",
+  "de": "Một số con vật sống trên cạn: Cá voi, chó, mèo, bò. Trong các dữ liệu trên, dữ liệu chưa hợp lí là",
+  "lua_chon": [
+   "Cá voi.",
+   "Chó.",
+   "Mèo.",
+   "Bò."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004022",
+  "loai": "trac_nghiem",
+  "de": "Trong các dữ liệu sau, dữ liệu nào là dữ liệu định tính?",
+  "lua_chon": [
+   "Số huy chương vàng mà các vận động viên đã đạt được.",
+   "Danh sách các vận động viên tham dự Olympic 2021: Nguyễn Văn Hoàng, …",
+   "Số học sinh nữ của các tổ trong lớp 7A.",
+   "Năm sinh của các thành viên trong gia đình em."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004023",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lượng học sinh từng lớp ở khối 8 của một trường THCS dự thi hết học kì I môn Toán. Số liệu được cho trong bảng sau:\n$\\begin{array}{|c|c|c|}\\hline \\text{Lớp} & \\text{Sĩ số} & \\text{Số học sinh dự thi} \\\\ \\hline 8A & 40 & 40 \\\\ \\hline 8B & 41 & 40 \\\\ \\hline 8C & 43 & 39 \\\\ \\hline 8D & 44 & 46 \\\\ \\hline\\end{array}$\nSố liệu trong bảng không hợp lí là:",
+  "lua_chon": [
+   "Số học sinh dự thi lớp 8A.",
+   "Số học sinh dự thi lớp 8B.",
+   "Số học sinh dự thi lớp 8C.",
+   "Số học sinh dự thi lớp 8D."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004026",
+  "loai": "tra_loi_ngan",
+  "de": "Thống kê xếp loại học lực của học sinh lớp 8A có $40$ học sinh được cho trong bảng sau:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Xếp loại học lực} & \\text{Tốt} & \\text{Khá} & \\text{Đạt} & \\text{Chưa đạt} \\\\ \\hline \\text{Số học sinh} & 10 & x & 15 & 6 \\\\ \\hline\\end{array}$\nTính tỉ số phần trăm học sinh Tốt và Khá so với học sinh cả lớp."
+ },
+ {
+  "ma_cau": "T1080000004027",
+  "loai": "tu_luan",
+  "de": "Biểu đồ cột biểu diễn trị giá xuất khẩu hàng hóa của ngành khai khoáng qua các năm $2018$, $2019$, $2020$, $2021$. (Nguồn: Tổng cục thống kê)\na) Lập bảng thống kê trị giá xuất khẩu hàng hóa của ngành khai khoáng qua các năm trên (đơn vị: triệu đô la Mỹ) theo mẫu sau:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Năm} & 2018 & 2019 & 2020 & 2021 \\\\ \\hline \\text{Trị giá xuất khẩu (triệu đô la Mỹ)} & ? & ? & ? & ? \\\\ \\hline\\end{array}$\nb) Tính tổng trị giá xuất khẩu hàng hóa của ngành khai khoáng qua các năm $2018$, $2019$, $2020$, $2021$.\nc) Căn cứ vào số liệu thống kê trên một bài báo có nêu nhận định: \"Năm $2021$ trị giá xuất khẩu hàng hóa của ngành khai khoáng giảm $665{,}5$ triệu đô la Mỹ so với năm $2018$ và so với năm $2020$ trị giá xuất khẩu hàng hóa của ngành khai khoáng trong năm $2021$ tăng lên xấp xỉ $10{,}2\\%$\". Em hãy cho biết nhận định của bài báo đó có chính xác không?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003960",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột dưới đây biểu diễn kim ngạch xuất khẩu (ước đạt) của tỉnh Bình Dương trong giai đoạn từ $2016$ đến $2020$ (số liệu trên biểu đồ viết dấu chấm thay cho dấu phẩy thập phân, ví dụ 19.257 là $19{,}257$). Kim ngạch xuất khẩu hàng hoá của tỉnh Bình Dương năm $2019$ là bao nhiêu tỉ đô la Mỹ?",
+  "lua_chon": [
+   "$19{,}257$.",
+   "$21{,}908$.",
+   "$27{,}775$.",
+   "$25{,}287$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003961",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ cột dưới đây biểu diễn kim ngạch xuất khẩu (ước đạt) của tỉnh Bình Dương trong giai đoạn từ $2016$ đến $2020$ (số liệu trên biểu đồ viết dấu chấm thay cho dấu phẩy thập phân, ví dụ 19.257 là $19{,}257$). So với năm $2016$ thì năm $2020$ tăng thêm bao nhiêu tỉ đô la Mỹ?",
+  "lua_chon": [
+   "$8{,}518$.",
+   "$2{,}651$.",
+   "$2{,}124$.",
+   "$6{,}032$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003962",
+  "loai": "trac_nghiem",
+  "de": "Một công ty mới thành lập có ba cửa hàng bán sản phẩm. Số sản phẩm bán được của mỗi cửa hàng trong hai tháng đầu được biểu diễn bằng biểu đồ cột kép dưới đây. Trong $2$ tháng, tổng số sản phẩm mà cửa hàng Hưng Thịnh bán được nhiều hơn tổng số sản phẩm cửa hàng An Bình bán được là:",
+  "lua_chon": [
+   "$1222$.",
+   "$311$.",
+   "$902$.",
+   "$320$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003963",
+  "loai": "trac_nghiem",
+  "de": "Thảo Chi ghi chiều cao (cm) của $4$ bạn học sinh tổ $1$ lớp $7A$ trong bảng sau:\n$\\begin{array}{|c|c|c|c|}\\hline 155 & 141 & -150 & 130 \\\\ \\hline\\end{array}$\nSố liệu không hợp lí là:",
+  "lua_chon": [
+   "$155$.",
+   "$141$.",
+   "$-150$.",
+   "$130$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003969",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn dưới đây biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) các thị trường cung cấp cà phê cho Tây Ban Nha trong $7$ tháng đầu năm $2022$.\na) Trong $7$ tháng đầu năm $2022$ thị trường nào cung cấp cà phê cho Tây Ban Nha là nhiều nhất, ít nhất?\nb) Lập bảng thống kê lượng cà phê mà các thị trường cung cấp cà phê cho Tây Ban Nha trong $7$ tháng đầu năm $2022$ theo mẫu sau:\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Thị trường} & \\text{Đức} & \\text{Braxin} & \\text{Bỉ} & \\text{Indonexia} & \\text{Việt Nam} & \\text{Khác} \\\\ \\hline \\text{Lượng cà phê (\\%)} & \\ldots & \\ldots & \\ldots & \\ldots & \\ldots & \\ldots \\\\ \\hline\\end{array}$\nc) Biết lượng cà phê mà tất cả các thị trường cung cấp cho Tây Ban Nha trong $7$ tháng đầu năm $2022$ là $222956$ tấn. Hỏi Việt Nam cung cấp cà phê cho Tây Ban Nha trong $7$ tháng là bao nhiêu tấn? (làm tròn kết quả đến chữ số hàng trăm)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000005109",
+  "loai": "trac_nghiem",
+  "de": "Lớp trưởng lớp 8A muốn thu thập thông tin về các môn học yêu thích của các bạn trong lớp. Theo em, bạn lớp trưởng có thể thu thập thông tin đó bằng cách nào?",
+  "lua_chon": [
+   "Làm thí nghiệm",
+   "Sử dụng sách, báo",
+   "Lập phiếu điều tra",
+   "Cả A, B, C đều sai"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005110",
+  "loai": "trac_nghiem",
+  "de": "Trong các dữ liệu sau, dữ liệu nào là dữ liệu định tính?",
+  "lua_chon": [
+   "Diện tích của các tỉnh, thành phố trong cả nước (đơn vị tính là $km^2$);",
+   "Tên các thành viên trong gia đình;",
+   "Số học sinh nam tham gia thi đấu thể thao cấp trường;",
+   "Số học sinh lớp 8A có kết quả học tập cuối năm đạt mức Khá – Tốt."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005113",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình 1 biểu diễn số học sinh khối lớp 8 của một trường THCS.\na) Lập bảng thống kê số học sinh mỗi lớp theo mẫu sau:\nLớp: $8A$; $8B$; $8C$; $8D$; $8E$\nSố học sinh: …; …; …; …; …\nb) Số học sinh của lớp 8B chiếm bao nhiêu phần trăm so với số học sinh của khối 8 (làm tròn kết quả đến hàng phần trăm).",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004030",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phong trào thi đua chào mừng ngày Nhà Giáo Việt Nam $20/11$ của lớp $8A$, các bạn tổ $2$ đã nỗ lực thi đua và giành được rất nhiều phần thưởng được thống kê trong biểu đồ sau.\nHỏi trong tháng $11$ tổ $2$ được thưởng nhiều hơn so với tháng $10$ bao nhiêu vở?",
+  "lua_chon": [
+   "$1$ quyển.",
+   "$3$ quyển.",
+   "$2$ quyển.",
+   "$4$ quyển."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004031",
+  "loai": "trac_nghiem",
+  "de": "Bạn Hiếu muốn lập biểu đồ về tỉ lệ $\\%$ số học sinh của lớp $8A$ xếp loại học lực Tốt, Khá, Đạt, Chưa đạt ở cuối học kì I. Hỏi bạn Hiếu nên sử dụng biểu đồ nào sau đây?",
+  "lua_chon": [
+   "Biểu đồ tranh.",
+   "Biểu đồ cột.",
+   "Biểu đồ hình quạt tròn.",
+   "Biểu đồ đoạn thẳng."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004037",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê tỉ lệ phần trăm các trái cây yêu thích của $60$ học sinh lớp $8A$ theo mỗi loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt.\na) Lập bảng thống kê số học sinh $8A$ yêu thích từng loại trái cây: quả chuối; quả cam; quả lê; quả măng cụt theo mẫu sau:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Loại trái cây} & \\text{Quả chuối} & \\text{Quả cam} & \\text{Quả lê} & \\text{Quả măng cụt} \\\\ \\hline \\text{Số học sinh} & … & … & … & … \\\\ \\hline\\end{array}$\nb) Số học sinh yêu thích quả lê ít hơn tổng số học sinh yêu thích các loại trái cây còn lại là bao nhiêu học sinh?",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002922",
+  "loai": "trac_nghiem",
+  "de": "Phương pháp nào là phù hợp nhất để thống kê số học sinh lớp 8A tham gia câu lạc bộ thể thao của một trường THCS trong các phương pháp liệt kê dưới đây:",
+  "lua_chon": [
+   "Làm thí nghiệm",
+   "Phỏng vấn",
+   "Thu thập từ nguồn có sẵn như sách báo",
+   "Quan sát trực tiếp"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn chọn phương pháp thu thập dữ liệu phù hợp phải xem dữ liệu cần thu thập là gì và ai là người nắm thông tin đó.\n\n**Bước 1.** Xác định dữ liệu cần thu thập: lớp 8A có những học sinh nào tham gia câu lạc bộ thể thao của trường.\n\n**Bước 2.** Xét xem thông tin này có sẵn trong sách báo, có thể nhìn thấy bằng cách quan sát hay có thể đo bằng thí nghiệm không.\n\n**Bước 3.** Chọn cách thu thập mà người cung cấp thông tin chính là các học sinh, rồi loại các phương pháp còn lại bằng lí do.\n\n**Chú ý:** hai phương pháp phỏng vấn và quan sát đều là thu thập trực tiếp, nhưng chỉ có một phương pháp biết chắc học sinh có tham gia câu lạc bộ hay không.\n\n**Phần 2. Trình bày**\n\nDữ liệu cần thu thập là việc mỗi học sinh lớp 8A có tham gia câu lạc bộ thể thao của trường hay không.\n\nĐây là thông tin riêng của từng học sinh, không đo bằng thí nghiệm được nên loại phương"
+ },
+ {
+  "ma_cau": "T1080000002923",
+  "loai": "trac_nghiem",
+  "de": "Nhân dịp nghỉ lễ 30/4 – 1/5, gia đình bạn Bình dự định đi tắm biển ở Đà Nẵng. Trước khi đi Đà Nẵng 1 tuần, bạn Bình đã vào website của Trung tâm dự báo khí tượng thủy văn quốc gia để tìm hiểu về tình hình thời tiết ở đó. Hỏi bạn Bình đã dùng phương pháp nào sau đây để thu thập dữ liệu?",
+  "lua_chon": [
+   "Thu thập dữ liệu gián tiếp.",
+   "Thu thập dữ liệu trực tiếp.",
+   "Phỏng vấn.",
+   "Làm thí nghiệm."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu lấy từ nguồn đã có sẵn (website, sách báo) là dữ liệu gián tiếp; dữ liệu do chính mình hỏi, quan sát hay làm thí nghiệm mà có là dữ liệu trực tiếp.\n\n**Bước 1.** Xác định nguồn mà bạn Bình lấy thông tin thời tiết, đó là một trang website của cơ quan dự báo.\n\n**Bước 2.** Xét xem bạn Bình có tự phỏng vấn, tự quan sát hay tự làm thí nghiệm để có dữ liệu hay không.\n\n**Bước 3.** Phân loại cách thu thập là trực tiếp hay gián tiếp rồi loại các phương án còn lại.\n\n**Chú ý:** phương án phỏng vấn và làm thí nghiệm đều là những cách riêng của thu thập trực tiếp.\n\n**Phần 2. Trình bày**\n\nBạn Bình lấy thông tin thời tiết từ website của Trung tâm dự báo khí tượng thủy văn quốc gia, là nguồn dữ liệu có sẵn do người khác đã thu thập.\n\nBạn Bình không tự phỏng vấn, không tự quan sát và không tự làm thí nghiệm.\n\nVậy đây là cách thu thập dữ liệu gián tiếp.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002924",
+  "loai": "trac_nghiem",
+  "de": "Bảng dưới đây thống kê số lượng học sinh yêu thích các môn thể thao của lớp 8A:\n$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Môn thể thao} & \\text{Bóng đá} & \\text{Cầu lông} & \\text{Bóng chuyền} & \\text{Bóng bàn} \\\\ \\hline \\text{Số học sinh} & 25 & 10 & 5 & 2 \\\\ \\hline\\end{array}$\nMôn thể thao được học sinh yêu thích nhất là:",
+  "lua_chon": [
+   "Bóng đá.",
+   "Cầu lông.",
+   "Bóng bàn.",
+   "Bóng chuyền."
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** môn được yêu thích nhất là môn có số học sinh yêu thích lớn nhất trong bảng.\n\n**Bước 1.** Đọc hàng số học sinh trong bảng thống kê.\n\n**Bước 2.** So sánh các số trong hàng đó để tìm giá trị lớn nhất.\n\n**Bước 3.** Đọc tên môn thể thao ở cột chứa giá trị lớn nhất rồi chọn phương án tương ứng.\n\n**Chú ý:** câu hỏi cần tên môn thể thao, không phải số học sinh.\n\n**Phần 2. Trình bày**\n\nSố học sinh yêu thích các môn là $25$; $10$; $5$; $2$.\n\nSố lớn nhất là $25$, ứng với môn bóng đá.\n\nVậy môn thể thao được học sinh yêu thích nhất là bóng đá.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002925",
+  "loai": "trac_nghiem",
+  "de": "Một trường THCS tổ chức hội thi văn nghệ chào mừng ngày thành lập Đoàn TNCS Hồ Chí Minh. Số tiết mục đăng kí của các lớp được ghi lại trong bảng dưới đây:\n$\\begin{array}{|l|c|c|c|c|c|c|c|c|}\\hline \\text{Lớp} & \\text{6A} & \\text{6B} & \\text{7A} & \\text{7B} & \\text{8A} & \\text{8B} & \\text{9A} & \\text{9B} \\\\ \\hline \\text{Số tiết mục} & 2 & 3 & 3 & 4 & 2 & 1 & 1 & 3 \\\\ \\hline\\end{array}$\nBiết rằng theo quy định, mỗi lớp được đăng kí không quá $3$ tiết mục. Trong bảng trên, số liệu của lớp nào không hợp lí?",
+  "lua_chon": [
+   "7A.",
+   "8A.",
+   "7B.",
+   "6B."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số liệu hợp lí phải thỏa mãn quy định của đề, nên cần so sánh từng số tiết mục với mức tối đa cho phép.\n\n**Bước 1.** Hiểu quy định \"không quá $3$ tiết mục\" nghĩa là mỗi lớp được đăng kí nhiều nhất bao nhiêu tiết mục.\n\n**Bước 2.** Đọc hàng số tiết mục trong bảng và tìm lớp có số vượt mức cho phép.\n\n**Bước 3.** Đối chiếu với các lớp nêu ở phương án rồi chọn lớp có số liệu không hợp lí.\n\n**Chú ý:** \"không quá $3$\" vẫn cho phép đúng $3$ tiết mục.\n\n**Phần 2. Trình bày**\n\nMỗi lớp được đăng kí nhiều nhất $3$ tiết mục.\n\nCác lớp 6A, 6B, 7A, 8A, 8B, 9A, 9B đều có số tiết mục không vượt quá $3$.\n\nLớp 7B đăng kí $4$ tiết mục, lớn hơn $3$ nên số liệu không hợp lí.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002926",
+  "loai": "trac_nghiem",
+  "de": "Thống kê môn thể thao yêu thích của học sinh lớp 8A (mỗi em chọn 1 môn) được cho trong bảng sau:\n$\\begin{array}{|l|c|c|}\\hline \\text{Môn thể thao} & \\text{Nam} & \\text{Nữ} \\\\ \\hline \\text{Bóng đá} & 10 & 5 \\\\ \\hline \\text{Bóng rổ} & 6 & 2 \\\\ \\hline \\text{Cầu lông} & 3 & 5 \\\\ \\hline \\text{Bóng bàn} & 3 & 3 \\\\ \\hline\\end{array}$\nMôn thể thao chênh lệch giữa nam và nữ nhiều nhất là",
+  "lua_chon": [
+   "Bóng bàn",
+   "Bóng rổ",
+   "Bóng đá",
+   "Cầu lông"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** độ chênh lệch giữa nam và nữ của một môn là hiệu của số lớn trừ số bé trong hai ô của môn đó.\n\n**Bước 1.** Với mỗi môn, đọc số học sinh nam và số học sinh nữ ở hai cột của bảng.\n\n**Bước 2.** Tính độ chênh lệch của từng môn bằng cách lấy số lớn trừ số bé.\n\n**Bước 3.** So sánh các độ chênh lệch để tìm môn có giá trị lớn nhất rồi chọn phương án.\n\n**Chú ý:** môn có nhiều học sinh nhất chưa chắc là môn chênh lệch nhiều nhất, nên không so tổng số học sinh.\n\n**Phần 2. Trình bày**\n\nĐộ chênh lệch giữa nam và nữ của từng môn:\n\nBóng đá: $10-5=5$.\n\nBóng rổ: $6-2=4$.\n\nCầu lông: $5-3=2$.\n\nBóng bàn: $3-3=0$.\n\nGiá trị lớn nhất là $5$, ứng với môn bóng đá.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002927",
+  "loai": "trac_nghiem",
+  "de": "Tổ 1, Tổ 2, Tổ 3, Tổ 4 của lớp 8C đều có tổng số học sinh tham gia Câu lạc bộ vẽ ở Học kì I và Học kì II không ít hơn 8 học sinh. Anh Khánh phụ trách Câu lạc bộ đã lập biểu đồ cột kép ở hình bên để biểu diễn số học sinh tham gia Câu lạc bộ vẽ ở Học kì I và Học kì II ở mỗi tổ. Anh Khánh đã ghi nhầm số liệu của một tổ là:",
+  "lua_chon": [
+   "Tổ 1.",
+   "Tổ 2.",
+   "Tổ 3.",
+   "Tổ 4."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổ bị ghi nhầm là tổ mà tổng số học sinh hai học kì trên biểu đồ trái với điều kiện \"không ít hơn 8 học sinh\".\n\n**Bước 1.** Đọc số học sinh của mỗi tổ ở hai cột (Học kì I và Học kì II) trên biểu đồ cột kép.\n\n**Bước 2.** Cộng hai số của từng tổ để được tổng số học sinh tham gia cả hai học kì.\n\n**Bước 3.** So sánh từng tổng với mức $8$ rồi chọn tổ có tổng không thỏa điều kiện.\n\n**Chú ý:** \"không ít hơn $8$\" nghĩa là lớn hơn hoặc bằng $8$, nên tổng đúng bằng $8$ vẫn hợp lí.\n\n**Phần 2. Trình bày**\n\nTổng số học sinh của từng tổ ở hai học kì:\n\nTổ 1: $3+5=8$.\n\nTổ 2: $2+4=6$.\n\nTổ 3: $6+6=12$.\n\nTổ 4: $1+8=9$.\n\nChỉ có Tổ 2 có tổng $6<8$, trái với điều kiện của đề.\n\nVậy anh Khánh đã ghi nhầm số liệu của Tổ 2.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002928",
+  "loai": "tu_luan",
+  "de": "Bác Nhung đã trồng trong vườn các loại cây sau: cây ổi; cây ngải cứu; cây đu đủ; cây nhọ nồi;\nHãy giúp bác Nhung phân nhóm những cây đã trồng trong vườn theo những tiêu chí sau:\n$\\begin{array}{|l|l|}\\hline \\text{Nhóm 1} & \\text{Tên loại cây ăn quả (liệt kê cụ thể)} \\\\ \\hline \\text{Nhóm 2} & \\text{Tên loại cây thuốc dùng để trị bệnh (liệt kê cụ thể)} \\\\ \\hline\\end{array}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân nhóm dữ liệu là xếp mỗi đối tượng vào đúng một nhóm theo tiêu chí đề cho, nên phải biết công dụng của từng loại cây.\n\n**Bước 1.** Đọc hai tiêu chí của hai nhóm: cây ăn quả và cây thuốc dùng để trị bệnh.\n\n**Bước 2.** Xét lần lượt từng cây trong vườn xem cây đó cho quả để ăn hay dùng làm thuốc.\n\n**Bước 3.** Liệt kê cụ thể tên các cây vào từng nhóm, đảm bảo đủ bốn loại cây và không cây nào ở hai nhóm.\n\n**Chú ý:** mỗi loại cây chỉ thuộc đúng một nhóm trong hai nhóm của đề.\n\n**Phần 2. Trình bày**\n\nCây ổi và cây đu đủ cho quả để ăn; cây ngải cứu và cây nhọ nồi được dùng làm thuốc.\n\nVậy:\n\nNhóm 1 (cây ăn quả): cây ổi; cây đu đủ.\n\nNhóm 2 (cây thuốc dùng để trị bệnh): cây ngải cứu; cây nhọ nồi."
+ },
+ {
+  "ma_cau": "T1080000002929",
+  "loai": "tu_luan",
+  "de": "Thống kê tổng số giờ nắng của các tháng trong năm $2022$ tại trạm quan trắc Nam Định từ tháng $1$ đến tháng $12$ lần lượt là:\n$34{,}4$; $27{,}5$; $49{,}4$; $108{,}2$; $88{,}8$; $186{,}6$; $190{,}7$; $151{,}7$; $133{,}2$; $165{,}0$; $126{,}2$; $102{,}1$\n(đơn vị: giờ) (Nguồn: Tổng cục thống kê).\na) Lập bảng số liệu thống kê số giờ nắng của các tháng trong năm $2022$ tại trạm quan trắc Nam Định theo mẫu sau:\n$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}\\hline \\text{Tháng} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\\\ \\hline \\text{Tổng số giờ nắng (h)} & ? & ? & ? & ? & ? & ? & ? & ? & ? & ? & ? & ? \\\\ \\hline\\end{array}$\nb) Tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng nào cao nhất? Thấp nhất?\nc) Một bài báo có nêu thông tin: “So với tháng $9$, tổng số giờ nắng tại trạm quan trắc Nam Định trong tháng $10$ tăng lên xấp xỉ $44\\%$”. Thông tin của bài báo đó có chính xác không? Vì sao?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ghép đúng từng số liệu với số thứ tự tháng theo thứ tự đề liệt kê, rồi dùng bảng cho cả ba ý; ý c so sánh phần trăm tăng với tháng $9$ làm mốc.\n\n**Bước 1.** Ý a: điền lần lượt $12$ số liệu vào $12$ ô của bảng theo đúng thứ tự tháng, từ tháng $1$ đến tháng $12$.\n\n**Bước 2.** Ý b: tìm số lớn nhất và số bé nhất trong hàng số giờ nắng rồi đọc tháng tương ứng.\n\n**Bước 3.** Ý c: tính phần tăng của tháng $10$ so với tháng $9$, chia cho số giờ nắng tháng $9$ rồi đổi ra phần trăm.\n\n**Bước 4.** So sánh phần trăm vừa tính với con số mà bài báo nêu để kết luận thông tin chính xác hay không.\n\n**Chú ý:** mốc so sánh ở ý c là tháng $9$, nên chia cho số giờ nắng của tháng $9$.\n\n**Phần 2. Trình bày**\n\na) Bảng số liệu:\n\n$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}\\hline \\text{Tháng} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\\\ \\hline \\text{Tổng số giờ nắng (h)}"
+ },
+ {
+  "ma_cau": "T1080000004038",
+  "loai": "trac_nghiem",
+  "de": "Một số môn học của học sinh THCS: Toán, Ngữ Văn, Thiết kế đồ họa, Thể Dục, Tin học, Mỹ thuật.\nDữ liệu nào không hợp lý trong dãy dữ liệu trên?",
+  "lua_chon": [
+   "Thiết kế đồ họa.",
+   "Toán.",
+   "Tin học.",
+   "Thể Dục."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004039",
+  "loai": "trac_nghiem",
+  "de": "Số tiền lãi của một cửa hàng trong tháng $1$; $2$; $3$ năm $2025$ lần lượt là $10$ triệu đồng; $30$ triệu đồng; $15$ triệu đồng. Số tiền lãi trong tháng $2$ gấp bao nhiêu lần số tiền lãi trong tháng $1$?",
+  "lua_chon": [
+   "$2$ lần.",
+   "$3$ lần.",
+   "$4$ lần.",
+   "$5$ lần."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004042",
+  "loai": "tra_loi_ngan",
+  "de": "Bảng bên dưới thống kê số môn thể thao yêu thích của $42$ học sinh lớp $8A$, mỗi học sinh chọn $1$ môn.\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Môn thể thao} & \\text{Bóng đá} & \\text{Bóng rổ} & \\text{Cầu lông} & \\text{Bóng bàn} \\\\ \\hline \\text{Số học sinh} & 25 & 10 & 5 & 2 \\\\ \\hline\\end{array}$\nTính tỉ lệ số học sinh yêu thích môn bóng đá so với tổng số học sinh? (làm tròn đến hàng phần mười)"
+ },
+ {
+  "ma_cau": "T1080000002965",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lượng xe máy bán được (loại xe có giá chưa đến 50 triệu đồng/xe) và doanh thu mỗi ngày của một cửa hàng được ghi ở bảng sau:\nNgày 1: bán 8 xe, doanh thu 230 triệu đồng.\nNgày 2: bán 7 xe, doanh thu 300 triệu đồng.\nNgày 3: bán 6 xe, doanh thu 380 triệu đồng.\nNgày 4: bán 10 xe, doanh thu 480 triệu đồng.\nSố liệu trong bảng không hợp lý là:",
+  "lua_chon": [
+   "Doanh thu ngày 1",
+   "Doanh thu ngày 3",
+   "Doanh thu ngày 2",
+   "Doanh thu ngày 4"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi xe có giá chưa đến $50$ triệu đồng nên doanh thu mỗi ngày phải nhỏ hơn $50$ triệu đồng nhân với số xe bán được trong ngày.\n\n**Bước 1.** Từ điều kiện giá mỗi xe chưa đến $50$ triệu đồng, suy ra mức doanh thu tối đa có thể có của mỗi ngày theo số xe bán được.\n\n**Bước 2.** Tính mức doanh thu tối đa đó cho từng ngày trong bảng.\n\n**Bước 3.** So sánh doanh thu ghi trong bảng với mức tối đa để tìm ngày có số liệu vô lí.\n\n**Phần 2. Trình bày**\n\nVì mỗi xe có giá chưa đến $50$ triệu đồng nên doanh thu mỗi ngày phải nhỏ hơn $50\\cdot(\\text{số xe})$ triệu đồng.\n\nNgày 1: $50\\cdot 8=400>230$ nên hợp lý.\n\nNgày 2: $50\\cdot 7=350>300$ nên hợp lý.\n\nNgày 3: $50\\cdot 6=300<380$ nên không hợp lý.\n\nNgày 4: $50\\cdot 10=500>480$ nên hợp lý.\n\nVậy số liệu không hợp lý là doanh thu ngày 3.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002966",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình 1 biểu diễn số máy cày trong năm xã A, B, C, D, E. Xã có số máy cày nhiều nhất là:",
+  "lua_chon": [
+   "Xã A",
+   "Xã B",
+   "Xã C",
+   "Xã D"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trong biểu đồ cột, cột nào cao nhất ứng với giá trị lớn nhất.\n\n**Bước 1.** Đọc số máy cày của từng xã trên đầu mỗi cột của biểu đồ.\n\n**Bước 2.** So sánh các số vừa đọc để tìm số lớn nhất.\n\n**Bước 3.** Xác định xã ứng với cột có số lớn nhất rồi đối chiếu phương án.\n\n**Phần 2. Trình bày**\n\nTheo biểu đồ, số máy cày của các xã là: Xã A có $20$, Xã B có $45$, Xã C có $25$, Xã D có $20$, Xã E có $15$.\n\nSố lớn nhất là $45$, ứng với Xã B.\n\nChọn B.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002967",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ hình 1 biểu diễn số máy cày trong năm xã A, B, C, D, E. Tổng số máy cày ở năm xã là:",
+  "lua_chon": [
+   "$110$",
+   "$115$",
+   "$120$",
+   "$125$"
+  ],
+  "dap_an": "D",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tổng số máy cày của năm xã là tổng các số ghi trên đầu năm cột của biểu đồ.\n\n**Bước 1.** Đọc số máy cày của từng xã trên biểu đồ.\n\n**Bước 2.** Cộng năm số vừa đọc để được tổng số máy cày.\n\n**Bước 3.** Đối chiếu kết quả với các phương án.\n\n**Phần 2. Trình bày**\n\nTổng số máy cày ở năm xã là:\n\n$20+45+25+20+15=125$\n\nChọn D.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002970",
+  "loai": "tra_loi_ngan",
+  "de": "Biểu đồ hình quạt tròn ở Hình 3 biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) chọn loại quả yêu thích nhất trong năm loại: na, nho, bưởi, nhãn, xoài, của các học sinh khối lớp 7 một trường trung học cơ sở. Mỗi học sinh chỉ được chọn một loại quả khi được hỏi ý kiến. Giá trị của $x$ là: …",
+  "dap_an": "25",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi học sinh chỉ chọn một loại quả nên tổng các tỉ số phần trăm của năm hình quạt bằng $100\\%$.\n\n**Bước 1.** Đọc trên biểu đồ tỉ số phần trăm của bốn hình quạt đã biết.\n\n**Bước 2.** Cộng bốn tỉ số phần trăm đó lại.\n\n**Bước 3.** Lấy $100\\%$ trừ đi tổng vừa tìm để được phần trăm của hình quạt còn lại, tức giá trị $x$.\n\n**Phần 2. Trình bày**\n\nTổng các tỉ số phần trăm của năm loại quả bằng $100\\%$ nên:\n\n$x\\%=100\\%-(15\\%+35\\%+15\\%+10\\%)=100\\%-75\\%=25\\%$\n\nVậy $x=25$.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002972",
+  "loai": "tu_luan",
+  "de": "Biểu đồ dưới đây cho thông tin về số vé đã bán được vào các ngày trong tuần từ 13/2 đến 19/2 (từ thứ Hai đến Chủ nhật) tại một phòng chiếu phim:\na) Lập bảng thống kê số lượng vé bán ra trong các ngày theo mẫu sau (hàng \"Thứ\" gồm: Thứ hai, Thứ ba, Thứ tư, Thứ năm, Thứ sáu, Thứ bảy, Chủ nhật; hàng \"Số vé (vé)\" để trống cần điền): …\nb) Chênh lệch giữa ngày bán được nhiều nhất so với ngày ít nhất là bao nhiêu vé?\nc) Tính tỉ số phần trăm của số vé bán được trong ngày thứ tư và số vé bán được trong ngày thứ 3 (làm tròn đến chữ số thập phân thứ nhất).\nd) Theo tính toán, nếu trong tuần trung bình mỗi ngày bán được trên 145 vé thì việc kinh doanh sẽ có lãi. Trưởng phòng thông báo: \"Trong tuần từ 13/2 đến 19/2 việc kinh doanh của phòng chiếu có lãi\". Theo em thông báo của trưởng phòng đó đúng hay sai?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** đọc đúng số liệu ghi trên từng điểm của biểu đồ đường, sau đó lập bảng và tính chênh lệch, tỉ số phần trăm và số trung bình từ bảng.\n\n**Bước 1.** Ý a: đọc số vé ghi trên mỗi điểm của biểu đồ và điền vào bảng theo thứ tự các ngày trong tuần.\n\n**Bước 2.** Ý b: tìm số vé nhiều nhất và ít nhất trong bảng rồi lấy hiệu hai số này.\n\n**Bước 3.** Ý c: lập tỉ số hai số vé của hai ngày theo đúng thứ tự đề bài, nhân với $100\\%$ và làm tròn đến chữ số thập phân thứ nhất.\n\n**Bước 4.** Ý d: tính tổng số vé cả tuần, chia cho $7$ để được trung bình mỗi ngày rồi so với $145$.\n\n**Phần 2. Trình bày**\n\na) Bảng thống kê số vé bán được trong các ngày (hàng \"Số vé (vé)\" điền lần lượt):\n\nThứ hai: $123$; Thứ ba: $105$; Thứ tư: $151$; Thứ năm: $129$; Thứ sáu: $166$; Thứ bảy: $187$; Chủ nhật: $175$.\n\nb) Ngày bán được nhiều nhất là Thứ bảy với $187$ vé, ngày bán được ít nhất là T",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004061",
+  "loai": "tu_luan",
+  "de": "Sau khi thống kê sản lượng sản xuất than ở tỉnh Quảng Ninh trong các năm $2017$; $2018$; $2019$; $2020$ người ta có biểu đồ cột dưới đây (nguồn: Báo cáo của Bộ Công thương từ năm 2017 đến năm 2020):\na) Sản lượng sản xuất than của năm $2019$ chiếm bao nhiêu phần trăm so với tổng sản lượng của $4$ năm $2017$; $2018$; $2019$; $2020$?\nb) Sản lượng than năm $2020$ so với năm $2017$ là tăng hay giảm, bao nhiêu phần trăm? (Làm tròn các kết quả đến hàng phần mười)",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002941",
+  "loai": "tu_luan",
+  "de": "Biểu đồ tranh dưới đây thể hiện số sách trong tủ sách của bạn An.\n1) Tính tổng số quyển sách bạn An có trong tủ sách.\n2) Số sách Toán và Khoa học nhiều hơn số sách Lịch sử bao nhiêu quyển? Số tác phẩm văn học chiếm bao nhiêu % so với tổng số sách?\n3) Lấy một quyển sách bất kì trên giá sách. Tính xác suất của biến cố: \"Quyển sách lấy được không phải truyện tranh cũng không phải sách Tiếng Anh\".",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** mỗi biểu tượng ứng với $4$ quyển sách nên mọi số sách đều bằng số biểu tượng nhân $4$; xác suất ở ý $3$ là tỉ số giữa số quyển thuận lợi và tổng số quyển.\n\n**Bước 1.** Ý 1: cộng số biểu tượng của cả năm thể loại rồi nhân với số quyển của mỗi biểu tượng.\n\n**Bước 2.** Ý 2: lấy hiệu số biểu tượng của hai thể loại rồi nhân với $4$, sau đó lập tỉ số phần trăm của số sách văn học so với tổng số sách ở ý 1.\n\n**Bước 3.** Ý 3: mỗi quyển sách có khả năng được lấy như nhau; đếm số quyển thuộc ba thể loại còn lại sau khi bỏ truyện tranh và Tiếng Anh.\n\n**Bước 4.** Ý 3: lập tỉ số giữa số quyển thuận lợi và tổng số quyển rồi rút gọn.\n\n**Phần 2. Trình bày**\n\n1) Tổng số biểu tượng là $6+4+2+3+5=20$.\n\nTổng số quyển sách bạn An có là $20\\cdot4=80$ (quyển).\n\n2) Số sách Toán và Khoa học nhiều hơn số sách Lịch sử là $(6-2)\\cdot4=16$ (quyển).\n\nSố tác phẩm văn học là $4\\cdot",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002947",
+  "loai": "trac_nghiem",
+  "de": "Các món ăn yêu thích của học sinh lớp 8A được ghi lại trong bảng sau:\nMón ăn: Gà rán; Bánh mì; Mì trộn; Kimbap\nSố bạn yêu thích: $15$; $8$; $12$; $10$\nDữ liệu định lượng trong bảng là:",
+  "lua_chon": [
+   "Món ăn yêu thích: Gà rán, bánh mì, mì trộn, kimbap.",
+   "Số bạn yêu thích: $15$; $8$; $12$; $10$",
+   "Gà rán, bánh mì, mì trộn, kimbap, $15$, $8$, $12$, $10$.",
+   "Gà rán, bánh mì, mì trộn, kimbap."
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** dữ liệu định lượng là dữ liệu cho bởi số (đếm hoặc đo được), còn dữ liệu định tính là dữ liệu không phải số, thường là tên hay loại.\n\n**Bước 1.** Xác định từng hàng của bảng cho dữ liệu loại nào: tên món ăn hay số bạn yêu thích.\n\n**Bước 2.** Phân loại: hàng nào cho tên gọi thì là dữ liệu định tính, hàng nào cho số thì là dữ liệu định lượng.\n\n**Bước 3.** Chọn phương án chỉ gồm các số liệu và loại các phương án có chứa tên món ăn.\n\n**Phần 2. Trình bày**\n\nHàng \"Món ăn\" cho các tên gọi (gà rán, bánh mì, mì trộn, kimbap) nên là dữ liệu định tính.\n\nHàng \"Số bạn yêu thích\" cho các số $15$; $8$; $12$; $10$ nên là dữ liệu định lượng.\n\nPhương án A và D chỉ gồm tên món ăn, phương án C lẫn cả tên món ăn nên cả ba phương án này bị loại.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002948",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8B có $40$ học sinh, kết quả học tập cuối học kì 1 được thống kê trong bảng sau:\nXếp loại học lực: Tốt; Khá; Đạt; Chưa đạt\nSố học sinh: $12$; $20$; $42$; $3$\nDữ liệu KHÔNG hợp lí trong bảng là:",
+  "lua_chon": [
+   "$12$",
+   "$20$",
+   "$42$",
+   "$3$"
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số học sinh của một loại không thể lớn hơn sĩ số cả lớp, và tổng số học sinh các loại phải đúng bằng sĩ số của lớp.\n\n**Bước 1.** Ghi lại sĩ số của lớp để làm mốc kiểm tra dữ liệu.\n\n**Bước 2.** So sánh số học sinh của từng loại với sĩ số để tìm số liệu vô lí.\n\n**Bước 3.** Cộng các số liệu còn lại để kiểm tra xem số liệu nghi ngờ có phải là chỗ gây mâu thuẫn hay không rồi chọn đáp án.\n\n**Phần 2. Trình bày**\n\nLớp $8B$ có $40$ học sinh nên số học sinh của mỗi loại không thể lớn hơn $40$.\n\nSố học sinh xếp loại Đạt là $42>40$ nên số liệu này không hợp lí.\n\nCác số liệu $12$, $20$, $3$ đều nhỏ hơn $40$ và có tổng $12+20+3=35<40$ nên có thể hợp lí.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002950",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn bên cho biết tỉ lệ mỗi loại quả bán được của một cửa hàng.\na) Loại quả nào được bán nhiều nhất? Loại quả nào được bán ít nhất?\nb) Giả sử cửa hàng bán được $300$ kg quả các loại. Lập bảng thống kê cho biết khối lượng mỗi loại quả cửa hàng bán được.\nQuả: Lê; Cam; Ổi; Táo\nKhối lượng (kg): ?; ?; ?; ?\nc) Nếu cửa hàng thu được $9$ triệu đồng từ việc bán cam (biết giá cam là $30000$ đồng/kg) thì tổng khối lượng quả cửa hàng đã bán là bao nhiêu?",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tỉ lệ phần trăm trên biểu đồ cho biết mỗi loại quả chiếm bao nhiêu phần của tổng khối lượng, nên khối lượng của một loại bằng tổng nhân tỉ lệ của loại đó.\n\n**Bước 1.** Ý a: đọc tỉ lệ của từng loại quả trên biểu đồ nhờ chú thích rồi so sánh các tỉ lệ để tìm loại nhiều nhất và ít nhất.\n\n**Bước 2.** Ý b: lấy tổng khối lượng nhân với tỉ lệ phần trăm của từng loại quả rồi điền vào bảng.\n\n**Bước 3.** Ý c: tính khối lượng cam bán được từ số tiền thu được và giá mỗi ki-lô-gam.\n\n**Bước 4.** Ý c: cam chiếm một tỉ lệ đã biết trong tổng khối lượng nên lấy khối lượng cam chia cho tỉ lệ đó để tìm tổng khối lượng.\n\n**Phần 2. Trình bày**\n\na) Theo biểu đồ, tỉ lệ các loại quả là Lê $20\\%$, Cam $30\\%$, Ổi $35\\%$, Táo $15\\%$.\n\nVì $15\\%<20\\%<30\\%<35\\%$ nên ổi được bán nhiều nhất và táo được bán ít nhất.\n\nb) Khối lượng lê là $300\\cdot20\\%=60$ (kg).\n\nKhối lượng cam là $300\\",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000002934",
+  "loai": "tu_luan",
+  "de": "Số lượng giỏ trái cây bán được trong mùa hè vừa qua của sáu cửa hàng được biểu diễn trong biểu đồ sau (mỗi biểu tượng giỏ nguyên là $100$ giỏ trái cây, mỗi biểu tượng nửa giỏ là $50$ giỏ trái cây):\na) Lập bảng số liệu theo biểu đồ tranh trên.\nb) Nếu mỗi giỏ trái cây cửa hàng bán được thu lãi $100000$ đồng thì cửa hàng Bốn mùa thu lãi bao nhiêu tiền trong mùa hè?\nc) Tính tỉ số phần trăm số tiền lãi của cửa hàng Quả Ngọt thu được so với số tiền lãi của cửa hàng Phù Sa thu được? (làm tròn kết quả đến hàng phần mười).",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** số giỏ của mỗi cửa hàng bằng $100$ nhân số biểu tượng nguyên cộng $50$ cho mỗi biểu tượng nửa; các ý b và c đều dùng lại số liệu của bảng ở ý a.\n\n**Bước 1.** Ý a: đếm biểu tượng nguyên và nửa của từng cửa hàng rồi đổi ra số giỏ trái cây theo chú thích.\n\n**Bước 2.** Ý b: lấy số giỏ của cửa hàng Bốn mùa nhân với tiền lãi của mỗi giỏ.\n\n**Bước 3.** Ý c: số tiền lãi tỉ lệ với số giỏ bán được, nên tỉ số phần trăm cần tìm bằng tỉ số phần trăm của hai số giỏ tương ứng.\n\n**Bước 4.** Ý c: thực hiện phép chia, nhân với $100\\%$ rồi làm tròn kết quả đến hàng phần mười.\n\n**Phần 2. Trình bày**\n\na) Mỗi biểu tượng nguyên là $100$ giỏ, mỗi biểu tượng nửa là $50$ giỏ nên ta có bảng số liệu:\n\nBốn mùa: $7\\cdot100+50=750$ giỏ.\n\nTươi xanh: $4\\cdot100=400$ giỏ.\n\nMiệt Vườn: $3\\cdot100=300$ giỏ.\n\nPhù Sa: $3\\cdot100+50=350$ giỏ.\n\nXanh Sạch: $1\\cdot100=100$ giỏ.\n\nQuả Ngọt: $6\\cd",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-CK25-NgocLam-802-1",
+  "loai": "trac_nghiem",
+  "de": "Ngày rằm tháng riêng năm 2025, một cửa hàng nhập 4 loại quả mỗi loại 45kg gồm cam, táo, ổi, xoài về bán. Biểu đồ cột kép dưới đây biểu diễn số kilogam đã bán và số kilogam còn tồn lại của 4 loại hoa quả đó sau ngày rằm.\nCô chủ cửa hàng đã ghi nhầm số liệu của một loại quả trong biểu đồ cột kép. Theo em cô chủ cửa hàng đã ghi nhầm số liệu của loại quả nào?\n[Hình: Biểu đồ cột kép (Kg; cột trắng = Bán ra, cột xám đậm = Tồn hàng): Cam: bán ra 25, tồn hàng 20; Táo: bán ra 30, tồn hàng 15; Ổi: bán ra 38, tồn hàng 8; Xoài: bán ra 40, tồn hàng 5.]",
+  "lua_chon": [
+   "Cam",
+   "Táo",
+   "Ổi",
+   "Xoài"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-3",
+  "loai": "trac_nghiem",
+  "de": "Để đảm bảo kì thi cuối HKII lớp 8 một cách khách quan nhà trường chia phòng và chuẩn bị đề kiểm tra trắc nghiệm cho mỗi học sinh với mã đề khác nhau. Bảng thống kê số học sinh và số đề kiểm tra ở mỗi lớp như sau:\n\n| Lớp | Số học sinh | Số bài kiểm tra |\n|---|---|---|\n| 8A | 38 | 38 |\n| 8B | 35 | 36 |\n| 8C | 36 | 36 |\n| 8D | 39 | 39 |\n\nDữ liệu **không hợp lí** ở lớp",
+  "lua_chon": [
+   "8A.",
+   "8B.",
+   "8C.",
+   "8D."
+  ]
+ },
+ {
+  "ma_cau": "X-CK25-PhucDong-802-4",
+  "loai": "trac_nghiem",
+  "de": "Đánh giá kết quả học tập trong học kì II của học sinh lớp 8C được thống kê trong bảng sau:\n\n| Mức | Tốt | Khá | Đạt | Chưa đạt |\n|---|---|---|---|---|\n| Số học sinh | 15 | 13 | 14 | 14 |\n\nTổng số học sinh được khen thưởng (là học sinh đạt mức tốt và khá) là:",
+  "lua_chon": [
+   "15.",
+   "13",
+   "28",
+   "38"
+  ]
+ },
+ {
+  "ma_cau": "X-CK26-NgoGiaTu-De2-6",
+  "loai": "tu_luan",
+  "de": "Số lượng học sinh tham gia câu lạc bộ Vẽ của một trường được biểu diễn ở biểu đồ sau:\na) Tổng số học sinh nữ của câu lạc bộ Vẽ trường đó là bao nhiêu em?\nb) Số lượng học sinh nam lớp 9 nhiều hơn bao nhiêu phần trăm so với số lượng học sinh nam lớp 8 của câu lạc bộ Vẽ trường đó (làm tròn kết quả đến hàng phần mười)?\n[Hình: Biểu đồ cột kép \"Số học sinh\" (cột đen = Nam, cột trắng = Nữ): Lớp 6: Nam 4, Nữ 6; Lớp 7: Nam 8, Nữ 7; Lớp 8: Nam 9, Nữ 10; Lớp 9: Nam 12, Nữ 15.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-1",
+  "loai": "trac_nghiem",
+  "de": "Bảng 1 thống kê số lượng học sinh tham gia phong trào thể dục thể thao của từng lớp ở khối 8 của một trường trung học cơ sở. Biết sĩ số của mỗi lớp đều là 50 học sinh. Số liệu nào trong Bảng 1 là không hợp lí?\n\n| Lớp | Sĩ số | Số học sinh tham gia |\n|---|---|---|\n| 8A | 50 | 29 |\n| 8B | 50 | 38 |\n| 8C | 50 | 52 |\n| 8D | 50 | 45 |",
+  "lua_chon": [
+   "52",
+   "38",
+   "29",
+   "45"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-3",
+  "loai": "trac_nghiem",
+  "de": "Thống kê tỉ lệ % học sinh lớp 8B chọn môn thể thao yêu thích (mỗi em chọn 1 môn), được cho trong bảng sau:\n\n| Môn thể thao | Bóng đá | Cầu lông | Bóng chuyền | Bóng bàn |\n|---|---|---|---|---|\n| Tỉ lệ % | 50% | 25% | 12,5% | 12,5% |\n\nBiểu đồ thích hợp để biểu diễn dữ liệu từ bảng thống kê trên là:",
+  "lua_chon": [
+   "Biểu đồ cột và biểu đồ đoạn thẳng",
+   "Biểu đồ hình quạt tròn",
+   "Biểu đồ cột",
+   "Biểu đồ đoạn thẳng"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-8",
+  "loai": "tu_luan",
+  "de": "Biểu đồ kép (hình bên) biểu diễn số công nhân xếp loại Tốt trong quý III và quý IV của 4 đội công nhân.\na) Lập bảng thống kê số công nhân xếp loại Tốt trong quý III và quý IV và vẽ bảng vào giấy kiểm tra\n\n| Đội | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Quý III | ? | ? | ? | ? |\n| Quý IV | ? | ? | ? | ? |\n\nb) Tổng số công nhân xếp loại Tốt quý IV tăng hay giảm bao nhiêu phần trăm so với quý III?\nc) Để chọn ra 1 công nhân tiêu biểu của quý IV. Tính xác suất để chọn ra được công nhân tiêu biểu của đội 1?\n[Hình: Biểu đồ cột kép (trục tung: Số người, 0–60), chú giải: Quý III (cột đỏ đậm), Quý IV (cột trắng). Đội 1: Quý III 50, Quý IV 30. Đội 2: Quý III 48, Quý IV 18. Đội 3: Quý III 12, Quý IV 25. Đội 4: Quý III 18, Quý IV 52.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-1",
+  "loai": "trac_nghiem",
+  "de": "Ta thường sử dụng biểu đồ nào để biểu thị tỉ lệ phần trăm của từng loại số liệu so với toàn thể?",
+  "lua_chon": [
+   "Biểu đồ cột",
+   "Biểu đồ cột kép.",
+   "Biểu đồ đoạn thẳng.",
+   "Biểu đồ hình quạt tròn."
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-3",
+  "loai": "trac_nghiem",
+  "de": "Đánh giá kết quả học tập trong học kì I của học sinh lớp 8C ở một trường THCS được thống kê trong bảng sau:\n\n| Mức | Tốt | Khá | Đạt | Chưa đạt |\n|---|---|---|---|---|\n| Số học sinh | 15 | 13 | 8 | 2 |\n\nTổng số học sinh được khen thưởng (là học sinh đạt mức tốt và khá) là:",
+  "lua_chon": [
+   "15",
+   "13",
+   "28",
+   "38"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-5",
+  "loai": "trac_nghiem",
+  "de": "Thống kê môn thể thao yêu thích của học sinh lớp 8A được cho trong bảng sau:\n\n| Môn yêu thích | Cầu lông | Bóng rổ | Đá cầu | Nhảy dây |\n|---|---|---|---|---|\n| Số học sinh | 25 | 10 | 5 | 2 |\n\nMôn thể thao nào học sinh yêu thích nhiều nhất?",
+  "lua_chon": [
+   "Cầu lông",
+   "Bóng rổ",
+   "Đá cầu",
+   "Nhảy dây"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-10",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt sau biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) màu sắc yêu thích nhất trong năm loại: Đỏ, Vàng, Xanh, Tím, trắng của 400 học sinh khối lớp 7 của một trường trung học cơ sở. Mỗi học sinh chỉ được chọn một màu sắc khi được hỏi ý kiến.\na. Lập bảng số liệu thống kê tỉ lệ học sinh yêu thích theo mỗi màu theo mẫu sau:\n\n| Màu sắc | Trắng | Vàng | Đỏ | Tím | Xanh |\n|---|---|---|---|---|---|\n| Tỉ lệ học sinh chọn (tính theo tỉ số phần trăm) | ? | ? | ? | ? | ? |\n\nb. Tính số học sinh yêu thích mỗi màu sắc: Trắng, Vàng, Đỏ, Tím, Xanh?\nc. Số học sinh yêu thích màu đỏ bằng bao nhiêu phần trăm số học sinh yêu màu vàng?\n[Hình: Biểu đồ hình quạt tròn: Xanh 35%, Trắng 15%, Tím 10%, Vàng 25%, Đỏ 15%.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-2",
+  "loai": "trac_nghiem",
+  "de": "Thống kê môn thể thao yêu thích của học sinh lớp 8D được cho trong bảng sau:\n\n| STT | Môn | Số học sinh |\n|---|---|---|\n| 1 | Cầu lông | 15 |\n| 2 | Bóng rổ | 20 |\n| 3 | Đá cầu | 5 |\n| 4 | Nhảy dây | 6 |\n\nMôn thể thao nào học sinh yêu thích nhiều nhất?",
+  "lua_chon": [
+   "Cầu lông",
+   "Bóng rổ",
+   "Đá cầu",
+   "Nhảy dây"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-3",
+  "loai": "trac_nghiem",
+  "de": "Cho bảng số liệu về dân số thế giới từ năm 1804 đến năm 1987:\n\n| Năm | 1804 | 1927 | 1959 | 1974 | 1987 |\n|---|---|---|---|---|---|\n| Dân số (tỉ người) | 1 | 2 | 3 | 4 | 5 |\n\nDựa vào bảng số liệu trên, cho biết giai đoạn nào mất nhiều thời gian nhất để dân số thế giới tăng thêm 1 tỉ người?",
+  "lua_chon": [
+   "Giai đoạn 1804 – 1927;",
+   "Giai đoạn 1927 – 1959;",
+   "Giai đoạn 1959 – 1974;",
+   "Giai đoạn 1974 – 1987."
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-8",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ dưới đây thể hiện sĩ số học sinh khối lớp 8 đăng kí tham gia câu lạc bộ vẽ từng lớp.\na) Đây là loại biểu đồ gì? Lập bảng thống kê cho biểu đồ đó.\nb) Tổng số học sinh khối 8 đăng kí tham gia cau lạc bộ vẽ là bao nhiêu?\nc) Tính tỉ số phần trăm số học sinh đăng kí tham gia học vẽ của 8A và 8B so với tổng số học sinh cả khối đăng kí tham gia câu lạc bộ vẽ (làm tròn đến hàng phần trăm).\n[Hình: Biểu đồ cột, trục tung “Học sinh” (0–40), trục hoành “Lớp”: 8A: 34; 8B: 28; 8C: 27; 8D: 25; 8E: 34.]",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-1",
+  "loai": "trac_nghiem",
+  "de": "Thống kê tỉ lệ % kết quả cuối năm của lớp 8A được cho trong bảng sau:\n\n| Xếp loại học lực | Tỉ lệ % |\n|---|---|\n| Tốt | 40% |\n| Khá | 35% |\n| Đạt | 25% |\n\nKết quả học sinh xếp loại học lực đạt nhiều hơn học sinh xếp loại học lực tốt là bao nhiêu % ?",
+  "lua_chon": [
+   "25%",
+   "40%",
+   "15%",
+   "70%"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-3",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho bởi bảng sau:\n\n| STT | Môn thể thao | Số học sinh |\n|---|---|---|\n| 1 | Bóng đá | 12 |\n| 2 | Cầu lông | 10 |\n| 3 | Bóng chuyền | 13 |\n| 4 | Bóng bàn | 5 |\n\nSố học sinh thích cầu lông chiếm bao nhiêu % số học sinh cả lớp?",
+  "lua_chon": [
+   "10%",
+   "25%",
+   "20%",
+   "40%"
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-4",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn kết quả thống kê (tính theo tỉ số phần trăm) kế hoạch chi tiêu hàng tháng của gia đình bác An. Số tiền chi tiêu hàng tháng của gia đình bác An dành cho chi phí đi lại là bao nhiêu phần trăm?\n[Hình: Biểu đồ quạt tròn \"Chi tiêu hàng tháng\": Tiết kiệm (20%), Ăn uống (35%), Chi phí sinh hoạt (30%), Đi lại (15%).]",
+  "lua_chon": [
+   "30%",
+   "35%",
+   "20%",
+   "15%"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-LySon-T802-7",
+  "loai": "tu_luan",
+  "de": "Lớp trưởng lớp 8A thống kê số môn thể thao yêu thích của học sinh lớp 8A được cho trong bảng sau (mỗi học sinh chỉ chọn 1 môn và tất cả học sinh của lớp đều lựa chọn):\n\n| STT | Môn thể thao | Số học sinh |\n|---|---|---|\n| 1 | Bóng đá | 12 |\n| 2 | Bóng chuyền | 5 |\n| 3 | Bóng bàn | 8 |\n| 4 | Cầu lông | 15 |\n\na) Lớp 8A có bao nhiêu học sinh\nb) Môn thể thao nào có học sinh đăng kí nhiều nhất?\nc) Số học sinh thích bóng chuyền chiếm bao nhiêu % số học sinh cả lớp?"
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-1",
+  "loai": "trac_nghiem",
+  "de": "Dựa vào bảng thống kê số lượng học sinh từng lớp ở khối 8 của một trường trung học cơ sở dự thi hết học kì I môn Toán. Số liệu của lớp nào không hợp lý?\n\n| Lớp | Sĩ số | Số học sinh dự thi |\n|---|---|---|\n| 8A1 | 45 | 44 |\n| 8A2 | 43 | 43 |\n| 8A3 | 44 | 45 |\n| 8A4 | 45 | 45 |",
+  "lua_chon": [
+   "Lớp 8A1",
+   "Lớp 8A2",
+   "Lớp 8A3",
+   "Lớp 8A4."
+  ]
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-2",
+  "loai": "trac_nghiem",
+  "de": "Dùng biểu đồ doanh thu trong 12 tháng của cửa hàng A. Doanh thu cửa hàng A trong tháng 5 là:\n[Hình: Biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A\" (đơn vị triệu đồng): tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85.]",
+  "lua_chon": [
+   "50 triệu đồng.",
+   "54 triệu đồng.",
+   "56 triệu đồng.",
+   "70 triệu đồng."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-3",
+  "loai": "trac_nghiem",
+  "de": "Dùng biểu đồ doanh thu trong 12 tháng của cửa hàng A. Tháng có doanh thu cao nhất là:\n[Hình: Biểu đồ đoạn thẳng \"Doanh thu trong 12 tháng của cửa hàng A\" (đơn vị triệu đồng): tháng 1: 52; 2: 54; 3: 56; 4: 68; 5: 50; 6: 64; 7: 60; 8: 70; 9: 62; 10: 52; 11: 70; 12: 85.]",
+  "lua_chon": [
+   "Tháng 3.",
+   "Tháng 4.",
+   "Tháng 11.",
+   "Tháng 12."
+  ],
+  "co_hinh": true
+ }
+]

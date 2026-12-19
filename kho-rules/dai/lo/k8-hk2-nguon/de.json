@@ -1,0 +1,839 @@
+[
+ {
+  "id": "7dd28221-5a9d-4358-895f-75faa466cc44",
+  "ten": "Đề cương ôn tập cuối học kì 2 Toán 8 năm 2024-2025 — THCS Gia Thụy (quận Long Biên)",
+  "tep": "toanmath Đề cương/CKII/on-tap-cuoi-ky-2-toan-8-nam-2024-2025-truong-thcs-gia-thuy-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-ck2",
+  "so_cau": 36,
+  "dai": 22
+ },
+ {
+  "id": "eccf191d-8631-46a5-8635-5e530734cd5b",
+  "ten": "Đề cương ôn tập cuối học kì 2 Toán 8 năm 2024-2025 — THCS Ngọc Lâm, quận Long Biên, Hà Nội",
+  "tep": "toanmath Đề cương/CKII/on-tap-cuoi-ki-2-toan-8-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-ck2",
+  "so_cau": 50,
+  "dai": 34
+ },
+ {
+  "id": "1367e5df-740f-40d7-b54c-462a73b9d368",
+  "ten": "Đề cương ôn tập cuối học kì 2 Toán 8 năm 2024-2025 — THCS Thành Công (Hà Nội)",
+  "tep": "toanmath Đề cương/CKII/on-tap-cuoi-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-ck2",
+  "so_cau": 58,
+  "dai": 53
+ },
+ {
+  "id": "8e310466-af47-474b-9309-cc7197e61844",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2024-2025 — Trường Archimedes Đông Anh (phiếu số 69)",
+  "tep": "toanmath Đề cương/CKII/de-cuong-hoc-ki-2-toan-8-nam-2024-2025-truong-archimedes-dong-anh-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-ck2",
+  "so_cau": 105,
+  "dai": 93
+ },
+ {
+  "id": "f4b9930b-d77e-4804-8869-5b55e5b84f38",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2024-2025 — Trường THCS Phú Thị (Gia Lâm)",
+  "tep": "toanmath Đề cương/CKII/de-cuong-cuoi-ki-2-toan-8-nam-2024-2025-truong-thcs-phu-thi-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-ck2",
+  "so_cau": 92,
+  "dai": 80
+ },
+ {
+  "id": "b9948e58-a560-4ad1-9820-86fd2f1092c9",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2024–2025 — Hệ thống giáo dục Archimedes School",
+  "tep": "toanmath Đề cương/CKII/de-cuong-hoc-ki-2-toan-8-nam-2024-2025-he-thong-gd-archimedes-school-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-ck2",
+  "so_cau": 111,
+  "dai": 99
+ },
+ {
+  "id": "6e82d842-d1cf-435d-b6a0-b652ceda88f6",
+  "ten": "Đề cương ôn tập học kì 2 Toán 8 năm 2024-2025 — THCS Ba Đình, Hà Nội",
+  "tep": "toanmath Đề cương/CKII/on-tap-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-ba-dinh-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-ck2",
+  "so_cau": 55,
+  "dai": 41
+ },
+ {
+  "id": "965cba2f-d275-4da0-b5c4-5624228921dd",
+  "ten": "Đề cương ôn tập học kì 2 Toán 8 năm 2024-2025 — THCS Thọ Lộc, Hà Nội",
+  "tep": "toanmath Đề cương/CKII/de-cuong-cuoi-ki-2-toan-8-nam-2024-2025-truong-thcs-tho-loc-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-ck2",
+  "so_cau": 80,
+  "dai": 58
+ },
+ {
+  "id": "ad01804d-438f-45ac-8d63-a37718eba694",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2025-2026 — Hệ thống giáo dục Archimedes School",
+  "tep": "toanmath Đề cương/CKII/de-cuong-hoc-ki-2-toan-8-nam-2025-2026-he-thong-gd-archimedes-school-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-ck2",
+  "so_cau": 125,
+  "dai": 112
+ },
+ {
+  "id": "118210b8-06c9-4b3e-96ff-c36cf20b7056",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2025-2026 — THCS Ngô Sĩ Liên (phường Cửa Nam)",
+  "tep": "toanmath Đề cương/CKII/de-cuong-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-ngo-si-lien-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-ck2",
+  "so_cau": 96,
+  "dai": 72
+ },
+ {
+  "id": "91810ccb-8d66-4893-9f4d-56a3b353a28f",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2025-2026 — THCS Ngọc Thụy (phường Bồ Đề)",
+  "tep": "toanmath Đề cương/CKII/on-tap-cuoi-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-ck2",
+  "so_cau": 37,
+  "dai": 23
+ },
+ {
+  "id": "1ffa7ebd-04c0-490f-b66b-6064b9527074",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi, Hà Nội)",
+  "tep": "toanmath Đề cương/CKII/on-tap-cuoi-ki-2-toan-8-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-ck2",
+  "so_cau": 33,
+  "dai": 22
+ },
+ {
+  "id": "1c45e5a7-9dc0-4190-95e3-904415d90878",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+  "tep": "toanmath Đề cương/CKII/de-cuong-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-ck2",
+  "so_cau": 77,
+  "dai": 72
+ },
+ {
+  "id": "7a7ca0e6-7ae2-4e01-b399-dec35185a7ce",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2025-2026 — THCS Thành Công",
+  "tep": "toanmath Đề cương/CKII/on-tap-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-ck2",
+  "so_cau": 82,
+  "dai": 77
+ },
+ {
+  "id": "97ec3b42-87b6-48d0-9e9e-888ef0a3ef38",
+  "ten": "Đề cương ôn tập cuối học kì II Toán 8 năm 2025-2026 — THCS Thọ Lộc (xã Phúc Thọ, Hà Nội)",
+  "tep": "toanmath Đề cương/CKII/de-cuong-cuoi-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-ck2",
+  "so_cau": 67,
+  "dai": 53
+ },
+ {
+  "id": "692a99d2-d3a9-4320-ae4c-5429e80650f8",
+  "ten": "Đề cương ôn tập giữa học kì 2 Toán 8 năm 2024-2025 — THCS Nghĩa Tân (quận Cầu Giấy)",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-gk2",
+  "so_cau": 35,
+  "dai": 22
+ },
+ {
+  "id": "72a661a8-86c2-47e3-9c99-8aa04c0e225e",
+  "ten": "Đề cương ôn tập giữa học kì 2 Toán 8 năm 2024-2025 — THCS Nguyễn Bình Khiêm (Long Biên)",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-ky-2-toan-8-nam-2024-2025-truong-thcs-nguyen-binh-khiem-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-gk2",
+  "so_cau": 42,
+  "dai": 31
+ },
+ {
+  "id": "4cd4c64d-d4d5-421e-8422-515ab78bf1b0",
+  "ten": "Đề cương ôn tập giữa học kì 2 Toán 8 năm 2024-2025 — THCS Thăng Long",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-ky-2-toan-8-nam-2024-2025-truong-thcs-thang-long-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-gk2",
+  "so_cau": 34,
+  "dai": 25
+ },
+ {
+  "id": "1a813acc-3832-4423-bcbd-65fe35f427d4",
+  "ten": "Đề cương ôn tập giữa học kì 2 Toán 8 năm 2024-2025 — THCS Thọ Lộc, Hà Nội",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-tho-loc-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-gk2",
+  "so_cau": 37,
+  "dai": 27
+ },
+ {
+  "id": "94ec7c5c-331a-45c8-ab94-41e4af33548e",
+  "ten": "Đề cương ôn tập giữa học kì 2 Toán 8 năm 2024-2025 — THCS và THPT Trần Quốc Tuấn, Hà Nội",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-ky-2-toan-8-nam-2024-2025-truong-tran-quoc-tuan-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-gk2",
+  "so_cau": 117,
+  "dai": 75
+ },
+ {
+  "id": "62b8a733-a39a-4f95-b6d6-c45ca4f2d81f",
+  "ten": "Hướng dẫn ôn tập giữa học kì 2 Toán 8 năm 2024-2025 — THCS Thành Công, Hà Nội",
+  "tep": "toanmath Đề cương/GKII/on-tap-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-gk2",
+  "so_cau": 101,
+  "dai": 55
+ },
+ {
+  "id": "478a3fc0-8d57-4795-a3c7-817174a4de2b",
+  "ten": "Hướng dẫn ôn tập giữa học kì 2 Toán 8 năm 2024-2025 (Chuyên đề 2) — THCS Chu Văn An, Tây Hồ, Hà Nội",
+  "tep": "toanmath Đề cương/GKII/on-tap-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-chu-van-an-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-gk2",
+  "so_cau": 15,
+  "dai": 7
+ },
+ {
+  "id": "218c6f5d-1a79-457a-97db-701dc956edda",
+  "ten": "Nội dung ôn tập giữa học kì 2 Toán 8 năm 2024-2025 — THCS Ngọc Thụy, Long Biên, Hà Nội",
+  "tep": "toanmath Đề cương/GKII/on-tap-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-ngoc-thuy-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "dc-gk2",
+  "so_cau": 51,
+  "dai": 33
+ },
+ {
+  "id": "55b60b27-05b0-4e54-8d7f-7f40d119480d",
+  "ten": "Đề cương ôn tập giữa học kì 2 Toán 8 năm 2025-2026 — THCS Lê Ngọc Hân, Hà Nội",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-ky-2-toan-8-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 29,
+  "dai": 22
+ },
+ {
+  "id": "fe07d7f7-ab9c-4a2f-b07c-7f6e4ee8ce07",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Chu Văn An (phường Tây Hồ, Hà Nội)",
+  "tep": "toanmath Đề cương/GKII/on-tap-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-chu-van-an-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 18,
+  "dai": 12
+ },
+ {
+  "id": "16183b61-540b-4ee8-a634-731ea48494ae",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Lê Quý Đôn",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-le-quy-don-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 32,
+  "dai": 22
+ },
+ {
+  "id": "a9571809-0516-489a-8384-6f15c936ab02",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Mỹ Đình 2 (Hà Nội)",
+  "tep": "toanmath Đề cương/GKII/phieu-on-tap-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-my-dinh-2-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 40,
+  "dai": 27
+ },
+ {
+  "id": "465d700b-d443-40bc-aebc-cf2342a8fdee",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Ngọc Thụy (phường Bồ Đề, Hà Nội)",
+  "tep": "toanmath Đề cương/GKII/on-tap-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-ngoc-thuy-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 63,
+  "dai": 39
+ },
+ {
+  "id": "9ce379c2-6a31-417d-a34a-dabfd5515755",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Nguyễn Bỉnh Khiêm (phường Phúc Lợi, Hà Nội)",
+  "tep": "toanmath Đề cương/GKII/on-tap-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-nguyen-binh-khiem-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 42,
+  "dai": 32
+ },
+ {
+  "id": "baf9e64b-b814-4226-a158-0fa7e67efaf9",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Nguyễn Trường Tộ",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-ky-2-toan-8-nam-2025-2026-truong-thcs-nguyen-truong-to-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 46,
+  "dai": 30
+ },
+ {
+  "id": "5980380f-b247-43e6-b6ef-61d901d33334",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Tây Mỗ (phường Tây Mỗ)",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-tay-mo-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 57,
+  "dai": 35
+ },
+ {
+  "id": "be52304a-015e-4b70-ad32-eb6b7cef5346",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Thành Công",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-ky-2-toan-8-nam-2025-2026-truong-thcs-thanh-cong-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 90,
+  "dai": 71
+ },
+ {
+  "id": "76f23a5d-c7c3-4038-b59c-d25cac95c0f0",
+  "ten": "Đề cương ôn tập giữa học kì II Toán 8 năm 2025-2026 — THCS Thọ Lộc (xã Phúc Thọ)",
+  "tep": "toanmath Đề cương/GKII/de-cuong-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-tho-loc-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "dc-gk2",
+  "so_cau": 50,
+  "dai": 34
+ },
+ {
+  "id": "a8aaab8a-a7f3-4c9c-96d8-4a449d587fe6",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024-2025 — THCS Lý Sơn, quận Long Biên, Hà Nội (mã đề T801)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-ly-son-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 16,
+  "dai": 12
+ },
+ {
+  "id": "56225cd7-3ff7-4194-9450-f55a19208c22",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024-2025 — THCS Mai Dịch, quận Cầu Giấy (Đề số 1)",
+  "tep": "tailieumontoan 4263 (trang 177-179)",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 15,
+  "dai": 9
+ },
+ {
+  "id": "22d3b42f-1f8d-4cd4-8402-49c513759083",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024-2025 — THCS Phúc Đồng (quận Long Biên, Hà Nội) (mã đề 801)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-ki-2-toan-8-nam-2024-2025-truong-thcs-phuc-dong-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 16,
+  "dai": 12
+ },
+ {
+  "id": "4770ff1c-24fc-44bb-9f01-06908c9ad2df",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024-2025 — THCS Phúc Lợi (quận Long Biên, Hà Nội) (đề số 01)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-phuc-loi-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 17,
+  "dai": 12
+ },
+ {
+  "id": "8ca7ced3-2c19-4578-bbf8-dd2110eadadc",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024-2025 — THCS Trần Đăng Ninh, quận Hà Đông",
+  "tep": "tailieumontoan 4263 (trang 10-12)",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 18,
+  "dai": 11
+ },
+ {
+  "id": "4c896014-fa2f-4a58-9e6e-6c9d3d923e2d",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024-2025 — Trường THCS Cầu Diễn (Hà Nội)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-ky-2-toan-8-nam-2024-2025-truong-thcs-cau-dien-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 8,
+  "dai": 7
+ },
+ {
+  "id": "5c2047a9-ce7e-4954-9ddd-bf62201bd5aa",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024-2025 — Trường THCS Nghĩa Tân (quận Cầu Giấy, Hà Nội)",
+  "tep": "toanmath Đề thi/CKII/de-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 9,
+  "dai": 8
+ },
+ {
+  "id": "81bce097-b768-4e08-9832-669ad7b9d43f",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024–2025 — Phòng Giáo dục và Đào tạo huyện Phú Xuyên",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-ky-2-toan-8-nam-2024-2025-phong-gddt-phu-xuyen-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 18,
+  "dai": 13
+ },
+ {
+  "id": "d8f71fe4-a5cc-412f-ba67-616c72792a2d",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024–2025 — Phòng Giáo dục và Đào tạo quận Hai Bà Trưng",
+  "tep": "toanmath Đề thi/CKII/de-hoc-ky-2-toan-8-nam-2024-2025-phong-gddt-hai-ba-trung-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 15,
+  "dai": 11
+ },
+ {
+  "id": "e7a8cb06-b512-481e-8b2a-cd23947c5579",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2024–2025 — THCS Ngọc Lâm (quận Long Biên) (mã đề 801)",
+  "tep": "toanmath Đề thi/CKII/de-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-ck2",
+  "so_cau": 15,
+  "dai": 12
+ },
+ {
+  "id": "b394404c-b4d4-4f71-ab3f-193f24c76310",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025-2026 — THCS Chúc Sơn (Hà Nội)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-chuc-son-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 6,
+  "dai": 5
+ },
+ {
+  "id": "f3c74ffd-d487-490c-b28d-243aac06c518",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025-2026 — THCS Lê Ngọc Hân (phường Hai Bà Trưng, Hà Nội)",
+  "tep": "toanmath Đề thi/CKII/de-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-le-ngoc-han-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 7,
+  "dai": 5
+ },
+ {
+  "id": "2372a3b2-e640-440c-abf9-fd830dccd122",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025-2026 — THCS và THPT Lương Thế Vinh (Hà Nội)",
+  "tep": "toanmath Đề thi/CKII/de-hoc-ky-2-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 16,
+  "dai": 11
+ },
+ {
+  "id": "cdcaeaaf-a2c5-4f28-ac58-77c9ae4f3930",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025-2026 — Trường THCS Đa Tốn (xã Bát Tràng, Hà Nội) (Đề số 01)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-ky-2-toan-8-nam-2025-2026-truong-thcs-da-ton-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 9,
+  "dai": 8
+ },
+ {
+  "id": "8b13145a-54e8-4a34-8946-9b5773b76ccb",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025-2026 — Trường THCS Hát Môn (Phòng VH-XH xã Hát Môn)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-hat-mon-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 21,
+  "dai": 18
+ },
+ {
+  "id": "9c296589-1c00-43cb-a7df-42e6f3d19213",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025-2026 — Trường THCS Ngô Gia Tự (phường Việt Hưng, Hà Nội) (đề số 1)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-ki-2-toan-8-nam-2025-2026-truong-thcs-ngo-gia-tu-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 15,
+  "dai": 10
+ },
+ {
+  "id": "2a3a3e3d-f0d8-4d48-9a56-95800cefa607",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025-2026 — Trường THCS Phúc Đồng (phường Phúc Lợi, Hà Nội) (mã đề 802)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-phuc-dong-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 9,
+  "dai": 7
+ },
+ {
+  "id": "c32b7264-fbed-4c57-a93c-7d0d15c2dfff",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025-2026 — Trường THCS Tam Hưng (xã Tam Hưng, Hà Nội)",
+  "tep": "toanmath Đề thi/CKII/de-cuoi-ky-2-toan-8-nam-2025-2026-truong-thcs-tam-hung-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 16,
+  "dai": 13
+ },
+ {
+  "id": "a72eac57-bf89-4278-a109-96b44d322431",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025–2026 — THCS Chương Dương (phường Hồng Hà)",
+  "tep": "toanmath Đề thi/CKII/de-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-chuong-duong-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 8,
+  "dai": 6
+ },
+ {
+  "id": "03209199-d494-4128-aeff-6b65177c00e7",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025–2026 — THCS Xuân La (phường Tây Hồ, Hà Nội)",
+  "tep": "toanmath Đề thi/CKII/de-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-xuan-la-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 9,
+  "dai": 7
+ },
+ {
+  "id": "d86d50c1-58bf-43f0-a406-e053b2ed0453",
+  "ten": "Đề kiểm tra cuối học kì 2 Toán 8 năm 2025–2026 — THPT chuyên Hà Nội – Amsterdam (đề chính thức)",
+  "tep": "toanmath Đề thi/CKII/de-hoc-ky-2-toan-8-nam-2025-2026-truong-thpt-chuyen-ha-noi-amsterdam.pdf",
+  "nam": 2025,
+  "loai": "de-ck2",
+  "so_cau": 8,
+  "dai": 6
+ },
+ {
+  "id": "18dc5cb6-605b-4e32-8ba7-49bd8745a074",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — Ban Mai School (Hà Nội) (mã đề 101)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-ban-mai-school-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 11,
+  "dai": 7
+ },
+ {
+  "id": "88a1a1c9-f389-407a-a3d4-996c724d5405",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Ái Mộ (Hà Nội), đề luyện của Nhóm Toán 8 (Đề luyện số 1)",
+  "tep": "toanmath Đề thi/GKII/de-luyen-tap-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-ai-mo-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 14,
+  "dai": 10
+ },
+ {
+  "id": "d6ca8093-274a-4a25-92a4-fa2ce82518b0",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Chương Dương (quận Hoàn Kiếm)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-chuong-duong-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 11,
+  "dai": 7
+ },
+ {
+  "id": "ccd8380d-7c74-4720-91d4-70fe87bd6d78",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Gia Quất, Hà Nội (mã đề T801)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-gia-quat-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 15,
+  "dai": 11
+ },
+ {
+  "id": "a21d8df6-8631-46e7-ab13-c14a45ecf571",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Lý Sơn, quận Long Biên, Hà Nội (mã đề T801)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-ly-son-ha-noi.pdf (trang 1-3) — Mã đề T801",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 14,
+  "dai": 10
+ },
+ {
+  "id": "9c5ce6fc-55d7-4178-836c-6956c26d0e90",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Mai Dịch, Phòng GD&ĐT Cầu Giấy (Đề số 1)",
+  "tep": "tailieumontoan 4166 (trang 131-132)",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 15,
+  "dai": 9
+ },
+ {
+  "id": "eb9c15e9-285e-4c9d-a7e1-6dbab7875cec",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Ngọc Lâm (quận Long Biên, Hà Nội) (mã đề T801)",
+  "tep": "toanmath Đề thi/GKII/de-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-ngoc-lam-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 13,
+  "dai": 9
+ },
+ {
+  "id": "9634e9de-08c5-4e0f-9948-f90ea826a609",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Nguyễn Bỉnh Khiêm (quận Long Biên) (mã đề 801)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-nguyen-binh-khiem-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 15,
+  "dai": 13
+ },
+ {
+  "id": "87fb79f2-2ebf-45cf-8d93-afeaa216d22c",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Phúc Đồng (quận Long Biên, Hà Nội) (Đề số 1)",
+  "tep": "toanmath Đề thi/GKII/de-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-phuc-dong-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 13,
+  "dai": 9
+ },
+ {
+  "id": "c8deb298-a2dc-457b-8ca2-bdf6e2d513de",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Thanh Mỹ (Sơn Tây, Hà Nội)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-thanh-my-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 19,
+  "dai": 15
+ },
+ {
+  "id": "0a0ee900-a3fe-44af-9808-5fdaf51f51eb",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Thanh Quan, quận Hoàn Kiếm (Đề số 1)",
+  "tep": "tailieumontoan 4166 (trang 2-4)",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 14,
+  "dai": 9
+ },
+ {
+  "id": "406ebec7-6f88-4fd7-b5e9-5fd730f17ed4",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Thị trấn Chúc Sơn (Đề số 1)",
+  "tep": "tailieumontoan 4166 (trang 72-73)",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 16,
+  "dai": 16
+ },
+ {
+  "id": "33b4440b-28e0-48a8-8ebd-c0ec788b0136",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Thị trấn Chúc Sơn, Phòng GD&ĐT Chương Mỹ",
+  "tep": "tailieumontoan 4166 (trang 83-84)",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 18,
+  "dai": 13
+ },
+ {
+  "id": "59902bc6-8b93-4dc3-a9c5-b5ba0d2992c7",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Trần Duy Hưng, quận Cầu Giấy, Hà Nội",
+  "tep": "tailieumontoan 4166 (trang 62-62)",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 8,
+  "dai": 6
+ },
+ {
+  "id": "743fdf6a-7668-4d25-979c-e7e334ebc2b4",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Uy Nỗ (huyện Đông Anh, Hà Nội)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-uy-no-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 19,
+  "dai": 11
+ },
+ {
+  "id": "7e1c44da-897b-40af-a18b-4a11dd9b9e59",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS Việt Hưng (quận Long Biên, Hà Nội) (Đề 01)",
+  "tep": "toanmath Đề thi/GKII/de-giua-ki-2-toan-8-nam-2024-2025-truong-thcs-viet-hung-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 13,
+  "dai": 9
+ },
+ {
+  "id": "e0b856b6-0c5e-4319-85c1-5b7966b3864e",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THPT chuyên Hà Nội – Amsterdam (lớp 8A, Tổ Toán – Tin)",
+  "tep": "toanmath Đề thi/GKII/de-giua-ky-2-toan-8-nam-2024-2025-truong-thpt-chuyen-ha-noi-amsterdam.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 7,
+  "dai": 6
+ },
+ {
+  "id": "d9a77e93-8568-4a31-a457-1d35e5bcbcb7",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2024-2025 — Trường THCS & THPT Lương Thế Vinh, Hà Nội",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-luong-the-vinh-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 12,
+  "dai": 8
+ },
+ {
+  "id": "47f6b3c3-63cf-4022-a16f-a77b9605a6fc",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2024-2025 — Trường THCS Cầu Giấy, quận Cầu Giấy, Hà Nội",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ky-2-toan-8-nam-2024-2025-truong-thcs-cau-giay-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 16,
+  "dai": 10
+ },
+ {
+  "id": "e48e8ef1-ba5b-4779-b472-77267f411e57",
+  "ten": "Đề kiểm tra giữa kì II Toán 8 năm 2024-2025 — THCS Phúc Lợi, quận Long Biên, Hà Nội (Đề số 1)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2024-2025-truong-thcs-phuc-loi-ha-noi.pdf (trang 5-7) — Đề số 1",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 14,
+  "dai": 10
+ },
+ {
+  "id": "fbc0316c-6b38-4e32-872a-f3aa0f1f5627",
+  "ten": "Đề kiểm tra và đánh giá giữa học kì 2 Toán 8 năm 2024-2025 — THCS Tả Thanh Oai, huyện Thanh Trì, Hà Nội",
+  "tep": "tailieumontoan 4166 (trang 114-114)",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 10,
+  "dai": 7
+ },
+ {
+  "id": "cccbdcbd-5665-405b-9bde-15243d977b61",
+  "ten": "Đề ôn tập kiểm tra giữa học kì 2 Toán 8 năm 2024-2025 — THCS & THPT Lương Thế Vinh (Hà Nội) (Đề 1, Đề 2, Đề 3)",
+  "tep": "toanmath Đề thi/GKII/de-on-tap-gk2-toan-8-nam-2024-2025-truong-luong-the-vinh-ha-noi.pdf",
+  "nam": 2024,
+  "loai": "de-gk2",
+  "so_cau": 25,
+  "dai": 19
+ },
+ {
+  "id": "44a014d2-aa36-471e-bf17-bad1158dac3e",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS & THPT Lương Thế Vinh (Hà Nội)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ky-2-toan-8-nam-2025-2026-truong-luong-the-vinh-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 13,
+  "dai": 8
+ },
+ {
+  "id": "ea9cdc8c-ea6a-482e-8e1a-ea5e22fe204e",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Đức Giang (Hà Nội)",
+  "tep": "toanmath Đề thi/GKII/de-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-duc-giang-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 16,
+  "dai": 11
+ },
+ {
+  "id": "35df5fcc-bbf7-4ada-817b-83ad1ee2f380",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Mai Dịch, phường Từ Liêm, Hà Nội (Đề 1)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-mai-dich-ha-noi.pdf (trang 1-2) — Đề 1",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 15,
+  "dai": 9
+ },
+ {
+  "id": "a4d818ab-15a4-407b-b846-4e0746c5935f",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nghĩa Tân (phường Nghĩa Đô, Hà Nội) (Đề số 1)",
+  "tep": "toanmath Đề thi/GKII/de-minh-hoa-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 6,
+  "dai": 4
+ },
+ {
+  "id": "d98f0ae9-2f56-4c67-8777-975aad0e97e4",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nghĩa Tân, phường Nghĩa Đô, Hà Nội",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-nghia-tan-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 6,
+  "dai": 4
+ },
+ {
+  "id": "c9154cec-0559-47e4-b7c5-1b3e14b25b56",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Ngọc Lâm, phường Bồ Đề, Hà Nội (mã đề 801)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-ngoc-lam-ha-noi.pdf (trang 1-3) — Mã đề 801",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 13,
+  "dai": 9
+ },
+ {
+  "id": "e808373c-494a-4bd2-b493-a9fb85ba7746",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nguyễn Công Trứ (phường Ba Đình, Hà Nội)",
+  "tep": "toanmath Đề thi/GKII/de-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-nguyen-cong-tru-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 13,
+  "dai": 9
+ },
+ {
+  "id": "cc4d2d4f-4e09-49c7-aff5-90f2e7e7faa6",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Nguyễn Khê (xã Phúc Thịnh) (Đề 01)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-nguyen-khe-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 18,
+  "dai": 12
+ },
+ {
+  "id": "342a9881-787c-4c8e-9a15-f251ff39c7fe",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Chu Trinh, phường Giảng Võ, Hà Nội",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-phan-chu-trinh-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 9,
+  "dai": 7
+ },
+ {
+  "id": "2f76abeb-2ba8-406b-ab03-b9f911e1eabd",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phan Đình Giót, phường Thanh Xuân, Hà Nội",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-phan-dinh-giot-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 8,
+  "dai": 6
+ },
+ {
+  "id": "df675cf9-6072-4d54-b468-f60b9b8290ce",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Phương Liệt, phường Tương Mai, Hà Nội (Đề 01)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-phuong-liet-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 8,
+  "dai": 6
+ },
+ {
+  "id": "d5c7e8d2-d9d0-45f7-8a93-bdba6e885c00",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Văn Yên (phường Hà Đông, Hà Nội)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ky-2-toan-8-nam-2025-2026-truong-thcs-van-yen-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 8,
+  "dai": 6
+ },
+ {
+  "id": "13ae12cb-ee3c-4c00-a7ee-1755c6c40f4b",
+  "ten": "Đề kiểm tra giữa học kì 2 Toán 8 năm 2025-2026 — THCS Việt Hưng (phường Việt Hưng, Hà Nội) (Đề 01)",
+  "tep": "toanmath Đề thi/GKII/de-giua-ki-2-toan-8-nam-2025-2026-truong-thcs-viet-hung-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 7,
+  "dai": 5
+ },
+ {
+  "id": "96f9521e-5bb3-48f1-af39-8bb406ca0334",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — THCS Chương Dương, phường Hồng Hà, Hà Nội",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-chuong-duong-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 6,
+  "dai": 4
+ },
+ {
+  "id": "a526af79-89cb-4417-a52e-f10e048ef7a4",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — THCS Khương Thượng, Hà Nội",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-thcs-khuong-thuong-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 13,
+  "dai": 7
+ },
+ {
+  "id": "e98fde49-464a-43a5-81c3-ce8592d24919",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — Trường Ban Mai (Ban Mai School), Hà Nội (mã đề 101)",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-truong-ban-mai-school-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 13,
+  "dai": 9
+ },
+ {
+  "id": "a637db99-4427-4e09-880b-6e83ebc7c2d1",
+  "ten": "Đề kiểm tra giữa học kì II Toán 8 năm học 2025-2026 — UBND xã Đông Anh, Phòng Văn hoá – Xã hội, Hà Nội",
+  "tep": "toanmath Đề thi/GKII/de-giua-hoc-ki-2-toan-8-nam-2025-2026-xa-dong-anh-ha-noi.pdf",
+  "nam": 2025,
+  "loai": "de-gk2",
+  "so_cau": 9,
+  "dai": 7
+ }
+]

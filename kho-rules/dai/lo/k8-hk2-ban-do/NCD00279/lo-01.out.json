@@ -1,0 +1,422 @@
+[
+ {
+  "ma_cau": "T1080000003417",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "có ý vẽ biểu đồ cột sau đọc và lập bảng (C#1)"
+ },
+ {
+  "ma_cau": "T1080000003418",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "có ý lập bảng, không vẽ; còn ý đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000003419",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "có ý vẽ biểu đồ cột từ bảng"
+ },
+ {
+  "ma_cau": "T1080000003420",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "có ý lập bảng, không vẽ; còn ý đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000003635",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, tính %, kiểm nhận định"
+ },
+ {
+  "ma_cau": "T1080000003636",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "dữ liệu liệt kê, tính tổng, %, kiểm nhận định"
+ },
+ {
+  "ma_cau": "T1080000003848",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu"
+ },
+ {
+  "ma_cau": "T1080000003700",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "hỏi nên dùng loại biểu đồ nào cho hai lớp"
+ },
+ {
+  "ma_cau": "T1080000004693",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "có ý vẽ biểu đồ cột sau lập bảng (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004190",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu nào không phải số liệu"
+ },
+ {
+  "ma_cau": "T1080000004191",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định lượng"
+ },
+ {
+  "ma_cau": "T1080000004192",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số liệu chiều cao âm vô lí"
+ },
+ {
+  "ma_cau": "T1080000004193",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tính mức giảm doanh thu"
+ },
+ {
+  "ma_cau": "T1080000004197",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số liệu dự thi vượt sĩ số"
+ },
+ {
+  "ma_cau": "T1080000004198",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, tính khối lượng từ %, kiểm khẳng định"
+ },
+ {
+  "ma_cau": "T1080000004199",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, kiểm các nhận xét xu thế"
+ },
+ {
+  "ma_cau": "T1080000004200",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "chọn biểu đồ cho hai bạn theo ngày"
+ },
+ {
+  "ma_cau": "T1080000004207",
+  "dang_bai_id": "NDB03836",
+  "chac": "vua",
+  "ly_do": "có ý lập bảng; ý c là xác suất thuộc NCD00282 (C#5)"
+ },
+ {
+  "ma_cau": "T1080000004208",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "có ý lập bảng, không vẽ; còn ý đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004667",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tính số lần gấp"
+ },
+ {
+  "ma_cau": "T1080000004668",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số liệu thi vượt sĩ số"
+ },
+ {
+  "ma_cau": "T1080000004669",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tính chênh lệch lớn nhất nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1080000004688",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ cột kép, rồi đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004689",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ cột, rồi đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004690",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ quạt, rồi đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004323",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ đoạn thẳng, rồi đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004324",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ cột kép, rồi so sánh tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004325",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ quạt, rồi tính số tiền (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004366",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng tỉ số từ biểu đồ cột kép, kiểm nhận định (C#1)"
+ },
+ {
+  "ma_cau": "T1080000002910",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ cột, rồi đọc tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004373",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu liên tục hay rời rạc"
+ },
+ {
+  "ma_cau": "T1080000004374",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng tỉ lệ, môn nhiều nhất"
+ },
+ {
+  "ma_cau": "T1080000004375",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra tổng tỉ lệ 101% không hợp lí"
+ },
+ {
+  "ma_cau": "T1080000004376",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, nhận xét xu thế tăng giảm"
+ },
+ {
+  "ma_cau": "T1080000004379",
+  "dang_bai_id": "NDB03837",
+  "chac": "cao",
+  "ly_do": "lập bảng rồi vẽ biểu đồ khác (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004382",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu"
+ },
+ {
+  "ma_cau": "T1080000004383",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định tính"
+ },
+ {
+  "ma_cau": "T1080000004384",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính tổng hiệu số lớp"
+ },
+ {
+  "ma_cau": "T1080000004385",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính tỉ số %"
+ },
+ {
+  "ma_cau": "T1080000004388",
+  "dang_bai_id": "NDB03834",
+  "chac": "cao",
+  "ly_do": "chọn biểu đồ cho tỉ lệ xếp loại, chỉ chọn không vẽ"
+ },
+ {
+  "ma_cau": "T1080000004389",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ đoạn thẳng, rồi tính % (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004393",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tìm giá trị nhỏ nhất"
+ },
+ {
+  "ma_cau": "T1080000004394",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, % châu Á"
+ },
+ {
+  "ma_cau": "T1080000004395",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính tổng hiệu số lớp"
+ },
+ {
+  "ma_cau": "T1080000003949",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính hiệu số học sinh"
+ },
+ {
+  "ma_cau": "T1080000004398",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ đoạn thẳng, rồi tính % và kiểm nhận định (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004429",
+  "dang_bai_id": "NDB03832",
+  "chac": "vua",
+  "ly_do": "ý 1 phân loại định tính định lượng; ý 2 xác suất thực nghiệm thuộc NCD00282"
+ },
+ {
+  "ma_cau": "T1080000003168",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra chiều cao 300 cm vô lí"
+ },
+ {
+  "ma_cau": "T1080000002904",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng % ảnh hưởng, giá trị lớn nhất"
+ },
+ {
+  "ma_cau": "T1080000003124",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, tính tỉ lệ từ số cho sẵn"
+ },
+ {
+  "ma_cau": "T1080000003125",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dãy nào chỉ gồm dữ liệu định lượng"
+ },
+ {
+  "ma_cau": "T1080000003131",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "hoàn thành bảng từ biểu đồ, rồi tính % (C#1)"
+ },
+ {
+  "ma_cau": "T1080000003241",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "tìm kho ghi nhầm vì xuất cộng tồn khác 50"
+ },
+ {
+  "ma_cau": "T1080000003136",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, lớp nhiều nhất, tính tổng"
+ },
+ {
+  "ma_cau": "T1080000003183",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ kép, tính tổng và %"
+ },
+ {
+  "ma_cau": "T1080000003141",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ cột kép, rồi tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000003249",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "đọc biểu đồ tính trung bình, % ; ý 2 là xác suất thuộc NCD00282 (C#5)"
+ },
+ {
+  "ma_cau": "T1080000003260",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tính tổng, kiểm nhận định %"
+ },
+ {
+  "ma_cau": "T1080000003933",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra dữ liệu không hợp lí trong bảng"
+ },
+ {
+  "ma_cau": "T1080000003935",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ tranh, rồi tính (C#1)"
+ },
+ {
+  "ma_cau": "T1080000004069",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu"
+ },
+ {
+  "ma_cau": "T1080000004070",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, giá trị lớn nhất"
+ },
+ {
+  "ma_cau": "T1080000004071",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tính % từ khá trở lên"
+ },
+ {
+  "ma_cau": "T1080000004076",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ, rồi tính % (C#1)"
+ },
+ {
+  "ma_cau": "T1080000003940",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số liệu doanh thu không hợp lí"
+ },
+ {
+  "ma_cau": "T1080000003944",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "đọc biểu đồ, chênh lệch, trung bình; ý 3 là xác suất thuộc NCD00282 (C#5)"
+ },
+ {
+  "ma_cau": "T1080000002902",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra dữ liệu Hà Nội không hợp lí"
+ },
+ {
+  "ma_cau": "T1080000002912",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng %, hiệu số %"
+ },
+ {
+  "ma_cau": "T1080000002914",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính %"
+ },
+ {
+  "ma_cau": "T1080000002915",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, giá trị %"
+ }
+]

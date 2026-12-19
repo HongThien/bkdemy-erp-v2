@@ -1,0 +1,523 @@
+[
+ {
+  "ma_cau": "T1080000004194",
+  "loai": "trac_nghiem",
+  "de": "Trong trò chơi tung đồng xu. Xác suất của biến cố “Mặt xuất hiện của đồng xu là mặt sấp” là",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{5}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004209",
+  "loai": "tu_luan",
+  "de": "Một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nTính xác suất của biến cố sau: “Chiếc kim chỉ vào hình quạt ghi số nhỏ hơn $7$”.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004210",
+  "loai": "tu_luan",
+  "de": "Một hộp có $1$ quả bóng xanh, $1$ quả bóng hồng và $1$ quả bóng tím; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Bình lấy ngẫu nhiên $1$ quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Sau $30$ lần lấy bóng liên tiếp, bạn Bình đếm được quả bóng xanh xuất hiện $14$ lần; quả bóng hồng xuất hiện $12$ lần.\nTính xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu tím”."
+ },
+ {
+  "ma_cau": "T1080000004211",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $40$ lần liên tiếp, có $22$ lần xuất hiện mặt $4$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $4$ chấm”"
+ },
+ {
+  "ma_cau": "T1080000004212",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $18$ lần liên tiếp, có $10$ lần xuất hiện mặt $6$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $6$ chấm”"
+ },
+ {
+  "ma_cau": "T1080000004213",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $40$ lần liên tiếp, có $18$ lần xuất hiện mặt $1$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $1$ chấm”"
+ },
+ {
+  "ma_cau": "T1080000004214",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $20$ lần liên tiếp, có $14$ lần xuất hiện mặt $3$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $3$ chấm”"
+ },
+ {
+  "ma_cau": "T1080000004215",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $45$ lần liên tiếp, có $15$ lần xuất hiện mặt $5$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $5$ chấm”"
+ },
+ {
+  "ma_cau": "T1080000004216",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $24$ lần liên tiếp, có $6$ lần xuất hiện mặt $2$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $2$ chấm”"
+ },
+ {
+  "ma_cau": "T1080000004217",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn $200$.\na) Có bao nhiêu cách viết ngẫu nhiên một số tự nhiên như vậy?\nb) Tính xác suất của mỗi biến cố sau:\n– “Số tự nhiên được viết ra là số chia hết cho $2$ và $5$”\n– “Số tự nhiên được viết ra là số tròn trăm”\n– “Số tự nhiên được viết ra là bình phương của một số tự nhiên”."
+ },
+ {
+  "ma_cau": "T1080000002911",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có $20$ viên bi vàng, $18$ viên bi xanh, $26$ viên bi đỏ có kích thước giống hệt nhau. Không nhìn vào hộp, cần bốc ra ít nhất bao nhiêu viên để chắc chắn trong số các viên bi lấy ra có ít nhất $13$ viên vàng, $10$ viên xanh và $9$ viên đỏ.",
+  "dap_an": "57",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** muốn chắc chắn thì phải xét trường hợp xấu nhất, tức là cách bốc được nhiều viên nhất mà vẫn chưa đủ yêu cầu, rồi cộng thêm một viên.\n\n**Bước 1.** Hiểu \"chắc chắn\" nghĩa là yêu cầu phải được thỏa mãn với mọi cách bốc, kể cả cách bốc kém may mắn nhất.\n\n**Bước 2.** Với mỗi màu, tính số viên nhiều nhất có thể bốc ra mà vẫn thiếu yêu cầu của màu đó, bằng cách bốc hết các màu còn lại.\n\n**Bước 3.** Lấy trường hợp xấu nhất có số viên lớn nhất, đó là số viên bốc mà vẫn có thể chưa đủ.\n\n**Bước 4.** Cộng thêm một viên rồi kiểm tra lại rằng mọi yêu cầu đều được thỏa mãn.\n\n**Chú ý:** phải xét cả ba màu, không chỉ màu có yêu cầu lớn nhất.\n\n**Phần 2. Trình bày**\n\nTrường hợp xấu nhất thiếu bi vàng: bốc nhiều nhất $12$ bi vàng (chưa đủ $13$) cùng toàn bộ bi xanh và bi đỏ, được $12+18+26=56$ (viên).\n\nTrường hợp xấu nhất thiếu bi xanh: bốc nhiều nhất $9$ bi xanh cùng t"
+ },
+ {
+  "ma_cau": "T1080000004218",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một hộp kín đựng $15$ quả bóng khác màu nhau có cùng kích thước để tham gia trò chơi, trong đó quả bóng màu đen là quả bóng của người được giải đặc biệt. Do số lượng người chơi tăng thêm $5$ người nên ban tổ chức đã bỏ vào trong hộp thêm $5$ quả bóng nữa. Người chơi chọn ngẫu nhiên một quả trong hộp. Biết rằng xác suất được quả bóng màu đen là $\\dfrac{1}{10}$. Hỏi trong hộp có bao nhiêu quả bóng màu đen"
+ },
+ {
+  "ma_cau": "T1080000004671",
+  "loai": "trac_nghiem",
+  "de": "Một hộp đựng $10$ chiếc bút bi gồm $3$ màu xanh, $4$ màu đen và $3$ màu đỏ. Không nhìn và lấy ngẫu nhiên một chiếc bút. Có bao nhiêu kết quả có thể xảy ra",
+  "lua_chon": [
+   "$10$.",
+   "$4$.",
+   "$3$.",
+   "$6$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004672",
+  "loai": "trac_nghiem",
+  "de": "Trong trò chơi tung đồng xu. Xác suất của biến cố \"Mặt xuất hiện của đồng xu là mặt N\" bằng:",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{1}{2}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004673",
+  "loai": "trac_nghiem",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1; 2; 3; 4; 5; 6; 7; 8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Nếu $k$ là số kết quả thuận lợi cho biến cố thì xác suất của biến cố đó là",
+  "lua_chon": [
+   "$\\dfrac{k}{5}$.",
+   "$\\dfrac{k}{8}$.",
+   "$\\dfrac{k}{4}$.",
+   "$\\dfrac{k}{7}$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004674",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $30$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1; 2; 3; 4; 5; \\ldots; 29; 30$; hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra là số chia hết cho $5$\" là:",
+  "lua_chon": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{1}{5}$.",
+   "$\\dfrac{1}{6}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004675",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $30$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1; 2; 3; 4; 5; \\ldots; 29; 30$; hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra là số chia hết cho cả $2$ và $5$\" là:",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{10}$.",
+   "$\\dfrac{4}{5}$.",
+   "$\\dfrac{5}{6}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004676",
+  "loai": "trac_nghiem",
+  "de": "Xác suất thực nghiệm của biến cố \"Mặt xuất hiện của đồng xu là mặt N\" trong trường hợp: Tung một đồng xu $32$ lần liên tiếp, có $12$ lần xuất hiện mặt N là:",
+  "lua_chon": [
+   "$\\dfrac{3}{8}$.",
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{2}{5}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004677",
+  "loai": "trac_nghiem",
+  "de": "Xác suất thực nghiệm của biến cố \"Mặt xuất hiện của đồng xu là mặt N\" trong trường hợp: Tung một đồng xu $49$ lần liên tiếp, có $21$ lần xuất hiện mặt S là:",
+  "lua_chon": [
+   "$\\dfrac{2}{5}$.",
+   "$\\dfrac{3}{5}$.",
+   "$\\dfrac{4}{7}$.",
+   "$\\dfrac{1}{6}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004691",
+  "loai": "tu_luan",
+  "de": "Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của đồng xu là mặt N\" trong mỗi trường hợp sau:\na) Tung một đồng xu $25$ lần liên tiếp, có $10$ lần xuất hiện mặt N.\nb) Tung một đồng xu $60$ lần liên tiếp có $33$ lần xuất hiện mặt S."
+ },
+ {
+  "ma_cau": "T1080000004692",
+  "loai": "tu_luan",
+  "de": "a) Gieo một con xúc xắc $45$ lần liên tiếp, có $15$ lần xuất hiện mặt $1$ chấm. Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của xúc xắc là mặt $1$ chấm\".\nb) Gieo một con xúc xắc $28$ lần liên tiếp, có $16$ lần xuất hiện mặt $4$ chấm. Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của xúc xắc là mặt $4$ chấm\"."
+ },
+ {
+  "ma_cau": "T1080000004365",
+  "loai": "tu_luan",
+  "de": "Một xạ thủ bắn $200$ viên đạn vào một mục tiêu và thấy có $148$ viên trúng đích.\na) Tính xác suất thực nghiệm của biến cố \"Xạ thủ bắn trúng mục tiêu\".\nb) Giả sử xạ thủ chỉ bắn $80$ viên đạn. Dự đoán xem xạ thủ bắn trúng bao nhiêu viên."
+ },
+ {
+  "ma_cau": "T1080000004361",
+  "loai": "tra_loi_ngan",
+  "de": "Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của đồng xu là mặt $N$\" trong trường hợp: Tung một đồng xu $25$ lần liên tiếp, có $10$ lần xuất hiện mặt $N$."
+ },
+ {
+  "ma_cau": "T1080000004362",
+  "loai": "tra_loi_ngan",
+  "de": "Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của đồng xu là mặt $N$\" trong trường hợp: Tung một đồng xu $60$ lần liên tiếp có $33$ lần xuất hiện mặt $S$."
+ },
+ {
+  "ma_cau": "T1080000004363",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $45$ lần liên tiếp, có $15$ lần xuất hiện mặt $1$ chấm. Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của xúc xắc là mặt $1$ chấm\"."
+ },
+ {
+  "ma_cau": "T1080000004364",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $28$ lần liên tiếp, có $16$ lần xuất hiện mặt $4$ chấm. Tính xác suất thực nghiệm của biến cố \"Mặt xuất hiện của xúc xắc là mặt $4$ chấm\"."
+ },
+ {
+  "ma_cau": "T1080000004367",
+  "loai": "tu_luan",
+  "de": "Trong hộp có $6$ tấm thẻ cùng loại được đánh số lần lượt là $1$; $3$; $4$; $7$; $13$; $18$. Lấy ngẫu nhiên một tấm thẻ từ hộp. Tính xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra là các số chẵn\"."
+ },
+ {
+  "ma_cau": "T1080000004371",
+  "loai": "tu_luan",
+  "de": "Một hộp có $52$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$, $2$, $3$, $\\ldots$, $52$; hai thẻ khác nhau thì ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra là số có hai chữ số\"."
+ },
+ {
+  "ma_cau": "T1080000004377",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $4$ tấm thẻ được đánh số lần lượt là: $2$; $3$; $4$; $5$. Chọn ngẫu nhiên một thẻ từ hộp, kết quả thuận lợi cho biến cố \"Số ghi trên thẻ chia hết cho $3$\" là thẻ",
+  "lua_chon": [
+   "ghi số $3$.",
+   "ghi số $4$.",
+   "ghi số $5$.",
+   "ghi số $2$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004378",
+  "loai": "trac_nghiem",
+  "de": "Gieo một con xúc xắc cân đối và đồng chất. Xác suất lí thuyết của biến cố \"Gieo được mặt có hai chấm\" là",
+  "lua_chon": [
+   "$\\dfrac{1}{6}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{1}{2}$.",
+   "$1$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004380",
+  "loai": "tra_loi_ngan",
+  "de": "Một hộp có $12$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số tự nhiên từ $1$ đến $12$, hai thẻ khác nhau được ghi hai số khác nhau. Lấy ngẫu nhiên chiếc thẻ từ trong hộp, ghi lại số của thẻ được lấy ra và bỏ lại thẻ đó vào hộp. Sau $100$ lần lấy thẻ liên tiếp, kết quả thu được ghi trong bảng sau:\n$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}\\hline \\text{Số ghi trên thẻ} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\\\ \\hline \\text{Số lần rút được thẻ} & 8 & 10 & 11 & 8 & 7 & 10 & 5 & 4 & 11 & 10 & 6 & 10 \\\\ \\hline\\end{array}$\nTính xác suất của biến cố \"Thẻ lấy ra ghi số là bình phương của một số tự nhiên\"."
+ },
+ {
+  "ma_cau": "T1080000004390",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của các biến cố sau:\n1) \"Mặt xuất hiện của xúc xắc có số chấm là hợp số\".\n2) \"Mặt xuất hiện của xúc xắc có số chấm là số chia hết cho $2$\"."
+ },
+ {
+  "ma_cau": "T1080000004391",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số tự nhiên có ba chữ số. Tính xác suất để số được chọn không vượt quá $600$, đồng thời nó chia cho $5$ dư $1$."
+ },
+ {
+  "ma_cau": "T1080000004399",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên xúc xắc một lần. Tính xác suất của các biến cố sau:\n1) \"Mặt xuất hiện của xúc xắc có số chấm là số nhỏ hơn $4$\".\n2) \"Mặt xuất hiện của xúc xắc có số chấm là số chẵn\"."
+ },
+ {
+  "ma_cau": "T1080000004400",
+  "loai": "tu_luan",
+  "de": "Chọn ngẫu nhiên một số tự nhiên có ba chữ số. Tính xác suất để số được chọn không vượt quá $500$, đồng thời nó chia cho $3$ dư $1$."
+ },
+ {
+  "ma_cau": "T1080000004420",
+  "loai": "tu_luan",
+  "de": "Trong hộp bút của bạn Hoa có $5$ bút bi xanh, $3$ bút bi đỏ và $2$ bút bi đen. Xác suất thực nghiệm của biến cố “bạn Hoa lấy một bút bi đỏ” là $\\dfrac{3}{7}$."
+ },
+ {
+  "ma_cau": "T1080000004421",
+  "loai": "tu_luan",
+  "de": "Một hộp có $4$ tấm thẻ cùng loại được đánh số lần lượt: $2$; $3$; $4$; $5$. Chọn ngẫu nhiên một thẻ từ hộp, các kết quả thuận lợi cho biến cố “Số ghi trên thẻ chia hết cho $2$” là thẻ ghi số $2$ và thẻ ghi số $4$."
+ },
+ {
+  "ma_cau": "T1080000005255",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $10$ viên bi đỏ, $8$ viên bi vàng. Bốc ngẫu nhiên một viên bi từ trong hộp. Xác suất của biến cố “Bốc được một viên bi vàng” là:",
+  "lua_chon": [
+   "$\\dfrac{1}{8}$.",
+   "$\\dfrac{1}{18}$.",
+   "$\\dfrac{4}{9}$.",
+   "$\\dfrac{5}{9}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005259",
+  "loai": "tu_luan",
+  "de": "Trong một chiếc hộp có $12$ tấm thẻ giống nhau được đánh số $1;\\ 2;\\ 3;\\ \\ldots;\\ 12$. Bạn Bình rút ngẫu nhiên $1$ tấm thẻ từ trong hộp.\na) Có bao nhiêu kết quả có thể?\nb) Tính xác suất để bạn Bình rút được tấm thẻ ghi số nguyên tố."
+ },
+ {
+  "ma_cau": "T1080000003175",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa $52$ viên bi gồm: $12$ viên bi xanh, $18$ viên bi đỏ và $22$ viên bi vàng có kích thước và khối lượng như nhau. Lấy ngẫu nhiên $1$ viên bi từ hộp. Tính xác suất của các biến cố sau:\na) $A$: \"Viên bi lấy ra có màu đỏ\"\nb) $B$: \"Viên bi lấy ra có màu xanh hoặc vàng\"."
+ },
+ {
+  "ma_cau": "T1080000003126",
+  "loai": "trac_nghiem",
+  "de": "Hình vẽ mô tả một đĩa tròn bằng bìa cứng được chia làm mười hai phần bằng nhau và ghi các số $1$; $2$; $3$; …; $11$; $12$. Mũi tên được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa một lần. Số kết quả thuận lợi cho biến cố “Mũi tên chỉ vào hình quạt ghi số nguyên tố” là",
+  "lua_chon": [
+   "$5$.",
+   "$6$.",
+   "$7$.",
+   "$8$."
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003132",
+  "loai": "tu_luan",
+  "de": "Ban tổ chức của một giải đấu bóng đá quốc tế phân loại các câu lạc bộ bóng đá tham gia theo quốc gia. Kết quả được ghi lại trong bảng sau (mỗi dòng ghi quốc gia và tên các câu lạc bộ của quốc gia đó):\nAnh: Manchester United; Watford; Reading.\nPháp: Marseille; AS Monaco.\nTây Ban Nha: Valencia; Mallorca; Sevilla.\nMỹ: LA Galaxy; Inter Miami.\na) Chọn ngẫu nhiên một câu lạc bộ trong số các câu lạc bộ tham gia giải đấu. Tính xác suất của biến cố “Câu lạc bộ được chọn đến từ Tây Ban Nha”.\nb) Chọn ngẫu nhiên hai câu lạc bộ trong số các câu lạc bộ tham gia giải đấu để tạo thành một cặp đấu. Tính xác suất của biến cố “Hai câu lạc bộ được chọn đến từ hai quốc gia khác nhau”."
+ },
+ {
+  "ma_cau": "T1080000005356",
+  "loai": "tu_luan",
+  "de": "Một nhà máy sản xuất hàng tiêu dùng, kiểm tra chất lượng của $500$ sản phẩm. Kết quả được ghi trong bảng sau:\n$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Số lỗi} & 0 & 1 & 2 & 3 \\\\ \\hline \\text{Số sản phẩm} & 450 & 30 & 15 & 5 \\\\ \\hline\\end{array}$\nChọn ngẫu nhiên $1$ sản phẩm từ nhà máy. Hãy tính xác suất thực nghiệm của biến cố $A$: “Sản phẩm có nhiều hơn $2$ lỗi”."
+ },
+ {
+  "ma_cau": "T1080000003193",
+  "loai": "trac_nghiem",
+  "de": "Một túi đựng các viên kẹo giống hệt nhau, chỉ khác màu, trong đó có $6$ viên màu đen, $4$ viên màu đỏ, $8$ viên màu trắng, lấy ngẫu nhiên một viên kẹo trong túi. Xác suất của biến cố: \"lấy được viên kẹo màu đen\" là:",
+  "lua_chon": [
+   "$\\dfrac{2}{9}$",
+   "$\\dfrac{4}{9}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{1}{3}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003194",
+  "loai": "trac_nghiem",
+  "de": "Gieo một con xúc xắc cân đối và đồng chất. Xác suất của biến cố \"Gieo được mặt số hai chấm\" là:",
+  "lua_chon": [
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{2}{3}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003269",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $6$ quả bóng có cùng kích thước và chất liệu được đánh số là $0$; $2$; $5$; $6$; $7$; $9$. Lấy ngẫu nhiên một quả bóng trong hộp, số kết quả thuận lợi cho biến cố: \"Số được đánh trên quả bóng lấy ra chia hết cho $2$\" là:",
+  "lua_chon": [
+   "$3$",
+   "$2$",
+   "$1$",
+   "$0$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003276",
+  "loai": "tu_luan",
+  "de": "Trong lễ kỷ niệm $50$ năm Ngày giải phóng miền Nam, thống nhất đất nước (30/4/1975 – 30/4/2025), ban tổ chức đã lắp đặt $21$ màn hình LED phục vụ người dân theo dõi sự kiện. Trong $21$ màn hình đó có $5$ màn hình được đặt tại các vòng xoay lớn, $6$ màn hình được đặt tại khu vực trung tâm, các màn hình còn lại được bố trí rải rác gần khu vực dân cư. Trước giờ truyền hình trực tiếp Ban tổ chức muốn kiểm tra ngẫu nhiên một màn hình. Tính xác suất của biến cố $A$: \"Màn hình được chọn không thuộc khu trung tâm\"."
+ },
+ {
+  "ma_cau": "T1080000003237",
+  "loai": "trac_nghiem",
+  "de": "Gieo ngẫu nhiên một con xúc xắc $6$ mặt $30$ lần ta được kết quả sau\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Mặt} & \\text{1 chấm} & \\text{2 chấm} & \\text{3 chấm} & \\text{4 chấm} & \\text{5 chấm} & \\text{6 chấm} \\\\ \\hline \\text{Số lần} & 4 & 5 & 3 & 10 & 2 & 6 \\\\ \\hline\\end{array}$\nXác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc có số chấm là chẵn” bằng:",
+  "lua_chon": [
+   "$0{,}4$.",
+   "$0{,}3$.",
+   "$0{,}7$.",
+   "$0{,}5$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003243",
+  "loai": "tu_luan",
+  "de": "Một hộp có $1$ quả bóng màu xanh, $1$ quả bóng màu đỏ, $1$ quả bóng màu vàng; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Hùng lấy ngẫu nhiên $1$ quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Trong $40$ lần lấy bóng liên tiếp, quả bóng màu xanh xuất hiện $12$ lần, quả bóng màu đỏ xuất hiện $17$ lần.\na) Tính xác suất thực nghiệm của biến cố: “Quả bóng lấy ra là quả bóng màu vàng”.\nb) Khi số lần lấy ra ngẫu nhiên một quả bóng ngày càng lớn thì xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu vàng” ngày càng gần với số thực nào?"
+ },
+ {
+  "ma_cau": "T1080000003137",
+  "loai": "tu_luan",
+  "de": "Một hộp đựng $10$ chiếc thẻ giống hệt nhau, mỗi chiếc thẻ được đánh bởi một trong các số tự nhiên $1$; $2$; $3$; $\\ldots$; $10$. Hai thẻ khác nhau đánh số khác nhau. Tính xác suất của biến cố $A$ \"Chiếc thẻ lấy ra là số nhỏ hơn $5$\"."
+ },
+ {
+  "ma_cau": "T1080000003256",
+  "loai": "tu_luan",
+  "de": "Trong một hộp có $8$ chiếc thẻ giống hệt nhau, trên mỗi thẻ có ghi một trong các số: $1;\\ 2;\\ 3;\\ \\ldots;\\ 8$. Hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên $1$ chiếc thẻ trong hộp. Tính xác suất của biến cố \"Số ghi trên thẻ được rút ra không là số nguyên tố\"."
+ },
+ {
+  "ma_cau": "T1080000003178",
+  "loai": "trac_nghiem",
+  "de": "Bạn Tùng tung một đồng xu cân đối và đồng chất $45$ lần, có $24$ lần xuất hiện mặt ngửa. Xác suất thực nghiệm của biến cố “Mặt xuất hiện là mặt sấp” là",
+  "lua_chon": [
+   "$\\dfrac{24}{45}$.",
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{1}{15}$.",
+   "$\\dfrac{7}{15}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003179",
+  "loai": "trac_nghiem",
+  "de": "Một hộp có $6$ tấm thẻ cùng loại được đánh số lần lượt: $1$; $2$; $3$; $4$; $5$; $6$. Chọn ngẫu nhiên một thẻ từ hộp, xác suất của biến cố “Rút được tấm thẻ ghi số lớn hơn $4$” là",
+  "lua_chon": [
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{1}{2}$.",
+   "$1$.",
+   "$\\dfrac{1}{3}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003184",
+  "loai": "tu_luan",
+  "de": "Một hộp có $10$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $11;12;13;14;15;\\ldots;20$, hai thẻ khác nhau thì ghi số khác nhau.\na) Viết tất cả các kết quả có thể xảy ra khi rút ngẫu nhiên một thẻ trong hộp.\nb) Tính xác suất của mỗi biến cố sau:\n“Số xuất hiện trên thẻ được rút ra là số chia hết cho $4$”;\n“Số xuất hiện trên thẻ được rút ra là số nguyên tố”."
+ },
+ {
+  "ma_cau": "T1080000003142",
+  "loai": "tu_luan",
+  "de": "Một chiếc hộp kín chứa $50$ quả bóng có cùng kích thước và khối lượng, trong đó có $15$ quả bóng màu đỏ, $25$ quả bóng màu xanh, phần còn lại là quả bóng màu vàng. Lấy ngẫu nhiên một quả bóng từ trong hộp. Tính xác suất của các biến cố sau:\na) $A$: “Quả bóng lấy ra có màu xanh”.\nb) $B$: “Quả bóng lấy ra có màu vàng”."
+ },
+ {
+  "ma_cau": "T1080000003219",
+  "loai": "trac_nghiem",
+  "de": "Lớp 8C có 40 bạn, trong đó có 19 nữ. Cô giáo chủ nhiệm chọn ngẫu nhiên một bạn làm lớp trưởng. Xác suất cô chọn trúng một bạn nam là:",
+  "lua_chon": [
+   "$\\dfrac{19}{40}$",
+   "$\\dfrac{19}{59}$",
+   "$\\dfrac{21}{61}$",
+   "$\\dfrac{21}{40}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003223",
+  "loai": "tu_luan",
+  "de": "Cho một đĩa tròn được chia làm 8 phần bằng nhau và ghi các số tự nhiên từ 1 đến 8. Quay đĩa tròn 1 lần. Tính xác suất của biến cố $A$: \"Chiếc kim chỉ vào hình quạt ghi số chia cho 4 dư 1\".",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003261",
+  "loai": "tu_luan",
+  "de": "Một hộp có $25$ tấm thẻ cùng loại được đánh số lần lượt là $1;2;3;\\ldots;25$. Hai thẻ khác nhau ghi hai số khác nhau. Rút ngẫu nhiên một thẻ trong hộp.\na) Viết tập hợp $A$ gồm các kết quả có thể xảy ra đối với số xuất hiện trên thẻ.\nb) Tính xác suất của biến cố \"Số xuất hiện trên thẻ được rút ra là số có hai chữ số có tổng bằng $5$\"."
+ },
+ {
+  "ma_cau": "T1080000003292",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên hai con xúc xắc cân đối một lần. Tính xác suất để tổng số chấm xuất hiện trên hai con xúc xắc là số nguyên tố."
+ },
+ {
+  "ma_cau": "T1080000003934",
+  "loai": "trac_nghiem",
+  "de": "Hoàng chơi trò tung đồng xu trong $10$ lần và thu được kết quả cho trong bảng sau (kí hiệu $S$ là mặt sấp, $N$ là mặt ngửa):\n$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|}\\hline \\text{Lần thứ} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\\\ \\hline \\text{Kết quả} & S & N & S & S & N & S & N & S & N & N \\\\ \\hline\\end{array}$\nXác suất thực nghiệm của biến cố \"Hoàng tung đồng xu được mặt sấp\" là",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$.",
+   "$\\dfrac{2}{10}$.",
+   "$\\dfrac{1}{3}$.",
+   "$\\dfrac{2}{5}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003936",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần ngẫu nhiên, giả sử kim chỉ dừng lại khi quay vào $1$ trong các ô chứa số.\nTính xác suất của các biến cố sau:\na) \"Mũi tên chỉ vào hình quạt ghi số nhỏ hơn $3$\".\nb) \"Mũi tên chỉ vào hình quạt ghi số nguyên tố\".\nc) \"Mũi tên chỉ vào hình quạt ghi số là ước của $8$\".",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004072",
+  "loai": "trac_nghiem",
+  "de": "Một túi kín chứa $5$ viên bi có kích thước và khối lượng bằng nhau, trong hộp có chứa $2$ bi trắng và $3$ bi đen. Lấy ngẫu nhiên $1$ quả bi trong túi. Xác suất để lấy được $1$ bi trắng là",
+  "lua_chon": [
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{3}{2}$.",
+   "$\\dfrac{2}{5}$.",
+   "$\\dfrac{3}{5}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004073",
+  "loai": "trac_nghiem",
+  "de": "Một hộp kín đựng các thẻ màu cùng kích thước và khối lượng, trong đó $5$ thẻ màu xanh và $4$ thẻ màu đỏ và $3$ thẻ màu vàng. Chọn ngẫu nhiên $1$ thẻ trong túi. Xác suất để lấy được $1$ thẻ không phải là màu vàng là",
+  "lua_chon": [
+   "$\\dfrac{1}{4}$.",
+   "$\\dfrac{2}{3}$.",
+   "$\\dfrac{7}{12}$.",
+   "$\\dfrac{3}{4}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004074",
+  "loai": "trac_nghiem",
+  "de": "Trong hộp cầu đựng các quả cầu được đánh số đều là số có $3$ chữ số từ $100$ đến $999$. Chọn ngẫu nhiên một quả cầu trong hộp. Xác suất để lấy được một quả cầu có đúng ba chữ số giống nhau là",
+  "lua_chon": [
+   "$0{,}01$.",
+   "$0{,}02$.",
+   "$0{,}1$.",
+   "$0{,}2$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000004077",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên lớn hơn $9$ và nhỏ hơn $200$. Tính xác suất của mỗi biến cố sau:\n1) \"Số tự nhiên được viết ra là số chia hết cho $2$ và $5$\"\n2) \"Số tự nhiên được viết ra là bình phương của một số tự nhiên\"."
+ },
+ {
+  "ma_cau": "T1080000003946",
+  "loai": "tu_luan",
+  "de": "Trong mặt phẳng tọa độ $Oxy$, ở góc phần tư thứ nhất ta vẽ $2$ điểm phân biệt; cứ thế ở các góc phần tư thứ hai, thứ ba, thứ tư ta lần lượt lấy $3$, $4$, $5$ điểm phân biệt (các điểm không nằm trên các trục tọa độ). Trong các điểm đã vẽ ta lấy $2$ điểm bất kỳ. Tính xác suất để đoạn thẳng nối hai điểm đó cắt cả hai trục tọa độ."
+ },
+ {
+  "ma_cau": "T1080000002903",
+  "loai": "trac_nghiem",
+  "de": "Một túi đựng các quả cầu giống hệt nhau, chỉ khác màu, trong đó có $26$ quả màu đỏ, $62$ quả màu tím, $8$ quả màu vàng, $9$ quả màu trắng. Lấy ngẫu nhiên $1$ quả trong túi. Xác suất để lấy được quả màu tím là:",
+  "lua_chon": [
+   "$\\dfrac{62}{105}$",
+   "$\\dfrac{3}{35}$",
+   "$\\dfrac{26}{105}$",
+   "$\\dfrac{8}{105}$"
+  ],
+  "dap_an": "A",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** các quả cầu giống hệt nhau nên mọi kết quả đồng khả năng, xác suất bằng số kết quả thuận lợi chia cho tổng số kết quả.\n\n**Bước 1.** Tính tổng số quả cầu trong túi, đó là tổng số kết quả có thể xảy ra của phép thử.\n\n**Bước 2.** Xác định số quả cầu màu tím, đó là số kết quả thuận lợi cho biến cố.\n\n**Bước 3.** Lập tỉ số của số kết quả thuận lợi và tổng số kết quả rồi đối chiếu với các phương án.\n\n**Chú ý:** đừng nhầm số quả màu tím với số quả của các màu khác khi tính tử số.\n\n**Phần 2. Trình bày**\n\nTổng số quả cầu trong túi là $26+62+8+9=105$ (quả).\n\nVì các quả cầu giống hệt nhau nên $105$ kết quả đồng khả năng.\n\nCó $62$ kết quả thuận lợi cho biến cố \"lấy được quả màu tím\".\n\nXác suất cần tìm là $\\dfrac{62}{105}$.\n\nChọn A."
+ },
+ {
+  "ma_cau": "T1080000002905",
+  "loai": "trac_nghiem",
+  "de": "Nếu tung một đồng xu $20$ lần liên tiếp, có $11$ lần đồng xu xuất hiện mặt N thì xác suất của biến cố: “Mặt xuất hiện của đồng xu là mặt S” bằng:",
+  "lua_chon": [
+   "$\\dfrac{11}{20}$",
+   "$\\dfrac{9}{20}$",
+   "$\\dfrac{20}{9}$",
+   "$\\dfrac{20}{11}$"
+  ],
+  "dap_an": "B",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** xác suất thực nghiệm của một biến cố bằng số lần biến cố xảy ra chia cho tổng số lần thực hiện phép thử.\n\n**Bước 1.** Xác định tổng số lần thực hiện phép thử và số lần mặt N xuất hiện.\n\n**Bước 2.** Suy ra số lần xuất hiện mặt S vì mỗi lần tung chỉ có một trong hai mặt.\n\n**Bước 3.** Lập tỉ số số lần xuất hiện mặt S với tổng số lần tung rồi chọn phương án đúng.\n\n**Chú ý:** xác suất luôn không lớn hơn $1$, nên có thể loại ngay phương án có phân số lớn hơn $1$.\n\n**Phần 2. Trình bày**\n\nSố lần tung đồng xu là $20$, trong đó mặt N xuất hiện $11$ lần.\n\nSố lần mặt S xuất hiện là $20-11=9$ (lần).\n\nXác suất thực nghiệm của biến cố “Mặt xuất hiện của đồng xu là mặt S” là $\\dfrac{9}{20}$.\n\nChọn B."
+ },
+ {
+  "ma_cau": "T1080000002906",
+  "loai": "trac_nghiem",
+  "de": "Tung đồng xu một lần. Những kết quả có thể xảy ra đối với mặt xuất hiện của đồng xu là",
+  "lua_chon": [
+   "Mặt sấp.",
+   "Mặt ngửa.",
+   "Mặt sấp, mặt ngửa",
+   "Không có kết quả."
+  ],
+  "dap_an": "C",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tập các kết quả có thể xảy ra của một phép thử gồm mọi kết quả khác nhau mà phép thử đó có thể cho.\n\n**Bước 1.** Hình dung đồng xu rơi xuống thì mặt trên cùng chỉ có thể là mặt nào.\n\n**Bước 2.** Liệt kê đầy đủ các kết quả khác nhau, không bỏ sót kết quả nào.\n\n**Bước 3.** Chọn phương án nêu đầy đủ mọi kết quả, loại phương án chỉ nêu một kết quả.\n\n**Chú ý:** một phương án chỉ có một mặt là thiếu kết quả còn lại nên không đủ.\n\n**Phần 2. Trình bày**\n\nKhi tung đồng xu một lần, mặt xuất hiện chỉ có thể là mặt sấp hoặc mặt ngửa.\n\nVậy các kết quả có thể xảy ra là: mặt sấp, mặt ngửa.\n\nCác phương án A, B chỉ nêu một kết quả nên thiếu; phương án D sai vì luôn có kết quả.\n\nChọn C."
+ },
+ {
+  "ma_cau": "T1080000002909",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1;2;3;4;5;6;7;8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần. Tính xác suất của mỗi biến cố sau:\na) $A$: “Mũi tên chỉ vào hình quạt ghi số nhỏ hơn $3$”.\nb) $B$: “Mũi tên chỉ vào hình quạt ghi số nguyên tố”.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** tám hình quạt bằng nhau nên tám kết quả đồng khả năng, xác suất của biến cố bằng số kết quả thuận lợi chia cho $8$.\n\n**Bước 1.** Liệt kê các kết quả có thể xảy ra của phép thử và nêu lí do chúng đồng khả năng.\n\n**Bước 2.** Ý a: đếm các số ghi trên đĩa nhỏ hơn $3$, chú ý số $3$ không được tính.\n\n**Bước 3.** Ý b: tìm các số nguyên tố trong các số $1$ đến $8$, nhớ số $1$ không phải số nguyên tố.\n\n**Bước 4.** Với mỗi ý, lập tỉ số số kết quả thuận lợi với tổng số kết quả rồi rút gọn.\n\n**Chú ý:** số nguyên tố là số tự nhiên lớn hơn $1$ chỉ có hai ước là $1$ và chính nó.\n\n**Phần 2. Trình bày**\n\nMũi tên có thể chỉ vào một trong $8$ hình quạt ghi các số $1;2;3;4;5;6;7;8$.\n\nVì $8$ hình quạt bằng nhau nên $8$ kết quả này đồng khả năng.\n\na) Các kết quả thuận lợi cho biến cố $A$ là $1;2$, có $2$ kết quả.\n\nXác suất của biến cố $A$ là $P(A)=\\dfrac{2}{8}=\\dfrac{1}{4}",
+  "co_hinh": true
+ }
+]

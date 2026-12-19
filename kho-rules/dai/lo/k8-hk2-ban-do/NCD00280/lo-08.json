@@ -1,0 +1,175 @@
+[
+ {
+  "ma_cau": "T1080000002991",
+  "loai": "tu_luan",
+  "de": "Một nhân viên giao hàng đi giao một bưu kiện từ cửa hàng đến nhà khách dài $12$ km, gồm $2$ đoạn đường: $5$ km đầu đi xe đạp với vận tốc $x$ km/h và $7$ km sau đi xe máy với vận tốc gấp đôi vận tốc xe đạp.\na) Viết các phân thức theo $x$ biểu thị thời gian người giao hàng đi mỗi đoạn đường.\nb) Trong quá trình giao hàng, người giao hàng dừng tại bưu cục để kiểm tra đơn hàng trong $9$ phút, hãy tính tổng thời gian đi từ cửa hàng đến nhà khách (kể cả thời gian dừng) biết $x=10$ km/h.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Thời gian bằng quãng đường chia vận tốc nên biểu thị từng đoạn theo $x$; ý b thay $x$, cộng thời gian dừng và đổi về cùng đơn vị.\n\n**Bước 1.** Ý a: xác định vận tốc xe đạp là $x$ và vận tốc xe máy là $2x$ để lập thời gian mỗi đoạn.\n\n**Bước 2.** Ý b: thay $x=10$ vào hai phân thức rồi cộng hai thời gian bằng cách quy đồng.\n\n**Bước 3.** Ý b: đổi thời gian đi từ giờ sang phút để cộng được với thời gian dừng.\n\n**Bước 4.** Ý b: cộng thời gian dừng $9$ phút để có tổng thời gian cần tìm.\n\n**Phần 2. Trình bày**\n\na)\n\nVận tốc xe máy là $2x$ (km/h).\n\nThời gian đi $5$ km đầu bằng xe đạp là $\\dfrac{5}{x}$ (giờ).\n\nThời gian đi $7$ km sau bằng xe máy là $\\dfrac{7}{2x}$ (giờ).\n\nb)\n\nVới $x=10$ ta có:\n\nThời gian đi xe đạp là $\\dfrac{5}{10}=\\dfrac{1}{2}$ (giờ).\n\nThời gian đi xe máy là $\\dfrac{7}{2\\cdot10}=\\dfrac{7}{20}$ (giờ).\n\nThời gian di chuyển là $\\dfrac{1}{2}+\\dfrac"
+ },
+ {
+  "ma_cau": "T1080000002992",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{4yz-x^2}{yz+2x^2}$; $B=\\dfrac{4zx-y^2}{zx+2y^2}$; $C=\\dfrac{4xy-z^2}{xy+2z^2}$.\nChứng minh rằng nếu $x+y+z=0$ và $x$, $y$, $z$ đôi một khác nhau thì tích $A\\cdot B\\cdot C$ là một hằng số.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** Dùng $x+y+z=0$ để biến mỗi tử và mỗi mẫu thành tích hoặc bình phương của các hiệu hai biến, rồi nhân ba phân thức để các nhân tử triệt tiêu nhau.\n\n**Bước 1.** Thay $x^2=(y+z)^2$ vào tử của $A$ để đưa tử về dạng bình phương của một hiệu.\n\n**Bước 2.** Dùng $y+z=-x$ để biến đổi mẫu $yz+2x^2$ thành tích $(x-y)(x-z)$, rồi làm tương tự cho $B$ và $C$.\n\n**Bước 3.** Nhân ba phân thức, chú ý đổi dấu các hiệu như $y-x$ thành $-(x-y)$ để so sánh tử với mẫu.\n\n**Bước 4.** Rút gọn tử với mẫu và nêu rõ mẫu khác $0$ nhờ ba số đôi một khác nhau.\n\n**Phần 2. Trình bày**\n\nVì $x+y+z=0$ nên $y+z=-x$, $z+x=-y$, $x+y=-z$.\n\nXét $A$:\n\n$4yz-x^2=4yz-(y+z)^2=-(y-z)^2$.\n\n$yz+2x^2=x^2-x(y+z)+yz=(x-y)(x-z)$ (vì $-x(y+z)=x^2$).\n\nDo đó $A=\\dfrac{-(y-z)^2}{(x-y)(x-z)}$.\n\nTương tự:\n\n$B=\\dfrac{-(z-x)^2}{(y-z)(y-x)}$.\n\n$C=\\dfrac{-(x-y)^2}{(z-x)(z-y)}$.\n\nVì $x$, $y$, $z$ đôi một khác nhau "
+ },
+ {
+  "ma_cau": "T1080000004006",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+2}{x-2}-\\dfrac{x-2}{x+2}+\\dfrac{16}{x^2-4}$."
+ },
+ {
+  "ma_cau": "T1080000004007",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{4x+8}{(x-10)^2}:\\dfrac{(x+2)^2}{2x-20}$."
+ },
+ {
+  "ma_cau": "T1080000004008",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{-5}{x+1}$ và $B=\\dfrac{1+2x}{x+2}-\\dfrac{x^2+8}{x^2-4}+\\dfrac{x}{2-x}$ ($x\\ne-1$; $x\\ne\\pm2$).\n1) Tính giá trị của biểu thức $A$ khi $x=5$.\n2) Chứng minh: $B=\\dfrac{-5}{x-2}$.\n3) Biết $P=B:A$. Tìm giá trị nguyên nhỏ nhất của $x$ để $P$ nhận giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000004010",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $x\\ne0$, $y\\ne0$, $z\\ne0$ và $x+y+z=0$. Tính giá trị biểu thức $A=\\dfrac{1}{z^2+y^2-x^2}+\\dfrac{1}{y^2+x^2-z^2}+\\dfrac{1}{x^2+z^2-y^2}$."
+ },
+ {
+  "ma_cau": "T1080000004058",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{5}{x+3}$ và $B=\\dfrac{3}{x-3}-\\dfrac{6x}{9-x^2}+\\dfrac{x}{x+3}$ với $x\\ne\\pm3$.\na) Tính giá trị của $A$ tại $x=4$.\nb) Chứng minh rằng $B=\\dfrac{x+3}{x-3}$.\nc) Tìm các số nguyên $x$ sao cho biểu thức $Q=A\\cdot B$ có giá trị là số nguyên."
+ },
+ {
+  "ma_cau": "T1080000002937",
+  "loai": "tu_luan",
+  "de": "Cho $A=\\dfrac{2x^2}{x^2-4}+\\dfrac{2}{x-2}-\\dfrac{x}{x+2}$; $B=\\dfrac{4}{x+2}$ (với $x\\neq2$; $x\\neq-2$).\na) Tính giá trị của biểu thức $B$ tại $x=3$.\nb) Rút gọn biểu thức $A$.\nc) Cho $P=A\\cdot B$. Tìm các giá trị nguyên của $x$ để biểu thức $P$ có giá trị nguyên dương.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** phân tích $x^2-4$ thành tích để có mẫu chung $(x-2)(x+2)$; ở ý c nhân $A$ với $B$ được phân thức có tử là hằng số nên chỉ cần xét ước của hằng số đó.\n\n**Bước 1.** Ý a: kiểm tra $x=3$ thoả điều kiện rồi thay vào $B$ để tính.\n\n**Bước 2.** Ý b: phân tích mẫu $x^2-4$, quy đồng ba phân thức về mẫu chung, gộp tử số và rút gọn nhân tử chung.\n\n**Bước 3.** Ý c: nhân biểu thức $A$ đã rút gọn với $B$ để $P$ chỉ còn một phân thức đơn giản.\n\n**Bước 4.** Ý c: $P$ nguyên dương khi mẫu là số nguyên dương và là ước của tử, từ đó tìm $x$ rồi đối chiếu điều kiện đã cho.\n\n**Phần 2. Trình bày**\n\na) Với $x=3$ (thoả mãn điều kiện) ta có:\n\n$B=\\dfrac{4}{3+2}=\\dfrac{4}{5}$.\n\nVậy tại $x=3$ thì $B=\\dfrac{4}{5}$.\n\nb) Với $x\\neq2$, $x\\neq-2$ ta có $x^2-4=(x-2)(x+2)$.\n\n$A=\\dfrac{2x^2}{(x-2)(x+2)}+\\dfrac{2(x+2)}{(x-2)(x+2)}-\\dfrac{x(x-2)}{(x-2)(x+2)}$\n\n$=\\dfrac{2x^2+2(x+2)-x(x-2)}{("
+ },
+ {
+  "ma_cau": "T1080000002939",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $A=\\dfrac{1}{x^2-6x+5}$ (với $x\\neq1$; $x\\neq5$) và $B=\\dfrac{x+5}{2x}-\\dfrac{x-6}{5-x}-\\dfrac{2x^2-2x-50}{2x^2-10x}$ (với $x\\neq0$; $x\\neq5$).\na) Tính giá trị của $A$ khi $x^2-3x=0$.\nb) Rút gọn $B$.\nc) Tính $P=A\\cdot B$. Tìm $x$ để $\\dfrac{1}{P}$ đạt giá trị nhỏ nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** ý a có hai giá trị của $x$ nên phải tính $A$ ở cả hai; ý b đổi dấu mẫu $5-x$ để cùng mẫu chung $2x(x-5)$; ý c đưa $\\dfrac{1}{P}$ về dạng bình phương cộng hằng số.\n\n**Bước 1.** Ý a: giải $x^2-3x=0$ bằng cách đặt nhân tử chung, đối chiếu điều kiện của $A$ rồi thay từng giá trị vào $A$.\n\n**Bước 2.** Ý b: đổi $\\dfrac{x-6}{5-x}$ thành phân thức có mẫu $x-5$, phân tích mẫu $2x^2-10x$ để tìm mẫu chung của ba phân thức.\n\n**Bước 3.** Ý b: quy đồng, gộp tử số, nhận ra tử số là một bình phương rồi rút gọn cho nhân tử chung.\n\n**Bước 4.** Ý c: phân tích mẫu của $A$ thành tích rồi nhân với $B$ để $P$ chỉ còn một phân thức gọn.\n\n**Bước 5.** Ý c: viết $\\dfrac{1}{P}$ thành $a(x-b)^2+c$ để đánh giá giá trị nhỏ nhất, tìm $x$ làm dấu \"=\" xảy ra và kiểm tra điều kiện.\n\n**Phần 2. Trình bày**\n\na) Từ $x^2-3x=0$ ta có $x(x-3)=0$, suy ra $x=0$ hoặc $x=3$.\n\nCả hai giá trị đều t"
+ },
+ {
+  "ma_cau": "T1080000002993",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}$",
+  "dap_an": "7",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai phân thức có cùng mẫu thì cộng hai tử thức, giữ nguyên mẫu, rồi rút gọn nhân tử chung của tử và mẫu.\n\n**Bước 1.** Tìm điều kiện để mẫu thức khác $0$ trước khi biến đổi.\n\n**Bước 2.** Nhận ra hai phân thức đã cùng mẫu nên cộng hai tử thức và giữ nguyên mẫu thức.\n\n**Bước 3.** Đặt thừa số chung ở tử thức để xuất hiện nhân tử giống mẫu thức, rồi rút gọn.\n\n**Chú ý:** kết quả sau rút gọn chỉ đúng với các giá trị của $x$ thỏa mãn điều kiện ban đầu.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq-2$.\n\n$\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}$\n\n$=\\dfrac{7x+14}{x+2}$\n\n$=\\dfrac{7(x+2)}{x+2}$\n\n$=7$.\n\nVậy $\\dfrac{7x}{x+2}+\\dfrac{14}{x+2}=7$ với $x\\neq-2$."
+ },
+ {
+  "ma_cau": "T1080000002994",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{3x}{x^2-9}-\\dfrac{9}{x^2-9}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** trừ hai phân thức cùng mẫu thì trừ hai tử thức, giữ nguyên mẫu; sau đó phân tích tử và mẫu thành nhân tử để rút gọn.\n\n**Bước 1.** Tìm điều kiện để mẫu thức $x^2-9$ khác $0$.\n\n**Bước 2.** Trừ hai tử thức và giữ nguyên mẫu thức chung của hai phân thức.\n\n**Bước 3.** Đặt thừa số chung ở tử thức và phân tích mẫu thức thành nhân tử bằng hằng đẳng thức hiệu hai bình phương.\n\n**Bước 4.** Rút gọn nhân tử chung của tử thức và mẫu thức.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x^2-9\\neq0$, tức $x\\neq3$ và $x\\neq-3$.\n\n$\\dfrac{3x}{x^2-9}-\\dfrac{9}{x^2-9}$\n\n$=\\dfrac{3x-9}{x^2-9}$\n\n$=\\dfrac{3(x-3)}{(x-3)(x+3)}$\n\n$=\\dfrac{3}{x+3}$.\n\nVậy $\\dfrac{3x}{x^2-9}-\\dfrac{9}{x^2-9}=\\dfrac{3}{x+3}$ với $x\\neq\\pm3$."
+ },
+ {
+  "ma_cau": "T1080000002995",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{x^2-25}{2x+4}\\cdot\\dfrac{2}{x-5}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** nhân hai phân thức thì nhân tử với tử, mẫu với mẫu; nên phân tích các đa thức thành nhân tử trước để rút gọn.\n\n**Bước 1.** Tìm điều kiện để hai mẫu thức $2x+4$ và $x-5$ khác $0$.\n\n**Bước 2.** Phân tích $x^2-25$ bằng hằng đẳng thức hiệu hai bình phương và đặt thừa số chung ở $2x+4$.\n\n**Bước 3.** Viết phép nhân dưới dạng tích các nhân tử rồi gạch các nhân tử xuất hiện ở cả tử và mẫu.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq-2$ và $x\\neq5$.\n\n$\\dfrac{x^2-25}{2x+4}\\cdot\\dfrac{2}{x-5}$\n\n$=\\dfrac{(x-5)(x+5)}{2(x+2)}\\cdot\\dfrac{2}{x-5}$\n\n$=\\dfrac{x+5}{x+2}$.\n\nVậy $\\dfrac{x^2-25}{2x+4}\\cdot\\dfrac{2}{x-5}=\\dfrac{x+5}{x+2}$ với $x\\neq-2$, $x\\neq5$."
+ },
+ {
+  "ma_cau": "T1080000002996",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính sau: $\\dfrac{2x+10}{(x-6)^2}:\\dfrac{(x+5)^2}{x^2-36}$",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** chia cho một phân thức bằng nhân với phân thức nghịch đảo của nó; điều kiện phải đủ để cả mẫu và số chia đều khác $0$.\n\n**Bước 1.** Tìm điều kiện để các mẫu thức khác $0$ và để phân thức làm số chia khác $0$.\n\n**Bước 2.** Đổi phép chia thành phép nhân với phân thức nghịch đảo của số chia.\n\n**Bước 3.** Đặt thừa số chung ở $2x+10$ và phân tích $x^2-36$ thành nhân tử bằng hiệu hai bình phương.\n\n**Bước 4.** Gạch các nhân tử chung của tử và mẫu để có kết quả rút gọn.\n\n**Phần 2. Trình bày**\n\nĐiều kiện: $x\\neq6$, $x\\neq-6$ và $x\\neq-5$.\n\n$\\dfrac{2x+10}{(x-6)^2}:\\dfrac{(x+5)^2}{x^2-36}$\n\n$=\\dfrac{2(x+5)}{(x-6)^2}\\cdot\\dfrac{(x-6)(x+6)}{(x+5)^2}$\n\n$=\\dfrac{2(x+6)}{(x-6)(x+5)}$.\n\nVậy kết quả là $\\dfrac{2(x+6)}{(x-6)(x+5)}$ với $x\\neq6$, $x\\neq-6$, $x\\neq-5$."
+ },
+ {
+  "ma_cau": "T1080000002997",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức:\n$A=\\dfrac{x}{x+5}-\\dfrac{3}{x-5}+\\dfrac{40-2x}{x^2-25}$ và $B=\\dfrac{x-5}{x-2}$ với $x\\neq\\pm5$; $x\\neq2$.\na) Tính giá trị biểu thức $B$ khi $x=6$.\nb) Rút gọn $A$.\nc) Cho $P=A:B$. Tìm các giá trị nguyên của $x$ để biểu thức $P$ nhận giá trị nguyên lớn nhất.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** rút gọn $A$ bằng cách quy đồng; với $P$ thì viết $P$ thành một số nguyên cộng một phân thức có tử là hằng số rồi dùng ước của hằng số đó.\n\n**Bước 1.** Ý a: thay $x=6$ vào $B$ sau khi kiểm tra giá trị này thỏa mãn điều kiện của đề.\n\n**Bước 2.** Ý b: phân tích mẫu $x^2-25$ thành nhân tử, quy đồng ba phân thức về mẫu chung rồi cộng trừ các tử thức.\n\n**Bước 3.** Ý b: nhận ra tử thức sau khi thu gọn là bình phương của một hiệu rồi rút gọn nhân tử chung.\n\n**Bước 4.** Ý c: lập $P=A:B$ bằng cách nhân $A$ với phân thức nghịch đảo của $B$ rồi rút gọn.\n\n**Bước 5.** Ý c: tách $P$ thành số nguyên cộng phân thức có tử là hằng số, khi đó $P$ nguyên chỉ khi mẫu là ước của hằng số đó.\n\n**Bước 6.** Ý c: loại các giá trị không thỏa điều kiện của đề rồi tính $P$ ở các giá trị còn lại để chọn số nguyên lớn nhất.\n\n**Chú ý:** một giá trị của $x$ làm $P$ nguyên nhưng làm $B$"
+ },
+ {
+  "ma_cau": "T1080000002998",
+  "loai": "tu_luan",
+  "de": "Một xe ô tô di chuyển từ $A$ đến $B$ dài $x$ (km) với vận tốc $50$ km/h. Sau đó, ô tô từ $B$ quay trở về $A$ với vận tốc nhỏ hơn vận tốc lúc đi là $10$ km/h.\na) Viết phân thức biểu thị theo $x$ thời gian ô tô đi từ $A$ đến $B$ và thời gian ô tô đi từ $B$ về $A$.\nb) Viết phân thức biểu thị theo $x$ thời gian ô tô đi từ $A$ đến $B$ và quay trở về $A$. Biết quãng đường $AB$ dài $20$ km, hãy tính tổng thời gian cả đi lẫn về của người đó.",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** thời gian bằng quãng đường chia cho vận tốc; vận tốc lúc về bằng vận tốc lúc đi trừ $10$ km/h.\n\n**Bước 1.** Ý a: tính vận tốc lúc về bằng cách lấy vận tốc lúc đi trừ $10$ km/h.\n\n**Bước 2.** Ý a: viết thời gian lúc đi và lúc về theo công thức thời gian bằng quãng đường chia vận tốc.\n\n**Bước 3.** Ý b: cộng hai phân thức vừa lập để có biểu thức biểu thị tổng thời gian.\n\n**Bước 4.** Ý b: thay quãng đường đề cho vào biểu thức tổng rồi tính giá trị.\n\n**Chú ý:** quãng đường tính bằng km và vận tốc bằng km/h thì thời gian tính bằng giờ.\n\n**Phần 2. Trình bày**\n\na) Vận tốc lúc về là $50-10=40$ (km/h).\n\nThời gian ô tô đi từ $A$ đến $B$ là $\\dfrac{x}{50}$ (giờ).\n\nThời gian ô tô đi từ $B$ về $A$ là $\\dfrac{x}{40}$ (giờ).\n\nb) Thời gian ô tô đi từ $A$ đến $B$ và quay trở về $A$ là $\\dfrac{x}{50}+\\dfrac{x}{40}$ (giờ).\n\nVới $AB=20$ km, tức $x=20$, tổng thời gian là:\n\n"
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-1",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $M = \\dfrac{x+1}{x+2}$ và $N = \\dfrac{x}{x+2} + \\dfrac{3}{x-2} + \\dfrac{3x-2}{x^2-4}$ với $x \\ne \\pm 2$.\na) Tính giá trị của biểu thức $M$ tại $x = 1$.\nb) Chứng minh rằng $N = \\dfrac{x+2}{x-2}$.\nc) Cho $A = M.N$, tìm x để $A = \\dfrac{3}{2}$."
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-7",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-3}{x+5}$ và $B=\\dfrac{2x}{x-3}+\\dfrac{x}{x+3}-\\dfrac{3x^2-9}{x^2-9}$, ĐKXĐ: $x\\ne -5,\\ x\\ne \\pm 3$.\na) Tính giá trị của biểu thức $A$ tại $x=5$.\nb) Rút gọn biểu thức $B$.\nc) Tìm $x$ nguyên để biểu thức $P=A.B$ có giá trị nguyên."
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-8",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $A=\\dfrac{x}{x-1}-\\dfrac{3}{x+1}+\\dfrac{x-3}{x^2-1}$ và $B=\\dfrac{x-1}{x+1}$ với $(x\\ne \\pm 1)$\na) Tính giá trị biểu thức $B$ khi $x=-3$.\nb) Chứng minh $A=\\dfrac{x}{x+1}$.\nc) Tìm số nguyên $x$ để $C=A:B$ đạt giá trị lớn nhất."
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-7",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{6}{x+2};\\ B=\\dfrac{x}{x^2-4}+\\dfrac{2}{2-x}+\\dfrac{1}{x+2}\\ (x\\ne \\pm 2)$\na) Tính giá trị của $A$ khi $x=1$.\nb) Rút gọn biểu thức $P=B:A$.\nc) Tìm các số nguyên $x$ để biểu thức $P$ cũng nhận giá trị nguyên."
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-1",
+  "loai": "trac_nghiem",
+  "de": "Kết quả rút gọn của phân thức $\\dfrac{-5x}{5-5x}$ là",
+  "lua_chon": [
+   "$\\dfrac{1}{5}$.",
+   "$\\dfrac{-x}{x-1}$.",
+   "$\\dfrac{x}{1-x}$.",
+   "$\\dfrac{x}{x-1}$."
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-2",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x-4}{x-2024}$ là",
+  "lua_chon": [
+   "$x = 4$.",
+   "$x \\ne 4$.",
+   "$x \\ne 2024$.",
+   "$x \\ne -2024$."
+  ]
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De2-1",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x^2+x}{x^2-2x+1}$ và $B=\\dfrac{x+1}{x}+\\dfrac{1}{x-1}+\\dfrac{2-x^2}{x^2-x}$ với $x\\ne 0;\\ x\\ne 1$\n1) Tính giá trị của biểu thức A tại $x=-2$.\n2) Chứng minh biểu thức $B=\\dfrac{x+1}{x(x-1)}$\n3) Cho $P=A:B$ với $x\\ne 0;\\ x\\ne \\pm 1$, tìm $x$ là số nguyên dương để biểu thức P nhận giá trị nguyên."
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De3-1",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $M=\\dfrac{x}{x+3}$ và $N=\\dfrac{2}{x+2}-\\dfrac{2x^2+8}{x^2-4}+\\dfrac{2x}{x-2}$ với $x\\ne -3;x\\ne \\pm 2$\n1) Tính giá trị biểu thức M khi $x=-1$\n2) Chứng minh $N=\\dfrac{6}{x+2}$\n3) Tìm giá trị của x để $2.M.N=1$"
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De4-1",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{2x+1}{2x-1}$ và $B=\\dfrac{2x-1}{2x+1}+\\dfrac{x}{1-2x}+\\dfrac{4x-2}{4x^2-1}$ với $x\\ne \\dfrac{1}{2};x\\ne -\\dfrac{1}{2}$\n1) Tính giá trị biểu thức $A$ tại $x=\\dfrac{3}{2}$\n2) Rút gọn biểu thức $B$\n3) Cho $P=A:B$. Tìm giá trị của $x$ để $|P|=4$"
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-9",
+  "loai": "tu_luan",
+  "de": "Cho $abc = 2026$. Tính giá trị của biểu thức $A = \\dfrac{2026a}{ab+2026a+2026} + \\dfrac{b}{bc+b+2026} + \\dfrac{c}{ac+c+1}$"
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-1",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{6}{x+2}$ và $B=\\dfrac{x}{x-2}-\\dfrac{10-x}{4-x^2}+\\dfrac{3}{x+2}$ với $x\\ne 2,\\ x\\ne -2$.\na) Tính giá trị của $A$ tại $x=-6$\nb) Chứng minh rằng $B=\\dfrac{x+2}{x-2}$.\nc) Tìm các số nguyên $x$ sao cho biểu thức $Q=A.B$ có giá trị là số nguyên."
+ },
+ {
+  "ma_cau": "X-TM13008-1",
+  "loai": "tu_luan",
+  "de": "Bạn Hải đi xe đạp từ nhà đến trường với vận tốc trung bình là $x$ (km/h). Khi về vẫn trên con đường đó bạn đi với vận tốc trung bình lớn hơn vận tốc lúc đi là $3$ (km/h). Biết quãng đường từ nhà đến trường dài $4$ km.\na) Hãy viết biểu thức theo $x$ biểu thị: thời gian bạn Hải đi từ nhà đến trường; thời gian bạn Hải đi từ trường về nhà; tổng thời gian khi bạn Hải đi từ nhà đến trường và từ trường về nhà.\nb) Bạn Hải đi từ nhà đến trường và từ trường về nhà hết tổng cộng bao nhiêu phút nếu vận tốc trung bình lúc đi từ nhà đến trường của Hải là $12$ (km/h)?"
+ },
+ {
+  "ma_cau": "X-TM12854-1",
+  "loai": "tu_luan",
+  "de": "Một ô tô và một xe máy cùng khởi hành từ địa điểm A và đi đến địa điểm B. Xe máy đi với vận tốc là $x$ (km/h), ô tô đi với vận tốc lớn hơn vận tốc của xe máy là $20$ km/h. Biết quãng đường AB dài $80$ km. (Giả định rằng vận tốc mỗi xe là không đổi trên toàn bộ quãng đường AB).\na) Viết phân thức đại số biểu thị thời gian đi hết quãng đường AB của ô tô và xe máy.\nb) Viết biểu thức đại số biểu thị hiệu thời gian đi hết quãng đường AB của ô tô và xe máy.\nc) Biết rằng thời gian xe máy đi hết quãng đường AB là $2$ giờ. Hỏi ô tô đến B sớm hơn xe máy bao nhiêu phút?"
+ },
+ {
+  "ma_cau": "X-TM12818-1",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy từ A đến B với vận tốc $35$ km/h. Sau đó quay trở về A với vận tốc lớn hơn vận tốc lúc đi là $5$ km/h. Biết quãng đường AB dài $x$ (km).\na) Viết phân thức biểu thị theo $x$ thời gian xe máy đi từ B về A.\nb) Viết phân thức biểu thị theo $x$ tổng thời gian người đó đi từ A đến B và quay trở về A."
+ },
+ {
+  "ma_cau": "X-TM12816-1",
+  "loai": "tu_luan",
+  "de": "Một người đi từ A đến B cách nhau $20$ km với vận tốc $x$ km/h. Khi từ B về A đường vắng hơn nên người đó đi với vận tốc lớn hơn vận tốc lúc đi là $5$ km/h.\na) Viết các phân thức theo $x$ biểu thị thời gian lúc đi, thời gian lúc về.\nb) Tính tổng thời gian người đó di chuyển cả đi và về, biết vận tốc khi đi là $25$ km/h."
+ }
+]

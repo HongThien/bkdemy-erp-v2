@@ -1,0 +1,182 @@
+[
+ {
+  "ma_cau": "T1080000002991",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ },
+ {
+  "ma_cau": "T1080000002992",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chứng minh đẳng thức có điều kiện — x+y+z=0 chứng minh tích ba phân thức là hằng số"
+ },
+ {
+  "ma_cau": "T1080000004006",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004007",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Có chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004008",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000004010",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Điều kiện giữa các biến, quy đồng mẫu"
+ },
+ {
+  "ma_cau": "T1080000004058",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002937",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002939",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002993",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000002994",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000002995",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000002996",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Có chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000002997",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "T1080000002998",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ },
+ {
+  "ma_cau": "X-CK26-DaTon-De02-1",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De2-7",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De3-8",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "X-GK25-AiMo-De4-7",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-1",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn một phân thức"
+ },
+ {
+  "ma_cau": "X-GK26-MaiDich-De2-2",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi điều kiện xác định"
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De2-1",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De3-1",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De4-1",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-9",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "Điều kiện giữa các biến, quy đồng mẫu"
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-1",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Bài có ý rút gọn/chứng minh biểu thức"
+ },
+ {
+  "ma_cau": "X-TM13008-1",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ },
+ {
+  "ma_cau": "X-TM12854-1",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ },
+ {
+  "ma_cau": "X-TM12818-1",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ },
+ {
+  "ma_cau": "X-TM12816-1",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết phân thức theo x, bài thực tế"
+ }
+]

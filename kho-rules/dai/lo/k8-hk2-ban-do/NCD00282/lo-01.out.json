@@ -1,0 +1,434 @@
+[
+ {
+  "ma_cau": "T1080000004478",
+  "dang_bai_id": "NDB03892",
+  "chac": "vua",
+  "ly_do": "(e) đề hai chữ số nhỏ hơn 200 mơ hồ, ý a đếm kết quả",
+  "dang_bai_id_2": "NDB03891",
+  "ly_do_2": "ý a hỏi đếm kết quả"
+ },
+ {
+  "ma_cau": "T1080000003802",
+  "dang_bai_id": "NDB03890",
+  "chac": "cao",
+  "ly_do": "chọn một chữ cái, liệt kê kết quả có thể"
+ },
+ {
+  "ma_cau": "T1080000003803",
+  "dang_bai_id": "NDB03891",
+  "chac": "cao",
+  "ly_do": "hỏi cả kết quả có thể và thuận lợi, không hỏi xác suất"
+ },
+ {
+  "ma_cau": "T1080000003804",
+  "dang_bai_id": "NDB03891",
+  "chac": "cao",
+  "ly_do": "đếm kết quả xảy ra và liệt kê thuận lợi"
+ },
+ {
+  "ma_cau": "T1080000003805",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "đĩa 12 hình quạt đánh số, kim chỉ"
+ },
+ {
+  "ma_cau": "T1080000003806",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo một xúc xắc, hỏi xác suất"
+ },
+ {
+  "ma_cau": "T1080000003551",
+  "dang_bai_id": "NDB03902",
+  "chac": "vua",
+  "ly_do": "(f) kết quả từng khoảng cho dạng liệt kê gần bảng, C#3 bằng lời hay bảng chưa rõ",
+  "dang_bai_id_2": "NDB03899",
+  "ly_do_2": "số lần cho bằng lời"
+ },
+ {
+  "ma_cau": "T1080000003477",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "ý a thực nghiệm, ý b dự đoán số lần ⇒ ước lượng"
+ },
+ {
+  "ma_cau": "T1080000003552",
+  "dang_bai_id": "NDB03899",
+  "chac": "vua",
+  "ly_do": "số lần từng mặt cho dạng liệt kê gần bảng, C#3",
+  "dang_bai_id_2": "NDB03902",
+  "ly_do_2": "có thể coi là bảng tần số"
+ },
+ {
+  "ma_cau": "T1080000003479",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một quả cầu theo màu, cộng nhóm"
+ },
+ {
+  "ma_cau": "T1080000003480",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một học sinh theo loại nam nữ lớp"
+ },
+ {
+  "ma_cau": "T1080000003481",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "chọn số có hai chữ số, điều kiện trên số"
+ },
+ {
+  "ma_cau": "T1080000003482",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo đồng thời hai xúc xắc, tổng số chấm"
+ },
+ {
+  "ma_cau": "T1080000003553",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "ý b ước tính số học sinh theo tỉ lệ khảo sát (C#4)"
+ },
+ {
+  "ma_cau": "T1080000003554",
+  "dang_bai_id": "NDB03902",
+  "chac": "vua",
+  "ly_do": "ý a b xác suất từ bảng, ý c dự đoán số ngày (C#4 nghiêng 03901)",
+  "dang_bai_id_2": "NDB03901",
+  "ly_do_2": "ý c dự đoán số ngày"
+ },
+ {
+  "ma_cau": "T1080000003555",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "rút một thẻ, điều kiện trên số"
+ },
+ {
+  "ma_cau": "T1080000003559",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "đĩa 8 phần ghi số, kim chỉ"
+ },
+ {
+  "ma_cau": "T1080000003503",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "chọn thẻ đánh số, số chính phương"
+ },
+ {
+  "ma_cau": "T1080000003508",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số, số nguyên tố"
+ },
+ {
+  "ma_cau": "T1080000003513",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo một xúc xắc, số chấm bé hơn 3"
+ },
+ {
+  "ma_cau": "T1080000003566",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 52, hỏi xác suất theo tính chất của số"
+ },
+ {
+  "ma_cau": "T1080000003569",
+  "dang_bai_id": "NDB03892",
+  "chac": "vua",
+  "ly_do": "bi đánh số nhưng ý A C theo màu, trộn hai dạng",
+  "dang_bai_id_2": "NDB03895",
+  "ly_do_2": "ý A và C điều kiện theo màu"
+ },
+ {
+  "ma_cau": "T1080000003421",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "bút chia theo màu, cộng nhóm"
+ },
+ {
+  "ma_cau": "T1080000003422",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "bảng khối lượng, ý b dự đoán kilôgam (C#4)"
+ },
+ {
+  "ma_cau": "T1080000003423",
+  "dang_bai_id": "NDB03894",
+  "chac": "cao",
+  "ly_do": "đĩa 8 phần ghi số, kim chỉ"
+ },
+ {
+  "ma_cau": "T1080000003484",
+  "dang_bai_id": "NDB03902",
+  "chac": "vua",
+  "ly_do": "ý a b xác suất từ bảng, ý c dự đoán số ngày (C#4 nghiêng 03901)",
+  "dang_bai_id_2": "NDB03901",
+  "ly_do_2": "ý c dự đoán số ngày"
+ },
+ {
+  "ma_cau": "T1080000003309",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "hộp bi chia theo màu, một viên"
+ },
+ {
+  "ma_cau": "T1080000003310",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "chọn một số trong tập số cho sẵn, chia hết cho 6"
+ },
+ {
+  "ma_cau": "T1080000004432",
+  "dang_bai_id": "NDB03895",
+  "chac": "vua",
+  "ly_do": "so sánh khả năng theo màu, không tính xác suất cụ thể"
+ },
+ {
+  "ma_cau": "T1080000004433",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004434",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004435",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004436",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004437",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "ĐÚNG/SAI: chỉ gán chủ đề"
+ },
+ {
+  "ma_cau": "T1080000004446",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "rút thẻ đánh số 1 đến 20, tính chất của số"
+ },
+ {
+  "ma_cau": "T1080000004447",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số, chia hết cho cả 2 và 5"
+ },
+ {
+  "ma_cau": "T1080000004448",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một cây trong nhóm chia theo loại"
+ },
+ {
+  "ma_cau": "T1080000003628",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một con dê theo màu"
+ },
+ {
+  "ma_cau": "T1080000003629",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một học sinh theo ngôn ngữ học"
+ },
+ {
+  "ma_cau": "T1080000003630",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một cầu thủ theo vị trí"
+ },
+ {
+  "ma_cau": "T1080000003631",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "số vụ theo loại phương tiện cho bằng lời, thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003632",
+  "dang_bai_id": "NDB03900",
+  "chac": "cao",
+  "ly_do": "xác suất thực nghiệm rồi mối liên hệ khi số lần tăng"
+ },
+ {
+  "ma_cau": "T1080000003633",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "chọn số có hai chữ số, điều kiện trên số"
+ },
+ {
+  "ma_cau": "T1080000003812",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "bóng ghi số 1 đến 20, tính chất của số"
+ },
+ {
+  "ma_cau": "T1080000003813",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "ý a thực nghiệm, ý b dự đoán số viên trúng"
+ },
+ {
+  "ma_cau": "T1080000003814",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một học sinh theo nam nữ lớp"
+ },
+ {
+  "ma_cau": "T1080000003835",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "bi chia theo màu, một viên"
+ },
+ {
+  "ma_cau": "T1080000003836",
+  "dang_bai_id": "NDB03895",
+  "chac": "vua",
+  "ly_do": "tỉ lệ % cho sẵn, không có số đếm vật"
+ },
+ {
+  "ma_cau": "T1080000003845",
+  "dang_bai_id": "NDB03896",
+  "chac": "cao",
+  "ly_do": "chọn hai bông hoa, ít nhất một đỏ"
+ },
+ {
+  "ma_cau": "T1080000003849",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "bi chia theo màu, một viên"
+ },
+ {
+  "ma_cau": "T1080000003701",
+  "dang_bai_id": "NDB03890",
+  "chac": "cao",
+  "ly_do": "chỉ hỏi số kết quả có thể của xúc xắc"
+ },
+ {
+  "ma_cau": "T1080000003702",
+  "dang_bai_id": "NDB03895",
+  "chac": "vua",
+  "ly_do": "tỉ lệ % cho sẵn, không có số đếm vật"
+ },
+ {
+  "ma_cau": "T1080000003703",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một câu hỏi theo môn"
+ },
+ {
+  "ma_cau": "T1080000003704",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "dãy kết quả ghi bằng lời, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003705",
+  "dang_bai_id": "NDB03891",
+  "chac": "cao",
+  "ly_do": "hỏi tập kết quả có thể và kết quả thuận lợi"
+ },
+ {
+  "ma_cau": "T1080000003706",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "chọn một học sinh theo học lực"
+ },
+ {
+  "ma_cau": "T1080000003707",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "phấn chia theo màu, một viên"
+ },
+ {
+  "ma_cau": "T1080000003708",
+  "dang_bai_id": "NDB03902",
+  "chac": "cao",
+  "ly_do": "bảng số ngày theo số học sinh đi muộn, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003709",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "dự đoán số hạt trong 450 hạt"
+ },
+ {
+  "ma_cau": "T1080000003916",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 11 đến 22, nêu kết quả thuận lợi và xác suất"
+ },
+ {
+  "ma_cau": "T1080000003917",
+  "dang_bai_id": "NDB03891",
+  "chac": "cao",
+  "ly_do": "chỉ hỏi kết quả thuận lợi, không hỏi xác suất"
+ },
+ {
+  "ma_cau": "T1080000003918",
+  "dang_bai_id": "NDB03893",
+  "chac": "cao",
+  "ly_do": "gieo một xúc xắc, hỏi xác suất"
+ },
+ {
+  "ma_cau": "T1080000003919",
+  "dang_bai_id": "NDB03895",
+  "chac": "cao",
+  "ly_do": "bi chia theo màu, một viên"
+ },
+ {
+  "ma_cau": "T1080000003920",
+  "dang_bai_id": "NDB03895",
+  "chac": "vua",
+  "ly_do": "tỉ lệ nữ đổi ra xác suất, thêm ý nhận xét"
+ },
+ {
+  "ma_cau": "T1080000003921",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "ước lượng số hạt nảy mầm từ xác suất cho sẵn"
+ },
+ {
+  "ma_cau": "T1080000003922",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "dự đoán số quạt không lỗi từ mẫu"
+ },
+ {
+  "ma_cau": "T1080000003923",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "ước lượng số chuyến từ xác suất cho sẵn"
+ },
+ {
+  "ma_cau": "T1080000003924",
+  "dang_bai_id": "NDB03901",
+  "chac": "cao",
+  "ly_do": "ước lượng số trứng từ xác suất cho sẵn"
+ },
+ {
+  "ma_cau": "T1080000003925",
+  "dang_bai_id": "NDB03899",
+  "chac": "cao",
+  "ly_do": "số lần xuất hiện mặt sấp bằng lời, xác suất thực nghiệm"
+ },
+ {
+  "ma_cau": "T1080000003345",
+  "dang_bai_id": "NDB03892",
+  "chac": "cao",
+  "ly_do": "thẻ đánh số 1 đến 20, tính chất của số"
+ }
+]

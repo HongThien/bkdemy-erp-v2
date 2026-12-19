@@ -1,0 +1,12 @@
+[
+ {
+  "ma_cau": "X-GK26-NghiaTan-De3-4",
+  "loai": "tu_luan",
+  "de": "Tìm $x, y$ biết rằng $x^2+y^2+\\dfrac{1}{x^2}+\\dfrac{1}{y^2}=4$."
+ },
+ {
+  "ma_cau": "X-GK26-NghiaTan-De4-4",
+  "loai": "tu_luan",
+  "de": "Một hàng ăn dự định mỗi ngày sẽ bán 50 suất ăn với giá 80 nghìn/suất. Tuy nhiên do giá thuê mặt bằng tăng nên người chủ muốn tăng giá bán. Người chủ cửa hàng thử nghiệm mỗi ngày sẽ tăng giá một mức khác nhau là bội số của 10 nghìn. Sau một thời gian chủ cửa hàng quan sát được rằng cứ mỗi 10 nghìn tăng lên đi thì lượng khách ngày hôm đó sẽ giảm đi thêm 5 khách. Hỏi cửa hàng nên tăng giá thêm bao nhiêu tiền để thu được lợi nhuận tối đa và lợi nhuận tối đa bằng bao nhiêu?"
+ }
+]

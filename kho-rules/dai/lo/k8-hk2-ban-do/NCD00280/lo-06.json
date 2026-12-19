@@ -1,0 +1,460 @@
+[
+ {
+  "ma_cau": "T1080000004284",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức sau: $\\dfrac{10xy^2(x+y)}{15xy(x+y)^3}$"
+ },
+ {
+  "ma_cau": "T1080000004285",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức sau: $\\dfrac{x^2+2x+1}{5x^3+5x^2}$"
+ },
+ {
+  "ma_cau": "T1080000004286",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức sau: $\\dfrac{x^2-6x+9}{4x^2-12x}$"
+ },
+ {
+  "ma_cau": "T1080000004287",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức sau: $\\dfrac{x^2+5x+6}{x^2+4x+4}$"
+ },
+ {
+  "ma_cau": "T1080000004288",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức sau: $\\dfrac{3x^2+5x-2}{x^2-3x-10}$"
+ },
+ {
+  "ma_cau": "T1080000004289",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{2}{x^2y}$ và $\\dfrac{3}{xy^2}$"
+ },
+ {
+  "ma_cau": "T1080000004290",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{2}{3x^3y^2}$ và $\\dfrac{3}{4x^2y}$"
+ },
+ {
+  "ma_cau": "T1080000004291",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{3}{2x+4}$ và $\\dfrac{x+1}{x^2-4}$"
+ },
+ {
+  "ma_cau": "T1080000004292",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{5}{2x+6}$ và $\\dfrac{3}{x^2-9}$"
+ },
+ {
+  "ma_cau": "T1080000004293",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{1}{x+2}$ và $\\dfrac{8}{2x-x^2}$"
+ },
+ {
+  "ma_cau": "T1080000004294",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{1}{x^3-8}$ và $\\dfrac{3}{4-2x}$"
+ },
+ {
+  "ma_cau": "T1080000004295",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{x}{x^2-1}$ và $\\dfrac{1}{x^2+2x+1}$"
+ },
+ {
+  "ma_cau": "T1080000004296",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{1}{x+2}$; $\\dfrac{x+1}{x^2-4}$; $\\dfrac{5}{2-x}$"
+ },
+ {
+  "ma_cau": "T1080000004297",
+  "loai": "tu_luan",
+  "de": "Quy đồng mẫu các phân thức sau: $\\dfrac{1}{x+3}$; $\\dfrac{2x}{x^2+x-6}$; $\\dfrac{x}{x-2}$"
+ },
+ {
+  "ma_cau": "T1080000004311",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $(\\dfrac{1}{x+4}+\\dfrac{8}{x^2-16}):\\dfrac{x+1}{x-4}$"
+ },
+ {
+  "ma_cau": "T1080000004312",
+  "loai": "tra_loi_ngan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{x}{x-3}-\\dfrac{x^2+3x}{2x+3}\\cdot(\\dfrac{x+3}{x^2-3x}-\\dfrac{x}{x^2-9})$"
+ },
+ {
+  "ma_cau": "T1080000004313",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $\\dfrac{x^2-6}{x-3}+\\dfrac{x^2+3x}{2x+3}\\cdot(\\dfrac{x}{x^2-9}-\\dfrac{x+3}{x^2-3x})$"
+ },
+ {
+  "ma_cau": "T1080000004314",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức sau: $(\\dfrac{1+2x}{x+2}-\\dfrac{x}{x-2}+\\dfrac{x^2+8}{4-x^2}):\\dfrac{-5}{x+1}$"
+ },
+ {
+  "ma_cau": "T1080000004315",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+1}{2x-3}$ với $x\\ne\\dfrac{3}{2}$.\na) Tính giá trị biểu thức $A$ với $x=1$.\nb) Tìm $x$ để $A=\\dfrac{4}{3}$."
+ },
+ {
+  "ma_cau": "T1080000004316",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $B=\\dfrac{3x-2}{x-1}$ với $x\\ne1$.\na) Tính giá trị biểu thức $B$ với $x=2$.\nb) Tìm $x$ để $|B|=2$.\nc) Tìm $x$ để $B=x+2$.\nd) Tìm số nguyên $x$ để biểu thức $B$ nhận giá trị nguyên.\ne) Tìm các số thực $x>2$ để biểu thức $B$ nhận giá trị là số nguyên tố.\nf) Tìm $x$ là số tự nhiên khác $0$ để $B$ đạt giá trị lớn nhất."
+ },
+ {
+  "ma_cau": "T1080000004317",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $C=\\dfrac{5}{x^2+1}$.\na) Tính giá trị biểu thức $C$ tại $x=3$.\nb) Tìm $x$ để $C=\\dfrac{1}{2}$.\nc) Cho biểu thức $D=\\dfrac{5}{x+3}$ với $x\\ne-3$. Tìm $x$ để $C=D$.\nd) Tìm giá trị lớn nhất của biểu thức $C$.\ne) Tìm số nguyên $x$ để biểu thức $C$ nhận giá trị là số nguyên.\nf) Tìm tất cả các giá trị $x$ để biểu thức $C$ nhận giá trị là số nguyên."
+ },
+ {
+  "ma_cau": "T1080000004318",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{1}{x-1}+\\dfrac{2x}{1-x^2}-\\dfrac{1}{x+1}$ với $x\\ne\\pm1$.\na) Rút gọn biểu thức $A$.\nb) Tính giá trị biểu thức $A$ khi $x=2$.\nc) Tìm $x$ để $A=1$.\nd) Tìm các số nguyên $x$ để biểu thức $A$ nhận giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000004319",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{2x}{x+3}+\\dfrac{x+1}{x-3}+\\dfrac{3-11x}{9-x^2}$ và $B=\\dfrac{x-3}{x+1}$ với $x\\ne\\pm3$; $x\\ne-1$.\na) Tính giá trị biểu thức $B$ khi $x=4$.\nb) Rút gọn biểu thức $A$.\nc) Với $P=A\\cdot B$. Tìm $x$ để $P=\\dfrac{9}{2}$."
+ },
+ {
+  "ma_cau": "T1080000004320",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-2}{x^2+1}$ và $B=\\dfrac{3}{x-2}+\\dfrac{6-5x}{4-x^2}+\\dfrac{2x}{x+2}$ với $x\\ne\\pm2$.\na) Tính giá trị biểu thức $A$ khi $x=\\dfrac{1}{2}$.\nb) Chứng minh $B=\\dfrac{2x}{x-2}$.\nc) Đặt $P=A\\cdot B$. Tìm $x$ để $P=1$.\nd) Tìm các số nguyên $x$ để biểu thức $\\dfrac{2}{P}$ nhận giá trị nguyên.\ne) Tìm giá trị nhỏ nhất của biểu thức $\\dfrac{1}{P}$ khi $x>0$."
+ },
+ {
+  "ma_cau": "T1080000004321",
+  "loai": "tu_luan",
+  "de": "Một xí nghiệp theo kế hoạch phải may $5000$ bộ quần áo trong $x$ ngày ($x>0$). Nhờ cải tiến kĩ thuật nên xí nghiệp đã hoàn thành kế hoạch sớm hơn dự định $1$ ngày và còn may thêm được $400$ bộ quần áo. Hãy viết các phân thức đại số theo biến $x$ biểu thị:\na) Số bộ quần áo mỗi ngày xí nghiệp may theo kế hoạch.\nb) Số bộ quần áo mỗi ngày xí nghiệp may thực tế.\nc) Nếu theo kế hoạch, xí nghiệp phải may trong $10$ ngày thì nhờ cải tiến kĩ thuật, mỗi ngày xí nghiệp may được nhiều hơn so với kế hoạch bao nhiêu bộ quần áo?"
+ },
+ {
+  "ma_cau": "T1080000004322",
+  "loai": "tu_luan",
+  "de": "Lúc $6$ giờ sáng, bác Vinh lái ô tô xuất phát từ Hà Nội đi Thanh Hoá với quãng đường dài $200$ km. Khi đến Phủ Lý cách Hà Nội khoảng $60$ km, bác Vinh dừng lại ăn sáng trong $20$ phút. Sau đó, bác Vinh tiếp tục đi về Thanh Hoá và phải tăng vận tốc thêm $10$ km/h để đến nơi đúng giờ quy định. Gọi $x$ (km/h) ($x>0$) là vận tốc bác Vinh đi trên quãng đường từ Hà Nội đến Phủ Lý. Hãy viết các phân thức đại số theo biến $x$ biểu thị:\na) Thời gian bác Vinh chạy xe trên quãng đường từ Hà Nội đến Phủ Lý.\nb) Thời gian bác Vinh chạy xe trên quãng đường từ Phủ Lý đến Thanh Hoá."
+ },
+ {
+  "ma_cau": "T1080000004123",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào sau đây không phải là phân thức?",
+  "lua_chon": [
+   "$\\dfrac{5xy-7}{y^2}$",
+   "$5xy^2-2$",
+   "$\\dfrac{x^2-2x+4}{3x-1}$",
+   "$\\dfrac{2x^2-x+1}{\\dfrac{1}{x-y}}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004124",
+  "loai": "trac_nghiem",
+  "de": "Phân thức đối của phân thức $\\dfrac{3x}{x+y}$ là",
+  "lua_chon": [
+   "$\\dfrac{3x}{x-y}$",
+   "$\\dfrac{x+y}{3x}$",
+   "$-\\dfrac{3x}{x+y}$",
+   "$-\\dfrac{3x}{x-y}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004125",
+  "loai": "trac_nghiem",
+  "de": "Phân thức nghịch đảo của phân thức $-\\dfrac{3y^2}{2x}$ là",
+  "lua_chon": [
+   "$\\dfrac{3y^2}{2x}$",
+   "$-\\dfrac{2x^2}{3y}$",
+   "$-\\dfrac{2x}{3y^2}$",
+   "$\\dfrac{2x}{3y^2}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004126",
+  "loai": "trac_nghiem",
+  "de": "Với $x\\ne0$ và $y\\ne0$, phép tính $\\dfrac{15x^2}{17y^4}\\cdot\\dfrac{34y^5}{15x^3}$ có kết quả là",
+  "lua_chon": [
+   "$\\dfrac{10x}{3y}$",
+   "$\\dfrac{10y}{3x}$",
+   "$\\dfrac{10x+y}{3xy}$",
+   "$\\dfrac{2y}{x}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004136",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\left(\\dfrac{x+1}{x-1}-\\dfrac{x-1}{x+1}+\\dfrac{x^2-3x}{x^2-1}\\right)\\cdot\\dfrac{x+4}{x}$.\na) Viết điều kiện xác định của biểu thức $P$.\nb) Rút gọn biểu thức $P$.\nc) Tìm số nguyên $x$ để $P$ nhận giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000004150",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất của phân thức $P=\\dfrac{14}{x^2-2x+4}$."
+ },
+ {
+  "ma_cau": "T1080000004151",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị nhỏ nhất của phân thức $Q=\\dfrac{11}{12-4x-x^2}$."
+ },
+ {
+  "ma_cau": "T1080000005256",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-3}{x+1}$ và $B=\\dfrac{3}{x-3}-\\dfrac{6x}{9-x^2}+\\dfrac{x}{x+3}$ với $x\\ne\\pm 3,\\ x\\ne -1$.\na) Tính giá trị của biểu thức $A$ tại $x=0$.\nb) Chứng minh rằng $B=\\dfrac{x+3}{x-3}$.\nc) Tìm các số nguyên $x$ để biểu thức $Q=A\\cdot B$ nhận giá trị là số nguyên."
+ },
+ {
+  "ma_cau": "T1080000005354",
+  "loai": "tu_luan",
+  "de": "Em hãy điền các từ, số liệu thích hợp vào các dấu (…..) trong mỗi câu sau để được khẳng định đúng.\nTrong một cuộc đua xe đạp, anh Phong phải hoàn thành đoạn đường $48$ km. Trên suốt nửa đoạn đường đầu anh đã đạp với cùng một vận tốc $x$ $(km/h)$. Biểu thức biểu thị thời gian (tính bằng giờ) để anh Phong đi hết nửa đoạn đường đầu là: …"
+ },
+ {
+  "ma_cau": "T1080000003201",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{4}{x-4}$ và $B=\\dfrac{2}{x-3}+\\dfrac{2x-18}{x^2-9}$ với $x\\ne\\pm3$; $x\\ne4$.\na) Tính giá trị biểu thức $A$ khi $x=-2$.\nb) Chứng minh $B=\\dfrac{4}{x+3}$.\nc) Đặt $P=A:B$. Tìm các giá trị $x$ nguyên dương để $P$ nhận giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000003229",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x}{x+5}$ và $B=\\dfrac{x^2-2}{x^2+2x}-\\dfrac{1}{x}+\\dfrac{1}{x+2}$ với $x\\ne0$; $x\\ne-2$; $x\\ne-5$.\n1) Tính giá trị của biểu thức $A$ khi $x=3$.\n2) Chứng minh $B=\\dfrac{x-2}{x}$.\n3) Đặt $P=A\\cdot B$. Tìm $x$ nguyên nhỏ nhất để $P$ có giá trị là số nguyên."
+ },
+ {
+  "ma_cau": "T1080000003271",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{2}{x+2}$ và $B=\\dfrac{x-6}{x^2-4}-\\dfrac{5}{2-x}$ với $x\\ne\\pm2$.\na) Tính giá trị biểu thức $A$ khi $x=-3$."
+ },
+ {
+  "ma_cau": "T1080000003272",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{2}{x+2}$ và $B=\\dfrac{x-6}{x^2-4}-\\dfrac{5}{2-x}$ với $x\\ne\\pm2$.\nb) Rút gọn biểu thức $P=B-A$."
+ },
+ {
+  "ma_cau": "T1080000003138",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{8}{x+2}$ và $B=\\dfrac{x+3}{x}+\\dfrac{2x+9}{x^2-3x}$ với $x\\ne0$; $x\\ne3$.\na) Tính giá trị của biểu thức $A$ khi $x=10$.\nb) Chứng minh $B=\\dfrac{x+2}{x-3}$.\nc) Đặt $P=A\\cdot B$. Tìm $x$ nguyên lớn nhất để $P$ là số nguyên âm."
+ },
+ {
+  "ma_cau": "T1080000003255",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x^2+2}{x+1}$ và $B=\\dfrac{2}{x}+\\dfrac{2x^2+2}{x^2-x}+\\dfrac{x+1}{1-x}$ với $x\\ne\\pm1$, $x\\ne0$.\na) Tính giá trị biểu thức $A$ khi $x=2$.\nb) Rút gọn biểu thức $B$.\nc) Cho biểu thức $P=A\\cdot B$. Chứng minh rằng: Khi $x$ là số tự nhiên thì biểu thức $P$ luôn nhận giá trị dương."
+ },
+ {
+  "ma_cau": "T1080000003208",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x-3}{x+1}$ và $B=\\dfrac{3}{x-3}+\\dfrac{6x}{x^2-9}+\\dfrac{x}{x+3}$ với $x\\ne\\pm3$, $x\\ne-1$.\na) Tính giá trị của biểu thức $A$ tại $x=0$.\nb) Chứng minh rằng $B=\\dfrac{x+3}{x-3}$.\nc) Cho $Q=A\\cdot B$, tìm $x$ để $Q=\\dfrac{2}{3}$."
+ },
+ {
+  "ma_cau": "T1080000003150",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện của biến $x$ để phân thức $\\dfrac{3x}{x^2-9}$ được xác định là",
+  "lua_chon": [
+   "$x\\ne\\pm3$.",
+   "$x\\ne3$.",
+   "$x\\ne-3$.",
+   "$x\\ne0$ và $x\\ne\\pm3$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003156",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $\\dfrac{x-4}{2}-\\dfrac{x}{2}$ là",
+  "lua_chon": [
+   "$-2$.",
+   "$\\dfrac{4x}{2}$.",
+   "$\\dfrac{2x-4}{2}$.",
+   "$\\dfrac{1}{2}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003222",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{1}{x+2}-\\dfrac{2x}{4-x^2}+\\dfrac{3}{x-2}$; $B=\\dfrac{x+2}{3x+2}$ với $x\\ne2$; $x\\ne-2$; $x\\ne-\\dfrac{2}{3}$.\n1) Tính giá trị của biểu thức $B$ khi $x=-3$.\n2) Rút gọn biểu thức $M=A\\cdot B$.\n3) Tìm giá trị nhỏ nhất của biểu thức $N=M\\cdot(x^3-x^2-2x)$."
+ },
+ {
+  "ma_cau": "T1080000003262",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x}{x+3}-\\dfrac{2x-1}{3-x}-\\dfrac{2x^2-x-3}{x^2-9}$ với $x\\ne\\pm3$.\na) Chứng minh $A=\\dfrac{x}{x-3}$.\nb) Tính giá trị biểu thức $A$ khi $x^2-3x=0$."
+ },
+ {
+  "ma_cau": "T1080000003289",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x+3}{x+5}$ và $B=\\dfrac{x^2+4x-1}{x^2+2x-3}+\\dfrac{1}{1-x}+\\dfrac{-3}{x+3}$, với $x\\ne-5$; $x\\ne-3$; $x\\ne1$.\n1) Tính giá trị của biểu thức $A$ tại $x=-2$.\n2) Rút gọn biểu thức $B$.\n3) Tìm tất cả giá trị nguyên của $x$ để biểu thức $P=A\\cdot B$ đạt giá trị nguyên âm."
+ },
+ {
+  "ma_cau": "T1080000003938",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{x+5}{x-3}$ và $B=\\dfrac{3x}{x-5}+\\dfrac{-30x}{x^2-25}$ với $x\\ne5$; $x\\ne-5$; $x\\ne3$.\na) Tính giá trị của biểu thức $A$ khi $x=9$.\nb) Rút gọn biểu thức $B$.\nc) Đặt $P=A\\cdot B$. Tìm $x$ để $P=2$."
+ },
+ {
+  "ma_cau": "T1080000003939",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức: $A=\\dfrac{x+1}{x+2}$ và $B=\\dfrac{x}{x-1}-\\dfrac{3}{x+1}-\\dfrac{x-3}{1-x^2}$ với $x\\ne\\pm1$; $x\\ne-2$.\na) Tính giá trị của biểu thức $A$ khi $x=-5$.\nb) Rút gọn biểu thức $B$.\nc) Đặt $C=A\\cdot B$, tìm các giá trị nguyên của $x$ để biểu thức $C$ có giá trị nguyên."
+ },
+ {
+  "ma_cau": "T1080000004075",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{2}{x-3}$ và $B=\\dfrac{x}{x+3}+\\dfrac{2x}{3-x}+\\dfrac{2x^2+12x}{x^2-9}$ $(x\\ne3,x\\ne-3)$.\n1) Tính giá trị của biểu thức $A$ tại $x=5$.\n2) Chứng minh $B=\\dfrac{x}{x-3}$.\n3) Tìm $x$ nguyên để biểu thức $P=A+B$ có giá trị là số nguyên.\n4) Tìm GTNN của $Q$ với $Q=B\\cdot\\left(2x^2-6x\\right)+5x-2$."
+ },
+ {
+  "ma_cau": "T1080000004078",
+  "loai": "tu_luan",
+  "de": "Tìm giá trị lớn nhất của biểu thức $A=\\dfrac{2x+1}{x^2+2}$."
+ },
+ {
+  "ma_cau": "T1080000005074",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào không phải là phân thức đại số?",
+  "lua_chon": [
+   "$\\dfrac{5y^3z}{x^2}$.",
+   "$\\dfrac{xy-z}{2}$.",
+   "$3x-2$.",
+   "$\\dfrac{y+z}{0}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005075",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $\\dfrac{x-3}{3x}\\cdot\\dfrac{x+3}{x^2-9}$ là:",
+  "lua_chon": [
+   "$\\dfrac{5x-5}{6x}$",
+   "$\\dfrac{x+3}{3x}$",
+   "$\\dfrac{1}{3x}$",
+   "$\\dfrac{3}{x}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005077",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{-5x}{x+3}$ và $B=\\dfrac{1}{x+3}+\\dfrac{1}{x-3}-\\dfrac{6}{x^2-9}$; với $x\\neq\\pm 3$.\na) Tính giá trị biểu thức $A$ khi $x=5$.\nb) Chứng minh $B=\\dfrac{2}{x+3}$.\nc) Cho $P=A:B$. Tìm giá trị của $x$ để $P=2$."
+ },
+ {
+  "ma_cau": "T1080000004997",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x+4}{x-1}$ là",
+  "lua_chon": [
+   "$x\\neq -4$",
+   "$x\\neq 1$",
+   "$x\\neq 0$",
+   "$x\\neq -1$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000004999",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{-2y}{3x}$ bằng phân thức nào sau đây?",
+  "lua_chon": [
+   "$\\dfrac{-4x}{6y}$.",
+   "$\\dfrac{4y}{-6x}$.",
+   "$\\dfrac{4y}{6x}$.",
+   "$\\dfrac{2y}{3x}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005000",
+  "loai": "trac_nghiem",
+  "de": "Cách viết nào sau đây không cho một phân thức?",
+  "lua_chon": [
+   "$\\dfrac{x+1}{0}$.",
+   "$\\dfrac{5x^2z}{y}$.",
+   "$\\dfrac{3(x-y)}{-5}$.",
+   "$\\dfrac{0}{x^2-1}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005001",
+  "loai": "trac_nghiem",
+  "de": "Với $N\\neq 0$, $Q\\neq 0$, hai phân thức $\\dfrac{M}{N}$ và $\\dfrac{P}{Q}$ bằng nhau khi",
+  "lua_chon": [
+   "$M\\cdot P=N\\cdot Q$",
+   "$M\\cdot N=P\\cdot Q$",
+   "$M=Q$ và $N=P$",
+   "$M\\cdot Q=N\\cdot P$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005003",
+  "loai": "trac_nghiem",
+  "de": "Điền vào chỗ trống để được khẳng định đúng: $\\dfrac{4x^2y}{3x}=\\dfrac{\\ldots}{3}$",
+  "lua_chon": [
+   "$4y$.",
+   "$4xy^2$.",
+   "$4x^2y$.",
+   "$4xy$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005004",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của phân thức $\\dfrac{x+2}{x-3}$ tại $x=2$ là",
+  "lua_chon": [
+   "$-4$",
+   "$4$",
+   "$2$",
+   "$-3$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005008",
+  "loai": "tu_luan",
+  "de": "Rút gọn các phân thức sau:\na) $\\dfrac{2x^2y^5}{3x^4y^2}$\nb) $\\dfrac{9x-18}{3\\cdot(x^2-4)}$"
+ },
+ {
+  "ma_cau": "T1080000005009",
+  "loai": "tu_luan",
+  "de": "a) Giải phương trình: $4-2x=7$\nb) Tính tổng $A=\\dfrac{2x^2-xy}{x-y}+\\dfrac{3xy-2y^2}{y-x}$ (với $x\\neq y$)"
+ },
+ {
+  "ma_cau": "T1080000005012",
+  "loai": "trac_nghiem",
+  "de": "Trong các biểu thức sau, biểu thức nào không là phân thức đại số?",
+  "lua_chon": [
+   "$\\dfrac{-8}{x^2-7}$.",
+   "$\\dfrac{0}{x^2+1}$.",
+   "$5x-9$.",
+   "$\\dfrac{x+13}{0}$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005013",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện để giá trị phân thức $\\dfrac{2025x}{9-x}$ xác định là:",
+  "lua_chon": [
+   "$x\\neq 9$",
+   "$x\\neq 0$",
+   "$x\\neq -9$",
+   "$x\\neq 0$; $x\\neq 9$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005014",
+  "loai": "trac_nghiem",
+  "de": "Kết quả thu gọn của phân thức $\\dfrac{4-x^2}{x(2-x)}$ là:",
+  "lua_chon": [
+   "$-\\dfrac{2+x}{x}$",
+   "$\\dfrac{2-x}{x}$",
+   "$\\dfrac{2+x}{x}$",
+   "$\\dfrac{-2+x}{x}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005015",
+  "loai": "trac_nghiem",
+  "de": "Nếu $\\dfrac{5}{x+3}\\cdot\\dfrac{2x+6}{2xy}=\\dfrac{A}{xy}$ thì tử thức $A$ bằng",
+  "lua_chon": [
+   "$10x+6$.",
+   "$5$.",
+   "$10$.",
+   "$5(2x+6)$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000005022",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x}{x+4}$ và $B=\\dfrac{x^2+1}{x^2-x}-\\dfrac{2}{x-1}$ với $x\\neq 0$; $x\\neq 1$; $x\\neq -4$\na) Tính giá trị của phân thức $A$ khi $x=8$\nb) Chứng minh $B=\\dfrac{x-1}{x}$\nc) Cho $P=A\\cdot B$. Tìm giá trị nguyên của $x$ để giá trị của biểu thức $P$ là số nguyên âm."
+ },
+ {
+  "ma_cau": "T1080000004990",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{2xy+x}{x^2y}+\\dfrac{xy-x}{x^2y}$"
+ },
+ {
+  "ma_cau": "T1080000004991",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{2x-7}{10x-4}-\\dfrac{3x+5}{4-10x}$"
+ },
+ {
+  "ma_cau": "T1080000004992",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{x^2+6x+9}{5x-10}\\cdot\\dfrac{x-2}{3x^2+9x}$"
+ }
+]

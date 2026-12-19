@@ -1,0 +1,498 @@
+[
+ {
+  "ma_cau": "T1080000005353",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn:",
+  "lua_chon": [
+   "$3x^2+2=0$",
+   "$\\dfrac{3}{x}+x=0$",
+   "$7-5x=0$",
+   "$0x+5=0$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003218",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $m$ để phương trình $2x-m=x+1$ có nghiệm $x=-2$ là:",
+  "lua_chon": [
+   "$m=1$",
+   "$m=-1$",
+   "$m=-2$",
+   "$m=-3$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000005357",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $5(x-3)+5=4x+1$"
+ },
+ {
+  "ma_cau": "T1080000005358",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{3x-1}{15}=1-\\dfrac{4-5x}{9}$"
+ },
+ {
+  "ma_cau": "T1080000005359",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình:\nMột tổ sản xuất của công ty may bác Lộc kí hợp đồng may một số áo cờ đỏ sao vàng trong $20$ ngày. Do cải tiến kĩ thuật, năng suất của tổ sản xuất đó đã tăng $20\\%$. Bởi vậy chỉ tron $18$ ngày, không những tổ đã hoàn thành số áo cần may mà còn may thêm được $24$ cái nữa. Tính số áo mà tổ cần phải may theo hợp đồng."
+ },
+ {
+  "ma_cau": "T1080000005360",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $(m+1)(mx-1)=(m-2)x$ ($m$ là tham số). Tìm giá trị nguyên của $m$ để phương trình có nghiệm duy nhất là số nguyên."
+ },
+ {
+  "ma_cau": "T1080000003202",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x}{3}+\\dfrac{3x-1}{6}=\\dfrac{x}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003204",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $(d)$: $y=(m+1)x-1$ có đồ thị là đường thẳng $(d)$.\na) Tìm $m$ để đường thẳng $(d)$ đi qua điểm $A(2;3)$.\nb) Vẽ đồ thị của hàm số với $m$ tìm được ở câu a."
+ },
+ {
+  "ma_cau": "T1080000003205",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình:\nBạn Lan tham gia một cuộc thi có $15$ câu hỏi với quy định cho điểm như sau: Mỗi câu trả lời đúng được cộng $3$ điểm, mỗi câu trả lời sai bị trừ $0{,}5$ điểm, không trả lời thì không được điểm. Bạn Lan được $35$ điểm trong cuộc thi đó. Hỏi bạn Lan đã trả lời đúng được bao nhiêu câu? Biết rằng bạn Lan đã không trả lời $1$ câu trong tổng số $15$ câu hỏi."
+ },
+ {
+  "ma_cau": "T1080000003230",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $3(x-2)+5=2x$."
+ },
+ {
+  "ma_cau": "T1080000003231",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x-2}{3}+\\dfrac{2x-3}{6}=1$."
+ },
+ {
+  "ma_cau": "T1080000003232",
+  "loai": "tu_luan",
+  "de": "Giải bài toán sau bằng cách lập phương trình:\nÔng Hùng có $300$ triệu đồng chia làm hai khoản để gửi tiết kiệm với kì hạn $1$ năm tại hai ngân hàng khác nhau. Lãi suất của ngân hàng $A$ là $6\\%$ một năm, lãi suất của ngân hàng $B$ là $5{,}8\\%$ một năm. Sau $1$ năm ông Hùng rút hết cả hai khoản và nhận được $17{,}72$ triệu tiền lãi. Hỏi ông Hùng gửi bao nhiêu tiền tại ngân hàng $A$ và bao nhiêu tiền tại ngân hàng $B$?"
+ },
+ {
+  "ma_cau": "T1080000003233",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=2x-4$ có đồ thị là đường thẳng $(d_1)$. Vẽ đường thẳng $(d_1)$ trên mặt phẳng toạ độ $Oxy$."
+ },
+ {
+  "ma_cau": "T1080000003234",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=2x-4$ có đồ thị là đường thẳng $(d_1)$ và hàm số $y=(m^2+1)x+m-3$ có đồ thị là đường thẳng $(d_2)$ ($m$ là tham số). Tìm tất cả các giá trị của $m$ để đường thẳng $(d_1)$ song song với đường thẳng $(d_2)$."
+ },
+ {
+  "ma_cau": "T1080000003188",
+  "loai": "trac_nghiem",
+  "de": "Hàm số $y=ax+b$ là hàm số bậc nhất khi:",
+  "lua_chon": [
+   "$a=0$",
+   "$a\\ne0$",
+   "$a>0$",
+   "$a<0$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003189",
+  "loai": "trac_nghiem",
+  "de": "Hệ số góc của đường thẳng $y=-3x+5$ là:",
+  "lua_chon": [
+   "$-3$",
+   "$5$",
+   "$3$",
+   "$2$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003190",
+  "loai": "trac_nghiem",
+  "de": "Tìm $b$ biết đồ thị hàm số $y=2x+b$ đi qua điểm $M(3;11)$?",
+  "lua_chon": [
+   "$b=6$",
+   "$b=17$",
+   "$b=-5$",
+   "$b=5$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003191",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào dưới đây là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$2x+3y=0$",
+   "$0x+1=0$",
+   "$x^2+5=0$",
+   "$-3x+5=0$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003192",
+  "loai": "trac_nghiem",
+  "de": "Với giá trị nào của $m$ thì đường thẳng $y=(4-3m)x-2$ ($m\\ne\\dfrac{4}{3}$) song song với đường thẳng $y=-2x+1$?",
+  "lua_chon": [
+   "$m=-2$",
+   "$m=2$",
+   "$m=\\dfrac{2}{3}$",
+   "$m=\\dfrac{-2}{3}$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003196",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $2(5+3x)-(3x+31)=0$."
+ },
+ {
+  "ma_cau": "T1080000003197",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình $\\dfrac{1-2x}{3}+\\dfrac{x}{2}=\\dfrac{x-2}{2}-2$."
+ },
+ {
+  "ma_cau": "T1080000003198",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình\nMột máy xúc đất theo kế hoạch mỗi ngày phải xúc $45\\ \\text{m}^3$ đất. Nhưng khi thực hiện thì mỗi ngày máy xúc được $50\\ \\text{m}^3$ đất. Do đó không những đã hoàn thành trước thời hạn $2$ ngày mà còn vượt mức $30\\ \\text{m}^3$ đất. Tính khối lượng đất mà máy phải xúc theo kế hoạch."
+ },
+ {
+  "ma_cau": "T1080000003199",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $(d)$: $y=ax+b$ ($a\\ne0$).\na) Tìm hệ số $a$ và $b$ biết đường thẳng $(d)$ song song với đường thẳng $(d')$: $y=2x+1$ và đường thẳng $(d)$ đi qua điểm $A(1;5)$.\nb) Vẽ đồ thị hàm số $y=ax+b$ ($a\\ne0$) với hệ số $a$ và $b$ tìm được ở câu a."
+ },
+ {
+  "ma_cau": "T1080000003267",
+  "loai": "trac_nghiem",
+  "de": "Phương trình $3+2x=0$ có nghiệm là:",
+  "lua_chon": [
+   "$x=0$",
+   "$x=3$",
+   "$x=1{,}5$",
+   "$x=-1{,}5$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003268",
+  "loai": "trac_nghiem",
+  "de": "Bác Hà gửi ngân hàng $x$ (triệu đồng) với lãi suất $6\\%$ một năm. Biểu thức biểu thị số tiền cả gốc và lãi bác Hà nhận được sau một năm là:",
+  "lua_chon": [
+   "$x\\cdot6\\%$ (triệu đồng)",
+   "$x+6\\%$ (triệu đồng)",
+   "$x+x\\cdot6\\%$ (triệu đồng)",
+   "$x-x\\cdot6\\%$ (triệu đồng)"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003270",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)$ có đồ thị được biểu diễn trong hình dưới đây. Khẳng định nào dưới đây là đúng?",
+  "lua_chon": [
+   "$f(1)=2$",
+   "$f(0)=0$",
+   "$f(3)=1$",
+   "$f(-1)=-2$"
+  ],
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003273",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2m-1)x+m+1$ ($m$ là tham số) có đồ thị là đường thẳng $(d)$.\na) Vẽ đồ thị hàm số $(d)$ với $m=1$."
+ },
+ {
+  "ma_cau": "T1080000003274",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2m-1)x+m+1$ ($m$ là tham số) có đồ thị là đường thẳng $(d)$.\nb) Xác định $m$, biết $(d)$ cắt đường thẳng $(d_1)$: $y=3x+1$ tại điểm có tung độ bằng $7$."
+ },
+ {
+  "ma_cau": "T1080000003275",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình:\nTrong lễ kỷ niệm $50$ năm Ngày giải phóng miền Nam, thống nhất đất nước (30/4/1975 – 30/4/2025), khối diễu binh xuất phát lúc $8$ giờ, di chuyển với vận tốc $5$ km/h. Khối diễu hành xuất phát muộn hơn khối diễu binh $10$ phút và di chuyển theo đường khác với vận tốc $4{,}5$ km/h. Tổng quãng đường di chuyển của cả hai khối là $4$ km. Hỏi hai khối đến đích lúc mấy giờ, biết cả hai khối đến đích cùng một thời điểm."
+ },
+ {
+  "ma_cau": "T1080000003239",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$3x^2+2=0$.",
+   "$\\dfrac{3}{x}+x=0$.",
+   "$5x-7=0$.",
+   "$2x+5y=0$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003240",
+  "loai": "trac_nghiem",
+  "de": "Giá trị $x=-1$ là nghiệm của phương trình:",
+  "lua_chon": [
+   "$x^2=9$",
+   "$4x-1=3x-2$",
+   "$x+1=2(x-3)$",
+   "$x^2+1=3$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003242",
+  "loai": "trac_nghiem",
+  "de": "Phương trình $2x-7=3$ có nghiệm là:",
+  "lua_chon": [
+   "$x=3$",
+   "$x=4$",
+   "$x=5$",
+   "$x=2$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003244",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $3x+5=x-9$."
+ },
+ {
+  "ma_cau": "T1080000003245",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $8-(5x-7)=2(8-4x)$."
+ },
+ {
+  "ma_cau": "T1080000003246",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình sau: $\\dfrac{x+1}{3}-\\dfrac{x-7}{4}=\\dfrac{3+2x}{12}$."
+ },
+ {
+  "ma_cau": "T1080000003247",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình.\nMột người đi xe máy từ $A$ đến $B$ với vận tốc $40$ km/h. Lúc về, cũng trên quãng đường đó xe máy đi với vận tốc $30$ km/h nên thời gian về nhiều hơn thời gian đi là $45$ phút. Tính độ dài quãng đường $AB$."
+ },
+ {
+  "ma_cau": "T1080000003248",
+  "loai": "tu_luan",
+  "de": "Cho phương trình $m^2x+2m-8=16x$ (1) ($m$ là tham số). Tìm $m$ để phương trình (1) là phương trình bậc nhất ẩn $x$ và có nghiệm là số nguyên."
+ },
+ {
+  "ma_cau": "T1080000003139",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình.\nMột miếng đất hình chữ nhật có chiều dài hơn chiều rộng $10$ m. Biết chu vi hình chữ nhật là $40$ m. Tính chiều rộng của miếng đất."
+ },
+ {
+  "ma_cau": "T1080000003257",
+  "loai": "tu_luan",
+  "de": "Giải bài toán bằng cách lập phương trình.\nMột mảnh đất hình chữ nhật có chiều dài hơn chiều rộng $8$ m. Nếu giảm chiều dài $3$ m và giữ nguyên chiều rộng thì diện tích mảnh đất giảm $168\\ \\text{m}^2$. Tính các kích thước mảnh đất?"
+ },
+ {
+  "ma_cau": "T1080000003258",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=2x+4$ có đồ thị là đường thẳng $(d)$.\na) Vẽ đồ thị hàm số.\nb) Xác định đường thẳng $(d_1)$: $y=ax+5$ biết $(d)$ và $(d_1)$ là hai đường thẳng song song."
+ },
+ {
+  "ma_cau": "T1080000003278",
+  "loai": "trac_nghiem",
+  "de": "Trong các phương trình sau, phương trình nào là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$0x-5=0$",
+   "$x^2-4=0$",
+   "$3x-\\dfrac{1}{2}=0$",
+   "$\\dfrac{2x-1}{x}=0$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003279",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào dưới đây nhận giá trị $x=2$ làm nghiệm duy nhất?",
+  "lua_chon": [
+   "$2x+4=0$",
+   "$x^2-4=0$",
+   "$x+2=5x-6$",
+   "$0x+2=2$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003281",
+  "loai": "trac_nghiem",
+  "de": "Trên mặt phẳng tọa độ $Oxy$, đồ thị hàm số $y=-2x+1$ đi qua điểm nào dưới đây?",
+  "lua_chon": [
+   "$M(1;1)$",
+   "$N(0;1)$",
+   "$P(2;3)$",
+   "$Q(-1;-1)$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003282",
+  "loai": "trac_nghiem",
+  "de": "Tọa độ giao điểm của hai đường thẳng $(d)$: $y=x+2$ và $(d')$: $y=-x+4$ là",
+  "lua_chon": [
+   "$(1;3)$",
+   "$(3;1)$",
+   "$(-1;1)$",
+   "$(1;-3)$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003283",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $4(x+2)-10=2(x-3)+8$."
+ },
+ {
+  "ma_cau": "T1080000003285",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x-11}{89}+\\dfrac{x-15}{85}+\\dfrac{x-21}{79}+\\dfrac{x-27}{73}=4$."
+ },
+ {
+  "ma_cau": "T1080000003286",
+  "loai": "tu_luan",
+  "de": "Để chuẩn bị cho kỳ thi đánh giá năng lực vào lớp 6 sắp tới của trường THCS và THPT Lương Thế Vinh, hai tổ văn phòng cùng in các bộ hồ sơ đăng ký. Nếu tổ thứ nhất in trong 3 ngày và tổ thứ hai in trong 5 ngày thì cả hai tổ in được tất cả 1500 bộ hồ sơ. Biết rằng mỗi ngày, tổ thứ nhất in được nhiều hơn tổ thứ hai 100 bộ hồ sơ. Hỏi mỗi tổ trong một ngày in được bao nhiêu bộ hồ sơ?"
+ },
+ {
+  "ma_cau": "T1080000003287",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=(m-1)x+3$ (1) (với $m$ là tham số).\na) Tìm các giá trị của $m$ để đồ thị hàm số (1) đi qua điểm $A(4;0)$, vẽ đồ thị hàm số (1) với $m$ vừa tìm được.\nb) Đồ thị của hàm số (1) ở câu a) cắt trục tung tại điểm $B$. Tính diện tích của $\\triangle OAB$ và khoảng cách từ gốc tọa độ $O$ đến đường thẳng $AB$ (với mỗi đơn vị trên các trục $Ox$, $Oy$ là $1$ cm)."
+ },
+ {
+  "ma_cau": "T1080000003209",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $2x-5=0$."
+ },
+ {
+  "ma_cau": "T1080000003210",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $x^2+3x-8=x(x+1)$."
+ },
+ {
+  "ma_cau": "T1080000003211",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{x+1}{3}+\\dfrac{x-7}{4}=\\dfrac{3+2x}{12}$."
+ },
+ {
+  "ma_cau": "T1080000003212",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất có đồ thị là đường thẳng $(d)$: $y=(2m-1)x+3$ với $m\\ne\\dfrac{1}{2}$.\na) Tìm giá trị của $m$ biết đường thẳng $(d)$ đi qua điểm $A(1;4)$.\nb) Với giá trị $m$ vừa tìm được ở câu a, hãy vẽ đồ thị hàm số đó."
+ },
+ {
+  "ma_cau": "T1080000003148",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn",
+  "lua_chon": [
+   "$0x+2025=0$;",
+   "$5x+7=0$",
+   "$4x^2+3=0$",
+   "$\\dfrac{3}{x}-7=0$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003149",
+  "loai": "trac_nghiem",
+  "de": "Phương trình $3x-6=0$ có nghiệm là",
+  "lua_chon": [
+   "$x=0$",
+   "$x=-2$",
+   "$x=2$",
+   "$x=-4$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003152",
+  "loai": "trac_nghiem",
+  "de": "Hàm số bậc nhất là:",
+  "lua_chon": [
+   "$y=\\dfrac{1}{x}$",
+   "$y=2x^2+5$",
+   "$y=2x+1$",
+   "$y=2025$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003153",
+  "loai": "trac_nghiem",
+  "de": "Giá trị của $m$ để phương trình $\\dfrac{1}{2}x+m=0$ có nghiệm $x=-4$ là",
+  "lua_chon": [
+   "$m=-4$.",
+   "$m=4$.",
+   "$m=-2$.",
+   "$m=2$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003154",
+  "loai": "trac_nghiem",
+  "de": "Trong các hàm số sau đây hàm số nào không là hàm số bậc nhất?",
+  "lua_chon": [
+   "$y=\\dfrac{2}{x}-7$",
+   "$y=2x+3$.",
+   "$y=2025x$",
+   "$y=mx+2\\ (m\\ne0)$"
+  ]
+ },
+ {
+  "ma_cau": "T1080000003158",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2m-1)x+1$ ($m$ là tham số) (1)\na) Hàm số (1) là hàm số bậc nhất khi $m=\\dfrac{1}{2}$.\nb) Đồ thị hàm số (1) đi qua điểm $A(1;2)$ khi $m=1$.\nc) Khi $m=2$ thì đồ thị hàm số (1) song song với đường thẳng $y=3x+1$.\nd) Với $m=5$ thì hệ số góc của đường thẳng là $5$."
+ },
+ {
+  "ma_cau": "T1080000003159",
+  "loai": "tu_luan",
+  "de": "Xác định toạ độ các điểm $A$, $B$, $C$, $D$ trong Hình 1.",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003160",
+  "loai": "tu_luan",
+  "de": "Trong các phương trình sau, phương trình nào là phương trình bậc nhất?\na) $x+2=0$\nb) $0x-3=0$\nc) $4-x=0$"
+ },
+ {
+  "ma_cau": "T1080000003161",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số bậc nhất $y=ax+2$. Xác định hệ số $a$ biết đồ thị hàm số song song với đường thẳng $y=2x-5$."
+ },
+ {
+  "ma_cau": "T1080000003162",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{x-1}{4}+2x=3-\\dfrac{2x-3}{3}$"
+ },
+ {
+  "ma_cau": "T1080000003163",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán sau bằng cách lập phương trình.\nMột xưởng may theo kế hoạch mỗi ngày may được $30$ chiếc áo. Nhờ cải tiến kĩ thuật nên thực tế mỗi ngày xưởng may được nhiều hơn so với kế hoạch $10$ chiếc áo. Do đó xưởng đã vượt kế hoạch $20$ sản phẩm và còn hoàn thành sớm hơn dự định $3$ ngày. Tính số áo xưởng phải may theo kế hoạch."
+ },
+ {
+  "ma_cau": "T1080000003180",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+  "lua_chon": [
+   "$0x+2=0$.",
+   "$-x-3=0$.",
+   "$x^2-1=0$.",
+   "$\\dfrac{1}{x}-5=0$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003181",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây nhận $x=2$ là nghiệm?",
+  "lua_chon": [
+   "$x+3=5$.",
+   "$x-5=0$.",
+   "$x^2-3=-1$.",
+   "$2x+1=3$."
+  ]
+ },
+ {
+  "ma_cau": "T1080000003185",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $2x-1=3$."
+ },
+ {
+  "ma_cau": "T1080000003143",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $4x-7=0$."
+ },
+ {
+  "ma_cau": "T1080000003144",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $9x-(14+5x)=10$."
+ },
+ {
+  "ma_cau": "T1080000003146",
+  "loai": "tu_luan",
+  "de": "Giải phương trình sau: $\\dfrac{3x-2}{4}+\\dfrac{x+1}{3}=\\dfrac{5x-1}{12}$."
+ },
+ {
+  "ma_cau": "T1080000003147",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ với vận tốc $30$ km/h. Lúc về người đó đi với vận tốc $40$ km/h nên thời gian về ít hơn thời gian đi là $25$ phút. Tính quãng đường $AB$."
+ }
+]

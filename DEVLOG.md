@@ -85490,3 +85490,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Đối chiếu nguồn:** 40/40 đề thi có PDF ở Downloads đều đã ở ERP. Còn thiếu 31 tài liệu năm 2023–2024 (18 đề thi, 13 đề cương) cần người tải, danh sách có trong trang.
 - **Để ý:** chương X (hình hộp, lăng trụ) chưa nằm ở sổ Đại lẫn sổ Hình 7. 5 đề nghi in sai ghi cuối trang, chưa sửa.
 - **Dựng lại:** `kho-rules/dai/lo/k7-hk2-ban-do/`: `dem.mjs` → `dung.mjs`; đề xuất ở `de-xuat.data.mjs`, câu xếp tay ở `sua-tay.json`. Chờ Thùy duyệt rồi mới làm bước 5.
+
+## 19/12 — Đại 8 HK2: gom câu Hà Nội, lọc trùng, dò bản đồ, trang duyệt 23 chỗ sửa (bước 1–4 của `spec-so-tay-kien-thuc.md` §2b)
+
+- **Làm:** gom 2.025 câu từ 133 đề và đề cương Hà Nội (93 ở ERP, 20 mã đề chép thêm từ PDF, 20 đề 2023–2024 chỉ có phần xem trước); bỏ câu trùng hẳn còn 1.768. 1.545 câu vào 82 dạng của 5 chủ đề, 144 câu học kì 1 để riêng, 79 câu chưa có dạng hoặc đề lỗi, Đúng/Sai nhiều ý. Trang duyệt: `reports/ban-do-dai-8-hk2.html`. DB chỉ đọc, chưa ghi gì.
+- **Đề xuất chính:** thêm 4 dạng (viết đại lượng theo ẩn 15 câu · phương trình nhiều mẫu số 19 câu · cách thu thập dữ liệu 6 câu · phân thức đối, nghịch đảo 4 câu) · tách dạng "cho giao điểm, tìm m" khỏi `NDB03884` · gộp `NDB03887` vào `NDB03888` · tách lại toán giá cả và phần trăm (`NDB03868`, `NDB03867`) · xếp nhóm giải bài toán lập phương trình từ dễ đến khó · sách có phần ôn ba kiểu bài học kì 1 (72 câu) · không đưa phương trình chứa ẩn ở mẫu vào sách lớp 8.
+- **Đo:** xếp lại độc lập 155 câu, trùng 154. So 98 câu đã gán trong kho: trùng 84, 7 câu học kì 1 hoặc chưa có dạng, 7 câu lệch.
+- **Sai / sửa:** lọc trùng theo chữ để sót cặp "thứ hai" và "thứ 2", có chấm cuối câu ⇒ quét thêm trong từng dạng (`trung-sot.mjs`), gộp thêm 24 câu. Bài nhiều ý đều xếp vào dạng rút gọn nên dạng tìm x, x nguyên nhìn thấp hơn thật: sách phải chia theo ý.
+- **Còn thiếu:** 44 tệp năm 2023–2024 cần người tải (danh sách trong trang). Chờ Thùy duyệt rồi mới làm bước 5.
+- **Dựng lại:** `kho-rules/dai/lo/k8-hk2-ban-do/`: `gom.mjs` → `sua.mjs` → `trang.mjs`; phạm vi ở `k8-hk2-nguon/pham-vi.md`.

@@ -1,0 +1,1468 @@
+[
+ {
+  "ma_cau": "T1080000003758",
+  "loai": "tu_luan",
+  "de": "Cho $x+y+z=1$ và biểu thức $P=\\dfrac{(x+y)^2}{xy+z}\\cdot\\dfrac{(y+z)^2}{yz+x}\\cdot\\dfrac{(z+x)^2}{zx+y}$. Chứng minh rằng giá trị biểu thức $P$ không phụ thuộc vào giá trị của biến.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003759",
+  "loai": "tu_luan",
+  "de": "Cho $a$, $b$, $c$ đôi một khác nhau và $\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}=0$. Tính giá trị biểu thức $P=\\dfrac{a^2}{a^2+2bc}+\\dfrac{b^2}{b^2+2ac}+\\dfrac{c^2}{c^2+2ab}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003879",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $5x-20=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003880",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $3x-12=6$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003881",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $2(x+5)+4(3-x)=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003882",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $4x(2x+3)+3x(5-4x)=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003883",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x-1}{99}+\\dfrac{x-1}{98}=\\dfrac{x-1}{97}+\\dfrac{x-1}{96}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003884",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x+13}{27}+\\dfrac{x+12}{28}+\\dfrac{x+11}{29}=-3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003885",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x-15}{85}+\\dfrac{x-20}{80}=\\dfrac{x-25}{75}+\\dfrac{x-30}{70}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003886",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x+17}{13}+\\dfrac{x+16}{14}=\\dfrac{x+19}{11}+\\dfrac{x+18}{12}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003890",
+  "loai": "tu_luan",
+  "de": "Lúc 7 giờ sáng một người đi xe đạp khởi hành từ A với vận tốc 10 km/h. Sau đó lúc 8 giờ 40 phút một người khác đi xe máy từ A đuổi theo với vận tốc 30 km/h. Hỏi 2 người gặp nhau lúc mấy giờ?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003891",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ A đến B với vận tốc 30 km/h. Khi đến B người đó nghỉ 10 phút rồi quay trở về A với vận tốc lớn hơn vận tốc lúc đi là 5 km/h. Tính quãng đường AB biết thời gian cả đi lẫn về và nghỉ là 6 giờ 40 phút (đơn vị: km).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003893",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ thành phố về quê với vận tốc trung bình 30 km/h. Lúc lên thành phố người đó đi với vận tốc là 25 km/h. Nên thời gian lúc lên thành phố nhiều hơn thời gian về quê là 20 phút. Tính quãng đường từ thành phố về quê (đơn vị: km).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003894",
+  "loai": "tra_loi_ngan",
+  "de": "Một xe khách và một xe tải xuất phát cùng một lúc đi từ tỉnh A đến tỉnh B. Mỗi giờ xe khách chạy nhanh hơn xe tải 5 km nên xe khách đến B trước xe tải 30 phút. Tính độ dài quãng đường AB biết rằng vận tốc xe tải là 40 km/h (đơn vị: km).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003895",
+  "loai": "tra_loi_ngan",
+  "de": "Một phân xưởng được giao nhiệm vụ sản xuất một số lượng sản phẩm trong thời gian 10 ngày. Do cải tiến máy móc kĩ thuật nên mỗi ngày phân xưởng sản xuất nhiều hơn so với dự định là 20 sản phẩm nên không những hoàn thành sớm hơn kế hoạch 2 ngày mà còn làm vượt mức 40 sản phẩm. Tính năng suất dự định của phân xưởng (số sản phẩm mỗi ngày).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003896",
+  "loai": "tra_loi_ngan",
+  "de": "Theo kế hoạch, một đội sản xuất phải làm 1 số sản phẩm, dự kiến mỗi ngày làm được 15 sản phẩm. Đội đã làm được 8 ngày với năng suất đó. Sau đó do được cải tiến kĩ thuật, mỗi ngày đội làm được 18 sản phẩm. Vì vậy đội đã hoàn thành công việc trước 2 ngày so với kế hoạch. Hỏi theo kế hoạch đội đó phải làm bao nhiêu sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003897",
+  "loai": "tra_loi_ngan",
+  "de": "Một xí nghiệp kí hợp đồng dệt một số tấm thảm trong 20 ngày. Do cải cách kĩ thuật, năng suất của xí nghiệp đã tăng 20% so với dự kiến. Bởi vậy chỉ trong 18 ngày không những xí nghiệp đã hoàn thành số thảm mà còn dệt 24 tấm nữa. Tính số thảm mà xí nghiệp phải dệt theo hợp đồng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003898",
+  "loai": "tra_loi_ngan",
+  "de": "Một công nhân dự định làm một số sản phẩm với năng suất 12 sản phẩm/ giờ. Sau khi làm được 2 giờ với năng suất dự kiến, người đó đã cải tiến kỹ thuật nên đã tăng năng suất được 3 sản phẩm mỗi giờ. Vì vậy người đó đã hoàn thành kế hoạch sớm hơn dự định 1 giờ 36 phút. Hỏi người đó dự kiến làm bao nhiêu sản phẩm?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003900",
+  "loai": "tu_luan",
+  "de": "Hai lớp 8A và 8B có tất cả 76 học sinh. Biết rằng 25% số học sinh lớp 8A đạt loại Giỏi và 20% số học sinh lớp 8B đạt loại Giỏi và tổng số học sinh giỏi của cả hai lớp là 17 em. Tính số học sinh mỗi lớp.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003903",
+  "loai": "tu_luan",
+  "de": "Một miếng đất hình chữ nhật có chiều rộng bé hơn chiều dài 25 m. Nếu giảm chiều dài đi 25 m thì diện tích sẽ nhỏ hơn diện tích ban đầu là 1000 $m^2$. Tính các kích thước ban đầu của miếng đất.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003904",
+  "loai": "tu_luan",
+  "de": "Cho các điểm $A(1;3)$; $B(0;1)$; $C(0;1)$; $D(0;-1)$. Điểm nào thuộc đồ thị hàm số $y=f(x)=3x-1$?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003905",
+  "loai": "tu_luan",
+  "de": "Biểu diễn các điểm sau trên mặt phẳng tọa độ $Oxy$: $A(2;0)$; $B(-3;\\ )$; $C(0;4)$; $D(0;-2)$; $E(1;3)$; $F(3;1)$; $G(-2;3)$; $H(2;-3)$; $I(-3;-4)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003906",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số bậc nhất $y=ax+5$. Tìm hệ số $a$, biết rằng khi $x=2$ thì $y=-5$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003907",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số bậc nhất $y=2x+b$. Tìm hệ số $b$, biết rằng khi $x=-1$ thì $y=7$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003908",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số $y=(m-1)x+2$ với $m\\neq1$. Tìm $m$, biết đồ thị hàm số đã cho đi qua điểm $(1;-2)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003909",
+  "loai": "tu_luan",
+  "de": "Vẽ đồ thị của hàm số $y=-2x+3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003910",
+  "loai": "tu_luan",
+  "de": "Vẽ đồ thị của hàm số $y=5-2{,}5x$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003911",
+  "loai": "tu_luan",
+  "de": "Vẽ đồ thị của hàm số $y=-x-6$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003912",
+  "loai": "tu_luan",
+  "de": "Vẽ đồ thị của hàm số $y=-x$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003913",
+  "loai": "tu_luan",
+  "de": "Vẽ đồ thị của hàm số $y=-\\dfrac{5}{3}x$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003914",
+  "loai": "tu_luan",
+  "de": "Vẽ đồ thị của hàm số $y=\\dfrac{9}{4}x$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003915",
+  "loai": "tu_luan",
+  "de": "Hãy chỉ ra các cặp đường thẳng song song với nhau và các cặp đường thẳng cắt nhau trong các đường thẳng sau.\na) $y=2x-4$\nb) $y=-2x+1$\nc) $y=-2x+2$\nd) $y=-x$\ne) $y=3+2(x-1)$\ng) $y=4x-5(x+2)$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003916",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa 12 tấm thẻ cùng loại được đánh số lần lượt từ 11 đến 22. Chọn ngẫu nhiên 1 thẻ từ hộp. Xét các biến cố sau:\nA: \"Số ghi trên thẻ là số nguyên tố\".\nB: \"Số ghi trên thẻ là số chẵn\".\nHãy nêu các kết quả thuận lợi cho mỗi biến cố A và B và tính xác suất của biến cố A, B.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003917",
+  "loai": "tu_luan",
+  "de": "Một tấm bìa hình tròn được chia thành 8 hình quạt bằng nhau, đánh số từ 1 đến 8 và được gắn vào trục quay có mũi tên cố định ở tâm. Quay tấm bìa và quan sát xem mũi tên chỉ vào hình quạt nào khi tấm bìa dừng lại. Xét các biến cố sau:\nA: \"Mũi tên chỉ vào hình quạt ghi số chẵn\".\nB: \"Mũi tên chỉ vào hình quạt ghi số chia hết cho 4\".\nC: \"Mũi tên chỉ vào hình quạt ghi số nhỏ hơn 3\".\nHãy nêu các kết quả thuận lợi cho mỗi biến cố trên.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003918",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc 6 mặt cân đối và đồng chất. Tính xác suất của các biến cố sau:\nA: \"Gieo được mặt có số chấm là số nguyên tố\".\nB: \"Gieo được mặt có nhiều hơn 4 chấm\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003919",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa 3 viên bi xanh, 4 viên bi đỏ và 5 viên bi vàng có kích thước và khối lượng giống nhau. Lấy ra ngẫu nhiên 1 viên bi từ hộp. Tính xác suất của các biến cố:\nA: \"Viên bi lấy ra có màu xanh\".\nB: \"Viên bi lấy ra không có màu đỏ\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003920",
+  "loai": "tu_luan",
+  "de": "Câu lạc bộ tiếng Anh có tổng số thành viên là 35 người. Tỉ lệ thành viên nữ của câu lạc bộ là 60%.\na) Gặp ngẫu nhiên 1 thành viên của câu lạc bộ, tính xác suất để thành viên đó là nữ.\nb) Em có nhận xét gì về tỉ lệ thành viên nữ và xác suất trên?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003921",
+  "loai": "tra_loi_ngan",
+  "de": "Xác suất nảy mầm của một loại hạt giống là 0,8. Người ta đem gieo 1000 hạt giống đó. Hãy ước lượng xem có khoảng bao nhiêu hạt trong số đó sẽ nảy mầm.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003922",
+  "loai": "tu_luan",
+  "de": "Một nhà máy sản xuất quạt điện tiến hành kiểm tra chất lượng của 600 chiếc quạt điện đã sản xuất và thấy có 5 chiếc bị lỗi. Nếu kiểm tra 1500 chiếc quạt điện khác, hãy dự đoán xem có khoảng bao nhiêu chiếc quạt điện không bị lỗi.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003923",
+  "loai": "tra_loi_ngan",
+  "de": "Ở một sân bay người ta nhận thấy với mỗi chuyến bay, xác suất tất cả mọi người mua vé đều có mặt để lên máy bay là 0,9. Trong một ngày sân bay đó có 120 lượt máy bay cất cánh. Hãy ước lượng số chuyến bay trong ngày hôm đó có người mua vé nhưng không lên máy bay.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003924",
+  "loai": "tra_loi_ngan",
+  "de": "Ở một trang trại nuôi gà, người ta nhận thấy xác suất một quả trứng gà có cân nặng trên 42g là 0,4. Hãy ước lượng xem trong một lô 2000 quả trứng gà của trang trại có khoảng bao nhiêu quả trứng có cân nặng trên 42g.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003925",
+  "loai": "tu_luan",
+  "de": "Mỗi bạn Tuấn, Bình và Khoa tung một đồng xu cân đối và đồng chất 20 lần và ghi lại kết quả như sau:\nTuấn: 9 lần xuất hiện mặt sấp, 11 lần xuất hiện mặt ngửa.\nBình: 12 lần xuất hiện mặt sấp, 8 lần xuất hiện mặt ngửa.\nKhoa: 7 lần xuất hiện mặt sấp, 13 lần xuất hiện mặt ngửa.\nGọi A là biến cố \"xuất hiện mặt sấp\". Tính các xác suất thực nghiệm của biến cố A sau 20 lần tung của từng bạn.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003926",
+  "loai": "tu_luan",
+  "de": "Quan sát hình chóp tam giác đều $S.ABC$ và cho biết:\na) Đỉnh, mặt đáy và các mặt bên.\nb) Đường cao và trung đoạn của hình chóp đó.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000003930",
+  "loai": "tra_loi_ngan",
+  "de": "Bộ nam châm xếp hình có dạng hình chóp tam giác đều có độ dài cạnh đáy khoảng 6 cm và mặt bên có đường cao khoảng 7 cm. Tính diện tích xung quanh bộ nam châm xếp hình đó (đơn vị: $cm^2$).",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003932",
+  "loai": "tu_luan",
+  "de": "Một công ty dự định nhập một số lượng lớn robot cho giáo dục và đang cân nhắc giữa hai nhà cung cấp A và B, với các chính sách như sau:\nNhà cung cấp A:\n+ Nếu mua dưới 50 robot, tổng chi phí (triệu đồng) là $C_A=5x+20$.\n+ Nếu mua từ 50 robot trở lên, công ty được giảm 10 triệu đồng trên tổng chi phí, khi đó $C_A=5x+10$.\nNhà cung cấp B: Tổng chi phí (triệu đồng) luôn tính theo công thức $C_B=4{,}8x+30$.\nTrong đó $x$ ($x\\in\\mathbb{N}^*$) là số lượng robot nhập. Biết công ty nhập ít nhất 40 robot, hỏi công ty nên chọn nhà cung cấp nào để tiết kiệm chi phí nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003295",
+  "loai": "trac_nghiem",
+  "de": "Phương trình nào sau đây là phương trình một ẩn?",
+  "lua_chon": [
+   "$2x+9=3-x$.",
+   "$2x+3=y$.",
+   "$x+y+2=0$.",
+   "$2xy+3=4x$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000003345",
+  "loai": "tu_luan",
+  "de": "Một hộp có $20$ thẻ cùng loại, mỗi thẻ được ghi một trong các số $1$; $2$; $3$; $4$; $5$; $\\ldots$; $20$; hai thẻ khác nhau thì ghi số khác nhau.\nRút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:\na) \"Số xuất hiện trên thẻ được rút ra là số có chữ số tận cùng là $2$\";\nb) \"Số xuất hiện trên thẻ được rút ra là số có $2$ chữ số với tích các chữ số bằng $4$\".",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004693",
+  "loai": "tu_luan",
+  "de": "Biểu đồ hình quạt tròn dưới đây cho biết tỉ lệ mỗi loại quả bán được của một cửa hàng.\na) Loại quả nào được bán nhiều nhất? Loại quả nào được bán ít nhất?\nb) Giả sử cửa hàng bán được $300$ kg quả các loại. Lập bảng thống kê cho biết khối lượng mỗi loại quả cửa hàng bán được.\nc) Vẽ biểu đồ cột biểu diễn bảng thống kê này.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004405",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức: $P=\\dfrac{x^2+2x}{2x+10}+\\dfrac{x-5}{x}+\\dfrac{50-5x}{2x(x+5)}$.\na) Tìm điều kiện xác định của $P$.\nb) Rút gọn biểu thức $P$.\nc) Tìm giá trị của $x$ để $P=0$; $P=\\dfrac{1}{4}$.\nd) Tìm giá trị của $x$ để $P>0$; $P<0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004700",
+  "loai": "tu_luan",
+  "de": "Hôm qua, Thanh long được bán với giá $a$ đồng mỗi kilôgam. Hôm nay, người ta đã giảm giá $1000$ đồng cho mỗi kilôgam Thanh long.\na) Với số tiền $b$ đồng thì hôm nay mua được bao nhiêu kilôgam Thanh long?\nb) Với cùng số tiền $b$ đồng thì hôm nay mua được nhiều hơn bao nhiêu kilôgam thanh long so với hôm qua?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004701",
+  "loai": "tu_luan",
+  "de": "Một tàu tuần tra chạy ngược dòng $120$ km, sau đó chạy xuôi dòng $96$ km trên cùng một dòng sông có vận tốc dòng nước là $3$ km/h. Gọi vận tốc của tàu tuần tra khi nước yên lặng là $x$ ($x>2$), biết thời gian xuôi dòng ít hơn thời gian ngược dòng là $60$ phút. Viết phân thức biểu thị theo $x$\na) Thời gian xuôi dòng\nb) Thời gian ngược dòng.\nc) Thời gian tàu chạy xuôi dòng ít hơn thời gian ngược dòng.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004702",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ với vận tốc $35$ km/h. Khi đến $B$ người đó nghỉ $10$ phút rồi quay trở về $A$ với vận tốc lớn hơn vận tốc lúc đi là $5$ km/h. Biết quãng đường $AB$ dài $x$ (km).\na) Hãy viết các phân thức biểu thị theo $x$ thời gian đi từ $A$ đến $B$, thời gian đi từ $B$ về $A$ và tổng thời gian người đó đã đi.\nb) Tính tổng thời gian xe máy chạy khi quãng đường $AB$ dài $140$ km.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004703",
+  "loai": "tu_luan",
+  "de": "Hằng ngày bạn Hoa đi học bằng xe đạp, quãng đường từ nhà đến trường dài $4$ km. Hôm nay, xe đạp hỏng nên Hoa nhờ bố chở đi đến trường bằng xe máy với vận tốc lớn hơn vận tốc khi đi xe đạp là $20$ km/h. Gọi vận tốc của bạn Hoa khi đi xe đạp từ nhà tới trường là $x$ (km/h). Viết phân thức biểu thị theo $x$ :\na) Thời gian Hoa đi xe đạp từ nhà đến trường.\nb) Thời gian bố chở Hoa đi học bằng xe máy từ nhà đến trường.\nc) Nếu hàng ngày, Hoa đi xe đạp với vận tốc $16$ km/h thì ngày hôm nay Hoa đi từ nhà đến trường mất bao nhiêu thời gian?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004704",
+  "loai": "tu_luan",
+  "de": "Một xí nghiệp dự định sản xuất $360$ chiếc áo trong một số ngày nhất định. Nhờ cải tiến kỹ thuật, xí nghiệp may được mỗi ngày nhiều hơn kế hoạch $20$ chiếc áo nên đã hoàn thành trước thời hạn $3$ ngày và còn may thêm được $20$ chiếc nữa. Gọi $x$ là số chiếc áo mà xí nghiệp phải may mỗi ngày theo kế hoạch ($x\\in\\mathbb{N}^*$; $x>20$). Viết phân thức biểu thị theo $x$\na) Thời gian xí nghiệp phải hoàn thành công việc theo dự định.\nb) Thời gian xí nghiệp phải hoàn thành công việc theo thực tế.\nc) Thời gian xí nghiệp phải hoàn thành công việc theo thực tế ít hơn thời gian xí nghiệp phải hoàn thành công việc theo dự định.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004705",
+  "loai": "tu_luan",
+  "de": "Một đơn vị vận tải theo kế hoạch cần vận chuyển $140$ tấn hàng trong thời gian $x$ ngày. Khi thực hiện, đơn vị đã hoàn thành sớm hơn thời gian quy định $1$ ngày và còn chở thêm được $10$ tấn hàng nữa. Viết biểu thức biểu thị theo $x$ :\na) Số tấn hàng đơn vị phải vận chuyển trong một ngày theo kế hoạch.\nb) Số tấn hàng đơn vị vận chuyển được trong một ngày trên thực tế\nc) Tính tỉ số của số hàng đơn vị chuyển trong một ngày trên thực tế và số hàng đơn vị chuyển trong một ngày theo kế hoạch.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004706",
+  "loai": "tu_luan",
+  "de": "Chứng minh rằng với mọi số thực $x$ và $y$ không âm ta có $\\dfrac{x+y}{2}\\ge\\sqrt{xy}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004707",
+  "loai": "tu_luan",
+  "de": "Bác Mạnh muốn đóng những chiếc bàn mà mặt bàn có dạng hình chữ nhật để phục vụ quán cà phê. Biết đường chéo của mặt bàn là $60$ cm. Bác Mạnh phải chọn kích thước của mặt bàn là bao nhiêu cm để diện tích của mặt bàn lớn nhất (Kết quả làm tròn đến chữ số thập phân thứ hai).",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004414",
+  "loai": "tra_loi_ngan",
+  "de": "Một cửa hàng phân phối bán ra $1000$ sản phẩm mỗi năm. Mỗi lần đặt hàng có chi phí là $50$ USD và chi phí lưu kho là $2$ USD cho mỗi sản phẩm mỗi năm. Tính xem cửa hàng cần đặt mỗi lần bao nhiêu sản phẩm để chi phí đặt hàng và lưu kho thấp nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004415",
+  "loai": "tra_loi_ngan",
+  "de": "Một công ty sản xuất dụng cụ thể thao nhận được một đơn đặt hàng sản xuất $10000$ quả bóng. Công ty này sở hữu một số máy làm bóng giống nhau, mỗi máy có thể sản xuất $40$ quả bóng mỗi giờ. Chi phí để thiết lập một máy là $200$ nghìn đồng, khi đã được thiết lập mỗi máy sẽ hoạt động hoàn toàn tự động dưới sự giám sát của duy nhất một kĩ thuật viên. Chi phí để trả cho kĩ thuật viên là $180$ nghìn đồng mỗi giờ. Hỏi công ty nên sử dụng bao nhiêu máy để chi phí sản xuất thấp nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004708",
+  "loai": "tra_loi_ngan",
+  "de": "Người ta giăng lưới để nuôi riêng một loại cá trên một góc hồ. Biết rằng lưới được giăng theo một đường thẳng từ một vị trí trên bờ ngang đến một vị trí trên bờ dọc và phải đi qua một cái cọc đã cắm sẵn ở vị trí $A$. Biết bờ dọc vuông góc với bờ ngang. Hỏi diện tích nhỏ nhất có thể giăng là bao nhiêu biết rằng khoảng cách từ cọc đến bờ ngang là $5$ m và khoảng cách từ cọc đến bờ dọc là $12$ m?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004709",
+  "loai": "tu_luan",
+  "de": "Một trang tạp chí cần diện tích $384\\ \\text{cm}^2$ in chữ. Lề trên, lề dưới của trang đều bằng $3$ cm. Lề trái, lề phải của trang đều bằng $2$ cm. Hỏi chiều ngang và chiều dọc của trang tạp chí là bao nhiêu để trang tạp chí tốn ít diện tích giấy nhất?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004190",
+  "loai": "trac_nghiem",
+  "de": "Cho các dữ liệu sau đây, dữ liệu nào không phải số liệu?",
+  "lua_chon": [
+   "Thời gian tự học ở nhà (đơn vị: giờ) của các bạn trong lớp;",
+   "Lượng mưa trung bình (đơn vị mm) của các tháng trong năm 2022 tại Thành Phố Hồ Chí Minh;",
+   "Xếp loại học tập của học sinh lớp 8A",
+   "Số học sinh nữ của mỗi lớp trong khối 8."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004191",
+  "loai": "trac_nghiem",
+  "de": "Cho các loại dữ liệu sau:\n– Học lực của một số bạn học sinh trong lớp: Giỏi, Khá, Đạt, Chưa đạt\n– Các loại cây trong một khu vườn: cam, mít, xoài, ổi, táo,...\n– Điểm kiểm tra môn Toán của các bạn Hà, Trang, Bình, An: $9$; $7$; $8$; $7$\nDữ liệu định lượng trong các dữ liệu trên là:",
+  "lua_chon": [
+   "Học lực của một số bạn học sinh trong lớp;",
+   "Các loại cây trong một khu vườn",
+   "Điểm kiểm tra môn Toán của các bạn Hà, Trang, Bình, An",
+   "Không có dữ liệu định lượng trong các dữ liệu trên."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004192",
+  "loai": "trac_nghiem",
+  "de": "Thảo ghi chiều cao (cm) của các bạn học sinh tổ 1 lớp 7A như sau: $155$; $141$; $-150$; $130$.\nSố liệu không hợp lí là:",
+  "lua_chon": [
+   "$155$",
+   "$141$",
+   "$-150$",
+   "$130$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004193",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ biểu diễn tổng doanh thu du lịch (ước đạt) (đơn vị: tỉ đồng) của tỉnh Khánh Hoà trong các năm 2018, 2019, 2020.\nTổng doanh thu du lịch trong năm 2020 giảm bao nhiêu so với năm 2019?",
+  "lua_chon": [
+   "$20153{,}6$ tỉ đồng",
+   "$20153{,}8$ tỉ đồng",
+   "$20154$ tỉ đồng",
+   "$20153$ tỉ đồng"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004194",
+  "loai": "trac_nghiem",
+  "de": "Trong trò chơi tung đồng xu. Xác suất của biến cố “Mặt xuất hiện của đồng xu là mặt sấp” là",
+  "lua_chon": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{5}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004195",
+  "loai": "trac_nghiem",
+  "de": "Cho mặt phẳng toạ độ $Oxy$ có các điểm $A$, $B$, $C$, $D$ trên mặt phẳng toạ độ (hình bên).\nĐiểm nào trong các điểm $A$, $B$, $C$, $D$ được viết đúng toạ độ?",
+  "lua_chon": [
+   "$A(1;2)$",
+   "$B(-2;0)$",
+   "$C(0;-1)$",
+   "$D(1;2)$"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004196",
+  "loai": "trac_nghiem",
+  "de": "Cho hàm số $y=f(x)=3-2x$, có đồ thị là đường thẳng $(d)$. Khẳng định nào sau đây đúng?",
+  "lua_chon": [
+   "$f(-1)=1$",
+   "Hệ số góc của đường thẳng $(d)$ là $3$",
+   "Đường thẳng $(d)$ cắt trục $Ox$ tại điểm có hoành độ là $1{,}5$",
+   "Đường thẳng $(d)$ cắt trục $Oy$ tại điểm có tung độ là $-2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004197",
+  "loai": "trac_nghiem",
+  "de": "Thống kê số lượng học sinh từng lớp ở khối 8 của một trường THCS dự thi giữa HK2 môn Toán được ghi ở bảng sau:\nLớp 8A: sĩ số $40$, số học sinh dự thi $40$;\nLớp 8B: sĩ số $41$, số học sinh dự thi $40$;\nLớp 8C: sĩ số $43$, số học sinh dự thi $39$;\nLớp 8D: sĩ số $44$, số học sinh dự thi $50$.\nSố liệu trong bảng không hợp lý là:",
+  "lua_chon": [
+   "Số học sinh dự thi lớp 8A",
+   "Số học sinh dự thi lớp 8B",
+   "Số học sinh dự thi lớp 8C",
+   "Số học sinh dự thi lớp 8D"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004198",
+  "loai": "trac_nghiem",
+  "de": "Biểu đồ hình quạt tròn biểu diễn tỉ lệ % các loại quả gồm nhãn, táo, lê và nho bán được của $1$ cửa hàng. Biết ngày hôm đó cửa hàng bán được $150$ kg $4$ loại quả trên. Khẳng định nào sau đây là ĐÚNG?",
+  "lua_chon": [
+   "Cửa hàng bán được $30$ kg táo",
+   "Khối lượng nhãn bán được nhiều hơn khối lượng nho bán được là $30$ kg",
+   "Cửa hàng bán được tổng $45$ kg lê và nho",
+   "Khối lượng nhãn bán được là $40$ kg"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004199",
+  "loai": "trac_nghiem",
+  "de": "Cho biểu đồ biểu diễn thu nhập bình quân đầu người/năm của Việt Nam (tính theo đô la Mỹ) ở một số năm trong giai đoạn từ năm 1986 đến 2020. Khẳng định nào sau đây là đúng?",
+  "lua_chon": [
+   "Từ năm 1986 đến năm 2020 thu nhập bình quân đầu người/năm tăng đều.",
+   "Từ năm 2019 đến năm 2020 thu nhập bình quân đầu người/năm tăng nhanh nhất.",
+   "Thu nhập bình quân đầu người/năm năm 2020 gấp hơn $20$ lần năm 1991.",
+   "Cả $3$ đáp án trên đều sai"
+  ],
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004200",
+  "loai": "trac_nghiem",
+  "de": "Thời gian tự luyện tập piano ở nhà các ngày trong tuần của $2$ bạn Trang và Huy cho bởi bảng dưới đây (đơn vị: phút):\nTrang: Thứ 2: $80$; Thứ 3: $90$; Thứ 4: $50$; Thứ 5: $80$; Thứ 6: $120$; Thứ 7: $100$; Chủ nhật: $60$.\nHuy: Thứ 2: $70$; Thứ 3: $80$; Thứ 4: $70$; Thứ 5: $70$; Thứ 6: $100$; Thứ 7: $90$; Chủ nhật: $50$.\nVới bảng thống kê trên, theo em biểu đồ nào sẽ phù hợp nhất để biểu diễn các dữ liệu trên:",
+  "lua_chon": [
+   "Biểu đồ cột đơn",
+   "Biểu đồ cột kép",
+   "Biểu đồ tranh",
+   "Biểu đồ quạt tròn"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004201",
+  "loai": "trac_nghiem",
+  "de": "Cho đường thẳng $(d)$: $y=x+\\dfrac{2}{3}$ khi đó $(d)$ tạo với trục $Ox$ một góc:",
+  "lua_chon": [
+   "góc bẹt",
+   "góc tù",
+   "góc vuông",
+   "góc nhọn"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004202",
+  "loai": "trac_nghiem",
+  "de": "Điểm thuộc đồ thị của hàm số $y=0{,}5x$ là:",
+  "lua_chon": [
+   "$(3;0)$",
+   "$(0;-3)$",
+   "$(0;0)$",
+   "$(1;3)$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004203",
+  "loai": "tu_luan",
+  "de": "Cho hai đường thẳng $(d_1)$: $y=-2x$ và $(d_2)$: $y=x-3$\na) Vẽ hai đường thẳng $(d_1)$ và $(d_2)$ trên cùng hệ trục toạ độ.\nb) Xác định hàm số $(d)$: $y=ax+b$ biết đồ thị của $(d)$ song song với đường thẳng $(d_2)$ và đi qua điểm $A(3;-2)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004204",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=f(x)=2x^2-3$. Tính $f(-1)$ và $f(1)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004205",
+  "loai": "tu_luan",
+  "de": "Tìm điều kiện của $m$ để hàm số $y=(2m-5)x-3$ là hàm số bậc nhất?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004206",
+  "loai": "tra_loi_ngan",
+  "de": "Cho đường thẳng $(d)$: $y=(m-2)x-1$. Với giá trị nào của $m$ thì đường thẳng $(d)$: $y=(m-2)x-1$ song song với đường thẳng $(d_1)$: $y=-3x+7$?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004207",
+  "loai": "tu_luan",
+  "de": "Biểu đồ kép biểu diễn số công nhân xếp loại Tốt trong quý III và quý IV của $4$ đội công nhân.\na) Lập bảng thống kê số công nhân xếp loại Tốt trong quý III và quý IV và vẽ bảng vào giấy kiểm tra\nb) Tổng số công nhân xếp loại Tốt quý IV tăng hay giảm bao nhiêu phần trăm so với quý III?\nc) Để chọn ra $1$ công nhân tiêu biểu của quý IV. Tính xác suất để chọn ra được công nhân tiêu biểu của đội $1$?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004208",
+  "loai": "tu_luan",
+  "de": "Cho biểu đồ sau biểu diễn hiện trạng sử dụng đất ở Hà Nội và Hải Dương tính đến ngày $31$ tháng $12$ năm $2020$ đối với đất sản xuất nông nghiệp, đất lâm nghiệp, đất ở.\na) Em hãy cho biết dữ liệu nào là dữ liệu định lượng?\nb) Lập bảng thống kê diện tích các loại đất theo mẫu sau (hai hàng Hà Nội, Hải Dương; ba cột diện tích đất sản xuất nông nghiệp, diện tích đất lâm nghiệp, diện tích đất ở, đơn vị nghìn ha)\nc) Tính tổng số diện tích các loại đất của Hà Nội?\nd) Một bài báo có nêu thông tin: theo thống kê năm $2020$, diện tích đất ở của Hải Dương chỉ bằng $20{,}67\\%$ diện tích đất sản xuất nông nghiệp. Thông tin của bài báo đó có chính xác không?",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004209",
+  "loai": "tu_luan",
+  "de": "Một đĩa tròn bằng bìa cứng được chia làm tám phần bằng nhau và ghi các số $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Quay đĩa tròn một lần.\nTính xác suất của biến cố sau: “Chiếc kim chỉ vào hình quạt ghi số nhỏ hơn $7$”.",
+  "moc": "",
+  "co_hinh": true
+ },
+ {
+  "ma_cau": "T1080000004210",
+  "loai": "tu_luan",
+  "de": "Một hộp có $1$ quả bóng xanh, $1$ quả bóng hồng và $1$ quả bóng tím; các quả bóng có kích thước và khối lượng như nhau. Mỗi lần bạn Bình lấy ngẫu nhiên $1$ quả bóng trong hộp, ghi lại màu của quả bóng lấy ra và bỏ lại quả bóng đó vào hộp. Sau $30$ lần lấy bóng liên tiếp, bạn Bình đếm được quả bóng xanh xuất hiện $14$ lần; quả bóng hồng xuất hiện $12$ lần.\nTính xác suất thực nghiệm của biến cố “Quả bóng lấy ra là quả bóng màu tím”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004211",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $40$ lần liên tiếp, có $22$ lần xuất hiện mặt $4$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $4$ chấm”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004212",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $18$ lần liên tiếp, có $10$ lần xuất hiện mặt $6$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $6$ chấm”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004213",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $40$ lần liên tiếp, có $18$ lần xuất hiện mặt $1$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $1$ chấm”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004214",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $20$ lần liên tiếp, có $14$ lần xuất hiện mặt $3$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $3$ chấm”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004215",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $45$ lần liên tiếp, có $15$ lần xuất hiện mặt $5$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $5$ chấm”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004216",
+  "loai": "tu_luan",
+  "de": "Gieo một con xúc xắc $24$ lần liên tiếp, có $6$ lần xuất hiện mặt $2$ chấm. Tính xác suất thực nghiệm của biến cố “Mặt xuất hiện của xúc xắc là mặt $2$ chấm”",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004217",
+  "loai": "tu_luan",
+  "de": "Viết ngẫu nhiên một số tự nhiên có hai chữ số nhỏ hơn $200$.\na) Có bao nhiêu cách viết ngẫu nhiên một số tự nhiên như vậy?\nb) Tính xác suất của mỗi biến cố sau:\n– “Số tự nhiên được viết ra là số chia hết cho $2$ và $5$”\n– “Số tự nhiên được viết ra là số tròn trăm”\n– “Số tự nhiên được viết ra là bình phương của một số tự nhiên”.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000002911",
+  "loai": "tra_loi_ngan",
+  "de": "Trong hộp có $20$ viên bi vàng, $18$ viên bi xanh, $26$ viên bi đỏ có kích thước giống hệt nhau. Không nhìn vào hộp, cần bốc ra ít nhất bao nhiêu viên để chắc chắn trong số các viên bi lấy ra có ít nhất $13$ viên vàng, $10$ viên xanh và $9$ viên đỏ.",
+  "dap_an": "57",
+  "moc": "muốn chắc chắn thì phải xét trường hợp xấu nhất, tức là cách bốc được nhiều viên nhất mà vẫn chưa đủ yêu cầu, rồi cộng thêm một viên."
+ },
+ {
+  "ma_cau": "T1080000004218",
+  "loai": "tra_loi_ngan",
+  "de": "Trong một hộp kín đựng $15$ quả bóng khác màu nhau có cùng kích thước để tham gia trò chơi, trong đó quả bóng màu đen là quả bóng của người được giải đặc biệt. Do số lượng người chơi tăng thêm $5$ người nên ban tổ chức đã bỏ vào trong hộp thêm $5$ quả bóng nữa. Người chơi chọn ngẫu nhiên một quả trong hộp. Biết rằng xác suất được quả bóng màu đen là $\\dfrac{1}{10}$. Hỏi trong hộp có bao nhiêu quả bóng màu đen",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004219",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức:\n$\\dfrac{3x(1-x)}{2(x-1)}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004220",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức:\n$\\dfrac{3(x-y)(x-z)^2}{6(x-y)(x-z)}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004221",
+  "loai": "tu_luan",
+  "de": "Rút gọn phân thức:\n$\\dfrac{x^2-16}{4x-x^2}$ ($x\\ne0$, $x\\ne4$)",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004222",
+  "loai": "tu_luan",
+  "de": "Rút gọn, rồi tính giá trị phân thức sau:\n$A=\\dfrac{(2x^2+2x)(x-2)^2}{(x^3-4x)(x+1)}$ với $x=\\dfrac{1}{2}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004223",
+  "loai": "tu_luan",
+  "de": "Rút gọn, rồi tính giá trị phân thức sau:\n$B=\\dfrac{x^3-x^2y+xy^2}{x^3+y^3}$ với $x=-5$, $y=10$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004224",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{1}{1-x}+\\dfrac{2x}{x^2-1}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000002425",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{3}{2x+6}-\\dfrac{x-6}{2x^2+6x}$",
+  "moc": "phân tích hai mẫu thức thành nhân tử để tìm mẫu thức chung, quy đồng rồi trừ; dấu trừ làm đổi dấu cả tử thức thứ hai."
+ },
+ {
+  "ma_cau": "T1080000004225",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{1}{xy-x^2}-\\dfrac{1}{y^2-xy}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004226",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{5x+10}{4x-8}\\cdot\\dfrac{4-2x}{x+2}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004227",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{1-4x^2}{x^2+4x}:\\dfrac{2-4x}{3x}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004228",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{5x-15}{4x+4}:\\dfrac{x^2-9}{x^2+2x+1}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004229",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\dfrac{2x}{x^2+2xy}+\\dfrac{y}{xy-2y^2}+\\dfrac{4}{x^2-4y^2}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004230",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính:\n$\\left(\\dfrac{3x}{1-3x}+\\dfrac{2x}{3x+1}\\right):\\dfrac{6x^2+10x}{1-6x+9x^2}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004231",
+  "loai": "tu_luan",
+  "de": "Cho phân thức: $A=\\dfrac{2x-1}{x^2-x}$\na) Tìm điều kiện để giá trị của phân thức $A$ được xác định.\nb) Tính giá trị của phân thức khi $x=0$ và khi $x=3$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004232",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{3}{x+3}+\\dfrac{1}{x-3}-\\dfrac{18}{9-x^2}$ với ($x\\ne-3$, $x\\ne3$)\na) Rút gọn $A$.\nb) Tìm $x$ để $A=4$.\nc) Tìm giá trị nguyên của $x$ để $A$ nhận giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004233",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x+2}{x+3}-\\dfrac{5}{x^2+x-6}+\\dfrac{1}{2-x}$\na) Tìm điều kiện của $x$ để $A$ có nghĩa.\nb) Rút gọn $A$.\nc) Tìm $x$ để $A=-\\dfrac{3}{4}$.\nd) Tính giá trị của biểu thức $A$ khi $x^2-9=0$.\ne) Tìm giá trị nguyên của $x$ để biểu thức $A$ có giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004234",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x}{2x-4}-\\dfrac{x-2}{2x+4}+\\dfrac{8}{x^2-4}$\na) Tìm điều kiện xác định và rút gọn biểu thức $A$.\nb) Tính giá trị của biểu thức $A$ khi $x=-4$.\nc) Tìm giá trị nguyên của $x$ để biểu thức $A$ có giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004235",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $A=\\dfrac{x}{x-3}-\\dfrac{x+1}{x+3}+\\dfrac{3x-3}{9-x^2}$ và $B=\\dfrac{x+1}{x-3}$ (với $x\\ne\\pm3$)\na) Tính giá trị của $B$ biết $|x-4|=1$.\nb) Rút gọn biểu thức $A$.\nc) Tìm $x$ để $M=5$, biết $M=B:A$.\nd) Tìm giá trị nguyên của $x$ để $N$ có giá trị nguyên, biết $N=B-A$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004236",
+  "loai": "tu_luan",
+  "de": "Cho hai biểu thức $P=\\dfrac{x+3}{x-2}$ và $Q=\\dfrac{x-1}{x+2}+\\dfrac{5x-2}{x^2-4}$ với $x>0$; $x\\ne\\pm2$\na) Tính giá trị của biểu thức $P$ khi $x=-3$.\nb) Chứng minh: $Q=\\dfrac{x}{x-2}$.\nc) Tìm giá trị nguyên của $x$ để biểu thức $\\dfrac{Q}{P}$ có giá trị nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000002187",
+  "loai": "tu_luan",
+  "de": "Công ty da giày Hải Phòng nhận sản xuất $10000$ đôi giày cho một đối tác nước ngoài với thời hạn là $x$ ngày. Do cải tiến kĩ thuật, công ty không những hoàn thành trước kế hoạch đề ra một ngày mà còn sản xuất thêm được $200$ đôi giày.\na) Hãy biểu diễn qua $x$:\ni) Số lượng đôi giày công ty phải sản xuất trong một ngày theo kế hoạch.\nii) Số lượng đôi giày thực tế công ty đã sản xuất được trong một ngày.\niii) Số lượng đôi giày làm thêm trong một ngày.\nb) Tính số lượng đôi giày mà công ty làm thêm trong một ngày với $x=25$.",
+  "moc": "số giày mỗi ngày bằng tổng số giày chia cho số ngày làm; thực tế thì cả tổng số giày và số ngày đều thay đổi."
+ },
+ {
+  "ma_cau": "T1080000004237",
+  "loai": "tu_luan",
+  "de": "Một tàu thủy du lịch đi từ Hà Nội tới Việt Trì, sau đó nó nghỉ lại tại Việt Trì $2$ giờ trước khi quay trở lại Hà Nội. Quãng đường từ Hà Nội tới Việt Trì là $70$ km. Vận tốc của dòng nước là $5$ km/h. Gọi vận tốc thực của tàu là $x$ km/h.\na) Hãy biểu diễn:\ni) Thời gian tàu đi ngược dòng từ Hà Nội tới Việt Trì.\nii) Thời gian tàu đi xuôi dòng từ Việt Trì tới Hà Nội.\niii) Thời gian kể từ lúc tàu xuất phát đến khi tàu quay trở về Hà Nội.\nb) Tính thời gian kể từ lúc xuất phát đến khi tàu về tới Hà Nội, biết rằng vận tốc lúc ngược dòng của tàu là $20$ km/h.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004238",
+  "loai": "tu_luan",
+  "de": "Để hưởng ứng phong trào Tết trồng cây, chi đoàn thanh niên dự định trồng $150$ cây xanh. Khi bắt đầu thực hiện, chi đoàn được tăng cường thêm $3$ đoàn viên. Gọi $x$ là số đoàn viên ban đầu của chi đoàn và giả sử số cây mỗi đoàn viên trồng là như nhau. Viết phân thức biểu thị theo $x$:\na) Số cây mỗi đoàn viên trồng theo dự định;\nb) Số cây mỗi đoàn viên trồng theo thực tế;\nc) Số cây mỗi đoàn viên trồng theo dự định nhiều hơn số cây mỗi đoàn viên trồng theo thực tế.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004239",
+  "loai": "tu_luan",
+  "de": "Một xí nghiệp theo kế hoạch cần phải sản xuất $120$ tấn hàng trong một số ngày quy định. Do cải tiến kĩ thuật nên xí nghiệp đã hoàn thành kế hoạch sớm hơn quy định $1$ ngày và làm thêm được $5$ tấn hàng. Gọi $x$ là số ngày xí nghiệp cần làm theo quy định. Viết phân thức biểu thị theo $x$:\na) Số tấn hàng xí nghiệp làm trong $1$ ngày theo dự định;\nb) Số tấn hàng xí nghiệp làm trong $1$ ngày trên thực tế;\nc) Tỉ số tấn hàng xí nghiệp làm trong $1$ ngày trên thực tế và số tấn hàng xí nghiệp làm trong $1$ ngày theo dự định.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004240",
+  "loai": "tu_luan",
+  "de": "Cho $x;y;z$ đôi một khác nhau thỏa mãn: $\\dfrac{x^2}{x+y}+\\dfrac{y^2}{y+z}+\\dfrac{z^2}{z+x}=2024$. Tính giá trị biểu thức:\n$P=\\dfrac{y^2}{x+y}+\\dfrac{z^2}{y+z}+\\dfrac{x^2}{z+x}-2023$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004129",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{9}{x-3}+\\dfrac{3x}{3-x}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004130",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{xy}{x^2-y^2}-\\dfrac{x^2}{y^2-x^2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004131",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+5}{2x-3}-\\dfrac{2x-7}{3-2x}-\\dfrac{x+4}{3-2x}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000002229",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{4-x^2}{x-3}+\\dfrac{2x-2x^2}{3-x}+\\dfrac{5-4x}{x-3}$",
+  "moc": "hai mẫu $x-3$ và $3-x$ là hai biểu thức đối nhau; đổi dấu để đưa về cùng mẫu $x-3$ rồi cộng tử."
+ },
+ {
+  "ma_cau": "T1080000004133",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2x^2-20x+50}{3x+3}\\cdot\\dfrac{x^2-1}{4(x-5)^3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004134",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x-2}{x+1}:\\dfrac{x^2-5x+6}{x^2-2x-3}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004522",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{3}{x+3}+\\dfrac{1}{x-3}-\\dfrac{18}{9-x^2}$.\na) Viết điều kiện xác định của biểu thức $A$.\nb) Rút gọn biểu thức $P$.\nc) Tính giá trị của biểu thức $P$ khi $x=-1$.\nd) Tìm giá trị của $x$ để $P=-4$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004523",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{x+1}{x-1}-\\dfrac{x-1}{x+1}+\\dfrac{4}{1-x^2}$.\na) Viết điều kiện xác định của biểu thức $P$.\nb) Chứng minh $P=\\dfrac{4}{x+1}$.\nc) Tính giá trị của biểu thức $P$ tại $x=-\\dfrac{1}{2}$.\nd) Tìm các số nguyên $x$ để giá trị của biểu thức $P$ là số nguyên.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004524",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $50x-25=0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004525",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $6-3x=5$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004526",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{2}{3}x+2\\dfrac{1}{2}=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004527",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $15-4x=x-5$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004528",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $3(x-2)-(2x-4)=x+1$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004529",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $x-3(2-x)=2x-4$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004530",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{7x-1}{6}=\\dfrac{16-x}{5}-2x$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004531",
+  "loai": "tu_luan",
+  "de": "Giải các phương trình sau: $\\dfrac{2x-1}{3}-\\dfrac{x+7}{4}=\\dfrac{5-3x}{2}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004532",
+  "loai": "tu_luan",
+  "de": "Tìm hai số biết tổng của chúng bằng $100$, nếu tăng số thứ nhất lên $2$ lần và cộng thêm số thứ hai $5$ đơn vị thì số thứ nhất gấp $5$ lần số thứ $2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004533",
+  "loai": "tu_luan",
+  "de": "Một hợp tác xã thu hoạch thóc, dự định thu hoạch $20$ tấn thóc mỗi ngày, nhưng khi thu hoạch đã vượt mức $6$ tấn mỗi ngày nên không những đã hoàn thành kế hoạch sớm $1$ ngày mà còn thu hoạch vượt mức $10$ tấn. Tính số tấn thóc dự định thu hoạch.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004534",
+  "loai": "tu_luan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ với vận tốc $40km/h$. Lúc về người đó tăng vận tốc thêm $5km/h$. Tính quãng đường $AB$, biết thời gian lúc về ít hơn thời gian lúc đi là $20$ phút.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004535",
+  "loai": "tu_luan",
+  "de": "Một ca nô xuôi dòng từ $A$ đến $B$ hết $1$ giờ $20$ phút và ngược dòng hết $2$ giờ. Biết vận tốc dòng nước là $3km/h$. Tính vận tốc riêng của ca nô?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004536",
+  "loai": "tu_luan",
+  "de": "Một hình chữ nhật có chu vi bằng $100m$. Nếu tăng chiều rộng thêm $10m$ và giảm chiều dài đi $10m$ thì diện tích của hình chữ nhật không đổi. Tính diện tích lúc đầu của hình chữ nhật.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004537",
+  "loai": "tu_luan",
+  "de": "a) Tìm giá trị lớn nhất của phân thức $P=\\dfrac{14}{x^2-2x+4}$.\nb) Tìm giá trị nhỏ nhất của phân thức $Q=\\dfrac{11}{12-4x-x^2}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004152",
+  "loai": "tu_luan",
+  "de": "Cho $\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}=1$. Chứng minh rằng $\\dfrac{a^2}{b+c}+\\dfrac{b^2}{c+a}+\\dfrac{c^2}{a+b}=0$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004153",
+  "loai": "tu_luan",
+  "de": "Biết $x\\ne-y$; $y\\ne-z$; $z\\ne-x$, rút gọn biểu thức sau: $A=\\dfrac{x^2-yz}{(x+y)(x+z)}+\\dfrac{y^2-xz}{(y+x)(y+z)}+\\dfrac{z^2-xy}{(z+x)(z+y)}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004154",
+  "loai": "tu_luan",
+  "de": "Rút gọn biểu thức $B=(ab+bc+ca)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)-abc\\left(\\dfrac{1}{a^2}+\\dfrac{1}{b^2}+\\dfrac{1}{c^2}\\right)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004155",
+  "loai": "tra_loi_ngan",
+  "de": "Cho $a+b+c=0$, hãy tính giá trị của biểu thức: $C=\\left(\\dfrac{a-b}{c}+\\dfrac{b-c}{a}+\\dfrac{c-a}{b}\\right)\\left(\\dfrac{c}{a-b}+\\dfrac{a}{b-c}+\\dfrac{b}{c-a}\\right)$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004538",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức nào **không phải** là phân thức đại số?",
+  "lua_chon": [
+   "$\\dfrac{6xz^2}{y}$",
+   "$\\dfrac{x}{x+1}$",
+   "$x-2$",
+   "$\\dfrac{y+z}{0}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004539",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{x+1}{x-2}$ là",
+  "lua_chon": [
+   "$x\\ne 0$",
+   "$x\\ne -1$; $x\\ne 2$",
+   "$x\\ne -1$",
+   "$x\\ne 2$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004241",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{2x+1}{x+5}$ là:",
+  "lua_chon": [
+   "$2x+1\\ne0$",
+   "$2x+1\\ne0$ và $x+5\\ne0$",
+   "$x+5\\ne0$",
+   "$2x+1\\ne0$ hoặc $x+5\\ne0$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004242",
+  "loai": "trac_nghiem",
+  "de": "Điều kiện xác định của phân thức $\\dfrac{2x+1}{x^3-x}$ là:",
+  "lua_chon": [
+   "$x\\ne0$",
+   "$x\\ne1$",
+   "$x\\ne0$; $x\\ne1$",
+   "$x\\ne0$; $x\\ne\\pm1$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004540",
+  "loai": "trac_nghiem",
+  "de": "Đa thức thích hợp điền vào chỗ chấm ($\\ldots$) trong đẳng thức $\\dfrac{\\ldots}{x+3}=\\dfrac{5x(x-3)}{x^2-9}$ là",
+  "lua_chon": [
+   "$5x$",
+   "$x(x-3)$",
+   "$5$",
+   "$x-3$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004160",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn phân thức $\\dfrac{4x^2y^5}{10x^2y^3}$ được kết quả bằng",
+  "lua_chon": [
+   "$\\dfrac{2x}{5y}$",
+   "$\\dfrac{2}{5}$",
+   "$\\dfrac{2y^2}{5}$",
+   "$\\dfrac{2}{5y^2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004541",
+  "loai": "trac_nghiem",
+  "de": "Phân thức nào sau đây bằng phân thức $\\dfrac{8-4x}{x^2-4x+4}$ ?",
+  "lua_chon": [
+   "$\\dfrac{-4}{2-x}$",
+   "$\\dfrac{4}{2-x}$",
+   "$\\dfrac{8}{x^2+4}$",
+   "$\\dfrac{2}{x^2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004542",
+  "loai": "trac_nghiem",
+  "de": "Mẫu thức chung đơn giản nhất của hai phân thức $\\dfrac{3x}{x^2-4}$ và $\\dfrac{x}{x+2}$ là :",
+  "lua_chon": [
+   "$x^2-4$",
+   "$x+2$",
+   "$x-2$",
+   "$(x^2-4)(x+2)$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004543",
+  "loai": "trac_nghiem",
+  "de": "Thực hiện phép tính $\\dfrac{-11(x+2)}{3x-6}\\cdot\\dfrac{2-x}{2x+4}$ ta được kết quả là",
+  "lua_chon": [
+   "$\\dfrac{-11}{6}$",
+   "$\\dfrac{11}{3}$",
+   "$\\dfrac{11}{6}$",
+   "$-66$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000001495",
+  "loai": "trac_nghiem",
+  "de": "Phân thức nào dưới đây bằng với phân thức $\\dfrac{x+y}{3x}$ (với điều kiện các phân thức đều có nghĩa)?",
+  "lua_chon": [
+   "$\\dfrac{x^2+y}{3x^2}$",
+   "$\\dfrac{x-y}{3x(x-y)}$",
+   "$\\dfrac{x^2-y^2}{3x(x-y)}$",
+   "$\\dfrac{x+y^2}{3xy}$"
+  ],
+  "dap_an": "C",
+  "moc": "đưa phân thức ở mỗi phương án về dạng rút gọn rồi so với $\\dfrac{x+y}{3x}$."
+ },
+ {
+  "ma_cau": "T1080000002204",
+  "loai": "trac_nghiem",
+  "de": "Mẫu thức chung của các phân thức $\\dfrac{5}{x+3}$; $\\dfrac{x-1}{3-x}$; $\\dfrac{2x+1}{x^2-9}$ là:",
+  "lua_chon": [
+   "$(x+3)^2$",
+   "$(x-3)^2$",
+   "$(x+3)(x-9)$",
+   "$(x+3)(x-3)$"
+  ],
+  "dap_an": "D",
+  "moc": "muốn tìm mẫu thức chung, **phân tích mọi mẫu thành nhân tử** rồi lấy tích các nhân tử với số mũ lớn nhất; chú ý $3-x$ và $x-3$ là hai biểu thức đối nhau."
+ },
+ {
+  "ma_cau": "T1080000002205",
+  "loai": "trac_nghiem",
+  "de": "Chọn khẳng định đúng:",
+  "lua_chon": [
+   "$\\dfrac{x}{y}=\\dfrac{2x}{3y}$",
+   "$\\dfrac{3x}{y}=\\dfrac{6x}{2y}$",
+   "$\\dfrac{x(x+y)}{5(x+y)}=\\dfrac{5}{x}$",
+   "$\\dfrac{x}{x+y}=\\dfrac{1}{y}$"
+  ],
+  "dap_an": "B",
+  "moc": "dùng tính chất cơ bản của phân thức hoặc quy tắc rút gọn để biến đổi một vế, rồi xem có ra đúng vế còn lại hay không."
+ },
+ {
+  "ma_cau": "T1080000004544",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{(x-y)(x+y)}{(x-y)}$ bằng phân thức nào trong các phân thức sau?",
+  "lua_chon": [
+   "$x+y$.",
+   "$x-y$.",
+   "$x+1$.",
+   "$y+1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004545",
+  "loai": "trac_nghiem",
+  "de": "Hai phân thức $\\dfrac{-2x}{x+1}$ và $\\dfrac{x}{x+1}$ có mẫu thức chung là:",
+  "lua_chon": [
+   "$x+1$.",
+   "$x$.",
+   "$x-1$.",
+   "$-x+1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004546",
+  "loai": "trac_nghiem",
+  "de": "Tổng hai phân thức $\\dfrac{-2x}{x+1}$ và $\\dfrac{x}{x+1}$ có kết quả là:",
+  "lua_chon": [
+   "$\\dfrac{-x}{x+1}$.",
+   "$\\dfrac{x}{x+1}$.",
+   "$\\dfrac{-3x}{x+1}$.",
+   "$\\dfrac{3x}{x+1}$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004547",
+  "loai": "trac_nghiem",
+  "de": "Hai phân thức $\\dfrac{-2x}{x+1}$ và $\\dfrac{x}{x-1}$ có mẫu thức chung là:",
+  "lua_chon": [
+   "$(x+1)(x-1)$.",
+   "$x+1$.",
+   "$x(x-1)$.",
+   "$x+1$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004548",
+  "loai": "trac_nghiem",
+  "de": "Tích của phân thức $\\dfrac{-2}{3x^2y}$ và $\\dfrac{1}{3}$ có kết quả là:",
+  "lua_chon": [
+   "$\\dfrac{-2}{9x^2y}$",
+   "$\\dfrac{-2}{6x^2y}$",
+   "$\\dfrac{2}{9x^2y}$",
+   "$\\dfrac{-2}{3x^2y}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000002206",
+  "loai": "trac_nghiem",
+  "de": "Chọn cách viết đúng.",
+  "lua_chon": [
+   "$\\dfrac{A}{B}=\\dfrac{-A}{-B}$",
+   "$\\dfrac{A}{B}=\\dfrac{-A}{B}$",
+   "$\\dfrac{A}{B}=\\dfrac{A}{-B}$",
+   "$\\dfrac{A}{B}=-\\dfrac{A}{B}$"
+  ],
+  "dap_an": "A",
+  "moc": "đổi dấu **cả tử và mẫu** thì giá trị phân thức không đổi; đổi dấu chỉ một trong hai thì phân thức đổi thành phân thức đối."
+ },
+ {
+  "ma_cau": "T1080000004549",
+  "loai": "trac_nghiem",
+  "de": "Kết quả rút gọn biểu thức $P=\\dfrac{(x-y)^2}{x-y}$ là",
+  "lua_chon": [
+   "$P=x-y$",
+   "$P=x+y$",
+   "$P=-(x+y)$",
+   "$P=-(x-y)$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004550",
+  "loai": "trac_nghiem",
+  "de": "Tổng hai phân thức $\\dfrac{x+1}{x-1}$ và $\\dfrac{x-1}{x+1}$ bằng",
+  "lua_chon": [
+   "$\\dfrac{2(x^2+1)}{x^2-1}$",
+   "$\\dfrac{4x}{x^2-1}$",
+   "$\\dfrac{-4x}{x^2-1}$",
+   "$\\dfrac{2(x+1)}{x-1}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004551",
+  "loai": "trac_nghiem",
+  "de": "Biểu thức rút gọn của $\\dfrac{x-1}{x-2}:\\dfrac{x+1}{x-2}$ là",
+  "lua_chon": [
+   "$\\dfrac{x-1}{x+1}$",
+   "$\\dfrac{x^2-1}{x+1}$",
+   "$\\dfrac{x^2+1}{x+1}$",
+   "$\\dfrac{x^2-1}{(x-2)^2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004552",
+  "loai": "trac_nghiem",
+  "de": "Rút gọn biểu thức $\\dfrac{5x^2-10xy}{2(x-2y)^3}$ được kết quả bằng",
+  "lua_chon": [
+   "$\\dfrac{5x}{2(x-2y)^2}$",
+   "$\\dfrac{5}{2(x-2y)^2}$",
+   "$\\dfrac{5xy}{2(x-2y)^2}$",
+   "$\\dfrac{5x}{(x-2y)^2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004553",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $\\dfrac{1}{x^2y}+\\dfrac{2}{xy^2}$ bằng",
+  "lua_chon": [
+   "$\\dfrac{2x+y}{x^2y^2}$",
+   "$\\dfrac{3}{x^2y^2}$",
+   "$\\dfrac{x+2y}{x^2y^2}$",
+   "$\\dfrac{3}{xy^2}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004554",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $\\dfrac{15x^2}{10y^3}\\cdot\\dfrac{5y}{3x^4}$ bằng",
+  "lua_chon": [
+   "$\\dfrac{5}{2x^2y^2}$",
+   "$\\dfrac{12}{5x^2y^2}$",
+   "$\\dfrac{25}{6xy^2}$",
+   "$\\dfrac{20xy^3}{13xy^7}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004555",
+  "loai": "trac_nghiem",
+  "de": "Kết quả của phép tính $\\dfrac{5x^4}{7y^5}:\\dfrac{10x^3}{21y^4}$ bằng",
+  "lua_chon": [
+   "$\\dfrac{3x}{2y}$",
+   "$\\dfrac{2x}{3y}$",
+   "$\\dfrac{5x}{14y}$",
+   "$\\dfrac{5y}{14x}$"
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004556",
+  "loai": "trac_nghiem",
+  "de": "Hai phân thức $\\dfrac{A}{B}$ và $\\dfrac{C}{D}$ bằng nhau nếu:",
+  "lua_chon": [
+   "$A\\cdot D\\ne B\\cdot C$.",
+   "$A\\cdot D=B\\cdot C$.",
+   "$A\\cdot B=C\\cdot D$.",
+   "$A\\cdot C=B\\cdot D$."
+  ],
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000001497",
+  "loai": "trac_nghiem",
+  "de": "Phân thức $\\dfrac{2x+1}{x-3}$ xác định khi:",
+  "lua_chon": [
+   "$x\\le 3$",
+   "$x\\ge 3$",
+   "$x\\ne 3$",
+   "$x=3$"
+  ],
+  "dap_an": "C",
+  "moc": "phân thức xác định khi mẫu thức khác $0$."
+ },
+ {
+  "ma_cau": "T1080000004557",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $A=\\dfrac{x}{2x-4}-\\dfrac{x-2}{2x+4}+\\dfrac{8}{x^2-4}$, xét tính đúng sai của các mệnh đề sau:\na) Điều kiện xác định của phân thức $A$ là $x\\ne 2$\nb) Rút gọn biểu thức $A$ ta được kết quả là $A=\\dfrac{-x+10}{(x-2)(x+2)}$\nc) Khi $x=1$ thì giá trị của biểu thức $A=-3$\nd) Khi $x<2$ thì biểu thức $A<0$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004558",
+  "loai": "tu_luan",
+  "de": "Cho phân thức $A=\\dfrac{x^3-3x^2+3x-1}{x-1}$, xét tính đúng sai của các mệnh đề sau:\na) Điều kiện xác định của phân thức $A$ là $x\\ne 1$\nb) Rút gọn phân thức ta được kết quả là $A=x-1$\nc) Khi $x=-1$ thì giá trị của biểu thức $A=4$\nd) Biểu thức $A>0$ với mọi giá trị của $x$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004559",
+  "loai": "tu_luan",
+  "de": "Cho các phân thức $\\dfrac{3x}{x^2-4}$, $\\dfrac{2}{x-2}$ và $\\dfrac{3}{x+2}$, xét tính đúng sai của các mệnh đề sau:\na) Các phân thức $\\dfrac{3x}{x^2-4}$, $\\dfrac{2}{x-2}$ và $\\dfrac{3}{x+2}$ có mẫu thức chung là $(x+2)(x-2)$.\nb) Tổng của các phân thức $\\dfrac{3x}{x^2-4}$, $\\dfrac{2}{x-2}$ và $\\dfrac{3}{x+2}$ là $\\dfrac{8x-2}{(x-2)(x+2)}$.\nc) Kết quả của phép tính $\\dfrac{3x}{x^2-4}-\\dfrac{2}{x-2}+\\dfrac{3}{x+2}$ là $\\dfrac{4x-2}{(x-2)(x+2)}$\nd) Phân thức $\\dfrac{3}{x+2}$ bằng $0$ khi $x=-2$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004560",
+  "loai": "tu_luan",
+  "de": "Kết quả của phép tính sau là, xét tính đúng sai của các mệnh đề sau:\na) $\\dfrac{4x^2-3x+5}{x^3-1}-\\dfrac{1-2x}{x^2+x+1}-\\dfrac{6}{x-1}=-\\dfrac{12x}{x^3-1}$\nb) $\\dfrac{4x^2-3x+5}{x^3-1}-\\dfrac{1-2x}{x^2+x+1}-\\dfrac{6}{x-1}=\\dfrac{12x}{x^3-1}$.\nc) $\\dfrac{4x^2-3x+5}{x^3-1}-\\dfrac{1-2x}{x^2+x+1}-\\dfrac{6}{x-1}=-\\dfrac{x}{x^3-1}$.\nd) $\\dfrac{4x^2-3x+5}{x^3-1}-\\dfrac{1-2x}{x^2+x+1}-\\dfrac{6}{x-1}=-\\dfrac{12x}{x-1}$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004561",
+  "loai": "tu_luan",
+  "de": "Cho biểu thức $P=\\dfrac{10x}{x^2+3x-4}-\\dfrac{2x-3}{x+4}+\\dfrac{x+1}{1-x}$, xét tính đúng sai của các mệnh đề sau:\na) Điều kiện xác định của biểu thức $P$ là $x\\ne 1$; $x\\ne -4$\nb) Rút gọn $P$ ta được: $P=\\dfrac{-3x+7}{x+4}$\nc) Giá trị của $P=-\\dfrac{10}{3}$ khi $x=-1$\nd) Để $P+1\\in Z$ thì $x\\in\\{-25;-5;-3\\}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004562",
+  "loai": "tu_luan",
+  "de": "Xét tính đúng sai của các mệnh đề sau:\na) Mẫu thức chung của các phân thức $\\dfrac{x+2}{5(x-2)(x+3)}$, $\\dfrac{1}{x(x+3)}$ là $5x(x-2)(x+3)$.\nb) Mẫu thức chung của các phân thức $\\dfrac{1}{2x^2y}$, $\\dfrac{1}{3xy^3}$, $\\dfrac{1}{6y}$ là $6x^2y^3$.\nc) Mẫu thức chung của các phân thức $\\dfrac{x+1}{x-1}$, $\\dfrac{1}{x+1}$, $\\dfrac{x-2}{x^2-1}$ là $x^2-1$.\nd) Mẫu thức chung của các phân thức $\\dfrac{x}{(x-2)^2}$, $\\dfrac{5}{(x+2)^2}$, $\\dfrac{x+1}{(x-2)^3}$ là $(x+2)^2(x-2)^2$.",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004563",
+  "loai": "tra_loi_ngan",
+  "de": "Thu gọn phân thức $A=\\dfrac{2x^3-4x^2}{3x^2-6x}$ ta được phân thức là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004564",
+  "loai": "tra_loi_ngan",
+  "de": "Tổng của các phân thức $\\dfrac{1}{x+3y}$; $\\dfrac{1}{x-3y}$ có kết quả là ?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004565",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của $\\dfrac{x+4}{x^2-4}-\\dfrac{1}{x^2+2x}$ là ?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004566",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của thu gọn phân thức $C=\\dfrac{2a+2b-2}{(a-1)^2-b^2}$ là ?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004567",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $\\dfrac{1}{2(x+3)}+\\dfrac{3}{2x(x+3)}$ là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004568",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $\\dfrac{x(x+3)}{5(x-3)}\\cdot\\dfrac{2(x-3)}{(x+3)^2}$ là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004569",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $x+\\dfrac{x^2-1}{x+y}+y+\\dfrac{1-y^2}{x+y}$ là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004570",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $\\dfrac{x-1}{xy}\\left(\\dfrac{x}{x-1}-\\dfrac{y}{1-x}\\right)$ là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004571",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $\\dfrac{x-1}{xy}+\\dfrac{1}{yz}+\\dfrac{1}{xy}+\\dfrac{y-1}{yz}$ là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004572",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $\\dfrac{x^2-4}{x-3}:\\dfrac{x-2}{x}$ là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004573",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $\\dfrac{x}{x+3}+\\dfrac{1}{x-3}+\\dfrac{3}{x+3}+\\dfrac{1}{3-x}$ bằng",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004574",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $\\left(\\dfrac{2}{x+2}+\\dfrac{3}{x+3}\\right)-\\left(\\dfrac{3}{x+3}+\\dfrac{4}{x+2}\\right)$ bằng",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004575",
+  "loai": "tra_loi_ngan",
+  "de": "Kết quả của phép tính $\\dfrac{1}{x}+\\dfrac{1}{x(x+1)}+\\ldots+\\dfrac{1}{(x+9)(x+10)}$ là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000004576",
+  "loai": "tra_loi_ngan",
+  "de": "Giá trị lớn nhất của phân thức $\\dfrac{5}{x^2-6x+10}$ là?",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000001498",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{2x-1}{3x}+\\dfrac{3x+1}{3x}$",
+  "moc": "hai phân thức cùng mẫu thì cộng các tử, giữ nguyên mẫu."
+ },
+ {
+  "ma_cau": "T1080000001501",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+y}{xy}+\\dfrac{x-y}{xy}$",
+  "moc": "hai phân thức cùng mẫu nên cộng hai tử và giữ nguyên mẫu."
+ },
+ {
+  "ma_cau": "T1080000002228",
+  "loai": "tra_loi_ngan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-2}+\\dfrac{x-10}{x-2}+\\dfrac{x+3}{x-2}$",
+  "dap_an": "3",
+  "moc": "ba phân thức cùng mẫu $x-2$, cộng các tử thức rồi rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002230",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x^2-1}{2x-y}-\\dfrac{3x^2-3}{2x-y}-\\dfrac{2x^2+7}{y-2x}$",
+  "moc": "mẫu $y-2x$ là biểu thức đối của $2x-y$; đổi dấu để có cùng mẫu rồi trừ, cộng các tử thức."
+ },
+ {
+  "ma_cau": "T1080000001499",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x+2}{x(x+3)}+\\dfrac{2}{x}-\\dfrac{3}{x+3}$",
+  "moc": "quy đồng ba phân thức về mẫu chung $x(x+3)$ rồi cộng trừ các tử."
+ },
+ {
+  "ma_cau": "T1080000001502",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{1}{x+5}-\\dfrac{1}{x-5}+\\dfrac{2x}{x^2-25}$",
+  "moc": "mẫu thứ ba là hiệu hai bình phương, chính là tích của hai mẫu còn lại nên dùng làm mẫu chung."
+ },
+ {
+  "ma_cau": "T1080000001500",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\left(\\dfrac{x}{x+3}-\\dfrac{4}{x^2+3x}\\right) \\cdot \\dfrac{x+3}{x-2}$",
+  "moc": "tính trong ngoặc trước (quy đồng), phân tích tử thành nhân tử rồi nhân và rút gọn."
+ },
+ {
+  "ma_cau": "T1080000001503",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x^2-1}{x^2+4x} \\cdot \\dfrac{2x}{x-1}$",
+  "moc": "nhân hai phân thức là nhân tử với tử, mẫu với mẫu; phân tích thành nhân tử trước để rút gọn."
+ },
+ {
+  "ma_cau": "T1080000002231",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-5}-\\left[\\dfrac{1-x}{x+5}+\\dfrac{2x(1-x)}{25-x^2}\\right]$",
+  "moc": "làm phép tính trong ngoặc vuông trước; quy đồng mẫu $x+5$ và $25-x^2=(5-x)(5+x)$, sau đó trừ hai phân thức cùng mẫu."
+ },
+ {
+  "ma_cau": "T1080000002232",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x^2+y^2}{x^2-y^2}-\\left(\\dfrac{y^2}{xy-y^2}+\\dfrac{x^2}{x^2-xy}\\right)$",
+  "moc": "phân tích mẫu của hai phân thức trong ngoặc ($xy-y^2=y(x-y)$, $x^2-xy=x(x-y)$) để rút gọn trước, rồi mới trừ."
+ },
+ {
+  "ma_cau": "T1080000004583",
+  "loai": "tu_luan",
+  "de": "Thực hiện phép tính: $\\dfrac{x-y}{xy+y^2}-\\dfrac{3x+y}{x^2-xy}\\cdot\\dfrac{y-x}{x+y}$",
+  "moc": ""
+ },
+ {
+  "ma_cau": "T1080000002234",
+  "loai": "tu_luan",
+  "de": "Thực hiện các phép tính sau: $\\dfrac{x+1}{x-1}+\\dfrac{1-3x}{x^3+x}:\\dfrac{x-1}{x^2+1}$",
+  "moc": "thứ tự thực hiện phép tính là chia trước, cộng sau; phân tích $x^3+x=x(x^2+1)$ để rút gọn khi chia."
+ }
+]

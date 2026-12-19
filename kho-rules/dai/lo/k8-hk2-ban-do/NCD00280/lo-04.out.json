@@ -1,0 +1,438 @@
+[
+ {
+  "ma_cau": "T1080000004624",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004625",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000004626",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Phép chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004627",
+  "dang_bai_id": "NDB03850",
+  "chac": "vua",
+  "ly_do": "Lý thuyết giá trị nguyên của thương",
+  "dang_bai_id_2": "NDB03847",
+  "ly_do_2": "Là phép chia phân thức"
+ },
+ {
+  "ma_cau": "T1080000004628",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN phân thức có mẫu tam thức/lũy thừa dương"
+ },
+ {
+  "ma_cau": "T1080000004629",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi ĐKXĐ"
+ },
+ {
+  "ma_cau": "T1080000004630",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "Thay giá trị x vào phân thức"
+ },
+ {
+  "ma_cau": "T1080000004631",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Tìm x để phân thức bằng 0"
+ },
+ {
+  "ma_cau": "T1080000004632",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004633",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Quy đồng / mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000004298",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004299",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004300",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004301",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004302",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004303",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004304",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000002429",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004634",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000004306",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000004308",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Phép chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004309",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000004310",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Phép chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004636",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004637",
+  "dang_bai_id": "NDB03850",
+  "chac": "vua",
+  "ly_do": "Không rút gọn; ĐKXĐ, giá trị, A>0, x nguyên; ngang nhau lấy dạng sau",
+  "dang_bai_id_2": "NDB03840",
+  "ly_do_2": "Có ý tính giá trị"
+ },
+ {
+  "ma_cau": "T1080000004638",
+  "dang_bai_id": "NDB03850",
+  "chac": "vua",
+  "ly_do": "Nhiều ý không rút gọn, ngang nhau lấy dạng sau; có ý tìm x=k",
+  "dang_bai_id_2": "NDB03849",
+  "ly_do_2": "Có ý tìm x để bằng giá trị"
+ },
+ {
+  "ma_cau": "T1080000004639",
+  "dang_bai_id": "NDB03850",
+  "chac": "vua",
+  "ly_do": "Nhiều ý không rút gọn, ngang nhau lấy dạng sau; có ý tìm x=k",
+  "dang_bai_id_2": "NDB03849",
+  "ly_do_2": "Có ý tìm x để bằng giá trị"
+ },
+ {
+  "ma_cau": "T1080000004640",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi ĐKXĐ"
+ },
+ {
+  "ma_cau": "T1080000004641",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Tìm x để phân thức bằng 0"
+ },
+ {
+  "ma_cau": "T1080000004642",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Quy đồng / mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000004643",
+  "dang_bai_id": "NDB03846",
+  "chac": "cao",
+  "ly_do": "Chỉ phép nhân phân thức"
+ },
+ {
+  "ma_cau": "T1080000004644",
+  "dang_bai_id": "NDB03848",
+  "chac": "vua",
+  "ly_do": "Gom ý rút gọn, cộng/trừ, ngoặc chia; ngang nhau lấy dạng sau",
+  "dang_bai_id_2": "NDB03845",
+  "ly_do_2": "Hai ý chỉ cộng/trừ"
+ },
+ {
+  "ma_cau": "T1080000004645",
+  "dang_bai_id": "NDB03850",
+  "chac": "vua",
+  "ly_do": "Nhiều ý không rút gọn, ngang nhau lấy dạng sau; có ý tìm x=k",
+  "dang_bai_id_2": "NDB03849",
+  "ly_do_2": "Có ý tìm x để bằng giá trị"
+ },
+ {
+  "ma_cau": "T1080000004646",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN phân thức có mẫu tam thức/lũy thừa dương"
+ },
+ {
+  "ma_cau": "T1080000004647",
+  "dang_bai_id": "NDB03839",
+  "chac": "cao",
+  "ly_do": "Chỉ hỏi ĐKXĐ"
+ },
+ {
+  "ma_cau": "T1080000004648",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004649",
+  "dang_bai_id": "NDB03849",
+  "chac": "cao",
+  "ly_do": "Tìm x để phân thức bằng 0"
+ },
+ {
+  "ma_cau": "T1080000004650",
+  "dang_bai_id": "NDB03847",
+  "chac": "cao",
+  "ly_do": "Phép chia, không cộng/trừ, không ngoặc"
+ },
+ {
+  "ma_cau": "T1080000004651",
+  "dang_bai_id": "NDB03848",
+  "chac": "vua",
+  "ly_do": "Gom ý rút gọn, cộng/trừ, ngoặc chia; ngang nhau lấy dạng sau",
+  "dang_bai_id_2": "NDB03845",
+  "ly_do_2": "Hai ý chỉ cộng/trừ"
+ },
+ {
+  "ma_cau": "T1080000004652",
+  "dang_bai_id": "NDB03850",
+  "chac": "vua",
+  "ly_do": "Nhiều ý không rút gọn, ngang nhau lấy dạng sau; có ý tìm x=k",
+  "dang_bai_id_2": "NDB03849",
+  "ly_do_2": "Có ý tìm x để bằng giá trị"
+ },
+ {
+  "ma_cau": "T1080000004653",
+  "dang_bai_id": "NDB03851",
+  "chac": "vua",
+  "ly_do": "Mẫu đổi dấu nên GTNN có thể không tồn tại; nghi đề thiếu điều kiện"
+ },
+ {
+  "ma_cau": "T1080000004654",
+  "dang_bai_id": "NDB03840",
+  "chac": "cao",
+  "ly_do": "Thay giá trị x vào phân thức"
+ },
+ {
+  "ma_cau": "T1080000004655",
+  "dang_bai_id": "NDB03844",
+  "chac": "cao",
+  "ly_do": "Quy đồng / mẫu thức chung"
+ },
+ {
+  "ma_cau": "T1080000004656",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN phân thức có mẫu tam thức/lũy thừa dương"
+ },
+ {
+  "ma_cau": "T1080000004657",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004658",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004659",
+  "dang_bai_id": "NDB03851",
+  "chac": "vua",
+  "ly_do": "Mẫu đổi dấu nên GTNN có thể không tồn tại; nghi đề thiếu điều kiện"
+ },
+ {
+  "ma_cau": "T1080000004679",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004680",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004681",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004682",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004597",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004598",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004599",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004600",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004326",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004327",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004332",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chứng minh đẳng thức có điều kiện"
+ },
+ {
+  "ma_cau": "T1080000004103",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004105",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004106",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004107",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ },
+ {
+  "ma_cau": "T1080000004110",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004111",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004112",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004114",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004115",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết đại lượng thực tế thành phân thức theo x"
+ },
+ {
+  "ma_cau": "T1080000004116",
+  "dang_bai_id": "NDB03853",
+  "chac": "vua",
+  "ly_do": "Viết cạnh còn lại theo x nhưng ý b tính chu vi, tiền công"
+ },
+ {
+  "ma_cau": "T1080000001937",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết đại lượng thực tế thành phân thức theo x"
+ },
+ {
+  "ma_cau": "T1080000004402",
+  "dang_bai_id": "NDB03843",
+  "chac": "cao",
+  "ly_do": "Lệnh rút gọn phân thức"
+ }
+]

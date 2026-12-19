@@ -1,0 +1,424 @@
+[
+ {
+  "ma_cau": "T1080000004453",
+  "dang_bai_id": "NDB03853",
+  "chac": "cao",
+  "ly_do": "Viết vận tốc thành phân thức theo x"
+ },
+ {
+  "ma_cau": "T1080000004479",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "x+y+z=0 viết lại mẫu rồi chứng minh bằng 3/2; hơi lệch (chứng minh, không tính)"
+ },
+ {
+  "ma_cau": "T1080000004480",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "xy+yz+zx=0 viết lại từng mẫu rồi tính tổng phân thức"
+ },
+ {
+  "ma_cau": "T1080000003526",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003527",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003528",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003529",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003530",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003531",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003532",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003533",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003534",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003535",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003486",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "Điều kiện chứa phân thức, biểu thức cần tính là đa thức; khớp 03852 chưa rõ"
+ },
+ {
+  "ma_cau": "T1080000003487",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Chứng minh đẳng thức có điều kiện"
+ },
+ {
+  "ma_cau": "T1080000003489",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "Điều kiện a+1/b=b+1/c=c+1/a, tính abc; gom cách giải khác 03852"
+ },
+ {
+  "ma_cau": "T1080000003556",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức mẫu tam thức"
+ },
+ {
+  "ma_cau": "T1080000003557",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức mẫu tam thức"
+ },
+ {
+  "ma_cau": "T1080000003496",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003501",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003561",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "Điều kiện là đẳng thức phân thức phải biến đổi ra xy=4, khác kiểu viết lại mẫu"
+ },
+ {
+  "ma_cau": "T1080000003562",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003563",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "KHÔNG THUỘC CHỦ ĐỀ: KHAC"
+ },
+ {
+  "ma_cau": "T1080000003511",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003515",
+  "dang_bai_id": "NDB03852",
+  "chac": "cao",
+  "ly_do": "abc=k viết lại từng mẫu, tính tổng ba phân thức"
+ },
+ {
+  "ma_cau": "T1080000003516",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003568",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003525",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức mẫu tam thức"
+ },
+ {
+  "ma_cau": "T1080000003369",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000001504",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003371",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003372",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000003373",
+  "dang_bai_id": "NDB03849",
+  "chac": "vua",
+  "ly_do": "ĐKXĐ rồi tìm x để A=2, không có ý rút gọn",
+  "dang_bai_id_2": "NDB03839",
+  "ly_do_2": "Ý a chỉ hỏi ĐKXĐ"
+ },
+ {
+  "ma_cau": "T1080000003374",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003375",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003376",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003377",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003378",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003379",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003380",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003381",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003382",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003383",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003384",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức mẫu tam thức"
+ },
+ {
+  "ma_cau": "T1080000003432",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003493",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức mẫu tam thức"
+ },
+ {
+  "ma_cau": "T1080000004482",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004483",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004484",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004485",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004509",
+  "dang_bai_id": "NDB03852",
+  "chac": "vua",
+  "ly_do": "Điều kiện đa thức 10a²-3b²+ab=0 phải phân tích nhân tử, không phải viết lại mẫu"
+ },
+ {
+  "ma_cau": "T1080000004510",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức mẫu tam thức"
+ },
+ {
+  "ma_cau": "T1080000004512",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương trình chứa ẩn ở mẫu, nâng cao hoặc có tham số"
+ },
+ {
+  "ma_cau": "T1080000004513",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương trình chứa ẩn ở mẫu, nâng cao hoặc có tham số"
+ },
+ {
+  "ma_cau": "T1080000004515",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004521",
+  "dang_bai_id": "NDB03851",
+  "chac": "cao",
+  "ly_do": "GTLN/GTNN biểu thức phân thức mẫu tam thức"
+ },
+ {
+  "ma_cau": "T1080000003311",
+  "dang_bai_id": "NDB03845",
+  "chac": "vua",
+  "ly_do": "Mẫu là số 5; (b) nghi không thuộc chủ đề phân thức"
+ },
+ {
+  "ma_cau": "T1080000002227",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000003312",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000003313",
+  "dang_bai_id": "NDB03845",
+  "chac": "cao",
+  "ly_do": "Chỉ cộng/trừ phân thức"
+ },
+ {
+  "ma_cau": "T1080000004438",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000004439",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003571",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003572",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003573",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003574",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003575",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003576",
+  "dang_bai_id": "NDB03848",
+  "chac": "cao",
+  "ly_do": "Biểu thức nhiều phép tính, có ý rút gọn/chứng minh (C#2)"
+ },
+ {
+  "ma_cau": "T1080000003587",
+  "dang_bai_id": "NDB03849",
+  "chac": "vua",
+  "ly_do": "PT chứa x ở mẫu: ĐKXĐ, quy đồng, giải; nghi thuộc NCD00281"
+ },
+ {
+  "ma_cau": "T1080000003588",
+  "dang_bai_id": "NDB03849",
+  "chac": "vua",
+  "ly_do": "PT chứa x ở mẫu: ĐKXĐ, quy đồng, giải; nghi thuộc NCD00281"
+ }
+]

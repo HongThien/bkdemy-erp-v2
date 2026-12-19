@@ -1,0 +1,354 @@
+[
+ {
+  "ma_cau": "T1080000003787",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có chiều dài gấp ba lần chiều rộng. Nếu tăng mỗi cạnh thêm 5 mét thì diện tích khu vườn tăng thêm 385 $\\text{m}^2$. Tính các kích thước của mảnh đất."
+ },
+ {
+  "ma_cau": "T1080000003788",
+  "loai": "tu_luan",
+  "de": "Một trường tổ chức cho 250 người gồm giáo viên và học sinh đi trải nghiệm thực tế. Biết giá vé vào cổng là 160 000 đồng/người. Nhưng vì là học sinh được giảm 10%. Do đó nhà trường chỉ phải chi trả 36 240 000 đồng. Hỏi trong đó có bao nhiêu giáo viên, bao nhiêu học sinh."
+ },
+ {
+  "ma_cau": "T1080000003789",
+  "loai": "tu_luan",
+  "de": "Cho các điểm $A(1;3)$; $B(0;1)$; $C(0;-1)$. Điểm nào thuộc đồ thị hàm số $y=f(x)=3x-1$?"
+ },
+ {
+  "ma_cau": "T1080000003790",
+  "loai": "tu_luan",
+  "de": "Cho các điểm $M(-1;3)$; $N(0;-1)$; $P\\left(\\dfrac{1}{2};1\\right)$, điểm nào thuộc đồ thị hàm số $y=f(x)=\\dfrac{1}{2}x-1$?"
+ },
+ {
+  "ma_cau": "T1080000003791",
+  "loai": "tu_luan",
+  "de": "Biểu diễn các điểm sau trên cùng một mặt phẳng toạ độ $Oxy$: $A(-2;1)$; $B(-3;0)$; $C(0;4)$; $D(1;-3)$."
+ },
+ {
+  "ma_cau": "T1080000003792",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $f(x)=-3x+7$. Tính $f(-1)$; $f\\left(\\dfrac{4}{3}\\right)$; $f(0)$; $f\\left(-\\dfrac{1}{2}\\right)$."
+ },
+ {
+  "ma_cau": "T1080000003793",
+  "loai": "tra_loi_ngan",
+  "de": "Biết đồ thị hàm số $y=ax-2$ đi qua điểm $A(-1;-4)$. Tìm $a$."
+ },
+ {
+  "ma_cau": "T1080000003794",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=(a-1)x+\\dfrac{1}{2}$. Tìm hệ số $a$, biết rằng khi $x=-1$ thì $y=2$."
+ },
+ {
+  "ma_cau": "T1080000003795",
+  "loai": "tra_loi_ngan",
+  "de": "Cho hàm số bậc nhất $y=3x-b$. Tìm hệ số $b$, biết rằng khi $x=-5$ thì $y=2$."
+ },
+ {
+  "ma_cau": "T1080000003796",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(m-1)x+2$.\na) Với những giá trị nào của $m$ thì hàm số đã cho là hàm số bậc nhất?\nb) Tìm $m$, biết đồ thị hàm số đã cho đi qua điểm $(1;-2)$.\nc) Với giá trị $m$ tìm được ở câu b, hãy vẽ đồ thị của hàm số đã cho."
+ },
+ {
+  "ma_cau": "T1080000003797",
+  "loai": "tu_luan",
+  "de": "Cho các đường thẳng:\n$(d_1)$: $y=2x-4$; $(d_2)$: $y=-2x+1$; $(d_3)$: $y=-2x+2$; $(d_4)$: $y=-x$; $(d_5)$: $y=3+2(x-1)$; $(d_6)$: $y=4x-5(x+2)$.\na) Hãy chỉ ra các cặp đường thẳng song song với nhau và các cặp đường thẳng cắt nhau trong các đường thẳng trên.\nb) Vẽ các cặp đồ thị hàm số song song trên cùng một mặt phẳng toạ độ."
+ },
+ {
+  "ma_cau": "T1080000003798",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=mx-5$ ($m\\ne0$) và $y=(2m+1)x+3$ ($m\\ne-\\dfrac{1}{2}$). Tìm các giá trị của $m$ để đồ thị của hai hàm số là:\na) Hai đường thẳng song song với nhau.\nb) Hai đường thẳng cắt nhau."
+ },
+ {
+  "ma_cau": "T1080000003799",
+  "loai": "tu_luan",
+  "de": "Tìm hàm số bậc nhất có đồ thị là đường thẳng song song với đường thẳng $y=-2x+1$ và đi qua điểm $A(2;6)$."
+ },
+ {
+  "ma_cau": "T1080000003800",
+  "loai": "tu_luan",
+  "de": "Cho hai hàm số $y=2x-1$ và $y=-x-2$.\na) Trong cùng mặt phẳng toạ độ $Oxy$, vẽ đồ thị của hai hàm số đã cho.\nb) Tìm toạ độ giao điểm của hai đồ thị trên."
+ },
+ {
+  "ma_cau": "T1080000003801",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=(3-m)x+2m-3$. Tìm các giá trị của $m$ để đồ thị của hàm số đã cho là:\na) Đường thẳng đi qua điểm $N(-1;2)$.\nb) Đường thẳng cắt đường thẳng $y=x+2$ tại một điểm nằm trên trục tung."
+ },
+ {
+  "ma_cau": "T1080000003437",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị của hàm số song song với đường thẳng $y=3x+1$ và đi qua $A(2;5)$."
+ },
+ {
+  "ma_cau": "T1080000003438",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị hàm số đi qua $A(-1;2)$, $B(2;-3)$."
+ },
+ {
+  "ma_cau": "T1080000003439",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị hàm số có hệ số góc là $2$ và cắt trục tung tại điểm có tung độ là $2$."
+ },
+ {
+  "ma_cau": "T1080000003440",
+  "loai": "tu_luan",
+  "de": "Xác định hàm số bậc nhất $y=ax+b$ trong trường hợp sau: đồ thị hàm số đi qua gốc tọa độ và điểm $A(-1;3)$."
+ },
+ {
+  "ma_cau": "T1080000003441",
+  "loai": "tu_luan",
+  "de": "Tìm hàm số có đồ thị thỏa mãn điều kiện sau: đi qua hai điểm $A(1;-2)$ và $B(2;1)$."
+ },
+ {
+  "ma_cau": "T1080000003442",
+  "loai": "tu_luan",
+  "de": "Tìm hàm số có đồ thị thỏa mãn điều kiện sau: có hệ số góc là $-2$ và đi qua điểm $A(1;5)$."
+ },
+ {
+  "ma_cau": "T1080000003443",
+  "loai": "tu_luan",
+  "de": "Tìm hàm số có đồ thị thỏa mãn điều kiện sau: đi qua điểm $B(-1;8)$ và song song với đường thẳng $y=4x+3$."
+ },
+ {
+  "ma_cau": "T1080000003444",
+  "loai": "tu_luan",
+  "de": "Tìm hàm số có đồ thị thỏa mãn điều kiện sau: song song với đường thẳng $y=-x+5$ và cắt trục hoành tại điểm có hoành độ bằng $2$."
+ },
+ {
+  "ma_cau": "T1080000003536",
+  "loai": "tu_luan",
+  "de": "Cho hai đường thẳng $y=2x+3m$ và $y=(2m+1)x+2m-3$. Tìm điều kiện của $m$ để:\na) Hai đường thẳng cắt nhau.\nb) Hai đường thẳng song song với nhau.\nc) Hai đường thẳng trùng nhau."
+ },
+ {
+  "ma_cau": "T1080000003448",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $(d_1)$: $y=(m-1)x+2m+1$. Tìm $m$ để đường thẳng $(d_1)$ cắt trục tung tại điểm có tung độ là $-3$. Vẽ đồ thị hàm số vừa tìm được và chứng tỏ giao điểm đồ thị vừa tìm được với đường thẳng $(d)$: $y=x+1$ nằm trên trục hoành."
+ },
+ {
+  "ma_cau": "T1080000003537",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2-m)x+m+1$ ($m$ là tham số, $m\\ne2$) có đồ thị là đường thẳng $d$.\na) Khi $m=0$, hãy vẽ $d$ trên hệ trục tọa độ $Oxy$.\nb) Tìm $m$ để $d$ cắt đường thẳng $y=2x-5$ tại điểm có hoành độ bằng $2$.\nc) Tìm $m$ để $d$ cùng với các trục tọa độ $Ox$, $Oy$ tạo thành một tam giác có diện tích bằng $2$."
+ },
+ {
+  "ma_cau": "T1080000003538",
+  "loai": "tu_luan",
+  "de": "Cho 3 đường thẳng $(d_1)$: $y=2x+3$; $(d_2)$: $y=-x+4$; $(d_3)$: $y=mx+m-1$.\na) Vẽ hai đường thẳng $(d_1)$; $(d_2)$ trên cùng một mặt phẳng tọa độ.\nb) Tìm tọa độ giao điểm của $(d_1)$ và $(d_2)$."
+ },
+ {
+  "ma_cau": "T1080000003539",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $mx+(2-3m)y+m-1=0$ $(d)$. Tìm $m$ để đường thẳng $(d)$ cắt các trục tọa độ $Ox$, $Oy$ lần lượt tại $A$, $B$ sao cho tam giác $OAB$ cân."
+ },
+ {
+  "ma_cau": "T1080000003540",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(m-3)x+5$.\na) Xác định giá trị của $m$ để hàm số đi qua điểm $A(1;2)$.\nb) Xác định giá trị của $m$ để đồ thị của hàm số đi qua điểm $B(-1;2)$.\nc) Vẽ đồ thị của hai hàm số ứng với giá trị của $m$ tìm được ở câu a), b) trên cùng một mặt phẳng toạ độ $Oxy$."
+ },
+ {
+  "ma_cau": "T1080000003541",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $y=(1-4m)x+m-2$ $(d)$.\na) Với giá trị nào của $m$ thì đường thẳng $(d)$ đi qua gốc tọa độ?\nb) Với giá trị nào của $m$ thì đường thẳng $(d)$ tạo với trục $Ox$ một góc nhọn? Góc tù?\nc) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục tung tại một điểm có tung độ bằng $\\dfrac{3}{2}$.\nd) Tìm giá trị của $m$ để đường thẳng $(d)$ cắt trục hoành tại một điểm có hoành độ bằng $\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003542",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $y=(m-2)x+n$ $(m\\ne2)$ $(d)$. Tìm các giá trị của $m$ và $n$ trong trường hợp sau: đường thẳng $(d)$ đi qua hai điểm $A(-1;2)$; $B(3;-4)$."
+ },
+ {
+  "ma_cau": "T1080000003543",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $y=(m-2)x+n$ $(m\\ne2)$ $(d)$. Tìm các giá trị của $m$ và $n$ trong trường hợp sau: đường thẳng $(d)$ cắt đường thẳng $y=\\dfrac{1}{2}x-\\dfrac{3}{2}$. Tìm tọa độ giao điểm của hai đường thẳng."
+ },
+ {
+  "ma_cau": "T1080000003544",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $y=(m-2)x+n$ $(m\\ne2)$ $(d)$. Tìm các giá trị của $m$ và $n$ trong trường hợp sau: đường thẳng $(d)$ song song với đường thẳng $y=-\\dfrac{3}{2}x+\\dfrac{1}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003545",
+  "loai": "tu_luan",
+  "de": "Cho đường thẳng $y=(m-2)x+n$ $(m\\ne2)$ $(d)$. Tìm các giá trị của $m$ và $n$ trong trường hợp sau: đường thẳng $(d)$ trùng với đường thẳng $y=3x+5$."
+ },
+ {
+  "ma_cau": "T1080000003463",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe đạp từ $A$ đến $B$ với vận tốc $15$ km/h. Lúc về người đó đi với vận tốc $12$ km/h nên thời gian về lâu hơn thời gian đi là $30$ phút. Tính quãng đường $AB$?"
+ },
+ {
+  "ma_cau": "T1080000003546",
+  "loai": "tu_luan",
+  "de": "Lúc $7$ giờ sáng, một xe máy khởi hành từ tỉnh $A$ để đi đến tỉnh $B$. Sau $30$ phút, một ô tô cũng khởi hành từ $A$ để đi đến $B$ với vận tốc lớn hơn vận tốc xe máy là $10$ km/h và hai xe gặp nhau lúc $10$ giờ $30$ phút. Tính vận tốc của xe máy và ô tô."
+ },
+ {
+  "ma_cau": "T1080000003410",
+  "loai": "tra_loi_ngan",
+  "de": "Một xe tải đi từ $A$ đến $B$ với vận tốc $50$ km/h. Sau khi đi được $30$ phút thì gặp đường xấu nên trên quãng đường còn lại vận tốc giảm còn $35$ km/h, vì vậy đến $B$ chậm $18$ phút so với dự định. Tính quãng đường $AB$ (đơn vị: km)."
+ },
+ {
+  "ma_cau": "T1080000003547",
+  "loai": "tra_loi_ngan",
+  "de": "Một người đi xe máy từ $A$ đến $B$ với vận tốc trung bình $30$ km/h. Khi đến $B$ người đó nghỉ $20$ phút rồi quay về $A$ với vận tốc trung bình $25$ km/h. Tính quãng đường $AB$ (đơn vị: km), biết rằng thời gian cả đi và về là $5$ giờ $50$ phút."
+ },
+ {
+  "ma_cau": "T1080000003548",
+  "loai": "tra_loi_ngan",
+  "de": "Một ô tô đi từ Hà Nội đến Đền Hùng với vận tốc trung bình $30$ km/h. Trên quãng đường từ Đền Hùng về Hà Nội, vận tốc ô tô tăng thêm $10$ km/h nên thời gian về ngắn hơn thời gian đi là $36$ phút. Tính quãng đường từ Hà Nội đến Đền Hùng (đơn vị: km)."
+ },
+ {
+  "ma_cau": "T1080000003549",
+  "loai": "tra_loi_ngan",
+  "de": "Một ca nô chạy trên khúc sông từ $A$ đến $B$. Biết rằng khi xuôi dòng từ $A$ đến $B$ thì ca nô chạy mất $8$ giờ, khi ngược dòng từ $B$ về $A$ thì mất $10$ giờ. Tính vận tốc riêng của ca nô (đơn vị: km/h), biết vận tốc dòng nước là $4$ km/h."
+ },
+ {
+  "ma_cau": "T1080000003469",
+  "loai": "tra_loi_ngan",
+  "de": "Một xưởng may được đặt hàng may một số lượng áo đồng phục học sinh. Mỗi ngày xưởng may dự định may được $100$ cái áo. Trên thực tế, số áo mỗi ngày xưởng sản xuất được là $120$ cái, do đó xưởng không những đã hoàn thành trước thời hạn $1$ ngày mà còn vượt chỉ tiêu $20$ sản phẩm. Hỏi xưởng may được đặt hàng may bao nhiêu cái áo theo dự định?"
+ },
+ {
+  "ma_cau": "T1080000003550",
+  "loai": "tra_loi_ngan",
+  "de": "Một khu vườn hình chữ nhật có chu vi là $48$ m. Nếu tăng chiều rộng lên $4$ lần và chiều dài lên $3$ lần thì chu vi của khu vườn sẽ là $162$ m. Hãy tìm diện tích của khu vườn ban đầu (đơn vị: $\\text{m}^2$)."
+ },
+ {
+  "ma_cau": "T1080000003471",
+  "loai": "tu_luan",
+  "de": "Một mảnh đất hình chữ nhật có chu vi $160$ m. Nếu tăng chiều rộng thêm $10$ m và giảm chiều dài đi $10$ m thì diện tích tăng thêm $200\\ \\text{m}^2$. Tính kích thước mảnh đất ban đầu."
+ },
+ {
+  "ma_cau": "T1080000003472",
+  "loai": "tu_luan",
+  "de": "Hai tổ sản xuất phải dệt $140$ áo len. Trong thực tế, tổ $1$ đã vượt mức $10\\%$ so với kế hoạch của mình, tổ $2$ vượt mức $5\\%$ kế hoạch nên cả hai tổ dệt được $150$ áo len. Hỏi theo kế hoạch, mỗi tổ phải dệt bao nhiêu áo len?"
+ },
+ {
+  "ma_cau": "T1080000003473",
+  "loai": "tu_luan",
+  "de": "Theo kế hoạch hai tổ sản xuất $600$ sản phẩm trong một thời gian nhất định. Do áp dụng kĩ thuật mới nên tổ I đã sản xuất vượt mức kế hoạch $18\\%$ và tổ II vượt mức $21\\%$. Vì vậy, trong thời gian quy định họ đã hoàn thành vượt mức $120$ sản phẩm. Hỏi số sản phẩm được giao của mỗi tổ là bao nhiêu?"
+ },
+ {
+  "ma_cau": "T1080000003474",
+  "loai": "tu_luan",
+  "de": "Cô Hà đầu tư $400$ triệu đồng vào hai khoản: mua trái phiếu doanh nghiệp với lãi suất $8\\%$ một năm và gửi tiết kiệm ngân hàng với lãi suất $7{,}5\\%$ một năm. Cuối năm, cô Hà nhận về $431{,}4$ triệu đồng cả gốc và lãi. Hỏi cô Hà đã đầu tư mỗi khoản bao nhiêu tiền?"
+ },
+ {
+  "ma_cau": "T1080000003475",
+  "loai": "tu_luan",
+  "de": "Cần trộn bao nhiêu gam dung dịch muối ăn nồng độ $5\\%$ với bao nhiêu gam dung dịch muối ăn nồng độ $20\\%$ để được $400$ g dung dịch muối ăn nồng độ $8\\%$?"
+ },
+ {
+  "ma_cau": "T1080000003492",
+  "loai": "tu_luan",
+  "de": "Tìm $m$ để hai đường thẳng $y=2x-1$ và $y=(m+1)x-m$ cắt nhau tại một điểm nằm trên đường thẳng $y=-x+2$."
+ },
+ {
+  "ma_cau": "T1080000003558",
+  "loai": "tu_luan",
+  "de": "Cho các hàm số bậc nhất $(d_1)$: $y=(m-1)x+n-3$ và $(d_2)$: $y=2x-1$.\na) Xác định hàm số $(d_1)$, biết đường thẳng $(d_1)$ song song với đường thẳng $(d_2)$ và đi qua điểm $A(1;3)$.\nb) Vẽ đồ thị hàm số $(d_1)$ và $(d_2)$ trên cùng một hệ trục toạ độ $Oxy$."
+ },
+ {
+  "ma_cau": "T1080000003499",
+  "loai": "tu_luan",
+  "de": "Quãng đường $AB$ dài $200$ km, lúc $7$ giờ xe máy xuất phát từ $A$ đến $B$ với vận tốc $40$ km/h. Sau khi xe máy đi được $30$ phút, một xe ô tô xuất phát từ $B$ đến $A$ với vận tốc $50$ km/h. Hỏi hai xe gặp nhau lúc mấy giờ?"
+ },
+ {
+  "ma_cau": "T1080000003560",
+  "loai": "tu_luan",
+  "de": "Cho hàm số bậc nhất $y=(m-1)x-2m+3$.\na) Vẽ đồ thị hàm số với $m=2$.\nb) Tìm $m$ để đồ thị hàm số song song với đường thẳng $y=2x+3$.\nc) Tìm $m$ để đồ thị hàm số cắt đường thẳng $y=2x+3$ tại điểm có hoành độ bằng $-1$."
+ },
+ {
+  "ma_cau": "T1080000003504",
+  "loai": "tu_luan",
+  "de": "Hai người đi xe đạp ngược chiều nhau xuất phát cùng một lúc từ hai địa điểm $A$ và $B$ cách nhau $42$ km và gặp nhau sau $2$ giờ. Tính vận tốc của mỗi người, biết người đi từ $A$ mỗi giờ đi nhanh hơn người đi từ $B$ là $3$ km."
+ },
+ {
+  "ma_cau": "T1080000003564",
+  "loai": "tra_loi_ngan",
+  "de": "Một xe máy và một ô tô cùng khởi hành từ tỉnh $A$ đến tỉnh $B$. Xe máy đi với vận tốc $40$ km/h, ô tô đi với vận tốc $50$ km/h. Sau khi đi được $\\dfrac{1}{2}$ quãng đường $AB$, ô tô tăng vận tốc thêm $10$ km/h trên quãng đường còn lại, do đó nó đến tỉnh $B$ sớm hơn xe máy $36$ phút. Tính độ dài quãng đường $AB$ (đơn vị: km)."
+ },
+ {
+  "ma_cau": "T1080000003512",
+  "loai": "tu_luan",
+  "de": "Cho đồ thị hàm số bậc nhất $(d)$: $y=mx+2m-1$ ($m\\ne0$)\na) Vẽ đường thẳng $(d)$ trên mặt phẳng tọa độ với $m=-1$.\nb) Tìm $m$ để đường thẳng $(d)$ đi qua điểm $B(1;2)$ và song song với đường thẳng $(d_1)$: $y=x+3$."
+ },
+ {
+  "ma_cau": "T1080000003517",
+  "loai": "tu_luan",
+  "de": "Cho hàm số $y=(2m-1)x-m+2$\na) Tìm $m$ để đồ thị hàm số đi qua điểm $A(1;-1)$.\nb) Với $m$ tìm được ở câu a, vẽ đồ thị hàm số."
+ },
+ {
+  "ma_cau": "T1080000003567",
+  "loai": "tra_loi_ngan",
+  "de": "Giải toán bằng cách lập phương trình: Một xe đạp khởi hành từ điểm $A$, chạy với vận tốc $15$ km/h. Sau đó $6$ giờ, một xe hơi đuổi theo với vận tốc $60$ km/h. Hỏi xe hơi chạy trong bao lâu thì đuổi kịp xe đạp (đơn vị: giờ)?"
+ },
+ {
+  "ma_cau": "T1080000003522",
+  "loai": "tu_luan",
+  "de": "Cho hàm số: $y=f(x)=-2x+3$.\na) Tính $f(0)$; $f\\left(\\dfrac{1}{2}\\right)$\nb) Vẽ đồ thị của hàm số trên."
+ },
+ {
+  "ma_cau": "T1080000003570",
+  "loai": "tra_loi_ngan",
+  "de": "Giải bài toán bằng cách lập phương trình: Một người đi ô tô từ $A$ đến $B$ với vận tốc $35$ km/h. Lúc từ $B$ về $A$ người đó đi với vận tốc bằng $\\dfrac{6}{5}$ vận tốc lúc đi. Do đó thời gian về ít hơn thời gian đi là $30$ phút. Tính quãng đường $AB$ (đơn vị: km)."
+ },
+ {
+  "ma_cau": "T1080000003347",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $2x+6=0$."
+ },
+ {
+  "ma_cau": "T1080000003348",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $-4x+8=0$."
+ },
+ {
+  "ma_cau": "T1080000003349",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $2(x+1)=5x-7$."
+ },
+ {
+  "ma_cau": "T1080000003350",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $3x-1=x+3$."
+ },
+ {
+  "ma_cau": "T1080000003351",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $15-7x=9-3x$."
+ },
+ {
+  "ma_cau": "T1080000003352",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $3x-2(x-3)=6$."
+ },
+ {
+  "ma_cau": "T1080000003354",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $x-8=3-2(x+4)$."
+ },
+ {
+  "ma_cau": "T1080000003355",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $5(2x-3)-4(5x-7)=19-2(x+11)$."
+ },
+ {
+  "ma_cau": "T1090000001985",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{5x-2}{3}=\\dfrac{5-3x}{2}$",
+  "dap_an": "1",
+  "loi_giai": "**Phần 1. Hướng dẫn**\n\n**Mấu chốt:** hai vế là hai phân số có mẫu số khác nhau nên nhân hai vế với mẫu chung để khử mẫu rồi giải phương trình bậc nhất.\n\n**Bước 1.** Tìm mẫu chung của hai phân số và nhân hai vế của phương trình với số đó.\n\n**Bước 2.** Bỏ ngoặc, chuyển các hạng tử chứa $x$ sang một vế và hằng số sang vế còn lại.\n\n**Bước 3.** Chia hai vế cho hệ số của $x$ để tìm nghiệm.\n\n**Phần 2. Trình bày**\n\n$\\dfrac{5x-2}{3}=\\dfrac{5-3x}{2}$\n\n$2(5x-2)=3(5-3x)$\n\n$10x-4=15-9x$\n\n$19x=19$\n\n$x=1$\n\nVậy phương trình đã cho có nghiệm $x=1$."
+ },
+ {
+  "ma_cau": "T1080000003365",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $\\dfrac{x+4}{5}-x+4=\\dfrac{x}{3}-\\dfrac{x-2}{2}$."
+ },
+ {
+  "ma_cau": "T1080000003366",
+  "loai": "tra_loi_ngan",
+  "de": "Giải phương trình: $1+\\dfrac{2x-5}{6}=\\dfrac{3-x}{4}$."
+ },
+ {
+  "ma_cau": "T1080000003367",
+  "loai": "tu_luan",
+  "de": "Giải phương trình: $\\dfrac{2x-1}{3}-x-1=\\dfrac{x+2}{4}$."
+ }
+]

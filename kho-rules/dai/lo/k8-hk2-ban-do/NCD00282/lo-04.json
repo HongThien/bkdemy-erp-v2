@@ -1,0 +1,32 @@
+[
+ {
+  "ma_cau": "X-TM14056-2",
+  "loai": "tu_luan",
+  "de": "Trong hộp có 12 viên bi gồm 3 viên bi màu xanh, 4 viên bi màu đỏ, 5 viên bi màu vàng. Các viên bi có hình dạng và kích thước giống hệt nhau. Chọn ngẫu nhiên một viên bi. Xác suất của biến cố \"Viên bi được chọn có màu đỏ\" bằng bao nhiêu?"
+ },
+ {
+  "ma_cau": "X-TM13927-3",
+  "loai": "tu_luan",
+  "de": "Một hộp chứa các viên bi màu trắng và đen có kích thước và khối lượng như nhau. Mai lấy ra ngẫu nhiên một viên bi từ hộp, xem màu rồi trả lại hộp. Lặp lại thử nghiệm đó 80 lần, Mai thấy có 24 lần lấy được viên bi màu trắng. Hãy tính xác suất thực nghiệm của biến cố \"Lấy được viên bi màu đen\" sau 80 lần thử."
+ },
+ {
+  "ma_cau": "X-TM13676-1",
+  "loai": "tu_luan",
+  "de": "Hình bên mô tả một đĩa tròn bằng bìa cứng được chia thành 8 phần bằng nhau và ghi các số 1; 2; 3; 4; 5; 6; 7; 8, chiếc kim được gắn cố định. Quay đĩa tròn một lần rồi kiểm tra chiếc kim chỉ vào hình quạt ghi số nào trên đĩa tròn khi đĩa dừng lại. Số các kết quả thuận lợi của biến cố \"Chiếc kim chỉ vào hình quạt ghi số lớn hơn 3\" là bao nhiêu?"
+ },
+ {
+  "ma_cau": "X-TM13676-3",
+  "loai": "tu_luan",
+  "de": "Một hộp có 20 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số nguyên dương không vượt quá 20, hai thẻ khác nhau thì ghi hai số khác nhau. Lấy ngẫu nhiên một chiếc thẻ từ trong hộp, ghi lại số thẻ lấy ra và bỏ lại thẻ đó vào hộp. Tính xác suất của biến cố \"Thẻ lấy ra ghi số là ước của 21\"."
+ },
+ {
+  "ma_cau": "X-TM13541-2",
+  "loai": "tu_luan",
+  "de": "Lấy ngẫu nhiên một chữ cái trong cụm từ \"GIANG VO LA NHA\". Hỏi có tất cả bao nhiêu kết quả có thể?"
+ },
+ {
+  "ma_cau": "X-TM13521-3",
+  "loai": "tu_luan",
+  "de": "Gieo ngẫu nhiên 2 con xúc xắc. Tính xác suất để số chấm xuất hiện trên hai con xúc xắc có tổng bằng 4."
+ }
+]

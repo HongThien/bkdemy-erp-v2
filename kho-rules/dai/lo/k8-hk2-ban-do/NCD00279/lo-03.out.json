@@ -1,0 +1,154 @@
+[
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-6",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, tìm x từ tổng 100%"
+ },
+ {
+  "ma_cau": "X-GK25-NgocLam-T802-8",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ đoạn thẳng, rồi tính và kiểm nhận định (C#1)"
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-1",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định lượng"
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-2",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra Toán không phải môn thể thao"
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-3",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định tính"
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-4",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số học sinh 97 vô lí"
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-7",
+  "dang_bai_id": "NDB03835",
+  "chac": "vua",
+  "ly_do": "(e) đề không cho x, chưa đủ dữ kiện tính tỉ số %"
+ },
+ {
+  "ma_cau": "X-GK25-PhucDong-802-8",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ cột kép, rồi tính (C#1)"
+ },
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-7",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phân nhóm dữ liệu theo tiêu chí"
+ },
+ {
+  "ma_cau": "X-GK25-PhucLoi-De2-8",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ dãy số liệu, rồi đọc tính kiểm nhận định (C#1)"
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-2",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột kép, hiệu số thước"
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-De02-9",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ quạt, rồi tính (C#1)"
+ },
+ {
+  "ma_cau": "X-GK25-VietHung-DuBi-9",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ quạt, rồi tính (C#1)"
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-1",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "chỉ ra số đăng kí vượt sĩ số"
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-2",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột, giá trị lớn nhất"
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-3",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột, tính tổng"
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-6",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ quạt, tìm x từ tổng 100%"
+ },
+ {
+  "ma_cau": "X-GK26-NgocLam-802-8",
+  "dang_bai_id": "NDB03836",
+  "chac": "cao",
+  "ly_do": "lập bảng từ biểu đồ, rồi đọc tính và kiểm nhận định (C#1)"
+ },
+ {
+  "ma_cau": "X-GK26-VietHung-De02-4",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ cột, tính % và tăng giảm"
+ },
+ {
+  "ma_cau": "X-TM13281-3",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc biểu đồ, tính mức giảm doanh thu"
+ },
+ {
+  "ma_cau": "X-TM12968-2",
+  "dang_bai_id": "NDB03832",
+  "chac": "cao",
+  "ly_do": "hỏi dữ liệu định tính"
+ },
+ {
+  "ma_cau": "X-TM12968-3",
+  "dang_bai_id": "NDB03835",
+  "chac": "cao",
+  "ly_do": "đọc bảng, tính tổng hiệu số lớp"
+ },
+ {
+  "ma_cau": "X-TM14056-1",
+  "dang_bai_id": null,
+  "chac": null,
+  "ly_do": "THIẾU DẠNG: Phương pháp thu thập dữ liệu"
+ },
+ {
+  "ma_cau": "X-TM13927-1",
+  "dang_bai_id": "NDB03833",
+  "chac": "cao",
+  "ly_do": "tìm kho ghi nhầm vì xuất cộng tồn khác 50"
+ },
+ {
+  "ma_cau": "X-TM13495-1",
+  "dang_bai_id": "NDB03834",
+  "chac": "vua",
+  "ly_do": "hỏi công dụng loại biểu đồ cột kép, không cho mục đích cụ thể",
+  "dang_bai_id_2": "NDB03832",
+  "ly_do_2": "câu hỏi lí thuyết về loại biểu đồ"
+ }
+]
