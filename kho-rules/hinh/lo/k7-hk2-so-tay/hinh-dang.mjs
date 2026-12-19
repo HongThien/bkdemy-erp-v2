@@ -1,8 +1,6 @@
 // Hình Phần 4 — Các dạng câu hỏi chính (hình nhỏ trong bảng cách làm; mã dạng xx-1 để bảng @@ đọc được)
-import {hinh,chan,giua,dx,cat,pg,d,tren} from './may.mjs'
+import {hinh,chan,giua,dx,cat,vg,pg,d} from './may.mjs'
 const R=Math.PI/180,u=t=>[Math.cos(t*R),Math.sin(t*R)]
-// thẳng hàng, loại 3
-{const B=[0,0],C=[3.8,0],A=[1.2,2.7],M=giua(B,C),N=giua(A,C),G=cat(A,M,B,N);hinh('lt-th5',{A,B,C,M,N,G},'A B C M N G',{tam:'ABC',doan:'BN',do:'AM',gach:['MB MC','NA NC'],cao:230})}
 // song song
 {const A=[0,1.6],B=[2.4,1.6],C=[1.2,0],D=[3.6,0];hinh('so-1',{A,B,C,D},'A B C D',{doan:'BC',do:'AB CD',goc:['ABC BCD'],cao:200})}
 {const E=[0,0],F=[3.4,0],A=[1,1.8],B=[1,0],C=[2.4,1.8],D=[2.4,0];hinh('so-2',{A,B,C,D,E,F},'A B C D E F',{doan:'EF',do:'AB CD',vuong:'ABF CDF',cao:200})}
@@ -44,3 +42,24 @@ hinh('td-3',CAN,'A B C M',{tam:'ABC',doan:'AM',vuong:'AMB',gach:['AB AC'],gachDo
 {const A=[0,2],H=[0,0],B=[-.9,0],C=[2,0];hinh('sh-4',{A,B,C,H},'A B C H',{doan:'BC AH',do:'AB AC',vuong:'AHC',cao:200})}
 {const B=[0,0],C=[3.6,0],A=[1,1.8];hinh('sh-5',{A,B,C},'A B C',{doan:'AB AC',do:'BC',cao:190})}
 {const B=[0,0],C=[3.4,0],A=[1,1.9],M=giua(B,C),D=dx(A,M);hinh('sh-6',{A,B,C,M,D},'A B C M D',{tam:'ABC',doan:'AM',net:'MD CD',gach:['MB MC','MA MD','AB CD'],cao:250})}
+
+// ba đường trong tam giác: thẳng hàng loại 3, tia phân giác cách 4, đồng quy cách 3 – 4
+{const B=[0,0],C=[3.8,0],A=[1.2,2.8],M=giua(B,C),N=giua(A,C),P_=giua(A,B),G=cat(A,M,B,N)
+ const ia=pg(B,A,C),ib=pg(A,B,C),ic=pg(A,C,B),I=cat(A,ia,B,ib),DD=cat(A,ia,B,C),EE=cat(B,ib,A,C),FF=cat(C,ic,A,B)
+ const D=chan(A,B,C),E=chan(B,A,C),F=chan(C,A,B),H=cat(A,D,B,E),O=cat(M,vg(M,B,C),N,vg(N,A,C)),K=[1.9,-1]
+ hinh('tg-1',{A,B,C,M,N,P:P_,G},'A B C M N P G',{tam:'ABC',doan:'BN CP',do:'AM',gach:['MB MC','NA NC','PA PB'],cao:230})
+ hinh('tg-2',{A,B,C,I,D:DD},'A B C I D',{tam:'ABC',doan:'BI CI',do:'AD',goc:['ABI IBC','ACI ICB'],cao:230,r:24})
+ hinh('tg-3',{A,B,C,D,E,F,H},'A B C D E F H',{tam:'ABC',doan:'BE CF',do:'AD',vuong:'BEC CFB ADC',cao:230})
+ hinh('tg-4',{A,B,C,O,M,K,N,P:P_},'A B C O M K',{tam:'ABC',doan:'ON OP KB KC',do:'OK',vuong:'ONA OPA',gach:['MB MC','KB KC','NA NC','PA PB'],cao:270})
+ hinh('pg-4',{A,B,C,I},'A B C I',{tam:'ABC',doan:'BI CI',do:'AI',goc:['ABI IBC','ACI ICB'],cao:220,r:24})
+ hinh('dq-3',{A,B,C,I,D:DD,E:EE,F:FF},'A B C D E F I!',{tam:'ABC',do:'AD BE CF',goc:['ABE EBC','ACF FCB','BAD DAC'],cao:220,r:22})
+ const q=(m,u,v)=>{const t=vg(m,u,v),L=d(m,t);return[giua(m,t,-.45/L),giua(m,t,.45/L)]},xa=(m,o,k)=>giua(m,o,1+k/d(m,o)),aa=xa(M,O,.7),bb=xa(N,O,.7),cc=xa(P_,O,.7)
+ hinh('dq-4',{A,B,C,M,N,P:P_,O,a:aa,b:bb,c:cc},'A B C O! a b c',{tam:'ABC',do:'Ma Nb Pc',vuong:'OMC ONA OPA',gach:['MB MC','NA NC','PA PB'],cao:230})
+ hinh('lt-vdtg3',{A,B,C,D,E,F,H},'A B C D E F H',{tam:'ABC',doan:'BE CF',do:'AD',vuong:'BEC CFB HDC',cao:250})
+ hinh('lt-vdtg4',{A,B,C,O,M,K,N,P:P_},'A B C O M K',{tam:'ABC',doan:'ON OP KB KC',do:'OK',vuong:'ONA OPA',gach:['MB MC','KB KC','NA NC','PA PB'],cao:300})}
+{const A=[0,2.8],B=[-1.5,0],C=[1.5,0],M=[0,0],I=cat(A,M,B,pg(A,B,C));hinh('lt-vdtg2',{A,B,C,M,I},'A B C I M',{tam:'ABC',doan:'BI CI',do:'AM',gach:['AB AC','MB MC'],goc:['ABI IBC ACI ICB'],cao:260,r:26})}
+// thẳng hàng, phương pháp 4: hai góc trùng nhau
+{const B=[0,0],A=[2.8,0],M=[1.6*u(48)[0],1.6*u(48)[1]],N=[3*u(48)[0],3*u(48)[1]],X=[2.2*u(-48)[0],2.2*u(-48)[1]]
+ hinh('lt-th6',{A,B,M,N},'A B M N',{doan:'AB',do:'BN',goc:['ABM ABN'],cao:220,r:26})
+ hinh('lt-th6s',{A,B,M,N:X},'A B M N',{doan:'AB BM BN',goc:['ABM ABN'],cao:230,r:26})}
+{const A=[0,0],B=[0,1.7],C=[1.7*Math.sqrt(3),0],E=giua(B,C);hinh('lt-vd6',{A,B,C,E},'A B C E',{doan:'AB AC AE',do:'BC',vuong:'BAC',gach:['AB AE EB'],soGoc:[['ACB','30°',.75]],cao:240})}

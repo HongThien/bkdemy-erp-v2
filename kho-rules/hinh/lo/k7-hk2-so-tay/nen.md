@@ -15,7 +15,7 @@ Cùng số cung :: hai góc bằng nhau
 (câu 12) :: dùng kết quả của câu 12
 
 ##CY Thứ tự học
-Quan trọng nhất :: ba phương pháp chứng minh thẳng hàng (mục 4.2, 4.3, 4.4)
+Quan trọng nhất :: bốn phương pháp chứng minh thẳng hàng (mục 4.2 đến 4.5)
 Thi giữa kì :: Phần 1, Phần 2 đến mục 2.4, Phần 3, nhóm {A1}, {A4}, {A5}, {A6}, {B1}, {B2}, {B4}, {D1}
 Thi cuối kì :: các mục, các nhóm còn lại; Học sinh giỏi làm sau cùng
 

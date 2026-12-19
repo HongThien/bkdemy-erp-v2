@@ -2,10 +2,11 @@
 
 ### 4.1. Đề hỏi ba điểm thẳng hàng
 
-##TC Ba phương pháp
-1. Cùng đường :: ba điểm cùng nằm trên một tia phân giác, một đường trung trực hoặc một đường trung tuyến
-2. Cộng góc :: ba điểm tạo thành góc $180^\circ$
+##TC Bốn phương pháp
+1. Cùng đường :: cùng tia phân giác, cùng đường trung trực, hoặc cùng một đường trong tam giác (trung tuyến, phân giác, đường cao)
+2. Cộng góc :: hai điểm khác phía, hai góc cộng lại bằng $180^\circ$
 3. Tiên đề Euclid :: hai đường thẳng cùng đi qua một điểm, cùng song song với một đường thẳng
+4. Hai góc trùng nhau :: hai điểm cùng phía, hai góc bằng nhau
 
 ##CY
 Nhìn hình thấy thẳng hàng chưa phải là chứng minh.
@@ -68,17 +69,26 @@ Vì $MB=MC$ ($M$ là trung điểm của $BC$) nên $M$ thuộc đường trung 
 Từ (1), (2) và (3) suy ra ba điểm $A$, $H$, $M$ cùng thuộc đường trung trực của $BC$.
 Vậy ba điểm $A$, $H$, $M$ thẳng hàng.
 
-[HÌNH: lt-th5]
-
-##TC Loại 3 — Cùng đường trung tuyến
-$G$ là trọng tâm của $\triangle ABC$
-$M$ là trung điểm của $BC$
-$\Rightarrow$ đường trung tuyến $AM$ đi qua $G$
-$\Rightarrow A$, $G$, $M$ thẳng hàng
+##TC Loại 3 — Ba đường trong tam giác
+@@ Hình | Cách làm
+@@ tg-1 | Ba đường trung tuyến
+Khi đề có :: giao điểm hai đường trung tuyến và trung điểm cạnh thứ ba
+Viết :: $BN$, $CP$ là hai đường trung tuyến, cắt nhau tại $G$ ⇒ $G$ là trọng tâm của $\triangle ABC$ ⇒ đường trung tuyến $AM$ đi qua $G$ ⇒ $A$, $G$, $M$ thẳng hàng
+Câu :: @A2.4, @A5.4, @D1.6, @F6.4, @F3.3b
+@@ tg-2 | Ba đường phân giác
+Khi đề có :: giao điểm hai đường phân giác và tia phân giác của góc thứ ba
+Viết :: $BI$, $CI$ là hai đường phân giác ⇒ $AI$ là tia phân giác của $\widehat{BAC}$ ⇒ tia phân giác $AD$ đi qua $I$ ⇒ $A$, $I$, $D$ thẳng hàng
+@@ tg-3 | Ba đường cao
+Khi đề có :: giao điểm hai đường cao và chân đường vuông góc trên cạnh thứ ba
+Viết :: $BE$, $CF$ là hai đường cao, cắt nhau tại $H$ ⇒ $H$ là trực tâm của $\triangle ABC$ ⇒ đường cao $AD$ đi qua $H$ ⇒ $A$, $H$, $D$ thẳng hàng
+@@ tg-4 | Ba đường trung trực
+Khi đề có :: giao điểm hai đường trung trực và điểm cách đều hai đầu cạnh thứ ba
+Viết :: $O$ là giao điểm hai đường trung trực của $AB$ và $AC$, $MB=MC$, $KB=KC$ ⇒ $O$, $M$, $K$ cùng thuộc đường trung trực của $BC$ ⇒ $O$, $M$, $K$ thẳng hàng
+@@
 
 [HÌNH: lt-vdtt2]
 
-##VD Ví dụ loại 3
+##VD Ví dụ loại 3: ba đường trung tuyến
 Cho $\triangle ABC$ có hai đường trung tuyến $BN$ và $CP$ cắt nhau tại $G$. Gọi $M$ là trung điểm của $BC$. Chứng minh ba điểm $A$, $G$, $M$ thẳng hàng.
 Bài giải:
 Xét $\triangle ABC$ có $BN$ và $CP$ là hai đường trung tuyến (gt), $BN$ cắt $CP$ tại $G$ (gt).
@@ -87,10 +97,42 @@ Vì $M$ là trung điểm của $BC$ (gt) nên $AM$ là đường trung tuyến 
 Do đó $AM$ đi qua trọng tâm $G$ (ba đường trung tuyến cùng đi qua trọng tâm).
 Vậy ba điểm $A$, $G$, $M$ thẳng hàng.
 
+[HÌNH: lt-vdtg2]
+
+##VD Ví dụ loại 3: ba đường phân giác
+Cho $\triangle ABC$ cân tại $A$. Các tia phân giác của $\widehat{ABC}$ và $\widehat{ACB}$ cắt nhau tại $I$. Gọi $M$ là trung điểm của $BC$. Chứng minh ba điểm $A$, $I$, $M$ thẳng hàng.
+Bài giải:
+Xét $\triangle ABC$ có $BI$ và $CI$ là hai đường phân giác (gt), cắt nhau tại $I$.
+Suy ra $AI$ là tia phân giác của $\widehat{BAC}$ (ba đường phân giác cùng đi qua một điểm). (1)
+Vì $\triangle ABC$ cân tại $A$ có $AM$ là đường trung tuyến ($M$ là trung điểm của $BC$) nên $AM$ là tia phân giác của $\widehat{BAC}$. (2)
+Từ (1) và (2) suy ra hai tia $AI$ và $AM$ trùng nhau (mỗi góc chỉ có một tia phân giác).
+Vậy ba điểm $A$, $I$, $M$ thẳng hàng.
+
+[HÌNH: lt-vdtg3]
+
+##VD Ví dụ loại 3: ba đường cao
+Cho $\triangle ABC$ nhọn có hai đường cao $BE$ và $CF$ cắt nhau tại $H$. Kẻ $HD\perp BC$ tại $D$. Chứng minh ba điểm $A$, $H$, $D$ thẳng hàng.
+Bài giải:
+Xét $\triangle ABC$ có $BE$ và $CF$ là hai đường cao (gt), $BE$ cắt $CF$ tại $H$ (gt).
+Suy ra $H$ là trực tâm của $\triangle ABC$.
+Do đó $AH\perp BC$ (ba đường cao cùng đi qua trực tâm).
+Mà $HD\perp BC$ (gt) và qua $H$ chỉ có một đường thẳng vuông góc với $BC$ nên hai đường thẳng $AH$ và $HD$ trùng nhau.
+Vậy ba điểm $A$, $H$, $D$ thẳng hàng.
+
+[HÌNH: lt-vdtg4]
+
+##VD Ví dụ loại 3: ba đường trung trực
+Cho $\triangle ABC$ nhọn, các đường trung trực của $AB$ và $AC$ cắt nhau tại $O$. Gọi $M$ là trung điểm của $BC$. Vẽ $\triangle KBC$ cân tại $K$ sao cho $A$ và $K$ nằm khác phía đối với đường thẳng $BC$. Chứng minh ba điểm $O$, $M$, $K$ thẳng hàng.
+Bài giải:
+Vì $O$ là giao điểm hai đường trung trực của $AB$ và $AC$ (gt) nên $O$ thuộc đường trung trực của $BC$ (ba đường trung trực cùng đi qua một điểm). (1)
+Vì $MB=MC$ ($M$ là trung điểm của $BC$) nên $M$ thuộc đường trung trực của $BC$. (2)
+Vì $KB=KC$ ($\triangle KBC$ cân tại $K$) nên $K$ thuộc đường trung trực của $BC$. (3)
+Từ (1), (2) và (3) suy ra ba điểm $O$, $M$, $K$ cùng thuộc đường trung trực của $BC$.
+Vậy ba điểm $O$, $M$, $K$ thẳng hàng.
+
 ##NX Bài tập áp dụng
 Loại 1: câu @C3.3.
 Loại 2: câu @A1.6, @A4.4, @A6.5, @A7.5, @A7.6, @B2.4, @B4.4, @B6.4, @C2.4.
-Loại 3: câu @A2.4, @A5.4, @D1.6, @F6.4, @F3.3b.
 
 ### 4.3. Thẳng hàng: Phương pháp 2 — Cộng góc
 
@@ -163,7 +205,33 @@ Vậy ba điểm $D$, $A$, $E$ thẳng hàng.
 ##NX Bài tập áp dụng
 Câu @F2.2.
 
-### 4.5. Đề hỏi hai đường thẳng song song
+### 4.5. Thẳng hàng: Phương pháp 4 — Hai góc trùng nhau
+
+[HÌNH: lt-th6]
+
+##TC Ba dòng chính
+$\widehat{ABM}=\widehat{ABN}$ :: phải chứng minh
+$\Rightarrow$ tia $BM$ trùng tia $BN$ :: $M$ và $N$ cùng phía đối với $AB$
+$\Rightarrow B$, $M$, $N$ thẳng hàng
+
+[HÌNH: lt-th6s]
+
+##CY Dễ sai
+Quên ghi "cùng phía" :: khác phía như hình bên thì không thẳng hàng
+
+[HÌNH: lt-vd6]
+
+##VD Ví dụ
+Cho $\triangle ABC$ vuông tại $A$ có $\widehat{ACB}=30^\circ$. Vẽ tam giác đều $ABE$ sao cho $E$ và $C$ nằm cùng phía đối với đường thẳng $AB$. Chứng minh ba điểm $B$, $E$, $C$ thẳng hàng.
+Bài giải:
+Vì $\triangle ABC$ vuông tại $A$ (gt) nên $\widehat{ABC}+\widehat{ACB}=90^\circ$.
+Suy ra $\widehat{ABC}=90^\circ-30^\circ=60^\circ$. (1)
+Vì $\triangle ABE$ đều (gt) nên $\widehat{ABE}=60^\circ$. (2)
+Từ (1) và (2) suy ra $\widehat{ABC}=\widehat{ABE}$.
+Mà $C$ và $E$ nằm cùng phía đối với đường thẳng $AB$ (gt) nên hai tia $BC$ và $BE$ trùng nhau.
+Vậy ba điểm $B$, $E$, $C$ thẳng hàng.
+
+### 4.6. Đề hỏi hai đường thẳng song song
 
 ##TC Ba cách chứng minh
 @@ Hình | Cách làm
@@ -181,7 +249,7 @@ Viết :: $\widehat{ADE}=\widehat{ABC}=\dfrac{180^\circ-\widehat{A}}{2}$ (đồn
 Câu :: @A4.3, @A6.2, @A7.4, @B2.3, @D2.1, @D2.3, @G2.4
 @@
 
-### 4.6. Đề hỏi hai đường thẳng vuông góc
+### 4.7. Đề hỏi hai đường thẳng vuông góc
 
 ##TC Tám cách chứng minh
 @@ Hình | Cách làm
@@ -229,7 +297,7 @@ Suy ra $H$ là trực tâm của $\triangle ABC$.
 Do đó đường thẳng $AH$ chứa đường cao kẻ từ $A$ của $\triangle ABC$ (ba đường cao cùng đi qua trực tâm).
 Vậy $AH\perp BC$.
 
-### 4.7. Đề hỏi tam giác cân, tam giác đều
+### 4.8. Đề hỏi tam giác cân, tam giác đều
 
 ##TC Ba cách chứng minh
 @@ Hình | Cách làm
@@ -247,7 +315,7 @@ Viết :: $AB=AC$, $\widehat{B}=60^\circ$ ⇒ $\triangle ABC$ đều
 Câu :: @B4.1, @B4.4, @E1.6
 @@
 
-### 4.8. Đề hỏi đường trung trực, tia phân giác
+### 4.9. Đề hỏi đường trung trực, tia phân giác
 
 ##TC Đường trung trực
 @@ Hình | Cách làm
@@ -275,9 +343,12 @@ Câu :: @A4.4, @A7.2
 Khi đề có :: hai đường vuông góc với hai cạnh của góc
 Viết :: $MA\perp Ox$, $MB\perp Oy$, $MA=MB$ ⇒ $OM$ là tia phân giác của $\widehat{xOy}$
 Câu :: @C3.1
+@@ pg-4 | Cách 4. Giao điểm hai đường phân giác
+Khi đề có :: hai đường phân giác của một tam giác
+Viết :: $BI$, $CI$ là hai đường phân giác của $\triangle ABC$ ⇒ $AI$ là tia phân giác của $\widehat{BAC}$
 @@
 
-### 4.9. Đề hỏi trung điểm của đoạn thẳng
+### 4.10. Đề hỏi trung điểm của đoạn thẳng
 
 ##TC Bốn cách chứng minh
 @@ Hình | Cách làm
@@ -299,7 +370,7 @@ Viết :: $G$ là trọng tâm của $\triangle ABC$, $AG$ cắt $BC$ tại $M$ 
 Câu :: @A3.4
 @@
 
-### 4.10. Đề hỏi trọng tâm, ba đường thẳng đồng quy
+### 4.11. Đề hỏi trọng tâm, ba đường thẳng đồng quy
 
 ##TC Trọng tâm
 @@ Hình | Cách làm
@@ -323,9 +394,15 @@ Câu :: @B5.3, @F2.3b
 Khi đề có :: nhiều đường vuông góc
 Viết :: $AD$, $BE$, $CF$ là ba đường cao của $\triangle ABC$ ⇒ $AD$, $BE$, $CF$ đồng quy
 Câu :: @G1.4, @G2.5
+@@ dq-3 | Cách 3. Ba đường phân giác của một tam giác
+Khi đề có :: nhiều cặp góc bằng nhau
+Viết :: $AD$, $BE$, $CF$ là ba đường phân giác của $\triangle ABC$ ⇒ $AD$, $BE$, $CF$ đồng quy
+@@ dq-4 | Cách 4. Ba đường trung trực của một tam giác
+Khi đề có :: đường vuông góc tại trung điểm của ba cạnh
+Viết :: $a$, $b$, $c$ là ba đường trung trực của $BC$, $CA$, $AB$ ⇒ $a$, $b$, $c$ đồng quy
 @@
 
-### 4.11. Đề hỏi so sánh, chứng minh bất đẳng thức
+### 4.12. Đề hỏi so sánh, chứng minh bất đẳng thức
 
 ##TC Sáu cách làm
 @@ Hình | Cách làm
