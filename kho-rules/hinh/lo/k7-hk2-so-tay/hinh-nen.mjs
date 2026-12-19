@@ -22,6 +22,11 @@ const R=Math.PI/180
  hinh('lt-vd4',P,'A B C M N D E',{tam:'ABC',doan:'CD BE',do:'DE',gach:['MA MB','MD MC','NA NC','NE NB'],rong:330})}
 {const B=[-1.9,0],C=[1.9,0],M=[0,0],A=[-1,1.7],D=[1,1.7];hinh('lt-th3s',{A,B,C,M,D},'A B C M D',{doan:'BC MA MD',goc:['AMB CMD'],cao:220})}
 {const A=[0,1.1],D=[0,2.3],E=[0,-.8],m=[-1.6,0],n=[1.8,0],H=[0,0],P={A,D,E,d:n,m,H};hinh('lt-th4v',P,'D A E d',{doan:'md',do:'DE',vuong:'AHd',them:'m',cao:240})}
+{const O=[0,0],u=t=>[Math.cos(t*R),Math.sin(t*R)],n=(p,k)=>[p[0]*k,p[1]*k],x=n(u(0),3.5),y=n(u(56),3.5),A=n(u(0),2.3),B=n(u(56),2.3),M=n(u(28),2.3/Math.cos(28*R)),I=giua(A,B);hinh('lt-vd1b',{O,x,y,A,B,M,I},'O x y A B M I',{doan:'Ox Oy MA MB AB',do:'OM',gach:['OA OB','IA IB'],vuong:'MAO MBO',cao:260})}
+{const A=[0,3],B=[-1.45,0],C=[1.45,0],M=[0,0],E=chan(B,A,C),F=chan(C,A,B),H=cat(B,E,C,F);hinh('lt-vd2b',{A,B,C,M,E,F,H},'A B C M E F H',{tam:'ABC',doan:'BE CF',do:'AM',gach:['AB AC','MB MC'],vuong:'BEC CFB',cao:270})}
+{const A=[0,0],B=[0,2.2],C=[3,0],D=[-1.1,1.1],E=[1.5,-1.5];hinh('lt-vd3c',{A,B,C,D,E},'A:225 B C D E',{tam:'ABC',doan:'BD CE',do:'DE',gach:['DA DB','EA EC'],vuong:'ADB AEC BAC',soGoc:[['DAB','45°',.75],['CAE','45°',.8]],cao:270})}
+{const A=[1,2],B=[0,0],C=[3.2,0],D=[-.9,2],E=[3.3,2];hinh('lt-vd4a',{A,B,C,D,E},'A B C D E',{tam:'ABC',do:'DE',goc:['DAB ABC','EAC ACB'],cao:210})}
+{const A=[0,0],C=[3,0],B=[0,2],M=[1.5,0],D=[3,-2],E=[3,1.5];hinh('lt-vd4c',{A,B,C,M,D,E},'A B C M D E',{tam:'ABC',doan:'BD',do:'DE',gach:['MA MC','MB MD'],vuong:'BAC ACE',lam:'MAB',hong:'MCD',cao:270})}
 // 1.4 góc – cạnh
 {const B=[0,0],C=[3.6,0],A=[.9,2];hinh('lt-gc1',{A,B,C},'A B C',{doan:'AB BC',do:'AC',goc:['ACB'],gocDo:['ABC'],cao:210})}
 {const A=[0,0],B=[0,1.9],C=[3,0];hinh('lt-gc2',{A,B,C},'A B C',{doan:'AB AC',do:'BC',vuong:'BAC',cao:210})}

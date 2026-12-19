@@ -13,7 +13,8 @@ Phần 3 — Mô hình: mỗi nhóm là một hình gốc với một đề bài
 Các đoạn cùng số gạch thì bằng nhau, các góc cùng số cung thì bằng nhau.
 
 ##CY Thứ tự học
-Trước thi giữa kì: Phần 1 đến hết mục 1.7, Phần 2, rồi các nhóm {A1}, {A4}, {A5}, {A6}, {B1}, {B2}, {B4}, {D1}.
+Quan trọng nhất là ba phương pháp chứng minh ba điểm thẳng hàng (mục 1.4, 1.5, 1.6). Em phải làm lại được các ví dụ ở đó mà không nhìn lời giải.
+Trước thi giữa kì: Phần 1 đến hết mục 1.10, Phần 2, rồi các nhóm {A1}, {A4}, {A5}, {A6}, {B1}, {B2}, {B4}, {D1}.
 Trước thi cuối kì: các mục còn lại của Phần 1, các nhóm còn lại của mô hình A đến F, rồi phần Mô hình khác.
 Phần Học sinh giỏi dành cho em đã làm chắc các phần trước.
 
@@ -80,28 +81,41 @@ Dấu hiệu nhận biết: tam giác có ba góc bằng nhau là tam giác đ�
 $\triangle ABC$ cân tại $A$, $D$ thuộc cạnh $AB$, $E$ thuộc cạnh $AC$ sao cho $AD=AE$. Khi đó $\triangle ADE$ cũng cân tại $A$ và $DE\parallel BC$.
 Lí do: $\widehat{ADE}$ và $\widehat{ABC}$ cùng bằng $\dfrac{180^\circ-\widehat{A}}{2}$ nên bằng nhau, mà hai góc này ở vị trí đồng vị. Chứng minh đầy đủ ở Bổ đề 1.
 
-### 1.3. Ba cách chứng minh ba điểm thẳng hàng (nhắc lại học kì 1)
+### 1.3. Chứng minh ba điểm thẳng hàng (trọng tâm của Hình học 7)
 
 ##TC Thế nào là ba điểm thẳng hàng
 Ba điểm thẳng hàng là ba điểm cùng nằm trên một đường thẳng.
-Nhìn hình thấy thẳng hàng thì chưa được kết luận, phải chứng minh. Ở lớp 7 có ba cách:
-Cách 1 — Cùng đường: chứng minh ba điểm cùng nằm trên một tia phân giác, hoặc cùng nằm trên một đường trung trực.
-Cách 2 — Cộng góc: chứng minh ba điểm tạo thành góc bẹt, tức là góc $180^\circ$.
-Cách 3 — Tiên đề Euclid: chứng minh hai đường thẳng đi qua một điểm và cùng song song với một đường thẳng thì trùng nhau.
+Nhìn hình thấy ba điểm thẳng hàng thì chưa được kết luận, phải chứng minh.
+
+##TC Ba phương pháp chứng minh
+Phương pháp 1 — Cùng đường: chứng minh ba điểm cùng nằm trên một đường đã biết, là tia phân giác của một góc hoặc đường trung trực của một đoạn thẳng (mục 1.4).
+Phương pháp 2 — Cộng góc: chứng minh ba điểm tạo thành góc bẹt, tức là góc $180^\circ$ (mục 1.5).
+Phương pháp 3 — Dùng tiên đề Euclid: chứng minh hai đường thẳng cùng đi qua một điểm và cùng song song với một đường thẳng thì trùng nhau (mục 1.6).
+
+##CY Lỗi sai phải tránh trong cả ba phương pháp
+Không được dùng điều đang cần chứng minh. Đề yêu cầu chứng minh $A$, $M$, $D$ thẳng hàng thì trong bài làm chưa được coi $AMD$ là một đường thẳng, cũng chưa được nói hai góc đỉnh $M$ là hai góc đối đỉnh hoặc kề bù nhờ đường thẳng đó.
+Khi vẽ hình, em vẽ $AM$ và $MD$ thành hai đoạn riêng để tự nhắc mình.
+
+### 1.4. Phương pháp 1 — Cùng đường
+
+##TC Nội dung phương pháp
+Để chứng minh ba điểm $A$, $I$, $D$ thẳng hàng, ta chứng minh ba điểm đó cùng thuộc một đường đã biết.
+Ở lớp 7, đường đó thường là tia phân giác của một góc (loại 1) hoặc đường trung trực của một đoạn thẳng (loại 2).
 
 [HÌNH: lt-th1]
 
-##TC Cách 1a — Cùng nằm trên một tia phân giác
-Cơ sở: mỗi góc chỉ có một tia phân giác. Vì vậy, nếu hai tia $AI$ và $AD$ cùng là tia phân giác của $\widehat{BAC}$ thì hai tia đó trùng nhau, nên ba điểm $A$, $I$, $D$ thẳng hàng.
+##TC Loại 1 — Cùng nằm trên tia phân giác của một góc
+Cơ sở: mỗi góc chỉ có một tia phân giác.
+Nếu hai tia $AI$ và $AD$ cùng là tia phân giác của $\widehat{BAC}$ thì hai tia đó trùng nhau, nên ba điểm $A$, $I$, $D$ thẳng hàng.
 
-##CY Trình bày cách 1a theo ba ý
-Ý 1: chứng minh $AI$ là tia phân giác của $\widehat{BAC}$ (thường dùng hai tam giác bằng nhau để có $\widehat{BAI}=\widehat{CAI}$).
-Ý 2: chứng minh $AD$ là tia phân giác của $\widehat{BAC}$ (hoặc đề đã cho).
-Ý 3: viết câu kết luận "Vì $AI$ và $AD$ cùng là tia phân giác của $\widehat{BAC}$ nên hai tia $AI$ và $AD$ trùng nhau. Vậy ba điểm $A$, $I$, $D$ thẳng hàng."
+##CY Các bước trình bày loại 1
+Bước 1: chứng minh $AI$ là tia phân giác của $\widehat{BAC}$ (thường dùng hai tam giác bằng nhau để có $\widehat{BAI}=\widehat{CAI}$).
+Bước 2: chứng minh $AD$ là tia phân giác của $\widehat{BAC}$, hoặc nêu lại nếu đề đã cho.
+Bước 3: kết luận "Vì $AI$ và $AD$ cùng là tia phân giác của $\widehat{BAC}$ nên hai tia $AI$ và $AD$ trùng nhau. Vậy ba điểm $A$, $I$, $D$ thẳng hàng."
 
 [HÌNH: lt-vd1]
 
-##VD Ví dụ cách 1a
+##VD Ví dụ 1 (loại 1)
 Cho $\triangle ABC$ có $AB=AC$. Tia phân giác của $\widehat{BAC}$ cắt $BC$ tại $D$. Lấy điểm $I$ nằm trong tam giác sao cho $IB=IC$. Chứng minh ba điểm $A$, $I$, $D$ thẳng hàng.
 Bài giải:
 Xét $\triangle ABI$ và $\triangle ACI$ có:
@@ -116,19 +130,43 @@ Theo giả thiết, $AD$ là tia phân giác của $\widehat{BAC}$. (2)
 Từ (1) và (2) suy ra hai tia $AI$ và $AD$ trùng nhau (mỗi góc chỉ có một tia phân giác).
 Vậy ba điểm $A$, $I$, $D$ thẳng hàng.
 
+[HÌNH: lt-vd1b]
+
+##VD Ví dụ 2 (loại 1): phải chứng minh cả hai tia phân giác
+Cho góc nhọn $xOy$. Lấy điểm $A$ thuộc tia $Ox$, điểm $B$ thuộc tia $Oy$ sao cho $OA=OB$. Đường thẳng vuông góc với $Ox$ tại $A$ cắt đường thẳng vuông góc với $Oy$ tại $B$ ở điểm $M$. Gọi $I$ là trung điểm của $AB$. Chứng minh ba điểm $O$, $I$, $M$ thẳng hàng.
+Bài giải:
+Xét $\triangle OAM$ và $\triangle OBM$ có:
+$\widehat{OAM}=\widehat{OBM}=90^\circ$ (gt)
+$OM$ là cạnh chung
+$OA=OB$ (gt)
+Do đó $\triangle OAM=\triangle OBM$ (cạnh huyền – cạnh góc vuông).
+Suy ra $\widehat{AOM}=\widehat{BOM}$ (hai góc tương ứng).
+Mà $M$ nằm trong $\widehat{xOy}$ nên $OM$ là tia phân giác của $\widehat{xOy}$. (1)
+Xét $\triangle OAI$ và $\triangle OBI$ có:
+$OA=OB$ (gt)
+$IA=IB$ ($I$ là trung điểm của $AB$)
+$OI$ là cạnh chung
+Do đó $\triangle OAI=\triangle OBI$ (c.c.c).
+Suy ra $\widehat{AOI}=\widehat{BOI}$ (hai góc tương ứng).
+Mà $I$ nằm giữa $A$ và $B$ nên tia $OI$ nằm giữa hai tia $Ox$ và $Oy$.
+Do đó $OI$ là tia phân giác của $\widehat{xOy}$. (2)
+Từ (1) và (2) suy ra hai tia $OM$ và $OI$ trùng nhau (mỗi góc chỉ có một tia phân giác).
+Vậy ba điểm $O$, $I$, $M$ thẳng hàng.
+
 [HÌNH: lt-th2]
 
-##TC Cách 1b — Cùng nằm trên một đường trung trực
-Cơ sở: mỗi đoạn thẳng chỉ có một đường trung trực. Vì vậy, nếu ba điểm $A$, $I$, $D$ cùng thuộc đường trung trực của đoạn thẳng $BC$ thì ba điểm đó thẳng hàng.
-Muốn chứng minh một điểm thuộc đường trung trực của $BC$, chứng minh điểm đó cách đều $B$ và $C$. Trung điểm của $BC$ cũng thuộc đường trung trực của $BC$.
+##TC Loại 2 — Cùng nằm trên đường trung trực của một đoạn thẳng
+Cơ sở: mỗi đoạn thẳng chỉ có một đường trung trực.
+Nếu ba điểm $A$, $I$, $D$ cùng thuộc đường trung trực của đoạn thẳng $BC$ thì ba điểm đó thẳng hàng.
+Một điểm cách đều $B$ và $C$ thì thuộc đường trung trực của $BC$. Trung điểm của $BC$ cũng thuộc đường trung trực của $BC$.
 
-##CY Trình bày cách 1b theo hai ý
-Ý 1: với từng điểm, viết "Vì $AB=AC$ nên $A$ thuộc đường trung trực của $BC$". Phải đủ ba điểm.
-Ý 2: viết câu kết luận "Ba điểm $A$, $I$, $D$ cùng thuộc đường trung trực của $BC$. Vậy $A$, $I$, $D$ thẳng hàng."
+##CY Các bước trình bày loại 2
+Bước 1: với từng điểm, chứng minh điểm đó cách đều $B$ và $C$ rồi viết "Vì $AB=AC$ nên $A$ thuộc đường trung trực của $BC$". Phải làm đủ cả ba điểm.
+Bước 2: kết luận "Ba điểm $A$, $I$, $D$ cùng thuộc đường trung trực của $BC$. Vậy ba điểm $A$, $I$, $D$ thẳng hàng."
 
 [HÌNH: lt-vd2]
 
-##VD Ví dụ cách 1b
+##VD Ví dụ 3 (loại 2)
 Cho $\triangle ABC$ có $AB=AC$. Gọi $D$ là trung điểm của $BC$. Lấy điểm $I$ nằm trong tam giác sao cho $IB=IC$. Chứng minh ba điểm $A$, $I$, $D$ thẳng hàng.
 Bài giải:
 Vì $AB=AC$ (gt) nên $A$ cách đều hai điểm $B$ và $C$.
@@ -140,28 +178,64 @@ Suy ra $D$ thuộc đường trung trực của $BC$. (3)
 Từ (1), (2) và (3) suy ra ba điểm $A$, $I$, $D$ cùng thuộc đường trung trực của $BC$.
 Vậy ba điểm $A$, $I$, $D$ thẳng hàng.
 
+[HÌNH: lt-vd2b]
+
+##VD Ví dụ 4 (loại 2): phải chứng minh một điểm cách đều
+Cho $\triangle ABC$ nhọn, cân tại $A$. Kẻ $BE\perp AC$ tại $E$, $CF\perp AB$ tại $F$. Gọi $H$ là giao điểm của $BE$ và $CF$, $M$ là trung điểm của $BC$. Chứng minh ba điểm $A$, $H$, $M$ thẳng hàng.
+Bài giải:
+Vì $\triangle ABC$ cân tại $A$ (gt) nên $AB=AC$ và $\widehat{ABC}=\widehat{ACB}$.
+Xét $\triangle BEC$ và $\triangle CFB$ có:
+$\widehat{BEC}=\widehat{CFB}=90^\circ$ (gt)
+$BC$ là cạnh chung
+$\widehat{ECB}=\widehat{FBC}$ (vì $\widehat{ACB}=\widehat{ABC}$)
+Do đó $\triangle BEC=\triangle CFB$ (cạnh huyền – góc nhọn).
+Suy ra $\widehat{EBC}=\widehat{FCB}$ (hai góc tương ứng), tức là $\widehat{HBC}=\widehat{HCB}$.
+Do đó $\triangle HBC$ cân tại $H$, suy ra $HB=HC$.
+Vì $AB=AC$ nên $A$ thuộc đường trung trực của $BC$. (1)
+Vì $HB=HC$ nên $H$ thuộc đường trung trực của $BC$. (2)
+Vì $MB=MC$ ($M$ là trung điểm của $BC$) nên $M$ thuộc đường trung trực của $BC$. (3)
+Từ (1), (2) và (3) suy ra ba điểm $A$, $H$, $M$ cùng thuộc đường trung trực của $BC$.
+Vậy ba điểm $A$, $H$, $M$ thẳng hàng.
+
+##NX Khi nào dùng phương pháp cùng đường
+Hình có tam giác cân, hoặc có nhiều cặp đoạn thẳng bằng nhau cùng nối tới hai điểm $B$ và $C$: nghĩ đến loại 2 trước vì lời giải ngắn.
+Hình có tia phân giác hoặc có hai đoạn vuông góc với hai cạnh của một góc: nghĩ đến loại 1.
+Học kì 2 có thêm đường trung tuyến: nếu $G$ là trọng tâm thì đường thẳng nối một đỉnh với $G$ đi qua trung điểm của cạnh đối diện (mục 1.10).
+
+##NX Gặp trong Phần 3
+Tia phân giác: câu @C3.3. Đường trung trực: câu @A1.6, @A4.4, @A6.5, @B2.4, @B6.4, @C2.4. Đường trung tuyến: câu @A2.4, @A5.4, @D1.6, @F6.4, @F3.3b.
+
+### 1.5. Phương pháp 2 — Cộng góc
+
 [HÌNH: lt-th3]
 
-##TC Cách 2 — Cộng góc
-Cơ sở: nếu $\widehat{AMD}=180^\circ$ thì $\widehat{AMD}$ là góc bẹt, hai tia $MA$ và $MD$ đối nhau, nên ba điểm $A$, $M$, $D$ thẳng hàng.
-Ta không đo được góc $AMD$ mà phải tách nó thành hai góc kề nhau rồi cộng lại: $\widehat{AMD}=\widehat{AMC}+\widehat{CMD}$.
-Trường hợp gặp nhiều nhất: đã có ba điểm $B$, $M$, $C$ thẳng hàng, $A$ và $D$ nằm khác phía đối với đường thẳng $BC$, và chứng minh được $\widehat{AMB}=\widehat{CMD}$.
+##TC Nội dung phương pháp
+Để chứng minh ba điểm $A$, $M$, $D$ thẳng hàng, ta chứng minh $\widehat{AMD}=180^\circ$.
+Cơ sở: góc $180^\circ$ là góc bẹt, hai cạnh của góc bẹt là hai tia đối nhau. Nếu $\widehat{AMD}=180^\circ$ thì hai tia $MA$ và $MD$ đối nhau, nên ba điểm $A$, $M$, $D$ thẳng hàng.
 
-##CY Trình bày cách 2 theo bốn ý
-Ý 1: chứng minh hai góc bằng nhau $\widehat{AMB}=\widehat{CMD}$ (thường là hai góc tương ứng của hai tam giác bằng nhau).
-Ý 2: viết tổng hai góc kề bù có sẵn $\widehat{AMB}+\widehat{AMC}=180^\circ$.
-Ý 3: thay $\widehat{AMB}$ bằng $\widehat{CMD}$, được $\widehat{CMD}+\widehat{AMC}=180^\circ$.
-Ý 4: nêu $A$ và $D$ nằm khác phía đối với $BC$, suy ra $\widehat{AMD}=180^\circ$ và kết luận.
+##TC Cách tính góc $AMD$
+Chọn một tia nằm giữa hai tia $MA$ và $MD$, chẳng hạn tia $MC$, để tách $\widehat{AMD}$ thành hai góc kề nhau: $\widehat{AMD}=\widehat{AMC}+\widehat{CMD}$.
+Sau đó chứng minh hai góc này có tổng bằng $180^\circ$.
+
+##TC Bài toán tiêu biểu: hai góc ở vị trí đối đỉnh
+Giả thiết: $M$ nằm giữa $B$ và $C$; $A$ và $D$ nằm khác phía đối với đường thẳng $BC$; $\widehat{AMB}=\widehat{CMD}$.
+Kết luận: ba điểm $A$, $M$, $D$ thẳng hàng.
+
+##CY Các bước trình bày
+Bước 1: chứng minh $\widehat{AMB}=\widehat{CMD}$ (thường là hai góc tương ứng của hai tam giác bằng nhau).
+Bước 2: viết tổng hai góc kề bù có sẵn $\widehat{AMB}+\widehat{AMC}=180^\circ$.
+Bước 3: thay $\widehat{AMB}$ bằng $\widehat{CMD}$, được $\widehat{CMD}+\widehat{AMC}=180^\circ$.
+Bước 4: nêu $A$ và $D$ nằm khác phía đối với đường thẳng $BC$, suy ra $\widehat{AMD}=\widehat{AMC}+\widehat{CMD}=180^\circ$ và kết luận.
 
 [HÌNH: lt-th3s]
 
-##CY Không được quên "khác phía"
-Trên hình, $\widehat{AMB}=\widehat{CMD}$ nhưng $A$ và $D$ nằm cùng phía đối với $BC$, ba điểm $A$, $M$, $D$ không thẳng hàng.
-Không được viết $\widehat{AMB}=\widehat{CMD}$ "vì đối đỉnh": muốn có hai góc đối đỉnh thì phải biết trước $A$, $M$, $D$ thẳng hàng, mà đó là điều đang cần chứng minh.
+##CY Hai lỗi hay mắc
+Quên nêu "khác phía". Trên hình, $\widehat{AMB}=\widehat{CMD}$ nhưng $A$ và $D$ nằm cùng phía đối với $BC$, ba điểm $A$, $M$, $D$ không thẳng hàng.
+Viết $\widehat{AMB}=\widehat{CMD}$ "vì đối đỉnh". Muốn có hai góc đối đỉnh thì phải biết trước $A$, $M$, $D$ thẳng hàng, mà đó là điều đang cần chứng minh.
 
 [HÌNH: lt-vd3a]
 
-##VD Ví dụ 1 cách 2
+##VD Ví dụ 1: đề cho sẵn hai góc bằng nhau
 Cho ba điểm $B$, $M$, $C$ thẳng hàng, $M$ nằm giữa $B$ và $C$. Vẽ điểm $A$ và điểm $D$ nằm khác phía đối với đường thẳng $BC$ sao cho $\widehat{AMB}=\widehat{CMD}$. Chứng minh ba điểm $A$, $M$, $D$ thẳng hàng.
 Bài giải:
 Vì $M$ nằm giữa $B$ và $C$ nên $\widehat{AMB}+\widehat{AMC}=180^\circ$ (hai góc kề bù).
@@ -173,7 +247,7 @@ Vậy ba điểm $A$, $M$, $D$ thẳng hàng.
 
 [HÌNH: lt-vd3]
 
-##VD Ví dụ 2 cách 2
+##VD Ví dụ 2: phải chứng minh hai góc bằng nhau
 Cho $\triangle ABC$, $M$ là trung điểm của $BC$. Qua $C$ vẽ đường thẳng song song với $AB$. Trên đường thẳng đó lấy điểm $D$ sao cho $CD=AB$, $A$ và $D$ nằm khác phía đối với đường thẳng $BC$. Chứng minh ba điểm $A$, $M$, $D$ thẳng hàng.
 Bài giải:
 Vì $AB\parallel CD$ (gt) nên $\widehat{ABM}=\widehat{DCM}$ (hai góc so le trong).
@@ -189,20 +263,60 @@ Vì $A$ và $D$ nằm khác phía đối với đường thẳng $BC$ (gt) nên 
 Do đó $\widehat{AMD}=\widehat{AMC}+\widehat{DMC}=180^\circ$.
 Vậy ba điểm $A$, $M$, $D$ thẳng hàng.
 
+[HÌNH: lt-vd3c]
+
+##VD Ví dụ 3: cộng ba góc đã biết số đo
+Cho $\triangle ABC$ vuông tại $A$. Vẽ ra phía ngoài $\triangle ABC$ hai tam giác: $\triangle ABD$ vuông cân tại $D$ và $\triangle ACE$ vuông cân tại $E$. Chứng minh ba điểm $D$, $A$, $E$ thẳng hàng.
+Bài giải:
+Vì $\triangle ABD$ vuông cân tại $D$ (gt) nên $\widehat{DAB}=45^\circ$.
+Vì $\triangle ACE$ vuông cân tại $E$ (gt) nên $\widehat{CAE}=45^\circ$.
+Vì $\triangle ABC$ vuông tại $A$ (gt) nên $\widehat{BAC}=90^\circ$.
+Vì $\triangle ABD$ và $\triangle ACE$ nằm phía ngoài $\triangle ABC$ nên ba góc $DAB$, $BAC$, $CAE$ kề nhau liên tiếp.
+Do đó $\widehat{DAE}=\widehat{DAB}+\widehat{BAC}+\widehat{CAE}=45^\circ+90^\circ+45^\circ=180^\circ$.
+Vậy ba điểm $D$, $A$, $E$ thẳng hàng.
+
+##NX Khi nào dùng phương pháp cộng góc
+Điểm ở giữa (điểm $M$) đã nằm trên một đường thẳng có sẵn, hai điểm còn lại nằm ở hai phía của đường thẳng đó.
+Các góc tại điểm ở giữa đã biết số đo hoặc tính được.
+
+##NX Gặp trong Phần 3
+Câu @A5.2, @B2.5, @C1.6.
+
+### 1.6. Phương pháp 3 — Dùng tiên đề Euclid
+
 [HÌNH: lt-th4]
 
-##TC Cách 3 — Tiên đề Euclid
-Tiên đề Euclid: qua một điểm nằm ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó.
-Hệ quả: nếu $AD\parallel BC$ và $AE\parallel BC$ thì hai đường thẳng $AD$ và $AE$ trùng nhau, vì chúng cùng đi qua $A$ và cùng song song với $BC$. Khi đó ba điểm $D$, $A$, $E$ thẳng hàng.
+##TC Tiên đề Euclid
+Qua một điểm nằm ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó.
 
-##CY Trình bày cách 3 theo ba ý
-Ý 1: chứng minh $AD\parallel BC$ (thường dùng hai tam giác bằng nhau để có hai góc so le trong bằng nhau).
-Ý 2: chứng minh $AE\parallel BC$.
-Ý 3: viết câu kết luận "Qua $A$ có $AD\parallel BC$ và $AE\parallel BC$ nên theo tiên đề Euclid, hai đường thẳng $AD$ và $AE$ trùng nhau. Vậy $D$, $A$, $E$ thẳng hàng."
+##TC Nội dung phương pháp
+Để chứng minh ba điểm $D$, $A$, $E$ thẳng hàng, ta chứng minh $AD\parallel BC$ và $AE\parallel BC$.
+Cơ sở: hai đường thẳng $AD$ và $AE$ cùng đi qua $A$ và cùng song song với $BC$. Theo tiên đề Euclid, qua $A$ chỉ có một đường thẳng song song với $BC$, nên $AD$ và $AE$ là cùng một đường thẳng. Vì vậy ba điểm $D$, $A$, $E$ thẳng hàng.
+
+##CY Các bước trình bày
+Bước 1: chứng minh $AD\parallel BC$ (thường dùng hai tam giác bằng nhau để có hai góc so le trong bằng nhau).
+Bước 2: chứng minh $AE\parallel BC$ (làm tương tự).
+Bước 3: kết luận "Qua $A$ có $AD\parallel BC$ và $AE\parallel BC$ nên theo tiên đề Euclid, hai đường thẳng $AD$ và $AE$ trùng nhau. Vậy ba điểm $D$, $A$, $E$ thẳng hàng."
+
+##CY Hai điều phải kiểm tra
+Hai đường thẳng phải có chung một điểm. $AD\parallel BC$ và $EF\parallel BC$ mà không có điểm chung thì chỉ suy ra $AD\parallel EF$, không có ba điểm thẳng hàng.
+Hai đường thẳng phải cùng song song với một đường thẳng, trong bài trên là đường thẳng $BC$.
+
+[HÌNH: lt-vd4a]
+
+##VD Ví dụ 1: đề cho sẵn các góc bằng nhau
+Cho $\triangle ABC$. Vẽ điểm $D$ khác phía với $C$ đối với đường thẳng $AB$ sao cho $\widehat{DAB}=\widehat{ABC}$. Vẽ điểm $E$ khác phía với $B$ đối với đường thẳng $AC$ sao cho $\widehat{EAC}=\widehat{ACB}$. Chứng minh ba điểm $D$, $A$, $E$ thẳng hàng.
+Bài giải:
+Ta có $\widehat{DAB}=\widehat{ABC}$ (gt).
+Mà hai góc này ở vị trí so le trong nên $AD\parallel BC$. (1)
+Ta có $\widehat{EAC}=\widehat{ACB}$ (gt).
+Mà hai góc này ở vị trí so le trong nên $AE\parallel BC$. (2)
+Từ (1) và (2), qua $A$ có $AD\parallel BC$ và $AE\parallel BC$ nên theo tiên đề Euclid, hai đường thẳng $AD$ và $AE$ trùng nhau.
+Vậy ba điểm $D$, $A$, $E$ thẳng hàng.
 
 [HÌNH: lt-vd4]
 
-##VD Ví dụ cách 3
+##VD Ví dụ 2: phải chứng minh hai cặp đường thẳng song song
 Cho $\triangle ABC$. Gọi $M$ là trung điểm của $AB$, $N$ là trung điểm của $AC$. Lấy điểm $D$ sao cho $M$ là trung điểm của $CD$, lấy điểm $E$ sao cho $N$ là trung điểm của $BE$. Chứng minh ba điểm $D$, $A$, $E$ thẳng hàng.
 Bài giải:
 Xét $\triangle AMD$ và $\triangle BMC$ có:
@@ -226,19 +340,39 @@ Vậy ba điểm $D$, $A$, $E$ thẳng hàng.
 
 ##TC Dạng tương tự — Cùng vuông góc với một đường thẳng
 Qua một điểm chỉ có một đường thẳng vuông góc với một đường thẳng cho trước.
-Vì vậy, nếu $AD\perp d$ và $AE\perp d$ thì hai đường thẳng $AD$ và $AE$ trùng nhau, nên ba điểm $D$, $A$, $E$ thẳng hàng.
+Nếu $AD\perp d$ và $AE\perp d$ thì hai đường thẳng $AD$ và $AE$ trùng nhau, nên ba điểm $D$, $A$, $E$ thẳng hàng.
 
-##NX Chọn cách nào
-Hình có tam giác cân, có nhiều cặp đoạn bằng nhau nối tới hai điểm $B$ và $C$: dùng cách 1.
-Đã có sẵn một đường thẳng đi qua điểm ở giữa, hai điểm còn lại nằm ở hai phía: dùng cách 2.
-Đã chứng minh được hai lần song song với cùng một đường thẳng: dùng cách 3.
-Học kì 2 có thêm đường trung tuyến: nếu $G$ là trọng tâm thì đường thẳng nối một đỉnh với $G$ đi qua trung điểm của cạnh đối diện (mục 1.7).
+[HÌNH: lt-vd4c]
+
+##VD Ví dụ 3: cùng vuông góc với một đường thẳng
+Cho $\triangle ABC$ vuông tại $A$, $M$ là trung điểm của $AC$. Trên tia đối của tia $MB$ lấy điểm $D$ sao cho $MD=MB$. Vẽ điểm $E$ khác $C$ sao cho $CE\perp AC$. Chứng minh ba điểm $D$, $C$, $E$ thẳng hàng.
+Bài giải:
+Xét $\triangle MAB$ và $\triangle MCD$ có:
+$MA=MC$ ($M$ là trung điểm của $AC$)
+$\widehat{AMB}=\widehat{CMD}$ (hai góc đối đỉnh)
+$MB=MD$ (gt)
+Do đó $\triangle MAB=\triangle MCD$ (c.g.c).
+Suy ra $\widehat{MAB}=\widehat{MCD}$ (hai góc tương ứng).
+Mà $\widehat{MAB}=90^\circ$ ($\triangle ABC$ vuông tại $A$) nên $\widehat{MCD}=90^\circ$.
+Do đó $CD\perp AC$. (1)
+Theo giả thiết, $CE\perp AC$. (2)
+Từ (1) và (2), qua $C$ có $CD\perp AC$ và $CE\perp AC$ nên hai đường thẳng $CD$ và $CE$ trùng nhau (qua một điểm chỉ có một đường thẳng vuông góc với một đường thẳng cho trước).
+Vậy ba điểm $D$, $C$, $E$ thẳng hàng.
+
+##NX Khi nào dùng phương pháp tiên đề Euclid
+Đề đã cho hoặc câu trước đã chứng minh một đường thẳng song song với $BC$: tìm thêm một đường thẳng nữa cũng song song với $BC$ và có chung điểm với đường thẳng đó.
+Đề có hai trung điểm và hai lần kéo dài một đoạn bằng chính nó như ví dụ 2.
 
 ##NX Gặp trong Phần 3
-Cùng tia phân giác: câu @C3.3. Cùng đường trung trực: câu @A1.6, @A4.4, @A6.5, @B2.4, @B6.4, @C2.4. Cùng đường trung tuyến: câu @A2.4, @A5.4, @D1.6, @F6.4, @F3.3b.
-Cộng góc: câu @A5.2, @B2.5, @C1.6. Tiên đề Euclid: câu @F2.2.
+Câu @F2.2.
 
-### 1.4. Quan hệ giữa góc và cạnh đối diện trong một tam giác
+##NX Chọn phương pháp nào
+Nhìn vào ba điểm cần chứng minh và hỏi lần lượt ba câu:
+Ba điểm có cùng cách đều hai điểm nào đó, hoặc có cùng nằm trên một tia phân giác không? Có thì dùng phương pháp 1.
+Điểm nằm giữa có nằm sẵn trên một đường thẳng khác, và các góc tại điểm đó có tính được hoặc so sánh được không? Có thì dùng phương pháp 2.
+Hai đoạn thẳng nối từ điểm nằm giữa có cùng song song, hoặc cùng vuông góc với một đường thẳng không? Có thì dùng phương pháp 3.
+
+### 1.7. Quan hệ giữa góc và cạnh đối diện trong một tam giác
 
 [HÌNH: lt-gc1]
 
@@ -309,7 +443,7 @@ Vậy $AD<DC$.
 ##CY Cách nghĩ của ví dụ 3
 $AD$ và $DC$ không phải hai cạnh của cùng một tam giác nên chưa so sánh được ngay. Ta thay $AD$ bằng đoạn $ED$ bằng nó; $ED$ và $DC$ là hai cạnh của $\triangle DEC$ thì so sánh được.
 
-### 1.5. Đường vuông góc và đường xiên
+### 1.8. Đường vuông góc và đường xiên
 
 [HÌNH: lt-xien]
 
@@ -342,7 +476,7 @@ Mà $HM$, $HC$ lần lượt là hình chiếu của hai đường xiên $AM$, $
 nên $AM<AC$ (quan hệ giữa đường xiên và hình chiếu).
 Vậy $HB<HC$ và $AM<AC$.
 
-### 1.6. Quan hệ giữa ba cạnh của một tam giác
+### 1.9. Quan hệ giữa ba cạnh của một tam giác
 
 [HÌNH: lt-ba]
 
@@ -391,7 +525,7 @@ Vậy $MB+MC<AB+AC$.
 Tìm một tam giác có ba cạnh là các đoạn thẳng trong đề. Chưa có thì kẻ thêm, như kéo dài $BM$ ở ví dụ 2.
 Phải dùng nhiều tam giác thì viết bất đẳng thức cho từng tam giác rồi cộng vế với vế hoặc nối lại như (1) và (2).
 
-### 1.7. Đường trung tuyến của tam giác, trọng tâm
+### 1.10. Đường trung tuyến của tam giác, trọng tâm
 
 [HÌNH: lt-tt]
 
@@ -433,7 +567,7 @@ Vậy ba điểm $A$, $G$, $M$ thẳng hàng.
 ##CY Khi nào nghĩ đến trọng tâm
 Đề có hai trung điểm của hai cạnh, hoặc có các tỉ số $\dfrac{1}{3}$, $\dfrac{2}{3}$, gấp đôi, gấp ba, gấp sáu giữa các đoạn thẳng.
 
-### 1.8. Đường phân giác
+### 1.11. Đường phân giác
 
 [HÌNH: lt-pg1]
 
@@ -471,7 +605,7 @@ Vì $I$ nằm trong $\widehat{BAC}$, $IE\perp AC$, $IF\perp AB$ và $IE=IF$ nên
 Do đó $I$ nằm trên tia phân giác của $\widehat{BAC}$.
 Vậy $ID=IE=IF$ và $AI$ là tia phân giác của $\widehat{BAC}$.
 
-### 1.9. Đường trung trực
+### 1.12. Đường trung trực
 
 [HÌNH: lt-trt1]
 
@@ -508,7 +642,7 @@ Vì $OB=OC$ nên $O$ cách đều hai điểm $B$ và $C$.
 Do đó $O$ thuộc đường trung trực của $BC$.
 Vậy $OA=OB=OC$ và $O$ thuộc đường trung trực của $BC$.
 
-### 1.10. Đường cao, trực tâm
+### 1.13. Đường cao, trực tâm
 
 [HÌNH: lt-cao1]
 

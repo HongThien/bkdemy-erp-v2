@@ -85271,3 +85271,8 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - (19/12) **Sổ tay Hình 8 học kì 2: danh sách hệ thức trình bày dạng lưới không viền, in đậm** (Thùy: mỗi hệ thức một dòng thì trống, "chia kiểu bảng - nhưng ko có viền bảng", "4 cái hệ thức 4 góc", "nên in đậm").
   - `luoi-he-thuc.mjs` (mới): tự nhận danh sách sau "Khi đó / Chứng minh / Tính chất / Vậy" lúc dựng, không phải đánh dấu trong file `.md`. 2 hoặc 4 hệ thức = 2 cột, 3 = một hàng 3 cột; một điều duy nhất thì in đậm tại chỗ. Dòng "Vậy" chỉ kẻ lưới khi có từ 3 hệ thức. 99 chỗ kẻ lưới, 101 chỗ in đậm.
   - Kiểm: không tràn ở máy tính và điện thoại 375px, thử số 0 sai. Mới áp cho cuốn này; chưa đưa vào `scripts/so-tay/xem.mjs` nên sổ tay Hình 7, Hình 9 chưa có.
+
+## 19/12 — Sổ tay Hình 7 HK2: ba phương pháp chứng minh thẳng hàng thành ba mục riêng
+- **Thùy:** *"Chỗ chứng minh thẳng hàng ko phải là 3 cách — dùng 3 phương pháp. Mỗi phương pháp là 1 mục quan trọng. Đây là kiến thức quan trọng nhất lớp 7 đó."*
+- **Làm:** mục 1.3 cũ tách thành 1.3 (mở đầu) · 1.4 Phương pháp 1 — Cùng đường · 1.5 Phương pháp 2 — Cộng góc · 1.6 Phương pháp 3 — Dùng tiên đề Euclid; các mục sau dồn số thành 1.7–1.13. Mỗi phương pháp đủ: nội dung + cơ sở, các bước trình bày, lỗi hay mắc hoặc điều phải kiểm tra, ví dụ từ dễ đến khó, khi nào dùng, câu gặp lại ở Phần 3. Tổng 10 ví dụ (trước 5), thêm 5 hình; cuối mục 1.6 có phần chọn phương pháp.
+- Máy thử số toàn sổ: 214 lời giải, 0 sai. Chưa PDF, chưa ghi ERP.
