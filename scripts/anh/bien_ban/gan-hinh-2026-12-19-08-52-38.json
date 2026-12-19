@@ -1,0 +1,16 @@
+[
+ {
+  "ma": "HHB002611",
+  "bang": "hinh_hoc_bai_y",
+  "khoa": "ma_bai_y",
+  "tep": "HHB002611.png",
+  "kieu": "chung",
+  "cot": [
+   "anh_de"
+  ],
+  "cu": {
+   "anh_de": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB002611-56c41e37-0fe3-47d2-9872-e0be71773335.png"
+  },
+  "moi": "https://osrvycilwshkzhljuxef.supabase.co/storage/v1/object/public/kho-anh/hinh_hoc/2026-12/HHB002611-4646a061-f3f5-4f75-9566-a3f0371eb5c0.png"
+ }
+]

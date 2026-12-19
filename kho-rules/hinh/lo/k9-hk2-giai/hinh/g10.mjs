@@ -1,0 +1,51 @@
+import { mid, ch, gl, cc, dx, lai, song, vg, ngoai } from '../may-lg.mjs'
+export const LG = {
+  t15500a: ['(O:B) AB AC AO BC BD CD v:BAO v:CAO v:HBA v:CBD !d:AO !CD .I', ({ A, O }) => ({ I: mid(A, O) })],
+  t15500b: ['(O:B) AB AO BC BD AD BE v:EBD v:HBA !HE g1:AHE,ADO'],
+  t15500c: ['(O:B) AB AC AO OB OC BC v:BAO g1:BOA,AOC !OB !OC', () => ngoai(2)],
+  t14001a: ['(O:B) AB AC AO OB OC v:BAO v:CAO !d:AO .I', ({ A, O }) => ({ I: mid(A, O) })],
+  t14001b: ['(O:B) AB AO BD AD BC CD HD BE v:HBA v:CBD g1:HDO,OAD,HBE !HD !BE'],
+  t14001c: ['(O:B) AB AO BD AD BM MN !BK .E .C v:HMA v:NMB v:EBD v:BAD 1:NK,KM g1:BDA,ABE', ({ M, N }) => ({ K: mid(M, N) })],
+  l182562a: ['(O:B) AB AC AO BC BD CD v:GBA v:BCD !BD .G', ({ B, C }) => ({ G: mid(B, C) })],
+  l182562b: ['(O:B) AB AC CD AD CE v:ECD v:CAD !AB !AE'],
+  l182562c: ['(O:B) AB AC AO BC BD CD BH v:HBD v:CDA !AD 1:BI,IH .I .G', ({ B, C }) => ({ G: mid(B, C) })],
+  l181884a: ['(O:A) SA SB AB SO OA OB v:ASO v:BSO v:ISA !d:SO .M', ({ S, O }) => ({ M: mid(S, O) })],
+  l181884b: ['(O:A) SA AB SO AD SD AE v:ASD v:EAD v:ISA !SE !SI'],
+  l181884c: ['(O:A) SA SB AB SO OA OB v:ASO g1:AOS,SOB !OA !OB', undefined, '', '', 8],
+  l182269a: ['(O:A) MA MB OA OB MO BD MD BC v:AMO v:BMO v:CBD !d:MO !MC .I', ({ M, O }) => ({ I: mid(M, O) })],
+  l182269b: ['(O:A) MA MB AB MO MD OK BD .C v:HMA v:KMO !MH !ML'],
+  l182269c: ['(O:A) MA MB AB MO MD OL OK BD .C v:HOL v:BDM !OL !MH', () => {
+    const g = ngoai(2), O = g.O, M = g.A, A = g.B, B = g.C, H = g.H, D = dx(B, O), C = lai(D, M, O)
+    return { O, M, A, B, H, D, C, K: mid(C, D), L: gl(A, B, M, D) }
+  }],
+  l182986a: ['(O:B) AB AC OC NB BC OA BM MN BH v:BAO v:HBM !d:BC .I', ({ B, C }) => ({ I: mid(B, C) })],
+  l182986b: ['(O:B) AB AC OC NB BM MN !AM !ON g1:MCA,CNO v:AMC v:OCN'],
+  l182986c: ['(O:B) AB AC OC NB BM MN v:BAO !AM !ON', () => {
+    const B = [1, 0], M = [1, 3], N = [-0.5, 0]
+    return { O: [0, 0], B, D: [-1, 0], A: [1, 1], C: [0, 1], M, N, H: ch(B, M, N) }
+  }],
+  l195201a: ['(O:A) MA MB AB MO BC AC v:ABC v:HMA !AC'],
+  l195201b: ['(O:A) MA MB AB MO BC MC DH DB v:DBM v:HMB !d:MB !DH .S', ({ M, B }) => ({ S: mid(M, B) })],
+  l195201c: ['(O:A) MA MB AB MO BC MC DH CE EB ~CH AC !EA !AH g1:MHD,OHC 1:EA,AH v:ACE'],
+  l194700a: ['(O:A) MA MB OA OB MO v:AMO v:BMO !d:MO .S', ({ M, O }) => ({ S: mid(M, O) })],
+  l194700b: ['(O:A) MA MB AB MO OH MH OK OB v:HOM v:IKO !OK !OH'],
+  l194700c: ['(O:A) MA MB AB MO BD MD v:IAM v:BMD !AE g1:BAC,BDM 1:ME,EI .C .L', ({ A, B, M, D }) => ({ L: gl(A, B, M, D) })],
+  l186378ba: ['(O:B) AB AO BC BD AD BE v:EBD v:HBA !d:AB .I', ({ A, B }) => ({ I: mid(A, B) })],
+  l186378bb: ['(O:B) AB AO BC BD CD AD BE HD v:HBA g1:HDO,OAD,HBE !HD !BE'],
+  l186378bc: ['(O:B) AB AO BD AD ~BE v:BAO v:EBD !DH !HE !DE .H .E'],
+  l194229a: ['(O:A) MA MB OA OB MO v:AMO v:BMO !d:MO .I', ({ M, O }) => ({ I: mid(M, O) })],
+  l194229b: ['(O:A) MA AC MC AD v:DAC v:AMC !MD'],
+  l194229c: ['(O:A) MA MB AB MO AC MC v:HAM v:AMC !BF g1:ABD,ACM 1:MF,FH .D .L', ({ A, B, M, C }) => ({ L: gl(A, B, M, C) })],
+  l194268a: ['(O:A) SA SB OA OB SO v:ASO v:BSO !d:SO .I', ({ S, O }) => ({ I: mid(S, O) })],
+  l194268b: ['(O:A) SA SB SO AB BC SC DE ~BD ~CE v:DBC v:CDE v:BSC g1:KED,FDO,OSD g2:CEK,BSO 1:DK,KC !KE !DF'],
+  l188291a: ['(O:A) PA PB OA OB PO v:APO v:BPO !d:PO .I', ({ P, O }) => ({ I: mid(P, O) })],
+  l188291b: ['(O:A) PA PB AB PO AC PC BE v:HPA g1:DAC,DEB !DC !DE'],
+  l188291c: ['(O:A) PA PB AB PO AC PC BC v:HAP v:BAC !AD !PH'],
+  l194460a: ['(O:B) AB AC AO OB OC v:BAO v:CAO !d:AO .S', ({ A, O }) => ({ S: mid(A, O) })],
+  l194460b: ['(O:B) AB AC AO AD BD BE OE ED v:IOA v:HOE !v:DOE !ED .H', ({ B, C }) => ({ H: mid(B, C) })],
+  l186381a: ['(O:A) MA MB OA OB OM v:AOM v:BOM !d:MO .I', ({ M, O }) => ({ I: mid(M, O) })],
+  l186381b: ['(O:A) MA MB AB OM AC MC AE v:HMA v:EAC !ME !MH'],
+  v24a: ['(O:A) MA MB OA OB MO v:AMO v:BMO !d:MO .I', ({ M, O }) => ({ I: mid(M, O) })],
+  v24b: ['(O:B) OB OC BC OK v:KBO !OC !BC .K', ({ B, C }) => ({ K: mid(B, C) }), '', '', 3],
+  v24c: ['(O:A) MA MB AD AC CD OD MC OM v:AMC v:HMA v:CAD !v:NCD g1:ACM,CDN g2:CAD,AMO .H', ({ A, B }) => ({ H: mid(A, B) })],
+}

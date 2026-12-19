@@ -85194,3 +85194,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Làm:** `reports/duyet-mo-hinh-hinh-7-hk2.html`: độ phủ đề, 5 việc cần chốt kèm căn cứ, bảng tần suất giữa kì / cuối kì / Hà Nội, mỗi nhóm có hình + chìa khoá + số bài hỏi từng câu + một đề thật, nút duyệt từng nhóm. Dựng bằng `k7-hk2-mo-hinh/dung-duyet.mjs` (số ở `so-lieu.mjs`, hình ở `hinh.mjs`). Trang cũ ghi rõ là bản cũ.
 - **Sai / sửa:** số "337 đề" đã báo trước là số TỆP. Cùng một đề nằm ở hai nguồn hoặc nhiều mã đề bị đếm nhiều lần; gộp lại còn 269, trong đó 192 đề kì.
 - **Bài học:** lọc trùng BÀI chưa phải lọc trùng ĐỀ. Muốn nói "bao nhiêu đề hỏi câu này" thì phải gộp đề trước khi đếm.
+
+## 2026-12-19 — Hình 9 học kì 2: giải 229 bài (651 ý), ghi kho chờ duyệt
+- **Lệnh Thùy:** "Bắt đầu giải ok nhưng nhớ đúng quy tắc trình bày theo chuẩn của Hình và áp dụng đúng kiến thức sách mới".
+- **Làm:** 14 trạm giải + 14 trạm kiểm độc lập (Opus). Mỗi ý một lời giải theo khuôn bước và một hình lời giải riêng. Ghi `hinh_hoc_cau_hoi.loi_giai` + `anh_dap_an` cho 651 ý của HH00190, `da_duyet` giữ false. Máy thử số khoảng 14.960 khẳng định trong lời giải trên hình dựng, 0 lỗi. Nguồn, máy kiểm, biên bản: `kho-rules/hinh/lo/k9-hk2-giai/`. Trang đọc: `reports/hinh-9-hk2-loi-giai.html` (33 MB, không lên git, dựng lại bằng `xem.mjs`).
+- **Trạm kiểm sửa khoảng nửa số ý.** Lỗi lặp nhiều nhất: cộng góc / góc nội tiếp dùng khi chưa có lí do vị trí điểm; lời giải chỉ đúng khi AB < AC mà đề không cho; dùng toạ độ (lớp 10); đường trung bình hình thang núp dưới tên Thales. Hai điều sau đã thêm vào máy kiểm / brief.
+- **Sửa hình đề t16999** (HHB002611): hình cũ để d vuông góc với OM, là trường hợp đặc biệt làm hai điểm trùng nhau.
+- **Đề có vấn đề, chờ Thùy:** s08 ý c (HHB002593, đề tham khảo Phú Thọ / Hà Nội): không có vị trí M cho diện tích tam giác BNC lớn nhất. l181829 ý b (HHB002543, tham khảo TP.HCM): thiếu giả thiết tam giác ABC nhọn. k184 ý c, k146 ý c: ngầm cần góc BAC > 45°.
+- **Bài học:** máy thử số chỉ kiểm trên MỘT hình; lỗi "đúng theo hình vẽ" chỉ lộ khi thử thêm vài tam giác khác dáng, kể cả AB > AC.

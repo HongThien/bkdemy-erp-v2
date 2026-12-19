@@ -8,7 +8,7 @@ export const BAI = {
     '(O:A) MP MQ MD AB MO CF PQ EP EQ AD BD IJ AE BE 1:CE,ED 1:IK,KJ', ['nt:MAEOB', 'go:AEMMEB', 'ti:MCMDMHMO', 'ss:DFAB', 'th:HKD'], 'I:70>0,0 K:0>0,0'],
   t17037: [() => { const { O, A, B, C, M: I } = tam(62, 124), K = [0, -1 / Math.cos(62 * R)], D = lai(A, K), E = gl(A, K, B, C), F = mid(A, D), M = ch(K, A, B), N = ch(K, A, C); return { O, A, B, C, I, K, D, E, F, M, N } },
     '(O:B) *ABC KB KC AK KM KN MN -BM -CN FB FC v:MKB v:NKC 1:BI,IC 2:AF,FD', ['go:BFKKFC', 'ti:KAKDKEKF', (P) => { const X = mid(P.K, P.I); return Math.abs(cr(s(P.N, P.M), s(X, P.M))) < 1e-7 }]],
-  t16999: [() => { const { O, A: M, B: A, C: B } = ngoai(2.1), H = mid(A, B), X = huong(M, 22), C = tia(X, M, O, 1), D = tia(M, X, O, 1), Y = huong(M, -8), E = tia(Y, M, O, 1), F = tia(M, Y, O, 1); return { O, M, A, B, H, C, D, E, F, d: p(M, [0, 1.3]), a: tren(M, D, 1.18), b: tren(M, F, 1.18) } },
+  t16999: [() => { const { O, A: M, B: A, C: B } = ngoai(2.1), H = mid(A, B), X = huong(M, 22), C = tia(X, M, O, 1), D = tia(M, X, O, 1), Y = huong(M, -8), E = tia(Y, M, O, 1), F = tia(M, Y, O, 1); return { O, M, A, B, H, C, D, E, F, d: p(M, [0.62, 1.3]), a: tren(M, D, 1.18), b: tren(M, F, 1.18) } },
     '(O:A) MA MB OM AB Ma Mb DE CF <Md>', ['ti:MHMOMCMD', 'dq:DECFAB'], 'C:120'],
   t16776: [() => { const { O, A, B: M, C: N } = ngoai(2.1), X = huong(A, 14), B = tia(X, A, O, 1), C = tia(A, X, O, 1), I = mid(B, C), E = gl(B, song(B, A, M), M, N); return { O, A, M, N, B, C, I, E, G: k(p(p(M, B), C), 1 / 3) } },
     '(O:M) AM AN MN AC OM ON MB MC MI EB EI', ['nt:OMAN', 'go:EBIENI'], 'E:330'],
