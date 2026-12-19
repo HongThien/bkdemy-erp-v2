@@ -1,0 +1,1019 @@
+[
+ {
+  "ma": "B081-06",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "Ban Mai School",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "B081-07",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Chương Dương, phường Hồng Hà",
+  "hk2": 12,
+  "hk1": 0
+ },
+ {
+  "ma": "B081-08",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Đồng Ngạc",
+  "hk2": 14,
+  "hk1": 1
+ },
+ {
+  "ma": "B081-09",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Gia Quất, phường Việt Hưng",
+  "hk2": 8,
+  "hk1": 2
+ },
+ {
+  "ma": "B081-10",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Mai Dịch, quận Cầu Giấy",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "B081-11",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Phúc Lợi, quận Long Biên",
+  "hk2": 12,
+  "hk1": 0
+ },
+ {
+  "ma": "B081-12",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "Ban Mai School",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-01",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "THCS và THPT M.V. Lô-mô-nô-xốp",
+  "hk2": 8,
+  "hk1": 4
+ },
+ {
+  "ma": "B082-02",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "THCS Chương Dương, phường Hồng Hà",
+  "hk2": 12,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-03",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "THCS Mai Dịch, phường Từ Liêm",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-04",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "THCS Nghĩa Tân",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-05",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "THCS Ngọc Lâm",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-06",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "Xã Đông Anh",
+  "hk2": 10,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-07",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Cầu Giấy",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-08",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi",
+  "hk2": 8,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-09",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Thanh Mỹ, thị xã Sơn Tây",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-10",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Ngọc Lâm",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-11",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Phúc Đồng, quận Long Biên",
+  "hk2": 11,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-12",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Việt Hưng, quận Long Biên",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "B082-13",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "THCS Việt Hưng, phường Việt Hưng",
+  "hk2": 8,
+  "hk1": 5
+ },
+ {
+  "ma": "B085-04",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Đa Tốn",
+  "hk2": 152,
+  "hk1": 0
+ },
+ {
+  "ma": "B085-05",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Nghĩa Tân",
+  "hk2": 46,
+  "hk1": 0
+ },
+ {
+  "ma": "B085-06",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2025-2026",
+  "truong": "THCS Thọ Lộc",
+  "hk2": 126,
+  "hk1": 0
+ },
+ {
+  "ma": "B085-07",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Thọ Lộc",
+  "hk2": 209,
+  "hk1": 0
+ },
+ {
+  "ma": "B085-08",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Nguyễn Bỉnh Khiêm, quận Long Biên",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "B086-01",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Thăng Long",
+  "hk2": 80,
+  "hk1": 0
+ },
+ {
+  "ma": "B086-02",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2025-2026",
+  "truong": "THCS Thành Công",
+  "hk2": 93,
+  "hk1": 0
+ },
+ {
+  "ma": "B086-03",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2025-2026",
+  "truong": "THCS Chu Văn An, quận Tây Hồ",
+  "hk2": 29,
+  "hk1": 0
+ },
+ {
+  "ma": "B086-04",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2025-2026",
+  "truong": "THCS Ngọc Thụy",
+  "hk2": 11,
+  "hk1": 38
+ },
+ {
+  "ma": "B086-05",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Thành Công",
+  "hk2": 61,
+  "hk1": 0
+ },
+ {
+  "ma": "B086-06",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Chu Văn An, quận Tây Hồ",
+  "hk2": 58,
+  "hk1": 1
+ },
+ {
+  "ma": "B086-07",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Ngọc Thụy, quận Long Biên",
+  "hk2": 49,
+  "hk1": 32
+ },
+ {
+  "ma": "B086-08",
+  "ki": "GK2",
+  "loai": "DC",
+  "nam": "2025-2026",
+  "truong": "THCS Nguyễn Bỉnh Khiêm, phường Phúc Lợi",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "c002",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Trường Ban Mai",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "c013",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Đống Đa, quận Đống Đa",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "c017",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Yên Nghĩa, quận Hà Đông",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "c023",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Phúc Đồng, quận Long Biên (Đề số 02)",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "c032",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Đông Xuân, huyện Quốc Oai",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "c038",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "PGD Thạch Thất, huyện Thạch Thất",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "c050",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Vĩnh Quỳnh, huyện Thanh Trì (Đề 1)",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "c059",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "PGD huyện Chương Mỹ",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "c066",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Cổ Loa, huyện Đông Anh",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "c080",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Đa Tốn, huyện Gia Lâm (Đề số 1)",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "c089",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "không ghi (đề chính thức, kiểm tra ngày 17/4/2024)",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "c093",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Bắc Hồng, huyện Đông Anh",
+  "hk2": 9,
+  "hk1": 0
+ },
+ {
+  "ma": "c097",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Sở GD&ĐT Hà Nội (đề chung, không ghi trường)",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "m018",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "PGD quận Bắc Từ Liêm",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "m031",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Tân Triều, huyện Thanh Trì",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "m038",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Chương Dương, quận Hoàn Kiếm",
+  "hk2": 12,
+  "hk1": 0
+ },
+ {
+  "ma": "c109",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT quận Hai Bà Trưng (UBND quận), không ghi trường (Đề chính)",
+  "hk2": 18,
+  "hk1": 0
+ },
+ {
+  "ma": "c124",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Quận Cầu Giấy, THCS Lê Quý Đôn (Đề số 1)",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "c129",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT Cầu Giấy, THCS Mai Dịch",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "c134",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT quận Thanh Xuân, THCS Nguyễn Trãi",
+  "hk2": 19,
+  "hk1": 0
+ },
+ {
+  "ma": "c139",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT Long Biên, THCS Sài Đồng (Mã đề 601)",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "c153",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT quận Tây Hồ (UBND quận), không ghi trường",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "c160",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT … (không ghi; tệp HD chấm kèm theo ghi Phòng GD&ĐT Thanh Trì), Trường THCS …",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "c165",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "UBND quận Cầu Giấy, THCS Trần Duy Hưng",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "c172",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "UBND quận Long Biên, THCS Ngọc Thụy",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "d011",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "UBND quận Hà Đông, THCS Trần Đăng Ninh",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "d017",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "Phòng GD&ĐT Hoài Đức, THCS …",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "d146",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "Phòng GD&ĐT Cầu Giấy, THCS Mai Dịch",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "vVH02",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "THCS Việt Hưng, phường Việt Hưng",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "vLTV02",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2025-2026",
+  "truong": "THCS & THPT Lương Thế Vinh",
+  "hk2": 13,
+  "hk1": 1
+ },
+ {
+  "ma": "vLS02",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Lý Sơn, quận Long Biên",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "vPD02",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Phúc Đồng, quận Long Biên",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "vNL02",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Ngọc Lâm, quận Long Biên",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "vPX02",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "Phòng GD&ĐT huyện Phú Xuyên",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "vPT02",
+  "ki": "CK2",
+  "loai": "DC",
+  "nam": "2024-2025",
+  "truong": "THCS Phú Thị, huyện Gia Lâm",
+  "hk2": 62,
+  "hk1": 0
+ },
+ {
+  "ma": "vNBK02",
+  "ki": "CK2",
+  "loai": "DC",
+  "nam": "2025-2026",
+  "truong": "THCS Nguyễn Bình Khiêm, phường Phúc Lợi",
+  "hk2": 81,
+  "hk1": 2
+ },
+ {
+  "ma": "vNTT02",
+  "ki": "CK2",
+  "loai": "DC",
+  "nam": "2025-2026",
+  "truong": "THCS Nguyễn Trường Tộ",
+  "hk2": 57,
+  "hk1": 0
+ },
+ {
+  "ma": "pt001",
+  "ki": "CK2",
+  "loai": "DC",
+  "nam": "2023-2024",
+  "truong": "THCS Phú Thượng, quận Tây Hồ",
+  "hk2": 109,
+  "hk1": 2
+ },
+ {
+  "ma": "nt001",
+  "ki": "CK2",
+  "loai": "DC",
+  "nam": "2023-2024",
+  "truong": "THCS Nghĩa Tân, quận Cầu Giấy",
+  "hk2": 87,
+  "hk1": 0
+ },
+ {
+  "ma": "g002",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Ban Mai",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "g007",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Bình Phú",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "g010",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT huyện Đan Phượng (Cánh Diều)",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "g014",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Dương Quang, Gia Lâm (Cánh Diều, Đề 1)",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "g029",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS (không ghi tên), mã đề T601",
+  "hk2": 10,
+  "hk1": 2
+ },
+ {
+  "ma": "g042",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT Hà Đông, THCS (không ghi tên)",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "g046",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Chương Dương, quận Hoàn Kiếm",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "g055",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "không ghi (ngày kiểm tra 19/3/2024)",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "g061",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Khương Thượng (không ghi quận)",
+  "hk2": 9,
+  "hk1": 1
+ },
+ {
+  "ma": "g075",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Phúc Đồng, quận Long Biên (Đề 01)",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "g083",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Tam Hiệp (Đề 1, không ghi quận)",
+  "hk2": 14,
+  "hk1": 1
+ },
+ {
+  "ma": "g092",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Thạch Thất",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "g102",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Tiến Xuân, PGD Thạch Thất",
+  "hk2": 13,
+  "hk1": 0
+ },
+ {
+  "ma": "g107",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Trần Đăng Ninh, quận Hà Đông",
+  "hk2": 15,
+  "hk1": 0
+ },
+ {
+  "ma": "g117",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Vĩnh Quỳnh, huyện Thanh Trì (Đề số 1)",
+  "hk2": 11,
+  "hk1": 0
+ },
+ {
+  "ma": "g127",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Xuân La (nguồn Nhóm Toán Tiểu học-THCS-THPT Việt Nam)",
+  "hk2": 6,
+  "hk1": 11
+ },
+ {
+  "ma": "g135",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Đa Tốn, Gia Lâm",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "g147",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Bê Tông (đề chính thức)",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "g162",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Lê Quý Đôn, Cầu Giấy (đề số 1)",
+  "hk2": 13,
+  "hk1": 1
+ },
+ {
+  "ma": "g168",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Mai Dịch, Cầu Giấy (đề chính thức)",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "g181",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Mai Lâm, huyện Đông Anh (đề số 1)",
+  "hk2": 14,
+  "hk1": 0
+ },
+ {
+  "ma": "g187",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Nguyễn Trãi, Thanh Xuân (đề chính thức)",
+  "hk2": 19,
+  "hk1": 0
+ },
+ {
+  "ma": "g195",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Sơn Tây, thị xã Sơn Tây",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "g200",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "không ghi (Phòng GD & ĐT, trường THCS không ghi tên)",
+  "hk2": 9,
+  "hk1": 0
+ },
+ {
+  "ma": "g210",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Thị Trấn, huyện Thường Tín (đề 01)",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "g221",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Thị Trấn Trạm Trôi, Hoài Đức",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "g228",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Xuân Đỉnh, Bắc Từ Liêm",
+  "hk2": 16,
+  "hk1": 1
+ },
+ {
+  "ma": "g233",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Nguyễn Công Trứ, Ba Đình (đề số 1)",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "g239",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Nguyễn Trãi, Hà Đông (đề 1)",
+  "hk2": 17,
+  "hk1": 1
+ },
+ {
+  "ma": "g250",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Quỳnh Mai",
+  "hk2": 17,
+  "hk1": 0
+ },
+ {
+  "ma": "g257",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "không ghi (đề \"B/ Đề kiểm tra giữa kỳ II\", không in tên trường, không in năm học)",
+  "hk2": 16,
+  "hk1": 0
+ },
+ {
+  "ma": "xCK",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Cự Khối, quận Long Biên",
+  "hk2": 2,
+  "hk1": 0
+ },
+ {
+  "ma": "xPL",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Phú Lãm, quận Hà Đông",
+  "hk2": 1,
+  "hk1": 0
+ },
+ {
+  "ma": "xBTg",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Bát Tràng, huyện Gia Lâm",
+  "hk2": 1,
+  "hk1": 0
+ },
+ {
+  "ma": "xNBK",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Nguyễn Bỉnh Khiêm, quận Long Biên",
+  "hk2": 2,
+  "hk1": 0
+ },
+ {
+  "ma": "xNQ",
+  "ki": "GK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Ngô Quyền",
+  "hk2": 1,
+  "hk1": 0
+ },
+ {
+  "ma": "xPLo",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2024-2025",
+  "truong": "THCS Phúc Lợi, quận Long Biên",
+  "hk2": 1,
+  "hk1": 0
+ },
+ {
+  "ma": "xBT",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Bát Tràng, huyện Gia Lâm",
+  "hk2": 2,
+  "hk1": 0
+ },
+ {
+  "ma": "xVP",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THCS Vạn Phúc",
+  "hk2": 3,
+  "hk1": 0
+ },
+ {
+  "ma": "xTO",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "Phòng GD&ĐT Thanh Oai",
+  "hk2": 2,
+  "hk1": 0
+ },
+ {
+  "ma": "xAMS",
+  "ki": "CK2",
+  "loai": "DE",
+  "nam": "2023-2024",
+  "truong": "THPT chuyên Hà Nội - Amsterdam",
+  "hk2": 2,
+  "hk1": 0
+ }
+]

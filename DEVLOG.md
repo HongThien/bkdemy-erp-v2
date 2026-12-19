@@ -85499,3 +85499,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai / sửa:** lọc trùng theo chữ để sót cặp "thứ hai" và "thứ 2", có chấm cuối câu ⇒ quét thêm trong từng dạng (`trung-sot.mjs`), gộp thêm 24 câu. Bài nhiều ý đều xếp vào dạng rút gọn nên dạng tìm x, x nguyên nhìn thấp hơn thật: sách phải chia theo ý.
 - **Còn thiếu:** 44 tệp năm 2023–2024 cần người tải (danh sách trong trang). Chờ Thùy duyệt rồi mới làm bước 5.
 - **Dựng lại:** `kho-rules/dai/lo/k8-hk2-ban-do/`: `gom.mjs` → `sua.mjs` → `trang.mjs`; phạm vi ở `k8-hk2-nguon/pham-vi.md`.
+
+## 19/12 — Đại 6 HK2: gom câu Hà Nội, lọc trùng, dò bản đồ, trang duyệt (bước 1–4 của `spec-so-tay-kien-thuc.md` §2b)
+
+- **Làm:** gom 2.569 câu từ 103 tài liệu đủ câu (85 đề, 18 đề cương) và 10 đề chỉ có vài câu trích; bỏ câu trùng hẳn còn 2.303. Phân số 1.381 · Số thập phân 518 · Dữ liệu và xác suất 394 · 10 câu để ngoài (câu đố, học kì 1). Trang duyệt: `reports/ban-do-dai-6-hk2.html`. DB chỉ đọc, chưa ghi gì.
+- **Đề xuất chính:** dựng mới hai chủ đề đủ bốn tầng: Số thập phân và tỉ số phần trăm (39 dạng), Dữ liệu và xác suất thực nghiệm (19 dạng), mã trong trang là mã tạm · Phân số thêm 12 dạng (đông nhất: chứng minh tổng dãy phân số lớn hơn, nhỏ hơn một số, 33 câu, 24 đề hỏi) · tách `NDB04082`, `NDB04040`, `NDB04057` · gộp `NDB01328` vào `NDB04091`, đưa bài phân số tối giản (`NDB00391`) về Phân số · đổi thứ tự So sánh phân số xuống sau Rút gọn.
+- **Đo:** khớp nhãn đã có ở ERP 57/59. Kiểm mù hai chủ đề mới: 60/67 khớp mã chính, 65/67 kể cả mã chấp nhận được.
+- **Sai / sửa:** lọc trùng theo khoá để sót câu trắc nghiệm chỉ đảo thứ tự đáp án ⇒ quét lại trong từng dạng theo cả tập đáp án, gộp thêm 6 câu. Tệp HTML dùng KaTeX từ mạng thì mở không có mạng là phân số thành "221" ⇒ nhúng kiểu chữ vào trang.
+- **Còn thiếu:** cuối kì 2 năm 2025–2026 mới có 2 đề. 41 tệp cần người tải: `reports/de-dai-6-hk2-can-nguoi-tai.html`. 18 chỗ biểu đồ tranh mờ ở gói chép t3 ghi `[?]`. Chờ Thùy duyệt rồi mới làm bước 5.
+- **Dựng lại:** `kho-rules/dai/lo/`: `k6-hk2-nguon/gop.mjs` → `k6-hk2-loc-trung/loc.mjs` → `k6-hk2-ban-do/tong.mjs` → `k6-hk2-ban-do/trang.mjs`; cây mới ở `cay-moi.mjs`, chỗ sửa ở `de-xuat.mjs`.

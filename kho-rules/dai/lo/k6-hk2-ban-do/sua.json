@@ -1,0 +1,242 @@
+{
+ "B085-05.049": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B085-07.063": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B085-07.064": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B085-07.065": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B085-07.066": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B085-07.067": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B086-01.085": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B086-02.093": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B086-03.020": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B086-06.050": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "vNBK02.63": {
+  "dang": "PSX-7",
+  "vi": "làm chung, vòi nước"
+ },
+ "B085-07.117": {
+  "dang": "PSX-12",
+  "vi": "chuyển động"
+ },
+ "B085-07.118": {
+  "dang": "PSX-12",
+  "vi": "chuyển động"
+ },
+ "B085-07.119": {
+  "dang": "PSX-12",
+  "vi": "chuyển động"
+ },
+ "B085-07.122": {
+  "dang": "PSX-12",
+  "vi": "chuyển động"
+ },
+ "vNBK02.61": {
+  "dang": "PSX-12",
+  "vi": "chuyển động"
+ },
+ "vNBK02.64": {
+  "dang": "PSX-12",
+  "vi": "chuyển động"
+ },
+ "c165.17": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa, nhân với cơ số rồi trừ"
+ },
+ "B082-03.022": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa, nhân với cơ số rồi trừ"
+ },
+ "c032.14": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa, nhân với cơ số rồi trừ"
+ },
+ "c124.13": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa, nhân với cơ số rồi trừ"
+ },
+ "pt001.88": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa, nhân với cơ số rồi trừ"
+ },
+ "g107.15": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa, nhân với cơ số rồi trừ"
+ },
+ "g187.19": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa, nhân với cơ số rồi trừ"
+ },
+ "g200.9": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa, nhân với cơ số rồi trừ"
+ },
+ "d011.4": {
+  "dang": "PSX-11",
+  "vi": "chỉ đổi đơn vị đo"
+ },
+ "vPT02.2": {
+  "dang": "PSX-11",
+  "vi": "chỉ đổi đơn vị đo"
+ },
+ "B086-01.016": {
+  "dang": "PSX-11",
+  "vi": "chỉ đổi đơn vị đo"
+ },
+ "B086-01.017": {
+  "dang": "PSX-11",
+  "vi": "chỉ đổi đơn vị đo"
+ },
+ "B086-02.091": {
+  "dang": "PSX-11",
+  "vi": "chỉ đổi đơn vị đo"
+ },
+ "vNTT02.1": {
+  "dang": "PSX-11",
+  "vi": "chỉ đổi đơn vị đo"
+ },
+ "B085-07.120": {
+  "dang": "NDB04068",
+  "vi": "lời văn một, hai phép tính, không phải tìm giá trị phân số"
+ },
+ "B085-07.121": {
+  "dang": "NDB04068",
+  "vi": "lời văn một, hai phép tính, không phải tìm giá trị phân số"
+ },
+ "B086-03.019": {
+  "dang": "NDB04068",
+  "vi": "lời văn một, hai phép tính, không phải tìm giá trị phân số"
+ },
+ "B086-06.049": {
+  "dang": "NDB04068",
+  "vi": "lời văn một, hai phép tính, không phải tìm giá trị phân số"
+ },
+ "B086-03.018": {
+  "dang": "NDB04068",
+  "vi": "lời văn một, hai phép tính, không phải tìm giá trị phân số"
+ },
+ "B086-06.046": {
+  "dang": "NDB04050",
+  "vi": "hai phân số bằng nhau, ra bình phương"
+ },
+ "c093.6": {
+  "dang": "NDB04093",
+  "vi": "tích bằng 0"
+ },
+ "c165.15": {
+  "dang": "NDB04093",
+  "vi": "tích bằng 0"
+ },
+ "c059.12": {
+  "dang": "STP-C3.1",
+  "vi": "lẫn phân số và số thập phân"
+ },
+ "vNBK02.75": {
+  "dang": "PSX-6",
+  "vi": "tìm x để phân số lớn nhất, nhỏ nhất, mẫu có bình phương"
+ },
+ "vNBK02.76": {
+  "dang": "PSX-6",
+  "vi": "tìm x để phân số lớn nhất, nhỏ nhất, mẫu có bình phương"
+ },
+ "vNBK02.77": {
+  "dang": "PSX-6",
+  "vi": "tìm x để phân số lớn nhất, nhỏ nhất, mẫu có bình phương"
+ },
+ "vNBK02.78": {
+  "dang": "PSX-6",
+  "vi": "tìm x để phân số lớn nhất, nhỏ nhất, mẫu có bình phương"
+ },
+ "g228.17": {
+  "dang": "PSX-1",
+  "vi": "cùng kiểu B086-03.033"
+ },
+ "nt001.83": {
+  "dang": "PSX-10",
+  "vi": "dãy luỹ thừa của 1/2"
+ },
+ "vNBK02.65": {
+  "dang": "NDB04068",
+  "vi": "chu vi có số đo phân số"
+ },
+ "vNTT02.44": {
+  "dang": "STP-A2.3",
+  "vi": "tìm số nằm giữa hai số"
+ },
+ "vPT02.49": {
+  "dang": "STP-D3.7",
+  "vi": "phải tìm cả tổng"
+ },
+ "vNTT02.13": {
+  "dang": "STP-D3.7",
+  "vi": "phải tìm cả tổng"
+ },
+ "vNTT02.50": {
+  "dang": "STP-D3.7",
+  "vi": "phải tìm cả tổng"
+ },
+ "pt001.77": {
+  "dang": "STP-D3.7",
+  "vi": "phải tìm cả tổng"
+ },
+ "pt001.78": {
+  "dang": "STP-D3.7",
+  "vi": "phải tìm cả tổng"
+ },
+ "pt001.81": {
+  "dang": "STP-D3.7",
+  "vi": "phải tìm cả tổng"
+ },
+ "pt001.86": {
+  "dang": "STP-D3.7",
+  "vi": "phải tìm cả tổng"
+ },
+ "xBT.1": {
+  "dang": "STP-D3.7",
+  "vi": "phải tìm cả tổng"
+ },
+ "B082-11.002": {
+  "dang": "DL-A5.2",
+  "vi": "chỉ tính trung bình cộng"
+ },
+ "pt001.28": {
+  "dang": "DL-A5.2",
+  "vi": "chỉ tính trung bình cộng"
+ },
+ "g010.7": {
+  "dang": "DL-A5.2",
+  "vi": "chỉ tính trung bình cộng"
+ },
+ "g061.8": {
+  "dang": "DL-A5.2",
+  "vi": "chỉ tính trung bình cộng"
+ }
+}
