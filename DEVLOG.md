@@ -85425,3 +85425,9 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Công cụ:** `kho-rules/hinh/lo/k8-hk2-giai/` — `brief.md` (khuôn) · `bai.mjs` (đề + dựng hình theo tham số, có sẵn vài bộ hình khác dáng) · `giai/mau.md` · `hinh/mau.mjs` · `kiem.mjs` · `xem.mjs`.
 - **Kiểm:** máy thử số 414 khẳng định trên hình in, thêm 81 lượt trên hình khác dáng, sai 0. Một lượt đọc độc lập: 33 ý đúng toán, 2 chỗ ghi thiếu căn cứ và các lỗi hình đã sửa.
 - **Rút ra cho lô sau (đã ghi vào brief):** tên bước là điều đạt được, không phải thao tác · giả thiết thì nêu giả thiết, không ghi "ý b" · vạch bằng nhau không đặt trên đoạn có điểm khác nằm trong · hai tam giác gối nhau thì tô cả hai.
+
+## 19/12 — Game nuôi thú: Huyền thoại khoảng 1 tháng (bản thử v16)
+
+- **Thùy chốt mốc:** "3 tháng lâu quá, tầm 1 tháng có legend là đẹp" (thay ước tính 3 tháng ở mục v15).
+- **Đổi:** vé Huyền thoại gặp 60% (cũ 30%), hụt hai vé liền thì vé thứ ba chắc gặp (cũ ba vé); `batGoc` Huyền thoại 0,03 (cũ 0,016) ⇒ gặp rồi bắt được 26–43%, vẫn khó hơn Sử thi 35–53%.
+- **Mô phỏng 20.000 em, mỗi tuần 1 vé Huyền thoại:** trung bình 4,3 tuần với em chơi khá, 3,6 tuần em giỏi, 5,9 tuần em vụng; cứ 10 em chơi khá thì 1 em phải chờ từ 9 tuần. Vé Sử thi giữ nguyên.
