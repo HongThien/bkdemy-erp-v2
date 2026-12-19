@@ -85701,3 +85701,11 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Trang duyệt có nút "Góp ý" ở từng dạng** + nút chép hết ý kiến (Thùy từng dặn trang HTML phải có chỗ ghi); bản trong thư mục làm PDF thì không có.
 - **Câu đề sai, không dùng, chưa sửa trong kho:** vNL02.3 (hai phương án cùng đúng) · c093.8 (hỏi màu không có trong hộp).
 - **Chưa làm:** ghi DB, PDF, lý thuyết cho 41 dạng mới trên ERP, sách bài tập.
+
+### 19/12 — Sách bài tập Đại 8 học kì 2: 916 bài, chờ duyệt (chưa ghi DB)
+- **Làm:** `kho-rules/dai/lo/k8-hk2-sach-bai-tap/` (`chon.mjs` + `them.mjs` chọn câu · `sua.mjs` vẽ lại biểu đồ, kẻ lại bảng · `chuan.mjs` sửa cách gõ · `xem.mjs` dựng trang) → `reports/sach-bai-tap-dai-8-hk2.html`. 899 bài theo dạng + 17 bài tổng hợp, 239 câu trắc nghiệm, 59 bài có hình vẽ bằng code. Mỗi nhóm nhắm khoảng 30 câu một buổi (Thùy 19/12). Bản học sinh in 179 trang A4.
+- **Nhóm thiếu vì đề Hà Nội hết câu:** 2.5 (10 bài) · 4.1 (6) · 4.2 (4) · 4.3 (15) · 5.1 (25). Dạng 4.2.3, 4.2.4 chưa có câu Hà Nội nào; 2.5.1, 3.2.5 chỉ nằm trong bài nhiều ý của dạng sau. 5 câu mẫu của sổ tay in lại vì hết câu khác.
+- **Kiểm:** không trùng câu, đúng thứ tự dạng; 33 đẳng thức "Chứng minh …" thử số đều đúng (3 câu máy không thử được); đáp số các câu nhẩm tay lúc chọn, CHƯA có lời giải viết ra; trang không tràn ở 900, 760, 375 px, đã xem bản in mẫu.
+- **Câu đề sai, không dùng, chưa sửa trong kho:** HHC025240 · 4207 · 3752 · 4329 · 3560c · 4653 · 3670 · X-TM13656-1 · 4476 · 4452 · 4430 · 3905 · 4436d · 4428 · 3600 · 4513 · 3861 · 4151 · 4537b · 4659 · 4236 · 4175 · 3636 · 3904. (4094, 3743 đề đúng nhưng phải giải bậc hai.)
+- **Sửa tin cũ:** sổ tay Đại 8 có **75 dạng**, các mục trước ghi 74 là sai.
+- **Chưa làm:** ghi câu mới vào kho, lời giải, PDF.

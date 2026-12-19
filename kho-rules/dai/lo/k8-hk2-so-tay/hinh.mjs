@@ -113,3 +113,5 @@ export const HINH = {
   'qua-cot': cot({ ten: 'Khối lượng mỗi loại quả bán được', dv: 'Khối lượng (kg)', max: 120, buoc: 20, nhan: ['Lê', 'Cam', 'Ổi', 'Táo'], day: [L['qua-cot']] }),
   'chieu-cao': cot({ ten: 'Chiều cao của bạn nam từ 10 đến 15 tuổi', dv: 'Chiều cao (cm)', max: 180, buoc: 30, nhan: [10, 11, 12, 13, 14, 15].map((t) => t + ' tuổi'), day: [L['chieu-cao']] }),
 }
+// Sách bài tập (k8-hk2-sach-bai-tap/sua.mjs) vẽ bằng cùng các hàm này.
+export { cot, duong, quat, toaDo, quay, chop3, chop4, khung, chu, tieuDe, truc }
