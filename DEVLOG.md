@@ -85610,3 +85610,12 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Sai / sửa:** trường `nam` trong `cau-dang.json` là năm ĐẦU của năm học, bản dựng đầu hiểu là năm cuối nên lùi một năm ⇒ đã sửa. Dấu nhân lớp 7 là dấu chấm, sát chữ số thì dễ đọc thành số thập phân ⇒ thêm khe mỏng hai bên lúc hiển thị.
 - **Nhãn dạng sai phải sửa trước khi ghi DB:** câu 5794 đang ở "Xác suất của biến cố chắc chắn, không thể", đúng ra là rút thẻ, chọn số (5 là số nguyên tố, xác suất 1/4).
 - **Dựng lại:** `k7-hk2-so-tay/thu.mjs` → `xem.mjs`.
+
+## 19/12 — Đại 9 HK2, lượt 6: dồn nốt 3 dạng có lịch sử làm bài rồi xoá
+
+- **Đã ghi DB (Thùy: "Chuyển rồi xoá"), `k9-hk2-ban-do/ghi-db-2.mjs`, sao lưu `db-truoc-2.json`:** `NDB00512` về `NDB01210` · `NDB00737` về `NDB00729`, hai câu đổi vận tốc giữa chừng (câu 2581, 3113) về `NDB04442` · `NDB01207` chia theo câu hỏi: 21 câu hỏi lợi nhuận về `NDB01204`, 6 câu hỏi doanh thu, sản lượng về `NDB01203`. Chuyển theo: 455 lượt bài test, 162 lượt ở buổi học, 382 lượt tự luyện, 9 câu ca test, 24 đánh giá trên lớp, 1 cảnh báo, 72 mục bổ trợ, 47 phần tài liệu ở 12 tài liệu. Mã cũ ghi ở `ma_dang_cu` khi ô đó còn trống.
+- **Bài làm đi theo CÂU**, không theo một dạng nhận chung; dòng không gắn câu của `NDB01207` (bổ trợ, đánh giá trên lớp, 22 lượt ở buổi) về `NDB01204` vì 21/27 câu của dạng này hỏi lợi nhuận.
+- **Gộp:** 16 mục bổ trợ trùng (một ca đã có cả dạng cũ và dạng nhận; cộng số lần đo, không mất ngày dạy) · 12 phần tài liệu trùng dạng trong cùng nhóm (câu nối vào cuối phần dạng nhận, câu của 12 tài liệu giữ đủ).
+- **Nhóm:** `NNB01080` trống nên xoá. `NNB01082` KHÔNG xoá như đã định: giáo trình 9A, 9S… đang dùng 24 phần; đổi tên thành "Bài toán tối ưu lợi nhuận", chuyển lên chuyên đề doanh thu, làm nhóm của `NDB01204`. Nhờ vậy trình soạn không báo dạng lệch nhóm.
+- **Bài học:** dạng và nhóm còn được giáo trình trỏ bằng chữ (`tai_lieu_phan.ref_ma`), không có khoá ngoại. Xoá dạng phải soát cả chỗ này; dạng phải nằm đúng nhóm của phần chứa nó, nếu không trình soạn từ chối lưu.
+- **Thấy thêm, không sửa:** dạng `NDB01209` trong giáo trình khối 9 có 19 phần trỏ nhóm `NNB01084` không còn trên bản đồ; toàn hệ có 121 phần dạng nằm lệch nhóm ở 34 tài liệu, có từ trước.

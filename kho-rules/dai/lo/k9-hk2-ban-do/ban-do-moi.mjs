@@ -31,9 +31,9 @@ export const TEN = {
   NDB00513: ['Chọn số lượng hai loại hàng khi có nhiều giới hạn', 30], NDB00514: ['Thuê hai loại xe vừa đủ chỗ, số xe nguyên', 30],
   NDB01387: ['Tìm GTLN - GTNN của biểu thức dạng tổng', 37], NDB01388: ['Tìm GTLN - GTNN của biểu thức dạng tích', 37], NDB01389: ['Tìm GTLN - GTNN của biểu thức dạng tổng bình phương', 37],
 }
-export const TEN_NHOM = { NNB02337: 'Biểu thức của hai nghiệm' }
+export const TEN_NHOM = { NNB02337: 'Biểu thức của hai nghiệm', NNB01082: 'Bài toán tối ưu lợi nhuận' }
 export const BO_SACH = ['NDB03670', 'NDB03676'] // Thùy mục 15 "Bỏ câu này": không đưa vào sách, ERP giữ nguyên
-export const CHUYEN_NHOM = { NDB01204: 'NDB01203' } // sang nhóm của dạng kia ⇒ nhóm biến nguyên NNB01080, NNB01082 trống
+export const CHUYEN_NHOM = { NDB01204: ['NDB01203', 'NDB01207'] } // đứng ngay sau dạng thứ nhất, ở nhóm của dạng thứ hai (NNB01082, giáo trình 9A, 9S đang dùng); NNB01080 trống nên xoá (ghi-db-2.mjs)
 export const NHOM_SANG = { NNB02332: 'NCH00716' } // mục 28: Parabol và đường thẳng học sau Viète
 // đề thi đổi dạng trọng tâm
 const C = [
@@ -55,7 +55,7 @@ const g = d => GOP[d]?.[0] ?? d, duy = a => [...new Set(a)]
 export function ap({ B, KQ, them, DC }) {
   let D = B.filter(d => !GOP[d.ndb]).map(d => ({ ...d, dang: TEN[d.ndb]?.[0] ?? d.dang, nhom: TEN_NHOM[d.nnb] ?? d.nhom, cu: TEN[d.ndb] ? d.dang : null, bo: BO_SACH.includes(d.ndb) }))
   const vt = m => { const i = D.findIndex(d => d.ndb === m); if (i < 0) throw Error('không có dạng ' + m); return i }
-  for (const [m, b] of Object.entries(CHUYEN_NHOM)) { const [x] = D.splice(vt(m), 1), i = vt(b); const y = D[i]; Object.assign(x, { nnb: y.nnb, nhom: y.nhom, nhom_mt: y.nhom_mt, nhom_lt: y.nhom_lt }); D.splice(i + 1, 0, x) }
+  for (const [m, [b, k]] of Object.entries(CHUYEN_NHOM)) { const [x] = D.splice(vt(m), 1), i = vt(b), y = B.find(d => d.ndb === k); Object.assign(x, { nch: D[i].nch, chuyen_de: D[i].chuyen_de, nnb: y.nnb, nhom: TEN_NHOM[y.nnb] ?? y.nhom, nhom_mt: y.nhom_mt, nhom_lt: y.nhom_lt }); D.splice(i + 1, 0, x) }
   for (const t of THEM) { const i = vt(t.sau), y = D[i]; D.splice(i + 1, 0, { ...y, ndb: t.ma, dang: t.ten, mo_ta: null, lt: null, vd: null, n_cau: 0, cu: null, bo: false, moi: true, ...(t.nhom_moi ? { nnb: 'nhom-' + t.ma, nhom: t.nhom_moi, nhom_lt: null } : {}) }) }
   for (const [n, c] of Object.entries(NHOM_SANG)) { const a = D.filter(d => d.nnb === n); D = D.filter(d => d.nnb !== n); const i = D.findLastIndex(d => d.nch === c), y = D[i]; D.splice(i + 1, 0, ...a.map(d => ({ ...d, nch: y.nch, chuyen_de: y.chuyen_de }))) }
   const them2 = {}, KQ2 = KQ.map(r => {
