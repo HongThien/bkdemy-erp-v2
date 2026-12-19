@@ -25,6 +25,7 @@
 | **Khung** | Thẻ nội dung trong mục | `##PP` Phương pháp · `##TC` Kiến thức cần nhớ · `##CY` Chú ý · `##NX` Nhận xét · `##VD` Câu (đề + lời giải) |
 
 - **Thứ tự Phần:** Đại cơ bản → Hình cơ bản (nếu có) → Đại nâng cao → Hình nâng cao. Phần Hình nâng cao chia theo **mô hình** (một đề bài gốc, nhiều câu hỏi).
+- **Khung lý thuyết viết ngắn, nhìn là hiểu; trỏ câu để luyện thì dùng khung "Bài tập áp dụng"** — luật ở §5b mục 8, 9 (Thùy 19/12).
 - **Lý thuyết không chứa ví dụ** (`spec-ban-do-toan.md`): ví dụ luôn là khung `##VD` riêng.
 - **Đánh số câu:** khung `##VD` hiện "Câu N". **Đại và Hình đếm RIÊNG** — Phần Hình đầu tiên bắt đầu lại từ Câu 1 (Thùy 06/12; dòng `[ĐẾM CÂU LẠI]` ngay dưới tiêu đề Phần đó). *Thay luật "đếm nối tiếp cả tài liệu" 05/12 ở `spec-builder.md` §7c — ERP chưa theo, xem §7.*
 - Lời giải trỏ câu khác bằng **số câu trong cùng phần Đại / Hình** ("câu 26"); thêm bớt câu thì phải rà lại các chỗ trỏ.
@@ -142,6 +143,18 @@ Học sinh làm bài ra vở / giấy riêng. Thứ gì chỉ có nghĩa khi gi�
 5. **Nguồn bài:** có thì in sau số bài (`fn_tl_nguon_cau`); không có thì để trống, không bịa.
 6. **Hình:** bài Hình in hình bên phải đề, đề các ý ở cột trái, lời giải từng ý in DƯỚI cả khối · sổ tay kiến thức: hình góc trên phải lời giải (§4).
 7. **Ngắt trang:** một bài được chia sang trang sau, không đẩy cả bài sang trang mới để lại khoảng trắng (§5) — khối không xé chỉ bọc phần đề (`spec-in-tai-lieu.md` luật khối nguyên tử).
+8. **⭐ Khung lý thuyết NGẮN, NHÌN LÀ HIỂU** (Thùy 19/12, sổ Hình 7: *"Phần này nhiều chữ quá… phải nhìn phát hiểu luôn… ngắn gọn như AH : đường vuông góc, AB : đường xiên… liền tù tì toàn text ko ai muốn đọc… viết dài thì khác gì sách giáo khoa"*).
+   Áp cho `##TC` · `##CY` · `##NX` · `##PP` ở mọi Phần, mọi khối:
+   - Mỗi dòng là **kí hiệu → nghĩa** hoặc **điều đã có → điều suy ra**, viết trong nguồn bằng dấu ` :: `: `$AH$ :: đường vuông góc` · `$HB=HC$ :: $\Rightarrow AB=AC$, và ngược lại`. Công cụ xếp thành hai cột thẳng hàng.
+   - Một dòng một ý, vừa một dòng in; khung thường 2–6 dòng. Kí hiệu phải **khớp với hình đặt cạnh khung** — hình nói hộ chữ, không tả lại hình bằng câu văn.
+   - Không chép định lí kiểu sách giáo khoa ("Trong các đường xiên và đường vuông góc kẻ từ một điểm…"), không cặp "Giả thiết: … Kết luận: …", không nói một ý hai lần (một lần bằng lời, một lần bằng kí hiệu). Định lí thuận và đảo để hai dòng cạnh nhau hoặc ghi "và ngược lại".
+   - Ngắn nhưng **không bỏ điều kiện**: định lí cần vuông góc, cần điểm nằm trong góc… thì có dòng "Có sẵn :: …".
+   - **Lời giải và chứng minh thì ngược lại: viết đầy đủ như bài làm thật**, không rút gọn theo luật này.
+   - Kiến thức đã học từ kì trước: **một ví dụ cho mỗi trường hợp** là đủ, để nhìn lại cách trình bày chuẩn.
+9. **⭐ "Bài tập áp dụng", không chú thích linh tinh** (Thùy 19/12: *"bỏ mấy cái kiểu Gặp trong phần nào đi… đây là sách học"*; *"muốn có dòng đó để học sinh luyện cũng ok — ghi là bài tập áp dụng"*):
+   - Bỏ các khung và dòng kiểu "Gặp trong Phần 3", "Chứng minh ở Bổ đề 1", "Trong lời giải sẽ ghi gọn là…", "Cách nghĩ…".
+   - Muốn trỏ câu để luyện thì đặt ở **cuối mục** khung `##NX Bài tập áp dụng`, bên trong **chỉ có số câu** ("Câu 30, 55, 85."), xếp tăng dần; mục có nhiều loại thì mỗi loại một dòng ("Loại 1: câu 164."). Không kèm lời giải thích.
+   - Câu đưa vào phải **thật sự dùng** phương pháp / bổ đề của mục đó trong lời giải (mở lời giải ra đối chiếu). Viết bằng `@A1.6` để số câu tự đổi khi thêm bớt câu.
 
 **Code (17/12):** một chỗ quyết định dòng kẻ cho mọi tài liệu in qua màn đề thi (đề thi · đề cương · sổ tay) = `deKhongKeDong` (luôn đúng) + `dongCuaCauDe`
 (`src/lib/dethi.ts`); bài Hình–Luyện trong sổ tay in `BaiHinhIn` với `lines = 0`; builder `KhoDeThi.tsx` không còn ô dòng, thẻ bài Hình–Luyện gọi
@@ -172,6 +185,7 @@ Sổ tay lớp 9 · Sổ tay nâng cao 9 · Sổ tay toán 12 — dựng lại s
 | `cho-erp/` | Bản vá ERP đã viết, chưa áp (§7) |
 | Sổ tay **Hình học kì 2 — Toán 9** — 16/12, bản xem thử chờ Thùy duyệt (chưa PDF, chưa ghi ERP) | `kho-rules/hinh/lo/k9-hk2-so-tay/` (`bo-de.md` + `a1 a2 b1 b2 c d ef .md`, `hinh-*.mjs`, `xem.mjs`; dựng: `node kho-rules/hinh/lo/k9-hk2-so-tay/xem.mjs [nhóm]` → `reports/so-tay-hinh-9-hk2.html`). Nội dung = 6 mô hình A–F của đề xuất `kho-rules/hinh/lo/k9-hk2-mo-hinh/de-xuat.html` (Thùy "OK" 16/12), 24 bài toán, 211 câu, mỗi câu một hình. **⭐ Phần 1 "Các bổ đề hay dùng" (Thùy 16/12: "phải tổng kết các Bổ đề hay dùng — kiến thức dùng ở mọi bài")**: 11 bổ đề, mỗi bổ đề = `##TC Bổ đề k` (phát biểu) + `##NX Nhận ra khi nào` + hình + `##VD Chứng minh` (không đếm câu); lời giải các Phần sau trích bổ đề bằng TÊN trong ngoặc — "(phương tích)", "(mẹ con)", "(tam giác xoay)", "(cặp trung điểm)"… — không chứng minh lại (bảng tên trích ở `brief-tram.md`). Trỏ câu viết `@A1.3` (câu thứ 3 của Bài toán A1), `xem.mjs` đổi ra số câu lúc dựng ⇒ soạn song song nhiều trạm không phải biết số câu toàn cuốn. Đầu vào mỗi bài toán cho trạm: `vao/<id>.md` (từ `xuat-vao.mjs`) |
 | Công cụ chung — thêm 16/12 | `scripts/so-tay/xem.mjs`: **`##VD <nhãn>`** (vd `##VD Chứng minh`) ⇒ khung mang nhãn đó, KHÔNG đếm làm Câu (`##VD` trơn như cũ — mọi sổ tay cũ dựng ra không đổi). `scripts/so-tay/ve-hinh.mjs`: `.tron(O, r)` · `.cung(O, r, độ0, độ1)` · `.tronNet(I, r)` (đường tròn kẻ thêm, đứt đỏ) + `vien(O, r)` (đưa vào `them` để khung chứa trọn đường tròn) — sổ tay Hình có đường tròn dùng bộ vẽ chung, không viết bộ vẽ riêng như `hinh-m9.mjs` |
+| Công cụ chung — thêm 19/12 | `scripts/so-tay/xem.mjs`: dòng `kí hiệu :: nghĩa` trong khung `##TC`, `##CY`, `##NX` (chưa có ở `##PP`) ⇒ hai cột thẳng hàng, cột trái in đậm (§5b mục 8; dòng không có ` :: ` như cũ) · `rongHinhGon: 36` ⇒ bề rộng hình (%) ở khuôn gọn, mặc định 27 · `thutDieuKien: true` ⇒ thụt các dòng điều kiện sau "Xét … có:". Mẫu: `kho-rules/hinh/lo/k7-hk2-so-tay/` |
 
 Lệnh (K9):
 ```

@@ -12,6 +12,7 @@
 //   anh:  { khoá: { url, w, h } }, ảnh có sẵn (ảnh đề trong kho), gọi bằng [ẢNH: khoá] — ảnh dẹt (rộng ≥ 2,2 × cao) nằm full dòng trong khung câu
 //   thutDieuKien: true,    Thụt các dòng điều kiện sau "Xét … có:" trong lời giải không chia Bước
 //   phanGon(tenPhan),       Phần nào dùng khuôn "gọn" (hình nhỏ 27%) — mặc định không Phần nào
+//   rongHinhGon: 27,        bề rộng hình (%) trong khuôn gọn
 //   sangTrang(tenMuc),      mục nào (trong Phần gọn) phải sang trang mới khi in
 //   mucLuc: true,           chèn MỤC LỤC ngay sau bìa (trang 2 khi in) — liệt kê Phần + mục, bấm vào là nhảy tới (Thùy 11/12)
 //   canh: 'ten.html',       tên file ghi cạnh nguồn (mặc định = tên file nguồn đầu tiên đổi đuôi .html)
@@ -298,7 +299,15 @@ for (const doan of nguon.split(/\n[ \t]*\n/).map((d) => d.trim()).filter(Boolean
     if (viTriH3 >= 0 && !choDongDauBai) { html = html.slice(0, viTriH3) + '<div class="dau-bai">' + html.slice(viTriH3); choDongDauBai = true }
     html += `<div class="khoi tc"><span class="tag">Đề bài</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`
   } else {
-    ra(`<div class="khoi ${cls}"><span class="tag">${esc(tieuDe || nhan)}</span>${than.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`)
+    // dòng "kí hiệu :: nghĩa" (19/12, sổ Hình 7 HK2 — Thùy: khung lý thuyết nhìn là hiểu, không viết thành câu dài) ⇒ hai cột thẳng hàng
+    let bang = false
+    const dongKhung = than.map((l) => {
+      const k = l.indexOf(' :: ')
+      const mo = k >= 0 && !bang ? '<div class="kh">' : k < 0 && bang ? '</div>' : ''
+      bang = k >= 0
+      return mo + (k >= 0 ? `<span>${esc(l.slice(0, k))}</span><span>${esc(l.slice(k + 4))}</span>` : `<p>${esc(l)}</p>`)
+    }).join('') + (bang ? '</div>' : '')
+    ra(`<div class="khoi ${cls}"><span class="tag">${esc(tieuDe || nhan)}</span>${dongKhung}</div>`)
   }
 }
 xaHinh()
@@ -327,12 +336,12 @@ p{margin:6px 0}.khoi{position:relative;border-left:4px solid;border-radius:6px;p
 ul.gach{list-style:none;margin:2px 0 4px;padding-left:7px}ul.gach li{position:relative;margin:5px 0;padding-left:15px}
 ol.co-buoc{list-style:none;padding-left:0}ol.co-buoc b{color:#1f5f8b}.ct-ngan{white-space:nowrap}ul.gach li.bang::before{display:none}ul.gach li.bang{margin:6px 0}.tiep{display:block;padding-left:1.4em}ul.gach li::before{content:"";position:absolute;left:1px;top:.62em;width:7px;height:7px;background:#e08a1e;transform:rotate(45deg);border-radius:1.5px}
 .buoc ul.gach{padding-left:15px}
-p.dk{margin-left:30px}p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
+p.dk{margin-left:30px}.kh{display:grid;grid-template-columns:fit-content(52%) minmax(0,1fr);gap:7px 22px;margin:6px 0;align-items:baseline}.kh>span:nth-child(odd){font-weight:bold;color:#1f5f8b}p.mo{margin:4px 0;font-style:italic;color:#33475b}p.ket{margin:8px 0 4px;font-weight:bold;color:#1f3a5f}
 p.ket::before{content:"⟹ ";color:#b23a72}.bg{text-align:center;font-weight:bold;text-decoration:underline;margin-top:10px}
 .hinh{text-align:center;margin:8px 0}.thieu{background:#ffe3e6}
 /* Hình phải – chữ trái (Thùy 05/12). Màn hẹp (điện thoại) thì xếp chồng: hình trên, chữ dưới. */
 .hang{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:18px;align-items:start;margin:12px 0}
-.hang.gon{grid-template-columns:minmax(0,1fr) 27%}.hang .phai{position:sticky;top:12px;padding-top:14px}.hang .phai svg{width:100%;height:auto}
+.hang.gon{grid-template-columns:minmax(0,1fr) ${ch.rongHinhGon ?? 27}%}.hang .phai{position:sticky;top:12px;padding-top:14px}.hang .phai svg{width:100%;height:auto}
 .hang .trai>.khoi:first-child{margin-top:12px}.hang .trai>.bg:first-child{margin-top:0}.hang .phai{padding-top:4px}
 .giai::after{content:"";display:block;clear:both}
 /* p có overflow ⇒ cả đoạn né hình; trong lời giải bỏ overflow để chữ chảy TỪNG DÒNG quanh hình */

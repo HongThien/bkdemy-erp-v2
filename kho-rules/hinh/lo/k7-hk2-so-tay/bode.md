@@ -4,10 +4,8 @@
 
 [HÌNH: bd-1a]
 
-##TC Trường hợp 1: $D$, $E$ nằm trên hai tia $AB$, $AC$
-Giả thiết: $\triangle ABC$ cân tại $A$, $D$ thuộc tia $AB$, $E$ thuộc tia $AC$, $AD=AE$.
-Kết luận: $DE\parallel BC$.
-Bổ đề vẫn đúng khi $D$ và $E$ nằm trên phần kéo dài của hai cạnh $AB$, $AC$.
+##TC Trường hợp 1: $D$, $E$ trên tia $AB$, $AC$
+$AB=AC$, $AD=AE$ :: $\Rightarrow DE\parallel BC$
 
 [HÌNH: bd-1a-cm]
 
@@ -24,9 +22,8 @@ Vậy $DE\parallel BC$.
 
 [HÌNH: bd-1b]
 
-##TC Trường hợp 2: $D$, $E$ nằm trên tia đối của tia $AB$, $AC$
-Giả thiết: $\triangle ABC$ cân tại $A$, $D$ thuộc tia đối của tia $AB$, $E$ thuộc tia đối của tia $AC$, $AD=AE$.
-Kết luận: $DE\parallel BC$.
+##TC Trường hợp 2: $D$, $E$ trên tia đối của tia $AB$, $AC$
+$AB=AC$, $AD=AE$ :: $\Rightarrow DE\parallel BC$
 
 [HÌNH: bd-1b-cm]
 
@@ -51,8 +48,8 @@ Trường hợp 2: câu @E1.6.
 [HÌNH: bd-2]
 
 ##TC Nội dung
-Nếu $MA=MB$ thì $M$ thuộc đường trung trực của $AB$.
-Nếu $MA=MB$ và $NA=NB$ thì $M$ và $N$ cùng thuộc đường trung trực của $AB$, nên $MN$ là đường trung trực của $AB$. Khi đó $MN\perp AB$ và $MN$ đi qua trung điểm của $AB$.
+$MA=MB$ :: $\Rightarrow M$ thuộc đường trung trực của $AB$
+$MA=MB$, $NA=NB$ :: $\Rightarrow MN$ là đường trung trực của $AB$
 
 [HÌNH: nen-c1]
 
@@ -78,9 +75,10 @@ Câu @A1.3, @B1.2, @C1.2.
 
 [HÌNH: bd-3]
 
-##TC Nội dung
-Trong $\triangle ABC$ cân tại $A$, bốn đường sau trùng nhau: đường trung tuyến kẻ từ $A$, đường phân giác kẻ từ $A$, đường cao kẻ từ $A$ và đường trung trực của $BC$.
-Vì vậy, biết $AM$ là một trong bốn đường đó thì suy ra $AM$ cũng là ba đường còn lại.
+##TC Tam giác cân $\Rightarrow$ bốn đường trùng nhau
+Có sẵn :: $AB=AC$
+$AM$ là một trong bốn :: trung tuyến, phân giác, đường cao, trung trực của $BC$
+$\Rightarrow AM$ là cả bốn đường
 
 [HÌNH: nen-c2]
 
@@ -101,12 +99,13 @@ nên $\widehat{AMB}=\widehat{AMC}=90^\circ$. Do đó $AM\perp BC$.
 Đường thẳng $AM$ vuông góc với $BC$ tại trung điểm $M$ của $BC$ nên $AM$ là đường trung trực của $BC$.
 Vậy $AM$ là tia phân giác của $\widehat{BAC}$ và là đường trung trực của $BC$.
 
-##CY Đề cho đường khác
-Đề cho $AM$ là đường phân giác thì chứng minh $\triangle ABM=\triangle ACM$ theo trường hợp (c.g.c).
-Đề cho $AM$ là đường cao thì chứng minh $\triangle ABM=\triangle ACM$ theo trường hợp (cạnh huyền – cạnh góc vuông). Các kết luận giống nhau.
+##CY Đề cho đường khác thì xét $\triangle ABM=\triangle ACM$ theo
+Cho phân giác :: c.g.c
+Cho đường cao :: cạnh huyền – cạnh góc vuông
 
-##TC Chiều ngược lại: chứng minh tam giác cân
-Nếu $\triangle ABC$ có đường $AM$ là hai trong ba loại đường (trung tuyến, phân giác, đường cao) thì $\triangle ABC$ cân tại $A$.
+##TC Chiều ngược lại: hai đường trùng nhau $\Rightarrow$ tam giác cân
+$AM$ là hai trong ba :: trung tuyến, phân giác, đường cao
+$\Rightarrow\triangle ABC$ cân tại $A$
 
 [HÌNH: bd-3b]
 
@@ -157,10 +156,10 @@ Câu @A3.1, @A7.2, @B4.2.
 [HÌNH: bd-4]
 
 ##TC Nội dung
-Cho $M$ nằm trong $\widehat{xOy}$, $MA\perp Ox$ tại $A$, $MB\perp Oy$ tại $B$.
-Chiều thuận: nếu $OM$ là tia phân giác của $\widehat{xOy}$ thì $MA=MB$.
-Chiều ngược: nếu $MA=MB$ thì $OM$ là tia phân giác của $\widehat{xOy}$.
-Trong cả hai chiều đều có $\triangle OAM=\triangle OBM$, nên còn có $OA=OB$ và $OM$ là đường trung trực của $AB$.
+Có sẵn :: $M$ nằm trong $\widehat{xOy}$, $MA\perp Ox$, $MB\perp Oy$
+$OM$ là tia phân giác :: $\Rightarrow MA=MB$
+$MA=MB$ :: $\Rightarrow OM$ là tia phân giác
+Có thêm :: $OA=OB$, $OM$ là đường trung trực của $AB$
 
 [HÌNH: nen-c3]
 
@@ -197,9 +196,9 @@ Câu @B1.1, @B1.2, @C2.1, @C2.2.
 [HÌNH: bd-5]
 
 ##TC Nội dung
-Giả thiết: $\triangle ABC$ có đường trung tuyến $AM$. Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD=MA$.
-Kết luận: $AB=CD$ và $AB\parallel CD$; $AC=BD$ và $AC\parallel BD$.
-Tác dụng: chuyển cạnh $AB$ thành cạnh $CD$, đưa $AB$, $AC$ và $2AM$ về ba cạnh của cùng một tam giác $ACD$.
+$MB=MC$, $MA=MD$ :: $\Rightarrow AB=CD$, $AB\parallel CD$
+Tương tự :: $AC=BD$, $AC\parallel BD$
+Dùng để :: đưa $AB$, $AC$, $2AM$ về ba cạnh của $\triangle ACD$
 
 [HÌNH: bd-5-cm]
 
@@ -215,9 +214,6 @@ Suy ra $AB=DC$ (hai cạnh tương ứng) và $\widehat{ABM}=\widehat{DCM}$ (hai
 Mà $\widehat{ABM}$ và $\widehat{DCM}$ ở vị trí so le trong nên $AB\parallel CD$.
 Vậy $AB=CD$ và $AB\parallel CD$.
 
-##CY
-Chứng minh $AC=BD$ và $AC\parallel BD$ làm tương tự, xét $\triangle AMC$ và $\triangle DMB$.
-
 ##NX Bài tập áp dụng
 Câu @A5.1, @F1.1, @F4.1, @F6.1, @F2.1.
 
@@ -226,8 +222,9 @@ Câu @A5.1, @F1.1, @F4.1, @F6.1, @F2.1.
 [HÌNH: bd-6]
 
 ##TC Nội dung
-Chiều thuận: trong tam giác vuông, đường trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền. $\triangle ABC$ vuông tại $A$, $M$ là trung điểm của $BC$ thì $AM=\dfrac{1}{2}BC$, tức là $MA=MB=MC$.
-Chiều ngược: nếu một tam giác có đường trung tuyến ứng với một cạnh bằng nửa cạnh ấy thì tam giác đó là tam giác vuông. $AM$ là đường trung tuyến và $AM=\dfrac{1}{2}BC$ thì $\triangle ABC$ vuông tại $A$.
+Có sẵn :: $M$ là trung điểm của $BC$
+$\widehat{A}=90^\circ$ :: $\Rightarrow AM=\dfrac{1}{2}BC$
+$AM=\dfrac{1}{2}BC$ :: $\Rightarrow\widehat{A}=90^\circ$
 
 [HÌNH: bd-6-cm]
 
@@ -276,9 +273,8 @@ Chiều ngược: câu @A5.6.
 [HÌNH: bd-7]
 
 ##TC Nội dung
-Giả thiết: $\triangle ABC$ vuông tại $A$, $\widehat{ABC}=60^\circ$ (khi đó $\widehat{ACB}=30^\circ$).
-Kết luận: $BC=2AB$.
-Phát biểu bằng lời: trong tam giác vuông, cạnh góc vuông đối diện với góc $30^\circ$ bằng nửa cạnh huyền.
+$\widehat{A}=90^\circ$, $\widehat{B}=60^\circ$ :: $\Rightarrow BC=2AB$
+$AB$ :: đối diện góc $30^\circ$, bằng nửa cạnh huyền
 
 [HÌNH: bd-7-cm]
 

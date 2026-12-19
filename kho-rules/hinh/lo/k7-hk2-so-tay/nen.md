@@ -3,37 +3,31 @@
 ### 1.1. Cách dùng sổ tay
 
 ##CY Kí hiệu
-Điều phải chứng minh tô đỏ, đường kẻ thêm là nét đứt đỏ.
-Các đoạn cùng số gạch thì bằng nhau, các góc cùng số cung thì bằng nhau.
-Trong lời giải, "(câu 12)" nghĩa là dùng kết quả của câu 12.
+Nét đỏ :: điều phải chứng minh
+Nét đứt đỏ :: đường kẻ thêm
+Cùng số gạch :: hai đoạn bằng nhau
+Cùng số cung :: hai góc bằng nhau
+(câu 12) :: dùng kết quả của câu 12
 
 ##CY Thứ tự học
-Quan trọng nhất là ba phương pháp chứng minh ba điểm thẳng hàng (mục 1.4, 1.5, 1.6).
-Trước thi giữa kì: Phần 1 đến hết mục 1.10, Phần 2, các nhóm {A1}, {A4}, {A5}, {A6}, {B1}, {B2}, {B4}, {D1}.
-Trước thi cuối kì: các mục và các nhóm còn lại. Phần Học sinh giỏi làm sau cùng.
+Quan trọng nhất :: ba phương pháp chứng minh thẳng hàng (mục 1.4, 1.5, 1.6)
+Thi giữa kì :: Phần 1 đến mục 1.10, Phần 2, nhóm {A1}, {A4}, {A5}, {A6}, {B1}, {B2}, {B4}, {D1}
+Thi cuối kì :: các mục, các nhóm còn lại; Học sinh giỏi làm sau cùng
 
 ### 1.2. Tam giác cân
 
 [HÌNH: lt-can0]
 
-##TC Định nghĩa
-Tam giác cân là tam giác có hai cạnh bằng nhau.
-$\triangle ABC$ có $AB=AC$ gọi là tam giác cân tại $A$. Khi đó:
-$AB$, $AC$ là hai cạnh bên, $BC$ là cạnh đáy.
-$\widehat{A}$ là góc ở đỉnh, $\widehat{B}$ và $\widehat{C}$ là hai góc ở đáy.
+##TC Tam giác cân tại $A$
+$AB=AC$ :: hai cạnh bên
+$BC$ :: cạnh đáy
+$\widehat{A}$ :: góc ở đỉnh
+$\widehat{B}=\widehat{C}$ :: hai góc ở đáy
+Nhận biết :: có hai cạnh bằng nhau, hoặc có hai góc bằng nhau
 
-##TC Tính chất
-Trong một tam giác cân, hai góc ở đáy bằng nhau.
-Giả thiết: $\triangle ABC$ cân tại $A$. Kết luận: $\widehat{B}=\widehat{C}$.
-
-##TC Dấu hiệu nhận biết
-Cách 1: tam giác có hai cạnh bằng nhau là tam giác cân. $AB=AC$ thì $\triangle ABC$ cân tại $A$.
-Cách 2: tam giác có hai góc bằng nhau là tam giác cân. $\widehat{B}=\widehat{C}$ thì $\triangle ABC$ cân tại $A$, suy ra $AB=AC$.
-
-##TC Tính góc trong tam giác cân
-$\triangle ABC$ cân tại $A$ nên $\widehat{B}=\widehat{C}$. Tổng ba góc của một tam giác bằng $180^\circ$ nên $\widehat{A}+2\widehat{B}=180^\circ$. Từ đó có hai công thức:
-Biết góc ở đỉnh, tính góc ở đáy: $\widehat{B}=\widehat{C}=\dfrac{180^\circ-\widehat{A}}{2}$.
-Biết góc ở đáy, tính góc ở đỉnh: $\widehat{A}=180^\circ-2\widehat{B}$.
+##TC Tính góc
+Biết $\widehat{A}$ :: $\widehat{B}=\widehat{C}=\dfrac{180^\circ-\widehat{A}}{2}$
+Biết $\widehat{B}$ :: $\widehat{A}=180^\circ-2\widehat{B}$
 
 [HÌNH: lt-can1]
 
@@ -56,40 +50,42 @@ Xét $\triangle ABC$ có $\widehat{A}+\widehat{B}+\widehat{C}=180^\circ$ (tổng
 Suy ra $\widehat{A}=180^\circ-2\widehat{B}=180^\circ-100^\circ=80^\circ$.
 Vậy $\widehat{A}=80^\circ$ và $\widehat{C}=50^\circ$.
 
-##CY Đề cho một góc mà không nói là góc nào
-Góc vuông hoặc góc tù thì chắc chắn là góc ở đỉnh.
-Góc nhọn thì xét hai trường hợp. Ví dụ, tam giác cân có một góc $50^\circ$: nếu là góc ở đỉnh thì mỗi góc ở đáy bằng $65^\circ$; nếu là góc ở đáy thì góc ở đỉnh bằng $80^\circ$.
+##CY Cho một góc mà không nói góc nào
+Góc vuông, góc tù :: là góc ở đỉnh
+Góc nhọn :: xét hai trường hợp, ví dụ góc $50^\circ$:
+$50^\circ$ ở đỉnh :: $\Rightarrow$ mỗi góc ở đáy $65^\circ$
+$50^\circ$ ở đáy :: $\Rightarrow$ góc ở đỉnh $80^\circ$
 
 [HÌNH: lt-deu]
 
 ##TC Tam giác đều
-Định nghĩa: tam giác đều là tam giác có ba cạnh bằng nhau.
-Tính chất: trong tam giác đều, mỗi góc bằng $60^\circ$.
-Dấu hiệu nhận biết: tam giác có ba góc bằng nhau là tam giác đều; tam giác cân có một góc bằng $60^\circ$ là tam giác đều.
+$AB=BC=CA$ :: ba cạnh bằng nhau
+$\widehat{A}=\widehat{B}=\widehat{C}=60^\circ$ :: ba góc bằng nhau
+Nhận biết :: có ba góc bằng nhau, hoặc tam giác cân có một góc $60^\circ$
 
 [HÌNH: lt-can2]
 
-##TC Tam giác cân nằm trong tam giác cân
-$\triangle ABC$ cân tại $A$, $D$ thuộc cạnh $AB$, $E$ thuộc cạnh $AC$ sao cho $AD=AE$. Khi đó $\triangle ADE$ cũng cân tại $A$ và $DE\parallel BC$.
-Lí do: $\widehat{ADE}$ và $\widehat{ABC}$ cùng bằng $\dfrac{180^\circ-\widehat{A}}{2}$ nên bằng nhau, mà hai góc này ở vị trí đồng vị.
+##TC Cân trong cân
+$AB=AC$, $AD=AE$ :: $\Rightarrow DE\parallel BC$
 
 ### 1.3. Chứng minh ba điểm thẳng hàng
 
 ##TC Ba phương pháp
-Phương pháp 1 — Cùng đường: ba điểm cùng nằm trên một tia phân giác hoặc một đường trung trực.
-Phương pháp 2 — Cộng góc: ba điểm tạo thành góc $180^\circ$.
-Phương pháp 3 — Dùng tiên đề Euclid: hai đường thẳng cùng đi qua một điểm, cùng song song với một đường thẳng thì trùng nhau.
+1. Cùng đường :: ba điểm cùng nằm trên một tia phân giác hoặc một đường trung trực
+2. Cộng góc :: ba điểm tạo thành góc $180^\circ$
+3. Tiên đề Euclid :: hai đường thẳng cùng đi qua một điểm, cùng song song với một đường thẳng
 
 ##CY
-Nhìn hình thấy thẳng hàng thì chưa được kết luận. Trong bài làm không được dùng điều đang cần chứng minh.
+Nhìn hình thấy thẳng hàng chưa phải là chứng minh.
 
 ### 1.4. Phương pháp 1 — Cùng đường
 
 [HÌNH: lt-th1]
 
-##TC Loại 1 — Cùng nằm trên tia phân giác của một góc
-Mỗi góc chỉ có một tia phân giác.
-Nếu $AI$ và $AD$ cùng là tia phân giác của $\widehat{BAC}$ thì hai tia $AI$ và $AD$ trùng nhau, nên ba điểm $A$, $I$, $D$ thẳng hàng.
+##TC Loại 1 — Cùng tia phân giác
+$AI$ là tia phân giác của $\widehat{BAC}$
+$AD$ là tia phân giác của $\widehat{BAC}$
+$\Rightarrow A$, $I$, $D$ thẳng hàng
 
 [HÌNH: lt-vd1b]
 
@@ -116,9 +112,10 @@ Vậy ba điểm $O$, $I$, $M$ thẳng hàng.
 
 [HÌNH: lt-th2]
 
-##TC Loại 2 — Cùng nằm trên đường trung trực của một đoạn thẳng
-Mỗi đoạn thẳng chỉ có một đường trung trực.
-Nếu ba điểm $A$, $I$, $D$ cùng cách đều $B$ và $C$ thì ba điểm đó cùng thuộc đường trung trực của $BC$, nên $A$, $I$, $D$ thẳng hàng.
+##TC Loại 2 — Cùng đường trung trực
+$AB=AC$, $IB=IC$, $DB=DC$
+$\Rightarrow A$, $I$, $D$ cùng thuộc đường trung trực của $BC$
+$\Rightarrow A$, $I$, $D$ thẳng hàng
 
 [HÌNH: lt-vd2b]
 
@@ -147,15 +144,17 @@ Loại 2: câu @A1.6, @A4.4, @A6.5, @B2.4, @B6.4, @C2.4.
 
 [HÌNH: lt-th3]
 
-##TC Nội dung phương pháp
-Nếu $\widehat{AMD}=180^\circ$ thì hai tia $MA$ và $MD$ đối nhau, nên ba điểm $A$, $M$, $D$ thẳng hàng.
-Bài hay gặp: $M$ nằm giữa $B$ và $C$, $A$ và $D$ nằm khác phía đối với $BC$. Chứng minh $\widehat{AMB}=\widehat{CMD}$ rồi thay vào $\widehat{AMB}+\widehat{AMC}=180^\circ$.
+##TC Bốn dòng chính
+$\widehat{AMB}=\widehat{CMD}$ :: phải chứng minh
+$\widehat{AMB}+\widehat{AMC}=180^\circ$ :: kề bù
+$\Rightarrow\widehat{CMD}+\widehat{AMC}=180^\circ$ :: thay góc bằng nhau
+$\Rightarrow A$, $M$, $D$ thẳng hàng :: $A$ và $D$ khác phía đối với $BC$
 
 [HÌNH: lt-th3s]
 
-##CY Hai lỗi hay mắc
-Quên nêu $A$ và $D$ nằm khác phía đối với $BC$. Nếu cùng phía như hình bên thì $A$, $M$, $D$ không thẳng hàng.
-Viết $\widehat{AMB}=\widehat{CMD}$ "vì đối đỉnh" khi chưa chứng minh được $A$, $M$, $D$ thẳng hàng.
+##CY Dễ sai
+Quên ghi "khác phía" :: cùng phía như hình bên thì không thẳng hàng
+Ghi $\widehat{AMB}=\widehat{CMD}$ vì đối đỉnh :: chưa biết thẳng hàng thì chưa có đối đỉnh
 
 [HÌNH: lt-vd3]
 
@@ -182,10 +181,10 @@ Câu @A5.2, @B2.5, @C1.6.
 
 [HÌNH: lt-th4]
 
-##TC Nội dung phương pháp
-Tiên đề Euclid: qua một điểm nằm ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó.
-Nếu $AD\parallel BC$ và $AE\parallel BC$ thì hai đường thẳng $AD$ và $AE$ trùng nhau, nên ba điểm $D$, $A$, $E$ thẳng hàng.
-Tương tự, nếu $AD$ và $AE$ cùng vuông góc với một đường thẳng thì $D$, $A$, $E$ thẳng hàng.
+##TC Tiên đề Euclid
+Qua $A$ chỉ có một đường thẳng song song với $BC$.
+$AD\parallel BC$, $AE\parallel BC$ :: $\Rightarrow D$, $A$, $E$ thẳng hàng
+$AD$, $AE$ cùng vuông góc với một đường thẳng :: $\Rightarrow D$, $A$, $E$ thẳng hàng
 
 [HÌNH: lt-vd4]
 
@@ -212,18 +211,15 @@ Vậy ba điểm $D$, $A$, $E$ thẳng hàng.
 ##NX Bài tập áp dụng
 Câu @F2.2.
 
-### 1.7. Quan hệ giữa góc và cạnh đối diện trong một tam giác
+### 1.7. Góc và cạnh đối diện
 
 [HÌNH: lt-gc1]
 
-##TC Định lí 1 — Từ cạnh suy ra góc
-Trong một tam giác, góc đối diện với cạnh lớn hơn là góc lớn hơn.
-Giả thiết: $\triangle ABC$ có $AC>AB$. Kết luận: $\widehat{B}>\widehat{C}$.
-Chú ý đúng cặp đối diện: cạnh $AC$ đối diện với góc $B$, cạnh $AB$ đối diện với góc $C$, cạnh $BC$ đối diện với góc $A$.
-
-##TC Định lí 2 — Từ góc suy ra cạnh
-Trong một tam giác, cạnh đối diện với góc lớn hơn là cạnh lớn hơn.
-Giả thiết: $\triangle ABC$ có $\widehat{B}>\widehat{C}$. Kết luận: $AC>AB$.
+##TC Cạnh lớn hơn thì góc đối diện lớn hơn
+$AC$ :: đối diện $\widehat{B}$
+$AB$ :: đối diện $\widehat{C}$
+$AC>AB$ :: $\Rightarrow\widehat{B}>\widehat{C}$
+$\widehat{B}>\widehat{C}$ :: $\Rightarrow AC>AB$
 
 [HÌNH: lt-vdgc2]
 
@@ -248,22 +244,20 @@ Vậy $AB<AC<BC$.
 
 [HÌNH: lt-gc2]
 
-##TC Cạnh lớn nhất của tam giác vuông
-Trong tam giác vuông, góc vuông là góc lớn nhất (hai góc còn lại đều nhọn), nên cạnh đối diện với góc vuông, tức là cạnh huyền, là cạnh lớn nhất.
-$\triangle ABC$ vuông tại $A$ thì $BC>AB$ và $BC>AC$.
+##TC Tam giác vuông
+$\widehat{A}=90^\circ$ :: cạnh huyền $BC$ lớn nhất
 
 [HÌNH: lt-gc2b]
 
-##TC Cạnh lớn nhất của tam giác tù
-Trong tam giác tù, góc tù là góc lớn nhất, nên cạnh đối diện với góc tù là cạnh lớn nhất.
-$\triangle ABC$ có $\widehat{A}$ là góc tù thì $BC>AB$ và $BC>AC$.
+##TC Tam giác tù
+$\widehat{A}>90^\circ$ :: $BC$ lớn nhất
 
 [HÌNH: lt-gc3]
 
-##TC Góc ngoài của tam giác
-Góc ngoài của tam giác là góc kề bù với một góc của tam giác. Trên hình, $\widehat{ACx}$ là góc ngoài tại đỉnh $C$.
-Mỗi góc ngoài bằng tổng hai góc trong không kề với nó: $\widehat{ACx}=\widehat{A}+\widehat{B}$.
-Vì vậy mỗi góc ngoài lớn hơn mỗi góc trong không kề với nó: $\widehat{ACx}>\widehat{A}$ và $\widehat{ACx}>\widehat{B}$.
+##TC Góc ngoài
+$\widehat{ACx}$ :: góc ngoài tại đỉnh $C$
+$\widehat{ACx}=\widehat{A}+\widehat{B}$ :: bằng tổng hai góc trong không kề
+$\widehat{ACx}>\widehat{A}$, $\widehat{ACx}>\widehat{B}$ :: lớn hơn mỗi góc đó
 
 [HÌNH: lt-vdgc3]
 
@@ -281,28 +275,23 @@ Từ (1) và (2) suy ra $AD<DC$.
 Vậy $AD<DC$.
 
 ##CY
-Hai đoạn thẳng không cùng một tam giác: thay một đoạn bằng đoạn khác bằng nó để đưa về cùng một tam giác.
+Hai đoạn không cùng một tam giác :: thay một đoạn bằng đoạn khác bằng nó
 
 ### 1.8. Đường vuông góc và đường xiên
 
 [HÌNH: lt-xien]
 
-##TC Khái niệm
-Cho điểm $A$ nằm ngoài đường thẳng $d$. Kẻ $AH\perp d$ tại $H$. Lấy các điểm $B$, $C$ thuộc $d$, khác $H$.
-Đoạn thẳng $AH$ gọi là đường vuông góc kẻ từ $A$ đến $d$. Điểm $H$ gọi là chân đường vuông góc.
-Các đoạn thẳng $AB$, $AC$ gọi là các đường xiên kẻ từ $A$ đến $d$.
-Đoạn thẳng $HB$ gọi là hình chiếu của đường xiên $AB$ trên $d$, đoạn thẳng $HC$ gọi là hình chiếu của đường xiên $AC$ trên $d$.
-Độ dài đoạn thẳng $AH$ gọi là khoảng cách từ điểm $A$ đến đường thẳng $d$.
+##TC Tên gọi
+$AH$ :: đường vuông góc
+$AB$, $AC$ :: đường xiên
+$HB$ :: hình chiếu của $AB$ trên $d$
+$HC$ :: hình chiếu của $AC$ trên $d$
+Độ dài $AH$ :: khoảng cách từ $A$ đến $d$
 
-##TC Định lí 1 — Đường vuông góc và đường xiên
-Trong các đường xiên và đường vuông góc kẻ từ một điểm nằm ngoài một đường thẳng đến đường thẳng đó, đường vuông góc là đường ngắn nhất: $AH<AB$ và $AH<AC$.
-Lí do: $\triangle AHB$ vuông tại $H$ có $AB$ là cạnh huyền nên $AH<AB$.
-
-##TC Định lí 2 — Hai đường xiên và hai hình chiếu
-Cho hai đường xiên $AB$, $AC$ kẻ từ điểm $A$ đến đường thẳng $d$.
-Đường xiên nào có hình chiếu lớn hơn thì lớn hơn: nếu $HC>HB$ thì $AC>AB$.
-Đường xiên nào lớn hơn thì có hình chiếu lớn hơn: nếu $AC>AB$ thì $HC>HB$.
-Hai đường xiên bằng nhau thì hai hình chiếu bằng nhau và ngược lại: nếu $AB=AC$ thì $HB=HC$, nếu $HB=HC$ thì $AB=AC$.
+##TC So sánh
+$AH<AB$, $AH<AC$ :: đường vuông góc ngắn nhất
+$HB<HC$ :: $\Rightarrow AB<AC$, và ngược lại
+$HB=HC$ :: $\Rightarrow AB=AC$, và ngược lại
 
 [HÌNH: lt-vdxien]
 
@@ -316,22 +305,18 @@ Mà $HM$, $HC$ lần lượt là hình chiếu của hai đường xiên $AM$, $
 nên $AM<AC$ (quan hệ giữa đường xiên và hình chiếu).
 Vậy $HB<HC$ và $AM<AC$.
 
-### 1.9. Quan hệ giữa ba cạnh của một tam giác
+### 1.9. Ba cạnh của tam giác
 
 [HÌNH: lt-ba]
 
-##TC Định lí — Bất đẳng thức tam giác
-Trong một tam giác, tổng độ dài hai cạnh bất kì luôn lớn hơn độ dài cạnh còn lại.
-Với $\triangle ABC$ ta có ba bất đẳng thức: $AB+AC>BC$, $AB+BC>AC$, $AC+BC>AB$.
+##TC Bất đẳng thức tam giác
+$AB+AC>BC$ :: tổng hai cạnh lớn hơn cạnh còn lại
+$AC-AB<BC$ ($AC>AB$) :: hiệu hai cạnh nhỏ hơn cạnh còn lại
 
-##TC Hệ quả
-Trong một tam giác, hiệu độ dài hai cạnh bất kì luôn nhỏ hơn độ dài cạnh còn lại.
-Gộp lại: trong một tam giác, độ dài một cạnh luôn lớn hơn hiệu và nhỏ hơn tổng độ dài hai cạnh còn lại. Với $AC>AB$ thì $AC-AB<BC<AC+AB$.
-
-##TC Kiểm tra ba độ dài có là ba cạnh của một tam giác
-So sánh độ dài lớn nhất với tổng hai độ dài còn lại. Nếu độ dài lớn nhất nhỏ hơn tổng đó thì có tam giác, nếu lớn hơn hoặc bằng thì không có.
-Bộ ba $3$ cm, $4$ cm, $8$ cm: vì $3+4=7<8$ nên không có tam giác nào có ba cạnh như vậy.
-Bộ ba $4$ cm, $5$ cm, $8$ cm: vì $4+5=9>8$ nên có tam giác có ba cạnh như vậy.
+##TC Ba độ dài có là ba cạnh của tam giác không
+Cách thử :: cộng hai số nhỏ, so với số lớn nhất
+$3$, $4$, $8$ :: $3+4<8$ $\Rightarrow$ không có tam giác
+$4$, $5$, $8$ :: $4+5>8$ $\Rightarrow$ có tam giác
 
 [HÌNH: lt-vdba1]
 
@@ -361,22 +346,14 @@ Mà $AI+IC=AC$ nên $IB+IC<AB+AC$. (2)
 Từ (1) và (2) suy ra $MB+MC<AB+AC$.
 Vậy $MB+MC<AB+AC$.
 
-##CY
-Chưa có tam giác chứa các đoạn cần dùng thì kẻ thêm. Dùng nhiều tam giác thì viết bất đẳng thức cho từng tam giác rồi nối lại như (1) và (2).
-
-### 1.10. Đường trung tuyến của tam giác, trọng tâm
+### 1.10. Đường trung tuyến, trọng tâm
 
 [HÌNH: lt-tt]
 
-##TC Định nghĩa
-Đoạn thẳng nối một đỉnh của tam giác với trung điểm của cạnh đối diện gọi là đường trung tuyến của tam giác.
-$M$ là trung điểm của $BC$ thì $AM$ là đường trung tuyến kẻ từ $A$ (còn gọi là đường trung tuyến ứng với cạnh $BC$).
-Mỗi tam giác có ba đường trung tuyến. Trên hình là $AM$, $BN$, $CP$.
-
-##TC Định lí — Sự đồng quy của ba đường trung tuyến
-Ba đường trung tuyến của một tam giác cùng đi qua một điểm. Điểm đó gọi là trọng tâm của tam giác.
-Trọng tâm cách mỗi đỉnh một khoảng bằng $\dfrac{2}{3}$ độ dài đường trung tuyến đi qua đỉnh ấy: $AG=\dfrac{2}{3}AM$, $BG=\dfrac{2}{3}BN$, $CG=\dfrac{2}{3}CP$.
-Từ đó có thêm $GM=\dfrac{1}{3}AM$ và $AG=2GM$.
+##TC Trọng tâm
+$AM$, $BN$, $CP$ :: ba đường trung tuyến
+$G$ :: trọng tâm, giao điểm ba đường trung tuyến
+$AG=\dfrac{2}{3}AM$ :: $GM=\dfrac{1}{3}AM$, $AG=2GM$
 
 [HÌNH: lt-vdtt1]
 
@@ -388,9 +365,9 @@ Suy ra $AG=\dfrac{2}{3}.9=6$ (cm).
 Vì $G$ nằm giữa $A$ và $M$ nên $GM=AM-AG=9-6=3$ (cm).
 Vậy $AG=6$ cm và $GM=3$ cm.
 
-##TC Chứng minh một điểm là trọng tâm
-Cách 1: chứng minh điểm đó là giao điểm của hai đường trung tuyến.
-Cách 2: chứng minh điểm đó nằm trên một đường trung tuyến $AM$, nằm giữa $A$ và $M$, và cách $A$ một khoảng bằng $\dfrac{2}{3}AM$.
+##TC Chứng minh $G$ là trọng tâm
+Cách 1 :: $G$ là giao điểm của hai đường trung tuyến
+Cách 2 :: $G$ thuộc đường trung tuyến $AM$ và $AG=\dfrac{2}{3}AM$
 
 [HÌNH: lt-vdtt2]
 
@@ -403,9 +380,6 @@ Vì $M$ là trung điểm của $BC$ (gt) nên $AM$ là đường trung tuyến 
 Do đó $AM$ đi qua trọng tâm $G$ (ba đường trung tuyến cùng đi qua trọng tâm).
 Vậy ba điểm $A$, $G$, $M$ thẳng hàng.
 
-##CY Khi nào nghĩ đến trọng tâm
-Đề có hai trung điểm của hai cạnh, hoặc có các tỉ số $\dfrac{1}{3}$, $\dfrac{2}{3}$, gấp đôi, gấp ba, gấp sáu giữa các đoạn thẳng.
-
 ##NX Bài tập áp dụng
 Câu @A2.4, @A5.4, @D1.6, @F6.4, @F3.3b.
 
@@ -413,23 +387,16 @@ Câu @A2.4, @A5.4, @D1.6, @F6.4, @F3.3b.
 
 [HÌNH: lt-pg1]
 
-##TC Định lí 1 — Điểm nằm trên tia phân giác
-Điểm nằm trên tia phân giác của một góc thì cách đều hai cạnh của góc đó.
-Giả thiết: $OM$ là tia phân giác của $\widehat{xOy}$, $MA\perp Ox$ tại $A$, $MB\perp Oy$ tại $B$. Kết luận: $MA=MB$.
-
-##TC Định lí 2 — Điểm cách đều hai cạnh của góc
-Điểm nằm bên trong một góc và cách đều hai cạnh của góc thì nằm trên tia phân giác của góc đó.
-Giả thiết: $M$ nằm trong $\widehat{xOy}$, $MA\perp Ox$ tại $A$, $MB\perp Oy$ tại $B$, $MA=MB$. Kết luận: $OM$ là tia phân giác của $\widehat{xOy}$.
-
-##CY
-Phải có đủ $MA\perp Ox$ và $MB\perp Oy$ mới dùng được hai định lí này.
+##TC Tia phân giác và khoảng cách
+Có sẵn :: $M$ nằm trong $\widehat{xOy}$, $MA\perp Ox$, $MB\perp Oy$
+$OM$ là tia phân giác :: $\Rightarrow MA=MB$
+$MA=MB$ :: $\Rightarrow OM$ là tia phân giác
 
 [HÌNH: lt-pg2]
 
-##TC Ba đường phân giác của tam giác
-Trong $\triangle ABC$, tia phân giác của $\widehat{A}$ cắt cạnh $BC$ tại điểm $K$ thì đoạn thẳng $AK$ gọi là đường phân giác của tam giác. Mỗi tam giác có ba đường phân giác.
-Định lí: ba đường phân giác của một tam giác cùng đi qua một điểm. Điểm này cách đều ba cạnh của tam giác.
-Trên hình: $I$ là giao điểm của ba đường phân giác thì $ID=IE=IF$.
+##TC Ba đường phân giác
+$I$ :: giao điểm ba đường phân giác
+$ID=IE=IF$ :: $I$ cách đều ba cạnh
 
 [HÌNH: lt-vdpg]
 
@@ -449,24 +416,19 @@ Vậy $ID=IE=IF$ và $AI$ là tia phân giác của $\widehat{BAC}$.
 
 [HÌNH: lt-trt1]
 
-##TC Định nghĩa
-Đường thẳng vuông góc với một đoạn thẳng tại trung điểm của đoạn thẳng đó gọi là đường trung trực của đoạn thẳng ấy.
-Trên hình, $d$ là đường trung trực của đoạn thẳng $AB$.
-
-##TC Định lí 1 — Điểm nằm trên đường trung trực
-Điểm nằm trên đường trung trực của một đoạn thẳng thì cách đều hai đầu mút của đoạn thẳng đó.
-Giả thiết: $M$ thuộc đường trung trực của $AB$. Kết luận: $MA=MB$.
-
-##TC Định lí 2 — Điểm cách đều hai đầu mút
-Điểm cách đều hai đầu mút của một đoạn thẳng thì nằm trên đường trung trực của đoạn thẳng đó.
-Giả thiết: $MA=MB$. Kết luận: $M$ thuộc đường trung trực của $AB$.
+##TC Đường trung trực của $AB$
+$d$ :: vuông góc với $AB$ tại trung điểm của $AB$
+$M$ thuộc $d$ :: $\Rightarrow MA=MB$
+$MA=MB$ :: $\Rightarrow M$ thuộc $d$
 
 [HÌNH: lt-trt2]
 
-##TC Ba đường trung trực của tam giác
-Đường trung trực của mỗi cạnh gọi là đường trung trực của tam giác. Mỗi tam giác có ba đường trung trực. Đường trung trực của một cạnh không nhất thiết đi qua đỉnh đối diện.
-Định lí: ba đường trung trực của một tam giác cùng đi qua một điểm. Điểm này cách đều ba đỉnh của tam giác: $OA=OB=OC$.
-Tam giác nhọn thì $O$ nằm trong tam giác; tam giác vuông thì $O$ là trung điểm của cạnh huyền; tam giác tù thì $O$ nằm ngoài tam giác.
+##TC Ba đường trung trực
+$O$ :: giao điểm ba đường trung trực
+$OA=OB=OC$ :: $O$ cách đều ba đỉnh
+Tam giác nhọn :: $O$ nằm trong
+Tam giác vuông :: $O$ là trung điểm cạnh huyền
+Tam giác tù :: $O$ nằm ngoài
 
 [HÌNH: lt-vdtrt]
 
@@ -484,16 +446,17 @@ Vậy $OA=OB=OC$ và $O$ thuộc đường trung trực của $BC$.
 
 [HÌNH: lt-cao1]
 
-##TC Định nghĩa và định lí
-Đoạn vuông góc kẻ từ một đỉnh của tam giác đến đường thẳng chứa cạnh đối diện gọi là đường cao của tam giác đó. Mỗi tam giác có ba đường cao. Trên hình là $AD$, $BE$, $CF$.
-Định lí: ba đường cao của một tam giác (hoặc ba đường thẳng chứa chúng) cùng đi qua một điểm. Điểm đó gọi là trực tâm của tam giác.
+##TC Trực tâm
+$AD$, $BE$, $CF$ :: ba đường cao
+$H$ :: trực tâm, giao điểm ba đường cao
+$AH\perp BC$ :: tương tự $BH\perp AC$, $CH\perp AB$
 
 [HÌNH: lt-cao2]
 
 ##TC Vị trí của trực tâm
-Tam giác nhọn: trực tâm nằm trong tam giác.
-Tam giác vuông: trực tâm trùng với đỉnh góc vuông, vì hai cạnh góc vuông cũng là hai đường cao.
-Tam giác tù: trực tâm nằm ngoài tam giác. Trên hình, $\widehat{A}$ tù, phải kéo dài các đường cao thì chúng mới gặp nhau tại $H$.
+Tam giác nhọn :: $H$ nằm trong
+Tam giác vuông :: $H$ trùng đỉnh góc vuông
+Tam giác tù :: $H$ nằm ngoài, như hình bên
 
 [HÌNH: lt-vdcao]
 
@@ -505,9 +468,10 @@ Suy ra $H$ là trực tâm của $\triangle ABC$.
 Do đó đường thẳng $AH$ chứa đường cao kẻ từ $A$ của $\triangle ABC$ (ba đường cao cùng đi qua trực tâm).
 Vậy $AH\perp BC$.
 
-##NX Phân biệt bốn điểm đồng quy
-Ba đường trung tuyến cùng đi qua trọng tâm: trọng tâm cách mỗi đỉnh một khoảng bằng $\dfrac{2}{3}$ đường trung tuyến đi qua đỉnh ấy.
-Ba đường phân giác cùng đi qua điểm cách đều ba cạnh.
-Ba đường trung trực cùng đi qua điểm cách đều ba đỉnh.
-Ba đường cao cùng đi qua trực tâm: đường thẳng nối trực tâm với một đỉnh vuông góc với cạnh đối diện.
-Trong tam giác cân, bốn điểm này cùng nằm trên một đường thẳng. Trong tam giác đều, bốn điểm này trùng nhau.
+##NX Phân biệt bốn điểm
+Ba đường trung tuyến :: trọng tâm, $AG=\dfrac{2}{3}AM$
+Ba đường phân giác :: điểm cách đều ba cạnh
+Ba đường trung trực :: điểm cách đều ba đỉnh
+Ba đường cao :: trực tâm, $AH\perp BC$
+Tam giác cân :: bốn điểm thẳng hàng
+Tam giác đều :: bốn điểm trùng nhau

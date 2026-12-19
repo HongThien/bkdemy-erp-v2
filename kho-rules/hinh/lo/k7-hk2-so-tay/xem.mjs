@@ -35,5 +35,5 @@ function sua(md){
   const hong=new Set(),q=ra.join('\n\n').replace(/@([A-I]\d\.\d+[a-z]?)/g,(m,x)=>so.has(x)?so.get(x):(hong.add(x),'?')).replace(/\{([A-I]\d)\}(?!\$)/g,(m,x)=>MOI[x]??m)
   if(hong.size)loi.push('trỏ câu hỏng: '+[...hong].join(' '));return q}
 const ten=chon?'so-tay-hinh-7-hk2-thu.html':'so-tay-hinh-7-hk2.html'
-dungSoTay({thuMuc:DAY,nguon,ra:ten,canh:'ban-xem.html',title:'Sổ tay Hình học kì 2 — Toán 7',biaTieuDe:'SỔ TAY HÌNH HỌC KÌ 2',biaPhu:'Toán 7 · So sánh góc – cạnh, đường xiên, các đường đồng quy trong tam giác · bản chờ duyệt',hinh:HINH,mucLuc:true,suaNguon:sua,thutDieuKien:true,phanGon:t=>/^PHẦN [12]\./.test(t)})
+dungSoTay({thuMuc:DAY,nguon,ra:ten,canh:'ban-xem.html',title:'Sổ tay Hình học kì 2 — Toán 7',biaTieuDe:'SỔ TAY HÌNH HỌC KÌ 2',biaPhu:'Toán 7 · So sánh góc – cạnh, đường xiên, các đường đồng quy trong tam giác · bản chờ duyệt',hinh:HINH,mucLuc:true,suaNguon:sua,thutDieuKien:true,rongHinhGon:36,phanGon:t=>/^PHẦN [12]\./.test(t)})
 console.log(`${Object.keys(HINH).length} hình · ${so.size} câu`);if(loi.length)console.log('⚠ '+loi.join('\n⚠ '))

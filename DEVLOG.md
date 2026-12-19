@@ -85293,3 +85293,10 @@ Lệnh: "Làm bước 4" — bước 4 của đợt đổi logic 14/12 (`spec-lu
 - **Thùy:** mỗi trường hợp một ví dụ là đủ, lấy ví dụ phía sau — học rồi, chỉ để nhìn lại form trình bày chuẩn · không nên dài dòng · bỏ các khung kiểu "Gặp trong Phần 3", sách học tránh chú thích linh tinh · muốn có dòng đó thì ghi "Bài tập áp dụng".
 - **Làm:** phần thẳng hàng còn 4 ví dụ (tia phân giác, trung trực, cộng góc, Euclid), chữ xung quanh rút gọn; bỏ khung "Ba phần của sổ tay", "Gặp trong Phần 3", các dòng "Trong lời giải ở Phần 3 ghi gọn…", "Chứng minh ở Bổ đề…". Thêm khung "Bài tập áp dụng" chỉ ghi số câu ở mục 1.4, 1.5, 1.6, 1.10 và cả bảy bổ đề.
 - Máy thử số toàn sổ: 208 lời giải, 0 sai. Chưa PDF, chưa ghi ERP.
+
+## 19/12 — Sổ tay Hình 7 HK2: khung lý thuyết viết dạng kí hiệu ngắn; ghi luật vào spec sổ tay
+- **Thùy:** *"Phần này nhiều chữ quá… phải nhìn phát hiểu luôn… ngắn gọn như AH : đường vuông góc, AB : đường xiên… viết dài thì khác gì sách giáo khoa"* · *"ghi vào spec thiết kế luôn đi — vụ này, vụ bài tập áp dụng"*.
+- **Làm:** mọi khung lý thuyết Phần 1, khung bổ đề Phần 2 và 46 khung "Chìa khoá", "Cách cho khác" ở Phần 3 đổi thành hai cột kí hiệu – nghĩa; bỏ cặp "Giả thiết / Kết luận" và câu định lí kiểu sách giáo khoa; hình cạnh khung to hơn (27% lên 36%). Ví dụ, chứng minh, lời giải giữ nguyên, viết đầy đủ.
+- **Công cụ chung** `scripts/so-tay/xem.mjs`: dòng `kí hiệu :: nghĩa` thành hai cột, thêm `rongHinhGon`; không dùng thì sổ tay khác như cũ.
+- **Luật:** `spec-so-tay-kien-thuc.md` §5b mục 8 (khung lý thuyết ngắn) và mục 9 (Bài tập áp dụng), áp mọi sổ tay. Sổ tay Hình 8, Hình 9 học kì 2 chưa sửa theo.
+- Máy thử số: 208 lời giải, 0 sai; trang không tràn. Chưa PDF, chưa ghi ERP.
